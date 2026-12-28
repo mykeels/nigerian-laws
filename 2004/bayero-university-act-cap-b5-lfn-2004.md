@@ -84,7 +84,7 @@ An Act to make provisions for the establishment and incorporation of the Bayero 
 
 COMMENCEMENT:[28th September, 1979]
 
-Constitutionand Functions of the University and its Constituent Bodies, etc.
+Constitution and Functions of the University and its Constituent Bodies, etc.
 
 ## Incorporation and objects of Bayero University
 
@@ -122,7 +122,7 @@ Constitutionand Functions of the University and its Constituent Bodies, etc.
 
 (g) the faculties, schools, institutes and other teaching and research units of the University;
 
-(h) the persons holding the offices constituted in the First Schedule to this Act other than those mentioned in paragraphs (a) to (c) ofthis subsection;
+(h) the persons holding the offices constituted in the First Schedule to this Act other than those mentioned in paragraphs (a) to (c) of this subsection;
 
 (i) all graduates and undergraduates; and
 
@@ -322,7 +322,7 @@ Provided that nothing in this subsection shall affect any power of a court of co
 
 (3) The foregoing provisions of this section shall apply in relation to any doubt or dispute as to whether any matter is for the purposes of this Act an academic or a non- academic matter as they apply in relation to any such doubt or dispute as is mentioned in subsection (1) of this section; and accordingly the references in subsection (2) of this section to any question as to the meaning of any provision of a statute shall include references to any question as to whether any matter is for the said purposes an academic or a non-academic matter.
 
-Supervisionand Discipline
+Supervision and Discipline
 
 The Visitor
 
@@ -414,7 +414,7 @@ The Visitor
 
 (6) It is hereby declared that a direction under subsection (1) (a) of this section may be combined with a direction under subsection (1) (b) of this section.
 
-Miscellaneousand General
+Miscellaneous and General
 
 ## 19. Exclusion of discrimination on account of race, religion, etc.
 
@@ -616,7 +616,7 @@ Deputy Vice-Chancellors
 
 (a) shall hold office for a period of two years beginning from the effective date of his appointment and on such terms and conditions as may be specified in his letter of appointment; and
 
-(b) may be re-appointed for one further period of two years and nomore.
+(b) may be re-appointed for one further period of two years and no more.
 
 Office of the Registrar
 
@@ -660,7 +660,7 @@ Selection Board for other principal officers
 
 (2) The functions, procedure and other matters relating to the Selection Board constituted under subparagraph (1) of this paragraph shall be as the Council may, from time to time, determine.
 
-Resignationand Re-appointment
+Resignation and Re-appointment
 
 9. (1) Any officer mentioned in the foregoing provisions of this Schedule may resign his office-
 
@@ -672,7 +672,7 @@ Resignationand Re-appointment
 
 ## Second Schedule
 
-TransitionalProvisions as to Property, Functions, etc.
+Transitional Provisions as to Property, Functions, etc.
 
 Transfer of Property to University
 
@@ -688,7 +688,7 @@ Transfer of Property to University
 
 (3) Any legal proceedings or application to any authority pending by or against the pro- visional Council may be continued by or against the University.
 
-Registrationof Transfers
+Registration of Transfers
 
 3. If the law in force at the place where any property transferred by this Act is situated pro- vides for the registration of-transfers of property of the kind in question (whether by reference to an instrument of transfer or otherwise), the law shall, so far as it provides for alterations of a register but not for avoidance of transfers, the payments of fees or any other matter) apply with the necessary modifications to the transfer of the property aforesaid; and it shall be the duty of the body to which any property is transferred by this Act to furnish the necessary particulars of the transfer to "the proper officer of the registration authority, and of that officer to register the transfer accordingly.
 
@@ -876,7 +876,7 @@ but for the purposes of ascertaining whether a particular person was such a memb
 
 (8) Convocation shall have such functions, in addition to the function of appointing a meeting of the Council, as may be provided by statute.
 
-## Organizationof Faculties and Branches thereof
+## Organization of Faculties and Branches thereof
 
 6. Each Faculty shall be divided into such number of branches as may be prescribed.
 
@@ -936,11 +936,11 @@ but for the purposes of ascertaining whether a particular person was such a memb
 
 10. Recommendations for the creation of academic posts shall be made by the Senate to the Council through the Finance and General Purposes Committee.
 
-## Appointmentof Academic Staff
+## Appointment of Academic Staff
 
 11. Subject to the Act and the statutes, the filling of vacancies in academic posts (including newly created ones) shall be as prescribed from time to time by statutes.
 
-## Appointmentof Administrative and Professional Staff
+## Appointment of Administrative and Professional Staff
 
 12. (1) The administrative and professional staff of the University other than principal officers and that mentioned in article 9 of this Statute, shall be appointed by the Councilor in its behalf by the Vice-Chancellor or the Registrar in accordance with any delegation of powers made by the Council in that behalf.
 

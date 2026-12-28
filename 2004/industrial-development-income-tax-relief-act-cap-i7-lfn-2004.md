@@ -194,7 +194,7 @@ Subject to the provisions of section 6 of this Act, where a pioneer certificate 
 
 (10) Where a certificate issued by the Director under subsection (4) of this section certifies that the date of the production day of a pioneer company is more than one year later than the estimate thereof given in the company's application for a pioneer certificate, the Minister shall report that fact to the President and the President shall cancel the pioneer certificate of that company unless he is satisfied that the delay is due to causes outside the control of the company or to other good and sufficient causes.
 
-(11) Where a certificate issued by the Board under subsection (5) of this section certifies that thepioneer company has on or before production day incurred qualifying capital expenditure of an amount which-
+(11) Where a certificate issued by the Board under subsection (5) of this section certifies that the pioneer company has on or before production day incurred qualifying capital expenditure of an amount which-
 
 (a) in the case of an indigenous-controlled company, is less than N50,000; or
 
@@ -258,7 +258,7 @@ Income tax relief
 
 (3) The President shall not extend the tax relief period of a pioneer company in exercise of the power conferred under subsection (2) of this section unless the President is satisfied as to---
 
-(a) the rate of expansion, standard of efficiency and the level of development of thecompany;
+(a) the rate of expansion, standard of efficiency and the level of development of the company;
 
 (b) the implementation of any scheme-
 
@@ -326,7 +326,7 @@ Where a trade or business of a pioneer company is carried on by the company befo
 
 (1) The profits of a pioneer company in respect of its old trade or business falling to be ascertained in accordance with the provisions of the principal Act for any accounting period shall be so ascertained, after making any necessary adjustments in consequence of a direction under section 13 of this Act, without any regard to the provisions of sections 20 and 21 of the principal Act.
 
-(2) Whereany asset is used for the purposes of the new trade or business of a pioneer company, any capital expenditure incurred by the pioneer company in respect of that as- set before the end of its tax relief period shall, for the purposes of the Second Schedule to the principal Act, be deemed to have been incurred on the day next following the end of its tax relief period.
+(2) Where any asset is used for the purposes of the new trade or business of a pioneer company, any capital expenditure incurred by the pioneer company in respect of that as- set before the end of its tax relief period shall, for the purposes of the Second Schedule to the principal Act, be deemed to have been incurred on the day next following the end of its tax relief period.
 
 (3) Where a pioneer company incurs a net loss during an accounting period in its old trade or business, that loss shall be deemed for the purposes of computing total profits (but not profits) to have been incurred by the company on the day on which its new trade or business commences.
 
@@ -412,7 +412,7 @@ Where an offence under this Act is committed by a body corporate, or firm or oth
 
 ## 23. Liability under undertaking enforceable notwithstanding proceedings
 
-The institution of proceedings for, or imposition of a fine or term of imprisonment under this Act shall not relieve any person from liability to payment of any sum for which he is or may be liable under any undertaking given by him under any provision of thisAct.
+The institution of proceedings for, or imposition of a fine or term of imprisonment under this Act shall not relieve any person from liability to payment of any sum for which he is or may be liable under any undertaking given by him under any provision of this Act.
 
 ## 24. Repeal, savings and transitional provisions
 

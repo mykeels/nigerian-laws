@@ -170,7 +170,7 @@ The Council shall, not later than 30 June in each year, submit to the Minister a
 
 ## 12. Procedure in respect of suit, against the Council
 
-No suit shall be commenced against the Council before the expiration of a period of one month after written notice of intention to commence the suit shall have been served on the Council by the intending plaintiff orhis agent and the notice shall explicitly state—
+No suit shall be commenced against the Council before the expiration of a period of one month after written notice of intention to commence the suit shall have been served on the Council by the intending plaintiff or his agent and the notice shall explicitly state—
 
 (a) the cause of action;
 

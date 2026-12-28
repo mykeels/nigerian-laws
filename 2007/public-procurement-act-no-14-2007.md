@@ -20,15 +20,15 @@ This Act was enacted to establish the National Council on Public Procurement and
 
 3. The establishment of the Bureau of Public Procurement.
 
-4. Objectivesof the Bureau.
+4. Objectives of the Bureau.
 
-5. Functionsof the Bureau.
+5. Functions of the Bureau.
 
 6. Powers of the Bureau.
 
 7. Director-General and staff of the Bureau.
 
-8. Principalofficers of the Bureau.
+8. Principal officers of the Bureau.
 
 9. Other staff of the Bureau.
 
@@ -42,11 +42,11 @@ This Act was enacted to establish the National Council on Public Procurement and
 
 14. Legal proceedings.
 
-### PART III - SCOPE OFAPPLICATION
+### PART III - SCOPE OF APPLICATION
 
 15. Scope of application.
 
-### PART IV - FUNDAMENTALPRINCIPLES FOR PROCUREMENTS.
+### PART IV - FUNDAMENTAL PRINCIPLES FOR PROCUREMENTS.
 
 16. Fundamental Principles for Procurement.
 
@@ -64,7 +64,7 @@ This Act was enacted to establish the National Council on Public Procurement and
 
 22. Tenders board.
 
-23. Pre-qualificationof bidders.
+23. Pre-qualification of bidders.
 
 24. Open competitive bidding.
 
@@ -158,7 +158,7 @@ This Act was enacted to establish the National Council on Public Procurement and
 
 61. Short title.
 
-PUBLICPROCUREMENT ACT, 2007
+PUBLIC PROCUREMENT ACT, 2007
 
 An Act to establish the National Council on Public Procurement and the Bureau of Public Procurement as the regulatory authorities responsible for the monitoring and oversight of public procurement, harmonizing the existing government policies and practices by regulating, setting standards and developing the legal framework and professional capacity for public procurement in Nigeria; and for related matters.
 
@@ -168,7 +168,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria:
 
 ## PART I - ESTABLISHMENT OF NATIONAL COUNCIL ON PUBLIC PROCUREMENT
 
-### Establishmentof the National Council on Public Procurement and its membership.
+### Establishment of the National Council on Public Procurement and its membership.
 
 1.(1) There is established the National Council on Public Procurement (in this Act referred to as "the Council").
 
@@ -200,7 +200,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria:
 
 (g) the Director-General of the Bureau who shall be the Secretary of the Council.
 
-(3) Notwithstandingthe provisions of Section (2), the council may co-opt any person to attend its meeting but the person so co-opted shall not have a casting vote or be counted towards quorum.
+(3) Notwithstanding the provisions of Section (2), the council may co-opt any person to attend its meeting but the person so co-opted shall not have a casting vote or be counted towards quorum.
 
 (4) The Chairman and other members of the Council shall be appointed by the President.
 
@@ -216,7 +216,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria:
 
 (a) consider, approve and amend the monetary and prior review thresholds the Council. for the application of the provisions of this Act by procuring entities;
 
-(b) considerand approve policies on public procurement;
+(b) consider and approve policies on public procurement;
 
 (c) approve the appointment of the Directors of the Bureau
 
@@ -254,7 +254,7 @@ The establishment of the Bureau of Public Procurement.
 
 ### Functions of the Bureau.
 
-5. TheBureau shall :
+5. The Bureau shall :
 
 (a) formulate the general policies and guidelines relating to public sector procurement for the approval of the Council ;
 
@@ -292,7 +292,7 @@ The establishment of the Bureau of Public Procurement.
 
 (r) establish a single internet portal that shall, subject to Section 16 (21) to this Act serve as a primary and definitive source of all information on government procurement containing and displaying all public sector procurement information at all times; and
 
-(s) co-ordinaterelevant training programs to build institutional capacity.
+(s) co-ordinate relevant training programs to build institutional capacity.
 
 ### Powers of the Bureau.
 
@@ -434,7 +434,7 @@ The establishment of the Bureau of Public Procurement.
 
 13.-(1)The financial year of the Bureau shall be the same as that of the Federal Financial Government.
 
-(2) Not later than 6 months before the end of the financial year, the Bureau shall submit to the Council an estimateof its expenditure and projected income during the next succeeding year.
+(2) Not later than 6 months before the end of the financial year, the Bureau shall submit to the Council an estimate of its expenditure and projected income during the next succeeding year.
 
 (3) The Bureau shall keep proper accounts and records of its receipts, payments, assets and liabilities and shall in respect of each financial year prepare a statement of account in such form as the Council may direct.
 
@@ -442,7 +442,7 @@ The establishment of the Bureau of Public Procurement.
 
 (5) The Bureau shall at the end of each financial year, prepare and submit to the Council a report in such form as shall accurately capture all the activities of the Bureau during the preceding year and shall include in the report a copy of the audited accounts of the Bureau for that year.
 
-### Legalproceedings.
+### Legal proceedings.
 
 14.-(1) Subject to the provisions of this Act, no suit shall be Legal commenced against the Bureau before the expiration of 30 days after written notice of an intention to commence the suit shall have been served upon the Bureau by, the intending plaintiff or his agent; and the notice shall clearly and explicitly state .
 
@@ -460,7 +460,7 @@ The establishment of the Bureau of Public Procurement.
 
 (4) A notice, summons or other documents required or authorized to be served upon the Bureau under the provisions of this Act or any other law enactment may be served by delivering it to the Director-General or by sending it by registered post and addressed to the Director-General at the principal office of the Bureau.
 
-## PART III - SCOPE OFAPPLICATION
+## PART III - SCOPE OF APPLICATION
 
 ### Scope of application.
 
@@ -504,7 +504,7 @@ The establishment of the Bureau of Public Procurement.
 
 (a) possess the necessary;
 
-(i) professionaland technical qualifications to carry out particular procurements ;
+(i) professional and technical qualifications to carry out particular procurements ;
 
 (ii) financial capability ;
 
@@ -616,9 +616,9 @@ The establishment of the Bureau of Public Procurement.
 
 (f) prescribing any method for effecting the procurement subject to the necessary approval under this Act; and
 
-(g) ensuringthat the procurement entity functions stipulated in this Section shall be carried out by the Procurement Planning Committee.
+(g) ensuring that the procurement entity functions stipulated in this Section shall be carried out by the Procurement Planning Committee.
 
-### Procurementimplementation.
+### Procurement implementation.
 
 19. Subject to regulations as may from time to time be made by the Procurement Bureau, under direction of Council, a procuring entity shall, in implementing its implementation procurement plans:
 
@@ -628,7 +628,7 @@ The establishment of the Bureau of Public Procurement.
 
 (i) private sector professional organization whose expertise is relevant the particular goods or service being procured, and
 
-(ii) non-governmentalorganisation working in transparency, accountability and anti-corruption areas, and the observers shall not intervene in the procurement process but shall have right to submit their observation report to any relevant agency or body including their own organizations or associations;
+(ii) non-governmental organisation working in transparency, accountability and anti-corruption areas, and the observers shall not intervene in the procurement process but shall have right to submit their observation report to any relevant agency or body including their own organizations or associations;
 
 (c) receive, evaluate and make a selection of the bids received in adherence to this Act and guidelines as may be issued by the Bureau from time to time;
 
@@ -714,7 +714,7 @@ The establishment of the Bureau of Public Procurement.
 
 (c) any documentary evidence or other information that must be submitted by the suppliers, contractors or consultants to demonstrate their qualifications :
 
-(d) the manner and place for the submission of applications to pre-qualify and the deadline for the submission, expressed as a specific date and time which allows sufficient time for suppliers, contractors or consultants to prepare and submit their applications, taking into account the reasonable need of theprocuring entity ; and
+(d) the manner and place for the submission of applications to pre-qualify and the deadline for the submission, expressed as a specific date and time which allows sufficient time for suppliers, contractors or consultants to prepare and submit their applications, taking into account the reasonable need of the procuring entity ; and
 
 (e) any other requirement that may be established by the procuring entity in conformity with this Act and procurement regulations relating to the preparation and submission of applications to pre-qualify and to the prequalification proceedings.
 
@@ -736,7 +736,7 @@ The establishment of the Bureau of Public Procurement.
 
 (12) The procuring entity shall disqualify any supplier, contractor or service provider who fails to demonstrate its qualification again if requested to do so.
 
-## PART VI -PROCUREMENT METHODS (GOODSAND SERVICES)
+## PART VI -PROCUREMENT METHODS (GOODS AND SERVICES)
 
 ### Open competitive bidding.
 
@@ -804,7 +804,7 @@ The establishment of the Bureau of Public Procurement.
 
 30. All bids shall be submitted before the deadline or date specified in the
 
-tenderdocuments or any extension of the deadline for submission and the procuring entity shall:
+tender documents or any extension of the deadline for submission and the procuring entity shall:
 
 (a) permit attendees to examine the envelopes in which the bids have been submitted to ascertain that the bids have not been tampered with ;
 
@@ -1006,11 +1006,11 @@ tenderdocuments or any extension of the deadline for submission and the procurin
 
 37.-(1) Payment for the procurement of goods, works, and services shall be settled promptly and diligently.
 
-(2) Any payment due tor more than sixty days from the date Of the submission of the invoice, valuationcertificate or confirmation or authentication by the Ministry, Extra-Ministerial Office, government agency, parastatal or corporation shall be deem a delayed payment.
+(2) Any payment due tor more than sixty days from the date Of the submission of the invoice, valuation certificate or confirmation or authentication by the Ministry, Extra-Ministerial Office, government agency, parastatal or corporation shall be deem a delayed payment.
 
 (3) All delayed payments shall attract interest at the rate specified in the contract document.
 
-(4) All contracts shall include terms, specifying the interest for late paymentof more than sixty days.
+(4) All contracts shall include terms, specifying the interest for late payment of more than sixty days.
 
 ### Record of procurement proceedings.
 
@@ -1034,7 +1034,7 @@ tenderdocuments or any extension of the deadline for submission and the procurin
 
 (5) The records and documents maintained by procuring entities on procurement shall be made available for inspection by the Bureau, an investigator appointed by the Bureau and the Auditor-General upon request and where donor funds have been used for the procurement, donor officials shall also have access upon request to procurement files for the purpose of audit and review.
 
-## PART VII -SPECIALAND RESTRICTED METHODS OFPROCUREMENT
+## PART VII -SPECIAL AND RESTRICTED METHODS OF PROCUREMENT
 
 ## PART VII -SPECIAL AND RESTRICTED METHODS OF PROCUREMENT
 
@@ -1058,7 +1058,7 @@ tenderdocuments or any extension of the deadline for submission and the procurin
 
 (b) may solicit proposals that relate to technical, quality or other characteristics of the goods, works or services as well as contractual terms and conditions of supply and may stipulate the professional competence and technical qualifications of the
 
-suppliersor contractors.
+suppliers or contractors.
 
 (5) The procuring entity may, in the first stage, engage in negotiations with any supplier or contractor whose tender has not been rejected under an open competitive bidding procedure with respect to any aspect of its tender.
 
@@ -1158,9 +1158,9 @@ suppliersor contractors.
 
 (3) All procurements made under emergencies shall be handled with expedition but along principles of accountability, due consideration being given to the gravity of each emergency.
 
-(4) Immediatelyafter the cessation of the situation warranting any emergency procurement, the procuring entity shall file a detailed report thereof with the Bureau which shall verify same and if appropriate issue a Certificate of 'No Objection'.
+(4) Immediately after the cessation of the situation warranting any emergency procurement, the procuring entity shall file a detailed report thereof with the Bureau which shall verify same and if appropriate issue a Certificate of 'No Objection'.
 
-## PART VIII -PROCUREMENT OFCONSULTANT (SERVICES)
+## PART VIII -PROCUREMENT OF CONSULTANT (SERVICES)
 
 ### Expressions of interest to provide services for ascertained needs.
 
@@ -1244,7 +1244,7 @@ suppliersor contractors.
 
 (3) A proposal received after the deadline for submission of proposals shall be returned to the sender unopened.
 
-(4) Immediatelyafter the deadline for submission of proposals, the technical proposals shall be opened for evaluation whilst the financial proposals shall remain sealed and kept in a secure bid-box until they are opened publicly.
+(4) Immediately after the deadline for submission of proposals, the technical proposals shall be opened for evaluation whilst the financial proposals shall remain sealed and kept in a secure bid-box until they are opened publicly.
 
 (5) The technical evaluation committee shall not have access to or insights to the financial proposals until the evaluations including any Tender Boards review are concluded.
 
@@ -1306,7 +1306,7 @@ suppliersor contractors.
 
 (2) The procurement entity shall:
 
-(i) establisha weight with respect to quality and price of the proposals;
+(i) establish a weight with respect to quality and price of the proposals;
 
 (ii) invite for negotiations on the price of its proposal, the Consultant that has attained the best rating in accordance with subsection (1) of this Section;
 
@@ -1318,7 +1318,7 @@ suppliersor contractors.
 
 (4) The procuring entity shall treat proposals and any negotiations on selection, procedure as confidential and avoid the disclosure of their contents to competing consultants.
 
-## PART IX -PROCUREMENT SURVEILLANCEAND REVIEW
+## PART IX -PROCUREMENT SURVEILLANCE AND REVIEW
 
 ### Bureau to recommend investigation.
 
@@ -1340,7 +1340,7 @@ suppliersor contractors.
 
 (ii) to provide the investigator with information concerning the management or activities of the procurement entity or bidders as may be reasonably required;
 
-(f) explainan entry in the books, records, accounts or documents; and
+(f) explain an entry in the books, records, accounts or documents; and
 
 (g) provide the investigator with information concerning the management or activities of the procurement entity or bidders as may be reasonably required.
 
@@ -1392,7 +1392,7 @@ suppliersor contractors.
 
 (7) Where the Bureau fails to render its decision within the stipulated time, or the bidder is not satisfied with decision of the Bureau, the bidder may appeal to the Federal-High Court within 30 days after the receipt of the decision of the Bureau, or expiration of the time stipulated for the Bureau to deliver a decision.
 
-## PART X -DISPOSALOFPUBLIC PROPERTY
+## PART X -DISPOSAL OF PUBLIC PROPERTY
 
 ## PART X -DISPOSAL OF PUBLIC PROPERTY
 
@@ -1520,7 +1520,7 @@ suppliersor contractors.
 
 ### Offences relating to public procurement.
 
-58.-(1)Any natural person not being a public officer who contravenes any provision of this Act commits an offence and is liable on conviction to a term of imprisonment not less than 5 calendar years but not exceeding 10 calendaryears without an option;
+58.-(1)Any natural person not being a public officer who contravenes any provision of this Act commits an offence and is liable on conviction to a term of imprisonment not less than 5 calendar years but not exceeding 10 calendar years without an option;
 
 (2) Any offence in contravention of this Act shall be tried by the Federal High Court.
 
@@ -1536,7 +1536,7 @@ suppliersor contractors.
 
 (b) conducting or attempting to conduct procurement fraud by means of fraudulent and corrupt acts, unlawful influence, undue interest, favor, agreement, bribery or corruption;
 
-(c) directly, indirectly or attempting to influence in any manner the procurementprocess to obtain an unfair advantage in the award of a procurement contract;
+(c) directly, indirectly or attempting to influence in any manner the procurement process to obtain an unfair advantage in the award of a procurement contract;
 
 (d) splitting of tenders to enable the evasion of monetary thresholds set;
 
@@ -1596,7 +1596,7 @@ suppliersor contractors.
 
 60. In this Act:
 
-"Accountingofficer" means the person charged with line supervision or the conduct of all procurement processes;
+"Accounting officer" means the person charged with line supervision or the conduct of all procurement processes;
 
 "Approving authority" means the person charged with overall responsibility for the functioning of a ministry, extra-ministerial department or corporation;
 
@@ -1616,7 +1616,7 @@ suppliersor contractors.
 
 "Interim Performance Certificates" means evidence that a contractor or supplier as performed its obligations under a procurement contract up to a level stipulated by the contractor but not meaning completion;
 
-"InternationalCompetitive Bidding" means the solicitation of bids from both domestic and foreign contractors and suppliers;
+"International Competitive Bidding" means the solicitation of bids from both domestic and foreign contractors and suppliers;
 
 "Lowest evaluated responsive bid” is the lowest price bid amongst the bids that meets all the technical requirements and standards as contained in the tender document.
 
@@ -1638,9 +1638,9 @@ suppliersor contractors.
 
 “'Procuring entity" means any public body engaged in procurement and includes a Ministry, Extra-Ministerial office, government agency, parastatal and corporation;
 
-"PublicProcurement" means the acquisition by any means of goods, works or services by the government;
+"Public Procurement" means the acquisition by any means of goods, works or services by the government;
 
-"Relevantauthority" includes Economic and Financial Crimes Commission and Independent corrupt Practices Commission;
+"Relevant authority" includes Economic and Financial Crimes Commission and Independent corrupt Practices Commission;
 
 "Services" means the rendering by a contractor or supplier of his time and effort and includes any object of procurement other than goods, works or construction;
 

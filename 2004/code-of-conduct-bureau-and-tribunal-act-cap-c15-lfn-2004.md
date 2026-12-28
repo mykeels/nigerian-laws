@@ -126,7 +126,7 @@ The functions of the Bureau shall be to-
 
 (d) receive complaints about non-compliance with or breach of this Act and where the Bureau considers it necessary to do so, refer such complaints to the Code of Conduct Tribunal established by section 20 of this Act in accordance with the provisions of sections 20 to 25 of this Act:
 
-Providedthat where the person concerned makes a written admission of such breach or non-compliance, no reference to the Tribunal shall be necessary.
+Provided that where the person concerned makes a written admission of such breach or non-compliance, no reference to the Tribunal shall be necessary.
 
 ### 4. Members of staff of the Bureau
 
@@ -140,7 +140,7 @@ A public officer shall not put himself in a position where his personal interest
 
 ### 6. Restrictions on specified officers
 
-Withoutprejudice to the generality of section 5 of this Act, a public officer shall not-
+Without prejudice to the generality of section 5 of this Act, a public officer shall not-
 
 (a) receive or be paid the emoluments of any public office at the same time as he receives or is paid the emoluments of any other public office; or
 
@@ -150,7 +150,7 @@ Withoutprejudice to the generality of section 5 of this Act, a public officer sh
 
 Any public officer specified in the Second Schedule to this Act or any other persons as the President may, from time to time, by order prescribe, shall not maintain or operate a bank account in any country outside Nigeria.
 
-[SecondSchedule.]
+[Second Schedule.]
 
 ### 8. Retired public officers
 
@@ -170,7 +170,7 @@ A public officer shall not, after his retirement from public service and while r
 
 (3) A public officer shall only accept personal gifts or benefits from relatives or personal friends to such extent and on such occasions as are recognised by custom:
 
-Providedthat any gift or benefit to a public officer on any public or ceremonial occasion shall be treated as gifts or benefits to the appropriate institution represented by the public officer, and accordingly, the mere acceptance or receipt of any such gift or benefit shall not be treated as a contravention of this provision.
+Provided that any gift or benefit to a public officer on any public or ceremonial occasion shall be treated as gifts or benefits to the appropriate institution represented by the public officer, and accordingly, the mere acceptance or receipt of any such gift or benefit shall not be treated as a contravention of this provision.
 
 ### 11. Restriction on loans, gifts or benefits to certain public officers
 
@@ -180,7 +180,7 @@ The President or Vice-President, Governor or Deputy Governor, Minister of the Go
 
 (b) any benefit of whatever nature from any company, contractor, businessman or the nominee or agent of such person:
 
-Providedthat the head of a public corporation or of a university or other parastatals organisation may, subject to the rules and regulations of any such body, accept a loan from any such body.
+Provided that the head of a public corporation or of a university or other parastatals organisation may, subject to the rules and regulations of any such body, accept a loan from any such body.
 
 ### 12. Bribery of public officers
 
@@ -294,13 +294,13 @@ Code of Conduct Tribunal
 
 (b) if the Tribunal so requests, or if contingencies so dictate, authorise any other legal practitioner in Nigeria to undertake any such prosecution or assist therein:
 
-Providedthat the question whether any authority has been given in pursuance of this subsection shall not be inquired into by any person.
+Provided that the question whether any authority has been given in pursuance of this subsection shall not be inquired into by any person.
 
 (4) Any person accused of any offence referred to in this Act shall be entitled to defend himself in person or by a person of his own choice who is a legal practitioner resident in Nigeria.
 
 ### 25. Power to issue search warrants
 
-Notwithstandingthe provisions of any other enactment conferring power to search, if the chairman of the Tribunal is satisfied that there is a reasonable ground to suspect that there may be found in any building or other place whatsoever, any books, records, statements or information in any form whatsoever, which, in his opinion, are or may be material to the charge or any trial under this Act, he may issue a warrant under his hand authorising any police officer or any member of the security agencies to enter, if necessary by force, the said building or other place and every part thereof, and to search for, seize and remove any such material as aforesaid, found therein.
+Notwithstanding the provisions of any other enactment conferring power to search, if the chairman of the Tribunal is satisfied that there is a reasonable ground to suspect that there may be found in any building or other place whatsoever, any books, records, statements or information in any form whatsoever, which, in his opinion, are or may be material to the charge or any trial under this Act, he may issue a warrant under his hand authorising any police officer or any member of the security agencies to enter, if necessary by force, the said building or other place and every part thereof, and to search for, seize and remove any such material as aforesaid, found therein.
 
 ## PART III
 
@@ -354,7 +354,7 @@ Assets declaration form for public officers
 
 4. Address:......................................................................................................
 
-5. (a) Lastappointment.................................................................................
+5. (a) Last appointment.................................................................................
 
 (b) Date of appointment:From.................................To............................................
 
@@ -434,15 +434,15 @@ Annual income…………………………………………………
 
 (ii) Children…………………………………………………………………………………………………………………………………
 
-(k) I,.........................................................................................................(full names) solemnlydeclare that the facts given by me in this form are correct and that I conscientiously believe same to be true by virtue of the provisions of the Oaths Act.
+(k) I,.........................................................................................................(full names) solemnly declare that the facts given by me in this form are correct and that I conscientiously believe same to be true by virtue of the provisions of the Oaths Act.
 
 ...................................
 
 Signature of declarant
 
-Declaredat...........................................................................Registry................................................
+Declared at...........................................................................Registry................................................
 
-This...................................dayof......................................................20.................
+This...................................day of......................................................20.................
 
 Before me
 
@@ -468,9 +468,9 @@ Name............................................................................
 
 Acknowledgement slip
 
-(From Office of deposit) ReceiptNo……………….
+(From Office of deposit) Receipt No……………….
 
-Receivedfrom………………………………...................................................................................of.................................................................copiesof Form CCB.I
+Received from………………………………...................................................................................of.................................................................copies of Form CCB.I
 
 Signature………………………......
 
@@ -596,7 +596,7 @@ The Tribunal may, in addition to its sentence, make an appropriate recommendatio
 
 (2) The record so kept as aforesaid or a copy thereof purporting to be signed and certified as a true copy by the Chairman shall, without further proof, be admitted as evidence of such proceedings and of the statements made by the witnesses at such proceedings.
 
-13. Issue of summons for witness Ifthe Tribunal is satisfied that any person is likely to give material evidence for the prosecution or for the defence, the Tribunal may issue a summons to such person requiring him to attend, at a time and place to be mentioned therein, before the Tribunal to give evidence in respect of the case and to bring with him any specified documents or things and any other documents or things relating thereto which may be in his possession or power or under his control.
+13. Issue of summons for witness If the Tribunal is satisfied that any person is likely to give material evidence for the prosecution or for the defence, the Tribunal may issue a summons to such person requiring him to attend, at a time and place to be mentioned therein, before the Tribunal to give evidence in respect of the case and to bring with him any specified documents or things and any other documents or things relating thereto which may be in his possession or power or under his control.
 
 14. Warrant of witness after summons
 
@@ -658,7 +658,7 @@ Summons to accused
 
 In the Tribunal for the trial of offences under the Code of Conduct Bureau and Tribunal Act.
 
-To. A.B. of.......................................................................................................................................Complaint has been made this day by.........................................................................................forthat on the ................................day of....................... at......................... in the ..........................aforesaid did…………………………………………………………………………...................…………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………
+To. A.B. of.......................................................................................................................................Complaint has been made this day by.........................................................................................for that on the ................................day of....................... at......................... in the ..........................aforesaid did…………………………………………………………………………...................…………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………
 
 You are therefore summoned to appear before the Tribunal mentioned above sitting at....................................................................on.............................................to answer the said complaint
 
@@ -688,21 +688,21 @@ Chairman of the Tribunal
 
 FORM 4
 
-Summons to witnessIn the Tribunal for the trial of offences under the Code of Conduct Bureau and Tribunal Act.
+Summons to witness In the Tribunal for the trial of offences under the Code of Conduct Bureau and Tribunal Act.
 
 Between The Federal Republic of Nigeria and Accused
 
 To(i).......................................................................................................
 
-(ii)................................................................................................................hasbeen charged by
+(ii)................................................................................................................has been charged by
 
 (iii).............................................................................at................................................................
 
-in.....................................................................thathe did (iv)……………………………………...and it appearing to me on the application of (iii)..............................................................................thatyou are likely to give material evidence therein on behalf of the prosecutor (or accused).
+in.....................................................................that he did (iv)……………………………………...and it appearing to me on the application of (iii)..............................................................................that you are likely to give material evidence therein on behalf of the prosecutor (or accused).
 
 You are therefore summoned to appear before the Tribunal named above sitting at……...............on the.......................................day of.....................20............. at the hour of..................in the.........noon to testify what you know in such matter.
 
-DATED the........................................ dayof................................................... 20............................
+DATED the........................................ day of................................................... 20............................
 
 …………………………….
 
@@ -718,15 +718,15 @@ Chairman of the Tribunal
 
 FORM 5
 
-Warrant for apprehension of witness in the first instance Inthe Tribunal for the trial of offences under the Code of Conduct Bureau and Tribunal Act.
+Warrant for apprehension of witness in the first instance In the Tribunal for the trial of offences under the Code of Conduct Bureau and Tribunal Act.
 
-To......................................................................................................................................A.B.has been charged by..................................................................................................forthat he on the...........................................day of.......................................................at............................ in the .............................................State aforesaiddid*..........................................................................…………………………............................
+To......................................................................................................................................A.B.has been charged by..................................................................................................for that he on the...........................................day of.......................................................at............................ in the .............................................State aforesaid did*..........................................................................…………………………............................
 
 And it appearing to me by the oath of that………..................is likely to give material evidence concerning the said matter and that it is probable he will not attend to give evidence unless compelled to do so.
 
-You are therefore hereby commanded to bring him before the Tribunal named above sitting at.......................................................................................forthwithto testify to what he knows concerning the said matter.
+You are therefore hereby commanded to bring him before the Tribunal named above sitting at.......................................................................................forthwith to testify to what he knows concerning the said matter.
 
-DATED the ...............................................dayof........................................................20…….. …………………………….
+DATED the ...............................................day of........................................................20…….. …………………………….
 
 Chairman of the Tribunal
 
@@ -740,9 +740,9 @@ In the Tribunal for the trial of offences under the Code of Conduct Bureau and T
 
 Between The Federal Republic of Nigeria and Accused to............................................................. Police Constable or to each and all the Constables …………………………………................
 
-(i)............................................................wasduly summoned to appear before the Tribunal named above sitting at...............................on........................at the hour of..........................................in the............................................... noon, to testify to what he knows concerning a certain complaint against ................................................................................And he has neither appeared thereto, nor offered any just excuse for his neglect. And it has been proved on oath that the summons has been duly served on him and that a reasonable sum has been paid or tendered to him for his costs and expenses in that behalf. You are therefore commanded to bring him before the Tribunal named above sitting at.
+(i)............................................................was duly summoned to appear before the Tribunal named above sitting at...............................on........................at the hour of..........................................in the............................................... noon, to testify to what he knows concerning a certain complaint against ................................................................................And he has neither appeared thereto, nor offered any just excuse for his neglect. And it has been proved on oath that the summons has been duly served on him and that a reasonable sum has been paid or tendered to him for his costs and expenses in that behalf. You are therefore commanded to bring him before the Tribunal named above sitting at.
 
-...........................................................................................................forthwith to testify to what he knows concerning the said matter. DATED the........................................ dayof.............................................................20...................
+...........................................................................................................forthwith to testify to what he knows concerning the said matter. DATED the........................................ day of.............................................................20...................
 
 …………………………….
 
@@ -758,7 +758,7 @@ In the Tribunal for the trial of offences under the Code of Conduct Bureau and T
 
 Between The Federal Republic of Nigeria and Accused to..................................................and to the Superintendent.......................of Prison
 
-(i) .................................................................. having appeared or been brought before the Tribunal named above sitting at...................................on the........................day of.................20..........to testify what he knows concerning a certain matter against (ii).....................................................refused to take an oath (or having taken an oath) refused to answer any (or a certain) question put to him concerning the matter and did not offer any just excuse for his refusal. You, the said Police Officer, are hereby commanded to convey the said ………………...............safely to the prison, and deliver him to the Superintendent thereof, together with this warrant and you, the Superintendent of the said prison, to receive him into your custody and keep him for the period of.............................................................................unless, he in the meantime consents to be examined and to answer concerning the matter. DATEDthe................................................dayof..............................................20...........................
+(i) .................................................................. having appeared or been brought before the Tribunal named above sitting at...................................on the........................day of.................20..........to testify what he knows concerning a certain matter against (ii).....................................................refused to take an oath (or having taken an oath) refused to answer any (or a certain) question put to him concerning the matter and did not offer any just excuse for his refusal. You, the said Police Officer, are hereby commanded to convey the said ………………...............safely to the prison, and deliver him to the Superintendent thereof, together with this warrant and you, the Superintendent of the said prison, to receive him into your custody and keep him for the period of.............................................................................unless, he in the meantime consents to be examined and to answer concerning the matter. DATED the................................................day of..............................................20...........................
 
 …………………………….
 
@@ -774,13 +774,13 @@ Commitment of reward
 
 In the Tribunal for the trial of offences under the Code of Conduct Bureau and Tribunal Act.
 
-Between The Federal Republic of Nigeria and Accused to............................................................................................................andOfficer-in-Charge of
+Between The Federal Republic of Nigeria and Accused to............................................................................................................and Officer-in-Charge of
 
 ................................................................................................................Police Station and to the
 
 Superintendent of………………………………..................................................................Prison
 
-(i)..........................................................................................................................hereinaftercalled the accused being brought before the Tribunal named above, sitting at...........................................................................................................................................................chargedwith having
+(i)..........................................................................................................................hereinafter called the accused being brought before the Tribunal named above, sitting at...........................................................................................................................................................charged with having
 
 (ii)……………...............................................................................................................................
 
@@ -788,7 +788,7 @@ The hearing of the case being adjourned:
 
 You, the said Police Officer, are hereby commanded to convey the accused to Police custody
 
-At..........................................................................*tothe prison, and thereto deliver him to the Officer-in-Charge*/Superintendent thereof, together with this warrant, and you, the Officer-in-Charge*/the Superintendent of the said prison, to receive him into your custody, and keep him until............................................the day of........................................ 20.....................and on that day to convey him before the said Tribunal at the hour of......................................................in the...................................................................... noon to be further dealt with according to law. DATED the................................................. day of............................................... 20.......................
+At..........................................................................*to the prison, and thereto deliver him to the Officer-in-Charge*/Superintendent thereof, together with this warrant, and you, the Officer-in-Charge*/the Superintendent of the said prison, to receive him into your custody, and keep him until............................................the day of........................................ 20.....................and on that day to convey him before the said Tribunal at the hour of......................................................in the...................................................................... noon to be further dealt with according to law. DATED the................................................. day of............................................... 20.......................
 
 ……………………………..
 
@@ -798,7 +798,7 @@ Chairman of the Tribunal
 
 (ii) State the offence or offences.
 
-*Deletewhichever does not apply.
+*Delete whichever does not apply.
 
 FORM 9
 
@@ -808,7 +808,7 @@ In the Tribunal for the trial of offences under the Code of Conduct Bureau and T
 
 Between The Federal Republic of Nigeria and Accused
 
-(i)…………………………………..havingappeared before the Tribunal named above sitting at………………………………………….........is this day convicted for that he, on the.....................................................................dayof........................20 ………….. at..........................................................................withinthe.......................................did
+(i)…………………………………..having appeared before the Tribunal named above sitting at………………………………………….........is this day convicted for that he, on the.....................................................................day of........................20 ………….. at..........................................................................within the.......................................did
 
 (ii)…………........................................................................................................................
 
@@ -818,7 +818,7 @@ And it is adjudged that the accused, for his said offence, be sentenced to
 
 (iv)………….................................................................................................................................
 
-DATED the..................................................dayof............................................20…………..
+DATED the..................................................day of............................................20…………..
 
 ………………………………..
 

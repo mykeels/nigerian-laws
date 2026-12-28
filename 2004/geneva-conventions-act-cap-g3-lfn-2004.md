@@ -224,7 +224,7 @@ Prevention of abuse of Red Cross and other emblems
 
 (2) Nothing in subsection (1) of this section shall prevent the use of the emblem and title of the Red Cross by the Nigerian Red Cross Society and its officers and members in accordance with the provisions of the Nigerian Red Cross Society Act, and any rules made thereunder.
 
-(3) Subjectto the provisions of this section, it shall not be lawful for any person, without the authority of the Minister charged with responsibility for matters relating to trade marks to use for any purpose whatsoever-
+(3) Subject to the provisions of this section, it shall not be lawful for any person, without the authority of the Minister charged with responsibility for matters relating to trade marks to use for any purpose whatsoever-
 
 (a) any design consisting of a white or silver cross with vertical and horizontal arms of the same length on, and completely surrounded by, a red ground, being the heraldic emblems of the Swiss Confederation, or any other design so nearly resembling that design as to be capable of being mistaken for that heraldic emblem;
 

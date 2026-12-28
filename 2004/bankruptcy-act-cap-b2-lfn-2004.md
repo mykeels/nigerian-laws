@@ -8,7 +8,7 @@ CAP. B2 L.F.N. 2004
 
 ## Arrangement of Rules
 
-### Part I : Proceedingsfrom Act of Bankruptcy to discharge
+### Part I : Proceedings from Act of Bankruptcy to discharge
 
 Acts of Bankruptcy
 
@@ -320,7 +320,7 @@ Unclaimed Funds' or Dividends
 
 125. Unclaimed and undistributed dividends or funds.
 
-### Part VII : Disqualificationof Bankruptcy
+### Part VII : Disqualification of Bankruptcy
 
 126. Disqualifications of bankrupt.
 
@@ -422,7 +422,7 @@ Provided that a bankruptcy notice-
 
 (2) If the petitioning creditor is a secured creditor he shall in his petition either state that he is willing to give up his security for the benefit of the creditors in the event of the debtor being adjudged bankrupt, or give an estimate of the value of his security; in the latter case he may be admitted as a petitioning creditor to the extent of the balance of the debt due to him after deducting the value so estimated in the same manner as if he were an unsecured creditor.
 
-(3) Notwithstandingthe provisions of any other law or enactment and without prejudice to any other rights of the debtor, a creditor who is entitled to present a bankruptcy petition on or before the end of December, 1992 shall not be disentitled from presenting a petition by virtue only of the provisions of section 4(1) (c) of this Act if the petition is presented before the expiration of a period of six months.
+(3) Notwithstanding the provisions of any other law or enactment and without prejudice to any other rights of the debtor, a creditor who is entitled to present a bankruptcy petition on or before the end of December, 1992 shall not be disentitled from presenting a petition by virtue only of the provisions of section 4(1) (c) of this Act if the petition is presented before the expiration of a period of six months.
 
 5. The following provisions shall have effect in the case of a firm carrying on business in Nigeria -
 
@@ -448,7 +448,7 @@ the debtor shall be liable on summary conviction to imprisonment for a term not 
 
 (4) Every person who takes any part in any obstruction mentioned in subsection (3)(b) and (c) of this section, whether authorised or permitted by the debtor or not, shall be liable to the like penalty.
 
-7.(1) Acreditor's petition shall -
+7.(1) A creditor's petition shall -
 
 (a) be verified by affidavit of the creditor or of some person on his behalf, having knowledge of the facts; and
 
@@ -546,7 +546,7 @@ but the court may in either case for special reasons extend the time.
 
 (8) The debtor shall be examined upon oath and it shall be his duty to answer all such questions as the court may put or allow to be put to him.
 
-(9) Suchnotes of the examination as the court thinks proper shall be taken down either in shorthand or longhand and they or a transcript thereof shall be read over either to or by the debtor and signed by him and may thereafter, save as in this Act provided, be used in evidence against him; they shall also be open to the inspection of any creditor at all reasonable times upon payment of the prescribed fee.
+(9) Such notes of the examination as the court thinks proper shall be taken down either in shorthand or longhand and they or a transcript thereof shall be read over either to or by the debtor and signed by him and may thereafter, save as in this Act provided, be used in evidence against him; they shall also be open to the inspection of any creditor at all reasonable times upon payment of the prescribed fee.
 
 (10) When the court is of opinion that the affairs of the debtor have been sufficiently investigated, it shall by order declare that his examination is concluded, but such order shall not be made until after the day appointed for the first meeting of creditors.
 
@@ -660,7 +660,7 @@ Control over Person and Property of Debtor
 
 (e) execute such powers of attorney, conveyances, deeds and instruments; and
 
-(f) generallydo all such acts and things in relation to his property and the distribution of the proceeds amongst his creditors. as may be reasonably required by the Official Receiver, special manager or trustee or as may be provided by this Act; or be prescribed or be directed by the Court by any special order or orders made in reference to any particular case or made on the occasion of any special application by the Official Receiver, special manager, trustee or any creditor or person interested.
+(f) generally do all such acts and things in relation to his property and the distribution of the proceeds amongst his creditors. as may be reasonably required by the Official Receiver, special manager or trustee or as may be provided by this Act; or be prescribed or be directed by the Court by any special order or orders made in reference to any particular case or made on the occasion of any special application by the Official Receiver, special manager, trustee or any creditor or person interested.
 
 (3) Every aforementioned debtor shall, if adjudged bankrupt aid to the utmost of his power in the realisation of his property and the distribution of the proceeds among his creditors.
 
@@ -732,7 +732,7 @@ Provided further that, if at any time after the expiration of two years from the
 
 (h) that the bankrupt has brought on or contributed to his bankruptcy by incurring unjustifiable expense by bringing a frivolous or vexatious action;
 
-(i) thatthe bankrupt has within three months preceding the date of the receiving order, when unable to pay his debts as they become due, given an undue preference to any of his creditors;
+(i) that the bankrupt has within three months preceding the date of the receiving order, when unable to pay his debts as they become due, given an undue preference to any of his creditors;
 
 (j) that the bankrupt has within three months preceding the date of the receiving order incurred liabilities with a view to making his assets equal to fifty per cent of his unsecured liabilities;
 
@@ -740,7 +740,7 @@ Provided further that, if at any time after the expiration of two years from the
 
 (l) that the bankrupt has been guilty of any fraud or fraudulent breach of trust.
 
-(5) Thecourt may, on proof to its satisfaction of any of the facts mentioned in paragraph (b), (c), (d), (f), (g), (h), (i) or (l) of subsection (4) of this section, summarily sentence the bankrupt to imprisonment for one year.
+(5) The court may, on proof to its satisfaction of any of the facts mentioned in paragraph (b), (c), (d), (f), (g), (h), (i) or (l) of subsection (4) of this section, summarily sentence the bankrupt to imprisonment for one year.
 
 (6) For the purposes of this section, a bankrupt's assets shall be deemed of a value equal to fifty per cent of his unsecured liabilities when the court is satisfied that the property of the bankrupt has realised or is likely to realise, or with due care in realisation might have realised, an amount of not less than fifty per cent of his unsecured liabilities, and a report by the Official Receiver or the trustee shall be prima facie evidence of the amount of such liabilities.
 
@@ -768,17 +768,17 @@ Provided further that, if at any time after the expiration of two years from the
 
 (2) Where an adjudication is annulled under this section all sales and dispositions of property and payments duly made, and all acts theretofore done, by the Official Receiver, trustee or other person acting under their authority, or by the court, shall be valid, but the property of the debtor who was adjudged bankrupt shall vest m such person as the court may appoint, or in default of any such appointment revert to the debtor for all his estate or interest therein on such terms and subject to such conditions, if any, as the court may order.
 
-(3) Noticeof the order annulling an adjudication shall be forthwith be published in the Federal Gazette and unless otherwise prescribed shall be advertised in at least two daily newspapers.
+(3) Notice of the order annulling an adjudication shall be forthwith be published in the Federal Gazette and unless otherwise prescribed shall be advertised in at least two daily newspapers.
 
 (4) For the purposes of this section, any debt disputed by a debtor shall be considered as paid in full if the debtor enters into a bond, in such sum and with such sureties as the court approves, to pay the amount to be recovered in any proceedings for the recovery of or concerning the debt, with costs, and any debt due to a creditor who cannot be found or cannot be identified shall be considered as paid in full if paid into court.
 
 31. Notwithstanding the provisions of sections 28 to 30 of this Act, a bankrupt shall be discharged after five years from the date a receiving order was made against him.
 
-## Part II : Administrationof property
+## Part II : Administration of property
 
 Proof of debts
 
-32. (1) Demandsin the nature of unliquidated damages arising otherwise than by reason of a contract, promise or breach of trust shall not be provable in bankruptcy.
+32. (1) Demands in the nature of unliquidated damages arising otherwise than by reason of a contract, promise or breach of trust shall not be provable in bankruptcy.
 
 (2) A person having notice of any act of bankruptcy against the debtor shall not prove in bankruptcy for any debt or liability contracted by the debtor subsequently to the date of his so having the notice.
 
@@ -850,7 +850,7 @@ Provided that in respect of any money paid under any such charge the landlord or
 
 40. The bankruptcy of a debtor, whether it takes place on the debtor's own petition or upon that of a creditor or creditors, shall be deemed to have relation back to, and to commence at the time of the act of bankruptcy being committed on which a receiving order is made against him or, if the bankrupt is proved to have committed more acts of bankruptcy than one, to have relation back to and to commence at the time of the first of the acts of bankruptcy proved to have been committed by the bankrupt within three months next preceding the date of the presentation of the bankruptcy petition, but no bankruptcy petition, receiving order or adjudication shall be rendered invalid by reason of any act of bankruptcy anterior to the debt of the petitioning creditor.
 
-41. (1) Theproperty of the bankrupt divisible amongst his creditors, and in this Act referred to as the property of the bankrupt, shall, subject to subsection (2) of this section, comprise the following particulars.
+41. (1) The property of the bankrupt divisible amongst his creditors, and in this Act referred to as the property of the bankrupt, shall, subject to subsection (2) of this section, comprise the following particulars.
 
 (a) all such property as may belong to or be vested in the bankrupt at the commencement of the bankruptcy or may be acquired by or devolve on him before his discharge;
 
@@ -894,7 +894,7 @@ Effect of bankruptcy on antecedent and other transactions
 
 (3) An execution completed as aforesaid is not invalid by reason only of its being an act of bankruptcy, and a person who purchases the goods in good faith under a sale by the bailiff shall in all cases acquire a good title to them against the trustee in bankruptcy.
 
-44. (1) Whereany movable property or negotiable instruments or money of a debtor are taken in execution, and before the receipt or recovery by the judgment creditor of the full amount of the levy, notice is served on the bailiff that a receiving order has been made against the debtor, the bailiff shall on request deliver the movable property, negotiable instruments or money, or any money received in satisfaction or part satisfaction of the execution, to the Official Receiver, but the costs of the execution shall be a first charge on the property so delivered and the Official Receiver or trustee may sell the movable property or negotiable instruments, or an adequate part thereof, or apply the money, for the purpose of satisfying the charge.
+44. (1) Where any movable property or negotiable instruments or money of a debtor are taken in execution, and before the receipt or recovery by the judgment creditor of the full amount of the levy, notice is served on the bailiff that a receiving order has been made against the debtor, the bailiff shall on request deliver the movable property, negotiable instruments or money, or any money received in satisfaction or part satisfaction of the execution, to the Official Receiver, but the costs of the execution shall be a first charge on the property so delivered and the Official Receiver or trustee may sell the movable property or negotiable instruments, or an adequate part thereof, or apply the money, for the purpose of satisfying the charge.
 
 (2) Where under an execution in respect of a judgment for a sum exceeding N100, the property of a debtor is sold or money is paid in order to avoid sale, the bailiff shall deduct his costs of the execution from the proceeds of sale or the money paid and pay the balance into court, and if within fourteen clear days of such sale or payment as aforesaid a bankruptcy petition is presented by or against the debtor, the said balance shall remain in court and if the debtor is adjudged bankrupt the balance shall be paid out to the trustee in the bankruptcy, who shall be entitled to retain the same as against the execution creditor, but otherwise it shall be dealt with as if no bankruptcy petition has been presented.
 
@@ -902,7 +902,7 @@ Effect of bankruptcy on antecedent and other transactions
 
 (2) For the purposes of this section, "assignment" includes assignment by way of security and other charges on book debts.
 
-46. (1) Everyconveyance or transfer of property, or charge thereon made, every payment made, every obligation incurred and every judicial proceeding taken or suffered by any person unable to pay his debts as they become due from his own money in favour of any creditor or of any person in trust for any creditor, with a view to giving such creditor, or any surety or guarantor for the debt due to such creditor, a preference over the other creditors, shall, if the person making, taking, paying or suffering the same is adjudged bankrupt on a bankruptcy petition presented within three months after the date of making, taking, paying or suffering the same, be deemed fraudulent and void as against the trustee in the bankruptcy.
+46. (1) Every conveyance or transfer of property, or charge thereon made, every payment made, every obligation incurred and every judicial proceeding taken or suffered by any person unable to pay his debts as they become due from his own money in favour of any creditor or of any person in trust for any creditor, with a view to giving such creditor, or any surety or guarantor for the debt due to such creditor, a preference over the other creditors, shall, if the person making, taking, paying or suffering the same is adjudged bankrupt on a bankruptcy petition presented within three months after the date of making, taking, paying or suffering the same, be deemed fraudulent and void as against the trustee in the bankruptcy.
 
 (2) This section shall not affect the rights of any person making title in good faith and for valuable consideration through or under a creditor of the bankrupt.
 
@@ -912,7 +912,7 @@ Effect of bankruptcy on antecedent and other transactions
 
 (b) any payment or delivery to the bankrupt;
 
-(c) anyconveyance or assignment by the bankrupt for valuable consideration;
+(c) any conveyance or assignment by the bankrupt for valuable consideration;
 
 (d) any contract, dealing or transaction by or with the bankrupt for valuable consideration:
 
@@ -924,9 +924,9 @@ Provided that both the following conditions are complied with, namely -
 
 48. Where any money or property of a bankrupt has, on or after the date of the receiving order but before notice thereof has been published in the Federal Gazette, been paid or transferred by a person having possession of it to some other person, and the payment or transfer is under the provisions of this Act void as against the trustee in the bankruptcy, then if the person by whom the payment or transfer was made proves that when it was made he had not had notice of the receiving order, any right of recovery which the trustee may have against him in respect of the money or property shall not be enforced by any. legal proceeding. s except where and in so far as the court is satisfied that it is not reasonably practicable for the trustee to recover in respect of the money or property or of some part thereof from the person to whom it was paid or transferred.
 
-49. Apayment of money or delivery of property to a person subsequently adjudged bankrupt or to a person claiming by assignment from him shall, notwithstanding anything in this Act, be a good discharge to the person paying the money or delivering the property if the payment or delivery is made before the actual date on which the receiving order is made and without notice of the presentation of a bankruptcy petition, and is either pursuant to the ordinary course of business or otherwise bona fide.
+49. A payment of money or delivery of property to a person subsequently adjudged bankrupt or to a person claiming by assignment from him shall, notwithstanding anything in this Act, be a good discharge to the person paying the money or delivering the property if the payment or delivery is made before the actual date on which the receiving order is made and without notice of the presentation of a bankruptcy petition, and is either pursuant to the ordinary course of business or otherwise bona fide.
 
-50. (1) Alltransactions by a bankrupt with any person dealing with him bona fide and for value, in respect of property, whether leasehold or pure personality, acquired by the bankrupt after the adjudication, shall, if completed before any intervention by the trustee, be valid against the trustee. and any estate or interest in such property which by virtue of this Act is vested in the trustee shall determine and pass in such manner and to such extent as may be required for giving effect to any such transaction; for the purposes of this subsection, the receipt of any money, security or negotiable instrument from or by the order or direction of a bankrupt by his banker, shall be deemed to be a transaction by the bankrupt with such banker dealing with him for value.
+50. (1) All transactions by a bankrupt with any person dealing with him bona fide and for value, in respect of property, whether leasehold or pure personality, acquired by the bankrupt after the adjudication, shall, if completed before any intervention by the trustee, be valid against the trustee. and any estate or interest in such property which by virtue of this Act is vested in the trustee shall determine and pass in such manner and to such extent as may be required for giving effect to any such transaction; for the purposes of this subsection, the receipt of any money, security or negotiable instrument from or by the order or direction of a bankrupt by his banker, shall be deemed to be a transaction by the bankrupt with such banker dealing with him for value.
 
 (2) Where any individual, company or firm has ascertained that a person having a deposit, whether a deposit in respect of capital or not, or a credit balance, with such individual, company or firm is an undischarged bankrupt. then it shall be the duty of such individual, company or firm forthwith to inform the Official Receiver and the trustee in the bankruptcy of the existence of the deposit or credit balance. and such individual, company or firm shall not make any payment out of or in respect of the deposit or credit balance with instructions from the Official Receiver or the trustee in the bankruptcy.
 
@@ -944,7 +944,7 @@ Provided that both the following conditions are complied with, namely -
 
 52. Any person acting under warrant of the court may seize any part of the property of a bankrupt, or of a debtor against whom a receiving order has been made, in the custody or possession of the bankrupt or the debtor or of any other person, and with a view to such seizure may break open any house, building or room of the bankrupt or the debtor where the bankrupt or the debtor is supposed to be, or any building or receptacle of the bankrupt or the debtor where any of his property is supposed to be; and where the court is satisfied that there is reason to believe that property of a bankrupt, or of a debtor against whom a receiving order has been made, is concealed in a house or place not belonging to him, the court may if it thinks fit grant a search warrant to any police officer or officer of the court, who may execute it according to its tenor.
 
-53. Subjectto any enactment relating to foreign ex-sale of change, where the bankrupt is possessed of any property out of Nigeria, the trustee shall require him to join in selling the same for the benefit of the creditors and to sign all necessary authorities, powers, deeds and documents for the purpose, and if and so often as the bankrupt refuses to do so he may be punished for a contempt of court.
+53. Subject to any enactment relating to foreign ex-sale of change, where the bankrupt is possessed of any property out of Nigeria, the trustee shall require him to join in selling the same for the benefit of the creditors and to sign all necessary authorities, powers, deeds and documents for the purpose, and if and so often as the bankrupt refuses to do so he may be punished for a contempt of court.
 
 54. (1) Subject to the provisions of any enactment, where a bankrupt is an officer of the Nigerian Army, Navy or Air Force, or a public officer in the public service of the Federation or of a State, or where a bankrupt is in receipt of any pay or pension from the Government or is entitled to any allowance or compensation granted by the Government, the trustee shall receive for distribution among the creditors so much of the bankrupt's pay, salary, pension, allowance or compensation as the court, with the consent of the heads of the relevant Armed Forces or as the case may be the Minister, Commissioner or Department Accounting Officer, on the application of the trustee, may direct.
 
@@ -968,19 +968,19 @@ Provided that, where any such property has not come to the knowledge of the trus
 
 (4) The trustee shall not be entitled to disclaim any property in pursuance of this section in any case where an application in writing has been made to the trustee by any person interested in the property requiring him to decide whether he will disclaim or not and the trustee has for a period of twenty-eight days after the receipt of the application, or such extended period as may be allowed by the court, declined or neglected to give notice whether he disclaims the property or not; and in the case of a contract, if the trustee after such application as aforesaid does not within the said period or extended period disclaim the contract, he shall be deemed to have adopted it.
 
-(5) Thecourt may, on the application of any person who is, as against the trustee, entitled to the benefit or subject to the burden of a contract made with the bankrupt, make an order rescinding the contract on such terms as to payment by or to either party of damages for the non-performance of the contract, or otherwise, as to the court may seem equitable, and any damages payable under the order to any such person may be proved by him as a debt under the bankruptcy.
+(5) The court may, on the application of any person who is, as against the trustee, entitled to the benefit or subject to the burden of a contract made with the bankrupt, make an order rescinding the contract on such terms as to payment by or to either party of damages for the non-performance of the contract, or otherwise, as to the court may seem equitable, and any damages payable under the order to any such person may be proved by him as a debt under the bankruptcy.
 
 (6) The court may, on application by any person claiming either to have any interest in any disclaimed property or to be under any liability not discharged by this Act in respect of any disclaimed property, and on hearing such persons as it thinks fit make an order for the vesting of the property in or delivery thereof to any person entitled thereto, or to whom it may seem just that the same should be delivered by way of compensation for such liability as aforesaid, or a trustee for him, and on such terms as the court thinks just, and on any such vesting order being made, the property comprised therein shall vest accordingly in the person therein named in that behalf without any conveyance or assignment for the purpose:
 
 Provided that where the property disclaimed is of a leasehold nature the court shall not make a vesting order in favour of any person claiming under the bankrupt, whether as under-lessee or as mortgagee by demise except upon the terms of making that person -
 
-(a) subjectto the same liabilities and obligations as the bankrupt was subject to under the lease in respect of the property at the date when the bankruptcy petition was filed; or
+(a) subject to the same liabilities and obligations as the bankrupt was subject to under the lease in respect of the property at the date when the bankruptcy petition was filed; or
 
 (b) if the court thinks fit, subject only to the same liabilities and obligations as if the lease had been assigned to that person at that date, and in either event (if the case so requires) subject only to the same liabilities and obligations as if the lease had comprised only the property comprised in the vesting order; and any mortgagee or under-lessee declining to accept a vesting order upon such terms shall be excluded from all interest in and security upon the property, and if there is no person claiming under the bankrupt who is willing to accept an order upon such terms, the court shall have power to vest the bankrupt's estate and interest in the property in any person liable either personally or in a representative character and either alone or jointly with the bankrupt to perform the lessee's covenants in the lease, freed and discharged from all estates, incumbrances and interests created therein by the bankrupt.
 
 (7) Where on the release, removal, resignation or death of a trustee in bankruptcy the Official Receiver is acting as trustee, he may disclaim any property which might be disclaimed by a trustee under the foregoing provisions, notwithstanding that the time prescribed by this section for such disclaimer has expired, but such power of disclaimer shall be exercisable only within twelve months after the Official Receiver has become trustee in the circumstances aforesaid or has become aware of the existence of such property whichever period may last expire.
 
-(8) Anyperson injured by the operation of a disclaimer under this section shall be deemed to be a creditor of the bankrupt to the extent of the injury and may accordingly prove the same as a debt under the bankruptcy.
+(8) Any person injured by the operation of a disclaimer under this section shall be deemed to be a creditor of the bankrupt to the extent of the injury and may accordingly prove the same as a debt under the bankruptcy.
 
 57. Subject to the provisions of this Act and to any rules of the court, the trustee may do all or any of the following things
 
@@ -1006,13 +1006,13 @@ Provided that where the property disclaimed is of a leasehold nature the court s
 
 (f) refer any dispute to arbitration, or compromise any debts, claims and liabilities, whether present or future, certain or contingent, liquidated or unliquidated, subsisting or supposed to subsist between the bankrupt and any person who may have incurred any liability to the bankrupt, on the receipt of such sums, payable at such times and generally on such terms as may be agreed on;
 
-(g) makesuch compromise or other arrangement as may be thought expedient with creditors or persons claiming to be creditors in respect of any debts provable under the bankruptcy;
+(g) make such compromise or other arrangement as may be thought expedient with creditors or persons claiming to be creditors in respect of any debts provable under the bankruptcy;
 
 (h) make such compromise or other arrangement as may be thought expedient with respect to any claim arising out of or incidental to the property of the bankrupt made or capable of being made on the trustee by any person or by the trustee on any person;
 
 (i) dividein its existing form amongst the creditors, according to its estimated value, any property which from its peculiar nature or other special circumstances cannot be readily or advantageously sold.
 
-(2) Thepermission given for the purposes of subsection (1) of this section shall not be a general permission to do all or any of the above-mentioned things but shall only be a permission to do the particular thing or things for which permission is sought in the specified case or cases.
+(2) The permission given for the purposes of subsection (1) of this section shall not be a general permission to do all or any of the above-mentioned things but shall only be a permission to do the particular thing or things for which permission is sought in the specified case or cases.
 
 59. The trustee, with the permission of the committee of inspection, may appoint the bankrupt himself to superintend the management of the property of the bankrupt or of any part thereof, or to carry on the trade (if any) of the bankrupt for the benefit of his creditors, and in any other respect to aid in administering the property, in such manner and on such terms as the trustee may direct.
 
@@ -1028,7 +1028,7 @@ Distribution of property
 
 64. (1) Subject to the retention of such sums as may be necessary for the costs of administration, or otherwise, the trustee shall with all convenient speed declare and distribute dividends amongst the creditors who have proved their debts.
 
-(2) Thefirst dividend, if any, shall be declared and distributed within four months after the conclusion of the first meeting of creditors, unless the trustee satisfies the court that there is sufficient reason for postponing the declaration to a later date.
+(2) The first dividend, if any, shall be declared and distributed within four months after the conclusion of the first meeting of creditors, unless the trustee satisfies the court that there is sufficient reason for postponing the declaration to a later date.
 
 (3) Subsequent dividends shall, in the absence of sufficient reason to the contrary, be declared and distributed at intervals of not more than six months.
 
@@ -1056,7 +1056,7 @@ Distribution of property
 
 (b) any payments made by the debtor to the creditor before the receiving order, whether by way of bonus or otherwise, and any sums received by the creditor before the receiving order from the realisation of any security for the debt shall, notwithstanding any agreement to the contrary, be appropriated to principal and interest in the proportion that the principal bears to the sum payable as interest at the agreed rate;
 
-(c) wherethe debt due is secured and the security is realised after the receiving order, or the value thereof is assessed in the proof, the amount realised or assessed shall be appropriated to the satisfaction of principal and interest in the proportion that the principal bears to the sum payable as interest at the agreed rate.
+(c) where the debt due is secured and the security is realised after the receiving order, or the value thereof is assessed in the proof, the amount realised or assessed shall be appropriated to the satisfaction of principal and interest in the proportion that the principal bears to the sum payable as interest at the agreed rate.
 
 69. (1) When the trustee has realised all the property of the bankrupt, or so much there of as can be realised without needlessly protracting the trusteeship, he shall declare a final dividend, but before so doing he shall give notice in the manner prescribed to the persons whose claims to be creditors have been notified to him, but not established to his satisfaction that if they do not establish their claims to the satisfaction of the court within a time limited by the notice, he will proceed to make a final dividend without regard to their claims.
 
@@ -1108,13 +1108,13 @@ Distribution of property
 
 (f) to advertise the receiving order. the date of the creditors' first meeting and of the debtor's public examination, and such other matters as it may be necessary to advertise;
 
-(g) toact as trustee during any vacancy in the office of trustee;
+(g) to act as trustee during any vacancy in the office of trustee;
 
 (h) to assist the debtor in preparing his statement of affairs in case the debtor has no solicitor acting for him and is unable properly to prepare it himself, and for this purpose he may employ at the expense of the estate any person or persons to assist in its preparation.
 
 (2) For the purpose of his duties as interim receiver or manager the Official Receiver shall have the same powers as if he were a receiver and manager appointed by the court, but shall, as far as practicable, consult the wishes of the creditors with respect to the management of the debtor's property, and may for that purpose, if he thinks it advisable, summon meetings of the persons claiming to be creditors and shall not, unless the court otherwise orders, incur any expense beyond such as is requisite for the protection of the debtor's property or the disposing of perishable goods.
 
-(3) TheOfficial Receiver shall account to the court and pay over all moneys and deal with all securities in such manner as the court from time to time directs.
+(3) The Official Receiver shall account to the court and pay over all moneys and deal with all securities in such manner as the court from time to time directs.
 
 ## Part IV : Trustees in bankruptcy
 
@@ -1150,9 +1150,9 @@ Provided that the person at whose instance the meeting is summoned shall, if so 
 
 80. If the bankrupt or any of the creditors or any other person is aggrieved by any act or decision of the trustee, he may apply to the court, and the court may confirm, reverse or modify the act or decision complained of, and make such order as it thinks just.
 
-81. (1) Thecourt shall take cognisance of the conduct of trustees, and in the event of any trustee not faithfully performing his duties and duly observing all the requirements imposed on him by Act, rules or otherwise with respect to the performance of his duties, or in the event of any complaint being made to the court by any creditor in regard thereto by notice duly served on the trustee at least eight clear days before the date of hearing, the court shall inquire into the matter and take such action thereon as may be deemed expedient.
+81. (1) The court shall take cognisance of the conduct of trustees, and in the event of any trustee not faithfully performing his duties and duly observing all the requirements imposed on him by Act, rules or otherwise with respect to the performance of his duties, or in the event of any complaint being made to the court by any creditor in regard thereto by notice duly served on the trustee at least eight clear days before the date of hearing, the court shall inquire into the matter and take such action thereon as may be deemed expedient.
 
-(2) Thecourt may either of its own motion or on the application of the Official Receiver at any time require any trustee to answer any inquiry made by the court or the Official Receiver in relation to any bankruptcy in which the trustee is engaged and may examine on oath the trustee or any other person concerning the bankruptcy.
+(2) The court may either of its own motion or on the application of the Official Receiver at any time require any trustee to answer any inquiry made by the court or the Official Receiver in relation to any bankruptcy in which the trustee is engaged and may examine on oath the trustee or any other person concerning the bankruptcy.
 
 (3) The court may also direct an investigation to be made of the books and vouchers of the trustee.
 
@@ -1160,7 +1160,7 @@ Remuneration and costs
 
 82. (1) Where the creditors appoint any person to be trustee of a debtor's estate his remuneration (if any) shall be in the nature of a commission or percentage, of which one part shall be payable on the amount realised by the trustee, after deducting any sums paid to secured creditors out of the proceeds of their securities, and the other part on the amount distributed in dividend. Such percentage shall be as the court may approve or as may be prescribed from time to time.
 
-(2) Theremuneration shall cover all expenses except actual out of pocket expenses properly incurred and no liability shall attach to the bankrupt's estate or to the creditors in respect of any other expenses.
+(2) The remuneration shall cover all expenses except actual out of pocket expenses properly incurred and no liability shall attach to the bankrupt's estate or to the creditors in respect of any other expenses.
 
 (3) Where a trustee acts without remuneration he shall be allowed out of the bankrupt's estate such proper expenses incurred by him in or about the proceedings of the bankruptcy as the court may approve.
 
@@ -1168,7 +1168,7 @@ Remuneration and costs
 
 83. (1) Where a trustee or manager receives remuneration for his services as such, no payment shall be allowed in his accounts in respect of the performance by any other person of the ordinary duties which are required by this Act to be performed by himself.
 
-(2) Wherethe trustee is a legal practitioner he may contract that the remuneration for his services as trustee shall include all professional services.
+(2) Where the trustee is a legal practitioner he may contract that the remuneration for his services as trustee shall include all professional services.
 
 (3) All bills and charges of legal practitioners, managers, accountants, auctioneers, brokers and other persons, not being trustees, shall be taxed by the Registrar and no payments in respect thereof shall be allowed in the trustee's accounts without proof of such taxation having been made.
 
@@ -1186,7 +1186,7 @@ Provided that the person at whose instance the accounts are furnished shall, if 
 
 86. (1) Every trustee in a bankruptcy shall from time to time, as may be prescribed, and not less than once in every year during the continuance of the bankruptcy, transmit to the Official Receiver a statement showing the proceedings in the bankruptcy up to the date of the statement, containing the prescribed particulars and made out in the prescribed form.
 
-(2) TheOfficial Receiver shall cause the statements so transmitted to be examined, and shall call the trustee to account for any misfeasance, neglect or omission which may appear on the said statements or in his accounts or otherwise, and may apply to the court for an order that the trustee do make good any loss which the estate of the bankrupt may have sustained by the misfeasance, neglect or omission.
+(2) The Official Receiver shall cause the statements so transmitted to be examined, and shall call the trustee to account for any misfeasance, neglect or omission which may appear on the said statements or in his accounts or otherwise, and may apply to the court for an order that the trustee do make good any loss which the estate of the bankrupt may have sustained by the misfeasance, neglect or omission.
 
 87. No trustee in a bankruptcy or under any composition or scheme of arrangement shall pay any sums received by him as trustee into his private banking account or use them otherwise than in the administration of the estate.
 
@@ -1194,13 +1194,13 @@ Provided that the person at whose instance the accounts are furnished shall, if 
 
 (2) If a trustee at any time retains for more than ten days a sum exceeding N500, or such other amount as the court in any particular case may authorise him to retain, then unless he explains the retention to the satisfaction of the court, he shall pay interest on the amount so retained in excess at the rate of five per cent above inter bank lending rate and shall have no claim to remuneration and may be removed from his office by the court and shall be liable to pay expenses occasioned by reason of his default.
 
-(3) Anytrustee paying money into his private banking account or using it otherwise than in the administration of the estate may without prejudice to any other liability be dismissed from office without remuneration and may be ordered by the court to make good. all losses and expenses which the creditors may suffer in consequence of his conduct.
+(3) Any trustee paying money into his private banking account or using it otherwise than in the administration of the estate may without prejudice to any other liability be dismissed from office without remuneration and may be ordered by the court to make good. all losses and expenses which the creditors may suffer in consequence of his conduct.
 
 89. (1) The trustee shall keep a record in writing in which he shall enter a minute of all proceedings had and resolutions passed at any meeting of creditors or of the committee of inspection and a statement of all negotiations and proceedings necessary to give a correct view of the management of the bankrupt's property.
 
 (2) The trustee shall also keep an account, to be called the estate account, in the form of an ordinary debtor and creditor account, in which he shall enter from day to day all his receipts and payments as trustee.
 
-(3) Thetrustee shall produce at every meeting of creditors and at every meeting of committee of inspection the record and account above mentioned and also the pass-book of the estate's bank account, and such documents shall be open to the inspection of any creditor at all reasonable times.
+(3) The trustee shall produce at every meeting of creditors and at every meeting of committee of inspection the record and account above mentioned and also the pass-book of the estate's bank account, and such documents shall be open to the inspection of any creditor at all reasonable times.
 
 90. (1) Every trustee other than the Official Receiver shall, at such times as may be prescribed but not less than once in each year during his tenure of office, send to the Official Receiver an account of his receipts and payments as such trustee.
 
@@ -1252,7 +1252,7 @@ Review and appeals
 
 95. (1) The court may review, rescind or vary any order made by it under its bankruptcy jurisdiction.
 
-(2) Everyorder of the court shall be subject to appeal to the Court of Appeal.
+(2) Every order of the court shall be subject to appeal to the Court of Appeal.
 
 (3) The appeal shall be commenced within twenty-one days from the time when the decision appealed against is pronounced or made.
 
@@ -1260,7 +1260,7 @@ Procedure
 
 96. (1) The rules and practice of the court for the time being for regulating the ordinary civil procedure of the court shall, so far as the same may be applicable and not inconsistent with the provisions of this Act, be applied to bankruptcy proceedings, and every order of the court made in connection with bankruptcy proceedings may be enforced in the same way as a judgment of the court made in respect of any other civil proceedings may be enforced.
 
-(2) TheRegistrar shall in cases of urgency have power to make interim orders and to hear and determine unopposed or ex parte applications and any order so made shall, subject to an appeal to the court, be deemed to be an order of the court.
+(2) The Registrar shall in cases of urgency have power to make interim orders and to hear and determine unopposed or ex parte applications and any order so made shall, subject to an appeal to the court, be deemed to be an order of the court.
 
 97. (1) Subject to the provisions of this Act and to general rules, the costs of and incidental to any proceeding in court under this Act shall be in the discretion of the court.
 
@@ -1272,19 +1272,19 @@ Procedure
 
 (5) Subject to the general rules, the court may in any matter take the whole or any part of the evidence viva voce or by interrogatories or upon affidavit or, out of Nigeria, by commission.
 
-98. Wheretwo or more bankruptcy petitions are presented against the same debtor or against joint debtors the court may consolidate the proceedings or any of them on such terms as the court thinks fit.
+98. Where two or more bankruptcy petitions are presented against the same debtor or against joint debtors the court may consolidate the proceedings or any of them on such terms as the court thinks fit.
 
-99. Wherethe petitioner does not proceed with due diligence on his petition the court may either dismiss the petition or substitute as petitioner any other creditor to whom the debtor may be indebted in the amount required by this Act in the place of the petitioning creditor.
+99. Where the petitioner does not proceed with due diligence on his petition the court may either dismiss the petition or substitute as petitioner any other creditor to whom the debtor may be indebted in the amount required by this Act in the place of the petitioning creditor.
 
 100. If a debtor by or against whom a bankruptcy petition has been presented dies, the proceedings in the matter shall, unless the court otherwise orders, be continued as if he were alive.
 
 101. The court may at any time, for sufficient reason, make an order staying the proceedings under a bankruptcy petition, either altogether or for a limited time, on such terms and subject to such conditions as the court may think just.
 
-102. Anycreditor whose debt is sufficient to entitle him to present a bankruptcy petition against all the partners of a firm may present a petition against any one or more partners of the firm without including the others.
+102. Any creditor whose debt is sufficient to entitle him to present a bankruptcy petition against all the partners of a firm may present a petition against any one or more partners of the firm without including the others.
 
-103. Wherethere are more respondents than one to a petition the court may dismiss the petition as to one or more of them without prejudice to the effect of the petition as against the other or others of them.
+103. Where there are more respondents than one to a petition the court may dismiss the petition as to one or more of them without prejudice to the effect of the petition as against the other or others of them.
 
-104. Wherea member of a partnership is adjudged bankrupt the court may authorise the trustee to commence and prosecute any action in the names of the trustee and of the bankrupt's partner; and any release by such partner of the debt or demand to which the action relates shall be void but notice of the application for authority to commence the action shall be given to him, and he may show cause against it, and on his application the court may, if it thinks fit, direct that he shall receive his proper share of the proceeds of the action, and if he does not claim any benefit therefrom he shall be indemnified against costs in respect thereof as the court directs.
+104. Where a member of a partnership is adjudged bankrupt the court may authorise the trustee to commence and prosecute any action in the names of the trustee and of the bankrupt's partner; and any release by such partner of the debt or demand to which the action relates shall be void but notice of the application for authority to commence the action shall be given to him, and he may show cause against it, and on his application the court may, if it thinks fit, direct that he shall receive his proper share of the proceeds of the action, and if he does not claim any benefit therefrom he shall be indemnified against costs in respect thereof as the court directs.
 
 105. Where a bankrupt is a contractor in respect of any contract jointly with any person or persons, such person or persons may sue or be sued in respect of the contract without the joinder of the bankrupt.
 
@@ -1296,7 +1296,7 @@ Supplemental Provisions
 
 ### Disobedience to order of court
 
-107. Wheredefault is made by a trustee, debtor or other person in obeying any order or direction made or given by the court under this Act, the court may make an immediate order for the committal of such trustee, debtor or other person for contempt of court:
+107. Where default is made by a trustee, debtor or other person in obeying any order or direction made or given by the court under this Act, the court may make an immediate order for the committal of such trustee, debtor or other person for contempt of court:
 
 Provided that the power given by this section shall be deemed to be in addition to and not in substitution for any other right, remedy or liability in respect of such default.
 
@@ -1366,7 +1366,7 @@ Miscellaneous
 
 120. All notices and other documents for the service of which no special mode is directed may be sent by post to the last known address of the person to be served therewith.
 
-121. (1) Noproceedings in bankruptcy shall be invalidated by any formal defect or by any irregularity unless the court is of opinion that substantial injustice cannot be remedied by any order of the court.
+121. (1) No proceedings in bankruptcy shall be invalidated by any formal defect or by any irregularity unless the court is of opinion that substantial injustice cannot be remedied by any order of the court.
 
 (2) No defect or irregularity in the appointment or election of a receiver, trustee or member of a committee of inspection shall vitiate any act done by him in good faith.
 
@@ -1378,15 +1378,15 @@ Miscellaneous
 
 shall be exempt from stamp duty except in respect of fees under this Act.
 
-123. Forall or any of the purposes of this Act a corporation may act by any of its officers authorised in that behalf under the seal of the corporation and a firm may act by any of its members.
+123. For all or any of the purposes of this Act a corporation may act by any of its officers authorised in that behalf under the seal of the corporation and a firm may act by any of its members.
 
-124. Saveas provided in this Act, the provisions of this Act relating to the remedies against the property of a debtor, the priorities of debts, the effect of a composition or schemes of arrangement, and the effect of a discharge, shall bind the State.
+124. Save as provided in this Act, the provisions of this Act relating to the remedies against the property of a debtor, the priorities of debts, the effect of a composition or schemes of arrangement, and the effect of a discharge, shall bind the State.
 
 Unclaimed Funds or Dividends
 
 125. (1) Where the trustee, under any bankruptcy, composition or scheme, pursuant to this Act has remained unclaimed for more than six months or where, after making a final dividend, he has in his hands or under his control any unclaimed or undistributed money arising from the property of the debtor, he shall forthwith pay it to the Registrar who shall carry the same to an account to be termed the Bankruptcy Estates Account.
 
-(2) TheRegistrar's receipt for the money so paid shall be a sufficient discharge to the trustee in respect thereof.
+(2) The Registrar's receipt for the money so paid shall be a sufficient discharge to the trustee in respect thereof.
 
 (3) The trustee, whether he has obtained his release or not, may be called upon by the court to account for any unclaimed funds or dividends and any failure to comply with the requisitions of the court in this behalf may be dealt with as a contempt of court.
 
@@ -1420,7 +1420,7 @@ Unclaimed Funds or Dividends
 
 127. (1) Subject to the provisions of any other enactment, if a person is adjudged bankrupt whilst holding any of the offices or appointments specified in paragraphs (a) to (f) of section 126(1) of this Act, his office or appointment shall thereupon become vacant.
 
-(2) Subjectto the provisions of any other enactment, if a person is adjudged bankrupt whilst practising any of the professions mentioned in paragraph (g) of section 126(1) of this Act, he shall thereupon cease to be entitled to practise, and shall accordingly cease to practise, the profession concerned on his own or in partnership or any other form of association (other than as an employee) with any other person.
+(2) Subject to the provisions of any other enactment, if a person is adjudged bankrupt whilst practising any of the professions mentioned in paragraph (g) of section 126(1) of this Act, he shall thereupon cease to be entitled to practise, and shall accordingly cease to practise, the profession concerned on his own or in partnership or any other form of association (other than as an employee) with any other person.
 
 128. (1) If any person disqualified under this Part of this Act from being elected to any office or any legislative body and, knowing that he is so disqualified, puts himself forward for any such election, he shall be guilty of an offence under this Part.
 
@@ -1484,7 +1484,7 @@ Unclaimed Funds or Dividends
 
 (c) if he engages in any trade or business under a name or names other than that or those under which he was adjudicated bankrupt without first publishing., once in the Federal Gazette, and in three successive issues of two daily newspapers, a notice containing the following particulars-
 
-(i) thename or names under which he was adjudicated bankrupt;
+(i) the name or names under which he was adjudicated bankrupt;
 
 (ii) the last address at which he carried on any trade or business prior to the adjudication;
 
@@ -1544,7 +1544,7 @@ and shall be liable on conviction to imprisonment for one year or N200 fine or t
 
 138. Where the Official Receiver or a trustee in a bankruptcy reports to the court that in his opinion a debtor who has been adjudged bankrupt or in respect of whose estate a receiving order has been made has been guilty of any offence under this Act, or where the court is satisfied upon the representation of any creditor or member of the committee of inspection that there is ground to believe that the debtor has been guilty of any such offence, the court shall, if it appears to the court that there is a reasonable probability that the debtor will be convicted and that the circumstances are such as to render a prosecution desirable, order that the debtor be prosecuted for such offence, but no such order shall be a condition antecedent to any prosecution under this Act.
 
-139. Wherea debtor has been guilty of any criminal offence he shall not be exempt from being proceeded discharge or against therefore by reason that he has obtained his discharge or that a composition or scheme of arrangement has been accepted or approved.
+139. Where a debtor has been guilty of any criminal offence he shall not be exempt from being proceeded discharge or against therefore by reason that he has obtained his discharge or that a composition or scheme of arrangement has been accepted or approved.
 
 140. (1) A person guilty of an offence under this Act in respect of which no special penalty is imposed by this Act shall be guilty of an offence triable summarily, and shall be liable to a fine of N200 or imprisonment for two years or to both such fine and imprisonment.
 

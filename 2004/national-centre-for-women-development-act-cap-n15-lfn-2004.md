@@ -112,7 +112,7 @@ Establishment and composition, etc., of the National Centre for Women Developmen
 
 ### 3. Tenure of office
 
-(1) The members of the Council appointed under section 2 (2) (a) and (b) ofthis Act shall hold office for a period of 4 years in the first instance and may be eligible for reappointment for a further period of 4 years and no more.
+(1) The members of the Council appointed under section 2 (2) (a) and (b) of this Act shall hold office for a period of 4 years in the first instance and may be eligible for reappointment for a further period of 4 years and no more.
 
 (2) The members of the Council shall be paid such remuneration and allowances as the President may, from time to time, determine.
 
@@ -230,7 +230,7 @@ and until such regulations are made, any instrument relating to the conditions o
 
 Financial provisions
 
-11. Sourcesof funding
+11. Sources of funding
 
 (1) There shall be paid and credited to the Centre established by this Act-
 
@@ -258,7 +258,7 @@ Financial provisions
 
 The Council shall not later than 31 October submit to the President an estimate of its expenditure and income during the next succeeding year.
 
-13. Expensesto be paid out of the Centre
+13. Expenses to be paid out of the Centre
 
 All expenses incurred in the administration of the Centre shall be paid by the Council out of the monies of the Centre.
 
@@ -272,13 +272,13 @@ The Council shall have power to award contracts up to an amount of N50,000,000, 
 
 (2) The Council shall not accept any gift if the condition attached by the person or organisation making the gift are inconsistent with the objectives of the Centre under this Act.
 
-16. Exemptionfrom tax
+16. Exemption from tax
 
 (1) The Council shall be exempted from the payment of income tax on any income accruing from investments made by the Council or otherwise howsoever.
 
 (2) The provisions of any enactment relating to the taxation of companies or trust funds shall not apply to the Council or the Centre.
 
-17. Annualestimates, account and audit
+17. Annual estimates, account and audit
 
 (1) The Council shall cause to be prepared not later than 30 September in each year an estimate of the expenditure and income of the Centre during the next succeeding year and when prepared, they shall be submitted to the President.
 
@@ -296,7 +296,7 @@ The Council shall not later than three months before the end of each year submit
 
 Supplemental
 
-20. Associatemembership of the Centre, etc.
+20. Associate membership of the Centre, etc.
 
 (1) All manufacturing and industrial concerns, organisations, by the Council shall be eligible for election for associate membership of the Centre and on election, shall be conferred with such rights as the Council may, from time to time, determine.
 
@@ -306,7 +306,7 @@ Supplemental
 
 All assets, funds, resources and other movable or immovable property which immediately before the commencement of this Act, were vested in the body known and referred to as the Maryam Babangida Centre for Women Development (in this Part of this Act referred to as "the Centre existing before the commencement of this Act") shall by virtue of this Act and without further assurance, be vested in the Centre established by this Act.
 
-### 22. Savingsand transfer of liabilities, staff, etc.
+### 22. Savings and transfer of liabilities, staff, etc.
 
 (1) Accordingly, the functions, rights, interests, obligations and liabilities of the Centre existing before the commencement of this Act under any contract or instrument, or in law or in equity apart from any contract or instrument shall by virtue of this Act, be deemed to have been assigned to and vested in the Centre established by this Act.
 
@@ -354,7 +354,7 @@ Proceedings of the Council
 
 2. (1) The Council shall meet not less than two times in each year and subject thereto, the Council shall meet whenever it is summoned by the chairman; and if the chairman is required to do so by notice given to him by not less than four other members, he shall summon a meeting of the Council to be held within fourteen days from the date on which the notice is given.
 
-(2) At any meeting of the Council, the chairman shall preside but if he is absent, themembers present at the meeting shall appoint one of their number to preside at that meeting.
+(2) At any meeting of the Council, the chairman shall preside but if he is absent, the members present at the meeting shall appoint one of their number to preside at that meeting.
 
 (3) Where the Council desires to obtain the advice of any person on a particular matter, the Council may co-opt him to the Council for such period as it thinks fit; but a person who is in attendance by virtue of this sub-paragraph shall not be entitled to vote at any meeting of the Council and shall not count towards a quorum.
 

@@ -10,7 +10,7 @@ CAP. D5 L.F.N. 2004
 
 2. Short title.
 
-DEFENCEINDUSTRIES CORPORATION OF NIGERIA (EXCLUSION OF ARMED FORCES ARMAMENT DEPOT) ACT
+DEFENCE INDUSTRIES CORPORATION OF NIGERIA (EXCLUSION OF ARMED FORCES ARMAMENT DEPOT) ACT
 
 An Act to exclude armament depots established by armed forces as being regarded as ordnance factories.
 
@@ -32,7 +32,7 @@ An Act to exclude armament depots established by armed forces as being regarded 
 
 This Act may be cited as the Defence Industries Corporation of Nigeria (Exclusion of Armed Forces Armament Depot) Act.
 
-DEFENCEINDUSTRIES CORPORATION OF NIGERIA (EXCLUSION OF ARMED FORCES ARMAMENT DEPOT) ACT
+DEFENCE INDUSTRIES CORPORATION OF NIGERIA (EXCLUSION OF ARMED FORCES ARMAMENT DEPOT) ACT
 
 ## Subsidiary Legislation
 

@@ -76,7 +76,7 @@ Discharge of Seamen 110.Procedure on discharge of seamen, etc.
 
 (2) The power conferred by a certificate issued under this Act shall be exercised in conformity with the directions contained in the certificate.
 
-(c) theRegistrar at the ship's port of registry, upon receipt of the certificates of sale and registration each being endorsed in accordance with paragraphs (a) and (b) of this subsection, shall make an entry of the sale in his register and the registration of the ship shall be considered as closed, except as far as it relates to any unsatisfied mortgages or existing certificate of mortgage entered in the register; and
+(c) the Registrar at the ship's port of registry, upon receipt of the certificates of sale and registration each being endorsed in accordance with paragraphs (a) and (b) of this subsection, shall make an entry of the sale in his register and the registration of the ship shall be considered as closed, except as far as it relates to any unsatisfied mortgages or existing certificate of mortgage entered in the register; and
 
 (2) Claims for contribution on general average shall be deemed to have accrued on the date on which the general average act was performed and claims for salvage shall be deemed to have accrued on the date on which the salvage operation was terminated.
 
@@ -162,9 +162,9 @@ Where a seaman agrees with the master of a Nigerian ship for payment of his wage
 
 In this Part of this Act-
 
-"total loss" meansan actual total loss of the vessel or such damage to the vessel that the cost of saving and repairing her would be unreasonable;
+"total loss" means an actual total loss of the vessel or such damage to the vessel that the cost of saving and repairing her would be unreasonable;
 
-"vessel" meansany ship, craft, machine, rig or platform whether capable of navigation or not which is involved in a collision.
+"vessel" means any ship, craft, machine, rig or platform whether capable of navigation or not which is involved in a collision.
 
 (1) This Part of this Act shall apply to any person as if the expression "owner" included the person responsible for the fault of any ship; but without prejudice thereto, where by virtue of any charter or demise or for any other reason, the owner is not responsible for the navigation and management of the ship, the expression shall be read and construed as though there were substituted therefore references to the charterer or other person so responsible.
 
@@ -228,7 +228,7 @@ Where any court or tribunal is empowered by any provision of this Act to impose 
 
 Where any court is empowered to make an order under this Act directing payment of any seaman's wages, fines or other sums of money to be made and, if the party so directed to pay is the owner or master of a ship, and the payment is not made at the time or in the manner prescribed in the order, the court which made the order may, in addition to any other powers it may have for the purpose of compelling payment, direct the amount remaining unpaid to be levied by distress and sale of the ship, its tackle, furniture and equipment, and shall remit the case to the court for the levying of the said distress or sale.
 
-(2) Any person who obstructs the service on the master of a ship of any document under the provisions of this Act relating to the detention of ships as unseaworthy, com- mits an offence and on conviction is liable to a fine not less than fifty thousand naira; and, ifthe owner or master of the ship is party or privy to the obstruction, he commits anoffence and on conviction is liable to a fine not less than one hundred thousand naira or to imprisonment for a term not exceeding one year, or both.
+(2) Any person who obstructs the service on the master of a ship of any document under the provisions of this Act relating to the detention of ships as unseaworthy, com- mits an offence and on conviction is liable to a fine not less than fifty thousand naira; and, if the owner or master of the ship is party or privy to the obstruction, he commits an offence and on conviction is liable to a fine not less than one hundred thousand naira or to imprisonment for a term not exceeding one year, or both.
 
 (7) A person who applies for and obtains a formal investigation, shall superintend the management of the case and give such assistance to the Marine Board as the Board may require
 
@@ -250,7 +250,7 @@ Without prejudice to any other powers conferred on the Minister by the provision
 
 "inland waters ship" means a ship which is authorised only to ply within inland waters;
 
-"nationalcolours" means the national colours of Nigeria;
+"national colours" means the national colours of Nigeria;
 
 "person in command", in relation to any aircraft, means, in any case where a person other than the pilot in charge is in command, that person and in any other case, the pilot in charge;
 
@@ -272,7 +272,7 @@ DATED this .................... day of .........................................
 
 of....................................................(the sum of………………………..naira on
 
-account oj) theexpenses of this investigation.
+account oj) the expenses of this investigation.
 
 (Here state fully the circumstances of the case, the opinion of the court touching the causes of the casualty, and the conduct of the persons implicated therein, and whether the certificate of any officer is either suspended or cancelled, and if so, for what reasons).
 

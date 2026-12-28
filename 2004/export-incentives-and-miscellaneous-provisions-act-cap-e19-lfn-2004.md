@@ -18,7 +18,7 @@ Export incentives
 
 ### PART II
 
-Establishmentof fund
+Establishment of fund
 
 A. Export Development Fund
 
@@ -32,15 +32,15 @@ C. Export Adjustment Scheme Fund
 
 6. Establishment,etc., of Export Adjustment Scheme Fund.
 
-7. Participationin Schemes.
+7. Participation in Schemes.
 
-8. Administrationof Schemes.
+8. Administration of Schemes.
 
-9. Establishmentof Duty Draw-back Committee.
+9. Establishment of Duty Draw-back Committee.
 
-10. Specificationof rates, etc.
+10. Specification of rates, etc.
 
-11. Applicationof Cap.17 to export oriented industries.
+11. Application of Cap.17 to export oriented industries.
 
 ### PART III
 
@@ -98,7 +98,7 @@ The Nigerian Export Promotion Council shall, to the exclusion of any other Gover
 
 ## PART II
 
-Establishmentof fund
+Establishment of fund
 
 A. Export Development Fund
 
@@ -176,7 +176,7 @@ B. Export Expansion Grant Fund
 
 (3) The Expansion Fund shall be made available only to exporters who produce evidence of exporting with the proceeds paid into the foreign account of the Central Bank of Nigeria:
 
-Providedthat if there are divergences between the contents of the documents on the exports in the exporter's bank as against those of the Central Bank of Nigeria, the Nigerian Export Promotion Council shall rely on figures in the documents of the Central Bank of Nigeria.
+Provided that if there are divergences between the contents of the documents on the exports in the exporter's bank as against those of the Central Bank of Nigeria, the Nigerian Export Promotion Council shall rely on figures in the documents of the Central Bank of Nigeria.
 
 (4) The Nigerian Export Promotion Council shall be responsible for the day-to-day administration of the Expansion Fund established pursuant to subsection (1) of this section.
 
@@ -268,9 +268,9 @@ Miscellaneous
 
 In this Act, unless the context otherwise requires-
 
-"Exportableproducts" means any product of Nigerian origin;
+"Exportable products" means any product of Nigerian origin;
 
-"Manufacturedexporter" means a manufacturer who manufactures and adds value to its products and exports at least fifty per cent of its annual turnover.
+"Manufactured exporter" means a manufacturer who manufactures and adds value to its products and exports at least fifty per cent of its annual turnover.
 
 [1992 No. 65.]
 

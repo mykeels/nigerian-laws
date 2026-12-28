@@ -144,7 +144,7 @@ An Act to provide for the establishment of the Council of Nigerian Mining Engine
 
 (b) prescribing and enforcing the code of conduct of registered mining engineers and geoscientists;
 
-(c) securing in accordance with this Act, the establishment and maintenance of a register ofpersons entitled to practice as mining engineers and geoscientists and reviewing those standards, from time to time, as circumstances may require;
+(c) securing in accordance with this Act, the establishment and maintenance of a register of persons entitled to practice as mining engineers and geoscientists and reviewing those standards, from time to time, as circumstances may require;
 
 (d) regulating and controlling the practice of mining engineering and geosciences in all its aspects and ramifications;
 

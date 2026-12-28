@@ -230,7 +230,7 @@ General
 
 Principles of Land Tenure, Powers of Governor and Local Governments, and Rights of Occupiers
 
-5. (1) Itshall be lawful for the Governor in respect of land, whether or not in an urban area:-
+5. (1) It shall be lawful for the Governor in respect of land, whether or not in an urban area:-
 
 (a) to grant statutory rights of occupancy to any person for all purposes;
 
@@ -310,7 +310,7 @@ Principles of Land Tenure, Powers of Governor and Local Governments, and Rights 
 
 11. The Governor or any public officer duly authorised by the Governor in that behalf shall have the power to enter upon and inspect the land comprised in any statutory right of occupancy or any improvements effected thereon at any reasonable houses in the day time and the occupier shall permit and give free access to the Governor or any such officer so to enter and inspect.
 
-12. (1) Itshall be lawful for the Governor to grant a licence to any person to enter upon any land which is not the subject of a statutory right of occupancy or of a mining lease, mining right or exclusive prospecting licence granted under the Minerals Act or any other enactment, and remove or extract there-from any stone, gravel, clay, sand or other similar substance (not being a mineral within the meaning assigned to that term in the Mineral Act) that may be required for building or for the manufacture of building materials.
+12. (1) It shall be lawful for the Governor to grant a licence to any person to enter upon any land which is not the subject of a statutory right of occupancy or of a mining lease, mining right or exclusive prospecting licence granted under the Minerals Act or any other enactment, and remove or extract there-from any stone, gravel, clay, sand or other similar substance (not being a mineral within the meaning assigned to that term in the Mineral Act) that may be required for building or for the manufacture of building materials.
 
 (2) Any such licence may be granted for such period and subject to such conditions as the Military Governor may thing proper of as may be prescribed.
 
@@ -320,7 +320,7 @@ Principles of Land Tenure, Powers of Governor and Local Governments, and Rights 
 
 (5) The Governor may cancel any such licence if the licensee fails to comply with any of the conditions of the licence.
 
-13. (1) TheOccupier of a statutory right of occupancy shall at all times maintain in good and substantial repair to the satisfaction of the Governor, or of such public officer as the Military Governor may appoint in that behalf, all beacons or other land marks by which the boundaries of the land comprised in the statutory right of occupancy are refined and in default of his so dong the Military Governor or such public officer as aforesaid may by notice in writing require the occupier to define the boundaries in the manner and within the time specified in such notice.
+13. (1) The Occupier of a statutory right of occupancy shall at all times maintain in good and substantial repair to the satisfaction of the Governor, or of such public officer as the Military Governor may appoint in that behalf, all beacons or other land marks by which the boundaries of the land comprised in the statutory right of occupancy are refined and in default of his so dong the Military Governor or such public officer as aforesaid may by notice in writing require the occupier to define the boundaries in the manner and within the time specified in such notice.
 
 (2) If the occupier of a statutory right of occupancy fails to comply with a notice served under subsection (1) of this section he shall be liable to pay the expenses (if any) incurred by the Governor in defining the boundaries which the occupier has neglected to define.
 
@@ -486,7 +486,7 @@ Revocation of Rights of Occupancy and compensation therefore
 
 32. The revocation of a statutory right of occupancy shall not operate to extinguish any debt due to the Government under or in respect of such right of occupancy.
 
-33. (1) Wherea right of occupancy in respect of any developed land on which a residential building has been erected is revoked under this Act the Governor or the Local Government, as the case may be, may in his or its discretion offer in lieu of compensation payable in accordance with the provisions of this Act resettlement in any other place or area by way of a reasonable alternative accommodation (if appropriate in the circumstances).
+33. (1) Where a right of occupancy in respect of any developed land on which a residential building has been erected is revoked under this Act the Governor or the Local Government, as the case may be, may in his or its discretion offer in lieu of compensation payable in accordance with the provisions of this Act resettlement in any other place or area by way of a reasonable alternative accommodation (if appropriate in the circumstances).
 
 (2) Where the value of any alternative accommodation as determined by the appropriate officer of the Land Use and Allocation Committee is higher than the compensation payable under this Act the parties concerned may by agreement require that the excess in value in relation to the property concerned shall be treated as a loan which the person affected shall refund or repay to the Government in the prescribed manner.
 
@@ -558,7 +558,7 @@ Jurisdiction of High Courts and other Courts
 
 41. An area court or customary court or other court of equivalent jurisdiction in a State shall have jurisdiction in respect of proceedings in respect of a customary right of occupancy granted by a Local Government under this Act; and for the purposes of this paragraph proceedings include proceedings for a declaration of title to a customary right of occupancy and all laws including rules of court regulating practice and procedure of such courts shall have effect with such modification as would enable effect to be given to this section.
 
-42. (1) Proceedingsfor the recovery of rent payable in respect of any certificate of occupancy may be taken before a Magistrate Court of competent jurisdiction by and in the name of the Chief Lands Officer or by and in the name of any other officer appointed by the Governor in that behalf.
+42. (1) Proceedings for the recovery of rent payable in respect of any certificate of occupancy may be taken before a Magistrate Court of competent jurisdiction by and in the name of the Chief Lands Officer or by and in the name of any other officer appointed by the Governor in that behalf.
 
 (2) Proceedings for the recovery of rent payable in respect of any customary right of occupancy may be taken by and in the name of the Local Government concerned in the area court or customary court or any court of equivalent jurisdiction.
 
@@ -566,7 +566,7 @@ Jurisdiction of High Courts and other Courts
 
 Supplemental
 
-43. (1) Saveas permitted under Section 34 of this Act, as from the commencement of this Act no person shall in an urban area -
+43. (1) Save as permitted under Section 34 of this Act, as from the commencement of this Act no person shall in an urban area -
 
 (a) erect any building, wall, fence or other structure upon; or
 

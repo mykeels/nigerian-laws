@@ -158,7 +158,7 @@ Supplementary Provisions Relating to the Commission
 
 Supplementary Provisions Relating to the Trust Fund
 
-NATIONALLOTTERY ACT 2005
+NATIONAL LOTTERY ACT 2005
 
 An Act to Provide For the National Lottery, Establishment of the National Lottery Regulatory Commission and the National Lottery Trust Fund; and for Related Matters.
 
@@ -362,7 +362,7 @@ National Lottery License
 
 21(1) Notwithstanding section 20 of this Act, a license granted under this Act may be revoked by the President if -
 
-(a) the licensee is no longer a fit and proper person to carryon the business of a national lottery, whether arising from insolvency, liquidation or any other valid reason;
+(a) the licensee is no longer a fit and proper person to carry on the business of a national lottery, whether arising from insolvency, liquidation or any other valid reason;
 
 (b) there has been a contravention or a breach of any of the conditions contained in the license;
 
@@ -636,7 +636,7 @@ General Provisions on National Lottery
 
 (b) on such terms and conditions as may be specified in his letter of appointment.
 
-(3) Notwithstandingthe provisions of subsection (2) of this section, the Secretary may -
+(3) Notwithstanding the provisions of subsection (2) of this section, the Secretary may -
 
 (a) resign his appointment by a notice in writing under his hand, addressed to the President through the Board of Trustees; or
 
@@ -754,7 +754,7 @@ General Provisions on National Lottery
 
 (c) entitlement to receive any payment as a result of money advanced;
 
-"Relevantperiod" means the financial year of the licensee as required and governed by the Companies and Allied Matters Act;
+"Relevant period" means the financial year of the licensee as required and governed by the Companies and Allied Matters Act;
 
 "Secretary"means the Secretary of the Trust Fund appointed under section 43 of this Act;
 
@@ -762,7 +762,7 @@ General Provisions on National Lottery
 
 "Trust Fund" means the National Lottery Trust Fund established under section 35 of this Act;
 
-"Unclaimedprizes" means prizes payable in respect of wining tickets in a lottery which have not been claimed by the ticket owner within the claim period specified in the lottery rules.
+"Unclaimed prizes" means prizes payable in respect of wining tickets in a lottery which have not been claimed by the ticket owner within the claim period specified in the lottery rules.
 
 58. This Act may be cited as tile National Lottery Act, 2005. Short title
 

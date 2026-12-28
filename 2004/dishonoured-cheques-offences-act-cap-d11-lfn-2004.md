@@ -6,7 +6,7 @@ CAP. D11 L.F.N. 2004
 
 ## Arrangement of Sections
 
-1. Offencesin relation to dishonoured cheques, etc.
+1. Offences in relation to dishonoured cheques, etc.
 
 2. Offences by body corporate.
 
@@ -40,9 +40,9 @@ An Act to make it an offence for any person anywhere in Nigeria to induce the de
 
 (3) A person shall not be guilty of an offence under this section if he proves to the satisfaction of the court that when he issued that cheque he had reasonable grounds for believing, and did believe in fact, that it would be honoured if presented for payment within the period specified in subsection (1) of this section.
 
-## 2. Offencesby body corporate
+## 2. Offences by body corporate
 
-Whereany offence under this Act by a body corporate is proved to have been committed with the consent of or connivance of, or to be attributable to any neglect on the part of any director, manager, secretary or other similar officer, servant or agent of the body corporate (or any person purporting to act in any such capacity), he, as well as the body corporate, shall be deemed to be guilty of the offence and may be proceeded against and punished in the same manner as an individual.
+Where any offence under this Act by a body corporate is proved to have been committed with the consent of or connivance of, or to be attributable to any neglect on the part of any director, manager, secretary or other similar officer, servant or agent of the body corporate (or any person purporting to act in any such capacity), he, as well as the body corporate, shall be deemed to be guilty of the offence and may be proceeded against and punished in the same manner as an individual.
 
 ## 3. Procedure for trial of offences
 

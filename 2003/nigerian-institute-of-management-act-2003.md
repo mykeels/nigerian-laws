@@ -68,11 +68,11 @@ An Act to establish the Nigerian Institute of Management; and for related matter
 
 ### Schedules
 
-FirstSchedule Supplementary Provisions relating to the Council
+First Schedule Supplementary Provisions relating to the Council
 
-SecondSchedule Transitional Provisions as to Property, etc.
+Second Schedule Transitional Provisions as to Property, etc.
 
-ThirdSchedule Supplementary Provisions relating to the Disciplinary Tribunal and Investigating Panel
+Third Schedule Supplementary Provisions relating to the Disciplinary Tribunal and Investigating Panel
 
 CHAPTERN149 - NIGERIAN INSTITUTE OF MANAGEMENT ACT
 
@@ -360,7 +360,7 @@ Provided they satisfy all the criteria as stipulated by the Council, from time t
 
 (5) The provisions of the Third Schedule to this Act, shall, so far as applicable to the Tribunal and Panel respectively, have effects with respect to those bodies.
 
-[ThirdSchedule.]
+[Third Schedule.]
 
 (6) The Council may make rules or by-laws not contained in this Act as to acts which constitute professional misconduct.
 
@@ -380,7 +380,7 @@ Provided they satisfy all the criteria as stipulated by the Council, from time t
 
 (b) no person shall be a member of the Tribunal for purposes of reaching a
 
-decisionwhich has been deferred or further deferred unless he was present as a member of the Tribunal when the decision was deferred.
+decision which has been deferred or further deferred unless he was present as a member of the Tribunal when the decision was deferred.
 
 (3) For the purposes of subsection (1) (b) of this section, a person shall not be treated as convicted unless the conviction stands at a time when no appeal or further appeal is pending or may (without extension of time) be brought in connection with the conviction.
 
@@ -466,7 +466,7 @@ decisionwhich has been deferred or further deferred unless he was present as a m
 
 (2) If, on or after the commencement of this Act, any person not a member of the Institute practises as a registered member of profession of management for or in expectation of reward, or takes or uses any name, title, addition or description implying that he is in practice as a registered member of the profession of management, he is guilty of an offence:
 
-Providedthat, in the case of a person falling within section 4 of this Act—
+Provided that, in the case of a person falling within section 4 of this Act—
 
 (a) this subsection shall not apply in respect of anything done by him during the period of three months mentioned in that subsection;
 
@@ -516,11 +516,11 @@ This Act may be cited as the Nigerian Institute of Management (Establishment) Ac
 
 ## Schedules
 
-FirstSchedule - [Section 3 (3).]
+First Schedule - [Section 3 (3).]
 
-SupplementaryProvisions relating to the Council
+Supplementary Provisions relating to the Council
 
-Qualificationand Tenure of Office of Principal Officers of Council
+Qualification and Tenure of Office of Principal Officers of Council
 
 1. (1)Subject to the provision of this paragraph, every elected principal officer of the Council shall hold office for one year in the first instance and shall be eligible for re-election for a further term of one year in the same office beginning with the date of his appointment or election.
 
@@ -532,7 +532,7 @@ Qualificationand Tenure of Office of Principal Officers of Council
 
 (5) A member of the Council who has served for a full term of two (2) years shall at its meeting before the annual general meeting of the Institute retire:
 
-Providedalways that if any such member as aforesaid is the Chairman of Council or the Deputy President of the Institute, he shall remain a member of Council.
+Provided always that if any such member as aforesaid is the Chairman of Council or the Deputy President of the Institute, he shall remain a member of Council.
 
 (6) Elections to the Council shall be held in such manner as may be prescribed by rules made by the Council and, until so prescribed, they shall be decided by a secret ballot.
 
@@ -580,7 +580,7 @@ Powers of Council
 
 (3) The Council shall adopt such means as it shall deem sufficient to bring to the notice of the Institute and all its members by-laws, alterations and repeals made under the powers conferred by this Act and no by-law shall be inconsistent with or shall affect or repeal anything contained in this Act or constitute such an amendment of or addition to this Act, and such by-law is inconsistent with the provisions of this Act, that by-law shall be void to the extent of that inconsistency.
 
-Proceedingsof the Council
+Proceedings of the Council
 
 3. (1) Subject to the provisions of this Act, and section 27 of the Interpretation Act, the Council may in the name of the Institute make standing orders regulating the proceedings of the Institute or of the Council, and in the exercise of its power under this Act may set up committees in the general interest of the Institute, and make standing orders thereof.
 
@@ -606,7 +606,7 @@ Proceedingsof the Council
 
 (4) A notice—
 
-(a) may be served by the Institute upon any member of the Council, its Committeesand the Institute either personally or by sending it through the post in prepaid letter addressed to such member at his address as appearing in the Professional Register of members or other records of members not being professional members; and
+(a) may be served by the Institute upon any member of the Council, its Committees and the Institute either personally or by sending it through the post in prepaid letter addressed to such member at his address as appearing in the Professional Register of members or other records of members not being professional members; and
 
 (b) if served by post shall be deemed to have been served on the day following that on which the letter containing the same is put into the post and in proving such service; and
 
@@ -688,9 +688,9 @@ No business shall be transacted at any general meeting until there is a quorum o
 
 [Section19 (2).]
 
-TransitionalProvisions as to Property, etc.
+Transitional Provisions as to Property, etc.
 
-Transferof Property
+Transfer of Property
 
 1. (1) Every agreement to which the former institute was a party immediately before the commencement of this Act, whether in writing or not and whether or not of such a nature that the rights, liabilities and obligations thereunder could be assigned by the former institute, shall, unless its terms or subject matter make it impossible that it should have effects as modified in the manner provided by this Act so far as it relates to property be transferred by this Act to the Institute, as if—
 
@@ -728,7 +728,7 @@ Transferof Property
 
 [Section11 (5).]
 
-SupplementaryProvisions relating to the Disciplinary Tribunal and Investigating Panel
+Supplementary Provisions relating to the Disciplinary Tribunal and Investigating Panel
 
 The Tribunal
 
@@ -788,9 +788,9 @@ Miscellaneous
 
 10. Any lawful or reasonable expense of the Tribunal or the Panel shall be defrayed by the Institute.
 
-NIGERIANINSTITUTE OF MANAGEMENT ACT
+NIGERIAN INSTITUTE OF MANAGEMENT ACT
 
-## Subsidiarylegislation
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

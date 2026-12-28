@@ -164,7 +164,7 @@ A licensee shall, for the purposes of this Act, be chargeable to tax-
 
 (a) "Year of assessment" means the period of twelve months commencing on 1 January; and
 
-(b) notwithstandingthe fact that under the Companies Income Tax Act an assessment is final and conclusive, the Board may take into account the amount which ought to have been charged, and shall consider all other facts which in its opinion are relevant.
+(b) notwithstanding the fact that under the Companies Income Tax Act an assessment is final and conclusive, the Board may take into account the amount which ought to have been charged, and shall consider all other facts which in its opinion are relevant.
 
 ## 7. Time within which payment is to be made
 
@@ -326,7 +326,7 @@ Any offence under this Act shall be deemed to occur at the place where the offen
 
 22. Refund of tax
 
-(1) Unlessotherwise provided by this Act, a claim for refund of tax shall not be allowed unless it is made in writing within one year after the end of the year of assessment to which it relates.
+(1) Unless otherwise provided by this Act, a claim for refund of tax shall not be allowed unless it is made in writing within one year after the end of the year of assessment to which it relates.
 
 (2) If the Board certifies the amount of tax to be refunded under this Act or pursuant to any order of a court of competent jurisdiction, the Accountant-General of the Federation shall upon delivery to him of the certificate pay that amount to the person entitled.
 

@@ -408,7 +408,7 @@ Supervision and discipline
 
 (d) that the student be expelled from the University.
 
-(2) Where a direction is given under subsection (1) (c) or (d) ofthis section in respect of any student, the student may, within the prescribed period and in the prescribed manner, appeal from the direction to the Council; and where such an appeal is brought, the Council shall, after causing such inquiry to be made in the matter as the Council considers just, either confirm or set aside the direction or modify it in such manner as the Council thinks fit.
+(2) Where a direction is given under subsection (1) (c) or (d) of this section in respect of any student, the student may, within the prescribed period and in the prescribed manner, appeal from the direction to the Council; and where such an appeal is brought, the Council shall, after causing such inquiry to be made in the matter as the Council considers just, either confirm or set aside the direction or modify it in such manner as the Council thinks fit.
 
 (3) The fact that an appeal from a direction is brought in pursuance of the last foregoing subsection shall not affect the question of the direction while the appeal is pending.
 
@@ -802,7 +802,7 @@ ARTICLE
 
 (g) the persons for the time being holding such appointments on the staff of the University as may be specified by the Vice-Chancellor; and
 
-(h) such teachers (of senior lecturer rank and above and not being more than two in respect of each faculty) as may be elected from among the members of each faculty, the total number thereof to be determined from time to time bythe Senate.
+(h) such teachers (of senior lecturer rank and above and not being more than two in respect of each faculty) as may be elected from among the members of each faculty, the total number thereof to be determined from time to time by the Senate.
 
 (2) The Vice-Chancellor shall be the chairman at all meetings of the Senate when he is present; and in his absence such other member of the Senate present at the meeting as the Senate may appoint for that meeting, shall be the chairman at the meeting.
 
@@ -864,7 +864,7 @@ ARTICLE
 
 (b) he applies for the registration of his name in the prescribed manner and pays the prescribed fees, and regulations shall provide for the establishment and maintenance of a register for the purposes of this paragraph and, subject to paragraph (3) of this Article, may provide for the payment from time to time of further fees by persons whose names are on the register and for the removal from the register of the name of any person who fails to pay those fees.
 
-(3) The person responsible for maintaining the register shall, without the payment of any fees, ensure that the names of all persons who are for the time being members of convocation by virtue of paragraph (1) (a) or (b) ofthis Article are entered and retained on the register.
+(3) The person responsible for maintaining the register shall, without the payment of any fees, ensure that the names of all persons who are for the time being members of convocation by virtue of paragraph (1) (a) or (b) of this Article are entered and retained on the register.
 
 (4) A person who reasonably claims that he is entitled to have his name on the register shall be entitled on demand to inspect the register, or a copy of the register at the principal offices of the University at all reasonable times.
 
@@ -956,7 +956,7 @@ ARTICLE
 
 ## Subsidiary Legislation
 
-NoSubsidiary Legislation
+No Subsidiary Legislation
 
 ## Reference
 

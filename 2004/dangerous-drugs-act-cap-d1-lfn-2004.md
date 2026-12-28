@@ -116,7 +116,7 @@ In this Act, unless the context otherwise requires-
 
 "The Geneva Convention (No.2)"means the Convention signed on behalf of the Federal Republic of Nigeria on the 13th day of July, 1931, for the purposes of limiting the manufacture and regulating the distribution of narcotic drugs;
 
-"The Hague Convention" meansthe International Opium Convention signed at the Hague on the 23rd day of January, 1912.
+"The Hague Convention" means the International Opium Convention signed at the Hague on the 23rd day of January, 1912.
 
 ## PART I
 
@@ -248,11 +248,11 @@ Provided that the expression shall not be deemed to include any drug mentioned i
 
 (a) where such inclusion would involve a conflict between any provision of this Part and any provision of the Indian Hemp Act;
 
-"Diversion certificate" meansa certificate issued by the competent authority of a country through which a dangerous drug passes in transit, authorising the diversion of such drug to a country other than that specified as the country of ultimate destination in the export authorisation, and containing all the particulars required to be included in an export authorisation, together with the name of the country from which the consignment was originally exported;
+"Diversion certificate" means a certificate issued by the competent authority of a country through which a dangerous drug passes in transit, authorising the diversion of such drug to a country other than that specified as the country of ultimate destination in the export authorisation, and containing all the particulars required to be included in an export authorisation, together with the name of the country from which the consignment was originally exported;
 
-"Export authorisation" meansan authorisation issued by a competent authority in a country from which a dangerous drug is exported, containing full particulars of such drug, and the quantity is authorised to be exported, together with the names and addresses of the exporter and the person to whom it is to be sent, and stating the country to which, and the period within, it is to be exported;
+"Export authorisation" means an authorisation issued by a competent authority in a country from which a dangerous drug is exported, containing full particulars of such drug, and the quantity is authorised to be exported, together with the names and addresses of the exporter and the person to whom it is to be sent, and stating the country to which, and the period within, it is to be exported;
 
-"Import authorisation" meansa licence, issued by a competent authority, authorising the importation of a specified quantity of a dangerous drug and containing full particulars of the drug, together with the name and address of the person authorised to import the drug, the name and address of the person from whom the drug is to be obtained, and specifying the period within which the importation must be effected;
+"Import authorisation" means a licence, issued by a competent authority, authorising the importation of a specified quantity of a dangerous drug and containing full particulars of the drug, together with the name and address of the person authorised to import the drug, the name and address of the person from whom the drug is to be obtained, and specifying the period within which the importation must be effected;
 
 "Import certificate"means a certificate substantially as in Form A in the Schedule to this Act, issued by a competent authority in a country into which it is intended to import dangerous drugs.
 
@@ -296,7 +296,7 @@ Provided that the expression shall not be deemed to include any drug mentioned i
 
 (4) Where a dangerous drug brought into Nigeria in transit is landed, or trans-shipped in Nigeria, it shall remain under the control of the Comptroller-General of the Customs Services and shall be moved only under and in accordance with a removal licence granted in pursuance of section 14 of this Act.
 
-(5) Nothing in this section contained shall be deemed to apply to any dangerous drug in transit by post or in transit by air if the aircraft passes over Nigeria without landing, or to such quantities of dangerous drugs as may, bonafide, reasonably form part of the medical stores of any ship or aircraft.
+(5) Nothing in this section contained shall be deemed to apply to any dangerous drug in transit by post or in transit by air if the aircraft passes over Nigeria without landing, or to such quantities of dangerous drugs as may, bona fide, reasonably form part of the medical stores of any ship or aircraft.
 
 ### 14. Removal licences
 
@@ -322,7 +322,7 @@ It shall be unlawful for any person to cause any dangerous drug in transit to be
 
 (3) A diversion certificate shall be issued in duplicate; one copy thereof shall accompany the drug when it is exported from Nigeria and another copy shall be dispatched by the Comptroller-General of the Customs Services direct to the proper authority in the country to which the consignment has been diverted.
 
-(4) Upon the issue of a diversion certificate, the export authorisation or diversion certificate (if any) accompanying the drug on its arrival in Nigeria, shall be detained by the Comptroller-General of the CustomsServices and returned to the authority issuing such authorisation or diversion certificate, together with a notification of the name of the country to which such drug has been diverted.
+(4) Upon the issue of a diversion certificate, the export authorisation or diversion certificate (if any) accompanying the drug on its arrival in Nigeria, shall be detained by the Comptroller-General of the Customs Services and returned to the authority issuing such authorisation or diversion certificate, together with a notification of the name of the country to which such drug has been diverted.
 
 ## PART VI
 
@@ -410,7 +410,7 @@ I hereby certify that I, being the person charged with the administration of the
 
 (Signature) ………………………………
 
-(Ministerof Health)
+(Minister of Health)
 
 (Date) …………………………………….…..
 
@@ -434,13 +434,13 @@ In pursuance of the Dangerous Drugs Act, the Comptroller-General of the Customs 
 
 (2) *Nigeria by parcel post in parcels from the…………………………………………………………………………………………….
 
-PostOfficein……………………………………………………………………………………………………………………………………………..
+Post Office in……………………………………………………………………………………………………………………………………………..
 
 ………………………………............................................to………………………………………………………………………….
 
 in virtue of Import Certificate No……………………………………………..……………………………………………………………………….
 
-issuedby………………………………………………………………………………………………………………………………………………………………
+issued by………………………………………………………………………………………………………………………………………………………………
 
 the following drugs:-
 
@@ -534,7 +534,7 @@ Minister of Health)
 
 ## Schedule
 
-specifyingthe drugs and quantities thereof to be imported.
+specifying the drugs and quantities thereof to be imported.
 
 One copy of this authorisation is to be retained by the importer and is not to leave his possession until it is surrendered to the Minister of Health or to the customs officer, who will complete the certificate on the back and return it to the Minister of Health.
 
@@ -550,7 +550,7 @@ Dated………………………………………… †by registered parcel po
 
 (Signature of Customs Officer)
 
-PortStamp……………………………………………………… Rank ……………………………………………………………….
+Port Stamp……………………………………………………… Rank ……………………………………………………………….
 
 Port…………………………………………………………………Date ……………………………………………………………………….
 
@@ -570,7 +570,7 @@ Licence for the removal of dangerous drugs in transit
 
 ........................................................is hereby authorised to move the dangerous drugs described
 
-hereunderfrom………………………………………………… to…………………………………………………………………………..
+hereunder from………………………………………………… to…………………………………………………………………………..
 
 Nature and quantity of dangerous drugs……………………….Particulars of export authorisation (or diversion certificate), if any, relating thereto ……………………..Name of ship on which the drugs were brought into Nigeria…………………………………………………………………………
 
@@ -626,7 +626,7 @@ Number and date of export authorisation and authority by whom issued ………�
 
 Name and address of original consignee named in the export authorisation……………………………………
 
-Name and address of consignee to whom the consignment is authorised to bediverted………………..........................................................................................
+Name and address of consignee to whom the consignment is authorised to be diverted………………..........................................................................................
 
 Number and date of import certificate (and authority by whom ……………………………………………………….issued) by virtue of which this diversion is authorised ...............………………………
 

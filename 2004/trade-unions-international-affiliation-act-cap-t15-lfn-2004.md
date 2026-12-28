@@ -40,7 +40,7 @@ In this Act may be cited as the Trade Unions (International Affiliation) Act.
 
 ## Subsidiary Legislation
 
-NoSubsidiary Legislation
+No Subsidiary Legislation
 
 ## Reference
 

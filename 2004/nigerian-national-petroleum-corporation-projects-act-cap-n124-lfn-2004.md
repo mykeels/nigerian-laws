@@ -42,7 +42,7 @@ An Act to empower the Nigerian National Petroleum Corporation to borrow money in
 
 (1) The Corporation may enter into any agreement or arrangement with any person or take any other action as it may deem necessary and appropriate for the purposes of a project or giving effect to the provisions of this Act.
 
-(2) Inthis section, “person” means any body corporate or unincorporate.
+(2) In this section, “person” means any body corporate or unincorporate.
 
 ## 4. Interpretation
 
@@ -60,7 +60,7 @@ NIGERIAN NATIONAL PETROLEUM CORPORATION (PROJECTS) ACT
 
 ## Subsidiary Legislation
 
-NoSubsidiary Legislation
+No Subsidiary Legislation
 
 ## Reference
 

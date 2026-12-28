@@ -6,15 +6,15 @@ CAP. C47 L.F.N. 2004
 
 ## Arrangement of Sections
 
-1. Forfeitedgoods to be destroyed.
+1. Forfeited goods to be destroyed.
 
 2. Disposal of unclaimed goods in Government warehouse.
 
-3. Possessionof smuggled goods to be an offence.
+3. Possession of smuggled goods to be an offence.
 
 4. Interpretation.
 
-5. Shorttitle.
+5. Short title.
 
 CUSTOMS AND EXCISE (SPECIAL PENAL AND OTHER PROVISIONS) ACT
 
@@ -22,7 +22,7 @@ An Act to make special provisions with respect to the disposal of goods forfeite
 
 COMMENCEMENT [5th May, 1977]
 
-## 1. Forfeitedgoods to be destroyed
+## 1. Forfeited goods to be destroyed
 
 (1) Goods forfeited for smuggling under the Customs and Excise Management Act shall no longer be sold to the public, whether by auction or otherwise howsoever, but shall be disposed of in the manner provided in this section.
 

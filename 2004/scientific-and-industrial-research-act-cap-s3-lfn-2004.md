@@ -36,13 +36,13 @@ Establishment and management of research institutes
 
 Staff
 
-10. Employmentof servants and agents.
+10. Employment of servants and agents.
 
-11. Powerof delegation to director.
+11. Power of delegation to director.
 
-12. Officersseconded from Government of Federation to be employed.
+12. Officers seconded from Government of Federation to be employed.
 
-13. Offersof employment with board to seconded officers.
+13. Offers of employment with board to seconded officers.
 
 14. Pensionable offices.
 
@@ -52,17 +52,17 @@ Staff
 
 Financial provisions
 
-16. Powerto receive funds.
+16. Power to receive funds.
 
-17. Powerto borrow money.
+17. Power to borrow money.
 
-18. Investmentof monies.
+18. Investment of monies.
 
 ### PART V
 
 Accounts and audit
 
-19. Accountsand audit.
+19. Accounts and audit.
 
 20. Financial year.
 
@@ -70,19 +70,19 @@ Accounts and audit
 
 Land
 
-21. Constructionfor purposes of Cap. L5.
+21. Construction for purposes of Cap. L5.
 
-22. Compulsoryacquisition of land.
+22. Compulsory acquisition of land.
 
-23. Restrictionon alienation.
+23. Restriction on alienation.
 
 ### PART VII
 
 Miscellaneous
 
-24. Powerto dissolve institutes and boards.
+24. Power to dissolve institutes and boards.
 
-25. Membershipof a board not an office of emolument under the State.
+25. Membership of a board not an office of emolument under the State.
 
 SCIENTIFIC AND INDUSTRIAL RESEARCH ACT
 
@@ -122,25 +122,25 @@ Establishment and management of research institutes
 
 ### 3. Power to establish research institutes
 
-(1) ThePresident may by order establish institutes for the purpose of scientific or industrial research.
+(1) The President may by order establish institutes for the purpose of scientific or industrial research.
 
 (2) An order establishing an institute under this section shall not come into operation until it has been approved by resolution of the National Assembly, and the National Assembly may by such resolution make such modification to the order as it thinks fit.
 
 (3) An order establishing an institute under this section may contain supplementary or incidental provisions consistent with this Act relating to the establishment of the institute and to the research to be conducted by the institute, including, without prejudice to the generality of the foregoing power provisions—
 
-(a) forthe designation of the institute;
+(a) for the designation of the institute;
 
-(b) forthe matters on which the institute is to conduct research;
+(b) for the matters on which the institute is to conduct research;
 
 (c) for the transfer to the institute of any existing Federal research station or other assets belonging to any existing Federal research department;
 
-(d) forthe establishment, constitution and proceedings of a board to manage the institute.
+(d) for the establishment, constitution and proceedings of a board to manage the institute.
 
 ### 4. Incorporation of boards
 
 (1) The board of any institute shall be a body corporate having perpetual succession and a common seal and may sue and be sued in its corporate name.
 
-(2) Theapplication of the seal of a board shall be authenticated by two signatures, namely—
+(2) The application of the seal of a board shall be authenticated by two signatures, namely—
 
 (a) the signature of the chairman or some other member of the board authorised by the board to authenticate application of the seal; and
 
@@ -158,7 +158,7 @@ It shall be the duty of the board of each institute—
 
 (c) to submit the programmes and estimates of the expenditure, and any annual revisions, for approval by the Minister;
 
-(d) tocarry out the programme of research approved by the Minister; and
+(d) to carry out the programme of research approved by the Minister; and
 
 (e) to arrange for the preparation of annual reports on the progress of research conducted by the institute and the submission of such reports to the Minister.
 
@@ -172,27 +172,27 @@ It shall be the duty of the board of each institute—
 
 (1) The board of an institute may, with the approval of the Minister, make bye-laws for the control and management of the property and premises vested in or in the possession of the board and the maintenance of good order therein and, in particular, and without prejudice to the generality of the foregoing power, bye-laws so made may provide for all or any of the following purposes—
 
-(a) controllingthe keeping of livestock;
+(a) controlling the keeping of livestock;
 
 (b) for the seizing and impounding of stray animals and for the recovery of expenses incurred in connection therewith;
 
-(c) forthe management and control of pounds and prescribing the powers and duties of pound masters;
+(c) for the management and control of pounds and prescribing the powers and duties of pound masters;
 
-(d) forthe sale of impounded animals and for the disposal of the proceeds of such sale;
+(d) for the sale of impounded animals and for the disposal of the proceeds of such sale;
 
-(e) regulatingthe traffic on any street;
+(e) regulating the traffic on any street;
 
 (f) regulating the use by the public of any recreation ground or open space;
 
-(g) regulatingthe growing of crops;
+(g) regulating the growing of crops;
 
-(h) regulatingthe installation and operation of sewage systems and soil drainage systems;
+(h) regulating the installation and operation of sewage systems and soil drainage systems;
 
 (i) for the maintenance of public health;
 
 (j) for the prevention of fires;
 
-(k) prohibitingor regulating the hawking of wares or the erection of stalls on or near any street.
+(k) prohibiting or regulating the hawking of wares or the erection of stalls on or near any street.
 
 (2) Bye-laws made under this section may provide that a breach of any specified byelaw shall be an offence and may prescribe as a penalty therefor a fine not exceeding one hundred naira.
 
@@ -210,25 +210,25 @@ A board of an institute may appoint committees and delegate to them any of its f
 
 Staff
 
-### 10. Employmentof servants and agents
+### 10. Employment of servants and agents
 
 A board of an institute may appoint and employ such servants and agents as it deems necessary for the discharge of its functions under this Act upon such terms and conditions of service as it may determine:
 
 Provided that the rates and scales of salary and other emoluments relating to any such appointment or employment, and any revision of such rates, scales or emoluments, shall be subject to the approval of the Minister.
 
-### 11. Powerof delegation to director
+### 11. Power of delegation to director
 
 A board of an institute may delegate to the director of the institute its power under section 10 to appoint servants of the board, subject to such conditions and restrictions as the board may see fit to impose:
 
 Provided that nothing in this section shall authorise the delegation to the director of the power to appoint any person as a servant of the board to a post of which the annual salary exceeds six hundred naira, if the appointment contains provisions for increases in salary, which may carry a maximum annual salary exceeding six hundred naira.
 
-### 12. Officersseconded from Government of Federation to be employed
+### 12. Officers seconded from Government of Federation to be employed
 
 (1) The board of an institute shall, subject to the provisions of this Act, employ such officers, being officers on the established staff of the Government of the Federation, as may be seconded to the institute from the service of the Government of the Federation on the date on which the institute is established.
 
 (2) The Federal Civil Service Commission may at any time determine the secondment of an officer who has been seconded to the service of the board of an institute under the provisions of this section, but no request by the board to the Federal Civil Service Commission for the determination of the secondment of any such officer shall be made unless the board shall first have given to the officer written notice of the intention to make such request.
 
-### 13. Offersof employment with board to seconded officers
+### 13. Offers of employment with board to seconded officers
 
 (1) Within a period of one year and six months, but not before the expiration of a period of one year, next following the date on which an institute is established, the board of the institute shall offer to every officer seconded to the board from the service of the Government of the Federation on that date, employment by the board upon such terms and such conditions as may be agreed between the Federal Civil Service Commission and the board:
 
@@ -252,7 +252,7 @@ Provided that nothing in this section shall prevent the board from informing suc
 
 (1) It shall be lawful for the Minister of the Government of the Federation charged with responsibility for pensions by order to declare that any office under the board of an institute shall be a pensionable office for the purposes of the Pensions Act.
 
-(2) Theprovisions of the Pensions Act, shall, subject to the provisions of subsection
+(2) The provisions of the Pensions Act, shall, subject to the provisions of subsection
 
 (3) of this section, apply or continue to apply to servants of the board of an institute confirmed in offices declared to be pensionable under section (1) of this section in the same manner and to the same extent as the said provisions would apply to such servants if they were serving in a civil capacity in a pensionable office in Nigeria under the Government of the Federation.
 
@@ -264,7 +264,7 @@ Provided that nothing in this section shall prevent the board from informing suc
 
 Provided that no such person shall be dismissed without the approval of the Minister who may, before expressing approval or otherwise, institute such enquiries as shall to him seem fit.
 
-(2) Everyservant of the board of an institute who is in receipt of an annual salary not exceeding six hundred naira or, if his appointment contains provisions for increases in salary, whose terms of appointment provide for a maximum annual salary not exceeding six hundred naira or who is paid a salary other than an annual salary, shall be subject to the authority of the director and for the purpose of discipline, including dismissal, to such directions as the director may either generally or specifically issue:
+(2) Every servant of the board of an institute who is in receipt of an annual salary not exceeding six hundred naira or, if his appointment contains provisions for increases in salary, whose terms of appointment provide for a maximum annual salary not exceeding six hundred naira or who is paid a salary other than an annual salary, shall be subject to the authority of the director and for the purpose of discipline, including dismissal, to such directions as the director may either generally or specifically issue:
 
 Provided that no such servant holding an office declared to be a pensionable office under section 14 of this Act shall be dismissed without the approval of the board.
 
@@ -272,7 +272,7 @@ Provided that no such servant holding an office declared to be a pensionable off
 
 Financial provisions
 
-### 16. Powerto receive funds
+### 16. Power to receive funds
 
 The board of an institute shall have power—
 
@@ -280,11 +280,11 @@ The board of an institute shall have power—
 
 (b) to receive all other monies which may be obtained or given to the board or derived from any source not hereinbefore mentioned and to apply and administer such monies exclusively in furtherance of the purposes for which the institute was established and in accordance with any terms and conditions upon which such monies may have been obtained, given or derived.
 
-### 17. Powerto borrow money
+### 17. Power to borrow money
 
 The board of an institute may, with the approval of the Minister, borrow by way of loan or by way of temporary overdraft such sums as the board may require for meeting its obligations and discharging its functions under this Act.
 
-### 18. Investmentof monies
+### 18. Investment of monies
 
 The board of an institute may invest all or any portion of the monies of the board in such manner as may be approved by the Minister.
 
@@ -300,7 +300,7 @@ The board of an institute may invest all or any portion of the monies of the boa
 
 (3) As soon as the accounts of the board of an institute have been audited, the board shall furnish a copy of the statement of accounts to the Minister, together with a copy of any report made by the auditors on that statement or on the accounts of the board.
 
-(4) TheMinister shall submit a copy of every such statement of accounts and report to the President.
+(4) The Minister shall submit a copy of every such statement of accounts and report to the President.
 
 ### 20. Financial year
 
@@ -316,7 +316,7 @@ Land
 
 For the purposes of section 28 of the Land Use Act, a requirement of land by the Government of the Federation for public purposes of the Federation shall be deemed to include a requirement of land by the board of an institute for the purpose of the institute.
 
-### 22. Compulsoryacquisition of land
+### 22. Compulsory acquisition of land
 
 (1) Whenever there is any hindrance to acquisition by the board of an institute of any land required for any purpose of the board, including any failure by the board to reach agreement as to the amount to be paid in respect of such acquisition, the President, upon the application of the board and after such inquiry as he may think fit, may declare that the land is required for the service of the board.
 
@@ -326,7 +326,7 @@ For the purposes of section 28 of the Land Use Act, a requirement of land by the
 
 (b) if the land is customary land in the Northern States, may issue a requisition in accordance with the provisions of section 28 of the Land Use Act for the revocation of any such rights.
 
-(3) Whenany land which has been the subject of a declaration made under subsection
+(3) When any land which has been the subject of a declaration made under subsection
 
 (1) of this section has been acquired, or the rights relating thereto have been revoked in pursuance of the provisions of subsection (2) of this section, or the President is satisfied that there are no rights relating to that land, the President may—
 
@@ -338,7 +338,7 @@ For the purposes of section 28 of the Land Use Act, a requirement of land by the
 
 (5) A plan of any land referred to in subsection (1) of this section, containing measurements of the boundaries of the land and showing the relationship of the land to any sufficient identifying mark, and signed by the director of the institute concerned or person for the time being discharging the functions of the director, shall be a sufficient description of the land for the purposes of an application under the subsection.
 
-### 23. Restrictionon alienation
+### 23. Restriction on alienation
 
 The board of an institute shall not, without the approval in writing of the Minister, alienate, mortgage, charge or demise any immovable property which has been vested in the board under any of the provisions of this Act or in respect of which a right of occupancy has been granted to the board.
 
@@ -346,7 +346,7 @@ The board of an institute shall not, without the approval in writing of the Mini
 
 Miscellaneous
 
-### 24. Powerto dissolve institutes and boards
+### 24. Power to dissolve institutes and boards
 
 The President may by order declare that an institute and the board thereof shall be dissolved and cease to exist as from a date to be specified in the order, and thereupon any balance of the funds of the board, and all other property of the board, remaining at such date, shall be disposed of and applied as may be approved by the President.
 

@@ -6,7 +6,7 @@ CAP. C12 L.F.N. 2004
 
 ## Arrangement of Sections
 
-Establishmentof the Citizenship and Leadership Training Centre, etc.
+Establishment of the Citizenship and Leadership Training Centre, etc.
 
 1. Establishment of the Citizenship and Leadership Training Centre.
 
@@ -20,7 +20,7 @@ Establishmentof the Citizenship and Leadership Training Centre, etc.
 
 6. Proceedings of the Board.
 
-Powersof the Board
+Powers of the Board
 
 7. Powers of the Board
 
@@ -30,7 +30,7 @@ Powersof the Board
 
 10. Power to co-opt members.
 
-Directorand other staff of the Centre
+Director and other staff of the Centre
 
 11. Appointment, etc., of the Director.
 
@@ -68,7 +68,7 @@ Zoning for States representation
 
 ### Second Schedule
 
-Proceedingsof the Board, etc.
+Proceedings of the Board, etc.
 
 CITATION
 
@@ -76,7 +76,7 @@ An Act to provide for the establishment of the Citizenship and Leadership Traini
 
 [Commencement.] [11th December, 1989]
 
-## Establishmentof the Citizenship and Leadership Training Centre, etc.
+## Establishment of the Citizenship and Leadership Training Centre, etc.
 
 ## 1. Establishment of the Citizenship and Leadership Training Centre.
 
@@ -188,7 +188,7 @@ The Board shall have power to -
 
 ## 9. Delegation of power.
 
-TheBoard may appoint committees from among its members to -
+The Board may appoint committees from among its members to -
 
 (a) inquire into and report to the Board on matters affecting the Centre; or
 
@@ -354,7 +354,7 @@ Zone 5 -Lagos State (Lagos as Headquarters).
 
 [Section 6]
 
-Proceedingsof the Board, etc.
+Proceedings of the Board, etc.
 
 1. Subject to this Act and to section 27 of the Interpretation Act (which provides for the decisions of a statutory body to be taken by a majority of the members of the body and for the person presiding to have a second or casting vote), the Board may make standing orders to regulate the proceedings of the Board and of any committee thereof.
 

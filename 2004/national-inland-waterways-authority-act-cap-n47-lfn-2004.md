@@ -232,7 +232,7 @@ the Minister shall make a recommendation to that effect to the President which i
 
 11. All navigable waterways, inland waterways, river-ports and internal waters of Nigeria, excluding all direct approaches to the ports listed in the Third Schedule to this Act and all other waters declared to be approaches to ports under or pursuant to the Nigerian Ports Authority Act, up to 250 metres beyond the upstream edge of the quay of such ports, shall be under the exclusive management, direction and control of the Authority.
 
-12. (1) Subjectto the provisions of the Lands (Title Vesting, etc.) Act, the right of land usage for improvement of navigability and provision of infrastructure shall cover areas on both banks of the waterways which would he submerged in a flood of 100 years return period.
+12. (1) Subject to the provisions of the Lands (Title Vesting, etc.) Act, the right of land usage for improvement of navigability and provision of infrastructure shall cover areas on both banks of the waterways which would he submerged in a flood of 100 years return period.
 
 (2) In case of waterways with steep banks where such flood have no overbank flow, the right of way shall include the areas of land along the waterway measured 100 metres perpendicular from the edge of the channel.
 
@@ -272,7 +272,7 @@ the Minister shall make a recommendation to that effect to the President which i
 
 (2) The Authority may appoint such other staff and agents as it deems necessary for the efficient performance of its duties under this Act.
 
-16. (1) TheAuthority may with the approval of the Minister, make rules relating generally to the conditions of service of the officers and other employees of the Authority, and without prejudice to the generality of the foregoing, the rules may provide for
+16. (1) The Authority may with the approval of the Minister, make rules relating generally to the conditions of service of the officers and other employees of the Authority, and without prejudice to the generality of the foregoing, the rules may provide for
 
 (a) the appointment and disciplinary control of all employers of the Authority, and
 
@@ -300,11 +300,11 @@ the Minister shall make a recommendation to that effect to the President which i
 
 19. The Authority shall have the power to invest its funds, and maintain a general reserve.
 
-20. (1) TheAuthority may, with the approval of the Minister, from time to time, borrow such sums as it may require in the exercise of its functions under this Act.
+20. (1) The Authority may, with the approval of the Minister, from time to time, borrow such sums as it may require in the exercise of its functions under this Act.
 
 (2) The Authority shall not, without the approval of the Minister, borrow any sum of money.
 
-21. (1) TheAuthority shall submit to the Minister, not later than 30 September in each year, an estimate of its expenditure and income during the next succeeding year.
+21. (1) The Authority shall submit to the Minister, not later than 30 September in each year, an estimate of its expenditure and income during the next succeeding year.
 
 (2) The Authority shall keep proper accounts and shall prepare in respect of each year a statement of audited accounts in such form as the Minister may direct.
 
@@ -320,7 +320,7 @@ the Minister shall make a recommendation to that effect to the President which i
 
 ## Part VI : Miscellaneous
 
-23. (1) Subjectto the provisions of the Lands (Title Vesting, etc.) Act and the Nigerian Ports Authority Act any person who wilfully or negligently and without the consent of the Authority—
+23. (1) Subject to the provisions of the Lands (Title Vesting, etc.) Act and the Nigerian Ports Authority Act any person who wilfully or negligently and without the consent of the Authority—
 
 (a) uses the area of land along the waterfront measured 100 metres perpendicular from the edge of both banks;
 
@@ -348,17 +348,17 @@ the Minister shall make a recommendation to that effect to the President which i
 
 24. The Authority shall have the power to acquire, develop and use landed properly.
 
-25. (1) TheAuthority may accept gifts of land, money or other property, upon such terms and conditions, if any as may be specified by the person or organization making the gift.
+25. (1) The Authority may accept gifts of land, money or other property, upon such terms and conditions, if any as may be specified by the person or organization making the gift.
 
 (2) The Authority shall not accept any gift if the conditions attached by the person or organization making the gift are inconsistent with the objectives and functions of the Authority.
 
-26. (1) Notwithstandinganything in any other enactment, no suit against the Authority, a member or any staff of the Authority for any act done in pursuance or execution of any enactment or law or any public duty or authority, or in respect of any alleged neglect or default in the execution of such enactment or law, duty or authority, shall lie or be instituted in any court unless it is commenced within three months next after the act, neglect or default complained of or, in the case of a continuance of damage or injury, within three months next after the ceasing thereof.
+26. (1) Notwithstanding anything in any other enactment, no suit against the Authority, a member or any staff of the Authority for any act done in pursuance or execution of any enactment or law or any public duty or authority, or in respect of any alleged neglect or default in the execution of such enactment or law, duty or authority, shall lie or be instituted in any court unless it is commenced within three months next after the act, neglect or default complained of or, in the case of a continuance of damage or injury, within three months next after the ceasing thereof.
 
 (2) Every member, agent, auditor or staff for the time being of the Authority shall be indemnified out of the assets of the Authority against any liability incurred by him in defending any proceeding whether civil or criminal, in which judgment is given in his favour or in which he is acquitted, if any such proceeding is brought against him in his capacity as such member, agent, auditor or staff as aforesaid.
 
 (3) In any action or suit against the Authority no execution or attachment or process in the nature thereof shall be issued against the Authority, but any sums of money which may by the judgment of the court be awarded against the Authority shall, subject to any directions given by the court where notice of appeal has been given by the Authority in respect of the said judgment be paid by the Authority from the funds of the Authority.
 
-27. (1) TheInland Waterways Department of the Federal Ministry of Transport (in this section referred to as "the Department") is hereby dissolved.
+27. (1) The Inland Waterways Department of the Federal Ministry of Transport (in this section referred to as "the Department") is hereby dissolved.
 
 (2) By virtue of this Act. there shall be vested in the Authority immediately at the commencement of this Act. without further assurance, all assets, funds, resources and other moveable or immovable property which immediately before the commencement of this Act were vested in the Department.
 
@@ -378,7 +378,7 @@ the Minister shall make a recommendation to that effect to the President which i
 
 (7) The Minister may within twelve months alter the commencement of this Act. by order published in the Gazette make additional transitional or saving provisions for the better carrying out of the objectives of this section.
 
-28. (1) TheAuthority may with the approval of the Minister, make regulations for dues, rates and charges for the following purposes
+28. (1) The Authority may with the approval of the Minister, make regulations for dues, rates and charges for the following purposes
 
 (a) use of warehouses:
 
@@ -470,9 +470,9 @@ Supplementary provisions relating to the Authority
 
 Proceedings of the Board
 
-1. Subjectto this Act and section 27 of the Interpretation Act (which provides for decisions of a statutory body to he taken by a majority of its members and for the person presidium at any meeting when a vote is ordered to have a second or casting vote), the Board may make standing orders regulating its proceedings or that of any of its committee thereof. First
+1. Subject to this Act and section 27 of the Interpretation Act (which provides for decisions of a statutory body to he taken by a majority of its members and for the person presidium at any meeting when a vote is ordered to have a second or casting vote), the Board may make standing orders regulating its proceedings or that of any of its committee thereof. First
 
-2. Everymeeting of the Board shall be presided over by the chairman or. if the chairman is unable to attend a particular meeting, the members present at the meeting shall elect one person amongst them to preside at the meeting.
+2. Every meeting of the Board shall be presided over by the chairman or. if the chairman is unable to attend a particular meeting, the members present at the meeting shall elect one person amongst them to preside at the meeting.
 
 3. The quorum at a meeting of the Board shall consist of the chairman (or, in an appropriate case, the person presiding at the meeting pursuant to paragraph 2 of this Schedule) and five other members.
 
@@ -492,7 +492,7 @@ Committees
 
 Miscellaneous
 
-7. Thefixing of the seal of the Authority shall be authenticated by the signature of the chairman of the Board or that of the Managing Director.
+7. The fixing of the seal of the Authority shall be authenticated by the signature of the chairman of the Board or that of the Managing Director.
 
 8. Any contract or instrument which, if made by a person not being a body corporate, would not he required to be under seal may be made or executed on behalf of the Authority by the Managing Director or by any other person generally or specially authorised to act for that purpose by the Board.
 
@@ -526,9 +526,9 @@ Federal navigable waterways
 
 6. The waterway from Warri along the Forcados River, through Frukana, Siama. Bomadi. Angalabiri. Patani. Torofani. down River Nun to Agberi, Kiama. Sabagreia. Gbaran Creek, Agudama, Ekpetional into Ekole Creek to Yanaka. Yenegoa, Sangala to Mbiakpaba. onto Okokokiri, Ofokpota, Olagaga. Nembe, Adema. Agoribiri Creek to Egbema, Degema, Sombreiro River to Hanya Town, Ogbakiri to Port Harcourt.
 
-7. The waterway from Port Harcourt, through Amadi Creek down Bonny River, into Opobo Channel Adoni River, through Andoni Flats, Tellifer Creek, Imo River. Shooter Creek. Kwa Ibo Creek, Kwa Ibo River, Stubbs Creeks. Widenham Creek, Effiat-Mbo Creek, Cross River estuary to Oron and Calabar.
+7. The waterway from Port Harcourt, through Amadi Creek down Bonny River, into Opobo Channel Adoni River, through Andoni Flats, Tellifer Creek, Imo River. Shooter Creek. Kwa Ibo Creek, Kwa Ibo River, Stubbs Creeks. Widenham Creek, Effiat-Mbo Creek, Cross River estuary to Or on and Calabar.
 
-8. RiversBenin. Ethiope, Ossiomo. Onne, Aba. Azumini, Olomum. Siluko, Talifa, Forcados, Penington, Escravos, Warri, Ramos, Dodo, Bonny, Middleton, Fishtown, Sengana, Brass of Nicholas, Santa Barbara. San Batholomew, Sambriero, New Calabar, Mbo, Rio del Rey, Uruan, Akwayafe.
+8. Rivers Benin. Ethiope, Ossiomo. Onne, Aba. Azumini, Olomum. Siluko, Talifa, Forcados, Penington, Escravos, Warri, Ramos, Dodo, Bonny, Middleton, Fish town, Sengana, Brass of Nicholas, Santa Barbara. San Batholomew, Sambriero, New Calabar, Mbo, Rio del Rey, Uruan, Akwayafe.
 
 9. CreeksOdiama, Agamama Tora, Nembe, Krakama, Buguma, Bille, Finima, New Calabar, Ekole, Cawthprne Channel, Ikane-Bakassi, Omu, Kwato (Gwato), Adagbrassa, Chananomi, Okpoko, Jones Kulama, Ikebiri, Nikorogba, Sagbama, Egbedi, Kolo, Laylor, Hughes Channel.
 
@@ -562,7 +562,7 @@ River ports whose approaches are exempted from the control of the Authority
 
 9. Forcados.
 
-10. KokoTown.
+10. Koko Town.
 
 ## Fourth Schedule
 
@@ -616,7 +616,7 @@ Assets of the Department vested in the Authority
 
 (16) M/D Shetland.
 
-(17) M/F Oron.
+(17) M/F Or on.
 
 (18) M/F Lokoja.
 

@@ -46,7 +46,7 @@ National Universities Commission Fund, etc.
 
 ### Schedule
 
-Supplementary provisions relating to theCommission, etc.
+Supplementary provisions relating to the Commission, etc.
 
 NATIONAL UNIVERSITIES COMMISSION ACT An Act to set up the National Universities Commission as a body corporate charged with the responsibility of advising the Federal and State Governments of all aspects of university education and the general development of universities in Nigeria.
 
@@ -128,7 +128,7 @@ National Universities Commission
 
 (e) inquire into and advise the Federal Government on the financial needs, both recurrent and capital, of university education in Nigeria and, in particular, to investigate and study the financial needs of university research and ensure that adequate provision is made for this in the universities;
 
-(f) receiveblock grants from the Federal Government and allocate them to Federal universities, in accordance with such formula as may be laid down by the Federal Government;
+(f) receive block grants from the Federal Government and allocate them to Federal universities, in accordance with such formula as may be laid down by the Federal Government;
 
 (g) take into account, in advising the Federal and State Governments on university finances, such grants as may be made to the universities by State Governments and by persons and institutions in and outside Nigeria;
 
@@ -166,7 +166,7 @@ Staff of the Commission
 
 ## 7. Application of Pensions Act
 
-(1) The Federal Civil Service Commission may, by order published in the Federal Gazette, declarethe office of any person employed by the Commission to be a pensionable office for the purposes of the Pensions Act.
+(1) The Federal Civil Service Commission may, by order published in the Federal Gazette, declare the office of any person employed by the Commission to be a pensionable office for the purposes of the Pensions Act.
 
 (2) Subject to subsections (3) and (4) of this section, the Pensions Act shall, in its application by virtue of subsection (1) of this section to any office, have effect as if the office were in the public service of the Federation within the meaning of the Constitution of the Federal Republic of Nigeria 1999.
 
@@ -186,7 +186,7 @@ National Universities Commission Fund, etc.
 
 (2) There shall be paid into the Fund established in pursuance of subsection (1) of this section-
 
-(a) such sums as may be made available to the Commission for the purpose of making grants to the universities in pursuance of paragraphs if) and (g) ofsection 4 (1) of this Act; and
+(a) such sums as may be made available to the Commission for the purpose of making grants to the universities in pursuance of paragraphs if) and (g) of section 4 (1) of this Act; and
 
 (b) such sums as may, from time to time, be credited to the Fund by way of payment of the principal and interest on and other charges in respect of any loan made out of the fund, and also interest from investments made from the Fund.
 
@@ -264,7 +264,7 @@ This Act may be cited as the National Universities Commission Act.
 
 [Section I (2).]
 
-Supplementary provisions relating to theCommission, ete.
+Supplementary provisions relating to the Commission, ete.
 
 Proceedings
 
@@ -272,7 +272,7 @@ Proceedings
 
 2. Every meeting of the Commission shall be presided over by the chairman or, if the chairman is unable to attend a particular meeting, the members present at the meeting shall elect one of their number to preside at the meeting.
 
-3. The quorum at a meeting of the Commission shall consist of the chairman (or, in an appropriate case, the person presiding at the meeting pursuant to paragraph 2 of this Schedule) and five other members of whom at least two shall be members appointed pursuant to paragraphs (a) and (c) ofsection 2 (I) of this Act.
+3. The quorum at a meeting of the Commission shall consist of the chairman (or, in an appropriate case, the person presiding at the meeting pursuant to paragraph 2 of this Schedule) and five other members of whom at least two shall be members appointed pursuant to paragraphs (a) and (c) of section 2 (I) of this Act.
 
 4. Where upon any special occasion the Commission desires to obtain the advice of any person on any particular matter, the Commission may co-opt that person to be a member for as many meetings as may be necessary, and that person while so co-opted shall have all the rights and privileges of a member except that he shall not be entitled to vote.
 

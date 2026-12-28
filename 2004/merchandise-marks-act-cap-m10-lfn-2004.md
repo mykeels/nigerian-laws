@@ -12,7 +12,7 @@ CAP. M10 L.F.N. 2004
 
 3. (1) Offences as to trade marks and trade descriptions.
 
-(2) Sellinggoods to which false trade marks or descriptions applied.
+(2) Selling goods to which false trade marks or descriptions applied.
 
 4. Forging trade mark.
 
@@ -32,15 +32,15 @@ CAP. M10 L.F.N. 2004
 
 (2) Forfeiture in absence of defendants.
 
-(3) Disposalof goods forfeited.
+(3) Disposal of goods forfeited.
 
 12. Costs of defence or prosecution.
 
 13. Limitation of prosecution.
 
-14. Prohibitionof importation of goods liable to forfeiture under certain cases.
+14. Prohibition of importation of goods liable to forfeiture under certain cases.
 
-15. Provisionsof the Act as to false description not to apply in certain cases.
+15. Provisions of the Act as to false description not to apply in certain cases.
 
 16. Implied warranty on sale of marked goods.
 
@@ -76,9 +76,9 @@ This Act may be cited as the Merchandise Marks Act.
 
 (a) as to the number, quantity, measure, gauge, or weight of any goods; or (b) as to the standard of quality of any goods, according to a classification commonly used or recognised in the trade; or
 
-(c) asto the fitness for purpose, strength, performance or behaviour of any goods; or
+(c) as to the fitness for purpose, strength, performance or behaviour of any goods; or
 
-(d) asto the place or country in which any goods were made or produced; or
+(d) as to the place or country in which any goods were made or produced; or
 
 (e) as to the mode of manufacturing or producing any goods; or
 
@@ -90,9 +90,9 @@ and the use of any figure, word, or mark which, according to the custom of the t
 
 "trade mark" means a trade mark registered in the register of trade marks kept under or preserved by any Act and includes any trade mark which, either with or without registration, is protected by law.
 
-(2) Theprovisions of this Act respecting the application of a false trade description to goods shall extend to the application to goods of any such figures, words or marks, or arrangement or combination thereof, whether including a trade mark or not, as are reasonably calculated to lead persons to believe that the goods are the manufacture or merchandise of some person other than the person whose manufacture or merchandise they really are.
+(2) The provisions of this Act respecting the application of a false trade description to goods shall extend to the application to goods of any such figures, words or marks, or arrangement or combination thereof, whether including a trade mark or not, as are reasonably calculated to lead persons to believe that the goods are the manufacture or merchandise of some person other than the person whose manufacture or merchandise they really are.
 
-(3) Theprovisions of this Act respecting the application of a raise trade description to goods, or respecting goods to which a false trade description is applied, shall extend to the application to goods of any false name or initials of a person, and to goods with the false name or initials of a person applied, in like manner as if such name or initials were a description, and for the purposes of this enactment, the expression "false name" or initials" means, as applied to any goods, any name or initials of a person which-
+(3) The provisions of this Act respecting the application of a raise trade description to goods, or respecting goods to which a false trade description is applied, shall extend to the application to goods of any false name or initials of a person, and to goods with the false name or initials of a person applied, in like manner as if such name or initials were a description, and for the purposes of this enactment, the expression "false name" or initials" means, as applied to any goods, any name or initials of a person which-
 
 (a) are not a trade mark or part of a trade mark; and
 
@@ -100,9 +100,9 @@ and the use of any figure, word, or mark which, according to the custom of the t
 
 (c) are either of a fictitious person or of some person not bona fide carrying on business in connection with such goods.
 
-(4) Withoutprejudice to the generality of the definitions of "false trade description" and "trade description" as defined in this section, a trade description (to whichever of the matters mentioned in the definition of "trade description" it relates) shall be deemed for the purposes of this Act, to be a false trade description if it is calculated to be misunderstood as, or mistaken for, an indication as to the same or some other such matter which would be false or misleading in a material respect as regards the goods to which the description is applied and anything calculated to be misunderstood as, or mistaken for, an indication of any of those matters shall be mistaken for, an indication of any of those matters shall be deemed for those purposes to be a trade description.
+(4) Without prejudice to the generality of the definitions of "false trade description" and "trade description" as defined in this section, a trade description (to whichever of the matters mentioned in the definition of "trade description" it relates) shall be deemed for the purposes of this Act, to be a false trade description if it is calculated to be misunderstood as, or mistaken for, an indication as to the same or some other such matter which would be false or misleading in a material respect as regards the goods to which the description is applied and anything calculated to be misunderstood as, or mistaken for, an indication of any of those matters shall be mistaken for, an indication of any of those matters shall be deemed for those purposes to be a trade description.
 
-(5) Notwithstandinganything in the definition of "false trade description", no trade mark within the meaning of the Trade Marks Act, or part of such trade mark, shall by virtue of subsection (4) of this section, or paragraph (b) or paragraph (c) of this subsection in the definition of "trade description", be treated as a false trade description in relation to any goods to which the trade mark is applied, if the following conditions are satisfied, that is to say-
+(5) Notwithstanding anything in the definition of "false trade description", no trade mark within the meaning of the Trade Marks Act, or part of such trade mark, shall by virtue of subsection (4) of this section, or paragraph (b) or paragraph (c) of this subsection in the definition of "trade description", be treated as a false trade description in relation to any goods to which the trade mark is applied, if the following conditions are satisfied, that is to say-
 
 (a) on the Ist day of October, 1956, the trade mark either is registered under the Trade Marks Act, or is in use to indicate a connection in the course of trade between those goods and the proprietor of the trade mark; and
 
@@ -110,7 +110,7 @@ and the use of any figure, word, or mark which, according to the custom of the t
 
 (c) the person who is the proprietor of the trade mark is the same person as, or a successor in title of, the proprietor on the 1 st day of October, 1956.
 
-(6) Nothingcontained in subsection (4) of this section, or in paragraph (b) or para- graph (c) of subsection (5) of this section in the definition of "trade description", nor the use of the word "misleading" in the definition of "false trade description" shall extend the classes of goods which under section 14 of this Act are prohibited to be imported into Nigeria as having a false trade description applied to them.
+(6) Nothing contained in subsection (4) of this section, or in paragraph (b) or para- graph (c) of subsection (5) of this section in the definition of "trade description", nor the use of the word "misleading" in the definition of "false trade description" shall extend the classes of goods which under section 14 of this Act are prohibited to be imported into Nigeria as having a false trade description applied to them.
 
 ## 3. Offences as to trade marks and trade descriptions
 
@@ -130,7 +130,7 @@ shall, subject to the provisions of this Act and unless he proves that he acted 
 
 Selling goods to which false trade marks or descriptions applied
 
-(2) Everyperson who sells, or exposes for, or has in his possession for, sale, or any purpose of trade or manufacture, any goods or things to which any forged trade mark or false trade description is applied, or to which any trade mark or mark so nearly resembling a trade mark as to be calculated to deceive is falsely applied, as the case may be, shall, unless he proves either-
+(2) Every person who sells, or exposes for, or has in his possession for, sale, or any purpose of trade or manufacture, any goods or things to which any forged trade mark or false trade description is applied, or to which any trade mark or mark so nearly resembling a trade mark as to be calculated to deceive is falsely applied, as the case may be, shall, unless he proves either-
 
 (a) that, having taken all reasonable precautions against committing an offence against this Act, he had, at the time of the commission of the alleged offence, no reason to suspect the genuineness of the trade mark, mark or trade description, and that, on demand made by or on behalf of the prosecutor, he gave all the information in his power with respect to the persons from whom he obtained such goods or things; or
 
@@ -138,7 +138,7 @@ Selling goods to which false trade marks or descriptions applied
 
 be guilty of an offence against this Act.
 
-(3) Everyperson who is guilty of an offence against this Act shall be liable-
+(3) Every person who is guilty of an offence against this Act shall be liable-
 
 (a) on conviction before a High Court to imprisonment for a term of two years, or to a fine, or to both;
 
@@ -170,13 +170,13 @@ Provided that, in any prosecution for forging a trade mark, the burden of provin
 
 (d) uses a trade mark or mark or trade description in any manner calculated to lead to the belief that the goods in connection with which it is used are designated or described by that trade mark or mark or trade description.
 
-(2) Theexpression "covering" includes any stopper, cask, bottle, vessel, box, cover, capsule, case, frame or wrapper; and the expression "label" includes any band or ticket.
+(2) The expression "covering" includes any stopper, cask, bottle, vessel, box, cover, capsule, case, frame or wrapper; and the expression "label" includes any band or ticket.
 
 (3) A trade mark or mark or trade description shall be deemed to be applied whether it is woven, impressed, or otherwise worked into, or annexed, or affixed to the goods or to any covering, label, reel or other thing.
 
 (4) A person shall be deemed falsely to apply to goods a trade mark or mark who, without the assent of the proprietor of a trade mark, applies such trade mark or a mark so nearly resembling it as to be calculated to deceive, but in any prosecution for falsely applying a trade mark or mark to goods the burden of proving the assent of the proprietor shall lie on the defendant.
 
-## 6. Exemptionof certain persons employed in ordinary course of business
+## 6. Exemption of certain persons employed in ordinary course of business
 
 Where a defendant is charged with making any dye, block, machine or other instrument for the purpose of forging, or being used for forging, a trade mark, or with falsely applying to goods any trade mark or any mark so nearly resembling a trade mark as to be calculated to deceive, or with applying to goods any false trade description, or causing any of the things mentioned in this section to be done, and proves-
 
@@ -218,7 +218,7 @@ Forfeiture in absence of defendants
 
 Disposal of goods forfeited
 
-(3) Anygoods or things forfeited under this section, or under any other provision of this Act, may be destroyed or otherwise disposed of (all trade marks and trade descriptions being first obliterated) in such manner as the court by which the same are forfeited may direct; and the court may, out of any proceeds which may be realised by the disposition of such goods or things award to any innocent party any loss which he may have innocently sustained in dealing with such goods.
+(3) Any goods or things forfeited under this section, or under any other provision of this Act, may be destroyed or otherwise disposed of (all trade marks and trade descriptions being first obliterated) in such manner as the court by which the same are forfeited may direct; and the court may, out of any proceeds which may be realised by the disposition of such goods or things award to any innocent party any loss which he may have innocently sustained in dealing with such goods.
 
 ## 12. Costs of defence or prosecution
 
@@ -228,19 +228,19 @@ On any prosecution under this Act, the court may order costs to be paid to the d
 
 No prosecution for an offence against this Act shall be commenced after the expiration of three years after the commission of the offence, or one year after the first discovery thereof by the prosecutor, whichever expiration first happens.
 
-14. Prohibitionof importation of goods liable to forfeiture under this Act
+14. Prohibition of importation of goods liable to forfeiture under this Act
 
 (1) It shall be unlawful to import into Nigeria any goods which, if sold, would be liable to forfeiture under this Act, or any goods of foreign manufacture, bearing any name or trade mark being or purporting to be the name or trade mark of any manufacturer, dealer or trader in the United Kingdom, unless such name or trade mark is accompanied by a definite indication of the country in which the goods were made or produced.
 
-(2) Wherethere is on any goods a name which is identical with or a colourable imitation of the name of a place in the United Kingdom that name, unless accompanied by the name of the country in which such place is situate, shall be treated for the purposes of this section as if it were the name of a place in the United Kingdom.
+(2) Where there is on any goods a name which is identical with or a colourable imitation of the name of a place in the United Kingdom that name, unless accompanied by the name of the country in which such place is situate, shall be treated for the purposes of this section as if it were the name of a place in the United Kingdom.
 
 (3) The Minister charged with responsibility for trade or commerce may make regulations respecting the detention and forfeiture of goods the importation of which is prohibited by this section, and the conditions, if any, to be fulfilled before such detention and forfeiture, and prescribing the information, notices and security to be given, and the evidence requisite for any of the purposes of this section and the mode of verification of such evidence.
 
-(4) Suchregulations may apply to all goods the importation of which is prohibited by this section; or different regulations may be made respecting different classes of such goods, or of offences in relation to such goods.
+(4) Such regulations may apply to all goods the importation of which is prohibited by this section; or different regulations may be made respecting different classes of such goods, or of offences in relation to such goods.
 
-(5) Theregulations may provide for the informant reimbursing the collector of customs and excise all expenses and damages incurred in respect of any detention made on his information, and of any proceedings consequent on such detention.
+(5) The regulations may provide for the informant reimbursing the collector of customs and excise all expenses and damages incurred in respect of any detention made on his information, and of any proceedings consequent on such detention.
 
-## 15. Provisionsof the Act as to false description not to apply in certain cases
+## 15. Provisions of the Act as to false description not to apply in certain cases
 
 Where a trade description is lawfully and generally applied to goods of a particular class, or manufactured by a particular method, to indicate the particular class or method of manufacture of such goods, the provisions of this Act with respect to false descriptions shall not apply to such trade description when so applied:
 
@@ -254,7 +254,7 @@ On the sale or in the contract for the sale of any goods to which a trade mark, 
 
 Nothing in this Act shall-
 
-(a) exemptany person from any action or proceedings which might, but for its provisions, be brought against him;
+(a) exempt any person from any action or proceedings which might, but for its provisions, be brought against him;
 
 (b) entitle any person to refuse to make a complete discovery or to answer any question or interrogatory in any action or suit, but such discovery or answers shall not be admissible in evidence against such person in any prosecution for an offence against the Act; or
 
@@ -278,7 +278,7 @@ No Subsidiary Legislation
 
 3. (1) Offences as to trade marks and trade descriptions.
 
-(2) Sellinggoods to which false trade marks or descriptions applied.
+(2) Selling goods to which false trade marks or descriptions applied.
 
 4. Forging trade mark.
 
@@ -298,15 +298,15 @@ No Subsidiary Legislation
 
 (2) Forfeiture in absence of defendants.
 
-(3) Disposalof goods forfeited.
+(3) Disposal of goods forfeited.
 
 12. Costs of defence or prosecution.
 
 13. Limitation of prosecution.
 
-14. Prohibitionof importation of goods liable to forfeiture under certain cases.
+14. Prohibition of importation of goods liable to forfeiture under certain cases.
 
-15. Provisionsof the Act as to false description not to apply in certain cases.
+15. Provisions of the Act as to false description not to apply in certain cases.
 
 16. Implied warranty on sale of marked goods.
 
@@ -342,9 +342,9 @@ This Act may be cited as the Merchandise Marks Act.
 
 (a) as to the number, quantity, measure, gauge, or weight of any goods; or (b) as to the standard of quality of any goods, according to a classification commonly used or recognised in the trade; or
 
-(c) asto the fitness for purpose, strength, performance or behaviour of any goods; or
+(c) as to the fitness for purpose, strength, performance or behaviour of any goods; or
 
-(d) asto the place or country in which any goods were made or produced; or
+(d) as to the place or country in which any goods were made or produced; or
 
 (e) as to the mode of manufacturing or producing any goods; or
 
@@ -356,9 +356,9 @@ and the use of any figure, word, or mark which, according to the custom of the t
 
 "trade mark" means a trade mark registered in the register of trade marks kept under or preserved by any Act and includes any trade mark which, either with or without registration, is protected by law.
 
-(2) Theprovisions of this Act respecting the application of a false trade description to goods shall extend to the application to goods of any such figures, words or marks, or arrangement or combination thereof, whether including a trade mark or not, as are reasonably calculated to lead persons to believe that the goods are the manufacture or merchandise of some person other than the person whose manufacture or merchandise they really are.
+(2) The provisions of this Act respecting the application of a false trade description to goods shall extend to the application to goods of any such figures, words or marks, or arrangement or combination thereof, whether including a trade mark or not, as are reasonably calculated to lead persons to believe that the goods are the manufacture or merchandise of some person other than the person whose manufacture or merchandise they really are.
 
-(3) Theprovisions of this Act respecting the application of a raise trade description to goods, or respecting goods to which a false trade description is applied, shall extend to the application to goods of any false name or initials of a person, and to goods with the false name or initials of a person applied, in like manner as if such name or initials were a description, and for the purposes of this enactment, the expression "false name" or initials" means, as applied to any goods, any name or initials of a person which-
+(3) The provisions of this Act respecting the application of a raise trade description to goods, or respecting goods to which a false trade description is applied, shall extend to the application to goods of any false name or initials of a person, and to goods with the false name or initials of a person applied, in like manner as if such name or initials were a description, and for the purposes of this enactment, the expression "false name" or initials" means, as applied to any goods, any name or initials of a person which-
 
 (a) are not a trade mark or part of a trade mark; and
 
@@ -366,9 +366,9 @@ and the use of any figure, word, or mark which, according to the custom of the t
 
 (c) are either of a fictitious person or of some person not bona fide carrying on business in connection with such goods.
 
-(4) Withoutprejudice to the generality of the definitions of "false trade description" and "trade description" as defined in this section, a trade description (to whichever of the matters mentioned in the definition of "trade description" it relates) shall be deemed for the purposes of this Act, to be a false trade description if it is calculated to be misunderstood as, or mistaken for, an indication as to the same or some other such matter which would be false or misleading in a material respect as regards the goods to which the description is applied and anything calculated to be misunderstood as, or mistaken for, an indication of any of those matters shall be mistaken for, an indication of any of those matters shall be deemed for those purposes to be a trade description.
+(4) Without prejudice to the generality of the definitions of "false trade description" and "trade description" as defined in this section, a trade description (to whichever of the matters mentioned in the definition of "trade description" it relates) shall be deemed for the purposes of this Act, to be a false trade description if it is calculated to be misunderstood as, or mistaken for, an indication as to the same or some other such matter which would be false or misleading in a material respect as regards the goods to which the description is applied and anything calculated to be misunderstood as, or mistaken for, an indication of any of those matters shall be mistaken for, an indication of any of those matters shall be deemed for those purposes to be a trade description.
 
-(5) Notwithstandinganything in the definition of "false trade description", no trade mark within the meaning of the Trade Marks Act, or part of such trade mark, shall by virtue of subsection (4) of this section, or paragraph (b) or paragraph (c) of this subsection in the definition of "trade description", be treated as a false trade description in relation to any goods to which the trade mark is applied, if the following conditions are satisfied, that is to say-
+(5) Notwithstanding anything in the definition of "false trade description", no trade mark within the meaning of the Trade Marks Act, or part of such trade mark, shall by virtue of subsection (4) of this section, or paragraph (b) or paragraph (c) of this subsection in the definition of "trade description", be treated as a false trade description in relation to any goods to which the trade mark is applied, if the following conditions are satisfied, that is to say-
 
 (a) on the Ist day of October, 1956, the trade mark either is registered under the Trade Marks Act, or is in use to indicate a connection in the course of trade between those goods and the proprietor of the trade mark; and
 
@@ -376,7 +376,7 @@ and the use of any figure, word, or mark which, according to the custom of the t
 
 (c) the person who is the proprietor of the trade mark is the same person as, or a successor in title of, the proprietor on the 1 st day of October, 1956.
 
-(6) Nothingcontained in subsection (4) of this section, or in paragraph (b) or para- graph (c) of subsection (5) of this section in the definition of "trade description", nor the use of the word "misleading" in the definition of "false trade description" shall extend the classes of goods which under section 14 of this Act are prohibited to be imported into Nigeria as having a false trade description applied to them.
+(6) Nothing contained in subsection (4) of this section, or in paragraph (b) or para- graph (c) of subsection (5) of this section in the definition of "trade description", nor the use of the word "misleading" in the definition of "false trade description" shall extend the classes of goods which under section 14 of this Act are prohibited to be imported into Nigeria as having a false trade description applied to them.
 
 ### 3. Offences as to trade marks and trade descriptions
 
@@ -396,7 +396,7 @@ shall, subject to the provisions of this Act and unless he proves that he acted 
 
 Selling goods to which false trade marks or descriptions applied
 
-(2) Everyperson who sells, or exposes for, or has in his possession for, sale, or any purpose of trade or manufacture, any goods or things to which any forged trade mark or false trade description is applied, or to which any trade mark or mark so nearly resembling a trade mark as to be calculated to deceive is falsely applied, as the case may be, shall, unless he proves either-
+(2) Every person who sells, or exposes for, or has in his possession for, sale, or any purpose of trade or manufacture, any goods or things to which any forged trade mark or false trade description is applied, or to which any trade mark or mark so nearly resembling a trade mark as to be calculated to deceive is falsely applied, as the case may be, shall, unless he proves either-
 
 (a) that, having taken all reasonable precautions against committing an offence against this Act, he had, at the time of the commission of the alleged offence, no reason to suspect the genuineness of the trade mark, mark or trade description, and that, on demand made by or on behalf of the prosecutor, he gave all the information in his power with respect to the persons from whom he obtained such goods or things; or
 
@@ -404,7 +404,7 @@ Selling goods to which false trade marks or descriptions applied
 
 be guilty of an offence against this Act.
 
-(3) Everyperson who is guilty of an offence against this Act shall be liable-
+(3) Every person who is guilty of an offence against this Act shall be liable-
 
 (a) on conviction before a High Court to imprisonment for a term of two years, or to a fine, or to both;
 
@@ -436,13 +436,13 @@ Provided that, in any prosecution for forging a trade mark, the burden of provin
 
 (d) uses a trade mark or mark or trade description in any manner calculated to lead to the belief that the goods in connection with which it is used are designated or described by that trade mark or mark or trade description.
 
-(2) Theexpression "covering" includes any stopper, cask, bottle, vessel, box, cover, capsule, case, frame or wrapper; and the expression "label" includes any band or ticket.
+(2) The expression "covering" includes any stopper, cask, bottle, vessel, box, cover, capsule, case, frame or wrapper; and the expression "label" includes any band or ticket.
 
 (3) A trade mark or mark or trade description shall be deemed to be applied whether it is woven, impressed, or otherwise worked into, or annexed, or affixed to the goods or to any covering, label, reel or other thing.
 
 (4) A person shall be deemed falsely to apply to goods a trade mark or mark who, without the assent of the proprietor of a trade mark, applies such trade mark or a mark so nearly resembling it as to be calculated to deceive, but in any prosecution for falsely applying a trade mark or mark to goods the burden of proving the assent of the proprietor shall lie on the defendant.
 
-### 6. Exemptionof certain persons employed in ordinary course of business
+### 6. Exemption of certain persons employed in ordinary course of business
 
 Where a defendant is charged with making any dye, block, machine or other instrument for the purpose of forging, or being used for forging, a trade mark, or with falsely applying to goods any trade mark or any mark so nearly resembling a trade mark as to be calculated to deceive, or with applying to goods any false trade description, or causing any of the things mentioned in this section to be done, and proves-
 
@@ -484,7 +484,7 @@ Forfeiture in absence of defendants
 
 Disposal of goods forfeited
 
-(3) Anygoods or things forfeited under this section, or under any other provision of this Act, may be destroyed or otherwise disposed of (all trade marks and trade descriptions being first obliterated) in such manner as the court by which the same are forfeited may direct; and the court may, out of any proceeds which may be realised by the disposition of such goods or things award to any innocent party any loss which he may have innocently sustained in dealing with such goods.
+(3) Any goods or things forfeited under this section, or under any other provision of this Act, may be destroyed or otherwise disposed of (all trade marks and trade descriptions being first obliterated) in such manner as the court by which the same are forfeited may direct; and the court may, out of any proceeds which may be realised by the disposition of such goods or things award to any innocent party any loss which he may have innocently sustained in dealing with such goods.
 
 ### 12. Costs of defence or prosecution
 
@@ -494,19 +494,19 @@ On any prosecution under this Act, the court may order costs to be paid to the d
 
 No prosecution for an offence against this Act shall be commenced after the expiration of three years after the commission of the offence, or one year after the first discovery thereof by the prosecutor, whichever expiration first happens.
 
-14. Prohibitionof importation of goods liable to forfeiture under this Act
+14. Prohibition of importation of goods liable to forfeiture under this Act
 
 (1) It shall be unlawful to import into Nigeria any goods which, if sold, would be liable to forfeiture under this Act, or any goods of foreign manufacture, bearing any name or trade mark being or purporting to be the name or trade mark of any manufacturer, dealer or trader in the United Kingdom, unless such name or trade mark is accompanied by a definite indication of the country in which the goods were made or produced.
 
-(2) Wherethere is on any goods a name which is identical with or a colourable imitation of the name of a place in the United Kingdom that name, unless accompanied by the name of the country in which such place is situate, shall be treated for the purposes of this section as if it were the name of a place in the United Kingdom.
+(2) Where there is on any goods a name which is identical with or a colourable imitation of the name of a place in the United Kingdom that name, unless accompanied by the name of the country in which such place is situate, shall be treated for the purposes of this section as if it were the name of a place in the United Kingdom.
 
 (3) The Minister charged with responsibility for trade or commerce may make regulations respecting the detention and forfeiture of goods the importation of which is prohibited by this section, and the conditions, if any, to be fulfilled before such detention and forfeiture, and prescribing the information, notices and security to be given, and the evidence requisite for any of the purposes of this section and the mode of verification of such evidence.
 
-(4) Suchregulations may apply to all goods the importation of which is prohibited by this section; or different regulations may be made respecting different classes of such goods, or of offences in relation to such goods.
+(4) Such regulations may apply to all goods the importation of which is prohibited by this section; or different regulations may be made respecting different classes of such goods, or of offences in relation to such goods.
 
-(5) Theregulations may provide for the informant reimbursing the collector of customs and excise all expenses and damages incurred in respect of any detention made on his information, and of any proceedings consequent on such detention.
+(5) The regulations may provide for the informant reimbursing the collector of customs and excise all expenses and damages incurred in respect of any detention made on his information, and of any proceedings consequent on such detention.
 
-### 15. Provisionsof the Act as to false description not to apply in certain cases
+### 15. Provisions of the Act as to false description not to apply in certain cases
 
 Where a trade description is lawfully and generally applied to goods of a particular class, or manufactured by a particular method, to indicate the particular class or method of manufacture of such goods, the provisions of this Act with respect to false descriptions shall not apply to such trade description when so applied:
 
@@ -520,7 +520,7 @@ On the sale or in the contract for the sale of any goods to which a trade mark, 
 
 Nothing in this Act shall-
 
-(a) exemptany person from any action or proceedings which might, but for its provisions, be brought against him;
+(a) exempt any person from any action or proceedings which might, but for its provisions, be brought against him;
 
 (b) entitle any person to refuse to make a complete discovery or to answer any question or interrogatory in any action or suit, but such discovery or answers shall not be admissible in evidence against such person in any prosecution for an offence against the Act; or
 

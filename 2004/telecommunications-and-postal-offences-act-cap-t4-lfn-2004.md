@@ -28,85 +28,85 @@ Telecommunication offences
 
 9. Personation.
 
-10. Useof premises.
+10. Use of premises.
 
 11. Touting,aiding and abetting, etc., commission of offence.
 
-12. Penaltyunder this Part.
+12. Penalty under this Part.
 
 ### PART II
 
 Postal offences
 
-13. Tamperingwith postal matters, etc.
+13. Tampering with postal matters, etc.
 
-14. Stealingpostal matters, etc.
+14. Stealing postal matters, etc.
 
 15. Uttering,etc., of postal matters, etc.
 
-16. Mis-deliveryof postal matters, etc.
+16. Mis-delivery of postal matters, etc.
 
-17. Saleof postal matters, etc., at unapproved price.
+17. Sale of postal matters, etc., at unapproved price.
 
-18. Unauthorisedcommunication of information.
+18. Unauthorised communication of information.
 
-19. Unauthorisedprinting, etc., of stamp, etc.
+19. Unauthorised printing, etc., of stamp, etc.
 
 20. Hoardingof stamps, etc.
 
-21. Illegaloperation of post office, etc.
+21. Illegal operation of post office, etc.
 
 22. Courier operators.
 
-23. Unauthoriseddisclosure of post office box number, etc.
+23. Unauthorised disclosure of post office box number, etc.
 
-24. Useof premises.
+24. Use of premises.
 
-25. Obtainingpostal matter, etc., by the pretence.
+25. Obtaining postal matter, etc., by the pretence.
 
 26. Personation.
 
-27. Abandonmentof postal service.
+27. Abandonment of postal service.
 
-28. Breachof official duty.
+28. Breach of official duty.
 
 29. Aiding,abetting, etc., commission of an offence.
 
-30. Penaltyunder this Part.
+30. Penalty under this Part.
 
 ### PART III
 
 Jurisdiction, etc.
 
-31. Jurisdictionto try offences.
+31. Jurisdiction to try offences.
 
-32. Powerto control property of the accused.
+32. Power to control property of the accused.
 
-33. Jurisdictionunaffected by separation from service, etc.
+33. Jurisdiction unaffected by separation from service, etc.
 
 ### PART IV
 
 Miscellaneous
 
-34. Offenceby bodies corporate.
+34. Offence by bodies corporate.
 
-35. Powerof search, detention, etc.
+35. Power of search, detention, etc.
 
 36. Inconsistency.
 
-37. Obstructionof an approved agency, etc.
+37. Obstruction of an approved agency, etc.
 
 38. Task Force.
 
-39. Trialin absentia.
+39. Trial in absentia.
 
-40. Directivesby the Minister.
+40. Directives by the Minister.
 
 41. Interpretation.
 
 42. Short title.
 
-TELECOMMUNICATIONSAND POSTAL OFFENCES ACT
+TELECOMMUNICATIONS AND POSTAL OFFENCES ACT
 
 An Act to create offences and punishments for acts against telecommunications and postal services and to provide for other related matters connected therewith.
 
@@ -128,11 +128,11 @@ A person who, without lawful authority—
 
 (1) A person who—
 
-(a) withoutlawful authority—
+(a) without lawful authority—
 
 (i) operates a land line, a fixed or a mobile telephone call office (in this Act referred to as “telephone call office”) for the purpose of selling or offering for sale any telephone service or any other telecommunications service; or
 
-(ii) operatesa pay phone; or
+(ii) operates a pay phone; or
 
 (iii) sells, offers for sale or engages in any other commercial activity connected with telecommunications,
 
@@ -150,17 +150,17 @@ is guilty of an offence.
 
 (a) in the case of an individual, to a fine of not less than N100,000 or imprisonment for a term not exceeding 12 months or to both such fine and imprisonment; and
 
-(b) inthe case of a body corporate, to a fine of not less than N500,000.
+(b) in the case of a body corporate, to a fine of not less than N500,000.
 
 (4) A person who operates a telecommunications service—
 
-(a) withouta licence from an approved agency; or
+(a) without a licence from an approved agency; or
 
-(b) outsidethe terms and conditions of his licence,
+(b) outside the terms and conditions of his licence,
 
 is guilty of an offence.
 
-(5) Forthe purposes of subsection (1) of this section—
+(5) For the purposes of subsection (1) of this section—
 
 “office” includes any building, house, room, apartment and structure in which the business of making or receiving telephone calls or any other telecommunications service is carried on.
 
@@ -182,7 +182,7 @@ A person who, without lawful authority, diverts, in any way whatsoever or to any
 
 (a) has or has not been allocated to a subscriber by an operator, whether or not for the purpose of making or enabling another person to make a telephone call; or
 
-(b) hasbeen allocated to or installed at a specified address,
+(b) has been allocated to or installed at a specified address,
 
 is guilty of an offence.
 
@@ -198,7 +198,7 @@ is guilty of an offence.
 
 (d) sells, re-sells or offers for sale or re-sale or otherwise deals in any cable, cabling material or any other telecommunications equipment or service; or
 
-(e) undercharges for any telecommunications service, adjusts or tampers with a subscriber’s bill or overbills a subscriber; or
+(e) undercharges for any telecommunications service, adjusts or tampers with a subscriber’s bill or over bills a subscriber; or
 
 (f) sells or otherwise deals in a used telephone call card; or
 
@@ -222,7 +222,7 @@ is guilty of an offence.
 
 (1) A person who, without lawful authority—
 
-(a) engagesor is otherwise involved in a call-back operation; or
+(a) engages or is otherwise involved in a call-back operation; or
 
 (b) is involved in the use of a call-back service, including any associated support activity of the call-back operation or service, is
 
@@ -232,7 +232,7 @@ guilty of an offence.
 
 (a) in the case of an individual, to a fine of N500,000 or imprisonment for a term of not less than two years but not exceeding five years or to both such fine and imprisonment; and
 
-(b) inthe case of a body corporate, to a fine of N5,000,000.
+(b) in the case of a body corporate, to a fine of N5,000,000.
 
 ### 7. Obtaining telecommunications services by fraud, etc.
 
@@ -246,13 +246,13 @@ A person who, lawfully or unlawfully, obtains a telecommunications service and t
 
 A person who falsely represents—
 
-(a) himselfas an employee of the approved agency or an operator; or
+(a) himself as an employee of the approved agency or an operator; or
 
 (b) that he is for the time being employed or authorised to render a service on behalf of the approved agency or an operator,
 
 is guilty of an offence.
 
-### 10. Useof premises
+### 10. Use of premises
 
 A person who, being the landlord, tenant, occupier or is concerned with the management of any premises, causes or knowingly permits the premises to be used for any purpose which constitutes an offence under this Part of this Act is guilty of an offence and liable on conviction to a fine of not less than N100,000.
 
@@ -260,13 +260,13 @@ A person who, being the landlord, tenant, occupier or is concerned with the mana
 
 An employee of the approved agency or of an operator or any other person, who touts, aids, abets, counsels, procures or conspires with any other person to commit an offence under any section of this Part of this Act, is guilty of an offence and liable on conviction to the same punishment as is prescribed for the offence.
 
-### 12. Penaltyunder this Part
+### 12. Penalty under this Part
 
 (1) A person who is guilty of an offence under any section of this Part is liable on conviction, where not otherwise specified—
 
 (a) in the case of an individual, to imprisonment for a term of not less than five years without the option of a fine; and
 
-(b) inthe case of a body corporate, to a fine of N500,000.
+(b) in the case of a body corporate, to a fine of N500,000.
 
 (2) In addition to the penalties specified in this Part of this Act, any article or other thing used in the commission of or in connection with an offence shall be forfeited to the Federal Government.
 
@@ -280,7 +280,7 @@ A person who—
 
 (a) without lawful authority, wilfully or maliciously stops, dumps, intercepts or, in any way not otherwise specified in any section of this Part of this Act, tampers or meddles with, or otherwise retards the delivery of any postal matter or electronic mail, is guilty of an offence and liable on conviction to imprisonment for a term of not less than five years without the option of a fine; or
 
-(b) withoutlawful authority, fraudulently, wilfully or maliciously—
+(b) without lawful authority, fraudulently, wilfully or maliciously—
 
 (i) stops, delays, intercepts, tampers or meddles with any postal matter or electronic mail with intent to search or pilfer it; or
 
@@ -288,7 +288,7 @@ A person who—
 
 is guilty of an offence and liable on conviction to imprisonment for a term of not less than seven years.
 
-### 14. Stealingpostal matters, etc.
+### 14. Stealing postal matters, etc.
 
 A person who steals any postal matter or electronic mail is guilty of an offence.
 
@@ -296,11 +296,11 @@ A person who steals any postal matter or electronic mail is guilty of an offence
 
 A person who utters, alters or forges any postal order, money order, stamp, seal, postal service receipt or any other postal item, is guilty of an offence.
 
-### 16. Mis-deliveryof postal matters, etc.
+### 16. Mis-delivery of postal matters, etc.
 
 A person who, being charged with the delivery of any postal matter or electronic mail, without lawful authority, fraudulently, wilfully or maliciously, dumps it or delivers it to person or an address other than the person or address stated on the postal matter or electronic mail is guilty of an offence.
 
-### 17. Saleof postal matters, etc., at unapproved price
+### 17. Sale of postal matters, etc., at unapproved price
 
 A person who—
 
@@ -312,7 +312,7 @@ A person who—
 
 A person who, without lawful authority, communicates or attempts to communicate to an unauthorised person, any information relating to the movement of any mail bag or other postal matter or electronic mail, is guilty of an offence.
 
-### 19. Unauthorisedprinting, etc., of stamp, etc.
+### 19. Unauthorised printing, etc., of stamp, etc.
 
 A person who, without lawful authority, prints, sells, offers for sale or otherwise deals in any stamp, postal order, money order or any other postal item is guilty of an offence.
 
@@ -324,7 +324,7 @@ A person who, being an employee of the Postal Service or any other person author
 
 (b) without lawful authority, fraudulently, wilfully or maliciously does any act that causes a scarcity of stamps, postal orders, money orders or other postal items, is guilty of an offence.
 
-### 21. Illegaloperation of post office, etc.
+### 21. Illegal operation of post office, etc.
 
 A person who, without lawful authority, operates a post office, or postal agency is guilty of an offence.
 
@@ -332,15 +332,15 @@ A person who, without lawful authority, operates a post office, or postal agency
 
 (1) A person who operates a courier service—
 
-(a) withoutlicence from the appropriate authority; or
+(a) without licence from the appropriate authority; or
 
-(b) outsidethe terms and conditions of his licence,
+(b) outside the terms and conditions of his licence,
 
 is guilty of an offence.
 
 (2) A person who, being an employee of a courier service company, unlawfully opens or suffers to be opened, a sealed article with which the courier service company is entrusted for conveyance, is guilty of an offence.
 
-(3) Insubsection (1) (a) of this section—
+(3) In subsection (1) (a) of this section—
 
 “appropriate authority” means the person for the time being charged with responsibility for granting licences to companies to operate courier services.
 
@@ -350,11 +350,11 @@ is guilty of an offence.
 
 A person who, being an employee of the Postal Service, without lawful cause, fraudulently or recklessly, discloses to an unauthorised person the post office box or private bag number which has been allocated to some other person by the Postal Service, is guilty of an offence.
 
-### 24. Useof premises
+### 24. Use of premises
 
 A person who, being the landlord, tenant, occupier or is concerned with the management of any premises, causes or knowingly permits the premises to be used for any purpose which constitutes an offence under this Part of this Act, is guilty of an offence and liable on conviction to a fine of not less than N100,000.
 
-### 25. Obtainingpostal matter, etc., by the pretence
+### 25. Obtaining postal matter, etc., by the pretence
 
 A person who, fraudulently or by means of a false pretence, obtains from any employee of the Postal Service or any other person, any postal matter or electronic mail which is not addressed to him, with intent to defraud, is guilty of an offence.
 
@@ -362,7 +362,7 @@ A person who, fraudulently or by means of a false pretence, obtains from any emp
 
 (1) A person who falsely represents—
 
-(a) himselfas an employee of the Postal Service; or
+(a) himself as an employee of the Postal Service; or
 
 (b) that he is for the time being employed or authorised to render a service on behalf of the Postal Service,
 
@@ -378,11 +378,11 @@ A person who lawfully or unlawfully obtains a postal service and then abandons o
 
 A person who, being an employee of the Postal Service or is for the time being under duty to discharge any of the functions assigned to him by the Postal Service—
 
-(a) failsto perform or discharge that duty; or
+(a) fails to perform or discharge that duty; or
 
-(b) performsthat duty fraudulently, negligently, perversely or recklessly; or
+(b) performs that duty fraudulently, negligently, perversely or recklessly; or
 
-(c) commitsan act or omission in breach of that duty,
+(c) commits an act or omission in breach of that duty,
 
 is guilty of an offence.
 
@@ -396,7 +396,7 @@ Where an employee of the Postal Service or any other person aids, abets, counsel
 
 (a) in the case of an individual, to imprisonment for a term of not less than five years without the option of a fine; and
 
-(b) inthe case of a body corporate, to a fine of N500,000.
+(b) in the case of a body corporate, to a fine of N500,000.
 
 (2) In addition to the penalties specified in this Part of this Act, any article or other thing used in the commission of or in connection with the offence shall be forfeited to the Federal Government.
 
@@ -428,13 +428,13 @@ The Federal High Court (in this Act referred to as “the Court”) shall have e
 
 (4) An application may be made to the Court for the disposal or confiscation of any property seized under this Act—
 
-(a) inthe case of perishable property, at any time; and
+(a) in the case of perishable property, at any time; and
 
 (b) in any other case, not earlier than twelve months, after the property has been seized.
 
 (5) The Court may, if satisfied that there is need for the disposal or confiscation of the property specified in an application under subsection (4) of this section, make such order and on such terms and conditions as it may deem necessary for the disposal or confiscation of the property.
 
-(6) Thedisposal of a property under this section shall be by public auction.
+(6) The disposal of a property under this section shall be by public auction.
 
 [1997 No. 19.]
 
@@ -442,11 +442,11 @@ The Federal High Court (in this Act referred to as “the Court”) shall have e
 
 The jurisdiction or authority of the Court shall not be affected by the fact that a person charged or brought before the Court for trial or hearing—
 
-(a) hasresigned or retired from the approved agency, operator or Postal Service; or
+(a) has resigned or retired from the approved agency, operator or Postal Service; or
 
 (b) has had his appointment terminated in the approved agency, operator or Postal Service; or
 
-(c) has otherwise left the employment of the approved agency, operator or Posta Service.
+(c) has otherwise left the employment of the approved agency, operator or Post a Service.
 
 ## PART IV
 
@@ -462,13 +462,13 @@ Where an offence under this Act which has been committed by a body corporate is 
 
 (a) enter,if necessary by force, the building or other place and every part thereof; and
 
-(b) searchfor, seize and remove any item or information found therein.
+(b) search for, seize and remove any item or information found therein.
 
 (2) Notwithstanding the provisions of any other enactment conferring power to search, if any police officer or any member of the Task Force is satisfied that there is a reasonable ground to suspect that there may be found in any building or any other place whatsoever, any item or information whatsoever which in his opinion is or may be material to the subject matter of any investigation of an offence under this Act, he may without warrant—
 
 (a) enter,if necessary by force, the building or other place and every part thereof; and
 
-(b) searchfor, seize and remove any item or information found therein.
+(b) search for, seize and remove any item or information found therein.
 
 (3) A police officer or any member of the Task Force shall have the power to search, arrest and detain any person whom he has reason to believe has committed an offence under this Act.
 
@@ -488,7 +488,7 @@ A person who wilfully obstructs an officer of the approved agency operator, Post
 
 (a) in the case of an individual, to a fine of not less than N100,000 or imprisonment for a term of not less than twelve months or to both such fine and imprisonment; and
 
-(b) inthe case of a body corporate, to a fine of N500,000.
+(b) in the case of a body corporate, to a fine of N500,000.
 
 [1997 No. 19.]
 
@@ -500,7 +500,7 @@ A person who wilfully obstructs an officer of the approved agency operator, Post
 
 (3) A person who falsely represents—
 
-(a) himselfas a member of the Task force; or
+(a) himself as a member of the Task force; or
 
 (b) that he is for the time being employed or authorised to render a service on behalf of the Task Force,is guilty of an offence and liable on conviction to imprisonment for a term of not less than five years without the option of fine.
 
@@ -526,7 +526,7 @@ The Minister may, for the purpose of enforcing or giving effect to the provision
 
 “approved agency” means—
 
-(a) theNigerian Communications Commission; or
+(a) the Nigerian Communications Commission; or
 
 (b) any other agency or body approved by the Federal Government to issue telecommunications licences;
 
@@ -542,11 +542,11 @@ conferencing, re-sale, routing and the installation, use and maintenance of equi
 
 “commercial activity connected with telecommunications” means—
 
-(a) theprovision or use for a fee of any telecommunications service; or
+(a) the provision or use for a fee of any telecommunications service; or
 
-(b) thesupply or sale of any telecommunications apparatus; or
+(b) the supply or sale of any telecommunications apparatus; or
 
-(c) theproduction or acquisition of any telecommunications apparatus for sale or supply;
+(c) the production or acquisition of any telecommunications apparatus for sale or supply;
 
 “diversion” includes the illegal transfer and continued use of a telecommunications service;
 
@@ -560,9 +560,9 @@ conferencing, re-sale, routing and the installation, use and maintenance of equi
 
 “operator” means—
 
-(a) theNigerian Telecommunications Limited; or
+(a) the Nigerian Telecommunications Limited; or
 
-(b) theMobile Telecommunications Limited; or
+(b) the Mobile Telecommunications Limited; or
 
 (c) any other telecommunications company or body approved by the Federal Government or any of its agencies to provide or operate a telecommunications service;
 

@@ -44,7 +44,7 @@ Establishment of Consumer Protection Council etc.
 
 (b) a person to represent each of the States of the Federation on the recommendation of the Governor of each State ; and
 
-(c) fourpersons to represent the following related Federal Ministries that is-
+(c) four persons to represent the following related Federal Ministries that is-
 
 (i) Commerce and Tourism;
 

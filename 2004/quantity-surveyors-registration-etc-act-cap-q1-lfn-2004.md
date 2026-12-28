@@ -92,7 +92,7 @@ the name aforesaid and be charged with the general duty of--
 
 (e) performing such other functions that may be conferred on the Board by this Act.
 
-## 2. Compositionof the Board
+## 2. Composition of the Board
 
 (1) Subject to the provisions of this Act, the Board shall consist of the following members, that is-
 
@@ -114,7 +114,7 @@ the name aforesaid and be charged with the general duty of--
 
 (2) The Board shall keep proper records in respect of each financial year and proper records in relation to these accounts, and shall cause the accounts to be audited as soon as may be after the end of the financial year to which the accounts relate.
 
-## 4. Powerto issue directions by the Minister
+## 4. Power to issue directions by the Minister
 
 (1) The Minister may give to the Board directions of a general character or relating generally to particular matters (but not to any individual person or case) with regard to the exercise by the Board of its functions and it shall be the duty of the Board to comply with the directions.
 
@@ -190,7 +190,7 @@ Registration
 
 (c) that in the country in which the qualification was granted he was under no legal disability in the practice of quantity surveying; and
 
-(d) if the Board so requires, that he has sufficient practical experience in quantity surveying, and the Board shall from time to time, publish in the Federal Gazette, particularsof the qualifications for the time being accepted as aforesaid.
+(d) if the Board so requires, that he has sufficient practical experience in quantity surveying, and the Board shall from time to time, publish in the Federal Gazette, particulars of the qualifications for the time being accepted as aforesaid.
 
 (3) Subject as aforesaid, a person shall be entitled to be temporarily registered under this Act in the cases specified in section 14 of this Act.
 
@@ -490,7 +490,7 @@ Miscellaneous
 
 6. (1) The fixing of the seal or the Board shall be authenticated by the signature of the President and to some other member authorised generally or specially by the Board to act for that purpose.
 
-(2) Any contract or instrument which, if made or executed by a person not being a bodycorporate, would not be required to be under seal may be made or executed on behalf of theBoard by any person generally or specially authorised la act for that purpose by the Board.
+(2) Any contract or instrument which, if made or executed by a person not being a body corporate, would not be required to be under seal may be made or executed on behalf of the Board by any person generally or specially authorised la act for that purpose by the Board.
 
 ## Second Schedule
 

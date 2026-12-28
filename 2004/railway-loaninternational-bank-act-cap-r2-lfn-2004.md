@@ -74,7 +74,7 @@ The Nigerian Railway Corporation shall pay to the government of the Federation m
 
 (a) repay out of the general revenues and assets of the Federation such sum or sums as may be necessary for securing repayment of any sum so borrowed in accordance with the amortisation charges thereon; and
 
-(b) payout of the general revenues and assets of the Federation such sum or sums as may be necessary for securing payment of interest on any sum so borrowed and of all other charges payable in respect thereof, and any such sums shall be a charge on the general revenues and assets of the Federation.
+(b) pay out of the general revenues and assets of the Federation such sum or sums as may be necessary for securing payment of interest on any sum so borrowed and of all other charges payable in respect thereof, and any such sums shall be a charge on the general revenues and assets of the Federation.
 
 ## 6. Repayment of sums paid under guarantee
 

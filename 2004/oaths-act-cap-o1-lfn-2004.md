@@ -208,7 +208,7 @@ I..............................................swear that I will not directly or
 
 OATH OF OFFICER OF COUNCIL OF MINISTERS
 
-I...................................beingcalled upon to exercise the functions of....................to the National Council of Ministers in the Federation swear that I will not directly or indirectly reveal such matters as shall be debated in the Council and committed to my secrecy. So help me God.
+I...................................being called upon to exercise the functions of....................to the National Council of Ministers in the Federation swear that I will not directly or indirectly reveal such matters as shall be debated in the Council and committed to my secrecy. So help me God.
 
 OATH OF A SENATOR OR A MEMBER OF PARLIAMENT
 
@@ -242,7 +242,7 @@ I..........................................swear by Almighty God that I will to 
 
 VOIRE DIRE
 
-I.........................................swearby Almighty God that I shall true answer make to all such questions as the Court (or as the case may be) shall demand.
+I.........................................swear by Almighty God that I shall true answer make to all such questions as the Court (or as the case may be) shall demand.
 
 STATUTORY DECLARATION
 
@@ -250,7 +250,7 @@ I...........................................do solemnly and sincerely declare th
 
 FORM OF ATTESTATION
 
-DECLARED at..................................in..................................this..................dateof............................
+DECLARED at..................................in..................................this..................date of............................
 
 Before me ......................................... Commissioner for Oaths/ Notary Public, etc.
 
@@ -266,11 +266,11 @@ I.................................................do hereby solemnly swear by Al
 
 FORM OF JURAT
 
-(a) Where the Commissioner has read the Affidavit to Deponent SWORN at....................................in...........................this.............dayof................... before me, I having first truly, distinctly and audibly read over the contents of this affidavit to the deponent he being blind or illiterate and explained the nature and contents of the exhibits therein referred to in the....................................language when he appeared perfectly to understand the same, and made his mark (or signature) thereto in my presence.
+(a) Where the Commissioner has read the Affidavit to Deponent SWORN at....................................in...........................this.............day of................... before me, I having first truly, distinctly and audibly read over the contents of this affidavit to the deponent he being blind or illiterate and explained the nature and contents of the exhibits therein referred to in the....................................language when he appeared perfectly to understand the same, and made his mark (or signature) thereto in my presence.
 
 ......................................... Commissioner for Oaths
 
-(b) Where a third person has read the Affidavit to Deponent SWORN at.................................in.................................this..........dayof......................... before me; and I certify that this affidavit was read over in my presence to the deponent he being blind or illiterate and the nature and contents of exhibits therein referred...............in the........language, when the deponent appeared perfectly to understand the same, and made his mark (or signature) thereto in my presence.
+(b) Where a third person has read the Affidavit to Deponent SWORN at.................................in.................................this..........day of......................... before me; and I certify that this affidavit was read over in my presence to the deponent he being blind or illiterate and the nature and contents of exhibits therein referred...............in the........language, when the deponent appeared perfectly to understand the same, and made his mark (or signature) thereto in my presence.
 
 ............................... Commissioner for Oaths
 
@@ -286,7 +286,7 @@ SWORN at.....................in.....................this .....................da
 
 If the deponent is incapable of affixing any distinguishable mark whatever to the affidavit, the jurat should be as follows-
 
-SWORN by the above-named deponent A.B. at......................in.....................this...................dayof.................. without the deponent affixing thereto any mark or signature, he being physically incapable of so doing.
+SWORN by the above-named deponent A.B. at......................in.....................this...................day of.................. without the deponent affixing thereto any mark or signature, he being physically incapable of so doing.
 
 Before me
 
@@ -300,7 +300,7 @@ I swear by Almighty God that I well understand the English language and the.....
 
 Form of Jurat
 
-SWORN at...................................in....................................this...............................dayof ...............................through the interpretation of.....................of (address) the said.....................having first been sworn that he had truly and faithfully interpreted the contents of this affidavit to the deponent.......................and that he truly and faithfully interpreted the oath administered to him.
+SWORN at...................................in....................................this...............................day of ...............................through the interpretation of.....................of (address) the said.....................having first been sworn that he had truly and faithfully interpreted the contents of this affidavit to the deponent.......................and that he truly and faithfully interpreted the oath administered to him.
 
 Before me
 
@@ -346,7 +346,7 @@ LOCAL FORCES (SUPPLEMENTARY RESERVE) OATH
 
 (To be taken by officers and cadets of the Supplementary Reserve)
 
-I...............................................swearthat I will bear true and faithful allegiance to the President, Commander-in-Chief of the Armed Forces of Nigeria and that I will in Nigeria serve the Federal Republic of Nigeria as by law established against all its enemies and opposers whatsoever, according to the conditions of my service.
+I...............................................swear that I will bear true and faithful allegiance to the President, Commander-in-Chief of the Armed Forces of Nigeria and that I will in Nigeria serve the Federal Republic of Nigeria as by law established against all its enemies and opposers whatsoever, according to the conditions of my service.
 
 ......................................... Signature of officer or cadet
 

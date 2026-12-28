@@ -262,7 +262,7 @@ The Board shall have power to—
 
 (d) devise and operate a programme of "Volunteers for National Science and Engineering Infrastructure" for securing the contributions of Nigerian experts who are resident abroad; and
 
-(e) do such other things as are necessary for the successful performance of the functions of theAgency.
+(e) do such other things as are necessary for the successful performance of the functions of the Agency.
 
 ## PART III
 
@@ -466,7 +466,7 @@ The Agency shall apply the funds at its disposal to—
 
 (f) provide scholarships and awards for specialised training of personnel;
 
-(g) publicise and promote research results and locally manufactured capital goods for adoption byindustry;
+(g) publicise and promote research results and locally manufactured capital goods for adoption by industry;
 
 (h) support national scientific bodies and pay annual and other contributions to international scientific organisations to which Nigeria subscribes;
 
@@ -770,7 +770,7 @@ Each institution shall be charged with responsibility for research, development 
 
 (iii) collaborating with the Federal and State Ministries of Industries in the generation of private-sector industries, as satellites of science and engineering infrastructure development institutions; and
 
-(iv) establishingsystems for an effective media publicity of research results.
+(iv) establishing systems for an effective media publicity of research results.
 
 (2) Subject to the provisions of this Act, each institution shall be self-accounting and shall have power to take such decisions and to enter into such transactions which in its opinion ought to be undertaken in the proper discharge of its functions.
 
@@ -944,7 +944,7 @@ The Federal Institute of Industrial Research shall conduct research in industria
 
 (i) technical, analytical and consultancy services for existing and planned industries; and
 
-(j) any other related matters as may be determined from time to time by theMinister.
+(j) any other related matters as may be determined from time to time by the Minister.
 
 #### 3. Field research of Projects Development Institute
 

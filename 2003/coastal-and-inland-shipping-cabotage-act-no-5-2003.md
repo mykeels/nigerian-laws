@@ -18,45 +18,45 @@ An Act to restrict the use of Foreign vessels in Domestic Coastal trade to promo
 
 3. Prohibition.
 
-4. Restrictionof towage.
+4. Restriction of towage.
 
-5. Carriageof petroleum products and ancillary services.
+5. Carriage of petroleum products and ancillary services.
 
-6. Navigationin inland waters.
+6. Navigation in inland waters.
 
 7. Rebuilt vessels.
 
-8. Applicationto foreign vessels.
+8. Application to foreign vessels.
 
 ### PART III - Waivers
 
-9. Waiveron wholly Nigerian ownership.
+9. Waiver on wholly Nigerian ownership.
 
-10. Waiveron manning requirement.
+10. Waiver on manning requirement.
 
-11. Waiveron Nigerian built vessels.
+11. Waiver on Nigerian built vessels.
 
-12. Orderfor granting of waiver.
+12. Order for granting of waiver.
 
-13. Durationof a waiver.
+13. Duration of a waiver.
 
-14. Ministersto issue guidelines on waivers.
+14. Ministers to issue guidelines on waivers.
 
 ### PART IV - Licence to Foreign Vessel
 
-15. Grantof licence to foreign vessels and conditions.
+15. Grant of licence to foreign vessels and conditions.
 
-16. Termsand conditions of Licence.
+16. Terms and conditions of Licence.
 
-17. Durationof Licence.
+17. Duration of Licence.
 
 18. Suspension,cancellation and variation of Licence.
 
-19. Tariffon Licence.
+19. Tariff on Licence.
 
-20. Ministerto issue guidelines on Licence.
+20. Minister to issue guidelines on Licence.
 
-21. Operatingwithout Licence.
+21. Operating without Licence.
 
 ### PART V - Registration
 
@@ -64,11 +64,11 @@ An Act to restrict the use of Foreign vessels in Domestic Coastal trade to promo
 
 23. Ownership requirements.
 
-24. Proofof ownership.
+24. Proof of ownership.
 
-25. Deletionfrom Registry.
+25. Deletion from Registry.
 
-26. Citizenshiprequirement for ship financing.
+26. Citizenship requirement for ship financing.
 
 27. Temporary registration.
 
@@ -78,35 +78,35 @@ An Act to restrict the use of Foreign vessels in Domestic Coastal trade to promo
 
 29. Special Register.
 
-30. Enforcementunit and officers.
+30. Enforcement unit and officers.
 
-31. Powerof enforcement officers.
+31. Power of enforcement officers.
 
 32. Detention Order.
 
-33. Portclearance to vessels.
+33. Port clearance to vessels.
 
-34. Publishingrequirements for employment of vessels.
+34. Publishing requirements for employment of vessels.
 
 ### PART VII - Offences
 
-35. Offencesagainst this Act.
+35. Offences against this Act.
 
-36. Failureto comply with a requirement etc. of an enforcement officer.
+36. Failure to comply with a requirement etc. of an enforcement officer.
 
-37. Falsemisleading statements.
+37. False misleading statements.
 
-38. Deemedseparate offence.
+38. Deemed separate offence.
 
-39. Liabilityof ship owners, companies and officers.
+39. Liability of ship owners, companies and officers.
 
-40. Strictliability and general penalty.
+40. Strict liability and general penalty.
 
 41. Jurisdiction.
 
 ### PART VIII - Cabotage Vessels Financing Fund
 
-42. CabotageVessel Financing Fund.
+42. Cabotage Vessel Financing Fund.
 
 43. Funding.
 
@@ -120,21 +120,21 @@ An Act to restrict the use of Foreign vessels in Domestic Coastal trade to promo
 
 47. Licences,waivers on board.
 
-48. Requisitionof vessels by Minister.
+48. Requisition of vessels by Minister.
 
-49. Powersof delegation.
+49. Powers of delegation.
 
-50. Unitsof accounts.
+50. Units of accounts.
 
 51. Transitional provisions.
 
-52. Vesselswith valid licence.
+52. Vessels with valid licence.
 
-53. Repealsand amendments.
+53. Repeals and amendments.
 
 54. Savings.
 
-55. Savingsas to Court Proceedings.
+55. Savings as to Court Proceedings.
 
 ### Schedule
 
@@ -296,11 +296,11 @@ A waiver granted under this Act shall specify the period of time for which it sh
 
 (1) Upon application for a licence by a person resident in Nigeria acting on behalf of a foreign owned vessel, the Minister may issue a restricted license for the foreign owned vessel to be registered for participation in the Coastal Trade, where the Minister is satisfied that-
 
-(a) anyof the circumstances in sections 9-12 is applicable;
+(a) any of the circumstances in sections 9-12 is applicable;
 
-(b) theforeign owned vessel is eligible to be registered in Nigeria;
+(b) the foreign owned vessel is eligible to be registered in Nigeria;
 
-(c) theowning company of the foreign vessel has a representative office in Nigeria;
+(c) the owning company of the foreign vessel has a representative office in Nigeria;
 
 (d) all applicable duties, levies and tariffs imposed by the relevant authorities applicable to foreign vessels with respect to its participation in the Coastal Trade have been paid.
 
@@ -400,7 +400,7 @@ A foreign owned and foreign-crewed vessels shall not participate in the domestic
 
 (c) the vessel is owned by a company registered in Nigeria and the percentage of shares in the company owned by Nigerian citizens is not less than 60 per centum;
 
-(d) anyforeign vessel is licenced in compliance with Part II of this Act;
+(d) any foreign vessel is licenced in compliance with Part II of this Act;
 
 (e) the vessel is exclusively manned by officers and crew of Nigerian citizenship except where Section 10 applies; and
 
@@ -408,7 +408,7 @@ A foreign owned and foreign-crewed vessels shall not participate in the domestic
 
 (2) A vessel shall not be registered for use in the domestic trade unless the controlling interest in the company is owned by Nigerian citizens.
 
-(3) Thecontrolling interest shall not be deemed to be vested in Nigerian citizens-
+(3) The controlling interest shall not be deemed to be vested in Nigerian citizens-
 
 (i) the title to a majority of the shares thereof or 60 per centum are not held by such citizens free from any trust or fiduciary obligation in favour of any person not a citizen of Nigeria; or
 
@@ -422,19 +422,19 @@ A foreign owned and foreign-crewed vessels shall not participate in the domestic
 
 In the performance of his duties under this part, the Minister shall take due care and carry out adequate investigation to ascertain the true ownership of vessels and ship owning companies and shall issue guidelines for determination thereof which shall include-
 
-(a) thelast certificate of registration of the vessel;
+(a) the last certificate of registration of the vessel;
 
-(b) thebill of sale;
+(b) the bill of sale;
 
-(c) theownership of shares in the company applying to be registered;
+(c) the ownership of shares in the company applying to be registered;
 
-(d) theapportionment of shares in the vessel;
+(d) the apportionment of shares in the vessel;
 
 (e) a certificate under oath sworn to in a court of superior records by the owner, its duly authorized officer or agent establishing that such applicant has complied with the condition of this Act; and
 
 (f) affidavit or statutory declaration by the owners of the owning company sworn to in a court of superior records stating their shares and the capacity in which the shares are held; and
 
-(g) suchfurther requirements as the Minister may specify.
+(g) such further requirements as the Minister may specify.
 
 ### 25. Deletion from Registry
 
@@ -448,7 +448,7 @@ Any vessel registered, granted a licence or permit in accordance with the provis
 
 (1) In the case of ship mortgage or ship financing by financial institutions a vessel would be eligible for registration under this Act where the following requirements are satisfied-
 
-(a) thevessel shall be under charter for a term not less than three years;
+(a) the vessel shall be under charter for a term not less than three years;
 
 (b) the charterer or mortgagee shall meet the citizenship requirement for operating vessels in the domestic coastal trade under Parts II and IV of this Act.
 
@@ -528,7 +528,7 @@ Any person who without reasonable excuse, fails to comply with a requirement mad
 
 (1) A person shall not, in purported compliance with a requirement under this Act or for any other reason provide to the relevant governmental Authorities or an enforcement officer-
 
-(a) Informationthat is, to the person's knowledge false or misleading particular; or
+(a) Information that is, to the person's knowledge false or misleading particular; or
 
 (b) any document containing information that is, to the person's knowledge false or misleading in a material particular.
 
@@ -630,7 +630,7 @@ The Minister may in times of economic crisis or national emergency, by order com
 
 (1) The Minister may by instrument delegate his powers, duty or function under this Act to any person to be exercised or performed by such person, as the case may be, and, if so exercised or performed, shall be deemed to have been exercised by the Minister.
 
-(2) Anydelegation by the Minister under this section may be revoked by instrument.
+(2) Any delegation by the Minister under this section may be revoked by instrument.
 
 ### 50. Units of accounts
 

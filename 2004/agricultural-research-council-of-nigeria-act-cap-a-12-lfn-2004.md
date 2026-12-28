@@ -74,7 +74,7 @@ Governing Board of the Council
 
 (k) the Executive Secretary of the Council who shall be an ex-officio member with no voting right.
 
-(2) Thesupplementary provisions set out in the First Schedule to this Act shall have effect with respect to the proceedings of the Board and the other matters contained therein.
+(2) The supplementary provisions set out in the First Schedule to this Act shall have effect with respect to the proceedings of the Board and the other matters contained therein.
 
 Tenure of office
 
@@ -152,7 +152,7 @@ Executive Secretary and other staff of the Council
 
 (b) pay to persons so appointed such remuneration (including allowances) as the Council may, after consultation with the Federal Civil Service Commission, determine.
 
-(5) Notwithstandingsubsection (4) of this section, the staff of the Agricultural Sciences Department of the Federal Ministry of Agriculture and Rural Development shall be deemed to have transferred to the employment of the Council on the commencement of this Act.
+(5) Notwithstanding subsection (4) of this section, the staff of the Agricultural Sciences Department of the Federal Ministry of Agriculture and Rural Development shall be deemed to have transferred to the employment of the Council on the commencement of this Act.
 
 (6) Any staff mentioned in subsection (5) of this section who does not wish to transfer to the employment of the Council shall remain with the Ministry.
 
@@ -296,7 +296,7 @@ Short title
 
 Supplementary Provisions relating to the Board, etc.
 
-Proceedingsof the Board
+Proceedings of the Board
 
 1. (1) Subject to this Act and section 27 of the Interpretation Act, the Board may make standing orders regulating its proceedings and those of any of its committees.
 
@@ -328,7 +328,7 @@ Miscellaneous
 
 SECOND SCHEDULE: [Section 14 (1).]
 
-Provisionsrelating to Research Institutes
+Provisions relating to Research Institutes
 
 Governing boards
 

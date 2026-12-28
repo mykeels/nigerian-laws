@@ -4,7 +4,7 @@
 
 ## Explanatory Memorandum
 
-ThisAct amends the Telecommunications and postal offences Act Cap. T4. Laws of the Federation of Nigeria, 2004 by reviewing the penalty provisions under the Act.
+This Act amends the Telecommunications and postal offences Act Cap. T4. Laws of the Federation of Nigeria, 2004 by reviewing the penalty provisions under the Act.
 
 ## Arrangement of Sections
 
@@ -30,19 +30,19 @@ Section:
 
 10. Citation.
 
-TELECOMMUNICATIONSAND POSTAL OFFENCES (AMENDMENT) ACT, 2016
+TELECOMMUNICATIONS AND POSTAL OFFENCES (AMENDMENT) ACT, 2016
 
-AnAct to amend the Telecommunications and Postal Offences Act Cap. T4, Laws of the Federation of Nigeria, 2004 by reviewing the penalty provisions under the act; and for related matters
+An Act to amend the Telecommunications and Postal Offences Act Cap. T4, Laws of the Federation of Nigeria, 2004 by reviewing the penalty provisions under the act; and for related matters
 
 { } Commencement
 
-ENACTEDby the National Assembly of the Federal Republic of Nigeria-
+ENACTED by the National Assembly of the Federal Republic of Nigeria-
 
-## Amendmentof Cap.T4, LFN, 2004
+## Amendment of Cap.T4, LFN, 2004
 
 1. The Telecommunications and Postal Offences Act Cap. T4. Laws of the Federation of Nigeria, 2004 (in this Act referred to as “the Principal Act”) is amended as set out in this Act.
 
-## Amendmentof section 2
+## Amendment of section 2
 
 2. Section 2 of the Principal Act is amended in-
 
@@ -54,7 +54,7 @@ ENACTEDby the National Assembly of the Federal Republic of Nigeria-
 
 (b) subsection (3) (b), by substituting for the expression, “not less than N500, 000”, the expression, N5,000,000.00”.
 
-## Amendmentof section 5
+## Amendment of section 5
 
 3. Section 5 of the Principal Act is amended in-
 
@@ -62,7 +62,7 @@ ENACTEDby the National Assembly of the Federal Republic of Nigeria-
 
 (b) subsection (2), by inserting, after the word, “who”, in line 1, the word, knowingly”.
 
-## Amendmentof section 12 (1)
+## Amendment of section 12 (1)
 
 4. Section 12 (1) of the Principal Act is amended in-
 
@@ -70,7 +70,7 @@ ENACTEDby the National Assembly of the Federal Republic of Nigeria-
 
 (b) Paragraph (b), by substituting for the expression, N500,000”, the expression, ”N500,000”, the expression, “N5,000,000.00”.
 
-## Amendmentof section 13
+## Amendment of section 13
 
 5. Section 13 of the Principal act is amended in-
 
@@ -78,11 +78,11 @@ ENACTEDby the National Assembly of the Federal Republic of Nigeria-
 
 (b) paragraph (b) (ii), by deleting the words, not less than”, in line 6.
 
-## Amendmentof section 24
+## Amendment of section 24
 
 6. Section 24 of the Principal Act is amended by substituting for the expression, “not less than N100, 000”, in line 4, the expression, “N1,000,000.00”.
 
-## Amendmentof section 30 (1)
+## Amendment of section 30 (1)
 
 7. Section 30 (1) of the Principal Act is amended in-
 
@@ -90,11 +90,11 @@ ENACTEDby the National Assembly of the Federal Republic of Nigeria-
 
 (b) paragraph (b) (ii), by substituting for the expression, “N500,000”, the expression, “N5,000,000.00”.
 
-## Amendmentof section 35
+## Amendment of section 35
 
 8. Section 35 of the Principal Act is amended by substituting for the word, “without”, in lines 5 and 6, the words, “with a”.
 
-## Amendmentof section 37
+## Amendment of section 37
 
 9. Section 7 of the Principal Act is amended in-
 

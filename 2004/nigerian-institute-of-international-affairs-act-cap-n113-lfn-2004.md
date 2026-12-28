@@ -112,7 +112,7 @@ Subject to the provisions of this Act, the Institute is hereby charged with the 
 
 (d) from time to time arrange international seminars and conferences on any matter relating to its objects;
 
-(e) promote and undertake such other things and carry out such other activities as may in the opinion of the Institute be deemed necessary for the attainmentof the objects of the Institute.
+(e) promote and undertake such other things and carry out such other activities as may in the opinion of the Institute be deemed necessary for the attainment of the objects of the Institute.
 
 ## 4. Officers and servants of the Institute
 
@@ -260,7 +260,7 @@ Supplemental
 
 (ii) annual subscriptions;
 
-(iii) annualgeneral meetings and extraordinary general meetings of the members of the Institute, the regulations of the conduct of the meetings, and matters which may be dealt with at such meetings; and
+(iii) annual general meetings and extraordinary general meetings of the members of the Institute, the regulations of the conduct of the meetings, and matters which may be dealt with at such meetings; and
 
 (iv) appointment to the offices of Patron and Vice Patrons of the Institute; and
 
@@ -360,7 +360,7 @@ Committees of the Council
 
 Meetings and membership of the Institute etc.
 
-14. (1) Notwithstandinganything in this Act, the Council shall make regulations providing for the holding of meetings of members of the Institute, in conjunction with meetings of the Council; and at any such joint meeting, decisions may be taken with respect to the government of the Institute and the management of its affairs; and in this paragraph, "meetings" include annual general meetings and extra-ordinary meetings.
+14. (1) Notwithstanding anything in this Act, the Council shall make regulations providing for the holding of meetings of members of the Institute, in conjunction with meetings of the Council; and at any such joint meeting, decisions may be taken with respect to the government of the Institute and the management of its affairs; and in this paragraph, "meetings" include annual general meetings and extra-ordinary meetings.
 
 (2) Anyone third of members of the Council may, in writing, demand a Council meeting and the chairman shall cause such a meeting to be summoned.
 

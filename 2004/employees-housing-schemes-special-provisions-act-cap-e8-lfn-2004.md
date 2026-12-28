@@ -30,7 +30,7 @@ CAP. E8 L.F.N. 2004
 
 12. Penalty for non-compliance with section 1 or 3.
 
-13. Offencesby bodies corporate and unincorporate.
+13. Offences by bodies corporate and unincorporate.
 
 14. Regulations.
 
@@ -38,7 +38,7 @@ CAP. E8 L.F.N. 2004
 
 16. Short title.
 
-EMPLOYEESHOUSING SCHEMES (SPECIAL PROVISIONS) ACT
+EMPLOYEES HOUSING SCHEMES (SPECIAL PROVISIONS) ACT
 
 An Act to make it obligatory for every employer of labour so designated by order to establish, execute and maintain a housing scheme for its employees in every State or part thereof where its establishment is not less than 500 employees and to provide for matters connected therewith.
 
@@ -86,7 +86,7 @@ An Act to make it obligatory for every employer of labour so designated by order
 
 ## 5. Power to grant exemptions
 
-Notwithstandingany other provision of this Act, the Minister, with the prior approval of the President, may by order published in the Federal Gazette exempt any person from the provision of this Act where he is satisfied that-
+Notwithstanding any other provision of this Act, the Minister, with the prior approval of the President, may by order published in the Federal Gazette exempt any person from the provision of this Act where he is satisfied that-
 
 (a) provision of a housing scheme or schemes has been made by the person concerned as provided in this Act and on terms not less favourable than the like terms to which the employees would have been entitled under or pursuant to this Act; or
 
@@ -222,7 +222,7 @@ In this Act, unless the context otherwise requires-
 
 "The Council" means the National Housing Facilitation Council established by section 6 of this Act;
 
-"Designatedemployer" has the meaning assigned thereto in section 1 of this Act;
+"Designated employer" has the meaning assigned thereto in section 1 of this Act;
 
 "Employee"means any person who has entered into or works under a contract (whether expressed or implied or oral or written) with an employer, whether the contract is for manual labour, clerical work or for the discharge of administrative, executive, technical or professional functions and whether such contract is a contract of service or a contract personally to execute any work or labour, but does not include-
 

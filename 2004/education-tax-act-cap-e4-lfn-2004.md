@@ -14,35 +14,35 @@ An Act to impose an education tax on companies registered in Nigeria and to esta
 
 ## Arrangement of Sections
 
-1. Impositionof education tax.
+1. Imposition of education tax.
 
-2. Assessmentand collection of tax.
+2. Assessment and collection of tax.
 
-3. Establishmentof the Education Fund.
+3. Establishment of the Education Fund.
 
-4. Establishmentof Board of Trustees.
+4. Establishment of Board of Trustees.
 
-5. Cessationof membership.
+5. Cessation of membership.
 
-6. Functionsof the Board of Trustees.
+6. Functions of the Board of Trustees.
 
-7. Managementand administration of the Fund.
+7. Management and administration of the Fund.
 
-8. Appointmentof the executive secretary and other staff of the Fund.
+8. Appointment of the executive secretary and other staff of the Fund.
 
-9. Servicein the Fund to be pensionable.
+9. Service in the Fund to be pensionable.
 
 10. Offences.
 
 11. Penalties.
 
-12. Limitationof suits against the Fund, etc.
+12. Limitation of suits against the Fund, etc.
 
 13. Service of documents.
 
-14. Restrictionon execution against property of the Fund.
+14. Restriction on execution against property of the Fund.
 
-15. Indemnityof officers.
+15. Indemnity of officers.
 
 16. Regulations.
 
@@ -62,7 +62,7 @@ An Act to impose an education tax on companies registered in Nigeria and to esta
 
 [1st January, 1993] [Commencement.]
 
-## 1. Impositionof education tax
+## 1. Imposition of education tax
 
 (1) As from the commencement of this Act, there shall be charged and payable an annual education tax which shall be assessed, collected and administered in accordance with the provisions of this Act.
 
@@ -90,7 +90,7 @@ An Act to impose an education tax on companies registered in Nigeria and to esta
 
 (2) The Fund-
 
-(a) shallbe a body corporate with perpetual succession and a common seal; and
+(a) shall be a body corporate with perpetual succession and a common seal; and
 
 (b) may sue and be sued in its corporate name.
 
@@ -112,7 +112,7 @@ An Act to impose an education tax on companies registered in Nigeria and to esta
 
 (b) six persons each representing the six geo-political zones of the country;
 
-(c) theAccountant-General of the Federation;
+(c) the Accountant-General of the Federation;
 
 (d) a representative of –
 
@@ -142,7 +142,7 @@ An Act to impose an education tax on companies registered in Nigeria and to esta
 
 (2) The membership of the Board of Trustees shall reflect the six geo-political zones of the Federation.
 
-(3) Themembers of the Board of Trustees shall-
+(3) The members of the Board of Trustees shall-
 
 (a) be persons with considerable experience from both the public and private sectors to represent the business, financial and education sectors;
 
@@ -186,15 +186,15 @@ The Board of Trustees shall have responsibility to-
 
 (d) receive requests and approve admittable projects after due consideration;
 
-(e) ensuredisbursement to various levels and categories of education;
+(e) ensure disbursement to various levels and categories of education;
 
-(f) monitorand evaluate execution of the projects;
+(f) monitor and evaluate execution of the projects;
 
-(g) investfunds in appropriate and safe securities;
+(g) invest funds in appropriate and safe securities;
 
 (h) update the Federal Government on its activities and progress through annual and audited reports;
 
-(i) reviewprogress and suggest improvement within the provisions of this Act;
+(i) review progress and suggest improvement within the provisions of this Act;
 
 (j) do such other things as are necessary or incidental to the objects of the Fund under this Act or as may be assigned by the Federal Government.
 
@@ -214,7 +214,7 @@ The Board of Trustees shall have responsibility to-
 
 (f) redressing any imbalance in enrolment mix as between the higher educational institutions; and
 
-(g) executionof the nine-year compulsory education programme.
+(g) execution of the nine-year compulsory education programme.
 
 (2) In disbursing the tax as between the various levels of education-
 
@@ -228,9 +228,9 @@ The Board of Trustees shall have responsibility to-
 
 (4) The Board of Trustees shall administer, manage and disburse the tax imposed by this Act on the basis of-
 
-(a) equalityamong the six geo-political zones of the Federation;
+(a) equality among the six geo-political zones of the Federation;
 
-(b) equalityamong the States within a zone;
+(b) equality among the States within a zone;
 
 (c) equality among the local governments or area councils within a State or the Federal Capital Territory, Abuja respectively.
 
@@ -238,13 +238,13 @@ The Board of Trustees shall have responsibility to-
 
 ## 8. Appointment of the executive secretary and other staff of the Fund
 
-(1) Thereshall be for the Fund an executive secretary who shall-
+(1) There shall be for the Fund an executive secretary who shall-
 
-(a) beappointed by the President on the recommendation of the Minister;
+(a) be appointed by the President on the recommendation of the Minister;
 
 (b) bea person with good knowledge in administrative matters;
 
-(c) bethe chief executive and accounting officer of the Fund;
+(c) be the chief executive and accounting officer of the Fund;
 
 (d) have such qualifications and experience as are appropriate for a person required to perform the functions of that office under this Act; and
 
@@ -252,7 +252,7 @@ The Board of Trustees shall have responsibility to-
 
 (2) The executive secretary shall, subject to the general direction of the Board of Trustees, be responsible-
 
-(a) forthe day-to-day administration of the Fund;
+(a) for the day-to-day administration of the Fund;
 
 (b) for keeping the books and proper records of the proceedings of the Board of Trustees;
 
@@ -262,7 +262,7 @@ The Board of Trustees shall have responsibility to-
 
 (ii) the general direction and control of all other employees of the Fund.
 
-(3) TheBoard of Trustees shall have power to-
+(3) The Board of Trustees shall have power to-
 
 (a) employ either directly or on transfer or secondment from any civil or public service in the Federation such number of employees as may, in the opinion of the Board of Trustees, be required to assist the Board of Trustees and the executive secretary in the discharge of any of their functions under this Act; and
 
@@ -270,7 +270,7 @@ The Board of Trustees shall have responsibility to-
 
 ## 9. Service in the Fund to be pensionable
 
-(1) Servicein the Fund shall be approved service for purposes of the Pensions Act.
+(1) Service in the Fund shall be approved service for purposes of the Pensions Act.
 
 (2) Employees of the Fund shall be entitled to pension, gratuities and other retirement benefits as are enjoyed by persons holding equivalent grades in the civil service of the Federation.
 
@@ -292,13 +292,13 @@ The Board of Trustees shall have responsibility to-
 
 (4) Where an offence under this Act is committed by a body corporate or firm or other association of individuals-
 
-(a) everydirector, manager, secretary or other similar officer of the body corporate;
+(a) every director, manager, secretary or other similar officer of the body corporate;
 
-(b) everypartner or officer of the firm;
+(b) every partner or officer of the firm;
 
-(c) everyperson concerned in the management of the affairs of the association; or
+(c) every person concerned in the management of the affairs of the association; or
 
-(d) everyperson who was purporting to act in the capacity as aforesaid,
+(d) every person who was purporting to act in the capacity as aforesaid,
 
 is severally guilty of that offence and liable to be proceeded against and punished for the offence in like manner as if he had himself committed the offence, unless he proves that the act or omission constituting the offence took place without his knowledge, consent or connivance.
 

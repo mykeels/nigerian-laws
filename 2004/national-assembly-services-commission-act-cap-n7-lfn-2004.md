@@ -64,25 +64,25 @@ National Assembly Service Commission
 
 2. (1) There is established a body to be known as the National Assembly Service Commission (in this Act referred to as "the Commission").
 
-(2) TheCommission shall be body corporate with perpetual succession and shall have power to sue and be sued.
+(2) The Commission shall be body corporate with perpetual succession and shall have power to sue and be sued.
 
 3. (1) The Commission shall comprise a Chairman and 12 other members
 
 (2) The Chairman shall be the chief Executive of the Commission
 
-(3) ThePresident of the Senate shall, upon consultation with the Speaker of the House of Representatives, submit to the President of' the Federal Republic of Nigeria a propose list out of which the President of the Federal Republic of Nigeria shall nominate for appointment a Chairman and members of the Commission.
+(3) The President of the Senate shall, upon consultation with the Speaker of the House of Representatives, submit to the President of' the Federal Republic of Nigeria a propose list out of which the President of the Federal Republic of Nigeria shall nominate for appointment a Chairman and members of the Commission.
 
-(4) ThePresident of the Federal Republic of Nigeria shall appoint the Chairman and Members the Commission from the list submitted to him in accordance with the provision of Subsection (3) of this section subject to the confirmation of the Senate.
+(4) The President of the Federal Republic of Nigeria shall appoint the Chairman and Members the Commission from the list submitted to him in accordance with the provision of Subsection (3) of this section subject to the confirmation of the Senate.
 
 (5) At least 2 members of the Commission shall be drawn from each of the six-geo-political zones of Nigeria.
 
 (6) A member or the Commission shall hold office for a period of five years from the date of his appointment and he may be re-appointed for another one term only.
 
-(7) Theprovision in First Schedule to this Act shall have effect with respect to the proceedings of the Commission or its Committees and other matters.
+(7) The provision in First Schedule to this Act shall have effect with respect to the proceedings of the Commission or its Committees and other matters.
 
 (8) Where a vacancy occurs in the membership of the Commission, it shall be filled by the appointment of a successor in accordance with the provisions of section 3(4) of this Act to hold office for the remainder of the term of office of his predecessor and such a successor shall represent the same geo-political interest.
 
-(9) Thecomposition of the Commission, the staffing and the conduct of its affairs shall reflect the federal character of Nigeria as enshrined in section 14 (3) of the Constitution of the Federal Republic of Nigeria.
+(9) The composition of the Commission, the staffing and the conduct of its affairs shall reflect the federal character of Nigeria as enshrined in section 14 (3) of the Constitution of the Federal Republic of Nigeria.
 
 4. (1) No person shall be for appointment as a member of the Commission, if-
 
@@ -96,7 +96,7 @@ National Assembly Service Commission
 
 5. (1) The Chairman or any member of the Commission shall be removed from that office by the President acting upon an address supported by two-thirds majority of each House of the National Assembly praying that he be so removed for inability to discharge the functions of the office (whether arising from infirmity of mind or body or any other cause) or for misconduct.
 
-(2) Notwithstandingthe provision of subsection (1) of this section, the Chairman or any member of the Commission shall be removed from office by the National Assembly upon a resolution by two thirds majority of the members of each House for inability to discharge the function of the office or for misconduct.
+(2) Notwithstanding the provision of subsection (1) of this section, the Chairman or any member of the Commission shall be removed from office by the National Assembly upon a resolution by two thirds majority of the members of each House for inability to discharge the function of the office or for misconduct.
 
 (3) A member of the Commission shall cease to be a member if any circumstances arise that, if he were not a member of the Commission, would cause him to be disqualified for appointment as such a member
 
@@ -108,13 +108,13 @@ National Assembly Service Commission
 
 (b) be the accounting officer of the Commission ; and
 
-(c) holdoffice on such terms and conditions as to emoluments and other conditions of service as approved by the National Assembly
+(c) hold office on such terms and conditions as to emoluments and other conditions of service as approved by the National Assembly
 
-(2) TheSecretary shall, subject to the general direction of the Commission, be responsible
+(2) The Secretary shall, subject to the general direction of the Commission, be responsible
 
 (a) for the day to day administration of the Commission ; and
 
-(b) forkeeping the books and proper records of proceedings of the Commission.
+(b) for keeping the books and proper records of proceedings of the Commission.
 
 7. (1) The Commission shall
 
@@ -138,9 +138,9 @@ National Assembly Service Commission
 
 (2) The Commission may
 
-(a) makeappointments on promotion and transfer and confirm such appointments ; and
+(a) make appointments on promotion and transfer and confirm such appointments ; and
 
-(b) dismissand exercise disciplinary control over persons holding or acting in such offices.
+(b) dismiss and exercise disciplinary control over persons holding or acting in such offices.
 
 (3) Where the Commission thinks it expedient that any vacancy in the staff of the National Assembly should be filled by a person holding office in the Civil Service of the Federation or of a State, it shall notify the appropriate Civil Service Commission to that effect and the Commission may, after consultation with the Civil Service Commission concerned, cause such vacancy to be filled by way of secondment or transfer.
 
@@ -150,9 +150,9 @@ National Assembly Service Commission
 
 (6) Any member of staff of the National Assembly may elect to transfer or be seconded to any other Public Service of the Federation and such right of transfer or secondment shall not operate to the disadvantage of the officer concerned.
 
-(7) Inexercising its powers to make appointments or exercise disciplinary control over persons, the Commission shall not be subject to the direction or control of any authority or person.
+(7) In exercising its powers to make appointments or exercise disciplinary control over persons, the Commission shall not be subject to the direction or control of any authority or person.
 
-(8) TheCommission shall have power to pay its staff such remunerations as are approved by the National Assembly.
+(8) The Commission shall have power to pay its staff such remunerations as are approved by the National Assembly.
 
 8. (1) The Commission may, subject to such conditions as it may think fit delegate any of its powers under section 7 of this Act to -
 
@@ -162,7 +162,7 @@ National Assembly Service Commission
 
 (c) the Clerk of the National Assembly or to any other officer in the service of the National Assembly; but no such delegation shall prevent the exercise by the Commission of any power vested in it by this Act.
 
-(2) Notwithstandingsubsection (1) of this section or any other provision of this Act, the Commission shall not delegate any of its powers in respect of offices of the Clerk to the National Assembly, the Deputy Clerk to the National Assembly, the Clerk of the Senate, the Clerk of the House of Representatives, Deputy Clerk of the Senate, the Deputy Clerk of the House of Representatives and such other staff not below Grade Level 08.
+(2) Notwithstanding subsection (1) of this section or any other provision of this Act, the Commission shall not delegate any of its powers in respect of offices of the Clerk to the National Assembly, the Deputy Clerk to the National Assembly, the Clerk of the Senate, the Clerk of the House of Representatives, Deputy Clerk of the Senate, the Deputy Clerk of the House of Representatives and such other staff not below Grade Level 08.
 
 Staff of the National Assembly
 
@@ -184,7 +184,7 @@ Staff of the National Assembly
 
 10. Except by resolution of each Rouse 'of the National Assembly, no person shall act in the office of the Clerk to the National Assembly for a period exceeding six months.
 
-11. Notwithstandingthe provisions of section 7 (2) (b) of this Act, a person holding the office of the Clerk to the National Assembly shall only be removed by the Commission acting on an address supported by a simple majority of each House of the National Assembly praying that he be so removed for inability to discharge his functions due to infirmity of the mind or body or any other cause or for misconduct.
+11. Notwithstanding the provisions of section 7 (2) (b) of this Act, a person holding the office of the Clerk to the National Assembly shall only be removed by the Commission acting on an address supported by a simple majority of each House of the National Assembly praying that he be so removed for inability to discharge his functions due to infirmity of the mind or body or any other cause or for misconduct.
 
 12. (1) Notwithstanding the provisions of the Pensions Act, it is hereby declared that service in the National Assembly shall be service in the public service of the Federation for the purposes of that Act and, accordingly, officers and other staff of the National Assembly shall in respect of their services in the National Assembly be entitled to such pensions, gratuities and other retirement benefits as are
 
@@ -196,7 +196,7 @@ Staff of the National Assembly
 
 (a) the composition of membership of the committee referred to in section 8 of this Act,
 
-(b) theappointment, Promotion, and disciplinary control (including dismissal) of staff of the National Assembly; and
+(b) the appointment, Promotion, and disciplinary control (including dismissal) of staff of the National Assembly; and
 
 (c) appeals by such staff against dismissal or other disciplinary measures and until such regulation are made, any instruments relating to the conditions of service of persons in the service of the Federation shall, with such modifications as may be necessary, be applicable to the staff of the National Assembly.
 
@@ -206,15 +206,15 @@ Staff of the National Assembly
 
 14. (1) The National Assembly shall establish a fund for the National Assembly Service Commission and provision for the fund shall be made in the annual budget of the National Assembly
 
-(2) Thereshall be paid and credited to the Fund established pursuant to subsection (1) of this section
+(2) There shall be paid and credited to the Fund established pursuant to subsection (1) of this section
 
-(a) suchmonies as may from time to time, be granted or deposited with the Commission by the National Assembly or any body or institution within the country
+(a) such monies as may from time to time, be granted or deposited with the Commission by the National Assembly or any body or institution within the country
 
 (b) all monies raised for the purposes of the Commission by way of gifts loans, grants -in-aid, testamentary dispositions or otherwise; and
 
 (c) proceeds from all other assets that may from time to time accrue to the
 
-(3) TheCommission shall defray from the fund all expenditures incurred by it and shall include -
+(3) The Commission shall defray from the fund all expenditures incurred by it and shall include -
 
 (a) the cost of administration
 
@@ -226,9 +226,9 @@ Staff of the National Assembly
 
 15. (1) The Commission shall not later than 30th September in each year, submit to the National Assembly an estimate of the income and expenditure of the Commission during the succeeding year.
 
-(2) TheCommission shall cause to be kept proper accounts of the Commission in respect of each year and proper records of such accounts which shall be audited not later than six months after the end of each year by auditors appointed by the National Assembly from the list and in accordance with the guidelines supplied by the Auditor-General of the Federation.
+(2) The Commission shall cause to be kept proper accounts of the Commission in respect of each year and proper records of such accounts which shall be audited not later than six months after the end of each year by auditors appointed by the National Assembly from the list and in accordance with the guidelines supplied by the Auditor-General of the Federation.
 
-16. TheCommission may, subject to the approval of each house of the National Assembly, borrow by way of loan or overdraft from any source within the country any sums required by the Commission for meeting its obligations and discharging its functions under this Act.
+16. The Commission may, subject to the approval of each house of the National Assembly, borrow by way of loan or overdraft from any source within the country any sums required by the Commission for meeting its obligations and discharging its functions under this Act.
 
 17. For the purpose of providing offices and premises necessary for the perforni4nce of its functions under this Act, the Commission may subject to the Land Use Act-
 

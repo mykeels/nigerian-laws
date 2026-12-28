@@ -412,13 +412,13 @@ Proceedings
 
 8. The quorum of the National Council shall be fourteen, and the quorum of any other Council shall be equal to one third of the members of the Council (any vacancy being treated as filled and any fraction being disregarded).
 
-9. (1) Subjectto the provisions of any standing orders of the Council, a Council shall meet whenever it is summoned by its chairman; and if the chairman is required so to do by notice given to him by a number of members of the Council who constitute a quorum, he shall summon a meeting of the Council to be held within twenty days from the date in which the notice is given.
+9. (1) Subject to the provisions of any standing orders of the Council, a Council shall meet whenever it is summoned by its chairman; and if the chairman is required so to do by notice given to him by a number of members of the Council who constitute a quorum, he shall summon a meeting of the Council to be held within twenty days from the date in which the notice is given.
 
 (2) At any meeting of a Council its chairman shall preside if he is present, but if he is absent, the members of the Council present at the meeting shall select one of their members to preside at that meeting during his absence, so however that the vice- chairman of the National Council, State Council or Area Council shall, if he is present at a meeting of the Council when its chairman is absent, preside at that meeting.
 
 (3) Notwithstanding anything in the last two foregoing paragraphs or the foregoing pro- visions of this paragraph, the first meeting of each Council shall be summoned in accordance with such directives as may be issued by the Minister.
 
-10. (1) Atevery meeting of a Council there shall be recorded in the prescribed form minutes of the proceedings at the meeting.
+10. (1) At every meeting of a Council there shall be recorded in the prescribed form minutes of the proceedings at the meeting.
 
 (2) Copies of the minutes of a meeting of the National Council or a State Council shall, before the expiration of the period of fifteen days beginning with the date of the meeting, be furnished by the Council in question to the Minister and additionally in the case of a meeting requires, "Council" means any
 

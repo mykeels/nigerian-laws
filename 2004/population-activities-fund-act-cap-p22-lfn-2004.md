@@ -104,7 +104,7 @@ The objectives of the Fund shall be-
 
 (b) the promotion of family planning through health education;
 
-(c) the establishment of secondary centres for reproduction healthcare in specific States of the Federation;
+(c) the establishment of secondary centres for reproduction health care in specific States of the Federation;
 
 (d) the establishment of research centres in specific teaching hospitals;
 
@@ -112,7 +112,7 @@ The objectives of the Fund shall be-
 
 (f) the establishment of population information units in the Federal Ministry of Information and Culture for the dissemination of population activities in Nigeria;
 
-(g) thedevelopment of population education in the Nigerian Education Research and Development Council;
+(g) the development of population education in the Nigerian Education Research and Development Council;
 
 (h) the monitoring of demographic impact of the national population programme through a survey system;
 
@@ -162,7 +162,7 @@ There is hereby established for the purposes of the Research Fund a Governing Bo
 
 (f) the Director of Research, National Planning Commission;
 
-(g) one representative of the Federal Office of Statistics who shall be an officer not below the rank of aDirector;
+(g) one representative of the Federal Office of Statistics who shall be an officer not below the rank of a Director;
 
 (h) the Executive Director of the Population Activities Fund Agency established by section 7 of this Act; and
 

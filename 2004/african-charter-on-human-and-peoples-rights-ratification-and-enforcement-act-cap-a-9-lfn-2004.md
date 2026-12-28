@@ -176,7 +176,7 @@ Article 23
 
 2. For the purpose of strengthening peace, solidarity and friendly relations, States Parties to the present Charter shall ensure that:
 
-(a) Any individual enjoying the right of asylum under Article 12 of the present Charter shallnot engage in subversive activities against his country of origin or any other State Party to the present Charter;
+(a) Any individual enjoying the right of asylum under Article 12 of the present Charter shall not engage in subversive activities against his country of origin or any other State Party to the present Charter;
 
 (b) Their territories shall not be used as bases for subversive or terrorist activities against the people of any other State Party to the present Charter.
 

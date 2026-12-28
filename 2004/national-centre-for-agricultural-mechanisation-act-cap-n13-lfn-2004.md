@@ -356,7 +356,7 @@ Proceedings of the Board, etc.
 
 5. The Board may act notwithstanding any vacancy in its membership or any defect in the appointment of a member or the fact that any person not entitled to do so took part in the proceedings.
 
-6. (1) Theseal of the Board shall not be used or affixed to any document, except in pursuance of a resolution duly passed at a properly constituted meeting of the Board.
+6. (1) The seal of the Board shall not be used or affixed to any document, except in pursuance of a resolution duly passed at a properly constituted meeting of the Board.
 
 (2) The fixing of the seal of the Board shall be authenticated by the signature of the chairman or the director or of some other member authorised generally or specifically to act for that purpose by the Board.
 

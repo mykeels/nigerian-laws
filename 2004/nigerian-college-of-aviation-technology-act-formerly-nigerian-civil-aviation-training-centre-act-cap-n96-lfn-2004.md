@@ -40,7 +40,7 @@ Supplementary provisions relating to the Board
 
 ### Second Schedule
 
-Transitionalprovisions as to property, etc.
+Transitional provisions as to property, etc.
 
 NIGERIAN COLLEGE OF AVIATION TECHNOLOGY ACT
 
@@ -150,7 +150,7 @@ Members of the Board shall be paid such travelling and other allowances at such 
 
 Pensions in special cases
 
-The Federal Civil Service Commission may by order published in the Federal Gazette declarethat service with the College shall be approved service for the purposes of the Pensions Act.
+The Federal Civil Service Commission may by order published in the Federal Gazette declare that service with the College shall be approved service for the purposes of the Pensions Act.
 
 ## 9. Regulations
 
@@ -202,7 +202,7 @@ This Act may be cited as the Nigerian College of Aviation Technology Act.
 
 [Section 3 (5).]
 
-Supplementary provisions relatingto the Board
+Supplementary provisions relating to the Board
 
 Qualifications and tenure of office of members
 

@@ -36,13 +36,13 @@ Registration
 
 12. Registrar to notify Institution of entries in register.
 
-Professionaldiscipline
+Professional discipline
 
 13. Disciplinary powers of the Board.
 
 14. Penalties for unprofessional conduct, etc.
 
-Miscellaneousand general
+Miscellaneous and general
 
 15. Temporary registration of persons not citizens of Nigeria.
 
@@ -60,11 +60,11 @@ Miscellaneousand general
 
 ### First Schedule
 
-Supplementaryprovisions relating to the Board
+Supplementary provisions relating to the Board
 
-### Secondschedule
+### Second Schedule
 
-Supplementaryprovisions relating to the Disciplinary Tribunal and Investigating Panel
+Supplementary provisions relating to the Disciplinary Tribunal and Investigating Panel
 
 ESTATE SURVEYORS AND VALUERS (REGISTRATION, ETC.) ACT
 
@@ -164,7 +164,7 @@ The Registrar
 
 (b) upon the expiration of that period sends in like manner to the person in question a second similar letter and receives no reply to that letter within three months from the date of posting it, the Registrar may remove the particulars relating to the person in question from the relevant part of the register:
 
-Providedthat the Board may for any reason which seems to it to be sufficient, direct the Registrar to restore to the appropriate part of the register any particulars removed therefrom under this subsection.
+Provided that the Board may for any reason which seems to it to be sufficient, direct the Registrar to restore to the appropriate part of the register any particulars removed therefrom under this subsection.
 
 ## 7. Publication of the register and list of corrections
 
@@ -314,7 +314,7 @@ Professional discipline
 
 (7) A person whose name is removed from the register in pursuance of a direction of the Tribunal under this section, shall not be entitled to be registered again except in pursuance of a direction in that behalf given by the Tribunal on the application of that person; and a direction under this section for the removal of a person's name from the register may prohibit an application under this subsection by that person until the expiration of such period from the date of the direction (and where he has duly made such an application, from the date of his last application) as may be specified in the direction.
 
-Miscellaneousand general
+Miscellaneous and general
 
 ## 15. Temporary registration of persons not citizens of Nigeria
 
@@ -326,7 +326,7 @@ Miscellaneousand general
 
 (2) The temporary registration of a person shall continue only while he is in such employment as is mentioned in subsection (1) (a) of this section and shall cease at the end of the period of the employment specified to the Board under that subsection or on the prior determination of the employment, whichever first occurs:
 
-Providedthat nothing in this subsection shall preclude the Board from giving a further direction under subsection (1) of this section in respect of a specified period whose commencement coincides with the termination or prior determination of another such employment.
+Provided that nothing in this subsection shall preclude the Board from giving a further direction under subsection (1) of this section in respect of a specified period whose commencement coincides with the termination or prior determination of another such employment.
 
 (3) A person who is temporarily registered shall, in relation to his employment as mentioned in subsection (1) (a) of this section, and to things done or omitted to be done in the course of that employment, be deemed to be fully registered, but in relation to all other matters he shall be treated as not so registered.
 
@@ -382,11 +382,11 @@ Any power to make regulations, rules and orders under this section shall include
 
 (1) In this Act, unless the context otherwise requires-
 
-"Approvedqualification" means such qualification which is approved for the time being by the Board;
+"Approved qualification" means such qualification which is approved for the time being by the Board;
 
 "Board"means the Estate Surveyors and Valuers Registration Board of Nigeria established under section 1 (1) of this Act;
 
-"Estatesurveyor and valuer" means any person registered as such under this Act;
+"Estate surveyor and valuer" means any person registered as such under this Act;
 
 "Institute"means the Nigerian Institute of Estate Surveyors and Valuers;
 
@@ -410,15 +410,15 @@ This Act may be cited as the Estate Surveyors and Valuers (Registration, etc.) A
 
 ## First Schedule
 
-Supplementaryprovisions relating to the Board
+Supplementary provisions relating to the Board
 
-Qualificationsand tenure of office of members
+Qualifications and tenure of office of members
 
 1. (1) A person shall not be appointed a member of the Board unless he is a citizen of Nigeria and he is registered as an estate surveyor and valuer under this Act.
 
 (2) Subject to the provisions of this paragraph, a person who is a member of the Board otherwise than by virtue of paragraphs (b) and (c) of subsection (1) of section 3 of this Act, shall hold office for a period not exceeding three years beginning with the date of his appointment or election, as the case maybe:
 
-Providedthat a person shall not hold office, whether appointed or elected, for a term of less than two years unless the Minister, after consultation with the Board, otherwise directs.
+Provided that a person shall not hold office, whether appointed or elected, for a term of less than two years unless the Minister, after consultation with the Board, otherwise directs.
 
 (3) Any member of the Board holding office otherwise than as mentioned in sub-paragraph (2) of this paragraph may, by notice to the Board, resign his office.
 
@@ -438,7 +438,7 @@ Powers of the Board
 
 (2) The Board shall not have power to borrow money or to dispose of any property except with the prior consent of the Minister and it shall not have power to pay remuneration (including pensions) allowances, or expenses to any member, officer or servant of the Board or to any other person, except in accordance with the scales approved by the Minister.
 
-Proceedingsof the Board
+Proceedings of the Board
 
 3. Subject to the provisions of this Act and section 27 of the Interpretation Act (which provides for decisions of a body to be taken by a majority of the members of the body and for the chairman to have a second or casting vote) the Board may make standing orders regulating the proceedings of the Board or of any committee thereof.
 

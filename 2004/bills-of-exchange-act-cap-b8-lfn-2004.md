@@ -1136,7 +1136,7 @@ Know all men that I, A.B. (householder), of ........................... in Niger
 
 (Signed) A.B. G.H. J.K. (Witnesses)
 
-N.B.- The bill itself should be annexed or a copy of the bill and all that is written thereon should be underwritten
+N.B.- The bill itself should be annexed or a copy of the bill and all that is written thereon should be under written
 
 ## Reference
 

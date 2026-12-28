@@ -90,7 +90,7 @@ Notice and orders in council continued in operation
 
 Enactments repealed
 
-DIPLOMATICIMMUNITIES AND PRIVILEGES ACT
+DIPLOMATIC IMMUNITIES AND PRIVILEGES ACT
 
 An Act to consolidate and amend certain enactments relating to diplomatic immunities and privileges.
 
@@ -318,17 +318,17 @@ All Orders and regulations made under this Act shall be laid before the National
 
 "Chief Representative of a Commonwealth country" means a person, whether he is known by the title of High Commissioner or by another title, which is recognised by the Government as the chief representative in Nigeria of any other Commonwealth country;
 
-"Foreignconsular officer" means a consular officer of a foreign sovereign power who is recognised by the Government of Nigeria;
+"Foreign consular officer" means a consular officer of a foreign sovereign power who is recognised by the Government of Nigeria;
 
-"Foreignenvoy" means an envoy of a foreign sovereign power who is accredited to the Government of Nigeria;
+"Foreign envoy" means an envoy of a foreign sovereign power who is accredited to the Government of Nigeria;
 
 "Government"or "the Government of Nigeria" means the Federal Government of Nigeria;
 
-"Memberof the family" in relation to any person to whom this Act applies, means the spouse or any child of that person;
+"Member of the family" in relation to any person to whom this Act applies, means the spouse or any child of that person;
 
 "Minister"means the minister charged with responsibility for foreign affairs and Commonwealth relations;
 
-"Personalimmunities" means immunity from suit or legal process (except in respect of things done or omitted to be done in the course of the performance of official duties) and includes inviolability of residence and appearance before any court or other tribunal as a witness;
+"Personal immunities" means immunity from suit or legal process (except in respect of things done or omitted to be done in the course of the performance of official duties) and includes inviolability of residence and appearance before any court or other tribunal as a witness;
 
 "Residence"in relation to the property of the government to which a person accorded personal immunities under Part I of this Act owes allegiance or to any property owned or rented by that person, means any house or other premises whatsoever used or occupied for diplomatic purposes by the head of a mission or by a member of the diplomatic staff thereof; and in relation to any person accorded personal immunities under Part II of this Act, means any house or other premises for the time being occupied by that person, and however acquired.
 
@@ -430,7 +430,7 @@ Notice and orders in council continued in operation
 
 (l) the Diplomatic Privileges (Universal Postal Union) Order published as L.N. 69 of 1956;
 
-(m) theDiplomatic Privileges (International Telecommunications Union) published as L.N. 70 of 1956.
+(m) the Diplomatic Privileges (International Telecommunications Union) published as L.N. 70 of 1956.
 
 ## Sixth Schedule
 
@@ -444,7 +444,7 @@ Short Title
 
 53 The Diplomatic Privileges (Extension) Act.
 
-DIPLOMATICIMMUNITIES AND PRIVILEGES ACT
+DIPLOMATIC IMMUNITIES AND PRIVILEGES ACT
 
 ## Reference
 

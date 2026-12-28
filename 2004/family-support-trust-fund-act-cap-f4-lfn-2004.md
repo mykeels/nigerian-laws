@@ -114,13 +114,13 @@ Establishment and composition, etc., of the Family Support Trust Fund and Manage
 
 (iii) the Presidency; and
 
-(d) thesecretary to the Board.
+(d) the secretary to the Board.
 
 (3) The chairman and members of the Board shall be-
 
 (a) persons of proven integrity; and
 
-(b) appointedby the President.
+(b) appointed by the President.
 
 (4) The supplementary provisions set out in the Schedule to this Act shall have effect with respect to the proceedings of the Board and the other matters contained therein.
 
@@ -352,7 +352,7 @@ Miscellaneous
 
 (3) Any document purporting to be a document duly executed under the seal of the Fund shall be received in evidence and shall, unless and until the contrary is proved, be presumed to be so executed.
 
-5. The validity of any proceeding of the Board or of a committee thereof shall not be adversely affected by any vacancy in the membership of the Board or committee, or by any defect in the appointment of a member of the Board or of a committee, or by reason that a person not entitled to do so took part in the proceedings of the Board orcommittee.
+5. The validity of any proceeding of the Board or of a committee thereof shall not be adversely affected by any vacancy in the membership of the Board or committee, or by any defect in the appointment of a member of the Board or of a committee, or by reason that a person not entitled to do so took part in the proceedings of the Board or committee.
 
 FAMILY SUPPORT TRUST FUND ACT
 

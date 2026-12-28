@@ -50,7 +50,7 @@ CAP. N46 L.F.N. 2004
 
 ### PART V Miscellaneous
 
-17. Powerof the Attorney-General of the Federation to give directives.
+17. Power of the Attorney-General of the Federation to give directives.
 
 18. Regulations.
 
@@ -152,7 +152,7 @@ The Commission shall—
 
 (a) deal with all matters relating to the protection of human rights as guaranteed by the Constitution of the Federal Republic of Nigeria 1999, the African Charter on Human and Peoples’ Rights, the United Nations Charter and the Universal Declaration on Human Rights and other International Treaties on human rights to which Nigeria is a signatory;
 
-(b) monitorand investigate all alleged cases of human rights violation in Nigeria and make appropriate recommendation to the President for the prosecution and such other actions as it may deem expedient in each circumstance;
+(b) monitor and investigate all alleged cases of human rights violation in Nigeria and make appropriate recommendation to the President for the prosecution and such other actions as it may deem expedient in each circumstance;
 
 (c) assist victims of human rights violation and seek appropriate redress and remedies on their behalf;
 
@@ -214,7 +214,7 @@ The Commission shall, with the approval of the Attorney-General of the Federatio
 
 (1) It is hereby declared that service in the Commission is a scheduled service and shall be deemed to be pensionable under the Pensions Act and, accordingly, employees of the Commission shall in respect of their service in the Commission, be entitled to pensions, gratuities and other retirement benefits as are prescribed thereunder.
 
-(2) Notwithstandingthe provisions of subsection (1) of this section, nothing in this Act shall prevent the appointment of a person to any office on terms which preclude the grant of a pension or gratuity in respect of that office.
+(2) Notwithstanding the provisions of subsection (1) of this section, nothing in this Act shall prevent the appointment of a person to any office on terms which preclude the grant of a pension or gratuity in respect of that office.
 
 ## PART IV Financial provisions
 
@@ -294,7 +294,7 @@ Proceedings of the Council
 
 (2) The quorum of the Council shall be nine members, including the chairman or, in his absence, the person elected under paragraph 2 (2) of this Schedule to preside, and seven other members and the quorum of any committee of the Council shall be determined by the Council.
 
-2. (1) The Council shall meet at least once a month in each calendar year and subject thereto, the Council shall meet whenever itis summoned by the chairman, and if the chairman is required to do so, by notice given to him by not less than four other members, he shall summon a meeting of the Council to be held within fourteen days from the date on which the notice is given.
+2. (1) The Council shall meet at least once a month in each calendar year and subject thereto, the Council shall meet whenever it is summoned by the chairman, and if the chairman is required to do so, by notice given to him by not less than four other members, he shall summon a meeting of the Council to be held within fourteen days from the date on which the notice is given.
 
 (2) At any meeting of the Council, the chairman shall preside but if he is absent, the members present at the meeting shall elect one of their members to preside at that meeting.
 

@@ -140,7 +140,7 @@ Staff and financial provisions
 
 (c) assist the chairman in ensuring that all the rules and regulations relating to the management of the human, material and financial resources of the Commission are adhered to in accordance with the objectives of the Federal Government; and
 
-(d) carry out such other duties as may be directed, from time to time, by theCommission.
+(d) carry out such other duties as may be directed, from time to time, by the Commission.
 
 (2) The Commission may appoint such number of other persons to be employees of the Commission as it may deem fit.
 
@@ -198,7 +198,7 @@ In this Act, unless the context otherwise requires-
 
 "chairman" means the chairman of the Commission;
 
-"Commission" meansthe Nigerian Law Reform Commission established under section 1 of this Act;
+"Commission" means the Nigerian Law Reform Commission established under section 1 of this Act;
 
 "high judicial office" means any judicial office not below the office of a Judge of a High Court;
 

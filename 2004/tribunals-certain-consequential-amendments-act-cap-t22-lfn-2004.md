@@ -58,7 +58,7 @@ Provided that the judgment shall have been written.
 
 7. (1) A person convicted or against whom a judgment is given under this Act may, within 30 days of the conviction or judgement, appeal to the Court of Appeal.
 
-(2) Thereshall be a right of appeal from a decision of the Court of Appeal to the Supreme Court.
+(2) There shall be a right of appeal from a decision of the Court of Appeal to the Supreme Court.
 
 8. In this Act, unless the context otherwise requires –
 

@@ -118,7 +118,7 @@ There shall be established in the Department of Food and Drugs Administration an
 
 Notwithstanding the provisions of section 5 of this Act, the Minister may remove any drug from the List where it has been established to his satisfaction that the drug in question is no longer safe for use.
 
-## 11. Informationfor guidance of medical practitioners, etc.
+## 11. Information for guidance of medical practitioners, etc.
 
 The Drug Formulary contained in the Second Schedule to this Act shall serve as information guidance to medical practitioners, pharmacists and other users of the information specified therein.
 

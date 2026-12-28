@@ -64,7 +64,7 @@ Circumstances in which pension may be granted
 
 (a) at any time after serving for not less than fifteen years;
 
-(b) oncompulsory retirement under the provisions of section 5 (1) of this Act;
+(b) on compulsory retirement under the provisions of section 5 (1) of this Act;
 
 (c) on compulsory retirement for the purpose of facilitating improvements in the organisation of the armed forces by which greater efficiency or economy may be effected;
 
@@ -78,7 +78,7 @@ Provided that-
 
 (i) in respect of paragraphs (c) to (f) of this subsection, if the officer has served for not less than ten years but less than fifteen years before his retirement, he shall be entitled to only a gratuity as specified in the appropriate column of the Table in the First Schedule to this Act;
 
-(ii) ifthe officer has served for a minimum of three years but less than ten years before he is required to retire, he shall be entitled to an ex-gratia gratuity calculated on pro-rata basis at the rate often per cent for every completed year of service.
+(ii) if the officer has served for a minimum of three years but less than ten years before he is required to retire, he shall be entitled to an ex-gratia gratuity calculated on pro-rata basis at the rate often per cent for every completed year of service.
 
 (2) No pension or gratuity shall be granted under this Act to an officer holding a short service commission except-
 
@@ -218,7 +218,7 @@ Delegation of powers
 
 Regulations
 
-15. (1) TheMinister, with the approval of the President, may by regulations make provisions generally for carrying into effect the provisions of this Act and in particular, but without prejudice to the generality of the foregoing, may by regulations amend the provisions of the First and Second Schedules to this Act.
+15. (1) The Minister, with the approval of the President, may by regulations make provisions generally for carrying into effect the provisions of this Act and in particular, but without prejudice to the generality of the foregoing, may by regulations amend the provisions of the First and Second Schedules to this Act.
 
 (2) Whenever the Minister is satisfied that it is equitable that any regulation made under this section should have retrospective effect in order to confer a benefit upon or remove a disability attaching to any person, that regulation may be given retrospective effect for that purpose.
 
@@ -390,7 +390,7 @@ Officers holding Short Service Commission Retirement on account of injuries
 
 Pension on Compulsory Retirement
 
-13. (1) Ifan officer holding a regular commission is compulsorily retired from the military service for the purpose of facilitating improvements in the organization of the Armed Forces by which greater efficiency or economy may be effected, he may, if he has been in the service for less than fifteen years, be granted in lieu of a gratuity under sub-paragraph (1) of paragraph 1 of this Schedule, a pension at the rate of two per centum per annum on pro-rata basis: Provided that he has completed a minimum of three years' service.
+13. (1) If an officer holding a regular commission is compulsorily retired from the military service for the purpose of facilitating improvements in the organization of the Armed Forces by which greater efficiency or economy may be effected, he may, if he has been in the service for less than fifteen years, be granted in lieu of a gratuity under sub-paragraph (1) of paragraph 1 of this Schedule, a pension at the rate of two per centum per annum on pro-rata basis: Provided that he has completed a minimum of three years' service.
 
 (2) If any other rank who has been re-engaged after completing fifteen years' service is discharged in consequence of a reduction in the establishment of the Armed Forces, he may be granted in lieu of any gratuity under paragraph 4 a pension under paragraph 1 of this Schedule as if for all the words in sub- paragraph (i) of sub-paragraph (b) thereof there were substituted the words "been in the service".
 
@@ -676,7 +676,7 @@ Award: General
 
 2. The disablement of a serviceman shall be accepted as being due to war service for the purpose of this Act if the relevant service authority is satisfied that the disablement is due to a wound, injury or disease which-
 
-(a) isattributable to war service; or
+(a) is attributable to war service; or
 
 (b) existed before or arose during war service and has been or remains aggravated thereby.
 
@@ -738,7 +738,7 @@ Less than 20 per cent
 
 TABLE BAssessment of disablement due to specified injuries and certain other disablements
 
-Descriptionof Injury
+Description of Injury
 
 AMPUTATION CASES-UPPER LIMBS
 
@@ -880,9 +880,9 @@ Absolute deafness
 
 100
 
-THIRDSCHEDULE: [Section 17 (2).]
+THIRD SCHEDULE: [Section 17 (2).]
 
-EnactmentsRepealed
+Enactments Repealed
 
 Enactment
 

@@ -6,7 +6,7 @@ CAP. P14 L.F.N. 2004
 >
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-NoSubsidiary Legislation
+No Subsidiary Legislation
 
 ## Reference
 

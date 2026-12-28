@@ -10,7 +10,7 @@ This Act which has been amended by the (Banks and Other Financial Institutions (
 
 ## Arrangement of Sections
 
-### Part 1 : Banks - Establishmentof Banks Etc.
+### Part 1 : Banks - Establishment of Banks Etc.
 
 1. Functions, powers and duties of the Central Bank of Nigeria
 
@@ -572,7 +572,7 @@ Provided that the Bank shall furnish any such statement or information to any ag
 
 ### Publication of annual accounts of banks
 
-27. (1) Subjectto the prior approval in writing of the Bank, a bank shall not later than 4 months after the end of its financial year-
+27. (1) Subject to the prior approval in writing of the Bank, a bank shall not later than 4 months after the end of its financial year-
 
 (a) cause to be published in a daily newspaper printed in and circulating in Nigeria and approved by the Bank;
 
@@ -592,7 +592,7 @@ copies of the bank's balance sheet and profit and loss account duly signed and c
 
 ### Contents and forms of accounts.
 
-28. (1) Everybalance sheet and every profit and loss account of a bank shall give a true and fair view of the state of affairs of the bank as at the end of the reporting period.
+28. (1) Every balance sheet and every profit and loss account of a bank shall give a true and fair view of the state of affairs of the bank as at the end of the reporting period.
 
 (2) Every balance sheet and every sheet profit and loss account of a bank forwarded to the Bank in accordance with the provisions of subsection (1) of this section and section 27(1) (c) of this Act shall comply with the requirements of any circular which has been issued by the Bank thereon.
 
@@ -666,7 +666,7 @@ Supervision
 
 ### Appointment and power of Director of Banking Supervision and other examiners.
 
-30. (1) Thereshall be an officer of the Bank who shall be appointed by the Governor to be known as the Director of Banking Supervision or by such other title as the Governor may specify.
+30. (1) There shall be an officer of the Bank who shall be appointed by the Governor to be known as the Director of Banking Supervision or by such other title as the Governor may specify.
 
 (2) The Director of Banking Supervision shall have power to carry out supervisory duties in respect of banks and for that purpose shall -
 
@@ -690,7 +690,7 @@ Supervision
 
 ### Routine examination and report thereon.
 
-31. (1) TheGovernor shall, in the case of routine examination, forward a copy of the report arising from the examination together with the recommendations of the Bank, to the bank concerned with instruction that it be placed before the meeting of the board of directors of the bank specially convened for the purpose of considering the report and the recommendations thereon.
+31. (1) The Governor shall, in the case of routine examination, forward a copy of the report arising from the examination together with the recommendations of the Bank, to the bank concerned with instruction that it be placed before the meeting of the board of directors of the bank specially convened for the purpose of considering the report and the recommendations thereon.
 
 (2) The bank shall within 2 weeks convey to the Governor the board of directors' reactions to the report and its proposal for implementing the recommendations of the Bank.
 
@@ -698,7 +698,7 @@ Supervision
 
 ### Special examination.
 
-32. (1) TheGovernor shall have power to order a special examination or investigation of the books and affairs of a bank where he is satisfied that -
+32. (1) The Governor shall have power to order a special examination or investigation of the books and affairs of a bank where he is satisfied that -
 
 (a) it is in the public interest so to do; or
 
@@ -762,7 +762,7 @@ the Governor may by order in writing exercise any one or more of the power speci
 
 ### Management of failing bank
 
-35. (1) Wherethe Bank or an appointed person has assumed control of the business of a bank in pursuance of section 34 of this Act, the Bank or an appointed person shall remain in control of and continue to carry on the business of the bank in the name and on behalf of the bank until such time as-
+35. (1) Where the Bank or an appointed person has assumed control of the business of a bank in pursuance of section 34 of this Act, the Bank or an appointed person shall remain in control of and continue to carry on the business of the bank in the name and on behalf of the bank until such time as-
 
 (a) the Bank is satisfied that adequate provision has been made for the repayment of deposits;
 
@@ -860,7 +860,7 @@ Provided that paragraph (b) of this subsection shall not apply to banking instit
 
 ### Prohibition of the receipt of commissions, etc. by staff of banks.
 
-43. (1) Anydirector, manager, officer or employee of a bank or any other person receiving remuneration from the bank, who asks for, receives, consents or agrees to receive any gift, commission, employment, service, gratuity, money, property or thing of value for his own personal benefit or advantage or for that of any of his relations, from any person-
+43. (1) Any director, manager, officer or employee of a bank or any other person receiving remuneration from the bank, who asks for, receives, consents or agrees to receive any gift, commission, employment, service, gratuity, money, property or thing of value for his own personal benefit or advantage or for that of any of his relations, from any person-
 
 (a) for procuring or endeavouring to procure for any person any advances, loans or credit facility from the bank; or
 
@@ -872,7 +872,7 @@ is guilty of an offence and liable on conviction to a fine of N10,000 or to impr
 
 ### Disqualification and exclusion of certain individuals from management of banks.
 
-44. (1) Everybank shall, before appointing any director or chief executive, seek and obtain the Bank's written approval for the proposed appointment.
+44. (1) Every bank shall, before appointing any director or chief executive, seek and obtain the Bank's written approval for the proposed appointment.
 
 (2) No person shall be appointed or shall remain a director, secretary or an officer of a bank who-
 
@@ -926,7 +926,7 @@ is guilty of an offence and liable on conviction to a fine of N5, 000 or to impr
 
 ### Protection against adverse claims.
 
-49. (1) Neitherthe Federal Government nor the Bank nor any officer demand by or liability to any person in respect of anything done or omitted to be done in good faith in pursuance or in execution of, or in connection with the execution or intended execution of any power conferred upon that Government, the Bank or such officer, by this Act.
+49. (1) Neither the Federal Government nor the Bank nor any officer demand by or liability to any person in respect of anything done or omitted to be done in good faith in pursuance or in execution of, or in connection with the execution or intended execution of any power conferred upon that Government, the Bank or such officer, by this Act.
 
 (2) For the purpose of this section, the Minister or any officer duly acting on his behalf shall be deemed to be an officer of the Federal Government and the Governor, any Deputy Governor of the Bank or other employee thereof or any person holding any office therein or appointed by the Bank under subsection (2) of section 32 of this Act shall be deemed to be an officer of the Bank.
 
@@ -936,7 +936,7 @@ is guilty of an offence and liable on conviction to a fine of N5, 000 or to impr
 
 ### Exemptions.
 
-51. (1) Exceptas provided in section 28 of the Central Bank of Nigeria Act 1991, the provisions of this Act shall not apply to-
+51. (1) Except as provided in section 28 of the Central Bank of Nigeria Act 1991, the provisions of this Act shall not apply to-
 
 (a) the fund established under the National Provident Fund Act;
 
@@ -958,7 +958,7 @@ Provided that the Governor may in the interest of the economy of Nigeria by orde
 
 ### Application of Companies and Allied Matters Act 1990
 
-53. (1) Theprovisions of this Act shall apply without prejudice to the provisions of the Companies and Allied Matters Act 1990 in so far as they relate to banks and to winding-up by the Federal High Court.
+53. (1) The provisions of this Act shall apply without prejudice to the provisions of the Companies and Allied Matters Act 1990 in so far as they relate to banks and to winding-up by the Federal High Court.
 
 (2) Where of any of the provisions of the Companies and Allied Matters Act 1990 are inconsistent with the provisions of this Act, the provisions of this Act shall prevail.
 
@@ -968,7 +968,7 @@ Provided that the Governor may in the interest of the economy of Nigeria by orde
 
 ### Power to make regulations.
 
-55. (1) TheGovernor may make regulations, published in the Gazette, to give full effect to the objects and objectives of this Act.
+55. (1) The Governor may make regulations, published in the Gazette, to give full effect to the objects and objectives of this Act.
 
 (2) Without prejudice to the generality of the provisions of subsection (1) of this section, the Governor may make rules and regulations for the operation and control of the institutions exempted by section 51 of this Act.
 
@@ -976,7 +976,7 @@ Provided that the Governor may in the interest of the economy of Nigeria by orde
 
 ### Prohibition of unlicensed financial institutions.
 
-56. (1) Withoutprejudice to the provisions of Part 1 of this Act, no person shall carry on other financial business in Nigeria other than insurance and stock broking except it is a company duly incorporated in Nigeria and holds a valid licence granted under section 57 of this Act.
+56. (1) Without prejudice to the provisions of Part 1 of this Act, no person shall carry on other financial business in Nigeria other than insurance and stock broking except it is a company duly incorporated in Nigeria and holds a valid licence granted under section 57 of this Act.
 
 (2) Any person or institution which, before the commencement of this Act was carrying on such other financial business as are referred to under subsection (1) of this section shall apply in writing to the Bank for a licence within six months from the date of commencement of this Act.
 
@@ -984,7 +984,7 @@ Provided that the Governor may in the interest of the economy of Nigeria by orde
 
 ### Application for licence
 
-57. (1) Anyperson wishing to carry on other financial business other than insurance and stock broking in Nigeria shall apply in writing to the Bank for the grant of a licence and shall accompany the application with the following-
+57. (1) Any person wishing to carry on other financial business other than insurance and stock broking in Nigeria shall apply in writing to the Bank for the grant of a licence and shall accompany the application with the following-
 
 (a) a draft copy of the memorandum and articles of association of the proposed financial business;
 
@@ -1004,7 +1004,7 @@ Provided that the Governor may in the interest of the economy of Nigeria by orde
 
 ### Failure to comply with conditions of licences.
 
-58. (1) Anyperson who fails to comply with any of the conditions of its licences guilty of an offence and liable on conviction to a fine not exceeding N500 for each day during which the condition is not complied with.
+58. (1) Any person who fails to comply with any of the conditions of its licences guilty of an offence and liable on conviction to a fine not exceeding N500 for each day during which the condition is not complied with.
 
 (2) Every person or institution carrying on such financial business as are referred to in section 56 of this Act shall-
 
@@ -1030,7 +1030,7 @@ Provided that the Governor may in the interest of the economy of Nigeria by orde
 
 ### Failure to comply with rules, etc.
 
-60. (1) Notwithstandingany of the provisions of this Act. the Governor may impose a penalty not exceeding N100,000 on a bank or any other financial institution for the bank's or other financial institution's failure to comply with any rules, regulations, guidelines or administrative directives made, given or issued by the Bank under this Act.
+60. (1) Notwithstanding any of the provisions of this Act. the Governor may impose a penalty not exceeding N100,000 on a bank or any other financial institution for the bank's or other financial institution's failure to comply with any rules, regulations, guidelines or administrative directives made, given or issued by the Bank under this Act.
 
 (2) The Governor may suspend any licence issued or given to any bank or any other financial institutions which fails to comply with any rules, regulations, guidelines or administrative directives made, given or issued to it by the Bank under this Act.
 

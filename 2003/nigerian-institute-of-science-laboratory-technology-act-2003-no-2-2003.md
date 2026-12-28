@@ -42,7 +42,7 @@ Appointment of Registrar, etc., and Preparation of the Register
 
 Registration
 
-11. Registrationof members.
+11. Registration of members.
 
 12. Approval of qualifications, etc.
 
@@ -342,7 +342,7 @@ Registration
 
 (2) The Council may, if it thinks fit, withdraw any approval given under this section in respect of any course, qualification or institution, but before withdrawing the approval, the Council shall-
 
-(a) givenotice that it proposes to do so to persons in Nigeria appearing to the Council to be persons by whom the course is conducted or the qualification is granted or the institution is controlled, as the case may be;
+(a) give notice that it proposes to do so to persons in Nigeria appearing to the Council to be persons by whom the course is conducted or the qualification is granted or the institution is controlled, as the case may be;
 
 (b) afford each such person an opportunity of making to the Council representations with regard to the proposal; and
 
@@ -434,7 +434,7 @@ Professional Discipline
 
 Miscellaneous
 
-### 16. Applicationof this Act to unregistered persons
+### 16. Application of this Act to unregistered persons
 
 A person who is not a member of the Nigerian Institute of Science Technology incorporated under the then Land Perpetual Succession Act (in this Act referred to as "the Incorporated Institute") who but for this Act, would have been qualified to apply for and obtain membership of an approved institute outside Nigeria may, within the period of three months from the commencement of this Act, apply for membership of the Institute in such manner as may be prescribed by rules made by the Council, and if approved, he shall be registered according to his qualification.
 
@@ -468,7 +468,7 @@ A person who is not a member of the Nigerian Institute of Science Technology inc
 
 (2) Rules when made under this section shall, if the Chairman of the Council so directs, be published in the Gazette.
 
-### 19. Provisionsof library facilities, etc.
+### 19. Provisions of library facilities, etc.
 
 The Institute shall-
 
@@ -502,7 +502,7 @@ The Institute shall-
 
 (6) In this section, "the relevant date" means the third anniversary of the coming into force of this Act or such earlier date as may be prescribed for the purpose of this section by order of the Minister published in the Gazette.
 
-### 21. Regulationsand Rules
+### 21. Regulations and Rules
 
 (1) Except as otherwise provided under this Act, regulations made under this Act shall be published in the Gazette as soon as possible after they are made and a copy of any such regulations shall be sent to the Minister not later than seven days before they are so published.
 
@@ -564,7 +564,7 @@ Qualifications and Tenure of office of members of the Council
 
 (3) An elected member of the Council may, by notice in writing under his hand addressed to the Chairman, resign his office and any appointed member may, with the consent of the Minister, in the same manner resign his office.
 
-(4) Elections to the Council shall be conducted in such manner as may be described bythe rules made by the Council.
+(4) Elections to the Council shall be conducted in such manner as may be described by the rules made by the Council.
 
 (5) If for any reason, there is a vacancy in the membership of the Council, it shall be filled in the following manner-
 

@@ -76,7 +76,7 @@ An Act to establish the Centre for Economic Management and Administration to ser
 
 (iii) cater for national and specific organisational objectives;
 
-(g) Issue certificates of merit and attendance to successful participants at theCentre.
+(g) Issue certificates of merit and attendance to successful participants at the Centre.
 
 (2) Without prejudice to the generality of subsection (1) of this section, the courses and programme to be organised and conducted by the Centre shall include-
 
@@ -210,7 +210,7 @@ The Centre may, with the consent of or in accordance with the general authority 
 
 (2) The Council may invest any surplus fund of the Centre in such securities as may be approved by the Minister.
 
-## 11. Estimatesof income and expenditure
+## 11. Estimates of income and expenditure
 
 The Director-General of the Centre shall, not later than 31 October in each year, prepare an estimate of the income and expenditure of the Centre during the next succeeding year and, when so prepared, shall be submitted to the Minister for approval by the President.
 
@@ -302,7 +302,7 @@ Miscellaneous
 
 ## Subsidiary Legislation
 
-NoSubsidiary Legislation
+No Subsidiary Legislation
 
 ## Reference
 

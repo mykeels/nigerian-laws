@@ -96,7 +96,7 @@ An Act to establish the Institute of Public Analysts of Nigeria to regulate the 
 
 (ii) Finance; and
 
-(iii) InternalAffairs; and
+(iii) Internal Affairs; and
 
 (e) past Presidents of the Institute who shall be entitled to serve on the Council for a maximum period of three years from the expiration of their term of office as President of the Institute;
 
@@ -554,7 +554,7 @@ Meeting of the Institute
 
 (3) Where the Council desires to obtain the advice of any person on a particular matter, the Council may co-opt him as a member for such period as the council thinks fit; but a person who is a member by virtue of this sub-paragraph shall not be entitled to vote at any meeting of the Council and shall not count towards a quorum.
 
-(4) Notwithstandinganything in the foregoing provisions of this paragraph, the first meeting of the Council shall be summoned by the Minister, who may give such directions as he thinks fit as to the procedure which shall be followed at the meeting.
+(4) Notwithstanding anything in the foregoing provisions of this paragraph, the first meeting of the Council shall be summoned by the Minister, who may give such directions as he thinks fit as to the procedure which shall be followed at the meeting.
 
 Committees
 

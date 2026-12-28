@@ -138,7 +138,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria.
 
 (b) a representative each of:
 
-(i) theFederal Ministry of Science and Technology;
+(i) the Federal Ministry of Science and Technology;
 
 (ii) the Ministry of Communication;
 
@@ -192,7 +192,7 @@ The Chairman and other members of the Board, other than ex officio members shall
 
 The Chairman and members of the Board shall be paid such emoluments, allowances and benefits as the Federal Government may, from time to time, direct.
 
-### 6. Functions ofthe Agency
+### 6. Functions of the Agency
 
 The Agency shall-
 
@@ -284,7 +284,7 @@ Notwithstanding the provisions of sections 7 (c) and 9 of this Act, the Director
 
 ## PART IV - Establishment of the National Information Technology Development Fund
 
-### 12. Establishment, etc. ofthe National Information Technology Development Fund
+### 12. Establishment, etc. of the National Information Technology Development Fund
 
 (1) There is established a fund, which shall be known as the National Information Technology Development Fund (in this Act referred to as "the Fund").
 
@@ -602,7 +602,7 @@ Supplementary Provisions relating to the Supervision of the Management of the Co
 
 (vi) the domain name dispute resolution and related appeal mechanisms;
 
-(vii) criteriafor the qualification of and appointment of Domain Name Registrars and Domain Name Hosts.
+(vii) criteria for the qualification of and appointment of Domain Name Registrars and Domain Name Hosts.
 
 3. The Agency shall ensure that the activities of the organisation comply with international best practice in the administration of country code top level domains.
 
@@ -616,7 +616,7 @@ Businesses which section 12 (2) (a) refers to-
 
 (ii) cybercompanies and internet providers;
 
-(iii) pensionsmanagers and pension related companies;
+(iii) pensions managers and pension related companies;
 
 (iv) banks and other financial institutions;
 

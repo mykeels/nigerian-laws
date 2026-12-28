@@ -130,7 +130,7 @@ Provided that nothing in this paragraph shall be construed as entitling any pers
 
 (ii) that he has become unfit for membership of the Board by reason of the fact that he has an interest in a contract entered into by the Board and has not disclosed that fact; or
 
-(iii) thathe has been absent from three consecutive meetings of the Board without leave of the Board; or
+(iii) that he has been absent from three consecutive meetings of the Board without leave of the Board; or
 
 (iv) he is convicted of an offence which involves moral turpitude.
 
@@ -182,7 +182,7 @@ Provided that nothing in this paragraph shall be construed as entitling any pers
 
 (e) a representative of the Ministry of Social Welfare of the State in which the hospital is situated;
 
-(f) the Director of Administration of the affiliate teachinghospital;
+(f) the Director of Administration of the affiliate teaching hospital;
 
 (g) two persons from the local government area where the hospital is situated, to be appointed by the Minister for their interest in medical care or social welfare.
 

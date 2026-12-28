@@ -84,7 +84,7 @@ Establishment and membership of the National Salaries, Incomes and Wages Commiss
 
 (d) one representative of the Nigerian Employer's Consultative Association;
 
-(e) onerepresentative of the Nigeria Labour Congress; and
+(e) one representative of the Nigeria Labour Congress; and
 
 (f) four other persons of proven integrity and relevant expertise.
 

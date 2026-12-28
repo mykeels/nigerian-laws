@@ -764,7 +764,7 @@ EPHEDRIN AND ITS SALT
 
 Publications referred to in section 5
 
-Pharmacopoeia Internationalis
+Pharmacopoeia International is
 
 Any other pharmacopoeia published under the authority of a recognised medical or pharmaceutical council of any country.
 

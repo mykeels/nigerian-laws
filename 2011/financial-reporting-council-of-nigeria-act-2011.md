@@ -216,9 +216,9 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria—
 
 (a) a Chairman who shall be a professional accountant with considerable professional experience in accounting practices;
 
-(b) tworepresentatives from the Association of National Accountants of Nigeria; and
+(b) two representatives from the Association of National Accountants of Nigeria; and
 
-(c) tworepresentatives from the Institute of Chartered Accountants of Nigeria;
+(c) two representatives from the Institute of Chartered Accountants of Nigeria;
 
 (d) one representative from each of the following:
 
@@ -230,9 +230,9 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria—
 
 (iv) Chartered Institute of Stockbrokers;
 
-(iv) CharteredInstitute of Taxation of Nigeria;
+(iv) Chartered Institute of Taxation of Nigeria;
 
-(vi) CorporateAffairs Commission;
+(vi) Corporate Affairs Commission;
 
 (vii) Federal Inland Revenue Service;
 
@@ -240,17 +240,17 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria—
 
 (ix) Federal Ministry of Finance;
 
-(x) NigerianAccounting Association;
+(x) Nigerian Accounting Association;
 
-(xi) NigerianAssociation of Chambers of Commerce, Industries, Mines and Agriculture;
+(xi) Nigerian Association of Chambers of Commerce, Industries, Mines and Agriculture;
 
-(xii) NigerianDeposit Insurance Corporation;
+(xii) Nigerian Deposit Insurance Corporation;
 
 (xiii) Nigerian Institute of Estate Surveyors and Valuers;
 
 (xiv) Securities and Exchange Commission;
 
-(xv) NationalInsurance Commission;
+(xv) National Insurance Commission;
 
 (xvi) Nigerian Stock Exchange;
 
@@ -320,15 +320,15 @@ provided that in appointing the Chairman and the Executive Secretary, due cogniz
 
 (c) borrow such sums of money or raise such loans as it may require for the purpose of discharging its functions;
 
-(d) co-operatewith, or become a member or an affiliate of any similar international body the objects or functions of which are similar to, or connected with those of the Council;
+(d) co-operate with, or become a member or an affiliate of any similar international body the objects or functions of which are similar to, or connected with those of the Council;
 
 (e) exercise such powers as are necessary or expedient for giving effect to the provisions of the Act;
 
-(f) requiremanagement assessment of internal controls, including Information Systems controls with independent attestation;
+(f) require management assessment of internal controls, including Information Systems controls with independent attestation;
 
 (g) require code of ethics for financial officers and certification of financial statement by Chief Executive Officer and Chief Financial Officer;
 
-(h) requireentities to provide real time disclosures on material changes in financial conditions or operations; and
+(h) require entities to provide real time disclosures on material changes in financial conditions or operations; and
 
 (i) pronounceforfeiture, by Chief Executive Officers and Chief Financial Officers, of certain bonuses received from the company and profits realized from the sale of company shares owned by them, where the company is required to prepare an accounting restatement.
 
@@ -348,9 +348,9 @@ provided that in appointing the Chairman and the Executive Secretary, due cogniz
 
 (f) maintain a register of professional accountants and other professionals engaged in the financial reporting process;
 
-(g) monitorcompliance with the reporting requirements specified in the adopted code of corporate governance;
+(g) monitor compliance with the reporting requirements specified in the adopted code of corporate governance;
 
-(h) promotecompliance with the adopted standards issued by the International Federation of Accountants and International Accounting Standards Board;
+(h) promote compliance with the adopted standards issued by the International Federation of Accountants and International Accounting Standards Board;
 
 (i) monitor and promote education, research and training in the fields of accounting, auditing, financial reporting and corporate governance;
 
@@ -358,7 +358,7 @@ provided that in appointing the Chairman and the Executive Secretary, due cogniz
 
 (k) review financial statements and reports of public interest entities;
 
-(l) enforcecompliance with the Act and the rules of the Council on registered professionals and the affected public interest entities;
+(l) enforce compliance with the Act and the rules of the Council on registered professionals and the affected public interest entities;
 
 (m) establish such systems, schemes or engage in any relevant activity, either alone or in conjunction with any other organization or agency, whether local or international, for the discharge of its functions;
 
@@ -394,9 +394,9 @@ provided that in appointing the Chairman and the Executive Secretary, due cogniz
 
 (f) ensure that the Council and its directorates achieve high levels of accountability and transparency;
 
-(g) undertakeannual assessment of the risks to the success of the operations of the Council and oversee the necessary risk mitigation plan; and
+(g) undertake annual assessment of the risks to the success of the operations of the Council and oversee the necessary risk mitigation plan; and
 
-(h) undertakeannual evaluation of its own performance, and that of its committees and operating bodies, against its objectives, including a review of the schedule of matters reserved to the Board.
+(h) undertake annual evaluation of its own performance, and that of its committees and operating bodies, against its objectives, including a review of the schedule of matters reserved to the Board.
 
 ### Objects of the Council.
 
@@ -472,15 +472,15 @@ provided that in appointing the Chairman and the Executive Secretary, due cogniz
 
 (d) to make recommendations to the Council on the:
 
-(i) relationshipwith other bodies;
+(i) relationship with other bodies;
 
-(ii) administrationof the Council such as its organization and determining the requisite tools and material resources;
+(ii) administration of the Council such as its organization and determining the requisite tools and material resources;
 
 (iii) income and expenditure policies;
 
 (iv) review of the audited financial statements of the Council and the management letter thereon; and
 
-(v) theadministration of fines and other fees.
+(v) the administration of fines and other fees.
 
 (4) The functions of the Audit Committee shall be:
 
@@ -488,7 +488,7 @@ provided that in appointing the Chairman and the Executive Secretary, due cogniz
 
 (b) to fix the fees of external auditors of the Council;
 
-(c) reviewCouncil’s financial statements and other financial information; and
+(c) review Council’s financial statements and other financial information; and
 
 (d) review Council compliance with other regulatory requirements.
 
@@ -570,7 +570,7 @@ Pensions. Act No. 2, 2004.
 
 22. Subject to the provisions of this Act, the Board may make staff regulations relating generally to the conditions of service of the staff and without prejudice to the generality of the foregoing, such regulations may provide for—
 
-(a) theappointment, promotions, dismissal and disciplinary control of staff or employees of the Council; and
+(a) the appointment, promotions, dismissal and disciplinary control of staff or employees of the Council; and
 
 (b) appeals by staff or employees against dismissal or other disciplinary measures which shall be in accordance with staff regulations as made by the Council and until such regulations are made, any instrument relating to conditions of service in the public service of the Federal Government shall be applicable, with such modifications as may be necessary, to the employees of the Council.
 
@@ -598,15 +598,15 @@ Pensions. Act No. 2, 2004.
 
 24. The Directorate of Accounting Standards-Private Sector shall—
 
-(a) developaccounting and financial reporting standards to be observed in the preparation of financial statements in the private sector and small and medium scale enterprises;
+(a) develop accounting and financial reporting standards to be observed in the preparation of financial statements in the private sector and small and medium scale enterprises;
 
 (b) promote the general acceptance and adoption of such standards by preparers and users of financial statements;
 
-(c) promotecompliance with the accounting standards developed or reviewed by the Directorate;
+(c) promote compliance with the accounting standards developed or reviewed by the Directorate;
 
 (d) review from time to time the accounting standards developed in line with the prevalent social, economic and political environment;
 
-(e) promotecompliance with the accounting and financial reporting standards adopted by the Council;
+(e) promote compliance with the accounting and financial reporting standards adopted by the Council;
 
 (f) promote, in the public interest, accounting and financial reporting standards to be observed in the preparation of financial statements of public interest entities; and
 
@@ -616,13 +616,13 @@ Pensions. Act No. 2, 2004.
 
 25. The Directorate of Accounting Standards-Public Sector shall—
 
-(a) developaccounting and financial reporting standards for the public sector;
+(a) develop accounting and financial reporting standards for the public sector;
 
-(b) considersignificant areas of accounting and financial reporting that can be improved through the standard-setting process;
+(b) consider significant areas of accounting and financial reporting that can be improved through the standard-setting process;
 
 (c) promote the general acceptance and adoption of such standards by preparers and users of financial statements in the public sector;
 
-(d) promotecompliance with the accounting standards developed or reviewed by the Directorate;
+(d) promote compliance with the accounting standards developed or reviewed by the Directorate;
 
 (e) review from time to time the accounting standards developed in line with the prevalent social, economic and political environment; and
 
@@ -634,17 +634,17 @@ Pensions. Act No. 2, 2004.
 
 (a) develop or liaise with relevant professional bodies on auditing and ethical standards set by it;
 
-(b) promoteauditing standards which set out the basic principles and essential procedures with which external auditors in Nigeria are required to comply;
+(b) promote auditing standards which set out the basic principles and essential procedures with which external auditors in Nigeria are required to comply;
 
 (c) issue guidance on the application of auditing standards in particular circumstances and industries and timely guidance on new and emerging issues;
 
-(d) establishstandards and related guidance for accountants providing assurance services;
+(d) establish standards and related guidance for accountants providing assurance services;
 
-(e) encourageestablishment of ethical standards in relation to the independence, objectivity and integrity of external auditors and those providing assurance services;
+(e) encourage establishment of ethical standards in relation to the independence, objectivity and integrity of external auditors and those providing assurance services;
 
 (f) playappropriate role in the development of regulations and accounting standards which affect the conduct of auditing and assurance services, both domestically and internationally;
 
-(g) collaboratewith relevant professional bodies to advance public understanding of the roles and responsibilities of external auditors and the providers of assurances services including the sponsorship of research; and
+(g) collaborate with relevant professional bodies to advance public understanding of the roles and responsibilities of external auditors and the providers of assurances services including the sponsorship of research; and
 
 (h) perform such other duties which in the opinion of the Board are necessary or expedient to ensure the efficient performance of external auditors.
 
@@ -656,7 +656,7 @@ Pensions. Act No. 2, 2004.
 
 (b) create a process for the development and adoption of standards which ensures that the objectives of the conceptual framework can be applied in practice;
 
-(c) developrelevant actuarial standards, or amend existing ones, in response to evolving commercial practices, economic development and deficiencies identified in current practice;
+(c) develop relevant actuarial standards, or amend existing ones, in response to evolving commercial practices, economic development and deficiencies identified in current practice;
 
 (d) take account, where appropriate, of the regulatory requirements of the legislation or any other relevant regulatory body and liaise with the actuarial profession regarding areas of practice for which new standards may be required or existing standard should be modified or clarified;
 
@@ -670,11 +670,11 @@ Pensions. Act No. 2, 2004.
 
 ### 28. —(1) Directorate of Inspection and Monitoring shall—
 
-(a) monitorcompliance with auditing, accounting, actuarial and valuation standards and guidelines reviewed and adopted by the Council;
+(a) monitor compliance with auditing, accounting, actuarial and valuation standards and guidelines reviewed and adopted by the Council;
 
-(b) recommendthrough the Technical and Oversight Committee, sanctions as may be necessary for the Council’s approval; and
+(b) recommend through the Technical and Oversight Committee, sanctions as may be necessary for the Council’s approval; and
 
-(c) implementsanctions and fines as approved by the Council in subsection (1) (b) of this section;
+(c) implement sanctions and fines as approved by the Council in subsection (1) (b) of this section;
 
 (2) The Council shall appoint such number of inspectors as it may deem fit under the circumstances.
 
@@ -694,7 +694,7 @@ Pensions. Act No. 2, 2004.
 
 (b) create a process for the development and adoption of standards which ensures that the objectives of the conceptual framework can be applied in practice;
 
-(c) developrelevant valuation standards, or amend existing ones, in\ response to evolving commercial practices, economic developments and deficiencies identified in current practice;
+(c) develop relevant valuation standards, or amend existing ones, in\ response to evolving commercial practices, economic developments and deficiencies identified in current practice;
 
 (d) take account, where appropriate, of the regulatory requirements of the legislation and any other relevant regulatory body and liaise with the valuation profession regarding areas of practice for which new standards may be required or existing standards should be modified or clarified;
 
@@ -920,7 +920,7 @@ Material irregularity.
 
 (e) promote sound financial reporting and accountability based on true and fair financial statements duly audited by competent independent Auditors;
 
-(f) encouragesound systems of internal control to safeguard stakeholders’ investment and assets of public interest entities; and
+(f) encourage sound systems of internal control to safeguard stakeholders’ investment and assets of public interest entities; and
 
 (g) ensure that audit committees of public interest entities keep under review the scope of the audit and its cost effectiveness, the independence and objectivity of the auditors.
 
@@ -934,7 +934,7 @@ Material irregularity.
 
 (c) issue the code of corporate governance and guidelines, and develop a mechanism for periodic assessment of the code and guidelines;
 
-(d) provideassistance and guidance in respect of the adoption or institution of the code in order to fulfill its objectives; and
+(d) provide assistance and guidance in respect of the adoption or institution of the code in order to fulfill its objectives; and
 
 (e) establish links with regional and international institutions engaged in promoting corporate governance.
 
@@ -964,7 +964,7 @@ Material irregularity.
 
 55.—(1) In the exercise of its powers for developing and issuing standards, a Directorate of the Council shall adopt the following procedures—
 
-(a) identifyaccounting, auditing or financial reporting issues that require standardization, prepare and publish exposure drafts, conduct a public hearing where necessary and prepare a draft statement of accounting standards;
+(a) identify accounting, auditing or financial reporting issues that require standardization, prepare and publish exposure drafts, conduct a public hearing where necessary and prepare a draft statement of accounting standards;
 
 (b) submit the draft statement of accounting, auditing or financial standards prepared in accordance with sub-section 1(a) of this section to the Council for ratification and thereafter, the Council shall issue the standards;
 
@@ -1002,7 +1002,7 @@ Material irregularity.
 
 (b) an employee of a public interest entity;
 
-(c) anyprofessional accountant responsible for the audit of the financial statements of that public interest entity; and
+(c) any professional accountant responsible for the audit of the financial statements of that public interest entity; and
 
 (d) any other person or institution with relevant information and such director, employee, professional accountant, institution or other person shall comply.
 
@@ -1032,9 +1032,9 @@ Material irregularity.
 
 60. The Council, or any officer authorised by it, in writing may review the practice of an auditor and may, for that purpose—
 
-(a) inspect any relevant book, document and record in the possession, or under the control of the auditor, his partner or employee and make copies of, or take any abstract of, or extract from any such book, document and record in relation to a company under investigation subject to the consentof the public interest entity; and
+(a) inspect any relevant book, document and record in the possession, or under the control of the auditor, his partner or employee and make copies of, or take any abstract of, or extract from any such book, document and record in relation to a company under investigation subject to the consent of the public interest entity; and
 
-(b) seekinformation or clarification from any partner or employee of the professional.
+(b) seek information or clarification from any partner or employee of the professional.
 
 ### Frequency of practice reviews.
 
@@ -1214,7 +1214,7 @@ SCHEDULE Section 76
 
 OATH OF CONFIDENTIALITY
 
-I...................................................................................havingbeen appointed as Chairman/Member of the Board/Member of Committee/Member of Panel of Experts/Executive Secretary/Employee do hereby swear/solemnly affirm that I will, discharge my duties and perform my functions honestly, to the best of my ability and in accordance with the Constitution of the Federal Republic of Nigeria, objects of the Council, with the authorization of the Council or where it is really necessary for the performance of my duties, any information of a confidential nature obtained by me by virtue of my official capacity except as may be required for the due discharge of my duties and I will devote myself to the well being of the Council. So help me God.
+I...................................................................................having been appointed as Chairman/Member of the Board/Member of Committee/Member of Panel of Experts/Executive Secretary/Employee do hereby swear/solemnly affirm that I will, discharge my duties and perform my functions honestly, to the best of my ability and in accordance with the Constitution of the Federal Republic of Nigeria, objects of the Council, with the authorization of the Council or where it is really necessary for the performance of my duties, any information of a confidential nature obtained by me by virtue of my official capacity except as may be required for the due discharge of my duties and I will devote myself to the well being of the Council. So help me God.
 
 DEPONENT
 

@@ -12,7 +12,7 @@ CAP. P6 L.F.N. 2004
 
 ### Schedule
 
-Agreement between the Governmentof the Federal Republic of Nigeria and the Government of the United Kingdom of Great Britain and Northern Ireland concerning public officers' pensions
+Agreement between the Government of the Federal Republic of Nigeria and the Government of the United Kingdom of Great Britain and Northern Ireland concerning public officers' pensions
 
 ARTICLE 1
 
@@ -20,7 +20,7 @@ Interpretation
 
 ARTICLE 2
 
-Assumption ofresponsibility by the Government of the United Kingdom
+Assumption of responsibility by the Government of the United Kingdom
 
 ARTICLE 3
 
@@ -70,7 +70,7 @@ This Act may be cited as the Pensions (Transfer of Responsibility) (United Kingd
 
 [Section 1 (1).]
 
-Agreement between the Government of the Federal Republic of Nigeria and the Government of theUnited Kingdom of Great Britain and Northern Ireland concerning public officers' pensions
+Agreement between the Government of the Federal Republic of Nigeria and the Government of the United Kingdom of Great Britain and Northern Ireland concerning public officers' pensions
 
 ARTICLE 1
 
@@ -152,7 +152,7 @@ Interpretation
 
 (ii) service under the East Africa High Commission, the East African Common Services Organisation, the East African Posts and Telecommunications Administration, the East African Railways and Harbours Administration, the East African Community, the East African Harbours Corporation, the East African Posts and Telecommunications Corporation or the East African Railways Corporation;
 
-(iii) servicewhich is pensionable-
+(iii) service which is pensionable-
 
 (a) under the Overseas Superannuation Scheme; or
 
@@ -224,7 +224,7 @@ Obligations of the Government of Nigeria
 
 (iii) in respect of a widows' and orphans' pension awarded on or after the appointed day, a sum representing the cost, if any, of the Nigeria element of such pension.
 
-(2) The sums payable under sub-paragraphs (1) (c) (i), (l) (c) (ii) (a) and (1) (c) (ii) (b) of this Article shall be actuarially determined by an Actuary nominated by the Government of the United Kingdom and acceptable to the Government of Nigeria and the sums payable under sub-paragraphs (1) (c) (i) and (1) (c) (ii) (a) shallbe reduced by a sum accepted by the two Governments as representing the tax which the Government of Nigeria or of a Region would have received in respect of the Nigeria element of the pensions.
+(2) The sums payable under sub-paragraphs (1) (c) (i), (l) (c) (ii) (a) and (1) (c) (ii) (b) of this Article shall be actuarially determined by an Actuary nominated by the Government of the United Kingdom and acceptable to the Government of Nigeria and the sums payable under sub-paragraphs (1) (c) (i) and (1) (c) (ii) (a) shall be reduced by a sum accepted by the two Governments as representing the tax which the Government of Nigeria or of a Region would have received in respect of the Nigeria element of the pensions.
 
 ARTICLES
 

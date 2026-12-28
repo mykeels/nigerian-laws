@@ -154,7 +154,7 @@ is liable to be proceeded against and punished as a principal offender; and refe
 
 (b) any area in Nigeria or elsewhere for the time being designated by an order made by the Minister as being an area from which the public should be excluded in the interests of the security of Nigeria,
 
-and includes a part of a protected place within the meaning of paragraph (a) or (b) ofthis definition;
+and includes a part of a protected place within the meaning of paragraph (a) or (b) of this definition;
 
 "public officer" means a person who exercises or formerly exercised, for the purposes of the government, the functions of any office or employment under the State.
 

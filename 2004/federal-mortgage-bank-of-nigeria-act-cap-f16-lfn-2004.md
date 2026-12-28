@@ -38,7 +38,7 @@ CAP. F16 L.F.N. 2004
 
 12. General reserve fund.
 
-### PART V - FinancialProvisions
+### PART V - Financial Provisions
 
 13. Borrowing powers.
 
@@ -112,7 +112,7 @@ Establishment of the Federal Mortgage Bank of Nigeria and its Board of Directors
 
 (3) The members of the Board shall be paid such allowances as the Mortgage Bank in a general meeting may, from time to time, approve.
 
-(4) The provisions of the Schedule to this Act shall have effect with respect to the proceedings of the Board and the other matters mentionedtherein.
+(4) The provisions of the Schedule to this Act shall have effect with respect to the proceedings of the Board and the other matters mentioned therein.
 
 ### 3. Tenure of Office
 
@@ -408,7 +408,7 @@ In this Act, unless the context otherwise requires-
 
 ### 24. Short title
 
-This Act may be cited as the Federal Mortgage Bank of NigeriaAct.
+This Act may be cited as the Federal Mortgage Bank of Nigeria Act.
 
 ## Schedule
 
@@ -420,7 +420,7 @@ Proceedings of the Board
 
 (a) the holding of meetings;
 
-(b) noticesto be given of those meetings and the proceedings thereat;
+(b) notices to be given of those meetings and the proceedings thereat;
 
 (c) the keeping of minutes, and the custody, production and inspection of those minutes; and
 

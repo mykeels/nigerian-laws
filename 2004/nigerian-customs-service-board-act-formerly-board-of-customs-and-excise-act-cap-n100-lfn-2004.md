@@ -52,7 +52,7 @@ Miscellaneous
 
 ### Schedule
 
-Supplementary provisions relatingto the Board
+Supplementary provisions relating to the Board
 
 NIGERIIA CUSTOMS SERVICE BOARD
 
@@ -104,7 +104,7 @@ Establishment and composition of the Nigerian Customs Service Board
 
 (i) commercial banks;
 
-(ii) reputableeconomic or trade consultancy firms;
+(ii) reputable economic or trade consultancy firms;
 
 (iii) the universities;
 

@@ -10,7 +10,7 @@ CAP. C40 L.F.N. 2004
 
 2. Short title.
 
-CRIMINALJUSTICE (RELEASE FROM CUSTODY) (SPECIAL PROVISIONS) ACT
+CRIMINAL JUSTICE (RELEASE FROM CUSTODY) (SPECIAL PROVISIONS) ACT
 
 CITATION
 
@@ -32,11 +32,11 @@ COMMENCEMENT[8th March,1977]
 
 This Act may be cited as the Criminal Justice (Release from Custody) (Special Provisions) Act.
 
-CRIMINALJUSTICE (RELEASE FROM CUSTODY) (SPECIAL PROVISIONS) ACT
+CRIMINAL JUSTICE (RELEASE FROM CUSTODY) (SPECIAL PROVISIONS) ACT
 
 ## Subsidiary Legislation
 
-NoSubsidiary Legislation
+No Subsidiary Legislation
 
 ## Reference
 

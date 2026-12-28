@@ -34,7 +34,7 @@ Except as provided below, correspondence about this licence shall be sent to the
 
 Station Identification Signal ...............................................
 
-(Anofficer of the Ministry of Communications duly authorised in that behalf)
+(An officer of the Ministry of Communications duly authorised in that behalf)
 
 The transmitter oscillators of the type of portable transceivers being prohibited, make use of coil and capacitor tuning or pre-selected crystals to operate on one or more channels within the radio frequency band 26.1 to 27.5 Mc/s. This band is popularly known as "The Citizens Band Radio". The channel frequencies are assigned by various manufacturers without prior approval by Government radio licensing authority in whose territory the transceivers are in- tended to be used.
 
@@ -66,7 +66,7 @@ Except as provided below, correspondence about this licence shall be sent to the
 
 Station Identification Signal ...............................................
 
-(Anofficer of the Ministry of Communications duly authorised in that behalf)
+(An officer of the Ministry of Communications duly authorised in that behalf)
 
 The transmitter oscillators of the type of portable transceivers being prohibited, make use of coil and capacitor tuning or pre-selected crystals to operate on one or more channels within the radio frequency band 26.1 to 27.5 Mc/s. This band is popularly known as "The Citizens Band Radio". The channel frequencies are assigned by various manufacturers without prior approval by Government radio licensing authority in whose territory the transceivers are in- tended to be used.
 

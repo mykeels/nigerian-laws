@@ -38,7 +38,7 @@ For the purposes of this Convention:
 
 (b) `"Fuel Oil"` means heavy distillates or residues from crude oil or blends of such materials intended for use as a fuel for the production of heat or power of a quality equivalent to the "American Society for Testing and Materials’ Specification for Number Four Fuel Oil (Designation D 396-69)", or heavier.
 
-4. `"Unitof account"` has the same meaning as in Article V, paragraph 9, of the 1992 Liability Convention.
+4. `"Unit of account"` has the same meaning as in Article V, paragraph 9, of the 1992 Liability Convention.
 
 5. "Ship’stonnage" has the same meaning as in Article V, paragraph 10, of the 1992 Liability Convention.
 
@@ -46,7 +46,7 @@ For the purposes of this Convention:
 
 7. `"Guarantor"` means any person providing insurance or other financial security to cover an owner’s liability in pursuance of Article VII, paragraph 1, of the 1992 Liability Convention.
 
-8. `"Terminalinstallation"` means any site for the storage of oil in bulk which is capable of receiving oil from waterborne transportation, including any facility situated off-shore and linked to such site.
+8. `"Terminal installation"` means any site for the storage of oil in bulk which is capable of receiving oil from waterborne transportation, including any facility situated off-shore and linked to such site.
 
 9. Where an incident consists of a series of occurrences, it shall be treated as having occurred on the date of the first such occurrence.
 
@@ -106,11 +106,11 @@ Expenses reasonably incurred or sacrifices reasonably made by the owner voluntar
 
 5. Where the amount of established claims against the Fund exceeds the aggregate amount of compensation payable under paragraph 4, the amount available shall be distributed in such a manner that the proportion between any established claim and the amount of compensation actually recovered by the claimant under this Convention shall be the same for all claimants.
 
-6. TheAssembly of the Fund may decide that, in exceptional cases, compensation in accordance with this Convention can be paid even if the owner of the ship has not constituted a fund in accordance with Article V, paragraph 3, of the 1992 Liability Convention. In such case paragraph 4(e) of this Article applies accordingly.
+6. The Assembly of the Fund may decide that, in exceptional cases, compensation in accordance with this Convention can be paid even if the owner of the ship has not constituted a fund in accordance with Article V, paragraph 3, of the 1992 Liability Convention. In such case paragraph 4(e) of this Article applies accordingly.
 
 7. The Fund shall, at the request of a Contracting State, use its good offices as necessary to assist that State to secure promptly such personnel, material and services as are necessary to enable the State to take measures to prevent or mitigate pollution damage arising from an incident in respect of which the Fund may be called upon to pay compensation under this Convention.
 
-8. TheFund may on conditions to be laid down in the Internal Regulations provide credit facilities with a view to the taking of preventive measures against pollution damage arising from a particular incident in respect of which the Fund may be called upon to pay compensation under this Convention.
+8. The Fund may on conditions to be laid down in the Internal Regulations provide credit facilities with a view to the taking of preventive measures against pollution damage arising from a particular incident in respect of which the Fund may be called upon to pay compensation under this Convention.
 
 ### Article 5
 
@@ -124,11 +124,11 @@ Rights to compensation under Article 4 shall be extinguished unless an action is
 
 1. Subject to the subsequent provisions of this Article, any action against the Fund for compensation under Article 4 of this Convention shall be brought only before a court competent under Article IX of the 1992 Liability Convention in respect of actions against the owner who is or who would, but for the provisions of Article III, paragraph 2, of that Convention, have been liable for pollution damage caused by the relevant incident.
 
-2. EachContracting State shall ensure that its courts possess the necessary jurisdiction to entertain such actions against the Fund as are referred to in paragraph 1.
+2. Each Contracting State shall ensure that its courts possess the necessary jurisdiction to entertain such actions against the Fund as are referred to in paragraph 1.
 
 3. Where an action for compensation for pollution damage has been brought before a court competent under Article IX of the 1992 Liability Convention against the owner of a ship or his guarantor, such court shall have exclusive jurisdictional competence over any action against the Fund for compensation under the provisions of Article 4 of this Convention in respect of the same damage. However, where an action for compensation for pollution damage under the 1992 Liability Convention has been brought before a court in a State Party to the 1992 Liability Convention but not to this Convention, any action against the Fund under Article 4 of this Convention shall at the option of the claimant be brought either before a court of the State where the Fund has its headquarters or before any court of a State Party to this Convention competent under Article IX of the 1992 Liability Convention.
 
-4. EachContracting State shall ensure that the Fund shall have the right to intervene as a party to any legal proceedings instituted in accordance with Article IX of the 1992 Liability Convention before a competent court of that State against the owner of a ship or his guarantor.
+4. Each Contracting State shall ensure that the Fund shall have the right to intervene as a party to any legal proceedings instituted in accordance with Article IX of the 1992 Liability Convention before a competent court of that State against the owner of a ship or his guarantor.
 
 5. Except as otherwise provided in paragraph 6, the Fund shall not be bound by any judgment or decision in proceedings to which it has not been a party or by any settlement to which it is not a party.
 
@@ -140,7 +140,7 @@ Subject to any decision concerning the distribution referred to in Article 4, pa
 
 ### Article 9
 
-1. TheFund shall, in respect of any amount of compensation for pollution damage paid by the Fund in accordance with Article 4, paragraph 1, of this Convention, acquire by subrogation the rights that the person so compensated may enjoy under the 1992 Liability Convention against the owner or his guarantor.
+1. The Fund shall, in respect of any amount of compensation for pollution damage paid by the Fund in accordance with Article 4, paragraph 1, of this Convention, acquire by subrogation the rights that the person so compensated may enjoy under the 1992 Liability Convention against the owner or his guarantor.
 
 2. Nothing in this Convention shall prejudice any right of recourse or subrogation of the Fund against persons other than those referred to in the preceding paragraph. In any event the right of the Fund to subrogation against such person shall not be less favourable than that of an insurer of the person to whom compensation has been paid.
 
@@ -194,7 +194,7 @@ Subject to any decision concerning the distribution referred to in Article 4, pa
 
 4. The annual contribution shall be due on the date to be laid down in the Internal Regulations of the Fund. The Assembly may decide on a different date of payment.
 
-5. TheAssembly may decide, under conditions to be laid down in the Financial Regulations of the Fund, to make transfers between funds received in accordance with Article 12.2(a) and funds received in accordance with Article 12.2(b).
+5. The Assembly may decide, under conditions to be laid down in the Financial Regulations of the Fund, to make transfers between funds received in accordance with Article 12.2(a) and funds received in accordance with Article 12.2(b).
 
 ### Article 13
 
@@ -228,11 +228,11 @@ Subject to any decision concerning the distribution referred to in Article 4, pa
 
 ### Article 16
 
-TheFund shall have an Assembly and a Secretariat headed by a Director.
+The Fund shall have an Assembly and a Secretariat headed by a Director.
 
 ### Article 17
 
-TheAssembly shall consist of all Contracting States to this Convention.
+The Assembly shall consist of all Contracting States to this Convention.
 
 ### Article 18
 
@@ -314,7 +314,7 @@ In the performance of their duties the Director and the staff and experts appoin
 
 ### Article 31
 
-EachContracting State shall
+Each Contracting State shall
 
 1. bear the salary, travel and other expenses of its own delegation to the Assembly and of its representatives on subsidiary bodies.
 
@@ -346,7 +346,7 @@ The following decisions of the Assembly shall require a two-thirds majority:
 
 ### Article 34
 
-1. TheFund, its assets, income, including contributions, and other property shall enjoy in all Contracting States exemption from all direct taxation.
+1. The Fund, its assets, income, including contributions, and other property shall enjoy in all Contracting States exemption from all direct taxation.
 
 2. When the Fund makes substantial purchases of movable or immovable property, or has important work carried out which is necessary for the exercise of its official activities and the cost of which includes indirect taxes or sales taxes, the Governments of Member States shall take, whenever possible, appropriate measures for the remission or refund of the amount of such duties and taxes.
 
@@ -426,7 +426,7 @@ Signature,ratification, acceptance, approval and accession
 
 4. This Protocol may be ratified, accepted, approved or acceded to only by States which have ratified, accepted, approved or acceded to the 1992 Liability Convention.
 
-5. Ratification, acceptance, approval or accession shall be effected by the deposit of a formal instrument to that effect with the Secretary-Generalof the Organization.
+5. Ratification, acceptance, approval or accession shall be effected by the deposit of a formal instrument to that effect with the Secretary-General of the Organization.
 
 6. A State which is a Party to this Protocol but is not a Party to the 1971 Fund Convention shall be bound by the provisions of the 1971 Fund Convention as amended by this Protocol in relation to other Parties hereto, but shall not be bound by the provisions of the 1971 Fund Convention in relation to Parties thereto.
 
@@ -498,7 +498,7 @@ Amendment of compensation limits
 
 (c) No limit may be increased so as to exceed an amount which corresponds to the limit laid down in the 1971 Fund Convention as amended by this Protocol multiplied by three.
 
-7. Any amendment adopted in accordance with paragraph 4 shall be notified by the Organization to all Contracting States. The amendment shall be deemed to have been accepted at the end of a period of eighteen months after the date of notification unless within that period not less than one quarter of the States that were Contracting States at the time of the adoption of the amendment by theLegal Committee have communicated to the Organization that they do not accept the amendment in which case the amendment is rejected and shall have no effect.
+7. Any amendment adopted in accordance with paragraph 4 shall be notified by the Organization to all Contracting States. The amendment shall be deemed to have been accepted at the end of a period of eighteen months after the date of notification unless within that period not less than one quarter of the States that were Contracting States at the time of the adoption of the amendment by the Legal Committee have communicated to the Organization that they do not accept the amendment in which case the amendment is rejected and shall have no effect.
 
 8. An amendment deemed to have been accepted in accordance with paragraph 7 shall enter into force eighteen months after its acceptance.
 
@@ -594,7 +594,7 @@ Depositary
 
 Languages
 
-ThisProtocol is established in a single original in the Arabic, Chinese, English, French, Russian and Spanish languages, each text being equally authentic.
+This Protocol is established in a single original in the Arabic, Chinese, English, French, Russian and Spanish languages, each text being equally authentic.
 
 Done at London this twenty-seventh day of November one thousand nine hundred and ninety-two.
 
@@ -646,9 +646,9 @@ Article6(3) of the 1992 Fund Protocol is amended as follows:
 
 Protocol of 2003 to the International Convention on the Establishment of an International Fund for Compensation for Oil Pollution Damage, 1992
 
-TheContracting States to the present protocol, Bearing in mind the International Convention on Civil Liability for Oil Pollution Damage, 1992 (hereinafter `"the 1992 Liability Convention"`),
+The Contracting States to the present protocol, Bearing in mind the International Convention on Civil Liability for Oil Pollution Damage, 1992 (hereinafter `"the 1992 Liability Convention"`),
 
-Having considered theInternational Convention on the Establishment of an International Fund for Compensation for Oil Pollution Damage, 1992 (hereinafter `"the 1992 Fund Convention"`),
+Having considered the International Convention on the Establishment of an International Fund for Compensation for Oil Pollution Damage, 1992 (hereinafter `"the 1992 Fund Convention"`),
 
 Affirming the importance of maintaining the viability of the international oil pollution liability and compensation system, Noting that the maximum compensation afforded by the 1992 Fund Convention might be insufficient to meet compensation needs in certain circumstances in some Contracting States to that Convention,
 
@@ -688,13 +688,13 @@ For the purposes of this Protocol:
 
 ### Article 2
 
-1. AnInternational Supplementary Fund for compensation for pollution damage, to be named "The International Oil Pollution Compensation Supplementary Fund, 2003" (hereinafter `"the Supplementary Fund"`), is hereby established.
+1. An International Supplementary Fund for compensation for pollution damage, to be named "The International Oil Pollution Compensation Supplementary Fund, 2003" (hereinafter `"the Supplementary Fund"`), is hereby established.
 
-2. TheSupplementary Fund shall in each Contracting State be recognized as a legal person capable under the laws of that State of assuming rights and obligations and of being a party in legal proceedings before the courts of that State. Each Contracting State shall recognize the Director of the Supplementary Fund as the legal representative of the Supplementary Fund.
+2. The Supplementary Fund shall in each Contracting State be recognized as a legal person capable under the laws of that State of assuming rights and obligations and of being a party in legal proceedings before the courts of that State. Each Contracting State shall recognize the Director of the Supplementary Fund as the legal representative of the Supplementary Fund.
 
 ### Article 3
 
-ThisProtocol shall apply exclusively:
+This Protocol shall apply exclusively:
 
 (a) to pollution damage caused:
 
@@ -916,7 +916,7 @@ Revision and amendment
 
 ### Article 24
 
-Amendmentof compensation limit
+Amendment of compensation limit
 
 1. Upon the request of at least one quarter of the Contracting States, any proposal to amend the limit of the amount of compensation laid down in article 4, paragraph 2 (a), shall be circulated by the Secretary-General to all Members of the Organization and to all Contracting States.
 
@@ -934,7 +934,7 @@ Amendmentof compensation limit
 
 (c) The limit may not be increased so as to exceed an amount which corresponds to the limit laid down in this Protocol multiplied by three.
 
-7. Any amendment adopted in accordance with paragraph 4 shall be notified by the Organization to all Contracting States. The amendment shall be deemed to have been accepted at the end of a period of twelve months after the date of notification, unless within that period not less than one quarter of the States that were Contracting States at the time of the adoption of the amendment by theLegal Committee have communicated to the Organization that they do not accept the amendment, in which case the amendment is rejected and shall have no effect.
+7. Any amendment adopted in accordance with paragraph 4 shall be notified by the Organization to all Contracting States. The amendment shall be deemed to have been accepted at the end of a period of twelve months after the date of notification, unless within that period not less than one quarter of the States that were Contracting States at the time of the adoption of the amendment by the Legal Committee have communicated to the Organization that they do not accept the amendment, in which case the amendment is rejected and shall have no effect.
 
 8. An amendment deemed to have been accepted in accordance with paragraph 7 shall enter into force twelve months after its acceptance.
 

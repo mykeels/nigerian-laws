@@ -96,7 +96,7 @@ Supplementary provisions as to the Corporation
 
 ### Second Schedule
 
-Assets to be transferredto the Corporation
+Assets to be transferred to the Corporation
 
 ### Third Schedule
 
@@ -180,7 +180,7 @@ Provided that-
 
 (c) to make supplies of coal available of such qualities and sizes, in such quantities and at such prices, as may seem to them best calculated to further the public interest.
 
-(2) The functions of the Corporation shall include the carrying on of all such activities as it may appear to the Corporation to be requisite, advantageous, or convenient for them to carryon for or in connection with the discharge of their duties under subsection (1) of this section, and in particular, but without prejudice to the generality of this section, the Corporation may-
+(2) The functions of the Corporation shall include the carrying on of all such activities as it may appear to the Corporation to be requisite, advantageous, or convenient for them to carry on for or in connection with the discharge of their duties under subsection (1) of this section, and in particular, but without prejudice to the generality of this section, the Corporation may-
 
 (a) treat, render saleable, supply and sell coal;
 
@@ -552,7 +552,7 @@ Assets to be transferred to the Corporation
 
 [Section ID.]
 
-Transfer to the Corporation of rightsand liabilities under contracts
+Transfer to the Corporation of rights and liabilities under contracts
 
 1. The provisions of any contract to which the Government is a party so far as they are provisions entered into in the course or for the purposes of any colliery activities or for the purposes of the utilisation or disposal of things owned or used for any such activities.
 

@@ -72,7 +72,7 @@ Federal Government
 
 b
 
-General EcologicalProblems
+General Ecological Problems
 
 2.00 per cent
 
@@ -108,7 +108,7 @@ Development of Natural Resources
 
 (b) The allocation due to terrain is made on the basis of the proportional areal size of the three identified major terrain types present in the State or Local Government area respectively, which are-
 
-(i) wetlands / waterbodies;
+(i) wetlands / water bodies;
 
 (ii) plains; and
 
@@ -164,7 +164,7 @@ Subject to the provisions of this Act, the amount standing to the credit of loca
 
 (2) The Permanent Secretary of the Federal Ministry of Finance or such officer as may be designated by the said Minister shall be the Secretary to the Committee.
 
-(3) Thefunctions of the Committee shall be-
+(3) The functions of the Committee shall be-
 
 (a) to ensure that allocations made to the States from the Federation Account are promptly and fully paid into the treasury of each State on the basis and terms prescribed by this Act; and
 

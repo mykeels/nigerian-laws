@@ -88,7 +88,7 @@ Enacted by the National Assembly of the Federal Republic of Nigeria as follows-
 
 4. Section 10 of the Principal Act is amended by inserting immediately after the existing section 10, a new section “10A”-
 
-Structureof the Commission
+Structure of the Commission
 
 (1) The Commission shall have the following departments for the purposes of discharging its functions-
 
@@ -132,7 +132,7 @@ Estimated revenue shall be broken down by the corporations into monthly collecti
 
 ## 9. Amendment of the Schedule.
 
-TheSchedule to this Act is amended by-
+The Schedule to this Act is amended by-
 
 (a) Deleting the following corporations-
 

@@ -114,7 +114,7 @@ Establishment, constitution and functions of Federal Universities of Technology
 
 (c) to act as agents and catalysts, through post-graduate training, research and innovation for the effective and economic utilisation, exploitation and conservation of the country's natural, economic and human resources;
 
-(d) to offer to the general population, as a form of public service, the results of training and research and to foster the practical applications of theseresults;
+(d) to offer to the general population, as a form of public service, the results of training and research and to foster the practical applications of these results;
 
 (e) to establish appropriate relationships with other national institutions involved in training, research and development of technologies;
 
@@ -144,7 +144,7 @@ Establishment, constitution and functions of Federal Universities of Technology
 
 (i) all graduates and undergraduates of the University; and
 
-(j) all other persons who are members of the university in accordance with provisions made by statute in thatbehalf.
+(j) all other persons who are members of the university in accordance with provisions made by statute in that behalf.
 
 (2) The First Schedule to this Act shall have effect with respect to the principal officers of each University therein mentioned.
 
@@ -412,7 +412,7 @@ Supervision and discipline
 
 (a) apply to any directive given by the Visitor in consequence of any visitation; or
 
-(b) prevent the Council from making regulations for the discipline of other categories of workers of the University as may beprescribed.
+(b) prevent the Council from making regulations for the discipline of other categories of workers of the University as may be prescribed.
 
 ## 16. Removal of examiners
 

@@ -112,7 +112,7 @@ Constitution and Functions of the University and its constituent bodies, etc.
 
 ## 2. Constitution and Principal Officers of the University
 
-2. (1) TheUniversity shall consist of-
+2. (1) The University shall consist of-
 
 (a) a Chancellor;
 
@@ -128,7 +128,7 @@ Constitution and Functions of the University and its constituent bodies, etc.
 
 (g) the faculties, schools, institutes and other teaching and research units of the University;
 
-(h) the persons holding the offices constituted by the First Schedule to this Act other than those mentioned in paragraphs (a) to (c) ofthis subsection;
+(h) the persons holding the offices constituted by the First Schedule to this Act other than those mentioned in paragraphs (a) to (c) of this subsection;
 
 (i) all graduates and undergraduates; and
 
@@ -326,7 +326,7 @@ A statute may be proved in any court by the production of a copy thereof bearing
 
 Provided that nothing in this subsection shall affect any power of a court of competent jurisdiction to determine whether any provision of a statute is wholly or partly void as being ultra vires or as being inconsistent with the Constitution of the Federal Republic of Nigeria, 1999.
 
-(3) Subsections (1) and (2) of this section shall apply in relation to any doubt or dispute as to whether any matter is for the purposes of this Act an academic or a non-academic matter as they apply in relation to any such doubt or dispute as is mentioned insubsection (1) of this section; and accordingly the references in subsection (2) of thissection to any question as to the meaning of any provision of a statute shall include references to any question as to whether any matter is for the said purposes an academic or a non-academic matter.
+(3) Subsections (1) and (2) of this section shall apply in relation to any doubt or dispute as to whether any matter is for the purposes of this Act an academic or a non-academic matter as they apply in relation to any such doubt or dispute as is mentioned in subsection (1) of this section; and accordingly the references in subsection (2) of this section to any question as to the meaning of any provision of a statute shall include references to any question as to whether any matter is for the said purposes an academic or a non-academic matter.
 
 ## 14. The Visitor
 
@@ -400,7 +400,7 @@ It shall be the duty of the bodies and persons comprising the University-
 
 (d) that the student be expelled from the University.
 
-(2) Where a direction is given under subsection (1) (c) or (d) ofthis section in respect of any student, the student may, within the prescribed period and in the prescribed manner, appeal from the direction to the Council; and where such an appeal is brought, the Council shall, after causing such inquiry to be made in the matter as the Council considers just, either confirm or set aside the direction or modify it in such manner as the Council thinks fit.
+(2) Where a direction is given under subsection (1) (c) or (d) of this section in respect of any student, the student may, within the prescribed period and in the prescribed manner, appeal from the direction to the Council; and where such an appeal is brought, the Council shall, after causing such inquiry to be made in the matter as the Council considers just, either confirm or set aside the direction or modify it in such manner as the Council thinks fit.
 
 (3) The fact that an appeal from a direction is brought in pursuance of the last fore- going subsection shall not affect the question of the direction while the appeal is pending.
 
@@ -510,7 +510,7 @@ and may direct whether or not co-opted members (if any) shall be entitled to vot
 
 "regulations" means the regulations made by the Senate or the Council;
 
-"Senate" means the Senate of the University established pursuant to section 2 (1) (c) ofthis Act;
+"Senate" means the Senate of the University established pursuant to section 2 (1) (c) of this Act;
 
 "statute" means a statute made by the University under section 10 of this Act and in accordance with the provisions of section 11 of this Act; and
 
@@ -688,7 +688,7 @@ Registration of transfers
 
 3. If the law in force at the place where any property transferred by this Act is situated provides for the registration of transfers of property of the kind in question (whether by reference to an instrument of transfer or otherwise), the law shall, so far as it provides for alterations of a register (but not for avoidance of transfers, the payment of fees or any other matter) apply with the necessary modifications to the transfer of the property aforesaid; and it shall be the duty of the body to which any property is transferred by this Act to furnish the necessary particulars of the transfer to the proper officer of the registration authority, and of that officer to register the transfer accordingly.
 
-Transfer offunctions, etc.
+Transfer of functions, etc.
 
 4. (1) The first meeting of the Council shall be convened by the Pro-Chancellor on such date and in such manner as he may determine.
 
@@ -856,7 +856,7 @@ UNIVERSITY OF JOS STATUTE
 
 (b) he applies for the registration of his name in the prescribed manner and pays the prescribed fees, and regulations shall provide for the establishment and maintenance of a register for the purposes of this paragraph and, subject to paragraph (3) of this article, may provide for the payment from time to time of further fees by persons whose names are on the register and for the removal from the register of the name of any person who fails to pay those fees.
 
-(3) The person responsible for maintaining the register shall, without the payment of any fees, ensure that the names of all persons who are for the time being members of convocation by virtue of paragraph (1) (a) or (b) ofthis Article are entered and retained on the register.
+(3) The person responsible for maintaining the register shall, without the payment of any fees, ensure that the names of all persons who are for the time being members of convocation by virtue of paragraph (1) (a) or (b) of this Article are entered and retained on the register.
 
 (4) A person who reasonably claims that he is entitled to have his name on the register shall be entitled on demand to inspect the register, or a copy of the register at the principal offices of the University at all reasonable times.
 

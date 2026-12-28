@@ -34,7 +34,7 @@ S. Functions of the Directorate.
 
 14. Short title.
 
-DIRECTORATEOF FOOD, ROADS AND RURAL
+DIRECTORATE OF FOOD, ROADS AND RURAL
 
 INFRASTRUCTURES ACT
 
@@ -154,7 +154,7 @@ The President may, from time to time, give to the Board directives of a general 
 
 ## 11. Quarterly reports
 
-TheBoard shall prepare and submit to the President once in every quarter, a report on the activities of the Directorate during the immediate preceding quarter.
+The Board shall prepare and submit to the President once in every quarter, a report on the activities of the Directorate during the immediate preceding quarter.
 
 ## 12. Procedures of the Directorate
 
@@ -178,7 +178,7 @@ In this Act, unless the context Roads and Rural Infrastructures established by s
 
 This Act may be cited as the Directorate of Food, Roads and Rural Infrastructures Act.
 
-DIRECTORATEOF FOOD, ROADS AND
+DIRECTORATE OF FOOD, ROADS AND
 
 RURAL INFRASTRUCTURES ACT
 

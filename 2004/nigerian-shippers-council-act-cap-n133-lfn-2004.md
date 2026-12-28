@@ -106,7 +106,7 @@ Subject to this Act, the Minister may give the Council directions of a general c
 
 ## 6. Application of the Pensions Act, etc.
 
-(1) The Federal Civil Service Commission may by order published in the Federal Gazette declarethe office of the executive secretary or that of any person employed by the Council to be a pensionable office for the purposes of the Pensions Act.
+(1) The Federal Civil Service Commission may by order published in the Federal Gazette declare the office of the executive secretary or that of any person employed by the Council to be a pensionable office for the purposes of the Pensions Act.
 
 (2) Subject to subsections (3) and (4) of this section, the Pensions Act shall, in its application by virtue of subsection (1) of this section to any office, have effect as if the office were in the civil service of the Federation within the meaning of the Constitution of the Federal Republic of Nigeria.
 

@@ -16,7 +16,7 @@ Establishment of the Petroleum Training Institute
 
 2. Establishment and constitution of the Council, etc.
 
-Functions and powersof the Council
+Functions and powers of the Council
 
 3. General functions of the Council.
 
@@ -68,7 +68,7 @@ An Act to establish the Petroleum Training Institute to provide courses of instr
 
 General
 
-Establishmentof the Petroleum Training Institute
+Establishment of the Petroleum Training Institute
 
 ### 1. Establishment and functions of the Petroleum Training Institute
 
@@ -170,7 +170,7 @@ Financial provisions
 
 (3) The Council shall cause to be prepared not later than I December in any year estimates of revenue and expenditure for the ensuing financial year and when prepared they shall be submitted to the Council for approval.
 
-### 10. Revenueof the Institute
+### 10. Revenue of the Institute
 
 The revenue of the Institute shall include-
 
@@ -192,7 +192,7 @@ Provided that the Institute shall not be obliged to accept a donation for a part
 
 (2) The interests derived from the investments referred to in subsection (1) of this section, unless the terms of the donation otherwise require, shall be deemed to be revenue of the Institute.
 
-### 12. Paymentinto bank
+### 12. Payment into bank
 
 All sums of money received on account of the Institute shall be paid into such bank as may be approved by the Council for the credit of the Institute's general, current or deposit account:
 
@@ -210,7 +210,7 @@ Miscellaneous
 
 (3) Nothing in subsection (2) of this section shall make it obligatory for the Council to publish any of the said bye-laws in the Federal Gazette.
 
-### 14. Quorumand procedure of bodies established by this Act
+### 14. Quorum and procedure of bodies established by this Act
 
 Subject to the provisions of this Act and any standing orders or bye-laws made thereunder the quorum and procedure of any body of persons established by this Act shall be such as may be determined by that body.
 

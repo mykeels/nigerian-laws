@@ -56,7 +56,7 @@ This Act Establishes the Police Service Commission, which is charge with respons
 
 22. Restriction on Execution against Property of the Commission
 
-23. Indemnityof Officers
+23. Indemnity of Officers
 
 24. Transitional Provisions
 
@@ -78,7 +78,7 @@ ENACTED BY THE NATIONAL ASSEMBLY OF THE FEDERAL REPUBLIC OF NIGERIA –
 
 ## PART I -ESTABLISHMENT, ETC OF THE POLICE SERVICE COMMISSION
 
-PoliceService Commission
+Police Service Commission
 
 1. - (1) There is hereby established a body to be known as the Police Service Establishment of the Commission (In this Act referred to as “the Commission”).
 
@@ -180,7 +180,7 @@ Management
 
 (c) do such other things as are necessary and expedient for the efficient performance of the functions of the Commission.
 
-### Powersof the delegation
+### Powers of the delegation
 
 8. The Commission may, subject to such conditions as it may think fit, delegate any of its powers under this Act-
 
@@ -292,7 +292,7 @@ Service in the Commission to be Pensionable,
 
 (2) The Commission shall not accept any gift if the conditions attached thereto are inconsistent with the functions of the Commission under this act.
 
-### AnnualEstimates and expenditure
+### Annual Estimates and expenditure
 
 15. - (1) The Commission shall, not later than 30th September in each year, submit to the President an estimate of the expenditure and income of the Commission during the next succeeding year.
 
@@ -338,17 +338,17 @@ Limitations of Suits against the Commission
 
 (4) the notice referred to in Subsection(3) of this section shall clearly and explicitly state the cause of action, the particulars of the claim, the name and place of abode of the intending plaintiff and the relief, which he claims.
 
-### Serviceof Documents.
+### Service of Documents.
 
 21.- A notice, summons or other document required or authorized to be served upon the Commission under the provisions of this Act or any other law or enactment may be served by delivering it to the Secretary or by sending it by registered post and addressed to the Secretary at the principal office of the Commission.
 
-### Restrictionon execution against property of the Commission
+### Restriction on execution against property of the Commission
 
 22.-(1) In any action or suit against the Commission, no execution or attachment of process in the nature thereof shall be issued against the Commission.
 
 (2) Any sum of money which may by the judgement of any court be awarded against property of the Commission shall, subject to any direction given by court where notice of appeal of the said judgement has been given, be paid from the general reserve fund of the Commission.
 
-### Indemnityof Officers.
+### Indemnity of Officers.
 
 23. A member of the Commission, the Secretary, any officer or employee of the Commission shall be indemnified out of the assets of the Commission against any proceeding, whether civil or criminal, in which judgement is given in his favour or in which is acquitted, if any such proceeding is brought against him in his capacity as a member of the Commission, the Secretary, officer or employee of the Commission.
 
@@ -390,7 +390,7 @@ Proceedings of the Commission
 
 COMMITTEES
 
-3.-(1) The Commission may appoint one or more Committees to carryout, on behalf of the Commission, such functions as the Commission may determine.
+3.-(1) The Commission may appoint one or more Committees to carry out, on behalf of the Commission, such functions as the Commission may determine.
 
 (2) A Committee appointed under this paragraph shall consist of such number of persons as may be determined by the Commission and a person shall hold office on the Committee in accordance with the terms of his appointment.
 

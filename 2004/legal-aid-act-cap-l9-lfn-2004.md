@@ -138,7 +138,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria –
 
 (2) A person shall not be qualified to hold or to perform the functions of the office of Director-General unless he is a legal practitioner of not less than 10 years standing.
 
-(3) There shall be paid to the Director-General such salary and allowances as may be determined by the Council with the approval of the Revenue Mobilization, Allocation and Fiscal Commission: Provided that such salary and allowances are not less than those payable to the DirectorGeneral of any Ministry of the Government of the Federation.
+(3) There shall be paid to the Director-General such salary and allowances as may be determined by the Council with the approval of the Revenue Mobilization, Allocation and Fiscal Commission: Provided that such salary and allowances are not less than those payable to the Director General of any Ministry of the Government of the Federation.
 
 (4) There may be appointed from time to time by the Council, such supporting legal and other staff as may be required for the purposes of the efficient performance of the duties of the Council under or pursuant to this Act.
 
@@ -198,7 +198,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria –
 
 (c) such additional aid (including advice) as may be prescribed.
 
-(6) Where regulations made provide for Legal aid, provision shall be made therein to the effect that persons shall not be given legal aid in connection with any such proceeding unless he shows to the satisfaction of the Director-General or other person authorized by the Council that he has reasonable grounds for taking, defending or being a party Scope of legal Aid and access to Justice. Second Schedule thereto, and may also be refused legal aid ifit appears unreasonable that he should receive it in the particular circumstances of the case.
+(6) Where regulations made provide for Legal aid, provision shall be made therein to the effect that persons shall not be given legal aid in connection with any such proceeding unless he shows to the satisfaction of the Director-General or other person authorized by the Council that he has reasonable grounds for taking, defending or being a party Scope of legal Aid and access to Justice. Second Schedule thereto, and may also be refused legal aid if it appears unreasonable that he should receive it in the particular circumstances of the case.
 
 (7) The Council shall establish, maintain and develop a service known as Community Legal Service for the purpose of promoting individual services and in particular, for ensuring that individuals have access to services that effectively meet their needs. Community Legal Services for the purpose of this section means –
 
@@ -356,7 +356,7 @@ Pro bono cases and enjoyment of privileges.
 
 (c) the manner in which contributions into the Legal Aid Fund and the Access to Justice fund are to be made by persons receiving legal aid or advice and in which sums owing from such persons to the Council may be recovered;
 
-(d) reportsand information required by the Council for the purposes of this Act be supplied by public offices and other persons; and
+(d) reports and information required by the Council for the purposes of this Act be supplied by public offices and other persons; and
 
 (e) matters which appear to be Governing Council necessary or desirable for giving effect to the provisions of this Act or for preventing abuses thereof.
 

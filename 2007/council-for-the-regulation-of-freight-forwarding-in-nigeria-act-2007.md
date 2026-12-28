@@ -108,7 +108,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria.
 
 ## PART I - Establishment, Membership, Tenure of Office and Functions of the Council for the Regulation of Freight Forwarding in Nigeria.
 
-### 1. Establishmentof the Council for the Regulation of Freight Forwarding in Nigeria
+### 1. Establishment of the Council for the Regulation of Freight Forwarding in Nigeria
 
 (1) There is established a body to be known as the Council for the Regulation of Freight Forwarding in Nigeria (in this Act referred to as "the Council") which shall be a body corporate under that name.
 
@@ -214,7 +214,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria.
 
 (a) an annual practicing fee payable by every freight forwarder in an amount determined by the Council;
 
-(b) allfees and other moneys payable to the Council under this Act; and
+(b) all fees and other moneys payable to the Council under this Act; and
 
 (c) such other moneys as may be payable to the Council, in the Course of the discharge of its functions.
 
@@ -244,7 +244,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria.
 
 ## PART III - The Register
 
-### 11. Preparationand maintenance of the Register
+### 11. Preparation and maintenance of the Register
 
 (1) The Council shall appoint a lit and proper person to be the Registrar for the purpose of this Act, and such other persons as the Council may, from time to time, think necessary to assist the Registrar in the performance of his functions under this Act.
 
@@ -270,7 +270,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria.
 
 (b) make, from time to time, any necessary alteration to the registered particulars of registered persons;
 
-(c) removefrom the Register, the name of any registered person who has died; and
+(c) remove from the Register, the name of any registered person who has died; and
 
 (d) record the names of members of the Council who are in default for more than six months in the payments of annual subscriptions, and to take such action in relation thereto (including removal of the names of defaulters from the Register) as the Council may direct or require.
 
@@ -280,7 +280,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria.
 
 (b) upon the expiration of that period sends in the like manner to the person in question a second similar letter and receives no reply to that letter within three months from the date of posting it, the Registrar may remove the particulars relating to the person in question from the Register; and that the council may direct the Registrar to restore to the appropriate part of the Register any particulars removed therefrom under this subsection.
 
-### 12. Publicationof Register and list of corrections
+### 12. Publication of Register and list of corrections
 
 (1) The Registrar shall-
 
@@ -298,7 +298,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria.
 
 ## PART IV - Registration
 
-### 13. Registrationas Freight Forwarder
+### 13. Registration as Freight Forwarder
 
 (1) Subject to section 22 of this Act, and to rules made under section 11 (4) of this Act, a person shall be entitled to be registered under this Act if--
 
@@ -306,9 +306,9 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria.
 
 (b) the course was conducted at an institution approved by the Council, or partly at one such institution and partly at another or others;
 
-(c) heholds a qualification approved by the Council;
+(c) he holds a qualification approved by the Council;
 
-(d) heholds a certificate of experience issued pursuant to section 20 (1);
+(d) he holds a certificate of experience issued pursuant to section 20 (1);
 
 (f) he has completed a minimum of five years practical working experience in an approved freight forwarding establishment and submits an acceptable certificate of experience;
 
@@ -326,7 +326,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria.
 
 (b) he has attained the age of twenty-one years; and
 
-(c) hehas not been convicted in Nigeria or elsewhere of an offence involving fraud or dishonesty.
+(c) he has not been convicted in Nigeria or elsewhere of an offence involving fraud or dishonesty.
 
 (4) The Council may, in its sole discretion, provisionally, accept a qualification produced in respect of an application for registration under this section or direct that the application be renewed within such period as may be specified in the direction.
 
@@ -630,7 +630,7 @@ ___________________________
 
 ## Schedules
 
-## Firstschedule
+## First Schedule
 
 [Section 3.]
 

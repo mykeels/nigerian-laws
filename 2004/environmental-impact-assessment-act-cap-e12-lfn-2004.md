@@ -8,11 +8,11 @@ CAP. E12 L.F.N. 2004
 
 ### PART I
 
-Generalprinciples of environmental impact assessment
+General principles of environmental impact assessment
 
 1. Goals and objectives of environmental impact assessment.
 
-2. Restrictionon public or private project without prior consideration of the environmental impact.
+2. Restriction on public or private project without prior consideration of the environmental impact.
 
 3. Identification, etc., of significant environmental issues.
 
@@ -36,7 +36,7 @@ Generalprinciples of environmental impact assessment
 
 ### PART II
 
-Environmentalassessment of projects
+Environmental assessment of projects
 
 13. Cases where environmental assessment is required.
 
@@ -144,7 +144,7 @@ Miscellaneous
 
 ### Schedule
 
-Mandatorystudy activities
+Mandatory study activities
 
 ENVIRONEMNTAL IMPACT ASSESSMENT ACT 1992
 
@@ -184,13 +184,13 @@ General Principles of Environmental Impact Assessment
 
 (c) a description of the practical activities, as appropriate;
 
-(d) anassessment of the likely or potential environmental impacts on the proposed activity and the alternatives, including the direct or indirect cumulative, short-term and tong-term effects:
+(d) an assessment of the likely or potential environmental impacts on the proposed activity and the alternatives, including the direct or indirect cumulative, short-term and tong-term effects:
 
-(e) anidentification and description of measures available to mitigate adverse environmental impacts of proposed activity and assessment of those measures;
+(e) an identification and description of measures available to mitigate adverse environmental impacts of proposed activity and assessment of those measures;
 
-(f) anindication of gaps in knowledge and uncertainly which may be encountered in computing the required information:
+(f) an indication of gaps in knowledge and uncertainly which may be encountered in computing the required information:
 
-(g) anindication of whether the environment of any other State, Local Government Area or areas outside Nigeria is likely to be affected by the proposed activity or its alternatives;
+(g) an indication of whether the environment of any other State, Local Government Area or areas outside Nigeria is likely to be affected by the proposed activity or its alternatives;
 
 (h) a brief and non technical summary of the information provided under paragraph (a) to (g) of this section.
 
@@ -206,25 +206,25 @@ General Principles of Environmental Impact Assessment
 
 (a) be in writing;
 
-(b) statethe reason therefor;
+(b) state the reason therefor;
 
-(c) includethe provisions, if any, to prevent, reduce or instigate damage to the environment.
+(c) include the provisions, if any, to prevent, reduce or instigate damage to the environment.
 
-(2) Thereport of the Agency shall be made available to interested person or group.
+(2) The report of the Agency shall be made available to interested person or group.
 
 (3) If no interested person or group requested for the report, it shall be the duty of the Agency to publish its decision in a manner by which members of the public or persons interested in the activity shall be notified.
 
-(4) TheCouncil may determine an appropriate method in which the decision of the Agency shall be published so as to reach interested persons or groups, in particular the originators or persons interested in the activity subject of the decision.
+(4) The Council may determine an appropriate method in which the decision of the Agency shall be published so as to reach interested persons or groups, in particular the originators or persons interested in the activity subject of the decision.
 
 10. When the Council deems fit and appropriate, a decision on an activity which has been subject of environmental impact assessment, the activity and its effects on the environment or the provisions of section 9 of this decree shall be subject to appropriate supervision.
 
 11. (1) When information provided as part of environmental impart assessment indicates that the Environment within another State in the Federation or a Local Government Area is likely to be significantly affected by a proposed activity, the State, the Local Government Area in which the activity is being panned shall, to the extent possible -
 
-(a) notifythe potentially affected State or Local Government of the proposed activity;
+(a) notify the potentially affected State or Local Government of the proposed activity;
 
-(b) transmitto the affected State or Local Government Area any relevant information of the environmental impact assessment:
+(b) transmit to the affected State or Local Government Area any relevant information of the environmental impact assessment:
 
-(c) enterinto timely consultations with the affected State or Local Government.
+(c) enter into timely consultations with the affected State or Local Government.
 
 (2) It shall be the duty of the Agency to see that the provisions of subsection (1) of this section are complied with and the Agency may cause the consultations provided pursuant to subsection (1) of this section to take place in order to investigate any environmental derogation or hazard that may occur during the construction or process of the activity concerned.
 
@@ -232,7 +232,7 @@ General Principles of Environmental Impact Assessment
 
 13.(1) When a project is described on the Mandatory Study List specified in the Schedule to this Decree or is referred to mediation or a review panel, no Federal, State or Local Government or any of their authority or agency Shall exercise any power or perform any duty or functions that would permit the project to be carried out in whole or in part until the Agency has taken a cause of action conducive to its power under the Act establishing it or has taken a decision or issue an order that the project could be carried out with or without conditions.
 
-(2) Wherethe Agency has given certain conditions before the carrying out of the project, the conditions shall be fulfilled before any person or authority shall embark on the project.
+(2) Where the Agency has given certain conditions before the carrying out of the project, the conditions shall be fulfilled before any person or authority shall embark on the project.
 
 ## Part II : Environmental Assessment of Projects
 
@@ -244,19 +244,19 @@ General Principles of Environmental Impact Assessment
 
 (c) has the administration of Federal, State or Local Government and leases or otherwise disposes of those lands on or any tests in those lands or transfers the administration and control of those lands or invest therein in favour of the Federal Government or its agencies for the purpose of enabling the project to be carried out in whole or in part.
 
-(d) underthe provisions of any law or enactment, issues a permit or licence, grants an approval or takes any other action for the purpose of enabling the project to be carried out in whole or in part.
+(d) under the provisions of any law or enactment, issues a permit or licence, grants an approval or takes any other action for the purpose of enabling the project to be carried out in whole or in part.
 
 15. (1) An environmental assessment of project shall not be required where -
 
 (a) in the opinion of the Agency the project is in the list of projects which the President, Commander-in-Chief of the Armed Forces or the Council is of the opinion that the environmental effects of the project is likely to be minimal;
 
-(b) theproject is to be carried out during national emergency for which temporary measures have been taken by the Government;
+(b) the project is to be carried out during national emergency for which temporary measures have been taken by the Government;
 
 (c) the project is to be carried out in response to circumstances that, in the opinion of the Agency, the project is in the interest of public health or safety.
 
 (2) For greater certainly, where the Federal, State or Local Government exercises power or performs a duty or function for the purpose of enabling projects to be carried out an environmental assessment may not be required if -
 
-(a) theproject has been identified at the time the power is exercised or the duty or function is performed; and
+(a) the project has been identified at the time the power is exercised or the duty or function is performed; and
 
 (b) the Federal, State, or Local Government has no power to exercise any duly or perform functions in relation to the projects after they have been identified.
 
@@ -270,23 +270,23 @@ General Principles of Environmental Impact Assessment
 
 17. (1) Every screening or mandatory study of a project and every mediation or assessment by a review panel shall include a consideration of the following factors, that is –
 
-(a) theenvironmental effects of the project, including the environmental effects of malfunctions or accidents that may occur in connection with the project and any cumulative environmental effects that are likely to result from the project in taking into consideration with other projects, that that have been or will be carried out;
+(a) the environmental effects of the project, including the environmental effects of malfunctions or accidents that may occur in connection with the project and any cumulative environmental effects that are likely to result from the project in taking into consideration with other projects, that that have been or will be carried out;
 
 (b) thesignificance or, in the case of projects referred to in section 43 44 or 45, the seriousness of those effects;
 
-(c) commentsconcerning those effects received from the public, accordance with provisions of this Decree;
+(c) comments concerning those effects received from the public, accordance with provisions of this Decree;
 
 (d) measures that are technically and economically feasible and that would mitigate any significant or, in the case of projects referred to in sections 43, 44, or 45 any serious adverse environmental effects of the project.
 
 (2) In addition to the factors set out in subsection (1) of this Decree every mandatory study of a project and every mediation or assessment by review panel shall include a consideration of the following factors, that is –
 
-(a) thepurpose of the project;
+(a) the purpose of the project;
 
-(b) alternativemeans of carrying out the project that are technically and economically feasible and the environmental effects of any such alternative means;
+(b) alternative means of carrying out the project that are technically and economically feasible and the environmental effects of any such alternative means;
 
-(c) theneed for and the requirements of any follow-up program in respect of the project;
+(c) the need for and the requirements of any follow-up program in respect of the project;
 
-(d) theshort-term or tong term capacity for regeneration of renewal resources that are likely to be significantly or, in the case of the projects referred to in sections 43, 44 or 45, seriously affected by the project; and
+(d) the short-term or tong term capacity for regeneration of renewal resources that are likely to be significantly or, in the case of the projects referred to in sections 43, 44 or 45, seriously affected by the project; and
 
 (e) any other matter that the Agency or the Council at the request of the Agency, may re require.
 
@@ -338,7 +338,7 @@ the Agency may exercise any power or perform any duty or function that would per
 
 (ii) public concerns respecting the environmental effects of the project warrant it,
 
-theAgency; shall refer the project to the Council for a referral to mediation or a review panel in accordance with section 25 of this Decree; or
+the Agency; shall refer the project to the Council for a referral to mediation or a review panel in accordance with section 25 of this Decree; or
 
 (c) where, in the opinion of the Agency, the project is likely to cause significant adverse environmental effects that cannot be mitigated, the Agency shall not exercise any power or perform any duty or function conferred on it under any enactment that would permit the project to be carried out in whole or in part.
 
@@ -348,7 +348,7 @@ theAgency; shall refer the project to the Council for a referral to mediation or
 
 23. Where the Agency is of the opinion that a program is described in the mandatory study list, the Agency shall –
 
-(a) ensurethat a mandatory study is conducted, and a mandatory study report is prepared and submitted to the Agency, in accordance with the provisions of this Decree; or
+(a) ensure that a mandatory study is conducted, and a mandatory study report is prepared and submitted to the Agency, in accordance with the provisions of this Decree; or
 
 (b) refer the project to the Council for a referral to mediation or a review panel in accordance with section 25 of this Decree.
 
@@ -358,9 +358,9 @@ theAgency; shall refer the project to the Council for a referral to mediation or
 
 25. (1) After receiving a mandatory study report in respect of a project, the Agency shall, in any manner it considers appropriate, publish in a notice setting out the following information –
 
-(a) thedate on which the mandatory study report shall be available to the public;
+(a) the date on which the mandatory study report shall be available to the public;
 
-(b) theplace at which copies of the report may be obtained; and
+(b) the place at which copies of the report may be obtained; and
 
 (c) the deadline and address for filing comments on the conclusions and recommendations of the report.
 
@@ -374,7 +374,7 @@ theAgency; shall refer the project to the Council for a referral to mediation or
 
 (ii) public concerns respecting the environmental effects of the project warrant. it; or
 
-(b) referthe project back to the Agency for action to be taken under section 34(l)(a) of this Decree where, in the opinion of the Council –
+(b) refer the project back to the Agency for action to be taken under section 34(l)(a) of this Decree where, in the opinion of the Council –
 
 (i) the project is not likely to cause significant adverse environmental effects; or
 
@@ -412,7 +412,7 @@ the Council may, after consultation with the Agency, refer the project to mediat
 
 32. Where a project is referred to mediation, the Council shall, in consultation with the Agency –
 
-(a) appointas mediator any person who, in the opinion of the Council possesses the required knowledge or experience; and
+(a) appoint as mediator any person who, in the opinion of the Council possesses the required knowledge or experience; and
 
 (b) fix the terms of reference of the mediation.
 
@@ -432,7 +432,7 @@ the Council may, after consultation with the Agency, refer the project to mediat
 
 (iii) an appropriate follow-up program;
 
-(b) preparea report setting out the conclusions and recommendations of the participants; and
+(b) prepare a report setting out the conclusions and recommendations of the participants; and
 
 (c) submit the report to the Council and the Agency.
 
@@ -440,13 +440,13 @@ the Council may, after consultation with the Agency, refer the project to mediat
 
 36. Where a project is referred to a review panel, the Council shall, in consultation with the Agency –
 
-(a) appointas members of the panel including the Chairman thereof, persons who, in the opinion of the Council, possess the required knowledge or experience; and
+(a) appoint as members of the panel including the Chairman thereof, persons who, in the opinion of the Council, possess the required knowledge or experience; and
 
 (b) fix the term of reference of the panel.
 
 37. A review panel shall, in accordance with the provisions of this Decree and its terms of reference –
 
-(a) ensurethat the information required for an assessment by a review panel is obtained and made available to the public;
+(a) ensure that the information required for an assessment by a review panel is obtained and made available to the public;
 
 (b) hold hearing in a manner that offers the public an opportunity to participate in the assessment;
 
@@ -460,7 +460,7 @@ the Council may, after consultation with the Agency, refer the project to mediat
 
 38. (1) A review panel shall be the power of summoning any person to appear as witness before the panel and or ordering the witness to –
 
-(a) giveevidence, orally or in writing; and
+(a) give evidence, orally or in writing; and
 
 (b) produce such documents or things as the panel consider necessary for conducting its assessment of the project.
 
@@ -480,7 +480,7 @@ the Council may, after consultation with the Agency, refer the project to mediat
 
 (ii) any such effect can be mitigated or justified in the circumstances,
 
-theAgency may exercise any power or perform any duty or function that would permit the project to be carried out in whole or in part and shall ensure that any mitigation measures that the Agency considers appropriate are implemented; or
+the Agency may exercise any power or perform any duty or function that would permit the project to be carried out in whole or in part and shall ensure that any mitigation measures that the Agency considers appropriate are implemented; or
 
 (b) where, in the opinion of the Agency, the project is likely to cause significant adverse environmental effects that cannot be mitigated and cannot be justified in the circumstances, the Agency shall not exercise any power or perform any duty or function conferred on it by or under any enactment that would permit the project to be carried out in whole or in part.
 
@@ -492,9 +492,9 @@ theAgency may exercise any power or perform any duty or function that would perm
 
 (a) its course of action in relation to the project;
 
-(b) anymitigation measure to be implemented with respect to the adverse environmental effects of the project;
+(b) any mitigation measure to be implemented with respect to the adverse environmental effects of the project;
 
-(c) theextent which the recommendations set out in any report submitted by a mediator or a review panel have been adopted; and
+(c) the extent which the recommendations set out in any report submitted by a mediator or a review panel have been adopted; and
 
 (d) any follow-up program one designed for or in the pursuant to subsection (1) of this section.
 
@@ -504,9 +504,9 @@ theAgency may exercise any power or perform any duty or function that would perm
 
 (a) a Federal authority;
 
-(b) thegovernment of a State;
+(b) the government of a State;
 
-(c) anyother agency or body established pursuant to a Decree, Act, Law, Edict or Bye-law or the legislature of a State and having powers, duties or functions in relation to an assessment of the environmental effects of a project;
+(c) any other agency or body established pursuant to a Decree, Act, Law, Edict or Bye-law or the legislature of a State and having powers, duties or functions in relation to an assessment of the environmental effects of a project;
 
 (d) anybody established pursuant to a comprehensive land claims agreement and having powers, duties or functions in relation to an assessment of the environmental effects of a project;
 
@@ -518,15 +518,15 @@ theAgency may exercise any power or perform any duty or function that would perm
 
 44. The Council shall not establish a review panel jointly with a jurisdiction referred to in subsection 37(1) of this Decree unless the Council is satisfied that –
 
-(a) theCouncil may appoint or approve the appointment of the Chairman or a co-Chairman and one or more other members of the panel;
+(a) the Council may appoint or approve the appointment of the Chairman or a co-Chairman and one or more other members of the panel;
 
 (b) the Council may fix or approve the terms of reference for the panel;
 
-(c) thepublic shall be given an opportunity to participate in the assessment conducted by the panel;
+(c) the public shall be given an opportunity to participate in the assessment conducted by the panel;
 
-(d) oncompletion of the assessment, the report of the panel shall be submitted to the Council; and
+(d) on completion of the assessment, the report of the panel shall be submitted to the Council; and
 
-(e) thepanel's report shall be published.
+(e) the panel's report shall be published.
 
 45. Where the Council establishes a review panel jointly with a jurisdiction referred to in subsection 37(1) of this Decree, the assessment conducted by that panel shall be deemed to satisfy any requirements of this Decree, respecting assessment by a review panel.
 
@@ -536,11 +536,11 @@ theAgency may exercise any power or perform any duty or function that would perm
 
 47. The Council shall not approve a substitution pursuant to subsection 46(1) of this Degree unless the Council is satisfied that –
 
-(a) theprocess to be substituted includes a consideration of the factors referred to in section 11 of this Decree;
+(a) the process to be substituted includes a consideration of the factors referred to in section 11 of this Decree;
 
-(b) thepublic has been given an opportunity to participate in the assessment;
+(b) the public has been given an opportunity to participate in the assessment;
 
-(c) atthe end of the assessment, a report has been submitted to the Council; and
+(c) at the end of the assessment, a report has been submitted to the Council; and
 
 (d) the report has been published.
 
@@ -566,7 +566,7 @@ theAgency may exercise any power or perform any duty or function that would perm
 
 (a) the proponent of the project;
 
-(b) thegovernments of any interested States in which the project is to be carried out; and
+(b) the governments of any interested States in which the project is to be carried out; and
 
 (c) the government of any foreign State in which in the opinion of the Minister of Foreign Affairs, serious adverse environmental effects are likely to occur as a result of the project.
 
@@ -576,9 +576,9 @@ theAgency may exercise any power or perform any duty or function that would perm
 
 (3) At least ten days before a review panel is established pursuant to subsection (1) or (2) of this section, the Agency shall give notice of the intention to establish a panel to the proponent of the project and to the governments of all interested States and if, in the case of a project that is to be carried out the Agency is of the opinion that
 
-(a) islikely to cause or have serious adverse environmental effects on lands in a reserve that is set apart for the use and benefit of a certain class of persons, to that class of persons;
+(a) is likely to cause or have serious adverse environmental effects on lands in a reserve that is set apart for the use and benefit of a certain class of persons, to that class of persons;
 
-(b) onsettlement lands described in comprehensive land claims agreement referred to in subsection (2) if this section to the party to the agreement; and
+(b) on settlement lands described in comprehensive land claims agreement referred to in subsection (2) if this section to the party to the agreement; and
 
 (c) on lands that have been set aside for the use and benefit of certain class of persons to that class of persons
 
@@ -592,9 +592,9 @@ theAgency may exercise any power or perform any duty or function that would perm
 
 54. (1) Where, on the application of the Agency, it appears to court of competent jurisdiction that a prohibition made under section 47 of this Decree in respect of a project has been, is about to be or is likely to be contravened, the court may issue an injunction ordering any person named in the application to refrain from doing any act or thing that would commit the proponent to ensuring that the project or any part thereof is carried out until –
 
-(a) withrespect to a prohibition made pursuant to section 47(1) of this Decree the assessment of the environmental effects of the project referred to in sections 43(1), 44(1) or 45(1) or (2) of this Decree completed and the Agency satisfied that the project is not likely to cause any serious adverse environmental effects or any such effects shall be mitigated or are justified in the circumstances; and
+(a) with respect to a prohibition made pursuant to section 47(1) of this Decree the assessment of the environmental effects of the project referred to in sections 43(1), 44(1) or 45(1) or (2) of this Decree completed and the Agency satisfied that the project is not likely to cause any serious adverse environmental effects or any such effects shall be mitigated or are justified in the circumstances; and
 
-(b) withrespect to a prohibition made pursuant to section 47(2), of this Decree the Agency is satisfied that the serious adverse environmental effects referred to in that subsection had been mitigated.
+(b) with respect to a prohibition made pursuant to section 47(2), of this Decree the Agency is satisfied that the serious adverse environmental effects referred to in that subsection had been mitigated.
 
 (2) At least forty-eight hours before an injunction is issued under subsection (1) of this section, notice of the application shall be given to the persons named in the application unless the urgency of the situation is such that the delay involved in giving such notice would not be in the public interest.
 
@@ -606,17 +606,17 @@ Agreements and Arrangements
 
 56. (1) Where a Federal authority or the Government of Nigeria on behalf of a Federal authority enters into agreement or arrangement with the government of a State or any institution of such a government under which a Federal authority exercises a power or performs a Duty or function referred to in section 15(b) or (c) of this Decree in relation to projects –
 
-(a) thathave not been identified at the time power is exercised or the duly or function is performed; and
+(a) that have not been identified at the time power is exercised or the duly or function is performed; and
 
-(b) inrespect of which the Government of Nigeria or the federal authority as the case may be, shall have no power to exercise or duty or function to perform when the projects are identified,
+(b) in respect of which the Government of Nigeria or the federal authority as the case may be, shall have no power to exercise or duty or function to perform when the projects are identified,
 
-theGovernment of Nigeria or the Federal authority concerned shall ensure that the agreement or arrangement provides for the assessment of the environmental effects of those projects and that the assessment shall he carried out as early as practicable in the planning stages those projects.
+the Government of Nigeria or the Federal authority concerned shall ensure that the agreement or arrangement provides for the assessment of the environmental effects of those projects and that the assessment shall he carried out as early as practicable in the planning stages those projects.
 
 (2) Where a Federal authority or the Government of Nigeria on behalf of a Federal authority enters into an agreement with the government of a Foreign State or of a subdivision of a foreign State, an international organisation of a foreign States, any institution of such a government or organisation, under which a Federal authority exercises a power or performs a duty or function referred to in section 5(b) or (c) of this Decree in relation to the projects
 
-(a) thathave not been identified at the time the power is exercised or the duty or function is performed, and
+(a) that have not been identified at the time the power is exercised or the duty or function is performed, and
 
-(b) inrespect of which the Government of Nigeria or the Federal authority, as the case may be, shall have no power to exercise or duty or function to perform when the projects are identified.
+(b) in respect of which the Government of Nigeria or the Federal authority, as the case may be, shall have no power to exercise or duty or function to perform when the projects are identified.
 
 the Government of Nigeria or the Federal authority shall ensure that the agreement or arrangement provides for the assessment of the environmental effects of those projects and that the assessment shall be carried out as early as practicable in the planning stages of those projects.
 
@@ -626,25 +626,25 @@ Access to Information
 
 (2) The public registry in respect of a project shall be maintained
 
-(a) bythe Agency from the commencement of the environmental assessment until any follow-up program in respect of the project is completed; and
+(a) by the Agency from the commencement of the environmental assessment until any follow-up program in respect of the project is completed; and
 
 (b) where the project is referred to mediation or review panel, by the Agency from the appointment of the mediator or the members of the review panel until the report of the mediator or review panel is submitted to the Agency or the Secretary to the Government of the Federation as the case may be.
 
 (3) Subject to subsection (4) of this section, a public registry shall contain all records and information produces, collected or submitted with respect to the environmental assessment of the project, including
 
-(a) anyreport relating to the assessment;
+(a) any report relating to the assessment;
 
-(b) anycomments filed by the public in relation to the assessment; and
+(b) any comments filed by the public in relation to the assessment; and
 
 (c) any record prepared by the Agency for the purposes of section 35 of this Decree.
 
 (4) A public registry shall contain a record referred to in subsection (3) of this section if the record falls within one of the following categories-
 
-(a) recordsthat have otherwise been made available to the public carrying out the assessment pursuant to this Decree and any additional records, that have otherwise been made publicly available;
+(a) records that have otherwise been made available to the public carrying out the assessment pursuant to this Decree and any additional records, that have otherwise been made publicly available;
 
-(b) anyrecord or part of a record that the Agency, in the case of a record in its possession, or any other Ministry or government agency determines would have been disclosed to the public if a request had been made in respect of that record at The time the record was filed with the registry, including any record that would be disclosed in the public interest;
+(b) any record or part of a record that the Agency, in the case of a record in its possession, or any other Ministry or government agency determines would have been disclosed to the public if a request had been made in respect of that record at The time the record was filed with the registry, including any record that would be disclosed in the public interest;
 
-(c) anyrecord or part of a record, except a record or part containing third party information, if The President in the case of a record in the Agency's possession, or the President believes on reasonable grounds that its disclosure would be in the public interest because it is required in order for the public to participate effectively in the assessment,
+(c) any record or part of a record, except a record or part containing third party information, if The President in the case of a record in the Agency's possession, or the President believes on reasonable grounds that its disclosure would be in the public interest because it is required in order for the public to participate effectively in the assessment,
 
 (5) Notwithstanding any other enactment, no civil or criminal proceedings shall lie against the Agency, or against any person acting on behalf of or under the direction of, and no proceedings shall lie against the State or any of its agencies for the disclosure in good faith of any record or any part of a record pursuant to this Decree, for any consequences that flow from that disclosure, for the failure to give any notice if reasonable care is taken to give the required notice.
 
@@ -654,9 +654,9 @@ Access to Information
 
 (b) financial,commercial, scientific or technical information that is confidential information supplied to a government institution by a third party and is treated consistently in a confidential manner by the third party;
 
-(c) informationthe disclosure of which could reasonably be expected to result in material financial loss or gain to, or could reasonably be expected to prejudice the competitive position of a third party; and
+(c) information the disclosure of which could reasonably be expected to result in material financial loss or gain to, or could reasonably be expected to prejudice the competitive position of a third party; and
 
-(d) informationthe disclosure of which could reasonably be expected to interfere with contractual or other negotiations of a third party.
+(d) information the disclosure of which could reasonably be expected to interfere with contractual or other negotiations of a third party.
 
 58. (1) During each year, the Agency shall maintain a statistical summary of all the environmental assessments undertaken or directed by it and all courses of action taken, and all decisions made, in relation to the environmental effects of the project after the assessments were completed.
 
@@ -670,27 +670,27 @@ Miscellaneous
 
 60. (1) For the purposes of this Decree, the Agency may-
 
-(a) issueguidelines and codes of practice to assist in conducting assessment. of the environmental effects of projects;
+(a) issue guidelines and codes of practice to assist in conducting assessment. of the environmental effects of projects;
 
-(b) establishresearch and advisory bodies;
+(b) establish research and advisory bodies;
 
-(c) enterinto agreements or arrangements with any jurisdiction within the meaning of section37(1)(a), (b), (c) or (d) respecting assessments of environmental effects;
+(c) enter into agreements or arrangements with any jurisdiction within the meaning of section37(1)(a), (b), (c) or (d) respecting assessments of environmental effects;
 
-(d) enterinto agreements or arrangements with States for the purposes of coordination, consultation, and exchange of information in relation to The assessment of the environmental effects of projects of common interest;
+(d) enter into agreements or arrangements with States for the purposes of coordination, consultation, and exchange of information in relation to The assessment of the environmental effects of projects of common interest;
 
-(e) recommendthe appointment of members to bodies established by federal authorities or to bodies referred to in section 37(1)(d) of this Decree on a temporary basis, for the purpose of facilitating a substitution pursuant to section 40 of this Decree;
+(e) recommend the appointment of members to bodies established by federal authorities or to bodies referred to in section 37(1)(d) of this Decree on a temporary basis, for the purpose of facilitating a substitution pursuant to section 40 of this Decree;
 
-(f) establishcriteria for the appointment of mediators and members of review panels; and
+(f) establish criteria for the appointment of mediators and members of review panels; and
 
-(g establishcriteria for the approval of a substitution pursuant to section 40 of this Decree.
+(g establish criteria for the approval of a substitution pursuant to section 40 of this Decree.
 
 61. The Agency, with the approval of the President, Commander-in Chief of the Armed Forces may make regulations, published in the Gazette-
 
-(b) prescribinga list of projects or classes of projects for which an environmental assessment is not required, where the Council with the approval of the President, Commander-in-Chief of the Armed Forces is of the opinion that the environmental effects of the projects are likely to be negligible;
+(b) prescribing a list of projects or classes of projects for which an environmental assessment is not required, where the Council with the approval of the President, Commander-in-Chief of the Armed Forces is of the opinion that the environmental effects of the projects are likely to be negligible;
 
-(c) prescribinga list of projects or classes of projects not covered by, the best of mandatory study list in the Schedule to this Decree for which a mandatory study is required where the Council is of the, opinion that the projects are likely to have significant adverse environmental effects;
+(c) prescribing a list of projects or classes of projects not covered by, the best of mandatory study list in the Schedule to this Decree for which a mandatory study is required where the Council is of the, opinion that the projects are likely to have significant adverse environmental effects;
 
-(d) prescribinga list of projects or classes of projects for which or environmental assessment is not required, when, the Council is of the opinion that the contribution of the Agency to powers or the performance of its duties or functions is minimal;
+(d) prescribing a list of projects or classes of projects for which or environmental assessment is not required, when, the Council is of the opinion that the contribution of the Agency to powers or the performance of its duties or functions is minimal;
 
 (e) prescribing a list For which an environment assessment is required, where the Council is of the opinion that an environmental assessment of the projects would be inappropriate for reasons of national security
 
@@ -708,17 +708,17 @@ Miscellaneous
 
 (a) land,water and air, including all layers of the atmosphere,
 
-(b) allorganic and inorganic matter and living organisms, and
+(b) all organic and inorganic matter and living organisms, and
 
-(c) theinteracting natural systems that include components referred to in paragraphs (a) and (b);
+(c) the interacting natural systems that include components referred to in paragraphs (a) and (b);
 
 "Environmental assessment" means, in respect of a project, an assessment of the environmental effects of the project that is conducted in accordance with this Decree and any regulations made thereunder;
 
 "environmental effect" means, in respect of a project,
 
-(a) anychange that the project may cause to the environment,
+(a) any change that the project may cause to the environment,
 
-(b) anychange the project may cause to the environment, whether any such change occurs within or outside Nigeria, and includes any effect of any such change on health and socio-economic conditions;
+(b) any change the project may cause to the environment, whether any such change occurs within or outside Nigeria, and includes any effect of any such change on health and socio-economic conditions;
 
 "exclusion list" means any list prescribed pursuant to paragraph 55(1)(b), (d) or (e) or section 55(2) of this Decree;
 
@@ -726,15 +726,15 @@ Miscellaneous
 
 (a) a Minister of the Government of the Federation of Nigeria;
 
-(b) anyagency of the Government of Nigeria or other body established by or pursuant to an Act, Decree, Law or Edict that is ultimately accountable through a Governor of the State of Nigeria in the conduct of its affairs;
+(b) any agency of the Government of Nigeria or other body established by or pursuant to an Act, Decree, Law or Edict that is ultimately accountable through a Governor of the State of Nigeria in the conduct of its affairs;
 
 (c) any other prescribed body, but does not include the Commissioner in a Local Government;
 
 "Federal Lands" means -
 
-(a) landsthat belong to the Federal Government of Nigeria in which Nigeria has a right thereon or has the power to dispose of and all waters on and air space above those land
+(a) lands that belong to the Federal Government of Nigeria in which Nigeria has a right thereon or has the power to dispose of and all waters on and air space above those land
 
-(b) thefollowing lands and areas namely,
+(b) the following lands and areas namely,
 
 (i) the internal waters of Nigeria within the meaning of the Sea Fisheries Decree 1992, including the sealed and subsoil below and the airspace above those waters,
 
@@ -750,9 +750,9 @@ Miscellaneous
 
 "follow-up program" means a program for -
 
-(a) verifyingthe accuracy of the environmental assessment of a project; and
+(a) verifying the accuracy of the environmental assessment of a project; and
 
-(b) determiningthe effectiveness of any measures taken to mitigate the adverse environmental effects of the project;
+(b) determining the effectiveness of any measures taken to mitigate the adverse environmental effects of the project;
 
 "mandatory study" means an environmental assessment that is conducted pursuant to, section 17 and that includes a consideration of the factors set in subsection 11(1) and (2) of this Decree;
 
@@ -776,9 +776,9 @@ Miscellaneous
 
 "responsible Minister" means, in respect of a responsible authority,
 
-(a) inthe case of a department or ministry of State, The Minister or Commissioner presiding over that department or ministry, and
+(a) in the case of a department or ministry of State, The Minister or Commissioner presiding over that department or ministry, and
 
-(b) inany other case, such member of the National Executive Council or State Executive Council as is designated as the responsible Minister or Commissioner for that responsible authority;
+(b) in any other case, such member of the National Executive Council or State Executive Council as is designated as the responsible Minister or Commissioner for that responsible authority;
 
 "screening" means an environmental assessment that is conducted pursuant to section13 of this Decree and that includes a consideration of the factors set out in section 11(1) of this Decree:
 
@@ -786,7 +786,7 @@ Miscellaneous
 
 (2) For the purposes of this Decree, a company is controlled by another company if -
 
-(a) securitiesof the corporation to which are attached more than fifty per cent of the votes that may be cast to elect directors of the corporation are held, other than by way of security only, by or for the benefit of that corporation; and
+(a) securities of the corporation to which are attached more than fifty per cent of the votes that may be cast to elect directors of the corporation are held, other than by way of security only, by or for the benefit of that corporation; and
 
 (b) the votes attached to those securities are sufficient, if exercised, to elect a majority of the directors of the corporation.
 
@@ -798,15 +798,15 @@ Mandatory Study Activities
 
 1. Agriculture
 
-(a) Landdevelopment schemes covering an area of 500 hectares or more to bring forest and into agricultural production.
+(a) Land development schemes covering an area of 500 hectares or more to bring forest and into agricultural production.
 
-(b) Agriculturalprogrammes necessitating the resettlement of 100 families or more.
+(b) Agricultural programmes necessitating the resettlement of 100 families or more.
 
-(c) Developmentof agricultural estates covering an area of 500 hectares or more involving changer in type of agricultural use.
+(c) Development of agricultural estates covering an area of 500 hectares or more involving changer in type of agricultural use.
 
 2. Airport
 
-(a) Constructionof airports (having an airstrip of 2,500 metres or more
+(a) Construction of airports (having an airstrip of 2,500 metres or more
 
 (b) Airstripdevelopment in State and national parks.
 
@@ -822,21 +822,21 @@ Mandatory Study Activities
 
 5. Fisheries
 
-(a) Constructionof fishing harbours.
+(a) Construction of fishing harbours.
 
-(b) Harbourexpansion involving an increase of 50 per cent or more in fish landing capacity per annum.
+(b) Harbour expansion involving an increase of 50 per cent or more in fish landing capacity per annum.
 
-(c) Landbased aquaculture projects accompanied by clearing of mangrove swamp forests covering an area of 50 hectares or more.
+(c) Land based aquaculture projects accompanied by clearing of mangrove swamp forests covering an area of 50 hectares or more.
 
 6. Forestry
 
-(a) Conversionof hill forest land to other land use covering an area of 50 hectares or more.
+(a) Conversion of hill forest land to other land use covering an area of 50 hectares or more.
 
 (b) Loggingor conversion of forest land to other land use within the catchment area of reservoirs used for municipal water supply, irrigation or hydro power generation or in areas adjacent to state and national parks and national marine parks.
 
 (c) Loggingcovering an area of 500 hectares or more.
 
-(d) Conversionof mangrove swamps for industrial, housing or agricultural use covering an area of 50 hectares or more.
+(d) Conversion of mangrove swamps for industrial, housing or agricultural use covering an area of 50 hectares or more.
 
 (e) Clearing of mangrove swamps on islands adjacent to national marine parks.
 
@@ -864,7 +864,7 @@ Others- producing [50?] tonnes/day and above of product
 
 - Lime - 100 tonnes/day and above burnt lime rotary kiln or 50 tonnes/day and above vertical kiln.
 
-(e) Ironand steel
+(e) Iron and steel
 
 - Require iron ore as raw materials for production greater than 100 tonnes/day; or
 
@@ -882,23 +882,23 @@ Others- producing [50?] tonnes/day and above of product
 
 (a) Construction of hospitals with outfall into beachfronts used for, recreational purposes.
 
-(b) Industrialestate development for medium and heavy industry covering an area of 50 hectares or more.
+(b) Industrial estate development for medium and heavy industry covering an area of 50 hectares or more.
 
-(c) Constructionof Expressways.
+(c) Construction of Expressways.
 
-(d) Constructionof national highway.
+(d) Construction of national highway.
 
-(e) Constructionof new townships.
+(e) Construction of new townships.
 
 10. Ports
 
-(a) Constructionof ports.
+(a) Construction of ports.
 
-(b) Portexpansion involving an increase of 50 percent or more in handling capacity per annum.
+(b) Port expansion involving an increase of 50 percent or more in handling capacity per annum.
 
 11. Mining
 
-(a) Miningof materials in new areas where the mining lease covers a total area in excess of 250 hectares.
+(a) Mining of materials in new areas where the mining lease covers a total area in excess of 250 hectares.
 
 (b) Oreprocessing, including concentrating for aluminium, copper, gold or tantalum.
 
@@ -942,13 +942,13 @@ Proposed quarrying of aggregate, limestone, silica, quartzite, sandstone marble 
 
 17. Resort and Recreat1onal Development
 
-(a) Constructionof coastal resort-facilities or hotels with more than 80 rooms.
+(a) Construction of coastal resort-facilities or hotels with more than 80 rooms.
 
 (b) Hillstation resort or hotel development covering an area of 50 hectares or more.
 
-(c) Developmentof tourist or recreational facilities in national parks.
+(c) Development of tourist or recreational facilities in national parks.
 
-(d) Developmentof tourist or recreational facilities, on islands in surrounding waters which may be declared as national marine parks.
+(d) Development of tourist or recreational facilities, on islands in surrounding waters which may be declared as national marine parks.
 
 18. Waste Treatment and Disposal
 
@@ -958,21 +958,21 @@ Proposed quarrying of aggregate, limestone, silica, quartzite, sandstone marble 
 
 (ii) Construction of recovery plant (off-site)
 
-(iii) Constructionof waste water treatment plant (off-site).
+(iii) Construction of waste water treatment plant (off-site).
 
 (iv) Construction of secure landfill facility.
 
 (v) Construction of storage facility (off-site).
 
-(b) MunicipalSolid Waste
+(b) Municipal Solid Waste
 
 (i) Construction of incineration plant.
 
 (ii) Construction of composing plant.
 
-(iii) Constructionof recovery/recycling plant.
+(iii) Construction of recovery/recycling plant.
 
-(iv) Constructionof municipal solid waste landfill facility.
+(iv) Construction of municipal solid waste landfill facility.
 
 (c) MunicipalSewage
 

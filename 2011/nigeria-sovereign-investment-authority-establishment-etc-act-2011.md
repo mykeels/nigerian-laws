@@ -26,43 +26,43 @@
 
 9. Tenure of office of members of Governing Council.
 
-10. Removalof members of the Governing Council
+10. Removal of members of the Governing Council
 
-11. Remunerationof members of the Governing Council
+11. Remuneration of members of the Governing Council
 
-12. Reportingobligation of the Authority
+12. Reporting obligation of the Authority
 
-13. Proceedingsof the Governing Council
+13. Proceedings of the Governing Council
 
 14. Advisorysub-committee of the Governing Council
 
-15. Establishmentof the Board of Directors of the Authority
+15. Establishment of the Board of Directors of the Authority
 
-16. Compositionand appointment of the Board
+16. Composition and appointment of the Board
 
-17. Qualificationfor appointment to the Board
+17. Qualification for appointment to the Board
 
 18. Disqualification
 
-19. Resignationand removal
+19. Resignation and removal
 
-20. Termsof office of members of the Board
+20. Terms of office of members of the Board
 
-21. Appointmentof Managing Director of the Authority
+21. Appointment of Managing Director of the Authority
 
-22. Appointmentetc. of secretary
+22. Appointment etc. of secretary
 
 23. Appointment,remuneration, discipline, etc. of other staff.
 
 24. Delegation
 
-25. Independenceof the Board
+25. Independence of the Board
 
-26. Conflictof interest and corporate responsibility
+26. Conflict of interest and corporate responsibility
 
-27. Remunerationand cost allowances
+27. Remuneration and cost allowances
 
-28. Proceedingsof the Board
+28. Proceedings of the Board
 
 ### PART III - FINANCIAL PROVISIONS: FUNDING, DISTRIBUTION, ACCOUNT, AUDIT AND REPORTING
 
@@ -74,11 +74,11 @@
 
 32. Ownership
 
-33. Prohibitionon transfer of interest
+33. Prohibition on transfer of interest
 
-34. Declarationof distributions
+34. Declaration of distributions
 
-35. Paymentof distributions
+35. Payment of distributions
 
 36. Accounting records
 
@@ -88,21 +88,21 @@
 
 ### PART IV – FUTURE GENERATIONS FUND
 
-39. InvestmentPlan for the future generations fund.
+39. Investment Plan for the future generations fund.
 
 40. Reinvestment of future generation funds proceeds, interest and dividends
 
 ### PART V – NIGERIA INFRASTRUCTURE FUND
 
-41. InvestmentPlan for the Nigeria Infrastructure Fund.
+41. Investment Plan for the Nigeria Infrastructure Fund.
 
-42. Integrationof investment policy with national priorities
+42. Integration of investment policy with national priorities
 
-43. Financialreturn target
+43. Financial return target
 
 44. Reinvestment of Nigeria Infrastructure Fund, proceeds, interest and dividends
 
-45. Prohibitionand guarantees
+45. Prohibition and guarantees
 
 46. Co-investment priority
 
@@ -118,21 +118,21 @@
 
 ### PART VIII – DIRECTORS’ AND OFFICERS’ INSURANCE AND INDEMNITIES
 
-50. Insuranceand Indemnity
+50. Insurance and Indemnity
 
 51. Regulations,guidelines and procedures
 
 52. Documentation
 
-53. Limitationof suits against the Authority, etc.
+53. Limitation of suits against the Authority, etc.
 
-54. Serviceof documents
+54. Service of documents
 
-55. Restrictionon execution against property of the Authority
+55. Restriction on execution against property of the Authority
 
 56. No waiver
 
-57. Taxand investment exemptions
+57. Tax and investment exemptions
 
 58. Interpretation
 
@@ -170,17 +170,17 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria:
 
 3. The objects of the Authority are to:
 
-(a) builda savings base for the Nigerian people;
+(a) build a savings base for the Nigerian people;
 
-(b) Enhancethe development of Nigerian infrastructure;
+(b) Enhance the development of Nigerian infrastructure;
 
 (c) Providestabilization support in times of economic stress; and
 
-(d) Carryout such other matters as may be related to the above objects.
+(d) Carry out such other matters as may be related to the above objects.
 
 ### 4. Functions of the Authority.
 
-(1) TheAuthority shall establish a ring – fenced:
+(1) The Authority shall establish a ring – fenced:
 
 (a) diversified portfolio of appropriate growth investments for the benefit of future generations of Nigerian citizens (the "Future Generations fund") as further set out in Part IV of this Act and the investment policies and guidelines developed by the Authority;
 
@@ -210,7 +210,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria:
 
 (iv) opportunities in the international equity, debt, private equity, real estate, infrastructure, fixed-income securities and all other asset classes generally utilized by best-in-class investment fund managers.
 
-(v) Opportunitiesand challenges in the international investment market,
+(v) Opportunities and challenges in the international investment market,
 
 (vi) the advantages of maintaining the sovereign nature of the Authority and, whenever possible and appropriate in making investments, benefit from any available sovereign immunity from imports, taxes, charges or other impediments to the Authority's financial returns,
 
@@ -224,7 +224,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria:
 
 ### 5. Powers of the Authority.
 
-(1) TheAuthority shall have powers:
+(1) The Authority shall have powers:
 
 (a) open branches in Nigeria or abroad, create such affiliate or subsidiary companies in such jurisdictions as it may determine from time to time, and appoint such agents and correspondents as may be deemed desirable, in each case in the interests of achieving the Authority's objects;
 
@@ -242,9 +242,9 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria:
 
 (2) The Authority may carry out any of its functions and exercise any of its powers:
 
-(a) withinor anywhere outside Nigeria;
+(a) within or anywhere outside Nigeria;
 
-(b) Aloneor in conjunction with others; and
+(b) Alone or in conjunction with others; and
 
 (c) By or through an agent, a subsidiary or affiliate of the Authority, joint venture, contractor, factor, or trustee.
 
@@ -272,21 +272,21 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria:
 
 ### 8. Membership of the Governing Council.
 
-(1) TheCouncil shall consist of:
+(1) The Council shall consist of:
 
 (a) The President of the Federal Republic of Nigeria (who may be represented by the Vice-President of the Federal Republic of Nigeria), who shall be the Chairman;
 
-(b) Eachof the State Governors;
+(b) Each of the State Governors;
 
-(c) TheAttorney – General of the Federation;
+(c) The Attorney – General of the Federation;
 
 (d) The Minister;
 
-(e) TheMinister in charge of the National Planning Commission;
+(e) The Minister in charge of the National Planning Commission;
 
 (f) The Governor of the Central Bank of Nigeria;
 
-(g) TheChief Economic Adviser to the President;
+(g) The Chief Economic Adviser to the President;
 
 (h) The Chairman of the Revenue Mobilisation, Allocation and Fiscal Commission;
 
@@ -310,11 +310,11 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria:
 
 A member of the Council, referred to in section 8(4) of this Act, may be removed from office by the President if the member:
 
-(a) Hasbeen convicted of a criminal offence;
+(a) Has been convicted of a criminal offence;
 
-(b) Hasbeen declared bankrupt;
+(b) Has been declared bankrupt;
 
-(c) Issuffering from prolonged ill health; or
+(c) Is suffering from prolonged ill health; or
 
 (d) Has been found wanting in the discharge of his or her duties on grounds of misconduct.
 
@@ -348,11 +348,11 @@ There shall be for the Authority the Board of Directors (in this, Act referred t
 
 ### 16. Composition and appointment of the Board
 
-(1) TheBoard shall consist of:
+(1) The Board shall consist of:
 
 (a) A non-executive Chairman;
 
-(b) TheManaging Director of the Authority;
+(b) The Managing Director of the Authority;
 
 (c) 2 other Executive Directors of the Authority;
 
@@ -364,7 +364,7 @@ There shall be for the Authority the Board of Directors (in this, Act referred t
 
 (3) For the purpose of making the recommendations for the appointments of individuals set out in subsection (1) of this section, the Minister shall constitute an independent committee (the "Executive Nomination Committee") of 5 persons including the Minister to act as liaison for consultations with the National Economic Council and recommendations to the President, with proven qualifications and tested market experience to identify highly-qualified candidates for such positions.
 
-### 17. Qualificationfor appointment to the Board
+### 17. Qualification for appointment to the Board
 
 Except for the non-Executive Director to be appointed pursuant to section 16 (1) (d) of this Act, a person shall not be appointed to the Board unless such a person is a holder of a university degree or its equivalent in economics, finance or a related subject and possesses at least 10 years relevant financial or related business experience at a senior management level.
 
@@ -374,9 +374,9 @@ A person shall not be appointed to the Board if he or she is:
 
 (a) adjudged bankrupt, or suspends payment to, or composes or makes an arrangement with his or her creditors; or
 
-(b) imprisonedor convicted of an offence involving fraud or dishonesty, or of any offence not involving fraud or dishonesty the maximum penalty for which exceeds imprisonment for six months; or
+(b) imprisoned or convicted of an offence involving fraud or dishonesty, or of any offence not involving fraud or dishonesty the maximum penalty for which exceeds imprisonment for six months; or
 
-(c) disqualifiedor suspended from practicing his or her profession in Nigeria or any other country by order of a competent authority made in respect of him or her personally; or
+(c) disqualified or suspended from practicing his or her profession in Nigeria or any other country by order of a competent authority made in respect of him or her personally; or
 
 (d) Disqualified or restricted from being a director of any corporate institution by any law or regulatory body.
 
@@ -406,13 +406,13 @@ There shall be for the Authority, a Managing Director appointed by the President
 
 (a) Be appointed on such terms and conditions and, subject to section 27 (1) of this Act, paid such emoluments and allowances as may be specified in his or her letter of appointment; and
 
-(b) Be the Chief Executive Officer responsible for the execution ofthe policies formulated by the Board and the day-to-day administration of the Authority.
+(b) Be the Chief Executive Officer responsible for the execution of the policies formulated by the Board and the day-to-day administration of the Authority.
 
 21. Appointment etc. of Secretary.
 
 (1) The Board shall appoint for the Authority a Secretary on such terms, conditions, and remuneration as may be specified in his or her letter of appointment.
 
-(a) Issuingnotices of meetings of the Board and the Governing Council;
+(a) Issuing notices of meetings of the Board and the Governing Council;
 
 (b) Keeping records of the proceedings of the Board and the Governing Council; and
 
@@ -426,9 +426,9 @@ There shall be for the Authority, a Managing Director appointed by the President
 
 (3) The Authority may, subject to the approval of the Board, make rules relating generally to the conditions of service of staff of the Authority, and without prejudice to the generality of the foregoing, the rules may provide for:
 
-(a) The appointment and disciplinary control of all employees ofthe Authority; and
+(a) The appointment and disciplinary control of all employees of the Authority; and
 
-(b) Appealsby the staff against dismissal or other disciplinary measures.
+(b) Appeals by the staff against dismissal or other disciplinary measures.
 
 (4) Rules made under subsection (3) of this section need not be published in the Gazette but the Authority shall cause the rules to be brought to the notice of all affected persons in such manner as it may, from time to time, determine.
 
@@ -566,7 +566,7 @@ The Authority shall, subject to the provisions of this Act with respect to distr
 
 (6) The Authority may, itself, make investments in Development Projects in accordance with the process and procedures outlined in subsection (7) of this section or it may appoint an asset or fund manager with appropriate experience in projects of this kind to source, evaluate and invest in such Development Projects on behalf of the Authority.
 
-(7) TheAuthority shall:
+(7) The Authority shall:
 
 (a) make such rules, procedures and regulations as it deems necessary in respect of the submission and evaluation parameters for such Development Project; and
 
@@ -642,11 +642,11 @@ The Minister may, at the end of any financial quarter, request, and the Authorit
 
 (b) An environmental, health and safety policy that is designed to ensure compliance with all applicable legislation and industry standards in order to minimize the impact on the environment of its activities;
 
-(c) Monitoringstandards for investments;
+(c) Monitoring standards for investments;
 
 (d) Risk management;
 
-(e) Treasuryand cash management; and
+(e) Treasury and cash management; and
 
 (f) Any other matter relevant to the operations of the Authority as a best-in-class investment fund as may be directed by the Managing Director or the Board.
 
@@ -680,11 +680,11 @@ A notice summons or any other document required or authorised to be served upon 
 
 Nothing in this Act shall be construed as a waiver of any regulatory or statutory power or function of the Central Bank of Nigeria or the Ministry of Finance.
 
-### Limitationof suits against the Authority, etc.
+### Limitation of suits against the Authority, etc.
 
 53. (1J Subject to the provisions of this Act, the provisions of the Public Officers Protection Act shall apply in relation to any suit instituted against any officer or employee of the Authority or any affiliate or subsidiary thereof.
 
-(2) Nosuit shall lie against the Authority, its directors, the Board, the Managing Director, or any other officer or employee of the Authority or any of its affiliates or subsidiaries for any act done in pursuance of this Act or any other law or enactment, or of any public duty or authority or in respect of any alleged neglect or default in the execution of this Act or such law or enactment, duty or authority, or be instituted in any court unless: (a) it is commenced within 3 months next after the act, neglect or default complained of; or (b) in the case of a continuation of damage or injury, within 3 months next after the ceasing of the act, neglect or default complained of.
+(2) No suit shall lie against the Authority, its directors, the Board, the Managing Director, or any other officer or employee of the Authority or any of its affiliates or subsidiaries for any act done in pursuance of this Act or any other law or enactment, or of any public duty or authority or in respect of any alleged neglect or default in the execution of this Act or such law or enactment, duty or authority, or be instituted in any court unless: (a) it is commenced within 3 months next after the act, neglect or default complained of; or (b) in the case of a continuation of damage or injury, within 3 months next after the ceasing of the act, neglect or default complained of.
 
 54. Tax and investments exemptions
 
@@ -780,7 +780,7 @@ The Board may make rules as it deems appropriate for regulating its proceedings.
 
 (b) Not influence nor seek to influence a decision to be made in relation to the matter;
 
-(c) Takeno part in any consideration of the matter; and
+(c) Take no part in any consideration of the matter; and
 
 (d) Absent himself or herself from the meeting or that part of the meeting during which the matter is discussed.
 

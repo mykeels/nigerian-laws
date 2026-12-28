@@ -56,7 +56,7 @@ Nigerian Defence Academy Statute No. 1
 
 Principal officers of the Academy
 
-NIGERIAN DEFENCEACADEMY
+NIGERIAN DEFENCE ACADEMY
 
 An Act to enable the Nigerian Defence Academy to continue to be a military institution, with power to award its own degrees in accordance with academic standards prescribed by the National Universities Commission and to make provision for other related matters.
 
@@ -96,7 +96,7 @@ The objects of the Academy shall be to-
 
 There is hereby established for the Academy a Council to be known as the Nigerian Defence Academy Council (in this Act referred to as "the Council") which shall, for all or any of the purposes of this Act, initiate or approve the policy of the Academy, and accordingly the Council may give to the Academy directions of a general or specific nature.
 
-## 5. Membershipof the Council
+## 5. Membership of the Council
 
 The Council shall consist of-
 
@@ -172,7 +172,7 @@ Notwithstanding the provisions of the Third Schedule to this Act, the Council sh
 
 (2) The Council may appoint such persons as civilian members of the academic staff of the Academy for teaching, research, academic and administration as it considers necessary and may approve terms and conditions of service including provision for the payment of pensions.
 
-(3) Newly appointed members of staff of the Academy shall, unless exempted by the Minister, take such oaths as to secrecy and other members as the Minister may, from timeto time, direct.
+(3) Newly appointed members of staff of the Academy shall, unless exempted by the Minister, take such oaths as to secrecy and other members as the Minister may, from time to time, direct.
 
 ## 14. Commissioning of cadet
 
@@ -382,7 +382,7 @@ Nigerian Defence Academy Statute No. 1
 
 (i) the General Staff Officer Grade 1, (Training), who shall be the Secretary.
 
-(2) Subject to the provisions of the Act, the Military Training Committee shall, in relation to its teaching unit, exercise the following functions, thatis-
+(2) Subject to the provisions of the Act, the Military Training Committee shall, in relation to its teaching unit, exercise the following functions, that is-
 
 (a) advise the Academy Board on all matters relating to the organisation of military training, instructions and research into military aspects of the subjectstaught by that teaching unit of the Academy, including the curricula and the examinations connected with those subjects;
 
@@ -448,11 +448,11 @@ Nigerian Defence Academy Statute No. 1
 
 (c) determine and recommend to the Academy Co-ordination Committee, in accordance with the Academic assessment policy, the cadets who-
 
-(i) qualifyfor graduation or passing out or commissioning;
+(i) qualify for graduation or passing out or commissioning;
 
 (ii) deserve to be given the academic awards;
 
-(iii) meritpromotion to the next higher class;
+(iii) merit promotion to the next higher class;
 
 (iv) deserve to be allowed a resit in the subjects failed;
 
@@ -590,7 +590,7 @@ Appointment of other academic and non-academic staff of the Academic Branch
 
 (e) the Heads and Directors of the College concerned
 
-(f) four members of the Academy Board appointed by the Board, at least two of whom shall be members of the staff of the Faculty or academicunit concerned;
+(f) four members of the Academy Board appointed by the Board, at least two of whom shall be members of the staff of the Faculty or academic unit concerned;
 
 (g) two other persons who are not members of the academic staff, appointed, from time to time, by the Academy Board; and
 
@@ -650,7 +650,7 @@ There shall be a Director of Finance, who shall be the chief finance officer of 
 
 There shall be an Academy Librarian who shall be responsible to the Provost, for the administration of the library services in the Academy and its Camps, Colleges, Faculties, Schools, Departments, Institutions and other teaching or research units.
 
-9. (1) Theemployees specified in this Schedule shall be appointed in such manner as may be specified by military tradition or statutes of the Academy and shall hold office accordingly.
+9. (1) The employees specified in this Schedule shall be appointed in such manner as may be specified by military tradition or statutes of the Academy and shall hold office accordingly.
 
 (2) Any question as to the scope of the responsibilities of the specified employees shall be determined by the Council or the Commandant, as the case may be.
 

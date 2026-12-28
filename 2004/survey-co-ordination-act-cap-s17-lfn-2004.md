@@ -76,7 +76,7 @@ An Act to provide for the furnishing to the Director of Federal Surveys of infor
 
 (g) heighting of points by aneroid barometer, altimeter, hypsometer, airborne profile recorder or any airborne auxiliary equipment;
 
-(h) astronomical observations for the determination of azimuth, latitude or longitude, but does not include any activity mentioned in the foregoingparagraphs which is undertaken—
+(h) astronomical observations for the determination of azimuth, latitude or longitude, but does not include any activity mentioned in the foregoing paragraphs which is undertaken—
 
 (i) by or on the instructions of the Nigerian Army, the Nigerian Navy, the Nigerian Air Force or the survey department of the Federation or of a State;
 

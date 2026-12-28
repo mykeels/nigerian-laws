@@ -32,15 +32,15 @@ Establishment of the Federal Colleges of Education
 
 11. Deputy Provosts.
 
-12. TheRegistrar and other staff of each College.
+12. The Registrar and other staff of each College.
 
-13. Otherprincipal officers of the College.
+13. Other principal officers of the College.
 
-14. Resignationof appointment of principal officers.
+14. Resignation of appointment of principal officers.
 
-15. Otheremployees of the College.
+15. Other employees of the College.
 
-16. SelectionBoard for other principal officers.
+16. Selection Board for other principal officers.
 
 17. Pensions.
 
@@ -48,11 +48,11 @@ Establishment of the Federal Colleges of Education
 
 Financial provisions
 
-18. Establishmentof fund of each College.
+18. Establishment of fund of each College.
 
 19. Power to accept gifts.
 
-20. Accountsand audit.
+20. Accounts and audit.
 
 21. Annual reports.
 
@@ -62,7 +62,7 @@ Miscellaneous and supplementary
 
 22. Offices and premises.
 
-23. Disciplineof students
+23. Discipline of students
 
 24. Interpretation.
 
@@ -162,7 +162,7 @@ An Act to establish the Federal Colleges of Education listed in the Act, whose f
 
 ### 5. Functions of each College
 
-Thefunctions of each College shall be-
+The functions of each College shall be-
 
 (a) to provide full-time courses in teaching, instruction and training-
 
@@ -188,7 +188,7 @@ Thefunctions of each College shall be-
 
 (d) make gifts for any charitable purpose;
 
-(e) holdexaminations in education for qualified teachers;
+(e) hold examinations in education for qualified teachers;
 
 (f) provide amenities for and make such other provision for the welfare of the staff of the College;
 
@@ -210,7 +210,7 @@ Thefunctions of each College shall be-
 
 (0) create lectureships and other academic posts and offices and to make appointments thereto;
 
-(p) encourageand make provision for research in the College; and
+(p) encourage and make provision for research in the College; and
 
 (q) do such acts and things whether or not incidental to the foregoing powers as may advance the objects of the College.
 
@@ -218,7 +218,7 @@ Thefunctions of each College shall be-
 
 ### 7. Visitation
 
-(1) TheMinister of Education shall be the Visitor of each College.
+(1) The Minister of Education shall be the Visitor of each College.
 
 (2) The Visitor shall, not less than once in every five years, conduct a visitation of the College or appoint a visitation panel consisting of not less than five experts to conduct the visitation-
 
@@ -264,7 +264,7 @@ Subject to the provisions of this Act, the Minister may give to the Council dire
 
 and thereafter draw up a short list of suitable candidates for consideration;
 
-(b) constitutea search team consisting of-
+(b) constitute a search team consisting of-
 
 (i) a member of the Council not being a member of the Academic Board, as chairman;
 
@@ -274,7 +274,7 @@ and thereafter draw up a short list of suitable candidates for consideration;
 
 (3) A Joint Council and Academic Selection Board consisting of-
 
-(a) thechairman of the Council;
+(a) the chairman of the Council;
 
 (b) two members of the Council not being members of the Academic Board;
 
@@ -290,7 +290,7 @@ and thereafter draw up a short list of suitable candidates for consideration;
 
 (b) may be reappointed for one further period of four years and no more.
 
-### 11. DeputyProvosts
+### 11. Deputy Provosts
 
 (1) There shall be for each college a Deputy Provost.
 
@@ -302,7 +302,7 @@ and thereafter draw up a short list of suitable candidates for consideration;
 
 (c) on the nomination of the Provost.
 
-(3) TheSelection Board referred to in subsection (2) of this section shall
+(3) The Selection Board referred to in subsection (2) of this section shall
 
 (a) consist of-
 
@@ -330,7 +330,7 @@ and thereafter draw up a short list of suitable candidates for consideration;
 
 (b) may be reappointed for one further period of two years and no more.
 
-### 12. TheRegistrar and other staff of each College
+### 12. The Registrar and other staff of each College
 
 (1) The Council of each College shall appoint a Registrar to such College (hereinafter referred to as the Registrar") who shall keep the records and conduct the correspondence of the Council and shall perform such other duties as the Council and subject thereto as the Provost may from time to time direct.
 
@@ -350,7 +350,7 @@ and thereafter draw up a short list of suitable candidates for consideration;
 
 (c) for ten years or more, the Council may allow him to serve as Registrar for a further period of one year only and thereafter he shall relinquish his post and be assigned other duties in the College.
 
-### 13. Otherprincipal officers of the College
+### 13. Other principal officers of the College
 
 (1) There shall be for each College the following principal officers in addition to the Registrar, that is-
 
@@ -390,7 +390,7 @@ A principal officer may resign his appointment-
 
 (2) Subject to the provisions of this Act, the remuneration, tenure of office and conditions of service of the employees of the Council shall be determined by the Council in consultation with the Federal Civil Service Commission.
 
-### 16. SelectionBoard for other principal officers
+### 16. Selection Board for other principal officers
 
 (1) There shall be, for each College, a selection Board which shall consist of-
 
@@ -414,7 +414,7 @@ A principal officer may resign his appointment-
 
 Financial provisions
 
-### 18. Establishmentof fund of each College
+### 18. Establishment of fund of each College
 
 (1) The Council shall establish and maintain a fund which shall be applied towards the promotion of the objectives specified in this Act.
 
@@ -434,11 +434,11 @@ Financial provisions
 
 (2) The Council shall not accept any gift if the conditions attached by the person making the gift are inconsistent with the functions of the Council.
 
-### 20. Accountsand audit
+### 20. Accounts and audit
 
 The Council shall keep proper accounts of its receipts, payments, assets and liabilities and shall in respect of each year cause the accounts to be audited.
 
-### 21. Annualreports
+### 21. Annual reports
 
 The Council shall as soon as may be after the expiration of each financial year, prepare and submit to the Minister a report of its activities during the immediately preceding financial year and shall include in the report a copy of the audited accounts of the College for that year and of the auditor's report on the accounts.
 
@@ -450,13 +450,13 @@ Miscellaneous and supplement
 
 (1) For the purpose of providing offices and premises necessary for the performance of its functions, the Council may-
 
-(a) purchaseany interest in or take on lease any land; and
+(a) purchase any interest in or take on lease any land; and
 
 (b) build,equip and maintain offices and premises.
 
 (2) The Council may, with the approval of the Minister, sell any interest in or lease any land, offices or premises held by it and no longer required for the performance of its functions.
 
-### 23. Disciplineof students
+### 23. Discipline of students
 
 (1) The Council may make rules providing for the Provost to conduct enquiries into alleged breaches of discipline (including lack of diligence) by students and such rules may make different provisions for different circumstances.
 
@@ -518,41 +518,41 @@ List of Colleges of Education
 
 (a Federal College of Education (Technical), Gombe, Bauchi State;
 
-(b) FederalCollege of Education (Technical), Akoka, Yaba, Lagos;
+(b) Federal College of Education (Technical), Akoka, Yaba, Lagos;
 
-(c) FederalCollege of Education Abeokuta, Ogun State;
+(c) Federal College of Education Abeokuta, Ogun State;
 
-(d) FederalCollege of Education Kano, Kano State;
+(d) Federal College of Education Kano, Kano State;
 
-(e) FederalCollege of Education Katsina, Katsina State;
+(e) Federal College of Education Katsina, Katsina State;
 
 (f) Federal College of Education Kontagora, Niger State;
 
-(g) FederalCollege of Education Obudu, Cross River State;
+(g) Federal College of Education Obudu, Cross River State;
 
-(h) FederalCollege of Education Okene, Kwara State;
+(h) Federal College of Education Okene, Kwara State;
 
 (i) Adeyemi College of Education Ondo, Ondo State;
 
 (j) Federal College of Education (Special), Oyo Town, Oyo State;
 
-(k) FederalCollege of Education Pankshin, Plateau State;
+(k) Federal College of Education Pankshin, Plateau State;
 
 (l) Federal College of Education Yola, Gongola State;
 
-(m) FederalCollege of Education (Technical), Asaba, Bendel State;
+(m) Federal College of Education (Technical), Asaba, Bendel State;
 
-(n) FederalCollege of Education (Technical), Bichi, Kano State;
+(n) Federal College of Education (Technical), Bichi, Kano State;
 
-(o) FederalCollege of Education (Technical), Gusau, Sokoto State;
+(o) Federal College of Education (Technical), Gusau, Sokoto State;
 
-(p) FederalCollege of Education (Technical), Omoku, Rivers State;
+(p) Federal College of Education (Technical), Omoku, Rivers State;
 
-(q) FederalCollege of Education (Technical), Potiskum, Borno State;
+(q) Federal College of Education (Technical), Potiskum, Borno State;
 
 (r) Federal College of Education (Technical), Umunze, Anambra State;
 
-(s) FederalCollege of Education, Zaria, Kaduna State; and
+(s) Federal College of Education, Zaria, Kaduna State; and
 
 (t) Federal College of Education, Eha - Amufu.
 
@@ -590,9 +590,9 @@ Miscellaneous
 
 (2) Any contract or instrument which, if made or executed by a person other than a body corporate would not be required to be under seal may be made or executed on behalf of the College by any person generally or specially authorised to act for that purpose by the Council.
 
-(3) Any document purporting to be duly executed under the seal of the College shall be received in evidence and shall, unless the contrary is proved, be presumed to be soexecuted.
+(3) Any document purporting to be duly executed under the seal of the College shall be received in evidence and shall, unless the contrary is proved, be presumed to be so executed.
 
-FEDERALCOLLEGES OF EDUCATION ACT
+FEDERAL COLLEGES OF EDUCATION ACT
 
 ## Subsidiary Legislation
 

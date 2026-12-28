@@ -92,7 +92,7 @@ An Act to establish the National Institute for Cultural Orientation with the obj
 
 (3) The Board shall consist of a chairman to be appointed by the President, and the following other members, that is-
 
-(a) a representative each of the following FederalMinistries-
+(a) a representative each of the following Federal Ministries-
 
 (i) Culture and Tourism;
 

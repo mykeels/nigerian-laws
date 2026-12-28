@@ -66,7 +66,7 @@ An Act to establish the Industrial Inspectorate Division in the Federal Ministry
 
 ## 2. Duties of the Division
 
-(1) Itshall be the duty of the division generally to carry out investigations into any proposed, new and existing undertaking involving any proposed capital expenditure, and in particular, for the purposes of determining the investment valuation of the undertaking, that is -
+(1) It shall be the duty of the division generally to carry out investigations into any proposed, new and existing undertaking involving any proposed capital expenditure, and in particular, for the purposes of determining the investment valuation of the undertaking, that is -
 
 (a)the actual capital (whether foreign or local) employed or proposed to be employed in the undertaking;
 
@@ -100,7 +100,7 @@ An Act to establish the Industrial Inspectorate Division in the Federal Ministry
 
 [First Schedule.]
 
-(4) Any person who fails to comply with subsection (1) of this section shall, unless he proves that he had reasonable excuse for the failure, be guilty of an offence and liableon conviction to a fine of one thousand naira.
+(4) Any person who fails to comply with subsection (1) of this section shall, unless he proves that he had reasonable excuse for the failure, be guilty of an offence and liable on conviction to a fine of one thousand naira.
 
 ## 4. Arbitration
 
@@ -108,7 +108,7 @@ An Act to establish the Industrial Inspectorate Division in the Federal Ministry
 
 (a) there shall be a sale arbitrator who shall be a person agreed to by the Director and the party disputing the valuation (both of whom are hereafter in this section referred to as "the affected parties") and who shall be appointed by the Minister;
 
-(b)the sale arbitrator shall as soon as possible after his appointment view the building,plant or machinery which is the subject matter of the dispute andconsider all documents and other information relating to them;
+(b)the sale arbitrator shall as soon as possible after his appointment view the building,plant or machinery which is the subject matter of the dispute and consider all documents and other information relating to them;
 
 (c)the sale arbitrator shall decide on the investment valuation and make his award within one month after entering on the reference or any longer period allowed in writing by the Minister; and
 
@@ -118,7 +118,7 @@ An Act to establish the Industrial Inspectorate Division in the Federal Ministry
 
 (3) Each of the affected parties shall bear his costs incurred in respect of any submission under this section to arbitration, for the determination of a point of law, or both as the case may be.
 
-(4) The Arbitration and Conciliation Act shall extend to a submission to arbitrationunder subsection (1) of this section.
+(4) The Arbitration and Conciliation Act shall extend to a submission to arbitration under subsection (1) of this section.
 
 [Cap. A18.]
 
@@ -150,7 +150,7 @@ An Act to establish the Industrial Inspectorate Division in the Federal Ministry
 
 (1) If any person required furnishing returns pursuant to section 6 of this Act fails to furnish those returns as required under this Act, he shall be guilty of an offence and liable on conviction to a fine of two hundred naira or in the case of a second or subsequent offence to a fine of four hundred naira.
 
-(2)If a person, in purported compliance with a requirement to furnish returns as specified in subsection (1) of this section, knowingly or recklessly makes any statementin the returns which is false in any material particular, he shall be guilty of an offence and liable on conviction to a fine of four hundred naira or imprisonment for a term of two years or to both such fine and imprisonment.
+(2)If a person, in purported compliance with a requirement to furnish returns as specified in subsection (1) of this section, knowingly or recklessly makes any statement in the returns which is false in any material particular, he shall be guilty of an offence and liable on conviction to a fine of four hundred naira or imprisonment for a term of two years or to both such fine and imprisonment.
 
 ## 8. Power to enter business premises and obtain information, etc.
 

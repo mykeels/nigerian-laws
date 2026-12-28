@@ -36,13 +36,13 @@ Staff of the Commission
 
 Financial provisions
 
-10. Fundof the Commission.
+10. Fund of the Commission.
 
-11. Powerto accept gifts.
+11. Power to accept gifts.
 
-12. Annualestimates, account and audit.
+12. Annual estimates, account and audit.
 
-13. Annualreport.
+13. Annual report.
 
 ### PART V
 
@@ -52,7 +52,7 @@ Offences, etc.
 
 15. Penalties.
 
-16. Inconsistencieswith other laws.
+16. Inconsistencies with other laws.
 
 ### PART VI
 
@@ -64,7 +64,7 @@ Miscellaneous
 
 19. Interpretation.
 
-20. Shorttitle.
+20. Short title.
 
 __________________________
 
@@ -84,19 +84,19 @@ Establishment and functions, etc., of the Federal Character Commission
 
 (2) The Commission‐
 
-(a) shallbe a body corporate with perpetual succession;
+(a) shall be a body corporate with perpetual succession;
 
 (b) maysue and be sued in its corporate name;
 
-(c) shallhave its headquarters in the Federal Capital Territory, Abuja; and
+(c) shall have its headquarters in the Federal Capital Territory, Abuja; and
 
-(d) shallestablish an office in each State of the Federation.
+(d) shall establish an office in each State of the Federation.
 
 (3) The Commission shall not be subject to the direction, control or supervision of any other authority or person in the performance of its functions under this Act other than the President.
 
 ### 2. Membership of the Commission
 
-(1) TheCommission shall consist of‐
+(1) The Commission shall consist of‐
 
 (a) a chairman who shall be the chief executive of the Commission;
 
@@ -120,7 +120,7 @@ Establishment and functions, etc., of the Federal Character Commission
 
 ### 4. Functions of the Commission
 
-(1) Thefunctions of the Commission shall be‐
+(1) The functions of the Commission shall be‐
 
 (a) to work out an equitable formula, subject to the approval of the President, for the distribution of all cadres of posts in the civil and the public services of the Federation and of the States, the armed forces, the Nigeria Police Force and other security agencies, bodies corporate owned by the Federal or a State Government and Extra‐Ministerial Departments and parastatals of the Federation and States;
 
@@ -128,7 +128,7 @@ Establishment and functions, etc., of the Federal Character Commission
 
 (c) to take such legal measures including the prosecution of the heads or staff of any Ministry, Extra‐Ministerial Department or agency which fails to comply with any federal character principle or formula prescribed or adopted by the Commission;
 
-(d) towork out‐
+(d) to work out‐
 
 (i) an equitable formula, subject to the approval of the President, for distribution of socio‐economic services, amenities and infra structural facilities;
 
@@ -218,13 +218,13 @@ Staff of the Commission
 
 ### 9. Secretary to the Commission and other staff
 
-(1) Thereshall be a secretary to the Commission who shall‐
+(1) There shall be a secretary to the Commission who shall‐
 
 (a) have such qualifications and experience as are appropriate for a person required to perform the functions of his office under this Act; and
 
-(b) beappointed by the President.
+(b) be appointed by the President.
 
-(2) Subjectto the general direction of the chairman, the secretary shall‐
+(2) Subject to the general direction of the chairman, the secretary shall‐
 
 (a) be responsible for keeping proper records of the proceedings of the Commission; and
 
@@ -240,11 +240,11 @@ Staff of the Commission
 
 Financial provisions
 
-### 10. Fundof the Commission
+### 10. Fund of the Commission
 
 There shall be established and maintained by the Commission a fund into which shall be paid and credited‐
 
-(a) theannual subvention received from the Federal Government;
+(a) the annual subvention received from the Federal Government;
 
 (b) such money as may, from time to time, be lent, deposited with or granted to the Commission by the Government;
 
@@ -264,19 +264,19 @@ There shall be established and maintained by the Commission a fund into which sh
 
 (e) for and in connection with all or any of the functions of the Commission under this Act or any other written law.
 
-### 11. Powerto accept gifts
+### 11. Power to accept gifts
 
 (1) The Commission may accept gifts of land, money or other property upon such terms and conditions, if any, as may be specified by the person or organisation making the gift.
 
 (2) The Commission shall not accept any gift if the condition attached by the person or organisation making the gift are inconsistent with the functions of the Commission under this Act.
 
-### 12. Annualestimates, account and audit
+### 12. Annual estimates, account and audit
 
 (1) The Commission shall cause to be prepared not later than 30 September in each year an estimate of the expenditure and income of the Commission during the next succeeding year and when prepared, they shall be submitted to the President.
 
 (2) The Commission shall cause to be kept proper accounts of the Commission and proper records in relation thereto and when certified by the Commission, the accounts shall be audited by auditors appointed by the Commission from the list and in accordance with the guidelines supplied by the Auditor‐General for the Federation.
 
-### 13. Annualreport
+### 13. Annual report
 
 The Commission shall not later than three months before the end of each year, submit to the President a report on the activities and the administration of the Commission during the immediately preceding year and shall include in such reports audited accounts of the Commission and the auditor's report thereon.
 
@@ -290,7 +290,7 @@ The Commission shall not later than three months before the end of each year, su
 
 (2) Any person who contravenes the provisions of subsection (1) of this section is guilty of an offence under this Act.
 
-(3) Anyperson, body corporate or unincorporate who‐
+(3) Any person, body corporate or unincorporate who‐
 
 (a) required to furnish any information to the Commission under this Act but fails to do so or in purported compliance with such requirement to furnish information knowingly or recklessly makes any statement which is false in any material particular or is incomplete or inaccurate; or
 
@@ -334,23 +334,23 @@ Miscellaneous
 
 (b) the setting up of committees and their functions;
 
-(c) theappointment of consultants, professionals, etc.;
+(c) the appointment of consultants, professionals, etc.;
 
-(d) thestructure of the Commission;
+(d) the structure of the Commission;
 
-(e) thekeeping of records;
+(e) the keeping of records;
 
 (f) requiring the preparation of annual accounts, audit and estimates;
 
-(g) theabuse of office;
+(g) the abuse of office;
 
-(h) tosummon persons to appear before the Commission;
+(h) to summon persons to appear before the Commission;
 
 (i) the submission of complaints to the Commission;
 
 (j) the pro forma forms for submission of returns and other information required under this Act; and
 
-(k) powersof the Commission to define an indigene of a State.
+(k) powers of the Commission to define an indigene of a State.
 
 ### 18. Jurisdiction
 
@@ -430,7 +430,7 @@ Guiding principles and formulae for the distribution of posts
 
 (d) SouthEast Abia, Anambra, Ebonyi, Enugu, Imo;
 
-(e) SouthSouth Akwa lbom, Bayelsa, Cross River, Delta, Edo, Rivers;
+(e) South South Akwa lbom, Bayelsa, Cross River, Delta, Edo, Rivers;
 
 (f) South West Ekiti, Lagos, Ogun, Ondo, Osun, Oyo.
 
@@ -442,11 +442,11 @@ Definitions, etc.
 
 1. Definitions, etc.
 
-(1) Anindigene of a local government means a person‐
+(1) An indigene of a local government means a person‐
 
 (a) either of whose parents or any of whose grandparents was or is an indigene of the local government concerned; or
 
-(b) whois accepted as an indigene by the local government:
+(b) who is accepted as an indigene by the local government:
 
 Provided that no person shall lay claim to more than one local government.
 
@@ -454,7 +454,7 @@ Provided that no person shall lay claim to more than one local government.
 
 Provided that no person shall lay claim to more than one State or to a State and the Federal Capital Territory.
 
-(3) Anindigene of the Federal Capital Territory‐
+(3) An indigene of the Federal Capital Territory‐
 
 (a) is a Nigerian citizen, other than by naturalisation, who cannot lay claim to any State of the Federation; or
 
@@ -488,11 +488,11 @@ The leadership of Federal Ministries shall comprise the Permanent Secretary, Dir
 
 As far as practicable, the appointment to the various categories of political offices shall be done on the basis of equitable representation of the States of the Federation and the Federal Capital Territory or zones as appropriate using the relevant formula while the distribution of offices to the States and the Federal Capital Territory within a zone shall comply with the formula applicable to the zone. The political offices concerned include‐
 
-(a) Ministersof Cabinet rank;
+(a) Ministers of Cabinet rank;
 
-(b) Ministersof State;
+(b) Ministers of State;
 
-(c) SpecialAdviser to the President;
+(c) Special Adviser to the President;
 
 (d) Non‐career heads of Nigerian diplomatic missions;
 

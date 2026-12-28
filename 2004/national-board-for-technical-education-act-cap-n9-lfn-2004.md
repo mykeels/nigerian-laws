@@ -84,7 +84,7 @@ An Act to establish the National Board for Technical Education as a body corpora
 
 (k) one person to represent the National Manpower Board;
 
-(l) twopersons to represent professional bodies;
+(l) two persons to represent professional bodies;
 
 (m) one person to represent the National Commission for Women;
 
@@ -178,7 +178,7 @@ In its role of advising on all aspects of technical education, the Board shall m
 
 ## 9. Application of Pensions Act
 
-(1) The Federal Civil Service Commission may by order published in the Federal Gazette declarethe office of any person employed by the Board to be a pensionable office for the purposed of the Pensions Act.
+(1) The Federal Civil Service Commission may by order published in the Federal Gazette declare the office of any person employed by the Board to be a pensionable office for the purposed of the Pensions Act.
 
 (2) Subject to subsections (3) and (4) of this section, the Pensions Act shall in its application by virtue of the foregoing subsection to any office have effect as if the office were in the public service of the Federation within the meaning of the Constitution of the Federal Republic of Nigeria.
 

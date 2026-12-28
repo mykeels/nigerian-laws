@@ -190,15 +190,15 @@ Plain impressions of the four fingers taken simultaneously
 
 Plain impressions of the four fingers taken simultaneously
 
-Impressions takenby……………………………………………………………….Remark……………………………………………………
+Impressions taken by……………………………………………………………….Remark……………………………………………………
 
 Station…………………………………………………………………………………………………………..Date…………………………………..
 
 Superintendent’sSignature……………………………………………………Date…………………………………….20………………..
 
-Classifiedby……………………………………………………………………………Date……………………………………..20………………
+Classified by……………………………………………………………………………Date……………………………………..20………………
 
-Testedby……………………………………………………………………………….Date……………………………………….20……………..
+Tested by……………………………………………………………………………….Date……………………………………….20……………..
 
 Name
 
@@ -264,7 +264,7 @@ Impression Taken……………………………………………………Rank
 
 Classified at HC Registry by………………………………………………………………Date…………………………….20……………
 
-Tested at HC Registryby…………………………………………………………………..Date…………………………….20…………….
+Tested at HC Registry by…………………………………………………………………..Date…………………………….20…………….
 
 Prisoner’s Signature……………………………..
 
@@ -308,7 +308,7 @@ Build
 
 CR No.
 
-Marks andPeculiarities……………………………………………………………………………………………………………………………
+Marks and Peculiarities……………………………………………………………………………………………………………………………
 
 FingerClassification…………………………………………………………………………………………………………………………………..
 
@@ -416,9 +416,9 @@ Convictions proved by………………………………………............wi
 
 Names of officers present at conviction……………………………………………………………………………………………………
 
-Also knownto…………………………………………………………………………………………………………………………………………..
+Also known to…………………………………………………………………………………………………………………………………………..
 
-Address givenby………………………………………………………………………………………………………………………………………
+Address given by………………………………………………………………………………………………………………………………………
 
 Remarks……………………………………………………………………………………………………………………………………………………
 
@@ -466,13 +466,13 @@ FORM CR. 9
 
 Regulation 7 of 2 of 1937 Cap. P27
 
-NIGERIAPOLICE FORE
+NIGERIA POLICE FORE
 
 Station…………………………………………………………………………Division…………………………………………………………….
 
 ………………………………………….day of ………………………………20………………….Register No……………………………….
 
-OfficeNo……………………………………………………………………………Name…………………………………………………………..
+Office No……………………………………………………………………………Name…………………………………………………………..
 
 I beg to report that the above named was sentenced at……………………………………………………………………………
 
@@ -488,9 +488,9 @@ Convictions proved by………………………………………............wi
 
 Names of officers present at conviction……………………………………………………………………………………………………
 
-Also knownto…………………………………………………………………………………………………………………………………………..
+Also known to…………………………………………………………………………………………………………………………………………..
 
-Address givenby………………………………………………………………………………………………………………………………………
+Address given by………………………………………………………………………………………………………………………………………
 
 Remarks……………………………………………………………………………………………………………………………………………………
 

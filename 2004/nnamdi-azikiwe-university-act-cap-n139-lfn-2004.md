@@ -276,7 +276,7 @@ The Council of the University shall consist of-
 
 Transfer of property, etc., to the University
 
-## 10. Transferof property, functions, etc.
+## 10. Transfer of property, functions, etc.
 
 (1) All property held by or on behalf of Nnamdi Azikiwe University (in this Act referred to as "the former University") established by the Nnamdi Azikiwe University Law 1991 shall, by virtue of this subsection and without further assurance, vest in the University and be held by it for the purposes of the University.
 
@@ -354,7 +354,7 @@ Supervision and discipline
 
 (b) to give effect to any instructions consistent with the provision of this Act which may be given by the Visitor in consequence of a visitation.
 
-## 16. Removalof certain members of Council
+## 16. Removal of certain members of Council
 
 (1) If it appears to the Council that a member of the Council (other than the Pro- Chancellor or the Vice-Chancellor) should be removed from office on the ground of misconduct or inability to perform the functions of his office or employment, the Council shall make a recommendation to that effect through the Chancellor to the Visitor and if the Visitor, after making such enquiry (if any) as he considers appropriate, approves the recommendation, he may, by an instrument in writing signed by him, remove the person in question from office.
 
@@ -406,7 +406,7 @@ Supervision and discipline
 
 (8) Nothing in the foregoing provisions of this section shall prevent the Council from making regulations for the discipline of other categories of staff and workers of the University as may be prescribed.
 
-## 18. Removalof examiners
+## 18. Removal of examiners
 
 (1) If it appears to the Vice-Chancellor that a person appointed as an examiner for any examination of the University ought to be removed from his office or appointment, then except in such cases as may be prescribed, he may, after affording the examiner an opportunity of making representations in person on the matter to the Vice-Chancellor, remove the examiner from the office or appointment by an instrument in writing signed by the Vice-Chancellor.
 
@@ -414,7 +414,7 @@ Supervision and discipline
 
 (3) It shall be the duty of the Vice-Chancellor, on signing an instrument of removal in pursuance of this section, to use his best endeavour to cause a copy of this instrument to be served as soon as reasonably practicable on the person to whom it relates.
 
-## 19. Disciplineof students
+## 19. Discipline of students
 
 (1) Subject to the provisions of this section, where it appears to the Vice-Chancellor that any student of the University has been guilty of misconduct, the Vice-Chancellor may, without prejudice to any other disciplinary power conferred on him by statute or regulations, direct-
 
@@ -444,21 +444,21 @@ No person shall be required to satisfy the requirements as to any of the followi
 
 Provided that nothing in this section shall be construed as preventing the University from imposing any disability or restriction on any of the aforementioned persons where such person willfully refuses or fails on grounds of religious belief to undertake any duty generally and uniformly imposed on all such persons or any group of them which duty, having regard to its nature and the special circumstance pertaining thereto is in the opinion of the University reasonably justifiable in the national interest.
 
-## 21. Compulsoryacquisition of land
+## 21. Compulsory acquisition of land
 
 For the purposes of the Land Use Act (which provides for the compulsory acquisition of land for public purposes) the purposes of the University shall be public purposes of the Federation; and where an estate or interest in land is acquired by the President in pursuance of this section, the President may, by a certificate under the hand and seal of the Registrar of Deeds, transfer it to the University.
 
-## 22. Restrictionon disposal of land by University
+## 22. Restriction on disposal of land by University
 
 The University shall not dispose of or charge any land or an interest in any land (including any land transferred to the University by this Act) except either with the prior written consent, either general or special, of the President:
 
 Provided that such consent shall not be required in the case of any lease or tenancy at a rack-rent for a term not exceeding twenty-one years or lease or tenancy to a member of the University for residential purposes.
 
-## 23. Quorumand procedure of bodies established by this Act
+## 23. Quorum and procedure of bodies established by this Act
 
 Except as may be otherwise provided by statute or by regulations, the quorum and procedure of any body of persons established by this Act shall be such as may be determined by that body.
 
-## 24. Appointment ofcommittees, etc.
+## 24. Appointment of committees, etc.
 
 (1) Any body of persons established by this Act shall, without prejudice to the generality of the powers of that body, have power to appoint committees, which need not consist exclusively of members of that body, and to authorise a committee established by it—
 
@@ -484,7 +484,7 @@ Except as may be otherwise provided by statute or by regulations, the quorum and
 
 (2) A law or rule requiring a person to retire from the public service after serving for thirty-five years shall not apply to an academic staff of the University.
 
-## 26. Specialprovisions relating to pension of professors
+## 26. Special provisions relating to pension of professors
 
 A person who retires as a professor having served—
 
@@ -492,7 +492,7 @@ A person who retires as a professor having served—
 
 (b) who during the period of service was absent from the University only on approved national or University assignments, shall be entitled to pension at a rate equivalent to his last annual salary and such allowances, as the Council may, from time to time, determine as qualifying for pension and gratuity, in addition to any other retirement benefits to which he may be entitled.
 
-## 27. Miscellaneousadministrative provisions
+## 27. Miscellaneous administrative provisions
 
 (1) The seal of the University shall be such as may be determined by the Council and approved by the Chancellor; and the affixing of the seal shall be authenticated by any member of the Council and by the Vice-Chancellor, registrar or any other person authorised by statute.
 
@@ -584,7 +584,7 @@ The Chancellor
 
 The Pro-Chancellor
 
-3. (1) `The Pro-Chancellor shall be appointed or removed from office by the President on therecommendation of the Minister.
+3. (1) `The Pro-Chancellor shall be appointed or removed from office by the President on the recommendation of the Minister.
 
 (2) Subject to the provisions of this Act, the Pro-Chancellor shall hold office for a period of four years beginning with the date of his appointment.
 
@@ -794,7 +794,7 @@ ARTICLES
 
 (5) A person ceasing to hold office as a member of the Council otherwise than by the removal for misconduct shall be eligible for re-appointment for only one further period of four years.
 
-(6) The quorum of the Council shall be seven at least one of whom shall be a member appointed pursuant to section 5 (d), (e) or (h) ofthis Act.
+(6) The quorum of the Council shall be seven at least one of whom shall be a member appointed pursuant to section 5 (d), (e) or (h) of this Act.
 
 (7) If the Pro-Chancellor is not present at a meeting of the Council such other member of the Council present at the meeting as the Council may appoint as respects that meeting shall be the chairman at that meeting, and subject to section 4 of the Act and the foregoing provisions of this paragraph, the Council may regulate its own procedure.
 
@@ -896,7 +896,7 @@ ARTICLES
 
 (3) Regulations shall provide for the establishment and maintenance of a register for the purpose of this article and, subject to paragraph (4) of this article, may provide for the payment from time to time of further fees by persons whose names are on the register and for the removal from the register of the name of any person who fails to pay those fees.
 
-(4) The person responsible for maintaining the register shall, without the payment of any fees, ensure that the names of all persons who are for the time being members of Convocation by virtue of paragraph (1) (a) or (b) ofthis article are entered and retained on the register without payment of any fees.
+(4) The person responsible for maintaining the register shall, without the payment of any fees, ensure that the names of all persons who are for the time being members of Convocation by virtue of paragraph (1) (a) or (b) of this article are entered and retained on the register without payment of any fees.
 
 (5) A person who reasonably claims that he is entitled to have his name on the register shall be entitled on demand to inspect the register or a copy of the register at the principal offices of the University at all reasonable times.
 

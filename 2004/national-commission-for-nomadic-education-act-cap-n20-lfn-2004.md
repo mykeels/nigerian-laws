@@ -106,7 +106,7 @@ An Act to establish the National Commission for Nomadic Education which will, am
 
 ## PART II
 
-Objectives andfunctions of the Commission, etc.
+Objectives and functions of the Commission, etc.
 
 ### 3. Objectives of the Commission
 

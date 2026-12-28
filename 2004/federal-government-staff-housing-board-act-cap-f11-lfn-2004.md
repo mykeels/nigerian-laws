@@ -34,7 +34,7 @@ CAP. F11 L.F.N. 2004
 
 14. Short title.
 
-FEDERALGOVERNMENT STAFF HOUSING BOARD ACT
+FEDERAL GOVERNMENT STAFF HOUSING BOARD ACT
 
 An Act to establish the Federal Government Staff Housing Board to administer a housing loan scheme for Federal Public Officers and for other matters connected therewith.
 
@@ -58,7 +58,7 @@ It shall be the duty of the Board, within the limit of its resources and in acco
 
 (d) improving or extending a residential house in Nigeria for use by the applicant or his family being a house owned by the applicant and to which he has a valid and good title acceptable to the Board,
 
-andfor such other matters in connection with anyone or more of the foregoing as the Board may deem fit in the circumstances.
+and for such other matters in connection with anyone or more of the foregoing as the Board may deem fit in the circumstances.
 
 ## 3. Composition of the Board
 

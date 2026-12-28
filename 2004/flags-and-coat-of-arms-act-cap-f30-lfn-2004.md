@@ -46,7 +46,7 @@ In this Act, unless the context otherwise requires-
 
 ## 3. Restriction on flying certain flags
 
-(1) Anyperson who otherwise than in conformity with the terms of a licence granted by the Minister or under other lawful authority, flies or exhibits in any public place any of the following flags, that is to say-
+(1) Any person who otherwise than in conformity with the terms of a licence granted by the Minister or under other lawful authority, flies or exhibits in any public place any of the following flags, that is to say-
 
 (a) the Royal Standard or the personal standard of royal as Head of the Commonwealth when in Nigeria;
 
@@ -60,7 +60,7 @@ In this Act, unless the context otherwise requires-
 
 shall be guilty of an offence against this Act.
 
-(2) Anyperson who, except otherwise than in conformity with the terms of a licence granted by the Minister or under other lawful authority, flies or exhibits in any public place-
+(2) Any person who, except otherwise than in conformity with the terms of a licence granted by the Minister or under other lawful authority, flies or exhibits in any public place-
 
 (a) the National flag; or
 
@@ -72,15 +72,15 @@ Provided that nothing in this subsection shall be deemed to restrict the flying 
 
 ## 4. Flying of National Flag in public
 
-(1) Subjectto the provisions of this section, if in any public place in Nigeria the National Flag is to be exhibited or flown for any purpose, it shall not be exhibited with or be flown on the same staff or cross bar with the flag of any State, or the flag of any Commonwealth or foreign country; and the National Flag or any other flag when exhibited or flown shall not appear in a defaced or tattered condition; but the National Flag shall not be deemed to be defaced by reason only of the fact that it is embodied in or forms part of a State flag.
+(1) Subject to the provisions of this section, if in any public place in Nigeria the National Flag is to be exhibited or flown for any purpose, it shall not be exhibited with or be flown on the same staff or cross bar with the flag of any State, or the flag of any Commonwealth or foreign country; and the National Flag or any other flag when exhibited or flown shall not appear in a defaced or tattered condition; but the National Flag shall not be deemed to be defaced by reason only of the fact that it is embodied in or forms part of a State flag.
 
-(2) Wherethe flag of any State is flown in the State to which it relates or elsewhere than in the Federal Capital Territory Abuja, it shall not be necessary for the National Flag to be flown at the same time; but if the flag of a State and the National Flag are to be flown at the same time in a public place in that State or elsewhere in Nigeria, the National Flag of at least the same size as the State flag shall fly above that of any State flag.
+(2) Where the flag of any State is flown in the State to which it relates or elsewhere than in the Federal Capital Territory Abuja, it shall not be necessary for the National Flag to be flown at the same time; but if the flag of a State and the National Flag are to be flown at the same time in a public place in that State or elsewhere in Nigeria, the National Flag of at least the same size as the State flag shall fly above that of any State flag.
 
-(3) TheMinister charged with responsibility for internal affairs may, from time to time, by notice either generally or specially authorise the flying of the flag of any Commonwealth country or of any foreign country in any public place, either alone or at the same time as the National Flag, and upon such terms and conditions as he thinks fit; but for the avoidance of doubt and to give effect to any diplomatic convention, no embassy, high commission, or consulate shall be a public place, and no means of transport when used by members of any embassy, high commission, or consulate shall, for the purposes only of this subsection, be deemed to be operating in a public place.
+(3) The Minister charged with responsibility for internal affairs may, from time to time, by notice either generally or specially authorise the flying of the flag of any Commonwealth country or of any foreign country in any public place, either alone or at the same time as the National Flag, and upon such terms and conditions as he thinks fit; but for the avoidance of doubt and to give effect to any diplomatic convention, no embassy, high commission, or consulate shall be a public place, and no means of transport when used by members of any embassy, high commission, or consulate shall, for the purposes only of this subsection, be deemed to be operating in a public place.
 
-(4) Nothingin this section shall be construed so as to prohibit the flying by any ship other than a Nigerian ship, of the flag of the country where the ship is registered, or the flying of the National Flag by any ship entering or leaving a port in Nigeria.
+(4) Nothing in this section shall be construed so as to prohibit the flying by any ship other than a Nigerian ship, of the flag of the country where the ship is registered, or the flying of the National Flag by any ship entering or leaving a port in Nigeria.
 
-(5) Thefailure to comply with the requirements of this section shall be an offence against this Act.
+(5) The failure to comply with the requirements of this section shall be an offence against this Act.
 
 ## 5. Power to fly certain flags without a licence
 
@@ -106,9 +106,9 @@ Any police officer may seize and remove any flag in respect of which any offence
 
 10. Licences may be subject to terms and conditions
 
-(1) Licencesissued by the Minister under the provisions of this Act shall contain such terms and conditions as the Minister may deem fit and may at any time be revoked, amended or altered by the Minister.
+(1) Licences issued by the Minister under the provisions of this Act shall contain such terms and conditions as the Minister may deem fit and may at any time be revoked, amended or altered by the Minister.
 
-(2) Allapplications for such licences shall be in writing addressed to the Permanent Secretary of the Ministry having authority in matters to which this Act relates, and shall contain such information as the Minister may, from time to time, require.
+(2) All applications for such licences shall be in writing addressed to the Permanent Secretary of the Ministry having authority in matters to which this Act relates, and shall contain such information as the Minister may, from time to time, require.
 
 ## 10. Penalty
 

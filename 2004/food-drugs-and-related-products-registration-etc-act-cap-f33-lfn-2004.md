@@ -24,9 +24,9 @@ CAP. F33 L.F.N. 2004
 
 9. Jurisdiction.
 
-10. Forfeiteddrugs, etc.
+10. Forfeited drugs, etc.
 
-11. Establishmentof Food and Drug Registration Committee.
+11. Establishment of Food and Drug Registration Committee.
 
 12. Regulations.
 
@@ -94,7 +94,7 @@ No person shall disclose an information supplied to the Agency in pursuance of s
 
 ## 5. Clinical trials
 
-(1) Noperson shall, in the course of his business-
+(1) No person shall, in the course of his business-
 
 (a) import or supply a drug, drug product, cosmetic or medical device; or
 
@@ -152,7 +152,7 @@ is severally guilty of that offence and liable to be proceeded against and punis
 
 (5) A person who has been tried and convicted or acquitted for an offence charged under any other enactment shall not be tried a second time for the same offence, notwithstanding that he could be proceeded against in accordance with the provisions of this Act.
 
-## 10. Forfeiteddrugs, etc.
+## 10. Forfeited drugs, etc.
 
 Any processed food, drug, drug product, cosmetic, medical device or water seized by the Agency shall be forfeited to the Federal Government and shall be dealt with in such manner as the Minister may, from time to time, determine.
 

@@ -140,7 +140,7 @@ agent, whether the person so placing such produce states that he intends to offe
 
 ## 3. Produce to which Act applies
 
-(1) This Act shall apply to the produce described in the First Schedule to this Act, being produce intended for export, and the word "produce" inthis Act shall be construed accordingly.
+(1) This Act shall apply to the produce described in the First Schedule to this Act, being produce intended for export, and the word "produce" in this Act shall be construed accordingly.
 
 (2) The Minister may by order add to or delete from the First Schedule any description of produce.
 
@@ -808,7 +808,7 @@ The storekeeper shall ensure that the bags of coffee which have been sealed and 
 
 shall be guilty of an offence.
 
-(2) Any person who commits an offence under paragraph (1) (a) or (b) ofthis regulation shall on summary conviction be liable to a fine of NI 00 or to imprisonment for six months or to both such fine and imprisonment.
+(2) Any person who commits an offence under paragraph (1) (a) or (b) of this regulation shall on summary conviction be liable to a fine of NI 00 or to imprisonment for six months or to both such fine and imprisonment.
 
 (3) Any person who commits an offence under paragraph (1) (c) above shall on summary conviction be liable to a fine of N400 or to imprisonment for six months or to both such fine and imprisonment.
 

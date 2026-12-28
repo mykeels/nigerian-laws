@@ -324,9 +324,9 @@ The Federal Military Government hereby decrees as follows:-
 
 l. (1) There is hereby established an authority to be known as the Nigerian Ports Authority (in this Decree referred to as "the Authority").
 
-(2) TheAuthority -
+(2) The Authority -
 
-(a) shallbe a body corporate with perpetual succession and a common seal; and
+(a) shall be a body corporate with perpetual succession and a common seal; and
 
 (b) may sue and be sued in its corporate name.
 
@@ -344,7 +344,7 @@ l. (1) There is hereby established an authority to be known as the Nigerian Port
 
 (2) The Chairman and members of the Board, other than ex-officio members, shall -
 
-(a) beappointed by the Head of State, Commander-in-Chief of the Armed Forces on the recommendation of the Minister and
+(a) be appointed by the Head of State, Commander-in-Chief of the Armed Forces on the recommendation of the Minister and
 
 (b) be persons with proven integrity and with relevant cognitive experience.
 
@@ -354,7 +354,7 @@ l. (1) There is hereby established an authority to be known as the Nigerian Port
 
 3. The Chairman and other members of the Board other than ex-officio members -
 
-(a) shallhold office for a period of 4 years on such term and conditions as may be specified in their letters of appointment; and
+(a) shall hold office for a period of 4 years on such term and conditions as may be specified in their letters of appointment; and
 
 (b) may be re-appointed for one further period of 4 years
 
@@ -370,7 +370,7 @@ l. (1) There is hereby established an authority to be known as the Nigerian Port
 
 (a) not,after the disclosure, take part in any deliberation or decision of the Board; and
 
-(b) beexcluded for the purpose of constituting a quorum of any meeting of the Board for any deliberation or decision,
+(b) be excluded for the purpose of constituting a quorum of any meeting of the Board for any deliberation or decision,
 
 with regard to the subject matter in respect of which his interest is so disclosed
 
@@ -390,13 +390,13 @@ with regard to the subject matter in respect of which his interest is so disclos
 
 (f) manage, supervise and control or take part in management, supervision or control of any company undertaking in which the Authority is interested by of share holding or otherwise and for that purpose appou and remunerate directors, accountants, other experts agents;
 
-(g) provideand use appliances for the towage or protection or salvage of life and property or for the prevention of fli within Nigeria and on vessels on the high seas;
+(g) provide and use appliances for the towage or protection or salvage of life and property or for the prevention of fli within Nigeria and on vessels on the high seas;
 
-(h) supplywater to shipping vessels;
+(h) supply water to shipping vessels;
 
 (i) control pollution arising from oil or any other from ships using the port limits or their approaches;
 
-(j) provideand operate such other services as the may, from time to time, require; and
+(j) provide and operate such other services as the may, from time to time, require; and
 
 (k) carry out such other activities which are connected or incidental to its other functions under this Decree.
 
@@ -436,7 +436,7 @@ with regard to the subject matter in respect of which his interest is so disclos
 
 (i) the skills of persons employed by the Author or
 
-(ii) theefficiency of the equipment of the Authority or of the manner in which that equipment operated, including the provision by others of the facilities for training, education and research;
+(ii) the efficiency of the equipment of the Authority or of the manner in which that equipment operated, including the provision by others of the facilities for training, education and research;
 
 (q) provide residential accommodation, houses, hostels other like accommodation for its deserving employee terms and conditions to be determined, from time to time, by the Authority in order to promote the welfare of employees;
 
@@ -446,9 +446,9 @@ with regard to the subject matter in respect of which his interest is so disclos
 
 (t) provide loans to any of its employees for the purpose of-
 
-(i) buildinga house,
+(i) building a house,
 
-(ii) purchasinga plot of land on which to build a house, and
+(ii) purchasing a plot of land on which to build a house, and
 
 (iii) purchasing a house for the employees' use or for the residential use of the employees' family, on such terms and conditions to be determined by the Authority at its discretion;
 
@@ -550,11 +550,11 @@ with regard to the subject matter in respect of which his interest is so disclos
 
 (5) Money owed by the Authority under which the money is allowed to remain unpaid for a period than one year shall be deemed to be money borrowed under this section.
 
-17. TheAuthority may borrow money, other than borrowed by the Government for the exclusive purpose mentioned in section 16(4) of this Decree, or raise capital from Government in such manner and on such terms and conditions as the Minister may approve for all or any of the purposes me in section 16(1) of this Decree.
+17. The Authority may borrow money, other than borrowed by the Government for the exclusive purpose mentioned in section 16(4) of this Decree, or raise capital from Government in such manner and on such terms and conditions as the Minister may approve for all or any of the purposes me in section 16(1) of this Decree.
 
 18. (1) The Authority may, with the approval of or general authority given by the Minister, borrow temporarily, by loan, overdraft or otherwise, such sums, repayable on demand or within one year after the date of borrowing, as the Authority require for meeting its obligations and discharging its functions under this Decree.
 
-(2) Thesums specified under subsection (1) of this section may be borrowed from the Government or from any other person on such terms and conditions as may be approved by the Minister
+(2) The sums specified under subsection (1) of this section may be borrowed from the Government or from any other person on such terms and conditions as may be approved by the Minister
 
 19. The Authority may invest all or any part of its moneys in such manner as may be approved by the Minister.
 
@@ -572,7 +572,7 @@ with regard to the subject matter in respect of which his interest is so disclos
 
 23. (1) The Authority may accept gifts of land, money or other property on such terms and conditions, if any, as may be specified by the person or organisation making the gift.
 
-(2) TheAuthority shall not accept any gift if the conditions attached by the person or organisation making the gift are inconsistent with the functions of the Authority under this Decree.
+(2) The Authority shall not accept any gift if the conditions attached by the person or organisation making the gift are inconsistent with the functions of the Authority under this Decree.
 
 ## Part V : Provisions Relating to Land
 
@@ -646,13 +646,13 @@ with regard to the subject matter in respect of which his interest is so disclos
 
 (d) keeping free passages of such width, as is deemed necessary, within any port and along or near to the piers, jetties, landing places, wharves, quays, docks, moorings and other similar works in or adjoining the port and for marking out the spaces to be kept free;
 
-(e) regulatingthe anchoring, fastening, mooring and unmooring and warping of all ships and the use of warps, mooring buoys, chains and other moorings;
+(e) regulating the anchoring, fastening, mooring and unmooring and warping of all ships and the use of warps, mooring buoys, chains and other moorings;
 
-(f) regulatingtraffic, preventing obstruction and keeping order on piers, jetties and wharves, and ensuring the safety of piers, jetties and wharves and any cargo on them;
+(f) regulating traffic, preventing obstruction and keeping order on piers, jetties and wharves, and ensuring the safety of piers, jetties and wharves and any cargo on them;
 
-(g) regulatingthe use of fires and lights and the signals to be used, and measures to be taken, by day and by night, in case of fire in a port;
+(g) regulating the use of fires and lights and the signals to be used, and measures to be taken, by day and by night, in case of fire in a port;
 
-(h enforcingand regulating the use of navigating lights or signals and of signal lights by ships;
+(h enforcing and regulating the use of navigating lights or signals and of signal lights by ships;
 
 (i) regulating the flags and signals to be used by ships arriving at, lying in and departing from a port;
 
@@ -662,15 +662,15 @@ with regard to the subject matter in respect of which his interest is so disclos
 
 (1) prohibitingchipping, scaling or noisy repairs on ships, except at such anchorage, or places and at such times as may be prescribed or as the harbour master may appoint;
 
-(m prohibitingor regulating the erection, maintenance and working of fishing stakes, prescribing the nature of the nets or stakes which may be used, and providing for the licensing of persons authorised to erect and maintain fishing stakes and nets, and prescribing the fees which shall be paid for the licence;
+(m prohibiting or regulating the erection, maintenance and working of fishing stakes, prescribing the nature of the nets or stakes which may be used, and providing for the licensing of persons authorised to erect and maintain fishing stakes and nets, and prescribing the fees which shall be paid for the licence;
 
 (n) regulating,whether by way of prohibition or otherwise, the floating of timber, casks or other objects in any port or in the approach to any port and the casting or depositing of any dead body, ballast, rubbish, or other thing into any port or in the approach to any port in contravention of this Decree and for the redemption on payment of expenses and a penalty, within a time limit to be fixed, of anything forfeited;
 
-(o providingfor the forfeiture of anything found in port or in the approach to any port in contravention of Decree;
+(o providing for the forfeiture of anything found in port or in the approach to any port in contravention of Decree;
 
-(p) prescribingthe duties of masters of ships carrying gunpowder or other explosive or dangerous cargo, and of persons engaged in or supervising the shipping, unshipping, landing and transporting of the cargo;
+(p) prescribing the duties of masters of ships carrying gunpowder or other explosive or dangerous cargo, and of persons engaged in or supervising the shipping, unshipping, landing and transporting of the cargo;
 
-(q) regulatingthe placing and maintaining of moor buoys;
+(q) regulating the placing and maintaining of moor buoys;
 
 (r) regulating and licensing weighing and metering of goods; and
 
@@ -698,7 +698,7 @@ with regard to the subject matter in respect of which his interest is so disclos
 
 (a) on proof to its satisfaction of a breach of any condition of the licence or of a contravention by the holder of the licence of any regulation made under section 37 of this Decree;
 
-(b) wheneverit thinks it proper in the public interest; in which case, the holder of the licence shall be entitled to able compensation by the Authority unless express provision to the contrary is contained in the licence.
+(b) whenever it thinks it proper in the public interest; in which case, the holder of the licence shall be entitled to able compensation by the Authority unless express provision to the contrary is contained in the licence.
 
 (2) When the amount of compensation payable under subsection (1 )(b) of this section is not agreed, the amount shall be determined by the High Court within whose area of jurisdiction pier is located in the like manner as the amount of compensation is determined under the law for the time being regulating acquisition of land for public purposes.
 
@@ -720,21 +720,21 @@ with regard to the subject matter in respect of which his interest is so disclos
 
 37. (1) The Authority may, with the approval of the Minister, make regulations for all or any of the following purposes, that is -
 
-(a) controllingthe erection, re-erection, alteration extension and use of piers in any port or in the approach to any port;
+(a) controlling the erection, re-erection, alteration extension and use of piers in any port or in the approach to any port;
 
-(b) requiringthe owners or occupiers of piers to maintain the piers and the approaches to the piers in a proper state of repair;
+(b) requiring the owners or occupiers of piers to maintain the piers and the approaches to the piers in a proper state of repair;
 
-(c) prescribingthe fees to be paid for any licence issued under section 34 of this Decree;
+(c) prescribing the fees to be paid for any licence issued under section 34 of this Decree;
 
-(d) prescribingthe forms for the licences and applications for those licences;
+(d) prescribing the forms for the licences and applications for those licences;
 
 (e) for the proper lighting of piers;
 
-(f) requiringsuch life-saving apparatus as may be specified in the regulations to be kept on piers;
+(f) requiring such life-saving apparatus as may be specified in the regulations to be kept on piers;
 
-(g) theperiod of validity of the licences; and
+(g) the period of validity of the licences; and
 
-(h) generallyfor giving effect to the provisions and purposes of this Part of this Decree.
+(h) generally for giving effect to the provisions and purposes of this Part of this Decree.
 
 (2 For the breach of any regulation made under this section, the Authority may prescribe, as a penalty, a fine not exceeding N5000 and, in the case of continuous breach, a further fine not exceeding N 500 a day for every day after the first day which the breach continues or a term of imprisonment not exceeding 12 months or both such fine and imprisonment.
 
@@ -744,7 +744,7 @@ with regard to the subject matter in respect of which his interest is so disclos
 
 39. (1)Where any part of the wharves or premises vested in or in the possession of the Authority is appointed a customs area for the purposes of the Customs and Excise Management Act, the Authority shall –
 
-(a) setapart and maintain that area; and
+(a) set apart and maintain that area; and
 
 (b) provide office accommodation in that area in such manner as the Nigeria Customs Service may require for the use of persons entitled to collect duties of customs.
 
@@ -754,15 +754,15 @@ with regard to the subject matter in respect of which his interest is so disclos
 
 (a) regulating,declaring and defining the wharves, piers and places vested in or in the possession of the Authority on and from which goods shall be landed shipped;
 
-(b) regulatingthe manner in which and the conditions which the loading and discharging of ships shall be carried out;
+(b) regulating the manner in which and the conditions which the loading and discharging of ships shall be carried out;
 
-(c) regulatingthe use of any shed, warehouse and railway vested in or in the possession of the Authority;
+(c) regulating the use of any shed, warehouse and railway vested in or in the possession of the Authority;
 
 (d) the exclusion and removal from the premises of the -Authority of idle and disorderly or other persons and trespassers;
 
-(e regulatingthe conduct of persons employed wharves and premises vested in or in the possession of the Authority;
+(e regulating the conduct of persons employed wharves and premises vested in or in the possession of the Authority;
 
-(f) regulatingany ferry service maintained by the Authority;
+(f) regulating any ferry service maintained by the Authority;
 
 (g) for the management of the lighthouses of the Authority and
 
@@ -784,7 +784,7 @@ with regard to the subject matter in respect of which his interest is so disclos
 
 (d) in the exclusive economic zone of Nigeria.
 
-(2) Anorder made under sub-section (1) of this section may-
+(2) An order made under sub-section (1) of this section may-
 
 (a) provide that, in any pilotage district or in any part of a pilotage district, pilotage shall be compulsory; and
 
@@ -794,7 +794,7 @@ with regard to the subject matter in respect of which his interest is so disclos
 
 42. (1) A ship, other than an excepted ship, shall, while navigating in a pilotage district in which pilotage is compulsory, be under the pilotage of -
 
-(a) anAuthority pilot; or
+(a) an Authority pilot; or
 
 (b) a licensed pilot of the district,
 
@@ -804,17 +804,17 @@ for the purpose of entering, leaving or making use of the port in the district.
 
 (3) For the purposes of subsection (I) of this section, following ships are excepted ships -
 
-(a) shipsbelonging to any of the armed forces of Federation;
+(a) ships belonging to any of the armed forces of Federation;
 
-(b) shipsowned or operated by the Authority; (c) pleasure yachts;
+(b) ships owned or operated by the Authority; (c) pleasure yachts;
 
 (d) ferry boats plying as such exclusively within of a port;
 
-(e) shipsnot exceeding ten tons gross tonnage;
+(e) ships not exceeding ten tons gross tonnage;
 
 (f) tugs, dredgers, barges or similar vessels course of navigation does not extend beyond a port; and
 
-(g) shipsexempted from compulsory pilotage by regulations made by the Authority under this part this Decree.
+(g) ships exempted from compulsory pilotage by regulations made by the Authority under this part this Decree.
 
 43. Subject to the provisions of this Part of this Decree, the Authority may -
 
@@ -832,13 +832,13 @@ establish a pilotage board for the pilotage district.
 
 (2) A pilotage board sha1l consist of -
 
-(a) theharbour master of the port as chairman; and
+(a) the harbour master of the port as chairman; and
 
 (b) not less than two or more than four persons appointed by the Authority with the approval of the Minister.
 
-(3) Anappointed member of a pilotage board may -
+(3) An appointed member of a pilotage board may -
 
-(a) beappointed for a period not exceeding three years, bid be re-appointed; and
+(a) be appointed for a period not exceeding three years, bid be re-appointed; and
 
 (b) at any time, resign from membership of a pilotage Board by sending his resignation in writing to the Authority.
 
@@ -852,7 +852,7 @@ establish a pilotage board for the pilotage district.
 
 46. (1) A pilotage board shall meet at such time and place as the chairman of the pilotage board may, from time to time, appoint.
 
-(2) Twomembers of a pilotage board shall form a quorum.
+(2) Two members of a pilotage board shall form a quorum.
 
 (3) The chairman if present shall preside at every meeting of a pilotage board, and in his absence the members present appoint one of their member to preside at the meeting.
 
@@ -872,13 +872,13 @@ establish a pilotage board for the pilotage district.
 
 (ii) runs foul of any other ship, or
 
-(iii) runsfoul of a wharf, buoy, mole or beacon.
+(iii) runs foul of a wharf, buoy, mole or beacon.
 
 48. A pilotage board holding an inquiry under section 47 of this Decree may summon and examine witnesses on oath and call for any document in any matter before it.
 
 49. (1) When a person-
 
-(a) onbeing summoned as a witness before a pilotage board, fails to attend; or
+(a) on being summoned as a witness before a pilotage board, fails to attend; or
 
 (b) refuses to take an oath or affirm when required to do so by a pilotage board during an inquiry; or
 
@@ -892,9 +892,9 @@ the chairman of the pilotage board may make a written complaint concerning the c
 
 (2) The court to which a complaint is made under subsection (1) of this section may inquire into the alleged conduct and, after -
 
-(a) examinationof any witnesses that may be produced for or against the person complained against; and
+(a) examination of any witnesses that may be produced for or against the person complained against; and
 
-(b) hearingany statement that may be offered in defence,
+(b) hearing any statement that may be offered in defence,
 
 may, if it seems just, punish the person complained against as if he had been guilty of such conduct in a proceeding in that court
 
@@ -914,7 +914,7 @@ the pilotage board may, in a case under paragraph (a) or paragraph (b) of this s
 
 51. (1) If a pilot is aggrieved by a decision or recommendation of a pilotage board, he may, within thirty days from the date of the decision or recommendation, appeal Minister.
 
-(2) TheMinister may, after considering the appeal-
+(2) The Minister may, after considering the appeal-
 
 (a) confirmor reverse the finding of the pilotage board; or
 
@@ -922,11 +922,11 @@ the pilotage board may, in a case under paragraph (a) or paragraph (b) of this s
 
 (c) in the case of a recommendation to the Authority under section 50(2) of this Decree, support, comment on or oppose the recommendation.
 
-(3) Thedecision of the Minister on an appeal under this section shall be final.
+(3) The decision of the Minister on an appeal under this section shall be final.
 
 52. (l) The Authority shall consider any recommendation made by a pilotage board concerning any pilot who has been suspended by the pilotage board under section 50 of this Decree, and may, having considered the recommendation and the record of the inquiry -
 
-(a) suspendor revoke the pilot's licence; or
+(a) suspend or revoke the pilot's licence; or
 
 (b) inform the pilot and the pilotage board that the pilot may resume his duties as a pilot in the pilotage district.
 
@@ -940,23 +940,23 @@ the pilotage board may, in a case under paragraph (a) or paragraph (b) of this s
 
 53. Subject to the provisions of this Part of this Decree, the Authority may, with the approval of the Minister, make regulations for any pilotage district for all or any of the following purposes -
 
-(a) exemptingany class of ship from compulsory pilotage;
+(a) exempting any class of ship from compulsory pilotage;
 
-(b) prescribingthe occasions on which a ship being moved within a port which forms part of a pilotage district in which pilotage is compulsory shall not be deemed to be navigating in the port;
+(b) prescribing the occasions on which a ship being moved within a port which forms part of a pilotage district in which pilotage is compulsory shall not be deemed to be navigating in the port;
 
-(c) providingthat, in respect of any class of ship prescribed in the regulations, only Authority pilots shall under pilotage;
+(c) providing that, in respect of any class of ship prescribed in the regulations, only Authority pilots shall under pilotage;
 
-(d) determiningthe qualifications to be required of licensed pilots, and for the grant of licences to pilots;
+(d) determining the qualifications to be required of licensed pilots, and for the grant of licences to pilots;
 
-(e) providinggenerally for the good government of Authority pilots and licensed pilots;
+(e) providing generally for the good government of Authority pilots and licensed pilots;
 
-(f) providingfor the punishment for the breach of any regulation made by the Authority for the good government of pilots by the infliction of fines not exceeding N5000.
+(f) providing for the punishment for the breach of any regulation made by the Authority for the good government of pilots by the infliction of fines not exceeding N5000.
 
-(g) prescribingthe fees which shall be payable on the grant or renewal of a licence;
+(g) prescribing the fees which shall be payable on the grant or renewal of a licence;
 
-(h) providingfor bonds (the penalty of which shall not any case exceed N 10,000) to be given by pilots for the purpose of the provisions of section 55 of this Decree limiting a pilot's liability; and
+(h) providing for bonds (the penalty of which shall not any case exceed N 10,000) to be given by pilots for the purpose of the provisions of section 55 of this Decree limiting a pilot's liability; and
 
-(i) generallyregulating pilotage in a pilotage district.
+(i) generally regulating pilotage in a pilotage district.
 
 54. The master or owner of a ship navigating in circumstances in which pilotage is compulsory shall be answerable for any loss or damage caused by the ship or by any navigation of the ship in the same manner as he would were not compulsory.
 
@@ -968,19 +968,19 @@ the pilotage board may, in a case under paragraph (a) or paragraph (b) of this s
 
 (4) On payment into court by the pilot of the amount determined under subsection (3) of this section, the court may-
 
-(a) distributethat amount rateably among the several claimants
+(a) distribute that amount rateably among the several claimants
 
-(b) stayany proceeding pending in any other court in relation to the same matter;
+(b) stay any proceeding pending in any other court in relation to the same matter;
 
-(c) proceedin such manner and subject to such directions as to -
+(c) proceed in such manner and subject to such directions as to -
 
-(i) makingpersons interested parties to the proceeding,
+(i) making persons interested parties to the proceeding,
 
-(ii) theexclusion of claimants who do not come in within a certain time,
+(ii) the exclusion of claimants who do not come in within a certain time,
 
-(iii) requiringsecurity from the pilot, and
+(iii) requiring security from the pilot, and
 
-(iv) paymentof any cost, as the court thinks fit.
+(iv) payment of any cost, as the court thinks fit.
 
 ## Part XI : Dues and Rates
 
@@ -988,9 +988,9 @@ the pilotage board may, in a case under paragraph (a) or paragraph (b) of this s
 
 56. (1) Subject to this Part of this Decree, the Authority shall levy such harbour dues and rates on every ship -
 
-(a) enteringor leaving a port or the approach to a port in respect of the passengers, animals or cargo carried on the ship;
+(a) entering or leaving a port or the approach to a port in respect of the passengers, animals or cargo carried on the ship;
 
-(b) arrestedat any berth or place within the port, as the Authority may, by regulations made under sect ion 71 of this Decree, prescribe.
+(b) arrested at any berth or place within the port, as the Authority may, by regulations made under sect ion 71 of this Decree, prescribe.
 
 (2) The Authority may charge such dues as it deems fit in respect of every movement of a ship within a pilotage district.
 
@@ -1028,7 +1028,7 @@ the pilotage board may, in a case under paragraph (a) or paragraph (b) of this s
 
 60. The following persons shall be liable for the payment of harbour dues and rates -
 
-(a) themaster or owner of the ship;
+(a) the master or owner of the ship;
 
 (b) in the case of harbour dues or rates payable in respect of passengers, animals or cargo inwards, every consignor or agent of the ship who has paid or made himself liable to pay any charge on account of the ship in its port of arrival or discharge;
 
@@ -1038,9 +1038,9 @@ the pilotage board may, in a case under paragraph (a) or paragraph (b) of this s
 
 61. When harbour dues or rates are paid by a person who, not being the owner or master of the ship, is made liable by paragraph (b) or paragraph (c) of section 60 of this Decree, that person may retain, out of any money in his hands received on account of the ship or its owner -
 
-(a) theamount of the harbour dues or rates paid by him; and
+(a) the amount of the harbour dues or rates paid by him; and
 
-(b) anyreasonable expenses he may have incurred by reason of that payment or liability
+(b) any reasonable expenses he may have incurred by reason of that payment or liability
 
 (b) Ships' Dues
 
@@ -1048,19 +1048,19 @@ the pilotage board may, in a case under paragraph (a) or paragraph (b) of this s
 
 (a) such ship dues and rates for lighthouse, conservancy buoyage, anchorage, mooring buoy, buoys oil control, berthing and
 
-(b) suchpilotage dues,
+(b) such pilotage dues,
 
 as the Authority may, by regulations made under section 71 of this Decree, prescribe.
 
 63. (1) The following persons shall be liable to pay dues and rates charged in respect of light, conveyance, buoyange, anchorage, mooring buoy, berthing and other services rendered to a ship under section 62 of this Decree -
 
-(a) themaster or owner of the Ship;
+(a) the master or owner of the Ship;
 
 (b) every consignee or agent who has paid or made himself liable to pay any dues on account of the ship in its port of arrival or discharge.
 
 (2) The following persons shall be liable to pay pilotage dues and rates charged on a ship under section 62 of this Decree-
 
-(a) themaster or owner of the ship;
+(a) the master or owner of the ship;
 
 (b) in the case of pilotage inwards, every consignee or agent who has paid or made himself liable to pay any dues on account of the ship in its port of arrival or discharge;
 
@@ -1068,9 +1068,9 @@ as the Authority may, by regulations made under section 71 of this Decree, presc
 
 64. When any ships' dues are paid by a person who is made liable under paragraph (b) of subsection (1) or paragraph (b) or (c) of subsection (2) of section 63 of this Decree, not being the master or owner of the ship, that person may retain, out of any money in his hands received on account of the ship or its owner -
 
-(a) theamount of dues paid by him; and
+(a) the amount of dues paid by him; and
 
-(b) anyreasonable expenses he may have incurred by reason of that payment or liability.
+(b) any reasonable expenses he may have incurred by reason of that payment or liability.
 
 (c) Levy of Rates
 
@@ -1078,7 +1078,7 @@ as the Authority may, by regulations made under section 71 of this Decree, presc
 
 (a) the landing, shipping, wharfage, cranage, storage, carriage or demurrage of goods;
 
-(b) thecarriage of passengers;
+(b) the carriage of passengers;
 
 (c) the use by any ship or person of any wharf in the possession of the Authority;
 
@@ -1088,7 +1088,7 @@ as the Authority may, by regulations made under section 71 of this Decree, presc
 
 (f) the towing of, and rendering assistance to, any ship, whether leaving or entering a wharf in possession of the Authority or not, being within or without any port;
 
-(g) forwater supplied by the Authority;
+(g) for water supplied by the Authority;
 
 (h) for the removal of waste or refuse from any ship; and
 
@@ -1096,7 +1096,7 @@ as the Authority may, by regulations made under section 71 of this Decree, presc
 
 66. (1) The Authority shall have a lien on any goods for the amount of all rates leviable under this Decree in respect of those goods, and shall be entitled to seize and detain them until the rates are fully paid.
 
-(2) Ratesshall become payable, in the case of goods -
+(2) Rates shall become payable, in the case of goods -
 
 (a) to be landed , immediately on the landing of the goods-
 
@@ -1106,7 +1106,7 @@ as the Authority may, by regulations made under section 71 of this Decree, presc
 
 67. (1) If the master or owner of a ship, or his agent or the person by whom the goods are landed, at or before the time landing from the ship, of any goods at any wharf or other premises of the Authority, gives notice in writing that those goods are to remain subject to a lien for freight, prim age or general average charges to an amount to be mentioned in the notice, the goods shall continue to be liable to the same lien, if any, for the charge as they were subject to before the landing of the goods.
 
-(2) TheAuthority shall retain the goods at the risk and expenses of the owner of the goods until the lien is discharged as mentioned in section 68 of this Decree, or until the Authority is entitled under the provisions of this Part of this Decree to sell the goods.
+(2) The Authority shall retain the goods at the risk and expenses of the owner of the goods until the lien is discharged as mentioned in section 68 of this Decree, or until the Authority is entitled under the provisions of this Part of this Decree to sell the goods.
 
 68. The Authority may permit goods liable to a lien to be removed without regard to the lien, on production to the Authority of a document purporting to be-
 
@@ -1150,23 +1150,23 @@ and the surplus, if any, shall be paid to the owner of the goods on demand
 
 (a) for the levying of dues and rates for the purposes sections 56, 62 and 65 of this Decree;
 
-(b) prescribingthe conditions on which any work or service in respect of which any rate is levied will be performed or provided by the Authority;
+(b) prescribing the conditions on which any work or service in respect of which any rate is levied will be performed or provided by the Authority;
 
-(c) prescribingthe officer of the Authority to whom any return of information required by this Part of this Decree shall be delivered and the place of the delivery and the time within which it shall be made;
+(c) prescribing the officer of the Authority to whom any return of information required by this Part of this Decree shall be delivered and the place of the delivery and the time within which it shall be made;
 
-(d) prescribingthe officer of the Authority to whom dues or rates shall be paid, the place of payment and the time within which payment shall be made;
+(d) prescribing the officer of the Authority to whom dues or rates shall be paid, the place of payment and the time within which payment shall be made;
 
-(e) providingfor the exemption of any ship or class of ships, passenger, animal or goods from all or any dues or rates or the remission of any dues or rates or any part thereof;
+(e) providing for the exemption of any ship or class of ships, passenger, animal or goods from all or any dues or rates or the remission of any dues or rates or any part thereof;
 
 (f) prescribing anything required to be prescribed by this Part of this Decree;
 
-(g) generallyfor giving effect to the provisions of this Part of this Decree.
+(g) generally for giving effect to the provisions of this Part of this Decree.
 
 (2) For the avoidance of doubt it is hereby declared that regulations made under this section may-
 
-(a) prescribedifferent dues or rates for different ports;
+(a) prescribe different dues or rates for different ports;
 
-(b) prescribedifferent dues or rates for different classes of ships, passengers, animals or goods; and
+(b) prescribe different dues or rates for different classes of ships, passengers, animals or goods; and
 
 (c) provide that the Authority may enter into a special agreement in respect of any matter referred to in section 65 of this Decree instead of charging the rate in accordance with the rate prescribed by regulations.
 
@@ -1174,7 +1174,7 @@ and the surplus, if any, shall be paid to the owner of the goods on demand
 
 73. If any difference arises between the Authority and the master of any ship or the owner of any goods, concerning the weight or quantity of the goods or ship's draught in respect of which any harbour dues or rates are payable, the Authority-
 
-(a) shallcause all those goods or ship's draught to be weighed and measured; and
+(a) shall cause all those goods or ship's draught to be weighed and measured; and
 
 (b) may, if necessary, detain the ship containing those goods or ship's draught until they have been weighed or measured.
 
@@ -1186,7 +1186,7 @@ and the surplus, if any, shall be paid to the owner of the goods on demand
 
 (2) If 14 days following a distraint or an arrest -
 
-(a) anydues or rates; or
+(a) any dues or rates; or
 
 (b) any of the expenses of distaint or arrest or of the detention of the ship and its tackle, apparel and furniture,
 
@@ -1196,9 +1196,9 @@ remain unpaid, the Authority may cause the ship or tackle, approach and furnitur
 
 76. (1) If the Authority gives to the proper officer of the Nigeria Customs Service a notice stating that an amount, specified in the notice, is due in respect of dues or rates leviable under this Decree against any ship or against the master or owner of the ship, the proper officer shall not give any discharge or clearance outwards until-
 
-(a) theamount of the dues or rates has been paid; or
+(a) the amount of the dues or rates has been paid; or
 
-(b) securityhas been given to the satisfaction of the Authority for the payment of the dues or rates.
+(b) security has been given to the satisfaction of the Authority for the payment of the dues or rates.
 
 (2) In this section, "proper officer" means the officer who is responsible for granting clearance outwards from a port of the ship in respect of which notice is given.
 
@@ -1224,15 +1224,15 @@ remain unpaid, the Authority may cause the ship or tackle, approach and furnitur
 
 (a) is travelling by special permission, whether verbal or written, in any part of a ship, vehicle or train, other than a part normally provided for the use of passengers;
 
-(b) istravelling on a free pass;
+(b) is travelling on a free pass;
 
 (c) at the time the loss of life or injury occurred, is being carried by a transport service, other than one provided by the Authority or under the control of the Authority.
 
-(3) Toavoid liability under the provisions of subsection (2) of this section, it shall
+(3) To avoid liability under the provisions of subsection (2) of this section, it shall
 
 (a) not be necessary for any notice to be given to the passenger of the condition which he travels; and
 
-(b) beimmaterial whether or not the passenger is an infant.
+(b) be immaterial whether or not the passenger is an infant.
 
 (4) The Authority shall not be liable for the loss of life of or personal injury to any passenger. who is carried by the Authority when the loss of life or injury occurs during carriage by ship and arose from -
 
@@ -1266,35 +1266,35 @@ arising from any cause whatsoever.
 
 (a) an act of God;
 
-(b) anact of war or of the enemies of the State;
+(b) an act of war or of the enemies of the State;
 
 (c) a fire, or an accident from machinery, boilers or steam;
 
 (d) a peril or an accident of the seas, inland waters, or navigation, of whatsoever nature or kind and arising from any cause whatsoever,
 
-(2) Subjectto subsection (1) of this section and to -
+(2) Subject to subsection (1) of this section and to -
 
-(a) theprovisions of any enactment or law relating to the carriage of goods by sea; and
+(a) the provisions of any enactment or law relating to the carriage of goods by sea; and
 
-(b) anycondition expressed in the contract of carriage,
+(b) any condition expressed in the contract of carriage,
 
 the Authority shall be liable for any loss or damage which occurs during the carriage by ship to the extent to which it would liable under the Merchant Shipping Act, as if the ship were registered under that Act and the Authority were the owner of the ship and not to any greater extent.
 
-(3) Wherethe Authority seeks to avoid liability under the provisions of subsection (1) or (2) of this section, the burden of proving that any loss or damage occurred during the carriage ship shall lie on the Authority.
+(3) Where the Authority seeks to avoid liability under the provisions of subsection (1) or (2) of this section, the burden of proving that any loss or damage occurred during the carriage ship shall lie on the Authority.
 
 84. The Authority shall not be liable for any loss arising from delay to, detention of, or deviation in the carriage of goods unless the delay, detention or deviation is caused by want reasonable foresight and care on the part of the Authority or of employee, but the Authority shall not, in any circumstance, liable for any loss arising from delay to, detention of, or deviation in the carriage of goods-
 
-(a) wherethere has been fraud on the part of the consignors; or
+(a) where there has been fraud on the part of the consignors; or
 
-(b) unlessa document acknowledging the receipt of the goods for carriage by the Authority has been given; or
+(b) unless a document acknowledging the receipt of the goods for carriage by the Authority has been given; or
 
-(c) whichat the time when the delay, detention or deviation occurred were being carried by any transport service, other than one provided by the Authority or under the control of the Authority;. or
+(c) which at the time when the delay, detention or deviation occurred were being carried by any transport service, other than one provided by the Authority or under the control of the Authority;. or
 
-(d) wherethere is a loss in a particular market whether held daily or at intervals; or
+(d) where there is a loss in a particular market whether held daily or at intervals; or
 
-(e) wherethe delay, detention or deviation arises from
+(e) where the delay, detention or deviation arises from
 
-(i) insufficientor improper packing, or
+(i) insufficient or improper packing, or
 
 (ii) a riot, civil commotion, strike lock-out, stoppage or restraint of labour from whatever cause, whether partial or general.
 
@@ -1316,9 +1316,9 @@ unless at the time of acceptance of the animal by the Authority for carriage, th
 
 86. (1) Subject to the provisions of this Decree or any contract, the Authority shall not be liable for the loss, misdelivery or detention of or damage to, goods -
 
-(a) deliveredto, or in the custody of, the Authority otherwise than for the purpose of carriage;
+(a) delivered to, or in the custody of, the Authority otherwise than for the purpose of carriage;
 
-(b) acceptedby the Authority for carriage, where the loss, misdelivery, detention or damage occurs otherwise than when the goods are in transit,
+(b) accepted by the Authority for carriage, where the loss, misdelivery, detention or damage occurs otherwise than when the goods are in transit,
 
 except when the loss, misdelivery, detention or damage is caused by want of reasonable foresight or care on the part of the Authority or any employee of the Authority.
 
@@ -1342,7 +1342,7 @@ except when the loss, misdelivery, detention or damage is caused by want of reas
 
 (i) a deficiency in the contents of an unbroken package; or
 
-(j) aninsufficient or improper packing, or a leakage from a defective drum, container or package.
+(j) an insufficient or improper packing, or a leakage from a defective drum, container or package.
 
 (d) In connection with Pilotage
 
@@ -1364,19 +1364,19 @@ be liable to damages beyond the amount of N10,000 multiplied by the number of Au
 
 89. (1)Where any liability is alleged to have been incurred by the Authority in respect of any loss or damage to which section 87 of this Decree applies, and several claims are made a apprehended in respect of that liability, the Authority may apply to the High Court concerned for the consolidation of claims under subsection (2) of this section.
 
-(2) TheHigh Court to which an application is made may-
+(2) The High Court to which an application is made may-
 
-(a) determinethe amount of the liability of the Authority and distribute that amount rateably among the several claimants;
+(a) determine the amount of the liability of the Authority and distribute that amount rateably among the several claimants;
 
 (b stay any proceeding pending in any other court in relation to the same matter; and
 
-(c) proceedin such manner and subject to such direction as to-
+(c) proceed in such manner and subject to such direction as to-
 
-(i) makingpersons interested parties to proceeding,
+(i) making persons interested parties to proceeding,
 
 (ii) the exclusion of any claimant who do not come in within a certain time,
 
-(iii) requiringsecurity from the Authority, and
+(iii) requiring security from the Authority, and
 
 (iv) the payment of any costs,
 
@@ -1386,19 +1386,19 @@ as the Court thinks fit.
 
 91. (1)The grant or renewal of a licence to a pilot by the Authority under the powers conferred on the Authority by this Decree shall not impose any liability on the Authority for caused by any act or default of the pilot.
 
-(2) TheAuthority shall not be liable for any loss caused by e or any act or default of an Authority pilot.
+(2) The Authority shall not be liable for any loss caused by e or any act or default of an Authority pilot.
 
 ## Part XIII : Legal Proceedings
 
 92. (1) No suit shall be commenced against the Authority before the expiration of a period of one month after written notice of intention to commence the suit shall have been served on the Authority by the intending plaintiff or his agent and the notice shall clearly and explicitly state -
 
-(a) thecause of action;
+(a) the cause of action;
 
-(b) theparticulars of the claim;
+(b) the particulars of the claim;
 
 (c) the name and place of abode of the intending plaintiff; and
 
-(d) therelief which it claims.
+(d) the relief which it claims.
 
 (2) In an action or suit against the Authority, no execution or attachment or process in the nature thereof shall be issued against the Authority, but any sums of money which may, by the judgment of the court, be awarded against the Authority shall, subject to any directives given by the Authority, be paid from the general reserve of the Authority.
 
@@ -1408,17 +1408,17 @@ as the Court thinks fit.
 
 93. The notice referred to in section 92 of this Decree and summons, notice or other document required or authorised to be served on the Authority in connection with a suit by or against the Authority, may be served by -
 
-(a) deliveringit to the Managing Director; or
+(a) delivering it to the Managing Director; or
 
-(b) sendingit by registered post addressed to the Managing Director at the head office of the Authority.
+(b) sending it by registered post addressed to the Managing Director at the head office of the Authority.
 
 94. In any action or suit against the Authority; no execution or attachment or process in the nature thereof shall be issued against the Authority, but any sum of money which may by the judgment of the court be awarded to the plaintiff shall be paid by the Authority from the funds of the Authority.
 
 95. A person connected with the direct working of the Authority shall not be removed under arrest when his immediate removal from duty might result in danger to life or goods, whether in execution of a warrant or otherwise, while actually engaged in the performance of his duties until -
 
-(a) thehead of the department in which he is employed; or
+(a) the head of the department in which he is employed; or
 
-(b) theofficer in immediate charge of the work in which the person is engaged,
+(b) the officer in immediate charge of the work in which the person is engaged,
 
 has been given an opportunity of providing a substitute.
 
@@ -1430,9 +1430,9 @@ has been given an opportunity of providing a substitute.
 
 97. A person who wilfully or negligently -
 
-(a) damagesany lighthouse or any light exhibited therein or any buoy or beacon; or
+(a) damages any lighthouse or any light exhibited therein or any buoy or beacon; or
 
-(b) removesor alters, any lighthouse, buoy or beacon; or
+(b) removes or alters, any lighthouse, buoy or beacon; or
 
 (c) ridesby, makes fast to or runs foul of any lighthouse, buoy or beacon,
 
@@ -1442,7 +1442,7 @@ is guilty of an offence and liable on conviction to a fine not exceeding N5000 i
 
 (a) the owner or occupier of the place where the fire or light is burned or exhibited; or
 
-(b) theperson having charge of the fire or light,
+(b) the person having charge of the fire or light,
 
 directing the owner, occupier or person, within a reasonable time to be specified in the notice, to take effectual means for extinguishing or effectually screening the fire or light and for preventing the fire or light or any similar fire or light being burned or exhibited thereafter.
 
@@ -1462,7 +1462,7 @@ directing the owner, occupier or person, within a reasonable time to be specifie
 
 100. (1) If a ship enters, leaves or changes its berth in a Pilotage district in which Pilotage has been made compulsory under this Decree, without being in charge of a pilot authorised to pilot the ship, the Pilotage dues which would have been paid if an Authority pilot had been employed shall nevertheless be paid together with a penalty of N10,000.
 
-(2) Thedues and penalty shall be payable by the person declared by this Decree to be liable to pay the Pilotage dues, and shall be recoverable before a court of competent jurisdiction.
+(2) The dues and penalty shall be payable by the person declared by this Decree to be liable to pay the Pilotage dues, and shall be recoverable before a court of competent jurisdiction.
 
 101. A pilot who, when in charge of a ship -endangering a Ship.
 
@@ -1470,9 +1470,9 @@ directing the owner, occupier or person, within a reasonable time to be specifie
 
 (i) to the immediate loss, destruction or serious damage of the ship, or
 
-(ii) immediatelyto endanger the life or limb of a Person on board the ship; or
+(ii) immediately to endanger the life or limb of a Person on board the ship; or
 
-(b) refusesor fails to do a lawful act proper and requisite to be done by him for Preserving -
+(b) refuses or fails to do a lawful act proper and requisite to be done by him for Preserving -
 
 (i) theShip from loss, destruction or serious damage, or
 
@@ -1522,11 +1522,11 @@ is guilty of an offence and liable on conviction to a fine of N 10,000.
 
 111. The provisions of -
 
-(a) theNigerian Urban and Regional Planning Decree 1992;
+(a) the Nigerian Urban and Regional Planning Decree 1992;
 
-(b) anyother enactment or any law relating to town or country planning; and
+(b) any other enactment or any law relating to town or country planning; and
 
-(c) anyenactment or law regulating the construction, alteration, repair or demolition of buildings,
+(c) any enactment or law regulating the construction, alteration, repair or demolition of buildings,
 
 shall not apply to any land for the time being vested in, leased out by or in the possession of the Authority.
 
@@ -1536,19 +1536,19 @@ shall not apply to any land for the time being vested in, leased out by or in th
 
 114. The owner of every ship intending to enter any port in Nigeria for any purpose whatsoever shall, not later than 30 days before the departure of the ship for Nigeria, furnish to the Authority a statement in writing setting, out the following matters, that is-
 
-(a) thename and physical particulars of the ship;
+(a) the name and physical particulars of the ship;
 
-(b) thename of port or ports of sailing and estimated time of departure for Nigeria;
+(b) the name of port or ports of sailing and estimated time of departure for Nigeria;
 
-(c) thename of port or ports of discharge in Nigeria;
+(c) the name of port or ports of discharge in Nigeria;
 
 (d) the estimated date of arrival in Nigerian ports; and
 
-(e) detailedinformation (including tonnage) in respect of the cargo carried in the ship.
+(e) detailed information (including tonnage) in respect of the cargo carried in the ship.
 
 115. The Authority shall on receipt of the statement referred to in section 114 of this Decree, issue to the owner or agent of the owner of the ship a notice (in this Decree referred to as an "entry notice") stating-
 
-(a) theport or ports in Nigeria to which the ship may proceed for any purpose;
+(a) the port or ports in Nigeria to which the ship may proceed for any purpose;
 
 (b) the date on which the ship may enter a port or any approach to a port in Nigeria.
 
@@ -1582,7 +1582,7 @@ the master of the ship is guilty of an offence under this section and liable on 
 
 (a) afford the Authority an opportunity of making representations with respect to the proposed modifications; and
 
-(b) considerany representations made in pursuant of this subsection.
+(b) consider any representations made in pursuant of this subsection.
 
 122. Notwithstanding the provisions of any enactment or law, the Minister shall prescribe the manner in which bye-laws, rules or orders made by the Authority under the provisions of this Decree shall be published, and the, bye-laws, rules or orders shall come into force on publication in the prescribed manner unless otherwise provided therein.
 
@@ -1608,7 +1608,7 @@ have the same rights, powers and remedies against the Authority as they had agai
 
 (4) A proceeding or cause of action pending or existing immediately before the commencement of this Decree by or against the Company in respect of any right, interest, obligation or liability of the Company may be commenced, continued or enforced by or against the Authority as if this Decree had not been made.
 
-(5) Notwithstandingthe provisions of this Decree but subject to such directions as may be issued by the Authority, a person who immediately before the commencement of this Decree held office in the Company shall be deemed to have been transferred to the Authority on terms and conditions not less favourable than those obtaining immediately before the commencement of this Decree, and service in the Company shall deemed to be service in the Authority for purposes of pension.
+(5) Notwithstanding the provisions of this Decree but subject to such directions as may be issued by the Authority, a person who immediately before the commencement of this Decree held office in the Company shall be deemed to have been transferred to the Authority on terms and conditions not less favourable than those obtaining immediately before the commencement of this Decree, and service in the Company shall deemed to be service in the Authority for purposes of pension.
 
 (6) Any licence, permit or other approval issued or granted or deemed to be issued or granted under the repealed Decree or by Company shall, during its duration, be deemed for all purposes be granted by the Authority under this Decree.
 
@@ -1714,11 +1714,11 @@ Miscellaneous
 
 9. The validity of any proceedings of the Board or of any of its committees shall not be affected by -
 
-(a) anyvacancy in the membership of the Board, or committee, or
+(a) any vacancy in the membership of the Board, or committee, or
 
-(b) anydefect in the appointment of a member of the Board or committee; or
+(b) any defect in the appointment of a member of the Board or committee; or
 
-(c) reasonthat any person not entitled to do so took part in the proceedings of the Board or committee.
+(c) reason that any person not entitled to do so took part in the proceedings of the Board or committee.
 
 10. A member of the Board or any of its committees who has a personal interest in any contract or arrangement entered into or proposed to be considered by the Board or committee shall forthwith disclose his interest to the Board or committee and shall not vote on any question relating to the contract or arrangement.
 
@@ -1734,13 +1734,13 @@ Ports
 
 1. Lagos Ports -
 
-(a) LagosPort Complex, Apapa;
+(a) Lagos Port Complex, Apapa;
 
 (b) TinCan Island Port;
 
 (c) Roro Port;
 
-(d) ContainerTerminal Port;
+(d) Container Terminal Port;
 
 (e) KirikiriLighter Terminal (I & II);
 
@@ -1808,7 +1808,7 @@ Plan No. NLDC 413
 
 .........
 
-PlanNo.NLDC4l4
+Plan No.NLDC4l4
 
 (e) West Mole Area
 
@@ -1820,7 +1820,7 @@ Plan No. NLDC 415
 
 .........
 
-PlanNo.NLDC4l6
+Plan No.NLDC4l6
 
 (g) Staff Quarters, Adelabiagba
 
@@ -1934,7 +1934,7 @@ Plan No. NLDC 420
 
 (46) No.18 Point Road, Apapa.
 
-(47) No.19 PointRoad, Apapa.
+(47) No.19 Point Road, Apapa.
 
 (48) No.20 Point Road, Apapa.
 

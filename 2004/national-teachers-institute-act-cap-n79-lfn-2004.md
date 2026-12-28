@@ -44,7 +44,7 @@ CAP. N79 L.F.N. 2004
 
 ### Schedule
 
-Supplementary provisions relating to theCouncil, etc.
+Supplementary provisions relating to the Council, etc.
 
 NATIONAL TEACHERS' INSTITUTE ACT
 
@@ -82,7 +82,7 @@ An Act to establish the National Teachers' Institute to be managed by a National
 
 (2) The chairman and members of the Council shall be appointed by the President on the recommendation of the Minister.
 
-(3) The members specified in paragraphs (a) to (d) ofsubsection (I) of this section are hereafter referred to as "ex-officio members".
+(3) The members specified in paragraphs (a) to (d) of subsection (I) of this section are hereafter referred to as "ex-officio members".
 
 (4) The provisions of the Schedule to this Act shall have effect with respect to the constitution of the Council and the other matters therein mentioned.
 
@@ -124,7 +124,7 @@ It shall be the duty of the Council to-
 
 ## 6. Application of the Pensions Act, etc.
 
-(1) The Federal Civil Service Commission may by order published in the Federal Gazette declarethe office of the Director or of any person employed by the Council to be a pensionable office for the purposes of the Pensions Act.
+(1) The Federal Civil Service Commission may by order published in the Federal Gazette declare the office of the Director or of any person employed by the Council to be a pensionable office for the purposes of the Pensions Act.
 
 (2) Subject to the provisions of subsections (3) and (4) of this section, the Pensions Act shall, in its application by virtue of subsection (l) of this section to any office, have effect as if the office were in the public service of the Federation within the meaning of the Constitution of the Federal Republic of Nigeria 1999.
 
@@ -238,7 +238,7 @@ The Council shall keep proper accounts of its receipts, payments, assets and lia
 
 (d) performing other duties as the Council may, from time to time, direct.
 
-(5) TheFacilities Department shall be charged with the responsibility for
+(5) The Facilities Department shall be charged with the responsibility for
 
 (a) the procurement, development and distribution of all educational materials to institutions controlled or associated with the Institute;
 
@@ -312,7 +312,7 @@ This Act may be cited as the National Teachers' Institute Act.
 
 [Section 2 (4).]
 
-Supplementary provisions relating tothe Council, etc.
+Supplementary provisions relating to the Council, etc.
 
 Terms of service
 
@@ -326,7 +326,7 @@ Terms of service
 
 2. There may be paid to the members of the Council or any committee, not being members who are public officers, such remuneration and allowances (if any) as may, from time to time, be determined by the President.
 
-3. Where a vacancy occurs in respect of the membership specified in section 2 (I) (g) ofthis Act, it shall be filled by the appointment of a successor to hold office for the remainder of the term of office of his predecessor in office, so however that the successor shall represent the same interest as his predecessor and shall be appointed by the President on the recommendation of the Minister.
+3. Where a vacancy occurs in respect of the membership specified in section 2 (I) (g) of this Act, it shall be filled by the appointment of a successor to hold office for the remainder of the term of office of his predecessor in office, so however that the successor shall represent the same interest as his predecessor and shall be appointed by the President on the recommendation of the Minister.
 
 4. The Council may act notwithstanding any vacancy in its membership or any defect in the appointment of a member or the absence of a member.
 

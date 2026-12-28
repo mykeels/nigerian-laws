@@ -16,63 +16,63 @@ _____________________________________
 
 1. Establishment of the National Space Research and Development Agency.
 
-2. Establishmentand composition of the Council of the Agency.
+2. Establishment and composition of the Council of the Agency.
 
-3. Tenureof office.
+3. Tenure of office.
 
-4. Cessationof membership.
+4. Cessation of membership.
 
-5. Remunerationof non ex-officio members of the Council.
+5. Remuneration of non ex-officio members of the Council.
 
 ### PART 11 - FUNCTIONS OF THE AGENCY AND POWERS OF THE COUNCIL.
 
-6. Functionsof the Agency.
+6. Functions of the Agency.
 
-7. Powersof the Council.
+7. Powers of the Council.
 
 P ART III - STRUCTURE OF THE AGENCY, ETC.
 
 8. Headquarters,offices and departments of the Agency.
 
-9. Licensingof activities.
+9. Licensing of activities.
 
-10. Maintenanceof register of space objects.
+10. Maintenance of register of space objects.
 
-11. DevelopmentCentres of the Agency.
+11. Development Centres of the Agency.
 
 ### PART IV - STAFF OF THE AGENCY.
 
-12. Secretaryto the Council.
+12. Secretary to the Council.
 
-13. Appointmentof principal officers of the Agency.
+13. Appointment of principal officers of the Agency.
 
-14. Appointmentand functions of the Director -General.
+14. Appointment and functions of the Director -General.
 
-15. Appointmentof Directors and other members of staff of the Agency.
+15. Appointment of Directors and other members of staff of the Agency.
 
-16. Appointmentof Director for Finance and Administration.
+16. Appointment of Director for Finance and Administration.
 
 17. Directors in the Technical Departments,
 
-18. Appointmentof Director of a Centre.
+18. Appointment of Director of a Centre.
 
-19. Remunerationof employees of the Agency.
+19. Remuneration of employees of the Agency.
 
 20. Staff regulation.
 
-21. Removaland discipline of staff.
+21. Removal and discipline of staff.
 
 22. Pensions.
 
 ### PART V - FINANCIAL PROVISIONS.
 
-23. Fundof the Agency.
+23. Fund of the Agency.
 
-24. Expenditureof the Agency.
+24. Expenditure of the Agency.
 
-25. Exemptionfrom payment of income tax.
+25. Exemption from payment of income tax.
 
-26. Investmentof income.
+26. Investment of income.
 
 27. Submission of programme, income and expenditure estimates to the Council.
 
@@ -82,17 +82,17 @@ P ART III - STRUCTURE OF THE AGENCY, ETC.
 
 ### PART VI - MISCELLANEOUS.
 
-30. Powerto purchase, build or lease property.
+30. Power to purchase, build or lease property.
 
-31. Powerto sell or lease out property.
+31. Power to sell or lease out property.
 
-32. Powerto borrow.
+32. Power to borrow.
 
-33. Powerto accept gift.
+33. Power to accept gift.
 
-34. Commencementof suit or action and service of notice.
+34. Commencement of suit or action and service of notice.
 
-35. Powerto make regulations.
+35. Power to make regulations.
 
 36. Interpretation.
 
@@ -114,7 +114,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria-
 
 (2) The Agency –
 
-(a) shallbe a body corporate with perpetual succession and a common seal; and
+(a) shall be a body corporate with perpetual succession and a common seal; and
 
 (b) maysue or be sued in its corporate name.
 
@@ -124,23 +124,23 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria-
 
 (2) The Council shall consist of-
 
-(a) thePresident of the Federal Republic of Nigeria as Chairman;
+(a) the President of the Federal Republic of Nigeria as Chairman;
 
-(b) theVice-President as Vice-Chairman;
+(b) the Vice-President as Vice-Chairman;
 
-(c) theMinister of Science and Technology;
+(c) the Minister of Science and Technology;
 
-(d) theMinister of Defence;
+(d) the Minister of Defence;
 
-(e) theMinister of Interior;
+(e) the Minister of Interior;
 
-(f) theChairman of National Planning Commission;
+(f) the Chairman of National Planning Commission;
 
 (g) the Minister of Information and Communication;
 
-(h) theMinister of Education;
+(h) the Minister of Education;
 
-(i) theAttorney-General of the Federation and Minister of Justice;
+(i) the Attorney-General of the Federation and Minister of Justice;
 
 (j) the Director-General of the Agency;
 
@@ -156,13 +156,13 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria-
 
 4. (1) Notwithstanding the provisions of section 3 of this Act, a member of the Council shall cease to hold office if he-
 
-(a) resignshis appointment by notice under his hand addressed to the President;
+(a) resigns his appointment by notice under his hand addressed to the President;
 
-(b) becomesof unsound mind;
+(b) becomes of unsound mind;
 
-(c) isconvicted of a felony or any other offence involving dishonesty or corruption;
+(c) is convicted of a felony or any other offence involving dishonesty or corruption;
 
-(d) becomesbankrupt or makes a compromise with his creditors; or
+(d) becomes bankrupt or makes a compromise with his creditors; or
 
 (e) becomes incapable of carrying out the functions of his office either arising from an infirmity of mind or body.
 
@@ -186,7 +186,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria-
 
 (b) develop satellite technology for various applications and operationalizeindigenous space systems for providing space services and shall be the government agency charged with the responsibility for building and launching satellites;
 
-(c) enhancethe development and entrenchment of research, development and production tradition in the Agency, so as to achieve a high output and make the desired impact on national economic and social development;
+(c) enhance the development and entrenchment of research, development and production tradition in the Agency, so as to achieve a high output and make the desired impact on national economic and social development;
 
 (d) promote the co-ordination of space application programmes, for the purpose of optimizing resources and develop space technologies of direct relevance to national objectives;
 
@@ -194,7 +194,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria-
 
 (f) establish and supervise relevant centres and units for the purpose of executing the national space programme;
 
-(g) establishinformation network to promote exchange of information in order to facilitate communication and transmission of data concerning the activities of the Agency;
+(g) establish information network to promote exchange of information in order to facilitate communication and transmission of data concerning the activities of the Agency;
 
 (h) collaborate with international research centres, governmental organisations, universities, industries and national and international space agencies and authorities.
 
@@ -206,7 +206,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria-
 
 (l) review the national policy on space including long range goals and develop a strategy for national space issues; and
 
-(m) undertakesuch other activities as are necessary or expedient for the carrying out of the functions of the Agency and promotion of space science and technology in Nigeria.
+(m) undertake such other activities as are necessary or expedient for the carrying out of the functions of the Agency and promotion of space science and technology in Nigeria.
 
 ### Powers of the Council.
 
@@ -218,7 +218,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria-
 
 (c) appoint technical consultants to advise it from time to time as the need and situation may arise; and
 
-(d) dosuch other things as are necessary for the successful performance of the function of the Agency.
+(d) do such other things as are necessary for the successful performance of the function of the Agency.
 
 ## PART III - STRUCTURE OF THE AGENCY, ETC.
 
@@ -226,11 +226,11 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria-
 
 8. (1) The Headquarters of the Agency shall be situated in the Federal Capital Territory, Abuja,
 
-(2) Thereshall be at the headquarters the following offices and Departments -
+(2) There shall be at the headquarters the following offices and Departments -
 
-(a) officeof the Director-General and Chief Executive;
+(a) office of the Director-General and Chief Executive;
 
-(b) Departmentof Engineering and Space Systems;
+(b) Department of Engineering and Space Systems;
 
 (c) Department of Administration and Finance;
 
@@ -240,15 +240,15 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria-
 
 (f) Department of Policy, Planning and Research;
 
-(g) Departmentof Mission Planning and Satellite Data Management; and
+(g) Department of Mission Planning and Satellite Data Management; and
 
-(h) Departmentof Procurement.
+(h) Department of Procurement.
 
-(3) TheAgency shall have the power to establish other departments and divisions as the need arises.
+(3) The Agency shall have the power to establish other departments and divisions as the need arises.
 
 (4) Each Department shall be headed by a Director and each Division shall be headed by a Deputy Director.
 
-(5) TheUnits shall be headed by officers not bellow the rank of an Assistant Director.
+(5) The Units shall be headed by officers not bellow the rank of an Assistant Director.
 
 ### Licensing of activities.
 
@@ -258,9 +258,9 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria-
 
 (a) will not jeopardize public health, the safety of persons or property;
 
-(b) shallbe consistent with the international obligations of the Federal Republic of Nigeria ; and
+(b) shall be consistent with the international obligations of the Federal Republic of Nigeria ; and
 
-(c) shallnot impair the national security of the Federal Republic of Nigeria.
+(c) shall not impair the national security of the Federal Republic of Nigeria.
 
 (3) A licence shall describe the activities authorized by it and shall be granted for such period and subject to such conditions as the Council may deems fit.
 
@@ -268,11 +268,11 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria-
 
 (a) permitting inspection and testing of the licensee's facilities and equipment by the Council;
 
-(b) requiringthe licensee to provide the Council as soon as possible with information as to-
+(b) requiring the licensee to provide the Council as soon as possible with information as to-
 
-(i) thespace object,
+(i) the space object,
 
-(ii) thedate and territory or location of launch, and
+(ii) the date and territory or location of launch, and
 
 (iii) the basic orbital parameters, including modal period, inclination, apogee and Perigee and such other information as the Council may require concerning the nature, conduct, location and result of the licensee's activities;
 
@@ -280,21 +280,21 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria-
 
 (d) requiring the licensee to obtain advance approval from the Council for any intended deviation from the orbital parameters, and to inform the council immediately of any unintended deviation;
 
-(e) requiringthe licensee to conduct operations in such a way as to-
+(e) requiring the licensee to conduct operations in such a way as to-
 
 (i) prevent the contamination of outer space or cause adverse changes in the environment of the earth,
 
 (ii) avoid interference with the activities of others involved in the peaceful exploration and use of outer space,
 
-(iii) avoidbreach of any international obligations of the Federal Republic of Nigeria, and
+(iii) avoid breach of any international obligations of the Federal Republic of Nigeria, and
 
-(iv) preservethe national security of the Federal Republic of Nigeria;
+(iv) preserve the national security of the Federal Republic of Nigeria;
 
 (f) requiring the licensee to insure himself against liability incurred in respect of damage or loss suffered by third parties in the Federal Republic of Nigeria Of elsewhere as a result of the activities authorized by the licence;
 
 (g) governing the disposal of the payload in outer space on the termination of operations under the licence and requiring the licensee to inform the Council as soon as practicable of its final disposal; and
 
-(h) providingfor the termination of the licence on a specified time and event.
+(h) providing for the termination of the licence on a specified time and event.
 
 ### Maintenance of register of space objects.
 
@@ -308,11 +308,11 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria-
 
 11. (1) To achieve the objectives of the space policy, the Agency shall operate through the following Development Centres-
 
-(a) NationalCentre for Remote Sensing, Jos;
+(a) National Centre for Remote Sensing, Jos;
 
 (b) Centre for Space Science and Technology Education, Ile Ife;
 
-(c) Centrefor Satellite Technology Development, Abuja;
+(c) Centre for Satellite Technology Development, Abuja;
 
 (d) Centre for Space Transportation and Propulsion, Epe;
 
@@ -320,15 +320,15 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria-
 
 (j) Centre for Basic Space Science and Astronomy, Nsukka.
 
-(2) TheNational Centre for Remote Sensing, Jos, Plateau State shall -
+(2) The National Centre for Remote Sensing, Jos, Plateau State shall -
 
 (a) be responsible for harmonizing research and development in space science and technology, application for sustainable socio-economic development of Nigeria;
 
 (b) gointo satellite data acquisition, archiving and distribution; and
 
-(c) developapplication solutions and establish a multi-source satellite receiving station.
+(c) develop application solutions and establish a multi-source satellite receiving station.
 
-(3) TheCentre for Space Science and Technology Education, Ile-Ife, Osun State shall -
+(3) The Centre for Space Science and Technology Education, Ile-Ife, Osun State shall -
 
 (a) develop curriculum, skills and knowledge of university educators, research scientists and other professionals in the application of remote sensing; and
 
@@ -338,23 +338,23 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria-
 
 (5) The Centre for Space Transportation and Propulsion, Epe, Lagos State shall ensure and sustain rapid advances in the propulsion systems science ami technology and rocketry.
 
-(6) TheCentre for Geodesy and Geodynamics, Toro, Bauchi State shall-
+(6) The Centre for Geodesy and Geodynamics, Toro, Bauchi State shall-
 
-(a) facilitateand sustain the growth in capacity for geodesy surveying and mapping;
+(a) facilitate and sustain the growth in capacity for geodesy surveying and mapping;
 
 (b) monitor crustal detonation and subsidence, due to excessive oil and gas exploitation, global mean sea level rise and other related seismic and geodynamic phenomena;
 
-(e) implementinternational agreements with regard to-
+(e) implement international agreements with regard to-
 
 (i) SatelliteLaser Ranging (SLR),
 
 (ii) veryLong Baseline Interferometry (VLB), and
 
-(iii) Co-operativeInternational Geo-Physical Survey Network.
+(iii) Co-operative International Geo-Physical Survey Network.
 
-(7) TheCentre for Basic Space Science and Astronomy, Nsukka, Enugu State shall-
+(7) The Centre for Basic Space Science and Astronomy, Nsukka, Enugu State shall-
 
-(a) providesound education, research and knowledge in-
+(a) provide sound education, research and knowledge in-
 
 (i) basic space science,
 
@@ -374,7 +374,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria-
 
 (8) The Centers shall carry other activities that are necessary for the successful implementation of their mandates.
 
-(9) EachCentre of the Agency shall have-
+(9) Each Centre of the Agency shall have-
 
 (a) Administration and Finance; and
 
@@ -386,7 +386,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria-
 
 ### Secretary to the Council.
 
-12. (1) TheDirector-General shall be the Secretary to the Council and shall be in charge of the Secretariat of the Council.
+12. (1) The Director-General shall be the Secretary to the Council and shall be in charge of the Secretariat of the Council.
 
 (2) The Secretary of the Council shall carry out such functions and duties as the Council may assign including functions specified in subsection 3(a) - (d) of this section.
 
@@ -406,11 +406,11 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria-
 
 ### Appointment and functions of the Director -General.
 
-14. (1) Thereshall be a Director-General for the Agency appointed by the President on the recommendation of the Council subject to confirmation by the Senate.
+14. (1) There shall be a Director-General for the Agency appointed by the President on the recommendation of the Council subject to confirmation by the Senate.
 
 (2) The Director-General shall be a person with a minimum of 15 years demonstrable research experience in science and technology and knowledgeable in space science.
 
-(3) TheDirector-General shall -
+(3) The Director-General shall -
 
 (a) be the Chief Executive of the Agency;
 
@@ -428,19 +428,19 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria-
 
 ### Appointment of Directors and other members of staff of the Agency.
 
-15. (1) TheMinister shall on the recommendation of the Director-General appoint well qualified and experienced persons to hold the office of and be in charge of:
+15. (1) The Minister shall on the recommendation of the Director-General appoint well qualified and experienced persons to hold the office of and be in charge of:
 
-(a) Financeand Administration as Director; and
+(a) Finance and Administration as Director; and
 
-(b) TechnicalDepartments and Centers as Directors.
+(b) Technical Departments and Centers as Directors.
 
 (2) The Minister shall, on the recommendation of the Director-General, appoint for the Agency other staff as he may consider necessary for the performance of the functions set out in this Act.
 
 ### Appointment of Director for Finance and Administration.
 
-16. (1) TheDirector of Finance and Administration shall hold a university degree or its equivalent, with an adequate experience in administration.
+16. (1) The Director of Finance and Administration shall hold a university degree or its equivalent, with an adequate experience in administration.
 
-(2) TheDirector of Finance and Administration shall-
+(2) The Director of Finance and Administration shall-
 
 (a) be the head of the Finance and Administration Department of the Agency;
 
@@ -450,7 +450,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria-
 
 ### Directors in the Technical Departments,
 
-17. (1) TheDirectors in the Technical Departments shall assist the Director- General in the management of the Agency.
+17. (1) The Directors in the Technical Departments shall assist the Director- General in the management of the Agency.
 
 (2) A Director in a Technical Department shall be a professional with adequate practical experience in the subject area which he is in charge of.
 
@@ -460,11 +460,11 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria-
 
 (b) supervise work of the technical officers and Assistant Directors in his Department;
 
-(c) Supervisethe work of the Research Scientists and Assistant Research Fellows in the Department;
+(c) Supervise the work of the Research Scientists and Assistant Research Fellows in the Department;
 
 (d) prepare draft expenditure estimates and development plans of his Department; and
 
-(e) performsuch other functions as may be determined by the Director-General or the Council.
+(e) perform such other functions as may be determined by the Director-General or the Council.
 
 ### Appointment of Director of a Centre.
 
@@ -488,7 +488,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria-
 
 ### Removal and discipline of staff.
 
-21. (1). TheDirectors of the Agency may be removed from office by the Council on the recommendation of the Minister after due process has been followed.
+21. (1). The Directors of the Agency may be removed from office by the Council on the recommendation of the Minister after due process has been followed.
 
 (2) Any other senior member of staff of the Agency may be removed from office by the Minister on the recommendation of the Director-General after due process has been followed.
 
@@ -496,15 +496,15 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria-
 
 ### Pensions.
 
-22. Service in the Agency shall be approved service under the Pension Reform Act, accordingly, officers and employees ofthe Agency shall, in respect of their services be entitled to pension and other retirement benefits as are prescribed thereunder.
+22. Service in the Agency shall be approved service under the Pension Reform Act, accordingly, officers and employees of the Agency shall, in respect of their services be entitled to pension and other retirement benefits as are prescribed thereunder.
 
 ## PART V - FINANCIAL PROVISIONS.
 
 ### Fund of the Agency.
 
-23. (1) TheAgency shall establish a fund from which shall be defrayed all expenditure incurred by the Agency for the purpose of this Act.
+23. (1) The Agency shall establish a fund from which shall be defrayed all expenditure incurred by the Agency for the purpose of this Act.
 
-(2) Thereshall be paid and credited to the Fund--
+(2) There shall be paid and credited to the Fund--
 
 (a) allocations from the Federal Government budget;
 
@@ -516,11 +516,11 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria-
 
 ### Expenditure of the Agency.
 
-24. TheAgency shall apply the funds at its disposal to-
+24. The Agency shall apply the funds at its disposal to-
 
 (a) the cost of establishing and maintaining the Headquarters of the Agency;
 
-(b) pay the emoluments and entitlements of the Director-General and non ex-officio membersof the Council and the committees of the Agency;
+(b) pay the emoluments and entitlements of the Director-General and non ex-officio members of the Council and the committees of the Agency;
 
 (c) pay the personnel, overhead allowances, benefits and other administrative costs of the Agency;
 
@@ -534,7 +534,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria-
 
 (h) support the National Council for Science and Technology and the Annual Science and Technology Week Celebration;
 
-(i) supportscientific bodies whose activities are related to the functions of the Agency; and
+(i) support scientific bodies whose activities are related to the functions of the Agency; and
 
 (j) undertake any other activity in connection with all or any of the functions of the Agency.
 
@@ -556,7 +556,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria-
 
 ### Annual report.
 
-29. (1) TheAgency shall prepare and submit to the Council not later than so" June in each year, a report on the activities of the Agency, the audited accounts of the Agency and the auditors' report for each year preceding the report.
+29. (1) The Agency shall prepare and submit to the Council not later than so" June in each year, a report on the activities of the Agency, the audited accounts of the Agency and the auditors' report for each year preceding the report.
 
 (2) The Agency shall, not later than 30lh September in each year, submit to the Council the annual report of each of its centers for the preceding year.
 
@@ -576,7 +576,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria-
 
 ### Power to borrow.
 
-32. TheCouncil may, with the consent of or in accordance with the general authority given to it by Government, borrow by way of loan or overdraft from any source or money required by the Agency for meeting its obligations in the discharge of its functions under this Act.
+32. The Council may, with the consent of or in accordance with the general authority given to it by Government, borrow by way of loan or overdraft from any source or money required by the Agency for meeting its obligations in the discharge of its functions under this Act.
 
 ### Power to accept gift.
 
@@ -608,7 +608,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria-
 
 ### Interpretation.
 
-36. Inthis Act-
+36. In this Act-
 
 "Agency" means the National Space Research and Development Agency established under section I(I) of this Act;
 
@@ -624,17 +624,17 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria-
 
 "Minister"means the Minister responsible for science and technology;
 
-"Principalofficer" means the Director-General and any of the Directors appointed under this Act;
+"Principal officer" means the Director-General and any of the Directors appointed under this Act;
 
 "Public Service" has the meaning assigned to it in the Constitution of the Federal Republic of Nigeria;
 
 "Secretary"means the Secretary of the Council appointed under section 12(1) of this Act; and
 
-"Technicalofficer" includes scientists, engineers and lawyers working in the Agency.
+"Technical officer" includes scientists, engineers and lawyers working in the Agency.
 
 ### Citation.
 
-37. ThisAct may be cited as the National Space Research and Development Agency Act, 2010.
+37. This Act may be cited as the National Space Research and Development Agency Act, 2010.
 
 ## Schedule
 
@@ -650,31 +650,31 @@ Proceedings of the Council
 
 3. The Council shall meet, not less than 4 times in each year, and the Council shall meet whenever it is summoned by the Chairman.
 
-4. Thequorum for the meetings of the Council shall be 5,
+4. The quorum for the meetings of the Council shall be 5,
 
 5. The Council shall meet for the conduct of business at such places and on such days as the Chairman may appoint
 
 6. The question put before the Council at a meeting shall be decided by consensus and, where this is not possible, by a majority of the votes of the members present and voting,
 
-7. The Chairman shall, in the case of an equality ofvotes, have a casting vote in addition to his deliberative vote.
+7. The Chairman shall, in the case of an equality of votes, have a casting vote in addition to his deliberative vote.
 
 8. Where the Council desires to seek the advice of any person on a particular matter, the council may co-opt the person as a member for such period as it deems fit, but a person who is a member by virtue of this paragraph shall not be entitled to vote at any meeting of the Council and shall not count towards the quorum,
 
 9. Subject to the provisions of the Act, the Council shall have power to regulate its proceedings and may, make standing orders with respect to the-
 
-(a) holdingof its meeting and those of its committees;
+(a) holding of its meeting and those of its committees;
 
-(b) noticeto be given;
+(b) notice to be given;
 
-(c) proceedingsof the council;
+(c) proceedings of the council;
 
-(d) keepingof minutes of such proceedings; and
+(d) keeping of minutes of such proceedings; and
 
-(e) custodyand production for inspection of such minutes.
+(e) custody and production for inspection of such minutes.
 
 Committees
 
-10. TheCouncil may set up one or more committees to carry out on its behalf such functions as it may determine.
+10. The Council may set up one or more committees to carry out on its behalf such functions as it may determine.
 
 11. A committee set up under this Schedule shall consist of such number of persons (not necessarily all members of the Council), as may be determined by the Council, and a person other than members of the Council shall hold office on the committee in accordance with the terms of his appointment
 
@@ -686,7 +686,7 @@ Miscellaneous
 
 14. A contract Of instrument which, if made or executed by any person not being a body corporate would not be required to be under seal, may be made or executed on behalf of the Agency by any person generally or specially authorized by the Council to act for that purpose.
 
-15. Thevalidity of any proceeding of the Councilor its committees, shall not be affected by—
+15. The validity of any proceeding of the Councilor its committees, shall not be affected by—
 
 (a) any vacancy in the membership of the Councilor of any committee;
 
@@ -698,7 +698,7 @@ Miscellaneous
 
 (a) disclose his interest to the Councilor committee, as the case may be; and
 
-(b) notvote on any question relating to the contract or arrangement.
+(b) not vote on any question relating to the contract or arrangement.
 
 ## Reference
 

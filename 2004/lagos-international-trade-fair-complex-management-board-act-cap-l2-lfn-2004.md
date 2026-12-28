@@ -290,7 +290,7 @@ This Act may be cited as the Lagos International Trade Fair Complex Management B
 
 ## First Schedule
 
-All the two parcels of land known as the Lagos International Trade Fair Complex located at OlutiVillage , Ojo Local Government Area, LagosState containing areas of approximately 758.3 acres and approximately 59.47 acres, the boundaries of which are described below:
+All the two parcels of land known as the Lagos International Trade Fair Complex located at OlutiVillage , Ojo Local Government Area, Lagos State containing areas of approximately 758.3 acres and approximately 59.47 acres, the boundaries of which are described below:
 
 Parcel A – Starting from a concrete pillar marked ––PBG– 560, the co-ordinates of which are 896246.85 feet North and 305125 feet East. The boundaries run in straight lines, the bearing and lengths of which are as follows—
 
@@ -406,7 +406,7 @@ The quorum of the Board shall be the chairman and four other members and the quo
 
 (3) Where the Board desires to obtain the advice of any person on a particular matter, the Board may co-opt him as a member for such period as it thinks fit, but a person who is a member by virtue of this sub-paragraph shall not be entitled to vote at any meeting of the Board and shall not count towards the quorum.
 
-(4) Notwithstandinganything in the foregoing provisions of this paragraph, the first meeting of the Board shall be summoned by the Minister who may give such directives as to the procedure to be followed at that meeting as he may deem fit.
+(4) Notwithstanding anything in the foregoing provisions of this paragraph, the first meeting of the Board shall be summoned by the Minister who may give such directives as to the procedure to be followed at that meeting as he may deem fit.
 
 Committees
 

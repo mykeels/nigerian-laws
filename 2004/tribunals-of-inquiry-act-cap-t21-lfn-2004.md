@@ -64,7 +64,7 @@ ______________________________
 
 1.(1) The President (hereinafter in this Act referred to as "the proper authority") may, whenever he deems it desirable, by instrument under his hand (hereafter in this Act referred to as "the instrument") constitute one or more persons (hereafter in this Act referred to as "member" or members") a tribunal to inquire into any matter or thing or into the conduct or affairs of any person in respect of which in his opinion an inquiry would be for the public welfare; and the proper authority may by the same instrument or by an order appoint a secretary to the tribunal who shall perform such duties as the members shall prescribe.
 
-(2) Theinstrument shall-
+(2) The instrument shall-
 
 (a) set out the terms of reference of the tribunal;
 

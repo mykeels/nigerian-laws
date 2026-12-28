@@ -96,7 +96,7 @@ An Act to establish the National Orientation Agency to, among other things, re-o
 
 (ii) the Nigeria Labour Congress;
 
-(iii) theNigerian Employers Consultative Association;
+(iii) the Nigerian Employers Consultative Association;
 
 (iv) the Nigerian Association of Chambers of Commerce, Industries, Mines and Agriculture;
 
@@ -280,7 +280,7 @@ Subject to this Act, the State Directorates shall be responsible for-
 
 (m) planning and co-ordinating the training and development programmes of the Agency's staff and community leaders in the State.
 
-14. Establishmentof Local Government Formations
+14. Establishment of Local Government Formations
 
 For the purposes of enhancing participation at grassroots levels through consultation with interest groups in the community, there is hereby established in each local government headquarters of the Federation, a Local Government Formation of the Agency (in this Act referred to as "the Local Government Formation") which shall be manned by a Principal National Orientation Officer who shall be appointed by the State Director after consultation with the Director-General.
 
@@ -302,7 +302,7 @@ Subject to this Act, the Local Government Formation shall be responsible for-
 
 Financial provisions
 
-16. Fund ofthe Agency
+16. Fund of the Agency
 
 (1) The Board shall establish and maintain a fund from which shall be defrayed all expenditure incurred by the Agency.
 
@@ -312,7 +312,7 @@ Financial provisions
 
 (b) such sums as may be collected or received by the Agency from other sources, either in the execution of its functions or in respect of any property vested in the Agency or otherwise howsoever.
 
-17. Expenditure ofthe Agency
+17. Expenditure of the Agency
 
 The Board may, from time to time, apply the proceeds of the fund established pursuant to section 16 of this Act-
 
@@ -356,7 +356,7 @@ The Directorate for Social Mobilisation Act is hereby repealed. [Cap. 101 L.F.N.
 
 23. Saving and transfer of liabilities, staff, etc.
 
-(1) Accordingly, the statutory functions, rights, interests, obligations and liabilities of the Directorate for Social Mobilisation established under the Directorate for Social Mobilisation Act, the Public Enlightenment and National Orientation Movement Divisionsof the Federal Ministry of Information and National Orientation (in the Act referred to as the Directorate and Divisions) existing before the commencement of this Act under any contract or instrument shall, by virtue of this Act, be deemed to have been assigned to and vested in the Agency established by this Act.
+(1) Accordingly, the statutory functions, rights, interests, obligations and liabilities of the Directorate for Social Mobilisation established under the Directorate for Social Mobilisation Act, the Public Enlightenment and National Orientation Movement Divisions of the Federal Ministry of Information and National Orientation (in the Act referred to as the Directorate and Divisions) existing before the commencement of this Act under any contract or instrument shall, by virtue of this Act, be deemed to have been assigned to and vested in the Agency established by this Act.
 
 (2) Any such contract or instrument as is mentioned in subsection (I) of this section, shall be of the same force and effect against or in favour of the Agency established by this Act and shall be enforceable as fully and effectively as if instead of the Directorate and Divisions existing before the commencement of this Act, the Agency established by this Act has been named therein or had been a party thereto.
 

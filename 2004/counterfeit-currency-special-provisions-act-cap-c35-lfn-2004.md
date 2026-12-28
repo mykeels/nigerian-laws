@@ -6,7 +6,7 @@ CAP. C35 L.F.N. 2004
 
 ## Arrangement of Sections
 
-Penaltiesfor aggravated currency offences
+Penalties for aggravated currency offences
 
 1. Making or counterfeiting currency.
 
@@ -20,7 +20,7 @@ Penaltiesfor aggravated currency offences
 
 6. Miscellaneous offences, etc.
 
-Provisionsas to arrest, discovery and seizure
+Provisions as to arrest, discovery and seizure
 
 7. Powers of arrest, etc., and disposal of materials for counterfeiting currency.
 
@@ -30,7 +30,7 @@ Trial of offences
 
 9. Power to issue search warrants.
 
-Miscellaneousand Supplementary
+Miscellaneous and Supplementary
 
 10. Forfeiture.
 
@@ -46,7 +46,7 @@ An Act to repeal and re-enact the Counterfeit Currency (Special Provisions) Act 
 
 [31st December, 1983] [Commencement. ]
 
-Penaltiesfor aggravated currency offences
+Penalties for aggravated currency offences
 
 ## 1. Making or counterfeiting currency
 
@@ -148,9 +148,9 @@ The Federal High Court shall have exclusive jurisdiction to try offences created
 
 ## 9. Power to issue search warrants
 
-Notwithstandingthe provisions of any other enactment conferring power to search, if a judge of the Federal High Court is satisfied that there is reasonable ground to suspect that there may be found in any building or other place whatsoever, any money or other property or any books, records, accounts, statements or information in any other form whatsoever, which, in his opinion, are or may be material to the subject matter of any trial under this Act, he may issue a warrant under his hand authorising any police officer to enter, if necessary by force, the said building or other place and every part thereof, and to search for, seize and remove any such thing as aforesaid found therein.
+Notwithstanding the provisions of any other enactment conferring power to search, if a judge of the Federal High Court is satisfied that there is reasonable ground to suspect that there may be found in any building or other place whatsoever, any money or other property or any books, records, accounts, statements or information in any other form whatsoever, which, in his opinion, are or may be material to the subject matter of any trial under this Act, he may issue a warrant under his hand authorising any police officer to enter, if necessary by force, the said building or other place and every part thereof, and to search for, seize and remove any such thing as aforesaid found therein.
 
-Miscellaneousand Supplementary
+Miscellaneous and Supplementary
 
 ## 10. Forfeiture
 
@@ -184,7 +184,7 @@ In this Act, except where the context otherwise requires-
 
 This Act may be cited as the Counterfeit Currency (Special Provisions) Act.
 
-COUNTERFEITCURRENCY (SPECIAL PROVISIONS) ACT
+COUNTERFEIT CURRENCY (SPECIAL PROVISIONS) ACT
 
 ## Subsidiary Legislation
 

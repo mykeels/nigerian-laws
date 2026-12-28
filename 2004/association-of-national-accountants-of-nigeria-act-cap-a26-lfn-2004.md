@@ -62,7 +62,7 @@ Establishment, etc., of the Association of National Accountants of Nigeria
 
 (b) determining the standards of knowledge and skill to be attained by persons seeking to become registered members of the profession and reviewing those standards, from time to time as circumstances may require;
 
-(c) promotingthe highest standard of competence, practice and conduct among the members of the profession;
+(c) promoting the highest standard of competence, practice and conduct among the members of the profession;
 
 (d) securing, in accordance with the provisions of this Act, the establishment and maintenance of a register of members of the profession and the publication, from time to time, of lists of those persons;
 
@@ -110,7 +110,7 @@ Financial Provisions
 
 Fund of the Association
 
-4. (1) TheCouncil shall establish and maintain a fund for the purpose of this Act.
+4. (1) The Council shall establish and maintain a fund for the purpose of this Act.
 
 (2) There shall be paid into the fund of the Council-
 
@@ -200,7 +200,7 @@ Registration
 
 Registration of members
 
-8. (1) Subjectto section 9 of this Act and to rules made under section 6 (3) of this Act, a person shall be entitled to be registered as a member of the profession if he satisfies the Council that—
+8. (1) Subject to section 9 of this Act and to rules made under section 6 (3) of this Act, a person shall be entitled to be registered as a member of the profession if he satisfies the Council that—
 
 (a) immediately before the commencement of this Act, he holds a qualification approved for membership of any of the professional bodies mentioned in the Fourth Schedule to the Act or any other professional accounting body approved by the Minister on the recommendation of the Council;
 
@@ -226,7 +226,7 @@ qualification, satisfy the Council that—
 
 Approval of qualifications, etc.
 
-9. (1) TheCouncil may approve any institution for the purposes of this Act and may for those purposes approve—
+9. (1) The Council may approve any institution for the purposes of this Act and may for those purposes approve—
 
 (2) The Council may, if it thinks fit, withdraw any approval given under this section in respect of any course, qualification or institution; but before withdrawing such an approval the Council shall—
 
@@ -248,7 +248,7 @@ in pursuance of paragraph (b) of this subsection.
 
 Supervision of instructions and examinations leading to approved qualifications
 
-10. (1) Itshall be the duty of the Council to keep itself informed of the nature of—
+10. (1) It shall be the duty of the Council to keep itself informed of the nature of—
 
 (2) It shall be the duty of a person appointed under this section to report to the Council on—
 
@@ -260,7 +260,7 @@ Professional Discipline
 
 Establishment of Disciplinary Tribunal and Investigating Panel
 
-11. (1) Thereshall be a tribunal to be known as the Association of National Accountants of Nigeria Disciplinary Tribunal (in this Act referred to as “the Tribunal”) which shall be charged with the duty of considering and determining any case referred to it by the investigating Panel established by the following provisions of this section and any other case of which the Tribunal has cognisance under the following provisions of this Act.
+11. (1) There shall be a tribunal to be known as the Association of National Accountants of Nigeria Disciplinary Tribunal (in this Act referred to as “the Tribunal”) which shall be charged with the duty of considering and determining any case referred to it by the investigating Panel established by the following provisions of this section and any other case of which the Tribunal has cognisance under the following provisions of this Act.
 
 (2) The Tribunal shall consist of the Chairman of the Council and six other members of the Council appointed by the Council.
 
@@ -308,13 +308,13 @@ Application of this Act to unregistered persons
 
 When a person is deemed to practice as a member
 
-14. (1) Subjectto subsection (2) of this section, a person shall be deemed to practice as a member of the profession if, in consideration of remuneration received or to be received and whether by himself or in partnership with any other person—
+14. (1) Subject to subsection (2) of this section, a person shall be deemed to practice as a member of the profession if, in consideration of remuneration received or to be received and whether by himself or in partnership with any other person—
 
 (2) Nothing in this section shall be construed so as to apply to persons who, while in the employment of any Government, or engaged in commerce and industry perform the duties or any of the duties of an accountant.
 
 Rules as to practice, etc.
 
-15. (1) TheCouncil may make rules—
+15. (1) The Council may make rules—
 
 (b) for the supervision and regulation of the engagement, training and transfer of such persons.
 
@@ -362,13 +362,13 @@ Provided that, in the case of a person falling within Section 13 of this Act—
 
 Regulations and rules
 
-18. (1) Anyregulations made under this Act, shall be published in the Gazette as soon as may be after they are made and a copy of any such regulations shall be forwarded to the Minister not later than seven days before they are published.
+18. (1) Any regulations made under this Act, shall be published in the Gazette as soon as may be after they are made and a copy of any such regulations shall be forwarded to the Minister not later than seven days before they are published.
 
 (2) Rules made for the purposes of this Act, shall be subject to confirmation of the Association at its next general meeting or at any special meeting convened for that purpose, and if annulled, shall cease to have effect on the day after the date of annulment, but without prejudice to anything done in pursuance or intended pursuance of any such rules.
 
 Transfer to the Association of certain assets and liabilities
 
-19. (1) Onthe commencement of this Act—
+19. (1) On the commencement of this Act—
 
 (a) all assets and liabilities held or incurred immediately before that day by day on behalf of the Incorporated Association shall, by virtue of this Act and without further assurance, vest in the Association and be held by it for the purposes of the Association;
 
@@ -526,7 +526,7 @@ The Disciplinary Tribunal
 
 (b) to produce any document under such a writ which he could not be compelled to produce at the trial of an action.
 
-4. (1) Forthe purpose of advising the Disciplinary Tribunal on questions of law arising in proceedings before it, there shall in all such proceedings be an assessor to the Disciplinary Tribunal who shall be appointed by the Council on the nomination of the Attorney-General of the Federation and shall be a legal practitioner of not less than seven years’ standing.
+4. (1) For the purpose of advising the Disciplinary Tribunal on questions of law arising in proceedings before it, there shall in all such proceedings be an assessor to the Disciplinary Tribunal who shall be appointed by the Council on the nomination of the Attorney-General of the Federation and shall be a legal practitioner of not less than seven years’ standing.
 
 (2) The Attorney- General of the Federation shall make rules as to the functions of assessors appointed under this paragraph and in particular such rules shall contain provisions for securing--
 
@@ -538,7 +538,7 @@ The Investigating Panel
 
 5. The quorum of the Investigating Panel shall be three.
 
-6. (1) TheInvestigating Panel may, at any of its meetings attended by all the members of the Investigating Panel, make standing orders with respect to the Investigating Panel.
+6. (1) The Investigating Panel may, at any of its meetings attended by all the members of the Investigating Panel, make standing orders with respect to the Investigating Panel.
 
 (2) Subject to the provisions of any such standing orders, the Investigating Panel may regulate its own procedure.
 
@@ -558,11 +558,11 @@ Miscellaneous
 
 [Section 19 (2).]
 
-TransitionalProvisions as to Property, etc.
+Transitional Provisions as to Property, etc.
 
 Transfer of Assets and Liabilities
 
-1. (1) Everyagreement to which the Incorporated Association was a party immediately before the commencement of this Act, whether in writing or not and whether or not of such a nature that the rights, liabilities and obligations there under could be assigned by the Incorporated Association, shall, unless its terms or subject matter make it impossible that it should have effect as modified in the manner provided by this sub-paragraph have effect from the commencement of this Act, so far as it relates to assets and liabilities transferred by this Act to the Association, as if
+1. (1) Every agreement to which the Incorporated Association was a party immediately before the commencement of this Act, whether in writing or not and whether or not of such a nature that the rights, liabilities and obligations there under could be assigned by the Incorporated Association, shall, unless its terms or subject matter make it impossible that it should have effect as modified in the manner provided by this sub-paragraph have effect from the commencement of this Act, so far as it relates to assets and liabilities transferred by this Act to the Association, as if
 
 (b) for any reference (however worded and whether express or implied) the Incorporated Association, there were substituted, as respects anything falling to be done or after the commencement of this Act, a reference to the Association and
 
@@ -578,7 +578,7 @@ Transfer of Assets and Liabilities
 
 Transfer of Functions, etc.
 
-2. (1) Atits first meeting, the Council shall fix a date (not later than six months after the appointed day) for the annual meeting of the Association,
+2. (1) At its first meeting, the Council shall fix a date (not later than six months after the appointed day) for the annual meeting of the Association,
 
 (2) The members of the Council of the incorporated Association shall be deemed to be the members of the Council of the Association until the date determined in pursuance of the foregoing subparagraph when the Association shall have its first annual meeting and they shall cease to hold office at the conclusion of such meeting.
 

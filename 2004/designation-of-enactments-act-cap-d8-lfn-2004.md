@@ -12,7 +12,7 @@ CAP. D8 L.F.N. 2004
 
 ______________________
 
-DESIGNATIONOF ENACTMENTS ACT
+DESIGNATION OF ENACTMENTS ACT
 
 An Act to make other provision for the designation of Acts in Nigeria.
 
@@ -20,7 +20,7 @@ An Act to make other provision for the designation of Acts in Nigeria.
 
 [28th December, 1961] [Commencement.]
 
-DESIGNATIONOF ENACTMENTS ACT
+DESIGNATION OF ENACTMENTS ACT
 
 ## 1. Short title
 
@@ -40,7 +40,7 @@ DESIGNATIONOF ENACTMENTS ACT
 
 (c) to confer extra-territorial operation on any Act, Ordinance, Law, regulation, order, plan, deed, instrument or other document in respect of any matter or thing made or done or omitted to be made or done before the first day of October 1960, being the date of the coming into operation of the Nigeria (Constitution) Order in Council,1960.
 
-DESIGNATIONOF ENACTMENTS ACT
+DESIGNATION OF ENACTMENTS ACT
 
 ## Subsidiary Legislation
 

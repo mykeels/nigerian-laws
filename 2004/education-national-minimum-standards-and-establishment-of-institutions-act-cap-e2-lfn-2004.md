@@ -420,13 +420,13 @@ Every offence under this Act or any other proceeding arising therefrom or in con
 
 (1) The appropriate authority shall have power to issue guidelines to relevant institutions in respect of the following that is to say-
 
-(a) the maximum number of pupils or students that may occupy each class by reference to its physicaldimension;
+(a) the maximum number of pupils or students that may occupy each class by reference to its physical dimension;
 
 (b) the ratio of pupils or students to each teacher;
 
 (c) the minimum number of weeks in each school year or academic session during which instruction would be given to pupils or students;
 
-(d) therecords to be kept by the institution concerned;
+(d) the records to be kept by the institution concerned;
 
 (e) the accommodation to be maintained by the institution by reference to the total number of persons under instruction in the institution concerned and the optimum space to be reserved to each pupil or student, inclusive of teaching space in every classroom or lecture hall;
 

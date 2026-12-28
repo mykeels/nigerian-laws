@@ -70,7 +70,7 @@ An Act to provide for the imposition of ad valorem customs and excise duties pay
 
 ### 1. General rules for the interpretation of the Harmonized System.
 
-Theclassification of goods according to various Schedules to this Act shall be in accordance with the General Rules for the interpretation of the Harmonized System set out in Part II of this Act.
+The classification of goods according to various Schedules to this Act shall be in accordance with the General Rules for the interpretation of the Harmonized System set out in Part II of this Act.
 
 2. Classification of goods imported Goods imported into Nigeria shall, for customs purposes, be in accordance with the form of customs tariff set out in the First Schedule to this Act.
 
@@ -92,7 +92,7 @@ b. processed and landed aboard vessels flying the Nigerian flag and owned by Nig
 
 ### 5. Concession for utilization of Nigerian gas
 
-Anymachinery, equipment or spare part imported into Nigeria by an industrial establishment engaged in the exploration, processing or power generation through the utilization of Nigerian gas, for its operation, shall be exempted from the customs duties set out in the First Schedule to this Act.
+Any machinery, equipment or spare part imported into Nigeria by an industrial establishment engaged in the exploration, processing or power generation through the utilization of Nigerian gas, for its operation, shall be exempted from the customs duties set out in the First Schedule to this Act.
 
 ### 6. Levy on imported sugar
 
@@ -100,15 +100,15 @@ In addition to the customs duty and other approved charges, a five per cent levy
 
 ### 7. Customs duty rate on raw materials for the manufacture of essential drugs
 
-Theimportation of raw materials for the manufacture of drugs by bona fide drug manufacturers shall attract a ten per cent customs duty rate.
+The importation of raw materials for the manufacture of drugs by bona fide drug manufacturers shall attract a ten per cent customs duty rate.
 
 ### 8. Exemption from import duty
 
-Goodsspecified in the Second Schedule of this Act imported into Nigeria shall, subject to such conditions as are set out therein, be exempted from the duties set out in the Custom Duty Rate Column of the First Schedule to this Act.
+Goods specified in the Second Schedule of this Act imported into Nigeria shall, subject to such conditions as are set out therein, be exempted from the duties set out in the Custom Duty Rate Column of the First Schedule to this Act.
 
 ### 9. Goods prohibited from being imported
 
-Goodsspecified in the Third and Fourth Schedules to this Act shall be prohibited from being imported into Nigeria.
+Goods specified in the Third and Fourth Schedules to this Act shall be prohibited from being imported into Nigeria.
 
 [First Schedule]
 
@@ -190,7 +190,7 @@ c. Tariff description;
 
 d. Customs Duty Rate;
 
-Providedthat the following statistical particulars may also be published in Schedules 1, 3 and 5 for the purpose of correlating the import and export list code numbers with the nomenclature heading
+Provided that the following statistical particulars may also be published in Schedules 1, 3 and 5 for the purpose of correlating the import and export list code numbers with the nomenclature heading
 
 i. statistical description;
 
@@ -198,11 +198,11 @@ ii. unit of quantity but shall not form part of this Act.
 
 ## PART II
 
-Generalrules for the interpretation of the Harmonized System
+General rules for the interpretation of the Harmonized System
 
 20. Classification of goods
 
-Classificationof goods in the nomenclature shall be governed by the following principles-
+Classification of goods in the nomenclature shall be governed by the following principles-
 
 (1) The titles of sections, chapters and sub—chapters are provided for ease of reference only for legal purposes, classification shall be determined according to the terms of the headings and any relative section or chapter notes and, provided such headings or notes do not otherwise require, according to the following provisions-
 
@@ -230,7 +230,7 @@ b. Subject to the provisions of rule 5 (a) above, packaging materials and packin
 
 ## PART III
 
-ExciseTariff, etc
+Excise Tariff, etc
 
 ### 21. Goods liable to excise duty
 
@@ -258,7 +258,7 @@ TABLE OF CONTENTS
 
 SECTION 1
 
-LIVEANIMALS; ANIMAL PRODUCTS
+LIVE ANIMALS; ANIMAL PRODUCTS
 
 Section Note
 
@@ -306,7 +306,7 @@ ANIMAL OR VEGETABLE WAXES
 
 SECTION IV
 
-PREPAREDFOODSTUFFS; BEVERAGE, SPIRITS AND VINEGAR; TOBACCOAND MANUFACTURE TOBACCO SUBSTITUTES
+PREPAREDFOODSTUFFS; BEVERAGE, SPIRITS AND VINEGAR; TOBACCO AND MANUFACTURE TOBACCO SUBSTITUTES
 
 Section Note
 
@@ -368,7 +368,7 @@ Section Note
 
 SECTION VII
 
-PLASTICSAND ARTICLES THEREOF;
+PLASTICS AND ARTICLES THEREOF;
 
 RUBBER AND ARTICLES THEREOF
 
@@ -382,7 +382,7 @@ SECTION VIII
 
 RAW HIDES AND SKINS, LEATHER, FURSKINS AND ARTICLES THEREOF; SADDLERY AN HARNESS; TRAVEL GOODS
 
-HANDBAGSAND SIMILAR CONTAINERS; ARTICLES OF ANIMAL GUT (OTHER THAN SILK-WORM GUT)
+HANDBAGS AND SIMILAR CONTAINERS; ARTICLES OF ANIMAL GUT (OTHER THAN SILK-WORM GUT)
 
 41. Raw hides and skins (other than furskins) and leather.
 
@@ -394,7 +394,7 @@ SECTION IX
 
 WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL; CORK AND ARTICLES OF CORK;
 
-MANUFACTURESOF STRAW, OF ESPARTO OR OF OTHER PLAITING MATERIALS;BASKETWARE AND WICKERWORK
+MANUFACTURES OF STRAW, OF ESPARTO OR OF OTHER PLAITING MATERIALS;BASKETWARE AND WICKERWORK
 
 44. Wood and articles of wood; wood charcoal
 
@@ -414,7 +414,7 @@ PULP OF WOOD OR OF OTHER FIBROUS CELLULOSIC MATERIAL; RECOVERED (WASTE AND SCRAP
 
 SECTION XI
 
-TEXTILESAND TEXTILE ARTICLES
+TEXTILES AND TEXTILE ARTICLES
 
 Section Note
 
@@ -474,7 +474,7 @@ SECTION XIV
 
 NATURAL OR CULTURED PEARLS, PRECIOUS OR SEMI-PRECIOUS STONES, PRECIOUS METALS, METALS CLAD WITH PRECIOUS METAL
 
-ANDARTICLES THEREOF; IMITATION JEWELLERY; COIN
+AND ARTICLES THEREOF; IMITATION JEWELLERY; COIN
 
 71. Natural or cultured pearls, precious or semi-precious stones, precious metals, metals clad with precious metal and articles thereof; imitation jewellery; coin.
 
@@ -510,7 +510,7 @@ Section Note
 
 SECTION XVI
 
-MACHINERYAND MECHANICAL APPLIANCES; ELECTRICAL EQUIPMENT; PARTS THEREOF; SOUND RECORDERS AND REPRODUCERS, TELEVISION IMAGE AND SOUND RECORDERS AND REPRODUCERS, AND PARTS AND ACCESSORIES OF SUCH ARTICLES
+MACHINERY AND MECHANICAL APPLIANCES; ELECTRICAL EQUIPMENT; PARTS THEREOF; SOUND RECORDERS AND REPRODUCERS, TELEVISION IMAGE AND SOUND RECORDERS AND REPRODUCERS, AND PARTS AND ACCESSORIES OF SUCH ARTICLES
 
 Section Notes
 
@@ -550,7 +550,7 @@ ARMS AND AMMUNITION; PARTS AND ACCESSORIES THEREOF
 
 SECTION XX
 
-MISCELLANEOUSMANUFACTURED ARTICLES
+MISCELLANEOUS MANUFACTURED ARTICLES
 
 94. Furniture; bedding, mattress, mattress supports, cushions and similar stuffed furnishings; lamps and lighting fittings, not elsewhere specified or included; illuminated signs, illuminated name-plates and the like; prefabricated buildings.
 
@@ -618,7 +618,7 @@ m metre (s)
 
 m- metam2
 
-squaremetre (s)
+square metre (s)
 
 nCi microcurie
 
@@ -656,9 +656,9 @@ Examples
 
 15oC means fifteen degree Celsius
 
-GENERALRULES FOR THE INTERPRETATION OF THE HARMONIZED SYSTEM
+GENERAL RULES FOR THE INTERPRETATION OF THE HARMONIZED SYSTEM
 
-Classificationof goods in the Nomenclature shall be governed by the following principles:
+Classification of goods in the Nomenclature shall be governed by the following principles:
 
 1. The titles of Sections, Chapters and sub- Chapters are provided for ease of reference only for legal purposes, classification shall be determined according to the terms of the heading and any relative Section or Chapter Notes and, provided such headings or Notes do not otherwise require, according to the following provisions:
 
@@ -688,7 +688,7 @@ Notes and, mutatis mutandis, to the above Rules, on the understanding that only 
 
 Section 1
 
-LIVEANIMALS; ANIMAL PRODUCTS
+LIVE ANIMALS; ANIMAL PRODUCTS
 
 Notes.
 
@@ -742,21 +742,21 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 01.05 Live poultry, that is to say, fowls of the species Gallus domesticus, ducks, geese, turkeys and guinea fowls.
 
--Weighingnot more than 185 g:
+-Weighing not more than 185 g:
 
-0105.1100.00-- Fowls of the speciesGallus domesticus……… kg 5
+0105.1100.00-- Fowls of the species Gallus domesticus……… kg 5
 
 0105.1200.00-- placeTurkeys……………………………………… kg 5
 
 0105.1900.00-- Other………………………………………… - Other: kg 5
 
-0105.9200-- Fowls of the speciesGallus domesticus,
+0105.9200-- Fowls of the species Gallus domesticus,
 
-Weighingnot more than 2,000 g……………… kg 20
+Weighing not more than 2,000 g……………… kg 20
 
 0105.9300-- Fowls of the species Gallus domesticus,
 
-weighingmore than 2,000 g ..……………….. kg 20
+weighing more than 2,000 g ..……………….. kg 20
 
 0105.9900-- Other ……………………………………. kg 20
 
@@ -768,7 +768,7 @@ weighingmore than 2,000 g ..……………….. kg 20
 
 0106.1200.00-- Whales, dolphins and porpoises (mammals of the order Cetacea);
 
-manateesand dugongs (mammals of the order Sirenia)……………… kg 20
+manatees and dugongs (mammals of the order Sirenia)……………… kg 20
 
 0106.1900.00-- Other………………………………………. kg 20
 
@@ -824,7 +824,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 0203.1100.00-- Carcasses and half-carcasses………… kg 20
 
-0203.1200.00--Hams, shoulders and cutsthereof, with bone in.. kg 20
+0203.1200.00--Hams, shoulders and cuts thereof, with bone in.. kg 20
 
 0203.1900.00--Other……………………………………… kg 20
 
@@ -892,7 +892,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 02.07 Meat and edible offal, of the poultry of heading 01.05, fresh, chilled or frozen.
 
--Of fowls of thespecieis Gallus domesticus:
+-Of fowls of the specie is Gallus domesticus:
 
 0207.1100.00-- Not cut in pieces, fresh or chilled…………. Kg 20
 
@@ -1050,7 +1050,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 0302.4000.00- Herrings (Clupea harengus, Clupea pallasii),
 
-excludinglivers and roes……………….. kg 10
+excluding livers and roes……………….. kg 10
 
 0302.5000.00-Cod (Gadus morhua, Gadus ogac, Gadus macrocephalus), excluding livers and roes…… kg 10
 
@@ -1078,7 +1078,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 03.03 Fish, frozen, excluding fish fillets and other fish meat of heading 03.04.
 
--Pacificsalmon (Oncorhynchus nerka, Oncorhynchus gorbuscha, Oncorhynchus keta, Oncorhynchus tschawytscha, Oncorhynchus kisutch, Oncorhynchus maisou and Oncorhynchus rhodurus), excluding livers and roes :
+-Pacific salmon (Oncorhynchus nerka, Oncorhynchus gorbuscha, Oncorhynchus keta, Oncorhynchus tschawytscha, Oncorhynchus kisutch, Oncorhynchus maisou and Oncorhynchus rhodurus), excluding livers and roes :
 
 0303.1100.00--Sockeye salmon (red salmon) (Oncorhynchus nerka)………………………………………..………. kg 10
 
@@ -1170,7 +1170,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 305.3000.00- Fish fillets, dried, salted or in brine, but not smoked……… kg 20
 
--Smokedfish, including fillets:
+-Smoked fish, including fillets:
 
 0305.4100.00-- Pacific salmon (Oncorhynchus nerka, Oncorhynchus gorbuscha,Oncorhynchus keta, Oncorhynchus tachawytscha Oncorhynchus kitsutch, Oncorhynchus mascu and Oncorhynchus rhodurus), Atlantic salmon (Salmo salar) and Danube salmon (hucho hucho)……………………………… kg 20
 
@@ -1288,7 +1288,7 @@ Butter does not contain added emulsifiers, but may contain sodium chloride, food
 
 (b) Albumins (including concentrates of two or more whey proteins, containing by weight more than 80% whey proteins, calculated on the dry matter) (heading 35.02) or globulins (heading 35.04).
 
-SubheadingNotes .
+Subheading Notes .
 
 1. - For the purposes of subheading 0404.10, the expression “modified whey” means products consisting of whey constituents i.e. whey from which all or part of the lactose, proteins or minerals have been removed, whey to which natural whey constituents have been added, and products obtained by mixing natural whey constituents.
 
@@ -1556,7 +1556,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 Chapter 7
 
-Ediblevegetables and certain roots and tubers
+Edible vegetables and certain roots and tubers
 
 Notes.
 
@@ -1650,7 +1650,7 @@ foliosum)………………………………………………kg 20
 
 0709.4000.00-Celery other than celeriac……………….. kg 20
 
--Mushroomsand truffles :
+-Mushrooms and truffles :
 
 0709.5100.00-- Mushrooms of the genus Agaricus…… kg 20
 
@@ -1664,7 +1664,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 Pimenta……………………………………………….kg 20
 
-0709.7000.00-placeSpinach, country-regionNew Zealand spinach and orache spinach (garden spinach)…………......… kg 20
+0709.7000.00-placeSpinach, country-region New Zealand spinach and orache spinach (garden spinach)…………......… kg 20
 
 0709.9000.00-Other………………………………………….. kg 20
 
@@ -1672,7 +1672,7 @@ Pimenta……………………………………………….kg 20
 
 0710.1000.00-Potatoes………………………………………. kg 20
 
--Leguminousvegetables, shelled or unshelled:
+-Leguminous vegetables, shelled or unshelled:
 
 0710.2100.00--Peas (Pisum sativum)……………………… kg 20
 
@@ -1680,7 +1680,7 @@ Pimenta……………………………………………….kg 20
 
 0710.2900.00--Other……………………….…………………. kg 20
 
-0710.3000.00-placeSpinach, country-regionNew Zealand spinach and orache spinach (garden spinach)...…… kg 20
+0710.3000.00-placeSpinach, country-region New Zealand spinach and orache spinach (garden spinach)...…… kg 20
 
 0710.4000.00-Sweet corn…………………………………….. kg 20
 
@@ -1696,7 +1696,7 @@ Pimenta……………………………………………….kg 20
 
 0711.4000.00-Cucumbers and gherkins…………….…… kg 20
 
--Mushroomsand truffles:
+-Mushrooms and truffles:
 
 0711.5100.00-- Mushrooms of the genus Agaricus………..…… kg 20
 
@@ -1754,7 +1754,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 Chapter 8
 
-Ediblefruit and nuts; peel of citrus fruit or melons
+Edible fruit and nuts; peel of citrus fruit or melons
 
 Notes.
 
@@ -1938,7 +1938,7 @@ Notes.
 
 (b) Mixtures of two or more of the products of different headings are to be classified in heading 09.10.
 
-Theaddition of other substances to the products of headings 09.04 to 09.10 (or to the mixtures referred to in paragraph (a) or (b) above) shall not affect their classification provided the resulting mixtures retain the essential character of the goods of those headings. Otherwise such mixtures are not classified in this Chapter; those constituting mixed condiments or mixed seasonings are classified in heading 21.03.
+The addition of other substances to the products of headings 09.04 to 09.10 (or to the mixtures referred to in paragraph (a) or (b) above) shall not affect their classification provided the resulting mixtures retain the essential character of the goods of those headings. Otherwise such mixtures are not classified in this Chapter; those constituting mixed condiments or mixed seasonings are classified in heading 21.03.
 
 2. - This Chapter does not cover Cubeb pepper (Piper cubeba) or other products of heading 12.11
 
@@ -2050,7 +2050,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 0910.5000.00-Curry………………………………………. kg 20
 
--Otherspices :
+-Other spices :
 
 0910.9100.00-- Mixtures referred to in Note 1 (b) to this
 
@@ -2104,7 +2104,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 1006.3000.00-Semi-milled or wholly milled rice, whether or
 
-notpolished or glazed……………………. kg 50
+not polished or glazed……………………. kg 50
 
 1006.4000.00- Broken rice………………………………... kg 50
 
@@ -2212,7 +2212,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
--Otherworked grains (for example, hulled, pearled, sliced or kibbled):
+-Other worked grains (for example, hulled, pearled, sliced or kibbled):
 
 1104.2200.00--Of oats…………………………………..…… kg 10
 
@@ -2570,7 +2570,7 @@ Section III
 
 ANIMAL OR VEGETABLE FATS AND OILS AND THEIR CLEAVAGE PRODUCTS;
 
-PREPAREDEDIBLE FATS; ANIMAL OR VEGETABLE WAXES
+PREPARED EDIBLE FATS; ANIMAL OR VEGETABLE WAXES
 
 Chapter 15
 
@@ -2676,7 +2676,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY ATE
 
 HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
--Cotton-seedoil and its fractions:
+-Cotton-seed oil and its fractions:
 
 1512.2100.00--Crude oil, whether or not gossypol has been removed.. kg 50
 
@@ -2738,7 +2738,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 1516.1000.00-Animal fats and oils and their fractions..……… kg 20
 
--Vegetablefats and oils and their fractions:
+-Vegetable fats and oils and their fractions:
 
 1516.2000.21-- Hydrogeneted Vegetable Fats .……..………… kg 10
 
@@ -2776,7 +2776,7 @@ Note.
 
 Chapter 16
 
-Preparationsof meat, of fish or of crustaceans, molluscs of other aquatic invertebrates
+Preparations of meat, of fish or of crustaceans, molluscs of other aquatic invertebrates
 
 Notes.
 
@@ -2784,7 +2784,7 @@ Notes.
 
 2. - Food preparations fall in this Chapter provided that they contain more than 20% by weight of sausage, meat, meat offal, blood, fish or crustaceans, molluscs or other aquatic invertebrates, or any combination thereof. In cases where the preparation contains two or more of the products mentioned above, it is classified in the heading of Chapter 16 corresponding to the component or components which predominates by weight.
 
-Theseprovisions do not apply to the stuffed products of heading 19.02 or to the Preparations of heading 21. 03 or21.04.
+These provisions do not apply to the stuffed products of heading 19.02 or to the Preparations of heading 21. 03 or21.04.
 
 Subheading Notes.
 
@@ -2792,7 +2792,7 @@ Subheading Notes.
 
 2. - The fish and crustaceans specified in the subheadings of heading 16.04 or 16.05 under their common names only, are of the same species as those mentioned in Chapter 3 under the same name.
 
-HEADINGDESCRIPTION SU NG H.S CODE DUTY RATE
+HEADING DESCRIPTION SU NG H.S CODE DUTY RATE
 
 1601.0000.00-Sausages and similar products, of meat, meat offal or blood; food preparations based on these products……………………………………….. kg 20
 
@@ -2960,7 +2960,7 @@ HEADING/H.S CODE DESCRIPTION SU NG DUTY RATE
 
 1806.1000.00- Cocoa powder, containing added sugar or other
 
-sweeteningmatter…………………….…… kg 20
+sweetening matter…………………….…… kg 20
 
 1806.2000.00- Other preparations in blocks, slabs or bars weighing more than 2 kg or in liquid, paste, powder, granular or other bulk form in containers or immediate packings, of a content exceeding 2kg ………..…………. kg 20
 
@@ -2974,7 +2974,7 @@ sweeteningmatter…………………….…… kg 20
 
 Chapter 19
 
-Preparationsof cereals, flour, starch or milk; Pastrycooks’ products
+Preparations of cereals, flour, starch or milk; Pastrycooks’ products
 
 Notes.
 
@@ -3052,7 +3052,7 @@ HEADING/H.S CODE DESCRIPTION SU NG DUTY RATE
 
 1905.2000.00- Gingerbread and the like………………. kg 20
 
--Sweetbiscuits; waffles and wafers:
+-Sweet biscuits; waffles and wafers:
 
 1905.3100.00-- Sweet biscuits………………………………. kg 20
 
@@ -3064,7 +3064,7 @@ HEADING/H.S CODE DESCRIPTION SU NG DUTY RATE
 
 Chapter 20
 
-Preparationsof vegetables, fruit, nuts or other parts of plants
+Preparations of vegetables, fruit, nuts or other parts of plants
 
 Notes.
 
@@ -3092,7 +3092,7 @@ Subheading Notes.
 
 For the application of this definition no account is to be taken of small quantities of any ingredients which may have been added to the preparation for seasoning, preservation or other purposes.
 
-Thesepreparations may contain a small quantity of visible pieces of vegetables.
+These preparations may contain a small quantity of visible pieces of vegetables.
 
 Subheading
 
@@ -3226,7 +3226,7 @@ HEADING/H.S CODE DESCRIPTION SU NG DUTY RATE
 
 HEADING/H.S CODE DESCRIPTION SU NG DUTY RATE
 
--Grapejuice: -- Of a brix value not exceeding 20:
+-Grape juice: -- Of a brix value not exceeding 20:
 
 2009.2100.22--- Concentrates in Drums……………… kg 5
 
@@ -3270,7 +3270,7 @@ HEADING/H.S CODE DESCRIPTION SU NG DUTY RATE
 
 2009.5000.59-- Other, in retail sale packagings………………
 
--Grapejuice (including grape must): kg 20
+-Grape juice (including grape must): kg 20
 
 --Of a Brix value not exceeding 30:
 
@@ -3314,7 +3314,7 @@ HEADING/H.S CODE DESCRIPTION SU NG DUTY RATE
 
 Chapter 21
 
-Miscellaneousedible preparations
+Miscellaneous edible preparations
 
 Notes.
 
@@ -3340,7 +3340,7 @@ Notes.
 
 3. - For the purposes of heading 21.04, the expression “homogenized composite food preparation” means preparations consisting of a finely homogenized mixture of two or more basic ingredients such as meat, fish, vegetables or fruit, put up for retail sale as infant food or for dietetic purposes, in containers of a net weight content not exceeding 250g. For the application of this definition, no account is to be taken of small quantities of any ingredients which may be added to the mixture for seasoning, preservation or other purposes.
 
-Suchpreparations may contain a small quantity of visible pieces of ingredients.
+Such preparations may contain a small quantity of visible pieces of ingredients.
 
 HEADING/H.S CODE DESCRITION SU NG DUTY RATE
 
@@ -3430,7 +3430,7 @@ HEADING/H.S CODE DESCRIPTION SU NG DUTY RATE
 
 2202.1000.00- Waters, including mineral water and aerated waters, containing added sugar or other
 
-sweeteningmatter or flavoured…………………. Lt 20
+sweetening matter or flavoured…………………. Lt 20
 
 - Other:
 
@@ -3476,7 +3476,7 @@ HEADING/H.S CODE DESCRIPTION SU NG DUTY RATE
 
 2208.4000.00- Rum and tafia……………………….. Lt 20
 
-2208.5000.00- Gin and placeGeneva……………………… Lt 20
+2208.5000.00- Gin and place Geneva……………………… Lt 20
 
 2208.6000.00- Vodka……………………………….. Lt 20
 
@@ -3488,7 +3488,7 @@ HEADING/H.S CODE DESCRIPTION SU NG DUTY RATE
 
 Chapter 23
 
-Residuesand waste from the food industries; prepared animal fodder.
+Residues and waste from the food industries; prepared animal fodder.
 
 Note.
 
@@ -3614,7 +3614,7 @@ Notes.
 
 1.- Except where their context or Note 4 to this Chapter otherwise requires, the headings of this Chapter cover only products which are in the crude state or which have been washed (even with chemical substances eliminating the impurities without changing the structure of the product), crushed, ground, powdered, levigated, sifted, screened, concentrated by flotation, magnetic separation or other mechanical or physical processes (except crystallization), but not products which have been roasted, calcined, obtained by mixing or subjected to processing beyond that mentioned in each heading.
 
-Theproducts of this Chapter may contain an added anti-dusting agent, provided that such addition does not render the product particularly suitable for specific use rather than for general use.
+The products of this Chapter may contain an added anti-dusting agent, provided that such addition does not render the product particularly suitable for specific use rather than for general use.
 
 2. - This Chapter does not cover:
 
@@ -3660,7 +3660,7 @@ HEADING/H.S CODE DESCRIPTION SU NG DUTY RATE
 
 HEADING/H.S CODE DESCRIPTION SU NG DUTY RATE
 
-25.05Natural sands of all kinds, whether or not coloured, other than metalbearing sands of Chapter 26.
+25.05Natural sands of all kinds, whether or not coloured, other than metal bearing sands of Chapter 26.
 
 2505.1000.00- Silica sands and quartz sands…………….…… kg 5
 
@@ -3706,7 +3706,7 @@ calcined…………………kg 5
 
 HEADING/H.S CODE DESCRIPTION SU NG DUTY RATE
 
-25.11 Natural barium sulphate (barytes); natural barium carbonate (witherite), whether or not calcined, otherthan barium oxide of heading 28.16
+25.11 Natural barium sulphate (barytes); natural barium carbonate (witherite), whether or not calcined, other than barium oxide of heading 28.16
 
 2511.1000.00- Natural barium sulphate (barytes) :…………… kg 5
 
@@ -3902,7 +3902,7 @@ Notes.
 
 Subheading Notes.
 
-1. - For the purposes of subheading 2620.21, “leaded gasoline sludges and leaded anti-knock compound sludges” mean sludges obtained from storage tanks of leaded gasoline and leaded anti-knock compounds (for example, tetraethyl lead),andconsisting essentially of lead, lead compounds and iron oxide.
+1. - For the purposes of subheading 2620.21, “leaded gasoline sludges and leaded anti-knock compound sludges” mean sludges obtained from storage tanks of leaded gasoline and leaded anti-knock compounds (for example, tetraethyl lead),and consisting essentially of lead, lead compounds and iron oxide.
 
 2. - Ash and residues containing arsenic, mercury, thallium or their mixtures, of a kind used for the extraction of arsenic or those metals or for the manufacture of their chemical compounds, are to be classified in subheading 2620.60.
 
@@ -4012,7 +4012,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 Chapter 27
 
-Mineralfuels, mineral oils and products of their distillation; bituminous substances; mineral waxes
+Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes
 
 Notes.
 
@@ -4108,7 +4108,7 @@ ASTM D 86 method…………………………………. kg 5
 
 HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
--Petroleumoils and oils obtained from bituminous minerals (other than crude) and preparations not elsewhere specified or included, containing by weight 70% or more of petroleum oils or of oils obtained from bituminous minerals, these oils being the basic constituents of the preparations, other than waste oils:
+-Petroleum oils and oils obtained from bituminous minerals (other than crude) and preparations not elsewhere specified or included, containing by weight 70% or more of petroleum oils or of oils obtained from bituminous minerals, these oils being the basic constituents of the preparations, other than waste oils:
 
 2710.1100.00- Light oils and preparations ……………..…... kg 10
 
@@ -4162,7 +4162,7 @@ HEADING/H.S CODE DESCRIPTION SU NG DUTY RATE
 
 2713.9000.00- Other residues of petroleum oils or of oils obtained
 
-frombituminous minerals……………………. kg 5
+from bituminous minerals……………………. kg 5
 
 27.14Bitumen and asphalt, natural; bituminous or oil shale and tar sands; asphaltites and asphaltic rocks.
 
@@ -4196,7 +4196,7 @@ Notes.
 
 Chapter 28
 
-Inorganicchemicals; organic or inorganic compounds of precious metals, of rare-earth metals, of radioactive elements or of isotopes
+Inorganic chemicals; organic or inorganic compounds of precious metals, of rare-earth metals, of radioactive elements or of isotopes
 
 Notes
 
@@ -4234,7 +4234,7 @@ Notes
 
 (d) Inorganic products of a kind used as Luminoplores, of heading 32.06; glass frit and other glass in the form of powder, granules or flakes, of heading 32.07;
 
-(e) Artificial graphite (heading 38.01); products put up as charges for fireextinguishers or put up in fire-extinguishing grenades, of heading 38.13; ink removers put up in packings for retail sale, of heading 38.24; cultured crystals (other than optical elements) weighing not less than 2.5g each, of the halides of the alkali or alkaline-earth metals, of heading 38.24;
+(e) Artificial graphite (heading 38.01); products put up as charges for fire extinguishers or put up in fire-extinguishing grenades, of heading 38.13; ink removers put up in packings for retail sale, of heading 38.24; cultured crystals (other than optical elements) weighing not less than 2.5g each, of the halides of the alkali or alkaline-earth metals, of heading 38.24;
 
 (f) Precious or semi-precious stones (natural, synthetic or reconstructed) or dust or powder or such stones (heading 71.02 to 71.05), or precious metals or precious metal alloys of
 
@@ -4248,7 +4248,7 @@ Chapter 71;
 
 5.- Headings 28.26 to 28.42 apply only to metal or ammonium salts or peroxysalt.
 
-Exceptwhere the context otherwise requires, double or complex salt are to be classified in heading 28.42.
+Except where the context otherwise requires, double or complex salt are to be classified in heading 28.42.
 
 6. - Heading 28.44 applies only to :
 
@@ -4522,13 +4522,13 @@ HEADING/H.S CODE DESCRIPTION SU NG DUTY RATE
 
 2827.3900.00--Other ………………………………………. kg 5
 
--Chlorideoxides and chloride hydroxides:
+-Chloride oxides and chloride hydroxides:
 
 2827.4100.00--Of copper…………………………………… kg 5
 
 2827.4900.00--Other ………………………………………. kg 5
 
--Bromidesand bromide oxides:
+-Bromides and bromide oxides:
 
 2827.5100.00-- Bromides of sodium or of potassium………… kg 5
 
@@ -4874,7 +4874,7 @@ For the purposes of headings 29.11, 29.12, 29.14, 29.18 and 29.22, “oxygen-fun
 
 7. - Headings 29.32, 29.33 and 29.34 do not include expoxides with a three-membered ring, ketone perorxides, cyclic polymers of aldehydes or of thioaldehydes, anhydrides of polybasic carboxylic acids, cyclic esters of polyhydric alcohols or phenols with polybasic acids, or imides of polybasic acids.
 
-Theseprovisions apply only when the ring-position hetero-atoms are those resulting solely from the cyclising function or functions here listed.
+These provisions apply only when the ring-position hetero-atoms are those resulting solely from the cyclising function or functions here listed.
 
 8.- For the purposes of heading 29.37:
 
@@ -5436,7 +5436,7 @@ peroxyacidsand their derivatives :
 
 29.18Carboxylic acids with additional oxygen function and their anhydrides, halides, peroxides and peroxyacids; their halogenated, sulphonated, nitrated or nitrosated derivatives.
 
--Carboxylicacids with alcohol function but without other oxygen function, their anhydrides, halides, peroxides, peroxyacids and their derivatives:
+-Carboxylic acids with alcohol function but without other oxygen function, their anhydrides, halides, peroxides, peroxyacids and their derivatives:
 
 2918.1100.00-- Lactic acid, its salts and esters…………………. kg 5
 
@@ -5630,7 +5630,7 @@ HEADING/H.S CODE DESCRIPTION SU NG DUTY RATE
 
 2929.9000.00-Other…………………………………………... kg 5
 
-X.-ORGANO-INORGANICCOMPOUNDS, HETEROCYCLIC COMPOUNDS, NUCLEIC ACIDS AND THEIR SALTS, AND SULPHONAMIDES
+X.-ORGANO-INORGANIC COMPOUNDS, HETEROCYCLIC COMPOUNDS, NUCLEIC ACIDS AND THEIR SALTS, AND SULPHONAMIDES
 
 29.30Organo-sulphur compounds.
 
@@ -5694,7 +5694,7 @@ HEADING/H.S CODE DESCRIPTION SU NG DUTY RATE
 
 2933.2900.00--Other………………………………………… kg 5
 
--Compoundscontaining an unfused pyridine ring (whether or not hydrogenated) in the structure:
+-Compounds containing an unfused pyridine ring (whether or not hydrogenated) in the structure:
 
 2933.3100.00-- Pyridine and its salts…… kg 5
 
@@ -5704,7 +5704,7 @@ HEADING/H.S CODE DESCRIPTION SU NG DUTY RATE
 
 2933.3900.00--Other…………………………………..…….... kg 5
 
--Compoundscontaining in the structure a quinoline or isoquinoline ringsystem (whether or not hydrogenated), not further fused:
+-Compounds containing in the structure a quinoline or isoquinoline ringsystem (whether or not hydrogenated), not further fused:
 
 2933.4100.00-- Levorphanol (INN) and its salts……….…….. kg 5
 
@@ -5712,7 +5712,7 @@ HEADING/H.S CODE DESCRIPTION SU NG DUTY RATE
 
 HEADING/H.S CODE DESCRIPTION SU NG DUTY RATE
 
--Compoundscontaining a pyrimidine ring (whether or not hydrogenated) or peperazine ring in the structure:
+-Compounds containing a pyrimidine ring (whether or not hydrogenated) or peperazine ring in the structure:
 
 2933.5200.00-- Malonylurea (barbituric acid) and its salts…… kg 5
 
@@ -5724,7 +5724,7 @@ HEADING/H.S CODE DESCRIPTION SU NG DUTY RATE
 
 2933.5900.00--Other………………………………………….. kg 5
 
--Compoundscontaining an unfused triazine ring (whether or not hydrogenated) in the structure:
+-Compounds containing an unfused triazine ring (whether or not hydrogenated) in the structure:
 
 2933.6100.00--Melamine……………………....................... kg 5
 
@@ -6098,7 +6098,7 @@ HEADING / H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 3102.1000.00- Urea, whether or not in aqueous solution………… kg 0
 
--Ammoniumsulphate; double salts and mixtures of ammonium sulphate and ammonium nitrate:
+-Ammonium sulphate; double salts and mixtures of ammonium sulphate and ammonium nitrate:
 
 3102.2100.00-- Ammonium sulphate ………………………….. kg 0
 
@@ -6148,7 +6148,7 @@ HEADING / H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 3105.4000.00-Ammonium dihydrogenorthophosphate (monoammonium phosphate) and mixtures thereof with diammonium hydrogenorthophosphate (diammonium phosphate)……………………..…. kg 0
 
--Othermineral or chemical fertilizers containing the two fertilising elements nitrogen and phosphorus:
+-Other mineral or chemical fertilizers containing the two fertilising elements nitrogen and phosphorus:
 
 3105.5100.00--Containing nitrates and phosphates …………… kg 0
 
@@ -6320,7 +6320,7 @@ HEADING / H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 Chapter 33
 
-Essentialoils and resinoids; perfumery, cosmetic or toilet preparations
+Essential oils and resinoids; perfumery, cosmetic or toilet preparations
 
 Notes.
 
@@ -6342,7 +6342,7 @@ HEADING / H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 33. 01 Essential oils (terpeneless or not), including concretes and absolutes; resinoids; extracted oleoresins; concentrates of essential oils in fats, in fixed oils, in waxes or the like, obtained by enfleurage or maceration; terpenic by- products of the deterpenation of essential oils; aqueous distillates and aqueous solutions of essential oils.
 
--Essentialoils of citrus fruit:
+-Essential oils of citrus fruit:
 
 3301.1100.00--Of bergamot………………………………….. kg 10
 
@@ -6448,7 +6448,7 @@ Notes.
 
 (c) Shampoos, dentifrices, shaving creams and foam, or bath preparations, containing soap or other organic surface-active agents (heading 33.05, 33.06 or 33.07).
 
-2. - For the purposes of heading 34.01, the expression “soap” applies only to soap soluble in water. Soap and the other products of heading 34.01 may contain added substances (forexample, disinfectants, abrasive powders, fillers or medicaments ). Products containing abrasive powders remain classified in heading 34.01 only if in the form of bars, cakes or moulded pieces or shapes . In other forms they are to be classified in heading 34.05 as “scouring powder and similar preparations”.
+2. - For the purposes of heading 34.01, the expression “soap” applies only to soap soluble in water. Soap and the other products of heading 34.01 may contain added substances (for example, disinfectants, abrasive powders, fillers or medicaments ). Products containing abrasive powders remain classified in heading 34.01 only if in the form of bars, cakes or moulded pieces or shapes . In other forms they are to be classified in heading 34.05 as “scouring powder and similar preparations”.
 
 3. - For the purposes of heading 34.02 “ organic surface – active agents” are product which when mixed with water at a concentration of 0.5% at 20oC and left to stand for one hour at the same temperature:
 
@@ -6526,7 +6526,7 @@ HEADING / H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 34.03Lubricating preparations (including cutting –oil preparations , bolt or nut release preparations, anti-rust or anti corrosion preparations and mould released preparations, based on lubricants) and preparations of kind used for the oil or grease treatment of textile materials, leather, furskins or other materials, but excluding preparations containing, as basic constituents, 70% or more by weight of petroleum oils or of oils obtained from bituminous minerals .
 
--Containingpetroleum oils or oils obtained from bituminous materials:
+-Containing petroleum oils or oils obtained from bituminous materials:
 
 3403.1100.00-- Preparations for the treatment of textile materials leather, furskins or other materials ……………………………... kg 10
 
@@ -6566,7 +6566,7 @@ HEADING / H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 Chapter 35
 
-Albuminoidalsubstances; modified starches; glues; enzymes
+Albuminoidal substances; modified starches; glues; enzymes
 
 Notes
 
@@ -6586,7 +6586,7 @@ Notes
 
 2. - For the purposes of heading 35.05, the term “dextrins” means starch degradation products with a reducing sugar content, expressed as dextrose on the dry substance, not exceeding10%.
 
-Suchproducts with a reducing sugar content exceeding 10% fall in heading 17.02.
+Such products with a reducing sugar content exceeding 10% fall in heading 17.02.
 
 HEADING / H.S. CODE DESCRIPTION SU NG DUTY RATE
 
@@ -6608,7 +6608,7 @@ HEADING / H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 3502.9000.00- Other ……………………………………….. kg 10
 
-3503.0000.00-Gelatin (including gelatin in rectangular (including square) sheets, whether or not surfaceworked or coloured ) and gelatin derivatives; isinglass; other glues of animal origin, excluding casein glues of heading 35.01 …………………………………….. kg 10
+3503.0000.00-Gelatin (including gelatin in rectangular (including square) sheets, whether or not surface worked or coloured ) and gelatin derivatives; isinglass; other glues of animal origin, excluding casein glues of heading 35.01 …………………………………….. kg 10
 
 3504.0000.00-Peptones and their derivatives; other protein substances and their derivatives, not elsewhere specified or included; hide powder, whether or not chromed. ………………………………… kg 10
 
@@ -6634,7 +6634,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 3702.3900.00--Other………………………………………….. u 20
 
--Otherfilm, without perforations, of a width exceeding 105mm:
+-Other film, without perforations, of a width exceeding 105mm:
 
 3702.4100.00-- Of a width exceeding 610 mm and of a length exceeding 200m, for colour photography (polychrome) ……………. ……………….…….. u 20
 
@@ -6706,7 +6706,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 Chapter 38
 
-Miscellaneouschemical products
+Miscellaneous chemical products
 
 Notes.
 
@@ -6718,7 +6718,7 @@ Notes.
 
 (2) Insecticides, rodenticides, fungicides, herbicides, anti-sprouting productsb and plant-growth regulators, disinfectants and similar products, put up as described in heading 38.08;
 
-(3) Products put up as charges for fire-extinguishers or put up in fireextinguishing grenades (heading 38.13);
+(3) Products put up as charges for fire-extinguishers or put up in fire extinguishing grenades (heading 38.13);
 
 (4) Certified reference materials specified in Note 2 below;
 
@@ -6774,7 +6774,7 @@ Stabilisedsludge when suitable for use as fertilizer is excluded (Chapter 31).
 
 (d) Other wastes from chemical or allied industries.
 
-Theexpression “other wastes” does not, however, cover wastes which contain mainly petroleum oils or oils obtained from bituminous minerals (heading 27.10).
+The expression “other wastes” does not, however, cover wastes which contain mainly petroleum oils or oils obtained from bituminous minerals (heading 27.10).
 
 Subheading Note.
 
@@ -6826,7 +6826,7 @@ HEADING / H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 3807.0000.00- Wood tar; wood tar oils; wood creosote; wood naphtha; vegetable pitch; brewers’ pitch and similar preparations based on rosin, resin acids or on vegetable pitch. …………………………….. kg 10
 
-38.08Insecticides, rodenticides, fungicids, herbicides, antisprouting products and plantgrowth regulators, disinfectants and similar products, put up in forms or packings for retail sale or as preparations or articles (for example, sulphur-treated bands, wicks and candles, and flypapers).
+38.08Insecticides, rodenticides, fungicids, herbicides, antisprouting products and plant growth regulators, disinfectants and similar products, put up in forms or packings for retail sale or as preparations or articles (for example, sulphur-treated bands, wicks and candles, and flypapers).
 
 - Insecticides:
 
@@ -6838,7 +6838,7 @@ HEADING / H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 3808.2000.00- Fungicides ……………………………………… kg 5
 
-3808.3000.00- Herbicides, anti-sprouting products and plantgrowth
+3808.3000.00- Herbicides, anti-sprouting products and plant growth
 
 regulators………………………………… kg 5
 
@@ -6874,7 +6874,7 @@ HEADING / H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 3811.1900.00--Other…………………………………………….. kg 5
 
--Additivesfor lubricating oils :
+-Additives for lubricating oils :
 
 3811.2100.00-- Containing petroleum oils or oils obtained from bituminous minerals…………………. ……………. kg 10
 
@@ -6924,7 +6924,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 38.23Industrial monocarboxylic fatty acids; acid oils from refining; industrial fatty alcohols.
 
--Industrialmonocarboxylic fatty acids; acid oils from refining :
+-Industrial monocarboxylic fatty acids; acid oils from refining :
 
 3823.1100.00-- Stearic acid ……………………………………. kg 5
 
@@ -6986,7 +6986,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 Section VII
 
-PLASTICSAND ARTICLES THEREOF;
+PLASTICS AND ARTICLES THEREOF;
 
 RUBBER AND ARTICLES THEREOF
 
@@ -7004,13 +7004,13 @@ Notes.
 
 Chapter 39
 
-Plasticsand articles thereof
+Plastics and articles thereof
 
 Notes.
 
 1. - Throughout the Nomenclature the expression “plastics” means those materials of headings 39.01 to 39.14 which are or have been capable, either at the moment of polymerization or at some subsequent stage, of being formed under external influence (usually heat and pressure, if necessary with a solvent or plasticiser ) by moulding, casting, extruding, rolling or other process into shapes which are retained on the removal of the external influence .
 
-Throughoutthe Nomenclature any reference to “ plastics” also includes vulcanized fibre. The expression, however, does not apply to materials regarded as textile materials of section XI.
+Throughout the Nomenclature any reference to “ plastics” also includes vulcanized fibre. The expression, however, does not apply to materials regarded as textile materials of section XI.
 
 2. - This Chapter does not cover:
 
@@ -7056,7 +7056,7 @@ Throughoutthe Nomenclature any reference to “ plastics” also includes vulcan
 
 (v) Articles of Chapter 95 (for example, toys games, sports requisites ) ; or
 
-(w) Articlesof Chapter 96 (for example, brushes, buttons, slide fasteners, combs, mouthpieces or stems for smoking pipes, cigarette holders or the like, parts of vacuum flasks or the like, pens propelling pencils).
+(w) Articles of Chapter 96 (for example, brushes, buttons, slide fasteners, combs, mouthpieces or stems for smoking pipes, cigarette holders or the like, parts of vacuum flasks or the like, pens propelling pencils).
 
 3. - Headings 39.01 to 39.11 apply only to goods of a kind produced by chemical synthesis, falling in the following categories:
 
@@ -7208,7 +7208,7 @@ HEADING / H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 3905.1900.00--Other………………………………………….. kg 5
 
--Vinylacetate copolymers :
+-Vinyl acetate copolymers :
 
 3905.2100.00-- In aqueous dispersion………………..……….. kg 5
 
@@ -7340,7 +7340,7 @@ Tubes,pipes and hoses, rigid:
 
 3917.2900.00-- Of other plastics………………………………. kg 20
 
--Othertubes, pipes and hoses:
+-Other tubes, pipes and hoses:
 
 3917.3100.00-- Flexible tubes, pipes and hoses, having a minimum burst pressure of 27.6 MPa …………… kg 20
 
@@ -7418,7 +7418,7 @@ HEADING / H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 3920.6900.00--Of other polyesters …………………………….….. kg 10
 
--Ofcellulose or its chemical derivatives :
+-Of cellulose or its chemical derivatives :
 
 3920.7100.00--Of regenerated cellulose…………………………… kg 10
 
@@ -7588,7 +7588,7 @@ Notes.
 
 7. - Thread wholly of vulcanised rubber, of which any cross-sectional dimension exceeds 5mm, is to be classified as strip, rods or profile shapes, of heading 40.08 .
 
-8. - Heading 40.10 includes conveyor or transmission belts or belting of textile fabric impregnated, coated, covered or laminated with rubber or made from textile yarn or cord impregnated, coated, covered or sheathed with rubber.
+8. - Heading 40.10 includes convey or or transmission belts or belting of textile fabric impregnated, coated, covered or laminated with rubber or made from textile yarn or cord impregnated, coated, covered or sheathed with rubber.
 
 9. - In headings 40.01, 40.02, 40.03, 40.05 and 40.08, the expressions “plates” “sheets” and “strip” apply only to plates, sheets and strip and to block of regular geometric shape, uncut or simply cut to rectangular (including square) shape, whether or not having the character of articles and whether or not printed or otherwise surface – worked, but not otherwise cut to shape or further worked . In heading 40.08 the expressions “rods” and “profile shapes” apply only to such products, whether or not cut to length or surface-worked but not otherwise worked.
 
@@ -7598,7 +7598,7 @@ HEADING / H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 4001.1000.00-Natural rubber latex, whether or not prevulcanised ……………………………………… kg 5
 
--Naturalrubber in other forms:
+-Natural rubber in other forms:
 
 4001.2100.00-- Smoked sheet……………………………….. kg 5
 
@@ -7696,7 +7696,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 4009.1200.00-- With fittings………………………………………… kg 10
 
--Reinforcedor otherwise combined only with metal: kg 10
+-Reinforced or otherwise combined only with metal: kg 10
 
 4009.2100.00-- Without fittings………………………………….. kg 10
 
@@ -7716,9 +7716,9 @@ HEADING / H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 4009.4200.00-- With fittings…………………….…..………………… kg 20
 
-40.10Conveyor or transmission belts or belting, of vulcanized rubber.
+40.10Convey or or transmission belts or belting, of vulcanized rubber.
 
-- Conveyor belts or belting:
+- Convey or belts or belting:
 
 4010.1100.00-- Reinforced only with metal ………….………………. kg 20
 
@@ -7844,7 +7844,7 @@ Section VIII
 
 RAW HIDES AND SKINS, LEATHER, FURSKINS AND ARTICLES THEREOF; SADDLERY AND HARNES; TRAVEL GOODS,
 
-HANDBAGSAND SIMILAR CONTAINERS; ARTICLES OF ANIMAL GUT (OTHER THAN SILK – WORM GUT )
+HANDBAGS AND SIMILAR CONTAINERS; ARTICLES OF ANIMAL GUT (OTHER THAN SILK – WORM GUT )
 
 Chapter 41
 
@@ -8192,13 +8192,13 @@ HEADING / H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 43.02Tanned or dressed furskins (including heads, tails, paws and other pieces or cuttings), unassembled, or assembled (without the addition of other materials) other than those of heading 43.03.
 
--Wholeskins, with or without head, tail or paws, not assembled :
+-Whole skins, with or without head, tail or paws, not assembled :
 
 4302.1100.00-- Of mink……………………………………….. kg 10
 
 4302.1300.00--Of lamb, the following: CityAstrakhan, Broadtail, Caracul Persian and similar lamb, Indian, Chinese,
 
-Mongolianor Tibetan lamb……………..……… kg 10
+Mongolian or Tibetan lamb……………..……… kg 10
 
 4302.1900.00-- Other………………………………………….. kg 10
 
@@ -8288,7 +8288,7 @@ HEADING / H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 4401.3000.00- Sawdust and wood waste and scrap, whether or not agglomerated in Logs, briquettes, pellets of
 
-similarforms…………………………………….. kg 5
+similar forms…………………………………….. kg 5
 
 4402.0000.00- Wood charcoal (including shell or nut charcoal), whether or not agglomerated. ……… kg 5
 
@@ -8332,7 +8332,7 @@ HEADING / H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 4407.1000.00-Coniferous …………………………………… kg 20
 
--Oftropical wood specified in Subheading Note 1 to this Chapter:
+-Of tropical wood specified in Subheading Note 1 to this Chapter:
 
 4407.2400.00-- Virola, mahogany (swietenia spp.). Imbuia and Balsa …………………………………………… kg 20
 
@@ -8390,7 +8390,7 @@ HEADING / H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 44.11Fibreboard of wood or other ligneous materials, whether or not bonded with resins or other organic substances .
 
--Fibreboardof a density exceeding 0.8 g/cm3:
+-Fibreboard of a density exceeding 0.8 g/cm3:
 
 4411.1100.00--Not mechanically worked or surface covered .. kg 20
 
@@ -8506,7 +8506,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 4502.0000.00-Natural cork, debacked or roughly squared, or in rectangular
 
-(includingsquare) blocks, plates, sheets or strip, (including sharp edged blanks for corks or stoppers) …………. kg 5
+(including square) blocks, plates, sheets or strip, (including sharp edged blanks for corks or stoppers) …………. kg 5
 
 45.03Articles of natural cork.
 
@@ -8522,7 +8522,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 Chapter 46
 
-Manufacturesof straw, of esparto or of other plaiting materials; basketware and wickerwork
+Manufactures of straw, of esparto or of other plaiting materials; basketware and wickerwork
 
 Notes.
 
@@ -8606,7 +8606,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 4704.1900.00-- Non– coniferous …………………………….. kg 10
 
--Semi-bleachedor bleached:
+-Semi-bleached or bleached:
 
 4704.2100.00--Coniferous …………………………………… kg 10
 
@@ -8618,7 +8618,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 4706.1000.00-Cotton linters pulp ………………………….. kg 10
 
-4706.2000.00- Pulp of fibresderived from recovered (waste and scrap) paper or paperboard……………………… kg 10
+4706.2000.00- Pulp of fibres derived from recovered (waste and scrap) paper or paperboard……………………… kg 10
 
 - Other:
 
@@ -8774,7 +8774,7 @@ KPa
 
 400 961
 
-2. - For the purposes of subheadings 4804.21 and 4804.29, “sack kraft paper” means, machinefinished paper, of which not less than 80% by weight of the total fibre content consists of fibres obtained by the chemical sulphate or soda processes, in rolls, weighing not less than 60 g/m2 but not more than 115 g/m2 and meeting one of the following sets of specifications:
+2. - For the purposes of subheadings 4804.21 and 4804.29, “sack kraft paper” means, machine finished paper, of which not less than 80% by weight of the total fibre content consists of fibres obtained by the chemical sulphate or soda processes, in rolls, weighing not less than 60 g/m2 but not more than 115 g/m2 and meeting one of the following sets of specifications:
 
 (a) Having a Mullen burst index of not less than 3,7 kPa.m2/g and a stretch factor of more than 4.5% in the cross direction and of more than 2% in the machine direction.
 
@@ -8784,11 +8784,11 @@ Minimumtear Minimum tensile
 
 Weight G/m2 MN kN/m
 
-MachineMachine Cross Machine
+Machine Machine Cross Machine
 
-Directiondirection plus Direction direction
+Direction direction plus Direction direction
 
-Crossdirection plus cross direction
+Cross direction plus cross direction
 
 60 700 1,510 1.9 6
 
@@ -8874,7 +8874,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 4804.3900.00--Other ……………………………………… kg 5
 
--Otherkraft paper and paperboard weighing more than 150 g/m2 but less than 225 g/m2:
+-Other kraft paper and paperboard weighing more than 150 g/m2 but less than 225 g/m2:
 
 4804.4100.00-- Unbleached ……………………………….. kg 5
 
@@ -8882,7 +8882,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 4804.4900.00--Other …………………………………….. kg 5
 
--Otherkraft paper and paperboard weighing 225 g/m2 or more:
+-Other kraft paper and paperboard weighing 225 g/m2 or more:
 
 4804.5100.00--Unbleached ………………..…………..... kg 5
 
@@ -8892,7 +8892,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 48.05 Other uncoated paper and paperboard, in rolls or sheets, not further worked or processed than as specified in Note 3 to this Chapter.
 
--Flutingpaper :
+-Fluting paper :
 
 4805.1100.00--Semi – chemical fluting paper …….……... kg 5
 
@@ -8962,7 +8962,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 4810.1400.00-- In sheets with one side not exceeding 435mm and the other side not exceeding 297mm in the
 
-unfoldedstate ……………………..…………… kg 20
+unfolded state ……………………..…………… kg 20
 
 4810.1900.00-- Other …………………………….………….. kg 20
 
@@ -8972,7 +8972,7 @@ unfoldedstate ……………………..…………… kg 20
 
 4810.2900.00-- Other ……………………………………... kg 10
 
--Kraftpaper and paperboard, other than that of a kind used for writing, printing or other graphic purposes:
+-Kraft paper and paperboard, other than that of a kind used for writing, printing or other graphic purposes:
 
 4810.3100.00-- Bleached uniformly throughout the mass and of which more than 95% by weight of the total fibre content consists of wood fibres obtained by a chemical process, and weighing 150 g/m2 or less ... kg 10
 
@@ -9086,7 +9086,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 48.20Registers, account books, note books, order books, receipt books, letter pads, memorandum pads, diaries and similar articles, exercise books, blotting-pads, binders
 
-(loose-leafor other), folders, file covers, manifold business forms, interleaved carbon sets and other articles of stationery, of paper or paperboard; album for samples or for collections and books covers, of paper or paperboard.
+(loose-leaf or other), folders, file covers, manifold business forms, interleaved carbon sets and other articles of stationery, of paper or paperboard; album for samples or for collections and books covers, of paper or paperboard.
 
 -Registers,account books, note books, order books, receipt books, letter pads, memorandum pads, diaries and similar articles:
 
@@ -9132,13 +9132,13 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 4823.6000.00-Trays, dishes, plates, cups and the like, of paper or paperboard …………………………………………….. kg 20
 
-4823.7000.00- Moulded or pressed articles of paperpulp…………… kg 20
+4823.7000.00- Moulded or pressed articles of paper pulp…………… kg 20
 
 4823.9000.00- Other ………………………………………………… kg 20
 
 Chapter 49
 
-Printedbooks, newspapers, pictures and other products of the printing industry; manuscripts, typescripts and plans
+Printed books, newspapers, pictures and other products of the printing industry; manuscripts, typescripts and plans
 
 Notes.
 
@@ -9154,7 +9154,7 @@ Notes.
 
 97.04,antiques of an age exceeding one hundred years or other articles of Chapter 97.
 
-2. - For the purposes of Chapter 49, the term “printed” also means reproduced by means of a duplicating machine, produced under the control of an automatic data processing machine, embossed, photographed, photocopied, thermocopied or typewritten.
+2. - For the purposes of Chapter 49, the term “printed” also means reproduced by means of a duplicating machine, produced under the control of an automatic data processing machine, embossed, photographed, photocopied, thermocopied or type written.
 
 3. - Newspapers, journals and periodical which are bound otherwise than in paper, and sets of newspapers, journals or periodicals comprising more than one number under a single cover are to be classified in heading 49.01, whether or not containing advertising material.
 
@@ -9204,7 +9204,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 4906.0000.00- Plans and drawings for architectural, engineering, industrial, commercial, topographical or similar purposes, being originals drawn by hand; handwritten texts; photographic reproductions on sensitized paper and carbon copies of the foregoing …………… kg 0
 
-4907.0000.00- Unused postage, revenue or similar stamps of current or new issue in the country in which they have, or will have, a recognized face value; stampimpressed paper; banknotes; cheque forms; stock, share or bond certificates and similar documents of title …………………… kg 0
+4907.0000.00- Unused postage, revenue or similar stamps of current or new issue in the country in which they have, or will have, a recognized face value; stamp impressed paper; banknotes; cheque forms; stock, share or bond certificates and similar documents of title …………………… kg 0
 
 49.08Transfers (decalcomanias).
 
@@ -9234,7 +9234,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 Section XI
 
-TEXTILESAND TEXTILE ARTICLES
+TEXTILES AND TEXTILE ARTICLES
 
 Notes.
 
@@ -9416,7 +9416,7 @@ Subheading Notes.
 
 (a) Elastomeric yarn
 
-Filamentyarn, including monofilament, of synthetic textile materials, other than textured yarn, which does not break on being extended to three times its original length and which returns, after being extended to twice its original length, within a period of five minutes, to a length not greater than one and a half times its original length.
+Filament yarn, including monofilament, of synthetic textile materials, other than textured yarn, which does not break on being extended to three times its original length and which returns, after being extended to twice its original length, within a period of five minutes, to a length not greater than one and a half times its original length.
 
 (b) Unbleached yarn
 
@@ -9454,11 +9454,11 @@ The above definitions also apply, mutats mutandis, to monofilament and to strip 
 
 (e) Unbleached woven fabric
 
-Wovenfabric made from unbleached yarn and which has not been bleached, dyed or printed. Such fabric may have been treated with a colourless dressing or a fugitive dye.
+Woven fabric made from unbleached yarn and which has not been bleached, dyed or printed. Such fabric may have been treated with a colourless dressing or a fugitive dye.
 
 (f) Bleached woven fabric
 
-Wovenfabric which:
+Woven fabric which:
 
 (i) has been bleached or, unless the context otherwise requires, dyed white or treated with a white dressing, in the piece;
 
@@ -9468,7 +9468,7 @@ Wovenfabric which:
 
 (g) Dyed woven fabric
 
-Wovenfabric which:
+Woven fabric which:
 
 (i) is dyed a single uniform colour other than white (unless the context otherwise requires) or has been treated with a coloured finish other than white (unless the context otherwise requires), in the piece; or
 
@@ -9476,7 +9476,7 @@ Wovenfabric which:
 
 (h) Woven fabric of yarns of different colours
 
-Wovenfabric (other than printed woven fabrics) which:
+Woven fabric (other than printed woven fabrics) which:
 
 (i) consists of yarns of different colours or yarns of different shades of the Bsame colour (other than the natural colour of the constituent fibres);
 
@@ -9488,11 +9488,11 @@ In all cases, the yarn used in selvedges and piece ends is not taken into consid
 
 (i) Printed woven fabric
 
-Wovenfabric which has been printed in the piece, whether or not made from yarns of different colours. (The following are also regarded as printed woven fabrics: woven fabrics bearing designs made, for example, with a brush or spray gun, by means of transfer paper, by flocking or by the batik process).
+Woven fabric which has been printed in the piece, whether or not made from yarns of different colours. (The following are also regarded as printed woven fabrics: woven fabrics bearing designs made, for example, with a brush or spray gun, by means of transfer paper, by flocking or by the batik process).
 
 The process of mercerization does not affect the classification of yarns or fabrics within the above categories.
 
-Thedefinitions at (e) to (ij) above apply, mutatis mutandis, to knitted or crocheted fabrics.
+The definitions at (e) to (ij) above apply, mutatis mutandis, to knitted or crocheted fabrics.
 
 (j) Plain weave
 
@@ -9714,7 +9714,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 5205.1500.00-- Measuring less than 125 decitex (exceeding 80 metric number ……………………………………… kg 10
 
--Singleyarn, of combed fibres:
+-Single yarn, of combed fibres:
 
 5205.2100.00--Measuring 714.29 decitex or more (not exceeding 14 metric number) …………………………………. kg 10
 
@@ -9778,7 +9778,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 5206.1500.00-- Measuring less than 125 decitex (exceeding 80 metric number) ……………………………………. kg 10
 
--Singleyarn, of combed fibres:
+-Single yarn, of combed fibres:
 
 5206.2100.00-- Measuring 714.29 decitex or more (not exceeding 14 metric number) ……….…………………………… kg 10
 
@@ -10000,7 +10000,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 5211.4300.00-- Other fabrics of 3-thread or 4-thread twill,
 
-includingcross twill …………………………… kg 20
+including cross twill …………………………… kg 20
 
 5211.4900.00-- Other fabrics ………………………………… kg 20
 
@@ -10016,7 +10016,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 52.12 Other woven fabrics of cotton.
 
--Weighingnot more than 200 g/m2:
+-Weighing not more than 200 g/m2:
 
 5212.1100.00-- Unbleached …………………………….…… kg 10
 
@@ -10042,7 +10042,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 Chapter 53
 
-Othervegetable textile fibres; paper yarn and woven fabrics of paper yarn
+Other vegetable textile fibres; paper yarn and woven fabrics of paper yarn
 
 HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
@@ -10074,7 +10074,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 5304.1000.00- Sisal and other textile fibres of the
 
-genusAgave, raw …….………………………… kg 5
+genus Agave, raw …….………………………… kg 5
 
 5304.9000.00- Other ………………………………………….. kg 5
 
@@ -10188,7 +10188,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 5402.3900.00-- Other ……………………………..……………………. kg 10
 
--Otheryarn, single, untwisted or with a twist not exceeding 50 turns per metre:
+-Other yarn, single, untwisted or with a twist not exceeding 50 turns per metre:
 
 5402.4100.00-- Of nylon or other polyamides ……………..……………….. kg 10
 
@@ -10208,7 +10208,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 5402.5900.00--Other ………………………………………….….……….. kg 10
 
--Otheryarn, multiple (folded) or cabled:
+-Other yarn, multiple (folded) or cabled:
 
 5402.6100.00-- Of nylon or other polyamides ………………….…….…….. kg 10
 
@@ -10292,7 +10292,7 @@ Dyed……………………………………………………. …………�
 
 5407.5400.00-- Printed …………………………………………..………………….. kg 20
 
--Otherwoven fabrics, containing 85% or more by weight of polyester filaments:
+-Other woven fabrics, containing 85% or more by weight of polyester filaments:
 
 5407.6100.00-- Containing 85% or more by weight of non-textured polyester filaments ... kg 20
 
@@ -10328,9 +10328,9 @@ Dyed……………………………………………………. …………�
 
 5407.9400.00-- Printed ……………………………………………………………….kg 20
 
-54.08 Woven fabrics of artificial filament yarn, including woven fabrics obtainedfrom materials of heading 54.05.
+54.08 Woven fabrics of artificial filament yarn, including woven fabrics obtained from materials of heading 54.05.
 
-5408.1000.00- Woven fabrics obtained from high tenacity yarn of viscoserayon …… kg 20
+5408.1000.00- Woven fabrics obtained from high tenacity yarn of viscose rayon …… kg 20
 
 HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
@@ -10356,7 +10356,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 Chapter 55
 
-Man-madestaple fibres
+Man-made staple fibres
 
 Note.
 
@@ -10924,7 +10924,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 Chapter 58
 
-Specialwoven fabrics; tufted textile fabrics; lace; tapestries; trimmings; embroidery
+Special woven fabrics; tufted textile fabrics; lace; tapestries; trimmings; embroidery
 
 Notes.
 
@@ -10944,7 +10944,7 @@ Notes.
 
 (c) Bias binding with folded edges, of a width when unfolded not exceeding 30 cm.
 
-Narrowwoven fabrics with woven fringes are to be classified in heading 58.08.
+Narrow woven fabrics with woven fringes are to be classified in heading 58.08.
 
 6. - In heading 58.10, the expression “embroidery” means, inter alia, embroidery with metal or glass thread on a visible ground of textile fabric, and sewn appliqué work of sequins, beads or ornamental motifs of textile or other materials. The heading does not apply to needlework tapestry (heading 58.05).
 
@@ -11012,7 +11012,7 @@ HEADING/ H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 5804.1000.00-Tulles and other net fabrics ……………………… kg 20
 
--Mechanicallymade lace:
+-Mechanically made lace:
 
 5804.2100.00-- Of man-made fibres …………………………….. kg 20
 
@@ -11098,7 +11098,7 @@ Notes.
 
 3. - For the purposes of heading 59.05, the expression “textile wall coverings” applies to products in rolls, of a width of not less than 45 cm, suitable for wall or ceiling decoration, consisting of a textile surface which has been fixed on a backing or has been treated on the back (impregnated or coated to permit pasting).
 
-Thisheading does not, however, apply to wall coverings consisting of textile flock or dust fixed directly on a backing of paper (heading 48.14) or on a textile backing (generally heading 59.07).
+This heading does not, however, apply to wall coverings consisting of textile flock or dust fixed directly on a backing of paper (heading 48.14) or on a textile backing (generally heading 59.07).
 
 4. - For the purposes of heading 59.06, the expression “rubberized textile fabrics” means:
 
@@ -11112,7 +11112,7 @@ Thisheading does not, however, apply to wall coverings consisting of textile flo
 
 (c) Fabrics composed of parallel textile yarns agglomerated with rubber, irrespective of their weight per square metre.
 
-Thisheading does not, however, apply to plates, sheets or strip of cellular rubber, combined with textile fabric, where the textile fabric is present merely for reinforcing purposes (Chapter 40), or textile products of heading 58.11.
+This heading does not, however, apply to plates, sheets or strip of cellular rubber, combined with textile fabric, where the textile fabric is present merely for reinforcing purposes (Chapter 40), or textile products of heading 58.11.
 
 5. - Heading 59.07 does not apply to :
 
@@ -11134,9 +11134,9 @@ Thisheading does not, however, apply to plates, sheets or strip of cellular rubb
 
 6. - Heading 59.10 does not apply to:
 
-(a) Transmission or conveyor belting, of textile material, of a thickness of less than 3mm; or
+(a) Transmission or convey or belting, of textile material, of a thickness of less than 3mm; or
 
-(b) Transmission or conveyor belts of belting of textile fabric impregnated, coated, covered or laminated with rubber or made from textile yarn or cord impregnated, coated, covered or sheathed with rubber (heading 40.10).
+(b) Transmission or convey or belts of belting of textile fabric impregnated, coated, covered or laminated with rubber or made from textile yarn or cord impregnated, coated, covered or sheathed with rubber (heading 40.10).
 
 7. - Heading 59.11 applies to the following goods, which do not fall in any other heading of Section XI):
 
@@ -11206,7 +11206,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 5909.0000.00-Textile hose piping and similar textile tubing, with or without lining, armour or accessories of other materials …………………………..…… kg 20
 
-5910.0000.00-Transmission or conveyor belts or belting, of textile material, whether or not impregnated, coated, covered or laminated with plastics, or reinforced with metal or other materials ……… kg 10
+5910.0000.00-Transmission or convey or belts or belting, of textile material, whether or not impregnated, coated, covered or laminated with plastics, or reinforced with metal or other materials ……… kg 10
 
 59.11Textile products and articles, for technical uses, specified in Note 7 to this Chapter.
 
@@ -11304,7 +11304,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 6005.2400.00-- Printed …………………………………….. kg 20
 
--Ofsynthetic fibres :
+-Of synthetic fibres :
 
 6005.3100.00-- Unbleached or bleached …………………… kg 20
 
@@ -11316,7 +11316,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
--Ofartificial fibres :
+-Of artificial fibres :
 
 6005.4100.00-- Unbleached or bleached ……………………. kg 20
 
@@ -11342,7 +11342,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 6006.2400.00-- Printed ……………………………………… kg 20
 
--Ofsynthetic fibres:
+-Of synthetic fibres:
 
 6006.3100.00-- Unbleached or bleached ………………….... kg 20
 
@@ -11352,7 +11352,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 6006.3400.00-- Printed ……………………………………… kg 20
 
--Ofartificial fibres :
+-Of artificial fibres :
 
 6006.4100.00--Unbleached or bleached …………………… kg 20
 
@@ -11400,7 +11400,7 @@ The term “suit” includes the following sets of garments, whether or not they
 
 - dinner jacket suits, in which the jacket is similar in style to an ordinary jacket (though perhaps revealing more of the shirt front), but has shiny silk or
 
-imitationsilk lapels.
+imitation silk lapels.
 
 (b) The term “ensemble” means a set of garments (other than suits and articles of heading 61.07, 61.08 or 61.09), composed of several pieces made up in identical fabric, put up for retail sale, and comprising :
 
@@ -11438,7 +11438,7 @@ All the components of a “ski ensemble” must be made up in a fabric of the sa
 
 9. - Garments of this Chapter designed for left over right closure at the front shall be regarded as men’s or boys’ garments, and those designed for right over left closure at the front as women’s or girls’ garments. These provisions do not apply where the cut of the garment clearly indicates that it is designed for one or other of the sexes.
 
-Garmentswhich cannot be identified as either men’s or boys’ garments or as women’s or girls’ garments are to be classified in the headings covering women’s or girls’ garments.
+Garments which cannot be identified as either men’s or boys’ garments or as women’s or girls’ garments are to be classified in the headings covering women’s or girls’ garments.
 
 10. - Articles of this Chapter may be made of metal thread.
 
@@ -11486,7 +11486,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 6103.2900.00-- Of other textile materials ………………….. u 20
 
--Jacketsand blazers :
+-Jackets and blazers :
 
 6103.3100.00-- Of wool or fine animal hair …………………. u 20
 
@@ -11530,7 +11530,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 6104.2900.00-- Of other textile materials ……………………… u 20
 
--Jacketsand blazers:
+-Jackets and blazers:
 
 6104.3100.00-- Of wool or fine animal hair …………..……… u 20
 
@@ -11594,7 +11594,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 61.07 Men’s or boys’ underpants, briefs, nightshirts, pyjamas, bathrobes, dressing gowns and similar articles, knitted or crocheted.
 
--Underpantsand briefs :
+-Underpants and briefs :
 
 6107.1100.00-- Of cotton …………………………………… u 20
 
@@ -11602,7 +11602,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 6107.1900.00-- Of other textile materials …………………... u 20
 
--Nightshirtsand pyjamas :
+-Nightshirts and pyjamas :
 
 6107.2100.00-- Of cotton ………………………………….... u 20
 
@@ -11866,7 +11866,7 @@ All the components of a “ski ensemble” must be made up in a fabric of the sa
 
 8. - Garments of this Chapter designed for left over right closure at the front shall be regarded as men’s or boys’ garments, and those designed for right over left closure at the front as women’s or girls’ garments. These provisions do not apply where the cut of the garment clearly indicates that it is designed for one or other of the sexes.
 
-Garmentswhich cannot be identified as either men’s or boys’ garments or as women’s or girls’ garments are to be classified in the headings covering women’s or girls’ garments.
+Garments which cannot be identified as either men’s or boys’ garments or as women’s or girls’ garments are to be classified in the headings covering women’s or girls’ garments.
 
 9. - Articles of this Chapter may be made of metal thread.
 
@@ -11938,7 +11938,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 6203.2900.00-- Of other textile materials ………………….. u 20
 
--Jacketsand blazers :
+-Jackets and blazers :
 
 6203.3100.00-- Of wool or fine animal hair ……………….. u 20
 
@@ -11982,7 +11982,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 6204.2900.00-- Of other textile materials …………………... u 20
 
--Jacketsand blazers :
+-Jackets and blazers :
 
 6204.3100.00-- Of wool or fine animal hair ……………….. u 20
 
@@ -12274,7 +12274,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 6302.4000.00-Table linen, knitted or crocheted …….…….. kg 20
 
--Othertable linen:
+-Other table linen:
 
 6302.5100.00-- Of cotton ……………………………….….. kg 20
 
@@ -12332,19 +12332,19 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 6304.9100.93---Other ……………………………………... kg 20
 
---Notknitted or crocheted, of Cotton:
+--Not knitted or crocheted, of Cotton:
 
 6304.9200.94--- Mosquito Nets …………………………….. kg 20
 
 6304.9200.95---Other …………………………………..….. kg 20
 
---Notknitted or crocheted, of synthetic fibres:
+--Not knitted or crocheted, of synthetic fibres:
 
 6304.9300.96---Mosquito Nets ……………………………… kg 20
 
 6304.9300.97--- Other ……………………………….…….. kg 20
 
---Notknitted or crocheted, of other textile materials:
+--Not knitted or crocheted, of other textile materials:
 
 6304.9900.98---Mosquito Nets ……………………………… kg 20
 
@@ -12488,7 +12488,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 64.01Waterproof footwear with outer soles and uppers of rubber or of plastics, the uppers of which are neither fixed to the sole nor assembled by stitching, riveting, nailing, screwing, plugging or similar processes.
 
--Footwearincorporating a protective metal toe-cap:
+-Footwear incorporating a protective metal toe-cap:
 
 6401.1000.11-- Safety footwear of a kind used in oil industry… u 20
 
@@ -12548,7 +12548,7 @@ plugs:
 
 6402.2000.29--- Other, including fully built …………………… u 20
 
--Otherfootwear, incorporating a protective metal toe-cap:
+-Other footwear, incorporating a protective metal toe-cap:
 
 6402.3000.31-- Safety footwear of a kind used in oil industry…. u 20
 
@@ -12598,9 +12598,9 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 6403.2000.29-- Other, including fully built…………………… u 20
 
--Footwearmade on a base or platform of wood, not having an inner sole or a
+-Footwear made on a base or platform of wood, not having an inner sole or a
 
-protectivemetal toe-cap:
+protective metal toe-cap:
 
 6403.3000.31-- CKD………………………………….……… u 10
 
@@ -12608,7 +12608,7 @@ protectivemetal toe-cap:
 
 HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
--Otherfootwear, incorporating a protective metal toe-cap:
+-Other footwear, incorporating a protective metal toe-cap:
 
 6403.4000.41-- Safety footwear of a kind used in oil company .. u 20
 
@@ -12654,7 +12654,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 64.04Footwear with outer soles of rubber, plastics, leather or composition leather and uppers of textile materials.
 
--Footwearwith outer soles of rubber or plastics:
+-Footwear with outer soles of rubber or plastics:
 
 -- Sports footwear; tennis shoes, basketball shoes, gym shoes, training shoes
 
@@ -12672,7 +12672,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 6404.1900.19--- Other, including fully built…………………… u 20
 
--Footwearwith outer soles of leather or composition leather:
+-Footwear with outer soles of leather or composition leather:
 
 6404.2000.21-- Safety footwear of a kind used in oil industry … u 20
 
@@ -12720,7 +12720,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 Chapter 65
 
-Headgearand parts thereof
+Headgear and parts thereof
 
 Notes.
 
@@ -12810,7 +12810,7 @@ shafts(sticks) …………………………………… u 10
 
 Chapter 67
 
-Preparedfeathers and down and articles made of feathers or of down; artificial flowers; articles of human hair
+Prepared feathers and down and articles made of feathers or of down; artificial flowers; articles of human hair
 
 Notes.
 
@@ -12846,7 +12846,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 6701.0000.00-Skins and other parts of birds with their feathers or down, feathers, parts of feathers, down and articles thereof (other than goods of heading 05.05 and worked quills and scapes) … kg 20
 
-Artificialflowers, foliage and fruit and parts
+Artificial flowers, foliage and fruit and parts
 
 67.02thereof; articles made of artificial flowers, foliage or fruit.
 
@@ -12858,7 +12858,7 @@ Artificialflowers, foliage and fruit and parts
 
 67.04 Wigs, false beards, eyebrows and eyelashes, switches and the like, of human or animal hair or of textile materials; articles of human hair not elsewhere specified or included.
 
--Ofsynthetic textile materials:
+-Of synthetic textile materials:
 
 6704.1100.00-- Complete wigs …………………………..…. kg 20
 
@@ -12902,7 +12902,7 @@ Notes.
 
 (k) Articles of Chapter 95 (for example, toys, games and sports requisites);
 
-(m) Articlesof heading 96.02, if made of materials specified in Note 2 (b) to Chapter 96, or of heading 96.06 (for example, buttons), 96.09 (for example, slate pencils), or 96.10 (for example, drawing slates); or
+(m) Articles of heading 96.02, if made of materials specified in Note 2 (b) to Chapter 96, or of heading 96.06 (for example, buttons), 96.09 (for example, slate pencils), or 96.10 (for example, drawing slates); or
 
 (n) Articles of Chapter 97 (for example, works of art).
 
@@ -12916,7 +12916,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 6802.1000.00-Tiles, cubes and similar articles, whether or not rectangular (including square), the largest surface area of which is capable of being enclosed in a square the side of which is less than 7 cm; artificially coloured granules, chippings and powder ………………………………………… kg 20
 
--Othermonumental or building stone and articles thereof, simply cut or sawn, with a flat or even surface:
+-Other monumental or building stone and articles thereof, simply cut or sawn, with a flat or even surface:
 
 6802.2100.00-- Marble, travertine and alabaster ………….…. kg 20
 
@@ -13144,7 +13144,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 69.09Ceramic wares for laboratory, chemical or other technical uses; ceramic troughs, tubs and similar receptacles of a kind used in agriculture; ceramic pots, jars and similar articles of a kind used for the conveyance or packing of goods.
 
--Ceramicwares for laboratory, chemical or other technical uses:
+-Ceramic wares for laboratory, chemical or other technical uses:
 
 6909.1100.00--Of porcelain or china …………………………… M2 5
 
@@ -13220,7 +13220,7 @@ Notes.
 
 (b) Mineral wools with a silica (SiO2) content less than 60% but with an alkaline oxide (K20 or Na20) content exceeding 5% by weight or a boric oxide (B203) content exceeding 2% by weight.
 
-Mineralwools which do not comply with the above specifications fall in heading 68.06.
+Mineral wools which do not comply with the above specifications fall in heading 68.06.
 
 5. - Throughout the Nomenclature, the expression “glass” includes fused quartz and other fused silica.
 
@@ -13288,7 +13288,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 7007.1900.00-- Other ……………………………………….. kg 20
 
--Laminatedsafety glass:
+-Laminated safety glass:
 
 7007.2100.00-- Of size and shape suitable for incorporation in vehicles, air craft, space craft or vessels ……….. kg 20
 
@@ -13340,15 +13340,15 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 7013.1000.00-Of glass-ceramics ……………………..…….. kg 20
 
--Drinkingglasses other than of glass-ceramics :
+-Drinking glasses other than of glass-ceramics :
 
 7013.2100.00-- Of lead crystal …………………………….. kg 20
 
 7013.2900.00-- other ………………………………..…….. kg 20
 
--Glasswareof a kind used for table (other than drinking glasses) or kitchen
+-Glassware of a kind used for table (other than drinking glasses) or kitchen
 
-purposesother than of glass-ceramics:
+purposes other than of glass-ceramics:
 
 7013.3100.00-- Of lead crystal ………………………..……… kg 20
 
@@ -13404,7 +13404,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 7019.1900.00-- Other ……………………………………… kg 10
 
--Thinsheets (voiles), webs, mats, mattresses, boards and similar non-woven products:
+-Thin sheets (voiles), webs, mats, mattresses, boards and similar non-woven products:
 
 7019.3100.00-- Mats ……………………………………….. kg 20
 
@@ -13484,7 +13484,7 @@ Natural or cultured pearls, precious or semi-precious stones, metals, metals cla
 
 5. - For the purposes of this Chapter, any alloy (including a sintered mixture and an inter-metallic compound) containing precious metal is to be treated as an alloy of precious metal if any one precious metal constitutes as much as 2%, by weight, of the alloy. Alloys of precious metal are to be classified according to the following rules:
 
-(a) alloycontaining 2% or more, by weight, of platinum is to be treated as an alloy of platinum;
+(a) alloy containing 2% or more, by weight, of platinum is to be treated as an alloy of platinum;
 
 (b) An alloy containing 2% or more, by weight, of gold but no platinum, or less than 2%, by weight, of platinum, to be treated as an alloy of gold;
 
@@ -13496,7 +13496,7 @@ Natural or cultured pearls, precious or semi-precious stones, metals, metals cla
 
 8. - Subject to Note 1 (a) to Section VI, goods answering to a description in heading 71.12 are to be classified in that heading and in no other heading of the Nomenclature.
 
-9. Forthe purposes of heading 71.13, the expression “articles of jewellery” means:
+9. For the purposes of heading 71.13, the expression “articles of jewellery” means:
 
 (a) Any small objects of personal adornment (gem-set or not) (for example, rings, bracelets, necklaces, brooches, ear-rings, watch-chains, fobs, pendants, tie-pins, cuff-links, dress-studs, religious or other medals and insignia); and
 
@@ -13654,7 +13654,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 71.14 Articles of goldsmiths’ or silversmiths’ wares and parts thereof, of precious metal or of metal clad with precious metal.
 
--Ofprecious metal whether or not plated or clad with precious metal :
+-Of precious metal whether or not plated or clad with precious metal :
 
 7114.1100.00-- Of silver, whether or not plated or clad with other precious metal ………………………….. kg 20
 
@@ -13718,7 +13718,7 @@ Notes.
 
 (l) Articles of Chapter 95 (for example, toys, games, sports requisites);
 
-(m) Handsieves, buttons, pens, pencil-holders, pen nibs or other articles of Chapter 96 (miscellaneous manufactured articles); or
+(m) Hand sieves, buttons, pens, pencil-holders, pen nibs or other articles of Chapter 96 (miscellaneous manufactured articles); or
 
 (n) Articles of Chapter 97 (for example, works of art).
 
@@ -13842,11 +13842,11 @@ For this purpose:
 
 - straight lengths, which if of a thickness less than 4.75 mm are of a width measuring at least ten times the thickness or if of a thickness of 4.75 mm or more are of a width which exceeds 150 mm and measures at least twice
 
-thethickness. Flat-rolled products include those with patterns in relief derived directly from rolling (for example, grooves, ribs, chequers, tears, buttons, lozenges) and those which have been perforated, corrugated or polished, provided that they do not thereby assume the character of articles or products of other headings. Flat-rolled products of a shape other than rectangular or square of any size, are to be classified as products of a width of 600 mm or more, provided that they do not assume the character of articles or products of other headings.
+the thickness. Flat-rolled products include those with patterns in relief derived directly from rolling (for example, grooves, ribs, chequers, tears, buttons, lozenges) and those which have been perforated, corrugated or polished, provided that they do not thereby assume the character of articles or products of other headings. Flat-rolled products of a shape other than rectangular or square of any size, are to be classified as products of a width of 600 mm or more, provided that they do not assume the character of articles or products of other headings.
 
 (l) Bars and rods, hot-rolled, in irregularly wound coils Hot-rolled products in irregularly wound coils, which have a solid crosssection (including squares), triangles or other convex polygons (including “flattened circles” and modified rectangles”, of which two opposite sides are convex arcs, the other two sides being straight, of equal length and parallel). These products may have indentations, ribs, grooves or other deformations produced during the rolling process (reinforcing bars and rods).
 
-(m) Otherbars and rods Products which do not conform to any of the definitions at (ij), (k) or (l) above or to the definition of wire, which have a uniform solid cross-section along their whole length in the shape of circles, segments of circles, ovals, rectangles (including squares), triangles or other convex polygons (including “flattened circles” and “modified rectangles”, of which two opposite sides are convex arcs, the other two sides being straight, of equal length and parallel). These products may:
+(m) Other bars and rods Products which do not conform to any of the definitions at (ij), (k) or (l) above or to the definition of wire, which have a uniform solid cross-section along their whole length in the shape of circles, segments of circles, ovals, rectangles (including squares), triangles or other convex polygons (including “flattened circles” and “modified rectangles”, of which two opposite sides are convex arcs, the other two sides being straight, of equal length and parallel). These products may:
 
 a. have indentations, ribs, grooves or other deformations produced during the rolling process (reinforcing bars and rods);
 
@@ -13888,7 +13888,7 @@ Subheading Notes.
 
 - more than 0.05% of bismuth.
 
-(c) Silicon-electrical steelAlloy steels containing by weight at least 0.6% but not more than 6% of
+(c) Silicon-electrical steel Alloy steels containing by weight at least 0.6% but not more than 6% of
 
 silicon and not more than 0.08% of carbon. They may also contain by weight not more than 1% of aluminium but no other element in a proportion that would give the steel the characteristics of another alloy steel.
 
@@ -14122,7 +14122,7 @@ containers(tins).…………………………………… kg 5
 
 72.11Flat-rolled products of iron or non-alloy steel, of a width of less than 600mm, not clad, plated or coated.
 
--Notfurther worked than hot-rolled:
+-Not further worked than hot-rolled:
 
 7211.1300.00-- Rolled on four faces or in a closed box pass, of a width exceeding 150mm and a thickness of not less than 4mm, not in coils and without patterns in relief.. kg 10
 
@@ -14220,7 +14220,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 7216..5000.00- Other angles, shapes and sections, not further worked than hot-rolled, hot-drawn or extruded … kg 20
 
--Angles,shapes and sections, not further worked than cold-formed or coldfinished:
+-Angles,shapes and sections, not further worked than cold-formed or cold finished:
 
 7216.6100.00--Obtained from flat-rolled products ………… kg 20
 
@@ -14272,7 +14272,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 72.19Flat-rolled products of stainless steel, of a width of 600mm or more.
 
--Notfurther worked than hot-rolled, in coils:
+-Not further worked than hot-rolled, in coils:
 
 7219.1100.00-- Of a thickness exceeding 10mm …………… kg 5
 
@@ -14310,7 +14310,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 72.20Flat-rolled products of stainless steel, of a width of less than 600mm.
 
--Notfurther worked than hot-rolled :
+-Not further worked than hot-rolled :
 
 7220.1100.00-- Of a thickness of 4.75mm or more …………… kg 5
 
@@ -14330,7 +14330,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 7222.1900.00-- Other …………………………………….……. kg 10
 
-7222.2000.00- Bars and rods, not further worked than coldformed or cold-finished ………………………….. kg 10
+7222.2000.00- Bars and rods, not further worked than cold formed or cold-finished ………………………….. kg 10
 
 7222.3000.00-Other bars and rods ……………………..…….. kg 10
 
@@ -14338,7 +14338,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 7223.0000.00- Wire of stainless steel …………………..……. kg 10
 
-IV.-OTHERALLOY STEEL, HOLLOW DRILL BARS AND RODS, OF ALLOY OR NON- ALLOY STEEL
+IV.-OTHER ALLOY STEEL, HOLLOW DRILL BARS AND RODS, OF ALLOY OR NON- ALLOY STEEL
 
 72.24 Other alloy steel in ingots or other primary forms; semi-finished products of other alloy steel.
 
@@ -14350,7 +14350,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 72.25Flat-rolled products of other alloy steel, of a width of 600mm or more.
 
--Ofsilicon-electrical steel:
+-Of silicon-electrical steel:
 
 7225.1100.00-- Grain-oriented ……………………………..… kg 5
 
@@ -14384,7 +14384,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 7226.9100.00-- Not further worked than hot-rolled …………… kg 5
 
-7226.9200.00--Not further worked than cold-rolled (coldreduced) …… kg 5
+7226.9200.00--Not further worked than cold-rolled (cold reduced) …… kg 5
 
 7226.9300.00-- Electrolytically plated or coated with zinc …… kg 10
 
@@ -14600,7 +14600,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 73.14 Cloth (including endless bands), grill, netting and fencing, of iron or steel wire; expanded metal of iron or steel.
 
--Wovencloth :
+-Woven cloth :
 
 7314.1200.00-- Endless bands for machinery, of stainless steel... kg 50
 
@@ -14742,7 +14742,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 7321.9000.00- Parts ……………………………………….……. kg 10
 
-73.22Radiators for central heating, not electrically heated, and parts thereof, of iron or steel; air heaters and hot air distributors (including distributors which can also distribute fresh or conditioned air), not electrically heated, incorporating a motordriven fan or blower, and parts thereof, of iron or steel.
+73.22Radiators for central heating, not electrically heated, and parts thereof, of iron or steel; air heaters and hot air distributors (including distributors which can also distribute fresh or conditioned air), not electrically heated, incorporating a motor driven fan or blower, and parts thereof, of iron or steel.
 
 -Radiatorsand parts thereof:
 
@@ -14818,9 +14818,9 @@ Notes.
 
 (a) Refined copper
 
-Metalcontaining at least 99.85% by weight of copper; or
+Metal containing at least 99.85% by weight of copper; or
 
-Metalcontaining at least 97.5% by weight of copper, provided that the content by weight of any other element does not exceed the limit specified in the following table:
+Metal containing at least 97.5% by weight of copper, provided that the content by weight of any other element does not exceed the limit specified in the following table:
 
 TABLE - Other elements
 
@@ -14862,7 +14862,7 @@ Metallicsubstances other than unrefined copper in which copper predominates by w
 
 (c) Master alloys
 
-Alloyscontaining with other elements more than 10% by weight of copper, not usefully malleable and commonly used as an additive in the manufacture of other alloys or as de-oxidants, de-sulphurising agents or for similar uses in the metallurgy of non-ferrous metals.
+Alloys containing with other elements more than 10% by weight of copper, not usefully malleable and commonly used as an additive in the manufacture of other alloys or as de-oxidants, de-sulphurising agents or for similar uses in the metallurgy of non-ferrous metals.
 
 However,copper phosphide (phosphor copper) containing more than 15% by weight of phosphorus falls in heading 28.48.
 
@@ -14870,7 +14870,7 @@ However,copper phosphide (phosphor copper) containing more than 15% by weight of
 
 Rolled,extruded, drawn or forged products, nor in coils, which have a uniform solid cross-section along their whole length in the shape of circles, ovals, rectangles (including squares), equilateral triangles or regular convex polygons (including “flattened circles” and “modified rectangles”, of which two opposite sides are convex arcs, the other two sides being straight, of equal length and parallel). Products with a rectangular (including square), triangular or polygonal cross-section may have corners rounded along their whole length. The thickness of such products which have a rectangular (including “modified rectangular”) cross-section exceeds one-tenth of the width. The expression also covers cast or sintered products, of the same forms and dimensions, which have been subsequently worked after production (otherwise than by simple trimming or de-scaling), provided that they have not thereby assumed the character of articles or products of other headings.
 
-Wire-barsand billets with their ends tapered or otherwise worked simple to facilitate their entry into machines for converting them into, for example, drawing stock (wire-rod) or tubes, are however to be taken to be unwrought copper of heading 74.03.
+Wire-bars and billets with their ends tapered or otherwise worked simple to facilitate their entry into machines for converting them into, for example, drawing stock (wire-rod) or tubes, are however to be taken to be unwrought copper of heading 74.03.
 
 (e) Profiles
 
@@ -14880,13 +14880,13 @@ Rolled,extruded, drawn, forged or formed products, coiled or not, of a uniform c
 
 Rolled,extruded or drawn products, in coils, which have a uniform solid cross-section along their whole length in the shape of circles, ovals, rectangles (including squares), equilateral triangles or regular convex polygons (including “flattened circles” and “modified rectangles”, of which two opposite sides are convex arcs, the other two sides being straight, of equal length and parallel). Products with a rectangular (including square), triangular or polygonal cross-section may have corners rounded along their whole length.
 
-Thethickness of such products which have a rectangular (including “modified rectangular”) cross section exceeds one-tenth of the width.
+The thickness of such products which have a rectangular (including “modified rectangular”) cross section exceeds one-tenth of the width.
 
 In the case of heading 74.14, however, the term “wire” applies only to products, whether or not in coils, of any cross-sectional shape, of which no cross-sectional dimension exceeds 6mm.
 
 (g) Plates, sheets, strip and foil
 
-Flat-surfacedproducts (other than the unwrought products of heading 74.03), coiled or not, of solid rectangular (other than square) cross-section with or without rounded corners (including “modified rectangles” of which two opposite sides are convex arcs, the other two sides being straight, of equal and parallel) of a uniform thickness, which are:
+Flat-surfaced products (other than the unwrought products of heading 74.03), coiled or not, of solid rectangular (other than square) cross-section with or without rounded corners (including “modified rectangles” of which two opposite sides are convex arcs, the other two sides being straight, of equal and parallel) of a uniform thickness, which are:
 
 - of rectangular length (including square) shape with a thickness not exceeding one tenth of the width,
 
@@ -14896,9 +14896,9 @@ Headings74.09 and 74.10 apply, inter alia, to plates, sheets, strip and foil wit
 
 (h) Tubes and pipes
 
-Hollowproducts, coiled or not, which have a uniform cross-section with only one enclosed void along their whole length in the shape of circles, ovals, rectangles (including squares), equilateral triangles or regular convex polygons, and which have a uniform wall thickness.
+Hollow products, coiled or not, which have a uniform cross-section with only one enclosed void along their whole length in the shape of circles, ovals, rectangles (including squares), equilateral triangles or regular convex polygons, and which have a uniform wall thickness.
 
-Productswith a rectangular (including square), equilateral triangular or regular convex polygonal cross-section, which may have corners rounded along their whole length, are also to be taken to be tubes and pipes provided the inner and outer cross-sections are concentric and have the same form and orientation. Tubes and pipes of the foregoing crosssections may be polished, coated, bent, threaded, drilled, waisted, expanded, cone-shape or fitted with flanges, collars or rings.
+Products with a rectangular (including square), equilateral triangular or regular convex polygonal cross-section, which may have corners rounded along their whole length, are also to be taken to be tubes and pipes provided the inner and outer cross-sections are concentric and have the same form and orientation. Tubes and pipes of the foregoing crosssections may be polished, coated, bent, threaded, drilled, waisted, expanded, cone-shape or fitted with flanges, collars or rings.
 
 Subheading Note.
 
@@ -14998,7 +14998,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 7408.2200.00-- Of copper-nickel base alloys (cupro-nickel) or
 
-copper-nickel-zincbasealloys (nickel silver) …... kg 5
+copper-nickel-zinc base alloys (nickel silver) …... kg 5
 
 7408.2900.00--Other …………………………………………. kg 5
 
@@ -15024,7 +15024,7 @@ copper-nickel-zincbasealloys (nickel silver) …... kg 5
 
 7409.4000.00-Of copper-nickel base alloys (cupro-nickel) or
 
-copper-nickel-zincbase alloys (nickel silver) …… kg 5
+copper-nickel-zinc base alloys (nickel silver) …… kg 5
 
 7409.9000.00-Of other copper alloys ……………………….. kg 5
 
@@ -15052,7 +15052,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 7411.2100.00-- Of copper-zinc base alloys (brass) …………………..… kg 10
 
-7411.2200.00-- Of copper-nickel base alloys (cupro-nickel) or coppernickel- zinc base alloys (nickel silver) …………………. kg 10
+7411.2200.00-- Of copper-nickel base alloys (cupro-nickel) or copper nickel- zinc base alloys (nickel silver) …………………. kg 10
 
 7411.2900.00-- Other ………………………………………………….. kg 10
 
@@ -15076,7 +15076,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
--Otherarticles, not threaded:
+-Other articles, not threaded:
 
 7415.2100.00-- Washers (including spring washers) ………… kg 20
 
@@ -15122,7 +15122,7 @@ Note.
 
 (a.) Bars and rods
 
-Rolled,extruded, drawn or forged products, not in coils, which have a uniform solid cross-section along their whole length in the shape of circles, ovals, rectangles (including squares, equilateral triangles or regular convex polygons (including “flattened circles” and “modified rectangles”, of which two opposite sides are convex arcs, the other two sides being straight, of equal length and parallel). Products with a straight, of equal length and parallel). Products with a rectangular (including square), triangular or polygonal cross-section may have corners rounded along their whole length. The thickness of such products which have a rectangular (including “modified rectangular”) cross-section exceeds onetenth of the width. The expression also covers cast or sintered products, of the same forms and dimensions, which have been subsequently worked after production (otherwise than by simple trimming or de-scaling), provided that they have not thereby assumed the character of articles or products of other headings.
+Rolled,extruded, drawn or forged products, not in coils, which have a uniform solid cross-section along their whole length in the shape of circles, ovals, rectangles (including squares, equilateral triangles or regular convex polygons (including “flattened circles” and “modified rectangles”, of which two opposite sides are convex arcs, the other two sides being straight, of equal length and parallel). Products with a straight, of equal length and parallel). Products with a rectangular (including square), triangular or polygonal cross-section may have corners rounded along their whole length. The thickness of such products which have a rectangular (including “modified rectangular”) cross-section exceeds one tenth of the width. The expression also covers cast or sintered products, of the same forms and dimensions, which have been subsequently worked after production (otherwise than by simple trimming or de-scaling), provided that they have not thereby assumed the character of articles or products of other headings.
 
 (b.) Profiles
 
@@ -15130,11 +15130,11 @@ Rolled,extruded, drawn, forged or formed products, coiled or not, of a uniform c
 
 (c.) Wire
 
-Rolled,extruded or drawn products, in coils, which have a uniform solid crosssection along their whole length in the shape of circles, ovals, rectangles (including squares), equilateral triangles or regular convex polygons (including “flattened circles” and “modified rectangles”, of which two opposite sides are convex arcs, the other two sides being straight, of equal length and parallel). Products with a rectangular (including square), triangular or polygonal cross-section may have corners rounded along their whole length. The thickness of such products which have a rectangular (including “modified rectangular”) cross-section exceeds onetenth of the width.
+Rolled,extruded or drawn products, in coils, which have a uniform solid crosssection along their whole length in the shape of circles, ovals, rectangles (including squares), equilateral triangles or regular convex polygons (including “flattened circles” and “modified rectangles”, of which two opposite sides are convex arcs, the other two sides being straight, of equal length and parallel). Products with a rectangular (including square), triangular or polygonal cross-section may have corners rounded along their whole length. The thickness of such products which have a rectangular (including “modified rectangular”) cross-section exceeds one tenth of the width.
 
 (d.) Plates, sheets, strip and foil
 
-Flat-surfacedproducts (other than the unwrought products or heading 75.02), coiled or not, of solid rectangular (other than square) cross-section with or without rounded corners (including “modified rectangles” of which two opposite sides are convex arcs, the other two sides being straight, of equal length and parallel) of a uniform thickness, which are:
+Flat-surfaced products (other than the unwrought products or heading 75.02), coiled or not, of solid rectangular (other than square) cross-section with or without rounded corners (including “modified rectangles” of which two opposite sides are convex arcs, the other two sides being straight, of equal length and parallel) of a uniform thickness, which are:
 
 - of rectangular (including square) shape with a thickness not exceeding one-tenth of the width,
 
@@ -15144,7 +15144,7 @@ Heading 75.06 applies, inter alia, to plates, sheets, strip and foil with patter
 
 (e) Tubes and pipes
 
-Hollowproducts, coiled or not, which have a uniform cross-section with only one enclosed void along their whole length in the shape of circles, ovals, rectangles (including squares), equilateral wall thickness. Products with a rectangular (including square), equilateral triangular, or regular convex polygonal cross-section, which may have corners rounded along their whole length, are also to be considered as tubes and pipes provided the inner and outer cross-sections are concentric and have the same form and orientation. Tubes and pipes of the foregoing cross-sections may be polished, coated, bent, threaded, drilled, waisted, expanded, cone-shaped or fitted with flanges, collars or rings.
+Hollow products, coiled or not, which have a uniform cross-section with only one enclosed void along their whole length in the shape of circles, ovals, rectangles (including squares), equilateral wall thickness. Products with a rectangular (including square), equilateral triangular, or regular convex polygonal cross-section, which may have corners rounded along their whole length, are also to be considered as tubes and pipes provided the inner and outer cross-sections are concentric and have the same form and orientation. Tubes and pipes of the foregoing cross-sections may be polished, coated, bent, threaded, drilled, waisted, expanded, cone-shaped or fitted with flanges, collars or rings.
 
 Subheading Notes.
 
@@ -15152,7 +15152,7 @@ Subheading Notes.
 
 (a) Nickel, not alloyed
 
-Metalcontaining by weight at least 99 % of nickel plus cobalt, provided that :
+Metal containing by weight at least 99 % of nickel plus cobalt, provided that :
 
 (i) the cobalt content by weight does not exceed 1.5 %, and
 
@@ -15166,7 +15166,7 @@ Fe Iron 0.5
 
 O Oxygen 0.4
 
-Otherelements, each 0.3
+Other elements, each 0.3
 
 (b) Nickel alloys
 
@@ -15254,13 +15254,13 @@ The expression also covers cast or sintered products, of the same forms, which h
 
 (c) Wire
 
-Rolled,extruded or drawn products, in coils, which have a uniform solid crosssection along their whole length in the shape of circles, ovals, rectangles (including squares), equilateral triangles or regular convex polygons (including “flattened circles” and “modified rectangles”, of which two opposite sides are convex arcs, the other two sides being straight, of equal length and parallel). Products with a rectangular (including square), triangular or polygonal cross-section may have corners rounded along their whole length. The thickness of such products which have a rectangular (including “modified rectangular”) cross-section exceeds onetenth of the width.
+Rolled,extruded or drawn products, in coils, which have a uniform solid crosssection along their whole length in the shape of circles, ovals, rectangles (including squares), equilateral triangles or regular convex polygons (including “flattened circles” and “modified rectangles”, of which two opposite sides are convex arcs, the other two sides being straight, of equal length and parallel). Products with a rectangular (including square), triangular or polygonal cross-section may have corners rounded along their whole length. The thickness of such products which have a rectangular (including “modified rectangular”) cross-section exceeds one tenth of the width.
 
 (d) Plates, sheets, strip and foil
 
-Flat-surfacedproducts (other than the unwrought products or heading 76.01),coiled or not, of solid rectangular (other than square) cross-section with or without rounded corners (including “modified rectangles” of which two opposite sides are convex arcs, the other two sides being straight, of equal length and parallel) of a uniform thickness, which are :
+Flat-surfaced products (other than the unwrought products or heading 76.01),coiled or not, of solid rectangular (other than square) cross-section with or without rounded corners (including “modified rectangles” of which two opposite sides are convex arcs, the other two sides being straight, of equal length and parallel) of a uniform thickness, which are :
 
-- of rectangular (including square) shape with a thickness not exceeding onetenth of the width,
+- of rectangular (including square) shape with a thickness not exceeding one tenth of the width,
 
 - of a shape other than rectangular or square, of any side, provided that they do not assume the character of articles or products of other headings.
 
@@ -15268,7 +15268,7 @@ Heading76.06 and 76.07 apply, inter alia, to plates, sheets, strip and foil with
 
 (e) Tubes and pipes
 
-Hollowproducts, coiled or not, which have a uniform cross-section with only one enclosed void along their whole length in the shape of circles, ovals, rectangles (including squares), equilateral triangles or regular convex polygons, and which have a uniform wall thickness. Products with a rectangular (including square), equilateral triangular or regular convex polygonal cross-section, which may have corners rounded along their whole length, are also to be considered as tubes and pipes provided the inner and outer cross-sections are concentric and have the same form and orientation. Tubes and pipes of the foregoing cross-sections may be polished, coated, bent, threaded, drilled, waisted, expanded, cone-shaped or fitted with flanges, collars or rings.
+Hollow products, coiled or not, which have a uniform cross-section with only one enclosed void along their whole length in the shape of circles, ovals, rectangles (including squares), equilateral triangles or regular convex polygons, and which have a uniform wall thickness. Products with a rectangular (including square), equilateral triangular or regular convex polygonal cross-section, which may have corners rounded along their whole length, are also to be considered as tubes and pipes provided the inner and outer cross-sections are concentric and have the same form and orientation. Tubes and pipes of the foregoing cross-sections may be polished, coated, bent, threaded, drilled, waisted, expanded, cone-shaped or fitted with flanges, collars or rings.
 
 Subheading Notes.
 
@@ -15276,11 +15276,11 @@ Subheading Notes.
 
 (a) Aluminium, not alloyed
 
-Metalcontaining by weight at least 99 % of aluminum, provided that the content by weight of any other element does not exceed the limit specified in the following table.
+Metal containing by weight at least 99 % of aluminum, provided that the content by weight of any other element does not exceed the limit specified in the following table.
 
 TABLE – Other elements
 
-ElementLimiting content % by weight
+Element Limiting content % by weight
 
 Fe + Si (iron plus silicon) Other elements (1) each 1 0.1 (2)
 
@@ -15330,13 +15330,13 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 76.05Aluminium wire
 
--Ofaluminium, not alloyed:
+-Of aluminium, not alloyed:
 
 7605.1100.00-- Of which the maximum cross-sectional dimension exceeds 7 mm ……………………… kg 5
 
 7605.1900.00-- Other ………………………………………... kg 10
 
--Ofaluminium alloys:
+-Of aluminium alloys:
 
 7605.2100.00-- Of which the maximum cross-sectional dimension exceeds 7 mm ………………………. kg 5
 
@@ -15440,7 +15440,7 @@ and the like.…………………………………………. kg 20
 
 Chapter 77
 
-(Reservedfor possible future use in the
+(Reserved for possible future use in the
 
 Harmonized System)
 
@@ -15462,11 +15462,11 @@ Rolled,extruded, drawn, forged or formed products, coiled or not, of a uniform c
 
 (c) Wire
 
-Rolled,extruded or drawn products, in coils, which have a uniform solid crosssection along their whole length in the shape of circles, ovals, rectangles (including squares), equilateral triangles or regular convex polygons (including “flattened circles” and “modified rectangles”, of which two opposite sides are convex arcs, the other two sides being straight, of equal length and parallel). Products with a rectangular (including square), triangular or polygonal cross-section may have corners rounded along their whole length. The thickness of such products which have a rectangular (including “modified rectangular”) cross-section exceeds onetenth of the width.
+Rolled,extruded or drawn products, in coils, which have a uniform solid crosssection along their whole length in the shape of circles, ovals, rectangles (including squares), equilateral triangles or regular convex polygons (including “flattened circles” and “modified rectangles”, of which two opposite sides are convex arcs, the other two sides being straight, of equal length and parallel). Products with a rectangular (including square), triangular or polygonal cross-section may have corners rounded along their whole length. The thickness of such products which have a rectangular (including “modified rectangular”) cross-section exceeds one tenth of the width.
 
 (d) Plates, sheets, strip and foil Flat-surfaced products (other than the unwrought products or heading 78.01), coiled or not, of solid rectangular (other than square) cross-section with or without rounded corners (including “modified rectangles” of which two opposite sides are convex arcs, the other two sides being straight, of equal length and parallel) of a uniform thickness, which are:
 
-- of rectangular (including square) shape with a thickness not exceeding onetenth of the width,
+- of rectangular (including square) shape with a thickness not exceeding one tenth of the width,
 
 - of a shape other than rectangular or square, of any side, provided that they do
 
@@ -15480,7 +15480,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 7801.9100.00-- Containing by weight antimony as the principal
 
-otherelement …………………………………... kg 5
+other element …………………………………... kg 5
 
 7801.9900.00-- Other …………………………………..……. kg 5
 
@@ -15488,7 +15488,7 @@ otherelement …………………………………... kg 5
 
 7803.0000.00-Lead bars, rods, profiles and wire ………… kg 10
 
-Leadplates, sheets, strip and foil; lead powders
+Lead plates, sheets, strip and foil; lead powders
 
 78.04 and flakes.
 
@@ -15520,13 +15520,13 @@ Rolled,extruded, drawn, forged or formed products, coiled or not, of a uniform c
 
 (c) Wire
 
-Rolled,extruded or drawn products, in coils, which have a uniform solid crosssection along their whole length in the shape of circles, ovals, rectangles (including squares), equilateral triangles or regular convex polygons (including “flattened circles” and “modified rectangles”, of which two opposite sides are convex arcs, the other two sides being straight, of equal length and parallel). Products with a rectangular (including square), triangular or polygonal cross-section may have corners rounded along their whole length. The thickness of such products which have a rectangular (including “modified rectangular”) cross-section exceeds onetenth of the width.
+Rolled,extruded or drawn products, in coils, which have a uniform solid crosssection along their whole length in the shape of circles, ovals, rectangles (including squares), equilateral triangles or regular convex polygons (including “flattened circles” and “modified rectangles”, of which two opposite sides are convex arcs, the other two sides being straight, of equal length and parallel). Products with a rectangular (including square), triangular or polygonal cross-section may have corners rounded along their whole length. The thickness of such products which have a rectangular (including “modified rectangular”) cross-section exceeds one tenth of the width.
 
 (d) Plates, sheets, strip and foil
 
-Flat-surfacedproducts (other than the unwrought products or heading 79.01), coiled or not, of solid rectangular (other than square) cross-section with or without rounded corners (including “modified rectangles” of which two opposite sides are convex arcs, the other two sides being straight, of equal length and parallel) of a uniform thickness, which are:
+Flat-surfaced products (other than the unwrought products or heading 79.01), coiled or not, of solid rectangular (other than square) cross-section with or without rounded corners (including “modified rectangles” of which two opposite sides are convex arcs, the other two sides being straight, of equal length and parallel) of a uniform thickness, which are:
 
-- of rectangular (including square) shape with a thickness not exceeding onetenth of the width,
+- of rectangular (including square) shape with a thickness not exceeding one tenth of the width,
 
 - of a shape other than rectangular or square, of any size, provided that they do not assume the character of articles or products of other headings.
 
@@ -15534,7 +15534,7 @@ Heading79.05 applies, inter alia, to plates, sheets, strip and foil with pattern
 
 (e) Tubes and pipes
 
-Hollowproducts, coiled or not, which have a uniform cross-section with only one enclosed void along their whole length in the shape of circles, ovals, rectangles (including squares), equilateral triangles or regular convex polygons, and which have a uniform wall thickness. Products with a rectangular (including square), equilateral triangular or regular convex polygonal cross-section, which may have corners rounded along their whole length, are also to be considered as tubes and pipes provided the inner and outer cross-sections are concentric and have the same form and orientation. TubesM and pipes of the foregoing cross-sections may be polished, coated, bent, threaded, drilled, waisted, expanded, cone-shaped or fitted with flanges, collars or rings.
+Hollow products, coiled or not, which have a uniform cross-section with only one enclosed void along their whole length in the shape of circles, ovals, rectangles (including squares), equilateral triangles or regular convex polygons, and which have a uniform wall thickness. Products with a rectangular (including square), equilateral triangular or regular convex polygonal cross-section, which may have corners rounded along their whole length, are also to be considered as tubes and pipes provided the inner and outer cross-sections are concentric and have the same form and orientation. TubesM and pipes of the foregoing cross-sections may be polished, coated, bent, threaded, drilled, waisted, expanded, cone-shaped or fitted with flanges, collars or rings.
 
 Page 374
 
@@ -15544,7 +15544,7 @@ Subheading Notes.
 
 (a) Zinc, not alloyed
 
-Metalcontaining by weight at least 97.5% of zinc.
+Metal containing by weight at least 97.5% of zinc.
 
 (b) Zinc alloys
 
@@ -15552,7 +15552,7 @@ Metallicsubstances in which zinc predominates by weight over each of the other e
 
 (b) Zinc dust
 
-Dustobtained by condensation of zinc vapour, consisting of spherical particles which are finer than zinc powders. At least 80% by weight of the particles pass through a sieve with 63 micrometres (microns) mesh. It must contain at least 85% by weight of metallic zinc.
+Dust obtained by condensation of zinc vapour, consisting of spherical particles which are finer than zinc powders. At least 80% by weight of the particles pass through a sieve with 63 micrometres (microns) mesh. It must contain at least 85% by weight of metallic zinc.
 
 HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
@@ -15604,9 +15604,9 @@ Rolled,extruded or drawn products, in coils, which have a uniform solid cross-se
 
 (d) Plates, sheets, strip and foil
 
-Flat-surfacedproducts (other than the unwrought products or heading 80.01), coiled or not, of solid rectangular (other than square) cross-section with or without rounded corners (including “modified rectangles” of which two opposite sides are convex arcs, the other two sides being straight, of equal length and parallel) of a uniform thickness, which are:
+Flat-surfaced products (other than the unwrought products or heading 80.01), coiled or not, of solid rectangular (other than square) cross-section with or without rounded corners (including “modified rectangles” of which two opposite sides are convex arcs, the other two sides being straight, of equal length and parallel) of a uniform thickness, which are:
 
-- of rectangular (including square) shape with a thickness not exceeding onetenth of the width,
+- of rectangular (including square) shape with a thickness not exceeding one tenth of the width,
 
 - of a shape other than rectangular or square, of any size, provided that they do not assume the character of articles or products of other headings.
 
@@ -15614,7 +15614,7 @@ Heading80.04 and 80.05 apply, inter alia, to plates, sheets, strip and foil with
 
 (e) Tubes and pipes
 
-Hollowproducts, coiled or not, which have a uniform cross-section with only one enclosed void along their whole length in the shape of circles, ovals, rectangles
+Hollow products, coiled or not, which have a uniform cross-section with only one enclosed void along their whole length in the shape of circles, ovals, rectangles
 
 Page 376 (including squares), equilateral triangles or regular convex polygons, and which have a uniform wall thickness. Products with a rectangular (including square), equilateral triangular or regular convex polygonal cross-section, which may have corners rounded along their whole length, are also to be considered as tubes and pipes provided the inner and outer cross-sections are concentric and have the same form and orientation. Tubes and pipes of the foregoing cross-sections may be polished, coated, bent, threaded, drilled, waisted, expanded, cone-shaped or fitted with flanges, collars or rings.
 
@@ -15624,7 +15624,7 @@ Subheading Note.
 
 (a) Tin not alloyed
 
-Metalcontaining by weight at least 99% of tin, provided that the content by weight of any bismuth or copper is less than the limit specified in the following table :
+Metal containing by weight at least 99% of tin, provided that the content by weight of any bismuth or copper is less than the limit specified in the following table :
 
 TABLE – other elements
 
@@ -15894,7 +15894,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 82.04Hand-operated spanners and wrenches (including torque meter wrenches but not including tap wrenches); interchangeable spanner sockets, with or without handles.
 
--Hand-operatedspanners and wrenches :
+-Hand-operated spanners and wrenches :
 
 8204.1100.00-- Non-adjustable ………….…………………… kg 10
 
@@ -15934,7 +15934,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 82.07Interchangeable tools for hand tools, whether or not power-operated, or for machine-tools (for example, for pressing, stamping, punching, tapping, threading, drilling, boring, broaching, milling, turning or screw driving), including dies for drawing or extruding metal, and rock drilling or earth boring tools.
 
--Rockdrilling or earth boring tools :
+-Rock drilling or earth boring tools :
 
 8207.1300.00-- With working part of cermets ………………… kg 10
 
@@ -16026,7 +16026,7 @@ Page 385
 
 Chapter 83
 
-Miscellaneousarticles of base metal
+Miscellaneous articles of base metal
 
 Notes.
 
@@ -16060,7 +16060,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 8302.3000.00-Other mountings, fittings and similar articles suitable for motor vehicles ……………………… kg 20
 
--Othermountings, fittings and similar articles :
+-Other mountings, fittings and similar articles :
 
 8302.4100.00-- Suitable for buildings ……………………….. kg 20
 
@@ -16092,7 +16092,7 @@ heading94.03 ……………………………….. kg 20
 
 8306.1000.00-Bells, gongs and the like ….………………… kg 20
 
--Statuettesand other ornaments:
+-Statuettes and other ornaments:
 
 8306.2100.00--Plated with precious metal ………………… kg 20
 
@@ -16148,13 +16148,13 @@ heading94.05 ………………………..……….. kg 20
 
 Section XVI
 
-MACHINERYAND MECHANICAL APPLIANCES; ELECTRICAL EQUIPMENT; PARTS THEREOF; SOUND RECORDERS AND REPRODUCERS, TELEVISION IMAGE AND SOUND RECORDERS AND REPRODUCERS, AND PARTS AND ACCESSORIES OF SUCH ARTICLES
+MACHINERY AND MECHANICAL APPLIANCES; ELECTRICAL EQUIPMENT; PARTS THEREOF; SOUND RECORDERS AND REPRODUCERS, TELEVISION IMAGE AND SOUND RECORDERS AND REPRODUCERS, AND PARTS AND ACCESSORIES OF SUCH ARTICLES
 
 Notes.
 
 1. - This Section does not cover :
 
-(a) Transmission or conveyor belts or belting, of plastics of Chapter 39, or of vulcanised rubber (heading 40.10): or other articles of a kind used in machinery or mechanical or electrical appliances or for other technical uses, of vulcanised rubber other than hard rubber (heading 40.16);
+(a) Transmission or convey or belts or belting, of plastics of Chapter 39, or of vulcanised rubber (heading 40.10): or other articles of a kind used in machinery or mechanical or electrical appliances or for other technical uses, of vulcanised rubber other than hard rubber (heading 40.16);
 
 (b) Articles of leather or of composition leather (heading 42.04) or of furskin (heading 43.03), of a kind used in machinery or mechanical appliances or for other technical uses;
 
@@ -16162,7 +16162,7 @@ Notes.
 
 (d) Perforated cards for Jacquard or similar machines (for example, Chapter 39 or 48 or section XV);
 
-(e) Transmission or conveyor belts or belting, of textile material (heading 59.10), or other articles of textile materials for technical uses (heading 59.11);
+(e) Transmission or convey or belts or belting, of textile material (heading 59.10), or other articles of textile materials for technical uses (heading 59.11);
 
 (f) Precious or semi-precious stones (natural, synthetic or reconstructed) of headings 71.02 to 71.04, or articles wholly of such stones of heading 71.16, except unmounted worked sapphires and diamonds for styli (heading 85.22);
 
@@ -16190,7 +16190,7 @@ Notes.
 
 (a) Parts which are goods included in any of the headings of Chapter 84 or 85 (other than headings 84.09, 84.31, 84.48, 84.66, 84.73, 84.85, 85.03, 85.22, 85.29, 85.38 and 85.48) are in all cases to be classified in their respective headings;
 
-(b) Other parts, if suitable for use solely or principally with a particular kind of machine, or with a number of machines of the same heading (including a machine of heading 84.79 or 85.43) are to be classified with the machines of that kind or inheading 84.09, 84.31, 84.48, 84.66, 84.73, 85.03, 85.22, 85.29 or 85.38 as appropriate. However, parts which are equally suitable for use principally with the goods of headings 85.17 and 85.25 to 85.28 are to be classified in heading 85.17;
+(b) Other parts, if suitable for use solely or principally with a particular kind of machine, or with a number of machines of the same heading (including a machine of heading 84.79 or 85.43) are to be classified with the machines of that kind or in heading 84.09, 84.31, 84.48, 84.66, 84.73, 85.03, 85.22, 85.29 or 85.38 as appropriate. However, parts which are equally suitable for use principally with the goods of headings 85.17 and 85.25 to 85.28 are to be classified in heading 85.17;
 
 (c) All other parts are to be classified in heading 84.09, 84.31, 84.48, 84.66, 84.73, 85.03, 85.22, 85.29 or 85.38 as appropriate or, failing that, in heading 84.85 or 85.48.
 
@@ -16202,7 +16202,7 @@ Notes.
 
 Chapter 84
 
-Nuclearreactors, boilers, machinery and mechanical appliances; parts thereof
+Nuclear reactors, boilers, machinery and mechanical appliances; parts thereof
 
 Notes.
 
@@ -16366,7 +16366,7 @@ gasgenerators and similar water process gas generators, with or without their pu
 
 8407.1000.00-Aircraft engines …………….……………….. u 5
 
--Marinepropulsion engines :
+-Marine propulsion engines :
 
 8407.2100.00-- Outboard motors …………………………… u 5
 
@@ -16408,7 +16408,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 84.10Hydraulic turbines, water wheels, and regulators therefor.
 
--Hydraulicturbines and water wheel:
+-Hydraulic turbines and water wheel:
 
 8410.1100.00--Of a power not exceeding 1,000 kW ……… u 0
 
@@ -16448,7 +16448,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 8412.1000.00-Reaction engines other than turbo-jets ……… kg 0
 
--Hydraulicpower engines and motors :
+-Hydraulic power engines and motors :
 
 8412.2100.00-- Linear acting (cylinders) ….………………. u 0
 
@@ -16466,7 +16466,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 84.13 Pumps for liquids, whether or not fitted with a measuring device; liquid elevators.
 
--Pumpsfitted or designed to be fitted with a measuring device :
+-Pumps fitted or designed to be fitted with a measuring device :
 
 8413.1100.00-- Pumps for dispensing fuel or lubricants, of the type used in filling-stations or in garages …….. u 5
 
@@ -16516,7 +16516,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 8414.5900.00-- Other ……………………………………….. u 20
 
-8414.6000.00-Hoods having a maximum horizontal side notexceeding 120 cm ……………………………… u 20
+8414.6000.00-Hoods having a maximum horizontal side not exceeding 120 cm ……………………………… u 20
 
 8414.8000.00-Other …………………………………………. u 20
 
@@ -16626,7 +16626,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 8418.6100.00-- Compression type units whose condensers are
 
-heatexchangers ………………………………. u 0
+heat exchangers ………………………………. u 0
 
 8418.6900.00-- Other ………………………………………. u 0
 
@@ -16640,7 +16640,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 84.19Machinery, plant or laboratory equipment, whether or not electrically heated (excluding furnaces, ovens and other equipment of heading 85.14), for the treatment of materials by a process involving a change of temperature such as heating, cooking, roasting, distilling, rectifying, sterilising, pasteurising, steaming, drying, evaporating, vaporising, condensing or cooling, other than machinery or plant of a kind used for domestic purposes; instantaneous or storage water heaters, non-electric.
 
--Instantaneousor storage water heaters, non-electric :
+-Instantaneous or storage water heaters, non-electric :
 
 8419.1100.00-- Instantaneous gas water heaters ………………. u 0
 
@@ -16662,7 +16662,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 8419.6000.00- Machinery for liquefying air or other gases ….. u 0
 
--Othermachinery, plant and equipment:
+-Other machinery, plant and equipment:
 
 8419.8100.00-- For making hot drinks or for cooking or heating food………………………………….…. u 0
 
@@ -16710,7 +16710,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 8421.2900.00-- Other, Industrial ………………………………. u 0
 
--Filteringor purifying machinery and apparatus for gases:
+-Filtering or purifying machinery and apparatus for gases:
 
 8421.3100.00-- Intake air filters for internal combustion engines u 10
 
@@ -16768,7 +16768,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 8424.3000.00-Steam or sand blasting machines and similar jet projecting machines ……………………………. u 0
 
--Otherappliances :
+-Other appliances :
 
 8424.8100.00-- Agricultural or horticultural………………….. u 0
 
@@ -16800,7 +16800,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 84.26Ships’ derricks; cranes, including cable cranes; mobile lifting frames, straddle carriers and works trucks fitted with a crane.
 
--Overheadtravelling cranes, transporter cranes, gantry cranes, bridge cranes, mobile lifting frames and straddle carriers:
+-Overhead travelling cranes, transporter cranes, gantry cranes, bridge cranes, mobile lifting frames and straddle carriers:
 
 HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
@@ -16814,7 +16814,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 8426.3000.00- Portal or pedestal jib cranes …………………… u 0
 
--Othermachinery, self-propelled:
+-Other machinery, self-propelled:
 
 8426.4100.00--On tyres ………………………………………. u 0
 
@@ -16840,7 +16840,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 8428.2000.00-Pneumatic elevators and conveyors ………………… u 0
 
--Othercontinuous-action elevators and conveyors, for goods or materials :
+-Other continuous-action elevators and conveyors, for goods or materials :
 
 8428.3100.00--Specifically designed for underground use …………. u 0
 
@@ -16882,7 +16882,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 8429.5900.00-- Other ……………………………………….. u 0
 
-84.30 Other moving, grading, levelling, scraping, excavating, tamping, compacting, extracting or boring machinery, for earth, minerals or ores; pile-drivers and pileextractors; snow-ploughs and snow-blowers:
+84.30 Other moving, grading, levelling, scraping, excavating, tamping, compacting, extracting or boring machinery, for earth, minerals or ores; pile-drivers and pile extractors; snow-ploughs and snow-blowers:
 
 8430.1000.00- Pile-drivers and pile extractors ………………... u 0
 
@@ -16894,7 +16894,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 8430.3900.00-- Other ………………………………………… u 0
 
--Otherboring or sinking machinery:
+-Other boring or sinking machinery:
 
 8430.4100.00-- Self-propelled ……………………………….. u 0
 
@@ -16902,7 +16902,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 8430.5000.00-Other machinery, self-propelled ……………… u 5
 
--Othermachinery, not self propelled :
+-Other machinery, not self propelled :
 
 8430.6100.00--Tamping or compacting machinery………….. u 0
 
@@ -16918,13 +16918,13 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 8431.2000.00-Of machinery of heading 84.27 ……………… kg 5
 
--Ofmachinery of heading 84.28:
+-Of machinery of heading 84.28:
 
 8431.3100.00-- Of lifts, skip hoists or escalators …………… kg 5
 
 8431.3900.00-- Other ………………………………………. kg 5
 
--Ofmachinery of heading 84.26, 84.29 or 84.30
+-Of machinery of heading 84.26, 84.29 or 84.30
 
 8431.4100.00--Buckets, shovels, grabs and grips …………… kg 5
 
@@ -17002,7 +17002,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 8436.1000.00- Machinery for preparing animal feeding stuffs … u 0
 
--Poultry-keepingmachinery; poultry incubators and brooders:
+-Poultry-keeping machinery; poultry incubators and brooders:
 
 8436.2100.00-- Poultry incubators and brooders ……….…… u 0
 
@@ -17024,7 +17024,7 @@ brooders……………………….. kg 5
 
 8437.1000.00-Machines for cleaning, sorting or grading seeds, grain or dried
 
-leguminousvegetables …………… u 0
+leguminous vegetables …………… u 0
 
 8437.8000.00-Other machinery …………………………….. u 0
 
@@ -17108,7 +17108,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 8443.1900.00-- Other ……………………………………… u 0
 
--Letterpressprinting machinery, excluding flexographic printing :
+-Letterpress printing machinery, excluding flexographic printing :
 
 8443.2100.00-- Reel fed ……………………………………. u 0
 
@@ -17132,7 +17132,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 84.45Machines for preparing textile fibres; spinning, doubling or twisting machines and other machinery for producing textile yarns; textile reeling or winding (including weft-winding) machines and machines for preparing textile yarns for use on the machines or heading 84.46 or 84.47.
 
--Machinesfor preparing textile fibres :
+-Machines for preparing textile fibres :
 
 8445.1100.00-- Carding machines …….………………. u 0
 
@@ -17182,7 +17182,7 @@ cm……………………………………………… u 0
 
 84.47 (for example, dobbies, Jacquards, automatic stop motions, shuttle changing mechanisms); parts and accessories suitable for use solely or principally with the machines of this heading or of heading 84.44, 84.45, 84.46 or 84.47 (for example, spindles and spindle flyers, card clothing, combs, extruding nipples, shuttles, healds and heald-frames, hosiery needles).
 
--Auxiliarymachinery for machines of heading 84.44, 84.45, 84.46 or 84.47
+-Auxiliary machinery for machines of heading 84.44, 84.45, 84.46 or 84.47
 
 8448.1100.00--Dobbies and Jacquards; card reducing, copying, punching or assembling machines for use therewith ………………………………………. u 0
 
@@ -17264,7 +17264,7 @@ or pinking textile fabrics ………………… u 0
 
 8452.1000.00-Sewing machines of the household type ……… kg 10
 
--Othersewing machines:
+-Other sewing machines:
 
 8452.2100.00-- Automatic units ……………….…………. u 0
 
@@ -17368,7 +17368,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 8459.4000.00-Other boring machines …………………….. u 0
 
--Millingmachines, knee-type:
+-Milling machines, knee-type:
 
 8459.5100.00-- Numerically controlled ……………………… u 0
 
@@ -17432,13 +17432,13 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 8462.2900.00-- Other ………………………………………. u 0
 
--Shearingmachines (including presses), other than combined punching and shearing machines:
+-Shearing machines (including presses), other than combined punching and shearing machines:
 
 8462.3100.00--Numerically controlled …….………………. u 0
 
 8462.3900.00-- Other ………………………………………. u 0
 
--Punchingor notching machines (including presses), including combined punching and shearing machines :
+-Punching or notching machines (including presses), including combined punching and shearing machines :
 
 8462.4100.00-- Numerically controlled …………………….. u 0
 
@@ -17518,7 +17518,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 8467.1900.00-- Other …………………………………….. kg 0
 
--Withself-contained electric motor:
+-With self-contained electric motor:
 
 8467.2100.00-- Drills of all kinds ……………………….. kg 0
 
@@ -17526,7 +17526,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 8467.2900.00-- Other ……………………………………… u 0
 
--Othertools :
+-Other tools :
 
 8467.8100.00-- Chain saws ………………………………. u 0
 
@@ -17552,7 +17552,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 84.69Typewriters other than printers of heading 84.71; word-processing machines.
 
--Automatictypewriters and word processing machines :
+-Automatic typewriters and word processing machines :
 
 8469.1100.00-- Word-processing machines ………………….. u 20
 
@@ -17568,7 +17568,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 8470.1000.00-Electronic calculators capable of operation without an external source of electric power and pocket-size data recording, reproducing and displaying machines with calculating functions. u 20
 
--Otherelectronic calculating machines :
+-Other electronic calculating machines :
 
 8470.2100.00-- Incorporating a printing device ……………. u 20
 
@@ -17662,7 +17662,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 8475.1000.00-Machines for assembling electric or electronic lamps, tubes or valves or flashbulbs, in glass envelopes ………………………………………. kg 0
 
--Machinesfor manufacturing or hot working glass or glassware :
+-Machines for manufacturing or hot working glass or glassware :
 
 8475.2100.00-- Machines for making optical fibres and performs thereof ………………………………… u 0
 
@@ -17836,7 +17836,7 @@ Chapter.
 
 Chapter 85
 
-Electricalmachinery and equipment and parts thereof; sound recorders and reproducers, television image and sound recorders and reproducers, and parts and accessories of such articles
+Electrical machinery and equipment and parts thereof; sound recorders and reproducers, television image and sound recorders and reproducers, and parts and accessories of such articles
 
 Notes.
 
@@ -17862,7 +17862,7 @@ The heading does not, however, apply to fans or ventilating or recycling hoods i
 
 The expression “printed circuits” not cover circuits combined with elements other than those obtain during the printing process, nor does it cover individual, discrete resistors, capacitors or inductances. Printed circuits may, however, be fitted with non-printed connecting elements.
 
-Thin-orthick-film circuits comprising passive and active elements obtained duringnthe same technological process are to be classified in heading 85.42.
+Thin-or thick-film circuits comprising passive and active elements obtained duringnthe same technological process are to be classified in heading 85.42.
 
 5. - For the purposes of headings 85.41 and 85.42:
 
@@ -17932,7 +17932,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 85.02Electric generating sets and rotary converters.
 
--Generatingsets with compression-ignition internal combustion piston engines (diesel or semi-diesel engines):
+-Generating sets with compression-ignition internal combustion piston engines (diesel or semi-diesel engines):
 
 -- Of an output not exceeding 75 kVA:
 
@@ -17964,7 +17964,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 8502.1300.19--- Of an output exceeding 1000kVA …………………………. u0
 
--Generatingsets with spark-ignition internal combustion piston engines:
+-Generating sets with spark-ignition internal combustion piston engines:
 
 8502.2000.21-- CKD ………………………………………………………….. u5
 
@@ -18048,7 +18048,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 8506.6000.00-Air-zinc ………………………………………………… u 20
 
--OtherPrimary cells and Primary Batteries:
+-Other Primary cells and Primary Batteries:
 
 8506.8000.81-- R.20 type ……………………………………………….. u 50
 
@@ -18156,13 +18156,13 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 8515.1900.00-- Other ……………………………………………………... u0
 
--Machinesand apparatus for resistance welding of metal:
+-Machines and apparatus for resistance welding of metal:
 
 8515.2100.00-- Fully or partly automatic ……………………………… u 0
 
 8515.2900.00-- Other ………………………………………………….. u 0
 
--Machinesand apparatus for arc (including plasma arc) welding of metals :
+-Machines and apparatus for arc (including plasma arc) welding of metals :
 
 8515.3100.00-- Fully or partly automatic ……………………………… u 0
 
@@ -18172,11 +18172,11 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 8515.9000.00-Parts ……………………………………………………. kg 5
 
-85.16Electric instantaneous or storage water heaters and immersion heaters; electric space heating apparatus and soil heating apparatus; electro thermic hair-dressingapparatus (for example, hair dryers, hair curlers, curling tong heaters) and hand dryers; electric smoothing irons; other electro-thermic appliances of a kind used for domestic purposes; electric heating resistors, other than those of heading 85.45.
+85.16Electric instantaneous or storage water heaters and immersion heaters; electric space heating apparatus and soil heating apparatus; electro thermic hair-dressing apparatus (for example, hair dryers, hair curlers, curling tong heaters) and hand dryers; electric smoothing irons; other electro-thermic appliances of a kind used for domestic purposes; electric heating resistors, other than those of heading 85.45.
 
 8516.1000.00- Electric instantaneous or storage water heaters and immersion heaters…………………………… u 20
 
--Electricspace heating apparatus and electric soil heating apparatus:
+-Electric space heating apparatus and electric soil heating apparatus:
 
 8516.2100.00--Storage heating radiators ……………..……………….. kg 20
 
@@ -18198,7 +18198,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 8516.6000.00-Other ovens; cookers, cooking plates, boiling rings, grillers and roasters ……………………………….. u 20
 
--Otherelectro-thermic appliances :
+-Other electro-thermic appliances :
 
 8516.7100.00-- Coffee or tea makers ………………………………………. u20
 
@@ -18210,15 +18210,15 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 8516.9000.00-Parts ………………………………………………………. kg10
 
-85.17Electrical apparatus for line telephony or line telegraphy, including line telephone sets with cordless handsets and telecommunication apparatus for carriercurrent line systems or for digital line systems; videophones.
+85.17Electrical apparatus for line telephony or line telegraphy, including line telephone sets with cordless handsets and telecommunication apparatus for carrier current line systems or for digital line systems; videophones.
 
--Telephonesets; videophones :
+-Telephone sets; videophones :
 
 8517.1100.00--Line telephone sets with cordless handsets ………………… u10
 
 8517.1900.00-- Other ………………………………………………………. u10
 
--Facsimilemachines and teleprinters:
+-Facsimile machines and teleprinters:
 
 8517.2100.00-- Facsimile machines ………………………………………. u10
 
@@ -18258,7 +18258,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 8519.1000.00- Coin – or disc-operated record-players …………………… u20
 
--Otherrecord-players :
+-Other record-players :
 
 8519.2100.00--Without loudspeaker ……………………………………. u 20
 
@@ -18272,7 +18272,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 8519.4000.00-Transcribing machines …………………………………. u 20
 
--Othersound reproducing apparatus :
+-Other sound reproducing apparatus :
 
 8519.9200.00--Pocket-size cassette-players …………………………….. u 20
 
@@ -18288,7 +18288,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 8520.2000.00-Telephone answering machines …………………………... u20
 
--Othermagnetic tape recorders incorporating sound reproducing apparatus :
+-Other magnetic tape recorders incorporating sound reproducing apparatus :
 
 8520.3200.00-- Digital audio type ……………………………………… u 20
 
@@ -18312,7 +18312,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 85.23Prepared unrecorded media for sound recording or similar recording of other phenomena, other than products of Chapter 37.
 
--Magnetictapes :
+-Magnetic tapes :
 
 -- Of a width not exceeding 4mm:
 
@@ -18392,7 +18392,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 85.27Reception apparatus for radio-telephony, radio-telegraphy or radiobroadcasting, whether or not combined, in the same housing, with sound recording of reproducing apparatus or a clock.
 
--Radio-broadcastreceivers capable of operating without an external source of power, including apparatus capable of receiving also radio-telephony or radiotelegraphy:
+-Radio-broadcast receivers capable of operating without an external source of power, including apparatus capable of receiving also radio-telephony or radiotelegraphy:
 
 8527.1200.00-- Pocket-size radio cassette-players ………………… u 20
 
@@ -18400,7 +18400,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 8527.1900.00-- Other ……………………………..…..……………. u 20
 
--Radio-broadcastreceivers capable of operating without an external source ofpower, including apparatus capable of receiving also radio-telephony or radiotelegraphy:
+-Radio-broadcast receivers capable of operating without an external source of power, including apparatus capable of receiving also radio-telephony or radiotelegraphy:
 
 8527.2100.00--Combined with sound recording or reproducing apparatus …………………......………………………… u 20
 
@@ -18420,7 +18420,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
--Receptionapparatus for television, whether or not incorporating radiobroadcast receivers or sound or video recording or reproducing apparatus:
+-Reception apparatus for television, whether or not incorporating radiobroadcast receivers or sound or video recording or reproducing apparatus:
 
 8528.1200.00-- Colour …………………………………………… u 20
 
@@ -18494,7 +18494,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 8533.2900.00-- Other ………………………………………… kg 5
 
-- Wirewound variable resistors, including rheostats and potentiometers:
+- Wire wound variable resistors, including rheostats and potentiometers:
 
 8533.3100.00-- For a power handling capacity not exceeding
 
@@ -18522,7 +18522,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 8535.3000.00-Isolating switches and make-and-break switches…. kg 0
 
-8535.4000.00-Lightening arresters, voltage limiters and surgesuppressors ……………………………………… kg 0
+8535.4000.00-Lightening arresters, voltage limiters and surge suppressors ……………………………………… kg 0
 
 8535.9000.00-Other ………………………………………… kg 0
 
@@ -18578,7 +18578,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 8539.2900.00-- Other ……………………………………………………….. u20
 
--Dischargelamps, other than ultra-violet lamps :
+-Discharge lamps, other than ultra-violet lamps :
 
 8539.3100.00-- Fluorescent, hot cathode ……………………………………… u20
 
@@ -18612,7 +18612,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 8540.6000.00-Other cathode-ray tubes ….…………………………… u 10
 
--Microwavetubes (for example, magnetrons, klystrons, travelling wave tubes, carcinotrons), excluding grid-controlled tubes:
+-Microwave tubes (for example, magnetrons, klystrons, travelling wave tubes, carcinotrons), excluding grid-controlled tubes:
 
 8540.7100.00--Magnetrons …………………………………………. u 10
 
@@ -18620,7 +18620,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 8540.7900.00-- Other ………………………………………………… u 10
 
--Othervalves and tubes:
+-Other valves and tubes:
 
 8540.8100.00-- Receiver or amplifier valves and tubes ……………… u 10
 
@@ -18656,7 +18656,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 8542.1000.00- Cards incorporating an electronic integrated circuit (“smart” cards)……………………………………………. u 0
 
--Monolithicintegrated circuits:
+-Monolithic integrated circuits:
 
 8542.2100.00-- Digital …………………………………………….….. u 0
 
@@ -18692,7 +18692,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 8543.9000.00-Parts …………………………………………………………….. u5
 
-85.44Insulated (including enamelled or anodised) wire, cable (including co-axialcable) and other insulated electric conductors, whether or not fitted with connectors; optical fibre cables, made up of individually sheathed fibres, whether or not assembled with electric conductors or fitted with connectors.
+85.44Insulated (including enamelled or anodised) wire, cable (including co-axial cable) and other insulated electric conductors, whether or not fitted with connectors; optical fibre cables, made up of individually sheathed fibres, whether or not assembled with electric conductors or fitted with connectors.
 
 - Winding wire:
 
@@ -18914,7 +18914,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 Chapter 87
 
-Vehiclesother than railway or tramway rolling-stock and parts and accessories thereof
+Vehicles other than railway or tramway rolling-stock and parts and accessories thereof
 
 Notes.
 
@@ -18924,7 +18924,7 @@ on rails.
 
 2. - For the purposes of this Chapter, “tractors” means vehicles constructed essentially for hauling or pushing another vehicle, appliance or load, whether or not they contain subsidiary provision for the transport, in connection with the main use of the tractor, of tools, seeds, fertilizers or other goods.
 
-Machinesand working tools designed for fitting to tractors of heading 87.01 interchangeable equipment remain classified in their respective headings even if presented with the tractor, and whether or not mounted on it.
+Machines and working tools designed for fitting to tractors of heading 87.01 interchangeable equipment remain classified in their respective headings even if presented with the tractor, and whether or not mounted on it.
 
 3. - Motor chassis fitted with cabs fall in headings 87.02 to 87.04, and not in heading 87.06.
 
@@ -18932,7 +18932,7 @@ Machinesand working tools designed for fitting to tractors of heading 87.01 inte
 
 HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
--Ofcylinder capacity exceeding 1000cc but not exceeding 1500cc:
+-Of cylinder capacity exceeding 1000cc but not exceeding 1500cc:
 
 8703.2200.23---CKD ………………………………….….. u 5
 
@@ -19058,7 +19058,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 8708.1000.00-Bumpers and parts thereof ………….………… kg 10
 
--Otherparts and accessories of bodies (including cabs):
+-Other parts and accessories of bodies (including cabs):
 
 8708.2100.00-- Safety seat belts ………………………..…… kg 10
 
@@ -19082,7 +19082,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
--Otherparts and accessories:
+-Other parts and accessories:
 
 8708.9100.00--Radiators ……………………………………. kg 10
 
@@ -19154,7 +19154,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 87.14 Parts and accessories of vehicles of headings 87.11 to 87.13.
 
--Ofmotorcycles (including mopeds):
+-Of motorcycles (including mopeds):
 
 8714.1100.00-- Saddles ……………………..………..……….. kg 10
 
@@ -19264,9 +19264,9 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 88.05Aircraft launching gear; deck-arrestor or similar gear; ground flying trainers; parts of the foregoing articles.
 
-8805.1000.00-Aircraft launching gear and parts thereof; deckarrestor or similar gear and parts thereof ……… u 5
+8805.1000.00-Aircraft launching gear and parts thereof; deck arrestor or similar gear and parts thereof ……… u 5
 
--Groundflying trainers and parts thereof :
+-Ground flying trainers and parts thereof :
 
 8805.2100.00-- Air combat simulators and parts thereof …… u 5
 
@@ -19598,7 +19598,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 9010.1000.00- Apparatus and equipment for automatically developing photographic (including cinematographic) film or paper in rolls or for automatically exposing developed film to rolls of photographic paper …………………….………… u 0
 
--Apparatusfor the projection or drawing of circuit patterns on sensitized semiconductor materials :
+-Apparatus for the projection or drawing of circuit patterns on sensitized semiconductor materials :
 
 9010.4100.00-- Direct write-on-wafer apparatus ………………. u 0
 
@@ -19682,7 +19682,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 9017.9000.00- Parts and accessories …………………………… kg 5
 
-90.18Instruments and appliances used in medical, surgical, dental or veterinary sciences, including scintigraphic apparatus, other electro-medical apparatus and sighttesting instruments.
+90.18Instruments and appliances used in medical, surgical, dental or veterinary sciences, including scintigraphic apparatus, other electro-medical apparatus and sight testing instruments.
 
 - Electro-diagnostic apparatus (including apparatus for functional exploratory examination or for checking physiological parameters) :
 
@@ -19732,13 +19732,13 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
--Artificialteeth and dental fittings:
+-Artificial teeth and dental fittings:
 
 9021.2100.00-- Artificial teeth ………………………………. u 0
 
 9021.2900.00-- Other ……………………….……………….. u 0
 
--Otherartificial parts of the body:
+-Other artificial parts of the body:
 
 9021.3100.00--artificial joints ……………………………… u 0
 
@@ -19748,13 +19748,13 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 9021.5000.00- Pacemakers for stimulating heart muscles,
 
-excludingparts and accessories ………………. u 0
+excluding parts and accessories ………………. u 0
 
 9021.9000.00- Other …………………………………….… u 0
 
 90.22Apparatus based on the use of X-rays or of alpha, beta or gamma radiations, whether or not for medical, surgical, dental or veterinary uses, including radiography or radiotherapy apparatus, X-ray tubes and other X-ray generators, high tension generators, control panels and desks, screens, examination or treatment tables, chairs and the like.
 
--Apparatusbased on the use of X-rays, whether or not for medical, surgical, dental or veterinary uses, including radiography or radiotherapy apparatus :
+-Apparatus based on the use of X-rays, whether or not for medical, surgical, dental or veterinary uses, including radiography or radiotherapy apparatus :
 
 9022.1200.00-- Computed tomography apparatus …………… u 0
 
@@ -19764,7 +19764,7 @@ excludingparts and accessories ………………. u 0
 
 9022.1900.00--For other uses ………………………………. u 0
 
--Apparatusbased on the use of alpha, beta or gamma radiations, whether or not for medical, surgical, dental or veterinary uses, including radiography or radiotherapy apparatus:
+-Apparatus based on the use of alpha, beta or gamma radiations, whether or not for medical, surgical, dental or veterinary uses, including radiography or radiotherapy apparatus:
 
 9022.2100.00--For medical, surgical, dental or veterinary uses… … u 0
 
@@ -19856,7 +19856,7 @@ visible,IR) ……………………………………… u 0
 
 HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
--Otherinstruments and apparatus, for measuring or checking voltage, current, resistance or power, without a recording device:
+-Other instruments and apparatus, for measuring or checking voltage, current, resistance or power, without a recording device:
 
 9030.3100.00--Multimeters ………………………………….. u 0
 
@@ -19864,7 +19864,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 9030.4000.00-Other instruments and apparatus, specially designed for telecommunications (for example, cross-talk meters, gain measuring instruments, distortion factor meters, psophometers) ………… u 0
 
--Otherinstruments and apparatus:
+-Other instruments and apparatus:
 
 9030.8200.00-- For measuring or checking semiconductor wafers or devices.……………………………….. u 0
 
@@ -19898,7 +19898,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 9032.2000.00-Manostats …………………………………….. u 0
 
--Otherinstruments and apparatus:
+-Other instruments and apparatus:
 
 9032.8100.00-- Hydraulic or pneumatic ……………………… u 0
 
@@ -19966,7 +19966,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 91.02Wrist-watches, pocket-watches and other watches, including stop-watches,other than those of heading 91.01.
 
--Wrist-watches,electrically operated, whether or not incorporating a stopwatch facility:
+-Wrist-watches,electrically operated, whether or not incorporating a stop watch facility:
 
 9102.1100.00--With mechanical display only ……………… u 20
 
@@ -19998,7 +19998,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 91.05 Other clocks.
 
--Alarmclocks :
+-Alarm clocks :
 
 9105.1100.00-- Electrically operated ………………………… u 20
 
@@ -20018,7 +20018,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 91.06 Time of day recording apparatus and apparatus for measuring, recording or otherwise indicating intervals of time, with clock or watch movement or with
 
-synchronousmotor (for example, time-registers, time-recorders).
+synchronous motor (for example, time-registers, time-recorders).
 
 9106.1000.00-Time-registers; time-recorders ………………. u 20
 
@@ -20032,7 +20032,7 @@ or with synchronous motor …………………… u 20
 
 91.08 Watch movements, complete and assembled
 
--Electricallyoperated :
+-Electrically operated :
 
 9108.1100.00--With mechanical display only or with a device to which a mechanical display can be incorporated ……... u 20
 
@@ -20048,7 +20048,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 91.09 Clock movements, complete and assembled.
 
--Electricallyoperated :
+-Electrically operated :
 
 9109.1100.00-- Of alarm clocks ……………………………… u 20
 
@@ -20088,7 +20088,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 9113.1000.00-Of precious metal or of metal clad with precious metal …………………………………………. kg 20
 
-9113.2000.00-Of base metal, whether or not gold – or silverplated …………………………………………. kg 20
+9113.2000.00-Of base metal, whether or not gold – or silver plated …………………………………………. kg 20
 
 9113.9000.00-Other ………………………………………. kg 20
 
@@ -20108,7 +20108,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 Chapter 92
 
-Musicalinstruments; parts and accessories of such articles
+Musical instruments; parts and accessories of such articles
 
 Notes.
 
@@ -20284,7 +20284,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 Section XX
 
-MISCELLANEOUSMANUFACTURED ARTICLES
+MISCELLANEOUS MANUFACTURED ARTICLES
 
 Chapter 94
 
@@ -20318,7 +20318,7 @@ Notes.
 
 2. - The articles (other than parts) referred to in heading 94.01 to 94.03 are to be classified in those headings only if they are designed for placing on the floor or ground.
 
-Thefollowing are, however, to be classified in the above-mentioned headings even if they are designed to be hung, to be fixed to the wall or to stand one on the other :
+The following are, however, to be classified in the above-mentioned headings even if they are designed to be hung, to be fixed to the wall or to stand one on the other :
 
 (a) Cupboards, bookcases, other shelved furniture and unit furniture;
 
@@ -20350,7 +20350,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 9401.6900.00-- Other …………………………………………. u 20
 
--Otherseats, with metal frames:
+-Other seats, with metal frames:
 
 9401.7100.00-- Upholstered ………………………………….. u 20
 
@@ -20410,7 +20410,7 @@ covered………………………………………. u 20
 
 HEADING / H.S. CODE DESCRIPTION SU NG DUTY RATE
 
-94.05 Lamps and lighting fittings including searchlights and spotlights and parts thereof, not elsewhere specified or included; illuminated signs, illuminated nameplates and the like, having a permanently fixed light source, and parts thereof not elsewhere specified or included.
+94.05 Lamps and lighting fittings including searchlights and spotlights and parts thereof, not elsewhere specified or included; illuminated signs, illuminated name plates and the like, having a permanently fixed light source, and parts thereof not elsewhere specified or included.
 
 9405.1000.00- Chandeliers and other electric ceiling or wall lighting fittings, excluding those of a kind used for lighting public open spaces or thoroughfares …… u 20
 
@@ -20468,7 +20468,7 @@ Notes.
 
 (l) Bells, gongs or the like of heading 83.06;
 
-(m) Pumpsfor liquids (heading 84.13), filtering or purifying machinery and apparatus for liquids or gases (heading 84.21), electric motors (heading 85.01), electric transformers (heading 85.04) or radio remote control apparatus (heading 85.26);
+(m) Pumps for liquids (heading 84.13), filtering or purifying machinery and apparatus for liquids or gases (heading 84.21), electric motors (heading 85.01), electric transformers (heading 85.04) or radio remote control apparatus (heading 85.26);
 
 (n) Sports vehicles (other than bobsleighs, toboggans and the like) of Section XVII;
 
@@ -20620,7 +20620,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 Chapter 96
 
-Miscellaneousmanufactured articles
+Miscellaneous manufactured articles
 
 Notes.
 
@@ -20724,7 +20724,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 9608.2000.00- Felt tipped and other porous tipped pens and markers …….………………………………. u 20
 
--Fountainpens, stylograph pens and other pens:
+-Fountain pens, stylograph pens and other pens:
 
 9608.3100.00-- Indian ink drawing pens ………………… u 20
 
@@ -20780,7 +20780,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 9614.9000.00-Other ………………………………………… u 20
 
-96.15Combs, hair-slides and the like; hairpins, curling pins, curling grips, haircurlers and the like, other than those of heading 85.16, and parts thereof.
+96.15Combs, hair-slides and the like; hairpins, curling pins, curling grips, hair curlers and the like, other than those of heading 85.16, and parts thereof.
 
 -Combs,hair-slides and the like:
 
@@ -20848,7 +20848,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 SCHEDULE 2
 
-EXEMPTIONFROM IMPORT DUTY
+EXEMPTION FROM IMPORT DUTY
 
 1. `Airlines registered in Nigeria and providing commercial services are also entitled to duty-free importation of their craft. They should however pay duty on their imported spare parts and components:
 
@@ -20872,21 +20872,21 @@ EXEMPTIONFROM IMPORT DUTY
 
 (10) tools (including machine tools) and machinery (other than vehicles).
 
-2. Films, film-strips, microfilms, newsreel, slides and similar visual and auditory material of educational, scientific or cultural character imported by the United Nations, any of its specialized Agencies or an approved education or scienceorganization.
+2. Films, film-strips, microfilms, newsreel, slides and similar visual and auditory material of educational, scientific or cultural character imported by the United Nations, any of its specialized Agencies or an approved education or science organization.
 
 3. Fuel, lubricants and similar products, which the Minister is satisfied are necessary for and will be used solely in the operation of:
 
 1. ircraft of the armed forces of a foreign power; or
 
-2. civil aircraft registered in a country recognized by the FederalRepublic of Nigeria.
+2. civil aircraft registered in a country recognized by the Federal Republic of Nigeria.
 
 4. Goods Imported for the President, Commander-in-Chief of the Armed Forces:
 
-All goods imported for the official and personal use of the President, Commanderin-
+All goods imported for the official and personal use of the President, Commander in-
 
 Chief of the Armed Forces of the Federal Republic of Nigeria, or any person for the time being acting as the Head of the Federal Republic of Nigeria, during such period of time as he is so acting:
 
-Providedthat the foregoing provisions of this paragraph shall not apply to goods which the Minister is satisfied are produced locally to the required standard and readily obtainable.
+Provided that the foregoing provisions of this paragraph shall not apply to goods which the Minister is satisfied are produced locally to the required standard and readily obtainable.
 
 5. Goods Imported for Consular Officers: All goods imported for the official and personal use of a Consular Officer or for the use of any member of the family of a Consular Officer, where the Government of the country he represents grants a like privilege to Nigerian Consular Officers in that country:
 
@@ -20904,19 +20904,19 @@ For the purposes of this paragraph, the expression “Consular Officer”
 
 (iv) if not a permanent employee of that Government, was not resident in Nigeria at the time when his employment at the Consulate began.
 
-Theprovisions of this paragraph shall be deemed to have had effect from the date from which any convention or agreement is entered into between the Government of the Federal Republic of Nigeria and the foreign government concerned:
+The provisions of this paragraph shall be deemed to have had effect from the date from which any convention or agreement is entered into between the Government of the Federal Republic of Nigeria and the foreign government concerned:
 
-Providedthat where any vehicle imported into Nigeria under this paragraph has thereafter been exported from Nigeria, the vehicles shall not be re-imported into
+Provided that where any vehicle imported into Nigeria under this paragraph has thereafter been exported from Nigeria, the vehicles shall not be re-imported into
 
-Nigeriawithout consent of the Federal Government.
+Nigeria without consent of the Federal Government.
 
 6. Diplomatic Privileged Importations
 
-Thefurniture and effects (which expression shall include a motor vehicle) of any person, not being a Nigerian who is an official of an organization declared by notice in the Gazette to be an organization of which the Government for one or more sovereign powers are members at the time that such person first takes up his post in Nigeria:
+The furniture and effects (which expression shall include a motor vehicle) of any person, not being a Nigerian who is an official of an organization declared by notice in the Gazette to be an organization of which the Government for one or more sovereign powers are members at the time that such person first takes up his post in Nigeria:
 
-Providedthat where any vehicle imported into Nigeria under this paragraph has thereafter been exported from Nigeria, the vehicle shall not be re-imported into
+Provided that where any vehicle imported into Nigeria under this paragraph has thereafter been exported from Nigeria, the vehicle shall not be re-imported into
 
-Nigeriawithout the consent of the Federal Government.
+Nigeria without the consent of the Federal Government.
 
 7. Goods obtained free as technical assistance from donor international bodies/countries.
 
@@ -20928,7 +20928,7 @@ Nigeriawithout the consent of the Federal Government.
 
 (3) Personal and household effects excluding jewellery, photographic equipment, electronics and other luxury goods of a citizen of Nigeria who had been resident in a place outside the limits of the jurisdiction of Nigeria for not less than 9 months.
 
-Providedthat “baggage” shall not be interpreted to include any vehicle or any goods intended for sale, barter or exchange.
+Provided that “baggage” shall not be interpreted to include any vehicle or any goods intended for sale, barter or exchange.
 
 9. Life Saving Appliances.
 
@@ -20940,7 +20940,7 @@ Providedthat “baggage” shall not be interpreted to include any vehicle or an
 
 USE ON DUTY as required by the regulations of their respective services.
 
-Providedthat the foregoing provisions of this paragraph shall not apply to goods, which the Minister is satisfied, are produced locally to the required standard and are readily obtainable.
+Provided that the foregoing provisions of this paragraph shall not apply to goods, which the Minister is satisfied, are produced locally to the required standard and are readily obtainable.
 
 11. Arms and Ammunition imported by the Nigeria Police Force.
 
@@ -20948,7 +20948,7 @@ Providedthat the foregoing provisions of this paragraph shall not apply to goods
 
 (3) Personal and household effects excluding jewellery, photographic equipment, electronics and other luxury goods of a citizen of Nigeria who had been resident in a place outside the limits of the jurisdiction of Nigeria for not less than 9 months.
 
-Providedthat “baggage” shall not be interpreted to include any vehicle or any goods intended for sale, barter or exchange.
+Provided that “baggage” shall not be interpreted to include any vehicle or any goods intended for sale, barter or exchange.
 
 9. Life Saving Appliances.
 
@@ -20958,7 +20958,7 @@ Providedthat “baggage” shall not be interpreted to include any vehicle or an
 
 (2) Accoutrements and Uniforms, the property of Officers of the Nigerian Army, the Nigerian Navy, the Nigerian Air Force, Nigerian Police or Nigeria Customs Service imported by such officers for their PERSONAL USE ON DUTY as required by the regulations of their respective services.
 
-Providedthat the foregoing provisions of this paragraph shall not apply to goods, which the Minister is satisfied, are produced locally to the required standard and are readily obtainable.
+Provided that the foregoing provisions of this paragraph shall not apply to goods, which the Minister is satisfied, are produced locally to the required standard and are readily obtainable.
 
 11. Arms and Ammunition imported by the Nigeria Police Force.
 
@@ -20966,11 +20966,11 @@ Providedthat the foregoing provisions of this paragraph shall not apply to goods
 
 SCHEDULE 3
 
-IMPORTPROHIBITION LIST (TRADE)
+IMPORT PROHIBITION LIST (TRADE)
 
 This is to convey the approval of the Federal Executive Council (FEC) of the Revised Import Prohibition List (Trade), as well as other Fiscal Policy Measures.
 
-ThisCircular supercedes our earlier circular Ref. No. 12237/S.25/V/172 dated 25th February, 2004
+This Circular supercedes our earlier circular Ref. No. 12237/S.25/V/172 dated 25th February, 2004
 
 The revised import prohibition list (Trade) and other Fiscal Policy Measures are as follows:
 
@@ -21116,7 +21116,7 @@ The revised import prohibition list (Trade) and other Fiscal Policy Measures are
 
 [m] Textile products and articles for technical use including linoleum – H.S. Code 5904.1000, 5911.1000 – 5911.9000
 
-[n] Transmission or Conveyor Belt or belting of textile materials H.S. Code 5910.0000
+[n] Transmission or Convey or Belt or belting of textile materials H.S. Code 5910.0000
 
 [o] Polypropylene primary and secondary carpet backing materials – H.S. Code 5407.2000 and 5803.9000.
 
@@ -21158,7 +21158,7 @@ The revised import prohibition list (Trade) and other Fiscal Policy Measures are
 
 38. Fully built and CKD Bicycles, Frames, Forks, Rims and Mudguards, H.S.
 
-Codes8712.0000, 8714.9100, 8714.9200 and 8714.9900. Bonafide Assemblers are to import other parts not banned and source their Rims, Frames, forks and Mudguards locally.
+Codes8712.0000, 8714.9100, 8714.9200 and 8714.9900. Bona fide Assemblers are to import other parts not banned and source their Rims, Frames, forks and Mudguards locally.
 
 39. Wheel Barrows – H. S. Code 8716.8000
 
@@ -21178,7 +21178,7 @@ GOODS: THE IMPORTATION OF WHICH IS ABSOLUTELY PROHIBITED
 
 ## PART 1
 
-ABSOLUTEPROHIBITION (OTHER THAN TRADE)
+ABSOLUTE PROHIBITION (OTHER THAN TRADE)
 
 1. Air pistols
 
@@ -21268,7 +21268,7 @@ ABSOLUTEPROHIBITION (OTHER THAN TRADE)
 
 SCHEDULE 5
 
-GOODSLIABLE TO EXCISE DUTY
+GOODS LIABLE TO EXCISE DUTY
 
 Serial H.S. Code Description Duty Rate No.
 
@@ -21282,7 +21282,7 @@ Serial H.S. Code Description Duty Rate No.
 
 SCHEDULE 6
 
-EXPORTPROHIBITION LIST
+EXPORT PROHIBITION LIST
 
 1. Maize (H.S. 1005.1000.00 – 1005.9000.00)
 
@@ -21300,9 +21300,9 @@ EXPORTPROHIBITION LIST
 
 SCHEDULE 7
 
-GOODSEXEMPTED FROM EXCISE DUTY
+GOODS EXEMPTED FROM EXCISE DUTY
 
-Thefollowing goods are exempted from excise duty –
+The following goods are exempted from excise duty –
 
 (a) goods exported;
 
@@ -21330,11 +21330,11 @@ The value of goods liable to excise duty shall be: –
 
 (ii) if it appears to the Board that the price so declared is less than the cost of manufacture of the cigarettes together with the excise duty thereon; and all profits taken or to be taken by the manufacturer in respect thereof, then a sum which in the opinion of the Board is equal to such costs together with such excise duty and profits.
 
-INTERNATIONALCONVENTION ON
+INTERNATIONAL CONVENTION ON
 
-THEHARMONIZED COMMODITY DESCRIPTION AND CODING SYSTEM DONE AT BRUSSELS ON 14TH JUNE, 1983 PREAMBLE
+THE HARMONIZED COMMODITY DESCRIPTION AND CODING SYSTEM DONE AT BRUSSELS ON 14TH JUNE, 1983 PREAMBLE
 
-TheContracting Parties to this Convention, established under the auspices of the Customs Co-operation Council:
+The Contracting Parties to this Convention, established under the auspices of the Customs Co-operation Council:
 
 Desiring to facilitate international trade.
 
@@ -21342,25 +21342,25 @@ Desiring to facilitate the collection, comparison and analysis of statistics, in
 
 Desiring to reduce the expense incurred by redescribing, reclassifying and recording goods as they move from one classification system to another in the course of international trade and to facilitate standardization of trade documentation and the transmission of data.
 
-Consideringthat changes in technology and the patterns of international trade require extensive modifications to the Convention on Nomenclature for the Classification of Goods in Customs Tariffs, done at Brussels on 15th December, 1950.
+Considering that changes in technology and the patterns of international trade require extensive modifications to the Convention on Nomenclature for the Classification of Goods in Customs Tariffs, done at Brussels on 15th December, 1950.
 
-Consideringalso that the degree of detail required for Customs and statistical purposes by Government and trade interests has increased far beyond that provided by the Nomenclature annexed to the above-mentioned Convention.
+Considering also that the degree of detail required for Customs and statistical purposes by Government and trade interests has increased far beyond that provided by the Nomenclature annexed to the above-mentioned Convention.
 
-Consideringthe importance of accurate and comparable data for the purposes of international trade negotiations.
+Considering the importance of accurate and comparable data for the purposes of international trade negotiations.
 
-Consideringthat the Harmonized System is intended to be used for the purposes of freight tariffs and transport statistics of the various modes of transport.
+Considering that the Harmonized System is intended to be used for the purposes of freight tariffs and transport statistics of the various modes of transport.
 
-Consideringthat the Harmonized System is intended to be incorporated into commercial commodity description and coding systems to the greatest extent possible.
+Considering that the Harmonized System is intended to be incorporated into commercial commodity description and coding systems to the greatest extent possible.
 
-Consideringthat the Harmonized System is intended to promote as close a correlation as possible between import and export trade statistics and production statistics.
+Considering that the Harmonized System is intended to promote as close a correlation as possible between import and export trade statistics and production statistics.
 
-Consideringthat a close correlation should be maintained between the Harmonized System and the Standard International Trade Classification (SITC) of the United Nations.
+Considering that a close correlation should be maintained between the Harmonized System and the Standard International Trade Classification (SITC) of the United Nations.
 
-Consideringthe desirability of meeting the aforementioned needs through a combined tariff/statistical nomenclature, suitable for use by the various interest concerned with international trade.
+Considering the desirability of meeting the aforementioned needs through a combined tariff/statistical nomenclature, suitable for use by the various interest concerned with international trade.
 
-Havingtaken into consideration the work accomplished in this sphere by the Harmonized System Committee set up by the Customs Co-operation Council.
+Having taken into consideration the work accomplished in this sphere by the Harmonized System Committee set up by the Customs Co-operation Council.
 
-Consideringthat while the above-mentioned Nomenclature Convention has proved an effective instrument in the attainment of some of these objectives the best way to achieve the desired results in this respect is to conclude a new international Convention.
+Considering that while the above-mentioned Nomenclature Convention has proved an effective instrument in the attainment of some of these objectives the best way to achieve the desired results in this respect is to conclude a new international Convention.
 
 Have agreed as follows:
 
@@ -21394,7 +21394,7 @@ The Annex to this Convention shall form an integral part thereof, and any refere
 
 ARTICLE 3
 
-OBLIGATIONSOF CONTRACTING PARTIES
+OBLIGATIONS OF CONTRACTING PARTIES
 
 1. Subject to the exceptions enumerated in Article 4:
 
@@ -21416,7 +21416,7 @@ OBLIGATIONSOF CONTRACTING PARTIES
 
 ARTICLE 4
 
-### PARTIALAPPLICATION BY DEVELOPING COUNTRIES
+### PARTIAL APPLICATION BY DEVELOPING COUNTRIES
 
 1. Any developing country Contracting Party may delay its application of some or all of the subheadings of the Harmonized System for such period as may be necessary, having regard to its pattern of international trade or its administrative resources.
 
@@ -21434,13 +21434,13 @@ In such cases of partial application, the sixth digit or the fifth and sixth dig
 
 ARTICLE 5
 
-TECHNICALASSISTANCE FOR DEVELOPING COUNTRIES
+TECHNICAL ASSISTANCE FOR DEVELOPING COUNTRIES
 
-Developingcountry Contracting Parties shall furnish to developing countries that so request, technical assistance on mutually agreed terms in respect of inter alia, training of personnel, transposing their existing nomenclatures to the Harmonized System and advice on keeping their systems so transposed up-todate with amendments to the Harmonized System or on applying the provisions of this Convention.
+Developing country Contracting Parties shall furnish to developing countries that so request, technical assistance on mutually agreed terms in respect of inter alia, training of personnel, transposing their existing nomenclatures to the Harmonized System and advice on keeping their systems so transposed up-to date with amendments to the Harmonized System or on applying the provisions of this Convention.
 
 ARTICLE 6
 
-HARMONIZEDSYSTEM COMMITTEE
+HARMONIZED SYSTEM COMMITTEE
 
 1. There shall be established under this Convention a Committee to be known as the Harmonized System Committee, composed of representatives from each of the Contracting Parties.
 
@@ -21454,7 +21454,7 @@ Similarly,where all the Member States of a Customs or Economic Union which is el
 
 5. The Harmonized System Committee shall elect its own Chairman and one or more Vice- Chairman.
 
-6. It shall draw up its own Rules of Procedure by decision taken by not less than twothirds of the votes attributed to its members. The Rules of Procedure so drawn up shall be approved by the Council.
+6. It shall draw up its own Rules of Procedure by decision taken by not less than two thirds of the votes attributed to its members. The Rules of Procedure so drawn up shall be approved by the Council.
 
 7. It shall invite such inter-governmental other international organization as it may consider appropriate to participate as observers in its work.
 
@@ -21462,7 +21462,7 @@ Similarly,where all the Member States of a Customs or Economic Union which is el
 
 ARTICLE 7
 
-FUNCTIONSOF THE COMMITTEE
+FUNCTIONS OF THE COMMITTEE
 
 1. The Harmonized System Committee, having regard to the provisions of Article 8, shall have the following functions:
 
@@ -21496,11 +21496,11 @@ ARTICLE 9
 
 RATES OF CUSTOMS DUTY
 
-TheContracting Parties do not assume by this Convention any obligation in relation to rates of Customs duty.
+The Contracting Parties do not assume by this Convention any obligation in relation to rates of Customs duty.
 
 ARTICLE 10
 
-SETTLEMENTOF DISPUTES
+SETTLEMENT OF DISPUTES
 
 1. Any dispute between Contracting Parties concerning the interpretation or application of this Convention shall, so far as possible, be settled by negotiation between them.
 
@@ -21512,7 +21512,7 @@ SETTLEMENTOF DISPUTES
 
 ARTICLE 11
 
-ELIGIBILITYTO BECOME A CONTRACTING PARTY
+ELIGIBILITY TO BECOME A CONTRACTING PARTY
 
 The following are eligible to become Contracting Parties to this Convention:
 
@@ -21524,7 +21524,7 @@ The following are eligible to become Contracting Parties to this Convention:
 
 ARTICLE 12
 
-PROCEDUREFOR BECOMING A CONTRACTING PARTY
+PROCEDURE FOR BECOMING A CONTRACTING PARTY
 
 1. Any eligible State or Customs or Economic Union may become a Contracting Party to this Convention;
 
@@ -21548,7 +21548,7 @@ ENTRY INTO FORCE
 
 ARTICLE 14
 
-APPLICATIONBY DEPENDENT TERRITORIES
+APPLICATION BY DEPENDENT TERRITORIES
 
 1. Any State may, at the time of becoming a Contracting Party to this Convention, or at any time thereafter, declare by notification given to the Secretary-General that the Convention shall extend to all or any of the territories for whose international relations it is responsible named in its notification. Such notification shall take effect on the first of January which falls at least twelve months but not more than twenty-four months after the date of the receipt thereof by the Secretary-General, unless an earlier date is specified in the notification. However, this Convention shall not apply to such territories before it has entered into force for the State concerned.
 
@@ -21596,13 +21596,13 @@ ARTICLE 18
 
 RESERVATIONS
 
-Noreservations to this Convention shall be permitted.
+No reservations to this Convention shall be permitted.
 
 ARTICLE 19
 
-NOTIFICATIONSBY THE SECRETARY-GENERAL
+NOTIFICATIONS BY THE SECRETARY-GENERAL
 
-TheSecretary-General shall notify Contracting Parties, other signatory States, Member States of the Council which are not Contracting Parties to this Convention, and the Secretary- General of the United Nations, of the following:
+The Secretary-General shall notify Contracting Parties, other signatory States, Member States of the Council which are not Contracting Parties to this Convention, and the Secretary- General of the United Nations, of the following:
 
 (a) Notification under Article 4;
 
@@ -21622,9 +21622,9 @@ TheSecretary-General shall notify Contracting Parties, other signatory States, M
 
 ARTICLE 20
 
-REGISTRATIONWITH THE UNITED NATIONS
+REGISTRATION WITH THE UNITED NATIONS
 
-ThisConvention shall be registered with the Secretariat of the United Nations in accordance with the provisions of Article 102 of the Charter of the United Nations at the request of the Secretary-General of the Council.
+This Convention shall be registered with the Secretariat of the United Nations in accordance with the provisions of Article 102 of the Charter of the United Nations at the request of the Secretary-General of the Council.
 
 In witness thereof the undersigned, being duly authorized thereto, have signed this Convention.
 
@@ -21650,7 +21650,7 @@ The Act:-
 
 PROTOCOL OF AMENDMENT TO THE INTERNATIONAL CONVENTION ON THE HARMONIZED COMMODITY DESCRIPTION AND CODING SYSTEM (done at Brussels on 24 June 1986 )
 
-TheContracting Parties to the Convention establishing a Customs Co-operation Council signed in Brussels on 15 December 1950 and the European economic Community, Considering that it is desirable to bring the International Convention on the Harmonized Commodity Description and Coding System (done at Brussels on 14 June 1983 ) into force on 1 January 1988, Considering that, unless Articles 13 of the said Convention is amended, the entry into force of the Convention on that date will remain uncertain.
+The Contracting Parties to the Convention establishing a Customs Co-operation Council signed in Brussels on 15 December 1950 and the European economic Community, Considering that it is desirable to bring the International Convention on the Harmonized Commodity Description and Coding System (done at Brussels on 14 June 1983 ) into force on 1 January 1988, Considering that, unless Articles 13 of the said Convention is amended, the entry into force of the Convention on that date will remain uncertain.
 
 Have agreed as follows :
 
@@ -21666,23 +21666,23 @@ A. The present protocol, shall enter into force simultaneously with the Conventi
 
 B. Any State or Customs or Economic Union becoming a Contracting Party to the Convention after the entry into force of the present Protocol under paragraph A above shall be a Contracting Party to the Convention as amended by the Protocol.
 
-RECOMMENDATIONSCONCERNING THE AMENDMENT OF THE HARMONIZED SYSTEM
+RECOMMENDATIONS CONCERNING THE AMENDMENT OF THE HARMONIZED SYSTEM
 
 The Annex to the International Convention on the Harmonized Commodity
 
-Descriptionand Coding System, concluded in Brussels on 14 June 1983, has been amended, under the terms of Article 16 of that Convention , by the following Recommendations.
+Description and Coding System, concluded in Brussels on 14 June 1983, has been amended, under the terms of Article 16 of that Convention , by the following Recommendations.
 
-Recommendationdated 5 July 1989.
+Recommendation dated 5 July 1989.
 
-ThisRecommendation entered into force on 1 January 1996.
+This Recommendation entered into force on 1 January 1996.
 
-Recommendationdated 6 July 1993.
+Recommendation dated 6 July 1993.
 
-ThisRecommendation entered into force on 1 January 1996.
+This Recommendation entered into force on 1 January 1996.
 
-Recommendationdated 25 June 1999.
+Recommendation dated 25 June 1999.
 
-ThisRecommendation entered into force on 1 January 2002.
+This Recommendation entered into force on 1 January 2002.
 
 OTHER GOODS AND SERVICES EXEMPTED FROM VAT, UNDER THE VAT DECREE NO. 102 OF 1993, FEDERAL GOVERNMENT IMPORT DUTY FREE CONCESSION
 

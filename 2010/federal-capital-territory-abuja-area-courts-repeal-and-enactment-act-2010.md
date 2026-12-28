@@ -12,9 +12,9 @@ This Act repeals the Area Courts Act, Cap. 477, Laws of the Federal Capital Terr
 
 1. Establishment of Area Courts.
 
-2. Constitutionand membership of Area Courts.
+2. Constitution and membership of Area Courts.
 
-3. Disciplineof members of Area Courts.
+3. Discipline of members of Area Courts.
 
 4. Sessions.
 
@@ -24,115 +24,115 @@ This Act repeals the Area Courts Act, Cap. 477, Laws of the Federal Capital Terr
 
 6. Staff of the Court.
 
-7. Delegationof duties.
+7. Delegation of duties.
 
-8. Bailiffsand messengers.
+8. Bailiffs and messengers.
 
-9. Indemnityof staff of Area Courts.
+9. Indemnity of staff of Area Courts.
 
 ### PART 1 1I- JURISDICTION OF AREA COURTS
 
-10. Institutionof proceedings in Area Courts.
+10. Institution of proceedings in Area Courts.
 
-11. Inquiryby High Court whether person is subject to jurisdiction of Area Courts.
+11. Inquiry by High Court whether person is subject to jurisdiction of Area Courts.
 
-12. Personssubject to jurisdiction of Area Courts.
+12. Persons subject to jurisdiction of Area Courts.
 
 13. Civil jurisdiction.
 
-14. Placeof hearing.
+14. Place of hearing.
 
-15. Lawto be administered in civil cases and matters.
+15. Law to be administered in civil cases and matters.
 
-16. Guardianshipof children.
+16. Guardianship of children.
 
 ### PART IV - PRACTICE AND PROCEDURE IN AREA COURTS
 
-17. Practiceand procedure generally.
+17. Practice and procedure generally.
 
-18. Jurisdictionof Area Court not required to be shown on the record.
+18. Jurisdiction of Area Court not required to be shown on the record.
 
-19. Appearanceand representation of parties.
+19. Appearance and representation of parties.
 
 20. Proceedings to be in open court.
 
 ### PART V - TRANSFER BY AREA COURTS
 
-21. Powerto transfer by Area Court.
+21. Power to transfer by Area Court.
 
-22. Remissionof case to lower grade Area Court.
+22. Remission of case to lower grade Area Court.
 
 ### PART VI - ANCILLARY POWERS OF AREA COURTS
 
-23. Powerto summon witnesses.
+23. Power to summon witnesses.
 
-24. Personpresent may be required to give evidence.
+24. Person present may be required to give evidence.
 
-25. Evidenceof person within jurisdiction.
+25. Evidence of person within jurisdiction.
 
-26. Executionof judgments.
+26. Execution of judgments.
 
-27. Executionof orders of other courts.
+27. Execution of orders of other courts.
 
-28. Powerto grant interim injunction or impound property.
+28. Power to grant interim injunction or impound property.
 
-29. Powerto appoint receiver and manager.
+29. Power to appoint receiver and manager.
 
 30. Inspection.
 
 ### PART VII CONTROL OF AREA COURTS
 
-31. Generalsupervision of Area Courts.
+31. General supervision of Area Courts.
 
-32. Appointmentand functions of Chief Inspector of Area Court.
+32. Appointment and functions of Chief Inspector of Area Court.
 
-33. Appointmentof inspectors.
+33. Appointment of inspectors.
 
-34. Reportsof cases tried.
+34. Reports of cases tried.
 
 35. Inspector'sright of cases to Area Courts.
 
-36. Supervisorypowers of inspectors.
+36. Supervisory powers of inspectors.
 
-37. Effectof order to transfer.
+37. Effect of order to transfer.
 
-38. Reviewby Appeal Court on report of inspector.
+38. Review by Appeal Court on report of inspector.
 
-39. Specialplea in bar not admissible on hearing.
+39. Special plea in bar not admissible on hearing.
 
-40. Powerof inspector not exercisable where appeal instituted.
+40. Power of inspector not exercisable where appeal instituted.
 
 ### PART VIII - APPEAL
 
-41. Appealsfrom Area Courts.
+41. Appeals from Area Courts.
 
-42. Restrictionon right of appeal.
+42. Restriction on right of appeal.
 
-43. Appealsout of time.
+43. Appeals out of time.
 
-44. Powersof appellate court in civil matters.
+44. Powers of appellate court in civil matters.
 
-45. Powersof courts or appeal to inspect records.
+45. Powers of courts or appeal to inspect records.
 
 46. Substantial justice to be done without undue regard to technicalities.
 
 ### PART IX - OFFENCES
 
-47. Adjudicationwithout authority.
+47. Adjudication without authority.
 
-48. Jurisdictionof courts under Part IX.
+48. Jurisdiction of courts under Part IX.
 
 ### PART X - RULES OF COURT
 
-49. Powerto make rules.
+49. Power to make rules.
 
 ### PART XI - MISCELLANEOUS
 
-50. Savingand transition provision.
+50. Saving and transition provision.
 
 51. Interpretation.
 
-52. Repealof Cap. 477, Laws of the Federal Capital Territory Abuja, 2006.
+52. Repeal of Cap. 477, Laws of the Federal Capital Territory Abuja, 2006.
 
 53. Citation.
 
@@ -144,7 +144,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria-
 
 ## PART I - ESTABLISHMENT AND CONSTITUTION OF AREA COURTS
 
-### Establishmentof Area Courts.
+### Establishment of Area Courts.
 
 1. (1) There is established such grade of Area Courts for the Federal Capital Territory, Abuja,
 
@@ -162,17 +162,17 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria-
 
 2. (1) An Area Court shall consist of an Area Court Judge sitting alone.
 
-(2) AnArea Court shall hear and determine all questions on Islamic Personal Law.
+(2) An Area Court shall hear and determine all questions on Islamic Personal Law.
 
-(3) EveryJudge of an Area Court shall be an officer 111 the Public Service.
+(3) Every Judge of an Area Court shall be an officer 111 the Public Service.
 
 ### Discipline of members of Area Courts.
 
 3. (1) Subject to the provisions of any written law, the Judicial Service Committee shall appoint and exercise disciplinary power on an Area Court Judge-
 
-(a) whoappears to have abused his power or to be incapable of exercising the same justly; and
+(a) who appears to have abused his power or to be incapable of exercising the same justly; and
 
-(b) forother sufficient reason.
+(b) for other sufficient reason.
 
 (2) The appointment and discipline of an Area Court Judge shall be in accordance with the rules and regulations applicable to Area Court Judges.
 
@@ -180,11 +180,11 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria-
 
 4. (1) Subject to the provisions of any written law, an Area Court shall hold sessions at such times and places as may be necessary for the convenient and speedy dispatch of the business of the court.
 
-(2) TheGrand Kadi may direct that sessions shall be held at times and places he deems fit.
+(2) The Grand Kadi may direct that sessions shall be held at times and places he deems fit.
 
 ### Indemnity of members of Area Courts.
 
-5. AnArea Court Judge shall not be personally liable for any act done by him or ordered by him to be done in the discharge of his judicial duty, whether or not within the limits of his jurisdiction:
+5. An Area Court Judge shall not be personally liable for any act done by him or ordered by him to be done in the discharge of his judicial duty, whether or not within the limits of his jurisdiction:
 
 Provided that he, at the time in good faith, believed himself to have jurisdiction to do or order to be done the act in question.
 
@@ -196,13 +196,13 @@ Provided that he, at the time in good faith, believed himself to have jurisdicti
 
 (2) There shall be appointed a Registrar or Clerk and such other staff as may be required by an Area Court.
 
-(3) Theduties of the Registrar or Clerk shall include-
+(3) The duties of the Registrar or Clerk shall include-
 
-(a) preparewarrants and writs;
+(a) prepare warrants and writs;
 
-(b) registerorders and judgments;
+(b) register orders and judgments;
 
-(c) keeprecords of moneys received or paid by the court; and
+(c) keep records of moneys received or paid by the court; and
 
 (d) perform such duties in the execution of the powers and authorities of the court as may be assigned to him by the rules or special order of the court.
 
@@ -218,9 +218,9 @@ Provided that he, at the time in good faith, believed himself to have jurisdicti
 
 (a) effect the service and execution of all writs and other process which he may receive from the Area Court to which he is attached;
 
-(b) makeall necessary returns in relation to such writs and processes;
+(b) make all necessary returns in relation to such writs and processes;
 
-(c) carryout other duties as may be prescribed by rules made under this Act; and
+(c) carry out other duties as may be prescribed by rules made under this Act; and
 
 (d) at all times when he is not engaged in duties which necessitate his absence from the Area Court, attend the Area Court and obey all the lawful directions of the Court.
 
@@ -244,7 +244,7 @@ Provided that he, at the time in good faith, believed himself to have jurisdicti
 
 11. (1) Subject to the provisions of this Act and of any other written law, the following persons shall be subject to the jurisdiction of Area Court-
 
-(a) anyperson who is a Muslim;
+(a) any person who is a Muslim;
 
 (b) any other person in a cause or matter who consents to the exercise of the jurisdiction of the Area Court.
 
@@ -266,11 +266,11 @@ Inquiry by High Court whether person is subject to jurisdiction of Area Courts.
 
 14. All civil causes or matters shall be tried and determined by an Area Place of hearing Court which has jurisdiction over the area-
 
-(a) inwhich the defendant is ordinarily resident;
+(a) in which the defendant is ordinarily resident;
 
-(b) inwhich the defendant was at the time when the cause of action arose; or
+(b) in which the defendant was at the time when the cause of action arose; or
 
-(c) wherethe transaction occurred.
+(c) where the transaction occurred.
 
 ### Law to be administered in civil cases and matters.
 
@@ -292,7 +292,7 @@ Inquiry by High Court whether person is subject to jurisdiction of Area Courts.
 
 18. (1) All proceedings in the Area Court shall be recorded by the Judge in English Language.
 
-(2) AnArea Court shall record the reasons for its decisions in every cause or matter.
+(2) An Area Court shall record the reasons for its decisions in every cause or matter.
 
 (3) Where an Area Court has jurisdiction in or over any cause or matter or over the parties thereto it shall not be necessary for -
 
@@ -300,11 +300,11 @@ Inquiry by High Court whether person is subject to jurisdiction of Area Courts.
 
 (b) the jurisdiction of such court in or over such cause or matter or over the parties thereto to appear on or from the face of the record of its proceedings in such cause or matter.
 
-### Appearanceand representation of parties
+### Appearance and representation of parties
 
-19. (1) Legalpractitioners shall have right of audience before an Area Court.
+19. (1) Legal practitioners shall have right of audience before an Area Court.
 
-(2) AnArea Court may permit-
+(2) An Area Court may permit-
 
 (a) the husband, wife, brother, sister, son, daughter, guardian, servant, master or any inmate of the household of any party, who shall give satisfactory proof that he or she has authority in that behalf; or
 
@@ -314,13 +314,13 @@ Inquiry by High Court whether person is subject to jurisdiction of Area Courts.
 
 ### Proceedings to be in open court
 
-20. (1) Theroom or place in which an Area Court sits to hear and determine any proceedings shall be an open and public court to which the members of the public shall have a right of access while they shall be of good behavior and to that extent to which the capacity of the court shall allow.
+20. (1) The room or place in which an Area Court sits to hear and determine any proceedings shall be an open and public court to which the members of the public shall have a right of access while they shall be of good behavior and to that extent to which the capacity of the court shall allow.
 
 (2) Provision may be made by rules of court under section 50 of this Act for the exclusion of the public from any Area Court in cases-
 
-(a) inwhich persons under the age of 17 years are involved; or
+(a) in which persons under the age of 17 years are involved; or
 
-(b) wherethe administration of justice would be rendered impracticable by the presence of the public.
+(b) where the administration of justice would be rendered impracticable by the presence of the public.
 
 ## PART V - TRANSFER BY AREA COURTS
 
@@ -352,13 +352,13 @@ Inquiry by High Court whether person is subject to jurisdiction of Area Courts.
 
 ### Execution of orders of other courts.
 
-27. AnArea Court shall -
+27. An Area Court shall -
 
 (a) carry into execution any decree or order of all courts established by law which may be fully directed to them;
 
 (b) execute all warrants and serve all process issued by the courts and directed to the Area Courts for execution or service; and
 
-(c) generallygive such assistance to any court as may be required.
+(c) generally give such assistance to any court as may be required.
 
 ### Power to grant interim injunction or impound property.
 
@@ -378,7 +378,7 @@ Inquiry by High Court whether person is subject to jurisdiction of Area Courts.
 
 (a) make such order as the court may deem fit for the inspection by the Area Court, the parties or any witness of any immovable or movable property the inspection of which may be material to the proper determination of the question in dispute; and
 
-(b) giveany direction as the court may deem fit respecting the inspection.
+(b) give any direction as the court may deem fit respecting the inspection.
 
 ## PART VII - CONTROL OF AREA COURTS
 
@@ -408,7 +408,7 @@ District Court or Customary Court.
 
 (6) Where a cause or matter is transferred from an Area Court to any other court under this section, no summons fee shall be payable in the court to which the cause or matter is transferred if the appropriate summons fee has been paid in the Area Court from which the cause or matter is transferred.
 
-### 32. Appointmentand functions of Chief Inspector of Area Court.
+### 32. Appointment and functions of Chief Inspector of Area Court.
 
 37. (1) An order of transfer shall operate as a stay of proceedings before the Area Court from which the proceedings are ordered to be transferred in any cause or matter to which the order extends or is applicable, and the process and proceedings in that cause or matter, and a certified copy of the record shall be transmitted to the court to which the same is transferred and all proceedings in the cause or matter shall be taken in the court as if the cause or matter had been commenced therein.
 
@@ -422,15 +422,15 @@ District Court or Customary Court.
 
 (2) A report under subsection (1) of this section shall be made in writing and shall record the particulars of the judgment, order or case, and the reason for its being reported and shall be accompanied by a copy of the record of the case.
 
-(3) TheCourt to which the case has been reported shall review it, and may-
+(3) The Court to which the case has been reported shall review it, and may-
 
 (a) reverse,vary or confirm the decision given;
 
-(b) makean order in the proceedings as the lower court could have made;
+(b) make an order in the proceedings as the lower court could have made;
 
 (c) make a further order, as may be necessary or as the justice of the case may require but no order in a civil proceeding to the prejudice of any party shall be made without an opportunity being given to the party of being heard;
 
-(d) setaside the judgment or other order of the lower court; and
+(d) set aside the judgment or other order of the lower court; and
 
 (e) when it considers it desirable, order the case to be reheard either by the same court or any other Area Court of competent jurisdiction or by any Magistrate Court, District Court or Customary Court, or if the case is one that appears proper to be heard by the High Court, report the case to the Sharia Court of Appeal.
 
@@ -484,7 +484,7 @@ District Court or Customary Court.
 
 49. (1) The Grand Kadi may make rules providing for any or all of the following matters-
 
-(a) prescribingand providing for -
+(a) prescribing and providing for -
 
 (i) the maximum fees which may be charged in Area Courts of first instance and of appeal and for appeals from the Area Courts and generally,
 
@@ -492,9 +492,9 @@ District Court or Customary Court.
 
 (iii) the remission in whole or in part of any maximum or reduced fee and the manner in which the persons or Area Court by whom or by which the remission may be made.
 
-(b) thedisposal and application of fines and fees received by Area Courts;
+(b) the disposal and application of fines and fees received by Area Courts;
 
-(c) thepractice and procedure of Area Courts 111 their original jurisdiction, on review and appeal;
+(c) the practice and procedure of Area Courts 111 their original jurisdiction, on review and appeal;
 
 (d) the time within which any act, matter or thing shall be carried out or performed for the purposes of this Act and the time within which notice of appeal shall be given from the decision of any Area Court;
 
@@ -506,7 +506,7 @@ District Court or Customary Court.
 
 (f) prescribing the courts or authority by which the decrees, orders, warrants or process mentioned in paragraph (e) (ii) of this subsection shall be carried into execution, executed or served;
 
-(g) theexclusion of the public from an Area Court in accordance with section 20(2) of this Act; and
+(g) the exclusion of the public from an Area Court in accordance with section 20(2) of this Act; and
 
 (h) the procedure of Area Courts in relation to applications for the interpretation of the Constitution of the Federal Republic of Nigeria.
 
@@ -516,7 +516,7 @@ District Court or Customary Court.
 
 ### Saving and transition provision.
 
-50. (1) Allassets and liabilities of the Area Court established under the Area Court Act Cap 477, Laws of the Federal Capital Territory Abuja, 2006 shall be vested in the Area Court established under this Act.
+50. (1) All assets and liabilities of the Area Court established under the Area Court Act Cap 477, Laws of the Federal Capital Territory Abuja, 2006 shall be vested in the Area Court established under this Act.
 
 (2) All appointments or decisions made by the Area Courts established under the Area Courts Act Cap. 477, Laws of the Federal Capital Territory Abuja, 2006 shall continue to persist or deemed to have been made by the Area Court established under this Act.
 
@@ -524,7 +524,7 @@ District Court or Customary Court.
 
 ### Interpretation.
 
-51. Inthis Act-
+51. In this Act-
 
 "Area Court" means a court established under this Act for the Federal Capital Territory, Abuja or deemed to have been so established and includes an Upper Area Court;
 
@@ -556,11 +556,11 @@ District Court or Customary Court.
 
 ### Repeal of Cap. 477, Laws of the Federal Capital Territory Abuja, 2006.
 
-52. TheArea Court Act Cap. 477, Laws of the Federal Capital Territory Abuja, 2006 is hereby repealed.
+52. The Area Court Act Cap. 477, Laws of the Federal Capital Territory Abuja, 2006 is hereby repealed.
 
 ### Citation
 
-53. ThisAct may be cited as the FCT Abuja Area Courts (Repeal and Enactment) Act, 201 o.
+53. This Act may be cited as the FCT Abuja Area Courts (Repeal and Enactment) Act, 201 o.
 
 ## Reference
 

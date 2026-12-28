@@ -2378,7 +2378,7 @@ Notice of Meetings.
 
 (5) An error or omission in a notice with respect to the place, date, time or general nature of the business of a meeting shall not invalidate the meeting, unless the officer of the company responsible for the error or omission acted in bad faith and failed to exercise due care and diligence: Provided that in the case of accidental error or omission, the officer responsible shall effect the necessary correction either before or during the meeting.
 
-219. (1) thefollowing persons shall be entitled to receive notice of a general meeting -
+219. (1) the following persons shall be entitled to receive notice of a general meeting -
 
 (a) Every member;
 
@@ -4200,7 +4200,7 @@ and references in the subsection to an officer or servant shall be construed as 
 
 (3) A person shall also not qualify for appointment as an auditor of a company if he is, under subsection (6) of this section, disqualified for appointment as auditor of any other body corporate which is that company's subsidiary or holding company or a subsidiary of that company's holding company, or would be so disqualified if the body corporate were a company.
 
-(4) Notwithstandingsubsections (1), (2) and (3), of this section, a firm is qualified for appointment as auditor of a company if, but only if, all the partners are qualified for appointment as auditors of it.
+(4) Notwithstanding subsections (1), (2) and (3), of this section, a firm is qualified for appointment as auditor of a company if, but only if, all the partners are qualified for appointment as auditors of it.
 
 (5) No person shall act as auditor of a company at a time when he knows that he is disqualified for appointment to that office and if an auditor of a company to his knowledge becomes so disqualified during his term of office, he shall thereupon vacate his office and give notice in writing to the company that he has vacated it by reason of that disqualification.
 
@@ -6110,7 +6110,7 @@ Information as to compromise with creditors and members
 
 Dealings in Companies Securities
 
-The entire part (Section 541 – 623) has been repealed by section 263 (1d) of the Investmentsand Securities Decree No 45 of 1999
+The entire part (Section 541 – 623) has been repealed by section 263 (1d) of the Investments and Securities Decree No 45 of 1999
 
 ### Part XVIII
 

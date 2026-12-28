@@ -180,11 +180,11 @@ Enacted by the National Assembly of the Federal Republic of Nigeria
 
 (b) heis convicted of a felony or any offence involving dishonesty or fraud, or
 
-(c) hebecomes of unsound mind, or incapable of carrying out his duties; or
+(c) he becomes of unsound mind, or incapable of carrying out his duties; or
 
 (d) heis guilty of a serious misconduct in relation to his duties; or
 
-(e) inthe case of a person possessed of professional qualifications, he is disqualified or suspended, other than at his own request, from practising his profession in any part of the world by an order of a competent authority made in respect of that member: or
+(e) in the case of a person possessed of professional qualifications, he is disqualified or suspended, other than at his own request, from practising his profession in any part of the world by an order of a competent authority made in respect of that member: or
 
 (f) he resigns his appointment by a letter addressed to the President, Commander- in-Chief of the Armed Forces.
 
@@ -354,7 +354,7 @@ Enacted by the National Assembly of the Federal Republic of Nigeria
 
 16. (1) The Commission may accept gifts of land money, or other property on such terms and conditions, if any, as may be specified by the person or organisation making the gift.
 
-(2) The Commission shall not accept any gift if the conditions attached by the person or organisation making the giftare inconsistent with, the functions of the Commission under this Act.
+(2) The Commission shall not accept any gift if the conditions attached by the person or organisation making the gift are inconsistent with, the functions of the Commission under this Act.
 
 17. The Commission may, with the consent of the President, Commander- in-Chief of the Armed Forces, borrow, on such terms and conditions as the Commission may determine, such sums of money as the Commission may require in the exercise of its functions under this Act.
 

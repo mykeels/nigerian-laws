@@ -152,7 +152,7 @@ General
 
 6. (1) he Federal Judicial Service Committee may appoint a Chief Registrar of the Supreme Court and such registrars, deputy registrars and other officers as may be deemed necessary.
 
-(2) TheChief Registrar and other officers appointed under subsection (1) of this section shall exercise such powers and perform such duties as may be conferred or imposed upon them by any Act or rules of court, and subject thereto, by any directions of the Chief Justice of Nigeria.
+(2) The Chief Registrar and other officers appointed under subsection (1) of this section shall exercise such powers and perform such duties as may be conferred or imposed upon them by any Act or rules of court, and subject thereto, by any directions of the Chief Justice of Nigeria.
 
 7. The Supreme Court shall have and use as occasion may require a seal having a device or impression approved by the Chief Justice of Nigeria, with the inscription "The Supreme Court of Nigeria".
 
@@ -176,7 +176,7 @@ Provided that-
 
 13. (1) In the exercise of its original jurisdiction the Supreme Court may, in any civil cause or matter in which it appears to the Court to be expedient, call in the aid of one or more assessors specially qualified, and hear the cause or matter wholly or partially with their assistance.
 
-(2) Theremuneration, if any, to be paid to such assessors shall be determined by the Court.
+(2) The remuneration, if any, to be paid to such assessors shall be determined by the Court.
 
 14. The Supreme Court shall have power to award costs in all civil proceedings in the Court, and, subject to any other enactment or to rules of Court, it shall be in the discretion of the Court to determine by whom and to what extent the same shall be paid.
 
@@ -272,7 +272,7 @@ Procedure
 
 29. In the exercise of its appellate jurisdiction, the Supreme Court may if it thinks it necessary or expedient in the interest of justice-
 
-(a) orderingthe production of any document, exhibit, or other thing connected with the proceedings, the production of which appears to it necessary for the determination of the case; and
+(a) ordering the production of any document, exhibit, or other thing connected with the proceedings, the production of which appears to it necessary for the determination of the case; and
 
 (b) order any witnesses who would have been compellable witnesses at the trial to attend and be examined before the Court, whether they were or were not called at the trial, or order the examination of any such witnesses to be conducted in manner provided by rules of court, or, in the absence of rules of court making provision on that behalf, as it may direct, before any judge of the Court or before any officer of the Court or other person appointed by the Court for the purpose, and allow the admission of any depositions so taken as evidence before the Court; and
 

@@ -232,7 +232,7 @@ Staff of the Authority
 
 (ii) the Farmers Association; and
 
-(iii) theState Director of the Authority who shall be the secretary.
+(iii) the State Director of the Authority who shall be the secretary.
 
 (3) The State Advisory Committee shall be charged with the following functions, that is-
 

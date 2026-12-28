@@ -162,7 +162,7 @@ Miscellaneous and supplementary
 
 (1) Any person who, at any time after the commencement of this Act, knowingly imports any goods liable under this Act to pre-shiprnent inspection otherwise than in compliance with the provisions of this Act, is guilty of an offence under this Act
 
-(2) Importsnot accompanied with the relevant Import Duty Report are henceforth liable to be confiscated upon arrival in Nigerian territorial waters and the shippers responsible for transporting the goods into Nigeria shall upon conviction in a court of competent jurisdiction be liable to payment of fines not exceeding the value of the goods impounded.
+(2) Imports not accompanied with the relevant Import Duty Report are henceforth liable to be confiscated upon arrival in Nigerian territorial waters and the shippers responsible for transporting the goods into Nigeria shall upon conviction in a court of competent jurisdiction be liable to payment of fines not exceeding the value of the goods impounded.
 
 (3) Any person guilty of an offence under this Act shall be liable upon conviction –
 
@@ -232,7 +232,7 @@ All goods inspected, whether containerised or not and for which Import Duty Repo
 
 (2) Nothing in this Act shall be construed to prohibit the continuation of an inspection by an inspection agent appointed under the enactment repealed by subsection (1) of this section, or begun before the commencement of this Act so however that such inspection shall be subject to payment of fees and duties in accordance with the provisions of section 3 of this Act.
 
-(3) Funds, accounts and records constituted under this Act shall be deemed to be incontinuation of the corresponding funds, accounts and records constituted under the enactment repealed by this Act.
+(3) Funds, accounts and records constituted under this Act shall be deemed to be in continuation of the corresponding funds, accounts and records constituted under the enactment repealed by this Act.
 
 (4) Where any offence, being an offence for the continuance of which a penalty was provided, has been committed under the enactment repealed by this Act, proceedings may be taken under this Act in respect of the continuance of the offence after the commence- ment of this Act, in the same manner as if the offence had been committed under the corresponding provisions of this Act.
 
@@ -254,7 +254,7 @@ All goods inspected, whether containerised or not and for which Import Duty Repo
 
 "pre-shipment inspection" means inspection of goods in foreign countries prior to shipment thereof to Nigeria as provided in this Act;
 
-"shipment" means transfer of goods by sea, air, road, rail or any other means whatsoever and "shipper" shallbe construed accordingly;
+"shipment" means transfer of goods by sea, air, road, rail or any other means whatsoever and "shipper" shall be construed accordingly;
 
 "Technical Committee" means the Technical Committee established by section 6 of this Act.
 
@@ -280,7 +280,7 @@ This Act may be cited as the Pre-Shipment Inspection of Imports Act.
 
 (b) Expiry date……………...............................................................
 
-(c) Bills forcollection.........................................................................
+(c) Bills for collection.........................................................................
 
 (d)Other.............................................................................................
 

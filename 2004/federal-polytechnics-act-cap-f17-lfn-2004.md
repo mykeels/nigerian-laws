@@ -464,7 +464,7 @@ Discipline
 
 (a) to consider the case; and
 
-(b) tomake recommendations as to the appropriate action to be taken by the Rector.
+(b) to make recommendations as to the appropriate action to be taken by the Rector.
 
 (2) In all cases under this section, the officer shall be informed of the charge against him and shall be given reasonable opportunity to defend himself.
 
@@ -494,7 +494,7 @@ The funds of the Council shall include-
 
 (c) revenue from time to time accruing to the Council from the Federal Government by way of subvention, grant-in-aid, endowment or otherwise howsoever;
 
-(d) donationsand legacies accruing to the Council from any source for the special purpose of the Council.
+(d) donations and legacies accruing to the Council from any source for the special purpose of the Council.
 
 ## 22. Donations for particular purposes
 
@@ -600,7 +600,7 @@ The polytechnics referred to in section 1 of this Act are as followings-
 
 (h) the Federal Polytechnic, Mubi;
 
-(i) theFederal Polytechnic, Nasarawa;
+(i) the Federal Polytechnic, Nasarawa;
 
 (j) the Federal Polytechnic, Unwana-Afikpo;
 
@@ -610,7 +610,7 @@ The polytechnics referred to in section 1 of this Act are as followings-
 
 (m) Federal Polytechnic, Offa;
 
-(n) FederalPolytechnic, Damaturu;
+(n) Federal Polytechnic, Damaturu;
 
 (o) Federal Polytechnic, Okoh;
 

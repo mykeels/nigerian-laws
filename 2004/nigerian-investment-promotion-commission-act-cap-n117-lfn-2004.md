@@ -108,7 +108,7 @@ COMMENCEMENT
 
 ### Establishment of the Nigerian Investment Promotion Commission
 
-### 1. Establishmentof the Nigerian Investment Promotion Commission
+### 1. Establishment of the Nigerian Investment Promotion Commission
 
 (1) There is hereby established a body to be known as the Nigerian Investment Promotion Commission (in this Act referred to as the “Commission”).
 
@@ -150,7 +150,7 @@ COMMENCEMENT
 
 (4) The supplementary provisions set out in the Schedule to this Act shall have effect with respect to the proceedings of the Council and the other matters contained therein.
 
-### 3. Tenureof office, etc.
+### 3. Tenure of office, etc.
 
 (1) A member of the Council, other than the secretary, shall hold office for a term of four years and may be re-appointed for one further term of four years and no more.
 
@@ -166,7 +166,7 @@ The Commission shall encourage, promote and co-ordinate investment in the Nigeri
 
 (a) be the agency of the Federal Government to co-ordinate and monitor all investment promotion activities to which this Act applies;
 
-(b) initiateand support measures which shall enhance the investment climate in Nigeria for both Nigerian and non-Nigerian investors;
+(b) initiate and support measures which shall enhance the investment climate in Nigeria for both Nigerian and non-Nigerian investors;
 
 (c) promote investments in and outside Nigeria through effective promotional means;
 
@@ -174,17 +174,17 @@ The Commission shall encourage, promote and co-ordinate investment in the Nigeri
 
 (e) register and keep records of all enterprises to which this Act applies;
 
-(f) identifyspecific projects and invite interested investors for participation in those projects;
+(f) identify specific projects and invite interested investors for participation in those projects;
 
 (g) initiate,organize and participate in promotional activities, such as, exhibitions, conferences and seminars for the stimulation of investments;
 
-(h) maintainliaison between investors and Ministries, Government departments and agencies, institutional lenders and other authorities concerned with investments;
+(h) maintain liaison between investors and Ministries, Government departments and agencies, institutional lenders and other authorities concerned with investments;
 
 (i) provide and disseminate up-to-date information on incentives available to investors;
 
 (j) assist incoming and existing investors by providing support services;
 
-(k) evaluatethe impact of the Commission in investments in Nigeria and make appropriate recommendations;
+(k) evaluate the impact of the Commission in investments in Nigeria and make appropriate recommendations;
 
 (l) advise the Federal Government on policy matters, including fiscal measures designed to promote the industrialisation of Nigeria or the general development of the economy;
 
@@ -220,7 +220,7 @@ The Commission shall encourage, promote and co-ordinate investment in the Nigeri
 
 ### Staff regulations
 
-8. TheCommission may, subject to the provisions of this Act, make staff regulations relating generally to the conditions of service of the employees of the Commission and without prejudice to the generality of the foregoing, such regulations may provide for
+8. The Commission may, subject to the provisions of this Act, make staff regulations relating generally to the conditions of service of the employees of the Commission and without prejudice to the generality of the foregoing, such regulations may provide for
 
 (a) the appointment, promotion and disciplinary control (including dismissal) of employees of the Commission; and
 
@@ -234,11 +234,11 @@ The Commission shall encourage, promote and co-ordinate investment in the Nigeri
 
 10. (1) It is hereby declared that service in the Commission is a scheduled service and shall be deemed to be pensionable under the Pensions Act and, accordingly, employees of the Commission shall in respect of their service in the Commission, be entitled to pensions, gratuities and other retirement benefits as are prescribed there-under.
 
-(2 Notwithstandingthe provisions of subsection (1) of this section, nothing in this Act shall prevent the appointment of a person to any office on terms which preclude the grant of a pension or gratuity in respect of that office.
+(2 Notwithstanding the provisions of subsection (1) of this section, nothing in this Act shall prevent the appointment of a person to any office on terms which preclude the grant of a pension or gratuity in respect of that office.
 
 ### Departments of the Commission
 
-11. TheCouncil may, on the recommendations of the secretary, create such departments in the Commission as it may deem fit for the efficient discharge of the functions of the Commission.
+11. The Council may, on the recommendations of the secretary, create such departments in the Commission as it may deem fit for the efficient discharge of the functions of the Commission.
 
 ## Part IV : Financial provisions
 
@@ -246,19 +246,19 @@ The Commission shall encourage, promote and co-ordinate investment in the Nigeri
 
 12. (1) The Commission shall establish and maintain a fund which shall be applied towards the discharge of its functions under this Act.
 
-(2) Thereshall be paid and credited to the fund established pursuant to subsection (1) of this section
+(2) There shall be paid and credited to the fund established pursuant to subsection (1) of this section
 
 (a) such sums as may be provided by the Government of the Federation for the Commission;
 
 (b) any fees charged for services rendered by the Commission; and
 
-(c) allother sums accruing to the Commission by way of gifts, testamentary depositions, endowments and contributions from philanthropic persons and organisations or otherwise howsoever.
+(c) all other sums accruing to the Commission by way of gifts, testamentary depositions, endowments and contributions from philanthropic persons and organisations or otherwise howsoever.
 
 ### Power to accept gifts
 
 13. (1) The Commission may accept gifts of land, money or other property on such terms and conditions, if any, as may be specified by the person or organisation making the gift.
 
-(2) TheCommission shall not accept any gift if the conditions attached by the person or organisation making the gift are inconsistent with the functions of the Commission.
+(2) The Commission shall not accept any gift if the conditions attached by the person or organisation making the gift are inconsistent with the functions of the Commission.
 
 ### Borrowing power, etc.
 
@@ -280,17 +280,17 @@ The Commission shall encourage, promote and co-ordinate investment in the Nigeri
 
 ### Annual reports
 
-16. TheCouncil shall, not later than six months after the end of each year, submit through the Minister to the President, a report on the activities of the Commission and its administration during the immediately preceding year and shall include in the report the audited accounts of the Commission and the auditors comments thereon.
+16. The Council shall, not later than six months after the end of each year, submit through the Minister to the President, a report on the activities of the Commission and its administration during the immediately preceding year and shall include in the report the audited accounts of the Commission and the auditors comments thereon.
 
 ## Part V : Provisions relating to investment
 
 ### Enterprises eligible for participation
 
-17. Exceptas provided in section 18 of this Act and subject to this Act, a non-Nigerian may invest and participate in the operation of any enterprise in Nigeria.
+17. Except as provided in section 18 of this Act and subject to this Act, a non-Nigerian may invest and participate in the operation of any enterprise in Nigeria.
 
 ### Application of this Act
 
-18. Theprovisions of this Act shall not apply to “negative list” as defined in section 31 of this Act.
+18. The provisions of this Act shall not apply to “negative list” as defined in section 31 of this Act.
 
 ### Establishment of an enterprise
 
@@ -316,7 +316,7 @@ The Commission shall encourage, promote and co-ordinate investment in the Nigeri
 
 23. (1) The Commission may issue guidelines and procedures, which specify priority areas of investment and prescribe applicable incentives and benefits, which are in conformity with Government policy.
 
-(2) Guidelinesand procedures issued under subsection (1) of this section shall be signified under the hand of the chairman of the Council.
+(2) Guidelines and procedures issued under subsection (1) of this section shall be signified under the hand of the chairman of the Council.
 
 ### 24. Investment guarantees, transfer of capital, profits and dividends
 
@@ -332,7 +332,7 @@ Subject to this section, a foreign investor in an enterprise to which this Act a
 
 25. (1) Subject to subsections (2) and (3) of this section
 
-(a) noenterprise shall be nationalized or expropriated by any Government of the Federation; and
+(a) no enterprise shall be nationalized or expropriated by any Government of the Federation; and
 
 (b) no person who owns, whether wholly or in part, the capital of any enterprise shall be compelled by law to surrender his interest in the capital to any other person.
 
@@ -348,7 +348,7 @@ Subject to this section, a foreign investor in an enterprise to which this Act a
 
 26. (1) Where a dispute arises between an investor and any Government of the Federation in respect of an enterprise, all efforts shall be made through mutual discussion to reach an amicable settlement.
 
-(2) Anydispute between an investor and any Government of the Federation in respect of an enterprise to which this Act applies which is not amicably settled through mutual discussions, may be submitted at the option of the aggrieved party to arbitration as follows—
+(2) Any dispute between an investor and any Government of the Federation in respect of an enterprise to which this Act applies which is not amicably settled through mutual discussions, may be submitted at the option of the aggrieved party to arbitration as follows—
 
 (a) in the case of a Nigerian investor, in accordance with the rules of procedure for arbitration as specified in the Arbitration and Conciliation Act; or
 
@@ -360,17 +360,17 @@ Subject to this section, a foreign investor in an enterprise to which this Act a
 
 ### Assistance to enterprise
 
-27. TheCommission shall provide an enterprise with such assistance and guidance as the enterprise may require and shall act as liaison between the enterprise and the relevant Government Departments, agencies and such other public authorities.
+27. The Commission shall provide an enterprise with such assistance and guidance as the enterprise may require and shall act as liaison between the enterprise and the relevant Government Departments, agencies and such other public authorities.
 
 ### Transitional provisions
 
-28. TheMinister may by order make such transitional provisions as appear to him necessary or expedient to give full effect to the provisions of this Act.
+28. The Minister may by order make such transitional provisions as appear to him necessary or expedient to give full effect to the provisions of this Act.
 
 ### Repeal of Cap. 178 L.F.N. 1990, etc.
 
 29. (1) The Industrial Development Co-ordination Committee Act is hereby repealed.
 
-(2) Anyapproval granted under the enactment repealed under subsection (1) of this section, shall continue to be in force notwithstanding the repeal of the enactment.
+(2) Any approval granted under the enactment repealed under subsection (1) of this section, shall continue to be in force notwithstanding the repeal of the enactment.
 
 ### Regulations
 
@@ -380,7 +380,7 @@ Subject to this section, a foreign investor in an enterprise to which this Act a
 
 (b) generally for carrying out the principles and objectives of this Act.
 
-(2) Anyinstrument issued under subsection (1) of this section shall be under the signature of the chairman of the Council or any other officer of the Commission as may be designated by him.
+(2) Any instrument issued under subsection (1) of this section shall be under the signature of the chairman of the Council or any other officer of the Commission as may be designated by him.
 
 ### Interpretation
 
@@ -452,9 +452,9 @@ Miscellaneous
 
 (2) Any contract or instrument which, if made or executed by a person not being a body corporate, would not be required to be under seal may be made or executed on behalf of the Commission by the chairman or any person specially authorised to act for that purpose by the Council.
 
-(3 Anydocument purporting to be a document duly executed under the seal of the Commission shall be received in evidence and shall, unless and until the contrary is proved, be presumed to be so executed.
+(3 Any document purporting to be a document duly executed under the seal of the Commission shall be received in evidence and shall, unless and until the contrary is proved, be presumed to be so executed.
 
-5. Thevalidity of any proceeding of the Council or of a committee thereof shall not be adversely affected by any vacancy in the membership of the Council or committee, or by any defect in the appointment of a member of the Council or of a committee, or by reason that a person not entitled to do so took part in the proceedings of the Council or committee.
+5. The validity of any proceeding of the Council or of a committee thereof shall not be adversely affected by any vacancy in the membership of the Council or committee, or by any defect in the appointment of a member of the Council or of a committee, or by reason that a person not entitled to do so took part in the proceedings of the Council or committee.
 
 ## Subsidiary Legislation
 

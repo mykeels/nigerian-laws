@@ -34,13 +34,13 @@ SECTIONS
 
 15. PART V - FINANCIAL PROVISIONS
 
-16. Fundof the organisation.
+16. Fund of the organisation.
 
 17. Expenditure of the organisation.
 
 18. Annual Estimates.
 
-19. Accountsand audits.
+19. Accounts and audits.
 
 20. Annual report.
 
@@ -62,13 +62,13 @@ SECTIONS
 
 28. Power of the Minister to declare established standards as binding.
 
-29. Designationof ports for special entry.
+29. Designation of ports for special entry.
 
 30. Powers of Director-General in relation to hazardous products.
 
 ### PART VII – OFFENCES
 
-31. Powerto enter premises.
+31. Power to enter premises.
 
 32. Evasion of fees, levies, etc.
 
@@ -96,7 +96,7 @@ SECTIONS
 
 42. Restriction on execution against the property of the organisation.
 
-43. Certain acts notinterpreted as assurances or guarantees
+43. Certain acts not interpreted as assurances or guarantees
 
 44. Reports
 
@@ -110,7 +110,7 @@ SECTIONS
 
 48. Statement in document.
 
-49. Powerto make rules.
+49. Power to make rules.
 
 50. Repeal and savings.
 
@@ -120,7 +120,7 @@ SECTIONS
 
 STANDARDS ORGANISATION OF NIGERIA ACT, 2015 ACT No.14
 
-An Act to repealthe Standards Organisation of Nigeria Act, cap S9 Laws of the Federation of Nigeria, 2004 and enact the Standards Organisation of Nigeria Act, 2015 for the purpose of providing additional functions for the organisation, increasing penalty for violations; and for related matters
+An Act to repeal the Standards Organisation of Nigeria Act, cap S9 Laws of the Federation of Nigeria, 2004 and enact the Standards Organisation of Nigeria Act, 2015 for the purpose of providing additional functions for the organisation, increasing penalty for violations; and for related matters
 
 [26th Day of May, 2015) Commencement.
 
@@ -134,7 +134,7 @@ Establishment of the Standards Organisation of Nigeria.
 
 (2) The Organisation-
 
-(a) Shall be a body corporatewith perpetual succession and a common seal;
+(a) Shall be a body corporate with perpetual succession and a common seal;
 
 (b) May sue and be sued in its corporate name ;and
 
@@ -144,7 +144,7 @@ Power of the Minister to give directives to the Organisation.
 
 2.-{1) Subject to the provisions of this Act, the Minister may give general or special directives to the Organisation and the Organisation shall comply with and give effect to such directives.
 
-(2) TheOrganisation shall give to the Minister such information and returns relating to its activities as the Minister may, from time to time, require.
+(2) The Organisation shall give to the Minister such information and returns relating to its activities as the Minister may, from time to time, require.
 
 ## PART II - THE STANDARDS COUNCIL OF NIGERIA
 
@@ -156,7 +156,7 @@ The Standards Council of Nigeria.
 
 (b) One representative, each from the Federal Ministry of
 
-(i) Agriculture andRural Development,
+(i) Agriculture and Rural Development,
 
 (ii) Defence,
 
@@ -170,13 +170,13 @@ The Standards Council of Nigeria.
 
 (vii) Science and Technology,
 
-(c) Onerepresentative from each of the following fields of activity, recommended by the Minister after consultation with the appropriate body, if any-
+(c) One representative from each of the following fields of activity, recommended by the Minister after consultation with the appropriate body, if any-
 
-(i) Universityeducation and research,
+(i) University education and research,
 
 (ii) Chambers of commerce, industry and mines,
 
-(iii) Engineeringand engineering consultancy services,
+(iii) Engineering and engineering consultancy services,
 
 (iv) Processing and manufacturing,
 
@@ -200,7 +200,7 @@ The Standards Council of Nigeria.
 
 (a) Becomes of unsound mind:
 
-(b) becomesbankrupt or makes a compromise with creditors;
+(b) becomes bankrupt or makes a compromise with creditors;
 
 (c) is convicted of felony or any offence involving dishonesty;
 
@@ -220,19 +220,19 @@ Schedule.
 
 Functions of the Council, etc
 
-4-(1) Thefunctions of the CounciI sha11 to-
+4-(1) The functions of the CounciI sha11 to-
 
 (a) Advise the Federal Government generally on the national policy on standards, standards specification, quality control and metrology;
 
 (b) designate, establish and approve standards in respect of metrology, materials, commodities, structures and processes for the certification of products in commerce and industry throughout Nigeria;
 
-(c) providethe necessary measures for quality control of raw materials and products in conformity with the standard specification;
+(c) provide the necessary measures for quality control of raw materials and products in conformity with the standard specification;
 
-(d) authorize the recognition and registration of quality certificationbodies, inspection bodies, testing laboratories calibration laboratories and qualified personnel related to these activity area operating legally; and
+(d) authorize the recognition and registration of quality certification bodies, inspection bodies, testing laboratories calibration laboratories and qualified personnel related to these activity area operating legally; and
 
-(e) carry out other functionsimposed on it under this Act or any other enactment.
+(e) carry out other functions imposed on it under this Act or any other enactment.
 
-(2) Subject to this Act, the Minister may give the Council directivesof a general character or relating generally to particular matters (but not to any individual or case) with regard to the exercise by the Council of its functions, and the Council shall comply with the directives.
+(2) Subject to this Act, the Minister may give the Council directives of a general character or relating generally to particular matters (but not to any individual or case) with regard to the exercise by the Council of its functions, and the Council shall comply with the directives.
 
 ## PART III — FUNCTIONS AND DUTIES OF THE ORGANISATION
 
@@ -256,7 +256,7 @@ Cap.W3. LFN, 2004
 
 (v) provide measurement and calibration services to industry and government;
 
-### Indemnityof members and employees of the Organisation.
+### Indemnity of members and employees of the Organisation.
 
 38. Every member, agent, auditor or employee for the time being of the Organisation shall be indemnified out of the funds or assets of the Organisation against any liability incurred by him in defending any proceeding whether civil or criminal in which judgment is given against him in his capacity as a member, agent, auditor or employee.
 
@@ -416,7 +416,7 @@ Contents of Notice
 
 (2) No business may be transacted at any meeting unless a notice of it has been duly given.
 
-(3) An error or omission in a notice with respect to the place, date, time or general nature of the business of a meeting shall not invalidate the meeting provided that in the case of bonafide error or omission, the secretary shall effect the necessary correction either before or during the meeting.
+(3) An error or omission in a notice with respect to the place, date, time or general nature of the business of a meeting shall not invalidate the meeting provided that in the case of bona fide error or omission, the secretary shall effect the necessary correction either before or during the meeting.
 
 Persons entitled to Notice
 
@@ -432,7 +432,7 @@ Persons entitled to Notice
 
 (2) Where a notice is sent by post service of the notice is deemed to e effected by properly addressing, prepaying the posted letter containing the notice, and to have been effected at the expiration of 7 days after the letter containing the same is posted.
 
-(3) Failure to give notice of meeting to a person entitled to receive it shall invalidate the meeting unless such failure is a bonafide omission on he part of the person or persons giving the notice.
+(3) Failure to give notice of meeting to a person entitled to receive it shall invalidate the meeting unless such failure is a bona fide omission on he part of the person or persons giving the notice.
 
 Attendance at Meetings
 

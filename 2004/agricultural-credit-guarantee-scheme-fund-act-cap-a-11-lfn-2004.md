@@ -158,7 +158,7 @@ Applications for loans and for guarantees, etc.
 
 ## Forms of security
 
-10. (1) Securityrequired by a bank for the purpose of any loan under this Act may be one or more of the following that is to say-
+10. (1) Security required by a bank for the purpose of any loan under this Act may be one or more of the following that is to say-
 
 (a) a charge on land in which the borrower holds a legal interest or a right to farm, or a charge on the crops on such land;
 
@@ -180,7 +180,7 @@ Applications for loans and for guarantees, etc.
 
 ## Recovery of outstanding loan, etc.
 
-12. (1) Wherethere has been a default in the repayment of the interest or principal of any loan guaranteed under this Act, the bank concerned shall in the first instance endeavour to recover the amount outstanding from the borrower or his sureties, if any, and may for that purpose dispose of any security obtained in respect of the loan.
+12. (1) Where there has been a default in the repayment of the interest or principal of any loan guaranteed under this Act, the bank concerned shall in the first instance endeavour to recover the amount outstanding from the borrower or his sureties, if any, and may for that purpose dispose of any security obtained in respect of the loan.
 
 (2) Where any part of the interest or principal remains outstanding after the steps specified in subsection (1) of this section have been taken, or where the recovery of any amount outstanding is impracticable, the bank may apply, in the prescribed form, to the Board for payment and the Board shall, in accordance with the terms of the guarantee, settle the claim.
 
@@ -250,7 +250,7 @@ shall be instituted and conducted by or against the Board.
 
 ## Annual reports
 
-20. (1) Itshall be the duty of the managing agent to prepare and submit through the Board to the Minister, not later than three months after the end of each financial year, a report which shall be in such form as the Minister may direct.
+20. (1) It shall be the duty of the managing agent to prepare and submit through the Board to the Minister, not later than three months after the end of each financial year, a report which shall be in such form as the Minister may direct.
 
 (2) The report shall include the audited accounts of the Fund in respect of the period in question together with the auditor's report on the accounts and shall be presented by the Minister to the President so soon after receipt thereof as may be convenient.
 

@@ -98,7 +98,7 @@ The Fund shall be utilised to promote and encourage the acquisition of skills in
 
 (e) to assist persons in finding facilities for being trained for employment in industry or commerce;
 
-(f) to carryon or assist other persons in carrying on research into any matter relating to training for employment in industry or commerce.
+(f) to carry on or assist other persons in carrying on research into any matter relating to training for employment in industry or commerce.
 
 (2) The Council shall have power-
 

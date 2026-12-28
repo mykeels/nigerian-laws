@@ -74,7 +74,7 @@ Miscellaneous
 
 ### Schedule
 
-Supplementary provisions relating to theCouncil, etc.
+Supplementary provisions relating to the Council, etc.
 
 NATIONAL INSTITUTE FOR NIGERIAN LANGUAGES ACT
 
@@ -128,7 +128,7 @@ The objects of the Institute shall be to-
 
 (ii) the State Universities; and
 
-(iii) theColleges of Education;
+(iii) the Colleges of Education;
 
 (g) one representative of the Linguistics Association of Nigeria;
 
@@ -202,7 +202,7 @@ The functions of the Institute shall be to-
 
 (ii) tertiary educational institution teachers of Nigerian languages;
 
-(iii) governmentand non-governmental personnel interested in acquiring communication skills in Nigerian languages;
+(iii) government and non-governmental personnel interested in acquiring communication skills in Nigerian languages;
 
 (iv) diplomats, foreigners, business associates, etc., willing to learn Nigerian languages; and such other persons interested in research into Nigerian languages;
 
@@ -252,7 +252,7 @@ For carrying out its objectives and functions under this Act, the Institute shal
 
 (i) not to accept gifts, legacies and donations for a particular purpose unless it approves the terms and conditions attached to it;
 
-(j) to enter into contracts, establish trusts, act as trustees solely or jointly with any other persons and employ and act throughagents;
+(j) to enter into contracts, establish trusts, act as trustees solely or jointly with any other persons and employ and act through agents;
 
 (k) to erect, provide, equip and maintain libraries, lecture halls or residence, sport grounds, dining halls and other buildings suitable for the objectives of the Institute;
 
@@ -552,7 +552,7 @@ There shall be for the Council-s-
 
 (b) consider applications for special training, sabbatical leave, leave of absence and for fellowships; and
 
-(c) perform such other functions ancillary to those in paragraphs (a) and (b) ofthis subsection as the Council may, from time to time, assign to it.
+(c) perform such other functions ancillary to those in paragraphs (a) and (b) of this subsection as the Council may, from time to time, assign to it.
 
 (3) The Appointments and Promotion Committee shall regulate its own procedure.
 
@@ -598,7 +598,7 @@ Financial provisions
 
 (e) for the maintenance of any property vested in the Institute; and
 
-(f) forand in connection with any of the functions of the Institute under this Act.
+(f) for and in connection with any of the functions of the Institute under this Act.
 
 (2) Except as provided in subsection (1) of this section, no other remuneration shall be paid to any member of any committee appointed by the Institute pursuant to this Act.
 

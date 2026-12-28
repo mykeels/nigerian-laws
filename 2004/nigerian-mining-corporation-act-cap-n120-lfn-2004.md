@@ -180,7 +180,7 @@ Provided that no pensions scheme shall be put into operation without the prior a
 
 (d) such sums as may be received by the Corporation in the course of its operations or in relation to the exercise of any or all of its functions under this Act.
 
-## 10. Expenditureof the Corporation, etc.
+## 10. Expenditure of the Corporation, etc.
 
 (1) The Corporation may, from time to time, apply the proceeds of the fund established in pursuance of section 9 of this section-
 
@@ -194,7 +194,7 @@ Provided that no pensions scheme shall be put into operation without the prior a
 
 (2) With the approval of the President the Minister may issue to the Corporation directives as to the disposal of surplus funds and, subject to such directives, the Corporation may invest its funds and maintain a general financial reserve.
 
-## 11. Accountsand audit
+## 11. Accounts and audit
 
 (1) The Corporation shall keep proper accounts and proper records in relation thereto and shall prepare in respect of each financial year a statement of accounts in such form as the Minister may direct, being a form which shall conform with the best commercial standards.
 
@@ -212,7 +212,7 @@ Provided that no pensions scheme shall be put into operation without the prior a
 
 (2) The Minister shall cause a copy of each report made to him under this section to be laid before the President.
 
-## 13. Compulsoryacquisition of land
+## 13. Compulsory acquisition of land
 
 (1) Whenever there is any hindrance to the acquisition by the Corporation of any land required for any purpose of the Corporation under this Act (including any failure by the Corporation to reach agreement with the party concerned as to the amount to be paid in respect of the acquisition), the Minister, on the application of the Corporation and after such inquiry as he may think fit, may declare that the land is required for the service of the Corporation.
 
@@ -236,11 +236,11 @@ Provided that no pensions scheme shall be put into operation without the prior a
 
 shall be a sufficient description of the land for the purposes of an application under that subsection.
 
-## 14. Protectionof the Corporation's land
+## 14. Protection of the Corporation's land
 
 Land vested in the Corporation shall not be liable to be acquired compulsorily under any enactment; and notwithstanding anything in any other enactment, no mining operations shall be carried on, in or under any land vested in the Corporation or any land over which the Corporation is entitled to rights of support for the benefit of lands so vested except with the prior consent in writing of the Minister or the Corporation.
 
-## 15. Applicationetc., of certain enactments
+## 15. Application etc., of certain enactments
 
 (1) For the purposes of this Act, the Corporation shall be subject to all rights, powers, obligations and duties to which-
 
@@ -256,7 +256,7 @@ Land vested in the Corporation shall not be liable to be acquired compulsorily u
 
 (3) Except as provided in subsection (2) of this section, nothing in this section shall be construed as authorising the disregard by the Corporation of any enactment or rule of law.
 
-## 16. Protectionof certain rights
+## 16. Protection of certain rights
 
 Where in the exercise of any function under this Act certain rights are affected the provisions of this Act shall not be construed so as to exclude-
 
@@ -264,7 +264,7 @@ Where in the exercise of any function under this Act certain rights are affected
 
 (b) the determination of any right or interest in any property acquired or possessed by the Corporation and the amount of compensation payable pursuant to this section by any court of competent jurisdiction.
 
-## 17. Prospectingrights, etc., under the Minerals and Mining Act
+## 17. Prospecting rights, etc., under the Minerals and Mining Act
 
 For the avoidance of doubt and notwithstanding the provisions of this Act, the Minister may grant any of the rights, licences and leases under the Minerals and Mining Act to any person, other than the Corporation, for the prospecting and mining of the minerals referred to in this Act.
 
@@ -310,7 +310,7 @@ Proceedings
 
 3. The quorum at a meeting of the Corporation shall consist of the chairman (or, in an appropriate case, the person presiding at the meeting pursuant to paragraph 2 of this Schedule) and four other members.
 
-4. Except as provided in section 2 (1) (c) ofthis Act, no member of the Corporation shall be entitled to appoint a person to represent him at a meeting.
+4. Except as provided in section 2 (1) (c) of this Act, no member of the Corporation shall be entitled to appoint a person to represent him at a meeting.
 
 5. Where standing orders made pursuant to paragraph 1 of this Schedule provide for a committee of the Corporation to consist of or co-opt persons who are not members of the Corporation, the committee may advise the Corporation on any matter referred to it by the Corporation, but members of the committee who are not members of the Corporation shall be entitled to vote at a meeting of the committee.
 

@@ -48,7 +48,7 @@ Supervision and discipline
 
 17. Removal of Pro-Chancellor, Chairman of court of governors and certain members of council or court of governors.
 
-18. Removal of academic and administrative officersand staff.
+18. Removal of academic and administrative officers and staff.
 
 19. Removal of examiners.
 

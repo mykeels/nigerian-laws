@@ -288,7 +288,7 @@ An Act to establish the Institute of Chartered Secretaries and Administrators of
 
 (b) not later than seven days before its publication, send a copy of the instrument to the Minister.
 
-## 10. Supervisionof instruction, etc.
+## 10. Supervision of instruction, etc.
 
 (1) It shall be the duty of the Council to keep itself informed of the nature of-
 

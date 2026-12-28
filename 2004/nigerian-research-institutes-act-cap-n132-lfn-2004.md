@@ -86,7 +86,7 @@ Which bodies are hereinafter in this Act referred to collectively as "the Instit
 
 (a) to prepare a programme of research within the field for which that institute is responsible for such periods of not less than three years as the Council may, with the approval of the Minister, determine, together with detailed estimates of the expenditure which will be required to carry out the programme;
 
-(b) each year to review, and if necessary revise, the programme approved under paragraph (a) ofthis subsection for the following year, together with the estimates of expenditure for that year;
+(b) each year to review, and if necessary revise, the programme approved under paragraph (a) of this subsection for the following year, together with the estimates of expenditure for that year;
 
 (c) to submit the programmes and estimates of expenditure and any annual revisions, for approval by the Minister;
 

@@ -16,7 +16,7 @@ Section:
 
 3. Citation.
 
-UNIVERSITYOF ABUJA (AMENDMENT) ACT, 2016
+UNIVERSITY OF ABUJA (AMENDMENT) ACT, 2016
 
 An Act to amend the University of Abuja Act, Cap. U2, Laws of the Federation of Nigeria, 2004 by correcting the marginal note to section 3 to confine the exercise of powers to only the University of Abuja; and for related matters
 
@@ -24,9 +24,9 @@ An Act to amend the University of Abuja Act, Cap. U2, Laws of the Federation of 
 
 ENACTED by the National Assembly of the Federal Republic of Nigeria –
 
-Amendmentof Cap. U2 LFN. 2004
+Amendment of Cap. U2 LFN. 2004
 
-Substitutionfor the marginal note to section 3
+Substitution for the marginal note to section 3
 
 Citation
 

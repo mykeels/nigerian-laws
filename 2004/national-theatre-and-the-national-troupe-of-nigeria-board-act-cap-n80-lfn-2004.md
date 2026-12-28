@@ -32,7 +32,7 @@ Appointment of the general manager of the theatre, the Artistic Director and oth
 
 11. Establishment of the Funds of the Board
 
-12. Capitalmaintenance of the National Theatre
+12. Capital maintenance of the National Theatre
 
 13. Borrowing powers
 
@@ -94,7 +94,7 @@ An Act to establish the National Theatre and National Troupe of Nigeria Board wi
 
 (d) one representative of the universities;
 
-(e) the general manager ofthe National Theatre;
+(e) the general manager of the National Theatre;
 
 (f) the Artistic Director, National Troupe of Nigeria; and
 
@@ -170,7 +170,7 @@ Appointment of the general manager of the theatre, the Artistic Director and oth
 
 (4) The Artistic Director may be removed from his office on the recommendation of the Minister if he is deficient in the performance of his duties and his conduct is found to be unsatisfactory.
 
-## 9. Appointmentof other staff of the National Theatre and the Troupe
+## 9. Appointment of other staff of the National Theatre and the Troupe
 
 (1) The Board may appoint such other officers and employees including a deputy general manager and a deputy Artistic Director as it thinks fit to assist the general manager or the Artistic Director in the performance of the functions of the Board and the Troupe under this Act.
 
@@ -212,7 +212,7 @@ Financial provisions
 
 (j) all other sums as may accrue to the Board, the National Theatre or the Troupe from any other sources.
 
-(4) The National Theatre and the Troupe shall operate as profit making commercial ventures and shall not receive, except for the take-off grants given to the Board by the Government of the Federation pursuant to subsection (2) (a) ofthis section, any subvention from the Government of the Federation.
+(4) The National Theatre and the Troupe shall operate as profit making commercial ventures and shall not receive, except for the take-off grants given to the Board by the Government of the Federation pursuant to subsection (2) (a) of this section, any subvention from the Government of the Federation.
 
 (5) Notwithstanding the provisions of subsection (3) of this section, the Board may organise fund raising activities in any part of Nigeria and may for this purpose utilise the Troupe for such fund raising.
 

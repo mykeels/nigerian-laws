@@ -12,7 +12,7 @@ ARRANGMENTOF SECTIONS
 
 ## Schedule
 
-CORPORATEBODIES (MEMBERS' EMOLUMENTS) ACT
+CORPORATE BODIES (MEMBERS' EMOLUMENTS) ACT
 
 An Act to make provisions for the remuneration of persons who are members of more than one statutory corporation, and for such purpose to effect amendments to various Acts establishing such corporations.
 

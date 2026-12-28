@@ -228,7 +228,7 @@ The Council shall keep proper accounts on behalf of the Institute in respect of 
 
 (b) upon the expiration of that period, sends in the like manner to the person in question a second similar letter, and receives no reply to that letter within three months from the date of posting it, the Registrar may remove the particulars relating to the person in question from the register:
 
-Providedthat the Council may direct the Registrar to restore to the appropriate part of the register any particulars removed there from under this subsection.
+Provided that the Council may direct the Registrar to restore to the appropriate part of the register any particulars removed there from under this subsection.
 
 ### 9. Publication of register and list of corrections
 
@@ -466,19 +466,19 @@ In this Act, unless the context otherwise requires-
 
 "Fees" includes annual subscription;
 
-"FormerInstitute" means the Nigerian Institute of Taxation dissolved by section 2 (1) of this Act;
+"Former Institute" means the Nigerian Institute of Taxation dissolved by section 2 (1) of this Act;
 
 "Institute"means the Chartered Institute of Taxation of Nigeria established under section 1 of this Act;
 
-"Memberof the Institute" means a registered fellow member, associate member, graduate member, or student member of the Institute and membership of the Institute shall be construed accordingly;
+"Member of the Institute" means a registered fellow member, associate member, graduate member, or student member of the Institute and membership of the Institute shall be construed accordingly;
 
-"Memberof the Institute" means a registered fellow member, associate member, graduate member, or student member of the Institute and membership of the Institute shall be construed accordingly;
+"Member of the Institute" means a registered fellow member, associate member, graduate member, or student member of the Institute and membership of the Institute shall be construed accordingly;
 
 "Minister"means the Minister charged with the responsibility for matters relating to taxation;
 
 "Panel"means the Chartered Institute of Taxation of Nigeria Investigating Panel established under section 13 of this Act;
 
-"Presidentand Vice-President" means respectively the office-holders under those names in the Institute;
+"President and Vice-President" means respectively the office-holders under those names in the Institute;
 
 "Profession"means the profession of taxation;
 
@@ -498,9 +498,9 @@ This Act may be cited as the Chartered Institute of Taxation of Nigeria Act.
 
 ## Schedules
 
-FIRST SCHEDULE [Section 4 (3).]: Supplementaryprovisions relating to the Council
+FIRST SCHEDULE [Section 4 (3).]: Supplementary provisions relating to the Council
 
-Qualificationsand tenure of office of members of the Council
+Qualifications and tenure of office of members of the Council
 
 1. (1) Subject to the provisions of this paragraph, a member of the Council shall hold office for a period of three years beginning with the date of his appointment or election.
 
@@ -520,7 +520,7 @@ Qualificationsand tenure of office of members of the Council
 
 (b) such member was elected, the Council may, if the time between the unexpired portion of the term of office and the next general meeting of the Institute appears to warrant the filling of the vacancy, co-opt a fit person for such time as aforesaid.
 
-Proceedingsof the Council
+Proceedings of the Council
 
 2. (1) Subject to the provisions of this Act, the Council may in the name of the Institute make standing orders regulating its proceedings or proceedings of its committee or of any committee thereof.
 
@@ -574,7 +574,7 @@ Miscellaneous
 
 ## Second Schedule
 
-Supplementaryprovisions relating to the Disciplinary Tribunal and Investigative Panel of the Tribunal
+Supplementary provisions relating to the Disciplinary Tribunal and Investigative Panel of the Tribunal
 
 [Section 13.]
 
@@ -650,7 +650,7 @@ Transfer of property
 
 (3) Any legal proceedings or application to any authority pending on the day this Act comes into force by or against the former Institute and relating to property transferred to the Institute by this Act, may be continued on or after that day by or against the Institute.
 
-Registrationof transfer
+Registration of transfer
 
 3. If the law in force at the place where any property transferred by this Act is situate provides for the registration of transfer of property of the kind in question (whether by reference to any instrument of transfer or otherwise), the law shall so far as it provides for alteration of a register (but not for avoidance of transfer, the payment of fees or any other matter) apply, with the necessary modifications, to the transfer of the property aforesaid and it shall be the duty of the Council to furnish the necessary particulars of the transfer to the proper officer of the registration authority and of that officer to register the transfer accordingly.
 
@@ -678,7 +678,7 @@ Transfer of functions, etc.
 
 1. Chartered Institute of Taxation of Nigeria (Disciplinary Tribunal) Rules.
 
-CHARTEREDINSTITUTE OF TAXATION OF NIGERIA (DISCIPLINARY TRIBUNAL) RULES UNDER SCHEDULE 2; PARAGRAPH 2 (I) [S.1. 17 of 1999.]
+CHARTERED INSTITUTE OF TAXATION OF NIGERIA (DISCIPLINARY TRIBUNAL) RULES UNDER SCHEDULE 2; PARAGRAPH 2 (I) [S.1. 17 of 1999.]
 
 COMMENCEMENT [19th October,1999]
 
@@ -730,7 +730,7 @@ Notice of hearing by the Tribunal
 
 _________________________
 
-### CHARTEREDINSTITUTE OF TAXATION OF NIGERIA (DISCIPLINARY TRIBUNAL) RULES
+### CHARTERED INSTITUTE OF TAXATION OF NIGERIA (DISCIPLINARY TRIBUNAL) RULES
 
 (under Schedule 2; paragraph 2 (i) [S.1. 17 of 1999.]
 
@@ -876,7 +876,7 @@ In the matter of the Chartered Institute of Taxation of Nigeria Decree 1992
 
 TAKE NOTICE, that the report and charges prepared by the Chartered Institute of Taxation of Nigeria
 
-InvestigatingPanel in the above matter are fixed for hearing by the Chartered Institute of Taxation of Nigeria Disciplinary Tribunal at………………………………………………………........................
+Investigating Panel in the above matter are fixed for hearing by the Chartered Institute of Taxation of Nigeria Disciplinary Tribunal at………………………………………………………........................
 
 .........................................day of................................................... of 20 …………………………………..
 

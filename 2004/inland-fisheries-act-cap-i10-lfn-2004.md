@@ -96,9 +96,9 @@ An Act to provide for the licensing of fishing craft and the regulation of fishi
 
 (1) No person shall fish with a gear constructed with net webbing of less than 76 millimetres except where the gear consists of-
 
-(a) pelagic trawl nets used for freshwater sardines, that is, clupeids, which are used with outboard engines of not more than 25 horsepower capable of operating trawl net with three millimetres cod-end; or
+(a) pelagic trawl nets used for fresh water sardines, that is, clupeids, which are used with outboard engines of not more than 25 horsepower capable of operating trawl net with three millimetres cod-end; or
 
-(b) lift nets used for freshwater sardines constructed with three to five millimetres stretched mesh webbing.
+(b) lift nets used for fresh water sardines constructed with three to five millimetres stretched mesh webbing.
 
 (2) No single fishing unit shall operate with a single net or a combination of nets exceeding 500 metres of three millimetres mesh size and above.
 

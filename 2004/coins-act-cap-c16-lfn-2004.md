@@ -22,7 +22,7 @@ CAP. C16 L.F.N. 2004
 
 8. Declaration of forfeiture.
 
-9. Onus of proof of kind ofcoins.
+9. Onus of proof of kind of coins.
 
 CITATION
 
@@ -60,7 +60,7 @@ The President may by order-
 
 (1) Any person who, in contravention of any order made in pursuance of the last preceding section, imports or exports or attempts to import or export any coins in such order specified to the number of twenty or upwards shall be liable to a fine of two hundred naira:
 
-Providedthat, when a number has been fixed under section 3 (1) (e) of this Act as the number of coins the import or export of which is exempted from the operation of any such order, the number one above the number so fixed shall be deemed to be substituted for the number herein specified.
+Provided that, when a number has been fixed under section 3 (1) (e) of this Act as the number of coins the import or export of which is exempted from the operation of any such order, the number one above the number so fixed shall be deemed to be substituted for the number herein specified.
 
 (2) Any coin imported or exported or attempted to be imported or exported in contravention of any such order may be forfeited.
 
@@ -88,7 +88,7 @@ Any person found offending against this Act may be arrested by any police office
 
 ## 8. Declaration of forfeiture
 
-Forfeituresof coin may be declared under this Act by-
+Forfeitures of coin may be declared under this Act by-
 
 (a) a High Court upon information filed by the Attorney-General of the Federation or the Attorney-General of a State;
 
@@ -100,7 +100,7 @@ Forfeituresof coin may be declared under this Act by-
 
 In any prosecution for an offence, and in any proceeding for the forfeiture of any coins, under this Act, any coins in respect of which such prosecution or proceeding has been instituted, shall be deemed to be coins of the kind specified in the charge, information, complaint, or application for such forfeiture unless the contrary is proved.
 
-## Subsidiarylegislation
+## Subsidiary Legislation
 
 ### List of Subsidiary Legislation
 

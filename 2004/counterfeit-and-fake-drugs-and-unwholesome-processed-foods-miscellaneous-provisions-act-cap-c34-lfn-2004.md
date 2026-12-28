@@ -32,7 +32,7 @@ CAP. C34 L.F.N. 2004
 
 13. Short title and commencement.
 
-COUNTERFEITAND FAKE DRUGS AND UNWHOLESOME PROCESSED FOODS (MISCELLANEOUS PROVISIONS) ACT
+COUNTERFEIT AND FAKE DRUGS AND UNWHOLESOME PROCESSED FOODS (MISCELLANEOUS PROVISIONS) ACT
 
 An Act to provide for the prohibition of sale and distribution of counterfeit, adulterated, banned or fake, substandard or expired drug or unwholesome processed food; and of sale, etc., of drugs or poisons in certain premises or places.
 
@@ -204,7 +204,7 @@ In this Act, unless the context otherwise requires-
 
 "Task Force" the Federal Task Force or the State Task Force;
 
-"Unwholesomeprocessed food product" means any food product which-
+"Unwholesome processed food product" means any food product which-
 
 (a) consists in whole or in part, of any filthy, putrid or decomposed substance; or
 
@@ -224,7 +224,7 @@ This Act may be cited as the Counterfeit and Fake Drugs and Unwholesome Processe
 
 (b) in the case of any section not specified in paragraph (a) of this Act, on 10 May 1999.
 
-COUNTERFEITAND FAKE DRUGS AND UNWHOLESOME PROCESSED FOODS (MISCELLANEOUS PROVISIONS) ACT
+COUNTERFEIT AND FAKE DRUGS AND UNWHOLESOME PROCESSED FOODS (MISCELLANEOUS PROVISIONS) ACT
 
 ## Subsidiary Legislation
 

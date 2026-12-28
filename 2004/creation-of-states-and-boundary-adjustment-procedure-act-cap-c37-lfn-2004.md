@@ -38,7 +38,7 @@ CAP. C37 L.F.N. 2004
 
 ### Schedule
 
-Direction to hold a referendum to ascertain the wishes of personsin the area where the request for creation of a new State originated
+Direction to hold a referendum to ascertain the wishes of persons in the area where the request for creation of a new State originated
 
 CREATION OF STATES AND BOUNDARY ADJUSTMENTS (PROCEDURE) ACT
 
@@ -124,7 +124,7 @@ The sole matter on which a voter shall be invited to cast his vote at the refere
 
 Any expenses certified by the Chairman of the Independent National Electoral Commission to be expenses incurred in respect of any referendum conducted under this Act, shall be charged upon the
 
-ConsolidatedRevenue Fund of the Federation.
+Consolidated Revenue Fund of the Federation.
 
 ## PART III
 
@@ -136,7 +136,7 @@ Transmission of certificate of result
 
 President of the Senate shall transmit a copy of the said certificate of result of the referendum issued by the Independent National Electoral Commission to the Speaker of every State House of Assembly in the
 
-Federationwho shall cause it to be laid before the House for its consideration.
+Federation who shall cause it to be laid before the House for its consideration.
 
 (2) The House shall thereupon take a vote on a motion moved by any of the members thereof for the approval of the said result of the referendum.
 
@@ -176,7 +176,7 @@ This Act may be cited as the Creation of States and Boundary Adjustments (Proced
 
 Form 1
 
-Direction to hold a referendum to ascertain the wishes of persons in the area where the request for creation of a new State originated whereas the National Assembly has received a request for the creation of a new State to be known as …………………...........................………with ................................................as its capital city and comprising the following areas of the Statenamely-.....................................................................................................
+Direction to hold a referendum to ascertain the wishes of persons in the area where the request for creation of a new State originated whereas the National Assembly has received a request for the creation of a new State to be known as …………………...........................………with ................................................as its capital city and comprising the following areas of the State namely-.....................................................................................................
 
 (Describe the areas in terms of State or Federal Constituencies or local government areas)
 
@@ -188,11 +188,11 @@ Whereas the request is supported by at least two-thirds majority of members repr
 
 (3) Two thirds of the total number of the following local government councils-
 
-(a) .......................................................................................................................localgovernment
+(a) .......................................................................................................................local government
 
-(b) .......................................................................................................................localgovernment
+(b) .......................................................................................................................local government
 
-(c) ................................................................................................................localgovernment, etc.
+(c) ................................................................................................................local government, etc.
 
 And whereas it is proposed to create the said ……….......................................……………State.
 
@@ -216,9 +216,9 @@ To the President of the Senate
 
 I .......................................................Chairman of the Independent National Electoral Commission hereby certify that the result of the referendum held on the ...............................day of ...................20.......................in compliance with your direction dated….............................to the Independent National Electoral Commission to hold a referendum in respect of the areas demanding the creation of...............................................State as described in your said direction, was as follows-
 
-(1) Number of registered voters who actuallyvoted........................................................................
+(1) Number of registered voters who actually voted........................................................................
 
-(2) "Yes" votes (i.e. votes in support of the creation of the saidState)............................................
+(2) "Yes" votes (i.e. votes in support of the creation of the said State)............................................
 
 (3) Percentage of "Yes"votes...........................................................................................................
 
@@ -228,7 +228,7 @@ DATED this ........................day of.......................................
 
 Chairman
 
-IndependentNational Electoral Commission
+Independent National Electoral Commission
 
 Form 3
 

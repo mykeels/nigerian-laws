@@ -150,7 +150,7 @@ The Funds of the Corporation shall consist of-
 
 (2) Every ordnance factory under the control of the Corporation shall, for the purposes of the Firearms Act, be deemed to have been recognised as a public armory without further authority than this Act; but firearms and ammunition therein may be held by the Corporation for such period as it thinks fit, anything in the Firearms Act to the contrary notwithstanding.
 
-## 10. Applicationof Factories Act
+## 10. Application of Factories Act
 
 In the application of the Factories Act, it shall not be necessary to register any ordnance factory; and powers of entry and inspection shall be exercisable during the hours of daylight and then only at such time or times as may be convenient to the Director-General, after taking into consideration the nature of the work, or the part of the ordnance factory to be inspected.
 
@@ -208,7 +208,7 @@ Constitution, etc., of the Corporation
 
 (b) the deputy chairman who shall be the Director-General of the Corporation;
 
-(c) oneperson on the recommendation of the Accountant-General of the Federation;
+(c) one person on the recommendation of the Accountant-General of the Federation;
 
 (d) one person from the Ministry of Industry on the recommendation of the Federal Minister responsible therefore;
 
@@ -220,7 +220,7 @@ Constitution, etc., of the Corporation
 
 (h) one person from the Nigeria Police Force on the recommendation of the Inspector - General of Police;
 
-(i) thePermanent Secretary of the Federal Ministry of Finance.
+(i) the Permanent Secretary of the Federal Ministry of Finance.
 
 (3) If the chairman or the deputy chairman is unable to attend, the Minister shall in writing appoint the chairman for any particular meeting.
 

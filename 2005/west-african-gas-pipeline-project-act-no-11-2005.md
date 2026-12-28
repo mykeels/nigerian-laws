@@ -34,51 +34,51 @@ This Act provides for national legislation to implement the obligations of the F
 
 ### PART III -LICENSING
 
-10. Grantand conditions of pipeline licence.
+10. Grant and conditions of pipeline licence.
 
-11. Durationof the licence.
+11. Duration of the licence.
 
-12. Mortgageof a licence.
+12. Mortgage of a licence.
 
-13. Rightsconferred by licence.
+13. Rights conferred by licence.
 
-14. Approvalto operate.
+14. Approval to operate.
 
-15. Noother licence required.
+15. No other licence required.
 
-16. Electricityand telecommunications.
+16. Electricity and telecommunications.
 
 17. Transmission, export or import of natural gas.
 
-18. Dealingin natural gas by shippers and buyers, etc.
+18. Dealing in natural gas by shippers and buyers, etc.
 
-19. Restrictionson transmission of natural gas during emergency period.
+19. Restrictions on transmission of natural gas during emergency period.
 
 ### PART IV-WAGP REGULATIONS
 
-20. Powerof the Minister to make and implement the WAGP Regulations, etc.
+20. Power of the Minister to make and implement the WAGP Regulations, etc.
 
-21. Exclusiveregulation of matters contained in the Second Schedule.
+21. Exclusive regulation of matters contained in the Second Schedule.
 
-22. Powerto amend and supplement.
+22. Power to amend and supplement.
 
 ## PART V -FINANCIAL PROVISIONS
 
-23. Agreedfiscal regime.
+23. Agreed fiscal regime.
 
 24. NonWAGP Regime.
 
 25. Buyers,sellers, shippers and Project contractors.
 
-26. Foreigncurrency and financial transactions.
+26. Foreign currency and financial transactions.
 
-27. Additionalbenefits and exemptions for Company.
+27. Additional benefits and exemptions for Company.
 
-28. Authorityof the Nigerian National Petroleum Corporation.
+28. Authority of the Nigerian National Petroleum Corporation.
 
-29. Securityand assets.
+29. Security and assets.
 
-30. Performanceguarantee.
+30. Performance guarantee.
 
 31, Waiver of immunity.
 
@@ -102,7 +102,7 @@ This Act provides for national legislation to implement the obligations of the F
 
 39. Disapplicationof other laws.
 
-40. Inconsistencyof this Act with other laws.
+40. Inconsistency of this Act with other laws.
 
 41. Interpretation.
 
@@ -112,7 +112,7 @@ This Act provides for national legislation to implement the obligations of the F
 
 ## First Schedule
 
-SUPPLEMENTARYPROVISIONS RELATING TO AGREED FISCAL REGIME
+SUPPLEMENTARY PROVISIONS RELATING TO AGREED FISCAL REGIME
 
 ## Second Schedule
 
@@ -146,17 +146,17 @@ Now therefore, it is- Enacted by the National Assembly of the Federal Republic o
 
 (iii) the implementation of the Project.
 
-(2) Anyshipper or buyer in Nigeria, in its own right. may-
+(2) Any shipper or buyer in Nigeria, in its own right. may-
 
 (a) acquire natural gas for transmission through the Pipeline System; or
 
-(b) contractwith the Company to transport natural gas through the Pipeline System; or
+(b) contract with the Company to transport natural gas through the Pipeline System; or
 
 (e) contract with another person to transport natural gas through other pipeline facilities to the Pipeline System, and shall not be required to incorporate or act through a subsidiary in Nigeria by reason only of that acquisition or transmission.
 
 (3) Any person in Nigeria either in its own behalf or on behalf of another person, in his or its own right. may-
 
-(a) offerfor sale, promote the sale of or sell natural gas to be transported through the
+(a) offer for sale, promote the sale of or sell natural gas to be transported through the
 
 Pipeline System; or
 
@@ -188,7 +188,7 @@ Pipeline System; or
 
 (b) the Company shaft submit to the Commission audited financial reports prepared in accordance with section 3 of this Act within 6 months of the end of each tax year.
 
-(4) Notwithstandinganything to the contrary contained in any enactment or law, there shall be no restriction on the ownership of any transfer of, or any transaction concerning, shares in or the share capital of the Company and any sale, transfer. pledge of or other transaction in the share capital of the Company or the share capital of a shareholder shall not be subject to any prior approval of any authority in Nigeria nor shall it give rise to any right to suspend or revoke a project authorisationor a project right nor to amend the terms or conditions thereof.
+(4) Notwithstanding anything to the contrary contained in any enactment or law, there shall be no restriction on the ownership of any transfer of, or any transaction concerning, shares in or the share capital of the Company and any sale, transfer. pledge of or other transaction in the share capital of the Company or the share capital of a shareholder shall not be subject to any prior approval of any authority in Nigeria nor shall it give rise to any right to suspend or revoke a project authorisation or a project right nor to amend the terms or conditions thereof.
 
 (5) If the Company creates a mortgage, charge or other security interest over any property situated in Nigeria, the Company or the holder of the security interest may register the charge with the Commission or with any other appropriate registry, in the same manner as a company incorporated in Nigeria.
 
@@ -206,7 +206,7 @@ Pipeline System; or
 
 (a) perform the functions assigned to it under the WAGP Treaty:
 
-(b) monitorcompliance by the Company with the WAGP Regulations; and
+(b) monitor compliance by the Company with the WAGP Regulations; and
 
 (c) exercise the powers conferred on it under the WAGP Regulations.
 
@@ -232,9 +232,9 @@ Pipeline System; or
 
 13. A licence granted in accordance with section 10 of this Act shall, in addition to those rights set out in the Oil Pipelines Act, confer upon the Company and upon its officers, servants, agents and the Project contractors the right-
 
-(a) to-enterupon (with all necessary equipment and vehicles); and
+(a) to-enter upon (with all necessary equipment and vehicles); and
 
-(b) totake non-exclusive possession of and use a strip of land or seabed or subsoil of a width specified in the Approved Pipeline Development Plan either side of the route specified in the Approved Pipeline Development Plan and thereon, thereover or thereunder to construct, maintain and operate the pipeline system.
+(b) to take non-exclusive possession of and use a strip of land or seabed or subsoil of a width specified in the Approved Pipeline Development Plan either side of the route specified in the Approved Pipeline Development Plan and thereon, thereover or thereunder to construct, maintain and operate the pipeline system.
 
 14.-(1) Notwithstanding that a licence has been granted pursuant to section 10 of this Act, Company shall not commence the commissioning or operation of the pipeline system or any newly installed part thereof without a prior approval to operate given by the WAGP Authority.
 
@@ -280,13 +280,13 @@ Pipeline System; or
 
 (a) consistent with similar regulations adopted in the Republics of Benin, Ghana and Togo; and
 
-(b) consistentwith the WAGP Treaty and this Act.
+(b) consistent with the WAGP Treaty and this Act.
 
 (3) The WAGP Authority shall have exclusive power to administer and enforce the WAGP Regulations in Nigeria and may collaborate with the Minister or any relevant agency of Government.
 
 21. Notwithstanding anything to the contrary in any enactment or law, any matter specified in the Second Schedule of this Act relating to the pipeline system and the Company, shall be regulated in Nigeria by this Act and the WAGP Regulations.
 
-22. The Minister may amend or supplement the WAGP Regulationsto the extent that such amendment or supplement is consistent with this Act and with the obligations of Nigeria under the WAGP Treaty.
+22. The Minister may amend or supplement the WAGP Regulations to the extent that such amendment or supplement is consistent with this Act and with the obligations of Nigeria under the WAGP Treaty.
 
 ### PART V - FINANCIAL PROVISIONS
 
@@ -294,7 +294,7 @@ Pipeline System; or
 
 24. The Non-WAGP Regime shall not apply to any WAGP Company in respect of WAGP activities or WAGP income except as set out in the First Schedule to this Act.
 
-25, the-principlesand rules relating to the liability for and the calculation of tax in the First Schedule to this Act shall also apply to buyers, sellers, shippers and Project Contractors to the extent specified in the First Schedule to this Act and the Non-WAGP Regime applicable to buyers, sellers, shippers and Project Contractors in respect of their activities as provided in -the First Schedule to this Act shall be modified in accordance with the First Schedule to this Act.
+25, the-principles and rules relating to the liability for and the calculation of tax in the First Schedule to this Act shall also apply to buyers, sellers, shippers and Project Contractors to the extent specified in the First Schedule to this Act and the Non-WAGP Regime applicable to buyers, sellers, shippers and Project Contractors in respect of their activities as provided in -the First Schedule to this Act shall be modified in accordance with the First Schedule to this Act.
 
 26.-(1)Each of the WAGP Companies, the shareholders, the Project Contractors, the buyers, the sellers and the shippers, and their counterparts, shall be entitled (solely in connection with the Project, or the transportation of natural gas in, or the sale of natural gas transported or to be transported through the pipeline system. or the provision of security for their obligations under agreements in respect of the foregoing) to do the following, that is to-
 
@@ -322,7 +322,7 @@ Pipeline System; or
 
 (l) enter into contracts with each other for services or the sale of goods, and to make payment for such goods or services, in any foreign currency.
 
-27. Notwithstandinganything to the contrary in any enactment or law, the Company shall be entitled to-
+27. Notwithstanding anything to the contrary in any enactment or law, the Company shall be entitled to-
 
 (a) borrow money or raise equity in foreign currency from any source, and in each case, without the requirement for any further approval, consent or administrative act of Nigeria or any State authority;
 
@@ -330,7 +330,7 @@ Pipeline System; or
 
 (c) grant security over any property of the Company or its affiliate in Nigeria or elsewhere to lenders or other creditors or potential creditors, including balances in local and foreign currency bank accounts within or outside Nigeria;
 
-(d) serviceor repay foreign loans and pay associated fees and indemnities in any currency without being subject to any tax or withholding obligation or deduction; and
+(d) service or repay foreign loans and pay associated fees and indemnities in any currency without being subject to any tax or withholding obligation or deduction; and
 
 (e) remit to its lenders any principal, interest, fees or other borrowing costs owed or payable by the Company or its affiliate in Nigeria without any deduction, withholding or other cost, in each case without the requirement for ally further approval, consent or administrative act by Nigeria or any State Authority.
 
@@ -344,7 +344,7 @@ Pipeline System; or
 
 (2) The amount of any award obtained against Nigeria or the Corporation under a dispute resolution procedure in any agreement relating to the Project to which it is a party will constitute conclusive evidence of the existence and amount of the claim against it.
 
-### PART VI -ENVIRONMENTALPROVISIONS
+### PART VI -ENVIRONMENTAL PROVISIONS
 
 32. The Company, its affiliates. shareholders or the Project Contractors shall be liable for any environmental damage that occurs by reason of any of the Project activities.
 
@@ -404,7 +404,7 @@ delivered out of the pipeline system or the delivery of natural gas into a State
 
 (f) Investment and Securities Act.
 
-40. Subjectto the Constitution of the Federal Republic of Nigeria, 1999, if any other law in Nigeria is inconsistent with the provisions of this Act for the purposes of the Project, this Act shall prevail and that other law shall to the extent of the inconsistency be consequentially amended.
+40. Subject to the Constitution of the Federal Republic of Nigeria, 1999, if any other law in Nigeria is inconsistent with the provisions of this Act for the purposes of the Project, this Act shall prevail and that other law shall to the extent of the inconsistency be consequentially amended.
 
 41.-(1) In this Act, unless the context otherwise requires-
 
@@ -412,15 +412,15 @@ delivered out of the pipeline system or the delivery of natural gas into a State
 
 "accounting principles" means principles for accounting which are in accordance with international accounting standards, on an accrual basis (as opposed to cash) unless otherwise specifically provided in the International Project Agreement, with revenues attributed to the accounting period in which they are earned, and costs and expenses to the accounting period in which they are incurred without the need to consider when the amount is received or disbursed in connection with a particular transaction and costs and expenses deemed to have been incurred, in the case of physical items, in the accounting period when title passes, and in the case of services, in the accounting period when such services are performed;
 
-"administrativefees" means any fees, charges or other imposts which are imposed or charged for services, materials or rights provided or granted by any State or State authority";
+"administrative fees" means any fees, charges or other imposts which are imposed or charged for services, materials or rights provided or granted by any State or State authority";
 
 "affiliate" means, with respect to a person, any other person (or two or more persons acting together) that directly or indirectly through one or more intermediaries, controls, is controlled by or is under common control with that person, or who possesses or possess directly or indirectly, the power to direct or cause the direction of the management and policies of that person, whether through the ownership of voting securities, by contract, by law or otherwise;
 
-"agreedfiscal regime" means the regime mentioned in Section 23 of this Act and set out in the First Schedule to this Act;
+"agreed fiscal regime" means the regime mentioned in Section 23 of this Act and set out in the First Schedule to this Act;
 
 "approval to operate" means an approval to operate the pipeline system given by the WAGP Authority to the Company in accordance with the International Project Agreement;
 
-"ApprovedPipeline Development Plan" means the Pipeline Development Plan which is approved by the WAGP Authority in accordance with the International Project Agreement, as it may be amended from time to time by the Company and the WAGP Authority;
+"Approved Pipeline Development Plan" means the Pipeline Development Plan which is approved by the WAGP Authority in accordance with the International Project Agreement, as it may be amended from time to time by the Company and the WAGP Authority;
 
 "buyer" means a purchaser from a shipper of a natural gas which has been or is to be transported through the pipeline system;
 
@@ -446,11 +446,11 @@ delivered out of the pipeline system or the delivery of natural gas into a State
 
 "environmental impact assessment" has the meaning given to it in the international Project Agreement and the Environmental Impact Assessment Act 1992;
 
-"exemptgoods list" means the list agreed by the Company and the WAGP Authority in accordance with Clause 29.13 of the International Project Agreement, and includes any amendments to that list agreed from time to time;
+"exempt goods list" means the list agreed by the Company and the WAGP Authority in accordance with Clause 29.13 of the International Project Agreement, and includes any amendments to that list agreed from time to time;
 
-"fiscallaws" means laws in force in a State applying in respect of the Project and governing the fiscal topics addressed in the Agreed Fiscal Regime (including, to the extent applicable to this Act);
+"fiscal laws" means laws in force in a State applying in respect of the Project and governing the fiscal topics addressed in the Agreed Fiscal Regime (including, to the extent applicable to this Act);
 
-"foreigncurrency" means any freely convertible currency, including US dollars, that is the lawful currency of a State (other than the lawful currency of any of the States);
+"foreign currency" means any freely convertible currency, including US dollars, that is the lawful currency of a State (other than the lawful currency of any of the States);
 
 "foundationgas transportation agreement" has the meaning given to it in the International Project Agreement;
 
@@ -470,13 +470,13 @@ delivered out of the pipeline system or the delivery of natural gas into a State
 
 "Nigeria" means either the Federal Republic of Nigeria or the territory of the Federal Republic of Nigeria as the context may require;
 
-"Non-WAGP Regime" means the legislation, regulations, principles of interpretation and application and any other features of the system of taxation applicable either generally or specificallyin Nigeria, as amended, modified or enacted from time to time, which is not legislation introducing, amending, modifying, re-enacting or consolidating the agreed fiscal regime;
+"Non-WAGP Regime" means the legislation, regulations, principles of interpretation and application and any other features of the system of taxation applicable either generally or specifically in Nigeria, as amended, modified or enacted from time to time, which is not legislation introducing, amending, modifying, re-enacting or consolidating the agreed fiscal regime;
 
 "Pipeline Development Plan" means the development plan for the pipeline system prepared in accordance with the International Project Agreement;
 
-"pipelinelicences" has the meaning given to it ill the International Project Agreement;
+"pipeline licences" has the meaning given to it ill the International Project Agreement;
 
-"pipelinesystem" means a Natural gas pipeline running from the ELPS, through Benin and Togo, to a terminus initially near Takoradi, Ghana to be developed, built, operated and maintained by the Company under the terms of the International Project Agreement together with ancillary permanent facilities which are needed for the construction and operation thereof (including compression stations, metering stations, valve stations, pig launching and receiving stations and Supervisory Control and Data Acquisition systems (SCADA) and includes any extension or expansion.
+"pipeline system" means a Natural gas pipeline running from the ELPS, through Benin and Togo, to a terminus initially near Takoradi, Ghana to be developed, built, operated and maintained by the Company under the terms of the International Project Agreement together with ancillary permanent facilities which are needed for the construction and operation thereof (including compression stations, metering stations, valve stations, pig launching and receiving stations and Supervisory Control and Data Acquisition systems (SCADA) and includes any extension or expansion.
 
 "Project"or "West African Gas Pipeline Project" means the development of specifications, feasibility and market studies, design, financing, construction, ownership, operation and maintenance of the pipeline system;
 
@@ -484,13 +484,13 @@ delivered out of the pipeline system or the delivery of natural gas into a State
 
 "project authorisations" means all rights, permits. licences, consents, permissions, exemptions and approvals (including those identified in detail in the Approved Pipeline Development plan ) which are needed by a WAGP Company or a Project contractor for the successful implementation of the Project, or to fulfill commitments made under the commercial agreements or for the exercise of any of the rights of the Company under the International Project Agreement, and includes the pipeline licences;
 
-"ProjectContractors" means any contractors, sub-contractors, advisers or agents of the Company engaged in connection with the implementation of the Project:
+"Project Contractors" means any contractors, sub-contractors, advisers or agents of the Company engaged in connection with the implementation of the Project:
 
 "Project rights" means all of me rights, entitlements and benefits conferred on the Company by the International Project Agreement, including the right of the Company to be issued the Project Authorisations and to implement the Project in accordance with the terms of the International Project Agreement;
 
 “relevant Minister" means the Minister of each State from time to time having power to make regulations under the enabling legislation;
 
-"rulesof procedure" means the rules of procedure to be established by the Relevant Ministers in accordance with Article VI of the WAGP Treaty;
+"rules of procedure" means the rules of procedure to be established by the Relevant Ministers in accordance with Article VI of the WAGP Treaty;
 
 "SCADA" means Supervisory Control and Data Acquisition System;
 
@@ -514,15 +514,15 @@ and their successors and assigns each a "shareholder";
 
 "shipper" means a person who enters into a gas transportation agreement with the Company;
 
-"Stateauthorities" means the Government and each aspect thereof at every level, including central. regional and local authorities or bodies. and all non-judicial instrumentalities. statutory bodies, taxing authorities, branches and subdivisions of any of the foregoing, and any entity which is directly or indirectly controlled by Nigeria or one or more State Authorities; and includes the State Environmental Protection Authorities, the Tax Authority of Nigeria and the Technical Authority;
+"State authorities" means the Government and each aspect thereof at every level, including central. regional and local authorities or bodies. and all non-judicial instrumentalities. statutory bodies, taxing authorities, branches and subdivisions of any of the foregoing, and any entity which is directly or indirectly controlled by Nigeria or one or more State Authorities; and includes the State Environmental Protection Authorities, the Tax Authority of Nigeria and the Technical Authority;
 
-"StateEnvironmental Protection Authorities" include-
+"State Environmental Protection Authorities" include-
 
 (a) the Federal Ministry of Environment:
 
 (b) the environmental section of the Department of Petroleum Resources of Ministry of Petroleum Resources;
 
-(c) the Lagos State Environmental ProtectionAgency;
+(c) the Lagos State Environmental Protection Agency;
 
 (d) the Ministry of Environment and Physical Planning of Lagos Slate;
 
@@ -536,11 +536,11 @@ responsibility for environmental matters; and
 
 "States" means Benin, Ghana, Nigeria and Togo: each is a "State;
 
-"SteeringCommittee" has the meaning given to it in the International Project Agreement;
+"Steering Committee" has the meaning given to it in the International Project Agreement;
 
 "tax"or "taxes" means any existing or future taxes, levies, duties, customs, imposts, contributions (such as social fund and compulsory medical insurance contributions), fees, assessments or other similar Charges payable to or imposed by Nigeria-or a State Authority, but does (not) include Administrative Fees to the extent that they do not exceed a reasonable amount for the services, materials or rights provided or granted;
 
-"taxauthority" means-
+"tax authority" means-
 
 (a) in respect of Benin. the Direction Generale des Imports.
 
@@ -562,11 +562,11 @@ Service, and
 
 (d) in respect of Togo, the Direction Generale des Imports, or in each case, their successor bodies;
 
-"taxyear" means a period of one year beginning on 1st January and ending on 31st December;
+"tax year" means a period of one year beginning on 1st January and ending on 31st December;
 
-"TechnicalAuthority" means the Ministry of Petroleum Resources;
+"Technical Authority" means the Ministry of Petroleum Resources;
 
-"USdollars" or "US$" means the lawful currency of the United States of America;
+"US dollars" or "US$" means the lawful currency of the United States of America;
 
 "WAGP activities" include any activity of the Company or any subsidiary of the Company which-
 
@@ -584,7 +584,7 @@ Service, and
 
 "WAGP Treaty" means the treaty concerning the West African Pipeline Project made between the Republic of Benin, the Republic of Ghana, the Federal Republic of Nigeria and the Republic of Togo concerning the West African Gas Pipeline Project;
 
-"'WAGPTribunal" means the tribunal of that name established by the WAGP Treaty;
+"'WAGP Tribunal" means the tribunal of that name established by the WAGP Treaty;
 
 "WAGP Regulations" means regulations governing the construction and operation of the pipeline system (including the matters referred to in the Second Schedule to this Act), to be adopted by the Minister under this Act; and
 
@@ -622,9 +622,9 @@ SUPPLEMENTARY PROVISIONS RELATING TO AGREED FISCAL REGIME
 
 (3) If any WAGP Company undertakes any action, transaction or agreement (whether or not as a part of an arrangement or series of arrangements) where the principal purpose is-
 
-(a) toobtain for the Company a relief (or increased relief) from, or repayment or increased repayment of, income tax on WAGP income imposed by this Schedule; or
+(a) to obtain for the Company a relief (or increased relief) from, or repayment or increased repayment of, income tax on WAGP income imposed by this Schedule; or
 
-(b) forthe avoidance or reduction of a charge to such a tax or an assessment to such a tax,
+(b) for the avoidance or reduction of a charge to such a tax or an assessment to such a tax,
 
 the amount of the relief, repayment or charge for the Company shall be the amount that would have been the case had the action, transaction or agreement or arrangement or series of arrangements not been undertaken.
 
@@ -632,15 +632,15 @@ the amount of the relief, repayment or charge for the Company shall be the amoun
 
 "agreed fiscal regime" means the fiscal regime as set out in Section 23 of this Act and this Schedule;
 
-"applicableperson" means a WAG!' Company or any other person (including Project Contractors, buyers, sellers and shippers) to whom the agreed fiscal regime is intended to apply;
+"applicable person" means a WAG!' Company or any other person (including Project Contractors, buyers, sellers and shippers) to whom the agreed fiscal regime is intended to apply;
 
-"applicablerate" means a rate of interest equal to 15 per cent per annum, compounding annually;
+"applicable rate" means a rate of interest equal to 15 per cent per annum, compounding annually;
 
 "certification system" has the meaning given to it in the International Project Agreement;
 
-"completiondate" has the meaning given to it in the International Project Agreement;
+"completion date" has the meaning given to it in the International Project Agreement;
 
-"constructionexpenditure" has the meaning given to it in the International Project Agreement;
+"construction expenditure" has the meaning given to it in the International Project Agreement;
 
 "debt" means any actual obligation (whether present or future, secured or unsecured) for the payment or repayment of money (excluding contingent liabilities, amounts owing' to trade creditors, and other liabilities incurred in the ordinary course of business);
 
@@ -654,15 +654,15 @@ the amount of the relief, repayment or charge for the Company shall be the amoun
 
 "fiscal start date" has the meaning given to it in the International Project Agreement;
 
-"incometax" means amounts payable by a WAGP Company in accordance with Part II of this Schedule;
+"income tax" means amounts payable by a WAGP Company in accordance with Part II of this Schedule;
 
-"minortaxes" means taxes other than income tax, VAT and customs duties;
+"minor taxes" means taxes other than income tax, VAT and customs duties;
 
 "Non-WAGP regime" means the legislation, regulations, principles of interpretation and application and any other features of the system of taxation applicable' either generally or specifically in Nigeria, as amended, modified or enacted from time to time, which is not legislation introducing, amending, modifying, re-enacting or consolidating the agreed fiscal regime:
 
-"reservationcharge" has the meaning given to it in the International Project Agreement; and
+"reservation charge" has the meaning given to it in the International Project Agreement; and
 
-“WAGPAuthority Charge" has the meaning given to it in the International Project Agreement.
+“WAGP Authority Charge" has the meaning given to it in the International Project Agreement.
 
 ### PART II - INCOME TAX
 
@@ -688,7 +688,7 @@ procedure to be owing by Nigeria to the Company under Clause 36.4 of the Interna
 
 (5) Where the Company claims that an amount is owing by Nigeria to the Company under the fiscal laws (whether" laws implementing the provisions of paragraphs 19. 25. 35 (2) and (4) of this Schedule or otherwise) including interest thereon arising under paragraph 20 of this Schedule, and in respect of which a further appeal is permitted under Part 7 of this Schedule and in respect of which Nigeria has not confirmed that no appeal will be made by it, the Company may give to the WAGP Authority and to the Tax Authority of Nigeria written notice setting our particulars of the amount in question and the circumstances ill which the liability arose.
 
-(6) If Nigeria disputes that any part of the amount set out in the notice is owing to the Company, it may within 30 days of receipt of such notice make application to the WAGP Tribunal for a determination that such amount or a part of it is not owing by Nigeria to the Company and ifNigeria does not make such an application or does not make it in respect of the whole of the amount claimed, then for the purpose of this Schedule the amount stated in the notice, or if Nigeria disputes only part of the amount stated in the notice, the balance of the amount claimed shall be deemed to be owing by Nigeria to the Company and shall be a State liability in accordance with subparagraph (1) of this paragraph.
+(6) If Nigeria disputes that any part of the amount set out in the notice is owing to the Company, it may within 30 days of receipt of such notice make application to the WAGP Tribunal for a determination that such amount or a part of it is not owing by Nigeria to the Company and if Nigeria does not make such an application or does not make it in respect of the whole of the amount claimed, then for the purpose of this Schedule the amount stated in the notice, or if Nigeria disputes only part of the amount stated in the notice, the balance of the amount claimed shall be deemed to be owing by Nigeria to the Company and shall be a State liability in accordance with subparagraph (1) of this paragraph.
 
 (7) If Nigeria makes an application in accordance with subparagraph (6) of this paragraph to the WAGP Tribunal for a determination that an amount is not owing by it to the Company and if-
 
@@ -716,19 +716,19 @@ procedure to be owing by Nigeria to the Company under Clause 36.4 of the Interna
 
 7.-(1) Subject to subparagraph (2) of this paragraph, the amount of WAGP income for any tax year is the aggregate of-
 
-(a) paymentsaccrued by the Company during that tax year that are derived from natural gas transportation operations which are WAGP activities;
+(a) payments accrued by the Company during that tax year that are derived from natural gas transportation operations which are WAGP activities;
 
-(b) incomeaccrued during that tax year in respect of any debt claims in which the
+(b) income accrued during that tax year in respect of any debt claims in which the
 
 Company is the creditor;
 
-(c) anyother income incidental to WAGP activities accrued by the Company during that tax year; and
+(c) any other income incidental to WAGP activities accrued by the Company during that tax year; and
 
 (d) anynegative pool balance in respect of that tax year.
 
 (2) WAGP income shall not include-
 
-(a) anyamount accrued in respect of the disposal of any capital asset other than as
+(a) any amount accrued in respect of the disposal of any capital asset other than as
 
 provided under subparagraph (1) (d) of this paragraph;
 
@@ -740,7 +740,7 @@ Authority charge;
 
 Company;
 
-(d) anyamount accrued or payable to a WAGP Company by a State under the International Project Agreement except where and to the extent that the amount paid is compensations for or reimbursement of lost WAGP income, or
+(d) any amount accrued or payable to a WAGP Company by a State under the International Project Agreement except where and to the extent that the amount paid is compensations for or reimbursement of lost WAGP income, or
 
 (e) any interest or other income accruing prior to the fiscal start date.
 
@@ -762,39 +762,39 @@ Provided that expenses will be considered to be necessarily incurred where the C
 
 (iii) the debt in respect of which the interest expense accrues is incurred for the principal purpose of reducing the Company's tax liability;
 
-(b) anyexpenses incurred in providing business entertainment or gifts, other than the cost of accommodation, food and drink attributable to any employee or director of any WAGP Company incurred in any of the Slates;
+(b) any expenses incurred in providing business entertainment or gifts, other than the cost of accommodation, food and drink attributable to any employee or director of any WAGP Company incurred in any of the Slates;
 
-(c) legalfees or other costs of proceedings incurred in relation to arbitration or any determination under the International Project Agreement;
+(c) legal fees or other costs of proceedings incurred in relation to arbitration or any determination under the International Project Agreement;
 
-(d) anyexpenses incurred prior to the fiscal start date;
+(d) any expenses incurred prior to the fiscal start date;
 
-(e) anyexpenses already taken into account as a deduction in respect of any tax liability calculated by reference to net profits or gains of any shareholder or affiliate of a shareholder in any State;
+(e) any expenses already taken into account as a deduction in respect of any tax liability calculated by reference to net profits or gains of any shareholder or affiliate of a shareholder in any State;
 
-(f) anyexpenses ill relation to any purchase of goods or services from any shareholder or an affiliate of a shareholder to the extent that the consideration given exceeds the consideration which would be payable in an arm's length transaction of substantially the same nature between unconnected parties;
+(f) any expenses ill relation to any purchase of goods or services from any shareholder or an affiliate of a shareholder to the extent that the consideration given exceeds the consideration which would be payable in an arm's length transaction of substantially the same nature between unconnected parties;
 
-(g) thecost of any letter of guarantee from shareholders or affiliates to the Slates which is given in relation to the International Project Agreement;
+(g) the cost of any letter of guarantee from shareholders or affiliates to the Slates which is given in relation to the International Project Agreement;
 
-(h) finesand penalties imposed under any law of a State; and the costs of indemnities to employees, contractors or agents of any WAGP Company in respect of such affairs and penalties;
+(h) fines and penalties imposed under any law of a State; and the costs of indemnities to employees, contractors or agents of any WAGP Company in respect of such affairs and penalties;
 
 (i) any general overhead or general head office costs incurred by shareholders or affiliates and re-charged to any WAGP Company not including any amounts charged in respect of specific services supplied and separately invoiced by such shareholders or affiliates to the extent these exceed 1.5 per cent of the Company's aggregate allowable expenses, excluding the amounts to be re-charged, for the relevant tax year;
 
 (iv) any depreciation for accounting purposes in the value of any assets;
 
-(k) anyCapital Expenditure or any debit for accounting purposes arising by reference to any Capital Expenditure;
+(k) any Capital Expenditure or any debit for accounting purposes arising by reference to any Capital Expenditure;
 
 (I) any payment by the Company to the WAGP Authority which is reimbursable through the WAGP Authority charge; and
 
 (m) any payment of, or on account of tax and any interest, supplement or penalty in respect of an underpayment of, or on account of tax.
 
-10. Claimedreliefs in respect of Nigeria are the allowable losses available in Nigeria plus capital Reliefs, allowances claimed in the return in respect of Nigeria for the relevant tax year.
+10. Claimed reliefs in respect of Nigeria are the allowable losses available in Nigeria plus capital Reliefs, allowances claimed in the return in respect of Nigeria for the relevant tax year.
 
 11.-(1) If in any tax year the amount of allowable expenses attributable to Nigeria exceeds the amount of WAGP income attributable to Nigeria, the excess shall be an allowable loss of the Company available in Nigeria for that fax year.
 
-(2) Anamount of allowable loss mentioned in subparagraph (1) of this paragraph shall be carried forward and may be claimed by the Company in any of the nine subsequent tax years in accordance with paragraph 5 and this paragraph of this Schedule.
+(2) An amount of allowable loss mentioned in subparagraph (1) of this paragraph shall be carried forward and may be claimed by the Company in any of the nine subsequent tax years in accordance with paragraph 5 and this paragraph of this Schedule.
 
 (3) Where an amount of any allowable loss is claimed and utilised by the Company in Nigeria in any subsequent tax year-
 
-(a) theamount of the taxable income of the Company in Nigeria in respect of that tax year shall be reduced by the amount of allowable loss so claimed; and
+(a) the amount of the taxable income of the Company in Nigeria in respect of that tax year shall be reduced by the amount of allowable loss so claimed; and
 
 (b) the amount of that allowable loss that may be carried forward for use in Nigeria in subsequent tax years shall be reduced by the amount so used.
 
@@ -802,21 +802,21 @@ Provided that expenses will be considered to be necessarily incurred where the C
 
 12.-(1)All eligible development costs, and to the extent not included in the eligible development costs, all allowable expenses incurred by the Company prior to the fiscal start date less the sum of all WAGP income derived by the Company prior to the fiscal start date, including the amount of any interest income accruing to the Company prior to the fiscal start date, will be the amount of the capital account as at the fiscal start date.
 
-(2) Atthe end of such tax year ending after the fiscal start date, the amount of the capital account of the Company shall be adjusted by adding the amount of capital expenditure incurred by the Company in that tax year (other than capital expenditure incurred prior to the fiscal start date, and subtracting an amount equal to the aggregate of the disposal proceeds for that tax year (but not so that the capital account may ever be a negative number).
+(2) At the end of such tax year ending after the fiscal start date, the amount of the capital account of the Company shall be adjusted by adding the amount of capital expenditure incurred by the Company in that tax year (other than capital expenditure incurred prior to the fiscal start date, and subtracting an amount equal to the aggregate of the disposal proceeds for that tax year (but not so that the capital account may ever be a negative number).
 
-(3) Tothe extent that the aggregate of the disposal proceeds for any tax year exceeds the amount of the capital account after adding the amount of capital expenditure incurredby the Company in that year but prior to adjustment in accordance with Subparagraph (2) of this paragraph in respect of the amount equal to the aggregate of the disposal proceeds for that tax year or in accordance with this paragraph, the amount of the excess (the "negative pool balance") shall be treated as WAGP Income of the Company for the relevant tax year; and the amount of the capital account shall be reduced to zero.
+(3) To the extent that the aggregate of the disposal proceeds for any tax year exceeds the amount of the capital account after adding the amount of capital expenditure incurred by the Company in that year but prior to adjustment in accordance with Subparagraph (2) of this paragraph in respect of the amount equal to the aggregate of the disposal proceeds for that tax year or in accordance with this paragraph, the amount of the excess (the "negative pool balance") shall be treated as WAGP Income of the Company for the relevant tax year; and the amount of the capital account shall be reduced to zero.
 
-(4) TheCompany may elect to claim an amount of relief (known as its "capital allowances") equal to no more than 25 per cent of the balance of its capital account at the end of the relevant tax year ".
+(4) The Company may elect to claim an amount of relief (known as its "capital allowances") equal to no more than 25 per cent of the balance of its capital account at the end of the relevant tax year ".
 
-(5) Theamount of the capital allowances shall be taken Into account in reducing the taxable income of the Company for the relevant tax year as described in paragraph 5 of this Schedule, and shall be deducted from the capital account at the commencement of the next succeeding tax year.
+(5) The amount of the capital allowances shall be taken Into account in reducing the taxable income of the Company for the relevant tax year as described in paragraph 5 of this Schedule, and shall be deducted from the capital account at the commencement of the next succeeding tax year.
 
-(6) Thecapital allowances mentioned in subparagraph (5) of this paragraph shall not be claimed and the balance of the capital account shall not be reduced until the lax year or part thereof which falls after the end of the income tax holiday period, and in subsequent tax years.
+(6) The capital allowances mentioned in subparagraph (5) of this paragraph shall not be claimed and the balance of the capital account shall not be reduced until the lax year or part thereof which falls after the end of the income tax holiday period, and in subsequent tax years.
 
-(7) Thecapital expenditure shall be-
+(7) The capital expenditure shall be-
 
 (a) the expenses of acquiring or improving any asset which is a capital asset; and
 
-(b) theexpenses of capital services, but, in each case, shall not include any expenses that do not exceed US$ 10,000.
+(b) the expenses of capital services, but, in each case, shall not include any expenses that do not exceed US$ 10,000.
 
 (8) For purposes of subparagraph (7) of this paragraph
 
@@ -826,7 +826,7 @@ Provided that expenses will be considered to be necessarily incurred where the C
 
 Company to be utilised by the Company directly for an onward supply of goods and services with a view to profit, but is supplied for the enduring benefit of the business of the Project.
 
-(9) TheCompany will keep a ledger in US dollars recording all capital expenditure incurred and the capital asset in respect of which that capital expenditure has been incurred.
+(9) The Company will keep a ledger in US dollars recording all capital expenditure incurred and the capital asset in respect of which that capital expenditure has been incurred.
 
 (10) Where any capital asset is disposed of by the Company (other than a disposal which is disregarded in accordance with subparagraph (d) of paragraph 16 (3) of this Schedule), "disposal proceeds" shall arise in the tax year in which the disposal takes place and the amount of the disposal proceeds shall be the amount of the sale proceeds or the value of other consideration received for that capital asset.
 
@@ -840,7 +840,7 @@ Company to be utilised by the Company directly for an onward supply of goods and
 
 (5) The maximum capital allowances claimable in respect of the period after the last day of the tax holiday period shall be pro-rated downwards in the same manner.
 
-(6) Theincome tax payable in respect of taxable income arising during the tax year in question shall be calculated only by reference to WAGP Income and allowable expenses apportioned to the period after the last day of the income tax holiday period.
+(6) The income tax payable in respect of taxable income arising during the tax year in question shall be calculated only by reference to WAGP Income and allowable expenses apportioned to the period after the last day of the income tax holiday period.
 
 14(1) All WAGP income, allowable expenses and capital allowances for a tax year shall be apportioned between each State in proportion to that State's apportionment percentage for that tax year determined in accordance with subparagraph (2) of this paragraph irrespective of where or how such WAGP income might have been earned or accrued or expenses incurred.
 
@@ -866,27 +866,27 @@ RC = the sum of the quantities of reserved capacity which. are reserved at any t
 
 (5) If the WAGP Authority notifies the Company that all of the Tax Authorities accept the correctness of the calculation, or if the WAGP Authority fails to notify the Company by the 31st January, then the apportionment percentages for that tax year shall be as calculated by the Company.
 
-(6) Ifthe WAGP Authority notifies the Company that one or more Tax Authorities do not accept the correctness of the calculation, the dispute resolution procedure shall be used to determine the apportionment percentage to apply for that tax year and pending the final determination under the dispute resolution procedure, the apportionment percentages which applied during the previous tax year shall continue to apply.
+(6) If the WAGP Authority notifies the Company that one or more Tax Authorities do not accept the correctness of the calculation, the dispute resolution procedure shall be used to determine the apportionment percentage to apply for that tax year and pending the final determination under the dispute resolution procedure, the apportionment percentages which applied during the previous tax year shall continue to apply.
 
-(7) Uponthe final determination of the apportionment percentages under dispute resolution procedure, there shall be an adjustment between the States (and if applicable, between the States and the Company) of any monies paid by or to the Company, without penalties or Interest (including any supplement or Interest as set out in paragraph 20 of this Schedule, or any penalties set out under Part VI of this Schedule).
+(7) Upon the final determination of the apportionment percentages under dispute resolution procedure, there shall be an adjustment between the States (and if applicable, between the States and the Company) of any monies paid by or to the Company, without penalties or Interest (including any supplement or Interest as set out in paragraph 20 of this Schedule, or any penalties set out under Part VI of this Schedule).
 
-(8) Theapportionment percentages to apply in any tax year, or the method of determining the apportionment percentages, may be adjusted by the States by written notice signed by each relevant Minister and delivered to the Company prior to that tax year:
+(8) The apportionment percentages to apply in any tax year, or the method of determining the apportionment percentages, may be adjusted by the States by written notice signed by each relevant Minister and delivered to the Company prior to that tax year:
 
 Provided, however that-
 
-(a) thetotal of the apportionment percentages to apply in a lax year shall always equal
+(a) the total of the apportionment percentages to apply in a lax year shall always equal
 
 100 per cent;
 
 (b) if a methodology is to be used to determine the division of the apportionment percentages between the States, the apportionment percentages shall be readily ascertainable not later than the 1st January ill the tall year concerned; and
 
-(c) Ifon the 1st January in a tax year adjusted apportionment percentages which the
+(c) If on the 1st January in a tax year adjusted apportionment percentages which the
 
 States intend to apply in that tax year are not readily ascertainable in accordance with subparagraph (b) of this paragraph, then the apportionment percentages which applied in the previous tax year shall continue to apply.
 
 15.-(1)As from the commencement of the tax year in which the fiscal start date occurs. the Company shall submit returns for each tax year (each a return and together, the returns) as set out in this Schedule to this Act.
 
-(2) Thereturns will comprise the audited company accounts of the Company (prepared in accordance with the accounting principles) together with tax accounts showing the appropriate tax adjustments to the financial statements.
+(2) The returns will comprise the audited company accounts of the Company (prepared in accordance with the accounting principles) together with tax accounts showing the appropriate tax adjustments to the financial statements.
 
 (3) The returns will include the results of the Company irrespective of the State to which they relate and the results of each other WAGP Company that is deemed to be a branch of the Company under this Schedule and shall be prepared in accordance with the bases and assumptions in paragraph 16(3) of this Schedule.
 
@@ -926,17 +926,17 @@ being the assessment due date.
 
 16 (1) The Company shall promptly notify the WAGP Authority and the Tax Authority of Nigeria in writing when any wholly owned subsidiary of the Company engages in WAGP Activities.
 
-(2) TheCompany and any subsidiary in respect of which the Company gives a notice under this paragraph (together referred to as "the Consolidated Group") shall be treated as a consolidated entity for the purposes of calculating the liabilities to income tax of the members of the Consolidated Group under this Schedule.
+(2) The Company and any subsidiary in respect of which the Company gives a notice under this paragraph (together referred to as "the Consolidated Group") shall be treated as a consolidated entity for the purposes of calculating the liabilities to income tax of the members of the Consolidated Group under this Schedule.
 
 (3) For all purposes of Part II of this Schedule. each of the members of the Consolidated Group other than the Company shall, with respect to the tax Year in which notice is given under subparagraph (1) of this paragraph and each Subsequent tax year be deemed to be a brunch of the Company in respect of WAGP income, allowable expenses and claimed reliefs and in particular- '
 
-(a) allincome accruing to any other WAGP Company shall be treated as if it is or was accrued by or to the Company;
+(a) all income accruing to any other WAGP Company shall be treated as if it is or was accrued by or to the Company;
 
 (b) all allowable expenses incurred by any other WAGP Company shall be treated as if
 
 they are or were incurred by the Company;
 
-(c) thebelief, intent or purpose of the Company shall be the same as that of the WAGP
+(c) the belief, intent or purpose of the Company shall be the same as that of the WAGP
 
 Company concerned had no consolidation taken place;
 
@@ -944,7 +944,7 @@ Company concerned had no consolidation taken place;
 
 including, for the avoidance of doubt, dividends, any indebtedness between members of the Consolidated Group and all supplies and or disposals between members of the Consolidated Group shall be disregarded;
 
-(e) anyasset that is or was acquired. held or improved by any WAGP Company shall be treated as if it is or was acquired, held or improved by the Company;
+(e) any asset that is or was acquired. held or improved by any WAGP Company shall be treated as if it is or was acquired, held or improved by the Company;
 
 (f) any indebtedness of or 10 ally WAGP Company (other than any indebtedness
 
@@ -956,23 +956,23 @@ disregarded pursuant to subparagraph (3) (d) of this paragraph) shall be treated
 
 (i) any allowable loss that would have arisen to any member of the Consolidated Group other than the Company but for the bases and assumptions set out in subparagraphs (3) (a) to (h) of this paragraph shall be treated as an allowable loss of the Company; and
 
-(j) eachWAGP Company other than the Company shall have no liability to income tax in respect of WAGP activities or WAGP income.
+(j) each WAGP Company other than the Company shall have no liability to income tax in respect of WAGP activities or WAGP income.
 
 (4) The Company shall submit returns and assessments shall be issued to the Company, in accordance with the bases and assumptions set out in subparagraph (3) of this Schedule.
 
 17(1) The WAGP Authority may. on behalf of and as agent of the Tax Authority of Nigeria request further information and conduct an audit of any return at any time during the period of six amended years from the filing date for that return.
 
-(2) Exceptas otherwise provided in Subparagraph (I) of this paragraph, no audit of the Companyshall be conducted by the Tax Authority of Nigeria.
+(2) Except as otherwise provided in Subparagraph (I) of this paragraph, no audit of the Company shall be conducted by the Tax Authority of Nigeria.
 
-(3) The WAGP Authorityshall be empowered to act on behalf of and as agent of the Tax Authority of Nigeria in dealing with the Company on a dispute as to an assessment or the outcome of an audit and any agreement reached between the WAGP Authority so acting and the Company shall be binding on the Tax Authority of Nigeria.
+(3) The WAGP Authority shall be empowered to act on behalf of and as agent of the Tax Authority of Nigeria in dealing with the Company on a dispute as to an assessment or the outcome of an audit and any agreement reached between the WAGP Authority so acting and the Company shall be binding on the Tax Authority of Nigeria.
 
 (4) The Company may. at any time during the six years following the filing dates submit amended returns for a tax year. one to each of the W AGP Authority and the Tax Authority of Nigeria in which case the Tax Authority of Nigeria shall issue an amended assessment or more than one amended assessments in accordance with paragraph 15 (8) and (9) of this Schedule within 90 days of receipt of the amended return, or if it fails 10do so, paragraph 15 (14) shall apply.
 
-(5) TheWAGP Authority acting for and on behalf of the Tax Authority of Nigeria, may issue an altered assessment to the Company if it considers that a previous assessment was incorrect in any manner.
+(5) The WAGP Authority acting for and on behalf of the Tax Authority of Nigeria, may issue an altered assessment to the Company if it considers that a previous assessment was incorrect in any manner.
 
-(6) Ifthere is a dispute as to an assessment, then any agreement reached to resolve that dispute shall, in the absence of fraud, be binding on the WAGP Authorityand the Tax Authority of Nigeria, and no assessment shall be issued which is inconsistent with such agreement.
+(6) If there is a dispute as to an assessment, then any agreement reached to resolve that dispute shall, in the absence of fraud, be binding on the WAGP Authority and the Tax Authority of Nigeria, and no assessment shall be issued which is inconsistent with such agreement.
 
-18. Allpayments in respect of income tax shall be made in US dollars.
+18. All payments in respect of income tax shall be made in US dollars.
 
 19.(1) Within 30 days of the commencement of each tax year. the Company will deliver to the Interim WAGP Authority,an estimate of its income tax liability in respect of taxable income including, Payments where applicable, as a result of paragraph 16 (3) of this Schedule for that tax year' and the Company may vary any such estimate at any time during the year by written notice to the WAGP Authority.
 
@@ -984,71 +984,71 @@ disregarded pursuant to subparagraph (3) (d) of this paragraph) shall be treated
 
 (5) Any supplement due from the Company under paragraph 20 of this Schedule shall also be due on that date and in the event that the adjusting payment is due from Nigeria to the Company and any supplement is due from the Company to Nigeria, the amounts shall be netted off and only the remainder shall be due.
 
-(6) Ifan income tax liability of the Company is adjusted following the issuance of an amended assessment or an altered assessment or following an appeal by the Company or a State. a further adjusting payment. if any, shall be due from or as the case may be, to the Company within 30 days from the date of which the amended or altered assessment is issued or, as the case may be, the date on which judgment is given by the relevant appellate body together with interest at the applicable rate from the date on which the amended or altered assessment or decision on appeal is made.
+(6) If an income tax liability of the Company is adjusted following the issuance of an amended assessment or an altered assessment or following an appeal by the Company or a State. a further adjusting payment. if any, shall be due from or as the case may be, to the Company within 30 days from the date of which the amended or altered assessment is issued or, as the case may be, the date on which judgment is given by the relevant appellate body together with interest at the applicable rate from the date on which the amended or altered assessment or decision on appeal is made.
 
 20(1) Where, for any tax year the amount of income tax due from the Company in Nigeria on the basis of the return for the tax year in question exceeds the product of l.05, and the aggregate of the installments paid by the Company in Nigeria for the tax year in question pursuant to paragraph 19
 
-(2) ofthis Schedule. the Company shall pay, in accordance with paragraph 19 (4) of this Schedule, to Nigeria a supplement of an amount equal to 10 per cent of that excess.
+(2) of this Schedule. the Company shall pay, in accordance with paragraph 19 (4) of this Schedule, to Nigeria a supplement of an amount equal to 10 per cent of that excess.
 
-(2) Interestpayable in US dollars will be payable at the applicable rate on all other amounts owing by the Company to Nigeria or by Nigeria to the Company under the fiscal laws and no interest shall be due in respect of over or under payment of installments under paragraphs 19 (2) or (3) of this Schedule.
+(2) Interest payable in US dollars will be payable at the applicable rate on all other amounts owing by the Company to Nigeria or by Nigeria to the Company under the fiscal laws and no interest shall be due in respect of over or under payment of installments under paragraphs 19 (2) or (3) of this Schedule.
 
 21.-(1)No amount in respect" of taxes will be required to be withheld or deducted from-
 
-(a) thedividends declared by the Company or any dividends declared by any WAGP
+(a) the dividends declared by the Company or any dividends declared by any WAGP
 
 Company which are disregarded pursuant to paragraph 16 (3) (d) of this Schedule;
 
 (b) subject to subparagraph (2) of this paragraph, the payments by or to the Company in respect of interest, principal or fees, charges or costs in respect of debt or any such payment by or to any WAGP Company that is disregarded pursuant to paragraph 16 (3) (d) of this Schedule;
 
-(c) thepayments in respect of branch profits or repatriation of branch capital of the
+(c) the payments in respect of branch profits or repatriation of branch capital of the
 
 Company or any such payment by or to any WAGP Company that is disregarded pursuant to paragraph 16 (3) (d) of this Schedule;
 
-(d) thepayments made for sales of natural gas which has been or is to be transported through or consumed in the pipeline system; or
+(d) the payments made for sales of natural gas which has been or is to be transported through or consumed in the pipeline system; or
 
 (e) the payments to a Shipper Of the Company for transportation of natural gas through the pipeline system or any such payment by or to any WAGP Company that is disregarded pursuant to paragraph 16 (3) (d) of this Schedule.
 
-(2) Ifthe Company makes any payment of interest to a person who is not resident in any of the States in respect of debt owed by the Company which was incurred other than in connection with the funding of construction expenditure or working capital or other costs incurred by the Company prior to the completion date or refinancing of debt originally incurred in connection with the funding of construction expenditure or working capital or other costs incurred by the Company prior to the completion date, then-
+(2) If the Company makes any payment of interest to a person who is not resident in any of the States in respect of debt owed by the Company which was incurred other than in connection with the funding of construction expenditure or working capital or other costs incurred by the Company prior to the completion date or refinancing of debt originally incurred in connection with the funding of construction expenditure or working capital or other costs incurred by the Company prior to the completion date, then-
 
-(a) thepayment of interest shall be made subject to a withholding in respect of taxes of the lender of 10 per cent of the gross payment;
+(a) the payment of interest shall be made subject to a withholding in respect of taxes of the lender of 10 per cent of the gross payment;
 
 (b) the amount of the withholding shall be paid by the Company to the Tax Authority of Nigeria in proportion to the apportionment percentages of Nigeria applying in the tax year in which the withholding is made and
 
-(e) theamount so paid to the Tax Authority of Nigeria shall be a final tax on income in Nigeria in respect of that interest.
+(e) the amount so paid to the Tax Authority of Nigeria shall be a final tax on income in Nigeria in respect of that interest.
 
 (3) Where the Company receives services from a contractor within any of the States. the Company shall require a separate invoice in respect of the services that are rendered in Nigeria or a breakdown showing the amounts invoiced in respect of services rendered in Nigeria .
 
-(4) TheCompany shall upon receiving such services mentioned in subparagraph (3) of this paragraph apply a 6 per cent withholding in respect of the invoiced amount and shall pay to the contractor the net amount and to the Tax Authority in Nigeria the amount withheld in respect of services rendered in Nigeria.
+(4) The Company shall upon receiving such services mentioned in subparagraph (3) of this paragraph apply a 6 per cent withholding in respect of the invoiced amount and shall pay to the contractor the net amount and to the Tax Authority in Nigeria the amount withheld in respect of services rendered in Nigeria.
 
-(5) Notwithstandingsubparagraph (4) of this paragraph. no withholding shall be applied to services that are not rendered in Nigeria nor in any of the other States nor will there be a withholding in respect of goods supplied to the Company whether supplied in conjunction with services or otherwise.
+(5) Notwithstanding subparagraph (4) of this paragraph. no withholding shall be applied to services that are not rendered in Nigeria nor in any of the other States nor will there be a withholding in respect of goods supplied to the Company whether supplied in conjunction with services or otherwise.
 
-(6) Wherea withholding is applied under subparagraph (5) of this paragraph the treatment of the withholding for the relevant contractor shall be as follows, that is-
+(6) Where a withholding is applied under subparagraph (5) of this paragraph the treatment of the withholding for the relevant contractor shall be as follows, that is-
 
-(a) wherethe contractor is a resident of Nigeria. the withholding will be a refundable credit against taxation on income of that contractor in Nigeria; and
+(a) where the contractor is a resident of Nigeria. the withholding will be a refundable credit against taxation on income of that contractor in Nigeria; and
 
 (b) where the contractor is not a resident of Nigeria, the withholding will be a final tax on income in Nigeria.
 
 (7) For the purposes of this paragraph of this Schedule, a service shall be considered to be rendered and received where the supplier of the services actually performs the services.
 
-22. TheCompany shall notify the Tax Authority of Nigeria whenever to its knowledge it makes a payment of a dividend an interest payment to a resident of Nigeria.
+22. The Company shall notify the Tax Authority of Nigeria whenever to its knowledge it makes a payment of a dividend an interest payment to a resident of Nigeria.
 
 23-(1) A buyer seller or shipper who is not a resident of Nigeria shall not be subject to taxation on its income in Nigeria unless it carries on business in Nigeria through a permanent establishment situated in Nigeria.
 
-(2) Wherea buyer seller or shipper carries on business through a permanent establishment as specified in subparagraph (1) of this paragraph, his income may be taxed in Nigeria but only so much thereof as is attributable to that permanent establishment.
+(2) Where a buyer seller or shipper carries on business through a permanent establishment as specified in subparagraph (1) of this paragraph, his income may be taxed in Nigeria but only so much thereof as is attributable to that permanent establishment.
 
 (3) A buyer, seller or shipper who is a resident of two or more States shall be deemed to be a resident only of the State in which his place of effective management is situated.
 
 (4) A buyer, seller or Shipper which is a resident of any State shall be Subject to taxation on income only in that State unless it carries 011business in another Slate through a permanent establishment situated in that other State.
 
-(5) Ifthe buyer, seller or shipper carries on business as aforesaid, the income of that buyer, seller or shipper may be subject to taxation in that other State but only so much thereof as is attributable to that permanent establishment in that State.
+(5) If the buyer, seller or shipper carries on business as aforesaid, the income of that buyer, seller or shipper may be subject to taxation in that other State but only so much thereof as is attributable to that permanent establishment in that State.
 
-(6) Theamount of the income of that buyer, seller, or shipper that is attributable to that permanent establishment in that other State, and therefore subject to taxation in that other Slate, shall not also be subject to taxation in the State of residence.
+(6) The amount of the income of that buyer, seller, or shipper that is attributable to that permanent establishment in that other State, and therefore subject to taxation in that other Slate, shall not also be subject to taxation in the State of residence.
 
-(7) Inthis Part of this Schedule, the following expressions shall have the following meanings-
+(7) In this Part of this Schedule, the following expressions shall have the following meanings-
 
 "resident" means, in respect of a State, a person which under the laws of that State is liable to taxation in that State by reason of its incorporation or registration in that State, or by reason of its place of management being in that Slate; but does not include a person liable to taxation in that State in respect only of Income from sources in that State or capital situated therein; and
 
-"permanentestablishment" means, in respect of a State, a fixed place of business in that State through which the business of an enterprise is wholly or partly carried on,
+"permanent establishment" means, in respect of a State, a fixed place of business in that State through which the business of an enterprise is wholly or partly carried on,
 
 and a person shall not be regarded as a resident or having a permanent establishment in a State, by reason only that the person holds an interest in another person which is a resident of or has a permanent establishment in that State.
 
@@ -1112,7 +1112,7 @@ Provided that the treatment shall be comparable to the treatment of competing fu
 
 (b) any other goods or services supplied by or to a member of the VAT Consolidation shall be treated as supplied by or. as the Case may be, to the Company; and
 
-(e) anypayments of VAT made by any member of the VAT Consolidation shall be treated as a payment by the Company.
+(e) any payments of VAT made by any member of the VAT Consolidation shall be treated as a payment by the Company.
 
 (4) The Company shall submit a VAT return and the Tax Authority of Nigeria shall make payments to the Company in accordance with the bases and assumptions set out in this Part of this Schedule.
 
@@ -1144,7 +1144,7 @@ exemption.
 
 31. No taxes on income or profits or gains or any other corporate income taxes other than as described in Part H of this Schedule and no taxes on capital gains will be payable by any WAGP Company in respect of W AGP Income or Income derived from WAGP activities or income falling within paragraph 7 (I) (b) of Part II of this Schedule.
 
-32. TheNon-WAGP regime in respect of payroll taxes and national insurance or social security contributions in respect of employees of any WAGP Company shall apply to that WAGP Company.
+32. The Non-WAGP regime in respect of payroll taxes and national insurance or social security contributions in respect of employees of any WAGP Company shall apply to that WAGP Company.
 
 33. Each WAGP Company shall be liable to pay administrative fees of general application but to the extent that administrative fees exceed an amount that is regular and necessary for the services materials or rights provided or granted them shall be taxed.
 
@@ -1188,7 +1188,7 @@ and including the 31st October prior to the calendar year for which the calculat
 
 (2) The Tax Authority of Nigeria may impose in accordance with this Part VI a fixed penalty payable by the Company to such Tax Authority if the Company fails to submit a return by the filing date for that return.
 
-(3) Thefixed penalty payable under paragraph 6 (2) will be-
+(3) The fixed penalty payable under paragraph 6 (2) will be-
 
 (a) US$400, if the return is submitted within three months after the filing date; or
 
@@ -1196,7 +1196,7 @@ and including the 31st October prior to the calendar year for which the calculat
 
 (4) The Tax Authority of Nigeria may impose in accordance with this Part. VI a further penalty payable by the Company to such Tax Authority in addition to a fixed penalty if the Company fails to submit a return within twelve months after the filing date for that return.
 
-(5) Thefurther penalty imposed by the Tax Authority shall be 20 per cent of the unpaid income tax being the amount of the income tax liability of the Company in Nigeria for the tax year concerned less the sum of the installments paid pursuant to paragraph 19 (2) for the tax year to which a return relates.
+(5) The further penalty imposed by the Tax Authority shall be 20 per cent of the unpaid income tax being the amount of the income tax liability of the Company in Nigeria for the tax year concerned less the sum of the installments paid pursuant to paragraph 19 (2) for the tax year to which a return relates.
 
 (6) The further penalty payable pursuant to subparagraph (5) of this paragraph shall be calculated by reference to the assessment of Nigeria under subparagraphs (8), (9) or (11) to (14) of paragraph 15 of this Schedule, and shall be subject to adjustment if the amount of such assessment is adjusted or altered whether under subparagraphs (4), (5) or (6) of paragraph 17 of this Schedule, or otherwise.
 
@@ -1206,15 +1206,15 @@ and including the 31st October prior to the calendar year for which the calculat
 
 (b) submitsincorrect company accounts with any return that contains material errors or omissions.
 
-(2) Wherethe Company discovers that there has been a material error or omission in a return or any company accounts submitted to the Tax Authority of Nigeria that was not included knowingly and with an intention to deceive such Tax Authority, the Tax Authority of Nigeria may impose in accordance with this Part VI a penalty unless the Company remedies the error or omission within a reasonable period.
+(2) Where the Company discovers that there has been a material error or omission in a return or any company accounts submitted to the Tax Authority of Nigeria that was not included knowingly and with an intention to deceive such Tax Authority, the Tax Authority of Nigeria may impose in accordance with this Part VI a penalty unless the Company remedies the error or omission within a reasonable period.
 
-(3) Wherethe Company discovers that there has been a material error or omission in a return or any company accounts submitted to the Tax Authority of Nigeria' whether or not knowingly and with an intention to deceive and the error or omission is notified by the Company to such Tax Authority before such Tax Authority issues a notice under paragraph 40 (1) below in respect of that error then the Tax Authority of Nigeria may not impose a penalty and any subsequent notice under paragraph 40 (1) by such Tax Authority in respect of that error shall be invalid.
+(3) Where the Company discovers that there has been a material error or omission in a return or any company accounts submitted to the Tax Authority of Nigeria' whether or not knowingly and with an intention to deceive and the error or omission is notified by the Company to such Tax Authority before such Tax Authority issues a notice under paragraph 40 (1) below in respect of that error then the Tax Authority of Nigeria may not impose a penalty and any subsequent notice under paragraph 40 (1) by such Tax Authority in respect of that error shall be invalid.
 
 (4) The amount of a tax-related penalty payable by the Company under this paragraph shall not exceed the amount by which the amount of the liability of the Company to income tax in Nigeria for the tax year to which the return relates and according to the return including the material error or omission by the Company is less than the amount of the liability of the Company to income tax in Nigeria for the tax year to which the return relates and would have been payable if the return had not contained the error or omission concerned.
 
 38.–(1)The Company shall keep and preserve records necessary for the completion of each return in accordance with paragraph 15 (5) and (6) this Schedule.
 
-(2) Ifthe Company fails to comply with Subparagraph(1) of this paragraph, the Tax Authorityof Nigeria may impose on the Company a penalty not exceeding US$ 10,000.
+(2) If the Company fails to comply with Subparagraph(1) of this paragraph, the Tax Authority of Nigeria may impose on the Company a penalty not exceeding US$ 10,000.
 
 39.-(1)The Tax Authority of Nigeria may impose in accordance with this Part, a fixed penalty payable by the Company to such Tax Authority if the Company fails to submit a VAT return on or before the due date for that V AT return.
 
@@ -1226,33 +1226,33 @@ and including the 31st October prior to the calendar year for which the calculat
 
 40.-(1)In order to impose a fixed penalty, a further penalty or a tax- related penalty on the Company in accordance with the provisions of this Part, the Tax Authority of Nigeria shall serve a notice in writing on the Company within 6 years of the filing date for the return to which the penalty relates.
 
-(2) Inorder to impose a fixed VAT penalty on me Company in accordance with the provisions of this Part of this Schedule, the Tax Authority of Nigeria shall serve a notice in writing on the Company within 3 months of the due date for the V AT return concerned under paragraph 2S (2) of this Schedule.
+(2) In order to impose a fixed VAT penalty on me Company in accordance with the provisions of this Part of this Schedule, the Tax Authority of Nigeria shall serve a notice in writing on the Company within 3 months of the due date for the V AT return concerned under paragraph 2S (2) of this Schedule.
 
 (3) Where the Tax Authority of Nigeria serves a notice upon the Company, it shall specify the grounds for imposing the penalty, the amount of Ute penalty and the date which shall not be less than thirty days after the date on which the notice is received by the Company on which, in the absence of any appeal, the Company is to make payment of the penalty.
 
 ### PART II - APPEALS
 
-41. Subjectto the right to appeal to the WAGP Tribunal as set out below, the Fiscal Review Board shall have exclusive jurisdiction to hear applications filed by any applicable person for review of a decision or action or inaction of Nigeria, the Tax Authority of Nigeria, any other State Authority or the WAGP Authority in relation to the application of the agreed fiscal regime (including Non- WAGP Regime matters which are modified by the implementation of the Agreed Fiscal Regime), including the specific applications set out in this Part.
+41. Subject to the right to appeal to the WAGP Tribunal as set out below, the Fiscal Review Board shall have exclusive jurisdiction to hear applications filed by any applicable person for review of a decision or action or inaction of Nigeria, the Tax Authority of Nigeria, any other State Authority or the WAGP Authority in relation to the application of the agreed fiscal regime (including Non- WAGP Regime matters which are modified by the implementation of the Agreed Fiscal Regime), including the specific applications set out in this Part.
 
 42.-(1) Any WAGP Company or any other applicable person who is aggrieved or dissatisfied by a decision or action or inaction of Nigeria, the Tax Authority of Nigeria. any other State Authority or the WAGP Authority in relation to the application of the fiscal laws, may apply to the Fiscal Review Board, and beyond it to the WAGP Tribunal as set out in this Part, for a review of or to appeal that decision or action or inaction or for a direction to Nigeria. the Tax Authority of Nigeria, other State Authority or WAGP Authority in respect of such matter. in accordance with this Part.
 
-(2) Theright of appeal or review under this Part shall extend to all matters covered by the Agreed Fiscal Regime, including Non-WAGP Regime matters which are modified by the implementation of the agreed fiscal regime.
+(2) The right of appeal or review under this Part shall extend to all matters covered by the Agreed Fiscal Regime, including Non-WAGP Regime matters which are modified by the implementation of the agreed fiscal regime.
 
-(3) Nigeriaor a State Authority which is aggrieved or dissatisfied by a decision of the Fiscal Review Board may appeal the decision of the Fiscal. Review Board in accordance with this Part but where the matter being appealed is a matter arising under Part II of this Schedule (other than an appeal in relation to the application of paragraph 4, or in respect of matters covered in paragraphs 21 and 23_of this Schedule), then all appeal shall lie only if all States Or the equivalent State Authority in all States joins in the appeal.
+(3) Nigeria or a State Authority which is aggrieved or dissatisfied by a decision of the Fiscal Review Board may appeal the decision of the Fiscal. Review Board in accordance with this Part but where the matter being appealed is a matter arising under Part II of this Schedule (other than an appeal in relation to the application of paragraph 4, or in respect of matters covered in paragraphs 21 and 23_of this Schedule), then all appeal shall lie only if all States Or the equivalent State Authority in all States joins in the appeal.
 
 43.-(1) Any applicable person who is dissatisfied with-
 
-(a) anyAssessment or any amended or altered assessment issued by the Tax authority of Nigeria; or
+(a) any Assessment or any amended or altered assessment issued by the Tax authority of Nigeria; or
 
-(b) thefailure of Nigeria to issue an amended assessment following the submission of amended returns in accordance with Part II of this Schedule may appeal to the Fiscal Review Board by written notice to the WAGP Authority. copied to the Tax Authority of Nigeria.
+(b) the failure of Nigeria to issue an amended assessment following the submission of amended returns in accordance with Part II of this Schedule may appeal to the Fiscal Review Board by written notice to the WAGP Authority. copied to the Tax Authority of Nigeria.
 
-(2) Anyapplicable person who is dissatisfied with any imposition of a withholding or deduction contrary to paragraph 21 of this Schedule or the failure of Nigeria to treat any withholding in accordance with paragraph 21 (6) of this Schedule. may appeal to the Fiscal Review Board by notice in writing to the WAGP Authority. copied to the Tax Authority of Nigeria.
+(2) Any applicable person who is dissatisfied with any imposition of a withholding or deduction contrary to paragraph 21 of this Schedule or the failure of Nigeria to treat any withholding in accordance with paragraph 21 (6) of this Schedule. may appeal to the Fiscal Review Board by notice in writing to the WAGP Authority. copied to the Tax Authority of Nigeria.
 
-(3) Thenotice required to be given under this paragraph. shall be given-
+(3) The notice required to be given under this paragraph. shall be given-
 
 (a) in the case of subparagraph (1) (a) of this paragraph within 30 days of the date on which the assessment, amended assessment or altered assessment is issued; or
 
-(b) inthe case of subparagraph (1) (b) of this paragraph within 135 days of the submission of the amended returns as referred to in paragraph 17 (4) of this Schedule; or
+(b) in the case of subparagraph (1) (b) of this paragraph within 135 days of the submission of the amended returns as referred to in paragraph 17 (4) of this Schedule; or
 
 (c) in the case of subparagraph (2) of this paragraph. within 30 days of the date on which the Tax Authority of Nigeria seeks to impose the withholding or deduction or the date on which Nigeria fails to treat the withholding in accordance with Part II of this Schedule.
 
@@ -1262,21 +1262,21 @@ and including the 31st October prior to the calendar year for which the calculat
 
 interest due;
 
-(b) anyrefusal by Nigeria or a State Authority to make a repayment of VAT including as to the amount of any interest due;
+(b) any refusal by Nigeria or a State Authority to make a repayment of VAT including as to the amount of any interest due;
 
-(c) anyrequirement of Nigeria or a State Authority that VAT be paid or charged; or
+(c) any requirement of Nigeria or a State Authority that VAT be paid or charged; or
 
-(d) anyrefusal in whole or in part by Nigeria Of a State Authority to allow a credit for Tax in respect of VAT paid and not refunded, may appeal to the Fiscal Review Board by written notice to the W AGP Authority, copied to the Tax Authority of Nigeria and to any other State Authority involved.
+(d) any refusal in whole or in part by Nigeria Of a State Authority to allow a credit for Tax in respect of VAT paid and not refunded, may appeal to the Fiscal Review Board by written notice to the W AGP Authority, copied to the Tax Authority of Nigeria and to any other State Authority involved.
 
-(2) Suchnotice mentioned in Subparagraph (1) of this paragraph must be given within 60 days of the matters giving rise to the dissatisfaction of the applicable person came to its attention.
+(2) Such notice mentioned in Subparagraph (1) of this paragraph must be given within 60 days of the matters giving rise to the dissatisfaction of the applicable person came to its attention.
 
 45.-{1)If any applicable person is dissatisfied with any imposition of any customs duties pursuant to Part IV of this Schedule by Nigeria. may appeal to the Fiscal Review Board by written notice to the WAGP Authority, copied to the Tax Authority of Nigeria.
 
-(2) Suchnotice must be given within 60 days of the date on which the matters giving rise to the dissatisfaction of the applicable person came to its attention.
+(2) Such notice must be given within 60 days of the date on which the matters giving rise to the dissatisfaction of the applicable person came to its attention.
 
 46.-(1)If any applicable person is dissatisfied with any imposition of any Tax by Nigeria or a State Authority contrary to the provisions of the fiscal laws or by the failure of Nigeria or a State Authority or the WAGP Authority to comply with the fiscal laws or to correctly apply the Non-WAGP regime as modified by the implementation or the agreed fiscal regime, it may appeal to the Fiscal Review Board by written notice to the WAGP Authority, copied to the Tax Authority of Nigeria and any other relevant State Authority.
 
-(2) Thenotice mentioned in subparagraph (1) of this paragraph shall be given within 90 days on the date on which Nigeria seeks to impose the Tax concerned or the final decision of Nigeria or the State Authority which gives rise to the dissatisfaction.
+(2) The notice mentioned in subparagraph (1) of this paragraph shall be given within 90 days on the date on which Nigeria seeks to impose the Tax concerned or the final decision of Nigeria or the State Authority which gives rise to the dissatisfaction.
 
 47. -(1)If any applicable person is dissatisfied with any imposition of any penalty under Part VI of this Schedule for any demand for interest by the Tax Authority of Nigeria under paragraph 20 (2) of this Schedule or any refusal of the Tax Authority of Nigeria or Nigeria to pay interest pursuant to paragraph 20 (2) of this Schedule, it may appeal to the Fiscal Review Board by written notice to the WAGP Authority, copied to the Tax Authority of Nigeria.
 
@@ -1286,7 +1286,7 @@ interest due;
 
 (2) The decisions of the Fiscal Review Board shall be binding on the parties to its proceedings, shall be recognised as final, effective and immediately enforceable as of their notification within the domestic legal and fiscal systems of Nigeria and as against any State Authorities of Nigeria (to the extent Nigeria was a party to or regularly joined in the proceedings)' subject to the parties' right to appeal to the W AGP Tribunal as set out below.
 
-49. The WAGP Tribunalshall have exclusive jurisdiction to hear and determine the appeals and applications provided for it in this Schedule.
+49. The WAGP Tribunal shall have exclusive jurisdiction to hear and determine the appeals and applications provided for it in this Schedule.
 
 50.-(1)Any party in proceedings before the Fiscal Review Board may apply to the WAGP Tribunal if they are dissatisfied with the findings of the Fiscal Review Board so far as that finding is a finding of law, but shall not be so entitled if that finding is a finding of fact.
 
@@ -1296,27 +1296,27 @@ interest due;
 
 (4) Nigeria may also bring an application to the WAGP Tribunal in accordance with paragraph 4 (6) of this Schedule.
 
-51.-(1)The WAGP Tribunalshall conclude, on the basis of the information and findings of fact submitted to them, what the correct amount of tax due from or repayment of tax due to. the applicable person should be being satisfied on the balance of probabilities.
+51.-(1)The WAGP Tribunal shall conclude, on the basis of the information and findings of fact submitted to them, what the correct amount of tax due from or repayment of tax due to. the applicable person should be being satisfied on the balance of probabilities.
 
-(2) TheWAGP Tribunal shall reach its determination fairly, in accordance with the facts. the governing law and all relevant agreements including, for the avoidance of doubt, the International Project Agreement and if the WAGP Tribunal is unable to agree unanimously on its decision. a majority decision shall apply and shall be binding on the parties.
+(2) The WAGP Tribunal shall reach its determination fairly, in accordance with the facts. the governing law and all relevant agreements including, for the avoidance of doubt, the International Project Agreement and if the WAGP Tribunal is unable to agree unanimously on its decision. a majority decision shall apply and shall be binding on the parties.
 
-(3) Thedecisions of the WAGP Tribunal shall be binding on the parties to its proceedings. and shallbe recognised as final, effective and immediately enforceable as of their notification within the domestic legal and fiscal systems of Nigeria and as against any State Authorities of Nigeria (to the extent Nigeria was a party to or regularly joined in the proceedings).
+(3) The decisions of the WAGP Tribunal shall be binding on the parties to its proceedings. and shall be recognised as final, effective and immediately enforceable as of their notification within the domestic legal and fiscal systems of Nigeria and as against any State Authorities of Nigeria (to the extent Nigeria was a party to or regularly joined in the proceedings).
 
-52. Theprocedures for the conduct of appeals or applications to the Fiscal Review Board or the WAGP Tribunal shall be as set out in the WAGP Treaty and the Rules of Procedure.
+52. The procedures for the conduct of appeals or applications to the Fiscal Review Board or the WAGP Tribunal shall be as set out in the WAGP Treaty and the Rules of Procedure.
 
-53. (1)Where an applicable person is appealing a liability to tax only in part, it shall make payment in respect of the pan of the liability to tax that is not disputed and such payment shall be taken into account by the Fiscal Review Board or WAGP Tribunal, as the case may be, in assessing the amount of any liabilityto tax and interest, if any due under subparagraphs (5) to (7) of this paragraph following its judgment.
+53. (1)Where an applicable person is appealing a liability to tax only in part, it shall make payment in respect of the pan of the liability to tax that is not disputed and such payment shall be taken into account by the Fiscal Review Board or WAGP Tribunal, as the case may be, in assessing the amount of any liability to tax and interest, if any due under subparagraphs (5) to (7) of this paragraph following its judgment.
 
-(2) Inthe conduct of an appeal, no party to the appeal shall be obliged to disclose any document which it reasonably considers contains legal advice provided by a legal adviser including for the avoidance of doubt. any legal adviser employed as such by such party in respect of the appeal or otherwise and shall be entitled to disclose parts only of documents where part of such document is relevant to the appeal but parts are not, or parts contain legal advice that the party concerned shall not be obliged to disclose, and parts do not.
+(2) In the conduct of an appeal, no party to the appeal shall be obliged to disclose any document which it reasonably considers contains legal advice provided by a legal adviser including for the avoidance of doubt. any legal adviser employed as such by such party in respect of the appeal or otherwise and shall be entitled to disclose parts only of documents where part of such document is relevant to the appeal but parts are not, or parts contain legal advice that the party concerned shall not be obliged to disclose, and parts do not.
 
-(3) Theparties to proceedings before the Fiscal Review Board or WAGP Tribunal shall be free to settle the appeal by agreement of all such parties on such terms as they see fit at any time, including during the hearing, in which case the appeal and the hearing shall, to the extent of the settlement, come to an end and no further appeal shall be available.
+(3) The parties to proceedings before the Fiscal Review Board or WAGP Tribunal shall be free to settle the appeal by agreement of all such parties on such terms as they see fit at any time, including during the hearing, in which case the appeal and the hearing shall, to the extent of the settlement, come to an end and no further appeal shall be available.
 
-(4) Anyagreement made pursuant to subparagraph (3) of tins paragraph shall not be effective unless it is made in writing signed by the appropriate representative of all the parties to the proceedings.
+(4) Any agreement made pursuant to subparagraph (3) of tins paragraph shall not be effective unless it is made in writing signed by the appropriate representative of all the parties to the proceedings.
 
 (5) The Fiscal Review Board and the WAGP Tribunal may in reaching its judgment, grant to a party or parties to the hearing a right to receive from the other party or parties a payment in respect of the costs of the first party or parties.
 
-(6) TheFiscal Review Board and the WAGP Tribunal may also order that Interest is payable at a rate not exceeding the Applicable Rate for any period it considers to be reasonable.
+(6) The Fiscal Review Board and the WAGP Tribunal may also order that Interest is payable at a rate not exceeding the Applicable Rate for any period it considers to be reasonable.
 
-(7) Anyamount of costs or interest under this paragraph 53 of this Schedule received by a party to such a proceeding shall not be taxable in the hands of that party and no payment by a party of an amount awarded under this paragraph shall be deductible as an allowable expense.
+(7) Any amount of costs or interest under this paragraph 53 of this Schedule received by a party to such a proceeding shall not be taxable in the hands of that party and no payment by a party of an amount awarded under this paragraph shall be deductible as an allowable expense.
 
 ## Second Schedule
 
@@ -1340,7 +1340,7 @@ SUBJECTMATIER OF THE WAGP REGULATIONS
 
 incorporating the Agreed Design Standards;
 
-(b) standards and procedures for the testing and commissioning of the pipeline system incorporatingthe Agreed Design Standards;
+(b) standards and procedures for the testing and commissioning of the pipeline system incorporating the Agreed Design Standards;
 
 (c) standards and procedures for the operation and maintenance of the pipeline system including for the repair, testing and checking of the pipeline system, for internal and external corrosion, incorporating the Agreed Design Standards;
 
@@ -1364,7 +1364,7 @@ incorporating the Agreed Design Standards;
 
 including procedures for abandonment;
 
-(m) tothe extent not included in the Rules of Procedure. procedures for the conduct of hearings of the WAGP Authority where appropriate. under the WAGP Regulations; and
+(m) to the extent not included in the Rules of Procedure. procedures for the conduct of hearings of the WAGP Authority where appropriate. under the WAGP Regulations; and
 
 (n) to the extent not included in the Rules of Procedure. procedures for review by the
 

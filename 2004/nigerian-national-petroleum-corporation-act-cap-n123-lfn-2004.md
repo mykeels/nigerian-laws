@@ -38,27 +38,27 @@ An Act to dissolve the Nigerian National Oil Corporation and to establish the Ni
 
 ### Part III - Legal Proceedings
 
-12. Limitationof suits against the Corporation, etc.
+12. Limitation of suits against the Corporation, etc.
 
-13. Serviceof documents.
+13. Service of documents.
 
-14. Restrictionon execution against the property of the Corporation.
+14. Restriction on execution against the property of the Corporation.
 
-15. Indemnityof members of the Board and employees of the Corporation.
+15. Indemnity of members of the Board and employees of the Corporation.
 
 ### Part IV - Miscellaneous and Supplementary
 
-16. Certainexemptions from rates, etc.
+16. Certain exemptions from rates, etc.
 
-17. Regulationof public access to Corporation's premises.
+17. Regulation of public access to Corporation's premises.
 
-18. Protectionof certain rights.
+18. Protection of certain rights.
 
 19. Annual reports.
 
-20. Applicationof certain enactments.
+20. Application of certain enactments.
 
-21. Protectionof Corporation' s land.
+21. Protection of Corporation' s land.
 
 22. Interpretation
 
@@ -82,7 +82,7 @@ An Act to dissolve the Nigerian National Oil Corporation and to establish the Ni
 
 [COMMENCEMENT 1st April 1977]
 
-## Part I - Establishmentof the Corporation.
+## Part I - Establishment of the Corporation.
 
 Establishment of the corporation
 
@@ -92,17 +92,17 @@ Establishment of the corporation
 
 (2) The affairs of the Corporation shall, subject to Part II of this Act, be conducted by a Board of Directors of the Corporation which shall consist of a Chairman and the following other members, that is-
 
-(a) theDirector-General, Federal Ministry of Finance and Economic Development;
+(a) the Director-General, Federal Ministry of Finance and Economic Development;
 
 (b) the Managing Director of the Corporation; and
 
-(c) threepersons to be appointed by the National Council of Ministers, being persons who by reason of their ability, experience or specialised knowledge of the oil industry or of business or professional attainments are capable of making useful contributions to the work of the Corporation.
+(c) three persons to be appointed by the National Council of Ministers, being persons who by reason of their ability, experience or specialised knowledge of the oil industry or of business or professional attainments are capable of making useful contributions to the work of the Corporation.
 
-(3) TheChairman shall be a Minister in the Government of the Federation to be known and styled as the Minister of Petroleum Resources.
+(3) The Chairman shall be a Minister in the Government of the Federation to be known and styled as the Minister of Petroleum Resources.
 
 1979 No. 44
 
-(4) Thesupplementary provisions set out in the First Schedule to this Act shall have effect with respect to the tenure of office of the members of the Board (other than the Chairman), proceedings of the Board, certain duties of the members thereof and the other matters mentioned therein.
+(4) The supplementary provisions set out in the First Schedule to this Act shall have effect with respect to the tenure of office of the members of the Board (other than the Chairman), proceedings of the Board, certain duties of the members thereof and the other matters mentioned therein.
 
 ### Alternate Chairman.
 
@@ -110,13 +110,13 @@ Establishment of the corporation
 
 Provided that nothing in the foregoing shall be construed as preventing the exercise by the Minister himself of any power so delegated.
 
-(2) Theprovisions of the Ministers' Statutory Powers and Duties (Miscellaneous Provisions) Act shall not apply to any delegation made under this section and the question whether any delegation has been made hereunder shall not be inquired into except at the instance of the Minister.
+(2) The provisions of the Ministers' Statutory Powers and Duties (Miscellaneous Provisions) Act shall not apply to any delegation made under this section and the question whether any delegation has been made hereunder shall not be inquired into except at the instance of the Minister.
 
 ### Managing Director and Secretary.
 
 3. (1) There shall be appointed by the National Council of Ministers, a Managing Director of the Corporation who shall be the chief executive officer of the Corporation and shall, subject to Part II of this Act, be responsible for the execution of the policy of the Corporation and the day-to-day running of the Corporation's activities and its associated services.
 
-(2) Thereshall be appointed by the Corporation a Secretary to the Corporation who shall not be a member of the Board and who shall keep the records and conduct the correspondence of the Board and perform such other duties as the Chairman or Managing Director may from time to time direct.
+(2) There shall be appointed by the Corporation a Secretary to the Corporation who shall not be a member of the Board and who shall keep the records and conduct the correspondence of the Board and perform such other duties as the Chairman or Managing Director may from time to time direct.
 
 ### Staff generally.
 
@@ -132,55 +132,55 @@ Provided that nothing in the foregoing shall be construed as preventing the exer
 
 5. (1) Subject to the provisions of this Act, the Corporation shall be charged with the duty of-
 
-(a) exploringand prospecting for, working, winning or otherwise acquiring, possessing and disposing of petroleum;
+(a) exploring and prospecting for, working, winning or otherwise acquiring, possessing and disposing of petroleum;
 
 (b) refining,treating, processing and generally engaging in the handling of petroleum for the manufacture and production of petroleum products and its derivatives;
 
-(c) purchasingand marketing petroleum, its products and by-products;
+(c) purchasing and marketing petroleum, its products and by-products;
 
-(d) providingand operating pipelines, tanker-ships or other facilities for the carriage or conveyance of crude oil, natural gas and their products and derivatives, water and any other liquids or other commodities related to the Corporation's operations;
+(d) providing and operating pipelines, tanker-ships or other facilities for the carriage or conveyance of crude oil, natural gas and their products and derivatives, water and any other liquids or other commodities related to the Corporation's operations;
 
 (e) constructing,equipping and maintaining tank farms and other facilities for the handling and treatment of petroleum and its products and derivatives;
 
 (f) carrying out research in connection with petroleum or anything derived from it and promoting activities for the purpose of turning to account the results of such research;
 
-(g) doinganything required for the purpose of giving effect to agreements entered into by the Federal Government with a view to securing participation by the Government or the Corporation in activities connected with petroleum;
+(g) doing anything required for the purpose of giving effect to agreements entered into by the Federal Government with a view to securing participation by the Government or the Corporation in activities connected with petroleum;
 
-(h) generallyengaging in activities that would enhance the petroleum industry in the overall interest of Nigeria; and
+(h) generally engaging in activities that would enhance the petroleum industry in the overall interest of Nigeria; and
 
 (i) undertaking such other activities as are necessary or expedient for giving full effect to the provisions of this Act.
 
-(2) Itshall be the duty of the Corporation, from time to time, when the National Council of Ministers so requires or the Corporation considers it appropriate to undertake a general review of the affairs of the Corporation and of any subsidiaries thereof for the purpose of determining how the management of the activities of the Corporation or any subsidiary thereof can most efficiently be organised and, where appropriate, to make a report to the National Council of Ministers upon the Corporation's conclusions arising from the review.
+(2) It shall be the duty of the Corporation, from time to time, when the National Council of Ministers so requires or the Corporation considers it appropriate to undertake a general review of the affairs of the Corporation and of any subsidiaries thereof for the purpose of determining how the management of the activities of the Corporation or any subsidiary thereof can most efficiently be organised and, where appropriate, to make a report to the National Council of Ministers upon the Corporation's conclusions arising from the review.
 
 6. (1) The Corporation shall have powers to do anything which in its opinion is calculated to facilitate the carrying out of its duties under this Act including, without limiting the generality of the following, the power –
 
-(a) tohold, manage and alienate movable and immovable property;
+(a) to hold, manage and alienate movable and immovable property;
 
-(b) topurchase or otherwise acquire or take over all or any of the assets, businesses, properties, privileges, contracts, rights, obligations and liabilities of any other company, firm or person in furtherance of any business engaged in by the Corporation;
+(b) to purchase or otherwise acquire or take over all or any of the assets, businesses, properties, privileges, contracts, rights, obligations and liabilities of any other company, firm or person in furtherance of any business engaged in by the Corporation;
 
-(c) toenter into contracts or partnerships with any company, firm or person which in the opinion of the Corporation will facilitate the discharge of the said duties under this Act;
+(c) to enter into contracts or partnerships with any company, firm or person which in the opinion of the Corporation will facilitate the discharge of the said duties under this Act;
 
-(d) toestablish and maintain subsidiaries for the discharge of such functions as the Corporation may determine; and
+(d) to establish and maintain subsidiaries for the discharge of such functions as the Corporation may determine; and
 
-(e) totrain managerial, technical and such other staff for the purpose of the running of its operations and for the petroleum industry in general.(2) Notwithstanding subsection (1) of this section, any contract relating to any project of a value of more than N5,000,000 (or such higher limit as may be directed from time to time by the National Council of Ministers) shall be referred by the Corporation to the National Council of Ministers for approval before the award of any such contract is made by the Corporation.
+(e) to train managerial, technical and such other staff for the purpose of the running of its operations and for the petroleum industry in general.(2) Notwithstanding subsection (1) of this section, any contract relating to any project of a value of more than N5,000,000 (or such higher limit as may be directed from time to time by the National Council of Ministers) shall be referred by the Corporation to the National Council of Ministers for approval before the award of any such contract is made by the Corporation.
 
 7. (1) The Corporation shall keep proper accounts and proper records in relation thereto in a form which shall conform with the best commercial standards.
 
-(2) TheCorporation shall as soon as may be after the end of the financial year to which the accounts relate cause its accounts to be audited by auditors appointed by the Corporation, with the approval of the National Council of Ministers, from the list of auditors and in accordance with the guidelines laid down by the Auditor-General of the Federation.
+(2) The Corporation shall as soon as may be after the end of the financial year to which the accounts relate cause its accounts to be audited by auditors appointed by the Corporation, with the approval of the National Council of Ministers, from the list of auditors and in accordance with the guidelines laid down by the Auditor-General of the Federation.
 
-(3) Theauditors shall, on the completion of the audit of the accounts of the Corporation for each financial year, prepare and submit to the Corporation reports setting out-
+(3) The auditors shall, on the completion of the audit of the accounts of the Corporation for each financial year, prepare and submit to the Corporation reports setting out-
 
-(a) generalobservations and recommendations of the auditors on the financial affairs of the Corporation for the year and on any important matters which the auditors desire to bring to the notice of the Corporation; and
+(a) general observations and recommendations of the auditors on the financial affairs of the Corporation for the year and on any important matters which the auditors desire to bring to the notice of the Corporation; and
 
-(b) detailedobservations and recommendations of the auditors on all aspects of the operations of the Corporation for that year.
+(b) detailed observations and recommendations of the auditors on all aspects of the operations of the Corporation for that year.
 
-(4) TheCorporation shall maintain a fund which shall consist of-
+(4) The Corporation shall maintain a fund which shall consist of-
 
-(a) suchmoneys as may from time to time be provided by the Federal Government for the purposes of this Act by way of grants or loans or otherwise howsoever; and
+(a) such moneys as may from time to time be provided by the Federal Government for the purposes of this Act by way of grants or loans or otherwise howsoever; and
 
-(b) suchmoneys as may be received by the Corporation in the course of its operations or in relation to the exercise by the Corporation of any of its functions under this Act, and from such fund there shall be defrayed all expenses incurred by the Corporation.
+(b) such moneys as may be received by the Corporation in the course of its operations or in relation to the exercise by the Corporation of any of its functions under this Act, and from such fund there shall be defrayed all expenses incurred by the Corporation.
 
-(5) TheCorporation shall submit to the National Council of Ministers not later than three months before the end of each financial year estimates of its expenditure and income relating to the next following financial year.
+(5) The Corporation shall submit to the National Council of Ministers not later than three months before the end of each financial year estimates of its expenditure and income relating to the next following financial year.
 
 8. (1) Subject to the other provisions of this section, the Corporation may from time to time borrow by overdraft or otherwise howsoever such sums as it may require in the exercise of its functions under this Act.
 
@@ -188,7 +188,7 @@ Provided that nothing in the foregoing shall be construed as preventing the exer
 
 (3) Notwithstanding subsection (2) of this section, a person lending to the Corporation shall not be bound to enquire whether the borrowing is within the power of the Corporation or not.
 
-(4) Whereany sum required aforesaid-
+(4) Where any sum required aforesaid-
 
 (a) is to be in currency other than naira; and
 
@@ -218,7 +218,7 @@ and notwithstanding the foregoing, any regulatory function conferred on the Mini
 
 11. (1) There shall be appointed by the Minister, with the approval of the National Council of Ministers, a person to be the chief executive of the Inspectorate to be known by such designation as the Minister may determine.
 
-(2) Thereshall be appointed by the Corporation such other employees as may be necessary to assist the chief executive officer in the efficient discharge of the functions conferred on him under or pursuant to this Act.
+(2) There shall be appointed by the Corporation such other employees as may be necessary to assist the chief executive officer in the efficient discharge of the functions conferred on him under or pursuant to this Act.
 
 ## Part III - Legal Proceedings
 
@@ -236,23 +236,23 @@ and notwithstanding the foregoing, any regulatory function conferred on the Mini
 
 16. (1) Oil pipelines and other installations belonging to the Corporation shall not be regarded as hereditaments or tenements to be valued for rating purposes; and for the purposes of this subsection, the expression "oil pipelines and other installations" includes oil rigs, refineries, power generating plants, pumping stations, tank farms and similar installations but does not include office or residential buildings.
 
-(2) Exceptas provided in subsection (1) of this section, nothing in this Act shall be deemed to exempt the Corporation from liability for any tax, duty, rate, levy or other charge whatsoever, whether general or local:
+(2) Except as provided in subsection (1) of this section, nothing in this Act shall be deemed to exempt the Corporation from liability for any tax, duty, rate, levy or other charge whatsoever, whether general or local:
 
 Provided that the Corporation shall not be liable to pay any such tax, duty, rate, levy or charge unless every company liable to tax under the Petroleum Profits Tax Act is also liable for such payment.
 
 17. (1) Subject to the provisions of this Act, the Criminal Justice (Miscellaneous Provisions) Act or any other enactment, the Corporation may make bye-laws –
 
-(a) prohibitingor restricting the access of members of the public or of any class of members of the public to any premises vested in, occupied by or under the control of the Corporation;
+(a) prohibiting or restricting the access of members of the public or of any class of members of the public to any premises vested in, occupied by or under the control of the Corporation;
 
-(b) regulatingthe hours during which, the means whereby, the purposes for which and the conditions subject to which members of the public or any class of members of the public may have access to or egress from any such premises or portion thereof;
+(b) regulating the hours during which, the means whereby, the purposes for which and the conditions subject to which members of the public or any class of members of the public may have access to or egress from any such premises or portion thereof;
 
-(c) forensuring the maintenance of good order and discipline amongst members of the public at any time when upon any such premises;
+(c) for ensuring the maintenance of good order and discipline amongst members of the public at any time when upon any such premises;
 
-(d) prohibitingor restricting the use of land over, underneath or near which the Corporation has any installation and for preventing the unauthorised or improper use of or willful or negligent acts occasioning injury to any property owned, vested in, occupied by or under the control of the Corporation.
+(d) prohibiting or restricting the use of land over, underneath or near which the Corporation has any installation and for preventing the unauthorised or improper use of or willful or negligent acts occasioning injury to any property owned, vested in, occupied by or under the control of the Corporation.
 
-(2) Bye-lawsmade under the provisions of this section shall not come into force until they have been approved by the Minister and published in such manner as he shall direct or until such later date as may be specified in the bye-laws.
+(2) Bye-laws made under the provisions of this section shall not come into force until they have been approved by the Minister and published in such manner as he shall direct or until such later date as may be specified in the bye-laws.
 
-(3) Bye-lawsmade under this section may provide that for the contravention of such bye-laws there may be imposed on the conviction of any person for any such contravention a fine not exceeding N500 or, in default of payment thereof, imprisonment for a term not exceeding twelve months.
+(3) Bye-laws made under this section may provide that for the contravention of such bye-laws there may be imposed on the conviction of any person for any such contravention a fine not exceeding N500 or, in default of payment thereof, imprisonment for a term not exceeding twelve months.
 
 (4) For the purposes of this section, members and employees of the Corporation shall not be deemed to be members of the public.
 
@@ -260,9 +260,9 @@ Provided that the Corporation shall not be liable to pay any such tax, duty, rat
 
 18. Where in the exercise of any function under this Act certain rights are affected, the provisions of this Act shall not be construed so as to exclude-
 
-(a) thepayment of compensation in respect of any loss or damage that may have been suffered in consequence of the operation of the provisions of this Act; and
+(a) the payment of compensation in respect of any loss or damage that may have been suffered in consequence of the operation of the provisions of this Act; and
 
-(b) thedetermination of any right or interest in any property acquired or possessed by the Corporation, and the amount of compensation payable as prescribed under the Land Use Act.
+(b) the determination of any right or interest in any property acquired or possessed by the Corporation, and the amount of compensation payable as prescribed under the Land Use Act.
 
 19. The Corporation shall prepare and submit to the National Council of Ministers, through the Minister not later than 30th June in each financial year, a report on the activities of the Corporation during the immediately preceding financial year, and shall include in such report a copy of the audited accounts of the Corporation for that year and the auditors' report thereon.
 
@@ -272,7 +272,7 @@ Provided that the Corporation shall not be liable to pay any such tax, duty, rat
 
 (b) paragraphs3 and 6 of the said Schedule (which relate to the duration of an oil exploration licence and oil prospecting licence, respectively); and
 
-(c) suchother provisions of those enactments as the Minister may from time to time specify by public notice, shall be excluded.
+(c) such other provisions of those enactments as the Minister may from time to time specify by public notice, shall be excluded.
 
 21. (1) Land vested in the Corporation shall not be liable to be acquired compulsorily under any enactment or law; and notwithstanding anything in any other enactment or law, no mining operations shall be carried on, in or under any land vested in the Corporation or any land over which the Corporation is entitled to rights of support for the benefit of lands so vested except with the prior consent in writing of the Minister.
 
@@ -318,7 +318,7 @@ Tenure of Office
 
 (a) hold office for three years on such terms as may be specified in his letter of appointment; and
 
-(b) beeligible for re-appointment for a further term of three years, but shall vacate his office at the expiration of a period of six years.
+(b) be eligible for re-appointment for a further term of three years, but shall vacate his office at the expiration of a period of six years.
 
 (2) No member of the Board shall be entitled to appoint an alternate or deputy to represent him at a meeting.
 
@@ -336,23 +336,23 @@ Proceedings
 
 7. A quorum at a meeting of the Board shall consist of four members of whom at least one shall be a member appointed under paragraph (d) of section 1 (2) of this Act.
 
-8. Wherestanding orders made under paragraph 4 of this Schedule provide for the Board to co-opt persons who are not members of the Board, such persons may advise the Board on any matter referred to them by the Board, but shall not be entitled to vote at a meeting of the Board.
+8. Where standing orders made under paragraph 4 of this Schedule provide for the Board to co-opt persons who are not members of the Board, such persons may advise the Board on any matter referred to them by the Board, but shall not be entitled to vote at a meeting of the Board.
 
 Salaries, etc.
 
 9. (1) The salaries of the Managing Director of the Corporation and of his immediate subordinates shall be such as may be determined from time to time by the National Council of Minister
 
-(2) Thesalaries of the other employees of the Corporation shall be determined by the Corporation.
+(2) The salaries of the other employees of the Corporation shall be determined by the Corporation.
 
-(3) Subjectto any regulations made under paragraph 10 of this Schedule, the Corporation shall pay to any of its employees such pensions and gratuities as it may determine.
+(3) Subject to any regulations made under paragraph 10 of this Schedule, the Corporation shall pay to any of its employees such pensions and gratuities as it may determine.
 
 10. The Board may make regulations providing for-
 
-(a) theconditions of service of its employees;
+(a) the conditions of service of its employees;
 
-(b) thegrant of pensions, gratuities and other retiring benefits to its employees and their dependants, and the grant of gratuities to the estates or dependants of its deceased employees; and
+(b) the grant of pensions, gratuities and other retiring benefits to its employees and their dependants, and the grant of gratuities to the estates or dependants of its deceased employees; and
 
-(c) theestablishment and maintenance of medical benefit funds, superannuation funds and provident funds and the contributions (if any) payable thereto and the benefits receivable there-from.
+(c) the establishment and maintenance of medical benefit funds, superannuation funds and provident funds and the contributions (if any) payable thereto and the benefits receivable there-from.
 
 Miscellaneous
 
@@ -368,7 +368,7 @@ Miscellaneous
 
 (b) by any defect in the appointment of a member of the Board; or
 
-(c) byreason that a person not entitled to do so took part in the proceedings.
+(c) by reason that a person not entitled to do so took part in the proceedings.
 
 Duty of Members - Disclosure of Interest
 
@@ -390,7 +390,7 @@ Transitional provisions relating to the employees, assets and liabilities of the
 
 3. Any proceeding or cause of action pending or existing immediately before the appointed day by or against the old Corporation in respect of any right, interest, obligation or liability of the old Corporation may be commenced, continued or enforced by or against the new Corporation as if this Act had not been made.
 
-4. Notwithstandingthe dissolution of the old Corporation by section 23 of this Act but subject to such directions as may be issued by the Board, any person who immediately before the appointed day held office under the old Corporation shall, on the appointed day, be deemed to have been transferred to the new Corporation on terms and conditions not less favourable than those obtaining immediately before the appointed day; and service under the old Corporation shall be deemed to be service under the new Corporation for pensions purposes.
+4. Notwithstanding the dissolution of the old Corporation by section 23 of this Act but subject to such directions as may be issued by the Board, any person who immediately before the appointed day held office under the old Corporation shall, on the appointed day, be deemed to have been transferred to the new Corporation on terms and conditions not less favourable than those obtaining immediately before the appointed day; and service under the old Corporation shall be deemed to be service under the new Corporation for pensions purposes.
 
 ## Part C : General
 

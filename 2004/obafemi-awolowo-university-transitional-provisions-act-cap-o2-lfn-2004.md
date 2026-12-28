@@ -88,7 +88,7 @@ SECTION
 
 2. Interpretation.
 
-### PART II : Establishment, incorporationand functions of the University
+### PART II : Establishment, incorporation and functions of the University
 
 3. Establishment and Incorporation of the University.
 
@@ -572,7 +572,7 @@ The Council of the University shall consist of -
 
 (x) to make, amend or revoke regulations, and to participate in the making amendment or revocation of statutes and ordinances;
 
-(y) to exercise all such other functions as are or may be conferred or imposed on the Senate by this Law or by the Statutes, Ordinances or Regulations and to carry this Law, the Statutes, Ordinances and Regulations into effect so far as they may concern theSenate.
+(y) to exercise all such other functions as are or may be conferred or imposed on the Senate by this Law or by the Statutes, Ordinances or Regulations and to carry this Law, the Statutes, Ordinances and Regulations into effect so far as they may concern the Senate.
 
 (4) The Senate may constitute boards, committees or other bodies for the purpose of making recommendations to the Senate in respect of any of its functions conferred or imposed under or by virtue of this Law.
 
@@ -736,7 +736,7 @@ The Vice-Chancellor shall exercise such functions as may be conferred or imposed
 
 (d) that the student be expelled from the University.
 
-(2) Where a direction is given under paragraph (c) or (d) ofsubsection (1) of this section, the student concerned may appeal against the direction to the Council which may, after causing such inquiry to be made into the matter as it may consider appropriate, either confirm or set aside the direction or alter it in such manner as it may think fit.
+(2) Where a direction is given under paragraph (c) or (d) of subsection (1) of this section, the student concerned may appeal against the direction to the Council which may, after causing such inquiry to be made into the matter as it may consider appropriate, either confirm or set aside the direction or alter it in such manner as it may think fit.
 
 (3) The fact that an appeal against a direction has been brought in pursuance of sub-section (2) of this section shall not affect the operation of the direction pending the determination of the appeal.
 
@@ -1188,7 +1188,7 @@ The Vice-Chancellor
 
 (ii) two members of the Senate who are not members of the Council, one of whom shall be a professor;
 
-(iii) twomembers of Congregation who are not members of the Council, one of whom shall be a professor, to identify and nominate for consideration, suitable persons who are not likely to apply for the post of their own volition because they feel that it is not proper to do so.
+(iii) two members of Congregation who are not members of the Council, one of whom shall be a professor, to identify and nominate for consideration, suitable persons who are not likely to apply for the post of their own volition because they feel that it is not proper to do so.
 
 (3) A Joint Council and Senate Selection Board consisting of-
 
@@ -1196,7 +1196,7 @@ The Vice-Chancellor
 
 (b) two members of the Council, not being members of the Senate;
 
-(c) two members of the Senate who are professors, but who were not members of the Search Team, shall consider the candidates and persons on the short list drawn up under subparagraph (2) of this Statute through an examination of their curriculum vitae andinteraction with them, and recommend to the Council suitable candidates for further consideration.
+(c) two members of the Senate who are professors, but who were not members of the Search Team, shall consider the candidates and persons on the short list drawn up under subparagraph (2) of this Statute through an examination of their curriculum vitae and interaction with them, and recommend to the Council suitable candidates for further consideration.
 
 (4) The Council shall select three candidates from among the candidates recommended to it under sub-paragraph (3) of this Statute and may indicate its order of preference stating the reasons therefore and forward the names to the President.
 
@@ -1320,9 +1320,9 @@ The Council
 
 (a) the Chancellor, Pro-Chancellor, Vice-Chancellor and Deputy Vice-Chancellor shall hold office during the time they hold their respective official positions in the University;
 
-(b) every member appointed under paragraph (e) or (f) ofsection 16 of the Law shall hold office for a period of four years;
+(b) every member appointed under paragraph (e) or (f) of section 16 of the Law shall hold office for a period of four years;
 
-(c) every member appointed or elected under paragraph (g) or (h) ofsection 16 of the Law shall hold office for a period of two years:
+(c) every member appointed or elected under paragraph (g) or (h) of section 16 of the Law shall hold office for a period of two years:
 
 Provided that any member so appointed or elected shall cease to be a member of the Council if he ceases to be a member of the body which appointed or elected him.
 
@@ -1404,7 +1404,7 @@ The Senate
 
 (2) Casual vacancies among the said members shall be filled as soon as may be convenient and in such manner as may be prescribed by the Senate, and the person elected to fill a vacancy shall be a member of the Senate for the unexpired portion of the period of office of his predecessor.
 
-(3) The method for the election of members of the Senate by the Congregation under sub-paragraph (g) ofparagraph 1 of this Statute shall be prescribed by regulations.
+(3) The method for the election of members of the Senate by the Congregation under sub-paragraph (g) of paragraph 1 of this Statute shall be prescribed by regulations.
 
 3. When upon any special occasion the Senate desires to obtain the advice of any person on any particular matter, the Senate may co-opt such person to be a member for a meeting or meetings as may be required, and such person whilst so co-opted shall have all the rights and privileges of a member but shall not be entitled to vote on any matter.
 
@@ -1570,7 +1570,7 @@ The Institute of Administration
 
 (f) deliberate and make recommendations on such other matters as the Council or the Senate may, from time to time, refer to it.
 
-13. The Governing Board shall meet at least once every academic year and shall have powers to set up its own committees and to delegate any of its functions to such committees and to the Academic Board of the Institute, except its powers under paragraphs (c), (d) and (e) ofStatute 12. Responsibility for the academic standards of courses of the Institute under paragraph (a) of Statute 12, shall be delegated to the Academic Board of the Institute established under paragraph 15 of this Statute.
+13. The Governing Board shall meet at least once every academic year and shall have powers to set up its own committees and to delegate any of its functions to such committees and to the Academic Board of the Institute, except its powers under paragraphs (c), (d) and (e) of Statute 12. Responsibility for the academic standards of courses of the Institute under paragraph (a) of Statute 12, shall be delegated to the Academic Board of the Institute established under paragraph 15 of this Statute.
 
 14. Appointment to the staff of the Institute shall be made in the same manner and on the same terms and conditions as in other sections of the University, so far as these are applicable.
 
@@ -1592,7 +1592,7 @@ The Institute of Administration
 
 (ii) admission of participants to such courses;
 
-(iii) appointmentof examiners; and
+(iii) appointment of examiners; and
 
 (iv) reports on the participants.
 
@@ -1614,7 +1614,7 @@ Boards of Studies
 
 (b) to deal with matters pertaining to more than one faculty;
 
-(c) to consider proposals referred to it by the Senate for the establishment of a new faculty, department or other unit of learning andresearch.
+(c) to consider proposals referred to it by the Senate for the establishment of a new faculty, department or other unit of learning and research.
 
 2. The terms of reference of a Board of Studies shall be such as the Senate may determine.
 
@@ -1674,7 +1674,7 @@ Convocation
 
 2. A Convocation shall be presided over by the Chancellor or in his absence by the Vice-Chancellor or in the absence of both the Chancellor and the Vice-Chancellor by the Deputy Vice-Chancellor.
 
-3. The procedure for summoning a Convocation, for the presentation of graduates and other persons for awards and for the conferring of degrees, academic titles and distinctions in absentia, andall other matters relating to Convocation, shall be determined by the Senate.
+3. The procedure for summoning a Convocation, for the presentation of graduates and other persons for awards and for the conferring of degrees, academic titles and distinctions in absentia, and all other matters relating to Convocation, shall be determined by the Senate.
 
 STATUTE 20
 
@@ -1752,7 +1752,7 @@ Provided that any candidate shall not be exempted from assessment by a Selection
 
 STATUTE 22
 
-Appointments by Joint Committeeof the Council and the Senate
+Appointments by Joint Committee of the Council and the Senate
 
 1. (1) The Joint Committee of the Council and the Senate for the appointment of the Vice-Chancellor as mentioned in paragraph I of Statute 6 shall consist of-
 

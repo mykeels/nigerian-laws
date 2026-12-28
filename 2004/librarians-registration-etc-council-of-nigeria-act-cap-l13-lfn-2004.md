@@ -126,7 +126,7 @@ This is an Act to establish the Librarians (Registration, etc.) Council of Niger
 
 (7) Where a member of the Council ceases to hold office before the date when his term of office would have expired by the affluxion of time, the body or person by whom he was appointed or elected shall, as soon as may be, appoint, or as the case may be, elect a person to fill the vacancy for the residue of the term aforesaid, so however that the foregoing provisions of this subsection shall not apply where a person holding office as a member of the Council has ceased to hold office at a time when the residue of his term does not exceed one year.
 
-5. (1) TheCouncil shall establish and maintain a fund from which shall be defrayed all expenditure incurred by the Council.
+5. (1) The Council shall establish and maintain a fund from which shall be defrayed all expenditure incurred by the Council.
 
 (2) There shall be paid and credited to the fund established pursuant to subsection (1) of this section—
 
@@ -146,7 +146,7 @@ This is an Act to establish the Librarians (Registration, etc.) Council of Niger
 
 The Register
 
-7. (1) Itshall be the duty of the Council to appoint as the registrar for the purposes of this Act, a fit and proper person having not less than ten years experience as a qualified librarian.
+7. (1) It shall be the duty of the Council to appoint as the registrar for the purposes of this Act, a fit and proper person having not less than ten years experience as a qualified librarian.
 
 (2) The registrar shall also act as secretary to the Council.
 
@@ -154,13 +154,13 @@ The Register
 
 (4) The register shall contain the names, addresses, approved qualifications and such other particulars as may be specified by the Council, of all persons who are entitled in accordance with the provisions of this Act to be registered as librarians and who apply in the specified manner to be so registered.
 
-(5) Subject to the following provisions of this section, the Council may make rules with respect to the form and keeping of the register and the making of entries therein, and inparticular—
+(5) Subject to the following provisions of this section, the Council may make rules with respect to the form and keeping of the register and the making of entries therein, and in particular—
 
-(a) regulating the making of applications for registration and providing for the evidence to be produced in support ofapplications;
+(a) regulating the making of applications for registration and providing for the evidence to be produced in support of applications;
 
 (b) providing for the notification to the registrar, by the person to whom any registered particulars relate, or any change in those particulars;
 
-(c) authorising a registered person to have any qualification which is registered in relation to his name in addition to or, as he may elect, in substitution for any other qualification soregistered;
+(c) authorising a registered person to have any qualification which is registered in relation to his name in addition to or, as he may elect, in substitution for any other qualification so registered;
 
 (d) specifying the fees to be paid to the Council in respect of the entry of names in the register and authorising the registrar to refuse to enter a name on the register until any fee specified for the entry has been paid;and
 
@@ -170,13 +170,13 @@ The Register
 
 (7) It shall be the duty of the registrar
 
-(a) to correct, in accordance with the Council’s directions, any entry in the register which the Council directs him to correct as being in the Council’s opinion an entry which was incorrectlymade;
+(a) to correct, in accordance with the Council’s directions, any entry in the register which the Council directs him to correct as being in the Council’s opinion an entry which was incorrectly made;
 
 (b) to make, from time to time, any necessary alterations to the registered particulars of registered persons; and
 
 (c) to remove from the relevant part of the register, the name of any registered person who has died or, as the case may be, has ceased to be entitled to be registered.
 
-(8) If theregistrar
+(8) If the registrar
 
 (a) sends by post to any registered person, a registered letter addressed to him at his address on the register enquiring whether the registered particulars relating to him are correct and receives no reply to the letter within the period of six months from the date of posting; and
 
@@ -208,7 +208,7 @@ Registration
 
 (b) he has not been convicted in Nigeria or elsewhere of an offence involving fraud or dishonesty.
 
-10. (1) For the purposes of section 9 of this Act, the Council mayapprove
+10. (1) For the purposes of section 9 of this Act, the Council may approve
 
 (a) any institution whether in Nigeria or elsewhere which the Council considers is properly organised and equipped for conducting a course of training approved by the Council under this section;
 
@@ -228,7 +228,7 @@ Registration
 
 (4) As respects any period during which the approval of the Council under this section for a course, qualification or institution is withdrawn, the course, qualification or institution shall not be treated as approved under this section; but the withdrawal of such an approval shall not prejudice the registration or eligibility for registration of any person who by virtue of the approval was registered or eligible for registration immediately before the approval was withdrawn.
 
-(5) The giving or withdrawal of an approval under this section shall have effect from such date, either before or after the execution of the instrument signifying the giving or withdrawal of the approval, as the Council may specify in the instrument; and the Councilshall-
+(5) The giving or withdrawal of an approval under this section shall have effect from such date, either before or after the execution of the instrument signifying the giving or withdrawal of the approval, as the Council may specify in the instrument; and the Council shall-
 
 (a) as soon as may be, publish a copy of every such instrument in the Gazette; and
 
@@ -248,13 +248,13 @@ Registration
 
 (c) any other matter relating to the institutions or examinations on which the Council may, either generally or in a particular case, request him to report, but no Visitor shall interfere with the giving of any instruction or the holding of any examination.
 
-(3) On receiving a report made in pursuance of this section, the Council shall, as soon as may be, send a copy ofthe report to the person appearing to the Council to be in charge of the institution or responsible for the examinations to which the report relates requesting that person to make observations on the report to the Council within such period as may be specified in the request, not being less than one month beginning with the date of the request.
+(3) On receiving a report made in pursuance of this section, the Council shall, as soon as may be, send a copy of the report to the person appearing to the Council to be in charge of the institution or responsible for the examinations to which the report relates requesting that person to make observations on the report to the Council within such period as may be specified in the request, not being less than one month beginning with the date of the request.
 
 13. (1) Any person who, having qualified as a librarian by examination after the commencement of this Act or within two years before its commencement, as the case may be, satisfies the conditions specified in subsection (2) of this section, may apply for and be entitled to receive, free of charge, a certificate of professional competence from the person mentioned in subsection (2) of this section, entitling him to be fully registered as a librarian under this Act and such certificate shall, when received by the person, be filed with his application for full registration.
 
 (2) The conditions referred to in subsection (1) of this section are that—
 
-(a) he shall have served his time for the prescribed period in Nigeria in an approved library with a view to obtaining a certificate ofexperience;
+(a) he shall have served his time for the prescribed period in Nigeria in an approved library with a view to obtaining a certificate of experience;
 
 (b) he shall, during his service in the approved library, have acquired practical experience under the personal supervision and guidance of at least one or more registered librarians for such period as may be prescribed; and
 
@@ -326,7 +326,7 @@ Professional Discipline
 
 Miscellaneous
 
-18. (1) Anyperson, not being a person duly registered under this Act, who
+18. (1) Any person, not being a person duly registered under this Act, who
 
 (a) for or in expectation of a reward, practices or holds himself out to practice as a registered librarian; or
 
@@ -404,7 +404,7 @@ Committees
 
 Miscellaneous
 
-5. (1) The fixing of the seal of the Council shall be authenticated by the signature of the chairman or of some other members authorised generally or specially by the Council to act for that purpose by theCouncil.
+5. (1) The fixing of the seal of the Council shall be authenticated by the signature of the chairman or of some other members authorised generally or specially by the Council to act for that purpose by the Council.
 
 (2) Any contract or instrument, which if made or executed by a person not being a body corporate would not be required to be under seal, may be made or executed on behalf of the Council by any person generally or specially authorised to act for that purpose by the Council.
 
@@ -430,13 +430,13 @@ The Disciplinary Committee
 
 (a) for securing that notice of the proceedings shall be given, at such time and in such manner as may be specified by the rules, to the person who is the subject of the proceedings;
 
-(b) for determining who, in addition to the person aforesaid, shall be a party to theproceedings;
+(b) for determining who, in addition to the person aforesaid, shall be a party to the proceedings;
 
-(c) for securing that any party to the proceedings shall, if he so requires, be entitled to be heard by the DisciplinaryCommittee;
+(c) for securing that any party to the proceedings shall, if he so requires, be entitled to be heard by the Disciplinary Committee;
 
-(d) for enabling any party to the proceedings to be represented by a legalpractitioner;
+(d) for enabling any party to the proceedings to be represented by a legal practitioner;
 
-(e) subject to the provisions of section 17 (5) of this Act, as to the costs of proceedings before the DisciplinaryCommittee;
+(e) subject to the provisions of section 17 (5) of this Act, as to the costs of proceedings before the Disciplinary Committee;
 
 (f) for requiring, in a case where it is alleged that the person who is the subject of the proceedings is guilty of infamous conduct in any professional respect, that where the Disciplinary Committee adjudges that the allegation has not been proved, it shall record a finding that the person is not guilty of such conduct in respect of the matter to which the allegation relates; and
 

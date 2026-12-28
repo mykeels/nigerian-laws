@@ -54,7 +54,7 @@ COMMENCEMENT: 1st April, 1970]
 
 2. (1) Where a State of the Federation is desirous of importing bees or apicultural material the provisions of subsection (2) of this section shall apply.
 
-(2) The Ministry concerned with apiculture in that State shall give notice in writing to the Minister and to the Nigerian Custom Service of its intention to import bees or apicultural material, and the notice shall be accepted without payment of any fee and operate so as to exclude that State from the requirement of a permit under this Act, so how- ever that upon importation pursuant to the notice so given, the Ministry so concerned as aforesaid shall be deemed to have agreed with the Minister under this Act that section 1 (3) of this Actshall apply to the subject matter of the importation.
+(2) The Ministry concerned with apiculture in that State shall give notice in writing to the Minister and to the Nigerian Custom Service of its intention to import bees or apicultural material, and the notice shall be accepted without payment of any fee and operate so as to exclude that State from the requirement of a permit under this Act, so how- ever that upon importation pursuant to the notice so given, the Ministry so concerned as aforesaid shall be deemed to have agreed with the Minister under this Act that section 1 (3) of this Act shall apply to the subject matter of the importation.
 
 ## Power for Minister to order forms, etc.
 
@@ -256,7 +256,7 @@ Form of Permit to Import Bees or Apicultural Material
 
 Non-transferable
 
-This is to certifythat.............................................................................................…………….
+This is to certify that.............................................................................................…………….
 
 (Name of person)
 
@@ -272,7 +272,7 @@ This is to certifythat..........................................................
 
 *(8) Apicultural material of the classes hereunder subject to the following conditions-
 
-…………………………………………………………………………………………………………………………..(herestate material permitted and conditions applicable)
+…………………………………………………………………………………………………………………………..(here state material permitted and conditions applicable)
 
 Without prejudice to the terms of the undertaking given by the applicant under the Act, the following conditions shall apply to this permit:
 

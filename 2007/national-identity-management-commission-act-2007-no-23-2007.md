@@ -128,11 +128,11 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria.
 
 (b) a representative each of-
 
-(i) theIndependent National Electoral Commission;
+(i) the Independent National Electoral Commission;
 
 (ii) the National Health Insurance Scheme;
 
-(iii) theFederal Road Safety Commission;
+(iii) the Federal Road Safety Commission;
 
 (iv) the Federal Inland Revenue Service;
 
@@ -206,11 +206,11 @@ The Commission shall-
 
 (c) carry out the registration of non-citizens of Nigeria who are lawfully resident in Nigeria;
 
-(d) issue a General Multi-purpose Identity Card to any person registered pursuant to paragraphs (b) and (c) ofthis section;
+(d) issue a General Multi-purpose Identity Card to any person registered pursuant to paragraphs (b) and (c) of this section;
 
 (e) collate information obtained by the Commission in pursuance of its functions under this Act and reproducing such information as may be required, from time to time;
 
-(f) assign a unique National Identification Number to any person registered pursuant to paragraphs (b) and (c) ofthis section and the National Identification Number shall be incorporated into or made compatible with other existing identity related databases or registers in respect of which information or data relating to the registered person has been registered, documented or stored;
+(f) assign a unique National Identification Number to any person registered pursuant to paragraphs (b) and (c) of this section and the National Identification Number shall be incorporated into or made compatible with other existing identity related databases or registers in respect of which information or data relating to the registered person has been registered, documented or stored;
 
 (g) ensure the preservation, protection, sanctity and security (including cyber-security) of any information or data collected, obtained, maintained or stored in respect of the National Identity Database;
 
@@ -218,7 +218,7 @@ The Commission shall-
 
 (i) maintain secured communication links with end-users in any public or private organisation, agency or body including card acceptance devices, Government service centres;
 
-(j ) collaborate with relevant bodies and agencies in the setting of standards and technical specifications for telecommunications links between organizations and for the devices utilised for such communications established or maintained pursuant to paragraphs (j) and (k) ofthis section;
+(j ) collaborate with relevant bodies and agencies in the setting of standards and technical specifications for telecommunications links between organizations and for the devices utilised for such communications established or maintained pursuant to paragraphs (j) and (k) of this section;
 
 (k) respond to verification enquiries regarding the identification of individuals;
 
@@ -230,7 +230,7 @@ The Commission shall-
 
 (o) carry out the registration of births and deaths in Nigeria; and
 
-(p) collaborate with relevant bodies and agencies in the setting of standards and technical specifications for ICT links between organisations and for the devices utilised for such communications established or maintained pursuant to paragraphs (i) and (j) ofthis section.
+(p) collaborate with relevant bodies and agencies in the setting of standards and technical specifications for ICT links between organisations and for the devices utilised for such communications established or maintained pursuant to paragraphs (i) and (j) of this section.
 
 ### 6. Powers of the Commission
 
@@ -274,7 +274,7 @@ The Commission shall have the power to-
 
 ### 8. Appointment, dismissal, etc. of other staff of the Commission
 
-(1) The Board shall have power to appoint for the Commission such other employees as it may deem necessary for the efficient performance of its functions under this Act andshall have power to pay persons so employed such remuneration (including allowances) as the Commission may determine with the approval of the President.
+(1) The Board shall have power to appoint for the Commission such other employees as it may deem necessary for the efficient performance of its functions under this Act and shall have power to pay persons so employed such remuneration (including allowances) as the Commission may determine with the approval of the President.
 
 (2) The power of the Commission under subsection (1) of this section shall include the power to-
 
@@ -640,7 +640,7 @@ The Commission may make regulations for the effective operation of this Act and 
 
 (i) the Multi-purpose Identity Card issued to him;
 
-(ii) other evidence offacts about himself contained in the Database; or
+(ii) other evidence of facts about himself contained in the Database; or
 
 (iii) both:
 

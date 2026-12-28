@@ -194,7 +194,7 @@ PIERS REGULATIONS'
 
 (b) similar lights erected within six feet of the outer ends of every pier the T –piece of which is three hundred feet or more in length.
 
-(2) In the cases mentioned in sub-paragraphs (a) and (b) ofparagraph (1) of this regulation, the lower of the lights shall not be less than ten or more than fifteen feet above the level of the upper surface of the pier; and all the lights shall be green in colour except in the case of piers on Apapa or Iddo Island where the lights shall be red.
+(2) In the cases mentioned in sub-paragraphs (a) and (b) of paragraph (1) of this regulation, the lower of the lights shall not be less than ten or more than fifteen feet above the level of the upper surface of the pier; and all the lights shall be green in colour except in the case of piers on Apapa or Iddo Island where the lights shall be red.
 
 (3) This regulation shall not apply to piers which do not project beyond the line of the shore.
 
@@ -286,7 +286,7 @@ For a licence for a pier with six feet or more but less than twelve feet of wate
 
 1000
 
-For a licence for a pier with twelve feet or more of water off the face at low waterordinary spring tides
+For a licence for a pier with twelve feet or more of water off the face at low water ordinary spring tides
 
 2000
 

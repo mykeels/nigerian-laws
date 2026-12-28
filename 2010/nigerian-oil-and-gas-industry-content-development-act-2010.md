@@ -234,7 +234,7 @@ __________________________________________
 
 ### Schedule
 
-NIGERIANOIL AND GAS INDUSTRY CONTENT DEVELOPMENT ACT
+NIGERIAN OIL AND GAS INDUSTRY CONTENT DEVELOPMENT ACT
 
 An Act to provide for the development of Nigerian content in the Nigerian oil and gas industry, Nigerian content plan, supervision, coordination, monitoring and implementation of Nigerian content; and for related matters.
 
@@ -876,13 +876,13 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria-
 
 "Minister" means the Minister of Petroleum Resources;
 
-"Nigeriancompany" means a company formed and registered in Nigeria in accordance with the provision of Companies and Allied Matters Act with not less than 51% equity shares by Nigerians;
+"Nigerian company" means a company formed and registered in Nigeria in accordance with the provision of Companies and Allied Matters Act with not less than 51% equity shares by Nigerians;
 
 "NNPC" means Nigeria National Petroleum Corporation;
 
 "NNPC Joint Ventures Partners" means oil companies that executed various petroleum agreements with NNPC;
 
-"Nigeriancontent" means the quantum of composite value added to or created in the Nigerian economy by a systematic development of capacity and capabilities through the deliberate utilization of Nigerian human, material resources and services in the Nigerian oil and gas industry;
+"Nigerian content" means the quantum of composite value added to or created in the Nigerian economy by a systematic development of capacity and capabilities through the deliberate utilization of Nigerian human, material resources and services in the Nigerian oil and gas industry;
 
 "Nigerian content indicator" means a percentage rating of a company based on specific criteria defined on the basis of values ascribed to each criterion;
 

@@ -28,39 +28,39 @@ Operations of mortgage institutions
 
 9. Maintenance of reserve fund.
 
-10. Restrictionon dividend.
+10. Restriction on dividend.
 
 11. Liquidity requirements.
 
-12. Restrictionas to amalgamation.
+12. Restriction as to amalgamation.
 
 Books of account
 
-13. Keepingof books of account.
+13. Keeping of books of account.
 
-14. Contentsof balance sheet.
+14. Contents of balance sheet.
 
-15. Publicationof balance sheet and profit and loss account.
+15. Publication of balance sheet and profit and loss account.
 
-16. Appointmentand powers of auditor.
+16. Appointment and powers of auditor.
 
 General and supplemental
 
-17. Submissionof returns to the Federal Mortgage Bank.
+17. Submission of returns to the Federal Mortgage Bank.
 
-18. Appointmentand powers of examiners.
+18. Appointment and powers of examiners.
 
-19. Disclosureof interests by directors.
+19. Disclosure of interests by directors.
 
-20. Restrictionof interests by officials of mortgage institutions.
+20. Restriction of interests by officials of mortgage institutions.
 
-21. Prohibitionof receipt of commission, etc., by staff.
+21. Prohibition of receipt of commission, etc., by staff.
 
-22. Priorityof deposit liabilities.
+22. Priority of deposit liabilities.
 
 23. Jurisdiction.
 
-24. Applicationof Companies and Allied Matters Act.
+24. Application of Companies and Allied Matters Act.
 
 25. Regulations.
 
@@ -84,7 +84,7 @@ Licensing of mortgage institutions
 
 (a) the Federal Mortgage Bank or any bank licensed under the Banks and other Financial Institutions Act and carrying on mortgage business as part of its normal operations; or
 
-(b) any institution which before the coming into force of this Act was carrying onmortgage business if such institution has before the 1st day of March 1990 applied to the Minister through the Federal Mortgage Bank for licence and the application has been granted by the Minister before that date.
+(b) any institution which before the coming into force of this Act was carrying on mortgage business if such institution has before the 1st day of March 1990 applied to the Minister through the Federal Mortgage Bank for licence and the application has been granted by the Minister before that date.
 
 (3) Any person who transacts any mortgage business in contravention of the provisions of this section shall be guilty of an offence and liable on conviction to a fine of N 1 00 for each day during which the offence continues.
 
@@ -92,7 +92,7 @@ Licensing of mortgage institutions
 
 (1) If any company is desirous of carrying on mortgage business in Nigeria, it shall apply in writing through the Federal Mortgage Bank to the Minister for the grant of a licence in accordance with the following provisions of this Act.
 
-(2) Everyapplication shall be accompanied by the following documents, namely-
+(2) Every application shall be accompanied by the following documents, namely-
 
 (a) in the case of a company already in existence and engaged other than in mortgage busi ness-
 
@@ -102,7 +102,7 @@ Licensing of mortgage institutions
 
 (iii) a feasibility survey report in respect of the company's proposal to engage in mortgage business;
 
-(iv) suchother particulars as may be called for by the Federal Mortgage Bank; and
+(iv) such other particulars as may be called for by the Federal Mortgage Bank; and
 
 (b) in the case of a company not yet engaged in any business-
 
@@ -110,7 +110,7 @@ Licensing of mortgage institutions
 
 (ii) a feasibility survey report in respect of the company's proposal to engage in mortgage business; and
 
-(iii) suchother particulars as may be called for by the Federal Mortgage Bank.
+(iii) such other particulars as may be called for by the Federal Mortgage Bank.
 
 (3) Upon receipt of the application and the documents or particulars referred to in subsection (1) of this section, the Federal Mortgage Bank shall consider them and make a recommendation thereon to the Minister.
 
@@ -130,7 +130,7 @@ Licensing of mortgage institutions
 
 (1) The Minister may, on the recommendation of the Federal Mortgage Bank by order published in the Federal Gazette, revoke any licence granted under this Act-
 
-(a) if the mortgage institution ceases to carryon in Nigeria the type of mortgage business for which it was licenced or goes into liquidation or is wound up or otherwise dissolved; or
+(a) if the mortgage institution ceases to carry on in Nigeria the type of mortgage business for which it was licenced or goes into liquidation or is wound up or otherwise dissolved; or
 
 (b) if the mortgage institution fails to fulfil any condition subject to which the licence was granted;
 
@@ -148,7 +148,7 @@ Operations of mortgage institutions
 
 ## 5. Power to grant building loans and accept savings deposits
 
-(1) Everymortgage institution shall have power to-
+(1) Every mortgage institution shall have power to-
 
 (a) grant loan and advance to an individual for the purchase or construction of a dwelling house;
 
@@ -162,7 +162,7 @@ Operations of mortgage institutions
 
 Every mortgage institution shall-
 
-(a) conductproper evaluation of the mortgage loan proposal submitted to it; and
+(a) conduct proper evaluation of the mortgage loan proposal submitted to it; and
 
 (b) monitor the construction or extension of any dwelling house in respect of which a loan is granted.
 
@@ -194,7 +194,7 @@ No mortgage institution shall after the coming into force of this Act, open or c
 
 ## 10. Restriction on dividend
 
-(1) Nomortgage institution shall pay any dividend on its shares until-
+(1) No mortgage institution shall pay any dividend on its shares until-
 
 (a) all its preliminary expenses, organisation expenses, amounts of losses incurred and other capitalised expenses not represented by tangible assets have been completely written off;
 
@@ -268,7 +268,7 @@ copies of its balance sheet and profit and loss account duly signed and containi
 
 shall be eligible for appointment as the approved auditor for any mortgage institution.
 
-(3) Anyperson appointed as the approved auditor who-
+(3) Any person appointed as the approved auditor who-
 
 (a) subsequently acquires any such interest as is specified in subsection (2) of this section; or
 
@@ -300,7 +300,7 @@ General and supplemental
 
 ## 17. Submission of returns to the Federal Mortgage Bank
 
-(1) Everymortgage institution shall submit to the Federal Mortgage Bank-
+(1) Every mortgage institution shall submit to the Federal Mortgage Bank-
 
 (a) not later than 28 days after the last day of each month, a statement of its assets and liabilities in such form as may be prescribed by the Federal Mortgage Bank;
 
@@ -324,7 +324,7 @@ Provided that the Federal Mortgage Bank-
 
 ## 18. Appointment and powers of examiners
 
-(1) Thereshall be an examiner who shall-
+(1) There shall be an examiner who shall-
 
 (a) be an officer of the Federal Mortgage Bank appointed by it with power to examine periodically the books and affairs of each and every mortgage institution;
 
@@ -350,7 +350,7 @@ Provided that the Federal Mortgage Bank-
 
 ## 20. Restriction of interests by officials of mortgage institutions
 
-(1) Nomanager, official or employee of a mortgage institution shaIl-
+(1) No manager, official or employee of a mortgage institution shaIl-
 
 (a) in any manner whatsoever, whether directly or indirectly be interested in any loan, advance or credit facility to be granted to any person by that mortgage institution; or
 
@@ -404,7 +404,7 @@ In this Act, unless the context otherwise requires-
 
 "mortgage business" means the business of accepting deposits from members of the public for the purpose of granting mortgage loans and advances for the purchase, construction, improvement and extension of houses;
 
-"mortgage institution" means any company licensed to carryon mortgage business under this Act.
+"mortgage institution" means any company licensed to carry on mortgage business under this Act.
 
 ## 27. Short title
 

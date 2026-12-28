@@ -314,7 +314,7 @@ Committees
 
 Proceedings of the Council
 
-4. (1) TheCouncil shall meet for the conduct of business at such times, places and on such days as the chairman may appoint but shall meet not less than two times in a year.
+4. (1) The Council shall meet for the conduct of business at such times, places and on such days as the chairman may appoint but shall meet not less than two times in a year.
 
 (2) The chairman may at any time, and shall at the request in writing of not less than four members of the Council, summon a meeting; and if the chairman shall fail to do so within two months of such a request, the Attorney-General may summon a meeting.
 

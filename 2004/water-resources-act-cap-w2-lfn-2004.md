@@ -284,7 +284,7 @@ The River Niger from the border between the Federal Republic of Nigeria and the 
 
 (a) the Sokoto Rima River from the border with the Federal Republic of Nigeria;
 
-(b) all the tributaries of the River Niger crossing the border to the BeninRepublic; and
+(b) all the tributaries of the River Niger crossing the border to the Benin Republic; and
 
 (c) the Sokoto sedimentary (Western) hydro-geological area.
 

@@ -94,7 +94,7 @@ Chemists of Nigeria (in this Act referred to as "the Institute") which shall be 
 
 (d) ten persons to be elected by the Institute;
 
-(e) pastPresidents of the Institute who shall be entitled to serve on the Council for a maximum period of three years from the expiration of their terms of office as President of the Institute;
+(e) past Presidents of the Institute who shall be entitled to serve on the Council for a maximum period of three years from the expiration of their terms of office as President of the Institute;
 
 (f) two persons to represent institutions of higher learning in Nigeria offering courses leading to approved qualifications, to be appointed by the Minister of Health in rotation; and
 
@@ -206,9 +206,9 @@ Chemists of Nigeria (in this Act referred to as "the Institute") which shall be 
 
 (c) authorising a registered person to have any qualification which is in relation to chemists, either an approved qualification for the purposes of this Act, registered in relation to his name in addition to or, as he may elect, in substitution for any other qualifications so registered;
 
-(d) specifyingthe fees, including any annual subscription, to be paid to the Institute in respect of the entry of names on the register, and authorising the Registrar to refuse to enter a name on the register until any fee specified for the entry has been paid;
+(d) specifying the fees, including any annual subscription, to be paid to the Institute in respect of the entry of names on the register, and authorising the Registrar to refuse to enter a name on the register until any fee specified for the entry has been paid;
 
-(e) specifyinganything falling to be specified under the foregoing provisions of this section.
+(e) specifying anything falling to be specified under the foregoing provisions of this section.
 
 5. Any rules made for the purposes of paragraph (d) of subsection (4) of this section shall not come into force until they are confirmed at a special meeting of the Institute convened for the purpose or at the next annual general meeting, as the case may be.
 
@@ -304,7 +304,7 @@ Provided that the Council may, for any reason which seems to it sufficient, dire
 
 (b) the adequacy or otherwise of the examinations conducted at any institution inspected by him; and
 
-(c) anyother matter relating to the institutions or examinations on which the Council may, either generally or in a particular case, request him to report, but the person shall not interfere with the giving of any instruction or the holding of any examination.
+(c) any other matter relating to the institutions or examinations on which the Council may, either generally or in a particular case, request him to report, but the person shall not interfere with the giving of any instruction or the holding of any examination.
 
 (3) On receipt of a report made in pursuance of this section, the Council may, if it thinks tit and shall, if so required by the Institute, send a copy of the report to the person appearing to the Council to be in charge of the institution or responsible for the examinations to which the report relates, requesting that person to make observations on the report to the Council within such period as may be specified in the request, not being less than one month beginning with the date of the request.
 
@@ -410,7 +410,7 @@ The Institute shall-
 
 (a) provide and maintain a library comprising books and publications for the pro- motion and advancement of knowledge of the profession, and such other books and publications as the Council may think necessary for the purpose;
 
-(b) encourageresearch into chemical methods and allied subjects to the extent that the Council may, from time to time, determine.
+(b) encourage research into chemical methods and allied subjects to the extent that the Council may, from time to time, determine.
 
 ## 17. Powers of the Minister to give directives to the Council
 
@@ -436,7 +436,7 @@ The Minister may give to the Council directions of a general character or relati
 
 (a) the provisions of subsection (2) of this section shall not apply in respect of anything done by him during the period of three months mentioned in that section; and
 
-(b) ifwithin that period he duly applies for membership of the Institute, then unless within that period he is notified that his application has not been approved, the provisions of subsection (2) of this section shall not apply in respect of anything done by him between the end of that period and the date on which he is registered or is notified as aforesaid.
+(b) if within that period he duly applies for membership of the Institute, then unless within that period he is notified that his application has not been approved, the provisions of subsection (2) of this section shall not apply in respect of anything done by him between the end of that period and the date on which he is registered or is notified as aforesaid.
 
 (4) If the Registrar or any other person employed by or on behalf of the Institute wilfully makes any falsification in any matter relating to the register, he is guilty of an offence.
 
@@ -572,7 +572,7 @@ The Disciplinary Tribunal
 
 (a) to make any statement before the Tribunal tending to incriminate himself; or
 
-(b) toproduce any document under such a writ which he could not be compelled to produce at the trial of an action.
+(b) to produce any document under such a writ which he could not be compelled to produce at the trial of an action.
 
 4. For the purpose of advising the Tribunal on questions of law arising in the proceedings before it, there shall in all such proceedings be an assessor to the Tribunal who shall be appointed by the Council on the nomination of the Attorney-General of the Federation and shall be a legal practitioner of not less than ten years' standing.
 

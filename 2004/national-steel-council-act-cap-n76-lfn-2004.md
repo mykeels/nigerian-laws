@@ -44,7 +44,7 @@ Transitional and savings provisions relating to the employees and assets and lia
 
 NATIONAL STEEL COUNCIL ACT
 
-An Actto establish the National Steel Council to be responsible for the central planning of the iron and steel industry, to provide for the exploration for iron ore and other related minerals and for other matters ancillary thereto.
+An Act to establish the National Steel Council to be responsible for the central planning of the iron and steel industry, to provide for the exploration for iron ore and other related minerals and for other matters ancillary thereto.
 
 [1979 No. 60.]
 
@@ -66,7 +66,7 @@ An Actto establish the National Steel Council to be responsible for the central 
 
 (ii) Finance; and
 
-(iii) Powerand Steel;
+(iii) Power and Steel;
 
 (b) the chairman of the board of directors of the companies specified in subsection (2) of this section, being companies set up by the Federal Government-
 
@@ -78,7 +78,7 @@ An Actto establish the National Steel Council to be responsible for the central 
 
 (d) four persons to be appointed by the Minister, being persons who by reason of their ability, experience or speciaiised knowledge of the steel industry or of professional or business attainments, are in his opinion, capable of making useful contributions to the work of the Council.
 
-(2) The companies referred to in paragraph (b) ofsubsection (I) of this section are as follows, that is to say-
+(2) The companies referred to in paragraph (b) of subsection (I) of this section are as follows, that is to say-
 
 (a) the Ajaokuta Steel Company Limited;
 
@@ -90,7 +90,7 @@ An Actto establish the National Steel Council to be responsible for the central 
 
 (e) the Oshogbo Steel Company Limited; and
 
-(f) the Associated Ores Mining Company Limited, and the Minister may, by order published in the Federal Gazette, add to, delete from or otherwise amend the foregoing list of companies and references to companies in paragraph (b) ofsubsection (I) of this section shall be construed accordingly.
+(f) the Associated Ores Mining Company Limited, and the Minister may, by order published in the Federal Gazette, add to, delete from or otherwise amend the foregoing list of companies and references to companies in paragraph (b) of subsection (I) of this section shall be construed accordingly.
 
 (3) Subject to subsection (4) of this section, a person appointed as a member of the Council (not being an ex-officio member), shall hold office for three years and shall be eligible for reappointment for one further period of three years.
 
@@ -164,7 +164,7 @@ Subject to this Act, the Minister may give to the Council directions of a genera
 
 (2) The Council shall keep proper accounts and proper records in relation thereto and the accounts shall be audited, as soon as may be, after the end of each financial year by auditors appointed from the list and in accordance with the guidelines supplied by the Auditor-General for the Federation and the fees of the auditors and the expenses of the audit generally, shall be paid from the funds of the Council.
 
-## 9. Dissolutionof Nigeria Steel Development Authority, transfer of its assets and liabilities, etc.
+## 9. Dissolution of Nigeria Steel Development Authority, transfer of its assets and liabilities, etc.
 
 (1) The Nigeria Steel Development Authority, established under the Nigeria Steel Development Authority Act, 1971 is hereby dissolved and the said Act is hereby repealed and the Nigeria Steel Development Authority (Amendment) Act 1974, is hereby consequentially repealed.
 
@@ -214,13 +214,13 @@ Proceedings of the Council
 
 4. At any time while the office of the chairman either is vacant or the chairman is, in the opinion of the Council, permanently or temporarily unable to perform the functions of his office, the deputy chairman shall perform those functions, and references in this Schedule to the chairman, shall be construed accordingly.
 
-S. (1) Subjectto the provisions of any standing orders of the Council, the Council shall meet whenever it is summoned by the chairman; and if the chairman is required to do so by notice given to him by not less than three other members he shall summon a meeting of the Council to be held within fourteen days from the date on which the notice is given.
+S. (1) Subject to the provisions of any standing orders of the Council, the Council shall meet whenever it is summoned by the chairman; and if the chairman is required to do so by notice given to him by not less than three other members he shall summon a meeting of the Council to be held within fourteen days from the date on which the notice is given.
 
 (2) At any meeting of the Council, the chairman or in his absence, the deputy chairman shall preside, but if both are absent, the members present at the meeting shall appoint one of their number to preside at that meeting.
 
 (3) Notwithstanding anything in the foregoing provisions of this paragraph, the first meeting of the Council shall be summoned by the Minister.
 
-6. (1) The chief executive officer (howsoever designated), of any company referred to in paragraph (b) ofsection 2 (I) of this Act, shall have a right to attend meetings of the Council and participate in its proceedings, but shall not be entitled to vote thereat or count towards a quorum.
+6. (1) The chief executive officer (howsoever designated), of any company referred to in paragraph (b) of section 2 (I) of this Act, shall have a right to attend meetings of the Council and participate in its proceedings, but shall not be entitled to vote thereat or count towards a quorum.
 
 (2) Without prejudice to sub-paragraph (I) of this paragraph, where the Council desires to obtain the advice of any person on a particular matter, the Council may co-opt him as a member for such period as it thinks fit, but a person who is a member by virtue of this sub- paragraph shall not be entitled to vote or count towards a quorum.
 

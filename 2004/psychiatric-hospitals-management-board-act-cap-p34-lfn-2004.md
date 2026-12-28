@@ -88,7 +88,7 @@ Establishment of the Board of Management, etc.
 
 (3) The chairman shall be appointed by the President on the recommendation of the Minister.
 
-(4) The members specified in paragraphs (a) to (c) and (f) and (g) ofsubsection (1) of this section are hereafter referred to as "ex-officio members".
+(4) The members specified in paragraphs (a) to (c) and (f) and (g) of subsection (1) of this section are hereafter referred to as "ex-officio members".
 
 (5) The provisions of the First Schedule to this Act shall have effect with respect to the constitution of the Board and other matters therein mentioned.
 

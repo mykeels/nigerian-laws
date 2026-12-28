@@ -10,7 +10,7 @@ Establishment of the Corporation
 
 SECTION
 
-1. Establishmentof the Federal Radio Corporation of Nigeria.
+1. Establishment of the Federal Radio Corporation of Nigeria.
 
 2. Membership of the Corporation and tenure of office.
 
@@ -22,7 +22,7 @@ Functions of the Corporation
 
 5. General duties of the Corporation.
 
-6. Particularfunctions of the Corporation.
+6. Particular functions of the Corporation.
 
 7. Duties of corporation as to programmes and publications.
 
@@ -40,9 +40,9 @@ Functions of the Corporation
 
 National Stations of the Corporation
 
-14. Establishmentof National Stations of the Corporation.
+14. Establishment of National Stations of the Corporation.
 
-15. Functionsof Managing Directors.
+15. Functions of Managing Directors.
 
 16. Appointment of Managing Directors.
 
@@ -52,7 +52,7 @@ Provisions as to entry on Land
 
 18. Notice of entry on land.
 
-19. Compensationfor damage.
+19. Compensation for damage.
 
 20. Restriction on alienation.
 
@@ -60,11 +60,11 @@ Financial Provisions
 
 21. Funds of the Corporation.
 
-22. Expenditureof the Corporation.
+22. Expenditure of the Corporation.
 
 23. Borrowing powers.
 
-24. Annualestimates, accounts and audit.
+24. Annual estimates, accounts and audit.
 
 Legal Proceedings
 
@@ -78,7 +78,7 @@ Legal Proceedings
 
 Miscellaneous and Supplementary
 
-29. Dissolutionof certain bodies and transfer of assets and liabilities thereof to the Corporation; repeals and savings.
+29. Dissolution of certain bodies and transfer of assets and liabilities thereof to the Corporation; repeals and savings.
 
 30. Staff regulations as to the conditions of service of employees.
 
@@ -96,7 +96,7 @@ FIRST SHEDULE
 
 Supplementary Provision relating to the Corporation
 
-### Secondschedule
+### Second Schedule
 
 The National Stations and their Responsibilities
 
@@ -114,7 +114,7 @@ An Act to establish the Federal Radio Corporation of Nigeria which in addition t
 
 Establishment of the Corporation
 
-## 1. Establishmentof the Federal Radio Corporation of Nigeria
+## 1. Establishment of the Federal Radio Corporation of Nigeria
 
 (1) There is hereby established a body to be known as the Federal Radio Corporation of Nigeria (in this Act referred to as "the Corporation") which under that name shall be a body corporate with perpetual succession and common seal, and may sue and be sued in its corporate name.
 
@@ -122,7 +122,7 @@ Establishment of the Corporation
 
 [First Schedule.]
 
-## 2. Membershipof the Corporation and tenure of office
+## 2. Membership of the Corporation and tenure of office
 
 (1) The Corporation shall consist of a Chairman and the following other members to be appointed by the Minister with the prior approval of the President, that is-
 
@@ -154,7 +154,7 @@ Establishment of the Corporation
 
 (4) Members of the Corporation, not being public officers, shall be paid such remuneration and allowances as may be determined from time to time by the President.
 
-## 3. Removalfrom office of members of the Corporation
+## 3. Removal from office of members of the Corporation
 
 (1) If it appears to the Minister that a member of the Corporation should be removed from office on the grounds of misconduct or inability to perform the functions of his office, the Minister shall after consultation with the interests, if any, represented by that member, make a recommendation to that effect to the President, and if the President approves the recommendation, the Minister may declare, in writing, the office of that member vacant.
 
@@ -184,7 +184,7 @@ Functions of the Corporation
 
 [1998 No.9.]
 
-## 6. ParticularFunctions of the Corporation
+## 6. Particular Functions of the Corporation
 
 Without prejudice to the Second Schedule to this Act, the functions of the Corporation shall be-
 
@@ -228,7 +228,7 @@ Without prejudice to the Second Schedule to this Act, the functions of the Corpo
 
 (d) that due impartiality is preserved in respect of matters of political or industrial controversy or relating to current public policy; and
 
-(e) that subject to subsection (2) of this section, no matter designed to serve the interest of any particular political party is included in the programmes; and for the purpose of thissubsection, the Corporation may set up a committee, which shall consist of the Director- General as the Chairman and all the Managing Directors, to draw up guidelines and advise the Corporation on such other matters connected with the foregoing as the Corporation may, from time to time, refer to the committee.
+(e) that subject to subsection (2) of this section, no matter designed to serve the interest of any particular political party is included in the programmes; and for the purpose of this subsection, the Corporation may set up a committee, which shall consist of the Director- General as the Chairman and all the Managing Directors, to draw up guidelines and advise the Corporation on such other matters connected with the foregoing as the Corporation may, from time to time, refer to the committee.
 
 (2) Nothing in paragraph (e) of subsection (1) of this section, shall prevent-
 
@@ -238,11 +238,11 @@ Without prejudice to the Second Schedule to this Act, the functions of the Corpo
 
 (3) The Corporation shall secure the exclusion from any publication which may be issued by it or on its behalf, and without prejudice to the generality of the provisions of this section, from the programmes broadcast by it or on its behalf, of its own opinion as to the matters referred to in paragraph (d) of subsection (1) of this section, or of the opinion as to any such matters of any of its members or employees or of the opinion as in such matter of any member or employee or any agent of the Corporation.
 
-## 8. Broadcastingof certain matters
+## 8. Broadcasting of certain matters
 
 Without prejudice to the generality of section 5 of this Act, the Corporation shall provide such facilities as may appear to the Corporation to be desirable in the public interest for the broadcasting of-
 
-(a) Ministerialspeeches, that is, any speeches of the members of the Federal Executive Council which consist wholly of statements of fact or which explain the policy and actions of the Federal Government of Nigeria; and
+(a) Ministerial speeches, that is, any speeches of the members of the Federal Executive Council which consist wholly of statements of fact or which explain the policy and actions of the Federal Government of Nigeria; and
 
 (b) matters of any kind (including religious services or ceremonies) relating to or representing the main streams of religious thought or belief in Nigeria.
 
@@ -386,7 +386,7 @@ The Corporation may, from time to time, apply the proceeds of the fund establish
 
 (2) The Corporation shall not, without the approval of the President, borrow any sum of money whereby the amount in aggregate outstanding on any loan or on all loans at anyone time exceeds N500,000 or such other limit as the President may specify from time to time.
 
-(3) Notwithstandingsubsection (2) of this section, a person lending to the Corporation shall not be bound to enquire whether the borrowing is within the power of the Corporation or not.
+(3) Notwithstanding subsection (2) of this section, a person lending to the Corporation shall not be bound to enquire whether the borrowing is within the power of the Corporation or not.
 
 ## 24. Annual estimates, accounts and audit
 
@@ -406,7 +406,7 @@ Legal Proceedings
 
 ## 25. Limitation of suits against the Corporation, etc.
 
-(1) Notwithstandinganything to the contrary in any other enactment, no suit against the Corporation, a member or any employee of the Corporation for any act done in pursuance or execution of any enactment or law, or of any public duties or authority, or in respect of any alleged negligence or default in the execution of such enactment or law, duties or authority, shall lie or be instituted in any court unless it is commenced within twelve months next after the act, negligence or default complained of or, in the case of a continuance of damage or injury, within twelve months next after the ceasing thereof.
+(1) Notwithstanding anything to the contrary in any other enactment, no suit against the Corporation, a member or any employee of the Corporation for any act done in pursuance or execution of any enactment or law, or of any public duties or authority, or in respect of any alleged negligence or default in the execution of such enactment or law, duties or authority, shall lie or be instituted in any court unless it is commenced within twelve months next after the act, negligence or default complained of or, in the case of a continuance of damage or injury, within twelve months next after the ceasing thereof.
 
 (2) No suit shall be commenced against the Corporation before the expiration of a period of one month after the written notice of intention to commence the suit shall have been served upon the Corporation by the intending plaintiff or his authorised agent; and the notice shall clearly and explicitly state the cause of action, the particulars of the claim, the name and place of abode of the intending plaintiff and the relief which he claims.
 
@@ -482,7 +482,7 @@ This Act may be cited as the Federal Radio Corporation of Nigeria Act.
 
 [Section 1 (2).]
 
-Supplementary Provisions relating to theCorporation
+Supplementary Provisions relating to the Corporation
 
 Proceedings
 
@@ -636,7 +636,7 @@ Miscellaneous and Supplementary
 
 TABLE
 
-Location or location of State Broadcasting Station of the States dissolved Nigeria BroadcastingCorporation
+Location or location of State Broadcasting Station of the States dissolved Nigeria Broadcasting Corporation
 
 (1) Bauchi ……………………………………………. Bauchi
 

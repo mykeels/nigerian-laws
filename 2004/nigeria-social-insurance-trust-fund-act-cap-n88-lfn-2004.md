@@ -356,7 +356,7 @@ commits an offence and shall on conviction be liable to a fine of N1O,OOO or to 
 
 (i) in the case of a first offence to a fine of N1O,OOO or 500 per centum of the amount of the contribution involved together with accrued interest thereon, whichever is higher; or
 
-(ii) in the case of a second or subsequent offence to a fine of N1O,OOO or 500 per centum ofthe amount of the contribution involved together with accrued interest thereon, whichever is higher.
+(ii) in the case of a second or subsequent offence to a fine of N1O,OOO or 500 per centum of the amount of the contribution involved together with accrued interest thereon, whichever is higher.
 
 ### 21. Offences by body of persons
 

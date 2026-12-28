@@ -34,7 +34,7 @@ ___________
 
 9. Removal of Executive Secretary from office by the President
 
-10. Amendmentof section 9
+10. Amendment of section 9
 
 11. Funds of the Agency
 

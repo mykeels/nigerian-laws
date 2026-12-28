@@ -246,7 +246,7 @@ Provided that, no order shall be carried out under this subsection unless the ow
 
 13. (1) No trade animal shall be loaded on a railway wagon, motor vehicle, river or ocean vessel or on any aircraft for transportation from one area to another unless the owner of such animals is in possession of a movement permit issued by the authorised officer.
 
-(2) In respect of each consignment of trade animals, the movement permit shall be in the form set out in theNinth Schedule to this Act and shall be valid for a specific journey only.
+(2) In respect of each consignment of trade animals, the movement permit shall be in the form set out in the Ninth Schedule to this Act and shall be valid for a specific journey only.
 
 (3) The movement permit shall not be issued unless the authorised officer is satisfied that the provisions of this Act in respect of trade animals have been complied with and that such animals are in his opinion, fit to travel.
 
@@ -664,7 +664,7 @@ Age.............................................
 
 Identification marks or No… .…..............................................................................
 
-Name and address ofExporter..............................................................................
+Name and address of Exporter..............................................................................
 
 ……………………………………………………………………………………………………………………………………………
 

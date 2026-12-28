@@ -318,7 +318,7 @@ Registration
 
 (b) afford each such person an opportunity of making to the Council representations with regard to the proposal; and
 
-(c) take into consideration any representations made as respects the proposal, in pursuance of paragraph (b) ofthis subsection.
+(c) take into consideration any representations made as respects the proposal, in pursuance of paragraph (b) of this subsection.
 
 (3) A course, qualification or institution shall not be treated as approved during any period the approval is withdrawn under subsection (2) of this section.
 
@@ -436,7 +436,7 @@ A person shall be deemed to practise as a public relations practitioner if, in c
 
 (c) restricting the right to practise as a public relations practitioner in default of payment of the amount of the annual subscription, where the default continues for longer than such period, as may be prescribed by the rules.
 
-(3) Rules when made under this section of this Act, shall be published in the Federal Gazette, aftersuch rules have been confirmed by the Institute, in accordance with the provisions of subsection (2) of section 20 of this Act.
+(3) Rules when made under this section of this Act, shall be published in the Federal Gazette, after such rules have been confirmed by the Institute, in accordance with the provisions of subsection (2) of section 20 of this Act.
 
 ### 18. Provisions of library facilities, etc.
 
@@ -476,7 +476,7 @@ he is guilty of an offence.
 
 ### 20. Regulations and rules
 
-(1) Any regulation made under this Act shall be published in the Federal Gazette assoon as may be, after they are made and a copy of any such regulations shall be sent to the Minister, not later than seven days before they are so published.
+(1) Any regulation made under this Act shall be published in the Federal Gazette as soon as may be, after they are made and a copy of any such regulations shall be sent to the Minister, not later than seven days before they are so published.
 
 (2) Rules made for the purposes of this Act shall be subject to confirmation by the Institute at its meeting, and if then annulled, shall cease to have effect on the day after the date of annulment, but without prejudice to anything done in pursuance or intended pursuance of any such rules.
 
@@ -508,7 +508,7 @@ In this Act, unless the context otherwise requires-
 
 "Minister" means the Minister charged with the responsibility for matters relating to information;
 
-"president" and "vice-president" meansrespectively the office-holders under those names in the Institute;
+"president" and "vice-president" means respectively the office-holders under those names in the Institute;
 
 "profession" means the profession of public relations;
 
@@ -624,7 +624,7 @@ The Disciplinary Tribunal
 
 (f) for requiring, in a case where it is alleged that the person who is the subject of the proceedings is guilty of infamous conduct in any professional respect, that where the disciplinary tribunal adjudges that the allegation has not been proved, it shall record a finding that the person is not guilty of such conduct in respect of the matters to which the allegation relates;
 
-(g) for publishing in the Federal Gazette, noticeof any direction of the disciplinary tribunal which has taken effect providing that a person's name shall be struck off a register.
+(g) for publishing in the Federal Gazette, notice of any direction of the disciplinary tribunal which has taken effect providing that a person's name shall be struck off a register.
 
 3. For the purposes of any proceedings before the disciplinary tribunal, any member of the disciplinary tribunal may administer oaths and any party to the proceedings may issue out of the registry of the High Court writs of subpoena ad testificandum and duces tecum; but no person appearing before the disciplinary tribunal shall be compelled to-
 
@@ -632,7 +632,7 @@ The Disciplinary Tribunal
 
 (b) produce any document under such a writ which he could not be compelled to produce at the trial of an action.
 
-4. (1) Forthe purpose of advising the disciplinary tribunal on questions of law arising in proceedings before it, there shall in all such proceedings, be an assessor to the disciplinary tribunal who shall be appointed by the Council, on the nomination of the Attorney-General of the Federation and shall be a legal practitioner of not less than seven years standing.
+4. (1) For the purpose of advising the disciplinary tribunal on questions of law arising in proceedings before it, there shall in all such proceedings, be an assessor to the disciplinary tribunal who shall be appointed by the Council, on the nomination of the Attorney-General of the Federation and shall be a legal practitioner of not less than seven years standing.
 
 (2) The Attorney-General of the Federation shall make rules as to the functions of assessors appointed under this paragraph and in particular, such rules shall contain provisions for ensuring that-
 

@@ -38,7 +38,7 @@ EXPORT PRODUCE (POWERS) FEDERAL ACT
 
 These Regulations may be cited as the Export Produce (Federal Powers) (Prescribed Grades and Standards) Regulations.
 
-2. Prescribedgrades and standards
+2. Prescribed grades and standards
 
 The following grades and standards of quality for capsicums intended for export not being produce for export purchased by the Commodity Board are prescribed.
 
@@ -48,7 +48,7 @@ Capsicums shall be classified and graded as follows-
 
 Class I-NIGERIAN BIRDSEYE CHILLIES
 
-Grade -Nigerian Birdseye Chillies which are thoroughly dry, reasonably plump, deep or bright red in colour, free from extraneous matter, insects and insect damage, and which contain less than fiveper centum bycount of mouldy chillies, and which are reasonably free from stalks and calyx.
+Grade -Nigerian Birdseye Chillies which are thoroughly dry, reasonably plump, deep or bright red in colour, free from extraneous matter, insects and insect damage, and which contain less than five per centum by count of mouldy chillies, and which are reasonably free from stalks and calyx.
 
 Grade II-Nigerian Birdseye Chillies which do not qualify for grade I and which are dry, ripe, free from extraneous matter, insects and insect damage, and which are reasonably free from mould, stalks and calyx.
 
@@ -70,7 +70,7 @@ REGULATION
 
 1. Short title.
 
-2. Prescribedgrades and standards.
+2. Prescribed grades and standards.
 
 3. Rubber.
 
@@ -80,7 +80,7 @@ EXPORT PRODUCE (FEDERAL POWERS) (PRESCRIBED GRADES AND STANDARDS FOR RUBBER) REG
 
 These regulations may be cited as the Export Produce (Federal Powers) (Prescribed Grades and Standards for Rubber) Regulations.
 
-#### 2. Prescribedgrades and standards
+#### 2. Prescribed grades and standards
 
 The following grades and standards of quality for rubber intended for export not being produce for export purchased by the Commodity Board, are prescribed.
 

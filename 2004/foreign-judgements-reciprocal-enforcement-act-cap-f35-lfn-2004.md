@@ -78,7 +78,7 @@ An Act to make provision for the enforcement of judgments in Nigeria given in fo
 
 Registration of foreign judgments
 
-3. (1) The Minister of Justice if he is satisfied that, in the event of the benefits conferred by this Part of this Act being extended to judgments given in the superior courts of any foreign country, substantial reciprocity of treatment will be assured as respects the enforcement in that foreign country of judgments given in the superior courts in Nigeria, may by orderdirect—
+3. (1) The Minister of Justice if he is satisfied that, in the event of the benefits conferred by this Part of this Act being extended to judgments given in the superior courts of any foreign country, substantial reciprocity of treatment will be assured as respects the enforcement in that foreign country of judgments given in the superior courts in Nigeria, may by order direct—
 
 (a) that this Part of this Act shall extend to that foreign country; and
 
@@ -104,7 +104,7 @@ Provided that a judgment shall not be registered if at the date of the applicati
 
 (b) it could not be enforced by execution in the country of the original court.
 
-(2) Subject to the provisions of this Act with respect to the setting aside ofregistration
+(2) Subject to the provisions of this Act with respect to the setting aside of registration
 
 (a) a registered judgment shall, for the purposes of execution, be of the same force and effect;and
 
@@ -124,7 +124,7 @@ Provided that execution shall not issue on the judgment so long as, under this P
 
 (6) In addition to the sum of money payable under the judgment of the original court, including any interest which by the law of the country of the original court becomes due under the judgment up to the time of registration, the judgment shall be registered for the reasonable costs of and incidental to registration, including the costs of obtaining a certified true copy of the judgment from the original court.
 
-5. (1) Thepower to make rules of court conferred by any Act or Law establishing a High Court shall, subject to the provisions of this section, include power to make rules for the following purposes—
+5. (1) The power to make rules of court conferred by any Act or Law establishing a High Court shall, subject to the provisions of this section, include power to make rules for the following purposes—
 
 (a) for making provisions with respect to the giving of security for costs by persons applying for the registration of judgment;
 
@@ -158,7 +158,7 @@ Provided that execution shall not issue on the judgment so long as, under this P
 
 (b) may be set aside if the registering court is satisfied that the matter in dispute in the proceedings in the original court had previously on the date of the judgment in the original court been the subject of a final and conclusive judgment by a court having jurisdiction in the matter.
 
-(2) For the purposes of this section the courts of the country of the original court shall, subject to the provisions of subsection (3) of this section, be deemed to have hadjurisdiction—
+(2) For the purposes of this section the courts of the country of the original court shall, subject to the provisions of subsection (3) of this section, be deemed to have had jurisdiction—
 
 (a) in the case of a judgment given in an action inpersonam—
 
@@ -170,7 +170,7 @@ Provided that execution shall not issue on the judgment so long as, under this P
 
 (iv) if the judgment debtor, being a defendant in the original court, was at the time when the proceedings were instituted resident in, or being a body corporate had its principal place of business, in the country of that court;or
 
-(v) if the judgment debtor, being a defendant in the original court, had an office or place of business in the country of that court and the proceedings in that court were in respect of a transaction effected through or at that office orplace;
+(v) if the judgment debtor, being a defendant in the original court, had an office or place of business in the country of that court and the proceedings in that court were in respect of a transaction effected through or at that office or place;
 
 (b) in the case of judgment given in an action of which the subject matter was immovable property or in an action in rem of which the subject matter was movable property, if the property in question was at the time of the proceedings in the original court situate in the country of that court;
 
@@ -210,9 +210,9 @@ Miscellaneous
 
 11. (1) Subject to the provisions of this section, a judgment to which Part I of this Act applies or would have applied if a sum of money had been payable thereunder, whether it can be registered or not, and whether, if it can be registered, it is registered or not, shall be recognised in any court in Nigeria as conclusive between the parties thereto in all proceedings founded on the same cause of action and may be relied on by way of defence or counterclaim in any such proceedings.
 
-(2) This section shall not apply in the case of anyjudgment—
+(2) This section shall not apply in the case of any judgment—
 
-(a) where the judgment has been registered and the registration thereof has been set aside on some ground otherthan—
+(a) where the judgment has been registered and the registration thereof has been set aside on some ground other than—
 
 (i) that a sum of money was not payable under the judgment;or
 

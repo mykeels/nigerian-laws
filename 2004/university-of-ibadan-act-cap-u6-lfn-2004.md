@@ -110,7 +110,7 @@ Establishment, Constitution and Functions of the University and its constituent 
 
 (g) all graduates and undergraduates; and
 
-(h) all otherpersons who are members of the University in accordance with provision made by statute in that behalf.
+(h) all other persons who are members of the University in accordance with provision made by statute in that behalf.
 
 (2) The First Schedule to this Act shall have effect with respect to the principal officers of the University therein mentioned; and subject to section 4 of this Act, the Second Schedule to this Act shall have effect with respect to the bodies referred to in the foregoing subsection.
 
@@ -854,7 +854,7 @@ University of lbadan Statute No. 2* [under section 5 (3)
 
 (4) The Board shall-
 
-(a) advise and report to the Academic Board on all matters relating to the organisation of education, teaching and research in the subjects of the faculty, including the development and review of curricula andthe conduct of examinations;
+(a) advise and report to the Academic Board on all matters relating to the organisation of education, teaching and research in the subjects of the faculty, including the development and review of curricula and the conduct of examinations;
 
 (b) consider the progress and conduct of students in each teaching unit within the College and report thereon to the Academic Board;
 

@@ -96,7 +96,7 @@ STATUTORY CORPORATIONS, ETC. (SPECIAL PROVISIONS) ACT
 
 ## Subsidiary Legislation
 
-NoSubsidiary Legislation
+No Subsidiary Legislation
 
 ## Reference
 

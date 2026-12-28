@@ -274,7 +274,7 @@ Whoever-
 
 shall be punished with imprisonment for life or for any less term and also be liable to fine.
 
-414. Causing disaffectionamong soldiers, police or prison officers
+414. Causing disaffection among soldiers, police or prison officers
 
 (1) Whoever causes or does any act calculated to cause disaffection amongst persons serving as-
 
@@ -286,7 +286,7 @@ shall be punished with imprisonment for life or for any less term and also be li
 
 or does any act calculated to induce any person serving as aforesaid to withhold his services or to commit breaches of discipline, shall be punished with imprisonment which may extend to three years or with fine which may extend to N600 or with both.
 
-(2) For the purposes of this section the expression "prison officer" shallhave the same meaning as in subsection (1) of section 19 of the Prisons Act.
+(2) For the purposes of this section the expression "prison officer" shall have the same meaning as in subsection (1) of section 19 of the Prisons Act.
 
 415. Assisting or allowing escape of prisoners of war
 
@@ -358,7 +358,7 @@ shall be punished with imprisonment which may extend to seven years or with fine
 
 Whoever assembles with five or more persons who have with them any goods liable to forfeiture under any law relating to the customs, and who are carrying dangerous weapons, or who are disguised shall be punished with imprisonment which may extend to seven years or with fine or with both.
 
-425. Assemblingfor the purpose of smuggling
+425. Assembling for the purpose of smuggling
 
 Whoever assembles with two or more persons for the purpose of shipping, carrying, or concealing any goods subject to customs duty and liable to forfeiture under any law relating to the customs shall be punished with imprisonment which may extend to six months or with fine which may extend to N 200.
 
@@ -396,7 +396,7 @@ In this Chapter-
 
 "ship" includes every description of vessel in the service of the Government or the Government of the Federation and every passenger steamer employed in local navigation on the inland and territorial waters of Nigeria, but does not include ocean going ships not in the service of the Government of the Federation or vessels or canoes of native manufacture.
 
-429. Offences relatingto ships (1) Whoever-
+429. Offences relating to ships (1) Whoever-
 
 (a) obstructs any member of the crew in the navigation or management of a ship;
 
@@ -428,7 +428,7 @@ Whoever intentionally and unlawfully-
 
 ### CHAPTER XXXI
 
-Offences relating tocoin and notes
+Offences relating to coin and notes
 
 432. Coin and note defined
 
@@ -460,7 +460,7 @@ Whoever fraudulently or dishonestly performs on any coin any operation which dim
 
 Explanation - A person who scoops out part of a coin and puts anything else into the cavity alters the composition of that coin.
 
-438. Delivery ofcoin or note possessed with knowledge that it is counterfeit
+438. Delivery of coin or note possessed with knowledge that it is counterfeit
 
 Whoever, having in his possession any counterfeit coin or note or any coin with respect to which an offence under section 437 of this Chapter has been committed and having known at the time when he became possessed of such coin or note that such coin or note was counterfeit or that such offence had been committed with respect to such coin, fraudulently or with intent that fraud may be committed delivers such coin or note to any other person or attempts to induce any other person to receive the same, shall be punished with imprisonment for a term which may extend to seven years and shall also be liable to fine.
 
@@ -498,7 +498,7 @@ Whoever imports into Nigeria or exports therefrom or uses as genuine or sells or
 
 Whoever has in his possession any stamp which he knows to be a counterfeit of any revenue stamp intending to use or dispose of the same as a genuine revenue stamp or in order that it may be used as a genuine revenue stamp, shall be punished with imprisonment for a term which may extend to seven years and shall also be liable to fine.
 
-446. Effacingwriting from substance bearing revenue stamp, or removing from document a stamp used for it, with intent to cause loss
+446. Effacing writing from substance bearing revenue stamp, or removing from document a stamp used for it, with intent to cause loss
 
 Whoever fraudulently or with intent to cause loss to any government removes or effaces from any substance bearing any revenue stamp any writing or document for which such revenue stamp has been used or removes from any writing or document a revenue stamp which has been used for such writing or document in order that such revenue stamp may be used for a different writing or document, shall be punished with imprisonment for a term which may extend to three years or with fine or with both.
 
@@ -512,7 +512,7 @@ Whoever fraudulently or with intent to cause loss to any government erases or re
 
 ### CHAPTER XXXIII
 
-Offences relating toweights and measures 449. Fraudulent use of false instrument for weighting
+Offences relating to weights and measures 449. Fraudulent use of false instrument for weighting
 
 Whoever fraudulently uses any instrument for weighing which he knows to be false, shall be punished with imprisonment for a term which may extend to one year or with fine or with both.
 
@@ -564,7 +564,7 @@ Whoever without lawful authority, the proof of which lies on him, knowingly has 
 
 Whoever stops a mail with intent to carry out an unlawful search or to commit theft of postal matter shall be punished with imprisonment for life or any less term or with fine or with both.
 
-457. Interceptingtelegrams or postal matter
+457. Intercepting telegrams or postal matter
 
 Whoever unlawfully secretes, destroys, tampers with or obtains by cheating any postal matter shall be punished-
 
@@ -576,7 +576,7 @@ Whoever unlawfully secretes, destroys, tampers with or obtains by cheating any p
 
 Whoever being a public servant charged by virtue of his employment with the delivery of any postal matter intentionally delivers it to a person other than the person to whom it is addressed or to his authorised agent shall be punished with imprisonment for a term which may extend to three years or with fine or with both.
 
-459. Retardingdelivery of postal matter
+459. Retarding delivery of postal matter
 
 Whoever being a public servant charged with the handling of postal matter-
 
@@ -644,7 +644,7 @@ Whoever intentionally destroys, damages or defaces, any post office, receptacle 
 
 Whoever places in or against any receptacle provided by authority for the reception of postal matter or telegrams, any fire or match, or any explosive, dangerous, noxious or deleterious substance, or any fluid or filth shall be punished with a fine which may extend to N40.
 
-467. Interferencewith telecommunications
+467. Interference with telecommunications
 
 Whoever intentionally and unlawfully-
 

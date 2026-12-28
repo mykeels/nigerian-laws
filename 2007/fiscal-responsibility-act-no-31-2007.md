@@ -40,9 +40,9 @@ This Act was enacted to provide for prudent management of Nigeria’s Resources,
 
 ### Schedule
 
-LISTOF CORPORATIONS, AGENCIES AND GOVERNMENT-OWNED
+LIST OF CORPORATIONS, AGENCIES AND GOVERNMENT-OWNED
 
-FISCALRESPONSIBILITY ACT, 2007
+FISCAL RESPONSIBILITY ACT, 2007
 
 An Act to provide for prudent management of the Nation’s Resources, ensure Long- Term Macro-Economic stability of the National Economy, secure greater accountability and transparency in Fiscal operations within the Medium Term Fiscal Policy Framework, and the establishment if the Fiscal Responsibility Commission to ensure the promotion and enforcement of the Nation’s Economic objectives; and for related matters.
 
@@ -166,7 +166,7 @@ The Commission shall have power to:
 
 10. Submission of annual report to the Commission –
 
-TheCommission shall prepare and submit to the National Assembly not later than 30th June in each financial year; a report of its activities including all cases of contravention investigated during the preceding financial year, and shall include in the report a copy of its audited accounts for the preceding financial year.
+The Commission shall prepare and submit to the National Assembly not later than 30th June in each financial year; a report of its activities including all cases of contravention investigated during the preceding financial year, and shall include in the report a copy of its audited accounts for the preceding financial year.
 
 ## PART II – THE MEDIUM TERM EXPENDITURE FRAMEWORK
 
@@ -202,7 +202,7 @@ TheCommission shall prepare and submit to the National Assembly not later than 3
 
 (iii) Aggregate tax expenditure floor for the Federation for each financial year in the next three financial years:
 
-Providedthat, the estimates and expenditures provided under paragraph (D) of this subsection shall be:
+Provided that, the estimates and expenditures provided under paragraph (D) of this subsection shall be:
 
 (i) Based on reliable and consistent data certified in accordance with section 13 (2) (b) of this Act;
 
@@ -230,7 +230,7 @@ The estimates of:
 
 (a) May hold public consultation, on the Macro-economic framework, the fiscal Strategy Paper, the Revenue and Expenditure Framework, the Strategic, economic, social and developmental priorities of government, and such other matters as the Minister deems necessary:
 
-Providedthat such consultations shall be open to the public, the press and any citizens or authorized representatives of any organization, group of citizens, who may attend and be heard on any subject matter properly in view;
+Provided that such consultations shall be open to the public, the press and any citizens or authorized representatives of any organization, group of citizens, who may attend and be heard on any subject matter properly in view;
 
 (b) Shall seek inputs from the:
 
@@ -334,7 +334,7 @@ Providedthat such consultations shall be open to the public, the press and any c
 
 24. Cessation of Application
 
-Theprovisions of sections 20, 21 and 22 shall cease to apply to any of the corporations from the date of privatization.
+The provisions of sections 20, 21 and 22 shall cease to apply to any of the corporations from the date of privatization.
 
 ## PART V – BUDGETARY EXECUTION AND ACHIEVEMENT OF TARGETS
 
@@ -346,7 +346,7 @@ Theprovisions of sections 20, 21 and 22 shall cease to apply to any of the corpo
 
 26. Disbursement Schedule
 
-TheMinister, shall within 30 days of the enactment of the Appropriation Act, prepare and publish a disbursement Schedule derived from the Annual Cash Plan for the purpose of implementing the Appropriation Act.
+The Minister, shall within 30 days of the enactment of the Appropriation Act, prepare and publish a disbursement Schedule derived from the Annual Cash Plan for the purpose of implementing the Appropriation Act.
 
 27. Power of Minister to approve virement
 
@@ -380,21 +380,21 @@ TheMinister, shall within 30 days of the enactment of the Appropriation Act, pre
 
 31. Application of Part V to States and Local Governments –
 
-Inthe implementing their annual budgets, States and Local Governments may adopt the provisions of this part with such modifications as may be appropriate and necessary.
+In the implementing their annual budgets, States and Local Governments may adopt the provisions of this part with such modifications as may be appropriate and necessary.
 
 ## PART VI – PUBLIC REVENUE
 
 32. Forecast and Collection of Public Revenue
 
-Anyfund due to the Federation from any tire of government may be set off by the federation on or towards payment or remittance of any sum due to that tier of government from the Federation.
+Any fund due to the Federation from any tire of government may be set off by the federation on or towards payment or remittance of any sum due to that tier of government from the Federation.
 
 33. Revenue Forecast
 
-TheExecutive Arm of the Federal Government shall, at least 30 days before the deadline for the submission of its budget proposals place at the disposal of the National Assembly, the revenue estimates for the following year, including the net current revenue and the respective memorandum items.
+The Executive Arm of the Federal Government shall, at least 30 days before the deadline for the submission of its budget proposals place at the disposal of the National Assembly, the revenue estimates for the following year, including the net current revenue and the respective memorandum items.
 
 34. Executive to breakdown estimated revenue
 
-Estimatedrevenue shall be broken down by the Executive Arm of Government into Monthly collection targets, including, where applicable, a separate description of measures to combat tax fraud and evasion.
+Estimated revenue shall be broken down by the Executive Arm of Government into Monthly collection targets, including, where applicable, a separate description of measures to combat tax fraud and evasion.
 
 ## PART VII – SAVINGS AND ASSET MANAGEMENT
 
@@ -428,11 +428,11 @@ Estimatedrevenue shall be broken down by the Executive Arm of Government into Mo
 
 37. Conditions for increasing personnel expenditure
 
-Thegranting of any advantage or increase of remuneration, the creation of posts or allocation of career structures and admission of personnel on any account by bodies and entities including foundations established and maintained by the federal Government shall only be effected if, there is a prior budgetary allocation sufficient to cover the estimated expenditure.
+The granting of any advantage or increase of remuneration, the creation of posts or allocation of career structures and admission of personnel on any account by bodies and entities including foundations established and maintained by the federal Government shall only be effected if, there is a prior budgetary allocation sufficient to cover the estimated expenditure.
 
 38. All contracts to comply with Rules and guidelines.
 
-Allcontracts with regards to the execution of annual budget; shall comply with the rules and guidelines on:
+All contracts with regards to the execution of annual budget; shall comply with the rules and guidelines on:
 
 (a) Procurement and ward of contracts; and
 
@@ -440,11 +440,11 @@ Allcontracts with regards to the execution of annual budget; shall comply with t
 
 39. Effect of Violation of Public expenditure rules
 
-Anyviolation of the requirements in sections 36, 37 and 38 shall be an offence.
+Any violation of the requirements in sections 36, 37 and 38 shall be an offence.
 
 40. Application of Part VIII to States and Local Governments
 
-Inincurring public expenditures, States and Local Governments may adopt the provisions of this Part with such modifications as may be appropriate and necessary.
+In incurring public expenditures, States and Local Governments may adopt the provisions of this Part with such modifications as may be appropriate and necessary.
 
 ## PART IX – DEBT AND INDEBTEDNESS
 
@@ -558,7 +558,7 @@ Inincurring public expenditures, States and Local Governments may adopt the prov
 
 50. Publication of a summarized report on budget execution
 
-TheFederal Government through its budget within 30 days after the end of each quarter, publish a summarized report on budget execution in such form as may be prescribed by the Fiscal Responsibility Commission and not later than 6 months after the end of the financial year, a consolidated budget execution report showing implementation against physical and financial performance targets shall be published by the Minister of Finance for submission to the National Assembly and disseminate to the public.
+The Federal Government through its budget within 30 days after the end of each quarter, publish a summarized report on budget execution in such form as may be prescribed by the Fiscal Responsibility Commission and not later than 6 months after the end of the financial year, a consolidated budget execution report showing implementation against physical and financial performance targets shall be published by the Minister of Finance for submission to the National Assembly and disseminate to the public.
 
 ## PART XII – ENFORCEMENT
 
@@ -724,7 +724,7 @@ LIST OF CORPORATIONS, AGENCIES AND GOVERNMENT-OWNED COMPANIES
 
 (19) Nigeria Re-insurance
 
-(20) Nigerdock Nigeria PLC
+(20) Niger dock Nigeria PLC
 
 (21) Securities and Exchange Commission
 

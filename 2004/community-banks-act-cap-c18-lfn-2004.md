@@ -208,7 +208,7 @@ COMMENCEMENT [28th April, 1990]
 
 ## 6. Functions of a bank
 
-Withoutprejudice to the provisions of section 1 of this Act, a bank licensed under this Act shall-
+Without prejudice to the provisions of section 1 of this Act, a bank licensed under this Act shall-
 
 (a) accept from persons various types of deposits, including savings and time and target deposits;
 
@@ -262,7 +262,7 @@ Except with the prior approval of the Board and the Central Bank of Nigeria, no 
 
 ## 10. Shareholder's voting rights
 
-Notwithstandingthe provisions of the Companies and Allied Matters Act or any agreement or contract, the voting rights of every shareholder in the bank shall be proportional to his contribution to the paid-up share capital of the bank.
+Notwithstanding the provisions of the Companies and Allied Matters Act or any agreement or contract, the voting rights of every shareholder in the bank shall be proportional to his contribution to the paid-up share capital of the bank.
 
 ## 11. Restriction of legal proceedings in respect of shares held in the name of another
 
@@ -442,7 +442,7 @@ Subject to the prior approval of the Board, a bank shall not later than 4 months
 
 ## 25. Appointment of examiner
 
-TheGovernor or the Board shall have power to appoint such number of examiners who shall-
+The Governor or the Board shall have power to appoint such number of examiners who shall-
 
 (a) be officers of the Board or the Central Bank of Nigeria with powers to examine periodically and under conditions of secrecy, the books and affairs of every bank;
 
@@ -526,11 +526,11 @@ In the discharge of its duties under this Act, the Board shall have power to pro
 
 ## 33. Act subject to Cap. 29
 
-Theprovisions of this Act shall be subject to the provisions of the Banks and Other Financial Institutions Act.
+The provisions of this Act shall be subject to the provisions of the Banks and Other Financial Institutions Act.
 
 ## 34. Delegation of functions
 
-TheGovernor may, if he deems it fit, delegate to the Board any of his functions under this Act.
+The Governor may, if he deems it fit, delegate to the Board any of his functions under this Act.
 
 ## 35. Regulations
 
@@ -538,7 +538,7 @@ The Board may with the approval of the Governor make such regulations as may be 
 
 ## 36. Jurisdiction to try offences
 
-Notwithstandingthe provisions of any other enactment, the Federal High Court shall have jurisdiction to try any offence against this Act and to impose the full penalty prescribed.
+Notwithstanding the provisions of any other enactment, the Federal High Court shall have jurisdiction to try any offence against this Act and to impose the full penalty prescribed.
 
 ## 37. Interpretation
 

@@ -6,7 +6,7 @@ CAP. R11 L.F.N. 2004
 
 ## Arrangement of Sections
 
-1. Punishmentfor robbery.
+1. Punishment for robbery.
 
 2. Punishment for attempted robbery, etc.
 
@@ -24,7 +24,7 @@ CAP. R11 L.F.N. 2004
 
 9. Trial of offences.
 
-10. Adaptationof Act to Federal Capital Territory, Abuja.
+10. Adaptation of Act to Federal Capital Territory, Abuja.
 
 11. Interpretation.
 

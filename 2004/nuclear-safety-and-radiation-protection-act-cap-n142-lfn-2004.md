@@ -160,7 +160,7 @@ There is hereby established a body to be known as the Nigerian Nuclear Regulator
 
 (iv) Mines;
 
-(v) PetroleumResources; and
+(v) Petroleum Resources; and
 
 (vi) Science and Technology;
 

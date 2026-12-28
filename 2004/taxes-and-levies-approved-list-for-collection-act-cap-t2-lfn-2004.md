@@ -22,7 +22,7 @@ The [Federal Government] hereby enacts as follows:-
 
 1. (1) Notwithstanding anything contained in the Constitution of the Federal Republic of Nigeria 1979, as amended, or in any other enactment or law, the Federal Government, State Government and Local Government shall be responsible for collecting the taxes and levies listed in Part I, Part II and Part III of the Schedule to this Act, respectively.
 
-(2) TheMinister of Finance may, on the advice of the Joint Tax Board and by Order published in the Gazette, amend the Schedule to this Act.
+(2) The Minister of Finance may, on the advice of the Joint Tax Board and by Order published in the Gazette, amend the Schedule to this Act.
 
 1. (1) Notwithstanding anything contained in the Constitution of the Federal Republic of Nigeria 1979, as amended, or in any other enactment or law, no person, other than the appropriate tax authority, shall assess or collect, on behalf of the Government, any tax or levy listed in the Schedule to this. Act, and members of the Nigeria Police Force shall only be used in accordance with the provisions of the tax laws.
 
@@ -30,7 +30,7 @@ The [Federal Government] hereby enacts as follows:-
 
 3. A person who –
 
-(a) collectsor levies any tax or levy; or
+(a) collects or levies any tax or levy; or
 
 (b) mounts a road block or causes a road block to be mounted for the purpose of collecting any tax or levy, in contravention of section 2 of this Act, is guilty of an offence and liable on conviction to a fine of N50,000 or imprisonment for 3 years or to both such fine and imprisonment.
 
@@ -42,7 +42,7 @@ The [Federal Government] hereby enacts as follows:-
 
 levy"includes any fee and charge,;
 
-"taxauthority" means –
+"tax authority" means –
 
 (a) the Federal Board of Inland Revenue, the State Board of Internal Revenue or the Local Government Revenue Committee; or
 
@@ -76,7 +76,7 @@ levy"includes any fee and charge,;
 
 (c) residents of the Federal Capital Territory, Abuja; and
 
-(d) staffof the Ministry of Foreign Affairs and non- resident individuals.
+(d) staff of the Ministry of Foreign Affairs and non- resident individuals.
 
 ### Part II
 
@@ -86,7 +86,7 @@ Taxes and Levies to be collected by the State Government
 
 (a) Pay-As-You-Earn(PAYE); and
 
-(b) directtaxation (Self Assessment).
+(b) direct taxation (Self Assessment).
 
 1. Withholding tax (individuals only).
 
@@ -100,13 +100,13 @@ Taxes and Levies to be collected by the State Government
 
 6. Business premises registration fee in respect of –
 
-(a) urbanareas as defined by each State, maximum of –
+(a) urban areas as defined by each State, maximum of –
 
 (i) N 10,000 for registration, and
 
 (ii) N5,000per annum for renewal of registration; and
 
-(b) ruralareas –
+(b) rural areas –
 
 (i) N2,000 for registration, and
 

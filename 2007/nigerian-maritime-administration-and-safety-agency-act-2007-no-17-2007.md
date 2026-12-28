@@ -168,7 +168,7 @@ An Act to provide for the promotion of maritime safety and security, protection 
 
 65. Short Title.
 
-NIGERIANMARITIME ADMINISTRATION AND SAFETY AGENCY
+NIGERIAN MARITIME ADMINISTRATION AND SAFETY AGENCY
 
 An Act to provide for the promotion of maritime safety and security, protection in the maritime environment, shipping registration and commercial shipping, maritime labour, the establishment of Nigerian Maritime Administration and Safety agency; and for related matters.
 
@@ -660,13 +660,13 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria:
 
 (c) ensure that dock workers and seafarer employers comply with existing regulations and standards in relation to crewing, wages, safety, welfare and training of dock workers and seafarers at ports and on board vessels; and
 
-(d) upon notification, investigate disputes relating to the employment of dockworkers and seafarers.
+(d) upon notification, investigate disputes relating to the employment of dock workers and seafarers.
 
-(2) The Agency shall have the power to discipline, suspend, cancel or revoke the permit, approval, license or certificates of dockworkers, seafarers and employers of maritime labour who contravene the provisions of this Act.
+(2) The Agency shall have the power to discipline, suspend, cancel or revoke the permit, approval, license or certificates of dock workers, seafarers and employers of maritime labour who contravene the provisions of this Act.
 
 (3) A person who is not a registered dock worker or seafarer and engages in the performance of dock work in any port, terminal or offshore platforms or terminals in Nigeria or on board any Nigerian vessel in contravention of this section commits an offence and is liable on conviction to a fine of not less than N 50,000.00 or to a maximum term of imprisonment of6 months or both.
 
-(4) An employer of dock workers or seafarers including shipping companies, stevedoring companies, jetty or terminal operators who engages a dockworker or seafarer who is not registered with and certified by the Agency, commits any offence and shall, in addition to any penalty provided in any other law, be liable to a fine of not less than N I ,000,000.00 for each person so employed.
+(4) An employer of dock workers or seafarers including shipping companies, stevedoring companies, jetty or terminal operators who engages a dock worker or seafarer who is not registered with and certified by the Agency, commits any offence and shall, in addition to any penalty provided in any other law, be liable to a fine of not less than N I ,000,000.00 for each person so employed.
 
 ## PART VIII -SIIIPPING REGISTRATION AND DEVELOPMENT
 
@@ -918,7 +918,7 @@ it is now unsafe that human life is endangered, he shall be guilty of an offence
 
 (b) prescribing the manner in which and the persons or bodies by whom charges, levies and related penalties are to be collected, and the manner in which security may be provided for the payment of such charges, levies and related penalties;
 
-(c) prescribing the conditions of service of dockworkers and seafarers;
+(c) prescribing the conditions of service of dock workers and seafarers;
 
 (d) regulating marine casualty;
 
@@ -1012,7 +1012,7 @@ it is now unsafe that human life is endangered, he shall be guilty of an offence
 
 "Employers of Maritime Labour" includes terminal operators, stevedoring and cargo handling companies, dock labour and seafarers employers;
 
-"Federallegislation" means any Act of the National Assembly;
+"Federal legislation" means any Act of the National Assembly;
 
 "Licence" means an authorisation to own or operate a service issued under this Act and "Licensed" or "Licensee" shall be interpreted accordingly;
 
@@ -1028,7 +1028,7 @@ it is now unsafe that human life is endangered, he shall be guilty of an offence
 
 "Maritime Fund" is a Fund dedicated to development of indigenous shipping and shipping infrastructure in Nigeria;
 
-"MaritimeLabour" includes dockworkers and seafarers;
+"Maritime Labour" includes dock workers and seafarers;
 
 "Merchant Shipping Act" means Merchant Shipping Act, Cap. 224, LFN and its amendments;
 
@@ -1036,11 +1036,11 @@ it is now unsafe that human life is endangered, he shall be guilty of an offence
 
 "Ministry" means the Federal Ministry for the time being charged with the responsibility for Transport;
 
-"NigerianCitizen" is as defined in the Constitution of the Federal Republic of Nigeria 1999;
+"Nigerian Citizen" is as defined in the Constitution of the Federal Republic of Nigeria 1999;
 
-"NigerianCompany" is a company incorporated in Nigeria in which Nigerian citizens hold at least 60 per cent of the shares as beneficial owners;
+"Nigerian Company" is a company incorporated in Nigeria in which Nigerian citizens hold at least 60 per cent of the shares as beneficial owners;
 
-"NigerianWaters" and "Nigerian Maritime Zone" include inland waters, territorial waters or waters of the Executive. Economic Zone (respectively, together or any combination thereof);
+"Nigerian Waters" and "Nigerian Maritime Zone" include inland waters, territorial waters or waters of the Executive. Economic Zone (respectively, together or any combination thereof);
 
 "Off-shore cargo handling facility" means an off-shore facility within or beyond the port limits used for the transfer of cargo from a vessel to land or platform and vice versa;
 
@@ -1058,7 +1058,7 @@ it is now unsafe that human life is endangered, he shall be guilty of an offence
 
 "port" means any place in Nigeria, navigable river or channel leading into such place having facilities for ships to moor and load or discharge including offshore cargo handling facilities, inland dry ports, harbour, berths, jetties, pontoons or buoys and wharves within the limits of the ports and includes any place declared to be a port under this Act;
 
-"Agencyundertakings" means the undertakings of an Agency that relate to the provision by the Agency of any facility or service of any description in connection with the exercise and performance of its powers and duties under any written law and includes any movable and immovable property and the rights of the Agency that relate to such facility or service;
+"Agency undertakings" means the undertakings of an Agency that relate to the provision by the Agency of any facility or service of any description in connection with the exercise and performance of its powers and duties under any written law and includes any movable and immovable property and the rights of the Agency that relate to such facility or service;
 
 "Premises"includes houses, buildings, structures, lands, tenements, easements and hereditaments of any tenure, whether open or enclosed, whether built on or not, whether public or private and whether maintained or not under the jurisdiction of the Agency;
 
@@ -1164,7 +1164,7 @@ THIRD SCHEDULE.
 
 Conflict of Interest
 
-(1) Subject to further provisions of this Schedule, a Director or member of staff of the Agency shall not have a direct or indirect financial interest or investment inany shipping, stevedoring, pilot age, terminal operation or any other service by or for the Agency, or receive therefore any loan, remuneration or other right, or have any personal interest in any contract made or proposed to be made by the Agency, throughout the tenure Of his office or employment with the Agency.
+(1) Subject to further provisions of this Schedule, a Director or member of staff of the Agency shall not have a direct or indirect financial interest or investment in any shipping, stevedoring, pilot age, terminal operation or any other service by or for the Agency, or receive therefore any loan, remuneration or other right, or have any personal interest in any contract made or proposed to be made by the Agency, throughout the tenure Of his office or employment with the Agency.
 
 (2) Subject to paragraphs (3) and (4) of this Schedule, each Director or member of staff of the Agency, shall, on an annual basis, present a written declaration, no later than the third month of each year, affil1ning the non-existence of any such interest as is specified in paragraph (I) arises or is likely to arise during his tenure or employment with Agency.
 
@@ -1234,7 +1234,7 @@ National Maritime Authority and the Joint Maritime Labour Industrial Council Ins
 
 (3) Each Instrument relating to the abolished National Maritime Authority and the Joint Maritime Labour Industrial Council property continues to have effect according to its tenor on and after the commencement of this Act as if a reference in the instrument to the abolished National Maritime Authority and the Joint Maritime Labour Industrial Council were a reference to the Agency.
 
-Transferof employees of the abolished National Maritime Authority and the Joint Maritime Labour Industrial Council of the Agency and the terms of employment under the Agency
+Transfer of employees of the abolished National Maritime Authority and the Joint Maritime Labour Industrial Council of the Agency and the terms of employment under the Agency
 
 (4) The Minister shall compile a list of the staff employed by the abolished National Maritime Authority and the Joint Maritime Labour Industrial Council immediately before the abolition date that are to be transferred to the Agency.
 

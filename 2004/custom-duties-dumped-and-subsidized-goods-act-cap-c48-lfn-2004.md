@@ -28,7 +28,7 @@ CAP. C48 L.F.N. 2004
 
 11. Confirmation of order by resolution of each House of the National Assembly.
 
-CUSTOMSDUTIES (DUMPED AND SUBSIDISED GOODS) ACT
+CUSTOMS DUTIES (DUMPED AND SUBSIDISED GOODS) ACT
 
 An Act to authorise the imposition of duties of customs where goods have been dumped or subsidized, and to make provision for matters connected therewith.
 
@@ -52,7 +52,7 @@ This Act may be cited as the Customs Duties (Dumped and Subsidized Goods) Act.
 
 "Minister"means the Minister charged with responsibility for matters relating to industrial development;
 
-"Producinggoods" includes growing or manufacturing goods and the application of any process in the course of producing goods;
+"Producing goods" includes growing or manufacturing goods and the application of any process in the course of producing goods;
 
 "President"means the President of the Federal Republic of Nigeria.
 
@@ -182,7 +182,7 @@ Provided that the Director shall require proof of the country in which goods ori
 
 Any order made by the President in accordance with section 4, 5 or 6 of this Act shall be laid before each House of the National Assembly at the first available opportunity thereafter and each House of the National Assembly may by resolution amend or revoke such order without prejudice to anything lawfully done under such order prior to any such amendment or revocation.
 
-CUSTOMSDUTIES (DUMPED AND SUBSIDISED GOODS) ACT
+CUSTOMS DUTIES (DUMPED AND SUBSIDISED GOODS) ACT
 
 ## Subsidiary Legislation
 

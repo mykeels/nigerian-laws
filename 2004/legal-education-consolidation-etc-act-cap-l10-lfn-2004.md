@@ -44,7 +44,7 @@ COMMENCEMENT
 
 (a) a chairman, to be appointed by the National Council of Ministers on the recommendation of the Attorney-General of the Federation;
 
-(b) Attorneys-Generalof the States or, where there are no Attorneys-General, the Solicitors-General of the States;
+(b) Attorneys-General of the States or, where there are no Attorneys-General, the Solicitors-General of the States;
 
 (c) a representative of the Federal Ministry of Justice to be appointed by the Attorney-General of the Federation;
 
@@ -54,13 +54,13 @@ COMMENCEMENT
 
 (f) fifteen persons entitled to practise as legal practitioners in Nigeria of not less than ten years standing and selected or elected by the Nigerian Bar Association;
 
-(g) theDirector-General of the Nigerian Law School; and
+(g) the Director-General of the Nigerian Law School; and
 
-(h) twopersons who must be authors of published learned works in the field of law, to be appointed by the Attorney-General of the Federation.
+(h) two persons who must be authors of published learned works in the field of law, to be appointed by the Attorney-General of the Federation.
 
 (2) A person appointed as Chairman of the Council shall, unless he previously resigns or is removed from office, hold office for four years and shall on ceasing to hold office be eligible for reappointment.
 
-(3) A person appointed a member of the Council pursuant to paragraph (h) ofsubsection (1) of this section shall, unless he previously resigns or is removed from office, hold office for four years and shall on ceasing to hold office be eligible for reappointment.
+(3) A person appointed a member of the Council pursuant to paragraph (h) of subsection (1) of this section shall, unless he previously resigns or is removed from office, hold office for four years and shall on ceasing to hold office be eligible for reappointment.
 
 (4) The quorum of the Council shall be 10 and the Council may regulate its own procedure; and the validity of any proceedings of the Council shall not be affected by any defect in the appointment of any member, or by reason that a person not entitled to do so took part in the proceedings.
 
@@ -68,7 +68,7 @@ COMMENCEMENT
 
 3. The Council shall in addition to the function conferred on it by section 1 (2) of this Act have responsibility for those matters in respect of which, before the commencement of this Act, the Nigerian Institute for Continuing Legal Education had responsibility.
 
-4. Subjectto this Act, the Attorney-General of the Federation may give the Council directions of a general character with regard to the exercise by the Council of its functions and it shall be the duty of the Council to comply with such directions.
+4. Subject to this Act, the Attorney-General of the Federation may give the Council directions of a general character with regard to the exercise by the Council of its functions and it shall be the duty of the Council to comply with such directions.
 
 5. A person shall be entitled to have a qualifying certificate issued to him by the Council stating that he is qualified to be called to Bar if-
 

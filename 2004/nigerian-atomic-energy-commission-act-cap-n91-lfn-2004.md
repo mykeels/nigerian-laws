@@ -68,7 +68,7 @@ There is hereby established a body to be known as the Nigerian Atomic Energy Com
 
 (a) sueand be sued in its corporate name;
 
-(b) holdand manage movable and immovable property; and
+(b) hold and manage movable and immovable property; and
 
 (c) enter into contract.
 

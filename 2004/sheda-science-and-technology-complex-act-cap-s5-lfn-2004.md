@@ -340,7 +340,7 @@ The remuneration and tenure of office of employees of the Complex other than the
 
 The Complex may, with the consent of the Board, borrow money on such terms and conditions as the Complex may require in the exercise of its functions under this Act or any other written law.
 
-## 16. Fundof the Complex
+## 16. Fund of the Complex
 
 (1) The Complex shall establish and maintain a fund from which shall be defrayed all expenditure incurred by the Complex.
 
@@ -364,7 +364,7 @@ The Complex may, with the consent of the Board, borrow money on such terms and c
 
 (c) securing the accounts to be audited annually by auditors appointed from the list approved by the Auditor-General for the Federation, and requiring copies of the accounts and of the auditor's report to be furnished to the President through the Adviser, immediately after the end of the period to which the ac- counts relate.
 
-## 17. Expenditureof the Complex
+## 17. Expenditure of the Complex
 
 (1) The Complex may, from time to time, apply the funds at its disposal-
 
@@ -382,7 +382,7 @@ The Complex may, with the consent of the Board, borrow money on such terms and c
 
 (2) Except as provided for in subsection (1) of this section, no other remuneration shall be paid to any member of any committee appointed by the Board pursuant to this Act.
 
-## 18. Officeand premises
+## 18. Office and premises
 
 (1) For the purpose of providing offices and premises necessary for the performance of its functions, the Complex may-
 

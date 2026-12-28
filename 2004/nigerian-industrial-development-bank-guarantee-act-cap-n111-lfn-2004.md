@@ -38,7 +38,7 @@ NIGERIAN INDUSTRIAL DEVELOPMENT BANK (GUARANTEE) ACT
 
 ## Subsidiary Legislation
 
-NoSubsidiary Legislation
+No Subsidiary Legislation
 
 ## Reference
 

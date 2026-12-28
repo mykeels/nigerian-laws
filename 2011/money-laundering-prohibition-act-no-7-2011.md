@@ -208,7 +208,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria.
 
 (9) A financial institution or Designated Non-Financial Institution which fails to comply with the provisions of subsection (1) and (2) of this section commits an offence and is liable on conviction to a fine of N1,000,000 for each day during which the offence continues.
 
-(10) Thedirectors, officers and employees of Financial Institutions and Designated Non-Financial Institutions who carry out their duties under this Act in good faith shall not be liable to any civil or criminal liability or have any criminal or civil proceedings brought against them by their customers.
+(10) The directors, officers and employees of Financial Institutions and Designated Non-Financial Institutions who carry out their duties under this Act in good faith shall not be liable to any civil or criminal liability or have any criminal or civil proceedings brought against them by their customers.
 
 ### Preservation of records.
 
@@ -434,7 +434,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria.
 
 (iii) exchange interest rate and index instruments,
 
-(iv) transferablesecurities, and
+(iv) transferable securities, and
 
 (v) commodity futures trading;
 

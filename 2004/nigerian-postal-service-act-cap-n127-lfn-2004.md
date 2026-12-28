@@ -328,7 +328,7 @@ Staff of the Postal Service
 
 (f) provide on agency basis such miscellaneous services as may be required of him by the Federal Government;
 
-(g) carryon all such other activities as are necessary or expedient for the discharge of his responsibilities under this Act.
+(g) carry on all such other activities as are necessary or expedient for the discharge of his responsibilities under this Act.
 
 ### 8. Appointment of secretary to the Postal Service
 
@@ -938,7 +938,7 @@ Committees
 
 (b) not more than five persons (who may or may not be members of the Board), so however that any non-member of the Board co-opted to serve on any committee shall enjoy all the rights and privileges of a member except the right to vote and be counted towards a quorum.
 
-(3) In this paragraph, "chairman" meansthe chairman of a committee.
+(3) In this paragraph, "chairman" means the chairman of a committee.
 
 Miscellaneous
 

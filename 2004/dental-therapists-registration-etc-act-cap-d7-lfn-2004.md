@@ -260,9 +260,9 @@ the Registrar may remove the particulars relating to the person from the registe
 
 (b) that in the country in which the qualification was granted he was under no legal disability in the practice of the profession;
 
-(c) thathe is of good character; and
+(c) that he is of good character; and
 
-(d) hethereafter pays the prescribed fee.
+(d) he thereafter pays the prescribed fee.
 
 (3) The Board shall, from time to time, publish in the Gazette particulars of the qualifications for the time being accepted for the purposes of this section.
 
@@ -448,7 +448,7 @@ but that person shall not interfere with the giving of any instruction or the ho
 
 (b) suspending that person from practice for such period as may be specified in the direction;
 
-(c) reprimandingthat person;
+(c) reprimanding that person;
 
 (d) ordering that person to pay to the Board any costs of and incidental to the proceedings incurred by the Board;
 
@@ -630,7 +630,7 @@ The Investigation Panel
 
 3. The quorum of the Panel shall be three.
 
-4.(1) TheInvestigating Panel may, at any of its meetings attended by not less than four members of the Investigating Panel, make standing orders with respect to the Investigating Panel.
+4.(1) The Investigating Panel may, at any of its meetings attended by not less than four members of the Investigating Panel, make standing orders with respect to the Investigating Panel.
 
 (2) Subject to the provisions of its standing orders, the Investigating Panel may regulate its own procedure.
 

@@ -424,7 +424,7 @@ The Commission shall perform the following functions, that is-
 
 (d) one representative each of the-
 
-(i) Ministryof works and Housing;
+(i) Ministry of works and Housing;
 
 (ii) Ministry of Agriculture;
 
@@ -456,7 +456,7 @@ The Board shall perform the following functions-
 
 (e) the provisions of technical assistance to local governments;
 
-(f) theconsultation and co-ordination with the Federal Government and local governments in the preparation of physical plans
+(f) the consultation and co-ordination with the Federal Government and local governments in the preparation of physical plans
 
 (g) the preparation and submission of annual progress report on the operation of the National Physical Plan as it affects the State; and
 
@@ -1052,7 +1052,7 @@ Where a local plan prepared by the appropriate authority for the reasons set out
 
 (a) use its best endeavour to inform, by such means as it deems fit, the residents of the proposed improvement area of-
 
-(i) thepurposes and contents of the proposed improvement;
+(i) the purposes and contents of the proposed improvement;
 
 (ii) the powers vested in the authority; and
 
@@ -1158,7 +1158,7 @@ The power of an authority to demolish or order the demolition of a building or p
 
 (i) alternative accommodation or site and materials for building an alternative accommodation;
 
-(ii) assistancein the planning and construction of the alternative accommodation;
+(ii) assistance in the planning and construction of the alternative accommodation;
 
 (iii) assistance in moving to and settling in the alternative accommodation; or
 
@@ -1216,7 +1216,7 @@ There is hereby established, in each State of the Federation and the Federal Cap
 
 (g) he dies.
 
-(3) For purposes of subsection (2) (c) ofthis section, "good cause" means-
+(3) For purposes of subsection (2) (c) of this section, "good cause" means-
 
 (a) illness certified as such by a qualified medical practitioner;
 

@@ -346,7 +346,7 @@ who, before or during the period of the conduct of an examination, knowingly or 
 
 (b) utters any document which has been issued by the Board or by any other lawful authority to another person whereby that other person is certified by the Board to be a person having a qualification recognised by the Board for the purpose of an examination or to be entitled to a right or privilege and falsely represents himself to be the person named in the document or certificate,
 
-is guilty of an offence and liable on conviction to a fine of N5, 000 or to imprisonment for a term offive years or to both such tine and imprisonment.
+is guilty of an offence and liable on conviction to a fine of N5, 000 or to imprisonment for a term of five years or to both such tine and imprisonment.
 
 ## PART V
 

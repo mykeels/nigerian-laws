@@ -38,33 +38,33 @@ ___________________________________________________________
 
 9. Substitution for section 10
 
-10. Substitutionfor section 12
+10. Substitution for section 12
 
-11. Substitutionfor section 14
+11. Substitution for section 14
 
-12. Insertionof a new Section 15
+12. Insertion of a new Section 15
 
-13. Amendmentof Section 16
+13. Amendment of Section 16
 
-14. Substitutionfor section 17
+14. Substitution for section 17
 
-15. Insertionof a new section 18
+15. Insertion of a new section 18
 
-16. Insertionof a new section 19
+16. Insertion of a new section 19
 
-17. Insertionof a new section 20
+17. Insertion of a new section 20
 
-18. Insertionof a new section 21
+18. Insertion of a new section 21
 
-19. Insertionof a new section 22
+19. Insertion of a new section 22
 
-20. Substitutionfor the existing section 18 of the Principal Act
+20. Substitution for the existing section 18 of the Principal Act
 
-21. Amendmentof Schedule
+21. Amendment of Schedule
 
 22. Citation
 
-NATIONALHUMAN RIGHTS COMMISSION (AMENDMENT) ACT
+NATIONAL HUMAN RIGHTS COMMISSION (AMENDMENT) ACT
 
 An Act to amend the National Human Rights Commission Act Cap. N46 Laws of the Federation of Nigeria, 2004, to provide for, among other things, the independence in the conduct of the affairs of the Commission, the funds of the Commission to be a direct charge on the Consolidated Revenue Fund of the Federation; establishment of the Human Rights Fund and recognition of and enforcement of the awards and recommendations of the Commission as decisions of the High Court; and for related matters.
 
@@ -142,9 +142,9 @@ AND WHEREAS in furtherance of the above objectives and its determination to prov
 
 “(1) A member of the Council shall be removed from office by the President, Commander-in-Chief of the Armed Forces subject to confirmation by simple majority of the Senate, if he –
 
-(b) deletingsubsection (2); and
+(b) deleting subsection (2); and
 
-(c) renumberingthe section appropriately.
+(c) renumbering the section appropriately.
 
 ## Amendment of section 5
 
@@ -162,7 +162,7 @@ AND WHEREAS in furtherance of the above objectives and its determination to prov
 
 (h) participate in such a manner as it considers appropriate in all international activities relating to the promotion and protection of human rights:.
 
-(b) Insertingimmediately after paragraph (i) new paragraphs “(j)”- “(r)” -
+(b) Inserting immediately after paragraph (i) new paragraphs “(j)”- “(r)” -
 
 “(j) receive and investigate complaints concerning violations of human rights and make appropriate determination as may de deemed necessary in each circumstance;
 
@@ -188,7 +188,7 @@ AND WHEREAS in furtherance of the above objectives and its determination to prov
 
 7. Section 6 of the Principal Act is substituted for a new section “6”:
 
-“6 (1) TheCommission shall have power to –
+“6 (1) The Commission shall have power to –
 
 “(2) Whenever it appears to the Chairman upon information and after such inquiry as he shall think necessary, that there is reasonable cause to suspect that in any place there is an evidence of the commission of any offence under this Act, he may by written order direct an officer of the Commission to obtain a court order to –
 
@@ -236,7 +236,7 @@ AND WHEREAS in furtherance of the above objectives and its determination to prov
 
 “(2) The Fund of the Commission shall be a charge on the Consolidated Revenue Fund of the Federation”; and
 
-(b) renumberingthe subsection (2) as subsection (3).
+(b) renumbering the subsection (2) as subsection (3).
 
 ## Substitution for section 14
 
@@ -282,7 +282,7 @@ AND WHEREAS in furtherance of the above objectives and its determination to prov
 
 ## Insertion of a new section 18
 
-15. insertimmediately after the new section 17 of the Principal Act a new section “18”.
+15. insert immediately after the new section 17 of the Principal Act a new section “18”.
 
 “18. (1) Subject to the provisions of this act, the provisions of the Public Officers Protection Act shall apply in relation to any suit instigated against any member of the Council, officer or employee of the Commission.
 
@@ -330,15 +330,15 @@ AND WHEREAS in furtherance of the above objectives and its determination to prov
 
 ## Substitution for the existing section 18 of the Principal Act
 
-20. Theexisting section 18 of the Principal Act is substituted for a new section “23”
+20. The existing section 18 of the Principal Act is substituted for a new section “23”
 
 “The Commission may make such regulations as it deems necessary or expedient to give effect to the provisions of this Act.”
 
 ## Amendment of Schedule
 
-21. TheSchedule to the Principal Act is amended -
+21. The Schedule to the Principal Act is amended -
 
-(a) inparagraph 1(2) by substituting for a new paragraph “1(2)” –
+(a) in paragraph 1(2) by substituting for a new paragraph “1(2)” –
 
 “1(2) The quorum of the Council shall be 6 members, excluding the ex officio members but including the Chairman or in his absence, the person elected under paragraph 2(2) of this Schedule to preside and 5 other members and the quorum of any Committee of the Council shall be determined by the Council”; and
 

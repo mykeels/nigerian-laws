@@ -10,7 +10,7 @@ CAP. E24 L.F.N. 2004
 
 2. Prohibition on issue of certain letters of credit.
 
-EXTERNALTRADE LETTERS OF CREDIT (CONTROL) ACT
+EXTERNAL TRADE LETTERS OF CREDIT (CONTROL) ACT
 
 An Act to make better provision for the control of certain commercial documents.
 
@@ -46,7 +46,7 @@ EXTERNAL TRADE LETTERS OF CREDIT (CONTROL) ACT
 
 1. External Trade Letters of Credit (Control) (Exemption) Notice.
 
-EXTERNALTRADE LETTERS OF CREDIT (CONTROL) (EXEMPTION) NOTICE Under Section 2 (2)
+EXTERNAL TRADE LETTERS OF CREDIT (CONTROL) (EXEMPTION) NOTICE Under Section 2 (2)
 
 [14th September, 1961] [Commencement. ]
 

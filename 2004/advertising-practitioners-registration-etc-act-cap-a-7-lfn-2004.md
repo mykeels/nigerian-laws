@@ -248,7 +248,7 @@ Approval of courses
 
 (b) afford each such person an opportunity of making to the Council representation with regard to the proposal; and
 
-(c) take into consideration any representations made in respect of the proposal in pursuance of paragraph (b) ofthis subsection.
+(c) take into consideration any representations made in respect of the proposal in pursuance of paragraph (b) of this subsection.
 
 (3) In respect of any period during which the approval of the Council under this section for a course, institution or qualification is withdrawn, the course, institution or qualification shall not be treated as approved under this section but the withdrawal of such an approval shall not prejudice the registration or eligibility for registration of any person who by virtue of the approval was registered or eligible for registration immediately before the approval was withdrawn.
 
@@ -338,7 +338,7 @@ Establishment of the Disciplinary Committee and Investigating Panel
 
 (b) deciding whether the case should be referred to the Disciplinary Committee.
 
-(4) TheInvestigating Panel shall be appointed by the Council and shall consist of five members of the Council.
+(4) The Investigating Panel shall be appointed by the Council and shall consist of five members of the Council.
 
 (5) The provisions of the Second Schedule to this Act shall, in so far as is applicable to the Disciplinary Committee and the Investigating Panel respectively, have effect with respect to those bodies.
 
@@ -496,7 +496,7 @@ Short title
 
 FIRST SCHEDULE: Section 2 (2)
 
-Qualificationand Tenure of Office of Members
+Qualification and Tenure of Office of Members
 
 1. (1) A person, other than a person appointed under section 2 (1) (d) of this Act, shall not be a member of the Council unless he is a citizen of Nigeria and is registered as a member of the profession.
 
@@ -568,7 +568,7 @@ The Disciplinary Committee
 
 (f) for requiring in a case where it is alleged that the person who is the subject of the proceedings is guilty of infamous conduct in any professional respect, that where the Disciplinary Committee judges that the allegation has not been proved, it shall record a finding that the person is not guilty of such conduct in respect of the matter to which the allegation relates;
 
-(g) for publishing in the Federal Gazette ofnotice of any direction of the Disciplinary Committee which has taken effect, providing that, a person's name shall be struck off from the register.
+(g) for publishing in the Federal Gazette of notice of any direction of the Disciplinary Committee which has taken effect, providing that, a person's name shall be struck off from the register.
 
 2. (1) For the purpose of advising the Disciplinary Committee on questions of law arising in proceedings before it, there shall in such proceedings be an assessor to the Disciplinary Committee who shall be appointed by the Council on the recommendation of the Attorney-General of the Federation and shall be a legal practitioner of not less than seven years' standing.
 
@@ -672,7 +672,7 @@ Proceedings before the Committee
 
 ### Reference of case to Committee
 
-1. Inany case where in pursuance of section 21 (3) of the Act the Panel is of the opinion that a prima facie case is made against an advertising practitioner, the Panel shall prepare a report of the case and formulate any appropriate charge or charges and forward them to the Secretary together with all the documents considered by the Panel.
+1. In any case where in pursuance of section 21 (3) of the Act the Panel is of the opinion that a prima facie case is made against an advertising practitioner, the Panel shall prepare a report of the case and formulate any appropriate charge or charges and forward them to the Secretary together with all the documents considered by the Panel.
 
 ### Parties and appearance
 

@@ -84,7 +84,7 @@ The division shall, subject to this Act, be charged with responsibility for the 
 
 (3) All appointments under paragraphs (c) to (i) of subsection (2) of this section shall be made by the Minister.
 
-(4) Members of the advisory committee other than those appointed under paragraphs (a) and (b) ofsubsection (2) of this section shall hold office for such period, not being less than twelve months, as the instrument of appointment may provide.
+(4) Members of the advisory committee other than those appointed under paragraphs (a) and (b) of subsection (2) of this section shall hold office for such period, not being less than twelve months, as the instrument of appointment may provide.
 
 (5) The advisory committee shall meet at such times and places as the Minister may direct, but in any case not less than once a year.
 

@@ -30,41 +30,41 @@ This Act provides for the establishment of Customary Court for the Federal Capit
 
 9. Officers of Court.
 
-10. Registrarsto be Commissioners of Oaths
+10. Registrars to be Commissioners of Oaths
 
 11. Bailiffs
 
-12. Immunityfrom Liability
+12. Immunity from Liability
 
-13. Liabilityfrom Wilful Neglect
+13. Liability from Wilful Neglect
 
 ### PART III - JURISDICTION OF CUSTOMARY COURT
 
-14. Personssubject to Court's Jurisdiction Civil Jurisdiction.
+14. Persons subject to Court's Jurisdiction Civil Jurisdiction.
 
-15. Courtto Promote Reconciliation.
+15. Court to Promote Reconciliation.
 
 ### PART IV -LAW TO BE ADMINISTERED
 
-16. Lawto be Administered.
+16. Law to be Administered.
 
-17. AppropriateCustomary Law.
+17. Appropriate Customary Law.
 
-18. BindingCustomary Law and Guardianship of Children .
+18. Binding Customary Law and Guardianship of Children .
 
 19. Evidence.
 
 ### PART V.-PRACTICE AND PROCEDURE IN CUSTOMARY COURT
 
-20. Practiceand Procedure.
+20. Practice and Procedure.
 
 21 Right of Audience.
 
-22. RepresentationBefore Customary Court.
+22. Representation Before Customary Court.
 
-23. Rightof an Accused Person.
+23. Right of an Accused Person.
 
-24. Proceedingsto be in Open Court.
+24. Proceedings to be in Open Court.
 
 25. Adjournment.
 
@@ -72,91 +72,91 @@ This Act provides for the establishment of Customary Court for the Federal Capit
 
 27. Judgment.
 
-28. Transferof Causes and Matters.
+28. Transfer of Causes and Matters.
 
-29. Orderof Transfer
+29. Order of Transfer
 
 ### PART V I.-ANCILLARY POWERS OF CUSTOMARY COURT
 
-30. Placeof Imprisonment.
+30. Place of Imprisonment.
 
-31. Recoveryof Fines.
+31. Recovery of Fines.
 
-32. Compensationto Aggrieved Persons.
+32. Compensation to Aggrieved Persons.
 
-33. Powerto Summon Witnesses.
+33. Power to Summon Witnesses.
 
-34. Personpresent may be required to give Evidence.
+34. Person present may be required to give Evidence.
 
-35. Executionof Judgment.
+35. Execution of Judgment.
 
-36. Powerto Grant Interim Injunction or Impound Property.
+36. Power to Grant Interim Injunction or Impound Property.
 
-37. Powerto Appoint Receiver and Manager.
+37. Power to Appoint Receiver and Manager.
 
-38. SearchWarrant and Effect Thereof.
+38. Search Warrant and Effect Thereof.
 
-39. Powerof Court to Order Inspection.
+39. Power of Court to Order Inspection.
 
-40. Powerto Grant Bail.
+40. Power to Grant Bail.
 
-41. Executionand Order of Other Courts.
+41. Execution and Order of Other Courts.
 
 ### PART VII -SUPERVISION AND CONTROL OF CUSTOMARY COURTS
 
 42. Supervisory Authority.
 
-43. Dutiesof Inspectors.
+43. Duties of Inspectors.
 
-44. Returnsand Report on Cases to be Submitted.
+44. Returns and Report on Cases to be Submitted.
 
 45. President,Inspectors not to Impede the independence of Court.
 
 ### PART VIII - TRANSFER OF CASES
 
-46. Powerof Transfer.
+46. Power of Transfer.
 
-47. Feefor Transfer.
+47. Fee for Transfer.
 
 ### PART IX.-APPEALS
 
-48. Rightof Appeal;
+48. Right of Appeal;
 
 Condition of Appeal;
 
 Appeals out of Time;
 
-49. Powerof Appellate Court in Civil Appeal.
+49. Power of Appellate Court in Civil Appeal.
 
-50. Courtmay Inspect Records.
+50. Court may Inspect Records.
 
 ### PART X.- OFFENCES
 
-51. AdjudicationWithout Authority.
+51. Adjudication Without Authority.
 
-52. Penaltyfor Obstructing Persons Executing Court Order.
+52. Penalty for Obstructing Persons Executing Court Order.
 
-53. Exactionof Fees or Fines in excess of those Authorized.
+53. Exaction of Fees or Fines in excess of those Authorized.
 
-54. Refusalto Produce Documents, etc.
+54. Refusal to Produce Documents, etc.
 
-55. Failureto obey summons.
+55. Failure to obey summons.
 
-56. Refusalto give Evidence and Giving False Evidence.
+56. Refusal to give Evidence and Giving False Evidence.
 
-57. Perversionof Course of Justice.
+57. Perversion of Course of Justice.
 
-58. RenderingFalse Returns.
+58. Rendering False Returns.
 
-59. Falsificationof Records.
+59. Falsification of Records.
 
 ### PART XI -FINANCIAL PROVISIONS
 
-60. Collectionand Custody of Revenue.
+60. Collection and Custody of Revenue.
 
 ### PART XII.-RULES OF COURT
 
-61. Powerto Make Rules of Court.
+61. Power to Make Rules of Court.
 
 ### PART X III.- TRANSITIONAL AND MISCELLANEOUS PROVISIONS
 
@@ -164,9 +164,9 @@ Appeals out of Time;
 
 63. Savings.
 
-64. Repealof Certain Sections of Area Court Act.
+64. Repeal of Certain Sections of Area Court Act.
 
-65. Applicabilityof Certain Provisions of Evidence Act.
+65. Applicability of Certain Provisions of Evidence Act.
 
 ### PART XIV.-I NTERPRETATION AND CITATION
 
@@ -362,7 +362,7 @@ BE IT ENACTED by the National Assembly of the Federal Republic of Nigeria-
 
 17.-(1) In causes and matters arising from inheritance, the appropriate customary law shall be the customary law that governed the deceased.
 
-(2) Subjectto the provisions of Sub-section (1) of this section-
+(2) Subject to the provisions of Sub-section (1) of this section-
 
 (a) in civil causes or matters where:
 
@@ -760,7 +760,7 @@ Giving false evidence.
 
 (g) the execution of the decrees, orders, warrants or other processes of Customary Courts and the service of the processes of such courts where such decrees or orders are made or such warrants or processes are issued in respect of persons or property not within the area of jurisdiction of the Customary Court making or issuing same;
 
-(h) the courts or authority by which the decrees, orders, warrants or processes mentioned in paragraphs (f) and (g) ofthis subsection shall be carried into execution, executed or served ;
+(h) the courts or authority by which the decrees, orders, warrants or processes mentioned in paragraphs (f) and (g) of this subsection shall be carried into execution, executed or served ;
 
 (i) regulation of any matters relating to the costs of proceedings in Customary Courts;
 
@@ -784,7 +784,7 @@ Giving false evidence.
 
 ### Transitional Provisions.
 
-62. Whereimmediately before the commencement of this Act any proceeding has been instituted in any court other than in a Customary Court in respect of any cause or matter over which a Customary Court is conferred with jurisdiction under this Act, such proceeding shall, except in cases where judgment only is to be delivered, be transferred to and be commenced denovo by the Customary Court exercising jurisdiction in the cause or matter.
+62. Where immediately before the commencement of this Act any proceeding has been instituted in any court other than in a Customary Court in respect of any cause or matter over which a Customary Court is conferred with jurisdiction under this Act, such proceeding shall, except in cases where judgment only is to be delivered, be transferred to and be commenced denovo by the Customary Court exercising jurisdiction in the cause or matter.
 
 ### Savings
 

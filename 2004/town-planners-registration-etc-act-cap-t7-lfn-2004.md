@@ -64,7 +64,7 @@ The Council
 
 (1) A person shall not be appointed a member of the Council unless he is a citizen of Nigeria, fully registered or qualified for registration as a town planner under this Act and has been engaged in the practice of the profession for not less than five years.
 
-(2) Subject to the following provisions of this section, a person who is a member of the Council otherwise than by virtue of paragraphs (a) and (b) ofsection 1 (3) of this Act, shall hold office for a period of three years from the date of his appointment.
+(2) Subject to the following provisions of this section, a person who is a member of the Council otherwise than by virtue of paragraphs (a) and (b) of section 1 (3) of this Act, shall hold office for a period of three years from the date of his appointment.
 
 (3) The office of a member of the Council shall become vacant if-
 
@@ -410,7 +410,7 @@ Proceedings of /he Council
 
 [Cap.123.]
 
-2. The quorum of the Council shall be fourteen of whom at least six shall be representatives appointed under paragraph (a) ofsection 1 (3) of this Act; and the quorum of any committee of the Council shall be determined by the Council.
+2. The quorum of the Council shall be fourteen of whom at least six shall be representatives appointed under paragraph (a) of section 1 (3) of this Act; and the quorum of any committee of the Council shall be determined by the Council.
 
 3. (1) The Council shall appoint one of its members to be the Vice-President of the Council for such period as the Council may determine, so however that a Vice-President who ceases to be a member shall cease to be Vice-President.
 
@@ -428,7 +428,7 @@ Committee
 
 5. (1) The Council may appoint one or more committees to carry out on behalf of the Council such of its functions as the Council may determine.
 
-(2) A committee appointed under this paragraph shall consist ofthe number ofpersons determined by the Council and not more than one third of those persons may be persons who are not members of the Council; and a person other than a member of the Council shall hold office on the committee in accordance with the terms of his letter of appointment.
+(2) A committee appointed under this paragraph shall consist of the number of persons determined by the Council and not more than one third of those persons may be persons who are not members of the Council; and a person other than a member of the Council shall hold office on the committee in accordance with the terms of his letter of appointment.
 
 (3) A decision of a committee of the Council shall be of no effect until it is confirmed by the Council.
 
@@ -464,7 +464,7 @@ The Tribunal
 
 (f) for requiring, in a case where it is alleged that the person who is the subject of the proceedings is guilty of infamous conduct in any professional respect, that where the Tribunal adjudges that the allegation has not been proved it shall record a finding that the person is not guilty of such conduct in respect of the matter to which the allegation relates;
 
-(g) for publishing in the Federal Gazette noticeof any direction of the tribunal which has taken effect providing that the name of a person shall be struck off the register or that a person shall be suspended from practice.
+(g) for publishing in the Federal Gazette notice of any direction of the tribunal which has taken effect providing that the name of a person shall be struck off the register or that a person shall be suspended from practice.
 
 3. For the purposes of any proceedings before the Tribunal, any member of the Tribunal may administer oaths and any party to the proceedings may issue out of the registry of the Federal High Court as the case may require, writs of subpoena ad testificandum and ad duces tecum; but no person appearing before the Tribunal shall be compelled-
 

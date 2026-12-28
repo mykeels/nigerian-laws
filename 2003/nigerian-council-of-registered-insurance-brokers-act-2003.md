@@ -368,7 +368,7 @@ who shall be elected for a term of one year and may be re-elected for another te
 
 (f) they do not hold directly or indirectly financial interest-
 
-(i) in excessof 10 percent in any reinsurance company; or
+(i) in excess of 10 percent in any reinsurance company; or
 
 (ii) in a loss adjusting company in Nigeria;
 
@@ -636,7 +636,7 @@ In this Act-
 
 "profession" means the profession of insurance broking; and
 
-"Register" means the register of Insurance Brokers and "registered" and "registration" shallbe construed accordingly.
+"Register" means the register of Insurance Brokers and "registered" and "registration" shall be construed accordingly.
 
 ### 35. Citation
 

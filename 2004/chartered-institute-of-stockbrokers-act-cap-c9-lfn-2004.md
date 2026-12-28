@@ -48,15 +48,15 @@ CAP. C9 L.F.N. 2004
 
 ### First Schedule
 
-Supplementaryprovisions relating to the Council
+Supplementary provisions relating to the Council
 
 ### Second Schedule
 
-Supplementaryprovisions relating to the Disciplinary Tribunal and the Investigative Panel of the Tribunal
+Supplementary provisions relating to the Disciplinary Tribunal and the Investigative Panel of the Tribunal
 
 ### Third Schedule
 
-Transitionalprovisions as to assets and liabilities
+Transitional provisions as to assets and liabilities
 
 An Act to establish the Chartered Institute of Stockbrokers to regulate the activities of members of the profession and for matters connected therewith.
 
@@ -222,7 +222,7 @@ An Act to establish the Chartered Institute of Stockbrokers to regulate the acti
 
 (b) upon the expiration of that period, sends in the like manner to the person in question a second similar letter and receives no reply to that letter within three months from the date of posting it, the Registrar may remove the particulars relating to the person in question from the register:
 
-Providedthat the Council may, for any reason which seems to it sufficient, direct the Registrar to restore to the appropriate part of the register any particulars removed therefrom under this subsection.
+Provided that the Council may, for any reason which seems to it sufficient, direct the Registrar to restore to the appropriate part of the register any particulars removed therefrom under this subsection.
 
 ## 6. Publication of register and list of corrections
 
@@ -446,7 +446,7 @@ Rules made for the purposes of this Act shall be subject to confirmation by the 
 
 "Fees" includes annual subscriptions;
 
-"IncorporatedInstitute" means the Nigerian Institute of Stockbrokers incorporated under the Companies and Allied Matters Act;
+"Incorporated Institute" means the Nigerian Institute of Stockbrokers incorporated under the Companies and Allied Matters Act;
 
 [Cap. C20.]
 
@@ -472,7 +472,7 @@ This Act may be cited as the Chartered Institute of Stockbrokers Act.
 
 [Section 3 (3).]
 
-SupplementaryProvisions Relating to the Council, Qualifications and Tenure of Office of Members
+Supplementary Provisions Relating to the Council, Qualifications and Tenure of Office of Members
 
 1. (1) Subject to the provisions of this paragraph, a member of the Council shall hold office for a period of three years beginning with the date of his appointment or election.
 
@@ -548,7 +548,7 @@ Miscellaneous
 
 [Section 10 (5).]
 
-SupplementaryProvisions Relating to the Disciplinary Tribunal and Investigating Panel of the Tribunal
+Supplementary Provisions Relating to the Disciplinary Tribunal and Investigating Panel of the Tribunal
 
 1. The quorum of the Tribunal shall be four of whom at least two shall be members of the profession.
 
@@ -612,7 +612,7 @@ Miscellaneous
 
 [Section 17 (2).]
 
-Transitionalprovisions as to assets and liabilities
+Transitional provisions as to assets and liabilities
 
 Transfer of assets and liabilities
 

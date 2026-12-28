@@ -166,7 +166,7 @@ An Act to establish the Teachers Registration Council of Nigeria charged with th
 
 (e) specifying anything falling to be specified under the foregoing provisions of this section:
 
-Provided that rules for the purposes of paragraph (d) ofthis subsection shall not come into force until they are confirmed at a special meeting of the Council convened for the purpose thereafter or at the next general meeting of the registered members as the case may be.
+Provided that rules for the purposes of paragraph (d) of this subsection shall not come into force until they are confirmed at a special meeting of the Council convened for the purpose thereafter or at the next general meeting of the registered members as the case may be.
 
 (7) It shall be the duty of the registrar to-
 
@@ -228,7 +228,7 @@ and it shall be the duty of the Council to keep the register and lists so deposi
 
 (b) give each such person an opportunity of making representation to the Council with regard to the proposal; and
 
-(c) take into consideration any representation made in respect of the proposal in pursuance of paragraph (b) ofthis subsection.
+(c) take into consideration any representation made in respect of the proposal in pursuance of paragraph (b) of this subsection.
 
 (3) Any period during which the approval of the Council under this section for a course, qualification or institution is withdrawn, the course, qualification or institution shall not be treated as approved under this section; but the withdrawal of such an approval shall not prejudice the registration or eligibility for registration of any person who by virtue of the approval was registered or eligible for registration immediately before the approval was withdrawn.
 

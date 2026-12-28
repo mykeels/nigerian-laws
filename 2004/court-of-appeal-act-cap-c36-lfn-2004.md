@@ -128,7 +128,7 @@ An Act to establish the Court of Appeal as an intermediate Court between the Hig
 
 9. The Court of Appeal shall be duly constituted for the purpose of hearing and determining any appeal if it consists of at least three Justices:
 
-Providedthat nothing in this section shall preclude a Justice who does not concur in the opinion of the other Justices from delivering a dissenting opinion.
+Provided that nothing in this section shall preclude a Justice who does not concur in the opinion of the other Justices from delivering a dissenting opinion.
 
 10. A single Justice of the Court of Appeal may exercise any power vested in the Court of Appeal other than the power of final determination of any cause or matter:
 
@@ -164,7 +164,7 @@ Provided that-
 
 20. (1) The Court of Appeal on any appeal under this Part of this Act against conviction or against an order of acquittal, discharge or dismissal, shall allow the appeal if it thinks that the verdict should be set aside on the ground that it is unreasonable or cannot be supported having regard to the evidence, or that the judgment of the court below should be set aside on the ground of a wrong decision on any question of law or that on any ground there was a miscarriage of justice and in any other case, the Court of Appeal shall, subject to the provisions of subsection (3) of this section and section 21 of this Act, dismiss the appeal:
 
-Providedthat the Court of Appeal may, notwithstanding that it is of opinion that the point raised in the appeal might be decided in favour of the appellant, dismiss the appeal if it considers that no substantial miscarriage of justice has actually occurred.
+Provided that the Court of Appeal may, notwithstanding that it is of opinion that the point raised in the appeal might be decided in favour of the appellant, dismiss the appeal if it considers that no substantial miscarriage of justice has actually occurred.
 
 (2) Subject to the provisions of this Act, the Court of Appeal shall, if it allows an appeal against conviction, quash the conviction and direct a judgment and verdict of acquittal to be entered or order the appellant to be re-tried by a court of competent jurisdiction.
 
@@ -224,7 +224,7 @@ Provided that in no case shall a sentence be increased by reason of or in consid
 
 (3) The right of an appellant who is in custody to be present at the hearing of his appeal shall be subject to his paying all expenses of and incidental to his transfer to and from the place where the Court of Appeal sits for the determination of his appeal:
 
-Providedthat the Court of Appeal may direct that he be brought before the Court of Appeal in any case where, in the opinion of the Court of Appeal, his presence is advisable for the due determination of the appeal, in which event such expenses as aforesaid shall be defrayed out of general revenue.
+Provided that the Court of Appeal may direct that he be brought before the Court of Appeal in any case where, in the opinion of the Court of Appeal, his presence is advisable for the due determination of the appeal, in which event such expenses as aforesaid shall be defrayed out of general revenue.
 
 (4) An appellant who does not appear at the hearing of his appeal or application for leave to appeal by counsel, may present his appeal or argument in writing and any appeal or argument so presented shall be considered by the Court of Appeal.
 
@@ -246,9 +246,9 @@ Providedthat the Court of Appeal may direct that he be brought before the Court 
 
 "cause"includes any action, suit or other original proceeding between a plaintiff and a defendant or an applicant and a respondent, and any criminal proceeding;
 
-"Courtof Appeal" means the Court of Appeal established by section 217 of the Constitution of the Federal Republic of Nigeria;
+"Court of Appeal" means the Court of Appeal established by section 217 of the Constitution of the Federal Republic of Nigeria;
 
-"courtbelow" means the court from which an appeal is brought;
+"court below" means the court from which an appeal is brought;
 
 "Justice"means a Justice of the Court of Appeal and includes the President of that Court;
 
@@ -256,7 +256,7 @@ Providedthat the Court of Appeal may direct that he be brought before the Court 
 
 "matter"includes any proceeding in a court not in a cause;
 
-"thePresident" means the President of the Court of Appeal;
+"the President" means the President of the Court of Appeal;
 
 "Registrar"means the Chief Registrar of the Court of Appeal, any Senior Registrar or Registrar of the Court of Appeal or any other officer of the Court of Appeal by whatever title called exercising functions analogous to those of a Registrar of the Court of Appeal;
 

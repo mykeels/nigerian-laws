@@ -248,7 +248,7 @@ The Agency shall-
 
 (ii) the Director-General shall have the power to co-opt all the Government Ministries and Agencies mentioned under the Second Schedule to this Act, in the management of a Tier 3 or a major Tier 2 oil spill.
 
-## PART IV - Director-General andother Staff of the Agency, etc.
+## PART IV - Director-General and other Staff of the Agency, etc.
 
 ### 8. Appointment of the Director-General of the Agency
 
@@ -310,7 +310,7 @@ The Agency may, from time to time, apply the proceeds of the funds established i
 
 (e) for and in connection with all or any of its functions under this Act.
 
-### 13. Annualestimates and accounts
+### 13. Annual estimates and accounts
 
 (1) The Agency shall, not later than 30th September in each year, submit through the Minister to the President an estimate of its expenditure and income (including payments to the Agency) for the next succeeding year.
 
@@ -358,7 +358,7 @@ The Agency may, subject to the provisions of this Act and the conditions of any 
 
 ## PART VII - Federal Government Intervention, etc.
 
-### 19. FederalGovernment intervention, etc.
+### 19. Federal Government intervention, etc.
 
 (1) The Agency shall-
 
@@ -398,7 +398,7 @@ The Agency may, subject to the provisions of this Act and the conditions of any 
 
 ## PART VIII - Legal Proceedings
 
-### 20. Limitationsof suits against the Agency, etc.
+### 20. Limitations of suits against the Agency, etc.
 
 (1) Subject to the provisions of this Act, the provisions of the Public Officers Protection Act shall apply in relation to any suit instituted against an officer or employee of the Agency.
 
@@ -410,7 +410,7 @@ The Agency may, subject to the provisions of this Act and the conditions of any 
 
 (3) The notice referred to in section 21 of this section shall clearly and explicitly state the cause of action, the particulars of the claim, the name and place of abode of the intending plaintiff and the relief which he claims.
 
-### 21. Serviceof documents
+### 21. Service of documents
 
 A notice, summons or other document required or authorised to be served on the Agency under the provisions of this Act or any other enactment or law may be served by delivering it to the Director-General or by sending it by registered post addressed to the Director-General at the principal office of the Agency.
 
@@ -420,7 +420,7 @@ A notice, summons or other document required or authorised to be served on the A
 
 (2) Any sum of money which by the judgment of any court has been awarded against the Agency shall, subject to any direction given by the court, where notice of appeal against the judgment has been given, be paid from the fund of the Agency.
 
-### 23. Indemnityof officers
+### 23. Indemnity of officers
 
 A member of the Governing Board or the Director-General or any officer or employee of the Agency or the Centre shall be indemnified out of the assets of the Agency against any liability incurred by him in defending any proceeding, whether civil or criminal, if the proceeding is brought against him in his capacity as a member, Director-General, officer or other employee of the Agency or the Centre.
 
@@ -436,7 +436,7 @@ A member of the Governing Board or the Director-General or any officer or employ
 
 (2) Any person who contravenes the provisions of subsection (1) of this section commits an offence and is liable on conviction to a fine of not less than N50,000 or to imprisonment for a term not exceeding six months or to both such fine and imprisonment.
 
-### 25. Directivesby the Minister, etc.
+### 25. Directives by the Minister, etc.
 
 The Minister may give to the Governing Board or the Director-General such directives of a general nature or relating generally to matters of policy with regard to the exercise of its or his functions as he may consider necessary and it shall be the duty of the Governing Board or the Director-General to comply with the directives or cause them to be complied with.
 
@@ -534,7 +534,7 @@ The Agency shall in the event of a major Tier 2 or Tier 3 oil spill co-opt and c
 
 (f) provide technical and scientific support services for the Agency.
 
-2. TheFederal Ministry of Works shall-
+2. The Federal Ministry of Works shall-
 
 (a) mobilise human and equipment resources to evacuate affected human communities to safer grounds;
 

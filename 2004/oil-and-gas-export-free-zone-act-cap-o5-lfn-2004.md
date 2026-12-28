@@ -68,13 +68,13 @@ Staff of the authority
 
 Supplementary provisions relating to the Authority
 
-OILAND GAS EXPORT FREE ZONE ACT
+OIL AND GAS EXPORT FREE ZONE ACT
 
 An Act to establish the Oil and Gas Export Free Zone Authority.
 
 [29th March, 1996] [Commencement.]
 
-## Designation and establishment ofthe Oil and Gas Export Free Zone, etc.
+## Designation and establishment of the Oil and Gas Export Free Zone, etc.
 
 ## 1. Designation and establishment of the Oil and Gas Export Free Zone
 
@@ -510,7 +510,7 @@ This Order may be cited as the Oil and Gas Export Free Zone (Special Import Prov
 
 ##### PART I
 
-Administration and Powersof the Free Zone
+Administration and Powers of the Free Zone
 
 REGULATION
 
@@ -774,13 +774,13 @@ A licensee shall, observe the relevant measures necessary for the protection and
 
 #### PART II
 
-Procedure for Importing, Exportingand Movement of Goods
+Procedure for Importing, Exporting and Movement of Goods
 
 ##### 17. General procedures for importing goods into the Free Zone
 
 (1) Goods shall be imported into the Free Zone in accordance with the following procedures-
 
-(a) the supplier of the goods shall, ensure that the Bill of Lading or airwaybill, invoices and packing list are itemised with their prices;
+(a) the supplier of the goods shall, ensure that the Bill of Lading or airway bill, invoices and packing list are itemised with their prices;
 
 (b) the manifest of the vessel or the aircraft relating to the goods shall be clearly marked with the words "Free Zone Status" for goods to be discharged at the Free Zone;
 
@@ -890,7 +890,7 @@ Goods shall be imported into the Free Zone by road in accordance with the follow
 
 ##### 21. Cargo track inventory system
 
-(1) All deliveries of goods in the Free Zone shall be entered into the Authority's "cargotrack" inventory system.
+(1) All deliveries of goods in the Free Zone shall be entered into the Authority's "cargo track" inventory system.
 
 (2) The Authority shall issue stock reports, from time to time, showing the movement of goods in the Free Zone.
 

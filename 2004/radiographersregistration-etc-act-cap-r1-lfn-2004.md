@@ -112,7 +112,7 @@ Radiographers Registration Board of Nigeria
 
 There is hereby established for radiographers a body to be known as the Radiographers Registration Board of Nigeria (in this Act referred to as "the Board") which shall be charged with the duty of-
 
-(a) determining what standards of knowledge and skill are to be attained by persons seeking to become members of the profession and to improve those standards, from time to time, as circumstances maypermit;
+(a) determining what standards of knowledge and skill are to be attained by persons seeking to become members of the profession and to improve those standards, from time to time, as circumstances may permit;
 
 (b) securing, in accordance with the provisions of this Act, the establishment and maintenance of a register of persons registered under this Act as members of the profession and the publication form time to time of lists of those persons;
 
@@ -376,7 +376,7 @@ Training
 
 (5) The giving or withdrawal of an approval under this section shall have effect from such date, after the execution of the instrument signifying the giving or withdrawal of the approval, as the Board may specify in that instrument.
 
-(6) The Board shall as soon as may be, publish a copy of every instrument executed under subsection (5) of this section in the FederalGazette and send a copy of the instrument to the Minister.
+(6) The Board shall as soon as may be, publish a copy of every instrument executed under subsection (5) of this section in the Federal Gazette and send a copy of the instrument to the Minister.
 
 ### 20. Supervision of instruction and examinations leading to approved qualifications
 
@@ -454,7 +454,7 @@ Discipline
 
 shall be conclusive evidence of the fact found.
 
-(4) If after due inquiry the Disciplinary Committee is satisfied that during the period of binding over under paragraph (e) of subsection (2) of this section a person has not complied with the conditions imposed thereunder, the Disciplinary Committee may, if it thinks fit, impose anyone or more of the penalties mentioned in paragraph (a), (b), (c) or (d) ofthat subsection.
+(4) If after due inquiry the Disciplinary Committee is satisfied that during the period of binding over under paragraph (e) of subsection (2) of this section a person has not complied with the conditions imposed thereunder, the Disciplinary Committee may, if it thinks fit, impose anyone or more of the penalties mentioned in paragraph (a), (b), (c) or (d) of that subsection.
 
 (5) A certificate under the hand of the chairman that any costs have been ordered to be paid by a person under this section shall be conclusive of the evidence thereof.
 
@@ -566,7 +566,7 @@ Supplementary provisions relating to the Board
 
 Qualification and tenure of office
 
-1. (1) A person other than a person appointed under section 2 (1) (e), (g) and (h) ofthis Act shall not be a member of the Board unless he is a citizen of Nigeria fully registered or in the case of the first members of the Board is eligible for registration as a member of the profession.
+1. (1) A person other than a person appointed under section 2 (1) (e), (g) and (h) of this Act shall not be a member of the Board unless he is a citizen of Nigeria fully registered or in the case of the first members of the Board is eligible for registration as a member of the profession.
 
 (2) Where a member of the Board ceases to hold office before the date when his term of office would have expired by the effluxion of time, the body or person by whom he was appointed or elected shall as soon as may be, appoint or, as the case may be, elect a person to fill the vacancy for the residue of the term aforesaid, so however that the foregoing provisions of the paragraph shall not apply where a person holding office as a member of the Board ceases to hold office at a time when the residue of his term does not exceed one year.
 

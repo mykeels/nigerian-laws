@@ -6,7 +6,7 @@ CAP. E11 L.F.N. 2004
 
 ## Arrangement of Sections
 
-Establishmentof the Council for the Regulation of Engineering in Nigeria, etc.
+Establishment of the Council for the Regulation of Engineering in Nigeria, etc.
 
 1. Establishment of the Council of Registered Engineers of Nigeria.
 
@@ -64,11 +64,11 @@ Professional discipline
 
 ### First Schedule
 
-Supplementaryprovisions relating to the Council
+Supplementary provisions relating to the Council
 
 SECOND SCHDULE
 
-Supplementaryprovisions relating to the Disciplinary Tribunal and Investigating Panel
+Supplementary provisions relating to the Disciplinary Tribunal and Investigating Panel
 
 ENGINEERS(REGISTRATION, ETC.) ACT
 
@@ -78,7 +78,7 @@ An Act to establish the Council of Registered Engineers of Nigeria and to make p
 
 [5th December,1970] [Commencement. ]
 
-Establishmentof the Council for the Regulation of Engineering in Nigeria, etc.
+Establishment of the Council for the Regulation of Engineering in Nigeria, etc.
 
 1. Establishment of the Council for the Registration of Engineering in Nigeria
 
@@ -164,11 +164,11 @@ The register
 
 (a) regulating the making of applications for registration and providing for the evidence to be produced in support of applications;
 
-(b) providingfor the notification to the Registrar, by the person to whom any registered particulars relate, of any change in those particulars;
+(b) providing for the notification to the Registrar, by the person to whom any registered particulars relate, of any change in those particulars;
 
 (c) authorising a registered person to have any qualification which is, in relation to the relevant division of the profession, whether an approved qualification or an accepted qualification for the purpose of section 6 (2) of this Act, registered in relation to his name in addition to or, as he may elect, in substitution for, any other qualifications so registered;
 
-(d) specifyingthe fees to be paid to the Council in respect of the entry of names on the register and authorising the Registrar to refuse to enter a name on the register until any fees specified for the entry has been paid;
+(d) specifying the fees to be paid to the Council in respect of the entry of names on the register and authorising the Registrar to refuse to enter a name on the register until any fees specified for the entry has been paid;
 
 (e) specifying anything falling to be specified under the foregoing provisions of this section, but rules made for the purposes of paragraph (d) of this subsection shall not come into force until they are confirmed by order of the Minister.
 
@@ -312,7 +312,7 @@ Registration
 
 (3) The Council may, from time to time, make regulations controlling the practice of engineering in the construction industry, including regulations as to the full-time or part-time use of persons registered with the Council:
 
-Providedthat the Council shall not be involved in the registration of contractors.
+Provided that the Council shall not be involved in the registration of contractors.
 
 ## 12. Supervision of instructions and examinations leading to approved qualifications
 
@@ -414,7 +414,7 @@ the Tribunal may, if it thinks fit, give a direction reprimanding that person if
 
 (7) A person whose name is removed from the register in pursuance of a direction of the Tribunal under this section shall not be entitled to be registered again except in pursuance of a direction in that behalf given by the Tribunal on the application of that person; and a direction under this section for the removal of a person's name from the register may prohibit an application under this subsection by that person until the expiration of such period from the date of the direction (and where he has duly made such an application, from the date of his last application) as may be specified in the direction.
 
-Miscellaneousand general
+Miscellaneous and general
 
 ## 17. Provisional registration of persons not citizens of Nigeria
 
@@ -430,7 +430,7 @@ Miscellaneousand general
 
 (b) on the termination of the said employment before the end of that period, whichever occurs first:
 
-Providedthat nothing in this subsection shall preclude the Council from giving a further direction under subsection (1) of this section in respect of a specified period whose commencement coincides with the termination of another such period.
+Provided that nothing in this subsection shall preclude the Council from giving a further direction under subsection (1) of this section in respect of a specified period whose commencement coincides with the termination of another such period.
 
 (3) A person who is temporarily registered shall, in relation to his employment as mentioned in subsection (1) (a) of this section, and to things done or omitted in the course of that employment, be deemed to be fully registered, but in relation to all other matters he shall be treated as not so registered.
 
@@ -482,7 +482,7 @@ Providedthat nothing in this subsection shall preclude the Council from giving a
 
 ## 20. Recovery of fees, etc.
 
-Withoutprejudice to any rule of law whereby a contract may be avoided for inconsistency with an enactment, a person other than a fully registered engineer shall not be entitled to recover by process of law, fees or other valuable consideration whatsoever in respect of any act, matter or thing done or omitted to be done by him in intended pursuance of any contract while purporting to act as a registered engineer.
+Without prejudice to any rule of law whereby a contract may be avoided for inconsistency with an enactment, a person other than a fully registered engineer shall not be entitled to recover by process of law, fees or other valuable consideration whatsoever in respect of any act, matter or thing done or omitted to be done by him in intended pursuance of any contract while purporting to act as a registered engineer.
 
 ## 21. Regulations, rules and orders
 
@@ -502,13 +502,13 @@ Provided that the Council shall not be involved in the registration of contracto
 
 (1) In this Act, unless the context otherwise requires-
 
-"approvedengineering qualification" means a qualification which is approved in respect of the engineering profession;
+"approved engineering qualification" means a qualification which is approved in respect of the engineering profession;
 
 "Approved"means for the time being approved under section 9 of this Act;
 
-"Certificateof experience" means a certificate granted in pursuance of section 13 of this Act;
+"Certificate of experience" means a certificate granted in pursuance of section 13 of this Act;
 
-"Engineeringpersonnel" includes a registered engineer, engineering technologist, engineering technician and engineering craftsman;
+"Engineering personnel" includes a registered engineer, engineering technologist, engineering technician and engineering craftsman;
 
 [1992 No. 27.]
 
@@ -518,7 +518,7 @@ Provided that the Council shall not be involved in the registration of contracto
 
 [1992 No. 27.]
 
-"Practiceof engineering" includes any professional service or creative work requiring the application of special knowledge of mathematics, physics and engineering in form of consultation, invention, discovery, valuation, research and teaching in recognised engineering institutions, planning, operation, maintenance supervision of construction and installation involving investigating, advising, operating, evaluating, measuring, planning, designing, specifying, laying and directing, constructing, commissioning, inspecting or testing in connection with any public or private utilities, structures, buildings machines, equipment, processes, works or projects;
+"Practice of engineering" includes any professional service or creative work requiring the application of special knowledge of mathematics, physics and engineering in form of consultation, invention, discovery, valuation, research and teaching in recognised engineering institutions, planning, operation, maintenance supervision of construction and installation involving investigating, advising, operating, evaluating, measuring, planning, designing, specifying, laying and directing, constructing, commissioning, inspecting or testing in connection with any public or private utilities, structures, buildings machines, equipment, processes, works or projects;
 
 [1992 No. 27.]
 
@@ -526,11 +526,11 @@ Provided that the Council shall not be involved in the registration of contracto
 
 "Register"means the register maintained under this Act, and "registered" shall be construed accordingly;
 
-"Registeredengineer" means a person registered under this Act;
+"Registered engineer" means a person registered under this Act;
 
 "Regulations"means regulations made by the Minister;
 
-"TheCouncil" means the Council of Registered Engineers of Nigeria established by section 1 (1) of this Act;
+"The Council" means the Council of Registered Engineers of Nigeria established by section 1 (1) of this Act;
 
 "The Panel" has the meaning assigned to it by section 15 (3) of this Act;
 
@@ -552,9 +552,9 @@ This Act may be cited as the Engineers (Registration, etc.) Act.
 
 ## First Schedule
 
-Supplementaryprovisions relating to the Council
+Supplementary provisions relating to the Council
 
-Qualificationsand tenure of office of members
+Qualifications and tenure of office of members
 
 1. (1) A person shall not be a member of the Council unless he is a citizen of Nigeria, fully registered as an engineer under this Act.
 
@@ -616,7 +616,7 @@ Miscellaneous
 
 ## Second Schedule
 
-Supplementaryprovisions relating to the Disciplinary Tribunal and Investigating Panel
+Supplementary provisions relating to the Disciplinary Tribunal and Investigating Panel
 
 [Section 15 (5).]
 
@@ -634,7 +634,7 @@ The Tribunal
 
 (c) for securing that any party to the proceedings shall, if he so requires, be entitled to be heard by the Tribunal;
 
-(d) for enabling any party to the proceedings to be represented by a legalpractitioner;
+(d) for enabling any party to the proceedings to be represented by a legal practitioner;
 
 (e) subject to the provisions of section 16 (5) of this Act, as to the costs of proceedings before the Tribunal;
 

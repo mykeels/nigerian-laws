@@ -30,7 +30,7 @@ An Act to repeal all the State Laws on public holidays and to make provisions fo
 
 2. (1) In addition to days mentioned in the Schedule to this Act, the President may by public notice appoint a special day to be kept as a public holiday either throughout Nigeria or in any part thereof, and any day so appointed shall be kept as a public holiday.
 
-(2) Subjectto section 1 of this Act and subsection (1) of this section, the Governor of a State may by public notice appoint a special day to be kept as a public holiday in the State concerned or in any part thereof, and any day so appointed shall be kept as a public holiday.
+(2) Subject to section 1 of this Act and subsection (1) of this section, the Governor of a State may by public notice appoint a special day to be kept as a public holiday in the State concerned or in any part thereof, and any day so appointed shall be kept as a public holiday.
 
 (3) In this section 'public holiday' includes part of a day and any day declared as a work-free day.
 
@@ -54,7 +54,7 @@ Provided that where a day declared to be kept as a public holiday for the celebr
 
 (2) In this section, the "appropriate authority" means
 
-(a) withrespect to any Ministry or Department of the Government of the Federation, the Minister of the Internal Affairs, and
+(a) with respect to any Ministry or Department of the Government of the Federation, the Minister of the Internal Affairs, and
 
 (b) with respect to any Ministry or Department of the Government of a State, the State Commissioner charged with responsibility for matters relating to public holidays.
 
@@ -80,9 +80,9 @@ Provided that where a day declared to be kept as a public holiday for the celebr
 
 7. Such day as the Minister may declare to be a public holiday in celebration of the Muslim festival of Idel Fitr.
 
-8. Suchday as the Minister may declare to be a public holiday in celebration of the Muslim festival of Idel Kabir.
+8. Such day as the Minister may declare to be a public holiday in celebration of the Muslim festival of Idel Kabir.
 
-9. Suchday as the Minister may declare to be a public holiday in celebration of the birthday of the Prophet Muhammed (Idel Maulud).
+9. Such day as the Minister may declare to be a public holiday in celebration of the birthday of the Prophet Muhammed (Idel Maulud).
 
 ## Reference
 

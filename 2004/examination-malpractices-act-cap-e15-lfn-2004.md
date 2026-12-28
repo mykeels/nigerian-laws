@@ -170,7 +170,7 @@ A person who wilfully obstructs a supervisor, an invigilator or agent of the exa
 
 (b) in the case of a principal, teacher, an invigilator, a supervisor, an examiner, or an agent or employee of the examination body concerned with the conduct of an examination, to imprisonment for a term of five years without the option of a fine; and
 
-(c) inany other case, to imprisonment for a term of four years without the option of a fine.
+(c) in any other case, to imprisonment for a term of four years without the option of a fine.
 
 ### 8. Forgery of result slip, etc.
 

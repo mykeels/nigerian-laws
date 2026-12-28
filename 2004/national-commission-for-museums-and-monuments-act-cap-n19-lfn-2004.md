@@ -140,11 +140,11 @@ An Act to provide for the dissolution of both the Antiquities Commission and the
 
 1. (1) There us hereby established a body to be known as the National commission for Museums and Monuments (hereinafter in this Act referred to as "the Commission") which shall have the functions assigned to it by this Act.
 
-(2) TheCommission shall be a body corporate with perpetual succession and a common seal and may use or be sued in its corporate name.
+(2) The Commission shall be a body corporate with perpetual succession and a common seal and may use or be sued in its corporate name.
 
 2. (1) The Commission shall consist of a Chairman to be appointed by the National Council of Ministers on the recommendation of the Minister and the following other members, that is—
 
-(a) fivepersons to be appointed by the National Counsel of Ministers on the recommendation of the Minister, being persons who by reason of their ability, experience or specialised knowledge in -
+(a) five persons to be appointed by the National Counsel of Ministers on the recommendation of the Minister, being persons who by reason of their ability, experience or specialised knowledge in -
 
 (i) education,
 
@@ -158,23 +158,23 @@ An Act to provide for the dissolution of both the Antiquities Commission and the
 
 are capable of making useful contributions to the work of the commission;
 
-(b) ninerepresentatives of the States to be appointed in rotation, so however that no State shall have more than one representative at any one time; and
+(b) nine representatives of the States to be appointed in rotation, so however that no State shall have more than one representative at any one time; and
 
 (c) the Director-General.
 
-(2) TheMinister may appoint one of the members of the Commission referred to in paragraph (a) of subsection (1)of this section to be the Deputy Chairman of the Commission for such period as the Minister may determine, so however that a Deputy Chairman who ceases to be a member shall also cease to be Deputy Chairman.
+(2) The Minister may appoint one of the members of the Commission referred to in paragraph (a) of subsection (1)of this section to be the Deputy Chairman of the Commission for such period as the Minister may determine, so however that a Deputy Chairman who ceases to be a member shall also cease to be Deputy Chairman.
 
 (3) Subject to subsection (4) of this section, of this section, a person appointed as a member of the commission (not being an ex officio member) shall hold office for three years and shall be eligible for re-appointment for one further period of three years.
 
 (4) The appointing authority may terminate the appointment of a member (not being an ex- officio member) on grounds of misbehaviour or inability to discharge the duties of his office by reason of physical or mental incapacity.
 
-(5) Thesupplementary provisions contained in the First Schedule to this Act shall have effect with respect to the proceedings of the Commission and other matters therein mentioned.
+(5) The supplementary provisions contained in the First Schedule to this Act shall have effect with respect to the proceedings of the Commission and other matters therein mentioned.
 
 3. (1) The functions of the Commission shall be—
 
 (a) to administer national museums, antiquities and monuments;
 
-(b) toestablish and maintain national museums and other outlets for or in connection with, but not restricted only to the following, that is—
+(b) to establish and maintain national museums and other outlets for or in connection with, but not restricted only to the following, that is—
 
 (i) antiquities,
 
@@ -192,7 +192,7 @@ are capable of making useful contributions to the work of the commission;
 
 (viii) Educational services;
 
-(c) tomake recommendations to any State Government of other person or authority concerning the establishment and management of museums and the preservation of antiquities and monuments, not being national museums or antiquities and monuments declared to be national antiquities and monuments; and
+(c) to make recommendations to any State Government of other person or authority concerning the establishment and management of museums and the preservation of antiquities and monuments, not being national museums or antiquities and monuments declared to be national antiquities and monuments; and
 
 (d) to approve any museum, which is privately established and maintained, for the purposes of this Act and at any time withdraw such approval.
 
@@ -204,13 +204,13 @@ are capable of making useful contributions to the work of the commission;
 
 4. (1) The museums specified in the Second Schedule to this Act are hereby declared to be national museums for purpose of this Act.
 
-(2) TheMinister may, as and when national museums are declared as prescribed by law, amend the Second Schedule to this Act accordingly.
+(2) The Minister may, as and when national museums are declared as prescribed by law, amend the Second Schedule to this Act accordingly.
 
 Staff of the Commission
 
 5. (1) There shall be an officer of the Commission to be known as the Director-General who shall be appointed by the National Council of Ministers on the nomination of the Commission.
 
-(2) TheDirector-General shall be the chief executive of the Commission and shall hold office on such terms and conditions as may be specified in his letter of appointment or on such other terms and conditions as may be determined from time to time.
+(2) The Director-General shall be the chief executive of the Commission and shall hold office on such terms and conditions as may be specified in his letter of appointment or on such other terms and conditions as may be determined from time to time.
 
 6. (1) There shall be appointed by the commission the following officers, that is-
 
@@ -226,7 +226,7 @@ Staff of the Commission
 
 (4) The Director of Research and Training shall be responsible to the Director-General for co-ordinating research staff and research projects of the Commission and the collection of stock for such museums and identification of antiquities to be declared as monuments.
 
-(5) Theremay be appointed from time to time by the Commission such other staff as may be required for the purposes of the efficient performance of the functions conferred on the Commission under or pursuant to this Act.
+(5) There may be appointed from time to time by the Commission such other staff as may be required for the purposes of the efficient performance of the functions conferred on the Commission under or pursuant to this Act.
 
 7. (1) Notwithstanding the provisions of the Pensions Act, it is hereby declared that service in the Commission shall be approved service for the purposes of that Act and accordingly, the employees of the Commission shall in respect of their service in the Commission be entitled to such pensions, gratuities and other retirement benefits as are enjoyed by Federation, so however that nothing in this section shall prevent the appointment of a person to any office in the Commission on terms which preclude the grant of a pension, gratuity or other retirement benefits in respect of that office.
 
@@ -246,25 +246,25 @@ Financial Provisions
 
 (b) fees charged for services rendered by the Commission; and
 
-(c) subjectto section 9(2) of this Act, all sums accruing to the Commission by way of gifts testamentary disposition, endowment or contributions from philanthropic persons or organisations or otherwise howsoever.
+(c) subject to section 9(2) of this Act, all sums accruing to the Commission by way of gifts testamentary disposition, endowment or contributions from philanthropic persons or organisations or otherwise howsoever.
 
 9. (1) The commission may accept gifts of any antiquity, monument or museum or of any land, money, loan, building, work of art or other property connected with its functions under or pursuant to this Act upon such trusts and conditions, if any, as may be specified by the person or organisation making the gift.
 
-(2) TheCommission shall not accept any gift if the conditions attached by the person or organisation making the gift to the acceptance thereof are inconsistent with the functions of the Commission.
+(2) The Commission shall not accept any gift if the conditions attached by the person or organisation making the gift to the acceptance thereof are inconsistent with the functions of the Commission.
 
 10. (1) The Commission may, with the consent of the Minister or in accordance with any general authority given in that behalf by the Federal Government, borrow by way of loan or overdraft from any source any sums required by the Commission for meeting its obligations and discharging its functions under this Act.
 
-(2) TheCommission may, subject to the provisions of the Act and the conditions of any trust created in respect of any property, invest all or any of its funds with the like consent or general authority.
+(2) The Commission may, subject to the provisions of the Act and the conditions of any trust created in respect of any property, invest all or any of its funds with the like consent or general authority.
 
-(3) TheCommission may invest any surplus funds of the Commission in such specified as may be approved by the Minister, so however that in respect of any securities specified in the Trustee Investments Act, no such consent shall be necessary.
+(3) The Commission may invest any surplus funds of the Commission in such specified as may be approved by the Minister, so however that in respect of any securities specified in the Trustee Investments Act, no such consent shall be necessary.
 
 11. (1) The Commission shall cause to be prepared not later than 31st December in each year, an estimate of the expenditure and income of the Commission during the next seceding financial year and when so prepared, it shall be submitted to the Minister for approval.
 
-(2) TheCommission shall cause to be kept proper accounts of the Commission and proper records in relation thereto and when certified by the proper records in relation thereto and when certified by the Commission such accounts shall be audited as provided in subsection (3) of this section.
+(2) The Commission shall cause to be kept proper accounts of the Commission and proper records in relation thereto and when certified by the proper records in relation thereto and when certified by the Commission such accounts shall be audited as provided in subsection (3) of this section.
 
 (3) The accounts of the Commission shall be audited as soon as may be after end of each financial year by auditors appointed by the commission with the approval of the National Council of Ministers and the fees of the auditors and the expenses of the audit generally shall be paid from the funds of the Commission.
 
-(4) Beforeappointing auditors as provided in subsection (3) of this section, the commission shall consult the Minister of Finance and Economic Development.
+(4) Before appointing auditors as provided in subsection (3) of this section, the commission shall consult the Minister of Finance and Economic Development.
 
 ## Part II : Declaration of Antiquities as National Monuments. Etc.
 
@@ -274,7 +274,7 @@ National Monuments
 
 (a) for the purpose of discovering antiquities in any area, carry out excavation with the knowledge of the State Government concerned;
 
-(b) byagreement with the owner of any antiquity (other than a monument) undertake its maintenance or any other measures which the Commission would have power to undertake if such antiquity were a national monument;
+(b) by agreement with the owner of any antiquity (other than a monument) undertake its maintenance or any other measures which the Commission would have power to undertake if such antiquity were a national monument;
 
 (c) if the Commission considers it expedient that any antiquity (other than a monument) should be preserved in a museum, and with the knowledge of the State Government concerned, arrange for the purchase or loan of the antiquity and its removal to a national or other approved museum;
 
@@ -296,9 +296,9 @@ National Monuments
 
 Provided that nothing in this subsection shall be deemed to prohibit the doing by the holder of a mining title of any act in relation to any antiquity which is within the area to which the mining title relates if such act is authorised by the mining title and the holder has given the Commission at least one months’ notice in writing of his intention to do such act.
 
-(4) Thecommission shall within one month after the publication of a notice under subsection (1) of this section, submit to the President in such manner as may be prescribed, its application for the declaration as a national monument of the antiquity to which the notice relates.
+(4) The commission shall within one month after the publication of a notice under subsection (1) of this section, submit to the President in such manner as may be prescribed, its application for the declaration as a national monument of the antiquity to which the notice relates.
 
-(5) Anapplication submitted under subsection (4) of this section shall be considered by the President together with any objections furnished in relation thereto and the President may with the prior approval of the National Council of Ministers by order published in the Federal gazette either declare the antiquity to which the application relates to be a national monument, or notify his refusal to do so:
+(5) An application submitted under subsection (4) of this section shall be considered by the President together with any objections furnished in relation thereto and the President may with the prior approval of the National Council of Ministers by order published in the Federal gazette either declare the antiquity to which the application relates to be a national monument, or notify his refusal to do so:
 
 Provided that no such declaration shall be made after the expiry of three months from the date of publication of the notice under subsection (1) of this section to which the application relates.
 
@@ -328,9 +328,9 @@ Provided that the Commission shall not, save with the consent of the owner of th
 
 18. (1) Any person who, save as it is provided in this Act, wilfully destroys, defaces, alters, removes or excavates any monument, shall be guilty of an offence and shall be liable on conviction to a fine of N1,000 or twice the value of such monument (whichever is higher) or to imprisonment for twelve months or to both such fine and imprisonment.
 
-(2) Anyperson who without lawful authority destroys, defaces, alters or removes any notice, mark or sign, denoting any monument or any fence, covering or other thing erected or provided for the maintenance of a monument, shall be guilty of an offence and liable on conviction to fine or N500 or to imprisonment for six months or the both such and imprisonment.
+(2) Any person who without lawful authority destroys, defaces, alters or removes any notice, mark or sign, denoting any monument or any fence, covering or other thing erected or provided for the maintenance of a monument, shall be guilty of an offence and liable on conviction to fine or N500 or to imprisonment for six months or the both such and imprisonment.
 
-(3) Nothingin the foregoing provisions of this section shall be construed as prohibiting the doing by the holder of a mining title of any act in relation to a monument or a thing erected or provided for the maintenance of a monument which is within the area to which a mining title relates if-
+(3) Nothing in the foregoing provisions of this section shall be construed as prohibiting the doing by the holder of a mining title of any act in relation to a monument or a thing erected or provided for the maintenance of a monument which is within the area to which a mining title relates if-
 
 (a) such act is authorised by the mining title; and
 
@@ -342,7 +342,7 @@ Excavations and Discoveries
 
 19. (1) No person shall by means of excavation or similar operations search for any antiquities unless authorised by permit issued by the Commission and with the consent of the Government of a State in whose territory the search is to carried out.
 
-(2) TheCommission shall before issuing a permit under this section satisfy itself that the applicant is competent by the permit was required and may in its discretion require to or other support of an archaeological or scientific society or institution of good repute.
+(2) The Commission shall before issuing a permit under this section satisfy itself that the applicant is competent by the permit was required and may in its discretion require to or other support of an archaeological or scientific society or institution of good repute.
 
 (3) A permit issued under this section-
 
@@ -352,7 +352,7 @@ Excavations and Discoveries
 
 (c) shall not of itself confer any right to enter upon any land without the consent of the holder or occupier of the land or of any other person entitled to grant such consent.
 
-(4) Notwithstandingthe issue of a permit under this section, the person to whom the permit was issued and all persons engaged in any excavation or other operations to which the permit relates shall, if so required by any person duly authorised in writing by the Commission, suspend such operations until notified by the Commission that they may be resumed.
+(4) Notwithstanding the issue of a permit under this section, the person to whom the permit was issued and all persons engaged in any excavation or other operations to which the permit relates shall, if so required by any person duly authorised in writing by the Commission, suspend such operations until notified by the Commission that they may be resumed.
 
 (5) Any person who contravenes the provisions of subsection (1) or (4) of this section or fails to comply with any conditions of a permit granted to him under this section, shall be guilty of an offence and liable on conviction to a fine of N500 or to imprisonment for six months or to both such fine and imprisonment.
 
@@ -376,13 +376,13 @@ Excavations and Discoveries
 
 (a) buying any antiquity while he is not an accredited agent; or
 
-(b) sellingany antiquity to a person who is not an accredited agent and he may seize anything he reasonably suspects to be an antiquity together with any container in which it is kept.
+(b) selling any antiquity to a person who is not an accredited agent and he may seize anything he reasonably suspects to be an antiquity together with any container in which it is kept.
 
-(2) Anyofficer of the Customs, Immigration and Prisons Services Board may at any time search without warrant anything intended to be exported from Nigeria if he reasonably believes that the thing intended to be exported from Nigeria contains any antiquity, and he may seize the thing he reasonably suspects to be an antiquity together with any container in which it is kept.
+(2) Any officer of the Customs, Immigration and Prisons Services Board may at any time search without warrant anything intended to be exported from Nigeria if he reasonably believes that the thing intended to be exported from Nigeria contains any antiquity, and he may seize the thing he reasonably suspects to be an antiquity together with any container in which it is kept.
 
-(3) Anythingseized under subsection (1) or (2) of this section shall as soon as possible be taken before a magistrate who-
+(3) Anything seized under subsection (1) or (2) of this section shall as soon as possible be taken before a magistrate who-
 
-(a) inrespect of seizure under subsection (1) of this section, shall make an order for the forfeiture of the thing seized together with any container in which it is kept to the State, if it is established that the thing seized is an antiquity and that it has been bought or sold contrary to the provisions of section 21 of this Act;
+(a) in respect of seizure under subsection (1) of this section, shall make an order for the forfeiture of the thing seized together with any container in which it is kept to the State, if it is established that the thing seized is an antiquity and that it has been bought or sold contrary to the provisions of section 21 of this Act;
 
 (b) in respect of seizure under subsection (2) of this section, shall make an order for the forfeiture of the thing seized together with any container in which it is kept to the antiquity and that no export permit in respect thereof has been issued by the Commission.
 
@@ -394,11 +394,11 @@ Excavations and Discoveries
 
 23. (1) Any person who has an antiquity in his possession or under his control either before or after the commencement of this Act shall, if so demanded by an accredited agent, register the antiquity with accredited agent who may call upon him in person between the hours of 8 a.m. and 6 p.m. any day, except on work-free days, for that purpose.
 
-(2) Anyantiquity not so registered by a person who is in possession or control of it when an accredited agent has called upon him in person for the registration thereof shall be liable to seizure by a police officer, but the antiquity shall not be forfeited except on the order of a magistrate.
+(2) Any antiquity not so registered by a person who is in possession or control of it when an accredited agent has called upon him in person for the registration thereof shall be liable to seizure by a police officer, but the antiquity shall not be forfeited except on the order of a magistrate.
 
 24. (1) Where a person is in any doubt as to whether or not an object in his possession is an antiquity, he may apply in person, or in writing, attaching the object in his possession or a photograph of it, to the Director-general, or any person authorised in writing by the Director-General, for the determination of the matter.
 
-(2) Wherethe Director-General or the person authorised in writing by him, is satisfied that object in the possession of the applicant is not an antiquity, he may issue a permit (hereinafter call a "clearance permit") in respect of that object.
+(2) Where the Director-General or the person authorised in writing by him, is satisfied that object in the possession of the applicant is not an antiquity, he may issue a permit (hereinafter call a "clearance permit") in respect of that object.
 
 (3) A Clearance permit issued in respect of an object is not antiquity.
 
@@ -410,11 +410,11 @@ Excavations and Discoveries
 
 (4) A permit under this section shall not be required for the export of an antiquity which has been lawfully imported into Nigeria, but if in any legal proceedings against any person in respect of a contravention of this section any question shall arise whether an antiquity has been lawfully imported into Nigeria the onus of proof thereof shall lie upon that person.
 
-26. (1) Whereany person has applied to the Commission for a permit to export any antiquity form Nigeria and the permit is refused, the Commission acting through an accredited agent may for a fair and reasonable local price compulsorily buy the antiquity form the applicant.
+26. (1) Where any person has applied to the Commission for a permit to export any antiquity form Nigeria and the permit is refused, the Commission acting through an accredited agent may for a fair and reasonable local price compulsorily buy the antiquity form the applicant.
 
 (2) Any person who is dissatisfied with the local price offered or paid for his antiquity by an accredited agent may, within thirty days of the offer or the payment, apply to the High Court having jurisdiction in the place where the offer or the payment was made to determine a fair and reasonable local price for his antiquity.
 
-(3) Anyapplication under subsection (2) of this section, shall be by summons and as in the Form set out in the Fourth Schedule to this Act.
+(3) Any application under subsection (2) of this section, shall be by summons and as in the Form set out in the Fourth Schedule to this Act.
 
 (4) Any applicant for a permit under subsection (1) of this section, who intentionally destroys or damages the antiquity for which a permit to export from Nigeria has been refused, shall be guilty of an offence and on conviction shall be liable to a fine of N200 or to imprisonment for six months.
 
@@ -442,9 +442,9 @@ Excavations and Discoveries
 
 31. (1) The Antiquities Act and the Antiquities (Prohibited Transfers) Act are hereby repealed and the Antiquities (Amendment) Act is hereby consequentially repealed.
 
-(2) TheAntiquities Commission established under the aforementioned Act is hereby dissolved and notwithstanding the provisions of this section, the transitional and savings provisions in Part A of the Third Schedule to this Act shall have effect in relation to the assets and liabilities of the dissolved Commission and the other matters mentioned in the said Schedule.
+(2) The Antiquities Commission established under the aforementioned Act is hereby dissolved and notwithstanding the provisions of this section, the transitional and savings provisions in Part A of the Third Schedule to this Act shall have effect in relation to the assets and liabilities of the dissolved Commission and the other matters mentioned in the said Schedule.
 
-(3) Asfrom the date of commencement of this Act, the department of the Federal Department of Antiquities shall cease to exist and the transitional and savings provisions in Part B of the Third Schedule to this Act shall have effect in relation to the public officers in the dissolved Department, the assets and liabilities held by or on behalf of the Federal Government for any purpose in respect of which the said Schedule.
+(3) As from the date of commencement of this Act, the department of the Federal Department of Antiquities shall cease to exist and the transitional and savings provisions in Part B of the Third Schedule to this Act shall have effect in relation to the public officers in the dissolved Department, the assets and liabilities held by or on behalf of the Federal Government for any purpose in respect of which the said Schedule.
 
 32. In this Act, unless the context otherwise requires-
 
@@ -512,7 +512,7 @@ Committees
 
 5. (1) Subject to its standing order, the Commission may appoint such number or standing and an ad hoc committee as it thinks fit to consider and report on any matter with which the Commission is concerned.
 
-(2) Everycommittee appointed under the foregoing provisions of this paragraph shall be presided over by a member of the Commission and shall be made up of such number of other person, not necessarily members of the Commission, as the Commission may determine in each case
+(2) Every committee appointed under the foregoing provisions of this paragraph shall be presided over by a member of the Commission and shall be made up of such number of other person, not necessarily members of the Commission, as the Commission may determine in each case
 
 (3) The quorum of any committee set up by the Commission shall be as may be determined by the Commission.
 
@@ -542,9 +542,9 @@ Second Schedule: National Museums
 
 2. National Museum, Jos
 
-3. NationalMuseum, Kaduna
+3. National Museum, Kaduna
 
-4. Nation Museum, Oron
+4. Nation Museum, Or on
 
 5. National Museum, Benin
 
@@ -592,15 +592,15 @@ Provided that nothing herein shall be construed as extinguishing the right of an
 
 9. (1) The provisions of this paragraph shall apply to all contracts or other or other instruments subsisting immediately before the appointed day and entered into by or on behalf of the Federal Government for any purpose in respect of which the dissolved Department had responsibility and which are not excluded by that Government from the operation of the provisions of this paragraph.
 
-(2) Byvirtue of this Act, there shall be vested in the commission as from the appointed day and without further resources and other movable or immovable property which immediately before the appointed day were vested by the Government from the operation of the provisions of this paragraph.
+(2) By virtue of this Act, there shall be vested in the commission as from the appointed day and without further resources and other movable or immovable property which immediately before the appointed day were vested by the Government from the operation of the provisions of this paragraph.
 
 (3) As from the appointed day -
 
-(a) therights, interests, obligations and liabilities of the Government existing immediately before the appointed day under any aforementioned contract or instrument, or at law or in equity apart from any contract or instrument, shall be virtue of this Act vest in the Commission;
+(a) the rights, interests, obligations and liabilities of the Government existing immediately before the appointed day under any aforementioned contract or instrument, or at law or in equity apart from any contract or instrument, shall be virtue of this Act vest in the Commission;
 
-(b) anysuch contract or instrument as is mentioned in sub-paragraph (a) of this paragraph shall be of the same force and effect against or in favour of the Commission and shall be enforced as fully and effectively as if instead of the Government, the Commission had been named therein or had been a party thereto; and
+(b) any such contract or instrument as is mentioned in sub-paragraph (a) of this paragraph shall be of the same force and effect against or in favour of the Commission and shall be enforced as fully and effectively as if instead of the Government, the Commission had been named therein or had been a party thereto; and
 
-(c) anyproceeding or cause of action pending or existing, or which could have been taken by or against the Government immediately before the appointed day in respect of any right, interest, obligation or liability of the Government may be commenced, continued or enforced or taken by or against the Commission as if this Act had not been made.
+(c) any proceeding or cause of action pending or existing, or which could have been taken by or against the Government immediately before the appointed day in respect of any right, interest, obligation or liability of the Government may be commenced, continued or enforced or taken by or against the Commission as if this Act had not been made.
 
 (4) For the avoidance of doubt, it is hereby declared that the provisions of this paragraph or the relevant provisions of the Constitution of the Federal Republic of Nigeria.
 
@@ -640,11 +640,11 @@ and any other questions connected with the local price of the antiquity.
 
 4. Nation Commission for Museums and Monuments (Monuments) Declaration Notice 1959
 
-5. NationalCommission for Museums and Monuments (Monuments) Declaration (No.2) Notice 1959
+5. National Commission for Museums and Monuments (Monuments) Declaration (No.2) Notice 1959
 
-6. NationalCommission for Museums and Monuments (Monuments) Declaration (No.3) Notice 1959
+6. National Commission for Museums and Monuments (Monuments) Declaration (No.3) Notice 1959
 
-7. NationalCommission for Museums and Monuments (Monuments) Declaration (No.5) Notice 1959
+7. National Commission for Museums and Monuments (Monuments) Declaration (No.5) Notice 1959
 
 8. Lagos (Control and Preservation of Antiquities) Bye-Laws
 
@@ -682,13 +682,13 @@ Notice 1956 (under section 13)
 
 (1) The stone built causeway at Forof, near Bokkos in Plateau Province, together with an area of land including the stream within a radius of three hundred feet of the contre of the causeway.
 
-(2) Thestone-built causeway at Tading, near Bokkos in Plateau Province, together with an area of land including the stream within a radius of three hundred feet of the centre of the causeway.
+(2) The stone-built causeway at Tading, near Bokkos in Plateau Province, together with an area of land including the stream within a radius of three hundred feet of the centre of the causeway.
 
 (3) The stone-built causeway at Batura, near Bokkos in Plateau Province, together with an area of land including the stream within a radius of three hundred feet of the centre of the causeway.
 
 (4) The cairn of stones at the foot of Panshanu Pass near mile 31 on the Jos-Bauchi road, known as Kwandon Kaya which was set up by the army of the Emir of Bauchi, Yakubu 1, to commemorate the submission of the pagan tribes of the Panshanu hills, and the surrounding land within three hundred feet of the centre of the cairn.
 
-(5) Thehouse and compound at Keffin Madaki, 28 miles north of the Bauchi, known as Gidan Madakin Bauchi which was built in 1860 by the celebrated master-builder, Babban Gwani of Zaria.
+(5) The house and compound at Keffin Madaki, 28 miles north of the Bauchi, known as Gidan Madakin Bauchi which was built in 1860 by the celebrated master-builder, Babban Gwani of Zaria.
 
 (6) The rock shelter containing polychrome cave paintings in the hill known as Dutsen Mesa at Bimin Kudu in Kano Province, and the land within a radius of three hundred feet of the rock shelter.
 
@@ -698,7 +698,7 @@ Notice 1956 (under section 13)
 
 (9) The building known as "Ilojo Bar", Nos. 6 Alli Street and 2 Gbamgbose Street, Lagos, and the compound in which it is situated.
 
-(10) The hills known as Kugena near Zaria and an area of farmland within three hundred feet of the foot of the hills.
+(10) The hills known as Kugena near Zaria and an area of farm land within three hundred feet of the foot of the hills.
 
 (11) The building in Katsina known as the "Gobirau Minaret".
 
@@ -708,11 +708,11 @@ National Commission for Museums and Monuments (Export Permits) Regulations
 
 UNDER SECTION 30
 
-1. TheseRegulations may be cited as the National Commission for Museums and Monuments (Export Permits) Regulations.
+1. These Regulations may be cited as the National Commission for Museums and Monuments (Export Permits) Regulations.
 
 2. (1) an application for the issue by the commission of a permit for the export of an antiquity from Nigeria shall be made in writing to the Chairman of the Commission through the Director of Museums and Monuments at the Nigerian Museum, Lagos.
 
-(2) Unlesssome reasonable grounds for urgency are stated or unless the commission in its discretion accepts a lesser period such applications shall be made at least three months before the proposed date of export.
+(2) Unless some reasonable grounds for urgency are stated or unless the commission in its discretion accepts a lesser period such applications shall be made at least three months before the proposed date of export.
 
 3. (1) the application shall contain -
 
@@ -730,7 +730,7 @@ UNDER SECTION 30
 
 4. (1) The applicant shall permit and facilitate such access to and inspection of the antiquity as may be required by the Director or a member of the Commission and shall permit to be affixed or applied thereto any seal or identification mark that may be so required.
 
-(2) TheDirector, if in his judgment the subject of the application is not an antiquity within the meaning of the Act, may give a certificate that the object is not subject to the Act.
+(2) The Director, if in his judgment the subject of the application is not an antiquity within the meaning of the Act, may give a certificate that the object is not subject to the Act.
 
 5. (1) A permit nay be issued subject to such terms and conditions, which may include the surrender to the Government of the Federal Republic of Nigeria of a portion of a reproduction of the antiquity, as the Commission may think fit, and the Commission may, without assigning the reason, refuse to issue a permit.
 
@@ -738,15 +738,15 @@ UNDER SECTION 30
 
 6. (1) No permit shall authorise the removal from Nigeria on an antiquity except through a place appointed to be a port or airport for the purposes of the customs laws.
 
-(2) Uponthe presentation of an antiquity for export the permit shall be surrendered to a Senior Customs Officer. Until a permit is surrendered, a Senior Customs Officer shall, detain any antiquity presented for export.
+(2) Upon the presentation of an antiquity for export the permit shall be surrendered to a Senior Customs Officer. Until a permit is surrendered, a Senior Customs Officer shall, detain any antiquity presented for export.
 
-(3) Anantiquity may be disposed of as the Commission may direct if such permit is not produced and surrendered within a reasonable period of time.
+(3) An antiquity may be disposed of as the Commission may direct if such permit is not produced and surrendered within a reasonable period of time.
 
 7. (1) A permit to export shall be in the form set out in the Schedule to these Regulations and be signed on behalf of the Commission by either the Chairman of the Commission or the Director, after consultation in either case with not less than two members of the Commission:
 
 Provided that if in the judgment of any such member the antiquity is of more than ordinary importance the application shall be referred to the full commission.
 
-(2) Signaturethereof by the Chairman or Director shall be adequate evidence that the permit has been granted by the Commission.
+(2) Signature thereof by the Chairman or Director shall be adequate evidence that the permit has been granted by the Commission.
 
 Schedule: Permit to Export an Antiquity
 
@@ -802,11 +802,11 @@ Under section 13
 
 (2) the old West African Fronties Force fort situated at Yaskikera and the area within three hundred feet of the fort;
 
-(3) therock paintings at Dutsen Damisa, near Gumulel in Zenger District of Bauchi Province, and the area within a radius of six hundred feet thereof;
+(3) the rock paintings at Dutsen Damisa, near Gumulel in Zenger District of Bauchi Province, and the area within a radius of six hundred feet thereof;
 
-(4) therock paintings at Dutsen Zane, near Geji in Jema’s District of Bauchi Province, and the area lying within six hundred feet thereof;
+(4) the rock paintings at Dutsen Zane, near Geji in Jema’s District of Bauchi Province, and the area lying within six hundred feet thereof;
 
-(5) thethree large and two snall tumuli at Durbi Takusheyi in Mani District of Katsina Province, together with the ancient baobab trees known as "Kuka Katsi" and the site of the former tree known as "Kuka Kumayo";
+(5) the three large and two snall tumuli at Durbi Takusheyi in Mani District of Katsina Province, together with the ancient baobab trees known as "Kuka Katsi" and the site of the former tree known as "Kuka Kumayo";
 
 (6) the house and compoind in Kano known as Makama’s house (Gidan Makama);
 
@@ -874,7 +874,7 @@ under section 30
 
 (a) at any reasonable time inspect any schedule antiquity specified in the Schedule to these Bye-laws;
 
-(b) withthe consent of the owner and with the approval of the commission, remove any such scheduled antiquity for the purpose of repair or for safe custody in a museum;
+(b) with the consent of the owner and with the approval of the commission, remove any such scheduled antiquity for the purpose of repair or for safe custody in a museum;
 
 (c) with the approval of the Commission, take any such other steps as may be deemed necessary for the preservation of any such scheduled antiquity.
 
@@ -922,17 +922,17 @@ Notice 1964
 
 28th May, 1964
 
-1. ThisNotice may be cited as the National Commission for Museums and Monuments (Monuments) Declaration Notice 1964.
+1. This Notice may be cited as the National Commission for Museums and Monuments (Monuments) Declaration Notice 1964.
 
 2. The antiquities set forth in the Schedule to this notice are declared to be monuments.
 
-3. Theantiquities (Monuments) Declaration Notice, is hereby revoked.
+3. The antiquities (Monuments) Declaration Notice, is hereby revoked.
 
 ### Schedule
 
 1. The carved stone figures between Maghabe and Alok villages in Ogoja Province of Imo State.
 
-2. Thehouse and compound of Chief Okoroji situated in Arochuku Calabar Province of Cross River State.
+2. The house and compound of Chief Okoroji situated in Arochuku Calabar Province of Cross River State.
 
 3. The Petroglyphs in Igbara Oke, 17 miles from Akure in Ondo State.
 

@@ -240,9 +240,9 @@ Where any refined hydrocarbon oils subject to excise duty become liable to forfe
 
 (1) The holder of a refiner's licence shall provide and maintain at his own expense on the premises to which his licence relates-
 
-(a) suchoffice, lavatory and sanitary accommodation, with the requisite furniture, lighting and cleaning for the proper officer as the Board may direct;
+(a) such office, lavatory and sanitary accommodation, with the requisite furniture, lighting and cleaning for the proper officer as the Board may direct;
 
-(b) suchappliances and facilities as may be required to enable the proper officer at any time to examine, or search or to perform any other of his duties at such premises as the Board may direct, and if the holder of the licence fails to comply with any of the foregoing requirements of this subsection, the Board may revoke or suspend his licence.
+(b) such appliances and facilities as may be required to enable the proper officer at any time to examine, or search or to perform any other of his duties at such premises as the Board may direct, and if the holder of the licence fails to comply with any of the foregoing requirements of this subsection, the Board may revoke or suspend his licence.
 
 (2) The requirements which the Board is authorised to impose on the holder of a refiner's licence by subsection (1) of this section shall include the requirement to provide at his own expense and lease to the Board, on such reasonable terms as the Board may determine, living accommodation which the Board considers suitable for occupation by, and by the household of, any officer charged with duties which, in the opinion of the Board, make it desirable that he should reside on or near the premises for which the refiner's licence is granted; and the provisions of subsection (1) of this section for failure to comply with the requirements thereof shall have effect accordingly.
 
@@ -258,7 +258,7 @@ Where any refined hydrocarbon oils subject to excise duty become liable to forfe
 
 (b) improperly obtains access to any place or article secured by any such lock or seal thereon; or
 
-(c) hasany fitting on premises or on any apparatus or thing whatsoever fastened or attached in such fashion that adequate supervision and control by an officer for the purposes of this Act is not practicable, the holder of the licence, or member of his family, or the servant, as the case may be, shall be guilty of an offence and shall on conviction be liable to a fine of two thousand naira or to a term of imprisonment of two years.
+(c) has any fitting on premises or on any apparatus or thing whatsoever fastened or attached in such fashion that adequate supervision and control by an officer for the purposes of this Act is not practicable, the holder of the licence, or member of his family, or the servant, as the case may be, shall be guilty of an offence and shall on conviction be liable to a fine of two thousand naira or to a term of imprisonment of two years.
 
 ## 20. Licensees to keep records
 
@@ -280,7 +280,7 @@ Where any refined hydrocarbon oils subject to excise duty become liable to forfe
 
 (c) produce to the Board such evidence as it may reasonably require in support of any answer so supplied; and
 
-(d) makereturns in such form and at such intervals as the Board may require.
+(d) make returns in such form and at such intervals as the Board may require.
 
 (2) If the holder of a refiner's licence fails without lawful excuse to comply with any of the requirements imposed by the Board under subsection (1) of this section he shall be guilty of an offence and shall be liable on summary conviction to a fine of two hundred naira.
 
@@ -324,7 +324,7 @@ For the avoidance of doubt, officers acting under this Act shall have the same p
 
 (a) a certificate relative to the seizure has been granted under subsection (1) of this section; or
 
-(b) thecourt is satisfied that there were reasonable grounds for seizure or detaining that thing under this Act, the plaintiff or prosecutor shall not be entitled to recover any damages or costs and the defendant shall not be liable to any punishment:
+(b) the court is satisfied that there were reasonable grounds for seizure or detaining that thing under this Act, the plaintiff or prosecutor shall not be entitled to recover any damages or costs and the defendant shall not be liable to any punishment:
 
 Provided that nothing in this subsection or in section 26 of this Act shall affect the right of any person to the return of the thing seized or detained or to compensation in respect of any damage to the thing or in respect of the destruction thereof.
 
@@ -348,7 +348,7 @@ Where an offence under this section which has been committed by a body corporate
 
 (b) the notice to be given of any change which it is proposed to make in the premises or the use thereof;
 
-(c) theregulation of-
+(c) the regulation of-
 
 (i) the production, storage and warehousing of hydrocarbon oils;
 
@@ -360,7 +360,7 @@ Where an offence under this section which has been committed by a body corporate
 
 (e) the exportation, loading as stores, removal to bonded warehouse, deliveries to approved users in Nigeria without payment of the excise; and
 
-(f) theform and manner of an application for the grant or renewal of a refiner's licence and the form of such licence.
+(f) the form and manner of an application for the grant or renewal of a refiner's licence and the form of such licence.
 
 (2) Every person who acts in contravention of any of the regulations made under this section shall be guilty of an offence.
 
@@ -412,7 +412,7 @@ the Board shall give notice of the seizure of anything as liable to forfeiture a
 
 (a) if delivered to him personally;
 
-(b) ifaddressed to him and left or forwarded by post to him at his usual or last known place of abode or business or, in the case of a body corporate, at their registered or principal office;
+(b) if addressed to him and left or forwarded by post to him at his usual or last known place of abode or business or, in the case of a body corporate, at their registered or principal office;
 
 (c) where he has no address in Nigeria, or his address in unknown, by publication of notice of seizure in the Federal Gazette.
 

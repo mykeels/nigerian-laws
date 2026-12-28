@@ -414,7 +414,7 @@ Training
 
 (b) to appeal from the refusal to a committee of the Board in accordance with rules made by the Board in that behalf (including rules as to the time within which appeals are to be brought), and on any such appeal the committee shall either dismiss the appeal or itself issue the certificate of experience in question or give such other directions in the matter as it considers just.
 
-(5) Regulations may provide for the issue of certificates of experience in respect of employment and institutions outsideNigeria.
+(5) Regulations may provide for the issue of certificates of experience in respect of employment and institutions outside Nigeria.
 
 ## PART IV
 
@@ -628,7 +628,7 @@ Miscellaneous
 
 [Section 21 (5).]
 
-Supplementary provisions relating to the Disciplinary Committee and the Investigatingpanel
+Supplementary provisions relating to the Disciplinary Committee and the Investigating panel
 
 The Disciplinary Committee
 

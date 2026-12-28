@@ -102,7 +102,7 @@ An Act to establish the Nigerian Steel Development Authority as a statutory corp
 
 (a) the general manager shall not be appointed until the Minister and the Authority have agreed that production of iron and steel by the Authority is about to commence and that the appropriate time has arrived for the appointment to be made; and
 
-(b) until the appointment is made, there shall be a project manager who shall be the chief executive officer and shall be responsible for managing and carrying on all activities necessary or incidental to the commencement of the production of iron and steel by the Authority and in particular, without prejudice to the generality of the foregoing, for the proper carrying out of the Authority's functions under paragraphs (f) and (i) to (l) ofsection 2 (2) of this Act.
+(b) until the appointment is made, there shall be a project manager who shall be the chief executive officer and shall be responsible for managing and carrying on all activities necessary or incidental to the commencement of the production of iron and steel by the Authority and in particular, without prejudice to the generality of the foregoing, for the proper carrying out of the Authority's functions under paragraphs (f) and (i) to (l) of section 2 (2) of this Act.
 
 (3) There shall be a secretary to the Authority who shall be an officer but not a member of the Authority and shall keep the Authority's records and conduct its correspondence and perform such other duties of a clerical and secretarial nature as the Authority may, from time to time, direct and require.
 
@@ -128,7 +128,7 @@ Section 2 of the Statutory Corporations, etc. (Special Provisions) Act shall app
 
 (a) references to the board of an affected corporation shall be construed as references to the Authority; and
 
-(b) references to appointments shall be construed as excluding references to the appointment of ex-officio membersof the Authority or their deputies.
+(b) references to appointments shall be construed as excluding references to the appointment of ex-officio members of the Authority or their deputies.
 
 ## 7. Financial provisions
 
@@ -246,7 +246,7 @@ Proceedings
 
 7. The quorum at a meeting of the Authority shall be the chairman (or, in an appropriate case, the person appointed to act as chairman under paragraph 6 of this Schedule) and four other members.
 
-8. Except as provided by paragraph 1 (b) to (e) ofthis Schedule, no member of the Authority shall be entitled to appoint an alternate or a deputy to represent him at a meeting.
+8. Except as provided by paragraph 1 (b) to (e) of this Schedule, no member of the Authority shall be entitled to appoint an alternate or a deputy to represent him at a meeting.
 
 9. Where standing orders made under paragraph 5 of this Schedule provide for a committee of the Authority to consist of or co-opt persons who are not members of the Authority, the committee may advise the Authority on any matter referred to it by the Authority, but members of the committee who are not members of the Authority shall not be entitled to vote at a meeting of the committee.
 

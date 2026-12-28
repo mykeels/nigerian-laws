@@ -6,13 +6,13 @@ CAP. E25 L.F.N. 2004
 
 ## Arrangement of Sections
 
-Applicationof Act
+Application of Act
 
 1. Power to apply Act by order.
 
 2. Application of Act to Commonwealth countries.
 
-Restrictionson surrender of fugitives
+Restrictions on surrender of fugitives
 
 3. Restrictions on surrender of fugitives.
 
@@ -40,7 +40,7 @@ Surrender of fugitives
 
 14. General power of Attorney-General to order release of fugitive.
 
-Fugitivesurrendered to Nigeria not triable for previous crimes
+Fugitive surrendered to Nigeria not triable for previous crimes
 
 15. Fugitive surrendered to Nigeria not triable for previous crimes.
 
@@ -82,7 +82,7 @@ An Act to repeal the former Extradition Laws made by or applicable to Nigeria an
 
 [31st January, 1967] [Commencement]
 
-Applicationof Act
+Application of Act
 
 ## 1. Power to apply Act by order
 
@@ -114,7 +114,7 @@ Applicationof Act
 
 (5) In the case of a country to which this Act applies by virtue of subsection (1) of this section, that fact shall not prevent an order from being made under section 1 (1) of this Act in respect of that country if an extradition agreement is made with that country, and on the coming into force of an order under section 1 (1) of this Act in respect of such a country, this section shall cease to apply to that country and any order made under subsection (4) of this section in respect of that country, shall cease to have effect.
 
-## Restrictionson surrender of fugitives
+## Restrictions on surrender of fugitives
 
 ## 3. Restrictions on surrender of fugitives
 
@@ -282,7 +282,7 @@ If it appears to the Attorney-General at any time, in the case of any fugitive c
 
 (b) that a request for his surrender is not forthcoming or, where such a request has been made, that it is not being proceeded with, the Attorney-General may order all proceedings for the surrender of that fugitive to the country in question to be discontinued and the fugitive, if in custody, to be released.
 
-## Fugitivesurrendered to Nigeria not triable for previous crimes
+## Fugitive surrendered to Nigeria not triable for previous crimes
 
 ## 15. Fugitive surrendered to Nigeria not triable for previous crimes
 
@@ -292,7 +292,7 @@ Where, in accordance with the law of any county within the Commonwealth or in pu
 
 (b) any other offence (being one corresponding to an offence described in section 20 of this Act) of the same nature as the offence for which he was surrendered:
 
-Providedthat a person falling within this section shall not be detained or tried for an offence by virtue of paragraph (b) of this section without the prior consent of the country surrendering him.
+Provided that a person falling within this section shall not be detained or tried for an offence by virtue of paragraph (b) of this section without the prior consent of the country surrendering him.
 
 ## Transit of surrendered fugitives through Nigeria
 
@@ -338,7 +338,7 @@ Evidence
 
 The testimony of any witness in Nigeria may be obtained in relation to any criminal matter pending in any court or tribunal in another country in like manner as it may be obtained in relation to any civil matter under any law for the time being in force in any part of Nigeria as regards the taking of evidence there in relation to civil or commercial matters pending before tribunals in other countries:
 
-Providedthat this section shall not apply in the case of any criminal matter of a political character.
+Provided that this section shall not apply in the case of any criminal matter of a political character.
 
 General
 
@@ -364,13 +364,13 @@ General
 
 "Attorney-General"means the Attorney-General of the Federation;
 
-"Certificateof conviction" includes any judicial document stating the fact of conviction;
+"Certificate of conviction" includes any judicial document stating the fact of conviction;
 
 "Court"includes a tribunal established by an Act or any other enactment;
 
-"Extraditionagreement" has the meaning assigned by section 1 of this Act;
+"Extradition agreement" has the meaning assigned by section 1 of this Act;
 
-"Fugitivecriminal" or "fugitive" means (without prejudice to section 8 (2) of this Act)-
+"Fugitive criminal" or "fugitive" means (without prejudice to section 8 (2) of this Act)-
 
 (a) any person accused of an extradition offence committed within the jurisdiction of a country other than Nigeria; or
 
@@ -440,13 +440,13 @@ Form of order of Attorney-General to a magistrate
 
 To the Chief /Senior/Grade I/Grade II magistrate at………………………………………………………………….
 
-WHEREAS, in pursuance of the Extradition Act a request has been made to me by a diplomatic representative/consular officer of...............................................................................................forthe surrender of ……………………………………………………………………………………accused of/unlawfully at large after conviction of the offence of …………………………………………….within the jurisdiction of……………………………………………………………………………………………………………NOW I,…………………………………………………………………………………………………………………………………………Attorney-General of the Federation, by this order under my hand, signify to you that this request has been made, and require you to deal with the case in accordance with the provisions of the Extradition Act.
+WHEREAS, in pursuance of the Extradition Act a request has been made to me by a diplomatic representative/consular officer of...............................................................................................for the surrender of ……………………………………………………………………………………accused of/unlawfully at large after conviction of the offence of …………………………………………….within the jurisdiction of……………………………………………………………………………………………………………NOW I,…………………………………………………………………………………………………………………………………………Attorney-General of the Federation, by this order under my hand, signify to you that this request has been made, and require you to deal with the case in accordance with the provisions of the Extradition Act.
 
 Given under my hand this…………………………………………. day of…………………..20…………...
 
 .............................................................
 
-Attorney-Generalof the Federation
+Attorney-General of the Federation
 
 FORM II [Section 7.]
 
@@ -456,7 +456,7 @@ To each and all police officers.
 
 Whereas the Attorney-General of the Federation has by order under his hand signified to me that a request had been made to him for the surrender of ........................................accused of/unlawfully at large after conviction of the offence of ...........................................within the jurisdiction of …………………………………………………………………………………………………………..you are therefore hereby commanded to arrest the said .............................................................wherever he may be found in Nigeria and bring him before me or some other magistrate, to show cause why he should not be surrendered in pursuance of the Extradition Act.
 
-Dated this................................dayof.................................20 ..................................................
+Dated this................................day of.................................20 ..................................................
 
 …………………………………………………..
 
@@ -468,7 +468,7 @@ Form of provisional warrant of arrest
 
 To each and all police officers.
 
-Whereas it has been shown to me that...................................................................................isaccused of/unlawfully at large after conviction of the offence of.....................................within the jurisdiction of ……………………………………………………………………………………………………….
+Whereas it has been shown to me that...................................................................................is accused of/unlawfully at large after conviction of the offence of.....................................within the jurisdiction of ……………………………………………………………………………………………………….
 
 You are therefore hereby commanded to arrest the said……………………………………………………… wherever he may be found in Nigeria and bring him before me or some other magistrate, to be further dealt with in accordance with the provisions of the Extradition Act.
 
@@ -482,9 +482,9 @@ FORM IV
 
 Form of warrant of committal [Section 9.]
 
-To ......................................................................................................................................apolice officer, and to the superintendent of…………………………………………………………………..prison ……………………………………………………………………………………………………………………………………………………having been brought before me this.........................................day of.............20.......................to show cause why he should not be surrendered in pursuance of the Extradition Act on the ground of his being accused of/unlawfully at large after conviction of the offence of within the jurisdiction of…………………………………………………………………………………………………………………………and no sufficient cause having been shown to me why he should not be surrendered in pursuance of the said Act:
+To ......................................................................................................................................a police officer, and to the superintendent of…………………………………………………………………..prison ……………………………………………………………………………………………………………………………………………………having been brought before me this.........................................day of.............20.......................to show cause why he should not be surrendered in pursuance of the Extradition Act on the ground of his being accused of/unlawfully at large after conviction of the offence of within the jurisdiction of…………………………………………………………………………………………………………………………and no sufficient cause having been shown to me why he should not be surrendered in pursuance of the said Act:
 
-You, the said police officer, are hereby commanded to convey the said……………………………safely to the said prison and there deliver him to the superintendent thereof, together with this warrant; and you, the superintendent of the said prison, are hereby commanded to receive the said............................................................................................................................................intoyour custody, and to keep him there until he is delivered thence pursuant to the provisions of the said Act.
+You, the said police officer, are hereby commanded to convey the said……………………………safely to the said prison and there deliver him to the superintendent thereof, together with this warrant; and you, the superintendent of the said prison, are hereby commanded to receive the said............................................................................................................................................into your custody, and to keep him there until he is delivered thence pursuant to the provisions of the said Act.
 
 DATED this……………………………………………………………… day of…………………………………………………20……………..
 
@@ -498,7 +498,7 @@ FORM V [Section 10.]
 
 Form of order by Attorney-General for surrender of fugitive criminal
 
-To the superintendent of.............................................................................................prison,and to............................................................................................................apolice officer. Whereas………………………………………………………………………………………………….being accused of/unlawfully at large after conviction of the offence of……………………………………………............... within the jurisdiction of ………………………………………………………………………………was delivered into the custody of you, the superintendent of .............................................................prison, by warrant dated ………………………………………………….20 …………………………………………………………… pursuant to the Extradition Act:
+To the superintendent of.............................................................................................prison,and to............................................................................................................a police officer. Whereas………………………………………………………………………………………………….being accused of/unlawfully at large after conviction of the offence of……………………………………………............... within the jurisdiction of ………………………………………………………………………………was delivered into the custody of you, the superintendent of .............................................................prison, by warrant dated ………………………………………………….20 …………………………………………………………… pursuant to the Extradition Act:
 
 Now in pursuance of the said Act I hereby order you, the said superintendent, to deliver the said into the custody of the said......................................................................... a police officer; and I hereby order you, the said police officer, to receive the said........................................... into your custody, and to convey him to…………………………………………………………. and there place him in the custody of any person or persons authorised by...................................... to receive him.
 
@@ -510,7 +510,7 @@ Attorney-General of the Federation
 
 EXTRADITION ACT
 
-## Subsidiarylegislation
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

@@ -504,7 +504,7 @@ A person who retires as a professor having served—
 
 (5) Any member of any such body who has a personal interest in any matter proposed to be considered by that body shall forthwith disclose his interest to the body and shall not vote on any question relating to that matter.
 
-(6) Nothing in section 12 of the Interpretation Act (which provides for the application, in relation to subordinate legislation, of certain incidentalprovisions) shall apply to statutes or regulations made in pursuance of this Act; but the power conferred by this Act to make statutes or regulations shall include power to revoke or vary any statute (including the Statute contained in the Third Schedule to this Act) or any regulations by a subsequent statute or, as the case may be, by a subsequent regulation, and statute and regulations may make different provision in relation to different circumstances.
+(6) Nothing in section 12 of the Interpretation Act (which provides for the application, in relation to subordinate legislation, of certain incidental provisions) shall apply to statutes or regulations made in pursuance of this Act; but the power conferred by this Act to make statutes or regulations shall include power to revoke or vary any statute (including the Statute contained in the Third Schedule to this Act) or any regulations by a subsequent statute or, as the case may be, by a subsequent regulation, and statute and regulations may make different provision in relation to different circumstances.
 
 [Cap. I23. Third Schedule.]
 

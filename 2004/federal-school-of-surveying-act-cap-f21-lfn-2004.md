@@ -432,7 +432,7 @@ Miscellaneous
 
 (5) The validity of any proceedings of the Councillor of a committee thereof shall not be adversely affected by a vacancy in the membership of the Councillor of a committee or by any defect in the appointment of any member of the Councillor committee or by reason that a person not entitled to do so took part in the proceedings.
 
-(6) Any member of the Councillor any person holding office on a committee of the Council who has a personal interest in any contract or arrangement entered into or proposed to be considered by the Council or a committee thereof shall forthwith disclose his interest to the Councillor committee and shall not vote on any question relating to the contract orarrangement.
+(6) Any member of the Councillor any person holding office on a committee of the Council who has a personal interest in any contract or arrangement entered into or proposed to be considered by the Council or a committee thereof shall forthwith disclose his interest to the Councillor committee and shall not vote on any question relating to the contract or arrangement.
 
 FEDERAL SCHOOL OF SURVEYING ACT
 

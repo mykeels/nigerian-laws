@@ -22,7 +22,7 @@ This Act [which Section 7 has been repealed by the Insurance Act, 2004[ was enac
 
 6. Extended application of the Insurance Act.
 
-7. Compulsoryreinsurance with the Corporation by registered insurers. [Repealed by the Insurance Act, 2004]
+7. Compulsory reinsurance with the Corporation by registered insurers. [Repealed by the Insurance Act, 2004]
 
 8. Recovery of unpaid premiums from registered insurer.
 
@@ -64,21 +64,21 @@ An Act to set up the Nigeria Reinsurance Corporation to undertake reinsurance bu
 
 1. (1) There shall be established a corporation to be known as the Nigeria Reinsurance Corporation (hereinafter in this Act referred to as "the Corporation') which shall be constituted in accordance with and shall have such powers and duties as are conferred on it by the following provisions of this Act.
 
-(2) TheCorporation shall be a body corporate with perpetual succession and a common seal.
+(2) The Corporation shall be a body corporate with perpetual succession and a common seal.
 
-(3) TheCorporation may sue or be sued in its corporate name and may hold, acquire, and dispose of any property movable or immovable.
+(3) The Corporation may sue or be sued in its corporate name and may hold, acquire, and dispose of any property movable or immovable.
 
 ## Functions of the Corporation.
 
 2.(1) Subject to the provisions of this Act, the Corporation shall have power, within or outside Nigeria, to carry on reinsurance of any class of insurance business, including life insurance business, and to reinsure against loss of any kind arising from any risk or contingency in respect of any matter whatsoever.
 
-(2) Withoutprejudice to the generality of section (1) of this section, the Corporation shall have power to do any of the following things, that is-
+(2) Without prejudice to the generality of section (1) of this section, the Corporation shall have power to do any of the following things, that is-
 
-(a) toreinsure with any insurer carrying on insurance or reinsurance business, any risk undertaken by the Corporation and for that purpose to enter into reinsurance contracts; and
+(a) to reinsure with any insurer carrying on insurance or reinsurance business, any risk undertaken by the Corporation and for that purpose to enter into reinsurance contracts; and
 
 (b) to accept the reinsurance of any part of risks undertaken by any other person (being risks such that the Corporation has power to reinsure against) and to retrocede any part of such risk.
 
-(3) Exceptas may be expressly provided for by an order made under subsection (5) of this section, the Corporation shall have power to do anything or to enter into any transaction which in the opinion of the Board is calculated to facilitate the due performance of the functions of the Corporation under this Act and in particular the Corporation may-
+(3) Except as may be expressly provided for by an order made under subsection (5) of this section, the Corporation shall have power to do anything or to enter into any transaction which in the opinion of the Board is calculated to facilitate the due performance of the functions of the Corporation under this Act and in particular the Corporation may-
 
 (a) acquire any undertaking of any registered insurer or acquire, hold or have any shares or stock in, or any financial interest in any such undertaking;
 
@@ -86,11 +86,11 @@ An Act to set up the Nigeria Reinsurance Corporation to undertake reinsurance bu
 
 (c) assist in organising training schemes for employees of any registered insurer.
 
-(4) Notwithstandingthe provisions of this section, the African Reinsurance Corporation shall deal directly with insurance and reinsurance companies operating in Nigeria in respect of the five per cent compulsory cessions emanating from Nigeria.
+(4) Notwithstanding the provisions of this section, the African Reinsurance Corporation shall deal directly with insurance and reinsurance companies operating in Nigeria in respect of the five per cent compulsory cessions emanating from Nigeria.
 
-(5) Wherethe Minister is of the opinion that it is in the public interest so to do, he may, with the prior approval of the National Council of Ministers, by Order published in the Federal Gazette, abridge or restrict the powers of the Corporation to any extent necessary; and when so abridged or restricted the powers of the Corporation shall be exercisable subject to and in accordance with the provisions of the order, and not otherwise.
+(5) Where the Minister is of the opinion that it is in the public interest so to do, he may, with the prior approval of the National Council of Ministers, by Order published in the Federal Gazette, abridge or restrict the powers of the Corporation to any extent necessary; and when so abridged or restricted the powers of the Corporation shall be exercisable subject to and in accordance with the provisions of the order, and not otherwise.
 
-(6) Forthe avoidance of doubt, it is hereby declared that the foregoing provisions of this Act relate only to the capacity of the Corporation as a statutory corporation, and nothing in the said provisions shall be construed as authorising the disregard by the Corporation of any rule of law.
+(6) For the avoidance of doubt, it is hereby declared that the foregoing provisions of this Act relate only to the capacity of the Corporation as a statutory corporation, and nothing in the said provisions shall be construed as authorising the disregard by the Corporation of any rule of law.
 
 ## Board of Directors.
 
@@ -98,21 +98,21 @@ An Act to set up the Nigeria Reinsurance Corporation to undertake reinsurance bu
 
 (2) The Board shall comprise the following members, that is to say -
 
-(a) eightpersons (being persons who are not Federal or State public officers), appointed by the President, one of which members shall be appointed as Chairman of the Board by the President; and
+(a) eight persons (being persons who are not Federal or State public officers), appointed by the President, one of which members shall be appointed as Chairman of the Board by the President; and
 
 (b) the Managing Director of the Corporation.
 
-(3) TheChairman shall hold office for three years and shall be eligible for re- appointment.
+(3) The Chairman shall hold office for three years and shall be eligible for re- appointment.
 
-(4) TheChairman may resign his appointment by a letter addressed to the Minister and the resignation shall take effect from the date on which the letter is received by the Minister.
+(4) The Chairman may resign his appointment by a letter addressed to the Minister and the resignation shall take effect from the date on which the letter is received by the Minister.
 
-(5) Thesupplementary provisions of the First Schedule to this Act shall have effect in relation to the procedure at meetings of the Board and such other matters as are specified therein.
+(5) The supplementary provisions of the First Schedule to this Act shall have effect in relation to the procedure at meetings of the Board and such other matters as are specified therein.
 
 ## Corporation not to be exempted from taxation, etc.
 
 4. (1) Subject to subsection (2) of this section, the Corporation shall be liable to taxation under any applicable law (including liability for any duty, rate, levy or other charge whatsoever whether general or local properly levied and payable.)
 
-(2) Nothingin this section shall be construed as imposing liability for company income tax upon the Corporation until such time as the amount in the general reserve fund of the Corporation is for the first time equal to twice the amount of the paid-up capital of the Corporation.
+(2) Nothing in this section shall be construed as imposing liability for company income tax upon the Corporation until such time as the amount in the general reserve fund of the Corporation is for the first time equal to twice the amount of the paid-up capital of the Corporation.
 
 ## Directions by the Minister.
 
@@ -124,7 +124,7 @@ An Act to set up the Nigeria Reinsurance Corporation to undertake reinsurance bu
 
 6. (1) The Insurance Act shall apply to the Corporation to the same extent as it applies to insurers under that Act; and accordingly, and in so far as the provisions of the Insurance Act are not inconsistent with those of this Act, the Corporation shall, where applicable, comply with the requirements of that Act as if the Corporation were an insurer registered pursuant to that Act and the Insurance Act shall in relation to the Corporation have effect and be construed accordingly.
 
-(2) Theprovisions of subsection (1) of this section shall apply mutatis mutandis to the National Insurance Corporation of Nigeria established pursuant to the National Insurance Corporation of Nigeria Act.
+(2) The provisions of subsection (1) of this section shall apply mutatis mutandis to the National Insurance Corporation of Nigeria established pursuant to the National Insurance Corporation of Nigeria Act.
 
 REPEALED BY INSURANCE ACT, 2004
 
@@ -146,23 +146,23 @@ REPEALED BY INSURANCE ACT, 2004
 
 (b) be a debt due to the Corporation, and the Corporation may sue for and recover that amount in any court of competent jurisdiction from the registered insurer.
 
-(2) Inany action brought under subsection (1) of this section, the production by the Corporation of a certificate signed by the Director of Insurance setting out the name of the defendant and the amount of premium due shall be sufficient evidence of the amount so due, and sufficient authority for the court to give judgment for the said amount.
+(2) In any action brought under subsection (1) of this section, the production by the Corporation of a certificate signed by the Director of Insurance setting out the name of the defendant and the amount of premium due shall be sufficient evidence of the amount so due, and sufficient authority for the court to give judgment for the said amount.
 
 ## Duty of registered insurer to furnish information.
 
-9. Itshall be the duty of every registered insurer to produce to any person authorised by the Managing Director of the Corporation, upon the production by that person of a duly authenticated document showing his authority, such books of accounts, records, documents and to supply copies and extracts from such books, records, documents and to furnish such other information as may reasonably be required for the purposes of sections 7 and 8 or any other provision of this Act.
+9. It shall be the duty of every registered insurer to produce to any person authorised by the Managing Director of the Corporation, upon the production by that person of a duly authenticated document showing his authority, such books of accounts, records, documents and to supply copies and extracts from such books, records, documents and to furnish such other information as may reasonably be required for the purposes of sections 7 and 8 or any other provision of this Act.
 
 ## Share capital of the Corporation, etc.
 
 10. (1) The authorised capital of the Corporation shall be ten million naira divided into 10,000 shares of N1000 each out of which there shall be issued such proportion as may be resolved by the Board and approved by the Minister and all the issued share capital shall be subscribed by and paid up at par by the Federal Government upon the establishment of the Corporation.
 
-(2) Anyfurther portion of the authorised capital of the Corporation may be called up and the Board may, with the approval of the Minister, from time to time resolve and the Federal Government shall subscribe and pay up the amount so called up.
+(2) Any further portion of the authorised capital of the Corporation may be called up and the Board may, with the approval of the Minister, from time to time resolve and the Federal Government shall subscribe and pay up the amount so called up.
 
-(3) TheMinister may, from time to time, with the approval of the National Council of Ministers, increase the share capital of the Corporation, by order published in the Federal Gazette and, as soon as may be after any such increase, the Board may make calls for the additional shares on such terms and conditions as the Board may determine.
+(3) The Minister may, from time to time, with the approval of the National Council of Ministers, increase the share capital of the Corporation, by order published in the Federal Gazette and, as soon as may be after any such increase, the Board may make calls for the additional shares on such terms and conditions as the Board may determine.
 
 ## General reserve fund.
 
-11. Thecorporation shall establish a genera reserve fund to which shall be allocated from the net profits of the Corporation at the end of each financial year of the Corporation-
+11. The corporation shall establish a genera reserve fund to which shall be allocated from the net profits of the Corporation at the end of each financial year of the Corporation-
 
 (a) fifty per cent of the net profits of the Corporation for the year, when at the end o f the year the fund is less than the authorized capital of the Corporation;
 
@@ -172,15 +172,15 @@ REPEALED BY INSURANCE ACT, 2004
 
 ## Liability of share-holder limited.
 
-12. Theliability of any holder of shares in the Corporation shall be limited to the amount, if any, unpaid on the shares held by the holder.
+12. The liability of any holder of shares in the Corporation shall be limited to the amount, if any, unpaid on the shares held by the holder.
 
 ## Managing Director of the Corporation.
 
 13. (1) There shall be an employee of the Corporation who shall be called the Managing Director and who shall be the chief executive of the Corporation and shall be responsible for the day-to-day management of the affairs of the Corporation.
 
-(2) TheManaging Director shall be appointed by the National Council of Ministers on the recommendation of the Minister.
+(2) The Managing Director shall be appointed by the National Council of Ministers on the recommendation of the Minister.
 
-(3) Anyperson appointed as the Managing Director shall not, while he is the holder of that office, be the holder of the office of a director in any bank, corporation, company or any other concern except with the approval of the Minister.
+(3) Any person appointed as the Managing Director shall not, while he is the holder of that office, be the holder of the office of a director in any bank, corporation, company or any other concern except with the approval of the Minister.
 
 ## Secretary to the Corporation
 
@@ -188,13 +188,13 @@ REPEALED BY INSURANCE ACT, 2004
 
 (2) The Secretary shall be responsible to the Chairman and the Managing Director and be under their direction and control.
 
-(3) TheSecretary shall keep the records and conduct the correspondence of the Corporation and perform such other duties as the Chairman or Managing Director may, from time to time, direct and, without prejudice to the generality of the foregoing, the Secretary shall be responsible for the following matters, that is to say –
+(3) The Secretary shall keep the records and conduct the correspondence of the Corporation and perform such other duties as the Chairman or Managing Director may, from time to time, direct and, without prejudice to the generality of the foregoing, the Secretary shall be responsible for the following matters, that is to say –
 
 (a) making arrangements for meetings of the Board;
 
 (b) preparing the agenda and the minutes of such meetings;
 
-(c) conveyingdecisions of the Board to members of the Board; and
+(c) conveying decisions of the Board to members of the Board; and
 
 (d) arranging for payments of fees and allowances and all other matters affecting members of the Board.
 
@@ -202,17 +202,17 @@ REPEALED BY INSURANCE ACT, 2004
 
 15. (1) The Board shall make rules for the establishment and maintenance of a fund to be known as the Nigeria Reinsurance Corporation Pension and Welfare Fund for providing pensions to employees of the Corporation, and in the case of injuries to such employees or of their death while engaged on the Corporation's business, for providing benefits to them or their dependants.
 
-(2) Provisionshall be made by the rules for the payment of contributions to the said fund by the Corporation or the employees of the Corporation or by both, as the Minister may direct or require.
+(2) Provision shall be made by the rules for the payment of contributions to the said fund by the Corporation or the employees of the Corporation or by both, as the Minister may direct or require.
 
-(3) Rulesmade for the purposes of this section shall not have effect until approved by the Minister.
+(3) Rules made for the purposes of this section shall not have effect until approved by the Minister.
 
 ## Accounts and audit.
 
 16. (1) The Corporation shall keep proper accounts and proper records in relation thereto and shall, in respect of each financial year, prepare a balance sheet, a profit and loss account, revenue accounts and other statements and abstracts, in accordance with the requirements of the Insurance Act.
 
-(2) Theaccounts of the Corporation shall be audited by auditors in Nigeria appointed annually from the list of auditors and in accordance with the guidelines supplied by the Auditor General of the Federation of the Council of Ministers.
+(2) The accounts of the Corporation shall be audited by auditors in Nigeria appointed annually from the list of auditors and in accordance with the guidelines supplied by the Auditor General of the Federation of the Council of Ministers.
 
-(3) Theauditors shall, on completion of the audits of the accounts of the Corporation for each financial year, prepare and submit to the Board the following two reports, that is to say –
+(3) The auditors shall, on completion of the audits of the accounts of the Corporation for each financial year, prepare and submit to the Board the following two reports, that is to say –
 
 (a) a general report setting out the observations and recommendations of the auditors on the financial affairs of the Corporation for that year and on any other important matters which the auditors may consider necessary to bring to the knowledge of the general public; and
 
@@ -224,11 +224,11 @@ REPEALED BY INSURANCE ACT, 2004
 
 ## Winding up the Corporation.
 
-18. TheCorporation shall not be wound up except by or under the authority of an enactment.
+18. The Corporation shall not be wound up except by or under the authority of an enactment.
 
 ## Regulations.
 
-19. Withoutprejudice to any other power of the Minister Regulations. under this Act to make regulations for any special purposes, regulations may be made by the Minister generally for the purposes of this Act.
+19. Without prejudice to any other power of the Minister Regulations. under this Act to make regulations for any special purposes, regulations may be made by the Minister generally for the purposes of this Act.
 
 ## Interpretation.
 
@@ -264,7 +264,7 @@ Supplementary Provisions with Respect to Procedure at Meetings, etc. of the Boar
 
 (b) notices to be given of such meetings and proceedings thereat;
 
-(c) thekeeping of minutes, and the custody, production and inspection of such minutes; and
+(c) the keeping of minutes, and the custody, production and inspection of such minutes; and
 
 (d) the opening, keeping, closing and auditing of accounts.
 
@@ -272,13 +272,13 @@ Supplementary Provisions with Respect to Procedure at Meetings, etc. of the Boar
 
 3. The quorum for meetings of the Board shall be six and the quorum for meetings of any committee of the Board shall be determined by the Board.
 
-4. Wherestanding orders made under paragraph 1 of this Schedule provide for the Board to co-opt persons who are not members of the Board such persons may advise the Board on any matter referred to them by the Board but shall not be entitled to vote at a meeting of the Board.
+4. Where standing orders made under paragraph 1 of this Schedule provide for the Board to co-opt persons who are not members of the Board such persons may advise the Board on any matter referred to them by the Board but shall not be entitled to vote at a meeting of the Board.
 
-5. Theaffixing of the seal of the Corporation shall be authenticated by the signatures of the Chairman and another member of the Board authorised either generally or specifically by the Board to act for the purpose, and of the Managing Director or some other employee of the Corporation authorised either generally or specifically to act for the purpose.
+5. The affixing of the seal of the Corporation shall be authenticated by the signatures of the Chairman and another member of the Board authorised either generally or specifically by the Board to act for the purpose, and of the Managing Director or some other employee of the Corporation authorised either generally or specifically to act for the purpose.
 
-6. Anydocument purporting to be a document executed under the seal of the Corporation authenticated as provided for in paragraph 5 of this Schedule shall be received in evidence and shall, unless the contrary is proved, be presumed to be executed.
+6. Any document purporting to be a document executed under the seal of the Corporation authenticated as provided for in paragraph 5 of this Schedule shall be received in evidence and shall, unless the contrary is proved, be presumed to be executed.
 
-7. Anycontract or instrument which if made or executed by any person not being a body corporate would not be required to be under seal, may be made or executed on behalf of the Corporation by any person generally or specially authorised to act for the purpose by the Corporation.
+7. Any contract or instrument which if made or executed by any person not being a body corporate would not be required to be under seal, may be made or executed on behalf of the Corporation by any person generally or specially authorised to act for the purpose by the Corporation.
 
 8. Any member of the Board who has a personal interest in any contract or arrangement entered into or proposed to be considered by the Board shall forthwith disclose his interest to the Board and shall not vote on any question relating to the contract or arrangement.
 
@@ -298,11 +298,11 @@ Provisions Relating to Compulsory Reinsurance with the Corporation by Registered
 
 1. The liability of the Corporation shall commence simultaneously with that of the registered insurer.
 
-2. Allloss settlements properly made by the registered insurer shall be binding on the Corporation.
+2. All loss settlements properly made by the registered insurer shall be binding on the Corporation.
 
-3. Theregistered insurer shall furnish the Corporation on such forms and at such times as the Board may specify, particulars of the cessions to be made and shall advise the Corporation of any material alteration affecting such cessions.
+3. The registered insurer shall furnish the Corporation on such forms and at such times as the Board may specify, particulars of the cessions to be made and shall advise the Corporation of any material alteration affecting such cessions.
 
-4. Accountsshall be rendered by the registered insurer to the Corporation at times to be prescribed by the Board and shall also contain matters likewise to be so prescribed.
+4. Accounts shall be rendered by the registered insurer to the Corporation at times to be prescribed by the Board and shall also contain matters likewise to be so prescribed.
 
 ## Reference
 

@@ -118,7 +118,7 @@ _______________________________________________
 
 ### PART X : CRIMINAL PROSECUTION AND OFFENCES
 
-45. Offencesand penalties
+45. Offences and penalties
 
 46. Power to compound offences
 
@@ -126,7 +126,7 @@ _______________________________________________
 
 ### PART XI : FINANCIAL ACCOUNTS
 
-48. Accountsand audit
+48. Accounts and audit
 
 49. Annual report
 
@@ -134,15 +134,15 @@ _______________________________________________
 
 50. Advertisement
 
-51. Exemptionfrom Insurance Act
+51. Exemption from Insurance Act
 
 52. Power to borrow.
 
-53. Relationswith the Central Bank of Nigeria
+53. Relations with the Central Bank of Nigeria
 
-54. ExternalAuditors of all insured Institutions and reporting requirements
+54. External Auditors of all insured Institutions and reporting requirements
 
-55. Indemnityof the Corporation
+55. Indemnity of the Corporation
 
 56. Regulations
 
@@ -154,7 +154,7 @@ _______________________________________________
 
 60. Citation
 
-NIGERIADEPOSIT INSURANCE CORPORATION ACT 2006
+NIGERIA DEPOSIT INSURANCE CORPORATION ACT 2006
 
 An Act to repeal the Nigeria Deposit Insurance Corporation Act 1988 and to enact the Nigeria Deposit Insurance Corporation Act, 2006; And for Related Matters.
 
@@ -610,7 +610,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria -
 
 (c) accept an accommodation bill with interest for a period not exceeding 90 days maturity exclusive of days of grace and subject to renewals of not more than seven times;
 
-Providedthat interest rates applicable to facilities extended to the failing institution shall not exceed the Minimum Rediscount Rate of the Central Bank of Nigeria.
+Provided that interest rates applicable to facilities extended to the failing institution shall not exceed the Minimum Rediscount Rate of the Central Bank of Nigeria.
 
 38. (1) The Corporation, in consultation with the Central Bank of Nigeria, may-
 
@@ -802,9 +802,9 @@ Providedthat interest rates applicable to facilities extended to the failing ins
 
 "Bridge bank" means a new bank organized by the Corporation in accordance with section 39 of this Act;
 
-"Closeassociate" means partner, associate, employer, close friend or relation;
+"Close associate" means partner, associate, employer, close friend or relation;
 
-"Competentcourt" means a High Court of the State including the High Court of the Federal Capital Territory, Abuja and the Federal High Court;
+"Competent court" means a High Court of the State including the High Court of the Federal Capital Territory, Abuja and the Federal High Court;
 
 "Corporation"means the Nigeria Deposit Insurance Corporation established under section 1 of this Act.
 
@@ -816,11 +816,11 @@ Providedthat interest rates applicable to facilities extended to the failing ins
 
 "Failing insured institution" means an insured institution whose capital to risk weighed assets ratio or regulatory capital is below the minimum prescribed by the Central Bank of Nigeria.
 
-"Financialinstitution" means any person III Nigeria who transacts banking business but who is not a licensed bank.
+"Financial institution" means any person III Nigeria who transacts banking business but who is not a licensed bank.
 
 "Insured bank" means a licensed bank and other deposit-taking financial institution, the deposits of which are insured in accordance With the provisions of this Act;
 
-"Insuredinstitution" has the same meaning as 'Insured Bank';
+"Insured institution" has the same meaning as 'Insured Bank';
 
 "Liquidator"means the Nigerian Deposit Insurance Corporation or such other persons appointed by the Corporation to act as a liquidator;
 
@@ -830,11 +830,11 @@ Providedthat interest rates applicable to facilities extended to the failing ins
 
 "Partners" in section 54 (3) shall include Directors of a limited liability company carrying out Audit functions in respect of an Insured Institution,
 
-"Significantinterest" means shares of an aggregate value of not less than 5% of the total shareholding, whether held directly by the person or through other person or a company in which he has shareholding;
+"Significant interest" means shares of an aggregate value of not less than 5% of the total shareholding, whether held directly by the person or through other person or a company in which he has shareholding;
 
 "State" means any of the States of the Federation;
 
-"SupervisoryAuthorities" means the Corporation, the Central Bank of Nigeria and any other government body charged with regulation or supervision of banks and other financial institutions.
+"Supervisory Authorities" means the Corporation, the Central Bank of Nigeria and any other government body charged with regulation or supervision of banks and other financial institutions.
 
 60. This Act may be cited as the Nigeria Deposit Insurance Corporation Act, 2006.
 
@@ -864,7 +864,7 @@ Proceedings of the Board
 
 (2) Any contract or instrument which If made or executed by a person not being a body corporate, would not be required to be under seal may be made or executed on behalf of the Board by any person generally or specially authorized to act for that purpose by the Board.
 
-CORRIGENDUMON NIGERIAN DEPOSIT INSURANCE COMPANY ACT, 2006
+CORRIGENDUM ON NIGERIAN DEPOSIT INSURANCE COMPANY ACT, 2006
 
 Reference is made to Official Gazette No. 73 of 29th December, 2006, Volume 93 for Nigerian Deposit Insurance Corporation Act No. 16, 2006-
 

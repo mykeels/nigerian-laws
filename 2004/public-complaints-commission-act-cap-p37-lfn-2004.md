@@ -66,7 +66,7 @@ An Act to establish the Public Complaints Commission with wide powers to inquire
 
 ## 4. Application of Pensions Act
 
-(1) The Federal Civil service Commission may by order published in the Federal Gazette declarethe office of any person employed in the Commission to be a pensionable office for the purposes of the Pensions Act; and any order so made may be given retrospective effect but shall not be made to take effect on a date earlier than 16 October 1975.
+(1) The Federal Civil service Commission may by order published in the Federal Gazette declare the office of any person employed in the Commission to be a pensionable office for the purposes of the Pensions Act; and any order so made may be given retrospective effect but shall not be made to take effect on a date earlier than 16 October 1975.
 
 (2) Subject to subsections (3) and (4) of this section, the Pensions Act shall, in its application by virtue of subsection (1) of this section to any office, have effect as if the office were in the public service of the Federation within the meaning of the Constitution of the Federal Republic of Nigeria, 1999.
 

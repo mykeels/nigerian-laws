@@ -136,7 +136,7 @@ An Act to establish an Autonomous Foreign Exchange Market and to provide for the
 
 (f) such other money market instruments as the Central Bank may, from time to time, with the approval of the Minister, determine.
 
-3. (1) Exceptas required under any enactment or law, a person executing a transaction in the Market shall not be required and, if required, shall not be obliged, to disclose the source of any foreign currency to be sold in the Market.
+3. (1) Except as required under any enactment or law, a person executing a transaction in the Market shall not be required and, if required, shall not be obliged, to disclose the source of any foreign currency to be sold in the Market.
 
 (2) No foreign currency imported pursuant to this Act shall be liable to seizure or forfeiture or to suffer any form of expropriation by the Federal or a State Government except as provided under this Act.
 
@@ -170,17 +170,17 @@ An Act to establish an Autonomous Foreign Exchange Market and to provide for the
 
 (l) foreign currency from such other sources as the Minister may, from time to time, specify by order published in the Gazette.
 
-5. (1) TheCentral Bank may appoint, as an Authorised Dealer or Authorised Buyer of foreign currency, any bank or non-banking corporate organisation which shows evidence of adequate resources and capacity to operate in accordance with the provisions of this Act.
+5. (1) The Central Bank may appoint, as an Authorised Dealer or Authorised Buyer of foreign currency, any bank or non-banking corporate organisation which shows evidence of adequate resources and capacity to operate in accordance with the provisions of this Act.
 
 (2) An Authorised Dealer or Authorised Buyer appointed under subsection (1) of this section shall operate in the Market subject to such terms and conditions as the Central Bank may specify in the letter of appointment.
 
-6. (1) TheCentral Bank may revoke the appointment of an Authorised Dealer or Authorised Buyer, if it has reason to believe that it is not in the national interest that the Authorised Dealer or Authorised Buyer shall continue to operate as an Authorised Dealer or Authorised Buyer under this Act.
+6. (1) The Central Bank may revoke the appointment of an Authorised Dealer or Authorised Buyer, if it has reason to believe that it is not in the national interest that the Authorised Dealer or Authorised Buyer shall continue to operate as an Authorised Dealer or Authorised Buyer under this Act.
 
 (2) A person aggrieved by the decision of the Central Bank under subsection (1) of this section may, within 28 days of the receipt by him of the letter of revocation, appeal in writing to the Minister.
 
 (3) The Minister may, after giving consideration to the circumstances of the case, reverse or affirm the decision of the Central Bank, as the case may be.
 
-7. (1) Transactionsin the Market shall be as in the inter-bank system, that is, between—
+7. (1) Transactions in the Market shall be as in the inter-bank system, that is, between—
 
 (a) the public and Authorised Dealers appointed under this Act;
 
@@ -198,7 +198,7 @@ An Act to establish an Autonomous Foreign Exchange Market and to provide for the
 
 10. Subject to the provision of paragraph (b) of section 11 of this Act and except where a transaction is prohibited by law, any transaction adequately supported by appropriate documentation shall, for the purposes of this Act, be an eligible transaction for the purchase of foreign exchange in the Market.
 
-11. Nothing in this Act shall beconstrued—
+11. Nothing in this Act shall be construed—
 
 (a) as permitting any unrestrained or general dealing in foreign currencies on terms inconsistent with the provisions of this Act;
 
@@ -212,7 +212,7 @@ An Act to establish an Autonomous Foreign Exchange Market and to provide for the
 
 14. The importation and exportation of the naira shall remain prohibited except as permitted under guidelines issued, from time to time, by the Central Bank.
 
-15. (1) Anyperson may invest in any enterprise or security, with foreign currency or capital imported into Nigeria through an Authorised Dealer either by telegraphic transfer, cheques or other negotiable instruments and converted into the naira in the Market in accordance with the provisions of this Act.
+15. (1) Any person may invest in any enterprise or security, with foreign currency or capital imported into Nigeria through an Authorised Dealer either by telegraphic transfer, cheques or other negotiable instruments and converted into the naira in the Market in accordance with the provisions of this Act.
 
 (2) The Authorised Dealer through which the foreign currency or capital for the investment referred to in subsection (1) of this section is imported shall, within 24 hours of the importation, issue a Certificate of Capital Importation to the investor and shall, within 48 hours thereafter, make returns to the Central Bank giving such information as the Central Bank may, from time to time, require.
 
@@ -220,7 +220,7 @@ An Act to establish an Autonomous Foreign Exchange Market and to provide for the
 
 (4) Foreign currency imported into Nigeria and invested in any enterprise pursuant to subsection (1) of this section shall be guaranteed unconditional transferability of funds, through an Authorised Dealer in freely convertible currency, relating to—
 
-(a) dividends or profits (net of taxes) attributable to theinvestment;
+(a) dividends or profits (net of taxes) attributable to the investment;
 
 (b) payments in respect of loan servicing where a foreign loan has been obtained;and
 
@@ -236,7 +236,7 @@ An Act to establish an Autonomous Foreign Exchange Market and to provide for the
 
 ## Part II : Operation of Foreign Currency Domiciliary Accounts
 
-17. (1) Anyperson may open, maintain and operate a domiciliary account designated in foreign currency with an Authorised Dealer.
+17. (1) Any person may open, maintain and operate a domiciliary account designated in foreign currency with an Authorised Dealer.
 
 (2) The foreign currency in which a domiciliary account may be opened, maintained and operated shall be any internationally convertible currency.
 
@@ -260,9 +260,9 @@ An Act to establish an Autonomous Foreign Exchange Market and to provide for the
 
 (3) For the avoidance of doubt, no Authorised Dealer shall permit or in any way facilitate the withdrawal of the foreign currency referred to in subsection (1) of this section by any means other than by cash.
 
-22. (1) Notwithstanding anything to the contrary contained in any enactment or law and except as provided in subsection (2) of this section, no person shall, in Nigeria, make or accept cash payment, whether denominated in foreign currency or not, for the purchase or acquisition of thefollowing—
+22. (1) Notwithstanding anything to the contrary contained in any enactment or law and except as provided in subsection (2) of this section, no person shall, in Nigeria, make or accept cash payment, whether denominated in foreign currency or not, for the purchase or acquisition of the following—
 
-(a) landedproperties;
+(a) landed properties;
 
 (b) securities, including stocks, shares, debentures and all forms of negotiable instruments;and
 
@@ -296,7 +296,7 @@ may deal in, invest in, acquire or dispose of, create or transfer any interest i
 
 27. A person may export goods or services from Nigeria if—
 
-(a) the goods or services are not prohibited by law inNigeria;
+(a) the goods or services are not prohibited by law in Nigeria;
 
 (b) payment for the goods or services is made by means of letter of credit or any other internationally acceptable mode for payments; and
 
@@ -304,7 +304,7 @@ may deal in, invest in, acquire or dispose of, create or transfer any interest i
 
 ## Part V : Collection of debts
 
-28. (1) Exceptwith the permission of the Minister, no agency of the Government authorised to receive any foreign currency or to receive from a person resident outside Nigeria a payment in naira, shall do or refrain from doing any act with intent to secure or do any act which involves, or which is in association with, or is preparatory to any transactionsecuring—
+28. (1) Except with the permission of the Minister, no agency of the Government authorised to receive any foreign currency or to receive from a person resident outside Nigeria a payment in naira, shall do or refrain from doing any act with intent to secure or do any act which involves, or which is in association with, or is preparatory to any transaction securing—
 
 (a) the delay in receipt, by the agency of the Government, of the whole or any part of the foreign currency, or of the payment, as the case may be;or
 
@@ -340,7 +340,7 @@ is guilty of an offence under this Act.
 
 (5) In addition to any other penalty imposed under this section, the foreign currency involved shall be forfeited to the Federal Government.
 
-30. (1) Inrelation to Part II of this Act, a person who—
+30. (1) In relation to Part II of this Act, a person who—
 
 (a) being a depositor, withdraws from an account affected by this Act, any foreign currency and sells the foreign currency to an unauthorised dealer whether in or outside Nigeria; or
 
@@ -360,7 +360,7 @@ is guilty of an offence under this Act.
 
 (a) in the case of an individual, to imprisonment for a term not exceeding two years;
 
-(b) in the case of an officer at the port of entry or a bank official, to imprisonment for a term not exceeding fiveyears;
+(b) in the case of an officer at the port of entry or a bank official, to imprisonment for a term not exceeding five years;
 
 (c) in the case of a body corporate, to a fine of ten times the amount of foreign currency involved.
 
@@ -368,7 +368,7 @@ is guilty of an offence under this Act.
 
 (a) the foreign currency involved, shall be forfeited to the Federal Government;
 
-(b) where an offence under this Part of this Act is committed by a body corporate the court may order that the body corporate shall thereupon and without any further assurance, but for the order, be wound up and all the assets and properties of the body corporate shall be forfeited to the FederalGovernment;
+(b) where an offence under this Part of this Act is committed by a body corporate the court may order that the body corporate shall thereupon and without any further assurance, but for the order, be wound up and all the assets and properties of the body corporate shall be forfeited to the Federal Government;
 
 (c) where an offence under this Part of this Act is committed by an Authorised Dealer, the court may, in addition to the penalty prescribed in paragraph (b) of this subsection, recommend that the license of the Authorised Dealer be revoked.
 
@@ -380,7 +380,7 @@ is guilty of an offence under this Act.
 
 (2) Where the foreign currency remains in the blocked account for a period of more than three years and in the absence of any action by the person from whom the foreign currency was seized to retrieve the foreign currency within the period, the Minister shall direct the Central Bank to transfer the foreign currency into the Consolidated Revenue Fund.
 
-33. (1) Thepersons specified in subsection (2) of this section shall comply with such directions as may be given to them, respectively, by the Central Bank,being—
+33. (1) The persons specified in subsection (2) of this section shall comply with such directions as may be given to them, respectively, by the Central Bank,being—
 
 (a) in the case of any such persons, directives as respects the exercise of any functions exercisable by them by virtue of anything done under any provision of this Act; and
 
@@ -394,9 +394,9 @@ is guilty of an offence under this Act.
 
 (a) bankers and Authorised Dealers;
 
-(b) persons to whom any power of the Central Bank under this Act has beendelegated;
+(b) persons to whom any power of the Central Bank under this Act has been delegated;
 
-(c) Government agencies authorised to accept the custody of securities and documents of title tosecurities;
+(c) Government agencies authorised to accept the custody of securities and documents of title to securities;
 
 (d) persons entrusted with the payment of capital moneys, dividends or interest in Nigeria.
 

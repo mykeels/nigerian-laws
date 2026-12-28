@@ -94,7 +94,7 @@ Supplementary provisions relating to the Council
 
 ### Second Schedule
 
-Supplementary provisions relating tothe Disciplinary Tribunal and Investigating Panel
+Supplementary provisions relating to the Disciplinary Tribunal and Investigating Panel
 
 ### Subsidiary Legislation
 
@@ -330,7 +330,7 @@ Registration
 
 (4) A person aggrieved by a decision of the Council made under this section may appeal to the Minister within one month after notification of the refusal is communicated to him
 
-### 12. Registrationof non-Nigerian pharmacists
+### 12. Registration of non-Nigerian pharmacists
 
 (1) A person who is not a citizen of Nigeria may be registered as pharmacist under this Act if the country of which he is a citizen or national, as the case may be, grants reciprocal registration facilities to Nigerian citizens and if-
 
@@ -418,7 +418,7 @@ in respect of any course, qualification or institution, but before withdrawing s
 
 (b) not later than seven days before its publication as aforesaid, send a copy of the instrument to the Minister.
 
-### 16. Supervisionof instructions and examinations, etc.
+### 16. Supervision of instructions and examinations, etc.
 
 (1) It shall be the duty of the Council to keep itself informed of the nature of-
 
@@ -442,7 +442,7 @@ and for the purposes of performing that duty the Council may appoint, either fro
 
 Professional discipline
 
-### 17. Establishmentof Disciplinary Tribunal and Investigating Panel
+### 17. Establishment of Disciplinary Tribunal and Investigating Panel
 
 (1) There shall be established a Tribunal to be known as the Pharmacists Council of Nigeria Disciplinary Tribunal (in this Act referred to as "the Tribunal") which shall be charged with the duty of considering and determining any case referred to it by the Investigating Panel established by subsection (3) of this section and any other case of which the Tribunal has cognisance under the following provisions of this Act.
 
@@ -460,7 +460,7 @@ Professional discipline
 
 (6) The Council may make rules not inconsistent with this Act as to acts which constitute professional misconduct.
 
-### 18. Penaltiesfor unprofessional conduct
+### 18. Penalties for unprofessional conduct
 
 (1) Where-
 
@@ -478,7 +478,7 @@ the Tribunal may, if it thinks fit, give a direction reprimanding that person or
 
 (b) no person shall be a member of the Tribunal for the purposes of reaching a decision which has been deferred or further deferred, unless he was present as a member of the Tribunal when the decision was deferred.
 
-(3) For the purposes of subsection (1) (b) ofthis section, a person shall not be treated as convicted, as therein mentioned, unless the conviction stands at a time when no appeal or further appeal is pending or may (without extension of time) be brought in connection with the conviction.
+(3) For the purposes of subsection (1) (b) of this section, a person shall not be treated as convicted, as therein mentioned, unless the conviction stands at a time when no appeal or further appeal is pending or may (without extension of time) be brought in connection with the conviction.
 
 (4) When the Tribunal gives a direction under subsection (1) of this section, the Tribunal shall cause notice of the direction to be served on the person to whom it relates.
 
@@ -534,7 +534,7 @@ Any person not a member of the Pharmaceutical Society of Nigeria (in this Act re
 
 (3) Rules when made under this section shall, if the chairman of the Council so directs, be published in the Gazette.
 
-### 22. Provisionof library facilities, etc.
+### 22. Provision of library facilities, etc.
 
 The Council shall-
 
@@ -570,7 +570,7 @@ he is guilty of an offence.
 
 (6) Where an offence under this section which has been committed by a body corporate is proved to have been committed with the consent or connivance of or to be attributable to any neglect on the part of any director, manager, secretary or other similar officer of the body corporate or any person purporting to act in any such capacity, he, as well as the body corporate, shall be deemed to be guilty of that offence and shall be liable to be prosecuted against and punished accordingly.
 
-### 24. Regulationsand rules
+### 24. Regulations and rules
 
 (1) In this section, "the relevant date" means the third anniversary of the coming into force of this Act or such earlier date as may be prescribed for the purposes of this section by order of the Minister published in the Gazette.
 
@@ -642,7 +642,7 @@ This Act may be cited as the Pharmacists Council of Nigeria Act.
 
 SUPPLEMENTARY PROVISIONS RELATING TO THE COUNCIL
 
-Qualifications and tenure of officeof members of the Council
+Qualifications and tenure of office of members of the Council
 
 1. (1) A person shall not be a member of the Council unless he is a Nigerian citizen fully registered under this Act as a pharmacist and at the date of his appointment has had not less than seven years' post-call experience in the pharmacy profession.
 
@@ -726,7 +726,7 @@ The Disciplinary Tribunal
 
 (f) for requiring, in a case where it is alleged that the person who is the subject of the proceedings is guilty of infamous conduct in any professional respect, that where the Disciplinary Tribunal adjudges that the allegation has not been proved it shall record a finding that the person is not guilty of such conduct in respect of the matters to which the allegation relates; and
 
-(g) for publishing in the Gazette noticeof any direction of the Disciplinary Tribunal which has taken effect providing that a person's name shall be struck off a register.
+(g) for publishing in the Gazette notice of any direction of the Disciplinary Tribunal which has taken effect providing that a person's name shall be struck off a register.
 
 3. For the purposes of any proceedings before the Disciplinary Tribunal any member of the Disciplinary Tribunal may administer oaths and any party to the proceedings may issue out of the registry of the Federal High Court writs of subpoena ad testificandum and deces tecum butno person appearing before the Disciplinary Tribunal shall be compelled-
 
@@ -848,11 +848,11 @@ The proceedings of the Tribunal shall be held and its findings and directions sh
 
 The Tribunal may, of its own motion, or upon the application of any party, adjourn the hearing on such terms as to costs or otherwise as the Tribunal may think fit.
 
-11. Penaltyfor giving false evidence
+11. Penalty for giving false evidence
 
 If any person wilfully gives false evidence on oath before the Tribunal during the course of any proceedings, or wilfully makes a false statement in any affidavit sworn for the purpose of any such proceedings, the Tribunal may refer the matter to the Attorney-General of the Federation for necessary action.
 
-12. Findingsof not guilty
+12. Findings of not guilty
 
 If, after the hearing, the Tribunal adjudges that the allegations of infamous conduct in a professional respect have not been proved, the Tribunal shall record a finding that the pharmacist is not guilty of such conduct in respect of the matter to which the allegation relates.
 
@@ -860,11 +860,11 @@ If, after the hearing, the Tribunal adjudges that the allegations of infamous co
 
 The Tribunal may, without finding any misconduct proved against a pharmacist, nevertheless order any party to pay the costs of the proceedings having regard to his conduct and to all the circumstances of the case the Tribunal shall think fit so to order.
 
-14. Publicationsof directions of Tribunal
+14. Publications of directions of Tribunal
 
 Subject to the provisions of section 18 (5) of the Act (relating to the lodging of an appeal against the direction of the Tribunal) any direction given by the Tribunal in accordance with section l8 (1) of the Act, shall be published in the Federal Gazette as soon as such direction takes effect.
 
-15. Recordof proceedings
+15. Record of proceedings
 
 (1) Shorthand notes of proceedings may be taken by a person appointed by the Tribunal and any party who appeared at the proceedings shall be entitled to respect the transcript thereof.
 
@@ -872,15 +872,15 @@ Subject to the provisions of section 18 (5) of the Act (relating to the lodging 
 
 (3) If no shorthand notes are taken, the chairman of the Tribunal shall take a note of the proceedings and the provisions of these Rules as to inspection and taking of copies shall apply to such notes accordingly.
 
-16. Dispensingwith provisions
+16. Dispensing with provisions
 
 The Tribunal may dispense with any requirement of these Rules respecting notices, affidavit, documents, service or time in any case where it appears to the Tribunal to be just to do so.
 
-17. Extensionof time
+17. Extension of time
 
 The Tribunal may, in any given case, extend the time to do anything under these Rules.
 
-18. Exhibitsand books
+18. Exhibits and books
 
 The Tribunal may order that any books or other exhibits, produced or used at a hearing, be retained by the secretary until the time within which an appeal may be entered has expired, and if notice of appeal is given, until the appeal is heard or otherwise disposed of.
 
@@ -908,7 +908,7 @@ These Rules may be cited as the Pharmacists Council of Nigeria (Disciplinary Tri
 
 [Rule 5.]
 
-Noticeof hearing by the Tribunal
+Notice of hearing by the Tribunal
 
 In the Matter of A.B., a pharmacist
 
@@ -988,7 +988,7 @@ In exercise of the powers conferred upon the Pharmacists Council of Nigeria (her
 
 (n) list of all distributors and distributions records (Routine inspection).
 
-(2) Where the premises sought to be registered is a Retail Pharmacy, the company shall be wholly owned by a registered pharmacist or in partnership with other registeredpharmacists.
+(2) Where the premises sought to be registered is a Retail Pharmacy, the company shall be wholly owned by a registered pharmacist or in partnership with other registered pharmacists.
 
 3.- (1) For a pharmaceutical premises involved in whole: ale, distribution and importation of drugs, poison and devices, there shall beat least one registered pharmacist on the Board of Directors of the Company.
 
@@ -1024,7 +1024,7 @@ In exercise of the powers conferred upon the Pharmacists Council of Nigeria (her
 
 (b) documents provided for under sub-section 3 of this section.
 
-(6) Manufacturers of drugs, poisons and devices shall at all times keep proper recordsof all documents/information relating to :
+(6) Manufacturers of drugs, poisons and devices shall at all times keep proper records of all documents/information relating to :
 
 (a) the purchases of raw materials;
 
@@ -1084,7 +1084,7 @@ In exercise of the powers conferred upon the Pharmacists Council of Nigeria (her
 
 (c) be referred to the Disciplinary organs of Council for appropriate action.
 
-12. A person who contravenes or fails to comply with the provisions of these regulationsshall be guilty of an offence and liable on conviction to a fine ofN20,000.00 (twenty thousand naira).
+12. A person who contravenes or fails to comply with the provisions of these regulations shall be guilty of an offence and liable on conviction to a fine ofN20,000.00 (twenty thousand naira).
 
 13. In these regulations, unless the context otherwise requires:
 

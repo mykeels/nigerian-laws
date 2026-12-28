@@ -88,7 +88,7 @@ Where any trade dispute exists or is apprehended and it appears to the Minister 
 
 (ii) for, or in connection with, sound broadcasting or postal, telegraphic, cable, wireless or telephonic communications;
 
-(iii) formaintaining ports, harbours, docks or aerodromes, of for, or in connection with, transportation of person, goods or livestock by road, rail, sea, river or air;
+(iii) for maintaining ports, harbours, docks or aerodromes, of for, or in connection with, transportation of person, goods or livestock by road, rail, sea, river or air;
 
 (iv) for, or in connection with, the burial of the -dead, hospitals, the treatment of the sick, the prevention of disease, or any of the following public health matters, namely, sanitation, road-cleansing and the disposal of night-soil and rubbish;
 
@@ -102,7 +102,7 @@ Where any trade dispute exists or is apprehended and it appears to the Minister 
 
 (ii) the Nigerian Security Printing and Minting Company Limited;
 
-(iii) any body corporate licensed to carryon banking business under the Banks and Other Financial Institutions Act;
+(iii) any body corporate licensed to carry on banking business under the Banks and Other Financial Institutions Act;
 
 [Cap. 83.]
 

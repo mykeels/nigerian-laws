@@ -38,61 +38,61 @@ General financial provisions
 
 12. Loan of Two Hundred Thousand Naira to the Corporation.
 
-13. Repaymentof loan of Two Hundred Thousand Naira.
+13. Repayment of loan of Two Hundred Thousand Naira.
 
 14. Borrowing powers.
 
-15. Limiton borrowing.
+15. Limit on borrowing.
 
-16. Generalreserve fund.
+16. General reserve fund.
 
-17. Applicationof profits.
+17. Application of profits.
 
 Provisions relating to staff
 
-18. Officersand servants of the Corporation, etc.
+18. Officers and servants of the Corporation, etc.
 
-19. ManagingDirector of the Corporation.
+19. Managing Director of the Corporation.
 
-20. Secretaryof the Corporation.
+20. Secretary of the Corporation.
 
-21. Retirementbenefit fund for employees of the Corporation.
+21. Retirement benefit fund for employees of the Corporation.
 
 Accounts, Returns and Information
 
-22. Accountsand audit.
+22. Accounts and audit.
 
-23. Powerof National Council of Ministers to give directions to auditors, etc.
+23. Power of National Council of Ministers to give directions to auditors, etc.
 
-24. Returnsby the Corporation.
+24. Returns by the Corporation.
 
-25. Powerto call for information from the Corporation.
+25. Power to call for information from the Corporation.
 
 Legal proceedings
 
-26. Limitationof suits against the Corporation, etc.
+26. Limitation of suits against the Corporation, etc.
 
-27. Serviceof documents.
+27. Service of documents.
 
-28. Restrictionon execution against the property of the Corporation
+28. Restriction on execution against the property of the Corporation
 
-29. Indemnityof officers and servants of the Corporation.
+29. Indemnity of officers and servants of the Corporation.
 
 Miscellaneous and General
 
 30. False information.
 
-31. Offencesby body corporate.
+31. Offences by body corporate.
 
-32. Penaltyfor offences for which no other penalty is provided.
+32. Penalty for offences for which no other penalty is provided.
 
-33. Applicationof Companies and Allied Matters Act.
+33. Application of Companies and Allied Matters Act.
 
-34. Windingup of the Corporation.
+34. Winding up of the Corporation.
 
 35. Regulations.
 
-36. Powerof Board to make rules and by-laws.
+36. Power of Board to make rules and by-laws.
 
 37. Interpretation.
 
@@ -110,7 +110,7 @@ Constitution and Functions of the Corporation
 
 1. (1) There shall be for the purposes of this Act, a corporation to be known as the National Insurance Corporation of Nigeria (hereinafter in this Act referred to as "the Corporation") which shall be constituted in accordance with and shall have such powers and duties as are conferred on it by, or by virtue of the following provisions of this Act.
 
-(2) TheCorporation shall be a body corporate with perpetual succession and a common seal.
+(2) The Corporation shall be a body corporate with perpetual succession and a common seal.
 
 (3) The Corporation may sue or be sued in its corporate name and may hold, acquire, and dispose of any property movable or immovable.
 
@@ -120,21 +120,21 @@ Constitution and Functions of the Corporation
 
 (2) The Chairman shall be appointed by the President.
 
-(3) Allmembers of the Board, except the Managing Director, but including the Chairman, shall be appointed to serve as part-time members.
+(3) All members of the Board, except the Managing Director, but including the Chairman, shall be appointed to serve as part-time members.
 
-(4) TheBoard shall be responsible for the determination of the overall policy of the Corporation, and in particular with regard to the financial, economic and operational programs of the Corporation, and for ensuring the implementation of such policy; but the Board shall not in implementing such policy have or exercise any of the executive functions of the Corporation vested in the Managing Director pursuant to section 21 of this Act.
+(4) The Board shall be responsible for the determination of the overall policy of the Corporation, and in particular with regard to the financial, economic and operational programs of the Corporation, and for ensuring the implementation of such policy; but the Board shall not in implementing such policy have or exercise any of the executive functions of the Corporation vested in the Managing Director pursuant to section 21 of this Act.
 
 ## Composition of the Board of Directors, etc.
 
 3. (1) The membership of the Board shall comprise-
 
-(a) eightpersons who shall not be Federal or State public officers, one of whom shall be appointed as Chairman; and
+(a) eight persons who shall not be Federal or State public officers, one of whom shall be appointed as Chairman; and
 
 (b) the Managing Director of the Corporation.
 
-(2) Appointmentsof members of the Board under paragraph (a) of subsection (1) of this section, and of the Chairman, shall he made by the President only after first satisfying himself in respect thereof that the person concerned are persons of integrity, and of good standing in the community from which they are to be drawn; and in addition, the President must be satisfied that such persons are in the field of industry, commerce, finance or administration and also have specialised knowledge of the working of an insurance business, so as to be capable of discharging the functions of their office in a manner satisfactory to the President.
+(2) Appointments of members of the Board under paragraph (a) of subsection (1) of this section, and of the Chairman, shall he made by the President only after first satisfying himself in respect thereof that the person concerned are persons of integrity, and of good standing in the community from which they are to be drawn; and in addition, the President must be satisfied that such persons are in the field of industry, commerce, finance or administration and also have specialised knowledge of the working of an insurance business, so as to be capable of discharging the functions of their office in a manner satisfactory to the President.
 
-(3) Thesupplementary provisions contained in the Schedule to this Act shall have effect in relation to the Corporation, the Board and the other matters there mentioned.
+(3) The supplementary provisions contained in the Schedule to this Act shall have effect in relation to the Corporation, the Board and the other matters there mentioned.
 
 Functions of the Corporation.
 
@@ -170,7 +170,7 @@ Section 4 - Repealed by the Insurance Act, 2014
 
 5. (1) It is hereby declared that, subject to subsection (2) of this section, the Corporation shall be liable for taxation of any description (including liability for any duty, rate, levy or other charge whatsoever whether general or local, properly levied and payable).
 
-(2) Nothingin this section shall be construed to impose liability for company income tax upon the Corporation until such time as the amount in the general reserve fund of the Corporation is for the first time equal to twice the amount of the paid-up capital of the Corporation.
+(2) Nothing in this section shall be construed to impose liability for company income tax upon the Corporation until such time as the amount in the general reserve fund of the Corporation is for the first time equal to twice the amount of the paid-up capital of the Corporation.
 
 ## General directions.
 
@@ -224,7 +224,7 @@ General financial provisions
 
 13. (1) The Corporation shall at such times and in such manner as the Minister of Finance and Economic Development with the approval of the National Council of Ministers may direct, repay the loan made to the Corporation under section 12 of this Act, together with interest at the rate prescribed.
 
-(2) Anysums received by way of repayment of the said loan or of interest thereon shall be paid into the Consolidated Revenue Fund.
+(2) Any sums received by way of repayment of the said loan or of interest thereon shall be paid into the Consolidated Revenue Fund.
 
 ## Borrowing powers.
 
@@ -234,7 +234,7 @@ General financial provisions
 
 15. (1) Subject to the following provisions of this section, the Minister may by order direct that the aggregate of the amount outstanding in respect of the principal of any moneys borrowed by the Corporation shall not at any time exceed One Hundred Thousand Naira; and while such an order is in force, that aggregate amount shall not, except with the approval of the National Council of Ministers, exceed the sum so specified.
 
-(2) Nothingin this section shall prevent the Corporation from borrowing in excess of any limit (if any) imposed by virtue of subsection (1) of this section, for the purpose of paying off any loan.
+(2) Nothing in this section shall prevent the Corporation from borrowing in excess of any limit (if any) imposed by virtue of subsection (1) of this section, for the purpose of paying off any loan.
 
 (3) A person lending money to the Corporation shall not be bound to enquire whether the borrowing is within the power of the Corporation.
 
@@ -254,7 +254,7 @@ Provisions relating to staff
 
 18. (1) Subject to sections 19 and 20 of this Act, there shall be in the employ of the Corporation such number of officers and servants as may appear expedient and necessary to the Board for the proper and efficient conduct of the business and functions of the Corporation.
 
-(2) Unlessotherwise precluded by this Act, the Corporation may exercise any of the powers and perform any of the functions and duties conferred and imposed on the Corporation by this Act through or by any of its officers and servants duly authorised by the Corporation in that behalf.
+(2) Unless otherwise precluded by this Act, the Corporation may exercise any of the powers and perform any of the functions and duties conferred and imposed on the Corporation by this Act through or by any of its officers and servants duly authorised by the Corporation in that behalf.
 
 ## Managing Director of the Corporation.
 
@@ -264,13 +264,13 @@ Provisions relating to staff
 
 (b) not,while he is the holder of that office, hold any directorship in any corporation, company or concern other than the Corporation.
 
-(2) TheManaging Director shall be the chief executive of the Corporation and shall be responsible for the general administration of the Corporation, the execution of the policy of the Corporation and the transaction of its day-to-day business.
+(2) The Managing Director shall be the chief executive of the Corporation and shall be responsible for the general administration of the Corporation, the execution of the policy of the Corporation and the transaction of its day-to-day business.
 
 ## Secretary of the Corporation.
 
 20. There shall be appointed by the Minister, subject to the approval of the National Council of Ministers, an officer of the Corporation to be known as the Secretary.
 
-(2) TheSecretary shall be responsible to the Managing Director, as the chief executive officer of the Corporation, and under his direction and control, the Secretary shall carry out the day-to-day administration of the affairs of the Corporation; and without prejudice to the generality of the foregoing provisions of this subsection, the Secretary shall be responsible for the following matters, that is to say-
+(2) The Secretary shall be responsible to the Managing Director, as the chief executive officer of the Corporation, and under his direction and control, the Secretary shall carry out the day-to-day administration of the affairs of the Corporation; and without prejudice to the generality of the foregoing provisions of this subsection, the Secretary shall be responsible for the following matters, that is to say-
 
 (a) making arrangements for meetings of the Board;
 
@@ -284,9 +284,9 @@ Provisions relating to staff
 
 21. (1)The Board shall make rules for the establishment and maintenance of a fund to be known as the "National Insurance Corporation of Nigeria Pension and Welfare Fund" for providing pensions to employees of the Corporation, and in the case of injuries or death of such employees, for providing benefits to them or their dependents.
 
-(2) Provisionshall be made by the rules for the payment of contributions to the said fund by the Corporation or the employees of the Corporation or by both, as the Minister may direct or require.
+(2) Provision shall be made by the rules for the payment of contributions to the said fund by the Corporation or the employees of the Corporation or by both, as the Minister may direct or require.
 
-(3) Rulesmade for the purpose of this section shall not have effect until approved by the Minister.
+(3) Rules made for the purpose of this section shall not have effect until approved by the Minister.
 
 Accounts, Returns and Information
 
@@ -296,9 +296,9 @@ Accounts, Returns and Information
 
 22. (1) The Corporation shall keep proper accounts and proper records in relation thereto and shall, in respect of each financial year, prepare a balance sheet, a profit and loss account, revenue accounts, and other statements and abstracts, in accordance with the requirements of the Insurance Act.
 
-(2) Theaccounts of the Corporation shall be audited by auditors appointed from the list of auditors and in accordance with the guidelines supplied by the Auditor-General of the Federation.
+(2) The accounts of the Corporation shall be audited by auditors appointed from the list of auditors and in accordance with the guidelines supplied by the Auditor-General of the Federation.
 
-(3) Theauditors shall, on completion of the audits of the accounts of the Corporation for each financial year, prepare and submit to the Board the following two reports, that is to say-
+(3) The auditors shall, on completion of the audits of the accounts of the Corporation for each financial year, prepare and submit to the Board the following two reports, that is to say-
 
 (a) a report (elsewhere in this Act referred to as "the general report") which shall set out general observations and recommendations of the auditors on the financial affairs of the Corporation for that year and on any important matters which the auditors may consider necessary to bring to the knowledge of the general public; and
 
@@ -332,11 +332,11 @@ and the Minister shall, as soon as may be after receipt thereof, lay before the 
 
 25. (1) An officer of the Federal Ministry of Trade and Tourism not below the rank of senior assistant secretary may, if authorised by the Minister in that behalf, give notice in writing under this section to the Corporation requiring the Corporation to provide the Minister with such information relating to the property, financial position, activities or proposed activities of the Corporation as may be required by the notice.
 
-(2) TheCorporation shall within a reasonable time after a notice is given to it under subsection (1) of this section, provide the Minister with the information required thereby, but if a time is prescribed by the notice the Corporation shall provide the information within the time so prescribed.
+(2) The Corporation shall within a reasonable time after a notice is given to it under subsection (1) of this section, provide the Minister with the information required thereby, but if a time is prescribed by the notice the Corporation shall provide the information within the time so prescribed.
 
 Legal proceedings
 
-## 25. Powerto call for information from the Corporation.
+## 25. Power to call for information from the Corporation.
 
 Legal proceedings
 
@@ -368,7 +368,7 @@ Miscellaneous and General
 
 31. (1) Where an offence under this Act committed by any body corporate, including a registered insurer is proved to have been committed with the consent or connivance of, or to be attributable to any neglect on the part of, any director, manager, secretary or other similar officer of the body corporate, or any person who was purporting to act in any such capacity, he, as well as the body corporate, shall be guilty of that offence and liable to be proceeded against and punished accordingly.
 
-(2) Wherethe affairs of a body corporate established under any enactment are managed by its members, with or without directors, the expression "director" as used in subsection (1) of this section shall in proper case include any such member.
+(2) Where the affairs of a body corporate established under any enactment are managed by its members, with or without directors, the expression "director" as used in subsection (1) of this section shall in proper case include any such member.
 
 ## Penalty for offences for which no other penalty is provided.
 
@@ -390,9 +390,9 @@ Miscellaneous and General
 
 36. (1) The Board may make rules or bye-laws, not inconsistent with this Act or any regulations made there-under, for the general and efficient conduct of the business of the Corporation as an insurer, and without prejudice to the generality of the power so conferred rules or bye-laws may-
 
-(a) prescribethe manner and conditions subject to which the Corporation may enter into re-insurance contracts;
+(a) prescribe the manner and conditions subject to which the Corporation may enter into re-insurance contracts;
 
-(b) prescribepremium and commission rates, terms and conditions, to be offered by the Corporation in connection with insurance or reinsurance business.
+(b) prescribe premium and commission rates, terms and conditions, to be offered by the Corporation in connection with insurance or reinsurance business.
 
 (2) Where rules or bye-laws are made pursuant to subsection (1) of this section, it shall not be necessary for their validity to cause them to be published in the Federal Gazette but the Board shall bring them to the notice of such interested persons (including officers and servants of the Corporation) as the Board may, from time to time, determine.
 
@@ -440,13 +440,13 @@ Tenure and Vacation of Office of Member of the Board
 
 (2) A member of the Board holding office as aforesaid shall, unless he previously vacates it, vacate that office on the expiration of the period of three years beginning with the date of his appointment.
 
-(3) personceasing to hold office as a member of the Board otherwise than by removal for misconduct shall be eligible for re-appointment as such a member.
+(3) person ceasing to hold office as a member of the Board otherwise than by removal for misconduct shall be eligible for re-appointment as such a member.
 
-(4) Beforeappointing a person to be a member of the Board under section 3(l)(a) of this Act, the Minister shall satisfy himself that the person shall have no such financial or other interest as is likely to affect pre- judicially the discharge by him of his functions as a member of the Board, and the Minister shall also satisfy himself from time to time with respect to every member of the Board that the member has no such interest; and any person who is, or whom the Minister proposes to appoint to be, a member of the Board shall, whenever requested by the Minister so to do, furnish to him such information as the Minister considers necessary for the performances by the Minister of his duties under this sub-paragraph.
+(4) Before appointing a person to be a member of the Board under section 3(l)(a) of this Act, the Minister shall satisfy himself that the person shall have no such financial or other interest as is likely to affect pre- judicially the discharge by him of his functions as a member of the Board, and the Minister shall also satisfy himself from time to time with respect to every member of the Board that the member has no such interest; and any person who is, or whom the Minister proposes to appoint to be, a member of the Board shall, whenever requested by the Minister so to do, furnish to him such information as the Minister considers necessary for the performances by the Minister of his duties under this sub-paragraph.
 
 (5) A person who is a member of any other statutory corporation shall not be eligible for appointment as the Managing Director or as a member of the Board under section 3(l)(a) of this Act.
 
-(6) Nothingin sub-paragraph (5) of this paragraph, shall be construed as preventing any Director-General who is a member of the Board from being a member of any other statutory corporation.
+(6) Nothing in sub-paragraph (5) of this paragraph, shall be construed as preventing any Director-General who is a member of the Board from being a member of any other statutory corporation.
 
 2. Where a member of the Board (not being the Managing Director) becomes or ceases to be Chairman, the Minister may, with the approval of the National Council of Ministers, vary the terms of the instrument appointing him to be a member, so far as they relate to the date on which he is to vacate office as such or otherwise.
 
@@ -454,17 +454,17 @@ Tenure and Vacation of Office of Member of the Board
 
 4. If the Minister is satisfied that a member of the Board appointed by him-
 
-(a) absentshimself from three consecutive meetings of the Board without the permission of the Chairman or if that member is the Chairman, without the permission of the Minister; or
+(a) absents himself from three consecutive meetings of the Board without the permission of the Chairman or if that member is the Chairman, without the permission of the Minister; or
 
 (b) holds any other office of profit under the Corporation; or
 
-(c) entersinto any contract with the Corporation or is concerned or participates in the sharing of the profits of any contract with the Corporation (not being a contract of insurance relating to his life or the lives of his dependents or relating to any property in which he has an insurable interest); or
+(c) enters into any contract with the Corporation or is concerned or participates in the sharing of the profits of any contract with the Corporation (not being a contract of insurance relating to his life or the lives of his dependents or relating to any property in which he has an insurable interest); or
 
 (d) is unable to pay his debts or has made arrangement with his creditors; or
 
 (e) is incapacitated by physical or mental illness; or (t) takes part in partisan political activities; or
 
-(g) isconvicted, or has at any time been convicted, in any court of law in Nigeria or elsewhere of any offence involving dishonesty or moral turpitude; or
+(g) is convicted, or has at any time been convicted, in any court of law in Nigeria or elsewhere of any offence involving dishonesty or moral turpitude; or
 
 (h) is otherwise guilty of any misconduct or is unable or unfit to discharge the functions of a member,
 
@@ -482,29 +482,29 @@ Remuneration of Members of the Board
 
 6. (1) Subject to sub-paragraph (2) of this paragraph, the Corporation shall pay to each member of the Board such remuneration as the Minister may, with the approval of the National Council of Ministers, determine; and if a person ceases to be member of the Board and it appears to the Minister that there are special circumstances which make it right that that person should receive compensation the Minister may, with the approval of the National Council of Ministers, require the Corporation to pay to that person a sum of such amount as the Minister may, with the approval of the National Council of Ministers, determine.
 
-(2) Noremuneration except such allowance for expenses as may be expressly authorised by the National Council of Ministers shall be paid to any member of the Board holding office otherwise than in pursuance of section 3(l)(a) of this Act.
+(2) No remuneration except such allowance for expenses as may be expressly authorised by the National Council of Ministers shall be paid to any member of the Board holding office otherwise than in pursuance of section 3(l)(a) of this Act.
 
 Proceedings of the Corporation
 
 7. (1) The Board shall in each year hold a general meeting as its annual meeting, in addition to any other meetings in that year, and it shall specify the meeting as such.
 
-(2) Theannual general meeting shall be held within six months after the close of each financial year, so however that if any such meeting is held at any time after the commencement of this Act and not later than 31st December 1969 it shall be deemed to have been held within the period hereinbefore prescribed.
+(2) The annual general meeting shall be held within six months after the close of each financial year, so however that if any such meeting is held at any time after the commencement of this Act and not later than 31st December 1969 it shall be deemed to have been held within the period hereinbefore prescribed.
 
-(3) TheBoard shall ordinarily meet for the dispatch of business at such times and places as the Chairman may from time to time appoint, but not less than three times in any financial year.
+(3) The Board shall ordinarily meet for the dispatch of business at such times and places as the Chairman may from time to time appoint, but not less than three times in any financial year.
 
-(4) TheChairman shall preside at all meetings of the Board when he is present; and when he is not present such other member of the Board present at the meeting as the members may appoint for that meeting shall preside at the meeting.
+(4) The Chairman shall preside at all meetings of the Board when he is present; and when he is not present such other member of the Board present at the meeting as the members may appoint for that meeting shall preside at the meeting.
 
 (5) Subject to paragraph 8(3) of this Schedule, the quorum at any meeting of the Board shall be four.
 
-(6) Wherenot less than five members of the Board request the Chairman, by notice in writing signed by them, to convene an extraordinary meeting of the Board for the purposes specified in the notice, the Chairman shall, upon receipt of notice convene an extraordinary meeting of the Board for those purposes at the earliest convenient date.
+(6) Where not less than five members of the Board request the Chairman, by notice in writing signed by them, to convene an extraordinary meeting of the Board for the purposes specified in the notice, the Chairman shall, upon receipt of notice convene an extraordinary meeting of the Board for those purposes at the earliest convenient date.
 
-(7) Notwithstandinganything in the foregoing provisions of this paragraph, the first ordinary meeting of the Board shall be summoned by the Minister, who may give such directions as he thinks fit as to procedure which shall be followed at that meeting.
+(7) Notwithstanding anything in the foregoing provisions of this paragraph, the first ordinary meeting of the Board shall be summoned by the Minister, who may give such directions as he thinks fit as to procedure which shall be followed at that meeting.
 
 8. (1) All questions at a meeting of the Board shall be determined by a majority of votes of the members of the Board present and voting, being members who under this paragraph are entitled to vote at such meeting.
 
 (2) At any meeting of the Board each member thereof other than the Managing Director shall have a deliberative vote, and if there is equality of votes the Chairman at the meeting shall, if entitled to a deliberative vote, have a second or casting vote.
 
-(3) TheManaging Director shall have a right to be present at all or any meetings of the Board but he shall not have the right to vote at any such meeting, and he shall not count towards a quorum at any meeting of the Board.
+(3) The Managing Director shall have a right to be present at all or any meetings of the Board but he shall not have the right to vote at any such meeting, and he shall not count towards a quorum at any meeting of the Board.
 
 9. (1) If the Chairman considers that at any meeting of the Board a matter which, in his opinion, affects the public interest has been wrongly decided-
 
@@ -514,7 +514,7 @@ Proceedings of the Corporation
 
 and the decision aforementioned shall be implemented only if the Minister so determines and subject to any modifications which the Minister may direct.
 
-(2) Withoutprejudice to the power conferred on the Chairman by sub-paragraph (1) of this paragraph, if the Chairman considers that at any meeting of the Board not attended by all the persons who, for the time being are members of the Board, a question which, in his opinion, is of sufficient importance to justify action being taken as provided in this sub-paragraph has been wrongly decided-
+(2) Without prejudice to the power conferred on the Chairman by sub-paragraph (1) of this paragraph, if the Chairman considers that at any meeting of the Board not attended by all the persons who, for the time being are members of the Board, a question which, in his opinion, is of sufficient importance to justify action being taken as provided in this sub-paragraph has been wrongly decided-
 
 (a) he may cause the implementation of the decision to be suspended for not more than one month after the date on which the decision was made; and
 
@@ -524,7 +524,7 @@ so, however, that he shall not exercise the power conferred by this sub-paragrap
 
 10. (1) Subject to the provisions of this Act and of this Schedule, the orders etc. Board may make standing orders with respect to the holding of meetings of the Board, the notices to be given of such meetings, the proceedings thereat, the keeping of minutes of such proceedings and the custody or the production for inspection of such minutes.
 
-(2) Subjectas aforesaid and to any standing order made under sub- paragraph (1) of this paragraph, the procedure of the Board with respect to holding of meetings shall be such as the Board may from time to time, determine.
+(2) Subject as aforesaid and to any standing order made under sub- paragraph (1) of this paragraph, the procedure of the Board with respect to holding of meetings shall be such as the Board may from time to time, determine.
 
 Disclosure of Interests by Members of the Board
 
@@ -538,17 +538,17 @@ Offices and Agency
 
 12. (1) The Corporation shall have its principal office in Lagos and may open branch offices in the Federation in accordance with the decision of the Board.
 
-(2) TheBoard may, with the approval of the Minister, open branch offices, or establish agencies, of the Corporation outside Nigeria.
+(2) The Board may, with the approval of the Minister, open branch offices, or establish agencies, of the Corporation outside Nigeria.
 
 The Common Seal
 
 13. (1) The seal of the Corporation shall be such as may be determined by the Board; and the affixing of the seal shall be authenticated by the signatures of the Chairman and of the Managing Director, or of some other members authorised generally or specifically by the Corporation to act for that purpose.
 
-(2) TheCorporation may have for use in any territory or place not situate in Nigeria, an official seal which shall be a facsimile of the seal of the Corporation, and-
+(2) The Corporation may have for use in any territory or place not situate in Nigeria, an official seal which shall be a facsimile of the seal of the Corporation, and-
 
-(a) suchofficial seal may be affixed manually or may be engraved, lithographed, printed or mechanically reproduced upon any contract, instrument or other documents requiring the same;
+(a) such official seal may be affixed manually or may be engraved, lithographed, printed or mechanically reproduced upon any contract, instrument or other documents requiring the same;
 
-(b) theprovisions of this Schedule shall apply in respect of such official seal as they apply in respect of the seal of the Corporation.
+(b) the provisions of this Schedule shall apply in respect of such official seal as they apply in respect of the seal of the Corporation.
 
 Instruments of the Corporation
 

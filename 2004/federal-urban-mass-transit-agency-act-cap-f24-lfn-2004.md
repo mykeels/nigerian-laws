@@ -238,7 +238,7 @@ The Agency may, with the consent of the President, borrow, on such terms and con
 
 (3) The accounts of the Agency shall be audited within six months after the end of each year by auditors appointed by the Board from the list and in accordance with the guidelines supplied by the Auditor-General of the Federation.
 
-## 16. Annualreports
+## 16. Annual reports
 
 The Board shall, not later than six months after the end of each year, submit to the President and its administration during the immediately preceding year and shall include in such report the audited accounts of the Agency and the auditors' comments thereon.
 
@@ -298,7 +298,7 @@ Miscellaneous
 
 11. The fixing of the seal of the Agency shall be authenticated by the signature of the executive chairman and of any other person authorised in that behalf by the Board.
 
-12. Anycontract or instrument which, if made or executed by any person not being a body corporate would not be required to be under seal, may be made or executed on behalf of the Agency by any person generally or specially authorised to act for that purpose by the Board.
+12. Any contract or instrument which, if made or executed by any person not being a body corporate would not be required to be under seal, may be made or executed on behalf of the Agency by any person generally or specially authorised to act for that purpose by the Board.
 
 13. Any document purporting to be a contract, instrument or other document duly signed or sealed on behalf of the Board shall be received in evidence and shall, unless the contrary is proved, be presumed to have been so signed and sealed.
 

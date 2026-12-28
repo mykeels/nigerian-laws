@@ -52,7 +52,7 @@ Miscellaneous
 
 Supplementary provisions relating to the Board and the Agency
 
-NATIONAL PRIMARY HEALTHCARE DEVELOPMENT AGENCYY
+NATIONAL PRIMARY HEALTH CARE DEVELOPMENT AGENCYY
 
 An Act to provide for the establishment of the National Primary Health Care Development Agency and for matters connected therewith.
 
@@ -322,7 +322,7 @@ In this Act, unless the context otherwise requires-
 
 "functions" includes duties and powers;
 
-"Minister" means the Minister charged with responsibility for matters relating tohealth;
+"Minister" means the Minister charged with responsibility for matters relating to health;
 
 "primary health care" includes care designed to prevent disease and promote health and out-patient care, including general medical care, maternal and child health care, domicilliary health care and rehabilitation and nursing care, including home visits.
 
@@ -334,7 +334,7 @@ This Act may be cited as the National Primary Health Care Development Agency Act
 
 [Section 2 (5).]
 
-Supplementary provisions relating tothe Board and the Agency Proceedings of the Board
+Supplementary provisions relating to the Board and the Agency Proceedings of the Board
 
 1. Subject to this Act and section 27 of the Interpretation Act, the Board may make standing orders regulating the proceedings of the Board and any committee thereof.
 
@@ -346,7 +346,7 @@ Supplementary provisions relating tothe Board and the Agency Proceedings of the 
 
 Committees
 
-5. (1) Subject to its standing orders, the Board may appoint such number of standing and ad hoc committeesas it thinks fit to consider and report on any matter with which the Agency is concerned.
+5. (1) Subject to its standing orders, the Board may appoint such number of standing and ad hoc committees as it thinks fit to consider and report on any matter with which the Agency is concerned.
 
 (2) Every committee appointed under the provisions of sub-paragraph (I) of this paragraph shall be presided over by a member of the Board and shall be made up of such number of persons, not necessarily members of the Board, as the Board may determine in each case.
 

@@ -120,7 +120,7 @@ An Act to establish the National Agricultural Seeds Council and for matters conn
 
 (i) the Federal Department of Agriculture;
 
-(ii) the Department of Agricultural Science of the National Agency for Science and EngineeringInfrastructure;
+(ii) the Department of Agricultural Science of the National Agency for Science and Engineering Infrastructure;
 
 (e) four persons to represent State Ministries of Agriculture and Natural Resources or State Seed Co-ordination Committees, when established, one to be selected from each zone on rotational basis;
 
@@ -558,7 +558,7 @@ In this Act, unless the context otherwise requires-
 
 "seed seller" means any person who, either exclusively or in conjunction with any other person, trade or business, sells seeds for growing to Nigerian farmers;
 
-"sell" includes to exchange or to offer, advertise, keep, expose, transmit, conveyor deliver in pursuance of a sale, exchange or barter;
+"sell" includes to exchange or to offer, advertise, keep, expose, transmit, convey or deliver in pursuance of a sale, exchange or barter;
 
 "unit" means the National Seed Service Unit established by section 5 of this Act;
 
@@ -606,7 +606,7 @@ Committees
 
 Operating zones
 
-1. Central ZoneComprising the Federal Capital Territory Abuja, Benue, Kwara, Kogi,and Niger States with Secretariat in Benue State.
+1. Central Zone Comprising the Federal Capital Territory Abuja, Benue, Kwara, Kogi,and Niger States with Secretariat in Benue State.
 
 2. North-Eastern Zone Comprising Adamawa, Bauchi, Borno, Gombe, Nassarawa, Plateau,Taraba and Yobe States with Secretariat in Plateau State.
 

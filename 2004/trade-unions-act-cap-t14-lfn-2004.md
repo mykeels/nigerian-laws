@@ -18,21 +18,21 @@ Registration of trade combinations as Trade Unions
 
 2. Unregistered trade prohibited from functioning.
 
-3. Applicationfor registration of trade union.
+3. Application for registration of trade union.
 
 4. Matters to be provided for in registration rules.
 
-5. Procedureon receipt of application for registration.
+5. Procedure on receipt of application for registration.
 
-6. Restrictionas regards names of trade unions
+6. Restriction as regards names of trade unions
 
 7. Cancellation of registration.
 
-8. Proceedingson appeal against refusal or cancellation of registration.
+8. Proceedings on appeal against refusal or cancellation of registration.
 
-9. Compulsorydissolution of trade union in certain circumstances.
+9. Compulsory dissolution of trade union in certain circumstances.
 
-10. Voluntarydissolution of trade union.
+10. Voluntary dissolution of trade union.
 
 General provisions affecting trade unions
 
@@ -44,29 +44,29 @@ General provisions affecting trade unions
 
 14. Restriction on the number of trade unions of which a person may be an official.
 
-15. Tradeunion dues not to be applied for political purposes.
+15. Trade union dues not to be applied for political purposes.
 
-16. Tradeunion funds not to be used for certain proceedings
+16. Trade union funds not to be used for certain proceedings
 
-17. Deductionfrom wages of union members
+17. Deduction from wages of union members
 
 18. Payment of trade union dues to the Central Labour Organisation.
 
-19. Injunctionto restrain misapplication of funds of trade union.
+19. Injunction to restrain misapplication of funds of trade union.
 
-20. Membershipof persons under twenty-one years of age.
+20. Membership of persons under twenty-one years of age.
 
-21. Registeredoffice of trade union.
+21. Registered office of trade union.
 
 22. Copies of rules to be sold on demand.
 
 Benefits of registration
 
-23. Tradeunions not unlawful as such.
+23. Trade unions not unlawful as such.
 
-24. Prohibitionsof act in tort against trade unions.
+24. Prohibitions of act in tort against trade unions.
 
-25. Recognitionof registered trade union obligatory.
+25. Recognition of registered trade union obligatory.
 
 26. Right of member to nominate recipient of sums of payable on de
 
@@ -74,13 +74,13 @@ Change of name, amalgamation, and alteration of rules of trade unions
 
 27. Change of name of trade union.
 
-28. Amalgamationof trade union.
+28. Amalgamation of trade union.
 
-29. Alterationof trade union.
+29. Alteration of trade union.
 
 ### PART II — FEDERATIONS OF TRADE UNIONS
 
-30. Formationof federation of trade unions.
+30. Formation of federation of trade unions.
 
 31. Admission of further trade unions to membership of registered federation.
 
@@ -90,7 +90,7 @@ Change of name, amalgamation, and alteration of rules of trade unions
 
 ### PART III — CENTRAL LABOUR ORGANISATION
 
-34. Formationof Central Labour Organisation.
+34. Formation of Central Labour Organisation.
 
 35. Powers of Central Labour Organisation and application of certain provisions of Part 1.
 
@@ -106,7 +106,7 @@ Change of name, amalgamation, and alteration of rules of trade unions
 
 40. Power of registrar to call for account at any time.
 
-41. Investigationof unsatisfactory accounts by registrar.
+41. Investigation of unsatisfactory accounts by registrar.
 
 42. Power of registrar to institute proceedings on behalf of registered body in certain circumstances.
 
@@ -120,23 +120,23 @@ Change of name, amalgamation, and alteration of rules of trade unions
 
 46. The Registrar of Trade Unions.
 
-47. Certainmatters to be notified in Gazette.
+47. Certain matters to be notified in Gazette.
 
-48. Penaltyfor issuing false copies of rules of registered body.
+48. Penalty for issuing false copies of rules of registered body.
 
 49. Penalty for including false information in any document sent to Registrar.
 
-50. Generalpenalty for offences against this Act.
+50. General penalty for offences against this Act.
 
 51. Jurisdiction.
 
-52. Validityof act not to be enquired into
+52. Validity of act not to be enquired into
 
 53. Regulations.
 
 54. Interpretation.
 
-55. Repealsand transitional provisions.
+55. Repeals and transitional provisions.
 
 56. Short title.
 
@@ -340,7 +340,7 @@ any official or member of the trade union may, within the period of thirty days 
 
 (b) the registration of a trade union is cancelled under section 7 of this Act,
 
-thetrade union in question shall be dissolved in accordance with its rules within the period of the three months beginning with the date of the final refusal or cancellation, as the case may be.
+the trade union in question shall be dissolved in accordance with its rules within the period of the three months beginning with the date of the final refusal or cancellation, as the case may be.
 
 (2) For the purposes of this section, an application for the registration of trade union shall be taken to be finally refused—
 
@@ -368,7 +368,7 @@ immediately before the dissolution was an official of the union stating that the
 
 (3) If either the notice or the certificate of registration mentioned in subsection (1) of this section is not delivered to the Registrar as required by that subsection, every person who immediately before the dissolution of the trade union in question was an official thereof shall be guilty of an offence against this Act.
 
-Generalprovisions affecting trade unions
+General provisions affecting trade unions
 
 ### 11. Members of armed forces, police, etc., prohibited from forming or joining trade union
 
@@ -418,7 +418,7 @@ contravention of subsection (1) of this section, the union and every official th
 
 (1) Subject to the provisions of this section, a person who has been convicted of any of the offences mentioned in subsection (3) of this section, shall be disqualified from holding office as an official of a trade union during the whole of the period of disqualification applicable to him in accordance with subsection (4) of this section:
 
-Providedthat a person shall not be disqualified under this section by reason only of his having been convicted of an offence in respect of which he has been granted a free pardon.
+Provided that a person shall not be disqualified under this section by reason only of his having been convicted of an offence in respect of which he has been granted a free pardon.
 
 (2) For the purposes of this section, a conviction which occurred before the commencement of this Act shall be taken into account in determining whether a person is disqualified under this section.
 
@@ -492,7 +492,7 @@ political literature or political documents of any kind, unless the main purpose
 
 ### 17. Deductions from wages of union members
 
-Uponthe registration and recognition of any of the trade unions specified in the Third Schedule to this Act, the employer shall—
+Upon the registration and recognition of any of the trade unions specified in the Third Schedule to this Act, the employer shall—
 
 (a) make deduction from the wages of every worker who is a member of
 
@@ -560,7 +560,7 @@ Bargaining Agreement between the workers union and the employer.
 
 (3) If a trade union contravenes subsection (1) of this section, the trade union and every official thereof who knowingly caused or permitted the contravention shall be liable on summary conviction to a fine of N10 for each offence.
 
-Benefitsof registration
+Benefits of registration
 
 ### 23. Trade unions not unlawful as such
 
@@ -658,9 +658,9 @@ N100 shall be of no effect; and
 
 (4) A person is qualified for nomination under this section if he is an official of the same trade union as the nominator:
 
-Providedthat a person who is the husband, wife, father, mother, child, brother, sister, nephew or niece of the nominator can be validly nominated even if he is an official of the same trade union as the nominator.
+Provided that a person who is the husband, wife, father, mother, child, brother, sister, nephew or niece of the nominator can be validly nominated even if he is an official of the same trade union as the nominator.
 
-Changeof name, merger, and alteration of rules of trade unions
+Change of name, merger, and alteration of rules of trade unions
 
 ### 27. Change of name of trade union
 
@@ -728,7 +728,7 @@ regulating the terms and conditions of employment of workers.
 
 ## PART II
 
-Federationsof Trade Unions
+Federations of Trade Unions
 
 ### 30. Formation of Federation of Trade Unions
 
@@ -876,7 +876,7 @@ Trade Disputes Act, Cap. T8, Laws of the Federation of Nigeria, 2004.
 
 [1978 No. 22. 2005 No. 17.]
 
-Providedthat nothing in this subsection, shall prevent a person who is an official of a Federation of Trade Unions from being at the same time an official of a trade union or the Federation of Trade Unions, or of both.
+Provided that nothing in this subsection, shall prevent a person who is an official of a Federation of Trade Unions from being at the same time an official of a trade union or the Federation of Trade Unions, or of both.
 
 [2005No. 17.]
 
@@ -884,7 +884,7 @@ Providedthat nothing in this subsection, shall prevent a person who is an offici
 
 ## PART III
 
-Federationof Trade Unions
+Federation of Trade Unions
 
 [2005No. 17.]
 
@@ -920,7 +920,7 @@ signed by at least two authorised members of at least 12 registered trade unions
 
 (2) Upon receipt of an application as required by subsection (1) of this section, the
 
-Registrarshall within 90 days if satisfied that all requirements with respect to the registration of Federation of Trade Unions have been met, register the Federation concerned and evidence such registration with the issuance of a Certificate of Registration.
+Registrar shall within 90 days if satisfied that all requirements with respect to the registration of Federation of Trade Unions have been met, register the Federation concerned and evidence such registration with the issuance of a Certificate of Registration.
 
 (3) The requirements for registration of trade unions or Federation of Trade Unions introduced into the Principal Act by this Act, shall not apply to any of the unions which immediately before the coming into force of this Act, had been duly registered or deemed duly registered under this Act (as amended) and such trade unions or Federation of Trade Unions shall, subject to the requirements introduced by this Act, continue to exist in accordance with the rights attached to their registration as such, unless and until they are dissolved, amalgamated, judicially forfeited or cancellation of their registration certificate.
 
@@ -996,7 +996,7 @@ union, means that trade union or, in the case of a joining body which is a Feder
 
 ## PART IV
 
-Accountsand returns of registered bodies
+Accounts and returns of registered bodies
 
 ### 37. Annual returns
 
@@ -1158,7 +1158,7 @@ proceedings for that offence; or
 
 ## PART V
 
-Miscellaneousand general provisions
+Miscellaneous and general provisions
 
 ### 43. Peaceful picketing
 
@@ -1194,7 +1194,7 @@ contemplation or furtherance of a trade dispute from being actionable in tort on
 
 45.Companies etc., Act not to apply to bodies registerable under this Act
 
-TheCompanies and Allied Matters Act shall not apply to any trade union or to any Federation of Trade Unions; and the registration of any such body under that Act shall be void.
+The Companies and Allied Matters Act shall not apply to any trade union or to any Federation of Trade Unions; and the registration of any such body under that Act shall be void.
 
 6.The Registrar of Trade Unions
 
@@ -1206,7 +1206,7 @@ TheCompanies and Allied Matters Act shall not apply to any trade union or to any
 
 ### 47. Certain matters to be notified in Gazette
 
-Withoutprejudice to any of the requirements of this Act or the Regulations, it shall be the duty of the Registrar to cause notice of the following matters to be published in the Federal Gazette, namely—
+Without prejudice to any of the requirements of this Act or the Regulations, it shall be the duty of the Registrar to cause notice of the following matters to be published in the Federal Gazette, namely—
 
 (a) the registration of any body under this Act;
 
@@ -1228,11 +1228,11 @@ of any registered body;
 
 (a) that the material supplied or lent represents the rules of the body as
 
-thenin force; or
+then in force; or
 
 (b) that there are no other rules of the body,
 
-heshall be guilty of an offence against this section.
+he shall be guilty of an offence against this section.
 
 (2) In subsection (1) of this section—
 
@@ -1248,11 +1248,11 @@ being a or Federation of Trade Unions, includes an individual acting on behalf o
 
 ### 49. Penalty for including false information in any document sent to Registrar
 
-Ifany person in any application, return, notice, certificate, statutory declaration or other document required to be made, sent or given to the Registrar under or for the purposes of this Act or the Regulations, makes any statement which he knows to be false in a material particular, or recklessly makes any statement which is false in a material particular, he shall be guilty of an offence and be liable on summary conviction to a fine of N200 or to imprisonment for a term of six months.
+If any person in any application, return, notice, certificate, statutory declaration or other document required to be made, sent or given to the Registrar under or for the purposes of this Act or the Regulations, makes any statement which he knows to be false in a material particular, or recklessly makes any statement which is false in a material particular, he shall be guilty of an offence and be liable on summary conviction to a fine of N200 or to imprisonment for a term of six months.
 
 ### 50. General penalty for offences against this Act
 
-Everyperson or body declared by any provision of this Act to be guilty of an offence against this Act shall, if no other penalty for that offence is prescribed in this Act, be liable on summary conviction to a fine of N50.
+Every person or body declared by any provision of this Act to be guilty of an offence against this Act shall, if no other penalty for that offence is prescribed in this Act, be liable on summary conviction to a fine of N50.
 
 ### 51. Jurisdiction
 
@@ -1274,7 +1274,7 @@ body and the official are guilty of the same offence, may be prosecuted summaril
 
 ### 52. Validity of Act not to be enquired into, etc.
 
-Noquestion as to the validity of any action taken by any person or authority in pursuance of this Act shall be entertained by any court other than the appropriate court having the jurisdiction to entertain such matters.
+No question as to the validity of any action taken by any person or authority in pursuance of this Act shall be entertained by any court other than the appropriate court having the jurisdiction to entertain such matters.
 
 ### 53. Regulations
 
@@ -1302,17 +1302,17 @@ the Federation of Trade Unions and any trade union.
 
 ### 54. Interpretation
 
-Inthis Act, unless the content otherwise requires, the following expressions have the meanings hereby respectively assigned to them, that is to say—
+In this Act, unless the content otherwise requires, the following expressions have the meanings hereby respectively assigned to them, that is to say—
 
-“appropriatecourt” means the Industrial Arbitration Panel and the National Industrial Court as the case may be;
+“appropriate court” means the Industrial Arbitration Panel and the National Industrial Court as the case may be;
 
 “appropriate High Court”, in relation to trade union means the High Court of the State in which the registered office of the union is situated;
 
-“dulyappointed auditor”, in relation to a registered body means the person or persons who, in accordance with the rules of the body, have been appointed with the approval of the Registrar to audit the treasurer’s accounts;
+“duly appointed auditor”, in relation to a registered body means the person or persons who, in accordance with the rules of the body, have been appointed with the approval of the Registrar to audit the treasurer’s accounts;
 
-“Federationof Trade Unions” means a body by that name set up by section 33 of this Act;
+“Federation of Trade Unions” means a body by that name set up by section 33 of this Act;
 
-“memberof trade union” means a person normally engaged in a trade or industry which the trade union represents and a person either elected or appointed by a trade union to represent workers’ interest;
+“member of trade union” means a person normally engaged in a trade or industry which the trade union represents and a person either elected or appointed by a trade union to represent workers’ interest;
 
 “member”,in relation to Federation of Trade Unions, means a trade union which is a member thereof;
 
@@ -1324,15 +1324,15 @@ Inthis Act, unless the content otherwise requires, the following expressions hav
 
 “registered”means registered under this Act;
 
-“registeredbody” means a trade union or the Federation of Trade Unions registered under this Act;
+“registered body” means a trade union or the Federation of Trade Unions registered under this Act;
 
 “Registrar”means the Registrar of Trade Unions appointed under section 46 of this Act;
 
 “Regulations”means all Regulations for the time being in force under this Act;
 
-“tradedispute” means any dispute between employers and workers, or between workers and workers, which is connected with the employment or non-employment, or the terms of employment or conditions or work of any person;
+“trade dispute” means any dispute between employers and workers, or between workers and workers, which is connected with the employment or non-employment, or the terms of employment or conditions or work of any person;
 
-“tradeunion” has the meaning assigned in section 1 (1) of this Act;
+“trade union” has the meaning assigned in section 1 (1) of this Act;
 
 “worker”means any employee, that is to say any member of the public service of the Federation or a State or any individual (other than a member of any such public service) who has entered into or works under a contract with an employer, whether the contract is for manual labour, clerical work or otherwise, expressed or implied, oral or in writing, and whether it is a contract personally to execute any work or labour or a contract of apprenticeship.
 
@@ -1344,13 +1344,13 @@ Inthis Act, unless the content otherwise requires, the following expressions hav
 
 ### 56. Short title
 
-ThisAct may be cited as the Trade Unions Act.
+This Act may be cited as the Trade Unions Act.
 
 ## Schedules
 
 ## First Schedule
 
-MATTERSTO BE PROVIDED FOR IN RULES OF TRADE UNIONS
+MATTERS TO BE PROVIDED FOR IN RULES OF TRADE UNIONS
 
 [Sections4, 29, 30 (4) (a).]
 
@@ -1452,7 +1452,7 @@ The whole Act.
 
 ### Part A
 
-LISTOF RE-STRUCTURED TRADE UNIONS AFFILIATED TO THE CENTRAL
+LIST OF RE-STRUCTURED TRADE UNIONS AFFILIATED TO THE CENTRAL
 
 LABOUR ORGANISATION
 
@@ -1666,7 +1666,7 @@ All registered journalists in paid employment in media houses, except proprietor
 
 22. Nigeria Union of Local Government Employees
 
-All workers in the local government councils with the exclusion of teachers and the following para-medical staff in the local government health institutions:-nurses, pharmacists, radiographers, laboratory technologists, physiotherapists, occupational therapists, speech therapists, optometricians, audiometricians, limbfitters, dieticians, dental technologists and hygienists, limb makers, instrument engineer (or curators of instruments), blood donor
+All workers in the local government councils with the exclusion of teachers and the following para-medical staff in the local government health institutions:-nurses, pharmacists, radiographers, laboratory technologists, physiotherapists, occupational therapists, speech therapists, optometricians, audiometricians, limb fitters, dieticians, dental technologists and hygienists, limb makers, instrument engineer (or curators of instruments), blood donor
 
 organisers, catering officers (medical), health superintendents, stores officers(medical), leprosy control officers and inspectors, dispensing assistants, nutritionists, medical illustrators, midwives, medical entomologists, medical statistical assistants, assistant physiotherapists, physiotherapy technicians
 
@@ -1726,7 +1726,7 @@ Components:
 
 ### Part C
 
-SENIORSTAFF AND EMPLOYERS’ ASSOCIATIONS
+SENIOR STAFF AND EMPLOYERS’ ASSOCIATIONS
 
 1. National Association of Aircraft Pilots and Engineers.
 
@@ -1838,7 +1838,7 @@ Nigeria.
 
 45. Any other Unions of Senior Staff registered after 3 August, 1977.
 
-TRADEUNIONS ACT
+TRADE UNIONS ACT
 
 ## Subsidiary Legislation
 
@@ -1850,7 +1850,7 @@ TRADEUNIONS ACT
 
 3. Trade Union (Compulsory Recognition) (No. 2) Order.
 
-Tradeunion (compulsory recognition) order
+Trade union (compulsory recognition) order
 
 [L.N.18 of 1976.] under section 25
 
@@ -1872,13 +1872,13 @@ Tradeunion (compulsory recognition) order
 
 2. Short title
 
-ThisOrder may be cited as the Trade Union (Compulsory Recognition) Order.
+This Order may be cited as the Trade Union (Compulsory Recognition) Order.
 
-Tradeunions (prohibition) (federal fire service) order
+Trade unions (prohibition) (federal fire service) order
 
 [L.N.42 of 1976.]
 
-undersection 11 (1)
+under section 11 (1)
 
 [21stMay, 1976] [Commencement.]
 
@@ -1890,13 +1890,13 @@ undersection 11 (1)
 
 2.Short title
 
-ThisOrder may be cited as the Trade Unions (Prohibition) (Federal Fire Service) Order.
+This Order may be cited as the Trade Unions (Prohibition) (Federal Fire Service) Order.
 
-Tradeunion (compulsory recognition) (no. 2) order
+Trade union (compulsory recognition) (no. 2) order
 
 [L.N.69 of 1976.]
 
-undersection 25
+under section 25
 
 [19thAugust, 1976] [Commencement.]
 

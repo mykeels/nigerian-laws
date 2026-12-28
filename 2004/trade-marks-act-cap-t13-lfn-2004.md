@@ -314,9 +314,9 @@ Provided that a name, signature or word or words other than such as fall within 
 
 15. If a trade mark -
 
-(a) containsany part not separately registered by the proprietor as a trade mark; or
+(a) contains any part not separately registered by the proprietor as a trade mark; or
 
-(b) containsmatter common to he trade or otherwise of a non distinctive character,
+(b) contains matter common to he trade or otherwise of a non distinctive character,
 
 the Registrar or the court, in deciding whether the trade mark shall be entered or shall remain on the register, may require, as a condition of its being on the register -
 
@@ -424,7 +424,7 @@ Provided that the foregoing provisions of this subsection shall not have effect 
 
 seeks to register those trade marks, they may be registered as a series in one registration.
 
-(2) Alltrade marks that are by virtue of the foregoing subsection registered as a series in one registration shall be deemed to be, and shall be registered as, associated trade marks; and section 28 of this Act shall apply to them accordingly.
+(2) All trade marks that are by virtue of the foregoing subsection registered as a series in one registration shall be deemed to be, and shall be registered as, associated trade marks; and section 28 of this Act shall apply to them accordingly.
 
 Assignment and transmission
 
@@ -448,9 +448,9 @@ Assignment and transmission
 
 (a) must within six months from the date of the assignment or within such extended period, if any, as the Registrar may allow, apply to the Registrar for directions with respect to the advertisement of the assignment; and
 
-(b) mustadvertise the assignment in such form and manner and within such period as the Registrar may direct.
+(b) must advertise the assignment in such form and manner and within such period as the Registrar may direct.
 
-(5) Wherethe Registrar gives directions under subsection (4) of this section, for the advertisement of an assignment, he shall also cause notice of the assignment to be published in the Journal.
+(5) Where the Registrar gives directions under subsection (4) of this section, for the advertisement of an assignment, he shall also cause notice of the assignment to be published in the Journal.
 
 27. (1) Where a trade mark that is registered, or is the subject of an application for registration, in respect of any goods is identical with another trade mark that is registered, or is the subject of an application for registration, in the name of the same proprietor in respect of the same goods or description of goods, or so nearly resembles it as to be likely to deceive or cause confusion if used by a person other than the proprietor, the Register may at any time require that the trade marks shall be entered on the register as associated trade marks.
 
@@ -554,11 +554,11 @@ Provided that a proprietor so added as defendant shall not be liable for any cos
 
 (c) may be cancelled by the Registrar on the application in writing in the prescribed manner of any person on any of the following grounds, that is to say -
 
-(i) thatthe registered user has used the trade mark other wise than by way of the permitted use, or in such a way as to cause, or to be likely to cause, deception or confusion,
+(i) that the registered user has used the trade mark other wise than by way of the permitted use, or in such a way as to cause, or to be likely to cause, deception or confusion,
 
-(ii) thatthe proprietor or the registered user misrepresented, or failed to disclose, some fact material to he application for the registration, or that the circumstances have materially changed since he date of the registration,
+(ii) that the proprietor or the registered user misrepresented, or failed to disclose, some fact material to he application for the registration, or that the circumstances have materially changed since he date of the registration,
 
-(iii) thathe registration ought not to have been effected having regard to rights vested in the applicant by virtue of a contract in the performance of which he is interested.
+(iii) that he registration ought not to have been effected having regard to rights vested in the applicant by virtue of a contract in the performance of which he is interested.
 
 (6) Provision shall be made by the Regulations for the notification of the registration of a person as a registered user to any other registered user of the trade mark, and for the notification of an application under the last foregoing subsection to the registered proprietor and each registered user (not being the applicant) of the trade mark, and for giving to the applicant on such an application, and to all persons to whom such an application is notified and who intervene in the proceedings in accordance with the Regulations, an opportunity of being heard.
 
@@ -892,7 +892,7 @@ Miscellaneous and supplemental
 
 (6) The provisions of this section shall be without prejudice to the provisions of section 6 of the Interpretation Act 1964 (which relates to the effect of repeals).
 
-69. ThisAct may be cited as the Trade Marks Act.
+69. This Act may be cited as the Trade Marks Act.
 
 ## Reference
 

@@ -154,7 +154,7 @@ The tax shall be computed at the rate of 5 per cent on the value of all taxable 
 
 (1) For the purpose of this Act, the value of taxable goods and services shall be determined as follows, that is -
 
-(a) ifthe supply is for a money consideration, its value shall be deemed to be an amount which with the addition of the tax chargeable is equal to the consideration;
+(a) if the supply is for a money consideration, its value shall be deemed to be an amount which with the addition of the tax chargeable is equal to the consideration;
 
 (b) if the supply is for a consideration not consisting of money, the value of the supply shall be deemed to be its market value.
 
@@ -166,7 +166,7 @@ The tax shall be computed at the rate of 5 per cent on the value of all taxable 
 
 The value of imported taxable goods for the purposes of this Act shall be the amount which is equal to the price of the goods so imported and shall include -
 
-(a) alltaxes, duties and other charges levied either outside or by reason of importation into Nigeria, other than the tax imposed by this Act ;
+(a) all taxes, duties and other charges levied either outside or by reason of importation into Nigeria, other than the tax imposed by this Act ;
 
 (b) all costs by way of commission, parking, transport and insurance up to the port or place of importation.
 
@@ -194,7 +194,7 @@ The value of imported taxable goods for the purposes of this Act shall be the am
 
 (2) Every contractor transacting business with a Government Ministry, statutory body and other agency of the Federal, State or Local Government shall produce evidence of registration with the Board as a condition for obtaining a contract.
 
-10 Registrationby non-resident companies.
+10 Registration by non-resident companies.
 
 (1) For the purpose of this Act, a non-resident company that carries on business in Nigeria shall register for the tax with the Board, using the address of the person with whom it has a subsisting contract, as its address for purposes of correspondence relating to the tax.
 
@@ -212,7 +212,7 @@ A person who is registered under section 8 of this Act (in this Act referred to 
 
 (2) The tax paid by a taxable person under subsection (1) of this section shall be known as input tax.
 
-13. (1) EveryMinistry, statutory body or other agency of Government shall, at the time of making payment to a contractor, remit the tax charged on the contract to the nearest local value added tax office
+13. (1) Every Ministry, statutory body or other agency of Government shall, at the time of making payment to a contractor, remit the tax charged on the contract to the nearest local value added tax office
 
 (2) The remission shall be accompanied with a schedule showing the name and address of the contractor, invoice, amount of tax and month of return
 
@@ -236,11 +236,11 @@ A person who is registered under section 8 of this Act (in this Act referred to 
 
 ### “Allowable input tax, etc
 
-17. (1) Forpurposes of section 13(1) of this Act , the input tax to be allowed as a deduction from output tax shall be limited to the tax on goods purchased or imported directly for resale and goods which form the stock-in-trade used for the direct production of any new product on which the output tax is charged
+17. (1) For purposes of section 13(1) of this Act , the input tax to be allowed as a deduction from output tax shall be limited to the tax on goods purchased or imported directly for resale and goods which form the stock-in-trade used for the direct production of any new product on which the output tax is charged
 
 (2) Input tax -
 
-(a) on anyoverhead, service, and general administration of any business which otherwise can be expanded through the income statement (profit and loss accounts and
+(a) on any overhead, service, and general administration of any business which otherwise can be expanded through the income statement (profit and loss accounts and
 
 (b) on any capital item and asset which is to be capitalized along with cost of the capital item and asset,
 
@@ -274,7 +274,7 @@ There is hereby established a committee to be known as the Value Added Tax Techn
 
 (b) all Directors in the Federal Inland Revenue Service;
 
-(c) theLegal Adviser to the Federal Inland Revenue Service;
+(c) the Legal Adviser to the Federal Inland Revenue Service;
 
 (d) a Director in the Nigerian Customs Service; and
 
@@ -284,7 +284,7 @@ There is hereby established a committee to be known as the Value Added Tax Techn
 
 The functions of the Technical Committee shall be to -
 
-(a) considerall the tax matters that require professional and technical expertise and make recommendations to the Board;
+(a) consider all the tax matters that require professional and technical expertise and make recommendations to the Board;
 
 (b) advise the Board on the duties specified in section 7 of this Act ; and
 
@@ -306,7 +306,7 @@ A person who -
 
 (a) produces,furnishes or sends for the purpose of this Act or otherwise makes use for that purpose a document which is false in any material particular; or
 
-(b) infurnishing an information to the Board, makes a statement which is false in any material particular,
+(b) in furnishing an information to the Board, makes a statement which is false in any material particular,
 
 is guilty of an offence and liable on conviction to a fine of twice the amount under-declared.
 
@@ -316,7 +316,7 @@ A person who -
 
 (a) participates in; or
 
-(b) takessteps with a view to make evasion of the tax by him or any other person, is guilty of an offence and liable on conviction to a fine of N30,000 or two times the amount of the tax being evaded, whichever is greater, or to imprisonment for term not exceeding three years.
+(b) takes steps with a view to make evasion of the tax by him or any other person, is guilty of an offence and liable on conviction to a fine of N30,000 or two times the amount of the tax being evaded, whichever is greater, or to imprisonment for term not exceeding three years.
 
 ### 27. Failure to make attribution.
 
@@ -342,7 +342,7 @@ A person who -
 
 (b) fails to comply fully with any requirement made under section 35 of this Act ; or
 
-(c) makesany statement in response to a requirement made under section 35 of this Act which is false or incomplete; or
+(c) makes any statement in response to a requirement made under section 35 of this Act which is false or incomplete; or
 
 (d) procures or attempts to procure by any means any other person to act as aforesaid,
 
@@ -374,7 +374,7 @@ A taxable person, who fails to collect tax under this Act , is liable to pay as 
 
 A taxable person, who fails to submit returns to the Board is liable to a fine of N5,000 for every month in which the failure continues.
 
-### 36. Aidingand abetting commission of offence, etc.
+### 36. Aiding and abetting commission of offence, etc.
 
 (1) An officer of the Board or any other person, who aids or abets the commission of any of the offences under this Act, is guilty of an offence and is liable on conviction to a fine of N50,000 or to imprisonment for a term of 5 years.
 
@@ -406,7 +406,7 @@ The Minister may by order published in the Gazette -
 
 ### 39. Power of inspection
 
-(1) Anauthorised officer may at any time enter without warrant any premises upon which he has reasonable grounds to believe that a person is carrying on business in order to ascertain whether this Act is being complied with (whether on the part of the occupier of the premises or any other person) and on entry he may carry out such inspections and make such requirements as may be specified by the Board.
+(1) An authorised officer may at any time enter without warrant any premises upon which he has reasonable grounds to believe that a person is carrying on business in order to ascertain whether this Act is being complied with (whether on the part of the occupier of the premises or any other person) and on entry he may carry out such inspections and make such requirements as may be specified by the Board.
 
 (2) Where an authorised officer enters any premises in exercise of the power conferred on him by subsection (1) of this section, he may take with him such persons as he considers necessary for carrying out his functions under this Act.
 
@@ -488,11 +488,11 @@ invoice” means any document issued as an evidence of demand for payment;
 
 “motel” means premises on which accommodation, flats, service apartments, beach cottages, holiday cottages, game lodges are provided but excludes the following, that is -
 
-(a) premisesrun by a charitable or religious organisation registered under the relevant law for charitable or religious purposes;
+(a) premises run by a charitable or religious organisation registered under the relevant law for charitable or religious purposes;
 
-(b) premisesoperated by a medical institution approved by the Minister for the time being responsible for health for the use of the staff of that institution;
+(b) premises operated by a medical institution approved by the Minister for the time being responsible for health for the use of the staff of that institution;
 
-(c) premiseswhose supply is under a lease or licence of not less than one month, unless by prior arrangement, the occupier may without penalty, terminate that lease or license on less than one month’s notice;
+(c) premises whose supply is under a lease or licence of not less than one month, unless by prior arrangement, the occupier may without penalty, terminate that lease or license on less than one month’s notice;
 
 “output tax” has the meaning assigned to it in section 11 of this Act ;
 
@@ -504,9 +504,9 @@ invoice” means any document issued as an evidence of demand for payment;
 
 (a) an establishment operated for a charitable or religious purposes;
 
-(b) anestablishment run by an educational or training institution approved by the Minister for the use of the staff and students of those institutions; and
+(b) an establishment run by an educational or training institution approved by the Minister for the use of the staff and students of those institutions; and
 
-(c) anestablishment run by a medical institution approved by the Minister for the time-being responsible for health for the use of the staff and students of the institution;
+(c) an establishment run by a medical institution approved by the Minister for the time-being responsible for health for the use of the staff and students of the institution;
 
 “restaurant service” means the supply of foods or beverages prepared for immediate consumption, whether or not such consumption is on the premises of the restaurant and including outside catering;
 
@@ -536,7 +536,7 @@ invoice” means any document issued as an evidence of demand for payment;
 
 This Act may be cited as the Value Added Tax Act.
 
-## Firstschedule
+## First Schedule
 
 Sections 2 and 3
 
@@ -554,7 +554,7 @@ GOODS AND SERVICES EXEMPT
 
 5. Fertilizer, locally produced agricultural and veterinary medicine, farming machinery and farming transportation equipment.
 
-6. Allexports
+6. All exports
 
 7. Plant and machinery imported for use in the Export Processing Zone.
 
@@ -576,47 +576,47 @@ GOODS AND SERVICES EXEMPT
 
 ESTABLISHMENT OF THE VALUE ADDED TAX TRIBUNAL [Section 20 (2)]
 
-1. TheMinister may by notice in the Federal Gazette, establish a Value Added Tax Tribunal in each Zone of the Federal Inland Revenue Service.
+1. The Minister may by notice in the Federal Gazette, establish a Value Added Tax Tribunal in each Zone of the Federal Inland Revenue Service.
 
-2. Eachof the Zonal VAT Tribunal shall consist of not more than eight persons, none of whom shall be a serving public officer and one of whom shall be designated as Chairman by the Minister.
+2. Each of the Zonal VAT Tribunal shall consist of not more than eight persons, none of whom shall be a serving public officer and one of whom shall be designated as Chairman by the Minister.
 
-3. TheChairman of each of the Zonal VAT Tribunal;
+3. The Chairman of each of the Zonal VAT Tribunal;
 
 (a) shall be a legal practitioner of not less than 15 years experience.
 
-(b) shall presideover the proceedings of the Tribunal.
+(b) shall preside over the proceedings of the Tribunal.
 
 4. Members of each of the Zonal VAT Tribunal –
 
 (a) shall be appointed by notice in the Federal Gazette by the Ministry from among persons appearing to him to have wide and adequate practical experience, professional knowledge, skills and integrity in the profession of law, accountancy or taxation in Nigeria, as well as persons that have shown capacity in the management of trade, business and retired senior public servant in tax administration;
 
-(b) shall holdoffice for a period of three years from the date of appointment and may resign at any time by a notice in writing addressed to the Minister;
+(b) shall hold office for a period of three years from the date of appointment and may resign at any time by a notice in writing addressed to the Minister;
 
-(c) shall ceaseto be a member upon the Minister determining that his office be vacate upon notice of such determination.
+(c) shall cease to be a member upon the Minister determining that his office be vacate upon notice of such determination.
 
 5. Where the Minister is satisfied that a member –
 
-(a) has beenabsent for two consecutive meetings without the written permission of the Chairman of the Board; or
+(a) has been absent for two consecutive meetings without the written permission of the Chairman of the Board; or
 
-(b) is incapacitatedby illness; or
+(b) is incapacitated by illness; or
 
 (c) has failed to make any declaration and give notice of his direct or indirect financial interest in a case when any appeal by such case is pending before the Tribunal; or
 
-(d) has beenconvicted of any felony or of any offence under any enactment imposing tax on income or profit,
+(d) has been convicted of any felony or of any offence under any enactment imposing tax on income or profit,
 
 the Minister shall make a determination that his office as a member is vacant.
 
 6. Where for some reason there is insufficient number of members to hear an appeal, the Minister may make an ad-hoc appointment in writing for the purpose of hearing such appeal.
 
-7. TheMinister shall designate a serving public officer to be Secretary to a Zonal VAT Tribunal and the official address of the Secretary shall be published in the Federal Gazette.
+7. The Minister shall designate a serving public officer to be Secretary to a Zonal VAT Tribunal and the official address of the Secretary shall be published in the Federal Gazette.
 
 8. The members of the VAT Tribunal shall remain in office until new ones are sworn in.
 
-9. Anytaxable person who being a person aggrieved by an assessment or demand notice made upon him, may appeal against the assessment and notice to the Zonal VAT Tribunal where the taxable person is resident giving notice in writing through the Secretary to the Zonal VAT Tribunal within 15 days after the date of service upon such taxable person of the assessment or demand notice and the appeal shall be heard by the Tribunal.
+9. Any taxable person who being a person aggrieved by an assessment or demand notice made upon him, may appeal against the assessment and notice to the Zonal VAT Tribunal where the taxable person is resident giving notice in writing through the Secretary to the Zonal VAT Tribunal within 15 days after the date of service upon such taxable person of the assessment or demand notice and the appeal shall be heard by the Tribunal.
 
 10. The Board,if aggrieved by the non-compliance of a taxable person to any provision of this Act, may appeal to the Zonal Tribunal where the taxable person is resident giving notice in writing through the Secretary to the Zonal VAT Tribunal.
 
-11. Wherea notice of appeal is not given within the period specified, the assessment or demand notices shall become final and conclusive and the Board may recover tax, interest and penalty, which remain unpaid from any taxable person through the proceeding at the Zonal Tribunal.
+11. Where a notice of appeal is not given within the period specified, the assessment or demand notices shall become final and conclusive and the Board may recover tax, interest and penalty, which remain unpaid from any taxable person through the proceeding at the Zonal Tribunal.
 
 12. An award or judgment of the VAT Tribunal shall be enforced as if it were judgment of the Federal High Court on registration of a copy of the award of judgment in the Registry of the Federal High Court by the party seeking to enforce the award or judgment .
 
@@ -642,27 +642,27 @@ the Minister shall make a determination that his office as a member is vacant.
 
 16. At least five members may hear and determine an appeal.
 
-17. TheSecretary to the Zonal Tribunal shall give seven days notice to the parties to an appeal of the date and place fixed for the hearing of the appeal.
+17. The Secretary to the Zonal Tribunal shall give seven days notice to the parties to an appeal of the date and place fixed for the hearing of the appeal.
 
-18. Allnotices and documents, other than the decisions of the Tribunal may be signed under the hand of the Secretary. All appeals before the Tribunal shall be held in camera. Every taxable person so appealing shall be entitled to be represented at the hearing of the appeal by a legal practitioner, a qualified chartered accountant, or tax consultant.
+18. All notices and documents, other than the decisions of the Tribunal may be signed under the hand of the Secretary. All appeals before the Tribunal shall be held in camera. Every taxable person so appealing shall be entitled to be represented at the hearing of the appeal by a legal practitioner, a qualified chartered accountant, or tax consultant.
 
 19. The onus of proving the basis of grievance against an assessment or non-compliance with the provisions of the law shall be on the appellant.
 
 20. The Zonal Tribunal may upon hearing the appeal, confirm, reduce, increase or amend the assessment or make such orders thereon as it deemsfit.
 
-21. TheMinister shall make rules regulating the practice and procedure of the VAT Tribunal and, until such rules are made, the practice and procedure of the Federal High Court shall apply with such modifications (whether by way of addition, alteration of omission) as the circumstances may require.
+21. The Minister shall make rules regulating the practice and procedure of the VAT Tribunal and, until such rules are made, the practice and procedure of the Federal High Court shall apply with such modifications (whether by way of addition, alteration of omission) as the circumstances may require.
 
 22. Any case or proceeding relating to a matter for which the VAT Tribunal has jurisdiction pending before the Federal High Court on the commencement of this paragraph shall be continued and completed as if this Act had not been made.
 
 23. (1) Following the decision of the VAT Tribunal, notice of the amount of the Tax chargeable under the assessment as determined by the VAT Tribunal shall be served by the Board on the company or person in whose name the tax is chargeable.
 
-(2) Notwithstandingthat an appeal is pending, tax shall be paid in accordance with the decision of the VAT Tribunal within one month of notification of the amount of the tax payable in pursuance of sub-paragraph 1 of this paragraph.
+(2) Notwithstanding that an appeal is pending, tax shall be paid in accordance with the decision of the VAT Tribunal within one month of notification of the amount of the tax payable in pursuance of sub-paragraph 1 of this paragraph.
 
 24. (1) Any party aggrieved by the decision of the VAT Tribunal may appeal against the decision on point of law to the Court of Appeal on giving notice in writing to the Secretary to the VAT Tribunal within thirty days after the date on which the decision was given setting out the grounds on which the decision is being challenged.
 
 (2) On receipt of a notice of appeal under subparagraph (1) of this paragraph, the Secretary to the VAT Tribunal shall compile the record of proceedings and judgment before the VAT Tribunal and shall cause them to be transmitted to the Chief Registrar of the Court of Appeal together with all the exhibits tendered at the hearing before the VAT Tribunal within thirty days after the date on which the decision was made.
 
-25. ThePresident of the Court of Appeal may make rules providing for the procedure in respect of appeals made under this Act and until such rules are made, the Court of Appeal Rules relating to the hearing of appeals shall apply to the hearing and determination of an appeal under this Act.
+25. The President of the Court of Appeal may make rules providing for the procedure in respect of appeals made under this Act and until such rules are made, the Court of Appeal Rules relating to the hearing of appeals shall apply to the hearing and determination of an appeal under this Act.
 
 ### List of Subsidiary Legislation
 
@@ -684,7 +684,7 @@ Citation,Application, etc.
 
 ORDER 2
 
-Formand Commencement of Action
+Form and Commencement of Action
 
 1. Mode of beginning proceedings.
 
@@ -710,7 +710,7 @@ A—Motions Generally
 
 7. Motion to be on notice.
 
-B—Noticeof Motion
+B—Notice of Motion
 
 8. Notice of motion.
 
@@ -722,7 +722,7 @@ B—Noticeof Motion
 
 12. Service with summons on notice.
 
-C—Evidencein Interlocutory Proceedings
+C—Evidence in Interlocutory Proceedings
 
 13. Oral evidence.
 
@@ -750,7 +750,7 @@ Affidavits
 
 ORDER 5
 
-Placeof Instituting and Trial of Action
+Place of Instituting and Trial of Action
 
 1. Place of trial of action.
 
@@ -786,7 +786,7 @@ B—Alteration of Parties
 
 C—Change of Counsel of Parties
 
-10. Partymay change legal representatives.
+10. Party may change legal representatives.
 
 ORDER 7
 
@@ -956,7 +956,7 @@ Appeals
 
 9. Stay of execution pending appeal.
 
-10. Courtmay grant or refuse order for stay.
+10. Court may grant or refuse order for stay.
 
 ORDER 17
 
@@ -1024,11 +1024,11 @@ Subject to the provisions of any enactment, proceedings under these Rules shall 
 
 Every application for a summons on notice shall be accompanied by a statement of claim which shall state—
 
-(a) thenames and addresses of the applicant and respondent;
+(a) the names and addresses of the applicant and respondent;
 
-(b) thesubject matter of the claim and the reliefs sought;
+(b) the subject matter of the claim and the reliefs sought;
 
-(c) thefacts upon which the applicant relies in support of his application; and
+(c) the facts upon which the applicant relies in support of his application; and
 
 (d) a list of all documents annexed which the applicant intends to rely on.
 
@@ -1076,15 +1076,15 @@ There shall be two clear days between the service of a motion and the day named 
 
 Notice of motion shall generally be served by officers of the Tribunal but may with the leave of the Tribunal be served by any other person.
 
-10. Serviceon solicitor
+10. Service on solicitor
 
 Where a party is represented by a solicitor, service of notice of motion on the solicitor shall be deemed to be good service on the party involved.
 
-11. Orderfor service
+11. Order for service
 
 If at the hearing of any motion, the Tribunal is of the opinion that any person to whom notice has not been given ought to have or have had such notice, the Tribunal may adjourn the hearing in order that notice may be given upon such terms as the Tribunal may deem fit.
 
-12. Servicewith summons on notice
+12. Service with summons on notice
 
 The applicant may, by leave of the Tribunal, cause any notice of motion to be served upon the respondent with the summons on notice.
 
@@ -1094,11 +1094,11 @@ C—Evidence in Interlocutory Proceedings
 
 Oral evidence shall not be heard in support of any motion except by leave of the Tribunal.
 
-14. Evidencein addition to or in lieu of affidavits
+14. Evidence in addition to or in lieu of affidavits
 
 The Tribunal may, in addition to or in lieu of affidavits if it thinks it expedient, examine any witness viva voce, or receive documents in evidence, and may summon any person to attend to produce documents before it or to be examined or cross examined before it in like manner as at the hearing of a suit.
 
-15. Noticeto parties and interested parties
+15. Notice to parties and interested parties
 
 Such notice as the Tribunal in each case considers reasonable shall be given to the persons summoned and to such persons (parties to the cause or matter or otherwise interested) as the Tribunal considers are entitled to inspect the documents to be produced, or to examine the person summoned or to be present at his examination, as the case may be.
 
@@ -1226,7 +1226,7 @@ A—Service within Jurisdiction
 
 Any notice of summons, orders, other proceedings, documents or written communication shall be given, served or issued to or upon—
 
-(a) theSecretary to the Tribunal at the official address of the Tribunal;
+(a) the Secretary to the Tribunal at the official address of the Tribunal;
 
 (b) the Board of Federal Inland Revenue Service through the officer in charge of the issuing office or of such other office of the Federal Inland Revenue Service as may have been notified to the Secretary to the Tribunal and the applicant by the Board with regard to a given case;
 
@@ -1236,13 +1236,13 @@ Any notice of summons, orders, other proceedings, documents or written communica
 
 Where it appears to the Tribunal that for any reason personal service cannot be effected or that any party is evading service of the Tribunal’s processes, the Tribunal may on the application of one of the parties order for substituted service to be effected—
 
-(a) byadvertisement in a newspaper circulating within the jurisdiction; or
+(a) by advertisement in a newspaper circulating within the jurisdiction; or
 
 (b) by service of such notices, documents or written communication on the legal practitioner or his clerk where the party is represented by a legal practitioner; or
 
 (c) by delivery of the document to an adult person at the usual or last known place of residence or business of the party to be served; or
 
-(d) bydelivery of the document to a person who is an agent of the party to be served.
+(d) by delivery of the document to a person who is an agent of the party to be served.
 
 B—Service out of Jurisdiction
 
@@ -1298,7 +1298,7 @@ Appearance
 
 3. Memorandum contains no address or fictitious address
 
-(1) Ifthe memorandum of appearance does not contain an address for service, it shall not be accepted.
+(1) If the memorandum of appearance does not contain an address for service, it shall not be accepted.
 
 (2) If any address for service is found to be fictitious or misleading, the memorandum of appearance in which it is so stated may be set aside by the Tribunal or on the application of the applicant.
 
@@ -1374,7 +1374,7 @@ Any party may give notice by his pleadings or otherwise, in writing that he admi
 
 (1) Where admissions of facts are made by a party either by his pleadings or otherwise, any other party to the action may apply to the Tribunal for such judgment or order as upon those admissions he may be entitled to, without waiting for the determination of any other question between the parties, and the Tribunal may give such judgment or make such order on the application as it thinks just.
 
-(2) Anapplication for an order under this rule may be made by motion or summons.
+(2) An application for an order under this rule may be made by motion or summons.
 
 Order 13
 
@@ -1474,7 +1474,7 @@ If the Tribunal reserves judgment at the hearing, parties to the action shall be
 
 3. When judgment shall be issued
 
-Thejudgment of the Tribunal shall be delivered after the Tribunal may have heard all witnesses in the case, including oral or written arguments from both parties or their representatives.
+The judgment of the Tribunal shall be delivered after the Tribunal may have heard all witnesses in the case, including oral or written arguments from both parties or their representatives.
 
 4. Minutes of judgment and its effect
 
@@ -1510,11 +1510,11 @@ Where there is an appeal against an assessment or a demand notice, the applicant
 
 (a) the official number of the assessment or demand notice and the month/period of assessment for which it was made;
 
-(b) theamount of tax charged not deducted or not remitted;
+(b) the amount of tax charged not deducted or not remitted;
 
-(c) thedate on which the applicant was served the notice; and
+(c) the date on which the applicant was served the notice; and
 
-(d) thegrounds of appeal.
+(d) the grounds of appeal.
 
 5. Board of Inland Revenue may revise assessment
 
@@ -1536,9 +1536,9 @@ The evidence upon the hearing of the appeal shall be by affidavit, except in so 
 
 Where any application is made to the Tribunal for a stay of execution under any judgment or decision appealed from, such application shall be made by motion on notice supported by affidavit setting forth the grounds upon which a stay of execution or of proceedings is sought.
 
-10. Courtmay grant or refuse order for stay
+10. Court may grant or refuse order for stay
 
-(1) TheTribunal may make or refuse an order for a stay of execution or of proceedings.
+(1) The Tribunal may make or refuse an order for a stay of execution or of proceedings.
 
 (2) An order for stay may be made subject to such conditions as shall appear just, including the deposit in the Tribunal of any money adjudged due to any party in the judgment appealed from.
 

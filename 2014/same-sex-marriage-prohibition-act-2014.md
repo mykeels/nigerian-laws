@@ -32,7 +32,7 @@ An Act to prohibit a marriage contract or civil union entered into between perso
 
 Enacted by the National Assembly of the Federal Republic of Nigeria:
 
-## Prohibitionof marriage or civil union by persons of same sex
+## Prohibition of marriage or civil union by persons of same sex
 
 1. (1) A marriage contract or civil union entered into between persons of same sex:
 
@@ -42,17 +42,17 @@ Enacted by the National Assembly of the Federal Republic of Nigeria:
 
 (2) A marriage contract or civil union entered into between persons of same sex by virtue of a certificate issued by a foreign country is void in Nigeria, and any benefit accruing therefrom by virtue of the certificate shall not be enforced by any court of law.
 
-## Solemnizationof same sex marriage in places of worship
+## Solemnization of same sex marriage in places of worship
 
 2. (1) A marriage contract or civil union entered into between persons of same sex shall not be solemnized in a church, mosque or any other place of worship in Nigeria.
 
 (2) No certificate issued to persons of same sex in a marriage or civil union shall be valid in Nigeria.
 
-RecognizedMarriage in Nigeria
+Recognized Marriage in Nigeria
 
 3 Only a marriage contracted between a man and a woman shall be recognized as valid in Nigeria.
 
-## Registrationof homosexual clubs and societies
+## Registration of homosexual clubs and societies
 
 4. (1) The Registration of gay clubs, societies and organisations, their sustenance, processions and meetings is prohibited.
 

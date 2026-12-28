@@ -240,7 +240,7 @@ Miscellaneous
 
 9. Any document purporting to be a contract, instrument or other document duly signed or sealed on behalf of the Centre shall be received in evidence and unless the contrary is proved, be presumed without further proof to have been so signed or sealed.
 
-10. Any member of the Board or a committee thereof who has a personal interest in any contract or arrangement entered into or proposed to be considered by the Board or committee shall disclose such interest and shall not vote on any question relating to the contract orarrangement.
+10. Any member of the Board or a committee thereof who has a personal interest in any contract or arrangement entered into or proposed to be considered by the Board or committee shall disclose such interest and shall not vote on any question relating to the contract or arrangement.
 
 ## Subsidiary Legislation
 

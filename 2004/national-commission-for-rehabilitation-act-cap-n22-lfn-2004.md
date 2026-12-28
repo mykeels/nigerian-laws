@@ -58,7 +58,7 @@ An Act to establish the National Commission for Rehabilitation and to provide fo
 
 (f) the receipt of financial and technical aid through the appropriate Federal Ministries (that is to say, the Federal Ministry of Finance and Economic Development in the case of grants and loans and technical assistance).
 
-(2) The appropriate authority may make regulations (which shall be published in the Federal Gazette) regulatingthe exercise of the functions of the Commission.
+(2) The appropriate authority may make regulations (which shall be published in the Federal Gazette) regulating the exercise of the functions of the Commission.
 
 (3) Subject to any regulations made under subsection (2) of this section, the Commission may delegate the exercise of any of its functions to the Nigerian Red Cross Society or to any other body or person approved by the appropriate authority.
 

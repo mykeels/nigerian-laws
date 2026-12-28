@@ -230,7 +230,7 @@ This Act may be cited as the Raw Materials Research and Development Council Act.
 
 Tenure of office of membe rs
 
-1. (1) A member of the Council other than an ex-officio membershall, subject to the following provisions of this paragraph, hold office for the period of four years beginning with the date of his appointment as a member.
+1. (1) A member of the Council other than an ex-officio member shall, subject to the following provisions of this paragraph, hold office for the period of four years beginning with the date of his appointment as a member.
 
 (2) Any member of the Council other than an ex-officio member may, by notice to the Council, resign his office.
 

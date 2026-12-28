@@ -836,7 +836,7 @@ Section 102 ……………..... (conduct of proceedings in magistrate' s court)
 
 Personal Income Tax Act
 
-Sections 46, 48 and 50 ….. (disclosure and procurement of information, power to appoint agent andreturns)
+Sections 46, 48 and 50 ….. (disclosure and procurement of information, power to appoint agent and returns)
 
 ## Subsidiary Legislation
 

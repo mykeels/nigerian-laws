@@ -158,13 +158,13 @@ An Act to make provisions for the celebration of marriages.
 
 4. (1) There may from time to time be appointed a fit and proper person to be the Principal Registrar of Marriages.
 
-(2) Theremay likewise be appointed a fit and proper person to be the registrar of marriages for each marriage district, and may also appoint a deputy registrar of marriages for any district to act in the absence or during the illness or incapacity of the registrar.
+(2) There may likewise be appointed a fit and proper person to be the registrar of marriages for each marriage district, and may also appoint a deputy registrar of marriages for any district to act in the absence or during the illness or incapacity of the registrar.
 
 5. Every registrar shall have an office at such place as the Minister shall direct. The office of the Principal Registrar shall be at such place, as the Minister shall direct.
 
 6. (1) The Minister may license any place of public worship to be a place for the celebration of marriages, and may at any time cancel such licence; in either case he shall give notice thereof in the Federal Gazette.
 
-(2) Everyplace of public worship licensed as a place for the celebration of marriages under any enactment repealed by this Act shall be deemed to be licensed under this Act unless and until the Minister shall cancel the licence in respect thereof.
+(2) Every place of public worship licensed as a place for the celebration of marriages under any enactment repealed by this Act shall be deemed to be licensed under this Act unless and until the Minister shall cancel the licence in respect thereof.
 
 Preliminaries to Marriage
 
@@ -176,7 +176,7 @@ Preliminaries to Marriage
 
 10. Upon receipt of such notice the registrar shall cause the same to be entered in a book to be called the Marriage Notice Book, which may be inspected during office hours without fee. He shall also publish such notice by causing a copy of the same to be affixed on the outer door of his office, and to be kept exposed there until he grants his certificate as hereinafter mentioned, or until three months shall have elapsed.
 
-11. (1) Theregistrar, at any time after the expiration of twenty-one days and before the expiration of three months from the date of the notice, upon payment of the prescribed fee, shall thereupon issue his certificate as in Form C in the First Schedule:
+11. (1) The registrar, at any time after the expiration of twenty-one days and before the expiration of three months from the date of the notice, upon payment of the prescribed fee, shall thereupon issue his certificate as in Form C in the First Schedule:
 
 Provided always that he shall not issue such certificate until he has been satisfied by affidavit-
 
@@ -214,21 +214,21 @@ Consent to Marriage in certain cases necessary
 
 19. (1) If the person required to sign such consent is unable to write, or is insufficiently acquainted with the English language, or both, then he shall sign such consent by placing his mark or cross thereto in the presence of one of the following persons-
 
-(a) anyjudge of the High Court of the State;
+(a) any judge of the High Court of the State;
 
 (b) administrative officer;
 
-(c) justiceof the peace;
+(c) justice of the peace;
 
 (d) magistrate;
 
-(e) registrarof marriages;
+(e) registrar of marriages;
 
 (f) medical officer in the service of the Government; or
 
-(g) ministerof religion.
+(g) minister of religion.
 
-(2) Suchsignature shall be attested by such person as in the Form B in the First Schedule.
+(2) Such signature shall be attested by such person as in the Form B in the First Schedule.
 
 20. If there be no parent or guardian of such party residing in Nigeria and capable of consenting to the marriage, then any of the following persons may consent to such marriage, in writing, upon being satisfied after due inquiry that the marriage is a proper one-
 
@@ -344,7 +344,7 @@ Foreign Marriages
 
 53. The modifications referred to in section 52 of this Act are as follows-
 
-(a) referencesto the registrar's district shall be construed as references to the country to which the marriage officer is accredited;
+(a) references to the registrar's district shall be construed as references to the country to which the marriage officer is accredited;
 
 (b) the affidavit mentioned in section 11(2) of this Act shall be sworn before the marriage officer;
 

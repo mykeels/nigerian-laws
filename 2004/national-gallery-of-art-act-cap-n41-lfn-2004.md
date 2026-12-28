@@ -98,7 +98,7 @@ The policy-making body of the gallery shall be the Board of Management (in this 
 
 (e) one representative of the National Commission for Museums and Monuments;
 
-(f) onerepresentative of the National Council for Arts and Culture;
+(f) one representative of the National Council for Arts and Culture;
 
 (g) one representative of the Nigerian Institute of Architects;
 

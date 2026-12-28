@@ -54,7 +54,7 @@ Miscellaneous and general
 
 21. Short title.
 
-First Schedule Supplementary provisions relating tothe Council
+First Schedule Supplementary provisions relating to the Council
 
 Second Schedule Supplementary provisions relating to the Disciplinary Tribunal and Investigating Panel
 
@@ -70,7 +70,7 @@ Veterinary Council of Nigeria
 
 ## 1. Establishment and Functions of the Council
 
-(1) For the purposes of this Act there shall continue to be a Council called the Veterinary Council of Nigeria (in this Act referredto as “the Council”) which shall be a body corporate with perpetual succession and a common seal and shall be constituted in accordance with the provisions of this Act.
+(1) For the purposes of this Act there shall continue to be a Council called the Veterinary Council of Nigeria (in this Act referred to as “the Council”) which shall be a body corporate with perpetual succession and a common seal and shall be constituted in accordance with the provisions of this Act.
 
 (2) The Council shall be charged with the general duty of—
 
@@ -96,7 +96,7 @@ Veterinary Council of Nigeria
 
 (f) eight persons (hereafter in this Act referred to as “elected members of the Council”) who shall be elected by registered veterinary surgeons from among their number in the manner prescribed in the First Schedule to this Act.
 
-(2) The First Schedule to this Act shall have effect with respect to the tenure of office, electionand appointment of members of the Council and with respect to the powers and procedure of the Council and the other matters therein mentioned.
+(2) The First Schedule to this Act shall have effect with respect to the tenure of office, election and appointment of members of the Council and with respect to the powers and procedure of the Council and the other matters therein mentioned.
 
 ## 3. Financial provisions
 
@@ -106,7 +106,7 @@ Veterinary Council of Nigeria
 
 (a) such sums as may be provided by the Federal Government for the purpose of this Act by way of grants; and
 
-(b) such other funds or moneys as may from time totime accrue to the Council.
+(b) such other funds or moneys as may from time to time accrue to the Council.
 
 (3) The Council shall keep proper accounts in respect of each financial year, and proper records in relation to those accounts and when certified by the Council shall be audited within six months after the end of the financial year to which the accounts relate by auditors appointed by the Council from the list and in accordance with guidelines supplied by the Auditor-General for the Federation.
 

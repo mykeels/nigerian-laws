@@ -46,7 +46,7 @@ COMMENCEMENT: [27th July, 1922]
 
 "Boy scout" means a boy scout recognized as such under the constitution, by-laws or rules of the Association, and includes also all officers of the Association;
 
-"Person employed in the public service" has the meaning assigned to that term by the CriminalCode.
+"Person employed in the public service" has the meaning assigned to that term by the Criminal Code.
 
 ## Restriction on use of uniform of Boy Scouts Association
 

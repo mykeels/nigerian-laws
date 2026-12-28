@@ -3211,7 +3211,7 @@ d) which has undergone a major conversion:
 
 (27) Notwithstanding the provisions of paragraph (7) of this Regulation, for the purposes of Regulations 13, 13A, 13B, 13C, 13D and 18(6) of this Annex, "existing oil tanker" means an oil tanker which is not a new oil tanker as defined in paragraph (26) of this Regulation.
 
-(28) "Crude Oil" means any liquid hydrocarbon mixture occuring naturally in the earth whether or not treated to render it suitable for transportaction and includes:
+(28) "Crude Oil" means any liquid hydrocarbon mixture occuring naturally in the earth whether or not treated to render it suitable for transport action and includes:
 
 a) crude oil from which certain distillate fractions may have been removed; and
 
@@ -3277,7 +3277,7 @@ The existing text of Regulation 8 is replaced by the following:
 2. A Certificate shall cease to be valid if significant alterations have taken place in the construction, equipment, systems, fittings, arrangements or material required without the sanction of the Administration, except the direct replacement of such equipment or fittings, or of intermediate surveys as specified by the Adminsitration under Regulation 4(1)(c) of this Annex are not carried out.
 
 3. A Certificate issued to a ship shall also cease to be valid upon transfer of the ship to the flag of another State.
-A new Certificateshall only be issued when the Governments issuing the new Certificate is fully satisfied that the ship is in full compliance with the requirements of Regulation 4(4)(a) and (b) of this Annex. In the case of a transfer between Parties, if requested within three months after the transfer has taken place, the Government of the Party whose flag the ship was formerly entitled to fly shall transmit as soon as possible to the Administration a copy of the Certificate carried by the ship before the transfer and, if available, a copy of the relevant survey report.
+A new Certificate shall only be issued when the Governments issuing the new Certificate is fully satisfied that the ship is in full compliance with the requirements of Regulation 4(4)(a) and (b) of this Annex. In the case of a transfer between Parties, if requested within three months after the transfer has taken place, the Government of the Party whose flag the ship was formerly entitled to fly shall transmit as soon as possible to the Administration a copy of the Certificate carried by the ship before the transfer and, if available, a copy of the relevant survey report.
 
 Regulations 9 to 12 Ñ No change
 

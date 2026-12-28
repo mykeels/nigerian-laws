@@ -440,7 +440,7 @@ Any person who, not being a person serving in the service corps or duly authoris
 
 ## 17. Exemptions from and deferment of service, etc.
 
-(1) Notwithstandinganything to the contrary, the Directorate may, with the prior approval of the National Defence and Security Council, by an order published in the Gazette exempt any person from all or any of the provisions of this Act, and may subject thereto and with such approval impose, in relation to any exemption, such conditions as it may think fit.
+(1) Notwithstanding anything to the contrary, the Directorate may, with the prior approval of the National Defence and Security Council, by an order published in the Gazette exempt any person from all or any of the provisions of this Act, and may subject thereto and with such approval impose, in relation to any exemption, such conditions as it may think fit.
 
 (2) For the purposes of subsection (1) of this section and with the approval of the National Defence and Security Council, the Directorate may, on being satisfied that there is reasonable cause for so doing by an order, defer the calling-up of any person or category of persons liable to be called up for service in the service corps for such period as may be specified in the order, and may subject to such approval reduce or extend the period of service specified in section 2 of this Act in relation to the service of any person or category of persons liable to be called up.
 
@@ -726,7 +726,7 @@ THE PLEDGE
 
 In pursuance of our aspiration to build a united, peaceful, prosperous, hate-free,egalitarian society and a great nation and of our motto “Service and Humility”,
 
-I,…………………………………….(name of member) National Youth Service Corps 20 hereby pledge to follow at all times the leadershipof those in authority irrespective of their social and educational background and in particular I shall—
+I,…………………………………….(name of member) National Youth Service Corps 20 hereby pledge to follow at all times the leadership of those in authority irrespective of their social and educational background and in particular I shall—
 
 (a) at all times and in all places think, act, regard myself and speak first as a Nigerian before anything else;
 

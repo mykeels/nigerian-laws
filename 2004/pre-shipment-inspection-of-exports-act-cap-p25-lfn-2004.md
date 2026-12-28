@@ -202,7 +202,7 @@ Payment for exports, etc.
 
 As from the commencement of this Act, it shall be unlawful for payments to be made for the exports covered by this Act except by means of letters of credit or other approved international modes of payments.
 
-### 11. Exportersto open foreign currency domiciliary accounts
+### 11. Exporters to open foreign currency domiciliary accounts
 
 An exporter of goods, including petroleum products, shall open, maintain and operate a foreign currency domiciliary account in Nigeria into which shall be paid all exports proceeds corresponding to the entire proceeds of the exports concerned.
 
@@ -210,7 +210,7 @@ An exporter of goods, including petroleum products, shall open, maintain and ope
 
 Administration
 
-12. Appointmentof inspecting agents
+12. Appointment of inspecting agents
 
 The President shall appoint such number of companies as inspecting agents to carry out any pre-shiprnent inspection required by or pursuant to this Act.
 
@@ -218,7 +218,7 @@ The President shall appoint such number of companies as inspecting agents to car
 
 (3) Subject to the provisions of section 16 of this Act, nothing in subsections (1) and (2) of this section shall be construed as preventing pre-shiprnent inspection pursuant to this Act of any goods (whether or not goods of a description mentioned in this Act) by any department or agency of the government of the Federation or of a State or of any statutory body (corporate or unincorporate) established by that government or accredited representative of that such government or by any exporter or his authorised agent.
 
-13. Generaladministration of this Act
+13. General administration of this Act
 
 (1) The Central Bank shall be charged generally with the responsibility for the administration of the provisions of this Act.
 
@@ -234,7 +234,7 @@ The President shall appoint such number of companies as inspecting agents to car
 
 (4) Any balance remaining in the special account after making the payments referred to in subsection (3) of this section shall be used to fund the pre-shipment inspection programme established pursuant to this Act.
 
-15. TechnicalCommittee to assist Central Bank
+15. Technical Committee to assist Central Bank
 
 (1) The Technical Committee (hereinafter referred to as "the Technical Committee") established under the Pre-shipment Inspection of Imports Act shall assist the Central Bank in the discharge of its functions under this Act.
 
@@ -260,7 +260,7 @@ The President shall appoint such number of companies as inspecting agents to car
 
 (4) The quorum of the meetings of the Technical Committee shall be five.
 
-16. Savingof pre-shipment duties of some departments, etc.
+16. Saving of pre-shipment duties of some departments, etc.
 
 (1) Without prejudice to the duty imposed on the inspecting agent to take responsibility for all pre-shipment inspections carried out pursuant to this Act, the following departments and agencies of the government of the Federation, that is to say-
 
@@ -320,7 +320,7 @@ Miscellaneous
 
 (2) In any proceedings under this Act, documents issued pursuant to or in connection to its provisions and copies of official documents purporting to be certified under the hand and seal or stamp of the principal officers of the inspecting agent or of any of its principal representatives in Nigeria or abroad shall be sufficient evidence of the matters stated therein unless the contrary is proved.
 
-20. Prosecutionand trial of offences
+20. Prosecution and trial of offences
 
 (1) The prosecution of offences under this Act shall be at the instance of the Attorney-General of the Federation or by such other officer as the Attorney-General may authorise so to do.
 
@@ -348,7 +348,7 @@ The Minister may give directives and issue such guidelines as may be required, f
 
 (2) The Minister shall lay each report submitted to him under this section before the President.
 
-24. Contractualobligations of exporters not affected by Act
+24. Contractual obligations of exporters not affected by Act
 
 Nothing in this Act shall be construed as relieving any exporter of his contractual obligations to the overseas importer of any goods liable to pre-shipment inspection or of any other goods.
 

@@ -126,7 +126,7 @@ An Act to establish the Border Communities Development Agency; and for related m
 
 (i) the Ministry of Foreign Affairs;
 
-(ii) theFederal Ministry of Works and Housing;
+(ii) the Federal Ministry of Works and Housing;
 
 (iii) the Federal Ministry of Internal Affairs;
 
@@ -292,13 +292,13 @@ Removal of Executive Secretary from office by the President
 
 (2) The terms and conditions of service (including remuneration, allowances, benefits and pensions) of officers and employees of the Agency shall be determined by the Board.
 
-(3) TheBoard shall appoint for the Agency a Secretary who shall possess such qualification and experience as are appropriate for a person required to perform the functions of that office under this Act.
+(3) The Board shall appoint for the Agency a Secretary who shall possess such qualification and experience as are appropriate for a person required to perform the functions of that office under this Act.
 
-(4) Subjectto the provisions of this section, the Secretary shall hold office on such terms as to emoluments and otherwise as may be specified in his letter of appointment.
+(4) Subject to the provisions of this section, the Secretary shall hold office on such terms as to emoluments and otherwise as may be specified in his letter of appointment.
 
 ### 7. Appointment of Heads of Departments of the Agency
 
-(1) TheCommission may appoint Heads of Departments for the Agency who shall be professionals in border issues and such other persons to be officers and employees of the Agency to assist the Secretary in the exercise of the functions of the Agency under this Act.
+(1) The Commission may appoint Heads of Departments for the Agency who shall be professionals in border issues and such other persons to be officers and employees of the Agency to assist the Secretary in the exercise of the functions of the Agency under this Act.
 
 (2) The remuneration and tenure of office of the Heads of Departments and the other officers and employees of the Agency shall be determined by the Board after consultation with the Federal Civil Service Commission.
 
@@ -316,7 +316,7 @@ Removal of Executive Secretary from office by the President
 
 ### 9. Funds of the Agency
 
-(1) TheAgency shall establish and maintain a fund into which shall be paid and credited−
+(1) The Agency shall establish and maintain a fund into which shall be paid and credited−
 
 (a) a take-off grant from the Federal Government;
 
@@ -350,21 +350,21 @@ The Agency may, from time to time, apply the proceeds of the Agency-
 
 (1) The Agency may, from time to time, borrow by overdraft or otherwise such sums as it may require for the performance of its functions under this Act.
 
-(2) TheAgency shall not without the approval of the President, borrow money which exceeds at any time the amount set by the President.
+(2) The Agency shall not without the approval of the President, borrow money which exceeds at any time the amount set by the President.
 
 (3) Notwithstanding subsection (1) of this section, where the sum to be borrowed is in foreign currency, the Agency shall not borrow the sum without the prior approval of the President.
 
 12. Annual estimates and expenditure
 
-(1) TheAgency shall not later than 30th September in each year, submit to the President an estimate of its expenditure and income including payments to the Agency for the next succeeding year.
+(1) The Agency shall not later than 30th September in each year, submit to the President an estimate of its expenditure and income including payments to the Agency for the next succeeding year.
 
-(2) TheAgency shall keep proper accounts in respect of each year and proper records in relation to those accounts and shall cause the accounts to be audited within six months after the end of each year by auditors appointed from the list and in accordance with the guidelines supplied by the Auditor-General for the Federation.
+(2) The Agency shall keep proper accounts in respect of each year and proper records in relation to those accounts and shall cause the accounts to be audited within six months after the end of each year by auditors appointed from the list and in accordance with the guidelines supplied by the Auditor-General for the Federation.
 
 13. Annual reports
 
-(1) TheAgency shall prepare and submit to the Federal Executive Council, through the President, not later than six months after the end of each year, a report in such form as he may direct on the activities of the Agency during the immediate preceding year and shall include in the report a copy of the audited accounts of the Agency for that year and the Auditor's report on the accounts.
+(1) The Agency shall prepare and submit to the Federal Executive Council, through the President, not later than six months after the end of each year, a report in such form as he may direct on the activities of the Agency during the immediate preceding year and shall include in the report a copy of the audited accounts of the Agency for that year and the Auditor's report on the accounts.
 
-(2) ThePresident shall upon receipt of the report referred to in subsection (1) of this section cause a copy of the report and audited accounts of the Agency to be submitted to each House of the National Assembly.
+(2) The President shall upon receipt of the report referred to in subsection (1) of this section cause a copy of the report and audited accounts of the Agency to be submitted to each House of the National Assembly.
 
 ## PART V - Legal Proceedings
 
@@ -398,9 +398,9 @@ The Agency may with the approval of the President, make such regulations as in i
 
 20. Power to accept gifts
 
-(1) TheAgency may accept any gift of land, money or other property on such terms and conditions, if any, as may be specified by the person or organisation making the gift.
+(1) The Agency may accept any gift of land, money or other property on such terms and conditions, if any, as may be specified by the person or organisation making the gift.
 
-(2) TheAgency shall not accept any gift if the conditions attached by the person or organisation offering the gift are inconsistent with the functions of the Agency.
+(2) The Agency shall not accept any gift if the conditions attached by the person or organisation offering the gift are inconsistent with the functions of the Agency.
 
 21. Investment
 

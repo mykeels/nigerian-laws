@@ -100,7 +100,7 @@ The Board shall-
 
 (6) A decision of a committee of the Board shall be of no effect until it is confirmed by the Board.
 
-## 5. Proceedingsof the Board
+## 5. Proceedings of the Board
 
 (1) The Board shall have power to regulate its own proceedings and may make standing orders for that purpose and, subject to any such standing orders and to subsection (2) of this section, may function notwithstanding-
 

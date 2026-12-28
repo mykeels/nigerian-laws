@@ -4,7 +4,7 @@
 
 ## Explanatory Memorandum
 
-ThisAct amends the provisions of the Small and Medium Scale Industries Development Agency Act No. 16, 2003 to increase the prescribed penalties.
+This Act amends the provisions of the Small and Medium Scale Industries Development Agency Act No. 16, 2003 to increase the prescribed penalties.
 
 ## Arrangement of Sections
 
@@ -16,19 +16,19 @@ Section:
 
 3. Citation.
 
-SMALLAND MEDIUM SCALE INDUSTRIES DEVELOPMENT AGENCY (AMENDMENT) ACT, 2016
+SMALL AND MEDIUM SCALE INDUSTRIES DEVELOPMENT AGENCY (AMENDMENT) ACT, 2016
 
-Anact to amend the provisions of the Small and Medium Scale Industries Development Agency Act No. 16, 2003 to increase the prescribed penalties; and for related matters
+An act to amend the provisions of the Small and Medium Scale Industries Development Agency Act No. 16, 2003 to increase the prescribed penalties; and for related matters
 
 {20TH DECEMBER, 2016} commencement
 
-ENACTEDby the National Assembly of the Federal Republic of Nigeria-
+ENACTED by the National Assembly of the Federal Republic of Nigeria-
 
-## Amendmentof Act No. 16, 2003
+## Amendment of Act No. 16, 2003
 
 1. The Small and Medium Scale industries Development Agency Act no. 16, 2003 (in this Act referred to as “the Principal Act”) is amended as set out in this Act.
 
-## Amendmentof section 25
+## Amendment of section 25
 
 2. Section 25 (2) of the Principal Act is amended by substituting for –
 

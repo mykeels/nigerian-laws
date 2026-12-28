@@ -314,7 +314,7 @@ Any company which or any approved employee who sells, disposes of or delivers, l
 
 ### 27. Unlawful entry
 
-Any employee who, when exercising or carrying on the functions ofhis employment, enters without lawful authority upon any premises shall be guilty of an offence.
+Any employee who, when exercising or carrying on the functions of his employment, enters without lawful authority upon any premises shall be guilty of an offence.
 
 ### 28. Misrepresentations
 
@@ -412,7 +412,7 @@ FORM A
 
 Section 2 (1)
 
-APPLICATIONFOR LICENCE TO FUNCTION AS A PRIVATE GUARD COMPANY
+APPLICATION FOR LICENCE TO FUNCTION AS A PRIVATE GUARD COMPANY
 
 1. Name of Company…………………………………………………………………………………….
 

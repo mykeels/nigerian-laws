@@ -40,7 +40,7 @@ CAP. C8 L.F.N. 2004
 
 ### PART VIII : Registration of Members
 
-10. Registration ofmembers.
+10. Registration of members.
 
 11. Approval of qualifications, etc.
 
@@ -88,7 +88,7 @@ Supplementary Provisions relating to the Disciplinary Tribunal and Investigative
 
 CITATION
 
-CHARTEREDINSTITUTE OF BANKERS OF NIGERIA ACT
+CHARTERED INSTITUTE OF BANKERS OF NIGERIA ACT
 
 An Act to repeal the Chartered Institute of Bankers of Nigeria Act 1990 and to re-enact the Institute to provide for the control of membership and practice of the banking profession in Nigeria; and for related matters.
 
@@ -594,7 +594,7 @@ The Institute shall-
 
 (b) recklessly makes a statement which is false in a material particular,
 
-isguilty of an offence.
+is guilty of an offence.
 
 (2) If, on or after the relevant date, any person who is not a member of the Institute practices or holds himself out to practice as a banker for or in expectation of reward or takes or uses any name, title, addition or description implying that he is in practice as a banker, he shall be guilty of an offence: Provided that, in the case of a person falling within section 15 of this Act-
 

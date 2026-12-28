@@ -142,7 +142,7 @@ IS. Compensation not assignable or liable to attachment
 
 60. Accounts and audit
 
-61. Annualreports, etc.
+61. Annual reports, etc.
 
 ### PART VIII ESTABLISHMENT OF THE INVESTMENT COMMITTEE, ETC
 
@@ -486,7 +486,7 @@ Compensation not assignable or liable to attachment
 
 (ii) the compensation is payable only to a spouse, a child or children or a parent or parents; but the employee leaves a spouse, child or parent who, though not dependent on the remuneration of the employee at the time of the death of the employee, had a reasonable expectation of pecuniary benefit from the continuation of the life of the employee, the Board shall make monthly payment of an amount to be determined by the Board to such spouse, child or children, parent or parents; and
 
-(g) where the employee leaves no dependent widow or widower, or the widow or widower subsequently dies, and the Board considers it desirable to continue the existing household, and when a suitable person acts as a foster parent or an administrator of the estate of the deceased employee inkeeping up the household and taking care of and maintaining the children entitled to compensation, in a manner satisfactory to the Board, the same allowance shall be payable to the foster parent or administrator and on behalf of the children as would have been payable to a widow or widower and children, and shall be continued as long as those conditions continue.
+(g) where the employee leaves no dependent widow or widower, or the widow or widower subsequently dies, and the Board considers it desirable to continue the existing household, and when a suitable person acts as a foster parent or an administrator of the estate of the deceased employee in keeping up the household and taking care of and maintaining the children entitled to compensation, in a manner satisfactory to the Board, the same allowance shall be payable to the foster parent or administrator and on behalf of the children as would have been payable to a widow or widower and children, and shall be continued as long as those conditions continue.
 
 (2) Where a disabled spouse ceases to be disabled, or a widow or widower with dependent children no longer has dependent children or there is a reduction in the number of dependent children, the spouse, widow, widower or children shall be entitled to the same category of benefits as would have been payable if the death of the employee had occurred on the date the disabled spouse ceases to be disabled or the widow or widower no longer has dependent children or the number of dependent children is reduced, as the case may be.
 
@@ -954,7 +954,7 @@ contractor and the sub-contractor shall be liable -
 
 ### Temporary industry
 
-49. (1) Where an employer engages in any industry within the scope of this Act and has not been assessed in respect of it, the Board, if it considers that the industry is to carryon business temporarily, may require the employer to pay or to give security for the payment to the Fund of a sum sufficient to pay the assessment for which the employer may be liable if the industry had been in existence when the last preceding assessment was made.
+49. (1) Where an employer engages in any industry within the scope of this Act and has not been assessed in respect of it, the Board, if it considers that the industry is to carry on business temporarily, may require the employer to pay or to give security for the payment to the Fund of a sum sufficient to pay the assessment for which the employer may be liable if the industry had been in existence when the last preceding assessment was made.
 
 (2) Every employer who defaults in complying with the requirement under sub-section (l) of this section commits an offence under this Act.
 
@@ -1374,7 +1374,7 @@ List of Occupational Diseases
 
 (b) forceful exertion
 
-(c) excessivemechanical force concentration
+(c) excessive mechanical force concentration
 
 (d) awkward or non-neutral postures
 
@@ -1532,11 +1532,11 @@ Loss of remaining leg by one-legged employee
 
 100
 
-(1) Totalpermanent loss of the use of a member shall be treated as loss of such member
+(1) Total permanent loss of the use of a member shall be treated as loss of such member
 
-(2) Inthe case of a right-handed employee, an injury to the left arm or hand and in the case of a left-handed employee, to right arm or hand shall be rated at 90% of the above percentages.
+(2) In the case of a right-handed employee, an injury to the left arm or hand and in the case of a left-handed employee, to right arm or hand shall be rated at 90% of the above percentages.
 
-(3) Wherethere is loss of 2 or more parts of the hand, the percentage of incapacity shall not be more than for loss of the whole hand and necessary lesser percentage shall be applied accordingly.
+(3) Where there is loss of 2 or more parts of the hand, the percentage of incapacity shall not be more than for loss of the whole hand and necessary lesser percentage shall be applied accordingly.
 
 ## Reference
 

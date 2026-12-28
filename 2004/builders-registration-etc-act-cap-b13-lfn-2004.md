@@ -278,7 +278,7 @@ COMMENCEMENT: [15th December, 1989]
 
 ## Supervision of instruction and examinations leading to approved qualifications
 
-13. (1) TheCouncil shall keep itself informed of the nature of-
+13. (1) The Council shall keep itself informed of the nature of-
 
 (a) the instruction given at approved institutions to persons attending approved courses of training; and
 
@@ -374,7 +374,7 @@ COMMENCEMENT: [15th December, 1989]
 
 ## Temporary registration of persons not citizens of Nigeria
 
-18. (1) Wherea person satisfies the Council-
+18. (1) Where a person satisfies the Council-
 
 (a) that he has been selected for employment for a specified period in a capacity in which a person fully registered as a builder under this Act would normally be employed and that he is or intends to be in Nigeria temporarily for the purposes of serving for that period in the employment in question; and
 
@@ -398,7 +398,7 @@ COMMENCEMENT: [15th December, 1989]
 
 Offences
 
-10. (1) Anyperson, not being a registered builder who-
+10. (1) Any person, not being a registered builder who-
 
 (a) for or in expectation of reward, practices or holds himself out to practice as such; or
 
@@ -448,7 +448,7 @@ Offences
 
 ## Interpretation, etc.
 
-23. (1) Inthis Act, unless the context otherwise requires-
+23. (1) In this Act, unless the context otherwise requires-
 
 "Approved" means for the time being approved under section 12 of this Act;
 

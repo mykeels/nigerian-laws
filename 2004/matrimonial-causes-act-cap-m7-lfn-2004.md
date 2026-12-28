@@ -296,11 +296,11 @@ CITATION
 
 (a) any jurisdiction of a court of summary jurisdiction of a State or of a court of appeal from such a court, under the law of that State, to make-
 
-(i) orderswith respect to the maintenance of wives or children or the custody of or access to children; or
+(i) orders with respect to the maintenance of wives or children or the custody of or access to children; or
 
-(ii) separationorders or other orders having the effect of relieving a party to a marriage from any obligation to cohabit with the other party, shall not be affected by this Act or any proceedings there-under; and
+(ii) separation orders or other orders having the effect of relieving a party to a marriage from any obligation to cohabit with the other party, shall not be affected by this Act or any proceedings there-under; and
 
-(b) proceedingsfor or in respect of such an order, or for its enforcement, may be continued or instituted as if this Act had not been made.
+(b) proceedings for or in respect of such an order, or for its enforcement, may be continued or instituted as if this Act had not been made.
 
 (4) Where a marriage is dissolved or annulled by a decree of a court of competent jurisdiction under this Act-
 
@@ -316,7 +316,7 @@ CITATION
 
 (a) matrimonial causes instituted under this Act; and
 
-(b) matrimonialcauses (not being matrimonial causes to which section 101 of this Act applies) continued in accordance with the provisions o art IX of this Act, so however that jurisdiction under this Act in respect of matrimonial causes within this paragraph shall be restricted to the court in which the matrimonial cause was instituted,
+(b) matrimonial causes (not being matrimonial causes to which section 101 of this Act applies) continued in accordance with the provisions o art IX of this Act, so however that jurisdiction under this Act in respect of matrimonial causes within this paragraph shall be restricted to the court in which the matrimonial cause was instituted,
 
 and in any case where maintenance is ordered in proceedings in a High Court, a court of summary jurisdiction in any State shall have jurisdiction to enforce payment in a summary manner.
 
@@ -340,23 +340,23 @@ may be instituted under this Act only by a person domiciled in Nigeria.
 
 3. (1) Subject to the provisions of this section, a marriage that takes place after the commencement of this Act is void in any of the following cases but not otherwise, that is to say, where-
 
-(a) eitherof the parties is, at the time of the marriage, lawfully married to some other person;
+(a) either of the parties is, at the time of the marriage, lawfully married to some other person;
 
 (b) the parties are within the prohibited degrees of consanguinity or, subject to section 4 of this Act, of affinity;
 
-(c) themarriage is not a valid marriage under the law of the place where the marriage takes place, by reason of a failure to comply with the requirements of the law of that place with respect to the form of solemnisation of marriages;
+(c) the marriage is not a valid marriage under the law of the place where the marriage takes place, by reason of a failure to comply with the requirements of the law of that place with respect to the form of solemnisation of marriages;
 
 (d) the consent of either of the parties is not a real consent because-
 
 (i) it was obtained by duress or fraud; or
 
-(ii) thatparty is mistaken as to identity of the other party, or as to the nature of the ceremony performed; or
+(ii) that party is mistaken as to identity of the other party, or as to the nature of the ceremony performed; or
 
 (iii) that party is mentally incapable of understanding the nature of the marriage contract;
 
 (e) either of the parties is not of marriageable age.
 
-(2) Theprohibited degrees of consanguinity and affinity respectively on and after the commencement of this Act shall be those set out in the First Schedule to this Act, and none other.
+(2) The prohibited degrees of consanguinity and affinity respectively on and after the commencement of this Act shall be those set out in the First Schedule to this Act, and none other.
 
 (3) A marriage solemnised before the commencement of this Act shall not be voidable on the grounds of consanguinity or affinity of the parties unless the parties were, at the time of the marriage, within one of the degrees of consanguinity or affinity set out in the First Schedule to this Act but nothing in this subsection shall make voidable a marriage that would not, apart from this provision, be voidable.
 
@@ -364,15 +364,15 @@ may be instituted under this Act only by a person domiciled in Nigeria.
 
 (2) If the judge is satisfied that the circumstances of the particular case are so exceptional as to justify the granting of the permission sought he, may, by order, permit the applicants to marry one another.
 
-(3) Wherepersons marry in pursuance of permission granted under this section, the validity of their marriage shall not be affected by the fact that they are within the prohibited degrees of affinity.
+(3) Where persons marry in pursuance of permission granted under this section, the validity of their marriage shall not be affected by the fact that they are within the prohibited degrees of affinity.
 
-(4) ThePresident may arrange with the Governor of a State for the performance by judges of the High Court of that State of functions under this section.
+(4) The President may arrange with the Governor of a State for the performance by judges of the High Court of that State of functions under this section.
 
 (5) In this section, "judge" means a judge in respect of whom an arrangement made under subsection (4) of this section is applicable.
 
-(6) Rulesmade under section 112 of this Act may make provision for the practice and procedure in and in connection with applications under this section, and may include provision for or in relation to the summoning of witnesses, the production of documents, the taking of evidence on oath or affirmation, and the payment of expenses of witnesses.
+(6) Rules made under section 112 of this Act may make provision for the practice and procedure in and in connection with applications under this section, and may include provision for or in relation to the summoning of witnesses, the production of documents, the taking of evidence on oath or affirmation, and the payment of expenses of witnesses.
 
-5. (1) Subjectto this Act, a marriage that takes place after the commencement of this Act not being a marriage that is void, shall be voidable in the following cases but not otherwise, that is to say, where at the time of marriage-
+5. (1) Subject to this Act, a marriage that takes place after the commencement of this Act not being a marriage that is void, shall be voidable in the following cases but not otherwise, that is to say, where at the time of marriage-
 
 (a) either party to the marriage is incapable of consummating the marriage;
 
@@ -404,9 +404,9 @@ may be instituted under this Act only by a person domiciled in Nigeria.
 
 9. (1) Where it appears to a court in which a matrimonial cause has been instituted under this Act that a matrimonial cause between the parties to the marriage or purported marriage has been instituted in another court having jurisdiction under this Act, the court may in its discretion stay the matrimonial cause for such time as it thinks fit.
 
-(2) Whereit appears to a court in which matrimonial cause has been instituted under this Act (including a matrimonial cause in relation to which subsection (1) of this section applies) that it is in the interests of justice that the matrimonial cause be dealt with in another court having jurisdiction to hear and determine that cause, the court may transfer the matrimonial cause to the other court.
+(2) Where it appears to a court in which matrimonial cause has been instituted under this Act (including a matrimonial cause in relation to which subsection (1) of this section applies) that it is in the interests of justice that the matrimonial cause be dealt with in another court having jurisdiction to hear and determine that cause, the court may transfer the matrimonial cause to the other court.
 
-(3) Thecourt may exercise its powers under this section at any time and at any stage either on application by any of the parties, or of its own motion.
+(3) The court may exercise its powers under this section at any time and at any stage either on application by any of the parties, or of its own motion.
 
 (4) Where a matrimonial cause is transferred from a court in pursuance of this section-
 
@@ -426,7 +426,7 @@ Reconciliation
 
 (b) with the consent of those parties, interview them in chambers, with or without counsel, as the judge thinks proper, with a view to effecting a reconciliation;
 
-(c) nominatea person with experience or training in marriage conciliation, or in special circumstances, some other suitable person, to endeavour with the consent of the parties, to effect a reconciliation.
+(c) nominate a person with experience or training in marriage conciliation, or in special circumstances, some other suitable person, to endeavour with the consent of the parties, to effect a reconciliation.
 
 (2) If, not less than fourteen days after an adjournment under subsection (1) of this section has taken place, either of the parties to the marriage requests that the hearing be proceeded with, the judge shall resume the hearing, or the proceedings may be dealt with by another judge, as the case may require, as soon as practicable.
 
@@ -468,7 +468,7 @@ Dissolution of marriage
 
 (i) been a habitual drunkard, or
 
-(ii) habituallybeen intoxicated by reason of taking or using to excess any sedative, narcotic or stimulating drug or preparation, or has, for a part or parts of such a period, been a habitual drunkard and has, for the other part or parts of the period, habitually been so intoxicated; or
+(ii) habitually been intoxicated by reason of taking or using to excess any sedative, narcotic or stimulating drug or preparation, or has, for a part or parts of such a period, been a habitual drunkard and has, for the other part or parts of the period, habitually been so intoxicated; or
 
 (c) since the marriage, the respondent has within a period not exceeding five years-
 
@@ -478,35 +478,35 @@ Dissolution of marriage
 
 (d) since the marriage, the respondent has been in prison for a period of not less than three years after conviction for an offence punishable by death or imprisonment for life or for a period of five years or more, and is still in prison at the date of the petition; or
 
-(e) sincethe marriage and within a period of one year immediately preceding the date of the petition, the respondent has been convicted of-
+(e) since the marriage and within a period of one year immediately preceding the date of the petition, the respondent has been convicted of-
 
 (i) having attempted to murder or unlawfully to kill the petitioner, or
 
 (ii) having committed an offence involving the intentional infliction of grievous harm or grievous hurt on the petitioner or the intent to inflict grievous harm or grievous hurt on the petitioner;
 
-(f) orthe respondent has habitually and wilfully failed, throughout the period of two years immediately preceding the date of the petition, to pay maintenance for the petitioner-
+(f) or the respondent has habitually and wilfully failed, throughout the period of two years immediately preceding the date of the petition, to pay maintenance for the petitioner-
 
 (i) ordered to be paid under an order of, or an order registered in, a court in the Federation, or
 
-(ii) agreedto be paid under an agreement between the parties to the marriage providing for their separation; or
+(ii) agreed to be paid under an agreement between the parties to the marriage providing for their separation; or
 
 (g) the respondent-
 
 (i) is, at the date of the petition, of unsound mind and unlikely to recover, and
 
-(ii) sincethe marriage and within the period of six ears immediately preceding the date of the petition, as been confined for a period of, or for periods aggregating, not less than five years in an institution where persons may be confined for unsoundness of mind in accordance with law, or in more than one such institution.
+(ii) since the marriage and within the period of six ears immediately preceding the date of the petition, as been confined for a period of, or for periods aggregating, not less than five years in an institution where persons may be confined for unsoundness of mind in accordance with law, or in more than one such institution.
 
 (2) Where a petition is based on the fact mentioned in section 15(2) (h) of this Act-
 
-(a) proofthat, for a period of seven years immediately preceding the date of the petition, the other party to the marriage was continually absent from the petitioner and that the petitioner has no reason to believe that the other party was alive at any time within that period is sufficient to establish the fact in question, unless it is shown that the other party to the marriage was alive at a time within that period; and
+(a) proof that, for a period of seven years immediately preceding the date of the petition, the other party to the marriage was continually absent from the petitioner and that the petitioner has no reason to believe that the other party was alive at any time within that period is sufficient to establish the fact in question, unless it is shown that the other party to the marriage was alive at a time within that period; and
 
 (b) a decree made pursuant to the petition shall be in the form of a decree of dissolution of marriage by reason of presumption of death.
 
 17. (1) Where the petitioner alleges that the respondent has behaved in such a way that the petitioner cannot reasonably be expected to live with him but the parties to the marriage have lived with each other for a period or periods after the date of the occurrence of the final incident relied on by the petitioner and held by the court to support his allegation, that fact shall be disregarded in determining for the purposes of section 15(2)(c) of this Act whether the petitioner cannot reasonably be expected to live with the respondent if the length of that period or of those periods together was six months or less.
 
-(2) Inconsidering for the purposes of section 15(2) of this Act whether the period for which the respondent has deserted the petitioner or the period for which the parties to a marriage have lived apart has been continuous, no account shall be taken of any one period (not exceeding six months) or of any two or more periods (not exceeding six months in all) during which the parties resumed living with each other, but no period during which the parties lived with each other shall count as part of the period of desertion or of the period for which the parties to the marriage lived apart, as the case may be.
+(2) In considering for the purposes of section 15(2) of this Act whether the period for which the respondent has deserted the petitioner or the period for which the parties to a marriage have lived apart has been continuous, no account shall be taken of any one period (not exceeding six months) or of any two or more periods (not exceeding six months in all) during which the parties resumed living with each other, but no period during which the parties lived with each other shall count as part of the period of desertion or of the period for which the parties to the marriage lived apart, as the case may be.
 
-(3) Referencesin this section to the parties to a marriage living with each other shall be construed as references to their living with each other in the same household.
+(3) References in this section to the parties to a marriage living with each other shall be construed as references to their living with each other in the same household.
 
 18. A married person whose conduct constitutes just cause or excuse for the other party to the marriage to live separately or apart, and occasions that other party to live separately or apart, shall be deemed to have wilfully deserted that other party without just cause or excuse, notwithstanding that that person may not in fact have intended the conduct to occasion that other party to live separately or apart.
 
@@ -544,13 +544,13 @@ Dissolution of marriage
 
 29. Where both a petition for a decree of nullity of a marriage and a petition for a decree of dissolution of that marriage are before a court, the court shall not make a decree of dissolution of the marriage unless it has dismissed the petition for a decree of nullity of the marriage.
 
-30. (1) Subjectto this section, proceedings for a decree of dissolution of marriage shall not be instituted within two years after the date of the marriage except by leave of the court.
+30. (1) Subject to this section, proceedings for a decree of dissolution of marriage shall not be instituted within two years after the date of the marriage except by leave of the court.
 
-(2) Nothingin this section shall apply to the institution of proceedings based on any of the matters specified in section 15(2) (a) or (b) or 16(l) (a) of this Act, or to the institution of proceedings for a decree of dissolution of marriage by way of cross-proceedings.
+(2) Nothing in this section shall apply to the institution of proceedings based on any of the matters specified in section 15(2) (a) or (b) or 16(l) (a) of this Act, or to the institution of proceedings for a decree of dissolution of marriage by way of cross-proceedings.
 
-(3) Thecourt shall not grant leave under this section to institute proceedings except on the ground that to refuse to grant the leave would impose exceptional hardship on the applicant or that the case is one involving exceptional depravity on the part of the other party to the marriage.
+(3) The court shall not grant leave under this section to institute proceedings except on the ground that to refuse to grant the leave would impose exceptional hardship on the applicant or that the case is one involving exceptional depravity on the part of the other party to the marriage.
 
-(4) Indetermining an application for leave to institute proceedings under this section, the court shall have regard to the interest of any children of the marriage, and to the question whether there is any reasonable probability of reconciliation between the parties before the expiration of the period of two years after the date of the marriage.
+(4) In determining an application for leave to institute proceedings under this section, the court shall have regard to the interest of any children of the marriage, and to the question whether there is any reasonable probability of reconciliation between the parties before the expiration of the period of two years after the date of the marriage.
 
 (5) Where, at the hearing of proceedings that have been instituted by leave of the court under this section, the court is satisfied that the leave was obtained by misrepresentation or concealment of material facts, the court may-
 
@@ -568,11 +568,11 @@ Dissolution of marriage
 
 31. (1) A party to a marriage, whether husband or wife may, in a petition for a decree of dissolution of the marriage alleging that the other party to the marriage has committed adultery with a person or including that allegation, claim damages from that person on the ground that that person has committed adultery with the other party to the marriage and, subject to this section, the court may award damages accordingly.
 
-(2) Thecourt shall not award damages against a person where the adultery of the respondent with that person has been condoned, whether subsequently revived or not, or if a decree of dissolution of the marriage based on the fact of the adultery of the respondent with that person, or on facts including that fact, is not made.
+(2) The court shall not award damages against a person where the adultery of the respondent with that person has been condoned, whether subsequently revived or not, or if a decree of dissolution of the marriage based on the fact of the adultery of the respondent with that person, or on facts including that fact, is not made.
 
-(3) Damagesshall not be awarded under this Act in respect of an act of adultery committed more than three years before the date of the petition.
+(3) Damages shall not be awarded under this Act in respect of an act of adultery committed more than three years before the date of the petition.
 
-(4) Thecourt may direct in what manner the damages awarded shall be paid or applied and may, if it thinks fit, direct that they shall be settled for the benefit of the respondent or the children of the marriage.
+(4) The court may direct in what manner the damages awarded shall be paid or applied and may, if it thinks fit, direct that they shall be settled for the benefit of the respondent or the children of the marriage.
 
 32. (1) Where, in a petition for a decree of dissolution of marriage or in an answer to such a petition, a party to the marriage is alleged to have committed adultery with a specified person, whether or not a decree of dissolution of marriage is sought on the basis of that allegation, that per- son shall, except as provided by rules of court, be made a party to the proceedings.
 
@@ -598,9 +598,9 @@ Nullity of marriage
 
 (a) the incapacity is not curable;
 
-(b) therespondent refuses to submit to such medical examination as the court considers necessary for the purpose of determining whether the incapacity is curable; or
+(b) the respondent refuses to submit to such medical examination as the court considers necessary for the purpose of determining whether the incapacity is curable; or
 
-(c) therespondent refuses to submit to proper treatment for the purpose of curing the incapacity.
+(c) the respondent refuses to submit to proper treatment for the purpose of curing the incapacity.
 
 (2) A decree of nullity of marriage shall not be made on the ground that the marriage is voidable by virtue of section 5(l) (a) of this Act where the court is of opinion that-
 
@@ -624,7 +624,7 @@ it would, in the particular circumstances of the case, be harsh and oppressive t
 
 38. (1) A decree of nullity under this Act of a voidable marriage shall annul the marriage from and including the date on which the decree becomes absolute.
 
-(2) Withoutprejudice to the operation of subsection (1) of this section in other respects, a decree of nullity under this Act of a voidable marriage shall not render illegitimate a child of the parties born since, or legitimated during, the marriage.
+(2) Without prejudice to the operation of subsection (1) of this section in other respects, a decree of nullity under this Act of a voidable marriage shall not render illegitimate a child of the parties born since, or legitimated during, the marriage.
 
 Judicial separation
 
@@ -644,7 +644,7 @@ Judicial separation
 
 44. (1) A decree of judicial separation shall not prevent the institution by either party to the marriage of proceedings for a decree of dissolution of marriage.
 
-(2) Subjectto the next succeeding subsection, the court may, in any proceedings for a decree of dissolution of marriage on the same, or substantially the same, facts as those on which a decree of judicial separation has been made, treat the decree of judicial separation as sufficient proof of the facts constituting the ground on which that decree was made.
+(2) Subject to the next succeeding subsection, the court may, in any proceedings for a decree of dissolution of marriage on the same, or substantially the same, facts as those on which a decree of judicial separation has been made, treat the decree of judicial separation as sufficient proof of the facts constituting the ground on which that decree was made.
 
 (3) The court shall not grant a decree of dissolution of marriage without receiving evidence by the petitioner in support of the petition.
 
@@ -682,7 +682,7 @@ General
 
 (2) A respondent may, in the answer to the petition, seek any decree or declaration that the respondent could have sought in a petition.
 
-(3) Proceedingsof a kind referred to in paragraph (c) of the definition of "matrimonial cause" in section 114(l) of this Act that are in relation to proceedings under this Act for a decree or declaration of a kind referred to in paragraph (a) or (b) of that definition-
+(3) Proceedings of a kind referred to in paragraph (c) of the definition of "matrimonial cause" in section 114(l) of this Act that are in relation to proceedings under this Act for a decree or declaration of a kind referred to in paragraph (a) or (b) of that definition-
 
 (a) may be instituted by the same petition as that by which the proceedings for that decree or declaration are instituted; and
 
@@ -760,7 +760,7 @@ General
 
 (2) A delegation under this section shall be revocable at will and the fact that any power or function has been delegated shall not prevent the exercise of the power or the performance of the function by the Attorney-General of the Federation.
 
-(3) Morethan one delegation may be in force under this section at the one time in relation to the whole of Nigeria or in relation to the same part of Nigeria; and a delegation in relation to the whole of Nigeria may be in force at the same time as a delegation in relation to parts of Nigeria.
+(3) More than one delegation may be in force under this section at the one time in relation to the whole of Nigeria or in relation to the same part of Nigeria; and a delegation in relation to the whole of Nigeria may be in force at the same time as a delegation in relation to parts of Nigeria.
 
 65. (1) In proceedings under this Act for a decree of dissolution or nullity of marriage, judicial separation or restitution of conjugal rights, where a person applies to the court for leave to intervene in the proceedings and the court is satisfied that that person may be able to prove facts relevant to the proceedings that have not been, or may not be, but ought to be, made known to the court, the court may, at any time before the proceedings are finally disposed of, make an order entitling that person to intervene in the proceedings.
 
@@ -792,7 +792,7 @@ General
 
 70. (1) Subject to this section, the court may, in proceedings with respect to the maintenance of a party to a marriage, or of children of the marriage, other than proceedings for an order for maintenance pending the disposal of proceedings, make such order as it thinks proper, having regard to the means, earning capacity and conduct of the parties to the marriage and all other relevant circumstances.
 
-(2) Subjectto this section and to rules of court, the court may, in proceedings for an order for the maintenance of a party to a marriage, or of children of the marriage, pending the disposal of proceedings, make such order as it thinks proper, having regard to the means, earnings capacity and conduct of the parties to the marriage and all other relevant circumstances.
+(2) Subject to this section and to rules of court, the court may, in proceedings for an order for the maintenance of a party to a marriage, or of children of the marriage, pending the disposal of proceedings, make such order as it thinks proper, having regard to the means, earnings capacity and conduct of the parties to the marriage and all other relevant circumstances.
 
 (3) The court may make an order for the maintenance of a party notwithstanding that a decree is or has been made against that party in the proceedings to which the proceedings with respect to maintenance are related.
 
@@ -800,17 +800,17 @@ General
 
 71. (1) In proceedings with respect to the custody guardianship, welfare, advancement or education of children of a marriage, the court shall regard the interests of those children as the paramount consideration; and subject thereto, the court may make such order in respect of those matters as it thinks proper.
 
-(2) Thecourt may adjourn any proceedings within subsection (1) of this section until a report has been obtained from a welfare officer on such matters relevant to the proceedings as the court considers desirable, and any such report may thereafter be received in evidence.
+(2) The court may adjourn any proceedings within subsection (1) of this section until a report has been obtained from a welfare officer on such matters relevant to the proceedings as the court considers desirable, and any such report may thereafter be received in evidence.
 
-(3) Inproceedings with respect to the custody of children of a marriage, the court may, if it is satisfied that it is desirable to do so, make an order placing the children, or such of them as it thinks fit, in the custody of a person other than a party to the marriage.
+(3) In proceedings with respect to the custody of children of a marriage, the court may, if it is satisfied that it is desirable to do so, make an order placing the children, or such of them as it thinks fit, in the custody of a person other than a party to the marriage.
 
-(4) Wherethe court makes an order placing a child of a marriage in the custody of a party to the marriage, or of a person other than a party to the marriage, it may include in the order such provision as it thinks proper for access to the child by the other party to the marriage, or by the parties or a party to the marriage, as the case may be.
+(4) Where the court makes an order placing a child of a marriage in the custody of a party to the marriage, or of a person other than a party to the marriage, it may include in the order such provision as it thinks proper for access to the child by the other party to the marriage, or by the parties or a party to the marriage, as the case may be.
 
 72. (1) The court may, in proceedings under this Act, by court in order require the parties to the marriage, or either of them, to make, for the benefit of all or any of the parties to, and the children of, the marriage, such a settlement of property to which the parties are, or either of them is, entitled (whether in possession or reversion) as the court considers just and equitable in the circumstances of the case.
 
-(2) Thecourt may, in proceedings under this Act, make such order as the court considers just and equitable with respect to the application for the benefit of all or any of the parties to, and the children of, the marriage of the whole or part of property dealt with by ante-nuptial or post-nuptial settlements on the parties to the marriage, or either of them.
+(2) The court may, in proceedings under this Act, make such order as the court considers just and equitable with respect to the application for the benefit of all or any of the parties to, and the children of, the marriage of the whole or part of property dealt with by ante-nuptial or post-nuptial settlements on the parties to the marriage, or either of them.
 
-(3) Thepower of the court to make orders of the kind referred to in this section shall not be exercised for the benefit of a child who has attained the age of twenty-one years unless the court is of opinion that there are special circumstances that justify the making of such an order for the benefit of that child.
+(3) The power of the court to make orders of the kind referred to in this section shall not be exercised for the benefit of a child who has attained the age of twenty-one years unless the court is of opinion that there are special circumstances that justify the making of such an order for the benefit of that child.
 
 73. (1) The court, in exercising its powers under this Part of this Act, may do any or all of the following, that is to say, it may-
 
@@ -834,19 +834,19 @@ General
 
 (i) discharge the order if the party in whose favour it was made marries again or if there is any other just cause for so doing,
 
-(ii) modifythe effect of the order or suspend its operation wholly or in part and either until further order or until a fixed time or the happening of some future event,
+(ii) modify the effect of the order or suspend its operation wholly or in part and either until further order or until a fixed time or the happening of some future event,
 
 (iii) revivewholly or in part an order suspended under sub-paragraph (ii) of this paragraph, or
 
 (iv) subject to subsection (2) of this section, vary the order so as to increase or decrease any amount ordered to be paid by the order;
 
-(k) sanctionan agreement for the acceptance of a lump sum or periodic sums or other benefits in lieu of rights under an order made in respect of a matter referred to in section 70, 71 or 72 of this Act, or any right to seek such an order;
+(k) sanction an agreement for the acceptance of a lump sum or periodic sums or other benefits in lieu of rights under an order made in respect of a matter referred to in section 70, 71 or 72 of this Act, or any right to seek such an order;
 
 (i) make any other order (whether or not of the same nature as those mentioned in the preceding paragraphs of this subsection, and whether or not it is in accordance with the practice under any other enactment or law before the commencement of this Act) which it thinks it is necessary to make to do justice;
 
 (m) include in its decree under another Part of this Act its order under this Part; and
 
-(n) subjectto this Act, make an order under this Part of this Act at any time before or after the making of a decree under another Part thereof.
+(n) subject to this Act, make an order under this Part of this Act at any time before or after the making of a decree under another Part thereof.
 
 (2) The court shall not make an order increasing or decreasing an amount ordered to be paid by an order unless it is satisfied-
 
@@ -858,11 +858,11 @@ General
 
 (a) the security for the payment of a periodic sum ordered to be paid; or
 
-(b) theamount of a lump sum or periodic sum ordered to be secured, unless it is satisfied that material facts were withheld from the court that made the order, or from a court that varied the order, or that material evidence given before such a court was false.
+(b) the amount of a lump sum or periodic sum ordered to be secured, unless it is satisfied that material facts were withheld from the court that made the order, or from a court that varied the order, or that material evidence given before such a court was false.
 
 74. (1) Where a person who is directed by an order under this Part of this Act to execute a deed or instrument refuses or neglects to do so, the court may appoint an officer of the court or other person to execute the deed or instrument in his name and to do all acts and things necessary to give validity and operation to the deed or instrument.
 
-(2) Theexecution of the deed or instrument by the person so appointed shall have the same force and validity as if it had been executed by the person directed by the order to execute it.
+(2) The execution of the deed or instrument by the person so appointed shall have the same force and validity as if it had been executed by the person directed by the order to execute it.
 
 (3) Where a deed or instrument is executed pursuant to this section, the court may make such order as it thinks just as to the payment of the costs and expenses of and incidental to the preparation and execution of the deed or instrument.
 
@@ -870,7 +870,7 @@ General
 
 (2) Where-
 
-(a) thepetition for the principal relief has been dismissed after a hearing on the merits; and
+(a) the petition for the principal relief has been dismissed after a hearing on the merits; and
 
 (b) the court is satisfied that-
 
@@ -880,7 +880,7 @@ General
 
 the court may, if it considers that it is desirable to do so, make an order under this Part of this Act, other than an order under section 72 of this Act.
 
-(3) Thecourt shall not make an order by virtue of subsection (2) of this section unless it has heard the proceedings for the order at the same time as, or immediately after, the proceedings for the principal relief.
+(3) The court shall not make an order by virtue of subsection (2) of this section unless it has heard the proceedings for the order at the same time as, or immediately after, the proceedings for the principal relief.
 
 (4) In this section, "principal relief" means relief of a kind referred to in paragraph (a) or (b) of the definition of matrimonial cause" in section 114(l) of this Act.
 
@@ -956,7 +956,7 @@ the court may, if it considers that it is desirable to do so, make an order unde
 
 83. (1) Subject to this Part of this Act, all parties and the wives and husbands of all parties are competent and compellable witnesses in proceedings under this Act.
 
-(2) Subjectto subsection (3) of this section, in proceedings under this Act, a husband is competent, but not compellable, to disclose communications made between him and his wife during the marriage, and a wife is competent, but not compellable, to disclose communications made between her and her husband during the marriage.
+(2) Subject to subsection (3) of this section, in proceedings under this Act, a husband is competent, but not compellable, to disclose communications made between him and his wife during the marriage, and a wife is competent, but not compellable, to disclose communications made between her and her husband during the marriage.
 
 (3) Where a husband and wife are both parties to proceedings under this Act each of them is competent and compellable to disclose communications made between them during the marriage.
 
@@ -972,9 +972,9 @@ the court may, if it considers that it is desirable to do so, make an order unde
 
 87. (1) In any proceedings under this Act-
 
-(a) evidencethat a person, being a party to a marriage, was after the marriage convicted, whether in Nigeria or elsewhere, of the crime or offence of rape or any other crime or offence in which sexual intercourse with a person of the opposite sex is an element shall be evidence that the former person committed adultery with the person on whom the rape or other crime or offence was committed; and
+(a) evidence that a person, being a party to a marriage, was after the marriage convicted, whether in Nigeria or elsewhere, of the crime or offence of rape or any other crime or offence in which sexual intercourse with a person of the opposite sex is an element shall be evidence that the former person committed adultery with the person on whom the rape or other crime or offence was committed; and
 
-(b) evidencethat a person, being a party to a marriage, was after the marriage convicted, whether in Nigeria or elsewhere, of the crime or offence of sodomy or bestiality shall be evidence that that person committed sodomy or bestiality.
+(b) evidence that a person, being a party to a marriage, was after the marriage convicted, whether in Nigeria or elsewhere, of the crime or offence of sodomy or bestiality shall be evidence that that person committed sodomy or bestiality.
 
 (2) In proceedings under this Act a certificate of the conviction of a person for a crime or offence, on a date specified in the certificate, by a court of a State of the Federation, being a certificate purporting to be signed by the registrar or other appropriate officer of that court, shall be evidence of the fact and date of the conviction and, if the certificate shows that a sentence of imprisonment was imposed, of the fact that that sentence was imposed.
 
@@ -982,9 +982,9 @@ the court may, if it considers that it is desirable to do so, make an order unde
 
 88. (1) Subject to rules of court, a court having jurisdiction under this Act may enforce by attachment or other process an order made by it under this Act for payment of maintenance or costs or in respect of the custody of, or access, to children.
 
-(2) Thecourt shall order the release from custody of a person who has been attached under this section upon being satisfied that that person has complied with the order in respect of which he was attached and may, at any time, if the court is satisfied that it is just and equitable to do so, order the release of such a person notwithstanding that he has not complied with that order.
+(2) The court shall order the release from custody of a person who has been attached under this section upon being satisfied that that person has complied with the order in respect of which he was attached and may, at any time, if the court is satisfied that it is just and equitable to do so, order the release of such a person notwithstanding that he has not complied with that order.
 
-(3) Whereattachment or other process remains unsatisfied for not less than six weeks, the person who has been attached under this section in consequence of his failure to comply with an order for the payment of maintenance or costs shall be deemed to be an insolvent person and may be kept in custody under the attachment for a period not exceeding six months after the expiry of the period of six weeks aforesaid, unless the court otherwise orders.
+(3) Where attachment or other process remains unsatisfied for not less than six weeks, the person who has been attached under this section in consequence of his failure to comply with an order for the payment of maintenance or costs shall be deemed to be an insolvent person and may be kept in custody under the attachment for a period not exceeding six months after the expiry of the period of six weeks aforesaid, unless the court otherwise orders.
 
 89. (1) A decree made under this Act by a court having jurisdiction under this Act may, in accordance with rules of court, be registered in another court having jurisdiction under this Act.
 
@@ -1016,15 +1016,15 @@ the court may, if it considers that it is desirable to do so, make an order unde
 
 96. In this Part of this Act-
 
-"pendingproceedings" means proceedings instituted in the High Court of a State before the date of commencement of this Act but not completed before that date;
+"pending proceedings" means proceedings instituted in the High Court of a State before the date of commencement of this Act but not completed before that date;
 
-"thecourt", in relation to pending proceedings, means the court in which the proceedings were instituted.
+"the court", in relation to pending proceedings, means the court in which the proceedings were instituted.
 
 97. Pending proceedings constituting a matrimonial cause may be continued and dealt with in accordance with and by virtue of this Part of this Act and not otherwise.
 
 98. (1) Except as provided by this Part of this Act, the law to be applied, and the practice and procedure to be followed, in and in relation to pending proceedings, being proceedings for a decree of dissolution or nullity of marriage, or of judicial separation, shall be the same as if this Act had not been made.
 
-(2) Withoutprejudice to any power that the court has by virtue of subsection (1) of this section to amend or permit the amendment of a petition, the court may in any such proceedings, upon application by the petitioner and on such conditions, if any, as the court thinks fit, permit the petitioner to amend the petition so as to include a ground of relief provided by this Act and not already included in the petition; and where such a ground is so included, then, in relation to that ground, the provisions of this Act applicable in relation to that ground shall apply as if the proceedings had been instituted under this Act.
+(2) Without prejudice to any power that the court has by virtue of subsection (1) of this section to amend or permit the amendment of a petition, the court may in any such proceedings, upon application by the petitioner and on such conditions, if any, as the court thinks fit, permit the petitioner to amend the petition so as to include a ground of relief provided by this Act and not already included in the petition; and where such a ground is so included, then, in relation to that ground, the provisions of this Act applicable in relation to that ground shall apply as if the proceedings had been instituted under this Act.
 
 (3) Notwithstanding section 114(4) of this Act, a reference in this Act to the date of the petition or the date of institution of -proceedings shall, in relation to a ground of relief included or sought to be included in a petition by virtue of the subsection (2) of this section, be read as a reference to the date on which the application for leave to amend the petition was instituted.
 
@@ -1042,7 +1042,7 @@ the court may, if it considers that it is desirable to do so, make an order unde
 
 (8) In this section-
 
-"Dateof the petition", in relation to a petition, means the date on which the petition was filed in, or issued out of, a court;
+"Date of the petition", in relation to a petition, means the date on which the petition was filed in, or issued out of, a court;
 
 "Petition"includes a writ of summons, a cross-petition, a counter-petition, a counter-claim and an answer; "petitioner" includes a plaintiff, a cross-petitioner, a counter-petitioner, a defendant counterclaiming and a respondent seeking relief in an answer.
 
@@ -1070,7 +1070,7 @@ the court may, if it considers that it is desirable to do so, make an order unde
 
 102. (1) Subject to this section, section 15(2) (g) of this Act shall be deemed to apply in relation to the decree of restitution of conjugal rights made by a court in Nigeria before the commencement of this Act in like manner as it applies in relation to decrees made under this Act.
 
-(2) Wherethere has been, whether before or after the commencement of this Act, a failure to comply with a decree referred to in subsection (1) of this section made before the commencement of this Act and that failure enabled, or would, if this Act had not been made, have enabled, the party in whose favour the decree of restitution of conjugal rights was made to institute proceedings for dissolution of marriage forthwith upon that failure, proceedings for dissolution of marriage may be instituted by that party under this Act as if the words "for a period of not less than one year" were omitted from the said section 15(2) (g) and as if section 30 of this Act had no application to proceedings on the ground specified in that paragraph.
+(2) Where there has been, whether before or after the commencement of this Act, a failure to comply with a decree referred to in subsection (1) of this section made before the commencement of this Act and that failure enabled, or would, if this Act had not been made, have enabled, the party in whose favour the decree of restitution of conjugal rights was made to institute proceedings for dissolution of marriage forthwith upon that failure, proceedings for dissolution of marriage may be instituted by that party under this Act as if the words "for a period of not less than one year" were omitted from the said section 15(2) (g) and as if section 30 of this Act had no application to proceedings on the ground specified in that paragraph.
 
 (3) For the purposes of proceedings brought by virtue of this section (other than proceedings under subsection (2) of this section), the requirements of a decree of restitution of conjugal rights made before the commencement of this Act shall, notwithstanding that any time limited by law for compliance with those requirements has expired, be deemed to have continued so long as the decree did not, by order of a competent court, cease to have effect.
 
@@ -1084,9 +1084,9 @@ the court may, if it considers that it is desirable to do so, make an order unde
 
 105. (1) In proceedings under this Act, the court may set aside or restrain the making of an instrument or disposition by or on behalf of, or by direction or in the interest, of, a party, if it is made or proposed to be made to defeat an existing or anticipated order in those proceedings for costs, damages, maintenance or the making or variation of a settlement.
 
-(2) Thecourt may order that any money or real or personal property dealt with by any such instrument or disposition may be taken in execution or charged with the payment of such sums for costs, damages or maintenance as the court directs, or that the proceeds of a sale shall be paid into court to abide its order.
+(2) The court may order that any money or real or personal property dealt with by any such instrument or disposition may be taken in execution or charged with the payment of such sums for costs, damages or maintenance as the court directs, or that the proceeds of a sale shall be paid into court to abide its order.
 
-(3) Thecourt shall have regard to the interests, and shall make any order proper for the protection, of a bona fide purchaser or other person interested.
+(3) The court shall have regard to the interests, and shall make any order proper for the protection, of a bona fide purchaser or other person interested.
 
 (4) A party or a person acting in collusion with a party may be ordered to pay the costs of any other party, or of a bona fide purchaser or other person interested, of and incidental to any such instrument or disposition and the setting aside or restraining of the instrument or disposition.
 
@@ -1106,7 +1106,7 @@ the court may, if it considers that it is desirable to do so, make an order unde
 
 (d) the judgment of the court and observations made by the court in giving judgment.
 
-(2) Thecourt may, if it thinks fit in any particular proceedings, order that none of the matters referred to in subsection (1) (a) to (d) of this section shall be printed or published, or that any matter or part of a matter so referred to shall not be printed or published.
+(2) The court may, if it thinks fit in any particular proceedings, order that none of the matters referred to in subsection (1) (a) to (d) of this section shall be printed or published, or that any matter or part of a matter so referred to shall not be printed or published.
 
 (3) Any person who contravenes subsection (1) of this section, or prints or publishes, or causes to be printed or published, any matter, or part of a matter, in contravention of an order of a court under subsection (2) of this section shall be guilty of an offence punishable on conviction -
 
@@ -1114,7 +1114,7 @@ the court may, if it considers that it is desirable to do so, make an order unde
 
 (b) in the case of a second or subsequent offence, being an offence prosecuted otherwise than in a summary manner, by a fine not exceeding two thousand naira or imprisonment for a term not exceeding one year.
 
-(4) Proceedingsfor an offence against this section shall not be commenced except by, or with the written consent of the Attorney-General of the Federation.
+(4) Proceedings for an offence against this section shall not be commenced except by, or with the written consent of the Attorney-General of the Federation.
 
 (5) The preceding provisions of this section shall not apply to or in relation to-
 
@@ -1122,13 +1122,13 @@ the court may, if it considers that it is desirable to do so, make an order unde
 
 (b) the printing or publishing of a notice or report in pursuance of the direction of a court;
 
-(c) theprinting or publishing of any publication bona fide intended primarily for the use of members of the legal or medical profession, being-
+(c) the printing or publishing of any publication bona fide intended primarily for the use of members of the legal or medical profession, being-
 
 (i) a separate volume or part of a series of law reports, or
 
 (ii) any other publication of a technical character, or
 
-(d) theprinting or publishing of a photograph of any person, not being a photograph forming part of the evidence in proceedings under this Act.
+(d) the printing or publishing of a photograph of any person, not being a photograph forming part of the evidence in proceedings under this Act.
 
 (6) In this section, "court" includes an officer of a court investigating a matter in accordance with rules of court and 66 judgment of the court" includes a report made to a court by such an officer.
 
@@ -1138,31 +1138,31 @@ the court may, if it considers that it is desirable to do so, make an order unde
 
 111. (1) The court may at any stage of proceedings under this Act, if it is satisfied that the proceedings are frivolous or vexatious, dismiss the proceedings.
 
-(2) Thecourt may at any stage of proceedings under this Act, if it is satisfied that the allegations made in respect of a party to the proceedings are frivolous or vexatious, order that that party be dismissed from the proceedings.
+(2) The court may at any stage of proceedings under this Act, if it is satisfied that the allegations made in respect of a party to the proceedings are frivolous or vexatious, order that that party be dismissed from the proceedings.
 
 112. (1) The Chief Justice of Nigeria after consultation with the Chief Judges of the States and the President of the Courts of Appeal therein may make rules for or in relation to the practice and procedure of the courts (including courts of summary jurisdiction) having jurisdiction under this Act, or any of them, and without prejudice to the generality hereof, the rules may-
 
-(a) prescribematters relating to the costs of proceedings and the assessment or taxation of those costs;
+(a) prescribe matters relating to the costs of proceedings and the assessment or taxation of those costs;
 
-(b) prescribethe court fees to be charged in respect of proceedings under this Act or in relation to declarations, affidavits, instruments, documents, searches or extracts;
+(b) prescribe the court fees to be charged in respect of proceedings under this Act or in relation to declarations, affidavits, instruments, documents, searches or extracts;
 
-(c) authorisea court to refer to an officer of the court for investigation, report and recommendation claims or applications for or relating to the custody of children or maintenance or any other matter before the court;
+(c) authorise a court to refer to an officer of the court for investigation, report and recommendation claims or applications for or relating to the custody of children or maintenance or any other matter before the court;
 
-(d) authorisean officer making an investigation referred to in paragraph (c) of this subsection to take evidence on oath or affirmation and to obtain and receive in evidence a report from a welfare officer, and provide for the summoning of witnesses before an officer making such an investigation for the purpose of giving evidence or producing books and documents;
+(d) authorise an officer making an investigation referred to in paragraph (c) of this subsection to take evidence on oath or affirmation and to obtain and receive in evidence a report from a welfare officer, and provide for the summoning of witnesses before an officer making such an investigation for the purpose of giving evidence or producing books and documents;
 
-(e) regulatethe procedure of a court upon receiving a report of an officer who has made an investigation referred to in paragraph (c) of this subsection;
+(e) regulate the procedure of a court upon receiving a report of an officer who has made an investigation referred to in paragraph (c) of this subsection;
 
-(f) authorisean officer of a court to perform and exercise on behalf of the court or otherwise, in relation to proceedings under this Act, functions and powers not involving the exercise of the judicial power of the Federation or of a State and enable the court to review the decision of that officer in relation to the performance or exercise of any function or power;
+(f) authorise an officer of a court to perform and exercise on behalf of the court or otherwise, in relation to proceedings under this Act, functions and powers not involving the exercise of the judicial power of the Federation or of a State and enable the court to review the decision of that officer in relation to the performance or exercise of any function or power;
 
 (g) provide for proceedings in forma pauperis and the remission op court fees in the case of persons authorised to proceed in forma pauperis; and
 
-(h) prescribematters incidental to the matters specified in the preceding paragraphs of this subsection.
+(h) prescribe matters incidental to the matters specified in the preceding paragraphs of this subsection.
 
 (2) Subject to subsection (3) of this section, the power of the appropriate authority under the law of a State to make rules of court in relation to the practice and procedure of courts of summary jurisdiction, the High Court of the State shall extend to the making for that State of rules of court for any matter in respect of which rules may be made under subsection (1) of this section.
 
 (3) Rules made under subsection (2) of this section shall be subject to rules made under subsection (1) of this section; and, if there is any inconsistency between rules made under those subsections, the rules made under subsection (1) of this section shall prevail and the rules made under subsection (2) of this section shall be void to the extent of the inconsistency.
 
-(4) Notwithstandingsection 8 or any other provision of this Act, the rules of court for the time being in force in the High Court of Justice in England providing for the practice and procedure of that Court in respect of divorce and matrimonial causes shall, with necessary modifications, apply in Nigeria until such rules are expressly revoked by rules of court made under subsection (1) of this section, which said subsection shall be deemed to include power to make such a revocation.
+(4) Notwithstanding section 8 or any other provision of this Act, the rules of court for the time being in force in the High Court of Justice in England providing for the practice and procedure of that Court in respect of divorce and matrimonial causes shall, with necessary modifications, apply in Nigeria until such rules are expressly revoked by rules of court made under subsection (1) of this section, which said subsection shall be deemed to include power to make such a revocation.
 
 113. For the avoidance of doubt it is declared -
 
@@ -1202,13 +1202,13 @@ Decree" (not being a Act having effect as an enactment made by the Federal Gover
 
 (v) jactitation of marriage;
 
-(b) proceedingsfor a declaration of the validity of the dissolution or annulment of a marriage by decree or otherwise or of a decree of judicial separation, or for a declaration of the continued operation of a decree of judicial separation, or for an order discharging a decree of judicial separation;
+(b) proceedings for a declaration of the validity of the dissolution or annulment of a marriage by decree or otherwise or of a decree of judicial separation, or for a declaration of the continued operation of a decree of judicial separation, or for an order discharging a decree of judicial separation;
 
-(c) proceedingswith respect to the maintenance of a party to the proceedings, settlements, damages in respect of adultery, the custody or guardianship of infant children of the marriage or the maintenance, welfare, advancement or education of children of the marriage, being proceedings in relation to concurrent, pending or completed proceedings of a kind referred to in paragraph (a) or (b) of this subsection, including proceedings of such a kind pending at, or completed before, the commencement of this Act;
+(c) proceedings with respect to the maintenance of a party to the proceedings, settlements, damages in respect of adultery, the custody or guardianship of infant children of the marriage or the maintenance, welfare, advancement or education of children of the marriage, being proceedings in relation to concurrent, pending or completed proceedings of a kind referred to in paragraph (a) or (b) of this subsection, including proceedings of such a kind pending at, or completed before, the commencement of this Act;
 
-(d) anyother proceedings (including proceedings with respect to the enforcement of a decree, the service of process or costs) in relation to concurrent, pending or completed proceedings of a kind referred to in paragraph (a), (b) or (c) of this subsection, including proceedings of such a kind pending at, or completed before, the commencement of this Act; or
+(d) any other proceedings (including proceedings with respect to the enforcement of a decree, the service of process or costs) in relation to concurrent, pending or completed proceedings of a kind referred to in paragraph (a), (b) or (c) of this subsection, including proceedings of such a kind pending at, or completed before, the commencement of this Act; or
 
-(e) proceedingsseeking leave to institute proceedings for a decree of dissolution of marriage or of judicial separation, or proceedings in relation to proceedings seeking such leave;
+(e) proceedings seeking leave to institute proceedings for a decree of dissolution of marriage or of judicial separation, or proceedings in relation to proceedings seeking such leave;
 
 "Petition" includes a cross-petition; "petitioner" includes a cross-petitioner;
 
@@ -1346,7 +1346,7 @@ Enforcement of Orders for Maintenance
 
 (i) an annuity in respect of past services, whether or not the services were rendered to the person paying the annuity; and
 
-(ii) periodicalpayments by way of compensation for the loss, abolition or relinquishment, or any diminution in the emoluments, of any office or employment, but not including any pension payable to the defendant in respect of injury, disablement or disability;
+(ii) periodical payments by way of compensation for the loss, abolition or relinquishment, or any diminution in the emoluments, of any office or employment, but not including any pension payable to the defendant in respect of injury, disablement or disability;
 
 "Employer", in relation to a defendant, means a person (including the Federal Republic or State thereof as the case may be) by whom, as a principal and not as a servant or agent, earnings are payable or are likely to become payable to the defendant;
 
@@ -1388,9 +1388,9 @@ Enforcement of Orders for Maintenance
 
 6. An attachment of earnings order shall specify the normal deduction rate, that is to say, the rate at which the court considers it to be reasonable that the earnings to which the order relates should be applied in satisfying the requirements of the maintenance order but not exceeding the rate that appears to the court to be necessary for the purpose of -
 
-(a) securingpayment of the sums from time to time failing due under the maintenance order; and
+(a) securing payment of the sums from time to time failing due under the maintenance order; and
 
-(b) securingpayment within a reasonable time of any sums already due and unpaid under the maintenance order and any costs incurred in proceedings relating to the maintenance order that are payable by the defendant.
+(b) securing payment within a reasonable time of any sums already due and unpaid under the maintenance order and any costs incurred in proceedings relating to the maintenance order that are payable by the defendant.
 
 7. An attachment of earnings order shall also specify the protected earnings rate, that is to say, the rate below which, having regard to the resources and needs of the defendant and of any person for whom he must or reasonably may provide, the court considers it to be reasonable that the net earnings of the defendant should not be reduced by a payment under the order.
 
@@ -1472,7 +1472,7 @@ Enforcement of Orders for Maintenance
 
 (b) in any statement or notice furnished to a court under this Schedule or in compliance with an order made under this Schedule makes a statement that he knows to be false or misleading in a material particular; or
 
-(c) recklesslyfurnishes such a statement or notice that is false or misleading in a material particular,
+(c) recklessly furnishes such a statement or notice that is false or misleading in a material particular,
 
 shall be guilty of an offence punishable on conviction by a fine not exceeding two hundred naira.
 

@@ -304,7 +304,7 @@ The objectives of each Centre shall, subject to section 3 of this Act, be to-
 
 (ii) the training of workers at local levels; and
 
-(iii) thedevelopment of curriculum and training for such workers;
+(iii) the development of curriculum and training for such workers;
 
 (h) carry out research in the fields of mass literacy, adult and non-formal education;
 
@@ -464,7 +464,7 @@ Miscellaneous
 
 ## Subsidiary Legislation
 
-NoSubsidiary Legislation
+No Subsidiary Legislation
 
 ## Reference
 

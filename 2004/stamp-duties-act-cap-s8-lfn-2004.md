@@ -32,33 +32,33 @@ Appointment of commissioners
 
 9. Facts and circumstances affecting duty to be set forth in instrument.
 
-10. Modeof calculating ad valorem duty in certain cases.
+10. Mode of calculating ad valorem duty in certain cases.
 
 Use of adhesive stamps
 
-11. Cancellationof adhesive stamps.
+11. Cancellation of adhesive stamps.
 
-12. Propertime for stamping instruments.
+12. Proper time for stamping instruments.
 
-13. Penaltyfor fraud in relation to adhesive stamps.
+13. Penalty for fraud in relation to adhesive stamps.
 
 Appropriated stamps
 
-14. Appropriatedstamps.
+14. Appropriated stamps.
 
 Adjudication by a commissioner
 
-15. Asto denoting certiticate.
+15. As to denoting certiticate.
 
 16. The commissioner may be required to express his opinion as to duty.
 
 17. The commissioner may call for and refuse to proceed without evidence.
 
-18. Personsauthorised to take declarations and affidavits.
+18. Persons authorised to take declarations and affidavits.
 
 19. Effect of assessment by commissioner and payment of duty in accordance therewith.
 
-20. Twocommissioners not to adjudicate on same instrument.
+20. Two commissioners not to adjudicate on same instrument.
 
 21. Personsdissatisfied may appeal.
 
@@ -66,17 +66,17 @@ Adjudication by a commissioner
 
 Stamping of instruments after execution
 
-23. Stampingof instruments after execution.
+23. Stamping of instruments after execution.
 
 Entries upon rolls, books and documents
 
-24. Certainrolls and books to be open to inspection.
+24. Certain rolls and books to be open to inspection.
 
-25. Penaltyfor enrolling instrument not stamped.
+25. Penalty for enrolling instrument not stamped.
 
 Destruction of unclaimed instruments
 
-26. Destructionof unclaimed instruments.
+26. Destruction of unclaimed instruments.
 
 ### PART II
 
@@ -84,149 +84,149 @@ Regulations applicable to particular instruments
 
 Admission
 
-27. Modeof denoting duty.
+27. Mode of denoting duty.
 
 Agreements
 
-28. Adhesivestamps may be used for agreements.
+28. Adhesive stamps may be used for agreements.
 
 29. Certainmortgages of stock to be chargeable as agreements.
 
-30. Hirepurchase agreement to be stamped.
+30. Hire purchase agreement to be stamped.
 
 Appraisements
 
-31. Definitionof "appraiser".
+31. Definition of "appraiser".
 
 32. Appraisementsto be written out.
 
 Instruments of apprenticeship
 
-33. Meaningof instrument of apprenticeship.
+33. Meaning of instrument of apprenticeship.
 
 Bank notes, bills of exchange and promissory notes
 
-34. Meaningof "banker" and "bank note".
+34. Meaning of "banker" and "bank note".
 
-35. Bankersnot to issue bank notes in Nigeria other than those of Central Bank of Nigeria.
+35. Bankers not to issue bank notes in Nigeria other than those of Central Bank of Nigeria.
 
 Bills of exchange and promissory notes
 
-36. Meaningof "bill of exchange".
+36. Meaning of "bill of exchange".
 
-37. Meaningof "promissory note".
+37. Meaning of "promissory note".
 
 38. Statement of duty payable on promissory note containing guarantee.
 
-39. Provisionsfor use of adhesive stamps on bills and notes.
+39. Provisions for use of adhesive stamps on bills and notes.
 
-40. Provisionsas to stamping foreign bills and notes.
+40. Provisions as to stamping foreign bills and notes.
 
-41. Provisionsas to bills and notes purporting to be drawn abroad.
+41. Provisions as to bills and notes purporting to be drawn abroad.
 
-42. Penaltyfor issuing any unstamped bill or note.
+42. Penalty for issuing any unstamped bill or note.
 
-43. Onebill only of a set need be stamped.
+43. One bill only of a set need be stamped.
 
 Bills of lading
 
-44. Billsof lading.
+44. Bills of lading.
 
 Bills of sale
 
-45. Billsof sale.
+45. Bills of sale.
 
-46. Provisionsas to duty on charter-party.
+46. Provisions as to duty on charter-party.
 
-47. Charter-partiesexecuted abroad.
+47. Charter-parties executed abroad.
 
-48. Termsupon which charter-parties may be stamped after execution.
+48. Terms upon which charter-parties may be stamped after execution.
 
 Contract notes
 
-49. Provisionsas to contract notes.
+49. Provisions as to contract notes.
 
-50. Obligationto execute contract note.
+50. Obligation to execute contract note.
 
 51. Extension of provisions as to contract notes to sale or purchase of options.
 
 Conveyances on sale
 
-52. Meaningof "conveyance on sale".
+52. Meaning of "conveyance on sale".
 
 53. How ad valorem duty is to be calculated in respect of stock and securities.
 
 54. Howconsideration consisting of periodical payments to be charged.
 
-55. Conveyanceon sale with further covenant.
+55. Conveyance on sale with further covenant.
 
 56. Howconveyance in consideration of a debt is to be charged.
 
-57. Directionas to duty in certain cases.
+57. Direction as to duty in certain cases.
 
-58. Certaincontracts to be chargeable as conveyances on sale.
+58. Certain contracts to be chargeable as conveyances on sale.
 
 59. Where interest in land transferred by sale and possession without a conveyance.
 
-## 39. Provisionsfor use of adhesive stamps on bills and notes.
+## 39. Provisions for use of adhesive stamps on bills and notes.
 
-## 40. Provisionsas to stamping foreign bills and notes.
+## 40. Provisions as to stamping foreign bills and notes.
 
-## 41. Provisionsas to bills and notes purporting to be drawn abroad.
+## 41. Provisions as to bills and notes purporting to be drawn abroad.
 
-## 42. Penaltyfor issuing any unstamped bill or note.
+## 42. Penalty for issuing any unstamped bill or note.
 
-## 43. Onebill only of a set need be stamped.
+## 43. One bill only of a set need be stamped.
 
 ## Bills of lading
 
-## 44. Billsof lading.
+## 44. Bills of lading.
 
 ## Bills of sale
 
-## 45. Billsof sale.
+## 45. Bills of sale.
 
-## 46. Provisionsas to duty on charter-party.
+## 46. Provisions as to duty on charter-party.
 
-## 47. Charter-partiesexecuted abroad.
+## 47. Charter-parties executed abroad.
 
-## 48. Termsupon which charter-parties may be stamped after execution.
+## 48. Terms upon which charter-parties may be stamped after execution.
 
 Contract notes
 
-## 49. Provisionsas to contract notes.
+## 49. Provisions as to contract notes.
 
-## 50. Obligationto execute contract note.
+## 50. Obligation to execute contract note.
 
 ## 51. Extension of provisions as to contract notes to sale or purchase of options.
 
 Conveyances on sale
 
-## 52. Meaningof "conveyance on sale".
+## 52. Meaning of "conveyance on sale".
 
 ## 53. How ad valorem duty is to be calculated in respect of stock and securities.
 
 ## 54. Howconsideration consisting of periodical payments to be charged.
 
-## 55. Conveyanceon sale with further covenant.
+## 55. Conveyance on sale with further covenant.
 
 ## 56. Howconveyance in consideration of a debt is to be charged.
 
-## 57. Directionas to duty in certain cases.
+## 57. Direction as to duty in certain cases.
 
-## 58. Certaincontracts to be chargeable as conveyances on sale.
+## 58. Certain contracts to be chargeable as conveyances on sale.
 
 ## 59. Where interest in land transferred by sale and possession without a conveyance.
 
-60. Provisionas to sale of an annuity or right not before in existence.
+60. Provision as to sale of an annuity or right not before in existence.
 
 61. Principalinstillment, how to be ascertained.
 
-62. Dutypayable in certain cases under an Act on vesting of property.
+62. Duty payable in certain cases under an Act on vesting of property.
 
-63. Dutyon gifts inter vivos.
+63. Duty on gifts inter vivos.
 
-64. Licencewith a grant to enter upon land.
+64. Licence with a grant to enter upon land.
 
 Conveyances on any occasion except sale or mortgage
 
@@ -234,31 +234,31 @@ Conveyances on any occasion except sale or mortgage
 
 Duplicates and counterparts
 
-66. Provisionas to duplicates and counterparts.
+66. Provision as to duplicates and counterparts.
 
 Exchange and partition or division
 
-67. Provisionsas to exchange.
+67. Provisions as to exchange.
 
 Leases
 
-68. Agreementsto be charged as lease.
+68. Agreements to be charged as lease.
 
 69. Leases,how to be charged in respect of produce.
 
-70. Directionsas to duty in certain cases.
+70. Directions as to duty in certain cases.
 
-71. Dutyon certain leases may be denoted by adhesive stamp.
+71. Duty on certain leases may be denoted by adhesive stamp.
 
 Letter of allotment or renunciation, scrip certificates and scrip
 
-72. Provisionsas to letters of allotment.
+72. Provisions as to letters of allotment.
 
-73. Dutyon both letter of allotment and letter of renunciation.
+73. Duty on both letter of allotment and letter of renunciation.
 
 Letters or powers of attorney and voting papers
 
-74. Provisionsas to proxies and voting papers.
+74. Provisions as to proxies and voting papers.
 
 75. Power by more than one person or to more than one person to count as one power.
 
@@ -266,33 +266,33 @@ Marketable securities
 
 SECTION
 
-76. Meaningof "marketable securities".
+76. Meaning of "marketable securities".
 
 77. Meaning of marketable security transferable on delivery and instrument to bearer.
 
 78. Marketable security transferable on delivery to be stamped on execution.
 
-79. Dutyreduced in case of short-term marketable securities.
+79. Duty reduced in case of short-term marketable securities.
 
 Mortgages
 
-80. Meaningof "mortgage" and "equitable mortgage".
+80. Meaning of "mortgage" and "equitable mortgage".
 
-81. Directionas to duty in certain cases.
+81. Direction as to duty in certain cases.
 
-82. Securityfor future advances, how to be charged.
+82. Security for future advances, how to be charged.
 
 Notarial acts
 
-83. Dutyon notarial acts may be denoted by adhesive stamps.
+83. Duty on notarial acts may be denoted by adhesive stamps.
 
 Policies of insurance
 
 84. Interpretation.
 
-85. Stampon policy of insurance against accident and sickness.
+85. Stamp on policy of insurance against accident and sickness.
 
-86. Dutyon policy of marine insurance.
+86. Duty on policy of marine insurance.
 
 87. Penalty for not making out policy of insurance or making any policy not stamped.
 
@@ -300,35 +300,35 @@ Policies of insurance
 
 Receipts
 
-89. Provisionsas to duty upon receipts.
+89. Provisions as to duty upon receipts.
 
-90. Certainforms of receipts not dutiable.
+90. Certain forms of receipts not dutiable.
 
 91. Terms upon which receipts may be stamped after execution and used in evidence un- stamped.
 
-92. Penaltyfor offences in reference to receipts.
+92. Penalty for offences in reference to receipts.
 
 Settlements
 
-93. Provisionsas to settlement of policy or security.
+93. Provisions as to settlement of policy or security.
 
 94. Settlements;when not to be charged as securities.
 
-95. Whereseveral instruments, one only to be charged with ad valorem duty.
+95. Where several instruments, one only to be charged with ad valorem duty.
 
 Share warrants
 
-96. Penaltyfor issuing share warrant not duly stamped.
+96. Penalty for issuing share warrant not duly stamped.
 
 Stock certificates to bearer
 
-97. Meaningof stock certificate to bearer.
+97. Meaning of stock certificate to bearer.
 
-98. Penaltyfor neglecting to cancel stock certificate upon registration.
+98. Penalty for neglecting to cancel stock certificate upon registration.
 
 Warrant for goods
 
-99. Meaningand provisions as to warrants for goods.
+99. Meaning and provisions as to warrants for goods.
 
 ## PART III
 
@@ -416,11 +416,11 @@ All the facts and circumstances affecting the liability of any instrument to dut
 
 (b) being employed or concerned in or about the preparation of any instrument, neglects or omits fully and truly to set forth therein all the said facts and circumstances, shall be guilty of an offence and liable on conviction to a fine of forty naira.
 
-### 10. Modeof calculating ad valorem duty in certain cases
+### 10. Mode of calculating ad valorem duty in certain cases
 
 (1) Where an instrument is chargeable with ad valorem duty in respect of-
 
-(a) anymoney in any foreign currency; or
+(a) any money in any foreign currency; or
 
 (b) any stock or marketable security, the duty shall be calculated on the value, on the day of the date of the instrument, of the money in United States dollars according to the current rate of exchange, or of the stock or security according to the average price thereof.
 
@@ -428,7 +428,7 @@ All the facts and circumstances affecting the liability of any instrument to dut
 
 Use of adhesive stamps
 
-### 11. Cancellationof adhesive stamps
+### 11. Cancellation of adhesive stamps
 
 (1) An instrument, the duty upon which is required or permitted by law to be denoted by an adhesive stamp, shall not be deemed duly stamped with an adhesive stamp unless the person required by law to cancel such adhesive stamp cancels the same by writing on or across the stamp his name or initials, or the name or initials of his firm, together with the true date of his so writing, or otherwise effectively cancels the stamp and renders the same incapable of being used for any other instrument or for any postal purpose or for payment of a telegram:
 
@@ -438,7 +438,7 @@ Provided that, when the person required by law to cancel an adhesive stamp is an
 
 (3) Every person who, being required by law to cancel an adhesive stamp, neglects or refuses duly and effectively to do so in the manner aforesaid, shall be guilty of an offence and liable on conviction to a fine of twenty naira.
 
-### 12. Propertime for stamping instruments
+### 12. Proper time for stamping instruments
 
 Every instrument first executed in Nigeria, which by law may be or is required to be stamped with an adhesive stamp, shall be stamped on or before its first execution, and such stamp shall be cancelled by the person by whom the instrument is first executed and, at the time of such execution:
 
@@ -446,7 +446,7 @@ Every instrument first executed in Nigeria, which by law may be or is required t
 
 Provided that where an instrument is prepared or attested by or executed before a commissioner of oaths, a justice of the peace or a notary public, such tamp shall be can- celled by such commissioner of oaths, justice of the peace or notary public at the time of its first execution.
 
-13. Penaltyfor fraud in relation to adhesive stamps (1) If any person-
+13. Penalty for fraud in relation to adhesive stamps (1) If any person-
 
 (a) fraudulently removes or causes to be removed from any instrument any adhesive stamp, or affixes to any other instrument or uses for any postal purpose any adhesive stamp which has been so removed, with intent that the stamp may be used again; or
 
@@ -456,7 +456,7 @@ Provided that where an instrument is prepared or attested by or executed before 
 
 ### Appropriated stamps
 
-### 14. Appropriatedstamps
+### 14. Appropriated stamps
 
 (1) A stamp which by any word or words on the face of it is appropriated to any particular description of instrument shall not be used, or if used, shall not be available, for an instrument of any other description.
 
@@ -464,11 +464,11 @@ Provided that where an instrument is prepared or attested by or executed before 
 
 Adjudication by a commissioner
 
-### 15. Asto denoting certificate
+### 15. As to denoting certificate
 
 Where the duty with which an instrument is chargeable depends in any manner upon the duty paid upon another instrument, the payment of such last-mentioned duty shall, upon the application to a commissioner, payment of a fee of 26 kobo and production of both the instruments, be denoted upon such first-mentioned instrument by a certificate under the hand of the commissioner.
 
-### 16. Thecommissioner may be required to express his opinion as to duty
+### 16. The commissioner may be required to express his opinion as to duty
 
 (1) Subject to such regulations as the Minister or Governor, as the case may be, may think fit to make, a commissioner may be required by any person to express his opinion with reference to the amount of duty (if any) payable on any executed instrument; and in such case, a certificate shall be endorsed on the instrument, under the hand of the commissioner, stating that, in his opinion, such instrument is not chargeable with any duty, or the particular amount with which, in his opinion, it is chargeable or, if in his opinion such is the case, that it is duly stamped:
 
@@ -480,7 +480,7 @@ Provided that nothing in this section shall extend to any instrument chargeable 
 
 In any case of application to a commissioner with reference to any instrument, the commissioner may require to be furnished with such evidence by means of affidavit or otherwise as he may deem necessary in order to show to his satisfaction whether all the facts and circumstances affecting the liability of the instrument to duty, or the amount of the duty chargeable thereon, are fully and truly set forth therein, and may refuse to pro- ceed upon any such application until such evidence has been furnished accordingly.
 
-### 18. Personsauthorised to take declarations and affidavits
+### 18. Persons authorised to take declarations and affidavits
 
 Any statutory declaration or affidavit made in pursuance of or for the purposes of this Act or any other Act for the time being in force relating to stamp duties may be made before any of the commissioners or any other person authorised by law to administer oaths.
 
@@ -520,7 +520,7 @@ Any person, other than a public officer in the exercise of his official duties w
 
 ### Stamping of instruments after execution
 
-### 23. Stampingof instruments after execution
+### 23. Stamping of instruments after execution
 
 (1) Except where other express provision is made in this Act, any unstamped or in- sufficiently stamped instrument may be stamped with an impressed stamp at any time within forty days from the first execution thereof (unless such period of forty days is reduced by an order as provided in subsection (7) of this section) upon payment of the duty or unpaid duty only but after that time the said instrument may only be stamped upon payment of the unpaid duty and a penalty of twenty naira, and also by way of further penalty, where the unpaid duty exceeds twenty naira, of interest on such duty, at the rate of ten per cent per annum, from the day upon which the instrument was first executed up to the time when the amount of interest is equal to the unpaid duty.
 

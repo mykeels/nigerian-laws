@@ -350,7 +350,7 @@ ELECTIONS
 
 ### Third Schedule
 
-ELECTORALACT, 2010
+ELECTORAL ACT, 2010
 
 An Act to repeal the Electoral Act No.2, 2006 and Independent National Electoral Commission Act, Cap. 15, Laws of the Federation of Nigeria, 2004 and enact the Electoral Act, 2010 to regulate the conduct of Federal, State and Area Council elections; and for related matters.
 
@@ -358,7 +358,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria-
 
 ## PART 1 - ESTABLISHMENT AND FUNCTIONS ETC, OF INDEPENDENT NATIONAL ELECTORAL COMMISSION.
 
-### TheIndependent National Electoral Commission
+### The Independent National Electoral Commission
 
 1. The Independent National Electoral Commission as established by S.153 of the Constitution-
 
@@ -366,7 +366,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria-
 
 (b) may sue or be sued in its corporate name.
 
-### Functionsof the Commission
+### Functions of the Commission
 
 2. In addition to the functions conferred on it by the Constitution, the Commission shall have power to-
 
@@ -376,7 +376,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria-
 
 (c) conduct any referendum required to be conducted pursuant to the provision of the 1999 Constitution or any other law or Act of the National Assembly.
 
-### Establishmentof the Independent National Electoral Commission Fund
+### Establishment of the Independent National Electoral Commission Fund
 
 3.(1) There shall be established for the Commission a fund to be known as Independent National Electoral Commission Fund.
 
@@ -390,7 +390,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria-
 
 (3) Disbursements from the Fund shall be made in accordance with rules set out by the Commission.
 
-### Expenditureof the Commission
+### Expenditure of the Commission
 
 4.(1) The Commission may, from time to time, apply the proceeds of the Fund established under section 3(1) of this Act to-
 
@@ -406,13 +406,13 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria-
 
 (2) No payment of any kind under subsection (1) (c) of this section (except payment as may be expressly authorized) shall be made to any person who is in receipt of emoluments from the Government of the Federation or the Government of a State.
 
-### Annualestimates and accounts
+### Annual estimates and accounts
 
 5.(1) The Commission shall submit to the Ministry of Finance not later than 31st August in each financial year an estimate of its expenditure and income (including payments to the Independent National Electoral Commission) during the next succeeding financial year.
 
 (2) The Commission shall keep proper accounts and records in respect of each financial year and shall cause its accounts to be audited as soon as possible after the end of each financial year by the Auditor General of the Federation.
 
-### Establishmentof office in each States and Federal Capital Territory
+### Establishment of office in each States and Federal Capital Territory
 
 6.(1) There shall be established in each State of the Federation and Federal Capital Territory, an office of the Commission which shall perform such functions as may be assigned to it, from time to time, by the Commission.
 
@@ -424,13 +424,13 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria-
 
 (3) The Resident Electoral Commissioner appointed pursuant to the Constitution may only be removed by the President, acting on an address supported by two-thirds majority of the Senate praying that he be so removed for inability to discharge the functions of the office (whether arising from infirmity of mind or body or any other cause) or for misconduct.
 
-### Committeesof the Commission
+### Committees of the Commission
 
 7. The Commission may appoint one or more committees to carry out any of its functions under this Act.
 
 ## PART II - STAFF OF THE COMMISSION
 
-### Secretaryand other staff of the Commission
+### Secretary and other staff of the Commission
 
 8. (1) There shall be a Secretary to the Commission who shall-
 
@@ -452,7 +452,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria-
 
 ## PART III - NATIONAL REGISTER OF VOTERS AND VOTERS' REGISTRATION.
 
-### NationalRegister of Voters and Voters' Registration
+### National Register of Voters and Voters' Registration
 
 9.(1) The Commission shall compile, maintain and update, on a continuous basis, a National Register of Voters, in this Act referred to as the ("Register of Voters") which shall include the names of all persons entitled to vote in any Federal, State or Local Government or Area Council elections.
 
@@ -486,7 +486,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria-
 
 (6) As soon as claims and objections have been dealt with or the period for making claims and objections has expired, the supplementary list shall be included in the revised register, which shall be certified by the Commission as the official register of voters for the purposes of any election conducted under this Act and supercedes all previous registers.
 
-### Appointmentof officers
+### Appointment of officers
 
 11.(1) For the purpose of maintaining and updating the Voters' Register, the Commission shall appoint such registration, revision or update officers as it may require, provided that such officers shall not be members of any political party.
 
@@ -494,7 +494,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria-
 
 (3) The officers appointed under subsection (1) of this section shall exercise such functions and duties as may be specified by the Commission, in accordance with the provisions of this Act, and shall not be subject to the direction or control of any person or authority other than the Commission in the performance of their functions and duties.
 
-### Qualificationfor registration
+### Qualification for registration
 
 12. (1) A person shall be qualified to be registered as a voter if such a person-
 
@@ -512,7 +512,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria-
 
 (3) A person who contravenes the provisions of subsection (2) of this section commits an offence and is liable on conviction to a fine not exceeding N100,000 or imprisonment for a term not exceeding one year or both.
 
-TransferredVoter’s List
+Transferred Voter’s List
 
 13.(1) A person who before the election is resident in a constituency other than the one in which he was registered may apply to the Electoral Commissioner of the State where he is currently resident for his name to be entered on the transferred voters' list for the constituency.
 
@@ -528,7 +528,7 @@ TransferredVoter’s List
 
 (c) send a copy of the entry to the Electoral Officer of the constituency where the person whose name has been so entered was originally registered and upon receipt of this entry, that Electoral Officer shall delete the name from his voters' list.
 
-### Demandfor information regarding registration
+### Demand for information regarding registration
 
 14. In the performance of his or her duties under this Act, a registration officer and an update officer shall-
 
@@ -536,11 +536,11 @@ TransferredVoter’s List
 
 (b) require any voter or applicant to complete an application form for the purpose of the registration; however, in the case of an illiterate or disabled person such application form may be completed by the registration officer on the applicant's request.
 
-### Powerto print and issue voters register
+### Power to print and issue voters register
 
 15. The Commission shall cause a voters' register for each State to be printed and any person or political party may obtain from the Commission, on payment of such charges, a certified copy of any voters' register for the State or for a Local Government or Area Council or registration area within it.
 
-### Powersto print and issue voters' card
+### Powers to print and issue voters' card
 
 16.(1) The Commission shall design, cause to be printed and control the issuance of voters' cards to voters whose names appear in the register.
 
@@ -550,11 +550,11 @@ TransferredVoter’s List
 
 (4) The Commission may, whenever it considers it necessary, replace all or any voters' cards for the time being held by voters.
 
-### Custodyof voters' register
+### Custody of voters' register
 
 17. Each Electoral Officer shall take custody of the voters register for his Local Government Area under the general supervision of the Resident Electoral Commissioner.
 
-### Powerto issue duplicate voters' cards
+### Power to issue duplicate voters' cards
 
 18.(1) Whenever a Voter's card is lost, destroyed, defaced, torn or otherwise damaged, the owner of such card shall, not less than thirty (30) days before polling day, apply in person to the Electoral Officer or any other officer duly authorized for that purpose by the Resident Electoral Commissioner, stating the circumstances of the loss, destruction, defacement or damage.
 
@@ -564,7 +564,7 @@ TransferredVoter’s List
 
 (4) Any person who contravenes subsection (3) of this section commits an offence and is liable on conviction, to a fine not exceeding N200,000 or imprisonment not exceeding two years or both.
 
-### Displayof the copies of the voters' list
+### Display of the copies of the voters' list
 
 19.(1) Subject to the provisions of section 16(1) of this Act, the Commission shall, by notice, appoint a period of not less than 5 days and not exceeding 14 days, during which a copy of the voters' register for each Local Government, Area Councilor ward shall be displayed for public scrutiny and during which period any objection or complaint in relation to the names omitted or included in the voters' register or in relation to any necessary correction, shall be raised or filed.
 
@@ -576,21 +576,21 @@ TransferredVoter’s List
 
 (3) Any objection or claim under subsection (2) of this section shall be addressed to the Resident Electoral Commissioner through the Electoral Officer in charge of the Local Government or Area Council.
 
-### Timefor publication of supplementary voters' register
+### Time for publication of supplementary voters' register
 
 20. The supplementary voters' list shall be integrated with the voters' register and published not later than 30 days before a general election.
 
-### Revisionofficer for hearing of claims, etc.
+### Revision officer for hearing of claims, etc.
 
 21.(1) The Commission may appoint as a Revision Officer any person to hear and determine claims for and objection to any entry in or omission from the preliminary list of voters and may appoint such number of other persons as it deems necessary to assist the Revision Officer.
 
 (2) Any person dissatisfied with the determination by a revision officer or person or persons assisting a revision officer of his claims or objection as mentioned in subsection (1) of this section, shall within seven days, appeal against the decision to the Resident Electoral Commissioner in charge of that State whose decision shall be final,
 
-### Proprietaryrights in the voters' card
+### Proprietary rights in the voters' card
 
 22. The proprietary rights in any voters' card issued to any voter shall vest in the Commission.
 
-### Offencesof buying or selling voters' cards
+### Offences of buying or selling voters' cards
 
 23. (1) Any person who-
 
@@ -600,7 +600,7 @@ TransferredVoter’s List
 
 (c) buys or offers to buy any voters' card whether on his own behalf or on behalf of any other person, commits an offence and shall be liable, on conviction, to a fine not exceeding N500,000 or imprisonment not exceeding two years or both.
 
-### Offencesrelating to registration of voters
+### Offences relating to registration of voters
 
 24. (1) Any person who-
 
@@ -616,7 +616,7 @@ TransferredVoter’s List
 
 (f) by himself or any other person procures the registration of a fictitious person;
 
-commitsan offence and is liable on conviction to a fine not exceeding NIOO,OOO or imprisonment not exceeding one year or both.
+commits an offence and is liable on conviction to a fine not exceeding NIOO,OOO or imprisonment not exceeding one year or both.
 
 (2) Any person who-
 
@@ -626,7 +626,7 @@ commitsan offence and is liable on conviction to a fine not exceeding NIOO,OOO o
 
 ## PART IV - PROCEDURE AT ELECTION
 
-### Daysof election
+### Days of election
 
 25. (1) Elections into the offices of the President and Vice-President, the Governor and Deputy Governor of a State, and to the Membership of the Senate, the House of Representatives and the House of Assembly of each State of the Federation shall be held in the following order-
 
@@ -638,7 +638,7 @@ commitsan offence and is liable on conviction to a fine not exceeding NIOO,OOO o
 
 (2) Elections into the offices of the Chairman and Vice-Chairman and membership of an Area Council shall be held on the dates to be appointed by the Independent National Electoral Commission.
 
-### Postponementof election
+### Postponement of election
 
 26.(1) Where a date has been appointed for the holding of an election, and there is reason to believe that a serious breach of the peace is likely to occur if the election is proceeded with on that date or it is impossible to conduct the elections as a result of natural disasters or other emergencies, the Commission may postpone the election and shall in respect of the area, or areas concerned, appoint another date for the holding of the postponed election, provided that such reason for the postponement is cogent and verifiable.
 
@@ -650,7 +650,7 @@ commitsan offence and is liable on conviction to a fine not exceeding NIOO,OOO o
 
 (5) The decision of the Commission under subsection '(4) may be challenged by any of the contestants at a court or tribunal of competent jurisdiction and on such challenge, the decision shall be suspended until the matter is determined.
 
-### Announcementof election results
+### Announcement of election results
 
 27. (1) The Results of all the elections shall be announced by-
 
@@ -680,19 +680,19 @@ commitsan offence and is liable on conviction to a fine not exceeding NIOO,OOO o
 
 (h) the Chief Electoral Commissioner who shall be the Returning Officer at the Presidential ` election.
 
-### Oathof Neutrality by election officers
+### Oath of Neutrality by election officers
 
 28.(1) All staff appointed by the Commission taking part in the conduct of an election shall affirm or swear before the High Court an Oath of Neutrality as in the Second Schedule to this Act.
 
 (2) All Electoral officers, Presiding Officers, Returning Officers and all staff appointed by the Commission taking part in the conduct of an election shall affirm or swear to an Oath of Loyalty and Neutrality indicating that they would not accept bribe or gratification from any person, and shall perform their functions and duties impartially and in the interest of the Federal Republic of Nigeria without fear or favour.
 
-### Appointmentof other officers for the conduct of registration of voters and elections
+### Appointment of other officers for the conduct of registration of voters and elections
 
 29. (1) The Commission shall, for the purposes of an election or registration of voters under this Act, appoint and designate such officers as may be required provided that no person who is a member of a political party or who has openly expressed support for any candidate shall be so appointed.
 
 (2) The Officers appointed under sub-section (1) of this section shall exercise such functions and duties as may be specified by the Commission, in accordance with the provisions of this Act, and shall not be subject to the direction or control of any person or authority other than the Commission in the performance of their functions and duties.
 
-### Noticeof election
+### Notice of election
 
 30.(1) The Commission shall, not later than 90 days before the day appointed for holding of an election under this Act, publish a notice in each State of the Federation and the Federal Capital Territory-
 
@@ -704,7 +704,7 @@ commitsan offence and is liable on conviction to a fine not exceeding NIOO,OOO o
 
 (3) In the case of a by-election, the Commission shall, not later than 14 days before the date appointed for the election, publish a notice stating the date of the election.
 
-### Submissionof list of candidates and their affidavits by political parties
+### Submission of list of candidates and their affidavits by political parties
 
 31.(1) Every political party shall not later than 60 days before the date appointed for a general election under the provisions of this Act, submit to the Commission in the prescribed forms the list of the candidates the party proposes to sponsor at the elections.
 
@@ -722,7 +722,7 @@ commitsan offence and is liable on conviction to a fine not exceeding NIOO,OOO o
 
 (8) A political party which presents to the Commission the name of a candidate who does not meet the qualifications stipulated in this section, commits an offence and is liable on conviction to a maximum fine of N500, 000.00.
 
-### Prohibitionof double nomination
+### Prohibition of double nomination
 
 32. (1) A candidate for an election shall be nominated in writing by such number of persons whose names appear on the register of voters in the constituency as the Commission may prescribe.
 
@@ -734,29 +734,29 @@ commitsan offence and is liable on conviction to a fine not exceeding NIOO,OOO o
 
 (5) A person who has subscribed as a nominator shall not, so long as the candidate stands nominated withdraws his nomination.
 
-### PoliticalParties changing candidates
+### Political Parties changing candidates
 
 33. A political party shall not be allowed to change or substitute its candidate whose name has been submitted pursuant to section 32 of this of this Act, except in the case of death or withdrawal by the candidate.
 
-### Publicationof nomination
+### Publication of nomination
 
 34. The Commission shall, at least 30 days before the day of the election publish by displaying or causing to be displayed at the relevant office or offices of the Commission and on the Commission's website, a statement of the full names and addresses of all candidates standing nominated.
 
-### Withdrawalof candidate
+### Withdrawal of candidate
 
 35. A candidate may withdraw his candidature by notice in writing signed by him and delivered by himself to the political party that nominated him for the election and the political party shall convey such withdrawal to the Commission not later than 45 days to the election.
 
-### Deathof a candidate
+### Death of a candidate
 
 36.(1) If after the time for the delivery of nomination paper and before the commencement of the poll, a nominated candidate dies, the Chief National Electoral Commissioner or the Resident Electoral Commissioner shall, being satisfied of the fact of the death, countermand the poll in which the deceased candidate was to participate and the Commission shall appoint some other convenient date for the election .within 14 days.
 
 (2) The list of voters to be used at a postponed election shall be the official voters register, which was to be used if the election had not been postponed.
 
-### Invalidityof multiple nominations
+### Invalidity of multiple nominations
 
 37. 'Where a candidate knowingly allows himself to be nominated by more than one political party or in more than one constituency his nomination shall be void.
 
-### Failureof nomination
+### Failure of nomination
 
 38. Where at the close of nomination there is no candidate validly nominated, the Commission shall extend the time for nomination and fix a new date for the election.
 
@@ -764,7 +764,7 @@ commitsan offence and is liable on conviction to a fine not exceeding NIOO,OOO o
 
 39. Subject to any other provisions of this Act, if after the latest time for the delivery of nomination papers and the withdrawal of candidates for an election under this Act, more than one person remains validly nominated, a poll shall be taken.
 
-### Whenpoll is required
+### When poll is required
 
 40. A poll shall take place in accordance with the provisions of this Act in the case of an election to-
 
@@ -778,7 +778,7 @@ commitsan offence and is liable on conviction to a fine not exceeding NIOO,OOO o
 
 (2) Where a person is declared elected under the provision of subsection (1) of this section, a declaration of Result Form as may be prescribed shall be completed and a copy issued to the person by the Returning Officer while the original of the form shall be returned to the Commission as in the case of a contested election.
 
-### Establishmentof polling units
+### Establishment of polling units
 
 42. The Commission shall establish sufficient number of polling units in each registration area and shall allot voters to such polling units.
 
@@ -794,7 +794,7 @@ commitsan offence and is liable on conviction to a fine not exceeding NIOO,OOO o
 
 (5) The Commission shall, before the commencement of voting in each election, provide all election materials for the conduct of such election at the polling unit.
 
-### Formatof ballot papers
+### Format of ballot papers
 
 44.(1) The Commission shall prescribe the format of the ballot papers Format of ballot papers which shall include the symbol adopted by the political· party of the candidate and such other information as it may require.
 
@@ -804,13 +804,13 @@ commitsan offence and is liable on conviction to a fine not exceeding NIOO,OOO o
 
 45. (1) Each political party may by notice in writing addressed to the Electoral Officer of the Local Government or Area Council, appoint a polling agent for each polling unit and collation centre in the Local Government or Area Council for which it has a candidate and the notice shall set out the name and address of the polling agent and be given to the Electoral Officer at least 7 days before the date fixed for the election-
 
-PROVIDEDthat no person presently serving as Chairman or member of a Local Government or Area Council, Commissioner of a State, Deputy Governor, or Governor of a State, Minister or any other person holding political office under any tier of Government and who has not resigned his appointment at least 3 months before the election shall serve as a polling agent of any political party, either at the polling unit or at any centre designated for collation of results of an election.
+PROVIDED that no person presently serving as Chairman or member of a Local Government or Area Council, Commissioner of a State, Deputy Governor, or Governor of a State, Minister or any other person holding political office under any tier of Government and who has not resigned his appointment at least 3 months before the election shall serve as a polling agent of any political party, either at the polling unit or at any centre designated for collation of results of an election.
 
 (2) Notwithstanding the requirement of subsection (1) of this section, a candidate shall not be precluded from doing any act or thing which he has appointed a polling agent to do on his behalf under this Act.
 
 (3) Where in this Act, an act or thing is required or authorized to be done by or in the presence of a polling agent, the non-attendance of the polling agent at the time and place appointed for the act or thing or refusal by the Polling Agent to do the act or thing shall not, if the act or thing is otherwise done properly, invalidate the act or thing.
 
-### Noticeof poll
+### Notice of poll
 
 46. (1) The Commission shall, not later than 14 days before the day of the election, cause to be published, in such manner as it may deem fit, a notice specifying-
 
@@ -820,31 +820,31 @@ PROVIDEDthat no person presently serving as Chairman or member of a Local Govern
 
 (c) the location of the polling units.
 
-### Hourof polls
+### Hour of polls
 
 47. Voting in any particular election under this Act shall take place on the same day and time throughout the Federation.
 
-### Displayof ballot boxes
+### Display of ballot boxes
 
 48.(1) At the hour fixed for opening of the poll, before the commencement of voting, the Presiding Officer shall open the empty ballot box and show same to such persons as may lawfully be present at the Polling unit and shall then close and seal the box in such manner as to prevent its being opened by an unauthorized person.
 
 (2) The ballot box shall be placed in full view of all present and be so maintained until the close of poll.
 
-### Issueof ballot papers
+### Issue of ballot papers
 
 49.(1) A person intending to vote with his voter's card, shall present himself to a Presiding Officer at the polling unit in the constituency in which his name is registered with his voter's card.
 
 (2) The Presiding Officer shall, on being satisfied that the name of the person is on the register of voters, issue him a ballot paper and indicate on the Register that the person has voted.
 
-### Rightto challenge issue of ballot paper
+### Right to challenge issue of ballot paper
 
 50. A candidate or a polling agent may challenge the right of a person to receive a ballot paper on such grounds and in accordance with such procedures as are provided for in this Act.
 
-### Separatequeues for men and women
+### Separate queues for men and women
 
 51. The Presiding Officer shall separate the queue between men and women if in that area of the country the culture is such that it does not permit the mingling of men and women in the same queue.
 
-### Conductof poll by open secret ballot
+### Conduct of poll by open secret ballot
 
 52. (1) Voting at an election under this Act shall be by open secret ballot.
 
@@ -864,17 +864,17 @@ PROVIDEDthat no person presently serving as Chairman or member of a Local Govern
 
 (4) Notwithstanding the provisions of subsections (2) and (3) of this section the Commission may, if satisfied that the result of the election will not substantially be affected by voting in the area where the election is cancelled, direct that a return of the election be made.
 
-### Ballotnot to be marked by voter for identification
+### Ballot not to be marked by voter for identification
 
 54.(1) Where a voter makes any writing or mark on a ballot paper by which he may be identified, such ballot paper shall be rejected provided that any print resulting from the staining of the thumb of the voter in the voting compartment shall not be deemed to be a mark of identification under this section.
 
 (2) The Commission shall use indelible ink for any thumb mark by voters on ballot papers.
 
-### Accidentaldestruction or marking of ballot papers
+### Accidental destruction or marking of ballot papers
 
 55. A voter who by accident deals with his ballot paper in such a manner that it may not be conveniently used for voting, may deliver it to the Presiding Officer and if the Presiding Officer is satisfied that the ballot paper is spoilt he shall issue another ballot paper to the voter in place of the ballot paper delivered up, and the spoilt ballot paper shall be immediately marked cancelled by the Presiding Officer.
 
-### Blindand incapacitated voters
+### Blind and incapacitated voters
 
 56.(1) A voter who is blind or is otherwise unable to distinguish symbols or who suffers from any other physical disability may be accompanied into the polling unit by a person chosen by him and that person shall, after informing the Presiding Officer of the disability, be permitted to accompany the voter into the voting compartment and assist the voter to make his mark in accordance with the procedure prescribed by the Commission.
 
@@ -884,11 +884,11 @@ PROVIDEDthat no person presently serving as Chairman or member of a Local Govern
 
 57. No voter shall record his vote otherwise than by personally attending at the Polling unit and recording his vote in the manner prescribed by the Commission.
 
-### Votingat appropriate polling unit
+### Voting at appropriate polling unit
 
 58. No person shall be permitted to vote at any polling unit other than the one to which he is allotted.
 
-### Impersonationby applicant for ballot paper
+### Impersonation by applicant for ballot paper
 
 59. (1) If at the time a person applies for a ballot paper and before he has left the polling unit, a polling agent, polling unit official or security agent informs the Presiding Officer that he has reasonable cause to believe that the person is under the age of 18 years or has committed the offence of impersonation and gives an undertaking on a prescribed form to substantiate the charge in a court of law, the Presiding Officer may order a police officer to arrest that person and the Presiding Officer's order shall be sufficient authority for the police officer so to act.
 
@@ -898,7 +898,7 @@ PROVIDEDthat no person presently serving as Chairman or member of a Local Govern
 
 (4) A person arrested under the provisions of this section shall be deemed to be a person taken into custody by a police officer.
 
-### Tenderedballot paper
+### Tendered ballot paper
 
 60.(1) If a person claiming to be entitled to vote applies for a ballot paper after another person has voted in the name given by the claimant he shall, upon satisfactory answers given to any question put to him by a poll clerk, be entitled to receive a ballot paper in the same manner as any other voter, but the ballot paper (in this Act referred to as "the tendered ballot paper") shall be of a colour different from the ordinary ballot papers.
 
@@ -908,7 +908,7 @@ PROVIDEDthat no person presently serving as Chairman or member of a Local Govern
 
 (4) The Presiding Officer shall, when he tenders a ballot paper under this section, enter the name of the voter and his number in the register of voters on the list to be called tendered vote list and the tendered vote list shall be produced in any legal proceedings arising out of the election.
 
-### Conductat polling units.
+### Conduct at polling units.
 
 61.(1) The Presiding Officer shall regulate the admission of voters to the polling unit and shall exclude all persons other than the candidates, polling agents, poll clerks and persons lawfully entitled to be admitted including accredited observers, and the Presiding Officer shall keep order and comply with the requirements of this Act at the polling unit.
 
@@ -920,13 +920,13 @@ PROVIDEDthat no person presently serving as Chairman or member of a Local Govern
 
 (5) In the absence of the presiding officer, the Poll Clerk shall enjoy and exercise all the powers of the Presiding Officer in respect of a polling unit.
 
-### Closingof poll
+### Closing of poll
 
 62.(1) At the prescribed hour for the close of poll, the Presiding Officer shall declare the poll closed and no person shall be admitted into the polling unit and only those already inside the Polling unit shall be allowed to vote.
 
 (2) After the declaration of the close of polls, no voter already inside the polling unit shall be permitted to remain in the polling unit unless otherwise authorized under this Act.
 
-### Countingof votes and forms
+### Counting of votes and forms
 
 63.(1) The Presiding Officer shall, after counting the votes at the polling unit, enter the votes scored by each candidate in a form to be prescribed by the Commission as the case may be.
 
@@ -940,17 +940,17 @@ PROVIDEDthat no person presently serving as Chairman or member of a Local Govern
 
 64. A candidate or polling agent may, where present at a polling unit when counting of votes is completed by the Presiding Officer, demand to have the votes recounted provided that the presiding Officer shall cause the votes to be so recounted only once.
 
-### Post-electionprocedure and collation of election results
+### Post-election procedure and collation of election results
 
 65. After the recording of the result of the election, the Presiding Officer shall announce the result and deliver same and election materials under security to such persons as may be prescribed by the Commission.
 
-### Rejectionof ballot paper without official mark
+### Rejection of ballot paper without official mark
 
 66. (1) Subject to subsection (2) of this section, a ballot paper which does not bear the official mark shall not be counted.
 
 (2) If the Returning Officer is satisfied that a ballot paper which does not bear the official mark was from a book of ballot papers which was furnished to the Presiding Officer of the polling unit in which the vote was cast for use at the election in question, he shall, notwithstanding the absence of the official mark, count that ballot paper.
 
-### Endorsementon rejected ballot paper without official mark
+### Endorsement on rejected ballot paper without official mark
 
 67. (1) The Presiding Officer shall endorse the word "rejected" on the ballot paper rejected under section 54(1) of this Act and for any other reason and the ballot papers shall not be counted except otherwise allowed by the 'Returning Officer who may overrule the Presiding Officer.
 
@@ -958,7 +958,7 @@ PROVIDEDthat no person presently serving as Chairman or member of a Local Govern
 
 (3) The Presiding Officer shall prepare a statement on rejected ballot papers, stating the number rejected, the reason for rejection and their serial number, he shall, on request, allow a candidate or a polling agent to copy the statement.
 
-### Decisionof Returning Officer on ballot paper
+### Decision of Returning Officer on ballot paper
 
 68. (1) The decision of the Returning Officer on any question arising from or relating to -
 
@@ -968,19 +968,19 @@ PROVIDEDthat no person presently serving as Chairman or member of a Local Govern
 
 (c) declaration of scores of candidates and the return of a candidate, shall be final subject to review by a Tribunal or Court in an election petition proceedings under this Act.
 
-### Declarationof result
+### Declaration of result
 
 69. In an election to the office of the President or Governor, whether or not contested and in any contested election to any other elective office, the result shall be ascertained by counting the votes cast for each candidate and subject to the provisions of sections 133, 134 and 179 of the Constitution, the candidate that receives the highest number of votes shall be declared elected by the appropriate Returning Officer.
 
-### Equalityof votes
+### Equality of votes
 
 70. Where two or more candidates poll equal number of votes being the highest in an election, the Returning Officer shall not return any of the candidates and a fresh election shall be held for the candidates on a date to be appointed by the Commission.
 
-### Postingof results
+### Posting of results
 
 71. The Commission shall cause to be posted on its notice board and website a notice showing the candidates at the election and their scores; and the person declared as elected or returned at the election.
 
-### Custodyof documents
+### Custody of documents
 
 72. The Chief Electoral Commissioner or any officer authorized by him shall keep official custody of all the documents, including statement of results and ballot papers relating to the election, which are returned to the Commission by the Returning Officers.
 
@@ -988,23 +988,23 @@ PROVIDEDthat no person presently serving as Chairman or member of a Local Govern
 
 73. Subject to the provisions of this Act, the Commission shall issue and publish, in the Gazette, guidelines for the elections which shall make provisions, among other things, for the step by step recording of the poll in the electoral forms as may be prescribed beginning from the polling unit to the last collation centre for the ward or constituency where the result of the election shall be declared.
 
-### Resultforms to be signed and countersigned
+### Result forms to be signed and countersigned
 
 74. Every Result Form completed at the Ward, Local Government, State and National levels in accordance with the provision of this Act or any guidelines issued by the Commission shall be stamped, signed and countersigned by the relevant officers and polling agents at those levels and copies given to the police officers and the polling agents, where available.
 
-### Certificateof return
+### Certificate of return
 
 75. (1) A sealed Certificate of Return at an election in a prescribed form shall be issued within 7 days to every candidate who has won an election under this Act-
 
-Providedthat where the Court of Appeal or the Supreme Court being the final appellate court in any election petition as the case may be nullifies the Certificate of Return of any candidate, the Commission shall, within 48 hours after the receipt of the order of such Court, issue the successful candidate with a valid Certificate of Return.
+Provided that where the Court of Appeal or the Supreme Court being the final appellate court in any election petition as the case may be nullifies the Certificate of Return of any candidate, the Commission shall, within 48 hours after the receipt of the order of such Court, issue the successful candidate with a valid Certificate of Return.
 
 (2) Where the Commission refuses or neglects to issue a Certificate of Return, a certified true copy of the order of a court of competent Jurisdiction shall, ipso facto, be sufficient for the purpose of swearing-in a candidate declared as the winner by that Court.
 
-### Formsfor use at election
+### Forms for use at election
 
 76. The forms to be used for the conduct of elections under this Act shall be determined by the Commission.
 
-### Accessto election documents
+### Access to election documents
 
 77. (1) The Resident Electoral Commissioner, in a State where an election is conducted, shall, within 7 days after an application is made to him by any of the parties to an election petition, cause such documents or the certified true copy thereof, to be issued to the said party.
 
@@ -1012,7 +1012,7 @@ Providedthat where the Court of Appeal or the Supreme Court being the final appe
 
 ## PART V - POLITICAL PARTIES
 
-### Powersof the Commission to register political parties
+### Powers of the Commission to register political parties
 
 78.(1) A political association that complies with the provisions of the Constitution and this Act for the purposes of registration shall be registered as a political party provided that such application for registration as a political party shall be duly submitted to the Commission not later than 6 months before a general election.
 
@@ -1036,11 +1036,11 @@ Providedthat where the Court of Appeal or the Supreme Court being the final appe
 
 79. The decision of the Commission not to register any association as a political party may be challenged in a court of law provided that any legal action challenging the decision of the Commission shall be commenced within 30 days from the date of receipt of the letter of notification of non registration from the Commission.
 
-### Politicalparties to be bodies corporate
+### Political parties to be bodies corporate
 
 80. A political party registered under this Act shall be a body corporate with perpetual succession and a common seal and may sue and be sued in its corporate name.
 
-### Contraventionof section 227 of the 1999 Constitution
+### Contravention of section 227 of the 1999 Constitution
 
 81. (1) A political party or association which contravenes the provisions of Contravention of Section 227 of the 1999 Constitution commits an offence and is liable on conviction to a fine of -
 
@@ -1052,7 +1052,7 @@ Providedthat where the Court of Appeal or the Supreme Court being the final appe
 
 (2) A person or group of persons who aids or abets a political party in contravening the provisions of section 227 of the Constitution commits an offence and is liable on conviction to a fine of N500, 000 or imprisonment for a term of 3 years or both.
 
-### Symbolsof political parties
+### Symbols of political parties
 
 82. (1) The Commission shall keep a register of symbols for use at elections.
 
@@ -1094,11 +1094,11 @@ Providedthat where the Court of Appeal or the Supreme Court being the final appe
 
 (5) Subject to the provisions of this section, the symbol allotted to a political party and in use immediately before the coming into force of this Act shall continue to be available to, and be used by, that political party without payment of the fee.
 
-### Allocationof symbols
+### Allocation of symbols
 
 83. Where a symbol is registered by a political party in accordance with this Allocation of symbols Act, the Commission shall allot the symbol to any candidate sponsored by the political party at any election.
 
-### Mergerof political parties
+### Merger of political parties
 
 84.(1) Any two or more registered political parties may merge on approval by the Commission following a formal request presented to the Commission by the political parties for that purpose.
 
@@ -1120,7 +1120,7 @@ PROVIDED that if the Commission fails to communicate its decision within 30 days
 
 (6) Notwithstanding the provisions of subsection (2) of this section no merger of political parties received by the Commission less than 90 days before any general election in the country shall not be considered by the Commission.
 
-### Noticeof convention, congress, etc.
+### Notice of convention, congress, etc.
 
 85. (1) A registered political party shall give the Commission at least 21 days notice of any convention, congress, conference or meeting convened for the purpose of electing members of its executive committees, other governing bodies or nominating candidates for any of the elective offices specified under this Act.
 
@@ -1136,7 +1136,7 @@ PROVIDED that if the Commission fails to communicate its decision within 30 days
 
 (4) Notice of any congress, conference or meeting for the purpose of nominating candidates for Area Council elections shall be given to the Commission at least 21 days before such congress, conference or meeting.
 
-### Monitoringof political parties
+### Monitoring of political parties
 
 86.(1) The Commission shall monitor and keep records of the activities of all the registered political parties.
 
@@ -1146,7 +1146,7 @@ PROVIDED that if the Commission fails to communicate its decision within 30 days
 
 (4) A political party which fails to provide the required information or clarification under subsection (2) of this section or carry out any lawful directive given by the Commission in conformity with the provisions of this section commits an offence and is liable on conviction to a fine of not less than N500,000,00
 
-### Nominationof candidates by parties
+### Nomination of candidates by parties
 
 87.(1) A political party seeking to nominate candidates for elections under this Act shall hold primaries for aspirants to all elective positions.
 
@@ -1196,7 +1196,7 @@ PROVIDED that if the Commission fails to communicate its decision within 30 days
 
 (11) Nothing in this section shall empower the Courts to stop the holding of primaries or general election under this Act pending the determination of the suit.
 
-### Offencesin relation to finances of a political party
+### Offences in relation to finances of a political party
 
 88. (1) A Political Party that -
 
@@ -1204,7 +1204,7 @@ PROVIDED that if the Commission fails to communicate its decision within 30 days
 
 (b) retains any fund or other asset remitted to it from outside Nigeria in contravention of section 91(3)(b) of this Act commits an offence and forfeits the funds or assets to the Commission and on conviction is liable to a fine of not less than N 500,000.00.
 
-### Periodto be covered by annual statement
+### Period to be covered by annual statement
 
 89. (1) A political party shall submit to the Commission a detailed annual statement of assets and liabilities and analysis of its sources of funds and other assets, together with statement of its expenditure in such a form as the Commission may from time to time require.
 
@@ -1218,7 +1218,7 @@ PROVIDED that if the Commission fails to communicate its decision within 30 days
 
 90. (1) The Commission shall have power to place limitation on the amount of money or other assets, which an individual or group of persons can contribute to a political party.
 
-### Limitationon election expenses
+### Limitation on election expenses
 
 91. (1) Election expenses shall not exceed the sum stipulated in subsections (2) - (7) of this section.
 
@@ -1264,7 +1264,7 @@ PROVIDED that if the Commission fails to communicate its decision within 30 days
 
 (12) An accountant who falsifies, conspires or aids a candidate to forge or falsify a document relating to his expenditure at an election or receipt or donation for the election or in any way aids and abets the breach of the provision of this section of this Act commits an offence and is liable on conviction for imprisonment for a term of 10 years.
 
-### Electionexpenses of political parties
+### Election expenses of political parties
 
 92.(1) For the purposes of an election, "election expenses" means expenses incurred by a political party within the period from the date notice is given by the Commission to conduct an election up to and including, the polling day in respect of the particular election.
 
@@ -1278,11 +1278,11 @@ PROVIDED that if the Commission fails to communicate its decision within 30 days
 
 (6) The political party shall cause the return submitted to the Commission pursuant to subsection (5) of this section to be published in at least 2 National Newspapers.
 
-(7) Apolitical party that incurs election expenses beyond the limit stipulated in this Act commits an offence and is liable on conviction to a maximum fine of Nl,000,000.00 and forfeiture to the Commission of the amount by which the expenses exceed the limit set by the Commission.
+(7) A political party that incurs election expenses beyond the limit stipulated in this Act commits an offence and is liable on conviction to a maximum fine of Nl,000,000.00 and forfeiture to the Commission of the amount by which the expenses exceed the limit set by the Commission.
 
 (8) The Commission shall make available for public inspection during regular business hours at its Headquarters and State offices the audit returns of the political parties required by subsection (3) of this section which shall include the names, addresses, occupation, and amount contributed by each contributor to a party.
 
-### Disclosureby political parties
+### Disclosure by political parties
 
 93.(1) A political party shall not accept or keep in its possession any anonymous monetary or other contribution, gift or property, from any source whatsoever.
 
@@ -1296,7 +1296,7 @@ PROVIDED that if the Commission fails to communicate its decision within 30 days
 
 (4) A political party sponsoring the election of a candidate shall, within 3 months after the announcement of the results of the election, file a report of the contributions made by individuals and entities to the Commission.
 
-### Conductat political rallies and processions, etc.
+### Conduct at political rallies and processions, etc.
 
 94.(1) For the purpose of the proper and peaceful conduct of political rallies and processions, the Commissioner of Police in each state of the Federation and the Federal Capital Territory, Abuja, shall provide adequate security for processions at political rallies in the States and the Federal Capital Territory, Abuja.
 
@@ -1304,7 +1304,7 @@ PROVIDED that if the Commission fails to communicate its decision within 30 days
 
 (3) For the purpose of subsection (2) of this section, a person shall be deemed to be acting in pursuance of a lawful duty if he is acting in his capacity as a police officer or as a member or a security agency authorized to carry arms and is specifically posted to be present at that political rally or procession.
 
-### Prohibitionof certain conduct, etc. at political campaigns
+### Prohibition of certain conduct, etc. at political campaigns
 
 95.(1) A political campaign or slogan shall not be tainted with abusive language directly or indirectly likely to injure religious, ethnic, tribal or sectional feelings.
 
@@ -1330,7 +1330,7 @@ PROVIDED that if the Commission fails to communicate its decision within 30 days
 
 (8) A person or group of persons who aids or abets a political party in contravening the provisions of subsection (5) of this section commits an offence and is liable on conviction to a fine of N500,000 or imprisonment for a term of 3 years or both.
 
-### Prohibitionof use of force or violence during political campaign
+### Prohibition of use of force or violence during political campaign
 
 96.(1) A candidate, person or group of persons shall not directly or indirectly threaten any person with the use of force or violence during any political campaign in order to compel that person or any other person to support or refrain from supporting a political party or candidate.
 
@@ -1340,15 +1340,15 @@ PROVIDED that if the Commission fails to communicate its decision within 30 days
 
 (b) in the case of a political party, to a fine of N2,000,000 in the first instance, and N500,000 for any subsequent offence.
 
-### Effecton elected officer where political party ceases to exist
+### Effect on elected officer where political party ceases to exist
 
 97. Where a political party ceases to exist in accordance with the Constitution and this Act, a person elected on the platform of the political party in an election under this Act shall remain validly elected, complete his tenure, and, for purposes of identification, be regarded as a member of the political party under which he was elected.
 
-### Existingpolitical parties
+### Existing political parties
 
 98. A political party registered by the Commission in accordance with the provisions of any law in force immediately before the coming into force of the Constitution and this Act shall be deemed to have been duly registered under this Act
 
-### Limitationon political broadcast and campaign by political parties
+### Limitation on political broadcast and campaign by political parties
 
 99. (1) For the purpose of this Act, the period of campaigning in public by every political party shall commence 90 days before polling day and end 24 hours prior to that day.
 
@@ -1358,7 +1358,7 @@ PROVIDED that if the Commission fails to communicate its decision within 30 days
 
 (b) procures for publication or acquiesces in the publication of an advertisement in a Newspaper, for the purpose of promoting or opposing a particular candidate, commits an offence under this Act and upon conviction is liable to a maximum fine of N500,000.
 
-Campaignfor election
+Campaign for election
 
 100(1)A candidate and his party shall campaign for the elections in accordance with such rules and regulations as may be determined by the Commission.
 
@@ -1372,7 +1372,7 @@ Campaignfor election
 
 (6) A public media that contravenes subsections (3) and (4) of this section commits an offence and is liable on conviction to a maximum fine of N500,000 in the first instance and to a maximum fine of N1,000,000 for subsequent conviction.
 
-Prohibitionof broadcast, etc 24 hours preceding or on polling day
+Prohibition of broadcast, etc 24 hours preceding or on polling day
 
 101(1) A person, print or electronic medium that broadcasts, publishes, advertises or circulates any material for the purpose of promoting or opposing a particular political party or the election of a particular candidate over the radio, television, newspaper, magazine, handbill, or any print or electronic media whatsoever called during 24 hours immediately preceding or on polling day commits an offence under this Act.
 
@@ -1384,25 +1384,25 @@ Prohibitionof broadcast, etc 24 hours preceding or on polling day
 
 (b) in the case of an individual to a maximum fine of N500,000 or to imprisonment for a term of 12 months.
 
-### Campaignbased on religion, tribe, etc.
+### Campaign based on religion, tribe, etc.
 
 102. A candidate, person or association who engages in campaigning or broadcasting based on religious, tribal or sectional reason for the purpose of promoting or opposing a particular political party or the election of a particular candidate, commits an offence under this Act and is liable on conviction to a maximum fine of N1,000,000 or imprisonment for a term of 12 months or to both.
 
 ## PART VI - PROCEDURE FOR ELECTIONS TO AREA COUNCIL.
 
-Powerof the Commission
+Power of the Commission
 
 103(1) The conduct of elections into the offices of Chairman, Vice Chairman and a member of an Area Council and the recall of a member of an Area Council shall be under the direction and supervision of the Commission in accordance with this Act.
 
 (2) The register of voters compiled and the polling units established by the Commission and any other regulations, guidelines, rules or manual issued or made by the Commission shall be used for elections into the Area Councilor recall of a member.
 
-Electionto offices of Chairman, Vice-Chairman and Councillors
+Election to offices of Chairman, Vice-Chairman and Councillors
 
 104(1) There shall be elected for each Area Council in the Federal Capital Territory a Chairman and Vice-Chairman.
 
 (2) There shall be a Councilor for each Electoral Ward in an Area Council of the Federal Capital Territory.
 
-Divisionof Area Council into registration area
+Division of Area Council into registration area
 
 105(1) Subject to the provision, of this section, the Commission shall divide each Area Council into Electoral Wards not being less than 10 and not more than 20 as the circumstance of each Area Council may require.
 
@@ -1460,11 +1460,11 @@ Disqualification
 
 (d) adjudged or declared bankrupt,
 
-anyappeal against the decision is pending in any court of law in accordance with any law in force in Nigeria, subsection (1) of this section shall not apply during a period beginning from the date when such appeal is lodged and ending on the date when the appeal is finally determined or as the case may be, the appeal lapses or is abandoned, whichever is earlier.
+any appeal against the decision is pending in any court of law in accordance with any law in force in Nigeria, subsection (1) of this section shall not apply during a period beginning from the date when such appeal is lodged and ending on the date when the appeal is finally determined or as the case may be, the appeal lapses or is abandoned, whichever is earlier.
 
 (3) For the purpose of subsection (2) of this section, an "appeal" includes any application for an injunction or an order of certiorari, mandamus, prohibition, habeas corpus, or any appeal from any such application.
 
-Dateof Area Council elections and method of voting
+Date of Area Council elections and method of voting
 
 108(1) Election into all the Area Councils shall be held on the same date and day throughout the Federal Capital Territory.
 
@@ -1476,11 +1476,11 @@ Dateof Area Council elections and method of voting
 
 (5) Voting shall be by open-secret ballot.
 
-### Procedurefor Area Council elections
+### Procedure for Area Council elections
 
 109. The procedure for filing nominations and the casting and counting of votes for Area Council elections shall be the same as is applicable to other elections under this Act.
 
-### Procedurefor nomination, etc.
+### Procedure for nomination, etc.
 
 110.(1)If after the expiration of time for the delivery of nomination papers and the withdrawal of candidates for election of Councillors under this Act only one candidate remains duly nominated; that candidate shall be declared returned unopposed.
 
@@ -1492,9 +1492,9 @@ Dateof Area Council elections and method of voting
 
 (b) remains nominated by reason of the disqualification, withdrawal, incapacitation, disappearance, or death of the other candidate, the Commission shall extend the time for nomination by seven days;
 
-PROVIDEDthat where after the extension, only one candidate remains validly nominated there shall be no further extension.
+PROVIDED that where after the extension, only one candidate remains validly nominated there shall be no further extension.
 
-Electionof Area Council Chairman
+Election of Area Council Chairman
 
 111(1) A candidate for an election to the office of Chairman shall be deemed to have been duly elected to the office where being the only candidate nominated for the election he has-
 
@@ -1532,7 +1532,7 @@ PROVIDED-that where the only candidate fails to be elected in accordance with th
 
 (7) If no candidate is duly elected under subsection (6) of this section, arrangements shall be made within 7 days of the result of the previous election, for another election between the 2 candidates specified in subsection (6) of this section, and a candidate at this last election shall be deemed duly elected to the office of Chairman of the Area Council if he scores a simple majority of votes cast at the election.
 
-Deathof Chairman before oath of office
+Death of Chairman before oath of office
 
 112(1) If a person duly elected as Chairman dies before taking and subscribing to the Oath of Allegiance and Oath of Office, the person elected with him as Vice-chairman shall be sworn in as Chairman who shall then nominate and, with the approval of a majority of the members of the Area Legislative Council, appoint a new Vice-Chairman.
 
@@ -1540,7 +1540,7 @@ Deathof Chairman before oath of office
 
 (3) Where the persons duly elected as Chairman and Vice-Chairman of an Area Council die before taking and subscribing the Oath of Allegiance and Oath of Office during which period the Area Council has not been inaugurated, the Commission shall, within 21 days, conduct an election to fill the vacancies.
 
-Dissolutionof Area Council
+Dissolution of Area Council
 
 113 (1) An Area Council shall stand dissolved at the expiration of 3 years commencing from the date-
 
@@ -1550,7 +1550,7 @@ Dissolutionof Area Council
 
 (2) In the determination of the 3 year term, where a re-run election has taken place and the person earlier sworn-in wins the re-run election, the time spent in office before the date the election was annulled, shall be taken into account.
 
-Vacationof seat of members
+Vacation of seat of members
 
 114 (1) A member of an Area Council shall vacate his seat in the Council-
 
@@ -1564,7 +1564,7 @@ Vacationof seat of members
 
 (2) The Leader of the Area Legislative Council shall give effect to subsection (1) of this section, so that the Leader shall first present evidence satisfactory to the Area Council that any of the provisions of that subsection has become applicable in respect of that member.
 
-Removalof Chairman or Vice-Chairman
+Removal of Chairman or Vice-Chairman
 
 115(1) The Chairman or Vice-Chairman may be removed from office in accordance with the provision of this section.
 
@@ -1606,7 +1606,7 @@ Removalof Chairman or Vice-Chairman
 
 ## PART VIII - ELECTORAL OFFENCES
 
-Offencesin relation to registration, etc.
+Offences in relation to registration, etc.
 
 117 (1) A person who-
 
@@ -1628,7 +1628,7 @@ Offencesin relation to registration, etc.
 
 (i) carries out registration or revision of voters at a centre or place not designated by the Commission; commits an offence and liable on conviction to a maximum fine of N1,000,000 or to 12 months imprisonment or to both.
 
-Offencesin respect of nomination, etc.
+Offences in respect of nomination, etc.
 
 118 (1) A person who-
 
@@ -1670,7 +1670,7 @@ Offencesin respect of nomination, etc.
 
 (5) An attempt to commit any offence under this section shall be punishable in the same manner as the offence itself.
 
-### Disorderlybehavior at political meetings
+### Disorderly behavior at political meetings
 
 119. Any person who, at a political meeting held after the date for an election has been announced-
 
@@ -1678,7 +1678,7 @@ Offencesin respect of nomination, etc.
 
 (b) has in his possession an offensive weapon or missiles; commits an offence and liable on conviction to a maximum fine of N500,000 or imprisonment for 12 months or both.
 
-Improperuse of voters' cards
+Improper use of voters' cards
 
 120 (1) Any person who-
 
@@ -1690,13 +1690,13 @@ Improperuse of voters' cards
 
 (d) buys, sells, procures or deals, with a voters card otherwise than as provided in this Act; commits an offence and is liable on conviction to a maximum fine of N1,000,000 or imprisonment for 12 months or both.
 
-Improperuse of vehicles
+Improper use of vehicles
 
 121(1) No person shall provide for the purpose of any other person to a registration office or to a polling unit any government vehicle or boat, or any vehicle or boat belonging to a public corporation except in respect of a person who is ordinarily entitled to use such vehicle or boat and in emergency in respect of an electoral officer.
 
 (2) Any person who contravenes the provisions of subsection (1) of this section commits an offence and is liable on conviction to a maximum fine of N 500,000 or to imprisonment for six months or to both.
 
-Impersonationand voting when not qualified
+Impersonation and voting when not qualified
 
 122 (1) Any person who-
 
@@ -1712,13 +1712,13 @@ Impersonationand voting when not qualified
 
 (f) induces or procures any other person to vote at an election knowing that such other person is not qualified to vote at the election,
 
-commitsan offence and is liable on conviction to a maximum fine of N500,000 or 12 months imprisonment or both.
+commits an offence and is liable on conviction to a maximum fine of N500,000 or 12 months imprisonment or both.
 
 (2) Any person who impersonates or who aids, abets, counsels or procures the commission of that offence, commits an offence and is liable on conviction to a maximum fine of N500,000 or imprisonment for 12 months or both.
 
 (3) No person charged with the offence of impersonation shall be convicted except on the evidence of at least two witnesses.
 
-Derelictionof duty
+Dereliction of duty
 
 123 (1) Any officer appointed for the purposes of this Act, who without Dereliction of duty lawful excuse commits any act or omits to act in breach of his official duty commits an offence and is liable on conviction to a maximum fine of N500, 000 or to imprisonment for 12 months or both.
 
@@ -1732,7 +1732,7 @@ Derelictionof duty
 
 (6) Any person who delivers or causes to be delivered a false certificate of return knowing same to be false to any news media commits an offence and is liable on conviction to imprisonment for 3 years.
 
-Briberyand conspiracy
+Bribery and conspiracy
 
 124 (1) Any person who does any of the following-
 
@@ -1756,7 +1756,7 @@ Briberyand conspiracy
 
 (6) For the purposes of this Act, a candidate shall be deemed to have committed an offence if it was committed with his knowledge and consent or the knowledge and consent of a person who is acting under the general or special authority of the candidate with reference to the election.
 
-Requirementof secrecy in voting
+Requirement of secrecy in voting
 
 125 (1) Every person in attendance at a polling unit including every officer charged with the conduct of an election and his or her assistants and every polling agent and candidate in attendance at a polling station or at the collation centre, as the case may be, shall maintain and aid in maintaining the secrecy of the voting.
 
@@ -1770,7 +1770,7 @@ Requirementof secrecy in voting
 
 (4) Any person acting contrary to the provisions of this section commits an offence and is liable on conviction to a maximum fine of N100,000 or to imprisonment for a term of 6 months or both.
 
-### Wrongfulvoting and false statements
+### Wrongful voting and false statements
 
 126. (1) Any person who-
 
@@ -1780,17 +1780,17 @@ Requirementof secrecy in voting
 
 (c) before or during an election publishes any statement as to the personal character or conduct of a candidate calculated to prejudice the chance of election of the candidate or to promote or procure the election of another candidate and such statement is false and was published without reasonable grounds for belief by the person publishing it that the statement is true, commits an offence and is liable on conviction to a maximum fine of N100,000 or imprisonment for a term of 6 months or both.
 
-### Votingby unregistered person
+### Voting by unregistered person
 
 127. (1) Any person who knowingly votes or attempts to vote in a constituency in respect of which his name is not on the register of voters commits an offence and is liable on conviction to a maximum fine of N100,000 or to imprisonment for a term of 6 months or both.
 
 (2) Any person who knowingly brings into a polling unit during an election a voter's card issued to another person commits an offence and is liable on conviction to a fine of N100,000 or to imprisonment for a term of 6 months or both.
 
-### Disorderlyconduct at elections
+### Disorderly conduct at elections
 
 128. Any person who at an election acts or incites others to act in a disorderly manner commits an offence and is liable on conviction to a maximum fine of N500,000 or imprisonment for a term of 12 months or both.
 
-Offenceson election day
+Offences on election day
 
 129 (1) No person shall on the date on which an election is held do any of the following acts or things in a polling unit or within a distance of 300 metres of a polling unit-
 
@@ -1848,13 +1848,13 @@ Threatening
 
 (d) by preventing any political aspirants from free use of the media, designated vehicles, mobilization of political support and campaign at an election, commits an offence and is liable on conviction to a fine of N1,000,000 or imprisonment for a term of 3 years.
 
-### Offencesrelating to recall
+### Offences relating to recall
 
 132.The offences referred to in this Act shall apply to recall of a member of a Legislative House and a member of an Area Council.
 
 ## PART VIII - DETERMINATION OF ELECTION PETITIONS ARISING FROM ELECTIONS
 
-Proceedingsto question an election
+Proceedings to question an election
 
 133 (1) No election and return at an election under this Act shall be questioned in any manner other than by a petition complaining of an undue election or undue return (in this Act referred to as an "election petition") presented to the competent tribunal or court in accordance with the provisions of the Constitution or of this Act, and in which the person elected or returned is joined as a party.
 
@@ -1870,7 +1870,7 @@ Proceedingsto question an election
 
 (b) when constituted, open their registries for business 7 days before the election.
 
-Timefor presenting election petition
+Time for presenting election petition
 
 134(1) An election petition shall be filed within 21 days after the date of the declaration of results of the elections.
 
@@ -1880,7 +1880,7 @@ Timefor presenting election petition
 
 (4) The court in all appeals from election tribunals may adopt the practice of first giving its decision and reserving the reasons thereto for the decision to a later date.
 
-Establishmentof Area Council Election Tribunal
+Establishment of Area Council Election Tribunal
 
 135 (1) There shall be established for the Federal Capital Territory one or more Election Tribunals (in this Act referred to as the Area Council Election Tribunal) which shall, to the exclusion of any other court or tribunal, have original jurisdiction to hear and determine any question as to whether-
 
@@ -1896,7 +1896,7 @@ Establishmentof Area Council Election Tribunal
 
 (3) The Chairman shall be a Chief Magistrate and two other members shall be appointed from among Magistrates of the Judiciary of the Federal Capital Territory, Abuja and legal practitioners of at least 10 years post-call experience, non-legal practitioners of unquestionable integrity or other members of the Judiciary of the Federal Capital Territory not below the rank of a Magistrate.
 
-Establishmentof Area Council Election Appeal Tribunal
+Establishment of Area Council Election Appeal Tribunal
 
 136(1) There shall be established for the Federal Capital Territory (FCT) the Area Council Election Appeal Tribunal which shall to the exclusion of any other court or tribunal hear and determine appeals arising from the decision of the Area Council Election Petition Tribunal.
 
@@ -1906,7 +1906,7 @@ Establishmentof Area Council Election Appeal Tribunal
 
 (4) The quorum of an Area Council Election Tribunal shall be the Chairman and one other member.
 
-Personsentitled to present election petitions
+Persons entitled to present election petitions
 
 137 (1) An election petition may be presented by one or more of the Persons entitled to present following persons-
 
@@ -1922,7 +1922,7 @@ Personsentitled to present election petitions
 
 (b) deemed to be defending the petition for itself and on behalf its officers or such other persons.
 
-Groundsof petition
+Grounds of petition
 
 138(1) An election may be questioned on any of the following grounds, that Grounds of petition is to say-
 
@@ -1936,13 +1936,13 @@ Groundsof petition
 
 (2) An act or omission which may be contrary to an instruction or directive of the Commission or of an officer appointed for the purpose of the election but which is not contrary to the provisions of this Act shall not of itself be a ground for questioning the election.
 
-Certaindefects not to invalidate election
+Certain defects not to invalidate election
 
 139(1) An Election shall not be liable to be invalidated by reason of non-compliance with the provisions of this Act if it appears to the Election Tribunal or Court that the election was conducted substantially in accordance with the principles of this Act and that the non compliance did not affect substantially the result of the election.
 
 (2) An election shall not be liable to be questioned by reason of a defect in the title, or want of title of the person conducting the election or acting in the office provided such a person has the right or authority of the Commission to conduct the election.
 
-Nullificationof election by Tribunal or Court
+Nullification of election by Tribunal or Court
 
 140(1) Subject to subsection (2) of this section, if the Tribunal or the Court as the case may be, determines that a candidate who was returned as elected was not validly elected on any ground, the Tribunal or the Court shall nullify the election.
 
@@ -1952,21 +1952,21 @@ Nullificationof election by Tribunal or Court
 
 (4) Subject to the provision of paragraph 53(2) of the First Schedule to this Act, on the motion of a respondent in an election petition, the Election Tribunal or the Court, as the case may be, may strike out an election petition on the ground that it is not in accordance with the provisions of this part of this Act, or the provisions of First Schedule of this Act.
 
-### Effectof non participation in an election
+### Effect of non participation in an election
 
 141. An election tribunal or court shall not under any circumstance declare any person a winner at an election in which such a person has not fully participated in all the stages of the said election.
 
-### Acceleratedhearing of election petitions
+### Accelerated hearing of election petitions
 
 142. Without prejudice to the provisions of section 294(1) of the Constitution of the Federal Republic of Nigeria, an election petition and an appeal arising therefrom under this Act shall be given accelerated hearing and shall have precedence over all other cases or matters before the Tribunal or Court.
 
-Personelected to remain in office pending determination of appeal
+Person elected to remain in office pending determination of appeal
 
 143(1) If the Election Tribunal or the Court, as the case may be, determines that a candidate returned as elected was not validly elected, then if notice of appeal against that decision is given within 21 days from the date of the decision, the candidate returned as elected shall, notwithstanding the contrary decision of the Election Tribunal or the Court, remain in office pending the determination of the appeal.
 
 (2) If the Election Tribunal or the Court, as the case maybe, determines that a candidate returned as elected was not validly elected, the candidate returned as elected shall, notwithstanding the contrary decision of the Election Tribunal or the Court, remain in office pending the expiration of the period of 21 days within which an appeal may be brought.
 
-Legalrepresentation of Commission, etc.
+Legal representation of Commission, etc.
 
 144(1) Where the Commission, an Electoral Officer, Retuning Officer or any other official of the Commission has been joined as a respondent in an election petition, a Legal Officer of the Commission or a Legal Practitioner engaged by the Commission shall represent the Commission, Electoral Officer, Presiding Officer, Returning Officer or other official of the Commission at the Tribunal or Court.
 
@@ -1974,7 +1974,7 @@ Legalrepresentation of Commission, etc.
 
 (3) A private Legal Practitioner or Legal Officer engaged by the Commission pursuant to subsections (1) and (2) of this Section shall be entitled to be paid such professional fees or honorarium, as the case may be, to be determined by the Commission.
 
-Rulesof procedure for election petition
+Rules of procedure for election petition
 
 145 (1) The rules of procedure to be adopted for election petitions and appeals arising therefrom shall be as set out in the First Schedule to this Act.
 
@@ -1982,11 +1982,11 @@ Rulesof procedure for election petition
 
 ## PART X - MISCELLANEOUS
 
-### Personsdisqualified from acting as election officers
+### Persons disqualified from acting as election officers
 
 146. No person holding an elective office to which this Act relates or a registered member of a political party shall be eligible for or be appointed to carry out the duties of a Returning Officer, an Electoral Officer, Presiding Officer or a poll clerk and any officer appointed to carry out any of those duties shall be ineligible for nomination as a candidate for election while he continues to hold any such appointment.
 
-Electionexpenses by the Commission
+Election expenses by the Commission
 
 147 (1) The Commission may prescribe a scale of-
 
@@ -2000,27 +2000,27 @@ Electionexpenses by the Commission
 
 (4) All fees and other remunerations approved under subsection (1) of this section shall be paid from the Fund established under section 3 (1) of this Act and shall be paid in such manner as the Commission deems fit.
 
-### Secrecyof ballot
+### Secrecy of ballot
 
 148. No person who has voted in any election under this Act shall, in any legal proceedings arising out of the election, be required to say for whom he voted.
 
-### Prosecutionof offence disclosed in Election Petition
+### Prosecution of offence disclosed in Election Petition
 
 149. The Commission shall consider any recommendation made to it by a tribunal with respect to the prosecution by it of any person for an offence disclosed in any election petition.
 
-Trialof offences
+Trial of offences
 
 150(1) An offence committed under this Act shall be triable in a Magistrate Court or a High Court of a State in which the offence is committed, or the Federal Capital Territory, Abuja.
 
 (2) A prosecution under this Act shall be undertaken by legal Officers of the Commission or any Legal Practitioner appointed by it.
 
-Inspectionof documents
+Inspection of documents
 
 151 (1) An order for an inspection of a polling document or an inspection of Inspection of documents a document or any other packet in the custody of the Chief National Electoral Commissioner or any other officer of the Commission may be made by the election tribunal or the court if it is satisfied that the inspection is required for the purpose of instituting, maintaining or defending an election petition.
 
 (2) A document other than a document referred to in subsection (1) of this section relating to an election and which is retained by the Chief National Electoral Commissioner or any other officer of the Commission in accordance with this section shall be open for inspection on an order made by the Election Tribunal or a Court in exercise of its powers to compel the production of documents in legal proceedings, but shall not otherwise be open for inspection.
 
-### Delegationof powers of the Commission
+### Delegation of powers of the Commission
 
 152. Without prejudice to the other provisions of this Act, the Commission may delegate any of its powers and functions to any National Electoral Commissioner, Resident Electoral Commissioner, Electoral Officer, any other officer of the Commission or any other officer appointed under the provision of this Act subject to any conditions or limitations which it may consider necessary or expedient to impose and no such delegation shall be construed to limit the right of the Commission to exercise such power, itself.
 
@@ -2028,7 +2028,7 @@ Inspectionof documents
 
 153. The Commission may, subject to the provisions of this Act, issue regulations, guidelines, or manuals for the purpose of giving effect to the provisions of this Act and for its administration thereof.
 
-### Civiceducation by the Commission
+### Civic education by the Commission
 
 154. The Commission shall have power to conduct civic education and enlightenment in the print and electronic media to enhance its functions.
 
@@ -2068,13 +2068,13 @@ The "Conduct" referred to in the latter is, for instance, where a person reimbur
 
 "Election" means any election held under this Act and includes a referendum;
 
-"ElectoralOfficer" means a staff of the Commission who is the head of the Commission's office at a Local Government Area or Area Council level;
+"Electoral Officer" means a staff of the Commission who is the head of the Commission's office at a Local Government Area or Area Council level;
 
 "Federation"means the Federal Republic of Nigeria;
 
 "Function"includes power and duty;
 
-"GeneralElection" means an election held in the Federation at large which may be at all levels, and at regular intervals to select officers to serve after the expiration of the full terms of their predecessors;
+"General Election" means an election held in the Federation at large which may be at all levels, and at regular intervals to select officers to serve after the expiration of the full terms of their predecessors;
 
 "Government"includes the Government of the Federation, of a State or of a Local Government Area or Area Council, or any person or organ exercising power or authority on its behalf;
 
@@ -2084,11 +2084,11 @@ The "Conduct" referred to in the latter is, for instance, where a person reimbur
 
 "Leader of a political party" means every person holding an executive position in that political party, including in particular, the Chairman, Secretary or Treasurer of the political party and every member of its committee of management, however described;
 
-"Legalincapacity" means a person disqualified under the Constitution or the present Act or any other Law, Rules and Regulations from registering as a voter or from contesting elections;
+"Legal incapacity" means a person disqualified under the Constitution or the present Act or any other Law, Rules and Regulations from registering as a voter or from contesting elections;
 
-"LocalGovernment" means Local Government recognized and existing by virtue of section 3(6) of the Constitution and set out in Parts I and II of the First Schedule thereof and any additional Local Government provided for by an Act of the National Assembly in accordance with section 8 (5) of the Constitution;
+"Local Government" means Local Government recognized and existing by virtue of section 3(6) of the Constitution and set out in Parts I and II of the First Schedule thereof and any additional Local Government provided for by an Act of the National Assembly in accordance with section 8 (5) of the Constitution;
 
-"NationalAssembly" means the Senate and the House of Representatives;
+"National Assembly" means the Senate and the House of Representatives;
 
 "offensive weapon or missile" includes any cannon, gun, rifle, carbine, revolver, pistol or any other firearm, bow and arrow, spear, cutlass, knife, dagger, axe, cudgel, or any other thing capable of being used as an offensive weapon or missile, including teargas, acid, and any inflammable substance capable of injuring a person;
 
@@ -2100,7 +2100,7 @@ The "Conduct" referred to in the latter is, for instance, where a person reimbur
 
 "Polling unit" means the place, enclosure, booth, shade or house at which voting takes place under this Act;
 
-"Politicalparty" includes any association of persons whose activities includes canvassing for votes in support of a candidate for election under this Act and registered by the Commission;
+"Political party" includes any association of persons whose activities includes canvassing for votes in support of a candidate for election under this Act and registered by the Commission;
 
 "Power" includes function and duty;
 
@@ -2114,13 +2114,13 @@ The "Conduct" referred to in the latter is, for instance, where a person reimbur
 
 "Return" means the declaration by a Returning Officer of a candidate in an election under this Act as being the winner of that election;
 
-"SchoolCertificate" has the meaning as defined in the Constitution;
+"School Certificate" has the meaning as defined in the Constitution;
 
 "Secret Society" has the meaning as defined in the Constitution.
 
 "State" when used otherwise than in reference to one of the component parts of the Federal Republic of Nigeria shall include government of a State;
 
-"StateCommission" means State Independent Electoral Commission established by section 197 of the Constitution;
+"State Commission" means State Independent Electoral Commission established by section 197 of the Constitution;
 
 "Campaigning in public" referred to in section 99 means the campaign that commences after the publication of the notice of election by the commission pursuant to section 30 of this Act;
 
@@ -2804,7 +2804,7 @@ INDEPENDENT NATIONAL ELECTORAL COMMISSION OATH/ AFFIRMATION OF NEUTRALITY
 
 I do solemnly swear/affirm that I will be faithful to the Federal Republic of Nigeria; that as
 
-..............................................................................Iwill discharge my duties to the best of my ability in accordance with the Constitution of the Federal Republic of Nigeria, the Electoral Act and the Guidelines issued by the Independent National Electoral Commission; that I will do the right to all candidates and political parties according to law without fear or favour, affection or ill-will. So help me God.
+..............................................................................I will discharge my duties to the best of my ability in accordance with the Constitution of the Federal Republic of Nigeria, the Electoral Act and the Guidelines issued by the Independent National Electoral Commission; that I will do the right to all candidates and political parties according to law without fear or favour, affection or ill-will. So help me God.
 
 …………………..
 
@@ -2948,9 +2948,9 @@ Section 20(2)
 
 TO THE REGISTRATION OFFICER,
 
-Constituency......................................20……………………of……………herebygive notice
+Constituency......................................20……………………of……………hereby give notice
 
-that................................................................................theRegister of Voters Registration Centre
+that................................................................................the Register of Voters Registration Centre
 
 I wish to produce the following evidence
 

@@ -78,7 +78,7 @@ CHAPTER N26
 
 NATIONAL COUNCIL OF NIGERIAN VISION (ESTABLISHMENT, ETC.) ACT
 
-An Act to establish the National Council of Nigerian Vision for the purpose of effective and consistent dissemination of ideas about the objectives and strategies of all the components of the Vision 2010 Programmes and for the effective implementationof the Vision Report.
+An Act to establish the National Council of Nigerian Vision for the purpose of effective and consistent dissemination of ideas about the objectives and strategies of all the components of the Vision 2010 Programmes and for the effective implementation of the Vision Report.
 
 [1999 No. 10.]
 

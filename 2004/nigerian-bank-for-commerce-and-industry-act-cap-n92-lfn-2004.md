@@ -106,9 +106,9 @@ An Act to establish the Nigerian Bank for Commerce and Industry to provide capit
 
 (6) The reference-
 
-(a) in subsection (2) (b) ofthis section to any representative of a Federal Ministry is a reference to such officer of a Federal Ministry as may be nominated by the Permanent Secretary of such Ministry to represent him in that behalf; and
+(a) in subsection (2) (b) of this section to any representative of a Federal Ministry is a reference to such officer of a Federal Ministry as may be nominated by the Permanent Secretary of such Ministry to represent him in that behalf; and
 
-(b) in subsection (2) (e) ofthis section to "the minority shareholders", is a reference to the shareholders of the Bank apart from the Government.
+(b) in subsection (2) (e) of this section to "the minority shareholders", is a reference to the shareholders of the Bank apart from the Government.
 
 ## 4. Managing director and other officers and servants of the Bank
 

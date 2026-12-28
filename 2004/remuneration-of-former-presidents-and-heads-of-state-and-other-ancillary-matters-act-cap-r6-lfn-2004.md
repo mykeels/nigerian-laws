@@ -26,7 +26,7 @@ Perquisites of office of former Heads of State
 
 ### PART II
 
-Perquisites of office offormer Vice-Presidents
+Perquisites of office of former Vice-Presidents
 
 REMUNERATION OF FORMER PRESIDENTS AND HEADS OF STATE
 
@@ -50,7 +50,7 @@ As from the commencement of this Act all former-
 
 (i) paid the sum of N250,000 per month as up-keep allowance; and
 
-(ii) entitled to the perquisites of office specified in Part II of the Schedule to thisAct.
+(ii) entitled to the perquisites of office specified in Part II of the Schedule to this Act.
 
 [Part II. Schedule.]
 

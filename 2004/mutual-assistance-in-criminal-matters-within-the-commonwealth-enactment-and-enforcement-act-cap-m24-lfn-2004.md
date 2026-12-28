@@ -104,7 +104,7 @@ An Act to make legislative provisions to give the force of law to the Scheme for
 
 (6) Every order made under subsection (5) of this section applying this Act to a country shall include a provision inserting in the Schedule to this Act an entry consisting of the name of that country and the year and number of the statutory instrument containing the order and where any such order is varied or revoked, the varying or revoking order shall include a provision deleting the relevant entry in that Schedule, as the case may require.
 
-## 2. Objectsof the Act
+## 2. Objects of the Act
 
 (1) The purpose of this Act is-
 
@@ -146,7 +146,7 @@ An Act to make legislative provisions to give the force of law to the Scheme for
 
 (b) all requests to Nigeria from any other Commonwealth country, concerning any assistance to which section 2 (3) of this Act relates, shall be channelled through the person or authority designated for the purposes of this Act.
 
-## 4. Actionin the requesting country
+## 4. Action in the requesting country
 
 (1) A request for any assistance specified under section 2 (3) of this Act may be commenced by any law enforcement agency, public prosecution or judicial authority competent to do so under the law of the requesting country.
 
@@ -154,7 +154,7 @@ An Act to make legislative provisions to give the force of law to the Scheme for
 
 (3) The designated Central Authority of the requesting country shall as far as practicable, provide such additional information as the Central Authority of the requested country may seek.
 
-## 5. Actionin the requested country
+## 5. Action in the requested country
 
 (1) Subject to this section, where Nigeria is the requested country, the Central Authority shall, in an appropriate case, grant the assistance requested as expeditiously as practicable; and for that purpose, the Central Authority of Nigeria shall ensure that all competent authorities in Nigeria comply with the request.
 
@@ -166,7 +166,7 @@ An Act to make legislative provisions to give the force of law to the Scheme for
 
 (c) there are circumstances which are likely to cause a significant delay in complying with the request, then the Central Authority of Nigeria shall promptly so inform the Central Authority of the requesting country, adducing reasons.
 
-## 6. Refusalof assistance
+## 6. Refusal of assistance
 
 (1) The Central Authority for Nigeria after consultation with the President, may ref- use to comply in part or in whole with a request for assistance under this Act if the criminal matter in respect of which assistance is sought appears to the Central Authority in Nigeria to concern-
 
@@ -190,7 +190,7 @@ An Act to make legislative provisions to give the force of law to the Scheme for
 
 (5) The provisions of sections 4, 5 and 6 of this Act shall apply mutatis mutandis to any case in which Nigeria is either the requesting or requested country, as the case may require.
 
-## 7. Measuresof compulsion
+## 7. Measures of compulsion
 
 (1) All competent authorities in Nigeria shall, in complying with a request for assistance under this Act, use only such measures of compulsion as are permissible in matters arising under the laws of Nigeria in respect of criminal matters.
 
@@ -456,7 +456,7 @@ In this Act, unless the context otherwise requires-
 
 "Requesting country" means a country making a request for assistance under this Act.
 
-### 30. Shorttitle and commencement
+### 30. Short title and commencement
 
 (1) This Act may be cited as the Mutual Assistance in Criminal Matters within the Commonwealth (Enactment and Enforcement) Act.
 

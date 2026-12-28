@@ -88,11 +88,11 @@ Supplementary provisions relating to the Board
 
 ### Second Schedule
 
-Supplementary provisions relatingto the Disciplinary Committee and the Investigating Panel
+Supplementary provisions relating to the Disciplinary Committee and the Investigating Panel
 
 ### Third Schedule
 
-Accepted minimum qualificationfor the purpose of registration on the register establishedunder this Act
+Accepted minimum qualification for the purpose of registration on the register established under this Act
 
 OPTOMETRISTS AND DISPENSING OPTICIANS (REGISTRATION, ETC.) ACT
 
@@ -100,7 +100,7 @@ An Act to establish a Board for the control and practice of the profession of op
 
 [7th December, 1989] [Commencement.]
 
-## PART I : Establishment of the Optometristsand Dispensing Opticians Registration Board of Nigeria
+## PART I : Establishment of the Optometrists and Dispensing Opticians Registration Board of Nigeria
 
 ### 1. Establishment of the Optometrists and Dispensing Opticians Registration Board of Nigeria
 
@@ -302,7 +302,7 @@ the Registrar may remove the particulars relating to the person from the registe
 
 ## PART III
 
-Privileges of registeredpersons and offences by unregistered persons
+Privileges of registered persons and offences by unregistered persons
 
 ### 12. Certificate invalid if given by unregistered person
 
@@ -488,7 +488,7 @@ and any such direction may, where appropriate, include provision requiring the r
 
 shall be conclusive evidence of the fact found.
 
-(4) If after due inquiry, the Disciplinary Committee is satisfied that during the period of binding over under paragraph (e) of subsection (2) of this section a person has not complied with the conditions imposed thereunder, the Disciplinary Committee may, if it thinks fit, impose anyone or more of the penalties mentioned in subparagraph (a), (b), (c) or (d) ofthat subsection.
+(4) If after due inquiry, the Disciplinary Committee is satisfied that during the period of binding over under paragraph (e) of subsection (2) of this section a person has not complied with the conditions imposed thereunder, the Disciplinary Committee may, if it thinks fit, impose anyone or more of the penalties mentioned in subparagraph (a), (b), (c) or (d) of that subsection.
 
 (5) A certificate under the hand of the chairman that any costs have been ordered to be paid under this section shall be conclusive evidence thereof.
 
@@ -570,7 +570,7 @@ optometry" means a health-care profession specialising in the art and science of
 
 "profession" means the profession of optometry or dispensing optics;
 
-"register" means a register maintained under this Act and "registered" shallbe construed accordingly;
+"register" means a register maintained under this Act and "registered" shall be construed accordingly;
 
 "Registrar" means the Registrar appointed under section 7 of this Act;
 
@@ -660,7 +660,7 @@ The Disciplinary Committee
 
 (f) for requiring, in a case where it is alleged that the person who is the subject of the proceedings is guilty of infamous conduct in any professional respect, that where the Disciplinary Committee adjudges that the allegation has not been proved, it shall record a finding that the person is not guilty of such conduct, in respect of the matter to which the allegation relates;
 
-(g) for publishing in the Federal Gazette ofnotice of any direction of the Disciplinary Committee which has taken effect providing that a person's name shall be struck off a register.
+(g) for publishing in the Federal Gazette of notice of any direction of the Disciplinary Committee which has taken effect providing that a person's name shall be struck off a register.
 
 2. (1) For the purpose of advising the Disciplinary Committee on questions of law arising in proceedings before it, there shall in all such proceedings be an assessor to the Disciplinary Committee who shall be appointed by the Board on the recommendation of the Attomey-General of the Federation and shall be a legal practitioner of not less than seven years standing.
 

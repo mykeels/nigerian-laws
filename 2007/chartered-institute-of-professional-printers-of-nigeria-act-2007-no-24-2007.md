@@ -620,7 +620,7 @@ encourage research into printing, printing methods and allied subjects to the ex
 
 (4) A person who commits an offence under this Act is liable-
 
-(a) on conviction in a court lower than High Court, to a fine not exceeding N5,000 and where the offence is a continuing one, to a further fine not exceeding N200 for each and everyday that the offencecontinues;
+(a) on conviction in a court lower than High Court, to a fine not exceeding N5,000 and where the offence is a continuing one, to a further fine not exceeding N200 for each and everyday that the offence continues;
 
 (b) on conviction in a High court, to a fine not exceeding N10,000 or imprisonment for a term not exceeding two years or both and where the offence is a continuing one, to a further fine not exceeding N500 for each and everyday that the offence continues;
 

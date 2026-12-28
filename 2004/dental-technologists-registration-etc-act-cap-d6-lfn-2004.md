@@ -80,15 +80,15 @@ CAP. D6 L.F.N. 2004
 
 ### First Schedule
 
-Supplementaryprovisions relating to the Board
+Supplementary provisions relating to the Board
 
 ### Second Schedule
 
-Supplementaryprovisions relating to the Disciplinary Committee and the Investigating Panel
+Supplementary provisions relating to the Disciplinary Committee and the Investigating Panel
 
 ### Third Schedule
 
-Acceptedminimum qualification for the purpose of registration on the register established under this Act
+Accepted minimum qualification for the purpose of registration on the register established under this Act
 
 DENTAL TECHNOLOGISTS (REGISTRATION, ETC.) ACT
 
@@ -346,7 +346,7 @@ Training
 
 ## PART IV
 
-Privilegesof registered persons and offences by unregistered persons, etc.
+Privileges of registered persons and offences by unregistered persons, etc.
 
 ### 15. Certificate invalid if given by unregistered person
 
@@ -508,11 +508,11 @@ Any power to make regulations, rules or orders conferred under this Act shall in
 
 In this Act, unless the context otherwise requires-
 
-"Acceptedqualification" means a degree, diploma or other certificate specified in the Third Schedule to this Act;
+"Accepted qualification" means a degree, diploma or other certificate specified in the Third Schedule to this Act;
 
 "Board"means the Dental Technologists Registration Board of Nigeria established under section 1 of this Act;
 
-"Dentaltechnology" is the art and science of established laboratory procedures associated with the construction of dental posthesis and restoration according to the prescription;
+"Dental technology" is the art and science of established laboratory procedures associated with the construction of dental posthesis and restoration according to the prescription;
 
 "Member"means a member of the Board and includes the chairman;
 
@@ -524,7 +524,7 @@ In this Act, unless the context otherwise requires-
 
 "Registrar"means the Registrar appointed under section 7 of this Act;
 
-"Registrationcertificate" means a registration certificate issued under section 10 of this Act;
+"Registration certificate" means a registration certificate issued under section 10 of this Act;
 
 "Student"means a person receiving basic training in the profession covered by this Act in an approved training school.
 
@@ -538,15 +538,15 @@ This Act may be cited as the Dental Technologists (Registration, etc.) Act.
 
 [Section 2 (3).]
 
-Supplementaryprovisions relating to the Board
+Supplementary provisions relating to the Board
 
-Qualificationand tenure of office of members
+Qualification and tenure of office of members
 
 1. (1) A person other than a person appointed under section 2 (1) (d), (f) and (g) of this Act shall not be a member of the Board unless he is a citizen of Nigeria and is fully registered (or in the case of the first members of the Board, is eligible for registration) as a member of the profession.
 
 (2) Where a member of the Board ceases to hold office before the date when his term of office would have expired by the effluxion of time, the body or person by whom he was appointed or elected shall as soon as may be, appoint or, as the case may be, elect a person to fill the vacancy for the residue of the term aforesaid, so however that the foregoing provisions of this sub-paragraph shall not apply where a person holding office as a member of the Board ceases to hold office at a time when the residue of his term does not exceed one year.
 
-2.(1) Subjectto the provisions of this paragraph, a member of the Board other than a public officer shall hold office for a period of three years from the date of his appointment and shall be eligible for reappointment for one further period of three years only.
+2.(1) Subject to the provisions of this paragraph, a member of the Board other than a public officer shall hold office for a period of three years from the date of his appointment and shall be eligible for reappointment for one further period of three years only.
 
 (2) A member of the Board other than a public officer may resign his appointment by a letter addressed to the Minister and the resignation shall take effect from the date of the receipt of the letter by the Minister.
 
@@ -556,7 +556,7 @@ Qualificationand tenure of office of members
 
 [Cap. 123.]
 
-Proceedingsof the Board
+Proceedings of the Board
 
 3. Subject to the provisions of this Act and of section 27 of the Interpretation Act (which provides for decisions of a body to be taken by a majority of the members of the body and for the chairman to have a second or casting vote) the Board may make standing orders regulating the proceedings of the Board or of any committee thereof or elect a temporary vice-chairman in the absence of the chairman for the conduct of affairs of the Board
 
@@ -592,7 +592,7 @@ Miscellaneous
 
 [Section 21 (5).]
 
-Supplementaryprovisions relating to the Disciplinary Committee and the Investigating Panel
+Supplementary provisions relating to the Disciplinary Committee and the Investigating Panel
 
 The Disciplinary Committee
 
@@ -650,7 +650,7 @@ Miscellaneous
 
 [Section 10 (1) (c).]
 
-Acceptedminimum qualification for the purpose of registration on the register established under this Act
+Accepted minimum qualification for the purpose of registration on the register established under this Act
 
 1. Licentiate Diploma of the British Institute of Surgical Technologists in Dental Technology.
 

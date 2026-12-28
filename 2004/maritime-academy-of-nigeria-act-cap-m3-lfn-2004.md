@@ -22,7 +22,7 @@ Establishment of the Maritime Academy of Nigeria
 
 Staff of the Academy
 
-7. Appointmentof the Rector.
+7. Appointment of the Rector.
 
 8. Appointment of other staff of the Academy.
 
@@ -30,13 +30,13 @@ Staff of the Academy
 
 Financial provisions
 
-10. Establishmentof fund of the Academy.
+10. Establishment of fund of the Academy.
 
-11. Powerto accept gifts.
+11. Power to accept gifts.
 
 12. Borrowing power.
 
-13. Annualestimates, accounts and audit.
+13. Annual estimates, accounts and audit.
 
 Miscellaneous and supplementary
 
@@ -44,9 +44,9 @@ Miscellaneous and supplementary
 
 15. Staff Regulations.
 
-16. Disciplineof students.
+16. Discipline of students.
 
-17. Exclusionof discrimination on account of race, religion, etc.
+17. Exclusion of discrimination on account of race, religion, etc.
 
 18. Interpretation.
 
@@ -150,7 +150,7 @@ The functions of the Academy shall be-
 
 (c) institute and award scholarship, and bursaries, on the advice of the Academic Board;
 
-(d) providefor the discipline and welfare of members of the Academy including the cadet regiment;
+(d) provide for the discipline and welfare of members of the Academy including the cadet regiment;
 
 (e) erect, provide, equip and maintain libraries, laboratories, lecture halls, halls of residence, refectories, sports grounds, playing fields and other buildings or structures necessary for the Academy;
 
@@ -168,7 +168,7 @@ The functions of the Academy shall be-
 
 (ii) in maritime sciences related to the needs and development of Nigeria in areas associated with maritime affairs; and
 
-(iii) inapplied research in maritime technology and related activities;
+(iii) in applied research in maritime technology and related activities;
 
 (b) to arrange conferences and seminars;
 
@@ -188,7 +188,7 @@ The functions of the Academy shall be-
 
 (1) There shall be established an Academic Board which shall be responsible for the general direction and management of academic matters and other subjects referred to it from time to time by the Council.
 
-(2) Membershipof the Board shall consist of-
+(2) Membership of the Board shall consist of-
 
 (a) the Rector as the chairman;
 
@@ -196,7 +196,7 @@ The functions of the Academy shall be-
 
 (c) the Heads of the Academic Departments; and
 
-(d) suchother members of the teaching staff as may be approved from time to time by the Council.
+(d) such other members of the teaching staff as may be approved from time to time by the Council.
 
 Staff of the Academy
 
@@ -208,7 +208,7 @@ Staff of the Academy
 
 ## 8. Appointment of other staff of the Academy
 
-(1) Thereshall be appointed by the Council the following officers of the Academy, that is-
+(1) There shall be appointed by the Council the following officers of the Academy, that is-
 
 (a) the Registrar;
 
@@ -220,7 +220,7 @@ Staff of the Academy
 
 (e) the Director of Works and Services; and
 
-(f) theRegimental Unit Commander who shall be a serving officer in the Nigerian Navy.
+(f) the Regimental Unit Commander who shall be a serving officer in the Nigerian Navy.
 
 (2) The Registrar shall be responsible to the Rector for the day-to-day administration of the Academy and shall be the Secretary to the Council and the Academic Board.
 
@@ -248,7 +248,7 @@ Financial provisions
 
 (1) The Academy shall establish and maintain a fund which shall be applied towards the promotion of the objectives specified in this Act.
 
-(2) Thereshall be paid and credited to the fund established pursuant to subsection (1) of this section-
+(2) There shall be paid and credited to the fund established pursuant to subsection (1) of this section-
 
 (a) such sums as may be provided by the Government of the Federation for payment into the fund;
 
@@ -296,7 +296,7 @@ The Council shall, not later than six months after the end of each financial yea
 
 and until such regulations are made, any instrument relating to the conditions of service of officers in the civil service of the Federation shall be applicable, with such modifications as may be necessary, to the employees of the Academy.
 
-(2) Thereshall be established an Accounting Manual for the Academy.
+(2) There shall be established an Accounting Manual for the Academy.
 
 (3) Staff regulations and the Accounting Manual made under subsections (I) and (2) of this section shall not have effect until approved by the Minister, and when so approved they need not be published in the Federal Gazette but the Council shall cause them to be brought to the notice of all affected persons in such manner as it may from time to time determine.
 
@@ -310,7 +310,7 @@ and until such regulations are made, any instrument relating to the conditions o
 
 (c) that the student be rusticated for such period as may be specified in the direction; or
 
-(d) thatthe student be expelled from the Academy on the advice of a disciplinary board.
+(d) that the student be expelled from the Academy on the advice of a disciplinary board.
 
 (2) No student shall be expelled from the Academy in accordance with the provisions of subsection (1) (d) of this section without him being given a fair hearing and allowed to put forward his representations.
 
@@ -394,9 +394,9 @@ S. Members of the Council who are not public officers shall be paid out of money
 
 MARITIME ACADEMY OF NIGERIA ACT
 
-## Subsidiarylegislation
+## Subsidiary Legislation
 
-NoSubsidiary Legislation
+No Subsidiary Legislation
 
 ## Reference
 

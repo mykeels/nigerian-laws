@@ -6,7 +6,7 @@ CAP. N40 L.F.N. 2004
 >
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-TheseRegulations may be cited as the Preview of Films and Video Works Regulations 2000.
+These Regulations may be cited as the Preview of Films and Video Works Regulations 2000.
 
 ## Reference
 

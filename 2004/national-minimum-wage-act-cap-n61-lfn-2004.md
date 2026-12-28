@@ -88,7 +88,7 @@ It shall be the duty of every employer of workers in respect of whom this Act ap
 
 (3) An authorised officer may-
 
-(a) requirethe production by an employer of wages sheets or other records of wages and records of conditions of employment and inspect and examine them and copy any part thereof;
+(a) require the production by an employer of wages sheets or other records of wages and records of conditions of employment and inspect and examine them and copy any part thereof;
 
 (b) order any person or body of persons found to have contravened any of the provisions of this Act to take remedial action within a specified period of time; and
 
@@ -108,7 +108,7 @@ appointed, for the hearing of the charge, and, if after the commission of the of
 
 (3) Where a defendant seeks to avail himself of the provisions of subsection (2) of this section-
 
-(a) theprosecution as well as the person whom the defendant charges with the offence shall have the right to cross-examine him if he gives evidence and any witness called by him in support of his plea, and to call rebutting evidence; and
+(a) the prosecution as well as the person whom the defendant charges with the offence shall have the right to cross-examine him if he gives evidence and any witness called by him in support of his plea, and to call rebutting evidence; and
 
 (b) the court may make such order as it thinks fit for the payment of the costs by any party to the proceedings, other than the prosecution, to any other party thereto.
 
@@ -122,7 +122,7 @@ Any person who –
 
 (b) hinders any authorised officer in the exercise of his powers under this Act; or
 
-(c) refusesor neglects to produce any document or to give any information which any authorised officer in the exercise of his powers under this Act requires him to produce or give; or
+(c) refuses or neglects to produce any document or to give any information which any authorised officer in the exercise of his powers under this Act requires him to produce or give; or
 
 (d) makes,or causes to be made, or knowingly allows to be made, any wage sheet, record of wages or record of conditions of employment which is false in any material particular; or
 

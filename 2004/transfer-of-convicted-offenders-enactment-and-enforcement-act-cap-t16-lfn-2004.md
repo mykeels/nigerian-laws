@@ -6,7 +6,7 @@ CAP. T16 L.F.N. 2004
 
 ## Explanatory Memorandum
 
-ThisAct [which has been amended by the Transfer of Convicted Offenders (Enactment and Enforcement) (Amendment) Act, 2013] was enacted to give municipal effect to the Commonwealth Scheme on convicted offenders between Commonwealth Countries.
+This Act [which has been amended by the Transfer of Convicted Offenders (Enactment and Enforcement) (Amendment) Act, 2013] was enacted to give municipal effect to the Commonwealth Scheme on convicted offenders between Commonwealth Countries.
 
 ## Arrangement of Sections
 
@@ -284,7 +284,7 @@ TRANSFER OF CONVICTED OFFENDERS (ENACTMENT AND ENFORCEMENT) ACT
 
 2. Transfer of Convicted Offenders (Convention Countries) Order
 
-DESIGNA TION OF PROPER CHANNEL FOR COMMUNICATION ORDER - (under section 19(2))
+DESIGN A TION OF PROPER CHANNEL FOR COMMUNICATION ORDER - (under section 19(2))
 
 [23rd August, 1993] [ Commencement.]
 

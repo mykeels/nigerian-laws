@@ -990,7 +990,7 @@ ARTICLES
 
 (e) such of the teachers assigned to the college and having the prescribed qualifications as the Board may determine; and
 
-(f) such persons whether or not members of the University as the Board may determine with the general or special approval of theSenate.
+(f) such persons whether or not members of the University as the Board may determine with the general or special approval of the Senate.
 
 (3) The quorum of the Board shall be six members or one quarter, (whichever is greater), of the members for the time being of the Board; and subject to the provisions of this statute and to any provisions of this article and to any provision made by regulations in that behalf, the Board may regulate its own procedure.
 

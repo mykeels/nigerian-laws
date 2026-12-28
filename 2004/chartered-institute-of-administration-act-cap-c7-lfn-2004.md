@@ -8,11 +8,11 @@ CAP. C7 L.F.N. 2004
 
 ### PART I - Establishment, etc., of the Chartered Institute of Administration
 
-1. Establishmentof the Chartered Institute of Administration.
+1. Establishment of the Chartered Institute of Administration.
 
-2. Functionsof the Institute.
+2. Functions of the Institute.
 
-3. Electionof President and Vice-President of the Institute.
+3. Election of President and Vice-President of the Institute.
 
 4. Governing Council.
 
@@ -22,57 +22,57 @@ CAP. C7 L.F.N. 2004
 
 ### PART III - Transfer to Institute of certain assets and liabilities
 
-6. Transferto the Institute of certain assets and liabilities.
+6. Transfer to the Institute of certain assets and liabilities.
 
 ### PART IV
 
 The Registrar and the register
 
-7. Registrarand other staff of the Institute.
+7. Registrar and other staff of the Institute.
 
-8. Registrationof members.
+8. Registration of members.
 
-9. Publicationof register and lists of corrections.
+9. Publication of register and lists of corrections.
 
 ### PART V
 
 Registration
 
-10. Registrationof chartered members of the profession.
+10. Registration of chartered members of the profession.
 
-11. Approvalof qualifications, etc.
+11. Approval of qualifications, etc.
 
-12. Supervisionof instruction, etc.
+12. Supervision of instruction, etc.
 
-13. Supervisionof examination, etc.
+13. Supervision of examination, etc.
 
-14. Powerto grant diplomas, etc.
+14. Power to grant diplomas, etc.
 
 ### PART VI
 
 Professional discipline
 
-15. Establishmentof Disciplinary Tribunal and Investigating Panel.
+15. Establishment of Disciplinary Tribunal and Investigating Panel.
 
-16. Penaltiesfor unprofessional conduct, etc.
+16. Penalties for unprofessional conduct, etc.
 
 ### PART VII
 
 Miscellaneous and general
 
-17. Applicationof Act to certain persons.
+17. Application of Act to certain persons.
 
-18. Whenpersons are deemed to practise as chartered members of the profession.
+18. When persons are deemed to practise as chartered members of the profession.
 
-19. Rulesas to articles, etc.
+19. Rules as to articles, etc.
 
-20. Provisionsof the library facilities, etc.
+20. Provisions of the library facilities, etc.
 
-21. Powersof the Minister to give directives to the Council.
+21. Powers of the Minister to give directives to the Council.
 
 22. Regulations.
 
-23. Offencesand penalties.
+23. Offences and penalties.
 
 24. Interpretation.
 
@@ -108,7 +108,7 @@ An Act to establish the Chartered Institute of Administration and for matters co
 
 (1) There is hereby established a body to be known as the Chartered Institute of Administration (in this Act referred to as "the Institute") which shall have the objective of-
 
-(a) promotingthe techniques of management administration; and
+(a) promoting the techniques of management administration; and
 
 (b) the art and science of administration.
 
@@ -118,7 +118,7 @@ An Act to establish the Chartered Institute of Administration and for matters co
 
 ### 2. Functions of the Institute
 
-(1) Withoutprejudice to section 1 of this Act, it shall be the duty of the Institute to-
+(1) Without prejudice to section 1 of this Act, it shall be the duty of the Institute to-
 
 (a) determine what standards of knowledge and skill are to be attained by persons seeking to become members of the profession and improving those standards from time to time as circumstances may permit;
 
@@ -128,7 +128,7 @@ An Act to establish the Chartered Institute of Administration and for matters co
 
 (d) conduct examinations in the profession and award certificates or diplomas to successful candidates as appropriate; and for such purposes the Institute shall prescribe fees to be paid in respect thereof; and
 
-(e) performthrough the Council established by section 5 of this Act the functions conferred on it by this Act.
+(e) perform through the Council established by section 5 of this Act the functions conferred on it by this Act.
 
 (2) Subject to the provisions of this Act, persons admitted to membership of the Institute shall be registered as members of the profession in the category of-
 
@@ -140,7 +140,7 @@ An Act to establish the Chartered Institute of Administration and for matters co
 
 (iv) honorary members;
 
-(v) honoraryfellows; and
+(v) honorary fellows; and
 
 (vi) retired members.
 
@@ -162,7 +162,7 @@ An Act to establish the Chartered Institute of Administration and for matters co
 
 (iii) he is otherwise considered by the Council to be a fit and proper person to be so registered;
 
-(c) anassociate if-
+(c) an associate if-
 
 (i) he is at least twenty-one years of age and has had not less than six years' relevant professional working experience;
 
@@ -172,13 +172,13 @@ An Act to establish the Chartered Institute of Administration and for matters co
 
 (5) A retired member shall be a fellow, member or an associate who, having attained the age of sixty years and retired from active professional practice, has been admitted as such by a resolution of the Council.
 
-(6) Thedesignatory letters of the-
+(6) The designatory letters of the-
 
-(a) fellowsof the Chartered Institute of Administration shall be "FCLA";
+(a) fellows of the Chartered Institute of Administration shall be "FCLA";
 
-(b) membersof the Chartered Institute of Administration shall be "MCLA";
+(b) members of the Chartered Institute of Administration shall be "MCLA";
 
-(c) associateof the Chartered Institute of Administration shall be "ACLA".
+(c) associate of the Chartered Institute of Administration shall be "ACLA".
 
 ### 3. Election of President and Vice-President of the Institute
 
@@ -196,15 +196,15 @@ An Act to establish the Chartered Institute of Administration and for matters co
 
 (2) The Council shall consist of the following members, being fellows, members, and associate members appointed, or elected as the case may be, as follows, that is-
 
-(a) thePresident of the Institute, who shall be the chairman;
+(a) the President of the Institute, who shall be the chairman;
 
-(b) theVice-President of the Institute, who shall be the vice-chairman;
+(b) the Vice-President of the Institute, who shall be the vice-chairman;
 
-(c) theDirector, National Board for Technical Education;
+(c) the Director, National Board for Technical Education;
 
-(d) fourpersons to be appointed by the Minister;
+(d) four persons to be appointed by the Minister;
 
-(e) fifteenpersons to be elected by the Institute; and
+(e) fifteen persons to be elected by the Institute; and
 
 (f) past Presidents of the Institute who shall be entitled to serve on the Council for a maximum period of three years from the expiration of their terms of office as President.
 
@@ -222,7 +222,7 @@ Financial provisions
 
 (2) There shall be paid and credited into the fund established pursuant to subsection (1) of this section-
 
-(a) allfees and other moneys payable to the Council in pursuance of this Act;
+(a) all fees and other moneys payable to the Council in pursuance of this Act;
 
 (b) such moneys as may be provided by the Federal Government to the Institute by way of grant or loan or otherwise; and
 
@@ -256,7 +256,7 @@ Financial provisions
 
 (a) all assets and liabilities held or incurred immediately before that day by or on behalf of the Incorporated Institute shall, by virtue of this Act and without any further assurance, vest in the Institute and be held by it for the purposes of the Institute;
 
-(b) theIncorporated Institute shall cease to exist; and
+(b) the Incorporated Institute shall cease to exist; and
 
 (c) subject to subsection (2) of this section, any act or thing made or done by the Incorporated Institute shall be deemed to have been made or done by the Institute.
 
@@ -282,19 +282,19 @@ The Registrar and the register
 
 (1) It shall be the duty of the Registrar to prepare and maintain, in accordance with the rules made by the Council, a register of names, addresses and approved qualification and of such other particulars as may be specified in the rules, of all persons who are entitled in accordance with the provisions of this Act to be registered as members of the profession in the category of fellows, members, associates, honorary members, honorary fellows and retired members and, who, in the manner prescribed by such rules, apply to be so registered.
 
-(2) Theregister shall consist of six parts of which-
+(2) The register shall consist of six parts of which-
 
-(a) thefirst part shall be in respect of fellows;
+(a) the first part shall be in respect of fellows;
 
-(b) thesecond part shall be in respect of members;
+(b) the second part shall be in respect of members;
 
-(c) thethird part shall be in respect of associate members;
+(c) the third part shall be in respect of associate members;
 
-(d) thefourth part shall be in respect of honorary members;
+(d) the fourth part shall be in respect of honorary members;
 
-(e) thefifth part shall be in respect of honorary fellows; and
+(e) the fifth part shall be in respect of honorary fellows; and
 
-(f) thesixth part shall be in respect of retired members;
+(f) the sixth part shall be in respect of retired members;
 
 (3) Subject to the following provisions of this section, the Council may make rules with respect to the form and keeping of the register and the making of entries therein and in particular-
 
@@ -308,7 +308,7 @@ The Registrar and the register
 
 (4) Any rules made for the purposes of paragraph (c) of subsection (3) of this section, shall not come into force until they are confirmed at a special meeting of the Institute.
 
-(5) Itshall be the duty of the Registrar-
+(5) It shall be the duty of the Registrar-
 
 (a) to correct, in accordance with the directions of the Council, any entry in the register which the Council directs him to correct as being in the opinion of the Council an entry which was incorrectly made;
 
@@ -326,7 +326,7 @@ the Registrar may remove the particulars relating to the person in question from
 
 ### 9. Publication of register and lists of corrections
 
-(1) Itshall be the duty of the Registrar-
+(1) It shall be the duty of the Registrar-
 
 (a) to cause the register to be printed, published and put out on sale to members of the public not later than two years from the coming into force of this Act;
 
@@ -438,7 +438,7 @@ Professional discipline
 
 (a) conducting a preliminary investigation into any case where it is alleged that a member of the profession has misbehaved in his capacity as an administrator or should for any other reason be the subject of proceedings before the Tribunal; and
 
-(b) decidingwhether the case should be referred to the Tribunal.
+(b) deciding whether the case should be referred to the Tribunal.
 
 (4) The Panel shall be appointed by the Council and shall consist of four members of the Council and one member who is not a member of the Council.
 
@@ -508,13 +508,13 @@ Miscellaneous and general
 
 ### 19. Rules as to articles, etc.
 
-(1) TheCouncil may make rules for-
+(1) The Council may make rules for-
 
 (a) the training with registered members of the profession of suitable persons in administrative methods; and
 
 (b) the supervision and regulation of the engagement, training and transfer of such person
 
-(2) TheCouncil may also make rules-
+(2) The Council may also make rules-
 
 (a) prescribing the amount and date for payment of the annual subscription and for such purpose, different amounts may be prescribed by the rules according to whether the member of the Institute, is a fellow, member, associate honorary member, honorary fellow or retired member;
 
@@ -534,9 +534,9 @@ The Institute shall-
 
 (a) provide and maintain a library comprising books and publications for the promotion and advancement of knowledge of the art and science of administration, and such other books and publications as the Council may think necessary for the purpose;
 
-(b) encourageresearch into industrial administration in such area of services as-
+(b) encourage research into industrial administration in such area of services as-
 
-(i) plantlocation design, layout equipment and maintenance;
+(i) plant location design, layout equipment and maintenance;
 
 (ii) materials,products planning and control;
 
@@ -544,17 +544,17 @@ The Institute shall-
 
 (iv) output or sales determination;
 
-(v) organisationof materials and production control;
+(v) organisation of materials and production control;
 
-(vi) sourcingof goods and materials;
+(vi) sourcing of goods and materials;
 
-(vii) movementand distribution of goods and materials;
+(vii) movement and distribution of goods and materials;
 
 (viii) profit appraisal and organisation;
 
 (ix) work study and measurement;
 
-(x) financialand general administration of materials, goods and services;
+(x) financial and general administration of materials, goods and services;
 
 (xi) office services administration,
 
@@ -576,7 +576,7 @@ The Minister may give to the Council directives of a general character or relati
 
 (a) makes a statement which he believes to be false in a material particular; or
 
-(b) recklesslymakes a statement which is false in a material particular,
+(b) recklessly makes a statement which is false in a material particular,
 
 commits an offence.
 
@@ -592,7 +592,7 @@ commits an offence.
 
 (5) A person guilty of an offence under this section is liable-
 
-(a) onsummary conviction, to a fine not exceeding N1,000; or
+(a) on summary conviction, to a fine not exceeding N1,000; or
 
 (b) on conviction on indictment, to a fine not exceeding N5,000 or to imprisonment for a term not exceeding two years, or to both such fine and imprisonment.
 
@@ -682,7 +682,7 @@ Meeting of the Institute
 
 (3) The quorum of any meeting of the Institute shall be ten members and that of any special meeting of the Institute shall be fifteen members.
 
-Meetingof the Council
+Meeting of the Council
 
 5. (1) Subject to the provisions of any standing orders of the Council, the Council shall meet whenever it is summoned by the chairman; and if the chairman is required to do so by notice in writing given to him by not less than seven other members, he shall summon a meeting of the Council to be held within seven days from the date on which the notice is given.
 
@@ -708,9 +708,9 @@ Miscellaneous
 
 (3) Any document purporting to be a document duly executed under the seal of the Institute shall be received in evidence and shall, unless the contrary is proved, be deemed to be so executed.
 
-8. Thevalidity of any proceedings of the Institute or the Council or of a committee of the Council shall not be adversely affected by any vacancy in membership, or by any defect in the appointment of a member of the Institute or of the Council or of a person to serve on the committee or by reason that a person not entitled to do so took part in the proceedings.
+8. The validity of any proceedings of the Institute or the Council or of a committee of the Council shall not be adversely affected by any vacancy in membership, or by any defect in the appointment of a member of the Institute or of the Council or of a person to serve on the committee or by reason that a person not entitled to do so took part in the proceedings.
 
-9. Anymember of the Institute or of the Council, and any person holding office on a committee of the Council, who has a personal interest in any contract or arrangement entered into or proposed to be considered by the Council on behalf of the Institute, or on behalf of the Councilor a committee thereof, shall forthwith disclose his interest to the President or to the Council, as the case may be, and shall not vote on any question relating to the contract or arrangement.
+9. Any member of the Institute or of the Council, and any person holding office on a committee of the Council, who has a personal interest in any contract or arrangement entered into or proposed to be considered by the Council on behalf of the Institute, or on behalf of the Councilor a committee thereof, shall forthwith disclose his interest to the President or to the Council, as the case may be, and shall not vote on any question relating to the contract or arrangement.
 
 ## Second Schedule
 
@@ -722,7 +722,7 @@ Transfer of assets and liabilities
 
 1. (1) Every agreement to which the Incorporated Institute was a party immediately before the commencement of this Act, whether in writing or not and whether or not of such a nature that the rights, liabilities and obligations thereunder could be assigned by the Incorporated Institute, shall, unless its terms or subject matter make it impossible that it should have effect as modified in the manner provided by these subparagraphs, have effect from the commencement of this Act so far as it relates to assets and liabilities transferred by this Act to the Institute, as if-
 
-(a) theInstitute had been a party to the agreement;
+(a) the Institute had been a party to the agreement;
 
 (b) for any reference (however worded and whether expressed or implied) to the Incorporated
 
@@ -740,7 +740,7 @@ Institute, there were substituted in respect of anything falling to be done on o
 
 3. If the law in force at the place where any property transferred by this Act is situate provides for the registration or transfer of property of the kind in question (whether by reference to an instrument of transfer or otherwise), the law shall, so far as it provides for alterations of a register (but not for avoidance of transfers, the payment of fees or any other matter), apply with the necessary modifications, to the transfer of the property aforesaid; and it shall be the duty of the Council to furnish the necessary particulars of the transfer to the proper officer of the registration authority, and for that officer to register the transfer accordingly.
 
-4. Allregulations, rules and similar instruments made for the purposes of the Incorporated Institute and in force immediately before the coming into force of this Act shall, except in so far as they are subsequently revoked or amended by any authority having power in that behalf, have effect with any necessary modification as if duly made for the corresponding purpose of the Institute.
+4. All regulations, rules and similar instruments made for the purposes of the Incorporated Institute and in force immediately before the coming into force of this Act shall, except in so far as they are subsequently revoked or amended by any authority having power in that behalf, have effect with any necessary modification as if duly made for the corresponding purpose of the Institute.
 
 ## Third Schedule
 
@@ -752,7 +752,7 @@ Supplementary provisions relating to the Disciplinary Tribunal and Investigating
 
 2. (1) The Attorney-General of the Federation may make rules as to the selection of members of the Tribunal for the purposes of any proceeding and as to the procedure to be followed and the rules of evidence to be observed in proceedings before the Tribunal.
 
-(2) Therules shall in particular provide-
+(2) The rules shall in particular provide-
 
 (a) for securing that notice of the proceedings shall be given at such time and in such manner as may be specified by the rules, to the person who is the subject of the proceedings;
 
@@ -798,9 +798,9 @@ Miscellaneous
 
 (2) A person may, if otherwise eligible, be a member of both the Tribunal and Panel; but no person who acted as a member of the Panel with respect to any case shall act as a member of the Tribunal with respect to that case.
 
-8. TheTribunal or the Panel may act notwithstanding any vacancy in its membership; and the proceedings of either body shall not be invalidated by any irregularity in the appointment of a member of that body, or (subject to paragraph 7 (2) of this Schedule) by reason of the fact that any person who was not entitled to do so took part in the proceedings of that body.
+8. The Tribunal or the Panel may act notwithstanding any vacancy in its membership; and the proceedings of either body shall not be invalidated by any irregularity in the appointment of a member of that body, or (subject to paragraph 7 (2) of this Schedule) by reason of the fact that any person who was not entitled to do so took part in the proceedings of that body.
 
-9. Anydocument authorised or required by virtue of this Act to be served on the Tribunal or the Panel shall be served on the Registrar appointed in pursuance of section 7 of this Act.
+9. Any document authorised or required by virtue of this Act to be served on the Tribunal or the Panel shall be served on the Registrar appointed in pursuance of section 7 of this Act.
 
 10. Any expenses of the Tribunal or the Panel shall be defrayed by the Institute.
 
@@ -1014,7 +1014,7 @@ Practising certificate
 
 #### Entrance fees and subscriptions
 
-7. Entrance of feessubscription
+7. Entrance of fees subscription
 
 The fees and subscriptions payable by the members of the Institute shall be determined by the rules made by the Institute as amended from time to time, and the annual subscriptions shall be liable to be paid in advance.
 
@@ -1178,25 +1178,25 @@ Common seal
 
 (a) the annual or other subscriptions or payments to be payable by members of the Institute;
 
-(b) therights and privileges which shall be accorded to the members of the Institute;
+(b) the rights and privileges which shall be accorded to the members of the Institute;
 
 (c) the qualifications, restrictions and conditions which shall be in accordance with the provisions of section 8 of the Decree;
 
-(d) thequalifying initials and designation to be used by members of the Institute;
+(d) the qualifying initials and designation to be used by members of the Institute;
 
 (e) the removal of members who, in the opinion of the Council, are no longer fit and proper persons to continue in membership of the Institute;
 
 (f) committees connected with the management of the Institute, the Registrar and all the officers of the Institute including the auditors;
 
-(g) branchesor district centre committees;
+(g) branches or district centre committees;
 
-(h) creationand maintenance of the fund of the Institute;
+(h) creation and maintenance of the fund of the Institute;
 
-(i) arrangementswith other institutes for reciprocal concession;
+(i) arrangements with other institutes for reciprocal concession;
 
 (j) the year book of the Institute, journals, publication of papers or books or such other papers as may be conducive to the welfare and advancement of the objectives of the Institute;
 
-(k) thepostal ballot for the purpose of nominating members of the Council and the procedure in connection therewith:
+(k) the postal ballot for the purpose of nominating members of the Council and the procedure in connection therewith:
 
 Provided that no rules shall be made pursuant to this regulation which would amount to an addition to or an alteration of these Regulations which may only lawfully be made at a special resolution of the Institute.
 
@@ -1214,13 +1214,13 @@ The office of a member of the Council shall become vacant if-
 
 (a) a receiving order is made against him; or
 
-(b) hemakes any arrangement with his creditors; or
+(b) he makes any arrangement with his creditors; or
 
 (c) he becomes a lunatic or is of unsound mind; or
 
 (d) he ceases to be a member of the Institute; or
 
-(e) bynotice in writing to the Institute he resigns his office; or
+(e) by notice in writing to the Institute he resigns his office; or
 
 (f) he ceases to hold office by virtue of any provisions of the Decree.
 
@@ -1366,7 +1366,7 @@ Accounts
 
 #### 63. Accounts to be kept
 
-(1) TheCouncil shall cause true and correct accounts to be kept-
+(1) The Council shall cause true and correct accounts to be kept-
 
 (a) of the assets and liabilities of the Institute;
 
@@ -1454,7 +1454,7 @@ being a member of the Chartered Institute of Administration hereby appoint …�
 
 a member of the Chartered Institute of Administration and failing him...........................................................................................................................of.......................................................................
 
-another member of the Chartered Institute of Administration as my proxy to vote on my behalf at the General Meeting of the Chartered Institute of Administration to be held on the ......................day of ..............................................20.................................orat any adjournment date.
+another member of the Chartered Institute of Administration as my proxy to vote on my behalf at the General Meeting of the Chartered Institute of Administration to be held on the ......................day of ..............................................20.................................or at any adjournment date.
 
 As witness my hand this .............................day of...................... 20 ………......
 

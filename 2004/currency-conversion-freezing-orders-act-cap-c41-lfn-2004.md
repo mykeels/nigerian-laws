@@ -136,17 +136,17 @@ Freezing Order
 
 (This form may be amended according to circumstances)
 
-To themanager……………………………………………………………………………………………………………………………….
+To the manager……………………………………………………………………………………………………………………………….
 
 (Here insert name and branch of bank )
 
 1. Under the authority conferred on me by section 1 of the Currency Conversion (Freezing Orders) Act you are hereby ordered-
 
-(a) tosupply the following information relating to the under mentioned accounts, that is tosay........................................................................................................................................
+(a) to supply the following information relating to the under mentioned accounts, that is tosay........................................................................................................................................
 
 (Here set out briefly the information required in respect of named accounts)
 
-(b) toproduce the books and documents relating to the undermentioned accounts, that is tosay.........................................................................................................................................
+(b) to produce the books and documents relating to the undermentioned accounts, that is tosay.........................................................................................................................................
 
 (Here set out the books and documents to be produced in respect of the named accounts)
 

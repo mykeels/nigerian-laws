@@ -152,7 +152,7 @@ The objectives of the Institute shall be-
 
 (d) to provide courses of instruction on the co-ordination of all aspects of the transportation industry and the regulation and management techniques suited to the transport industry both in the public and private sectors of the economy after consultation with the Ministry or department charged with responsibility for matters relating to establishment and training;
 
-(e) to provide facilities for the training of persons in the installation, operation and maintenance of technical equipment and in the formulation and administration of rules, procedures and practices calculated to increase the margin of operational safety of transportservices;
+(e) to provide facilities for the training of persons in the installation, operation and maintenance of technical equipment and in the formulation and administration of rules, procedures and practices calculated to increase the margin of operational safety of transport services;
 
 (f) to provide equipment and facilities for the encouragement, promotion and conduct of research in all fields of transportation, ensure the periodic evaluation of transport plans and programmes and the formulation of such policies on transportation as may from time to time be authorised by the Minister;
 
@@ -268,7 +268,7 @@ The Council shall, not later than six months after the end of each financial yea
 
 (b) appeals by such employees against dismissal or other disciplinary measures, and until such regulations are made, any instrument relating to the conditions of service of officers in the civil service of the Federation shall be applicable, with such modifications as may be necessary, to the employees of the Institute.
 
-(2) Staff regulations made under subsection (1) of this section shall not have effect until approved by the Minister, and when so approved they need not be published in theFederal Gazette but the Council shall cause them to be brought to the notice of all affected persons in such manner as it may from time to time determine.
+(2) Staff regulations made under subsection (1) of this section shall not have effect until approved by the Minister, and when so approved they need not be published in the Federal Gazette but the Council shall cause them to be brought to the notice of all affected persons in such manner as it may from time to time determine.
 
 16. Discipline of students
 
@@ -300,7 +300,7 @@ In this Act, unless the context otherwise requires-
 
 "member" includes the chairman of the Council;
 
-"Minister" means the Minister charged with responsibility for matters relating to the Institute and "Ministry" shallbe construed accordingly.
+"Minister" means the Minister charged with responsibility for matters relating to the Institute and "Ministry" shall be construed accordingly.
 
 18. Short title
 
@@ -330,7 +330,7 @@ Proceedings of the Council
 
 Committees
 
-3. (1) TheCouncil may appoint one or more committees to carry out, on behalf of the Council, such of its functions as the Council may determine.
+3. (1) The Council may appoint one or more committees to carry out, on behalf of the Council, such of its functions as the Council may determine.
 
 (2) A committee appointed under this paragraph shall consist of such number of persons (not necessarily all members of the Council) as may be determined by the Council and a person other than a member of the Council shall hold office on the committee in accordance with the terms of his appointment.
 

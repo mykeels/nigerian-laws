@@ -132,7 +132,7 @@ Subject to section 3 of this Act, the Institute shall have the following functio
 
 ## 8. Application of Pensions Act, etc.
 
-(1) The Federal Civil Service Commission may by order published in the Federal Gazette declarethe office of the Director or of any person employed by the Council to be a pensionable office for the purposes of the Pensions Act.
+(1) The Federal Civil Service Commission may by order published in the Federal Gazette declare the office of the Director or of any person employed by the Council to be a pensionable office for the purposes of the Pensions Act.
 
 (2) Subject to subsections (3) and (4) of this section, the Pensions Act shall, in its application by virtue of the foregoing subsection to any office, have effect as if the office were in the public service of the Federation within the meaning of the Constitution of the Federal Republic of Nigeria 1999.
 
@@ -232,13 +232,13 @@ Proceedings of the Council
 
 6. (1) Every question put before the Council at a meeting shall be decided by a majority of the votes of the members present and voting.
 
-(2) The quorum for meetings of the Council shall be six of whom at least two shall be persons appointed under section 2 (b), (c) and (d) ofthis Act.
+(2) The quorum for meetings of the Council shall be six of whom at least two shall be persons appointed under section 2 (b), (c) and (d) of this Act.
 
 (3) The chairman shall at any meeting, have a vote and in the case of an equality of votes, may exercise a casting vote.
 
 7. (1) The chairman shall preside at all meetings of the Council but if he is absent from any meeting of the Council the members present shall elect one of their number to preside at that meeting.
 
-(2) During the chairman's absence on leave or if the chairman is otherwise not available, or is unable to perform his functions, the Minister may appoint any member of the Council to act as chairman for a specifiedperiod.
+(2) During the chairman's absence on leave or if the chairman is otherwise not available, or is unable to perform his functions, the Minister may appoint any member of the Council to act as chairman for a specified period.
 
 8. The validity of any proceedings of the Council or of any of its committees shall not be affected-
 

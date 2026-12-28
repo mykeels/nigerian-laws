@@ -598,7 +598,7 @@ Other Principal Officers of the University
 
 (5) Any question as to the scope of the responsibilities of the aforesaid officers shall be determined by the Vice-Chancellor.
 
-Selection boardfor other principal officers
+Selection board for other principal officers
 
 8. (1) There shall be, for the University, a selection board for the appointment of principal officers, other than the Vice-Chancellor or Deputy Vice-Chancellor, which shall consist of-
 

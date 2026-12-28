@@ -84,7 +84,7 @@ In case of the Federal Capital Territory, there is hereby established a Federal 
 
 (e) the Director in charge of finance; and
 
-(f) a Director in the Federal Capital Territory to be appointed by the Minister in charge of the Federal Capital Territory who shall be the Secretary of theCommittee
+(f) a Director in the Federal Capital Territory to be appointed by the Minister in charge of the Federal Capital Territory who shall be the Secretary of the Committee
 
 ## 5. Functions of the Joint Local Government and Area Councils Allocation Committee
 

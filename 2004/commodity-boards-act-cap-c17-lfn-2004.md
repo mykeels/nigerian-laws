@@ -374,9 +374,9 @@ The functions of the Technical Committee shall be-
 
 (2) In this section-
 
-"Industrialprocessing" means any industrial or large-scale process or operation which has the effect of altering the character, nature or composition of any commodity to which this Act applies; and
+"Industrial processing" means any industrial or large-scale process or operation which has the effect of altering the character, nature or composition of any commodity to which this Act applies; and
 
-"Primaryproducer" means a person who grows or tends any commodity aforesaid.
+"Primary producer" means a person who grows or tends any commodity aforesaid.
 
 ### 20. False representation
 
@@ -460,7 +460,7 @@ In this Act, unless the context otherwise requires-
 
 "Commodity"means any produce designated in the Second Schedule to this Act;
 
-"CommodityBoard" means any of the six Boards established pursuant to section 1 of this Act and when used in the plural means all of them;
+"Commodity Board" means any of the six Boards established pursuant to section 1 of this Act and when used in the plural means all of them;
 
 "Export"with its grammatical variations and cognate expressions means to take or cause to be taken out of Nigeria;
 
@@ -468,7 +468,7 @@ In this Act, unless the context otherwise requires-
 
 "Produce"means any commodity dealt in by a Board;
 
-"Producerprice" and "sale price" have the meaning respectively assigned thereto in section 14 of this Act;
+"Producer price" and "sale price" have the meaning respectively assigned thereto in section 14 of this Act;
 
 "The Technical Committee" means the Technical Committee on Producer Prices established pursuant to section 15 of this Act.
 
@@ -480,7 +480,7 @@ This Act may be cited as the Commodity Boards Act.
 
 [Section 2 (3).]
 
-Supplementaryprovisions relating to the Commodity Boards
+Supplementary provisions relating to the Commodity Boards
 
 Term of office
 
@@ -490,7 +490,7 @@ Term of office
 
 3. A member of the Board, not being an ex-officio member, shall hold office on such terms as may be specified in his letter of appointment.
 
-Proceedingsof the Boards
+Proceedings of the Boards
 
 4. Subject to the provisions of section 27 of the Interpretation Act (which provides for decisions of a statutory body to be taken by a majority of its members and for the person presiding to have a casting vote), each Board may make standing orders regulating its proceedings or any committee thereof.
 
@@ -528,7 +528,7 @@ Miscellaneous
 
 [Section 5 (2) and 13.
 
-Commoditiesto which this Act applies
+Commodities to which this Act applies
 
 A. The Nigerian Cocoa Board
 
@@ -592,7 +592,7 @@ F. The Nigerian Grains Board
 
 [Section 23.]
 
-Transitionalprovisions relating to the transfer of certain assets and staff, etc. of the dissolved bodies
+Transitional provisions relating to the transfer of certain assets and staff, etc. of the dissolved bodies
 
 1. Such of the assets, funds, resources, and movable and immovable property, rights and interests of the Nigerian Produce Marketing Company Limited vested in the Federal Government by virtue of section 23 of this Act as the Minister may determine shall be apportioned by the Minister between the Commodity Boards in accordance with such formula as the Minister may deem appropriate.
 

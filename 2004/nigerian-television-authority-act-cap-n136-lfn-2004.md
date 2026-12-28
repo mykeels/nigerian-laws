@@ -500,7 +500,7 @@ Proceedings
 
 2. Every meeting of the Authority shall be presided over by the chairman or, if the chairman is unable to attend a particular meeting, the members present at the meeting shall elect one of their number to preside at the meeting.
 
-3. The quorum at a meeting of the Authority shall consist of the chairman (or, in an appropriate case, the person presiding at the meeting pursuant to paragraph 2 of this Schedule) and five other members of whom at least two shall be members appointed pursuant to paragraphs (b) and (d) ofsection 2 (1) of this Act.
+3. The quorum at a meeting of the Authority shall consist of the chairman (or, in an appropriate case, the person presiding at the meeting pursuant to paragraph 2 of this Schedule) and five other members of whom at least two shall be members appointed pursuant to paragraphs (b) and (d) of section 2 (1) of this Act.
 
 4. Where upon any special occasion the Authority desires to obtain the advice of any person on any particular matter, the Authority may co-opt that person to be a member for as many meetings as may be necessary, and that person while co-opted shall have all the rights and privileges of a member except that he shall not be entitled to vote.
 

@@ -10,15 +10,15 @@ CAP. C11 L.F.N. 2004
 
 Establishment, etc., of the Chartered Insurance Institute of Nigeria
 
-1. Establishmentof the Chartered Insurance Institute of Nigeria.
+1. Establishment of the Chartered Insurance Institute of Nigeria.
 
-2. Membershipof the Institute.
+2. Membership of the Institute.
 
-3. Councilof the Institute.
+3. Council of the Institute.
 
-4. Electionof President and Vice-President of the Institute.
+4. Election of President and Vice-President of the Institute.
 
-5. Powerof Council.
+5. Power of Council.
 
 ### PART II
 
@@ -32,43 +32,43 @@ Financial provisions
 
 The Registrar and the register
 
-8. Appointmentof Registrar, etc., and preparation of the register.
+8. Appointment of Registrar, etc., and preparation of the register.
 
-9. Publicationof register and lists of correction.
+9. Publication of register and lists of correction.
 
 ### PART IV
 
 Registration
 
-10. Registrationof insurance practitioner.
+10. Registration of insurance practitioner.
 
-11. Personsentitled to be registered.
+11. Persons entitled to be registered.
 
-12. Approvalof qualifications, etc.
+12. Approval of qualifications, etc.
 
-13. Supervisionof instruction, etc.
+13. Supervision of instruction, etc.
 
 ### PART V
 
 Professional discipline
 
-14. Establishmentof the Disciplinary Committee and Investigating Panel.
+14. Establishment of the Disciplinary Committee and Investigating Panel.
 
-15. Penaltiesfor unprofessional conduct.
+15. Penalties for unprofessional conduct.
 
 ### PART VI
 
-16. Applicationof this Act to enrolled persons.
+16. Application of this Act to enrolled persons.
 
-17. Whenpersons are deemed to be insurance practitioners.
+17. When persons are deemed to be insurance practitioners.
 
-18. Rulesas to training, etc.
+18. Rules as to training, etc.
 
-19. Provisionof library facilities
+19. Provision of library facilities
 
 20. Offences.
 
-21. Publicationof regulations and rules.
+21. Publication of regulations and rules.
 
 22. Interpretation.
 
@@ -116,7 +116,7 @@ An Act to establish the Chartered Insurance Institute of Nigeria charged with th
 
 (b) associates; or
 
-(c) ordinarymembers, and
+(c) ordinary members, and
 
 shall have status in the Institute accordingly.
 
@@ -140,15 +140,15 @@ shall have status in the Institute accordingly.
 
 (1) There shall be, as the governing body of the Institute, a Council which shall be charged with the administration and general management of the Institute.
 
-(2) TheCouncil shall consist of-
+(2) The Council shall consist of-
 
-(a) thePresident of the Institute who shall be the chairman;
+(a) the President of the Institute who shall be the chairman;
 
 (b) the Deputy President of the Institute who shall be the vice-chairman;
 
-(c) theCommissioner for Insurance;
+(c) the Commissioner for Insurance;
 
-(d) twopersons to be nominated by the Nigerian Insurers Association;
+(d) two persons to be nominated by the Nigerian Insurers Association;
 
 (e) one person to be nominated by the Nigerian Corporation of Insurance Brokers;
 
@@ -188,7 +188,7 @@ Financial provisions
 
 (b) such moneys as may be payable to the Institute, whether in the course of the discharge of its functions or not.
 
-(3) Thereshall be paid out of the fund of the Institute-
+(3) There shall be paid out of the fund of the Institute-
 
 (a) the remuneration and allowances of the Registrar and the other employees of the Institute;
 
@@ -218,13 +218,13 @@ The Registrar and the register
 
 (4) It shall be the duty of the Registrar to prepare and maintain, in accordance with rules made by the Council, a register of the names, addresses, approved qualifications, and of such other qualifications and particulars, as may be specified in the rules, of all persons who are entitled in accordance with the provisions of this Act, to be enrolled as fellows, including honorary fellows, associates, including honorary associates, and other members who, in the manner prescribed by such rules, apply to be so registered.
 
-(5) Theregister shall consist of three parts of which-
+(5) The register shall consist of three parts of which-
 
 (a) the first part shall be in respect of fellows including honorary fellows;
 
 (b) the second part shall be in respect of associates including honorary associates; and
 
-(c) thethird part shall be in respect of others.
+(c) the third part shall be in respect of others.
 
 (6) Subject to the following provisions of this section, the Council shall make rules with respect to the form and the keeping of the register and the making of entries therein, and in particular-
 
@@ -240,7 +240,7 @@ The Registrar and the register
 
 (7) Rules made for the purposes of paragraph (d) of subsection (6) of this section shall not come into force until approved at the next annual general meeting of the Institute.
 
-(8) Itshall be the duty of the Registrar-
+(8) It shall be the duty of the Registrar-
 
 (a) to correct, in accordance with the Council's directions, any entry in the register which the Council directs him to correct as being in the Council's opinion an entry which was incorrectly made;
 
@@ -262,7 +262,7 @@ Provided that the Council may direct the Registrar to restore to the appropriate
 
 ### 9. Publication of register and lists of correction
 
-(1) Itshall be the duty of the Registrar-
+(1) It shall be the duty of the Registrar-
 
 (a) to cause the register to be printed, published and put on sale to the members of the public not later than two years from the commencement of this Act;
 
@@ -344,7 +344,7 @@ and for the purposes of performing that duty, the Council may appoint a committe
 
 (a) the sufficiency of the instructions given to persons attending approved courses of training at institutions visited by it;
 
-(b) thesufficiency of the examinations attended by it; and
+(b) the sufficiency of the examinations attended by it; and
 
 (c) any other matters relating to the institutions or examinations which the Council may, either generally or in a particular case, request it to report,
 
@@ -434,7 +434,7 @@ Miscellaneous and general
 
 ### 18. Rules as to training, etc.
 
-(1) TheCouncil may make rules for-
+(1) The Council may make rules for-
 
 (a) the training in insurance of suitable persons in insurance methods and practice; and
 
@@ -464,7 +464,7 @@ The Institute shall-
 
 (a) makes a statement which he believes to be false in a material particular; or
 
-(b) recklesslymakes a statement which is false in a material particular,
+(b) recklessly makes a statement which is false in a material particular,
 
 he shall be guilty of an offence.
 
@@ -574,7 +574,7 @@ Proceedings of the Council
 
 (3) Standing orders made for a committee shall provide for the committee to report to the Council on any matter referred to it by the Council.
 
-3. Thequorum of the Council shall be seven and the quorum of a committee of the Council shall be determined by the Council.
+3. The quorum of the Council shall be seven and the quorum of a committee of the Council shall be determined by the Council.
 
 Meeting of the Institute
 
@@ -610,9 +610,9 @@ Miscellaneous
 
 (3) Any document purporting to be a document duly executed under the seal of the Institute shall be received in evidence and shall, unless the contrary is proved, be deemed to be so executed.
 
-8. Thevalidity of any proceedings of the Institute or the Council or of a committee of the Council shall not be adversely affected by any vacancy in the membership or by any defect in the appointment of a member of the Institute or of the Council or of a person serving on the committee or by reason that a person not entitled to do so took part in the proceedings.
+8. The validity of any proceedings of the Institute or the Council or of a committee of the Council shall not be adversely affected by any vacancy in the membership or by any defect in the appointment of a member of the Institute or of the Council or of a person serving on the committee or by reason that a person not entitled to do so took part in the proceedings.
 
-9. Anymember of the Institute or of the Council and any person holding office on a committee of the Council, who has a personal interest in any contract or arrangement of the Institute or on behalf of the Council or a committee thereof, shall forthwith disclose his interest to the President or to the Council, as the case may be, and shall not vote on any question relating to the contract or arrangement.
+9. Any member of the Institute or of the Council and any person holding office on a committee of the Council, who has a personal interest in any contract or arrangement of the Institute or on behalf of the Council or a committee thereof, shall forthwith disclose his interest to the President or to the Council, as the case may be, and shall not vote on any question relating to the contract or arrangement.
 
 10. A person shall not by reason only of his membership of the Institute be treated as holding an office in the public service of the Federation.
 
@@ -630,7 +630,7 @@ The Disciplinary Committee
 
 2. (1) The Attorney-General of the Federation shall make rules as to the selection of members of the Disciplinary Committee for the purposes of any proceeding, the procedure to be followed and the rules of evidence to be observed in proceedings before the Disciplinary Committee.
 
-(2) Therules shall in particular provide-
+(2) The rules shall in particular provide-
 
 (a) for securing that notice of the proceedings shall be given at such time and in such manner as may be specified by the rules, to the person who is the subject of the proceedings;
 
@@ -676,9 +676,9 @@ Miscellaneous
 
 (2) A person may, if otherwise eligible, be a member of both the Disciplinary Committee and the Investigating Panel, but no person who acted as a member of the Investigating Panel with respect to any case shall act as a member of the Disciplinary Committee with respect to that case.
 
-8. TheDisciplinary Committee or the Investigating Panel may act notwithstanding any vacancy in its membership; and the proceedings of either body shall not be invalidated by any irregularity in the appointment of a member of that body or subject to paragraph 7 (2) of this Schedule, by reason of the fact that any person who was not entitled to do so took part in the proceedings of that body.
+8. The Disciplinary Committee or the Investigating Panel may act notwithstanding any vacancy in its membership; and the proceedings of either body shall not be invalidated by any irregularity in the appointment of a member of that body or subject to paragraph 7 (2) of this Schedule, by reason of the fact that any person who was not entitled to do so took part in the proceedings of that body.
 
-9. Anydocument authorised or required by virtue of this Act to be served on the Disciplinary Committee or the Investigating Panel shall be served on the Registrar.
+9. Any document authorised or required by virtue of this Act to be served on the Disciplinary Committee or the Investigating Panel shall be served on the Registrar.
 
 10. Any expenses of the Disciplinary Committee or the Investigating Panel shall be defrayed by the Institute.
 

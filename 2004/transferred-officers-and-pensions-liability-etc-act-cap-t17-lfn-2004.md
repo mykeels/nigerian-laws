@@ -70,7 +70,7 @@ Provided that new terms and conditions of service subsequently brought into forc
 
 (4) In this section, "an Agency" means-
 
-(a) theinterim Common Service Agency established under the Interim Common Services Agency Act;
+(a) the interim Common Service Agency established under the Interim Common Services Agency Act;
 
 (b) the Eastern States Interim Assets and Liabilities Agency established under the Eastern States Interim Assets and Liabilities Agency Act.
 

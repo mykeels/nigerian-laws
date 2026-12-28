@@ -84,7 +84,7 @@ An Act to establish for Nigeria, a Federal Capital Territory and to provide for 
 
 (a) the choice of site for the location of the Capital city within the Capital Territory;
 
-(b) thepreparation of a master-plan for the Capital city and of land use with respect to town and country planning within the rest of the Capital Territory;
+(b) the preparation of a master-plan for the Capital city and of land use with respect to town and country planning within the rest of the Capital Territory;
 
 (c) the provision of municipal services within the Federal Capital Territory;
 
@@ -92,7 +92,7 @@ An Act to establish for Nigeria, a Federal Capital Territory and to provide for 
 
 (e) the co-ordination of the activities of all ministries, departments and agencies of the Government of the Federation within the Federal Capital Territory.
 
-(2) Subjectto the other provisions of this Act, the Authority shall have power to do anything which in its opinion is calculated to facilitate the carrying on of its activities including, without prejudice to the generality of the foregoing, power-
+(2) Subject to the other provisions of this Act, the Authority shall have power to do anything which in its opinion is calculated to facilitate the carrying on of its activities including, without prejudice to the generality of the foregoing, power-
 
 (a) to sue and be sued in its corporate name;
 
@@ -100,7 +100,7 @@ An Act to establish for Nigeria, a Federal Capital Territory and to provide for 
 
 (c) to construct and maintain such roads, railways, sidings tramways, bridges, reservoirs, water courses, buildings, plant and machinery and such other works as may be necessary for, or conducive to, the discharge of its functions under this Act;
 
-(d) topurchase or otherwise acquire or take over any asset, business, property, privilege, contract, right, obligation and liability of any person or body (whether corporate or unincorporated) in furtherance of its activities;
+(d) to purchase or otherwise acquire or take over any asset, business, property, privilege, contract, right, obligation and liability of any person or body (whether corporate or unincorporated) in furtherance of its activities;
 
 (e) to enter into contracts or partnerships with any person or body (whether corporate or unincorporated which in the opinion of the Authority will facilitate the discharge of its functions under this Act;
 
@@ -110,7 +110,7 @@ An Act to establish for Nigeria, a Federal Capital Territory and to provide for 
 
 (h) to exercise such other powers as are necessary or expedient for giving full effect to the provisions of this Act.
 
-(3) Exceptwith the general or special approval of the President and as otherwise prescribed by this Act the Authority shall not have power to borrow money or to dispose of any property.
+(3) Except with the general or special approval of the President and as otherwise prescribed by this Act the Authority shall not have power to borrow money or to dispose of any property.
 
 ## Executive Secretary and other Staff of the Authority.
 
@@ -128,7 +128,7 @@ An Act to establish for Nigeria, a Federal Capital Territory and to provide for 
 
 (2) In computing compensation payable under this Act, account shall be taken of any building or crops on the land acquired for the purpose of this Act, so however that any compensation payable shall be, as respects-
 
-(a) landaffected by this Act, for an amount equal to the total rent paid by the lessee over the period between the date of the execution of the lease and the date of its determination by the Authority together with interest at the bank rate between the last-mentioned date and the date of payment of compensation;
+(a) land affected by this Act, for an amount equal to the total rent paid by the lessee over the period between the date of the execution of the lease and the date of its determination by the Authority together with interest at the bank rate between the last-mentioned date and the date of payment of compensation;
 
 (b) building on such land, for the amount of the actual cost of construction of the building (less any depreciation) together with interest at the bank rate over the period between the date of the acquisition of such building and the date of payment of compensation;
 
@@ -148,7 +148,7 @@ Provided that the Authority may make a general order with respect to the interim
 
 (2) The Authority shall have power to require every person who, otherwise than in pursuance of an approval granted or order made under subsection (1) of this section, proceeds with or does any work within the Federal Capital Territory to remove any work performed and reinstate the land or, where applicable, the building, in the condition in which it was before the commencement of such work, and in the event of any failure on the part of any such person to comply with any such requirement, the Authority shall cause the necessary work to be carried out, and may recover the expenses thereof from such person as a debt.
 
-(3) Inthis section-
+(3) In this section-
 
 "Development" means the carrying out of any building, engineering, mining or other operations in, on, over or under land or water, or the making of any material change in the use of any land or buildings thereon or of any stretch of water whatsoever;
 
@@ -204,7 +204,7 @@ Provided that the Authority may make a general order with respect to the interim
 
 (3) The laws set out in the Second Schedule to this Act and applying in the Federal Capital Territory by virtue of subsection (1) of this section shall have effect with such modifications as may be necessary to bring them into conformity with the Constitution of the Federal Republic of Nigeria as affected by the Constitution (Suspension and Modification) Act and, in particular-
 
-(a) referencesin any such laws to Region, State or Federal Territory of Lagos shall, unless the context otherwise requires be construed as references to the Federal Capital Territory;
+(a) references in any such laws to Region, State or Federal Territory of Lagos shall, unless the context otherwise requires be construed as references to the Federal Capital Territory;
 
 (b) functions conferred by any such law on the Governor, Premier, Military Governor or Administrator, Minister or any Commissioner in the Government of a State shall, without prejudice to the exercise of those functions by the President and until other provision in respect of any such function is made by the authority having power to do so, vest in the Minister charged with responsibility for the Federal Capital Territory.
 
@@ -216,7 +216,7 @@ Provided that the Authority may make a general order with respect to the interim
 
 ## Interpretation of Applicable Laws.
 
-15. TheInterpretation Act shall apply for the interpretation of the laws set out in the Schedule to this Act.
+15. The Interpretation Act shall apply for the interpretation of the laws set out in the Schedule to this Act.
 
 ## Appeals from decisions of Upper Area Courts etc.
 
@@ -236,9 +236,9 @@ may appeal there from to the High Court.
 
 ## Delegation of powers to the Minister for the Federal Capital Territory.
 
-18. Asfrom the 28th May, 1984, the President, has delegated to the Minister of the Federal Capital Territory, the following functions, that is to say-
+18. As from the 28th May, 1984, the President, has delegated to the Minister of the Federal Capital Territory, the following functions, that is to say-
 
-(a) anyfunction or power conferred on the Chairman of the Federal Capital Development Authority under this Act;
+(a) any function or power conferred on the Chairman of the Federal Capital Development Authority under this Act;
 
 (b) any executive power of the Federal Government vested in the President pursuant to section 263(a) or any other section of the Constitution of the Federal Republic of Nigeria and exercisable within the Federal Capital Territory;
 
@@ -246,7 +246,7 @@ may appeal there from to the High Court.
 
 (d) the powers vested in the President by section 1(1)(d)(i) of the Public Officers (Special Provisions) Act; and
 
-(e) suchother functions as the President may from time to time confer on the Minister.
+(e) such other functions as the President may from time to time confer on the Minister.
 
 ## Exemption from such delegation.
 
@@ -258,7 +258,7 @@ may appeal there from to the High Court.
 
 ## Interpretation.
 
-20. Inthis Act, unless the context otherwise requires-
+20. In this Act, unless the context otherwise requires-
 
 "The Authority" means the Federal Capital Development Authority established by section 3 of this Act;
 
@@ -272,7 +272,7 @@ may appeal there from to the High Court.
 
 ## Short title
 
-21. ThisAct may be cited as the Federal Capital Territory Act.
+21. This Act may be cited as the Federal Capital Territory Act.
 
 ## First Schedule
 

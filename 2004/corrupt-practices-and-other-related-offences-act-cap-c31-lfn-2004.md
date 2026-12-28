@@ -28,99 +28,99 @@ An Act to prohibit and prescribe punishment for corrupt practices and other rela
 
 9. Powers and Immunities of officers of the Commission.
 
-10. Generalduties of the Commission to receive, investigate complaint and prosecute offenders, etc.
+10. General duties of the Commission to receive, investigate complaint and prosecute offenders, etc.
 
 11. Standing orders.
 
 12. Gratificationby an official.
 
-13. Corruptoffers to public officers.
+13. Corrupt offers to public officers.
 
-14. Corruptdemand by persons.
+14. Corrupt demand by persons.
 
-15. Fraudulentacquisition of property.
+15. Fraudulent acquisition of property.
 
-16. Fraudulentreceipt of property.
+16. Fraudulent receipt of property.
 
-17. Penaltyfor offences committed through postal system.
+17. Penalty for offences committed through postal system.
 
 18. Deliberatefrustration of investigation by the Commission.
 
-19. Makingfalse statement or return.
+19. Making false statement or return.
 
 20. Gratificationby and through agents.
 
-21. Briberyof public officer.
+21. Bribery of public officer.
 
-22. Usingoffice or position for gratification.
+22. Using office or position for gratification.
 
-23. Forfeitureof gratification and other penalties.
+23. Forfeiture of gratification and other penalties.
 
 24. Briberyin relation to auction.
 
 25. Briberyfor giving assistance, etc., in regard to contracts.
 
-26. Dutyto report bribery transactions.
+26. Duty to report bribery transactions.
 
-27. Dealingwith, using, holding, receiving or concealing gratification.
+27. Dealing with, using, holding, receiving or concealing gratification.
 
 28. Making false or misleading statement to the Commission.
 
 29. Attempts,conspiracies, abetments, punishable as offence.
 
-30. Delegationof Attorney-General’s power to prosecute.
+30. Delegation of Attorney-General’s power to prosecute.
 
-31. Powerto investigate reports and enquire into information.
+31. Power to investigate reports and enquire into information.
 
-32. Powerto examine persons.
+32. Power to examine persons.
 
-33. Summonsagainst suspects.
+33. Summons against suspects.
 
-34. Formsand service of summons.
+34. Forms and service of summons.
 
-35. Serviceof summons.
+35. Service of summons.
 
 36. Substituted service.
 
-37. Acknowledgementof service.
+37. Acknowledgement of service.
 
-38. Detentionof person refusing to acknowledge service.
+38. Detention of person refusing to acknowledge service.
 
-39. Offenceunder Act to be seizable offences and bailable, etc.
+39. Offence under Act to be seizable offences and bailable, etc.
 
-40. Prohibitionof dealing with property outside Nigeria.
+40. Prohibition of dealing with property outside Nigeria.
 
-41. Forfeitureof property upon prosecution for an offence.
+41. Forfeiture of property upon prosecution for an offence.
 
-42. Independentcounsel to investigate President, etc.
+42. Independent counsel to investigate President, etc.
 
 43. Presumptionin certain offences, etc.
 
-44. Publicevidence of corroboration.
+44. Public evidence of corroboration.
 
 45. Presumptionin favour of admissibility of certificate issued by principal or employer, etc.
 
-46. Joinderof offences.
+46. Joinder of offences.
 
-47. Certificateof indemnity in favour of full disclosure.
+47. Certificate of indemnity in favour of full disclosure.
 
-48. Protectionof informers and information.
+48. Protection of informers and information.
 
-49. Protectionof officers of the Commission.
+49. Protection of officers of the Commission.
 
-50. Liabilityfor offences outside Nigeria.
+50. Liability for offences outside Nigeria.
 
-51. Applicationof provisions of this Act to any prescribed offence.
+51. Application of provisions of this Act to any prescribed offence.
 
-52. Generalpenalty for other offences.
+52. General penalty for other offences.
 
-53. Powersof police officers under this Act.
+53. Powers of police officers under this Act.
 
-54. Rightof appeal.
+54. Right of appeal.
 
-55. Repealof Act No. 5 of 2000.
+55. Repeal of Act No. 5 of 2000.
 
-56. Appointmentsunder the Corrupt Practices and Other Related Offences Act,
+56. Appointments under the Corrupt Practices and Other Related Offences Act,
 
 CORRUPT PRACTICES AND OTHER RELATED OFFENCES ACT, 2003
 
@@ -212,7 +212,7 @@ ENACTED by the NATIONAL ASSEMBLY of the Federal Republic of Nigeria
 
 Establishment of Commission, Appointments and Powers
 
-3. (1) Thereis established a body to be known as the Anti-Corruption Commission (hereinafter in this Act referred to as "the Commission").
+3. (1) There is established a body to be known as the Anti-Corruption Commission (hereinafter in this Act referred to as "the Commission").
 
 (2) The Commission shall be a body corporate with perpetual succession and a common seal and may sue and be sued in its corporate name.
 
@@ -376,7 +376,7 @@ is guilty of an offence of official corruption and on conviction be liable to im
 
 22. Any public officer who uses his office or position to gratify or confer any corrupt or unfair advantage upon himself or any relation or associate of the public officer or any other public officer is guilty of an offence and on conviction be liable to imprisonment for five (5) years without option of fine.
 
-23. Withoutprejudice to any sentence of imprisonment imposed under this Act, a Public Officer or other person found guilty of soliciting, offering or receiving gratification shall forfeit the gratification and pay a fine of not less than five times the sum or value of the gratification which is the subject -matter of the offence where such gratification is capable of being valued or is of a pecuniary nature, or ten thousand Naira, whichever is the higher.
+23. Without prejudice to any sentence of imprisonment imposed under this Act, a Public Officer or other person found guilty of soliciting, offering or receiving gratification shall forfeit the gratification and pay a fine of not less than five times the sum or value of the gratification which is the subject -matter of the offence where such gratification is capable of being valued or is of a pecuniary nature, or ten thousand Naira, whichever is the higher.
 
 24. (1) Any person who, without lawful authority or reasonable excuse, offers any advantage to any other person as an inducement to or reward for or otherwise on account of that other person's refraining or having refrained from bidding at any auction conducted by or on behalf of any public body, is guilty of an offence.
 

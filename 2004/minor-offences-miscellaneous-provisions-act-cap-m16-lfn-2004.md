@@ -26,7 +26,7 @@ Notwithstanding anything to the contrary in the Criminal Code, Penal Code (North
 
 (a) a person shall not be accused of or charged with-
 
-(i) theoffence of wandering (by whatever name called); or
+(i) the offence of wandering (by whatever name called); or
 
 (ii) any other offence by reason only of his being found wandering (by whatever name called),
 

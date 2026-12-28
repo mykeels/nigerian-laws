@@ -36,15 +36,15 @@ An Act to provide, among other things, for treaty-making procedure and the desig
 
 ## 3. Classification of treaties
 
-(1) Treatiesshall be classified into¾
+(1) Treaties shall be classified into¾
 
-(a) law-makingtreaties, being agreements constituting rules which govern inter-state relationship and co-operation in any area of endeavour and which have the effect of altering or modifying existing legislation or which affects the legislative powers of the National Assembly;
+(a) law-making treaties, being agreements constituting rules which govern inter-state relationship and co-operation in any area of endeavour and which have the effect of altering or modifying existing legislation or which affects the legislative powers of the National Assembly;
 
-(b) agreementswhich impose financial, political and social obligations on Nigeria or which are of scientific or technological import;
+(b) agreements which impose financial, political and social obligations on Nigeria or which are of scientific or technological import;
 
-(c) agreementswhich deal with mutual exchange of cultural and educational facilities.
+(c) agreements which deal with mutual exchange of cultural and educational facilities.
 
-(2) Thetreaties or agreements specified in¾
+(2) The treaties or agreements specified in¾
 
 (a) paragraph (a) of subsection (1) of this section need to be enacted into law;
 

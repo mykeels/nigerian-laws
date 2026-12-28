@@ -110,7 +110,7 @@ Prohibition of expulsion of refugees, etc.
 
 (4) A person who has lawfully entered into or is lawfully present in Nigeria and who wishes to remain in Nigeria on the grounds that he is a refugee within the meaning of this Act, shall not be compelled to leave Nigeria unless he has found another country of asylum.
 
-### 2. Officeto be responsible for matters relating to refugees
+### 2. Office to be responsible for matters relating to refugees
 
 The office of the Secretary to the Federal Government shall, subject to the provisions of this Act, be charged with responsibility for matters relating to refugees or refugee status.
 
@@ -856,7 +856,7 @@ Considering that the Convention relating to the Status of refugees done at Genev
 
 Considering that new refugee situations have arisen since the Convention was adopted and that the refugees concerned may therefore not fall within the scope of the Convention.
 
-Considering that it is desirable that equal status should be enjoyed by all refugees covered by the definition in the Convention, irrespective of the dateline 1 January, 1951.
+Considering that it is desirable that equal status should be enjoyed by all refugees covered by the definition in the Convention, irrespective of the date line 1 January, 1951.
 
 Have agreed as follows-
 

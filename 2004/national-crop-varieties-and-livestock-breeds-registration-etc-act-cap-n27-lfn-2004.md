@@ -38,11 +38,11 @@ An Act to introduce a register for the certification, registration and release o
 
 [14th October, 1987] [Commencement.]
 
-## 1. Establishmentof the National Crop Varieties and Livestock Breeds Register
+## 1. Establishment of the National Crop Varieties and Livestock Breeds Register
 
 There is hereby established for the purposes of this Act a register to be known as the National Register for Crop Varieties and Livestock Breeds (in this Act referred to as “the National Register”) in which shall be inscribed in a permanent form the names of old and new crop varieties and livestock breeds in Nigeria.
 
-## 2. Appointmentof Registrar, etc.
+## 2. Appointment of Registrar, etc.
 
 (1) There shall for the purposes of this Act be appointed a Registrar and such other grades of assistants as the Registrar may consider necessary for the enforcement of the provisions of this Act.
 
@@ -52,19 +52,19 @@ There is hereby established for the purposes of this Act a register to be known 
 
 (4) Any act or thing required by this Act to be done by, to, or before the Registrar may be done by, to, or before any assistant authorised generally or especially in that behalf in writing by the Registrar.
 
-## 3. Alterationof Register
+## 3. Alteration of Register
 
 (1) No person may insert, delete, alter, cause to be inserted, deleted or altered any particular in the Register relating to any registered crop variety or livestock breed unless he is authorised in writing to do so by the Registrar.
 
 (2) Any person duly authorised by the Registrar to insert, delete or alter any particulars in the National Register shall forthwith make the insertion, deletion or alteration and shall notify the Registrar in writing when such insertion, deletion or alteration has been completed.
 
-## 4. Custodyof Register
+## 4. Custody of Register
 
 (1) The Registrar shall secure the safety of the National Register maintained under this Act which shall be in his custody when not in use.
 
 (2) The National Register shall be kept in such a way as the Registrar may from time to time direct.
 
-## 5. Establishmentof the National Crop Varieties Livestock Breeds Registration and Release Committee
+## 5. Establishment of the National Crop Varieties Livestock Breeds Registration and Release Committee
 
 (1) There is hereby established a committee to be known as the National Crop Varieties and Livestock Breeds Registration and Release Committee (in this Act referred to as “the Committee”) which shall operate under the Genetic Resources Unit of the Department of Agricultural Science of the Federal Ministry of Science and Technology and shall be charged with the general responsibility for crop varieties and livestock breed validation, registration, naming and release in Nigeria.
 

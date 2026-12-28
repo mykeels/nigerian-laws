@@ -138,7 +138,7 @@ There is hereby established a body to be known as the Nigerian Press Council (in
 
 (b) with not less than twenty years experience as a journalist.
 
-(3) The members of the Council appointed under paragraphs (d) and (f) ofsubsection (1) of this section shall be appointed by the Minister and members of the Council appointed under paragraphs (a), (b), (c), (e), (g) and (h) of the said subsection shall be appointed by the Minister after an election by or on the nomination of the union, association or other body concerned.
+(3) The members of the Council appointed under paragraphs (d) and (f) of subsection (1) of this section shall be appointed by the Minister and members of the Council appointed under paragraphs (a), (b), (c), (e), (g) and (h) of the said subsection shall be appointed by the Minister after an election by or on the nomination of the union, association or other body concerned.
 
 (4) The supplementary provisions set out in the First Schedule to this Act shall have effect with respect to the tenure of office and proceedings of the Council and the other matters contained therein.
 
@@ -560,7 +560,7 @@ In this Act, unless the context otherwise requires-
 
 "news agencies" mean any agency engaged in the collection and dissemination of news, pictures and features;
 
-"owner", "printer" or "publisher" meansthe body corporate which owns, prints or publishes a newspaper documented under this Act;
+"owner", "printer" or "publisher" means the body corporate which owns, prints or publishes a newspaper documented under this Act;
 
 "press" includes radio, television, wire services, newspaper, magazines and such other channels of communication involved in the collection and dissemination of information;
 
@@ -596,7 +596,7 @@ Supplementary provisions relating to the Council
 
 4. At any time while the office of the chairman is vacant or the chairman is, in the opinion of the Council, permanently or temporarily unable to perform the functions of his office a vice-chairman appointed from members present shall perform those functions and reference in this Schedule to the chairman shall be construed accordingly.
 
-5. (1) Subjectto the provisions of any standing orders of the Council, the Council shall meet whenever it is summoned by the chairman, and if the chairman is required to do so by notice given to him by not less than six other members, he shall summon a meeting of the Council to be held within seven days from the date on which the notice is given.
+5. (1) Subject to the provisions of any standing orders of the Council, the Council shall meet whenever it is summoned by the chairman, and if the chairman is required to do so by notice given to him by not less than six other members, he shall summon a meeting of the Council to be held within seven days from the date on which the notice is given.
 
 (2) At any meeting of the Council, the chairman or in his absence the vice-chairman shall preside at that meeting.
 
@@ -604,7 +604,7 @@ Supplementary provisions relating to the Council
 
 (4) Notwithstanding anything in the foregoing provisions of this paragraph, the first meeting of the Council shall be summoned by the Minister.
 
-6. (1) TheCouncil may appoint one or more committees to carry out on behalf of the Council, such of its functions as the Council may determine.
+6. (1) The Council may appoint one or more committees to carry out on behalf of the Council, such of its functions as the Council may determine.
 
 (2) A committee appointed under this paragraph shall consist of the number of persons determined by the Council, and not more than one third of those persons may be persons who are not members of the Council; and a person other than a member of the Council shall hold office on the committee in accordance with the terms of his appointment.
 

@@ -34,133 +34,133 @@ Health (general provisions)
 
 10. Lighting.
 
-11. Drainageof floors.
+11. Drainage of floors.
 
-12. Sanitaryconveniences.
+12. Sanitary conveniences.
 
-13. Dutyof inspector as to sanitary defects remediable by local authority.
+13. Duty of inspector as to sanitary defects remediable by local authority.
 
 ### PART III
 
 Safety (general provisions)
 
-14. Primemovers.
+14. Prime movers.
 
-15. Transmissionmachinery.
+15. Transmission machinery.
 
-16. Poweredmachinery.
+16. Powered machinery.
 
-17. Othermachinery.
+17. Other machinery.
 
-18. Provisionsas to unfenced machinery.
+18. Provisions as to unfenced machinery.
 
 19. Construction and maintenance of fencing.
 
-20. Constructionand disposal of new machinery.
+20. Construction and disposal of new machinery.
 
-21. Vesselscontaining dangerous liquids.
+21. Vessels containing dangerous liquids.
 
 22. Self‐acting machines.
 
-23. Trainingand supervision of inexperienced workers.
+23. Training and supervision of inexperienced workers.
 
-24. Hoistsand lifts.
+24. Hoists and lifts.
 
 25. Chains,ropes and lifting tackle.
 
-26. Cranesand other lifting machines.
+26. Cranes and other lifting machines.
 
-27. Registerof chains, etc., and other lifting machines.
+27. Register of chains, etc., and other lifting machines.
 
-28. Safemeans of access and safe place of employment.
+28. Safe means of access and safe place of employment.
 
-29. Precautionsin places where dangerous fumes are likely to be present.
+29. Precautions in places where dangerous fumes are likely to be present.
 
-30. Precautionswith respect to explosives or inflammable dust, gas, vapour or substance.
+30. Precautions with respect to explosives or inflammable dust, gas, vapour or substance.
 
-31. Steamboilers.
+31. Steam boilers.
 
-32. Steamreceivers and steam containers.
+32. Steam receivers and steam containers.
 
 33. Airreceivers.
 
-34. Exceptionas to steam boilers, steam receivers, steam containers and air receivers.
+34. Exception as to steam boilers, steam receivers, steam containers and air receivers.
 
-35. Preventionof fire.
+35. Prevention of fire.
 
-36. Safetyprovisions in case of fire.
+36. Safety provisions in case of fire.
 
-37. Powerof inspector to issue improvement notice.
+37. Power of inspector to issue improvement notice.
 
-38. Powerof inspector to issue prohibition notice as to dangerous factory.
+38. Power of inspector to issue prohibition notice as to dangerous factory.
 
-39. Appealagainst notice.
+39. Appeal against notice.
 
 ### PART IV
 
 Welfare (general provisions)
 
-40. Supplyof drinking water.
+40. Supply of drinking water.
 
-41. Washingfacilities.
+41. Washing facilities.
 
-42. Accommodationfor clothing.
+42. Accommodation for clothing.
 
 43. First‐aid.
 
-44. Exemptionif ambulance room is provided.
+44. Exemption if ambulance room is provided.
 
 ### PART V
 
 Health, safety and welfare (special provisions and regulations)
 
-45. Removalof dust or fumes.
+45. Removal of dust or fumes.
 
-46. Mealsin certain dangerous trades.
+46. Meals in certain dangerous trades.
 
-47. Protectiveclothing and appliances.
+47. Protective clothing and appliances.
 
-48. Protectionof eyes in certain processes.
+48. Protection of eyes in certain processes.
 
-49. Powerto make regulations for health, safety and welfare.
+49. Power to make regulations for health, safety and welfare.
 
-50. Powerto take samples.
+50. Power to take samples.
 
 ### PART VI
 
 Notification and investigation of accidents and industrial diseases
 
-51. Notificationof accidents.
+51. Notification of accidents.
 
-52. Powerto extend dangerous occurrences provisions as to notice of accidents.
+52. Power to extend dangerous occurrences provisions as to notice of accidents.
 
-53. Notificationof industrial disease.
+53. Notification of industrial disease.
 
 ### PART VII
 
 Special applications, extensions and miscellaneous provisions
 
-54. Premiseswhere part of building is separate factory.
+54. Premises where part of building is separate factory.
 
 55. Docks,wharves and quays.
 
-56. Premisesin which steam boilers are used.
+56. Premises in which steam boilers are used.
 
-57. Powerto extend application of provisions of Act.
+57. Power to extend application of provisions of Act.
 
 ### PART VIII
 
 General registers, etc.
 
-58. Generalregisters.
+58. General registers.
 
-59. Preservationof registers and records.
+59. Preservation of registers and records.
 
-60. Postingof abstract of Act, regulations and notices.
+60. Posting of abstract of Act, regulations and notices.
 
-61. Dutiesof persons employed.
+61. Duties of persons employed.
 
-62. Prohibitionof deductions from wages.
+62. Prohibition of deductions from wages.
 
 ### PART IX
 
@@ -168,15 +168,15 @@ Administration
 
 63. Report.
 
-64. Appointmentof inspectors.
+64. Appointment of inspectors.
 
-65. Powersof inspectors.
+65. Powers of inspectors.
 
-66. Powerof inspectors to conduct proceedings before a magistrate's court.
+66. Power of inspectors to conduct proceedings before a magistrate's court.
 
-67. Provisionsas to regulations made under this Act.
+67. Provisions as to regulations made under this Act.
 
-68. Publicationin the Gazette of certificates issued or revoked by the Director of Factories.
+68. Publication in the Gazette of certificates issued or revoked by the Director of Factories.
 
 ### PART X
 
@@ -184,29 +184,29 @@ Offences, penalties and legal proceedings
 
 69. Offences.
 
-70. Penaltyfor offences for which no express penalty is provided.
+70. Penalty for offences for which no express penalty is provided.
 
-71. Penaltyin cases of death or injury.
+71. Penalty in cases of death or injury.
 
-72. Forgeryof certificates, false entries and false declarations.
+72. Forgery of certificates, false entries and false declarations.
 
-73. Penaltyfor persons actually committing offence for which occupier is liable.
+73. Penalty for persons actually committing offence for which occupier is liable.
 
-74. Powersof occupier or owner to exempt himself from liability on the conviction of actual offender.
+74. Powers of occupier or owner to exempt himself from liability on the conviction of actual offender.
 
-75. Proceedingsagainst persons other than occupier or owners.
+75. Proceedings against persons other than occupier or owners.
 
-76. Ownerof machine liable in certain cases instead of occupier.
+76. Owner of machine liable in certain cases instead of occupier.
 
-77. Prosecutionof offences.
+77. Prosecution of offences.
 
-78. Specialprovisions as to evidence.
+78. Special provisions as to evidence.
 
-79. Serviceand sending of documents, etc.
+79. Service and sending of documents, etc.
 
-80. Powerto modify agreements.
+80. Power to modify agreements.
 
-81. Powerto apportion expenses.
+81. Power to apportion expenses.
 
 ### PART XI
 
@@ -214,19 +214,19 @@ General
 
 82. Saving.
 
-83. Generalapplication.
+83. General application.
 
-84. Applicationto factories belonging to Government of the Federation or States.
+84. Application to factories belonging to Government of the Federation or States.
 
-85. Powerto exempt in cases of emergency.
+85. Power to exempt in cases of emergency.
 
-86. Repealsand savings.
+86. Repeals and savings.
 
-87. Meaningof factory.
+87. Meaning of factory.
 
 88. Interpretation.
 
-89. Shorttitle.
+89. Short title.
 
 ### Schedule
 
@@ -256,7 +256,7 @@ The Director of Factories shall keep a register of factories in which he shall c
 
 (2) An application under this section shall be filed with the Director of Factories at least six months before the commencement of actual construction of a building or structures intended to be used as a factory.
 
-(3) Anperson who‐
+(3) An person who‐
 
 (a) not having been issued a certificate of registration as aforesaid, occupies or uses a factory or any premises which have not been registered as a factory; or
 
@@ -314,7 +314,7 @@ Health (general provisions)
 
 (2) Where it appears to the Director of Factories that in any class or description of factory or part thereof any of the provisions of subsection (1) of this section are not required for the purpose of keeping the factory in a
 
-cleanstate or are by reason of special circumstances inappropriate or inadequate for such purpose, he may, by order published in the Gazette, direct that those provisions shall not apply to factories, of that class or description, or shall apply as varied by the order.
+clean state or are by reason of special circumstances inappropriate or inadequate for such purpose, he may, by order published in the Gazette, direct that those provisions shall not apply to factories, of that class or description, or shall apply as varied by the order.
 
 ### 8. Overcrowding
 
@@ -710,7 +710,7 @@ Provided that this subsection shall not apply to any such set of receivers unles
 
 "safe working pressure" means, in the case of a new steam receiver, that specified in the certificate referred to in subsection (8) (a) of this section, and, in the case of a steam receiver which has been examined in accordance with the provisions of this section, that specified in the report of the last examination;
 
-"steamcontainer" means any vessel (other than a steam pipe or coil) constructed with a permanent outlet into the atmosphere or into a space where the pressure does not exceed atmospheric pressure and through which steam is passed at atmospheric pressure or at approximately that pressure, for the purpose of heating, oiling, drying, evaporating, or other similar purpose;
+"steam container" means any vessel (other than a steam pipe or coil) constructed with a permanent outlet into the atmosphere or into a space where the pressure does not exceed atmospheric pressure and through which steam is passed at atmospheric pressure or at approximately that pressure, for the purpose of heating, oiling, drying, evaporating, or other similar purpose;
 
 "steam receiver" means any vessel or apparatus (other than a steam boiler, steam container, a steam pipe or coil or a part of a prime mover) used for containing steam under pressure greater than atmospheric pressure.
 
@@ -804,7 +804,7 @@ If the inspector is satisfied‐
 
 (b) that any process or work is carried on or anything is or has been done in any factory in such a manner as to constitute a risk of bodily injury,
 
-theinspector shall issue an improvement notice stating clearly the danger complained of and requiring the occupier of the factory to take such steps as may be specified in the notice to remedy the danger.
+the inspector shall issue an improvement notice stating clearly the danger complained of and requiring the occupier of the factory to take such steps as may be specified in the notice to remedy the danger.
 
 ### 38. Power of inspector to issue prohibition notice as to dangerous factory
 
@@ -872,7 +872,7 @@ Health, safety and welfare (special provisions and regulations)
 
 (1) In every factory in which, in connection with any process carried on there is given off any dust or fume or other impurity of such a character and to such extent as to be likely to be injurious or offensive to the persons employed, or any substantial quantity of dust of any kind, all practicable measures shall be taken to protect the
 
-personsemployed against inhalation of the dust or fume or other impurity and to prevent its accumulating in any workroom, and in particular where the nature of the process makes it practicable, exhaust appliances shall be provided and maintained, as near as possible to the point of origin of the dust or fume or other impurity as to prevent it from polluting the air of any workroom.
+persons employed against inhalation of the dust or fume or other impurity and to prevent its accumulating in any workroom, and in particular where the nature of the process makes it practicable, exhaust appliances shall be provided and maintained, as near as possible to the point of origin of the dust or fume or other impurity as to prevent it from polluting the air of any workroom.
 
 (2) No stationary internal combustion engine shall be used unless provision is made for conducting the exhaust gases from the engine into the open air.
 
@@ -942,7 +942,7 @@ he may, subject to the provisions of this Act and the Labour Act, make such regu
 
 (c) to submit one part to the analyst,
 
-andany analysis under this section shall, if so required, be carried out by a government chemist in the public service of the Federation or a State.
+and any analysis under this section shall, if so required, be carried out by a government chemist in the public service of the Federation or a State.
 
 (3) A certificate purporting to be a certificate by a government chemist as aforesaid as to the result of an analysis of samples under this section shall in any proceedings under this Act be admissible as evidence of the matters stated therein, but any party to the proceedings may require the person by whom the analysis is made to be called as a witness.
 
@@ -998,7 +998,7 @@ and the owner of the building shall be responsible for any contravention of the 
 
 Provided that the owner of the building shall be responsible for the cleanliness of sanitary conveniences only when used in common by several tenants, and shall be responsible for any contravention of any of the aforementioned provisions of Part II of this Act in so far as the said provisions relate to matters within his control; and the occupier of the factory shall, in any case, be responsible for any contravention (whether as respects the
 
-factoryor otherwise) of any of the said provision of Part III of this Act with respect to any machinery or plant belonging to or supplied by him.
+factory or otherwise) of any of the said provision of Part III of this Act with respect to any machinery or plant belonging to or supplied by him.
 
 (2) In sections 37 and 38 of this Act, as they apply in relation to the factory and as they are applied by the foregoing subsection, references to the occupier shall be taken as references to the occupier of the factory or to the owner of the building, according to which of them is responsible in respect of the matters complained of.
 
@@ -1028,7 +1028,7 @@ factoryor otherwise) of any of the said provision of Part III of this Act with r
 
 (2) Subject as hereafter in this subsection provided, the provisions of this Act mentioned in subsection (1) of this section shall apply to the processes of loading, unloading or cooling of any ship in any dock or harbour, and to all machinery or plant used in those processes, as if the processes were carried on in a factory and the machinery or plant were machinery or plant in a factory and the person who carries on those processes were the occupier of a factory:
 
-Providedthat the provisions of this Act mentioned in the said paragraphs (a) and (b) of subsection (1) of this section shall not apply in relation to any such machinery or plant which is on board a ship and is the property of the ship owner.
+Provided that the provisions of this Act mentioned in the said paragraphs (a) and (b) of subsection (1) of this section shall not apply in relation to any such machinery or plant which is on board a ship and is the property of the ship owner.
 
 (3) For the purposes of this subsection, the expression "plant" includes any gangway or ladder used by any person employed to load or unload or coal a ship.
 
@@ -1058,7 +1058,7 @@ Providedthat the provisions of this Act mentioned in the said paragraphs (a) and
 
 ### 57. Power to extend application of provisions of Act
 
-TheMinister may, by order and subject to such conditions as may be specified in the order, extend the application of all or any of the provisions of this Act to any of the following classes of premises, processes or operations, that is to say‐
+The Minister may, by order and subject to such conditions as may be specified in the order, extend the application of all or any of the provisions of this Act to any of the following classes of premises, processes or operations, that is to say‐
 
 (a) warehouses (not forming part of any factory);
 
@@ -1180,7 +1180,7 @@ The Minister shall, within thirty days after the end of each financial year, sub
 
 (6) Any notice or certificate issued by the Director of Factories under the provisions of this Act may be issued for a limited period or without limitation of period and may be varied or revoked by the Director of Factories:
 
-Providedthat this section shall not apply as respects any certificate of registration of a factory issued by the Director of Factories under the provisions of Part I of this Act.
+Provided that this section shall not apply as respects any certificate of registration of a factory issued by the Director of Factories under the provisions of Part I of this Act.
 
 ### 66. Power of inspectors to conduct proceedings before a magistrate's court
 
@@ -1240,7 +1240,7 @@ Provided that‐
 
 ### 72. Forgery of certificates, false entries and false declarations
 
-Ifany person‐
+If any person‐
 
 (a) forges or counterfeits any certificate required by, under or for the purposes of this Act or any order or regulation made thereunder; or
 
@@ -1670,7 +1670,7 @@ Postal address of occupier ……………………………………………�
 
 Location of factory…………………………………………………………………………………………………..
 
-Purposeor work in respect of which premises have been registered……………………………………………….
+Purpose or work in respect of which premises have been registered……………………………………………….
 
 …………………………………………………………………………………………………………………………
 
@@ -1856,7 +1856,7 @@ This Declaration may be cited as the Declaration of Industrial Diseases Notice.
 
 2. Declaration
 
-Thediseases and illnesses specified in the Schedule hereto are hereby declared to be diseases or illnesses which might be contracted by an employed person by reason of the nature of his employment in a factory and which are therefore industrial diseases for the purpose of section 53 of the Act, and require to be notified to an inspector in accordance with that section.
+The diseases and illnesses specified in the Schedule hereto are hereby declared to be diseases or illnesses which might be contracted by an employed person by reason of the nature of his employment in a factory and which are therefore industrial diseases for the purpose of section 53 of the Act, and require to be notified to an inspector in accordance with that section.
 
 [Schedule.]
 
@@ -1968,7 +1968,7 @@ Vessels being loaded, unloaded or bunkered
 
 ##### PART IV
 
-Machineryplant and other appliances used when loading, unloading or bunkering
+Machinery plant and other appliances used when loading, unloading or bunkering
 
 REGULATION
 
@@ -2164,7 +2164,7 @@ A first‐aid box or cupboard shall be kept stocked and in good order and shall 
 
 There shall be provided for use at every dock at which the total number of persons employed at any time exceeds fifty, a suitably constructed ambulance maintained in good condition for the removal of persons seriously injured or sick, unless arrangements have been made for obtaining such an ambulance when required from a hospital or other place situate not more than two miles from the dock and connected by telephone:
 
-Providedthat a suitably equipped boat for the removal of persons seriously injured or sick may be used in place of an ambulance where such persons have to be removed by water.
+Provided that a suitably equipped boat for the removal of persons seriously injured or sick may be used in place of an ambulance where such persons have to be removed by water.
 
 ##### 11. Notices indicating location of first‐aid equipment
 
@@ -2238,7 +2238,7 @@ All fore and aft beams and thwarts hip beams used for hatch covering shall have 
 
 All hatch coverings shall be kept plainly marked to indicate the deck and hatch to which they belong and their position therein, but this regulation shall not apply in cases where all the hatch coverings of a ship are
 
-interchangeableor, in respect of marking of position, where all hatch coverings of a hatch are interchangeable; this regulation shall apply to fore and aft beams and to thwarts hip beams as it applies to hatch coverings.
+interchangeable or, in respect of marking of position, where all hatch coverings of a hatch are interchangeable; this regulation shall apply to fore and aft beams and to thwarts hip beams as it applies to hatch coverings.
 
 ##### 17. Maintenance of beams and coverings
 
@@ -2308,7 +2308,7 @@ Appropriate measures shall be taken to prevent the foot of a derrick being accid
 
 ##### 28. Cranes and winches: control of loads
 
-Cranesand winches shall be provided with such means as will reduce to a minimum the risk of the accidental descent of a load while being raised or lowered, and in particular the lever controlling the link motion reversing gear of a crane or winch shall be provided with a suitable spring or other locking arrangement.
+Cranes and winches shall be provided with such means as will reduce to a minimum the risk of the accidental descent of a load while being raised or lowered, and in particular the lever controlling the link motion reversing gear of a crane or winch shall be provided with a suitable spring or other locking arrangement.
 
 ##### 29. Access to and fencing of crane platforms
 
@@ -2344,7 +2344,7 @@ Where stacking, unstacking, stowing or unstowing of cargo or handling in connect
 
 ##### 34. Crane and winch drivers, and attendants
 
-Noperson under eighteen years of age and no person who is not sufficiently competent and reliable shall be employed to drive a crane or winch, whether driven by mechanical power or otherwise, or to give signals to a driver or to attend to cargo falls on winch‐ends or winch‐bodies.
+No person under eighteen years of age and no person who is not sufficiently competent and reliable shall be employed to drive a crane or winch, whether driven by mechanical power or otherwise, or to give signals to a driver or to attend to cargo falls on winch‐ends or winch‐bodies.
 
 ##### 35. Signalling
 
@@ -2556,7 +2556,7 @@ Provided that items (10) to (15) in this part need not be included in the standa
 
 ##### PART II
 
-Placeswhere more than fifty are employed
+Places where more than fifty are employed
 
 (1) a copy of the first‐aid leaflet (form LAB/F/13) issued by the Ministry of Employment, Labour and Productivity;
 
@@ -2606,7 +2606,7 @@ Provided that items (10) to (15) in this part need not be included in the standa
 
 [L.N. 5 of 1959.]
 
-undersections 54 and 60
+under sections 54 and 60
 
 [1st April, 1959]
 
@@ -2690,7 +2690,7 @@ In these Regulations, unless the context otherwise requires‐
 
 "planing machine" includes a machine for overhand planing or for thicknessing or for both operations;
 
-"woodworkingmachine" means a circular saw, plain band saw, planing machine, vertical spindle moulding machine or chain mortising machine operating on wood.
+"woodworking machine" means a circular saw, plain band saw, planing machine, vertical spindle moulding machine or chain mortising machine operating on wood.
 
 3. Duties
 
@@ -2756,7 +2756,7 @@ The cutter of every vertical spindle‐moulding machine shall when practicable b
 
 For such work as cannot be performed with an efficient guard for the cutter, the wood being moulded at every vertical spindle‐moulding machine, shall, if practicable, be held in a jig or holder of such construction as to reduce as far as possible the risk of accident to the worker.
 
-13. Provision of a "spike" at the bench of every vertical spindle‐mouldingmachine
+13. Provision of a "spike" at the bench of every vertical spindle‐moulding machine
 
 A suitable "spike" or push‐stick shall be kept available for use at the bench of every vertical spindle‐moulding machine.
 
@@ -2808,7 +2808,7 @@ These Regulations may be cited as the Factories (Notification of Dangerous Occur
 
 2. Extension of provisions relating to notification of accidents
 
-Theprovisions of section 51 of the Act (which require the giving of written notice of an accident in a factory in certain cases) are hereby extended and shall apply to the classes of dangerous occurrences, whether or not death or disablement is thereby caused, specified in the Schedule hereto and happening in any factory or in any dock in a port specified in the Schedule to the Docks (Safety of Labour) Regulations made under the Act.
+The provisions of section 51 of the Act (which require the giving of written notice of an accident in a factory in certain cases) are hereby extended and shall apply to the classes of dangerous occurrences, whether or not death or disablement is thereby caused, specified in the Schedule hereto and happening in any factory or in any dock in a port specified in the Schedule to the Docks (Safety of Labour) Regulations made under the Act.
 
 [Schedule. L.N. 104 of 1958.]
 

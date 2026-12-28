@@ -10,63 +10,63 @@ An Act to establish the Medical Laboratory Science Council of Nigeria, repeal th
 
 ## Arrangement of Sections
 
-1. Repealof L.F.N. 2004 Cap. I14.
+1. Repeal of L.F.N. 2004 Cap. I14.
 
-2. Establishmentof the Medical Laboratory Science Council of Nigeria.
+2. Establishment of the Medical Laboratory Science Council of Nigeria.
 
-3. Establishmentand membership of the Governing Board.
+3. Establishment and membership of the Governing Board.
 
 Functions of the Board.
 
-4. Appointmentof the Registrar.
+4. Appointment of the Registrar.
 
-5. Dutiesof the Registrar.
+5. Duties of the Registrar.
 
-6. Powersof the Board.
+6. Powers of the Board.
 
-7. Publicationof Register.
+7. Publication of Register.
 
-8. Admissibilityof Publication in evidence.
+8. Admissibility of Publication in evidence.
 
-9. Categoriesof members.
+9. Categories of members.
 
 10. Correspondence by the Registrar and removal of particulars of a member from the Register.
 
-11. Registrationof scientists, etc.
+11. Registration of scientists, etc.
 
-12. Approvedqualification, etc.
+12. Approved qualification, etc.
 
-13. Supervisionof instructions and examinations leading to approved qualifications.
+13. Supervision of instructions and examinations leading to approved qualifications.
 
-14. Establishmentof Disciplinary Committee and Investigation Panel.
+14. Establishment of Disciplinary Committee and Investigation Panel.
 
-15. Penaltiesfor unprofessional conduct.
+15. Penalties for unprofessional conduct.
 
 Miscellaneous and General
 
-17. Applicationof this Act to un-enrolled persons.
+17. Application of this Act to un-enrolled persons.
 
 18. When a person is deemed to practise as a member of the profession.
 
-19. Rulesas to practice, etc.
+19. Rules as to practice, etc.
 
-20. Provisionof library facilities, etc.
+20. Provision of library facilities, etc.
 
-21. Publicationof rules.
+21. Publication of rules.
 
 22. Offences.
 
-23. Directionby the Minister.
+23. Direction by the Minister.
 
 24. Fund of the Council
 
-25. Estimateof revenue and expenditure of the council.
+25. Estimate of revenue and expenditure of the council.
 
 26. Accounts.
 
 27. Annual reports.
 
-28. ThirdSchedule.
+28. Third Schedule.
 
 29. Interpretation.
 
@@ -136,11 +136,11 @@ The functions of the Board are to-
 
 (f) assess, evaluate and register foreign graduates of Medical Laboratory Science;
 
-(g) conductexaminations for technicians and assistants;
+(g) conduct examinations for technicians and assistants;
 
 (h) inspect, regulate and accredit medical laboratories; and
 
-(i) performsuch other functions as may be conferred on it by this Act.
+(i) perform such other functions as may be conferred on it by this Act.
 
 5. Appointment of the Registrar
 
@@ -164,7 +164,7 @@ The Registrar shall perform the following duties-
 
 (e) strike off the names of deceased members from the Register; and
 
-(f) publish the names of members who are in default in the payment of their annual subscriptions for more than fourmonths.
+(f) publish the names of members who are in default in the payment of their annual subscriptions for more than four months.
 
 7. Powers of the Board
 
@@ -272,7 +272,7 @@ and shall be accorded all the privileges approved by the Council by its rules, p
 
 14. Supervision of instructions and examinations leading to approved qualifications
 
-(1) TheBoard shall itself keep informed of the nature of-
+(1) The Board shall itself keep informed of the nature of-
 
 (a) the instruction given at an accredited institution to persons attending approved courses of training; and
 
@@ -304,7 +304,7 @@ and shall be accorded all the privileges approved by the Council by its rules, p
 
 (5) The provisions of the Second Schedule to this Act shall, so far as applicable to the Committee and the Panel respectively, have effect with respect to the bodies.
 
-(6) TheBoard may make rules as to acts which constitute professional misconduct.
+(6) The Board may make rules as to acts which constitute professional misconduct.
 
 16. Penalties for unprofessional conduct
 
@@ -362,9 +362,9 @@ A person not being a member of the Council, who but for this Act would have been
 
 ## 19. Rules as to practice, etc.
 
-(1) TheBoard may make rules for-
+(1) The Board may make rules for-
 
-(a) thetraining with suitable persons of approved members;
+(a) the training with suitable persons of approved members;
 
 (b) the supervision and regulation of the engagement, training and transfer of such approved members;
 
@@ -372,7 +372,7 @@ A person not being a member of the Council, who but for this Act would have been
 
 (d) the maintenance of good standard of medical laboratory practice and services with respect to regulation and control of private practice including statutory inspection, approval and monitoring of all medical laboratories including those adjoined to clinics, private and public health institutions
 
-(2) TheBoard may also make rules-
+(2) The Board may also make rules-
 
 (a) prescribing the amount and due date for payment of the annual subscription and for such purpose, different amounts may be prescribed by the rules in accordance with the standing of the member in the profession either as a Fellow, an Associate, or a Student Member;
 
@@ -384,7 +384,7 @@ A person not being a member of the Council, who but for this Act would have been
 
 ## 20. Provision of library facilities, etc.
 
-(1) TheCouncil shall-
+(1) The Council shall-
 
 (a) provide and maintain a library comprising books and publications for the advancement of knowledge of medical laboratory sciences, and such other books and publications as the Council may think necessary for the purpose; and
 
@@ -582,7 +582,7 @@ l. The quorum of the Committee shall be by simple majority.
 
 2. (1)The Chief Justice of Nigeria shall make rules as to the selection of members of the Committee for the purposes of any proceeding and as to the procedure to be followed and the rules of evidence to be observed in the proceedings before the Committee.
 
-(2) Therules shall in particular provide-
+(2) The rules shall in particular provide-
 
 (a) for securing that notice of the proceedings shall be given at such time and in such manner as may be specified by the rules, to the person who is the subject of the proceedings;
 
