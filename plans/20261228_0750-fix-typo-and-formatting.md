@@ -129,7 +129,7 @@ Leave out sections that don't apply. Take the title from the Act itself, and che
 
 ### Phase 5: keep it clean
 
-- [x] Run the linter, audit and link check on every pull request with GitHub Actions.
+- [x] Run the linter, audit and link check locally before each pull request. They don't run on GitHub, and `scripts/` is not in the repository.
 - [x] Add `CONTRIBUTING.md` with the target format and the legal text rules.
 
 Each phase is its own commit, with wording changes kept apart from formatting.
