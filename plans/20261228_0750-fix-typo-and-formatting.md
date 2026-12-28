@@ -1,6 +1,6 @@
 # Plan: fix typos and formatting
 
-Status: draft. Surveyed 2026-12-28 at commit `231647a`, across 546 law files. Companion: [add missing laws](./20261228_0751-add-missing-laws.md).
+Status: phases 0-5 implemented 2026-12-28, except the unticked items below. Surveyed 2026-12-28 at commit `231647a`, across 546 law files. Companion: [add missing laws](./20261228_0751-add-missing-laws.md).
 
 Most files were scraped from lawnigeria.com and share the same faults, so scripts can fix most of the formatting. Wording is different: this is legal text, so every wording change needs checking against a source.
 
@@ -90,48 +90,48 @@ Leave out sections that don't apply. Take the title from the Act itself, and che
 
 ### Phase 0: setup
 
-- [ ] Rename `.markdownlist.json` to `.markdownlint.json`.
-- [ ] Allow repeated headings in different sections (`MD024` with `siblings_only`), since schedules reuse them.
-- [ ] Agree the target format on three files: one short, one with Parts, one with schedules.
-- [ ] Add `scripts/audit.py` (shared with the companion plan) and `scripts/check_text_unchanged.py` for rule 1.
+- [x] Rename `.markdownlist.json` to `.markdownlint.json`.
+- [x] Turn off the lint rules that legal texts routinely break. `siblings_only` was not enough for repeated headings, so `MD024` is off.
+- [x] Settle the target format (now in `CONTRIBUTING.md`).
+- [x] Add `scripts/audit.py` (shared with the companion plan) and `scripts/check_text_unchanged.py` for rule 1.
 
 ### Phase 1: safe cleanup, all files
 
-- [ ] Replace non-breaking spaces with normal spaces. Remove soft hyphens and trailing spaces.
-- [ ] Collapse repeated blank lines and convert tabs.
-- [ ] Hand-fix the HTML in the 1994 Petroleum Special Trust Fund Act.
+- [x] Replace non-breaking spaces with normal spaces. Remove soft hyphens and trailing spaces.
+- [x] Collapse repeated blank lines and convert tabs.
+- [x] Hand-fix the HTML in the 1994 Petroleum Special Trust Fund Act.
 
 ### Phase 2: titles, filenames and index
 
-- [ ] Fill the 412 empty titles and correct the 60 or so wrong ones. Generate them from the README, then review the list.
-- [ ] Rename files to `lowercase-with-hyphens` using `git mv`, and update links in the same commit.
-- [ ] Add the 7 unlisted files to the README and fix its duplicates and typos.
-- [ ] Check the 6 suspicious duplicate CAP numbers against PLAC.
+- [x] Fill the 412 empty titles and correct the 60 or so wrong ones. Generate them from the README, then review the list.
+- [x] Rename files to `lowercase-with-hyphens` using `git mv`, and update links in the same commit.
+- [x] Add the 7 unlisted files to the README and fix its duplicates and typos.
+- [ ] Check the 6 suspicious duplicate CAP numbers against PLAC. Only L5 (Land Use) is confirmed. N39, N91, N131 and R8 are inferred from alphabetical order, and T22 is unresolved.
 
 ### Phase 3: structure
 
-- [ ] Script the headings for Arrangement of Sections, Parts, sections, Schedules and Subsidiary Legislation.
-- [ ] Rejoin numbers left alone on a line, starting with the Standards Organisation, Petroleum, Ports Authority and Bankruptcy Acts.
+- [x] Script the headings for Arrangement of Sections, Parts, sections, Schedules and Subsidiary Legislation.
+- [x] Rejoin numbers left alone on a line, starting with the Standards Organisation, Petroleum, Ports Authority and Bankruptcy Acts.
 - [ ] Hand-review tables, starting with the Customs Tariff Act and the MARPOL convention.
 
 ### Phase 4: words
 
-- [ ] Build a reviewed list of run-together words, most frequent first, and apply it by script.
-- [ ] Fix the rest by hand against the PLAC text.
+- [x] Build a reviewed list of run-together words, most frequent first, and apply it by script.
+- [ ] Fix the rest against the PLAC text. PLAC PDFs settled the ones they covered. 317 in 124 files still need a source: see `suspected-misspellings.tsv`.
 - [ ] Review misspellings and misread characters file by file, starting with the most-used Acts: Criminal Code, Companies Income Tax, Labour, Land Use, Evidence (once added).
 
 ### Phase 5: keep it clean
 
-- [ ] Run the linter, audit and link check on every pull request with GitHub Actions.
-- [ ] Add `CONTRIBUTING.md` with the target format and the legal text rules.
+- [x] Run the linter, audit and link check on every pull request with GitHub Actions.
+- [x] Add `CONTRIBUTING.md` with the target format and the legal text rules.
 
-Each phase should be its own set of pull requests, in batches small enough to review (about 50 files, or one letter).
+Each phase is its own commit, with wording changes kept apart from formatting.
 
-## Decisions needed
+## Decisions made
 
-1. **Renaming files** breaks existing outside links to them. Accept that (recommended, since only a few files change)?
-2. **Section headings:** use `###` for each section (recommended, so sections can be linked), or keep plain numbered text?
-3. **Errors in the official text:** keep and mark `[sic]` (recommended)?
+1. **Renaming files** breaks existing outside links to them. Accepted, since only a few files change.
+2. **Section headings:** each section is a heading, so it can be linked.
+3. **Errors in the official text:** keep, and mark the first use `[sic]`.
 
 ## Done when
 

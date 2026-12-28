@@ -1,0 +1,27 @@
+name: Checks
+
+on:
+  pull_request:
+  push:
+    branches: [master]
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Links, titles and missing text
+        run: python3 scripts/audit.py --warnings
+      - name: Joined words
+        if: always()
+        run: python3 scripts/split_joined_words.py --check
+      - name: Markdown
+        if: always()
+        run: npx --yes markdownlint-cli@0.45.0 "**/*.md"

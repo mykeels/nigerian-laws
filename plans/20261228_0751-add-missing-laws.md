@@ -2,6 +2,19 @@
 
 Status: draft. Surveyed 2026-12-28 at commit `231647a`. Do [fix typo and formatting](./20261228_0750-fix-typo-and-formatting.md) phases 0-1 first, so new files follow the agreed template.
 
+## Update after the formatting work (2026-12-28)
+
+The formatting pass changed or corrected some of what follows. The tables below are as first surveyed, at `231647a`.
+
+- **Already in the repo, filed under another law's name.** These were moved to their own files: Debt Management Bureau Act 2011, Administration of Criminal Justice Act 2015, Immigration Act 2015, Electoral Act 2010, Pension Reform Act 2014, Police Service Commission (Establishment) Act 2001 and Institute of Personnel Management of Nigeria Act (A 31). Don't add them again.
+- **Now missing instead.** The seven laws whose files held those texts: Debt Management Office (Establishment) Act 2003, Administration of Justice Commission Act (A3), Immigration Act (I1), Electoral Act (E6), Pension Reform Act 2004, Police and other Agencies Pensions Offices Act (P20) and Institute of Medical Laboratory Science Act (I14).
+- **University of Ilorin Act** (section D) is present: its filename was misspelled.
+- **MARPOL:** the repo has the 1973 convention, but not the 2007 Act that ratifies it.
+- **More wrong content:** `2004/corrupt-practices...c31` holds a 2003 Act, and `2004/nigerian-deposit-insurance-corporation...n102` holds the 2006 Act.
+- **README:** the 77 broken links are gone. Laws with no file are listed as "(not yet added)".
+- **CAP numbers:** L5 is confirmed as Land Use. N39, N91, N131 and R8 are now assigned by inference and still need a source.
+- **Possible gaps:** `scripts/audit.py --warnings` lists 75 files with section numbers that appear in the arrangement but not in the body. Check these against a source.
+
 ## Summary
 
 The repo has 546 law files. `README.md` links to 616, and 77 of those links are broken.
@@ -253,7 +266,7 @@ Of the 546 files, 302 say "No Subsidiary Legislation", 73 mention some, and 171 
 
 ### Phase 1: tooling
 
-- [ ] `scripts/audit.py`: report broken README links, unlisted files, files under 250 words, duplicate bodies, and sections listed but absent from the body.
+- [x] `scripts/audit.py`: report broken README links, unlisted files, almost empty files, duplicate bodies, and sections listed but absent from the body.
 - [ ] `scripts/import_law.py`: turn a PLAC page or PDF into the standard template, recording source URL and retrieval date.
 - [ ] Install a PDF text extractor (`pdftotext` and `pandoc` are missing here; `tesseract` is available for scans). Check each PDF for a text layer before using OCR.
 - [ ] Add a `status` field: in force, repealed (by what), or unknown.
@@ -265,7 +278,7 @@ Of the 546 files, 302 say "No Subsidiary Legislation", 73 mention some, and 171 
 
 ### Phase 3: major laws in current use
 
-- [ ] Constitution alterations, CAMA 2020, Evidence Act 2011, Administration of Criminal Justice Act 2015
+- [ ] Constitution alterations, CAMA 2020, Evidence Act 2011
 - [ ] The four 2025 tax Acts, Petroleum Industry Act 2021, Electricity Act 2023
 - [ ] Electoral Act 2026, Data Protection Act 2023, Police Act 2020, FCCPA 2018, Cybercrimes Act and its amendment
 
