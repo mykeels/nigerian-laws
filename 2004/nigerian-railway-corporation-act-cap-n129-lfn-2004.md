@@ -16,7 +16,7 @@ A person who is detected in a contravention of any of these Bye-laws, or who whi
 
 94. Nuisance by obstruction, etc., of railway
 
-A person shall not obstruct the railway in any manner so as to cause damage thereto or constitute a nuisance in the use of rolling stock thereon, or otherwise interrupt or en- danger the smooth running of the railway. Penalty: N40.
+A person shall not obstruct the railway in any manner so as to cause damage thereto or constitute a nuisance in the use of rolling stock thereon, or otherwise interrupt or endanger the smooth running of the railway. Penalty: N40.
 
 ## Reference
 

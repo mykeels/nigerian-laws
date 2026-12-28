@@ -174,7 +174,7 @@ The interest upon the principal represented by each debenture, shall run from th
 
 ## 13. Mode of providing for payment of interest on debentures
 
-So long as any of the debentures remain outstanding, the President shall, in each half- year ending with the day on which the interest on the debentures falls due, appropriate out of the general revenues and assets of the Federation a sum equal to one half-year's interest on the whole of the debentures issued, including any which may have been redeemed, but exclusive of any which may have been at any time exchanged for stock, and shall remit that sum to the Nigeria High Commission at such time as will enable them to pay there-out the then current half-year's interest on the day on which it falls due. Debentures shall not be deemed to be outstanding for the purposes of this Act by reason only that one or more of the debentures have not been presented for payment on the day appointed for payment and have, in consequence, not been paid.
+So long as any of the debentures remain outstanding, the President shall, in each half-year ending with the day on which the interest on the debentures falls due, appropriate out of the general revenues and assets of the Federation a sum equal to one half-year's interest on the whole of the debentures issued, including any which may have been redeemed, but exclusive of any which may have been at any time exchanged for stock, and shall remit that sum to the Nigeria High Commission at such time as will enable them to pay there-out the then current half-year's interest on the day on which it falls due. Debentures shall not be deemed to be outstanding for the purposes of this Act by reason only that one or more of the debentures have not been presented for payment on the day appointed for payment and have, in consequence, not been paid.
 
 [1951 No. 33.]
 
@@ -232,13 +232,13 @@ From and after the day appointed for the repayment of any debenture all interest
 
 ## 25. Borrowing upon stock
 
-When the President shall deem it expedient to raise money by the issue of Nigeria stock, then such stock shall be issued in the United Kingdom by the Federal Government under the provisions of the Central Bank of Nigeria Act upon the best and most favour- able terms that can be obtained.
+When the President shall deem it expedient to raise money by the issue of Nigeria stock, then such stock shall be issued in the United Kingdom by the Federal Government under the provisions of the Central Bank of Nigeria Act upon the best and most favourable terms that can be obtained.
 
 [1916 No. 43. 1951 No. 33. Cap. C4.]
 
 ## 26. When the principal is to be repaid
 
-All the stock which may be created under the provisions of this Act shall be redeem- able at par on a date to be named in that behalf by the Federal Government when issuing the stock, such date not being later than sixty years from the date of issue:
+All the stock which may be created under the provisions of this Act shall be redeemable at par on a date to be named in that behalf by the Federal Government when issuing the stock, such date not being later than sixty years from the date of issue:
 
 Provided that the President may reserve the option to redeem the stock in whole or in part, by drawings or otherwise, at any time prior to such date on such conditions as may be declared at the time of issue. From and after the date appointed for the redemption of the stock or any part of it all the interest on the principal moneys represented thereby shall cease and determine, whether payment of the principal shall have been demanded or not.
 
@@ -282,7 +282,7 @@ Conversion of loans generally
 
 Issue of stock in exchange for other securities
 
-(c) he may authorise the creation and issue of such an amount of stock in ex- change for the securities held for such loans as may be necessary;
+(c) he may authorise the creation and issue of such an amount of stock in exchange for the securities held for such loans as may be necessary;
 
 Sale of stock or debentures to raise moneys
 
@@ -324,7 +324,7 @@ So much of the sinking funds as may be released shall either be transferred into
 
 Notwithstanding anything to the contrary contained in this Act, if at any time the trustees of the sinking fund of any loan issued or to be issued under the provisions of the Act (other than a debenture loan redeemable by annual drawings or by purchase in the market) are satisfied that the value of the fund shall be sufficient with further accumulations of interest but without further payments of contributions to enable the loan to be redeemed out of the proceeds of the sinking fund when the same shall fall due to be redeemed, the President may suspend further payments of contributions to the said sinking fund:
 
-Provided that contributions to the sinking fund shall be recommenced if the trus- tees shall at any time inform the President that it is necessary.
+Provided that contributions to the sinking fund shall be recommenced if the trustees shall at any time inform the President that it is necessary.
 
 [1928 No. 15.]
 

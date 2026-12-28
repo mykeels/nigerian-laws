@@ -166,7 +166,7 @@ are capable of making useful contributions to the work of the commission;
 
 (3) Subject to subsection (4) of this section, of this section, a person appointed as a member of the commission (not being an ex officio member) shall hold office for three years and shall be eligible for re-appointment for one further period of three years.
 
-(4) The appointing authority may terminate the appointment of a member (not being an ex- officio member) on grounds of misbehaviour or inability to discharge the duties of his office by reason of physical or mental incapacity.
+(4) The appointing authority may terminate the appointment of a member (not being an ex-officio member) on grounds of misbehaviour or inability to discharge the duties of his office by reason of physical or mental incapacity.
 
 (5) The supplementary provisions contained in the First Schedule to this Act shall have effect with respect to the proceedings of the Commission and other matters therein mentioned.
 
@@ -800,7 +800,7 @@ Under section 13
 
 (1) The old West African Frontier Force fort situated at Okuta and the area within three hundred feet of the perimeter wall of the fort;
 
-(2) the old West African Fronties Force fort situated at Yaskikera and the area within three hundred feet of the fort;
+(2) the old West African Frontier Force fort situated at Yaskikera and the area within three hundred feet of the fort;
 
 (3) the rock paintings at Dutsen Damisa, near Gumulel in Zenger District of Bauchi Province, and the area within a radius of six hundred feet thereof;
 
@@ -808,7 +808,7 @@ Under section 13
 
 (5) the three large and two snall tumuli at Durbi Takusheyi in Mani District of Katsina Province, together with the ancient baobab trees known as "Kuka Katsi" and the site of the former tree known as "Kuka Kumayo";
 
-(6) the house and compoind in Kano known as Makama’s house (Gidan Makama);
+(6) the house and compound in Kano known as Makama’s house (Gidan Makama);
 
 (7) the house and compound in Dikwa, Bornu Province, known as Rabeh’s House.
 

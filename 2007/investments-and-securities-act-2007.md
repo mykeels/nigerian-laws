@@ -2602,7 +2602,7 @@ Power to acquire shares of dissenting shareholder.
 
 Right of a dissenting shareholder to compel acquisition of his shares.
 
-130 (1) This section shall apply where, in pursuance of any such scheme of merger, shares in a company are transferred to another company or its nominee, and those shares together with any other shares in the first- mentioned company held by, or by a nominee for the transferee company or its subsidiary at the date of the transfer comprise or include nineteenths in value of the shares in the first-mentioned company or of any class of those shares.
+130 (1) This section shall apply where, in pursuance of any such scheme of merger, shares in a company are transferred to another company or its nominee, and those shares together with any other shares in the first-mentioned company held by, or by a nominee for the transferee company or its subsidiary at the date of the transfer comprise or include nineteenths in value of the shares in the first-mentioned company or of any class of those shares.
 
 (2) The transferee company shall within one month from the date of the transfer (unless on a previous transfer in pursuance of the scheme or contract it has already complied with this requirement) give notice of that fact in the prescribed manner to the holder of the remaining shares or of the remaining shares of that class, as the case may be, who have not assented to the scheme or contract.
 

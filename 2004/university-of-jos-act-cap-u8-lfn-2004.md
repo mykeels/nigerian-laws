@@ -402,7 +402,7 @@ It shall be the duty of the bodies and persons comprising the University-
 
 (2) Where a direction is given under subsection (1) (c) or (d) of this section in respect of any student, the student may, within the prescribed period and in the prescribed manner, appeal from the direction to the Council; and where such an appeal is brought, the Council shall, after causing such inquiry to be made in the matter as the Council considers just, either confirm or set aside the direction or modify it in such manner as the Council thinks fit.
 
-(3) The fact that an appeal from a direction is brought in pursuance of the last fore- going subsection shall not affect the question of the direction while the appeal is pending.
+(3) The fact that an appeal from a direction is brought in pursuance of the last foregoing subsection shall not affect the question of the direction while the appeal is pending.
 
 (4) The Vice-Chancellor may delegate his powers under this section to a disciplinary board consisting of such members of the University as he may nominate.
 
@@ -468,7 +468,7 @@ and may direct whether or not co-opted members (if any) shall be entitled to vot
 
 (2) Any document purporting to be a document executed under the seal of the University shall be received in evidence and shall, unless the contrary is proved, be deemed to be so executed.
 
-(3) Any contract or instrument which, if made or executed by a person not being a body corporate, would not be required to be under seal may be made or executed on be- half of the University by any person generally or specially authorised to do so by the Council.
+(3) Any contract or instrument which, if made or executed by a person not being a body corporate, would not be required to be under seal may be made or executed on behalf of the University by any person generally or specially authorised to do so by the Council.
 
 (4) The validity of any proceedings of any body established in pursuance of this Act shall not be affected by any vacancy in the membership of the body, or by any defect in the appointment of a member of the body or by reason that any person not entitled to do so took part in the proceedings.
 
@@ -860,7 +860,7 @@ UNIVERSITY OF JOS STATUTE
 
 (4) A person who reasonably claims that he is entitled to have his name on the register shall be entitled on demand to inspect the register, or a copy of the register at the principal offices of the University at all reasonable times.
 
-(5) The register shall, unless the contrary is proved, be sufficient evidence that any per- son named therein is, and that any person not named therein is not, a member of Convocation; but for the purpose of ascertaining whether a particular person was such a member on a particular date, any entries in and deletions from the register made on or after that date shall be disregarded.
+(5) The register shall, unless the contrary is proved, be sufficient evidence that any person named therein is, and that any person not named therein is not, a member of Convocation; but for the purpose of ascertaining whether a particular person was such a member on a particular date, any entries in and deletions from the register made on or after that date shall be disregarded.
 
 (6) The quorum of Convocation shall be fifty or one third (or the whole number nearest to one third) of the total number of members of Convocation, whichever is less.
 

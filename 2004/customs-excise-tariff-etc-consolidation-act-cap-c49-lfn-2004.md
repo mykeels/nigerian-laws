@@ -678,7 +678,7 @@ Classification of goods in the Nomenclature shall be governed by the following p
 
 5. In addition to the foregoing provision, the following Rules shall apply in respect of the goods referred to therein.
 
-(a) Camera cases, musical instrument cases, gun cases, drawing instrument cases, necklaces cases and similar containers, specifically shaped or fitted to contain a specific article or set of articles, suitable for long- term use and presented with the article for which they are intended, shall be classified with such articles when of a kind normally sold therewith. This Rule does not, however, apply to containers which give the whole its essential character;
+(a) Camera cases, musical instrument cases, gun cases, drawing instrument cases, necklaces cases and similar containers, specifically shaped or fitted to contain a specific article or set of articles, suitable for long-term use and presented with the article for which they are intended, shall be classified with such articles when of a kind normally sold therewith. This Rule does not, however, apply to containers which give the whole its essential character;
 
 (b) Subject to the provision of Rule 5 (a) above, packing material and packing container presented with the goods therein shall be classified with the goods if they are of a kind normally used for packing such goods. However, this provision is not binding when such packing materials or packing containers are clearly suitable for repetitive use.
 
@@ -1206,7 +1206,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 0306.1400.00--Crabs…………………………………………….…………. kg 20
 
-0306.1900.00-- Other, including flours, meals and pellets of crustaceans, fit for human onsumption ………. kg 20
+0306.1900.00-- Other, including flours, meals and pellets of crustaceans, fit for human consumption ………. kg 20
 
 HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
@@ -2880,7 +2880,7 @@ Subheading Note.
 
 1. - For the purposes of subheadings 1701.11 and 1701.12, “raw sugar” means sugar whose content of sucrose by weight, in the dry state, corresponds to a polarimeter reading of less than 99.5o.
 
-HEADNG/ H. S CODE DESCRIPTION SU NG DUTY RATE
+HEADING/ H. S CODE DESCRIPTION SU NG DUTY RATE
 
 17. 01 Cane or beet sugar and chemically pure sucrose in solid form.
 
@@ -3824,7 +3824,7 @@ HEADING/H.S CODE DESCRIPTION SU NG DUTY RATE
 
 2524.0000.00-Asbestos……………………………………. kg 5
 
-HEADNG/ H.S CODE DESCRIPTION SU NG DUTY RATE
+HEADING/ H.S CODE DESCRIPTION SU NG DUTY RATE
 
 25.25 Mica, including splittings; mica waste.
 
@@ -4840,7 +4840,7 @@ Notes.
 
 (g) Enzymes (heading 35.07);
 
-(h) Metaldehyde, hexamethylenetetramine or simlar substances, put up in forms (for example, tablets, sticks or similar forms) for use as fuels, or liquid or liquefied-gas fuels in containers of a kind used for filling or refilling cigarette or similar lighters and of a capacity not exceeding 300cm3 (heading 36.06);
+(h) Metaldehyde, hexamethylenetetramine or similar substances, put up in forms (for example, tablets, sticks or similar forms) for use as fuels, or liquid or liquefied-gas fuels in containers of a kind used for filling or refilling cigarette or similar lighters and of a capacity not exceeding 300cm3 (heading 36.06);
 
 (ij) Products put up as charges for fire-extinguishers or put up in fire-extinguishing grenades, of heading 38.13; ink removers put up in packings for retail sale, of heading 38.24; or
 
@@ -4864,7 +4864,7 @@ For the purposes of headings 29.11, 29.12, 29.14, 29.18 and 29.22, “oxygen-fun
 
 (2) Salts formed between organic compounds of subchapters 1 to X heading 29.42 are to be classified in the heading appropriate to the base or to the acid (including phenol- or enol-function compounds) from which they are formed, whichever occurs last in numerical order in the Chapter.
 
-(d) Metal alcoholates are to be classifed in the same heading as the corresponding alcohols except in the case of ethanol (heading 29.05).
+(d) Metal alcoholates are to be classified in the same heading as the corresponding alcohols except in the case of ethanol (heading 29.05).
 
 (e) Halides of carboxylic acids are to be classified in the same heading as the corresponding acids.
 
@@ -4872,7 +4872,7 @@ For the purposes of headings 29.11, 29.12, 29.14, 29.18 and 29.22, “oxygen-fun
 
 29.31(other organoinorganic compounds) do not include sulphonated or halogenated derivatives (including compound derivatives) which, apart from hydrogen, oxygen and nitrogen, only have directly linked to carbon the atoms of sulphur or of a halogen which give them their nature of sulphonated or halogenated derivatives (or compound derivaties).
 
-7. - Headings 29.32, 29.33 and 29.34 do not include expoxides with a three-membered ring, ketone perorxides, cyclic polymers of aldehydes or of thioaldehydes, anhydrides of polybasic carboxylic acids, cyclic esters of polyhydric alcohols or phenols with polybasic acids, or imides of polybasic acids.
+7. - Headings 29.32, 29.33 and 29.34 do not include expoxides with a three-membered ring, ketone peroxides, cyclic polymers of aldehydes or of thioaldehydes, anhydrides of polybasic carboxylic acids, cyclic esters of polyhydric alcohols or phenols with polybasic acids, or imides of polybasic acids.
 
 These provisions apply only when the ring-position hetero-atoms are those resulting solely from the cyclising function or functions here listed.
 
@@ -5942,7 +5942,7 @@ HEADING / H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 3001.9000.00-Other……………………………………..…… kg 0
 
-30.02 Human blood; animal blood prepared for therapeutic, prophylactic or diagnostic uses; antisera and other blood fractions and modified immuological products, whether or not obtained by means of biotechnological processes; vaccines, toxins, cultures of micro- organisms (excluding yeasts) and similar products.
+30.02 Human blood; animal blood prepared for therapeutic, prophylactic or diagnostic uses; antisera and other blood fractions and modified immuological products, whether or not obtained by means of biotechnological processes; vaccines, toxins, cultures of micro-organisms (excluding yeasts) and similar products.
 
 3002.1000.00- Antisera and other blood fractions and modified immunological products, whether or not obtained by means of biotechnological processes…….….. kg 0
 
@@ -6070,7 +6070,7 @@ Notes .
 
 (B) Fertilisers consisting of any of the goods described in (A) above, mixed together, but with no account being taken of the fluorine content limit.
 
-(C) Fertilisers consisting of any of the goods described in (A) or (B) above, but with no account being taken of the fluorine content limit, mixed with chalk, gypsum or other inorganic non- fertilising substances .
+(C) Fertilisers consisting of any of the goods described in (A) or (B) above, but with no account being taken of the fluorine content limit, mixed with chalk, gypsum or other inorganic non-fertilising substances .
 
 4. - Heading 31.04 applies only to the following goods, provided that they are not put up in the forms or packages described in heading 31.05:
 
@@ -6078,7 +6078,7 @@ Notes .
 
 (i) Crude natural potassium salts (for example, carnallite, kainite and sylvite);
 
-(ii) Potasium chloride, whether or not pure, except as provided in Note 1 (c) above;
+(ii) Potassium chloride, whether or not pure, except as provided in Note 1 (c) above;
 
 (iii) Potassium sulphate, whether or not pure;
 
@@ -6204,9 +6204,9 @@ HEADING / H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 3203.000.00-Colouring matter of vegetable or animal origin (including dyeing extracts but excluding animal black), whether or not chemically defined; preparations as specified in Note 3 to this Chapter based on colouring matter of vegetable or animal origin. …………………………………. kg 5
 
-32.04Synthetic organic colouring matter, whether or not chemically defined; preparations as specified in Note 3 to this Chapter based on synthetic organic colouring matter; sythetic organic products of a kind used as fluorescent brightening agents or as luminophores, whether or not chemical defined .
+32.04Synthetic organic colouring matter, whether or not chemically defined; preparations as specified in Note 3 to this Chapter based on synthetic organic colouring matter; synthetic organic products of a kind used as fluorescent brightening agents or as luminophores, whether or not chemical defined .
 
-- Sythetic organic colouring matter and preparations based thereon as specified in Note 3 to this Chapter:
+- Synthetic organic colouring matter and preparations based thereon as specified in Note 3 to this Chapter:
 
 3204.1100.00-- Disperse dyes and preparations based thereon …. kg 5
 
@@ -6226,7 +6226,7 @@ HEADING / H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 HEADING / H.S. CODE DESCRIPTION SU NG DUTY RATE
 
-3204.2000.00-Synthethic organic products of a kind used as fluorescent brightening agents ………………..… kg 5
+3204.2000.00-Synthetic organic products of a kind used as fluorescent brightening agents ………………..… kg 5
 
 3204.9000.00- Other……………………………………………. kg 5
 
@@ -6288,7 +6288,7 @@ HEADING / H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 3211.0000.00-Prepared driers………………………….…. kg 10
 
-32.12Pigments (including metallic powders and flakes) dispersed in non- aqueous media, in liquid or paste form, of a kind used in the manufacture of paints (including enamels); stamping foils; dyes and other colouring matter put up in form or packings for retail sale.
+32.12Pigments (including metallic powders and flakes) dispersed in non-aqueous media, in liquid or paste form, of a kind used in the manufacture of paints (including enamels); stamping foils; dyes and other colouring matter put up in form or packings for retail sale.
 
 3212.1000.00- Stamping foils ………………………………... kg 10
 
@@ -6340,7 +6340,7 @@ Notes.
 
 HEADING / H.S. CODE DESCRIPTION SU NG DUTY RATE
 
-33. 01 Essential oils (terpeneless or not), including concretes and absolutes; resinoids; extracted oleoresins; concentrates of essential oils in fats, in fixed oils, in waxes or the like, obtained by enfleurage or maceration; terpenic by- products of the deterpenation of essential oils; aqueous distillates and aqueous solutions of essential oils.
+33. 01 Essential oils (terpeneless or not), including concretes and absolutes; resinoids; extracted oleoresins; concentrates of essential oils in fats, in fixed oils, in waxes or the like, obtained by enfleurage or maceration; terpenic by-products of the deterpenation of essential oils; aqueous distillates and aqueous solutions of essential oils.
 
 -Essential oils of citrus fruit:
 
@@ -7038,7 +7038,7 @@ Throughout the Nomenclature any reference to “ plastics” also includes vulca
 
 (m) Good of Section XI (textile and textile articles);
 
-(n) Articles of section XII (for example, footwear, headgear, umbrellas, sun umbellas, walking-sticks, Whips, riding- crops or parts thereof );
+(n) Articles of section XII (for example, footwear, headgear, umbrellas, sun umbellas, walking-sticks, Whips, riding-crops or parts thereof );
 
 (o) Imitation jewellery of heading 71.17
 
@@ -7464,7 +7464,7 @@ HEADING / H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 39.22Baths, shower-baths, sinks, wash-basins, bidets, lavatory pans, seats and covers, flushing cisterns and similar sanitary ware, of plastics.
 
-3922.1000.00- Baths, shower- baths, sinks and wash basins…….…. kg 20
+3922.1000.00- Baths, shower-baths, sinks and wash basins…….…. kg 20
 
 3922.2000.00- Lavatory seats and covers …………………………. kg 20
 
@@ -7566,7 +7566,7 @@ Notes.
 
 (b) Thioplasts (TM); and
 
-(c) Natural rubber modified by grafting or mixing with plastics, depolymerised natural rubber, mixtures of unsaturated synthetic substance with saturated synthetic high polymers provided that all the above- mentioned products comply with the requirements concerning vulcanization, elongation and recovery in (a) above.
+(c) Natural rubber modified by grafting or mixing with plastics, depolymerised natural rubber, mixtures of unsaturated synthetic substance with saturated synthetic high polymers provided that all the above-mentioned products comply with the requirements concerning vulcanization, elongation and recovery in (a) above.
 
 5. - (a) Headings 40.01 and 40.02 do not apply to any rubber or mixture of rubbers which has been compounded, before or after coagulation, with :
 
@@ -7582,7 +7582,7 @@ Notes.
 
 (ii) small amounts of breakdown products of emulsifiers;
 
-(iii) very small amounts of the following: heat – sensitive agents (generally for obtaining thermosensitive rubber latexes), cationic surface-active agents(generally for obtaining electro-positive rubber latexes), antioxidants, coagulants, crumbing agents, freeze-resisting agents, peptisers, preservatives, stabilizer, viscosity-control agents or simila special- purpose additives.
+(iii) very small amounts of the following: heat – sensitive agents (generally for obtaining thermosensitive rubber latexes), cationic surface-active agents(generally for obtaining electro-positive rubber latexes), antioxidants, coagulants, crumbing agents, freeze-resisting agents, peptisers, preservatives, stabilizer, viscosity-control agents or simila special-purpose additives.
 
 6. - For the purposes of heading 40.04, the expressions “waste, parings and scrap” means rubber waste, parings and scrap from the manufacture or working of rubber and rubber goods definitely not usable as such because of cutting–up, wear or other reasons.
 
@@ -7640,7 +7640,7 @@ HEADING / H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 4002.6000.00-Isoprene rubber (IR) …………………………… kg 5
 
-4002.7000.00-Ethylene – propylene –non- conjugated diene rubber (EPDM)…………………………………… kg 5
+4002.7000.00-Ethylene – propylene –non-conjugated diene rubber (EPDM)…………………………………… kg 5
 
 4002.8000.00-Mixtures of any product of heading 40.01 with any product of this heading………………………. kg 5
 
@@ -7730,7 +7730,7 @@ HEADING / H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 - Transmission belts or belting:
 
-4010.3100.00-- Endless transmission belts of trapeziodal cross- section (V-belts), V- ribbed, of an outside circumference exceeding60 cm but not exceeding 180 cm ……………. kg 10
+4010.3100.00-- Endless transmission belts of trapeziodal cross-section (V-belts), V- ribbed, of an outside circumference exceeding60 cm but not exceeding 180 cm ……………. kg 10
 
 4010.3200.00--Endless transmission belts of trapezoidal cross-section (V-belts), other than V-ribbed, of an outside circumference exceeding60 cm but not exceeding 180cm ……………….. kg 10
 
@@ -9128,7 +9128,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 4823.2000.00-Filter paper and paperboard ……………………….. kg 10
 
-4823.4000.00-Rolls, sheets and dials, printed for self- recording apparatus ……………………………………………. kg 20
+4823.4000.00-Rolls, sheets and dials, printed for self-recording apparatus ……………………………………………. kg 20
 
 4823.6000.00-Trays, dishes, plates, cups and the like, of paper or paperboard …………………………………………….. kg 20
 
@@ -16524,7 +16524,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 84.15 Air conditioning machines, comprising a motor-driven fan and elements for changing the temperature and humidity, including those machines in which the humidity cannot be separately regulated.
 
--Wall or window types, self- contained or “split-system”:
+-Wall or window types, self-contained or “split-system”:
 
 8415.1000.11-- Completely knocked down (CKD) …………… u 10
 
@@ -20636,7 +20636,7 @@ Notes.
 
 (e) Cutlery or other articles of Chapter 82 with handles or other parts of carving or moulding materials; heading 96.01 or 96.02 applies, however, to separately presented handles or other parts of such articles;
 
-(f) rticles of Chapter 90 (for example, spectacle frames (heading 90.03), mathematical drawing pens (heading 90.17), brushes of a kind specialised for use in dentistry or for medical, surgical or veterinary purposes (heading 90.18);
+(f) articles of Chapter 90 (for example, spectacle frames (heading 90.03), mathematical drawing pens (heading 90.17), brushes of a kind specialised for use in dentistry or for medical, surgical or veterinary purposes (heading 90.18);
 
 (g) Articles of Chapter 91 (for example, clock or watch cases);
 

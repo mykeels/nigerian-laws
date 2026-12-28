@@ -392,7 +392,7 @@ The Commission shall prepare and submit to the President through the Minister, n
 
 (b) may, by notice in writing served on any person in charge of any institution or authority responsible for mass literacy, adult and non-formal education, require that person to furnish information on such matters as may be specified in the notice.
 
-(2) It shall be the duty of any person required to furnish information pursuant to sub- section (1) of this section to comply with the notice within a reasonable period of time.
+(2) It shall be the duty of any person required to furnish information pursuant to sub-section (1) of this section to comply with the notice within a reasonable period of time.
 
 ### 20. Regulations
 

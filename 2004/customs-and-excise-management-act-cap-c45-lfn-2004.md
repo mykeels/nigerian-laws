@@ -1292,7 +1292,7 @@ WAREHOUSES
 
 81. The Minister may, by notice in the Federal Gazette Goods declare what goods may be warehoused without payment of duty.
 
-82. (1) The Board may, on application, license any building as a warehouses for the deposit of goods permitted to be warehoused without payment of duty; and it may, without assigning reason; refuse to issue any such 1icence and may, subject to a refund of the proportionate part of the license fee, at any time for reasonable cause revoke any license which has been issued.
+82. (1) The Board may, on application, license any building as a warehouses for the deposit of goods permitted to be warehoused without payment of duty; and it may, without assigning reason; refuse to issue any such licence and may, subject to a refund of the proportionate part of the license fee, at any time for reasonable cause revoke any license which has been issued.
 
 (2) The Board may license any building as either —
 
@@ -2126,7 +2126,7 @@ FORFEITURE
 
 170. (1) If any ship, aircraft or vehicle which is liable to forfeiture or inspection under the customs and excise laws does not bring to or stop when required so to do by an officer and so remain for such period as the officer may require, the master of ship, commander of the aircraft or person in charge of the vehicle shall be liable to a fine of two hundred naira.
 
-(2) Where any ship 1iable to forfeiture or inspection under subsection (1) of this section has failed to bring to when required so to do by a Government ship and, after the commanding officer of such Government ship has hoisted the proper ensign and caused a shot to be fired as a signal, the ship liable to forfeiture or inspection still fails to bring to, such Government ship may, on the instruction of the commanding officer, fire upon the ship liable to forfeiture or inspection with any weapon lawfully carried.
+(2) Where any ship liable to forfeiture or inspection under subsection (1) of this section has failed to bring to when required so to do by a Government ship and, after the commanding officer of such Government ship has hoisted the proper ensign and caused a shot to be fired as a signal, the ship liable to forfeiture or inspection still fails to bring to, such Government ship may, on the instruction of the commanding officer, fire upon the ship liable to forfeiture or inspection with any weapon lawfully carried.
 
 (3) In this section “Government ship” means a ship lawfully armed in the service of the Government of the Federation.
 

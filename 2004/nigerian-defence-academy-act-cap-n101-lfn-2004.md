@@ -392,7 +392,7 @@ Nigerian Defence Academy Statute No. 1
 
 (d) determine the passes and failure among cadets of all terms, in accordance with the criteria for passing or failure, as laid down in the Academy assessment policy for military subjects.
 
-(3) The Military Training Committee, shall also determine and recommend to the Academy Co- ordination Committee, in accordance with Academy assessment policy, the cadets who –
+(3) The Military Training Committee, shall also determine and recommend to the Academy Co-ordination Committee, in accordance with Academy assessment policy, the cadets who –
 
 (a) qualify for graduation, passing out or commissioning;
 

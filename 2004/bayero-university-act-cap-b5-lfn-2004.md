@@ -314,13 +314,13 @@ Statutes of the University
 
 ## Power of Visitor to decide meaning of statutes
 
-13. (1) In the event of any doubt or dispute arising at any time as to the meaning of any provision of a statute, the matter may be referred to the Visitor, who shall take such ad- vice and make such decision thereon as he shall think fit.
+13. (1) In the event of any doubt or dispute arising at any time as to the meaning of any provision of a statute, the matter may be referred to the Visitor, who shall take such advice and make such decision thereon as he shall think fit.
 
 (2) The decision of the Visitor on any matter referred to him under this section shall be binding upon the authorities, staff and students of the University, and where any question as to the meaning of any provisions of a statute has been decided by the Visitor under this section, no question as to the meaning of that provision shall be entertained by any court of law in Nigeria:
 
 Provided that nothing in this subsection shall affect any power of a court of competent jurisdiction to determine whether any provisions of a statute is wholly or partly void as being ultra vires or as being inconsistent with the Constitution of the Federal Republic of Nigeria.
 
-(3) The foregoing provisions of this section shall apply in relation to any doubt or dispute as to whether any matter is for the purposes of this Act an academic or a non- academic matter as they apply in relation to any such doubt or dispute as is mentioned in subsection (1) of this section; and accordingly the references in subsection (2) of this section to any question as to the meaning of any provision of a statute shall include references to any question as to whether any matter is for the said purposes an academic or a non-academic matter.
+(3) The foregoing provisions of this section shall apply in relation to any doubt or dispute as to whether any matter is for the purposes of this Act an academic or a non-academic matter as they apply in relation to any such doubt or dispute as is mentioned in subsection (1) of this section; and accordingly the references in subsection (2) of this section to any question as to the meaning of any provision of a statute shall include references to any question as to whether any matter is for the said purposes an academic or a non-academic matter.
 
 Supervision and Discipline
 
@@ -388,7 +388,7 @@ The Visitor
 
 ## Removal of examiners
 
-17. (1) If, on the recommendation of the Senate, it appears to the Vice-Chancellor that a person appointed as an examiner for any examination of the University ought to be re- moved from his office or appointment, then except in such cases as may be prescribed, he may, after affording the examiner an opportunity of making representations in person on the matter to the Vice-Chancellor, remove the examiner from the appointment by an instrument in writing signed by the Vice-Chancellor and, subject to the provisions of regulations made in pursuance of section 7 (5) of this Act, the Vice-Chancellor may, on the recommendation of the Senate, appoint an appropriate person as examiner in the place of the examiner removed in pursuance of this subsection.
+17. (1) If, on the recommendation of the Senate, it appears to the Vice-Chancellor that a person appointed as an examiner for any examination of the University ought to be removed from his office or appointment, then except in such cases as may be prescribed, he may, after affording the examiner an opportunity of making representations in person on the matter to the Vice-Chancellor, remove the examiner from the appointment by an instrument in writing signed by the Vice-Chancellor and, subject to the provisions of regulations made in pursuance of section 7 (5) of this Act, the Vice-Chancellor may, on the recommendation of the Senate, appoint an appropriate person as examiner in the place of the examiner removed in pursuance of this subsection.
 
 (2) It shall be the duty of the Vice-Chancellor, on signing an instrument of removal in pursuance of this section, to use his best endeavors to cause a copy of the instrument to be served as soon as reasonably practicable on the person to whom it relates.
 
@@ -430,7 +430,7 @@ Provided that such consent shall not be required in the case of any lease or ten
 
 ## Quorum and procedure of bodies established by this Act
 
-21. Except as may be otherwise provided by statute or by regulations, the quorum and procedure of any body of persons established by this Act shall be such as may be deter- mined by that body.
+21. Except as may be otherwise provided by statute or by regulations, the quorum and procedure of any body of persons established by this Act shall be such as may be determined by that body.
 
 ## Appointment of committees, etc.
 
@@ -668,7 +668,7 @@ Resignation and Re-appointment
 
 (b) in any other case, by notice to the Council and the Council shall immediately notify the Minister in the case of the Vice-Chancellor.
 
-(2) Subject to paragraphs 4 and 5 of this Schedule, a person who has ceased to hold an office so mentioned otherwise than by removal for misconduct shall be eligible for re- appointment to that office.
+(2) Subject to paragraphs 4 and 5 of this Schedule, a person who has ceased to hold an office so mentioned otherwise than by removal for misconduct shall be eligible for re-appointment to that office.
 
 ## Second Schedule
 
@@ -686,11 +686,11 @@ Transfer of Property to University
 
 (2) Documents not falling within sub-paragraph (1) above, including enactments which refer, whether specially or generally, to the provisional Council, shall be construed in accordance with that sub-paragraph so far as applicable.
 
-(3) Any legal proceedings or application to any authority pending by or against the pro- visional Council may be continued by or against the University.
+(3) Any legal proceedings or application to any authority pending by or against the provisional Council may be continued by or against the University.
 
 Registration of Transfers
 
-3. If the law in force at the place where any property transferred by this Act is situated pro- vides for the registration of-transfers of property of the kind in question (whether by reference to an instrument of transfer or otherwise), the law shall, so far as it provides for alterations of a register but not for avoidance of transfers, the payments of fees or any other matter) apply with the necessary modifications to the transfer of the property aforesaid; and it shall be the duty of the body to which any property is transferred by this Act to furnish the necessary particulars of the transfer to "the proper officer of the registration authority, and of that officer to register the transfer accordingly.
+3. If the law in force at the place where any property transferred by this Act is situated provides for the registration of-transfers of property of the kind in question (whether by reference to an instrument of transfer or otherwise), the law shall, so far as it provides for alterations of a register but not for avoidance of transfers, the payments of fees or any other matter) apply with the necessary modifications to the transfer of the property aforesaid; and it shall be the duty of the body to which any property is transferred by this Act to furnish the necessary particulars of the transfer to "the proper officer of the registration authority, and of that officer to register the transfer accordingly.
 
 Transfer of Functions. etc.
 

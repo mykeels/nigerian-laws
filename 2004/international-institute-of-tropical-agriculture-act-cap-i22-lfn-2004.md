@@ -64,7 +64,7 @@ An Act to establish an International Institute of Tropical Agriculture for the p
 
 (2) In carrying out the general responsibility assigned to it by subsection (1) of this section, the Institute may pursue all or any of the following objectives-
 
-(a) to provide in the tropics a high-quality international research organisation de- voted to finding ways as quickly as possible to increase the output and improve the quality of tropical food crops;
+(a) to provide in the tropics a high-quality international research organisation devoted to finding ways as quickly as possible to increase the output and improve the quality of tropical food crops;
 
 (b) to provide, in co-operation with universities and research stations concerned with tropical agriculture, high-level professional training for carefully selected persons who expect to become staff members of institutions and organisations in the tropics concerned with increasing food production and improving its quality and distribution;
 
@@ -74,7 +74,7 @@ An Act to establish an International Institute of Tropical Agriculture for the p
 
 (e) to establish, maintain, and operate an information centre and library which will provide for interested scientists and scholars everywhere a collection of the world's literature on tropical agriculture; and
 
-(f) to organise or hold periodic conferences, forums, and seminars, whether inter- national, regional, local, or otherwise, for the purpose of discussing current problems in the field of tropical agriculture.
+(f) to organise or hold periodic conferences, forums, and seminars, whether international, regional, local, or otherwise, for the purpose of discussing current problems in the field of tropical agriculture.
 
 ## 3. Incidental powers of the Institute
 
@@ -98,7 +98,7 @@ The Institute shall have the following incidental powers, that is to say, it may
 
 [1990 No. 45.]
 
-(b) one member appointed by the President by rotation from amongst the Vice- Chancellors of Nigerian universities having colleges or departments of agri- culture;
+(b) one member appointed by the President by rotation from amongst the Vice- Chancellors of Nigerian universities having colleges or departments of agriculture;
 
 (c) three members who shall be appointed by the Consultative Group on International Agricultural Research;
 
@@ -224,7 +224,7 @@ The Rockefeller and Ford Foundations have for some years been co-operating with 
 
 Consideration is now being given to the possibility of establishing a new international institute that would focus on increasing the production and improving the nutritional values of important tropical food crops. Such an institute could, if mutually satisfactory arrangements can be worked out, be located in Nigeria.
 
-Like the International Rice Research Institute, the proposed Institute would be designed to put teams of high-level specialists to work on major problems requiring basic or applied research; it would help train the professional manpower required by other institutions for re- search on tropical food crops; and through international forums, conferences, and seminars, provision of good library facilities and exchange of plant materials, it would assist scientists at other institutions to increase the effectiveness of their programmes. It would be authorised to enter into co-operative research agreements with other institutions and to make small research grants when, in its judgement, these appear to be desirable and effective means of pursuing its objectives.
+Like the International Rice Research Institute, the proposed Institute would be designed to put teams of high-level specialists to work on major problems requiring basic or applied research; it would help train the professional manpower required by other institutions for research on tropical food crops; and through international forums, conferences, and seminars, provision of good library facilities and exchange of plant materials, it would assist scientists at other institutions to increase the effectiveness of their programmes. It would be authorised to enter into co-operative research agreements with other institutions and to make small research grants when, in its judgement, these appear to be desirable and effective means of pursuing its objectives.
 
 Preliminary explorations of the possibility of establishing the proposed Institute were begun in October 1963, when Dr. George Harrar, President of the Rockefeller Foundation and Dr. FF Hill, Vice-President of the Ford Foundation, visited Nigeria to study the feasibility of such a venture. Discussions were held with leading persons in government and at universities. Dr. Harrar and Dr. Hill were accompanied by Professor Richard Bradfield, senior agricultural adviser to the Rockefeller Foundation, who subsequently made an extensive survey of all major agricultural research institutions in Nigeria. These discussions and studies confirmed the suitability of Nigeria as the potential site of the Institute, the mutual interests of Nigerian and Foundation officials in the proposed Institute, and the desirability, therefore, of exploring further the development of an acceptable arrangement for the Institute.
 
@@ -262,7 +262,7 @@ Because of the number of crops on which experimental work will be done and the w
 
 Status
 
-The proposed Institute would be established under Nigerian law as an autonomous, non- profit, tax-free organisation, international in character, and operating under policies laid down by its Board of Trustees.
+The proposed Institute would be established under Nigerian law as an autonomous, non-profit, tax-free organisation, international in character, and operating under policies laid down by its Board of Trustees.
 
 Board of Trustees
 
@@ -298,7 +298,7 @@ At Large (Eminent Tropical Agriculture Specialists) …………….............
 
 Total 15
 
-It is contemplated that the numbers in the first three categories shown above would re- main constant unless it were mutually agreed to amend the articles of incorporation, bye-laws, or other basic documents. Numbers in the remaining four categories might vary from time to time depending upon the judgement of the Board as to which individuals among those who are available are likely to make the greatest contribution to the work of the Institute. An effort would be made, however, to have on the Board at all times at least one member in each of the last four categories.
+It is contemplated that the numbers in the first three categories shown above would remain constant unless it were mutually agreed to amend the articles of incorporation, bye-laws, or other basic documents. Numbers in the remaining four categories might vary from time to time depending upon the judgement of the Board as to which individuals among those who are available are likely to make the greatest contribution to the work of the Institute. An effort would be made, however, to have on the Board at all times at least one member in each of the last four categories.
 
 Relation to Nigerian and other universities
 

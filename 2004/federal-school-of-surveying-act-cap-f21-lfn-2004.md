@@ -128,7 +128,7 @@ Surveyors-General of the States of the Federation;
 
 ### 3. Tenure of office
 
-(1) A member of the Council, other than an ex-officio member, may, by notice ad- dressed to the Council, resign his appointment.
+(1) A member of the Council, other than an ex-officio member, may, by notice addressed to the Council, resign his appointment.
 
 (2) The Minister may, in writing, remove any member of the Council, if he is satisfied that it is not in the interest of the School that the member concerned should continue in office.
 
@@ -174,7 +174,7 @@ The School shall have power to-
 
 (d) invest its funds in such manner and to such extent as it may think necessary or expedient;
 
-(e) establish and maintain a library, comprising such books, journals, records, re- ports and other publications and information systems as may be required for the discharge of the functions conferred on the School by this Act;
+(e) establish and maintain a library, comprising such books, journals, records, reports and other publications and information systems as may be required for the discharge of the functions conferred on the School by this Act;
 
 (f) accept gifts of land, money or other property upon such terms and conditions, if any, as may be specified by the person or organisation making the gift: Provided that the School shall not accept any gifts if the terms and conditions attached thereto are inconsistent with its functions under this Act.
 

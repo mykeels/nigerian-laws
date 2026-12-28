@@ -180,7 +180,7 @@ Financial provisions
 
 ## 10. Pensions
 
-(1) Service in the Board shall be pensionable under the Pensions Act and, accordingly, officers and employees of the Board shall, in respect of their services in the Board, be entitled to pensions, gratuities and other retirement benefits as are prescribed there- under.
+(1) Service in the Board shall be pensionable under the Pensions Act and, accordingly, officers and employees of the Board shall, in respect of their services in the Board, be entitled to pensions, gratuities and other retirement benefits as are prescribed thereunder.
 
 (2) Notwithstanding the provisions of subsection (1) of this section, nothing in this Act shall prevent the appointment of a person to any office on terms which preclude the grant of a pension or gratuity in respect of that office.
 

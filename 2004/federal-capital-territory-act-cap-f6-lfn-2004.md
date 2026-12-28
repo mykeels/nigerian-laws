@@ -138,7 +138,7 @@ and the cost mentioned in the fore going provisions of this subsection shall be 
 
 (3) Any person who claims any right or interest in any land comprised in the Federal Capital Territory shall submit in writing, particulars of his claims to the Executive Secretary on or before the expiration of a period of twelve months from the date of commencement of the order made under section 2 of this Act or such longer period as the President may, either generally or in relation to any particular claim or claims, prescribe by notice published in the Federal Gazette.
 
-(4) No claim for compensation shall be entertained by the Authority unless a written notice of the claim in accordance with subsection (3) of this section is served on the Authority within the period specified in the said sub- section.
+(4) No claim for compensation shall be entertained by the Authority unless a written notice of the claim in accordance with subsection (3) of this section is served on the Authority within the period specified in the said sub-section.
 
 ## Development without Authority's approval prohibited.
 

@@ -286,7 +286,7 @@ Supplementary Provisions Relating to the Commission, etc.
 
 (2) At any meeting of the Commission, the Chairman shall preslde 'but if he is absent, the members present at the meeting shall appoint one of them to preside at that meeting.
 
-(3) Where the Commission desires to obtain the advice of any person on a particular matter, the Commission may co-opt such a person for such period as it deems fit, but a person who is so co- opted by virtue of this sub-paragraph shall not be entitled to vote at any meeting of the Commission and shall not count towards a quorum.
+(3) Where the Commission desires to obtain the advice of any person on a particular matter, the Commission may co-opt such a person for such period as it deems fit, but a person who is so co-opted by virtue of this sub-paragraph shall not be entitled to vote at any meeting of the Commission and shall not count towards a quorum.
 
 3. (1) The Commission may appoint one or more committees to carry out, on behalf of the Commission, such functions as the Commission may determine.
 

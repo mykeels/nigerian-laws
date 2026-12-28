@@ -332,7 +332,7 @@ Register, Registration, etc.
 
 (2) Subject as aforesaid, a person shall also be entitled to be registered under this Act as a mining engineer or geoscientist if-
 
-(a) he holds a certificate recognised by the Council and has not less than two years' post- qualification practical experience in the relevant profession or served for not less than the same period under any recognised mining engineering or geosciences institution or organisation; or
+(a) he holds a certificate recognised by the Council and has not less than two years' post-qualification practical experience in the relevant profession or served for not less than the same period under any recognised mining engineering or geosciences institution or organisation; or
 
 (b) he has passed an examination approved by the Council and has not less than two years' post-qualification practical experience in the relevant profession or served for not less than the same period in a recognised mining engineering or geosciences institution or organisation.
 

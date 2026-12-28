@@ -5298,7 +5298,7 @@ Commencement of voluntary winding up
 
 459. A voluntary winding up shall be deemed to commence at the time of the passing of the resolution for voluntary winding up.
 
-Consequences of voluntary winding- up
+Consequences of voluntary winding-up
 
 Effect of voluntary winding up on business, etc., of company
 
@@ -5472,7 +5472,7 @@ Final meeting and dissolution
 
 (6) If the liquidator fails to call a general meeting of the company or a meeting of the creditors as required by this section, he shall be guilty of an offence and liable to a fine of 250.
 
-Provisions applicable to every voluntary winding- up
+Provisions applicable to every voluntary winding-up
 
 Provisions applicable to every voluntary winding up
 

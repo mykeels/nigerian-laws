@@ -242,7 +242,7 @@ Provided that the marriage be celebrated with open doors between the hours of ei
 
 26. The certificate shall then be signed in duplicate by the officiating minister, by the parties, and by two or more witnesses to the marriage. The minister having also signed his name to the counterfoil, he shall sever the duplicate certificate therefrom, and he shall deliver one certificate to the parties, and shall within seven days thereafter transmit the other to the registrar of marriages for the district in which the marriage takes place, who shall file the same in his office.
 
-27. After the issue of a certificate under section 11, or of a licence under secti6n 13 of this Act, the parties may, if they think fit, contract a marriage before a registrar, in the presence of two witnesses in his office, with open doors, between the hours of ten o'clock in the forenoon and four o'clock in the afternoon, and in the following manner- The registrar, after production to him of the certificate or licence, shall, either directly or through an interpreter, address the parties thus-
+27. After the issue of a certificate under section 11, or of a licence under section 13 of this Act, the parties may, if they think fit, contract a marriage before a registrar, in the presence of two witnesses in his office, with open doors, between the hours of ten o'clock in the forenoon and four o'clock in the afternoon, and in the following manner- The registrar, after production to him of the certificate or licence, shall, either directly or through an interpreter, address the parties thus-
 
 > Do I understand that you, A.B., and you, C.D., come here for the purpose of becoming man and wife?
 

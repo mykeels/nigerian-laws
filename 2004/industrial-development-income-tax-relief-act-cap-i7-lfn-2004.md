@@ -164,7 +164,7 @@ Provided that the President may make any variation in any such application.
 
 (1) At any time during its tax relief period, a pioneer company may make an application in writing to the Minister for its pioneer certificate to be amended by the Council by adding any additional product to the pioneer product or products specified in the certificate.
 
-(2) Every such application shall specify the additional pioneer product and the rea- sons for the application and, subject as aforesaid, the provisions of subsections (3), (5) and (6) of section 2 of this Act shall apply in relation to an application made under section 1 of this Act.
+(2) Every such application shall specify the additional pioneer product and the reasons for the application and, subject as aforesaid, the provisions of subsections (3), (5) and (6) of section 2 of this Act shall apply in relation to an application made under section 1 of this Act.
 
 (3) Where an application under this section is approved by the President (with or without variations), it shall amend the pioneer certificate of the pioneer company in such terms and subject to such conditions as the President may think fit.
 
@@ -276,7 +276,7 @@ Income tax relief
 
 (5) The Board shall, after considering any application made under subsection (4) of this section together with such information as it may call for, issue a certificate to the company certifying the amount of the qualifying capital expenditure incurred by the company by the requisite date; and section 6 (3) of this Act shall apply for the purposes of determining the amount of the qualifying capital expenditure incurred by the requisite date as it applies for the purposes of determining the amount of qualifying capital expenditure incurred prior to a production day as if for the reference in that subsection to the words "prior to its production day" there were substituted a reference to the words "by the requisite date".
 
-(6) Where the Board is satisfied that a pioneer company has incurred a loss in any ac- counting period falling within a tax relief period specified in the provisions of subsections (1) and (2) of this section, it shall issue a certificate to the company accordingly.
+(6) Where the Board is satisfied that a pioneer company has incurred a loss in any accounting period falling within a tax relief period specified in the provisions of subsections (1) and (2) of this section, it shall issue a certificate to the company accordingly.
 
 (7) The provisions of Parts IX and X of the principal Act (which relate to objections and appeals) and of any rule made thereunder shall apply, mutatis mutandis, to any certificate given by the Board under the provisions of this section, or any notice of refusal to give a certificate under this section, as if the certificate or the notice of refusal were a notice of assessment given under the said provisions of the principal Act.
 
@@ -326,7 +326,7 @@ Where a trade or business of a pioneer company is carried on by the company befo
 
 (1) The profits of a pioneer company in respect of its old trade or business falling to be ascertained in accordance with the provisions of the principal Act for any accounting period shall be so ascertained, after making any necessary adjustments in consequence of a direction under section 13 of this Act, without any regard to the provisions of sections 20 and 21 of the principal Act.
 
-(2) Where any asset is used for the purposes of the new trade or business of a pioneer company, any capital expenditure incurred by the pioneer company in respect of that as- set before the end of its tax relief period shall, for the purposes of the Second Schedule to the principal Act, be deemed to have been incurred on the day next following the end of its tax relief period.
+(2) Where any asset is used for the purposes of the new trade or business of a pioneer company, any capital expenditure incurred by the pioneer company in respect of that asset before the end of its tax relief period shall, for the purposes of the Second Schedule to the principal Act, be deemed to have been incurred on the day next following the end of its tax relief period.
 
 (3) Where a pioneer company incurs a net loss during an accounting period in its old trade or business, that loss shall be deemed for the purposes of computing total profits (but not profits) to have been incurred by the company on the day on which its new trade or business commences.
 
@@ -336,11 +336,11 @@ Where a trade or business of a pioneer company is carried on by the company befo
 
 ## 15. Returns of profits
 
-The provisions of Part VIII of the principal Act shall apply in all respects to the prof- its of a pioneer company from its old trade or business as if those profits were chargeable to tax under that Act.
+The provisions of Part VIII of the principal Act shall apply in all respects to the profits of a pioneer company from its old trade or business as if those profits were chargeable to tax under that Act.
 
 ## 16. Profits exempted from income tax
 
-(1) Subject to the provisions of subsection (2) of this section and section 17 (6) of this Act, where in the application of Parts IX and X of the principal Act, a statement is- sued under section 14 (4) of this Act has become final and conclusive, any profits shown by that statement shall not form part of the assessable profits or total profits of the pioneer company for any year of assessment and shall be exempt from tax under the principal Act.
+(1) Subject to the provisions of subsection (2) of this section and section 17 (6) of this Act, where in the application of Parts IX and X of the principal Act, a statement issued under section 14 (4) of this Act has become final and conclusive, any profits shown by that statement shall not form part of the assessable profits or total profits of the pioneer company for any year of assessment and shall be exempt from tax under the principal Act.
 
 (2) The Board may, in relation to any statement issued under section 14 (4) of this Act, declare that the whole or a specified part of the profits is not in dispute, and any such undisputed profits shall be exempt from tax under the principal Act pending the statement becoming final and conclusive.
 
@@ -350,7 +350,7 @@ The provisions of Part VIII of the principal Act shall apply in all respects to 
 
 (2) Where at the date of payment of any dividends by the pioneer company the said account is in credit, the dividends, or so much of the dividends where (after the end of its tax relief period) the amount thereof exceeds such credit, as equal the amount of such credit, shall be debited to the account.
 
-(3) So much of the amount of any dividends so debited to the account as are received by a shareholder in the pioneer company shall, if the Board is satisfied with the entries in the account, be exempt from tax in the hands of that shareholder and shall for the pur- poses of the principal Act and the Personal Income Tax Act, be deemed to be paid out of profits on which tax is not paid or payable.
+(3) So much of the amount of any dividends so debited to the account as are received by a shareholder in the pioneer company shall, if the Board is satisfied with the entries in the account, be exempt from tax in the hands of that shareholder and shall for the purposes of the principal Act and the Personal Income Tax Act, be deemed to be paid out of profits on which tax is not paid or payable.
 
 [Cap. P8.]
 
@@ -372,9 +372,9 @@ The provisions of Part VIII of the principal Act shall apply in all respects to 
 
 During its tax relief period, a pioneer company shall not-
 
-(a) make any distribution to its shareholders, by way of dividend or bonus, in ex- cess of the amount by which the account, to be kept by the company under section 17 of this Act, is in credit at the date of any such distribution; or
+(a) make any distribution to its shareholders, by way of dividend or bonus, in excess of the amount by which the account, to be kept by the company under section 17 of this Act, is in credit at the date of any such distribution; or
 
-(b) grant any loan without first obtaining the consent of the Minister, whose con- sent shall only be given if he is satisfied that the pioneer company is obtaining adequate security and a reasonable rate of interest for any such loan.
+(b) grant any loan without first obtaining the consent of the Minister, whose consent shall only be given if he is satisfied that the pioneer company is obtaining adequate security and a reasonable rate of interest for any such loan.
 
 ## 19. Exclusion of small companies' relief
 

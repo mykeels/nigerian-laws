@@ -80,7 +80,7 @@ Enactments repealed or affected
 
 EXCISE (CONTROL OF DISTILLATION) ACT
 
-An Act to make provision for the control and licencing for excise purposes of the distillation of spirits
+An Act to make provision for the control and licencing [sic] for excise purposes of the distillation of spirits
 
 [1964 No. 22.]
 

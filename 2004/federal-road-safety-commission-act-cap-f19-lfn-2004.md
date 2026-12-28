@@ -4778,7 +4778,7 @@ steering air bag installed to prevent head injury to the driver in case of an ac
 
 these Regulations determine the commencement date for the use of the steering air bag under these Regulations.
 
-61. (1)A motor vehicle, including motor cycle and semi- trailer, shall be equipped with suitable free acting or efficient springs, and these springs, and these springs shall be kept at all times in proper alignment or properly secured to the axle or to the frame of the vehicle so that no undue lateral movement is allowed
+61. (1)A motor vehicle, including motor cycle and semi-trailer, shall be equipped with suitable free acting or efficient springs, and these springs, and these springs shall be kept at all times in proper alignment or properly secured to the axle or to the frame of the vehicle so that no undue lateral movement is allowed
 
 (2) In this regulation, “motor vehicle” includes vehicles with air or hydraulic suspensions.
 
@@ -8812,13 +8812,13 @@ No.20 (black flame on blue ground) danger of emission of inflammable gases on co
 
 No.4(St Andrew's Cross on ear on corn black on white ground) : harmful substance, to be kept apart from foodstuffs in vehicles and at loading unloading or trans loading points,
 
-No.5(liquid dripping from a test - tube on to a plate and from another test- tube on to a hand. Black on white ground lower triangle liable black with a white border) corrosive substance,
+No.5(liquid dripping from a test - tube on to a plate and from another test-tube on to a hand. Black on white ground lower triangle liable black with a white border) corrosive substance,
 
 No.6(stylized trefoil inscription RADIOACTIVE, a vertical stripe the lower half with following text contents Activity Symbol and inscriptions black, on white ground vertical stripe red)
 
 Radioactive substance in packages or Category 1. WHITE in the event of damage to the packages danger to health by ingestion or il1habitation of or contact witl1 spilled contents,
 
-No.68 (like the foregoing but with two vertical stripes in the lower half and the following text Content Activity Transport index Symbol and inscriptions black upper half of ground yellow, lower half of ground white vertical stripes red radio active substance in packages of Category II. YELLOW pack- ages to be kept away from packages containing developed radiographic or photographic plate or films, in the event of damage to packages, danger to health to ingestion or inhalation, or, or contact with spilled content, and risk of external irradiation at a distance.
+No.68 (like the foregoing but with two vertical stripes in the lower half and the following text Content Activity Transport index Symbol and inscriptions black upper half of ground yellow, lower half of ground white vertical stripes red radio active substance in packages of Category II. YELLOW packages to be kept away from packages containing developed radiographic or photographic plate or films, in the event of damage to packages, danger to health to ingestion or inhalation, or, or contact with spilled content, and risk of external irradiation at a distance.
 
 Prescribed in schedule 5 to 12 as appropriate in marginal 3655 (I), (2) and N. 6C (like the foregoing, but with three vertical stripes in the lower half) radioactive substance in package of category III YELLOW: packages to be kept away from packages containing undeveloped radiograpl1ic or photographic plates or films; in the event of damage to packages danger to health, by ingestion, or inl1alation of, or contract with, spilled contents, and risk of external tradition at a distance;
 

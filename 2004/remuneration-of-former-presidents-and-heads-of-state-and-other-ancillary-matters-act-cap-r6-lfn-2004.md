@@ -64,7 +64,7 @@ As from the commencement of this Act all former-
 
 (2) The allowances specified in subsection (l) of this section shall be applied for the up-keep of the spouse and education of the children of deceased former Heads of State and deceased former Vice-Presidents up to the university level.
 
-(3) For the avoidance of doubt, the spouse of a deceased former Head of State or de- ceased former Vice-President shall not be entitled to the allowance specified in subsection (1) of this section if she re-marries.
+(3) For the avoidance of doubt, the spouse of a deceased former Head of State or deceased former Vice-President shall not be entitled to the allowance specified in subsection (1) of this section if she re-marries.
 
 ## 3. Revision of remuneration
 

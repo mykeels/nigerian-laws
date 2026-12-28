@@ -46,8 +46,7 @@ b) "Discharge" does not include:
 
 (iii) release of harmful substances for purpose of legitimate scientific research into pollution abatement or control.
 
-4. "Ship" means a vessel of any type whatsoever operating in the marine environment and includes hydrofoil boats, air-
-cushion vehicles, submersibles, floating craft and fixed or floating platforms.
+4. "Ship" means a vessel of any type whatsoever operating in the marine environment and includes hydrofoil boats, air-cushion vehicles, submersibles, floating craft and fixed or floating platforms.
 
 5. "Administration" means the Government of the State under whose authority the ship is operating. With respect to a ship entitled to fly a flag of any State, the Administration is the Government of that State. With respect to fixed or floating platforms engaged in exploration and exploitation of the sea-bed and subsoil thereof adjacent to the coast over which the coastal State exercises sovereign rights for the purposes of exploration and exploitation of their natural resources, the Administration is the Government of the coastal State concerned.
 
@@ -67,8 +66,7 @@ b) ships not entitled to fly the flag of a Party but which operate under the aut
 
 2. Nothing in the present Article shall be construed as derogating from or extending the sovereign rights of the Parties under international law over the sea-bed and subsoil thereof adjacent to their coasts for the purposes of exploration and exploitation of their natural resources.
 
-3. The present Convention shall not apply to any warship, naval auxiliary or other ship owned or operated by a State and used, for the time being only on government non-
-commercial service. However, each Party shall ensure by the adoption of appropriate measures not impairing the operations or operational capabilities of such ships owned or operated by it, that such ships act in a manner consistent, so far as is reasonable and practiable, with the present Convention.
+3. The present Convention shall not apply to any warship, naval auxiliary or other ship owned or operated by a State and used, for the time being only on government non-commercial service. However, each Party shall ensure by the adoption of appropriate measures not impairing the operations or operational capabilities of such ships owned or operated by it, that such ships act in a manner consistent, so far as is reasonable and practiable, with the present Convention.
 
 ## Article 4
 
@@ -177,8 +175,7 @@ e) official reports or summaries of official reports in so far as they show the 
 
 f) an annual statistical report, in a form standardized by the Organization, of penalties actually imposed for infringement of the present Convention.
 
-2. The Organization shall notify Parties of the receipt of any communications under the present Article and circulate to all Parties any information communicated to it under sub-
-paragraphs (1) (b) to (f) of the present Article.
+2. The Organization shall notify Parties of the receipt of any communications under the present Article and circulate to all Parties any information communicated to it under sub-paragraphs (1) (b) to (f) of the present Article.
 
 ## Article 12
 
@@ -268,16 +265,14 @@ f) an amendment shall be deemed to have been accepted in the following circumsta
 
 g) the amendment shall enter into force under the following conditions:
 
-(i) in the case of an amendment to an Article of the Convention, to Protocol II, or to Protocol I or to an Annex to the Convention not under the procedure specified in sub-
-paragraph (f) (iii), the amendment accepted in conformity with the foregoing provisions shall enter into force six months after the date of its acceptance with respect to the Parties which have declared that they have accepted it;
+(i) in the case of an amendment to an Article of the Convention, to Protocol II, or to Protocol I or to an Annex to the Convention not under the procedure specified in sub-paragraph (f) (iii), the amendment accepted in conformity with the foregoing provisions shall enter into force six months after the date of its acceptance with respect to the Parties which have declared that they have accepted it;
 
  (ii) in the case of an amendment to Protocol I, to an Appendix to an Annex or to an Annex to the Convention under the procedure specified in subparagraph (f) (iii), the amendment deemed to have been accepted in accordance with the foregoing conditions shall enter into force six months after its acceptance for all the Parties with the exception of those which, before that date, have made a declaration that they do not accept it or a declaration under sub-paragraph
 (f) (ii), that their express approval is necessary.
 
 3. Amendment by a Conference.
 
-a) Upon the request of a Party, concurred in by at least one-
-third of the Parties, the Organization shall convene a Conference of Parties to the Convention to consider amendments to the present Convention.
+a) Upon the request of a Party, concurred in by at least one-third of the Parties, the Organization shall convene a Conference of Parties to the Convention to consider amendments to the present Convention.
 
 b) Every amendment by such a Conference by a two-thirds majority of those present and voting of the Parties shall be communicated by the Secretary-General of the Organization to all Contracting Parties for their acceptance.
 
@@ -321,8 +316,7 @@ preferably within the countries concerned, so furthering the aims and purposes o
 
 2. Denunciation shall be effected by notification in writing to the Secretary-General of the Organization who shall inform all the other Parties of any such notification received and of the date of its receipt as well as the date on which such denunciation takes effect.
 
-3. A denunciation shall take effect twelve months after receipt of the notification of denunciation by the Secretary-
-General of the Organization or after the expiry of any other longer period which may be indicated in the notification.
+3. A denunciation shall take effect twelve months after receipt of the notification of denunciation by the Secretary-General of the Organization or after the expiry of any other longer period which may be indicated in the notification.
 
 ## Article 19
 
@@ -381,8 +375,7 @@ b) a discharge permitted under the present Convention by virtue of the fact that
 
 c) a discharge of a harmful substance for the purpose of combating a specific pollution incident or for purposes of legitimate scientific research into pollution abatement or control; or
 
-d) the probability of a discharge referred to in sub-
-paragraphs (a), (b) or (c) of this Article.
+d) the probability of a discharge referred to in sub-paragraphs (a), (b) or (c) of this Article.
 
 #### Article IV
 
@@ -769,8 +762,7 @@ a) Mediterranean Sea, Black Sea and Baltic Sea areas:
 
 (ii) The Government of each Party having under its jurisdiction entrances to seawater courses with low depth contour which might require a reduction of draught by the discharge of ballast undertakes to ensure the provision of the facilities referred to in sub-paragraph (a)(i) of this paragraph but with the proviso that ships required to discharge slops or dirty ballast could be subject to some delay.
 
-(iii) During the period between the entry into force of the present Convention (if earlier than 1 January 1977) and, 1 January 1977 ships while navigating in the special areas shall comply with the requirements of Regulation 9 of this Annex. However, the Governments of Parties the coastlines of which border any of the special areas under this sub-
-paragraph may establish a date earlier than 1 January 1977, but after the date of entry into force of the present Convention, from which the requirements of this Regulation in respect of the special areas in question shall take effect:
+(iii) During the period between the entry into force of the present Convention (if earlier than 1 January 1977) and, 1 January 1977 ships while navigating in the special areas shall comply with the requirements of Regulation 9 of this Annex. However, the Governments of Parties the coastlines of which border any of the special areas under this sub-paragraph may establish a date earlier than 1 January 1977, but after the date of entry into force of the present Convention, from which the requirements of this Regulation in respect of the special areas in question shall take effect:
 
 (1) if all the reception facilities required have been provided by the date so established, and
 
@@ -912,8 +904,7 @@ c) Instructions as to the operation of system shall be in accordance with an ope
 
 5. The Administration may waive the requirements of paragraphs (1), (2) and (3) of this Regulation for any oil tanker which engages exclusively on voyages both of 72 hours or less in duration and within 50 miles from the nearest land, provided that the oil tanker is not required to hold and does not hold an International Oil Pollution Prevention Certificate (1973). Any such waiver shall be subject to the requirements that the oil tanker shall retain on board all oily mixtures for subsequent discharge to reception facilities and to the determination by the Administration that facilities available to receive such oily mixtures are adequate.
 
-6. Where in the view of the Organization equipment required by Regulation 9(1)(a)(vi) of this Annex and specified in sub-
-paragraph (3)(a) of this Regulation is not obtainable for the monitoring of discharge of light refined products (white oils), the Administration may waive compliance with such procedures established by the Organization which shall satisfy the conditions of Regulation 9(1)(a) of this Annex except the obligation to have an oil discharge monitoring and control system in operation. The Organization shall review the availability of equipment at intervals not exceeding twelve months.
+6. Where in the view of the Organization equipment required by Regulation 9(1)(a)(vi) of this Annex and specified in sub-paragraph (3)(a) of this Regulation is not obtainable for the monitoring of discharge of light refined products (white oils), the Administration may waive compliance with such procedures established by the Organization which shall satisfy the conditions of Regulation 9(1)(a) of this Annex except the obligation to have an oil discharge monitoring and control system in operation. The Organization shall review the availability of equipment at intervals not exceeding twelve months.
 
 7. The requirements of paragraphs (1), (2) and (3) of this Regulation shall not apply to oil tankers carrying asphalt, for which the control of discharge of asphalt under Regulation 9 of this Annex shall be effected by the retention of asphalt residues on board with discharge of all contaminated washings to reception facilities.
 
@@ -1236,8 +1227,7 @@ b) Where the damage involving transverse bulkheads is envisaged as specified in 
 c) Where the damage between adjacent transverse watertight bulkheads is envisaged as specified in sub-paragraph (1)(c)
 of this Regulation, no main transverse bulkhead or a transverse bulkhead bounding side tanks or double bottom tanks shall be assumed damaged, unless:
 
-(i) the spacing of the adjacent bulkheads is less than the longitudinal extent of assumed damage specified in sub-
-paragraph (a) of this paragraph; or
+(i) the spacing of the adjacent bulkheads is less than the longitudinal extent of assumed damage specified in sub-paragraph (a) of this paragraph; or
 (ii) there is a step or a recess in a transverse bulkhead of more than 3.05 metres in length, located within the extent of penetration of assumed damage. The step forward by the after peak bulkhead and after peak tank top shall not be regarded as a step for the purpose of this Regulation.
 
 d) If pipes, ducts or tunnels are situated within the assumed extent of damage, arrangements shall be made so that progressive flooding cannot thereby extend to compartments other than those assumed to be floodable for each case of damage.
@@ -1506,9 +1496,7 @@ a) Loading of oil cargo 1. Date and place of loading
 2. Types of oil loaded  
 3. Identity of tank(s)
 loaded  
-4. Closing of applic-
-able cargo tank valves and applic-
-able line cut-off valves on completion
+4. Closing of applicable cargo tank valves and applicable line cut-off valves on completion
 of loading2
 
 2 Applicable valves and similar devices are those referred to in Regulations 20(2)(a)(iii), 23 and 24 of Annex I of the Convention.
@@ -2014,8 +2002,7 @@ If subsequent washing of the tank is necessary, the discharge into the sea of th
 13. a) The Governments of Parties to the Convention, the coastlines of which border on any given special area, shall collectively agree and establish a date by which time the requirement of Regulation 7(1) of this Annex will be fulfilled and from which the requirements of paragraphs (7),
 (8), (9) and (10) of this Regulation in respect of that area shall take effect and notify the Organization of the date so established at least six months in advance of that date. The Organization shall then promptly notify all Parties of that date.
 
-b) If the date of entry into force of the present Convention is earlier than the date established in accordance with sub-
-paragraph (a) of this paragraph, the requirements of paragraphs (1), (2) and (3) of this Regulation shall apply during the interim period.
+b) If the date of entry into force of the present Convention is earlier than the date established in accordance with sub-paragraph (a) of this paragraph, the requirements of paragraphs (1), (2) and (3) of this Regulation shall apply during the interim period.
 
 #### Regulation 6
 
@@ -2162,8 +2149,7 @@ CARGO RECORD BOOK
 
 1. Every ship to which this Annex applies shall be provided with a Cargo Record Book, whether as part of the ship's official log book or otherwise, in the form specified in Appendix IV to this Annex.
 
-2. The Cargo Record Book shall be completed, on a tank-to-
-tank basis, whenever any of the following operations with respect to a noxious liquid substance take place in the ship:
+2. The Cargo Record Book shall be completed, on a tank-to-tank basis, whenever any of the following operations with respect to a noxious liquid substance take place in the ship:
 
  (i) loading of cargo;
 
@@ -2295,7 +2281,7 @@ LIST OF NOXIOUS LIQUID SUBSTANCES CARRIED IN BULK
   Substance ational weight)
                                    discharge
                                                     Para-
-                                   (Para- graph
+                                   (Paragraph
                                    graph B of D(1)
                                    Regulation of
                                    5) Regula-
@@ -2530,8 +2516,7 @@ Issued at.................................
 (place of issue of Certificate)
 
 .................19 .... ........................
-(Signature of duly authorized official issuing the Certifi-
-cate)
+(Signature of duly authorized official issuing the Certificate)
 
 (Seal or stamp of the issuing Authority, as appropriate)
 
@@ -2962,8 +2947,7 @@ b) the disposal into the sea of the following garbage shall be made as far as pr
 
 (ii) 12 nautical miles for food wastes and all other garbage including paper products, rags, glass, metal, bottles, crockery and similar refuse;
 
-c) disposal into the sea of garbage specified in sub-
-paragraph (b)(ii) of this Regulation may be permitted when it has passed through a comminute or grinder and made as far as practicable from the nearest land but in any case is prohibited if the distance from the nearest land is less than 3 nautical miles. Such comminuted or ground garbage shall be capable of passing through a screen with openings no greater than 25 millimetres.
+c) disposal into the sea of garbage specified in sub-paragraph (b)(ii) of this Regulation may be permitted when it has passed through a comminute or grinder and made as far as practicable from the nearest land but in any case is prohibited if the distance from the nearest land is less than 3 nautical miles. Such comminuted or ground garbage shall be capable of passing through a screen with openings no greater than 25 millimetres.
 
 2. When the garbage is mixed with other discharges having different disposal or discharge requirements the more stringent requirements shall apply.
 
@@ -3853,8 +3837,7 @@ Date of entry ........... Officer in charge ..............
 116. Quantity of polluted water transferred to slop tank(s).
 (Identity slop tank(s))
 
-The undersigned certifies that, in addition to the above, all sea valves overboard discharge valves, cargo tank and pipeline connexions and connexions between tanks or inter-
-tank connexions, were secured on completion of discharge of clean ballast and that the pump(s) and pipes designated for clean ballast operations were properly cleaned upon completion of discharge of clean ballast.
+The undersigned certifies that, in addition to the above, all sea valves overboard discharge valves, cargo tank and pipeline connexions and connexions between tanks or inter-tank connexions, were secured on completion of discharge of clean ballast and that the pump(s) and pipes designated for clean ballast operations were properly cleaned upon completion of discharge of clean ballast.
 
 Date of entry ............. Officer in charge............
 

@@ -236,7 +236,7 @@ An Act to establish the Institute of Chartered Secretaries and Administrators of
 
 (b) in each year after that in which the register is first published under paragraph (a) of this subsection, to cause to be printed, published and put on sale as aforesaid, either a corrected edition of the register or a list of alterations made to the register since it was last printed; and
 
-(c) to cause a print of each edition of the register and of each list of corrections to be deposited at the principal office of the Institute, and it shall be the duty of the Council to keep the register and lists so deposited available at all reason- able times for inspection by members of the public.
+(c) to cause a print of each edition of the register and of each list of corrections to be deposited at the principal office of the Institute, and it shall be the duty of the Council to keep the register and lists so deposited available at all reasonable times for inspection by members of the public.
 
 (2) A document purporting to be a print of an edition of the register published under this section by authority of the Registrar or documents purporting to be prints of an edition of the register so published and of a list of corrections to that edition so published, shall (without prejudice to any other mode of proof) be admissible in any proceedings as evidence that any person specified in the document, or the documents read together, as being registered, was so registered at the date of the edition or of the list of corrections, as the case may be, and that any person not so specified was not so registered.
 
@@ -632,7 +632,7 @@ Supplementary provisions relating to the Disciplinary Tribunal and Investigating
 
 (a) where an assessor advises the Tribunal on any question of law as to evidence, procedure or any other maters specified by the rules, he shall do so in the presence of every party or person representing a party to the proceedings who appears thereat or, if the advise is tendered while the Tribunal is deliberating in private, that every such party or person as aforesaid shall be informed what advise the assessor has tendered;
 
-(b) every such party or person as aforesaid shall be informed if in any case the Tribunal does not accept the advise of the assessor on such a question as afore- said.
+(b) every such party or person as aforesaid shall be informed if in any case the Tribunal does not accept the advise of the assessor on such a question as aforesaid.
 
 (3) An assessor may be appointed under this paragraph either generally or for any particular proceedings or class of proceedings and shall hold and vacate office in accordance with the terms of the instrument by which he is appointed.
 

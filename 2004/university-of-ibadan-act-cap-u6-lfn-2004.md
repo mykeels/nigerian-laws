@@ -168,7 +168,7 @@ The Council of the University shall consist of-
 
 (i) not less than two shall be teachers; and
 
-(ii) if the Council has appointed a treasurer, one shall be the treasurer, and the quorum of the Committee shall be four and (subject to the provisions of this sub- section) the Committee may regulate its own procedure.
+(ii) if the Council has appointed a treasurer, one shall be the treasurer, and the quorum of the Committee shall be four and (subject to the provisions of this sub-section) the Committee may regulate its own procedure.
 
 (8) The Council shall keep proper accounts in respect of the period of twelve months ending with the thirty-first day of December in each year, and proper records in relation to those accounts; and without prejudice to any other requirement as to accounting or control imposed, whether by an enactment or otherwise, with respect to the finances of and the lands, endowments and other property held by or for the purposes of the University, the Council shall cause the accounts kept in pursuance of this subsection for any period to be audited as soon as may be after the end of that period by an approved auditor within the meaning of section 20 of the Banks and other Financial Institutions Act (which provides for the accounts of banks to be audited by a member of a professional body approved by the Minister of the government of the Federation responsible for finance).
 

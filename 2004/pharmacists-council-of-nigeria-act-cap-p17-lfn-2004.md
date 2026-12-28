@@ -298,7 +298,7 @@ Registration
 
 (iii) holds a qualification approved by the Council;
 
-(iv) has undergone the statutory continuous internship training for not less than one year under a registered pharmacist approved by the Council for the purpose of internship or in an institution approved for that pur- pose by the Council and has obtained a certificate of experience;
+(iv) has undergone the statutory continuous internship training for not less than one year under a registered pharmacist approved by the Council for the purpose of internship or in an institution approved for that purpose by the Council and has obtained a certificate of experience;
 
 (v) holds a certificate of experience issued in pursuance of section II (a) (iii) of this Act;
 
@@ -310,7 +310,7 @@ Registration
 
 (ii) he holds a qualification approved by the Council;
 
-(iii) he is undergoing the statutory internship training in an institution ap- proved for that purpose by the Council and under a registered pharmacist approved by the Council for that purpose; and
+(iii) he is undergoing the statutory internship training in an institution approved for that purpose by the Council and under a registered pharmacist approved by the Council for that purpose; and
 
 (iv) he pays the prescribed fee.
 

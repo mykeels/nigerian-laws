@@ -110,7 +110,7 @@ Chemists of Nigeria (in this Act referred to as "the Institute") which shall be 
 
 (2) The President shall be chairman at meetings of the Institute, so however that, in the event of the death, incapacity or inability for any reason of the President, the Vice- President shall act in his stead for the unexpired portion of the term of office, or as the case may require, and references in this Act to the President shall be construed accordingly.
 
-(3) The President and the Vice-President shall respectively be chairman and vice- chairman of the Council established by section 2 of this Act.
+(3) The President and the Vice-President shall respectively be chairman and vice-chairman of the Council established by section 2 of this Act.
 
 (4) If the President or Vice-President ceases to be a member of the Institute he shall ipso facto cease to hold any of the offices designated under this section.
 
@@ -300,7 +300,7 @@ Provided that the Council may, for any reason which seems to it sufficient, dire
 
 (2) It shall be the duty of the person appointed under subsection (1) of this section to report to the Council on-
 
-(a) the adequacy or otherwise of the instruction given to persons attending ap- proved courses of training at institutions visited by him;
+(a) the adequacy or otherwise of the instruction given to persons attending approved courses of training at institutions visited by him;
 
 (b) the adequacy or otherwise of the examinations conducted at any institution inspected by him; and
 
@@ -408,7 +408,7 @@ Provided that the Council may, for any reason which seems to it sufficient, dire
 
 The Institute shall-
 
-(a) provide and maintain a library comprising books and publications for the pro- motion and advancement of knowledge of the profession, and such other books and publications as the Council may think necessary for the purpose;
+(a) provide and maintain a library comprising books and publications for the promotion and advancement of knowledge of the profession, and such other books and publications as the Council may think necessary for the purpose;
 
 (b) encourage research into chemical methods and allied subjects to the extent that the Council may, from time to time, determine.
 
@@ -430,7 +430,7 @@ The Minister may give to the Council directions of a general character or relati
 
 (b) recklessly makes a statement which is false in a material particular, he is guilty of an offence.
 
-(2) If, on or after the relevant date, any person who is not a member of the Institute practises as a chemist for or in expectation of reward or takes or uses any name, title, addition or description implying that he is in practice as a chemist, he is guilty of an of- fence.
+(2) If, on or after the relevant date, any person who is not a member of the Institute practises as a chemist for or in expectation of reward or takes or uses any name, title, addition or description implying that he is in practice as a chemist, he is guilty of an offence.
 
 (3) In the case of a person falling within section 13 of this Act-
 
@@ -580,7 +580,7 @@ The Disciplinary Tribunal
 
 (a) where an assessor advises the Tribunal on any question of law as to evidence, procedure or any other matters specified by the rules, he shall do so in the presence of every party or person representing a party to the proceedings who appears thereat or, if the advice is tendered while the Tribunal is deliberating in private, that every such party or person as aforesaid shall be informed what advice the assessor has tendered;
 
-(b) every such party or person as aforesaid shall be informed if in any case the Tribunal does not accept the advice of the assessor on such a question as afore- said.
+(b) every such party or person as aforesaid shall be informed if in any case the Tribunal does not accept the advice of the assessor on such a question as aforesaid.
 
 (2) An assessor may be appointed under this paragraph either generally or for any particular proceedings or class of proceedings and shall hold and vacate office in accordance with the terms of the instrument by which he is appointed.
 

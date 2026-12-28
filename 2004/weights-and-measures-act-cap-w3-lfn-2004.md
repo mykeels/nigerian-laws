@@ -5206,7 +5206,7 @@ Trades and Sectors of Economy Dates of Revocation
 
 9. Agriculture 1st December, 1977
 
-10. Any other trade sector not mentioned above 1st December, 1977 Weights and measures (standardisation of indegenous measures) regulations under sections 8 and 47 (2) (c)
+10. Any other trade sector not mentioned above 1st December, 1977 Weights and measures (standardisation of indegenous [sic] measures) regulations under sections 8 and 47 (2) (c)
 
 [21st July, 1992] [Commencement.
 

@@ -172,7 +172,7 @@ Establishment, Membership and Powers of the Governing Council
 
 ### Tenure of office of members of the Council
 
-6. (1) The Chairman and members of the Council other than ex- officio members shall hold office for 4 years, renewable for one further period of 4 years only.
+6. (1) The Chairman and members of the Council other than ex-officio members shall hold office for 4 years, renewable for one further period of 4 years only.
 
 (2) Members of the Council shall be paid such remuneration and allowances as the Federal Government may determine.
 
@@ -262,7 +262,7 @@ Advisory Committee
 
 (a) All Governors of member States of the Commission; and
 
-(b) One person from each of the member States and five other persons from the remaining five geo- political zones of the Federation excluding the North Central Zone.
+(b) One person from each of the member States and five other persons from the remaining five geo-political zones of the Federation excluding the North Central Zone.
 
 (2) The advisory Committee shall appraise and advise the President on the general activities and functions of the Commission at least once every year.
 

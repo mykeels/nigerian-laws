@@ -2928,7 +2928,7 @@ Where defendant fails to find surety
 
 ### Effect of error
 
-220. An error in stating the offence or the particulars required to be stated in a charge or an omission to state the offence or those particulars, or anyduplicity, mis-joinderor non- joinder of the particulars of the offence shall not be regarded at any stage of the case as material unless the defendant was in fact misled by the error or omission.
+220. An error in stating the offence or the particulars required to be stated in a charge or an omission to state the offence or those particulars, or anyduplicity, mis-joinderor non-joinder of the particulars of the offence shall not be regarded at any stage of the case as material unless the defendant was in fact misled by the error or omission.
 
 ### Objection to a charge
 

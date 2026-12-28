@@ -448,7 +448,7 @@ Whoever makes or mends or performs any part of the process of making or mending 
 
 435. Possession of instrument or material for counterfeiting
 
-Whoever is in possession of any instrument or material for the purpose of using the same for counterfeiting coin or notes or knowing or having reason to believe that the same is in- tended to be used for that purpose shall be punished with imprisonment which may extend to fourteen years or with fine or with both.
+Whoever is in possession of any instrument or material for the purpose of using the same for counterfeiting coin or notes or knowing or having reason to believe that the same is intended to be used for that purpose shall be punished with imprisonment which may extend to fourteen years or with fine or with both.
 
 436. Import or export of counterfeit coin or notes
 

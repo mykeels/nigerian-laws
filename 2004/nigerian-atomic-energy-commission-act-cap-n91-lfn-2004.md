@@ -230,7 +230,7 @@ Proceedings
 
 1. Subject to this Act and to section 27 of the Interpretation Act (which provides for decisions of a statutory body to be taken by a majority of its members and for the chairman to have a second or casting vote) the Commission may make standing orders regulating the proceedings of the Commission or any committee thereof.
 
-2. Every meeting of the Commission shall be presided over by the chairman or, if the chairman is unable to attend any particular meeting, by another member appointed by the Presi- dent, to act as chairman for that particular meeting.
+2. Every meeting of the Commission shall be presided over by the chairman or, if the chairman is unable to attend any particular meeting, by another member appointed by the President, to act as chairman for that particular meeting.
 
 3. The quorum at a meeting of the Commission shall be the chairman (or, in an appropriate case, the person appointed to act as chairman under paragraph 2 of this Schedule) and three other members.
 

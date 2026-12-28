@@ -304,7 +304,7 @@ Seal of the Institute
 
 (2) The fixing of the seal of the Institute shall be authenticated by the signature of the chairman or some other member authorised generally or specifically by the Council to act for that purpose.
 
-(3) Any document purporting to be a document duly executed under the seal of the In- stitute, shall be received in evidence and shall, unless the contrary is proved, be deemed to be so executed.
+(3) Any document purporting to be a document duly executed under the seal of the Institute, shall be received in evidence and shall, unless the contrary is proved, be deemed to be so executed.
 
 ## Subsidiary Legislation
 

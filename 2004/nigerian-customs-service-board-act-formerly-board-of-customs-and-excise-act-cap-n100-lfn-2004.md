@@ -164,7 +164,7 @@ The Board shall appoint-
 
 (i) be a serving officer of not less than grade level UPSS 15; and
 
-(ii) be responsible for the day-to-day administration of the work and per- form such other functions as the Board may, from time to time, assign to him;
+(ii) be responsible for the day-to-day administration of the work and perform such other functions as the Board may, from time to time, assign to him;
 
 (b) such other members of staff as may appear necessary to the Board for the efficient performance of its functions under this Act.
 

@@ -78,8 +78,7 @@ The functions of the Council shall be to-
 
 (e) advise the Government of the Federation through the Minister on matters relating to the structure of freight rates, availability and adequacy of shipping space, frequency of sailings, terms of shipment, class and quality of vessels, port charges and facilities and other related matters;
 
-(f) negotiate and enter into agreements with Conference Lines, and non-
-Conference Lines, ship-owners, the Nigerian Ports Authority and any other bodies on matters affecting the interests of shippers;
+(f) negotiate and enter into agreements with Conference Lines, and non-Conference Lines, ship-owners, the Nigerian Ports Authority and any other bodies on matters affecting the interests of shippers;
 
 (g) consider the problems faced by shippers with regards to coastal transport, inland waterways transport and matters relating generally to the transportation of goods by water and advise Government on possible solutions thereto;
 

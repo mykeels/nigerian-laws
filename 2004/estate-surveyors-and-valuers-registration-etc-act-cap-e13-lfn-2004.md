@@ -428,7 +428,7 @@ Provided that a person shall not hold office, whether appointed or elected, for 
 
 (6) The power of appointing a person as chairman of the Board shall-
 
-(a) during the period of three years beginning with the date when this sub- paragraph comes into force, be exercisable by the Minister; and
+(a) during the period of three years beginning with the date when this sub-paragraph comes into force, be exercisable by the Minister; and
 
 (b) after the expiration of that period, be exercisable by the Board, and where an existing member of the Board is appointed chairman, his office as an existing member shall become vacant and his term of office as chairman shall begin on the date of his appointment as chairman.
 

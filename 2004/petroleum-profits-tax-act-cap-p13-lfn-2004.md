@@ -8,7 +8,7 @@ CAP. P13 L.F.N. 2004
 
 "petroleum" means any mineral oil or relative hydrocarbon and natural gas existing in its natural condition in Nigeria but does not include liquified natural gas, coal, bituminous shales or other stratified deposits from which oil can be extracted by destructive distillation;
 
-(d) Subject to such conditions as the Board may specify, the Board may by notice in the Federal Gazettte direct that any information, return or documents required to be supplied to such other person whether within or outside Nigeria as the Board may direct;
+(d) Subject to such conditions as the Board may specify, the Board may by notice in the Federal Gazette direct that any information, return or documents required to be supplied to such other person whether within or outside Nigeria as the Board may direct;
 
 (e) the Board may by notice in the Federal Gazette or in writing authorize any person within or without Nigeria to –
 

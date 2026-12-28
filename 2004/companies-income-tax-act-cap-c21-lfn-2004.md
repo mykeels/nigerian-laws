@@ -674,7 +674,7 @@ Provided that no fund, body or institution shall be added to that Schedule, in e
 
 25A. (1)Notwithstanding the provisions of section 24 of this Act, for the purposes of ascertaining the profit or loss of any company for the period from any source chargeable with tax under this Act, there shall be deducted the amount of donation to a university and any other tertiary or research institutions for research or any developmental purpose or as an endowment out of the profits of the period by the company.
 
-(2) Without prejudice to section 21 (2) and (3) of this Act, any donation made by a company pursuant to subsection (1) of this section shall be allowed as deductable by the company out of the profits of that period notwithstanding that the donation is of a revenue or capital nature.
+(2) Without prejudice to section 21 (2) and (3) of this Act, any donation made by a company pursuant to subsection (1) of this section shall be allowed as deductable [sic] by the company out of the profits of that period notwithstanding that the donation is of a revenue or capital nature.
 
 (3) Except as the minister with the approval of the Federal Executive Council may, by order in the Federal Gazette otherwise direct, any deduction to be allowed to any company under section (1) of this section shall not exceed an amount which is equal to 15 percent of the total profits or 25 percent of the tax payable in the year of the donation whichever is higher.
 
@@ -1786,7 +1786,7 @@ The provisions of this Act shall not affect any criminal proceedings under any o
 
 99. Place of an offence
 
-An offence under this Act shall be deemed to occur in the town where the registered office of the ncompany is situated or at such other place as the Board may decide.
+An offence under this Act shall be deemed to occur in the town where the registered office of the company is situated or at such other place as the Board may decide.
 
 ## PART XIV
 
@@ -2322,7 +2322,7 @@ Mining Expenditure .............................................................
 
 Plant Expenditure (excluding Furniture and Fillings............................50
 
-Manufacturing Industrial Plant Expenditur.. .....................................50
+Manufacturing Industrial Plant Expenditure.. .....................................50
 
 Construction Plant Expenditure (excluding Furniture and Fittings) .......95
 
@@ -4062,7 +4062,7 @@ Entry into force
 
 (a) in Canada‐
 
-(i) in respect of tax withheld at the source on amounts paid or credited to non-residents on or after 1anuary in the calendar year immediately following that in which the Agreement enters into force; and
+(i) in respect of tax withheld at the source on amounts paid or credited to non-residents on or after 1 January in the calendar year immediately following that in which the Agreement enters into force; and
 
 (ii) in respect of other Canadian tax for taxation years beginning on or after 1 January in the calendar year immediately following that in which the Agreement enters into force;
 
@@ -4800,7 +4800,7 @@ Permanent establishment
 
 (f) a mine, an oil or gas well, a quarry or any other place of extraction of natural resources.
 
-3. (a) Notwithstanding the provisions of paragraphs 1 and 2, the term "permanent establishment" shall include a building site, a construction, assembly or installation project, as well as supervisory activities in connection therewith, the furnishing of services including consultancy services by an enterprisse through employees or other personnel engaged by the enterprise for such purpose, but only if these activities continue for a period of more than three months.
+3. (a) Notwithstanding the provisions of paragraphs 1 and 2, the term "permanent establishment" shall include a building site, a construction, assembly or installation project, as well as supervisory activities in connection therewith, the furnishing of services including consultancy services by an enterprisse [sic] through employees or other personnel engaged by the enterprise for such purpose, but only if these activities continue for a period of more than three months.
 
 (b) However, in the case of installation activities which are incidental to the sale of machinery by an enterprise in the other State, and the installation activities are necessary to complete the sale of that machinery or equipment, then in such a case, such installation shall not constitute a permanent establishment unless it lasts for more than six months.
 

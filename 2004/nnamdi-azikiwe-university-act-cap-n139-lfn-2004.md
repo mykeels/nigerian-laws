@@ -740,7 +740,7 @@ Transfer of functions, etc.
 
 (6) Persons who were deans or associate deans of schools or members of school boards shall continue to be deans or associate deans or become members of the corresponding school boards, until new appointments are made in pursuance of the statutes.
 
-5. Any person who was a member of the staff of the University as established or was other- wise employed by the provisional council shall become the holder of an appointment at the University with the status, designation and functions which correspond as nearly as may be those which appertained to him as a member of that staff or as such an employee.
+5. Any person who was a member of the staff of the University as established or was otherwise employed by the provisional council shall become the holder of an appointment at the University with the status, designation and functions which correspond as nearly as may be those which appertained to him as a member of that staff or as such an employee.
 
 ## Third Schedule
 
@@ -790,7 +790,7 @@ ARTICLES
 
 (3) A member of the Council holding office otherwise than in pursuance of section 5 (a), (b), (c) or (d) of this Act shall, unless he previously vacates it, vacate that office on the expiration of the period of four years beginning with effect from 1 August in the year in which he was appointed.
 
-(4) Where a number of the Council holding office otherwise than in pursuance of section 5 (a), (b), (c) or (d) of this Act vacates office before the expiration of the period afore- said, the body or person by whom he was appointed may appoint a successor to hold office for the residue of the term of his predecessor.
+(4) Where a number of the Council holding office otherwise than in pursuance of section 5 (a), (b), (c) or (d) of this Act vacates office before the expiration of the period aforesaid, the body or person by whom he was appointed may appoint a successor to hold office for the residue of the term of his predecessor.
 
 (5) A person ceasing to hold office as a member of the Council otherwise than by the removal for misconduct shall be eligible for re-appointment for only one further period of four years.
 

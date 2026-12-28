@@ -442,7 +442,7 @@ Tenure and Vacation of Office of Member of the Board
 
 (3) person ceasing to hold office as a member of the Board otherwise than by removal for misconduct shall be eligible for re-appointment as such a member.
 
-(4) Before appointing a person to be a member of the Board under section 3(l)(a) of this Act, the Minister shall satisfy himself that the person shall have no such financial or other interest as is likely to affect pre- judicially the discharge by him of his functions as a member of the Board, and the Minister shall also satisfy himself from time to time with respect to every member of the Board that the member has no such interest; and any person who is, or whom the Minister proposes to appoint to be, a member of the Board shall, whenever requested by the Minister so to do, furnish to him such information as the Minister considers necessary for the performances by the Minister of his duties under this sub-paragraph.
+(4) Before appointing a person to be a member of the Board under section 3(l)(a) of this Act, the Minister shall satisfy himself that the person shall have no such financial or other interest as is likely to affect prejudicially the discharge by him of his functions as a member of the Board, and the Minister shall also satisfy himself from time to time with respect to every member of the Board that the member has no such interest; and any person who is, or whom the Minister proposes to appoint to be, a member of the Board shall, whenever requested by the Minister so to do, furnish to him such information as the Minister considers necessary for the performances by the Minister of his duties under this sub-paragraph.
 
 (5) A person who is a member of any other statutory corporation shall not be eligible for appointment as the Managing Director or as a member of the Board under section 3(l)(a) of this Act.
 
@@ -524,7 +524,7 @@ so, however, that he shall not exercise the power conferred by this sub-paragrap
 
 10. (1) Subject to the provisions of this Act and of this Schedule, the orders etc. Board may make standing orders with respect to the holding of meetings of the Board, the notices to be given of such meetings, the proceedings thereat, the keeping of minutes of such proceedings and the custody or the production for inspection of such minutes.
 
-(2) Subject as aforesaid and to any standing order made under sub- paragraph (1) of this paragraph, the procedure of the Board with respect to holding of meetings shall be such as the Board may from time to time, determine.
+(2) Subject as aforesaid and to any standing order made under sub-paragraph (1) of this paragraph, the procedure of the Board with respect to holding of meetings shall be such as the Board may from time to time, determine.
 
 Disclosure of Interests by Members of the Board
 

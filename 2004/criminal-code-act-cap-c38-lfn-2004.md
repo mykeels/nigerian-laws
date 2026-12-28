@@ -110,7 +110,7 @@ Chapter 1: Interpretation
 
 "dwelling-house" includes any building or structure, or part of a building or structure, which is for the time being kept by the owner or occupier for the residence therein of himself, his family, or servants, or any of them: it is immaterial that it is from time to time uninhabited:
 
-A building or structure adjacent to, and occupied with, a dwelling- house is deemed to he part of the dwelling-house if there is a communication between such building or structure and the dwelling- house, either immediate or by means of a covered and enclosed passage leading from the one to the other, but not otherwise;
+A building or structure adjacent to, and occupied with, a dwelling-house is deemed to he part of the dwelling-house if there is a communication between such building or structure and the dwelling-house, either immediate or by means of a covered and enclosed passage leading from the one to the other, but not otherwise;
 
 "explosive substance" includes a gaseous substance in such a state of compression as to be capable of explosion;
 
@@ -852,7 +852,7 @@ shall be guilty of an offence for which he may he arrested without warrant by an
 
 ## Part 3 : Offences against the Administration of Law and Justice and against Public Authority
 
-Chapter 11: Disclosure of 0fficial Secrets and Abstracting Document
+Chapter 11: Disclosure of Official Secrets and Abstracting Document
 
 89 to 96 inclusive. (Deleted by No. 31 of 1941.)
 
@@ -1068,7 +1068,7 @@ The offender cannot be arrested without warrant.
 
 (2) attempts by any other means to induce a person called or to be called as a witness in any judicial proceeding to give false testimony or to withhold true testimony; or
 
-(3) asks, receives or obtains, or agrees or attempts to receive or obtain any property or benefit of any kind for himself or any other person, upon any agreement or understanding that any person shall as a witness in any judicial, proceeding give false testimony or withold true testimony;
+(3) asks, receives or obtains, or agrees or attempts to receive or obtain any property or benefit of any kind for himself or any other person, upon any agreement or understanding that any person shall as a witness in any judicial, proceeding give false testimony or withhold true testimony;
 
 is guilty of a felony, and is liable to imprisonment for seven years. The offender cannot be arrested without warrant.
 
@@ -1744,7 +1744,7 @@ It is a defence to a charge of any of the offences defined in this section to pr
 
 (3) Where a male person is proved to live with or to be habitually in the company of a prostitute or is proved to have exercised control, direction, or influence over the movements of a prostitute in such a manner as to show that he is aiding, abetting, or compelling her prostitution with any other person or generally, he shall, unless he can satisfy the court to the contrary, be deemed to be knowingly living on the earnings of prostitution.
 
-(4) Every female who is proved to have, for the purposes of gain, 5xercised control, direction or influence over the movements of a prostitute in such a manner as to show that she is aiding, abetting or compelling her prostitution with any person or generally shall be liable to imprisonment for two years.
+(4) Every female who is proved to have, for the purposes of gain, exercised control, direction or influence over the movements of a prostitute in such a manner as to show that she is aiding, abetting or compelling her prostitution with any person or generally shall be liable to imprisonment for two years.
 
 225B. Whoever-
 
@@ -2078,7 +2078,7 @@ It is lawful for a peace officer or police officer to receive into custody and d
 
 281. It is lawful for any person to use such force as is reasonably necessary in order to prevent the commission of an offence which is such that the offender may be arrested without warrant; or in order to prevent any act from being done as to which he believes, on reasonable grounds, that it would, if done, amount to any such offence; or in order to prevent a person whom he believes, on reasonable grounds, to be of unsound mind, from doing violence to any person or property.
 
-282. It is lawful for any person who is in peaceable possession of a dwelling-house, and for any person lawfully assisting him or acting by his authority, to use such force as he believes, on reasonable grounds, to be necessary in order to prevent the forcible breaking and entering of the dwelling-house, either by night or day, by any person whom he believes, on reasonable grounds, to be attempting to break and enter the dwelling- house with intent to commit a felony or misdemeanour therein.
+282. It is lawful for any person who is in peaceable possession of a dwelling-house, and for any person lawfully assisting him or acting by his authority, to use such force as he believes, on reasonable grounds, to be necessary in order to prevent the forcible breaking and entering of the dwelling-house, either by night or day, by any person whom he believes, on reasonable grounds, to be attempting to break and enter the dwelling-house with intent to commit a felony or misdemeanour therein.
 
 283. The term "provocation", used with reference to an offence of which an assault is an element, includes, except as hereinafter stated, any wrongful act or insult of such a nature as to be likely, when done to an ordinary person, or in the presence of an ordinary person to another person who is under his immediate care, or to whom he stands in a conjugal, parental, filial, or fraternal, relation, or in the relation of master or servant, to deprive him of the power of self-control, and to induce him to assault the person by whom the act or insult is done or offered.
 
@@ -2366,7 +2366,7 @@ The offender cannot be arrested without warrant.
 
 (f) dispenses, supplies, sells, administers, or gives away, any medicine, or poisonous or dangerous matter; or
 
-(g) does any act with respect to, or omits to take proper precautions against any proper precautions against any probable danger from, any explosive in his possession is guilty of a misemeanour, and is liable to imprisonment for one year.
+(g) does any act with respect to, or omits to take proper precautions against any proper precautions against any probable danger from, any explosive in his possession is guilty of a misdemeanour, and is liable to imprisonment for one year.
 
 344. Any person who unlawfully does any act, or omits to do any act which it is his duty to do, not being an act or omission specified in the preceding section, by which act or omission harm is caused to any person, is guilty of a misdemeanour, and is liable to imprisonment for six months.
 
@@ -2946,7 +2946,7 @@ The offender cannot be arrested without warrant.
 
 (3) makes any false statement as to the title offered or conceals any fact material thereto, is guilty of a misdemeanour, and is liable to imprisonment for two years.
 
-424. Any person who for gain or reward pretends to exercise or use any kind of witchcraft, juju, sorcery, enchantment, or conjuration, or under- takes to tell fortunes, or pretends from his skill or knowledge in any occult science to discover where or in what manner anything supposed to have been stolen or lost may be found, is guilty of a misdemeanour, and is liable to imprisonment for one year.
+424. Any person who for gain or reward pretends to exercise or use any kind of witchcraft, juju, sorcery, enchantment, or conjuration, or undertakes to tell fortunes, or pretends from his skill or knowledge in any occult science to discover where or in what manner anything supposed to have been stolen or lost may be found, is guilty of a misdemeanour, and is liable to imprisonment for one year.
 
 425. Any person who wilfully procures or attempts to procure for himself or any other person any registration, licence or certificate under any Act or Law or under any regulation made under the Nigeria (Constitution) Order in Council, 1951, or the Nigeria (Constitution) Order in Council, 1954, or the Constitution of the Federal Republic of Nigeria, by any false pretence is guilty of a misdemeanour, and is liable to imprisonment for one year.
 
@@ -2964,7 +2964,7 @@ For the purpose of proving the receiving of anything it is sufficient to show th
 
 428. Any person who-
 
-(a) knowinglydetains, buys, exchanges, or receives, from any non- commissioned officer or private of the armed forces of Nigeria or from any member of the police forces, or from any deserter from either of such forces, or from any person acting for and on behalf of any of the persons above named; or
+(a) knowinglydetains, buys, exchanges, or receives, from any non-commissioned officer or private of the armed forces of Nigeria or from any member of the police forces, or from any deserter from either of such forces, or from any person acting for and on behalf of any of the persons above named; or
 
 (b) solicits or entices any of the said persons to sell, make away with, or dispose of; or
 
@@ -2994,7 +2994,7 @@ The offender may be arrested without warrant by a police officer, or by the owne
 
 433. Any person who corruptly receives or obtains, or corruptly agrees to receive or obtain, any property or benefit of any kind upon an agreement or understanding that he will help any person to recover anything which has been obtained by means of any act constituting a felony or misdemeanour, or by any act done at a place not in Nigeria, which if it had been done in Nigeria would have constituted an offence, and which is an offence under the laws in force in the place where it was done, is, unless he has used all due diligence to cause the offender to be brought to trial for the offence,
 
-Chapter 40: Frauds by Trustees and 0fficers of Companies and Corporations: False Accounting.
+Chapter 40: Frauds by Trustees and Officers of Companies and Corporations: False Accounting.
 
 434. Any person who, being a trustee of any property, destroys the property with intent to defraud, or, with intent to defraud, converts the property to any use not authorised by the trust, is guilty of a felony, and is liable to imprisonment for seven years.
 

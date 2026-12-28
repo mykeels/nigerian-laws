@@ -282,7 +282,7 @@ The Registrar
 
 (a) to cause the register to be printed, published and put out on sale to members of the public not later than two years from the appointed day; and
 
-(b) in each year after that in which the register is first published under paragraph (a) of this subsection, to cause to be printed, published and put on sale as afore- said either a corrected edition of the register or a list of alterations made to the register since it was last printed; and
+(b) in each year after that in which the register is first published under paragraph (a) of this subsection, to cause to be printed, published and put on sale as aforesaid either a corrected edition of the register or a list of alterations made to the register since it was last printed; and
 
 (c) to cause a print of each edition of the register and of each list of corrections to be deposited at the principal office of the Institute, and it shall be the duty of the Council to keep the register and lists so deposited available at all reasonable times for inspection by members of the Institute.
 
@@ -296,7 +296,7 @@ Registration
 
 ### 8. Registration of personnel management practitioners
 
-(1) Subject to rules under section 7 of this Act, a person shall be entitled to be en- rolled or registered as a personnel management practitioner if-
+(1) Subject to rules under section 7 of this Act, a person shall be entitled to be enrolled or registered as a personnel management practitioner if-
 
 (a) he passes the qualifying examination accepted by the Council and completes the practical training prescribed by the Institute under this Act; or
 
@@ -348,7 +348,7 @@ Registration
 
 (2) It shall be the duty of the person appointed under subsection (1) of this section to report to the Council on-
 
-(a) the sufficiency or otherwise of the instruction given to persons attending ap- proved courses of training at institutions visited by him;
+(a) the sufficiency or otherwise of the instruction given to persons attending approved courses of training at institutions visited by him;
 
 (b) the sufficiency of the examinations attended by him; and
 
@@ -490,11 +490,11 @@ Provided that, in the case of a person falling within section 14 of this Act-
 
 (a) this subsection shall not apply in respect of anything done by him during the period of three months mentioned in that section; and
 
-(b) if within that period he duly applies for membership of the Institute, then, un- less within that period he is notified that his application has not been approved, this subsection shall not apply in respect of anything done by him between the end of that period and the date on which he is enrolled or registered or is notified as aforesaid.
+(b) if within that period he duly applies for membership of the Institute, then, unless within that period he is notified that his application has not been approved, this subsection shall not apply in respect of anything done by him between the end of that period and the date on which he is enrolled or registered or is notified as aforesaid.
 
 (3) If, on or after the commencement of this Act, a registered member of the profession holds himself out as or takes or uses any name, title, addition or description implying that he is a personnel practitioner, he is guilty of an offence.
 
-(4) If the Registrar or any other person employed by or on behalf of the Institute wil- fully makes any falsification in any matter relating to the register, he is guilty of an offence.
+(4) If the Registrar or any other person employed by or on behalf of the Institute wilfully makes any falsification in any matter relating to the register, he is guilty of an offence.
 
 (5) A person guilty of an offence under this section shall be liable-
 
@@ -694,7 +694,7 @@ The Tribunal
 
 (a) that where an assessor advises the Tribunal on any question of law as to evidence, procedure or any other matters specified by the rules, he shall do so in the presence of every party or person representing a party to the proceedings who appears thereat or, if the advice is tendered while the Tribunal is deliberating in private, that every such party or person as aforesaid shall be informed what advice the assessor has tendered;
 
-(b) that every such party or person as aforesaid shall be informed if in any case the Tribunal does not accept the advice of the assessor on such a question as afore- said.
+(b) that every such party or person as aforesaid shall be informed if in any case the Tribunal does not accept the advice of the assessor on such a question as aforesaid.
 
 (3) An assessor may be appointed under this paragraph either generally or for any particular proceedings or class of proceedings and shall hold and vacate office in accordance with the terms of the instrument by which he is appointed.
 

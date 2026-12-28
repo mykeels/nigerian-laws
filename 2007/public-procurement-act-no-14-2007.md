@@ -302,7 +302,7 @@ The establishment of the Bureau of Public Procurement.
 
 (b) subject to the paragraph (a) of this subsection, issue certificate of "No Objection" for Contract Award" within the prior review threshold for all procurements within the purview of this Act :
 
-(c) from time to time stipulate to all procuring entities the procedures and documentation pre- requisite for the issuance of Certificate of 'No Objection' under this Act;
+(c) from time to time stipulate to all procuring entities the procedures and documentation pre-requisite for the issuance of Certificate of 'No Objection' under this Act;
 
 (d) where a reason exist:
 
@@ -718,7 +718,7 @@ The establishment of the Bureau of Public Procurement.
 
 (e) any other requirement that may be established by the procuring entity in conformity with this Act and procurement regulations relating to the preparation and submission of applications to pre-qualify and to the prequalification proceedings.
 
-(4) The procurement entity shall respond to any request by a supplier, contractor or consultant for clarification of the prequalification documents if the request is made at least ten days before the deadline for the submission of applications to pre- qualify.
+(4) The procurement entity shall respond to any request by a supplier, contractor or consultant for clarification of the prequalification documents if the request is made at least ten days before the deadline for the submission of applications to pre-qualify.
 
 (5) The response by the procuring entity shall be given within a reasonable time and in any event within a period of at most seven working days so as to enable the supplier, contractor or consultant to make a timely submission of its application to prequalify.
 

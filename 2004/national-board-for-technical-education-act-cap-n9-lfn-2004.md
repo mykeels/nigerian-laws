@@ -250,7 +250,7 @@ The Board shall prepare and submit to the President through the Minister, not la
 
 (b) may by notice in writing served on any person in charge of any such institution require that person to furnish information on such matters as may be specified in that notice.
 
-(2) It shall be the duty of any person required to furnish information pursuant to sub- section (1) of this section to comply with the notice within a reasonable period of time.
+(2) It shall be the duty of any person required to furnish information pursuant to sub-section (1) of this section to comply with the notice within a reasonable period of time.
 
 (3) In this section, the reference to an institution to which this section applies is a reference to any polytechnics, colleges of technology or technical institution.
 

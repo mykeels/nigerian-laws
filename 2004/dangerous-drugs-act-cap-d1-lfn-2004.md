@@ -188,7 +188,7 @@ If any person-
 
 (d) cocaine (including synthetic cocaine) and ecgonine and their respective salts, and the esters or ecgonine and their respective salts;
 
-(e) any solution or dilution of morphine or cocaine or their salts in an inert substance, whether liquid or solid, containing any proportion of morphine or cocaine, and any preparation, admixture, extract or other substances (not being such a solution or dilution as aforesaid) containing not less than one- fifth per cent of morphine or one- tenth per cent of cocaine or of ecgonme;
+(e) any solution or dilution of morphine or cocaine or their salts in an inert substance, whether liquid or solid, containing any proportion of morphine or cocaine, and any preparation, admixture, extract or other substances (not being such a solution or dilution as aforesaid) containing not less than one-fifth per cent of morphine or one-tenth per cent of cocaine or of ecgonme;
 
 (f) any preparation, admixture, extract or other substance containing any proportion of diacetyl morphine;
 

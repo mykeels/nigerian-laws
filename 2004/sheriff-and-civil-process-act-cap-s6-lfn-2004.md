@@ -1676,7 +1676,7 @@ Garnishee Proceedings
 
 (2) If an order is made under section 87 of the Act for the trial or determination of any issue or question it shall direct which of the persons interested, including such third person as is referred to in section 88 of the Act, shall be plaintiff and which shall be defendant.
 
-9. Where garnishee proceedings are taken in a court other than the court in which the judgment was given, the registrar of the first- mentioned court shall send to the registrar of the last-mentioned court a copy of the judgment given in the garnishee proceedings and also from time to time notice of any amount levied or paid into court in the proceedings.
+9. Where garnishee proceedings are taken in a court other than the court in which the judgment was given, the registrar of the first-mentioned court shall send to the registrar of the last-mentioned court a copy of the judgment given in the garnishee proceedings and also from time to time notice of any amount levied or paid into court in the proceedings.
 
 10. Any costs allowed to the judgment creditor, which are not ordered to be paid by the garnishee personally, shall, unless it is otherwise ordered, be retained by the judgment creditor out of the money recovered by him in the garnishee proceedings, in priority to the amount due under the judgment.
 
@@ -1916,7 +1916,7 @@ then before the judgment debtor is imprisoned thereunder he, or anyone on his be
 
 (4) If the court is satisfied upon such inquiry, wherein the onus of proof shall be upon the judgment debtor-
 
-(a) that the judgment debtor has obeyed the order for non- compliance with which he was committed, or is not and will never be able to obey it, the court shall make an order for the discharge of the judgment debtor, to take effect either forthwith, or at the expiry of such term of imprisonment not exceeding one year as the court thinks fit, or upon payment, in lieu of such imprisonment, of a fine not exceeding the civil jurisdiction in damages of the court;
+(a) that the judgment debtor has obeyed the order for non-compliance with which he was committed, or is not and will never be able to obey it, the court shall make an order for the discharge of the judgment debtor, to take effect either forthwith, or at the expiry of such term of imprisonment not exceeding one year as the court thinks fit, or upon payment, in lieu of such imprisonment, of a fine not exceeding the civil jurisdiction in damages of the court;
 
 (b) that the judgment debtor is desirous of obeying the order, and is or will be able to obey it, and is willing and able to give security to obey it, the court shall make an order for the liberation of the judgment debtor, to take effect either forthwith and unconditionally, or forthwith and upon such terms, including liability to recommitment if the terms are not complied with, as the court thinks fit, or at the expiry of the period of imprisonment, or upon payment of the fine, mentioned in the last preceding sub-paragraph of this rule.
 
@@ -1934,7 +1934,7 @@ then before the judgment debtor is imprisoned thereunder he, or anyone on his be
 
 (ii) if an order is made for his discharge or liberation at a future date, or upon terms with which he refuses to comply, or if no order is made, he shall be sent back to the prison;
 
-(c) where the judgment debtor has remained in or is sent back to the prison, the officer in charge of the prison, upon receipt of the order or endorsement in Form 36 or endorsement or notice in Form 61, shall liberate the judgment debtor, or detain him and subsequently liberate him, in accordance with the original order or warrant of commitment and the first- mentioned order, endorsement, or notice;
+(c) where the judgment debtor has remained in or is sent back to the prison, the officer in charge of the prison, upon receipt of the order or endorsement in Form 36 or endorsement or notice in Form 61, shall liberate the judgment debtor, or detain him and subsequently liberate him, in accordance with the original order or warrant of commitment and the first-mentioned order, endorsement, or notice;
 
 (d) where after the failure of the judgment creditor to pay subsistence money an order for the discharge of the judgment debtor is refused, or is made to take effect at a future date, the court may make an order in accordance with the provisions of section 81 of the Act.
 

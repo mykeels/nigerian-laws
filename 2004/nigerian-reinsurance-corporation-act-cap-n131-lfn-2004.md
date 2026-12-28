@@ -102,7 +102,7 @@ An Act to set up the Nigeria Reinsurance Corporation to undertake reinsurance bu
 
 (b) the Managing Director of the Corporation.
 
-(3) The Chairman shall hold office for three years and shall be eligible for re- appointment.
+(3) The Chairman shall hold office for three years and shall be eligible for re-appointment.
 
 (4) The Chairman may resign his appointment by a letter addressed to the Minister and the resignation shall take effect from the date on which the letter is received by the Minister.
 

@@ -244,7 +244,7 @@ In this Act, unless the context otherwise requires-
 
 "academic units" includes departments, faculties, schools, colleges, institutes, centres and all such academic divisions in the universities at the postgraduate, undergraduate, pre-degree and non-degree levels;
 
-"accreditation" means a system for recognising educational institutions and pro- grammes offered in these institutions for a level of performance, integrity and quality which entitles them to the confidence of the educational community, the public they serve and employers of labour;
+"accreditation" means a system for recognising educational institutions and programmes offered in these institutions for a level of performance, integrity and quality which entitles them to the confidence of the educational community, the public they serve and employers of labour;
 
 "chairman" means the chairman of the National Universities Commission;
 

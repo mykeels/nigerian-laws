@@ -48,7 +48,7 @@ In this Act, unless the context otherwise requires-
 
 "Dependants" means such persons as any other person is, according to the law in force in England and Ireland, if the order is made in England or Ireland, or in Nigeria, if the order is made in Nigeria, liable to maintain;
 
-"Maintenance order" means an order other than an order of affiliation for the periodical payment of sums of money towards the maintenance of the wife or other depend- ants of the person against whom the order is made, and in respect of Ireland, includes an order or decree for the recovery or repayment of the cost of relief or maintenance made by virtue of the provisions of the Poor Relief (Ireland) Acts, 1839 to 1914;
+"Maintenance order" means an order other than an order of affiliation for the periodical payment of sums of money towards the maintenance of the wife or other dependants of the person against whom the order is made, and in respect of Ireland, includes an order or decree for the recovery or repayment of the cost of relief or maintenance made by virtue of the provisions of the Poor Relief (Ireland) Acts, 1839 to 1914;
 
 "Prescribed" means prescribed by any rules made under this Act.
 
@@ -72,7 +72,7 @@ Where a court in Nigeria has, whether before or after the commencement of this A
 
 (3) Where such an order is made, the court shall send to the President for transmission to the Secretary of State the depositions so taken and a certified copy of the order, together with a statement of the grounds on which the making of the order might have been opposed if the person against whom the order is made had been duly served with a summons and had appeared at the hearing, and such information as the court possesses for facilitating the identification of that person and ascertaining his whereabouts.
 
-(4) Where any such provisional order has come before a court in England or Ireland for confirmation, and the order has by that court been remitted to the court which made the order for the purpose of taking further evidence, that court shall, after giving the pre- scribed notice, proceed to take the evidence in like manner and subject to the like conditions as the evidence in support of the original application.
+(4) Where any such provisional order has come before a court in England or Ireland for confirmation, and the order has by that court been remitted to the court which made the order for the purpose of taking further evidence, that court shall, after giving the prescribed notice, proceed to take the evidence in like manner and subject to the like conditions as the evidence in support of the original application.
 
 (5) If upon the hearing of such evidence it appears to the court that the order ought not to have been made, the court may rescind the order, but in any other case the depositions shall be sent to the President and dealt with in like manner as the original depositions.
 
@@ -84,7 +84,7 @@ Provided that on the making of a varying or rescinding order the court shall sen
 
 ## 6. Power of court to confirm maintenance order made in England or Ireland
 
-(1) Where a maintenance order has been made by a court in England or Ireland, and the order is provisional only and has no effect unless and until confirmed by a court in Nigeria, and a certified copy of the order, together with the depositions of witnesses and a statement of the grounds on which the order might have been opposed has been trans- mitted to the President, and it appears to the President that the person against whom the order was made is resident in Nigeria the President may send the said documents to a magistrate with a requisition that summons be issued calling upon the person to show cause why that order should not be confirmed, and upon receipt of such documents and requisition the magistrate shall issue such a summons and cause it to be served upon such person.
+(1) Where a maintenance order has been made by a court in England or Ireland, and the order is provisional only and has no effect unless and until confirmed by a court in Nigeria, and a certified copy of the order, together with the depositions of witnesses and a statement of the grounds on which the order might have been opposed has been transmitted to the President, and it appears to the President that the person against whom the order was made is resident in Nigeria the President may send the said documents to a magistrate with a requisition that summons be issued calling upon the person to show cause why that order should not be confirmed, and upon receipt of such documents and requisition the magistrate shall issue such a summons and cause it to be served upon such person.
 
 (2) A summons so issued may be served in Nigeria in the same manner as if it had been originally issued or subsequently endorsed by a court having jurisdiction in the place where the person happens to be.
 

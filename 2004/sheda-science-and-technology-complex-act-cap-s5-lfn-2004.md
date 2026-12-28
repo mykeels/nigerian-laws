@@ -362,7 +362,7 @@ The Complex may, with the consent of the Board, borrow money on such terms and c
 
 (b) requiring the keeping of proper accounts and records for the purposes of the fund in such form as may be specified in the guidelines;
 
-(c) securing the accounts to be audited annually by auditors appointed from the list approved by the Auditor-General for the Federation, and requiring copies of the accounts and of the auditor's report to be furnished to the President through the Adviser, immediately after the end of the period to which the ac- counts relate.
+(c) securing the accounts to be audited annually by auditors appointed from the list approved by the Auditor-General for the Federation, and requiring copies of the accounts and of the auditor's report to be furnished to the President through the Adviser, immediately after the end of the period to which the accounts relate.
 
 ## 17. Expenditure of the Complex
 

@@ -76,7 +76,7 @@ levy"includes any fee and charge,;
 
 (c) residents of the Federal Capital Territory, Abuja; and
 
-(d) staff of the Ministry of Foreign Affairs and non- resident individuals.
+(d) staff of the Ministry of Foreign Affairs and non-resident individuals.
 
 ### Part II
 

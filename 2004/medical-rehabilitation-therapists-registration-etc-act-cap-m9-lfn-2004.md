@@ -436,7 +436,7 @@ Provided that a member of the Disciplinary Committee shall not be a member of th
 
 (1) If it is proved to the satisfaction of the Disciplinary Committee that any entry made in a register has been fraudulently or incorrectly made, the Disciplinary Committee may direct that the entry shall be struck off from the register.
 
-(2) A person may be registered in pursuance of any provisions of this Act notwithstanding that his name had been struck off in pursuance of a direction given under sub- section (1) of this section, but if it was so struck off on the ground of fraud, he shall not be registered except an application in that behalf is made to the Disciplinary Committee; and on any such application, the Disciplinary Committee may, if it thinks fit, direct that he shall not be registered or shall not be registered until the expiration of such period as may be specified in the direction.
+(2) A person may be registered in pursuance of any provisions of this Act notwithstanding that his name had been struck off in pursuance of a direction given under sub-section (1) of this section, but if it was so struck off on the ground of fraud, he shall not be registered except an application in that behalf is made to the Disciplinary Committee; and on any such application, the Disciplinary Committee may, if it thinks fit, direct that he shall not be registered or shall not be registered until the expiration of such period as may be specified in the direction.
 
 (3) Any reference in this Act to the striking off from or the restoration to a register of the name of a person shall be construed as including a reference to the striking off from or the restoration to the register of any other registrable particulars relating to that person.
 

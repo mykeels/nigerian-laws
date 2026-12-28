@@ -370,7 +370,7 @@ Constitution, etc., of the Board
 
 Proceedings of the Board
 
-1. Subject to the provisions of this Act and section 27 of the Interpretation Act (which pro- vides for the decisions of a statutory body to be taken by a majority of the members of the body and for the person presiding to have a second or casting vote), the Board may make standing orders regulating the proceedings of the Board or any committee thereof.
+1. Subject to the provisions of this Act and section 27 of the Interpretation Act (which provides for the decisions of a statutory body to be taken by a majority of the members of the body and for the person presiding to have a second or casting vote), the Board may make standing orders regulating the proceedings of the Board or any committee thereof.
 
 2. The quorum of the Board shall be five which shall include the chairman and at least one other member who is not an ex-officio member;and the quorum of any committee of the Board shall be determined by the Board.
 

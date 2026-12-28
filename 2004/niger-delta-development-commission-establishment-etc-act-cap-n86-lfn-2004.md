@@ -200,7 +200,7 @@ Enacted by the National Assembly of the Federal Republic of Nigeria
 
 (b) conceive, plan and implement, in accordance with set rules and regulations, projects and programmes for the sustainable development of tie Niger-Delta area in the field of transportation including roads, jetties and waterways, health, education, employment, industrialization, agriculture and fisheries, housing and urban development, water supply, electricity and telecommunications;
 
-(c) cause the Niger-Delta area to be surveyed in order to ascertain measures which are necessary to promote its physical and socio- economic development,
+(c) cause the Niger-Delta area to be surveyed in order to ascertain measures which are necessary to promote its physical and socio-economic development,
 
 (d) prepare master plans and schemes designed to promote the physical development of the Niger-Delta area and the estimates of the costs of implementing such master plans and schemes;
 
@@ -408,7 +408,7 @@ Enacted by the National Assembly of the Federal Republic of Nigeria
 
 (2) By virtue of this Act, there shall be vested in the Commission immediately at the commencement of this Act, without further assurance, all assets, funds, resources and other movable and immovable property which immediately before the commencement of this Act were vested in the dissolved Commission.
 
-(3) As from the date of the commencement of this Act, all rights, interests, obligations and liabilities of the dissolved Commission existing before the commencement of this Act under any contract or instrument or in law or equity, shall by virtue of this Act be assigned to and vested in the Winding- up Committee to be established and funded by the Federal Government to verify and settle outstanding debt of the dissolved Commission.
+(3) As from the date of the commencement of this Act, all rights, interests, obligations and liabilities of the dissolved Commission existing before the commencement of this Act under any contract or instrument or in law or equity, shall by virtue of this Act be assigned to and vested in the Winding-up Committee to be established and funded by the Federal Government to verify and settle outstanding debt of the dissolved Commission.
 
 (4) Any proceedings or cause of action pending or existing immediately before the commencement of this Act by or against the dissolved Commission in respect of any right, interest, obligation or liability of the dissolved commission may be commenced or continued, as the case may be, and any determination of any court of law, tribunal or other authority or person may be enforced by or against the Commission to the same extent that the proceedings, cause of action or determination might have been continued, commenced or enforced by or against the dissolved Commission as if this Act had not been made.
 

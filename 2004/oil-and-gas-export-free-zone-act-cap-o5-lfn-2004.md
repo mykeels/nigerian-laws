@@ -916,7 +916,7 @@ Goods shall be exported into the Customs Territory from the Free Zone in accorda
 
 (v) Form C16;
 
-(c) the Authority shall request the Free Zone Customs Command and Pre- shipment Inspection Agent to examine, assess, value and classify the goods for importation into the Customs Territory;
+(c) the Authority shall request the Free Zone Customs Command and Pre-shipment Inspection Agent to examine, assess, value and classify the goods for importation into the Customs Territory;
 
 (d) a joint examination of the goods by the Free Zone Customs Command and the Pre-shipment Inspection Agent shall be carried out and a Clean Report of Inspection issued by the Pre-shipment Inspection Agent;
 

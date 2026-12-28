@@ -250,7 +250,7 @@ General
 
 106. Service of process.
 
-107. Position of clergy as to re- marriage.
+107. Position of clergy as to re-marriage.
 
 108. Restriction on publication of evidence.
 
@@ -474,7 +474,7 @@ Dissolution of marriage
 
 (i) suffered frequent convictions for crime in respect of which the respondent has been sentenced in the aggregate to imprisonment for not less than three years, and
 
-(ii) habitually left the petitioner without reason- able means of support; or
+(ii) habitually left the petitioner without reasonable means of support; or
 
 (d) since the marriage, the respondent has been in prison for a period of not less than three years after conviction for an offence punishable by death or imprisonment for life or for a period of five years or more, and is still in prison at the date of the petition; or
 
@@ -574,7 +574,7 @@ Dissolution of marriage
 
 (4) The court may direct in what manner the damages awarded shall be paid or applied and may, if it thinks fit, direct that they shall be settled for the benefit of the respondent or the children of the marriage.
 
-32. (1) Where, in a petition for a decree of dissolution of marriage or in an answer to such a petition, a party to the marriage is alleged to have committed adultery with a specified person, whether or not a decree of dissolution of marriage is sought on the basis of that allegation, that per- son shall, except as provided by rules of court, be made a party to the proceedings.
+32. (1) Where, in a petition for a decree of dissolution of marriage or in an answer to such a petition, a party to the marriage is alleged to have committed adultery with a specified person, whether or not a decree of dissolution of marriage is sought on the basis of that allegation, that person shall, except as provided by rules of court, be made a party to the proceedings.
 
 (2) Where,in a petition for a decree of dissolution of marriage or in an answer to such a petition, a party to the Marriage is alleged to have committed rape or sodomy on or with a specified person, whether or not a decree of dissolution of marriage is sought on the basis of that allegation, that person shall, except as provided by rules of court, be served with notice that the allegation has been made and is thereupon entitled to intervene in the proceedings.
 
@@ -620,7 +620,7 @@ it would, in the particular circumstances of the case, be harsh and oppressive t
 
 (b) the petition was filed not later than twelve months after the date of the marriage; and
 
-(c) maritalintercourse has not taken place with the con- sent of the petitioner since the petitioner discovered the existence of the facts constituting the ground.
+(c) maritalintercourse has not taken place with the consent of the petitioner since the petitioner discovered the existence of the facts constituting the ground.
 
 38. (1) A decree of nullity under this Act of a voidable marriage shall annul the marriage from and including the date on which the decree becomes absolute.
 
@@ -770,7 +770,7 @@ General
 
 67. Where a decree nisi has been made in any proceedings, for the purpose of this Part of this Act, the proceedings shall not be taken to have been finally disposed of until the decree nisi has become absolute.
 
-68. A person intervening under this Part or Part 11 of this Act shall be deemed to be a party in the proceedings with all the rights, duties and liabilities of a party.
+68. A person intervening under this Part or Part II of this Act shall be deemed to be a party in the proceedings with all the rights, duties and liabilities of a party.
 
 ## Part IV : Maintenance, Custody and Settlements
 
@@ -938,7 +938,7 @@ the court may, if it considers that it is desirable to do so, make an order unde
 
 (4) A dissolution of annulment of a marriage effected in accordance with the law of a foreign country, not being a dissolution or annulment to which subsection (2) of this section applies, shall be recognised as valid in Nigeria if its validity would have been recognised under the law of the foreign country in which, in the case of a dissolution, the parties were domiciled at the date of the dissolution or in which, in the case of an annulment, either party was domiciled at the date of the annulment.
 
-(5) Any dissolution or annulment of a marriage that would be recognised as valid under the rules of private inter- national law but to which none of the preceding provisions of this section applies shall be recognized as valid in Nigeria, and the operation of this subsection shall not be limited by any implication from those provisions.
+(5) Any dissolution or annulment of a marriage that would be recognised as valid under the rules of private international law but to which none of the preceding provisions of this section applies shall be recognized as valid in Nigeria, and the operation of this subsection shall not be limited by any implication from those provisions.
 
 (6) For the purposes of this section, a court in Nigeria, in considering the validity of a dissolution or annulment effected under the law of a foreign country, may treat as proved any facts found by a court of the foreign country or otherwise established for the purposes of the law of the foreign country.
 
@@ -1036,7 +1036,7 @@ the court may, if it considers that it is desirable to do so, make an order unde
 
 (a) on any basis of jurisdiction that would have been applicable to the proceedings if this Act had not been made, or
 
-(b) on any basis of jurisdiction applicable to proceedings under Part 11 of this Act for the same relief.
+(b) on any basis of jurisdiction applicable to proceedings under Part II of this Act for the same relief.
 
 (7) A reference in this section to a bar to relief shall be read as a reference to a bar to the granting of the relief sought, whether absolute or in the discretion of the court, other than a bar arising by virtue of section 30 of this Act.
 

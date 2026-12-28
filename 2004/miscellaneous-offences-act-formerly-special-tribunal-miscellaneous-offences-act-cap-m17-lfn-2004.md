@@ -82,7 +82,7 @@ Importing or exporting of mineral or mineral ore
 
 (8) Any person who-
 
-(a) with intent to defraud the Federal Government of the revenue accruing there- from and without the permission of the appropriate authority, imports into or exports out of Nigeria any mineral or mineral ore, the importation or exportation of which is prohibited, controlled or subject to certain condition in any law in force in Nigeria; or
+(a) with intent to defraud the Federal Government of the revenue accruing therefrom and without the permission of the appropriate authority, imports into or exports out of Nigeria any mineral or mineral ore, the importation or exportation of which is prohibited, controlled or subject to certain condition in any law in force in Nigeria; or
 
 (b) without lawful authority, mines, purchases or otherwise comes into possession of a mineral or mineral ore, shall be guilty of an offence and liable on conviction to be sentenced to imprisonment for life; and-
 
@@ -152,7 +152,7 @@ Provided that the quantity of the drug in question shall be taken into account b
 
 (c) the passport of any person convicted of an offence involving importation or exportation under this subsection shall be forfeited to the Federal Government and shall not be returned to such person until after five years from the date of pronouncement of the sentence imposed upon such person or until such person has served the sentence imposed upon him, whichever last occurs;
 
-(d) for the purposes of paragraph (a) of this subsection, the drug popularly known as cocaine, LSD, heroin or any other similar drug shall be deemed to be ex- ported out of Nigeria at the time when it is brought to any of the customs area, customs station, customs port or customs airport.
+(d) for the purposes of paragraph (a) of this subsection, the drug popularly known as cocaine, LSD, heroin or any other similar drug shall be deemed to be exported out of Nigeria at the time when it is brought to any of the customs area, customs station, customs port or customs airport.
 
 Cheating at examination
 

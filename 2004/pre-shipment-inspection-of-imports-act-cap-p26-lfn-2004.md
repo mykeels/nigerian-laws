@@ -234,7 +234,7 @@ All goods inspected, whether containerised or not and for which Import Duty Repo
 
 (3) Funds, accounts and records constituted under this Act shall be deemed to be in continuation of the corresponding funds, accounts and records constituted under the enactment repealed by this Act.
 
-(4) Where any offence, being an offence for the continuance of which a penalty was provided, has been committed under the enactment repealed by this Act, proceedings may be taken under this Act in respect of the continuance of the offence after the commence- ment of this Act, in the same manner as if the offence had been committed under the corresponding provisions of this Act.
+(4) Where any offence, being an offence for the continuance of which a penalty was provided, has been committed under the enactment repealed by this Act, proceedings may be taken under this Act in respect of the continuance of the offence after the commencement of this Act, in the same manner as if the offence had been committed under the corresponding provisions of this Act.
 
 (5) The Minister, if he deems fit, may, within twelve months after the commencement of this Act, by order published in the Gazette, make additional transitional or savings provisions for the beuer carrying out of the objectives of this section.
 

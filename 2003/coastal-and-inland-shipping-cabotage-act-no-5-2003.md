@@ -452,7 +452,7 @@ Any vessel registered, granted a licence or permit in accordance with the provis
 
 (b) the charterer or mortgagee shall meet the citizenship requirement for operating vessels in the domestic coastal trade under Parts II and IV of this Act.
 
-(2) In addition to the requirements under subsection (1) , the charterer or mortgagee shall before registration produce an affidavit sworn to by the financial institutions in a court of superior records certifying that the financial institution’s interest is solely and primarily a financial investment without the ability and intent to contract the vessel’s operation to a non- citizen and that it does not derive a majority of its aggregate revenue from the operation or management of the vessel.
+(2) In addition to the requirements under subsection (1) , the charterer or mortgagee shall before registration produce an affidavit sworn to by the financial institutions in a court of superior records certifying that the financial institution’s interest is solely and primarily a financial investment without the ability and intent to contract the vessel’s operation to a non-citizen and that it does not derive a majority of its aggregate revenue from the operation or management of the vessel.
 
 ### 27. Temporary registration
 

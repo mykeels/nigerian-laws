@@ -50,7 +50,7 @@ Amendments of Dangerous Drugs Act
 
 INDIAN HEMP ACT
 
-An Act to make the planting, cultivation, importation, etc. of Indian hemp an of- fence and to make provisions for other related matters.
+An Act to make the planting, cultivation, importation, etc. of Indian hemp an offence and to make provisions for other related matters.
 
 [31st March, 1966] [Commencement.]
 
@@ -218,7 +218,7 @@ shall apply in relation to offences under this Act as they apply in relation to 
 
 (3) In this Act, any reference to a person having anything in his possession includes a reference to his having it under his control, and references to possession shall be construed accordingly.
 
-(4) Notwithstanding anything to the contrary in the Interpretation Act, the appropriate penalty prescribed in respect of an offence by this Act, as amended, shall be applicable in respect of any person who after the commencement of this Act is convicted of that of- fence whether or not the offence was committed before the commencement of this Act.
+(4) Notwithstanding anything to the contrary in the Interpretation Act, the appropriate penalty prescribed in respect of an offence by this Act, as amended, shall be applicable in respect of any person who after the commencement of this Act is convicted of that offence whether or not the offence was committed before the commencement of this Act.
 
 [Cap. I23.]
 

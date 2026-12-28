@@ -652,7 +652,7 @@ The Control Department may consider representations made to it by a person, body
 
 ### 33. Submission of detailed environmental impact statement
 
-A developer shall at the time of submitting his application for development submit to an appropriate Control Department a detailed environmental impact statement for an ap- plication for-
+A developer shall at the time of submitting his application for development submit to an appropriate Control Department a detailed environmental impact statement for an application for-
 
 (a) a residential land in excess of 2 hectares; or
 
@@ -1204,7 +1204,7 @@ There is hereby established, in each State of the Federation and the Federal Cap
 
 (a) he has completed his tenure of office; or
 
-(b) he resigns his appointment in writing under his hand to the Minister or Gover- nor; or
+(b) he resigns his appointment in writing under his hand to the Minister or Governor; or
 
 (c) without good cause, declines to hear a case during a session of the Tribunal on three consecutive occasions; or
 

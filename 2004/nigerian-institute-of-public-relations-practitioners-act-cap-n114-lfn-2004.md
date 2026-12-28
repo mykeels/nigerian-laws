@@ -162,7 +162,7 @@ for the purpose of being registered as public relations practitioners in accorda
 
 (2) The president and vice-president shall each hold office for a term of two years from the date of his election, and the president shall be the chairman at meetings of the Institute, so however, that in the event of the death, incapacity or inability for any reason of the president, the vice-president shall act as president for the un-expired portion of the term of office and as chairman, as the case may be, and references in this Act to the president shall be construed accordingly.
 
-(3) The president and vice-president shall respectively be chairman and vice- chairman of the Council of the Institute under this Act.
+(3) The president and vice-president shall respectively be chairman and vice-chairman of the Council of the Institute under this Act.
 
 (4) If the president or the vice-president ceases to be a member of the Institute he shall cease to hold any of the offices designated under this section.
 

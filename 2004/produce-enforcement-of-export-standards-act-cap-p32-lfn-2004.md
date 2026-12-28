@@ -618,7 +618,7 @@ Check-tests of copra at Ports
 
 (2) For the purposes of these regulations, all the bags of copra available shall be divided into lots of fifty bags each and stacked five bags high in such a way that both the ends and sides can be examined.
 
-(3) The Inspector shall choose at random a number of bags, being not less than one- tenth of the total number of bags to be inspected, and each bag so chosen shall be emptied separately and its contents examined.
+(3) The Inspector shall choose at random a number of bags, being not less than one-tenth of the total number of bags to be inspected, and each bag so chosen shall be emptied separately and its contents examined.
 
 (4) If upon examination of the representative bags of copra so chosen the Inspector is satisfied that the copra is thoroughly dry, he shall then proceed to examine the contents of such bags.
 
@@ -696,7 +696,7 @@ In these Regulations, unless the context otherwise requires-
 
 "immature nut" means copra nut which is not thoroughly ripe;
 
-"mouldy" means copra nut which has developed mould and has consequently be- come pale or dullish in colour with a bad smell;
+"mouldy" means copra nut which has developed mould and has consequently become pale or dullish in colour with a bad smell;
 
 "parcel of copra" means a quantity of copra of not more than fifty bags.
 

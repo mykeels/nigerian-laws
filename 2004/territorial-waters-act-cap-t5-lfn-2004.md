@@ -84,7 +84,7 @@ An Act to determine the limits of the territorial waters of Nigeria and for othe
 
 (e) shall, after the conclusion of a trial, be treated as having affected the validity of the trial if no such objection as aforesaid was made in the proceedings at any stage before the conclusion of the trial.
 
-(3) Subsection (1) of this section shall not apply to the trial of any act of piracy as de- fined by the law of nations.
+(3) Subsection (1) of this section shall not apply to the trial of any act of piracy as defined by the law of nations.
 
 (4) A document purporting to be a certificate issued for the purposes of subsection (1) of this section and to be signed by the Attorney-General of the Federation shall be received in evidence and shall, unless the contrary is proved, be taken to be a certificate issued by the said Attorney-General.
 

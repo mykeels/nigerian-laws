@@ -186,7 +186,7 @@ Staff of the College, etc.
 
 (b) authorising programmes and plans for giving effect to policies approved by the Board or to any direction of the Board, subject to all or any of the powers in this section as may be delegated to him by the Board.
 
-(2) The fact that any power has been delegated to the Commandant pursuant to sub- section (1) of this section shall not preclude the Board from exercising the same power in any special case.
+(2) The fact that any power has been delegated to the Commandant pursuant to sub-section (1) of this section shall not preclude the Board from exercising the same power in any special case.
 
 (3) The powers referred to in subsection (2) of this section shall include-
 

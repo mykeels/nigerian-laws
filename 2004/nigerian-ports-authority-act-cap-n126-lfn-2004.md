@@ -740,7 +740,7 @@ with regard to the subject matter in respect of which his interest is so disclos
 
 38. The provisions of this Part of this Decree, excluding the provision of sections 34(1) and 37(2) of this Decree, shall bind the State.
 
-## Part IX : Regulation of the Wharves, etc. of the Autority
+## Part IX : Regulation of the Wharves, etc. of the Authority
 
 39. (1)Where any part of the wharves or premises vested in or in the possession of the Authority is appointed a customs area for the purposes of the Customs and Excise Management Act, the Authority shall –
 
@@ -2042,7 +2042,7 @@ Wharf and Marine Dockyard Port Harcourt
 
 Plan No. PH 233
 
-6. The interests of the Company in the following dwelling- houses, together with all improvements and hereditarnents corporeal and incorporeal attached or pertaining thereto
+6. The interests of the Company in the following dwelling-houses, together with all improvements and hereditarnents corporeal and incorporeal attached or pertaining thereto
 
 (1) No.3Customs Road, Port Harcourt.
 
@@ -2140,7 +2140,7 @@ Purchase Instrument
 
 Purchased through the abandoned property implementation committee. 1978
 
-(8) No. 6 Captain Amangala Streeet,
+(8) No. 6 Captain Amangala Street,
 
 Purchased through the abandoned property implementation committee. 1978.
 

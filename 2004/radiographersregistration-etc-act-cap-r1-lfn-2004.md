@@ -530,7 +530,7 @@ In this Act, unless the context otherwise requires-
 
 "radiographer" means a person who is trained, qualified and registered to practice any or all the various aspects of the radiography profession;
 
-"radiography" means the art and science of the application of various forms of radiant energies on human beings in order to promote health, treat diseases and produce vari- ous diagnostic images including-
+"radiography" means the art and science of the application of various forms of radiant energies on human beings in order to promote health, treat diseases and produce various diagnostic images including-
 
 (a) X-ray imaging;
 
@@ -584,7 +584,7 @@ Proceedings of the Board
 
 4. The quorum of the Board shall be five and the quorum of any committee of the Board shall be as determined by the Board.
 
-5. At any time while the office of the chairman is vacant or the chairman is in the opinion of the Board temporarily or permanently unable to perform the functions of his office, the vice- chairman shall perform those functions and references in this Schedule to the chairman shall be construed accordingly.
+5. At any time while the office of the chairman is vacant or the chairman is in the opinion of the Board temporarily or permanently unable to perform the functions of his office, the vice-chairman shall perform those functions and references in this Schedule to the chairman shall be construed accordingly.
 
 6. (1) Subject to the provisions of any applicable standing orders, the Board shall meet whenever summoned by the chairman; and if the chairman is required so to do by notice given to him by not less than six other members, he shall summon a meeting of the Board to be held within 21 days from the date on which the notice is given.
 

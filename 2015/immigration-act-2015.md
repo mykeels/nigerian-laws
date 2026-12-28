@@ -1944,7 +1944,7 @@ Home Address
 
 (b) At birth if differ- rent
 
-1. Decla- rant
+1. Declarant
 
 2. Spouse
 
@@ -1970,7 +1970,7 @@ If married, state date and place
 
 (iii)
 
-7. Child- ren
+7. Children
 
 (i)
 

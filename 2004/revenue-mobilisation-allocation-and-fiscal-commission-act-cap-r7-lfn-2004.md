@@ -224,7 +224,7 @@ Financial provisions and reports
 
 ### 13. Accounts and audit
 
-(1) The secretary to the Commission shall, in each year, prepare estimates of recurrent and capital expenditure and which shall be approved by the Commission and for- warded for approval to the Federal Government.
+(1) The secretary to the Commission shall, in each year, prepare estimates of recurrent and capital expenditure and which shall be approved by the Commission and forwarded for approval to the Federal Government.
 
 (2) The Secretary shall keep proper accounts and proper records in relation thereto, under the direction and control of the chairman.
 
@@ -298,7 +298,7 @@ Proceedings of the Commission
 
 (2) A committee appointed under this paragraph shall consist of the number of persons determined by the Commission and not more than one third of those persons may be persons who are not members of the Commission; and a person other than a member of the Commission shall hold office in the committee in accordance with the terms of the instrument by which he is appointed.
 
-(3) A decision of a committee of the Commission shall be of no effect until it is con- firmed by the Commission.
+(3) A decision of a committee of the Commission shall be of no effect until it is confirmed by the Commission.
 
 6. The fixing of the seal of the Commission shall be authenticated by the signature of the chairman or of some other members authorised generally or specially by the Commission to act for that person.
 

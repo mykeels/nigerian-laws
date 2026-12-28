@@ -318,7 +318,7 @@ In this Act, unless the context otherwise requires-
 
 "Minister" means the Minister of Defence;
 
-"National Council" means an assembly of the National chairman, the National vice- chairman, the Secretary-General of the Legion and the chairmen of the State Councils;
+"National Council" means an assembly of the National chairman, the National vice-chairman, the Secretary-General of the Legion and the chairmen of the State Councils;
 
 "prescribed" means prescribed by regulations;
 
@@ -362,9 +362,9 @@ The National Council
 
 (b) the chairmen of the State Councils.
 
-(2) The Minister shall designate one of the two members appointed by him as the chair- man, and the other as the vice-chairman of the Council.
+(2) The Minister shall designate one of the two members appointed by him as the chairman, and the other as the vice-chairman of the Council.
 
-(3) For the purposes of fostering unity amongst the ex-servicemen as reflected in the Legion's objects, the Minister may have regard to the meritorious services or the two ex- servicemen to be appointed and subsequently made chairman and vice-chairman of the National Council; and in making these appointments, the Federal character of the nation should be put into consideration.
+(3) For the purposes of fostering unity amongst the ex-servicemen as reflected in the Legion's objects, the Minister may have regard to the meritorious services or the two ex-servicemen to be appointed and subsequently made chairman and vice-chairman of the National Council; and in making these appointments, the Federal character of the nation should be put into consideration.
 
 Elections
 
@@ -386,7 +386,7 @@ Elections
 
 Tenure of office
 
-6. (1) The chairman or any other member of any Council referred to in this Schedule (not being a public officer) shall hold office for a term of four years and shall be eligible for re- appointment for one further term of four years:
+6. (1) The chairman or any other member of any Council referred to in this Schedule (not being a public officer) shall hold office for a term of four years and shall be eligible for re-appointment for one further term of four years:
 
 Provided that nothing in this sub-paragraph shall be construed as entitling any person who has held office as chairman for a term and who is being re-appointed under this sub-paragraph to be appointed at the expiration of his second term again as chairman.
 
@@ -414,9 +414,9 @@ Proceedings
 
 9. (1) Subject to the provisions of any standing orders of the Council, a Council shall meet whenever it is summoned by its chairman; and if the chairman is required so to do by notice given to him by a number of members of the Council who constitute a quorum, he shall summon a meeting of the Council to be held within twenty days from the date in which the notice is given.
 
-(2) At any meeting of a Council its chairman shall preside if he is present, but if he is absent, the members of the Council present at the meeting shall select one of their members to preside at that meeting during his absence, so however that the vice- chairman of the National Council, State Council or Area Council shall, if he is present at a meeting of the Council when its chairman is absent, preside at that meeting.
+(2) At any meeting of a Council its chairman shall preside if he is present, but if he is absent, the members of the Council present at the meeting shall select one of their members to preside at that meeting during his absence, so however that the vice-chairman of the National Council, State Council or Area Council shall, if he is present at a meeting of the Council when its chairman is absent, preside at that meeting.
 
-(3) Notwithstanding anything in the last two foregoing paragraphs or the foregoing pro- visions of this paragraph, the first meeting of each Council shall be summoned in accordance with such directives as may be issued by the Minister.
+(3) Notwithstanding anything in the last two foregoing paragraphs or the foregoing provisions of this paragraph, the first meeting of each Council shall be summoned in accordance with such directives as may be issued by the Minister.
 
 10. (1) At every meeting of a Council there shall be recorded in the prescribed form minutes of the proceedings at the meeting.
 

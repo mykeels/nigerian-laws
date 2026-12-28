@@ -60,7 +60,7 @@ Punishment for attempted robbery, etc.
 
 (b) at or immediately before or immediately after the time of the assault the said offender wounds or uses any other personal violence to any person, the offender shall upon conviction under this Act be sentenced to imprisonment for life.
 
-(3) Any person found in any public place in possession of any firearms whether real or imitation and in circumstances reasonably indicating that the possession of the fire- arms is with intent to the immediate or eventual commission by that person or any other person of any offence under section 1 of this Act or under the foregoing provisions of this section shall upon conviction under this Act be sentenced to imprisonment for not less than fourteen years but not more than twenty years.
+(3) Any person found in any public place in possession of any firearms whether real or imitation and in circumstances reasonably indicating that the possession of the firearms is with intent to the immediate or eventual commission by that person or any other person of any offence under section 1 of this Act or under the foregoing provisions of this section shall upon conviction under this Act be sentenced to imprisonment for not less than fourteen years but not more than twenty years.
 
 ## 3. Punishment for illegal possession of firearms
 

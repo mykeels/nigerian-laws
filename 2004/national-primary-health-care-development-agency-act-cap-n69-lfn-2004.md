@@ -166,7 +166,7 @@ Establishment of the National Primary Health Care Development Agency and its Gov
 
 (i) providing technical support to the preparation of health manpower policy, including manpower projections to enhance development of primary health care manpower plan;
 
-(ii) providing advocacy and support for the orientation of medical under-graduate education and the education of other health professionals to- wards primary health care;
+(ii) providing advocacy and support for the orientation of medical under-graduate education and the education of other health professionals towards primary health care;
 
 (iii) identifying the orientation and continuing education needs of primary health care manpower, including medical manpower and by organising programmes to meet those needs, using the Schools of Health Technology as a resource; and
 

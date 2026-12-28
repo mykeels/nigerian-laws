@@ -72,7 +72,7 @@ Supplementary provisions relating to the Disciplinary Tribunal and Investigating
 
 INSTITUTE OF CHARTERED ACCOUNTANTS OF NIGERIA ACT
 
-An Act to regulate the profession of accountancy and for matters connected there- with;
+An Act to regulate the profession of accountancy and for matters connected therewith;
 
 [1st September, 1965] [Commencement.]
 
@@ -118,7 +118,7 @@ The Institute of Chartered Accountants of Nigeria
 
 [Second Schedule.]
 
-(2) The president and vice-president shall respectively be chairman and vice- chairman of the Council under this Act.
+(2) The president and vice-president shall respectively be chairman and vice-chairman of the Council under this Act.
 
 (3) If the president or the vice-president ceases to be a member of the Institute he shall cease to hold any of the offices designated under this section.
 
@@ -214,7 +214,7 @@ The register
 
 (b) in each year after that in which the register is first published under paragraph (a) of this subsection, to be printed, published and put on sale as aforesaid either a corrected edition of the register or a list of alterations made to the register since it was last printed; and
 
-(c) to cause a print of each edition of the register and of each list of corrections to be deposited at the principal offices of the Institute, and it shall be the duty of the Council to keep the register and lists of corrections so de- posited available at all reasonable times for inspection by members of the public.
+(c) to cause a print of each edition of the register and of each list of corrections to be deposited at the principal offices of the Institute, and it shall be the duty of the Council to keep the register and lists of corrections so deposited available at all reasonable times for inspection by members of the public.
 
 (2) A document purporting to be a print of an edition of the register published under this section by authority of the registrar, or documents purporting to be prints of an edition of the register so published and of a list of corrections to that edition so published, shall (without prejudice to any other mode of proof) be admissible in any proceedings as evidence that any person specified in the document, or the documents read together, as being registered was so registered at the date of the edition or of the list of corrections, as the case may be, and that any person not so specified was not so registered.
 
@@ -404,7 +404,7 @@ Provided that, in the case of a person falling within section 13 of this Act-
 
 (a) this subsection shall not apply in respect of anything done by him during the period of three months mentioned in that section; and
 
-(b) if within that period he duly applies for membership of the Institute, then, un- less within that period he is notified that his application has not been approved, this subsection shall not apply in respect of anything done by him between the end of that period and the date on which he is enrolled or registered or is notified as aforesaid.
+(b) if within that period he duly applies for membership of the Institute, then, unless within that period he is notified that his application has not been approved, this subsection shall not apply in respect of anything done by him between the end of that period and the date on which he is enrolled or registered or is notified as aforesaid.
 
 (3) If, on or after the relevant date, a registered accountant holds himself out as a chartered accountant or takes or uses any name, title, addition or description implying that he is a chartered accountant, he shall be guilty of an offence.
 
@@ -622,7 +622,7 @@ The Tribunal
 
 4. (1) For the purpose of advising the Tribunal on questions of law arising in proceedings before it, there shall in all such proceedings be an assessor to the Tribunal who shall be appointed by the Council on the nomination of the Chief Justice of Nigeria and shall be a legal practitioner of not less than seven years standing.
 
-(2) The Chief Justice of Nigeria shall make rules as to the functions of assessors ap- pointed under this paragraph, and in particular such rules shall contain provisions for securing-
+(2) The Chief Justice of Nigeria shall make rules as to the functions of assessors appointed under this paragraph, and in particular such rules shall contain provisions for securing-
 
 (a) that where an assessor advises the Tribunal on any question of law as to evidence, procedure or any other matters specified by the rules, he shall do so in the presence of every party or person representing a party to the proceedings who appears thereat or, if the advice is tendered while the Tribunal is deliberating in private, that every such party or person as aforesaid shall be informed what advice the assessor has tendered;
 

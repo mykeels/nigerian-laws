@@ -168,7 +168,7 @@ An Act to make legislative provisions to give the force of law to the Scheme for
 
 ## 6. Refusal of assistance
 
-(1) The Central Authority for Nigeria after consultation with the President, may ref- use to comply in part or in whole with a request for assistance under this Act if the criminal matter in respect of which assistance is sought appears to the Central Authority in Nigeria to concern-
+(1) The Central Authority for Nigeria after consultation with the President, may refuse to comply in part or in whole with a request for assistance under this Act if the criminal matter in respect of which assistance is sought appears to the Central Authority in Nigeria to concern-
 
 (a) conduct which does not constitute an offence under any law in force in Nigeria;
 
@@ -184,7 +184,7 @@ An Act to make legislative provisions to give the force of law to the Scheme for
 
 (b) where there are substantial grounds leading the Central Authority to believe that compliance would facilitate the prosecution or punishment of any person on account of his race, religion, nationality or political opinions or would cause prejudice on account of any of the reasons aforesaid, to the person affected by the request.
 
-(3) The Central Authority for Nigeria may after consultation with the President, ref- use to comply in whole or, in part with a request for assistance to the extent that the steps required to be taken in order to comply with the request cannot lawfully be taken under any law in force in Nigeria in respect of criminal matters arising in Nigeria.
+(3) The Central Authority for Nigeria may after consultation with the President, refuse to comply in whole or, in part with a request for assistance to the extent that the steps required to be taken in order to comply with the request cannot lawfully be taken under any law in force in Nigeria in respect of criminal matters arising in Nigeria.
 
 (4) An offence shall not be regarded as an offence of a political character for the purpose of subsection (1) (b) of this section, if it is an offence within the scope of any international convention to which both Nigeria and the requesting or requested country, as the case may be, are parties and which imposes on the parties thereto an obligation either to extradite or prosecute a person accused of the commission of the offence.
 
@@ -242,7 +242,7 @@ A requesting country under this Act shall not use any information or evidence ob
 
 (v) any date fixed for further stages in the proceedings;
 
-(g) where criminal proceedings have not been instituted, the request shall disclose the offence which the Central Authority of the requesting country has reason- able cause to believe to have been committed, with a summary of the known facts.
+(g) where criminal proceedings have not been instituted, the request shall disclose the offence which the Central Authority of the requesting country has reasonable cause to believe to have been committed, with a summary of the known facts.
 
 (2) A request shall normally be in writing but if having regard to the urgency of the matter it is expedient to make a request orally, such request shall be confirmed in writing forthwith.
 
@@ -340,7 +340,7 @@ A requesting country under this Act shall not use any information or evidence ob
 
 (8) The period during which the person transferred is in custody in the requesting country shall for all purposes be deemed to be service in the requested country of an equivalent period in custody in that country.
 
-(9) Nothing in this section shall preclude the release in the requesting country with- out return to the requested country of any person transferred under this section if both the requested and the requesting countries agree to such release.
+(9) Nothing in this section shall preclude the release in the requesting country without return to the requested country of any person transferred under this section if both the requested and the requesting countries agree to such release.
 
 ## 19. Other assistance
 
@@ -424,7 +424,7 @@ Miscellaneous provisions
 
 (a) may postpone the transmission of such material if it is required in connection with proceedings in that country, and in such a case shall provide certified copies of a document or record pending transmission of the original; or
 
-(b) may require the requesting country to agree to such terms and conditions as may protect third party interests in the material to be transmitted and may ref- use to effect such transmission pending such agreement.
+(b) may require the requesting country to agree to such terms and conditions as may protect third party interests in the material to be transmitted and may refuse to effect such transmission pending such agreement.
 
 (2) Where any document, record or property is transmitted to the requesting country in compliance with a request under this Act, it shall be returned to the requested country when it is no longer required in connection with the criminal matter specified in the request unless that country has indicated that its return is not desired.
 

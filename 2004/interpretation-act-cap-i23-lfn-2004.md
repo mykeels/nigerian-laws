@@ -300,7 +300,7 @@ In determining a distance for the purposes of an enactment, the distance shall b
 
 "Crown Agents" means the body established in the United Kingdom and commonly known as the Crown Agents for Overseas Governments and Administrations;
 
-"Daily penalty", "weekly penalty" and "monthly penalty", in relation to an of- fence, means a penalty for each day, week or month, as the case may be, during which the offence is continued after conviction for the offence;
+"Daily penalty", "weekly penalty" and "monthly penalty", in relation to an offence, means a penalty for each day, week or month, as the case may be, during which the offence is continued after conviction for the offence;
 
 "Financial year" means the period of twelve months beginning on 1st January and ending on 31st December, so however that with respect to the year 1980 it shall be the period of nine months beginning on 1st April and ending on 31st December;
 
@@ -376,7 +376,7 @@ In determining a distance for the purposes of an enactment, the distance shall b
 
 "Year" means a period of twelve months.
 
-(2) Where by subsection (1) of this section or any other enactment a meaning is as- signed to a word, parts of speech related to the word have corresponding meanings.
+(2) Where by subsection (1) of this section or any other enactment a meaning is assigned to a word, parts of speech related to the word have corresponding meanings.
 
 (3) The word "or" and the word "other" shall, in any enactment, be construed disjunctively and not as implying similarity.
 
@@ -544,7 +544,7 @@ Provided that nothing contained in this section shall affect the rights inter se
 
 "Enactment" means any provision of an Act or subsidiary instrument;
 
-"Subsidiary instrument" means any order, rules, regulations, rules of court or bye- laws made either before or after the commencement of this Act in exercise of powers conferred by an Act.
+"Subsidiary instrument" means any order, rules, regulations, rules of court or bye-laws made either before or after the commencement of this Act in exercise of powers conferred by an Act.
 
 (2) Nothing in this Act shall be construed as purporting to prejudice the provisions of the Constitution of the Federal Republic of Nigeria 1999.
 

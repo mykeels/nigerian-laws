@@ -144,7 +144,7 @@ Establishment, constitution and functions of the Universities of Agriculture
 
 (i) to offer academic programmes in relation to the training of manpower for agriculture in Nigeria;
 
-(j) to organise research relevant to training of agriculture with emphasis on small- scale farming;
+(j) to organise research relevant to training of agriculture with emphasis on small-scale farming;
 
 (k) to organise extension services and out-reach programmes for technology transfer;
 
@@ -270,7 +270,7 @@ The Council of each University shall consist of-
 
 (4) The Council shall ensure that proper accounts of the University are kept and that the accounts of the University are audited annually by an independent firm of auditors approved by the Council and that an annual report shall be published by the University together with certified copies of the said accounts as audited.
 
-(5) Subject to this Act and the statutes, the Council and the Finance and General Pur- poses Committee may each make rules for regulating their own procedure.
+(5) Subject to this Act and the statutes, the Council and the Finance and General Purposes Committee may each make rules for regulating their own procedure.
 
 (6) Rules made under subsection (5) of this section by the Finance and General Purposes Committee shall not come into force unless approved by the Council; and in so far and to the extent that any rules so made by that Committee conflict with any directions given by the Council (whether before or after the coming into force of the rules in question), the direction of the Council shall prevail.
 
@@ -470,7 +470,7 @@ External examiners shall be appointed by the Senate.
 
 ## 20. Removal of examiners
 
-(1) If on the recommendation of the Senate, it appears to the Vice-Chancellor that a person appointed as an examiner for any examination of the University ought to be re- moved from his office or appointment, then except in such cases as may be prescribed, the Vice-Chancellor may, after affording the examiner an opportunity of making representations in person on the matter to the Vice-Chancellor, remove the examiner from the office or appointment by an instrument in writing signed by the Vice-Chancellor.
+(1) If on the recommendation of the Senate, it appears to the Vice-Chancellor that a person appointed as an examiner for any examination of the University ought to be removed from his office or appointment, then except in such cases as may be prescribed, the Vice-Chancellor may, after affording the examiner an opportunity of making representations in person on the matter to the Vice-Chancellor, remove the examiner from the office or appointment by an instrument in writing signed by the Vice-Chancellor.
 
 (2) Subject to the provisions of regulations made in pursuance of section 9 (5) of this Act, the Vice-Chancellor may, on the recommendation of the Senate, appoint an appropriate person as examiner in place of the examiner removed in pursuance of subsection (1) of this section.
 

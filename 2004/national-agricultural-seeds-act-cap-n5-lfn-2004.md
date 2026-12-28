@@ -582,7 +582,7 @@ Supplementary provisions relating to the Council Proceedings of the Council
 
 2. The quorum of the Council shall be five and the quorum of any committee of the Council shall be determined by the Council.
 
-3. At any time while the office of the chairman is vacant or the chairman is in the opinion of the Council temporarily or permanently unable to perform the functions of his office the vice- chairman shall perform those functions and references in this Schedule to the chairman shall be construed accordingly.
+3. At any time while the office of the chairman is vacant or the chairman is in the opinion of the Council temporarily or permanently unable to perform the functions of his office the vice-chairman shall perform those functions and references in this Schedule to the chairman shall be construed accordingly.
 
 4. (1) Subject to the provisions of any applicable standing orders, the Board shall meet whenever summoned by the chairman, and if the chairman is required so to do by notice given to him by not less than six other members, he shall summon a meeting of the Council to be held within twenty-one days from the date on which the notice is given.
 

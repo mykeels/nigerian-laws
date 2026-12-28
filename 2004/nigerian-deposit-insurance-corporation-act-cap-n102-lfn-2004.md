@@ -572,7 +572,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria -
 
 (2) If such corrective action is not fully implemented within 30 days from the submission of the report or any other time given, the Corporation shall in consultation with the Central Bank of Nigeria initiate such further corrective actions which it may deem necessary to redress tile situation.
 
-## PART VII - DUTIES OF INSURED INSTITUTITONS
+## PART VII - DUTIES OF INSURED INSTITUTIONS
 
 33. All insured institutions shall have fidelity insurance coverage up to such level as may be prescribed from time to time by the Corporation.
 

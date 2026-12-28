@@ -78,7 +78,7 @@ The issue of treasury bills by the Central Bank of Nigeria in the form prescribe
 
 11. Regulations
 
-The Minister, after consultation with the Central Bank, may make regulations to pre- scribe or provide for
+The Minister, after consultation with the Central Bank, may make regulations to prescribe or provide for
 
 (a) the presentation, form, mode or issue, mode of payment and cancellation of treasury bills;
 

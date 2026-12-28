@@ -342,7 +342,7 @@ Continuity of Service
 
 7. (1) Except as otherwise provided in the Schedule, only continuous service shall be taken into account as qualifying service or as pensionable service.
 
-(2) An officer holding a regular commission or other rank who retires from the service and who is re- engaged in the service within a period of five years from the date of his retirement, may be granted the pension or gratuity for which he would have been eligible if any break in his service immediately prior to such re-engagement had not occurred, such pension or gratuity to be in lieu of any pension or gratuity granted to him from the Consolidated Revenue Fund of the Federation or of a State of any other approved service which is required to be refunded as a condition of the application to the officer or other rank of this paragraph:
+(2) An officer holding a regular commission or other rank who retires from the service and who is re-engaged in the service within a period of five years from the date of his retirement, may be granted the pension or gratuity for which he would have been eligible if any break in his service immediately prior to such re-engagement had not occurred, such pension or gratuity to be in lieu of any pension or gratuity granted to him from the Consolidated Revenue Fund of the Federation or of a State of any other approved service which is required to be refunded as a condition of the application to the officer or other rank of this paragraph:
 
 Provided that, in calculating a pension or gratuity granted in accordance with the provisions of this paragraph, no account shall be taken for any purpose of the period during which the officer or other rank was not in the service.
 
@@ -392,7 +392,7 @@ Pension on Compulsory Retirement
 
 13. (1) If an officer holding a regular commission is compulsorily retired from the military service for the purpose of facilitating improvements in the organization of the Armed Forces by which greater efficiency or economy may be effected, he may, if he has been in the service for less than fifteen years, be granted in lieu of a gratuity under sub-paragraph (1) of paragraph 1 of this Schedule, a pension at the rate of two per centum per annum on pro-rata basis: Provided that he has completed a minimum of three years' service.
 
-(2) If any other rank who has been re-engaged after completing fifteen years' service is discharged in consequence of a reduction in the establishment of the Armed Forces, he may be granted in lieu of any gratuity under paragraph 4 a pension under paragraph 1 of this Schedule as if for all the words in sub- paragraph (i) of sub-paragraph (b) thereof there were substituted the words "been in the service".
+(2) If any other rank who has been re-engaged after completing fifteen years' service is discharged in consequence of a reduction in the establishment of the Armed Forces, he may be granted in lieu of any gratuity under paragraph 4 a pension under paragraph 1 of this Schedule as if for all the words in sub-paragraph (i) of sub-paragraph (b) thereof there were substituted the words "been in the service".
 
 Application of certain existing Regulations
 
@@ -736,7 +736,7 @@ Less than 20 per cent
 
 20 per of last pay subject to a minimum of N30 per month
 
-TABLE BAssessment of disablement due to specified injuries and certain other disablements
+TABLE B Assessment of disablement due to specified injuries and certain other disablements
 
 Description of Injury
 

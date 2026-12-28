@@ -214,7 +214,7 @@ The principal moneys and interest represented or secured by any registered stock
 
 ### 6. Central Bank to make necessary arrangements
 
-Upon the publication under section 5 of this Act of the directions of the Minister in respect of any loan to be raised under this Act, the Central Bank may, subject to the pro- visions of such directions and to such further directions as the Minister may give in that behalf, make all such arrangements as may be necessary to raise that loan upon the most favourable terms that can be obtained.
+Upon the publication under section 5 of this Act of the directions of the Minister in respect of any loan to be raised under this Act, the Central Bank may, subject to the provisions of such directions and to such further directions as the Minister may give in that behalf, make all such arrangements as may be necessary to raise that loan upon the most favourable terms that can be obtained.
 
 ## PART III
 
@@ -604,7 +604,7 @@ Provided that payment duly nude by the Central Bank under these Regulations in c
 
 10. Disability
 
-(1) If the bondholder of any bond becomes of unsound mind or otherwise subject to legal disability, anything which under these Regulations may be done by or in relation to such bondholder may be done by or in relation to the person having power in law to ad- minister the property of such bondholder.
+(1) If the bondholder of any bond becomes of unsound mind or otherwise subject to legal disability, anything which under these Regulations may be done by or in relation to such bondholder may be done by or in relation to the person having power in law to administer the property of such bondholder.
 
 (2) Where the Central Bank is satisfied that any person, being one of the two or more joint bondholders, has become of unsound mind or otherwise subject to legal disability, the Central Bank may upon receiving an application in writing in that behalf made by the remaining joint bondholder or bondholders, treat him or them as being entitled to receive any interest accruing thereon.
 
@@ -618,7 +618,7 @@ Provided that payment duly nude by the Central Bank under these Regulations in c
 
 12. Indemnity
 
-The Government, the Central Bank and any person acting under their authority, shall not be liable in respect of any payment duly made, or act duly done in accordance with these Regulations and any such payment shall, subject to the provisions of regulation 13 of these Regulations, be deemed to have been a valid payment and the receipt of the per- son to whom the money was paid shall be a full discharge to the Government and to the Central Bank for the amount of the payment.
+The Government, the Central Bank and any person acting under their authority, shall not be liable in respect of any payment duly made, or act duly done in accordance with these Regulations and any such payment shall, subject to the provisions of regulation 13 of these Regulations, be deemed to have been a valid payment and the receipt of the person to whom the money was paid shall be a full discharge to the Government and to the Central Bank for the amount of the payment.
 
 13. Rights of third parties
 

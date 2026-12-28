@@ -84,7 +84,7 @@ Revocation of Right of Occupancy and compensation thereof
 
 24. Devolution of rights of occupancy on death.
 
-25. Effect of deed or will where non- customary law applies.
+25. Effect of deed or will where non-customary law applies.
 
 26. Null and void transactions and instruments.
 

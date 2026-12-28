@@ -2854,7 +2854,7 @@ THE STATES PARTIES TO THIS CONVENTION.
 
 AWARE of the need to acquire and use mobile equipment of high value or particular economic significance and to facilitate the financing of the acquisition and use of such equipment in an efficient manner;
 
-RECOGNISING the advantage of asset‐ based financing and leasing for this purpose and desiring to facilitate these types of transaction by establishing clear rules to govern them;
+RECOGNISING the advantage of asset-based financing and leasing for this purpose and desiring to facilitate these types of transaction by establishing clear rules to govern them;
 
 MINDFUL of the need to ensure that interest in such equipment are recognised and protected universally;
 

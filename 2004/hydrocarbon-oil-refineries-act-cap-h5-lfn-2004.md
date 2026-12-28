@@ -216,7 +216,7 @@ Where any refined hydrocarbon oils subject to excise duty become liable to forfe
 
 ## 18. Power to levy distress
 
-(1) Where any excise duty on hydrocarbon oils refined under a refiner's licence re- mains unpaid after the time within which it is payable, the Board may authorise the levying of a distress-
+(1) Where any excise duty on hydrocarbon oils refined under a refiner's licence remains unpaid after the time within which it is payable, the Board may authorise the levying of a distress-
 
 (a) upon the goods, chattels and effects of the holder of the licence in respect of the unpaid duty; and
 
@@ -232,7 +232,7 @@ Where any refined hydrocarbon oils subject to excise duty become liable to forfe
 
 (5) Where distraint is made on any goods or things under this section the burden of proof that they are not liable to seizure shall lie upon the person claiming that they are not so liable, and any goods or things seized may, at the cost of the owner thereof, be kept for fourteen days; and if the amount due in respect of duty and the cost and charges of and incidental to the distress are not then paid, the goods or things so seized may be sold.
 
-(6) Out of the proceeds of the sale there shall be paid first the excise duty and there- after the costs and charges of and incidental to the levying, sale and keeping of the distress; and the residue, if any, shall be paid to the owner of the goods or things distrained, upon demand made by the owner within one year of the date of sale.
+(6) Out of the proceeds of the sale there shall be paid first the excise duty and thereafter the costs and charges of and incidental to the levying, sale and keeping of the distress; and the residue, if any, shall be paid to the owner of the goods or things distrained, upon demand made by the owner within one year of the date of sale.
 
 (7) In exercising the power of distress conferred by this section, the person to whom authority to levy distress is given may distrain upon all goods or things belonging to the licence-holder wherever such goods or things may be found.
 
@@ -332,7 +332,7 @@ Provided that nothing in this subsection or in section 26 of this Act shall affe
 
 ## 26. Compensation in special cases
 
-(1) Where any refined hydrocarbon oils on the premises of the holder of a refiner's licence are destroyed, stolen or unlawfully removed by or with the assistance or connivance of an officer of the Nigerian Customs Service, and that officer is convicted of the offence the Board shall, if the holder of the refiner's licence was not a party to the of- fence, pay compensation for any loss caused by any such destruction, theft or removal; and it is hereby declared that in any such case no duty shall be payable on any such refined hydrocarbon oils by the licence-holder and duty (if any) paid thereon by the licence-holder shall be refunded.
+(1) Where any refined hydrocarbon oils on the premises of the holder of a refiner's licence are destroyed, stolen or unlawfully removed by or with the assistance or connivance of an officer of the Nigerian Customs Service, and that officer is convicted of the offence the Board shall, if the holder of the refiner's licence was not a party to the offence, pay compensation for any loss caused by any such destruction, theft or removal; and it is hereby declared that in any such case no duty shall be payable on any such refined hydrocarbon oils by the licence-holder and duty (if any) paid thereon by the licence-holder shall be refunded.
 
 (2) Subject to the provisions of subsection (1) of this section, compensation shall not be paid by the Board, and no action shall lie against the Board or any officer for any loss or damage caused to any goods by any officer acting in the execution of his duty except where the loss or damage occurs as the direct result of the unlawful act or negligence of such officer.
 

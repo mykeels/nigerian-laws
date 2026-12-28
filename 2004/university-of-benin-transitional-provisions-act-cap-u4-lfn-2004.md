@@ -846,7 +846,7 @@ Organisation of colleges, faculties, schools, etc.
 
 1. The academic work of the University shall be distributed in such manner as may be prescribed by Senate, among such colleges, faculties, schools, institute, centres, research or other teaching units as may be established by regulations or as otherwise provided for under the Law.
 
-2. (1) Without prejudice to the provisions of section 9 and Part II of this Law, each college, faculty, schools or other teaching unit of the University established under the Law or by regulations shall be under the direct control of a body to be known as the Board of Studies except in respect of a college when the body shall be known as an Academic Board (herein- after referred to in either case as "the Board").
+2. (1) Without prejudice to the provisions of section 9 and Part II of this Law, each college, faculty, schools or other teaching unit of the University established under the Law or by regulations shall be under the direct control of a body to be known as the Board of Studies except in respect of a college when the body shall be known as an Academic Board (hereinafter referred to in either case as "the Board").
 
 Board of Studies
 
@@ -928,7 +928,7 @@ Academic appointments
 
 Non-academic appointments
 
-3. (1) Subject to this Law and the Statutes, appointments for the filling of vacancies in ad- ministrative and non-academic professional and technical staff of the University shall be the responsibility of the Councilor where the Council so delegates, of the Vice-Chancellor or the Registrar.
+3. (1) Subject to this Law and the Statutes, appointments for the filling of vacancies in administrative and non-academic professional and technical staff of the University shall be the responsibility of the Councilor where the Council so delegates, of the Vice-Chancellor or the Registrar.
 
 (2) Boards or panels set up for the purpose of selecting and recommending candidates for the said administrative, and non-academic professional and technical staff shall include at least one representative of the Senate.
 
@@ -966,9 +966,9 @@ UNIVERSITY OF BENIN (RE-CONSTITUTION OF THE PROVISIONAL COUNCIL, ETC.) ORDER (un
 
 (h) one person to represent the Armed Forces of the Federation and the Nigeria Police Force.
 
-(2) Any member of the Council holding office otherwise than in pursuance of sub- paragraph (a), (b), (g) or (h) of paragraph 1 may, by notice to the Council, resign his office.
+(2) Any member of the Council holding office otherwise than in pursuance of sub-paragraph (a), (b), (g) or (h) of paragraph 1 may, by notice to the Council, resign his office.
 
-(3) A member of the Council holding office otherwise than in pursuance of sub- paragraph (a), (b), (g) or (h) of paragraph 1 shall, unless he previously vacates it, vacate that office on the expiration of the period of four years beginning with effect from the 1st August in the year in which he was appointed.
+(3) A member of the Council holding office otherwise than in pursuance of sub-paragraph (a), (b), (g) or (h) of paragraph 1 shall, unless he previously vacates it, vacate that office on the expiration of the period of four years beginning with effect from the 1st August in the year in which he was appointed.
 
 (4) Where a member of the Council holding office otherwise than in pursuance of sub-paragraph (a), (b), (g) or (h) of paragraph 1 vacates office before the expiration of the period aforesaid, the body or person by whom he was appointed may appoint a successor to hold office for the residue of the term of his predecessor.
 

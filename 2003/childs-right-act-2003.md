@@ -8774,7 +8774,7 @@ Annual review of Registration
 
 (3) If on any annual review the responsible authority is satisfied that the home is being carried on in accordance with the relevant requirements. it shall determine that, subject to Subparagraph (4) of this paragraph, The registration should continue in force.
 
-(4) The responsible authority shall give to the person managing the home notice of their determination under Sub‐ paragraph (3) of this paragraph and the notice shall require him to pay to The responsible authority with respect to the review such reasonable fee as the responsible authority may determine.
+(4) The responsible authority shall give to the person managing the home notice of their determination under Sub-paragraph (3) of this paragraph and the notice shall require him to pay to The responsible authority with respect to the review such reasonable fee as the responsible authority may determine.
 
 (5) It shall be a condition of the home's continued registration that the fee is so paid before the expiry of the period of twenty‐eight days beginning with the date on which the notice is received by the person carrying on the home.
 

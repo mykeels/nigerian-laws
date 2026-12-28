@@ -338,9 +338,9 @@ Miscellaneous and general
 
 (2) The temporary registration of a person shall continue only while he is in such employment as is mentioned in subsection (1) (a) of this section and shall cease-
 
-(a) on the termination of the period of employment specified to the period which- ever first occurs; or
+(a) on the termination of the period of employment specified to the period whichever first occurs; or
 
-(b) on the termination of the said employment before the end of that period which- ever comes first:
+(b) on the termination of the said employment before the end of that period whichever comes first:
 
 Provided that nothing in this subsection shall preclude the Board from giving a further direction under subsection (1) of this section in respect of a specified period whose commencement coincides with the termination of another such period.
 
@@ -384,7 +384,7 @@ I5. Offences
 
 (1) Subject to the following provisions of this section, a person shall not hold an appointment requiring status as a registered quantity surveyor under this Act in the public service of the Federation or a State or in the armed forces of the Federation unless he is a quantity surveyor registered under this Act or is otherwise exempted.
 
-(2) A registered quantity surveyor under this Act shall, but to the extent only of his particular qualifications, be entitled to practise as a registered quantity surveyor through- out the Federation.
+(2) A registered quantity surveyor under this Act shall, but to the extent only of his particular qualifications, be entitled to practise as a registered quantity surveyor throughout the Federation.
 
 (3) It shall be the duty of the person in charge of each university or other institutions of higher education (including technical colleges) having attached thereto a faculty or department (howsoever called) of quantity surveying in the Federation at which there is held a course of training intended for persons who are seeking to become registered quantity surveyors under this Act to furnish to the registrar, not later than 31 March in every year, a list of the names and of such other particulars as the Board may by order specify, of all persons who attended any such course at the institution in question at any time during the preceding year.
 
@@ -434,7 +434,7 @@ The Minister shall have power to make regulations, rules or orders and these sha
 
 (b) a person is temporarily registered if his name is for the time being entered in the other part of that register, and "fully registered" and "temporarily registered" shall be construed in accordance with paragraphs (a) and (b) of this subsection.
 
-(3) Any approval, consent, direction, notice, observation, report, representation or re- quest authorised or required to be given or made by or under this Act shall be in writing and may, without prejudice to any other method of service but subject to the provisions of rules made under paragraph 2 of the Second Schedule to this Act, be served by post.
+(3) Any approval, consent, direction, notice, observation, report, representation or request authorised or required to be given or made by or under this Act shall be in writing and may, without prejudice to any other method of service but subject to the provisions of rules made under paragraph 2 of the Second Schedule to this Act, be served by post.
 
 [Second Schedule.]
 
@@ -534,7 +534,7 @@ Assessor
 
 (b) that every such party or person as aforesaid shall be informed if in any case the Disciplinary Committee does not accept the advice of the assessor on such a question as aforesaid.
 
-(3) An assessor may be appointed under this paragraph either generally or specially for any particular proceedings or class of proceedings and shall hold and vacate office in accor- dance with the terms of the instrument by which he is appointed.
+(3) An assessor may be appointed under this paragraph either generally or specially for any particular proceedings or class of proceedings and shall hold and vacate office in accordance with the terms of the instrument by which he is appointed.
 
 The Panel
 
@@ -604,7 +604,7 @@ The secretary shall refer the report and the charges to the president of the Qua
 
 (c) if the Committee so directs, the complainant, who may be represented by a legal practitioner.
 
-(2) The practitioner whose conduct is the subject matter of the proceedings may ap- pear either in person or be represented by a legal practitioner and the Committee may also employ the services of a legal practitioner to present the case before it.
+(2) The practitioner whose conduct is the subject matter of the proceedings may appear either in person or be represented by a legal practitioner and the Committee may also employ the services of a legal practitioner to present the case before it.
 
 5. Fixing of hearing day and service of notice, etc., thereof by the secretary
 
@@ -616,7 +616,7 @@ The secretary shall refer the report and the charges to the president of the Qua
 
 (1) If any party fails to appear at the hearing, the Committee may upon proof of service on such party of the notice of hearing, proceed to hear and determine the case in his absence.
 
-(2) Any party to a proceeding before the Committee, who fails to appear at the hear- ing, may within one calendar month from the pronouncement of the findings and direc- tions of the Committee and upon giving notice to every other party and to the secretary, apply to the Committee for a rehearing. The Committee, if satisfied that it is just that the case should be re-heard, may grant the application on such terms and costs or otherwise as it thinks lit.
+(2) Any party to a proceeding before the Committee, who fails to appear at the hearing, may within one calendar month from the pronouncement of the findings and directions of the Committee and upon giving notice to every other party and to the secretary, apply to the Committee for a rehearing. The Committee, if satisfied that it is just that the case should be re-heard, may grant the application on such terms and costs or otherwise as it thinks lit.
 
 7. Hearing of witnesses and reception of documents
 
@@ -624,7 +624,7 @@ The Committee may in the course of its proceedings hear such witnesses and recei
 
 8. Amendment of charges before the Committee
 
-If in the course of the proceedings it appears to the Committee that the charges for- warded to it by the Panel require to be amended or added to, the Committee may permit such amendments or additions, as it shall think fit.
+If in the course of the proceedings it appears to the Committee that the charges forwarded to it by the Panel require to be amended or added to, the Committee may permit such amendments or additions, as it shall think fit.
 
 9. Holding of proceedings in public
 
@@ -666,7 +666,7 @@ The Committee may in any given case extend the time to do any thing under these 
 
 18. Exhibits and books
 
-The Committee may order that any books or other exhibits, produced or used at a hearing, be retained by the secretary until the time within which an appeal may be entered has expired, and if notice of appeal is given until the appeal is heard or otherwise dis- posed of.
+The Committee may order that any books or other exhibits, produced or used at a hearing, be retained by the secretary until the time within which an appeal may be entered has expired, and if notice of appeal is given until the appeal is heard or otherwise disposed of.
 
 19. lnterpretation
 
@@ -680,7 +680,7 @@ In these Rules, unless the context otherwise requires- "Act" means the Quantity 
 
 "practitioner" means a person registered as a quantity surveyor;
 
-"secretary" means a person appointed to act as the Registrar of the Quantity Survey- ors Registration Board of Nigeria.
+"secretary" means a person appointed to act as the Registrar of the Quantity Surveyors Registration Board of Nigeria.
 
 20. Citation
 

@@ -204,7 +204,7 @@ No mortgage institution shall after the coming into force of this Act, open or c
 
 ## 11. Liquidity requirements
 
-(1) Every mortgage institution shall maintain a minimum percentage of its total de- posit liabilities as deposits with the Federal Mortgage Bank as may be prescribed, from time to time, by the Federal Mortgage Bank.
+(1) Every mortgage institution shall maintain a minimum percentage of its total deposit liabilities as deposits with the Federal Mortgage Bank as may be prescribed, from time to time, by the Federal Mortgage Bank.
 
 (2) Except as required for the purposes of subsection (1) of this section, a mortgage institution may commit all its deposit liabilities to the granting of loans in the manner permitted under this Act.
 
@@ -384,7 +384,7 @@ Provided that where any of the provisions of that Act are inconsistent with any 
 
 25. Regulation
 
-The Minister may in consultation with the Federal Mortgage Bank make such regula- tions as may be required from time to time for carrying into effect the object of this Act.
+The Minister may in consultation with the Federal Mortgage Bank make such regulations as may be required from time to time for carrying into effect the object of this Act.
 
 ## 26. Interpretation
 

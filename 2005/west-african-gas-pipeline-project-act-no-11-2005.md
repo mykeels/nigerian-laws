@@ -1224,7 +1224,7 @@ and including the 31st October prior to the calendar year for which the calculat
 
 (b) US$500, in any other case.
 
-40.-(1)In order to impose a fixed penalty, a further penalty or a tax- related penalty on the Company in accordance with the provisions of this Part, the Tax Authority of Nigeria shall serve a notice in writing on the Company within 6 years of the filing date for the return to which the penalty relates.
+40.-(1)In order to impose a fixed penalty, a further penalty or a tax-related penalty on the Company in accordance with the provisions of this Part, the Tax Authority of Nigeria shall serve a notice in writing on the Company within 6 years of the filing date for the return to which the penalty relates.
 
 (2) In order to impose a fixed VAT penalty on me Company in accordance with the provisions of this Part of this Schedule, the Tax Authority of Nigeria shall serve a notice in writing on the Company within 3 months of the due date for the V AT return concerned under paragraph 2S (2) of this Schedule.
 

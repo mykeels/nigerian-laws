@@ -108,7 +108,7 @@ Establishment, constitution and functions of Federal Universities of Technology
 
 (3) The objects of each University shall be-
 
-(a) to encourage the advancement of learning and to hold out to all persons with- out distinction of race, creed, sex or political conviction, the opportunity of acquiring a higher education in technology;
+(a) to encourage the advancement of learning and to hold out to all persons without distinction of race, creed, sex or political conviction, the opportunity of acquiring a higher education in technology;
 
 (b) to develop and offer academic and professional programmes leading to the award of diplomas, first degrees, post-graduate research and higher degrees which emphasise planning, adaptive, technical, maintenance, developmental and productive skills in the engineering, scientific, agricultural, medical, and allied professional disciplines with the aim of producing socially mature men and women with capability not only to understand, use and adapt existing technology, but also to improve on it and develop new ones;
 
@@ -274,7 +274,7 @@ The Council of each University shall consist of-
 
 ## 8. Functions of the Vice-Chancellor
 
-(1) The Vice-Chancellor shall, in relation to each University, take precedence before all other members of the University except the Chancellor and, subject to section 4 of this Act, except the Pro-Chancellor and any other person for the time being acting as chair- man of the Council.
+(1) The Vice-Chancellor shall, in relation to each University, take precedence before all other members of the University except the Chancellor and, subject to section 4 of this Act, except the Pro-Chancellor and any other person for the time being acting as chairman of the Council.
 
 (2) Subject to sections 6, 7 and 14 of this Act, the Vice-Chancellor shall have the general function, in addition to any other functions conferred on him by this Act or otherwise, of directing the activities of the University and shall be the chief executive and academic officer of the University and ex-officio chairman of the Senate.
 
@@ -494,7 +494,7 @@ A person who retires as a professor having served-
 
 (a) a minimum period of fifteen years as a professor in the University or continuously in the service of a university in Nigeria up to the retiring age; and
 
-(b) who during the period of service was absent from the University only on ap- proved national or University assignments, shall be entitled to pension at a rate equivalent to his last annual salary and such allowances as the Council may, from time to time, determine as qualifying for pension and gratuity, in addition to any other retirement benefits to which he may be entitled.
+(b) who during the period of service was absent from the University only on approved national or University assignments, shall be entitled to pension at a rate equivalent to his last annual salary and such allowances as the Council may, from time to time, determine as qualifying for pension and gratuity, in addition to any other retirement benefits to which he may be entitled.
 
 ## 24. Miscellaneous administrative provisions
 
@@ -836,7 +836,7 @@ ARTICLES
 
 (h) such teachers, not being more than one third of the total number of non-elected members, elected by Congregation and at least one of whom shall come from each school; and
 
-(i) two members representing a variety of interests of the professional bodies out- side the University appointed by the Senate on the recommendation of the Vice-Chancellor.
+(i) two members representing a variety of interests of the professional bodies outside the University appointed by the Senate on the recommendation of the Vice-Chancellor.
 
 (2) The Vice-Chancellor shall be the chairman at all meetings of the Senate when he is present; and in his absence any of the Deputy Vice-Chancellors present at the meeting as the Senate may appoint for that meeting shall be the chairman at the meeting.
 

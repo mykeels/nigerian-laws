@@ -176,7 +176,7 @@ It shall be the duty of each of the institutes to furnish to the Minister, as so
 
 (a) the winding up of the affairs of the institutes and committees established by the West African Institute for Oil Palm Research Act and the West African Institute for Trypanosomiasis Research Act, respectively; and
 
-(b) the winding up as respects Nigeria of the affairs of the institute and committee regulated by the West African Cocoa Research Institute (Nigerian Status) Act,1950, and for the transfer of the assets and liabilities of each such institute and committee as aforesaid to the corresponding institute established by this Act; but nothing in this sub- section shall be construed as affecting the assets or liabilities of the institute or committee regulated by the said Act of 1950 except to the extent that they arise within Nigeria or by reason of activities carried on or formerly carried on within Nigeria.
+(b) the winding up as respects Nigeria of the affairs of the institute and committee regulated by the West African Cocoa Research Institute (Nigerian Status) Act,1950, and for the transfer of the assets and liabilities of each such institute and committee as aforesaid to the corresponding institute established by this Act; but nothing in this sub-section shall be construed as affecting the assets or liabilities of the institute or committee regulated by the said Act of 1950 except to the extent that they arise within Nigeria or by reason of activities carried on or formerly carried on within Nigeria.
 
 (2) An order made in pursuance of subsection (1) of this section may contain such incidental and supplementary provisions as the Minister considers expedient for the purposes of the order.
 

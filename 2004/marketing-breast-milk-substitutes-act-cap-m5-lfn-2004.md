@@ -124,13 +124,13 @@ For the purposes of this Act, a person authorised in writing by the Minister, ma
 
 (b) search for any breast-milk substitute or infant formula or any such books, documents or papers in any such building or place;
 
-(c) examine, count any such breast-milk substitute or infant formula and take ex- tracts from, or make copies of any such books, documents or papers relating thereto.
+(c) examine, count any such breast-milk substitute or infant formula and take extracts from, or make copies of any such books, documents or papers relating thereto.
 
 ## 11. Penalties
 
 (1) Any person who contravenes any of the provisions of this Act shall be guilty of an offence and liable on conviction to a fine not exceeding N1,000 or to imprisonment for a term not exceeding two years or to both such fine and imprisonment.
 
-(2) Where an offence under this Act has been committed by a body corporate, every person who at the time of the commission of the offence was a proprietor, director, gen- eral manager, secretary or other similar officer, servant or agent of the body corporate (or person purporting to act in any such capacity) shall, as well as the body corporate, be guilty of the offence and may be proceeded against and punished accordingly.
+(2) Where an offence under this Act has been committed by a body corporate, every person who at the time of the commission of the offence was a proprietor, director, general manager, secretary or other similar officer, servant or agent of the body corporate (or person purporting to act in any such capacity) shall, as well as the body corporate, be guilty of the offence and may be proceeded against and punished accordingly.
 
 ## 12. Forfeiture
 

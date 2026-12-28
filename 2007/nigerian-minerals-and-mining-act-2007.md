@@ -1998,7 +1998,7 @@ Every mineral title, temporary title or mining lease shall be bounded by vertica
 
 (3) The Mines Inspectorate Department may, by notice in writing require any lessee, or any person employed by the lessee or holder to appear before the mines officer at a reasonable time and place and give information regarding mining operations in or about the area of the mining which he possesses, and the lessee, holder or other person shall comply with the notice and give the information.
 
-(4) The Mines Inspectorate Department may, by order in writing, direct that prospect- ing or mining operations be suspended in an area, whether it is the subject of a mining lease or exploration licence or not, until such arrangements as are in his opinion necessary to prevent danger to life or property or to compliance with the act are made.
+(4) The Mines Inspectorate Department may, by order in writing, direct that prospecting or mining operations be suspended in an area, whether it is the subject of a mining lease or exploration licence or not, until such arrangements as are in his opinion necessary to prevent danger to life or property or to compliance with the act are made.
 
 (5) The Mines Inspectorate Department may cancel or vary the terms of any notice or order issued by him under subsection (4) of this section.
 
@@ -2308,7 +2308,7 @@ In this Act, unless the context otherwise requires-
 
 "Minister" means the Minister responsible for Solid Minerals Development;
 
-"Ministry" means the Ministry responsible for regulating matters relating to the ex- ploration, development and exploitation of Mineral Resources;
+"Ministry" means the Ministry responsible for regulating matters relating to the exploration, development and exploitation of Mineral Resources;
 
 "Mineral Title Area" means an area in Nigeria that is subject to a mineral title;
 
@@ -2316,7 +2316,7 @@ In this Act, unless the context otherwise requires-
 
 "person" means an individual or a corporate entity, partnership, joint venture, co-operative, trust, or other entity that is recognised by the law as a distinct body with the right to enter into contracts and to own property;
 
-"petroleum" means any naturally occurring hydrocarbons, or any naturally occurring mixture of hydrocarbons, or any naturally occurring mixture of one or more hydrocarbons, whether in a gaseous, liquid or solid state and any other substance, and including the substances already named, that has been returned to a natural reservoir, but does not include coal, bituminous shales, tar sands, any substance that may be extracted from coal, shale or tar sands or any other stratified deposits from which oil can be extracted by de- structive distillation;
+"petroleum" means any naturally occurring hydrocarbons, or any naturally occurring mixture of hydrocarbons, or any naturally occurring mixture of one or more hydrocarbons, whether in a gaseous, liquid or solid state and any other substance, and including the substances already named, that has been returned to a natural reservoir, but does not include coal, bituminous shales, tar sands, any substance that may be extracted from coal, shale or tar sands or any other stratified deposits from which oil can be extracted by destructive distillation;
 
 "pollution" means any change in the environment caused by substances, radio-active or other waves, noise, odours, dust or heat emitted from any activity, including the storage or treatment of waste or substances, construction or the provision of services where that change has an adverse effect on human health or well-being or on the composition or resilience and productivity of natural or managed ecosystems or on materials useful to people, or will have such an effect in the future and "pollutes" shall be construed accordingly;
 

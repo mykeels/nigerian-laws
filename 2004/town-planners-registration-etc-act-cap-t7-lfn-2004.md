@@ -192,7 +192,7 @@ Registration
 
 (1) The Council may approve for the purposes of section 5 of this Act-
 
-(a) any course of training which is intended for persons who are seeking to be- come or are already qualified as town planners;
+(a) any course of training which is intended for persons who are seeking to become or are already qualified as town planners;
 
 (b) any institution, either in Nigeria or elsewhere, which the Council may consider is properly organised and equipped for conducting the whole or any part of a course of training approved by the Council under this section
 
@@ -226,7 +226,7 @@ Registration
 
 (2) It shall be the duty of a person appointed under this section to report to the Council on-
 
-(a) the sufficiency or otherwise of the instruction given to persons attending ap- proved courses of training at institutions inspected by him;
+(a) the sufficiency or otherwise of the instruction given to persons attending approved courses of training at institutions inspected by him;
 
 (b) the sufficiency or otherwise of the examinations conducted at any institution inspected by him; and
 
@@ -308,7 +308,7 @@ Professional discipline
 
 (b) where such an appeal is brought and is withdrawn or struck out for want of prosecution, on the withdrawal or striking out of the appeal; or
 
-(c) where such an appeal is brought and is not withdrawn or struck out as afore- said, if and when the appeal is dismissed, and not otherwise howsoever.
+(c) where such an appeal is brought and is not withdrawn or struck out as aforesaid, if and when the appeal is dismissed, and not otherwise howsoever.
 
 (8) A person whose name is removed from the register in pursuance of a direction of the Tribunal under this section shall not be entitled to be registered again except in pursuance of a direction in that behalf given by the tribunal on the application of that person; and a direction under this section for the removal of the name of a person from the register may stipulate that an application under this subsection shall not be presented by the affected person until the expiration of such period from the date of the direction (and where he has duly made such an application, from the date of his last application) as may be specified in the direction.
 
@@ -384,7 +384,7 @@ In addition to any other power to make regulations under this Act, the Minister 
 
 "registrar" means the registrar appointed in pursuance of section 5 (1) of this Act;
 
-"town planner" means a person who is registered to practise the profession in accor- dance with the provisions of this Act;
+"town planner" means a person who is registered to practise the profession in accordance with the provisions of this Act;
 
 "town planning" means the theory and practice of town and country planning by the ordering and control of the siting and erection of buildings and other structures and the provision of open spaces and such similar use of land, as the case may be, for the improvement of the human environment;
 

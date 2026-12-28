@@ -116,7 +116,7 @@ There shall be at least 50 bedrooms.
 
 (ii) two pillows and a blanket for each guest, bed sheets and pillow covers;
 
-(iii) a dressing-cum-writing table with a large mirror and chair, a wardrobe with space for the storage of luggage, containing coat and dress hangers, a lug- gage stand, coffee table, two upholstered foam occasional chairs, a bedside table, a waste paper basket, two ash trays, a vacuum flask for drinking water, and two high quality hygienically cleaned glasses for each guest and a free supply of good quality stationery bearing the name and address of the hotel;
+(iii) a dressing-cum-writing table with a large mirror and chair, a wardrobe with space for the storage of luggage, containing coat and dress hangers, a luggage stand, coffee table, two upholstered foam occasional chairs, a bedside table, a waste paper basket, two ash trays, a vacuum flask for drinking water, and two high quality hygienically cleaned glasses for each guest and a free supply of good quality stationery bearing the name and address of the hotel;
 
 (iv) an electric call bell;
 

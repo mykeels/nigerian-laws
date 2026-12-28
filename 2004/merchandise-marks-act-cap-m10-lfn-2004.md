@@ -110,7 +110,7 @@ and the use of any figure, word, or mark which, according to the custom of the t
 
 (c) the person who is the proprietor of the trade mark is the same person as, or a successor in title of, the proprietor on the 1 st day of October, 1956.
 
-(6) Nothing contained in subsection (4) of this section, or in paragraph (b) or para- graph (c) of subsection (5) of this section in the definition of "trade description", nor the use of the word "misleading" in the definition of "false trade description" shall extend the classes of goods which under section 14 of this Act are prohibited to be imported into Nigeria as having a false trade description applied to them.
+(6) Nothing contained in subsection (4) of this section, or in paragraph (b) or paragraph (c) of subsection (5) of this section in the definition of "trade description", nor the use of the word "misleading" in the definition of "false trade description" shall extend the classes of goods which under section 14 of this Act are prohibited to be imported into Nigeria as having a false trade description applied to them.
 
 ## 3. Offences as to trade marks and trade descriptions
 
@@ -210,7 +210,7 @@ Every person who, being within Nigeria, procures, counsels, aids, abets, or is a
 
 ## 11. Issue of and proceedings on search warrant
 
-(1) Where,on any information or complaint laid for an offence against this Act, a magistrate has issued either a summons requiring the defendant charged by such information or complaint to appear to answer to the same, or has issued a warrant for the arrest of such defendant, and either the said magistrate or any other magistrate, on or after is- suing the summons or warrant, is satisfied by information upon oath that there is reasonable cause to suspect that any goods or things by means of or in relation to which such offence has been committed are in any house or premises of the defendant, or otherwise in his possession or under his control in any place, such magistrate may issue a warrant, by virtue of which it shall be lawful for any police officer named or referred to in the warrant to enter such houses, premises, or place at any reasonable time by day, and to search there for and seize and take away those goods or things; and any goods or things seized under any such warrant shall be brought before a magistrate who shall decide whether the same are or are not liable to forfeiture under this Act.
+(1) Where,on any information or complaint laid for an offence against this Act, a magistrate has issued either a summons requiring the defendant charged by such information or complaint to appear to answer to the same, or has issued a warrant for the arrest of such defendant, and either the said magistrate or any other magistrate, on or after issuing the summons or warrant, is satisfied by information upon oath that there is reasonable cause to suspect that any goods or things by means of or in relation to which such offence has been committed are in any house or premises of the defendant, or otherwise in his possession or under his control in any place, such magistrate may issue a warrant, by virtue of which it shall be lawful for any police officer named or referred to in the warrant to enter such houses, premises, or place at any reasonable time by day, and to search there for and seize and take away those goods or things; and any goods or things seized under any such warrant shall be brought before a magistrate who shall decide whether the same are or are not liable to forfeiture under this Act.
 
 Forfeiture in absence of defendants
 
@@ -376,7 +376,7 @@ and the use of any figure, word, or mark which, according to the custom of the t
 
 (c) the person who is the proprietor of the trade mark is the same person as, or a successor in title of, the proprietor on the 1 st day of October, 1956.
 
-(6) Nothing contained in subsection (4) of this section, or in paragraph (b) or para- graph (c) of subsection (5) of this section in the definition of "trade description", nor the use of the word "misleading" in the definition of "false trade description" shall extend the classes of goods which under section 14 of this Act are prohibited to be imported into Nigeria as having a false trade description applied to them.
+(6) Nothing contained in subsection (4) of this section, or in paragraph (b) or paragraph (c) of subsection (5) of this section in the definition of "trade description", nor the use of the word "misleading" in the definition of "false trade description" shall extend the classes of goods which under section 14 of this Act are prohibited to be imported into Nigeria as having a false trade description applied to them.
 
 ### 3. Offences as to trade marks and trade descriptions
 
@@ -476,7 +476,7 @@ Every person who, being within Nigeria, procures, counsels, aids, abets, or is a
 
 ### 11. Issue of and proceedings on search warrant
 
-(1) Where,on any information or complaint laid for an offence against this Act, a magistrate has issued either a summons requiring the defendant charged by such information or complaint to appear to answer to the same, or has issued a warrant for the arrest of such defendant, and either the said magistrate or any other magistrate, on or after is- suing the summons or warrant, is satisfied by information upon oath that there is reasonable cause to suspect that any goods or things by means of or in relation to which such offence has been committed are in any house or premises of the defendant, or otherwise in his possession or under his control in any place, such magistrate may issue a warrant, by virtue of which it shall be lawful for any police officer named or referred to in the warrant to enter such houses, premises, or place at any reasonable time by day, and to search there for and seize and take away those goods or things; and any goods or things seized under any such warrant shall be brought before a magistrate who shall decide whether the same are or are not liable to forfeiture under this Act.
+(1) Where,on any information or complaint laid for an offence against this Act, a magistrate has issued either a summons requiring the defendant charged by such information or complaint to appear to answer to the same, or has issued a warrant for the arrest of such defendant, and either the said magistrate or any other magistrate, on or after issuing the summons or warrant, is satisfied by information upon oath that there is reasonable cause to suspect that any goods or things by means of or in relation to which such offence has been committed are in any house or premises of the defendant, or otherwise in his possession or under his control in any place, such magistrate may issue a warrant, by virtue of which it shall be lawful for any police officer named or referred to in the warrant to enter such houses, premises, or place at any reasonable time by day, and to search there for and seize and take away those goods or things; and any goods or things seized under any such warrant shall be brought before a magistrate who shall decide whether the same are or are not liable to forfeiture under this Act.
 
 Forfeiture in absence of defendants
 

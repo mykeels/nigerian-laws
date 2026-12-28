@@ -222,7 +222,7 @@ S. (1) Subject to the provisions of any standing orders of the Council, the Coun
 
 6. (1) The chief executive officer (howsoever designated), of any company referred to in paragraph (b) of section 2 (I) of this Act, shall have a right to attend meetings of the Council and participate in its proceedings, but shall not be entitled to vote thereat or count towards a quorum.
 
-(2) Without prejudice to sub-paragraph (I) of this paragraph, where the Council desires to obtain the advice of any person on a particular matter, the Council may co-opt him as a member for such period as it thinks fit, but a person who is a member by virtue of this sub- paragraph shall not be entitled to vote or count towards a quorum.
+(2) Without prejudice to sub-paragraph (I) of this paragraph, where the Council desires to obtain the advice of any person on a particular matter, the Council may co-opt him as a member for such period as it thinks fit, but a person who is a member by virtue of this sub-paragraph shall not be entitled to vote or count towards a quorum.
 
 Committee
 

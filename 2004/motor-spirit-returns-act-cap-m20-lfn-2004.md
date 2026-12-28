@@ -112,7 +112,7 @@ Provided that the provisions of this section shall not apply to the importation 
 
 (e) to the Government of Nigeria (including any State thereof).
 
-(2) If any importer sells or disposes of motor spirit contrary to the provisions of sub- section (1) of this section, he shall for each offence be liable to a penalty of two hundred naira.
+(2) If any importer sells or disposes of motor spirit contrary to the provisions of sub-section (1) of this section, he shall for each offence be liable to a penalty of two hundred naira.
 
 ## 7. Registered importer to supply information
 

@@ -90,7 +90,7 @@ Interpretation
 
 (c) in respect of compensation payable under the Nigeria (Retirement Benefits) Order-in-Council 1960, the whole cost;
 
-(d) in respect of any other pension that proportion of the pension pay- able to or in respect of an officer which accrues from service before the operative date;
+(d) in respect of any other pension that proportion of the pension payable to or in respect of an officer which accrues from service before the operative date;
 
 (ii) for the purposes of sub-paragraph (i) of this paragraph the pension benefits shall be calculated according to the pensions laws in force before 1974 and enacted prior to that date;
 

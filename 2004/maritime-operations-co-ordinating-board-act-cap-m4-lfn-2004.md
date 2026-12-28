@@ -78,7 +78,7 @@ The functions of the Board shall be-
 
 (b) to enforce its policies through its member agencies and ascribe appropriate sanctions on any agency found to be defaulting in the performance of the roles ascribed to it by the Board;
 
-(c) to provide and allocate funds to member agencies to carry out ascribed mari- time policy and protective roles; and
+(c) to provide and allocate funds to member agencies to carry out ascribed maritime policy and protective roles; and
 
 (d) to recruit, promote and discipline its secretariat staff, including the secretary to the Board.
 
@@ -96,7 +96,7 @@ The functions of the Board shall be-
 
 (3) Where standing orders made under subsection (1) of this section provide for the Board to co-opt persons who are not members of the Board, such persons may attend meetings of the Board and advise it on any matter referred to them by the Board.
 
-(4) Any person co-opted pursuant to subsection (3) of this section shall not count to- wards a quorum and shall not be entitled to vote in any meeting of the Board.
+(4) Any person co-opted pursuant to subsection (3) of this section shall not count towards a quorum and shall not be entitled to vote in any meeting of the Board.
 
 ## 5. Committees
 
@@ -124,7 +124,7 @@ The functions of the Board shall be-
 
 ## 7. Secretary and other staff
 
-(1) The Board shall appoint a secretary who shall be charged with the general ad- ministration of the secretariat of the Board and perform such other functions as may be assigned to him from time to time by the Board.
+(1) The Board shall appoint a secretary who shall be charged with the general administration of the secretariat of the Board and perform such other functions as may be assigned to him from time to time by the Board.
 
 (2) The Board may-
 

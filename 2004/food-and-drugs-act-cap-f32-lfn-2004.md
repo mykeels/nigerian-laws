@@ -172,7 +172,7 @@ Food, drugs, cosmetics and devices
 
 No person shall-
 
-(a) label, package, treat, process, sell or advertise any food, drug, cosmetic or de- vice in a manner that is false or misleading or is likely to create a wrong impression as to its quality, character, value, composition, merit or safety;
+(a) label, package, treat, process, sell or advertise any food, drug, cosmetic or device in a manner that is false or misleading or is likely to create a wrong impression as to its quality, character, value, composition, merit or safety;
 
 (b) where a standard has been prescribed for any food, drug, cosmetic or device; label, package, sell or advertise any substance or article in such a manner that the substance or article is likely to be mistaken for that food, drug, cosmetic or device unless the substance or article complies with the prescribed standard;
 
@@ -450,7 +450,7 @@ In this Act, unless the context otherwise requires-
 
 [1999 No. 21.]
 
-"Label" in relation to any food, drug, cosmetic, device or package includes any leg- end, word or mark attached to, included in, belonging to or accompanying that food, drug, cosmetic, device or package;
+"Label" in relation to any food, drug, cosmetic, device or package includes any legend, word or mark attached to, included in, belonging to or accompanying that food, drug, cosmetic, device or package;
 
 "Minister" means the Minister of Health;
 

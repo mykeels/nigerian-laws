@@ -48,7 +48,7 @@ Constitution and Functions of the University and its constituent bodies, etc.
 
 (3) The objects of the University shall be-
 
-(a) to encourage the advancement of learning and to hold out to all persons with- out distinction of race, creed, sex or political conviction the opportunity of acquiring a higher and liberal education;
+(a) to encourage the advancement of learning and to hold out to all persons without distinction of race, creed, sex or political conviction the opportunity of acquiring a higher and liberal education;
 
 (b) to provide courses of instruction and other facilities for the pursuit of learning in all its branches, and to make those facilities available on proper terms to such persons as are equipped to benefit from them;
 

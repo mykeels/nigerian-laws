@@ -718,7 +718,7 @@ who shall be appointed by the Council on the recommendation of the Selection Boa
 
 (b) in any other case, by notice to the Council and the Council shall, in the case of the Vice-Chancellor, immediately notify the Minister.
 
-(2) Without prejudice to paragraph 6 of this Schedule, a person who has ceased to hold office so mentioned otherwise than by removal for misconduct shall be eligible for re- appointment to that office.
+(2) Without prejudice to paragraph 6 of this Schedule, a person who has ceased to hold office so mentioned otherwise than by removal for misconduct shall be eligible for re-appointment to that office.
 
 ## Second Schedule
 

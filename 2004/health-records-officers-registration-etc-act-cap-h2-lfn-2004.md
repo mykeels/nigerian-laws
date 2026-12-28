@@ -222,7 +222,7 @@ Registration and related matters
 
 (a) sends by post to any registered person a registered letter addressed to him at his address on the register enquiring whether the registered particulars relating to him are correct and receives no reply to that letter within three months from the date of posting it; and
 
-(b) upon the expiration of that period sends in like manner to the person in question a second letter and receives no reply to that letter within three months from the date of posting it, the Registrar may remove the particulars relating to the person from the register; but the Board may direct the Registrar to restore to the register any particulars removed there- from under this subsection.
+(b) upon the expiration of that period sends in like manner to the person in question a second letter and receives no reply to that letter within three months from the date of posting it, the Registrar may remove the particulars relating to the person from the register; but the Board may direct the Registrar to restore to the register any particulars removed therefrom under this subsection.
 
 ### 8. Publication of register and lists of corrections
 
@@ -306,7 +306,7 @@ A certificate required by any written law from any class of persons for whom a r
 
 (1) Subject to the provisions of this Act, no person, not being registered as a health records officer, shall be entitled to hold any appointment in the civil service of the Federation or of a State or in any public or private establishment, body or institution, if the holding of such appointment involves the performance by him in Nigeria of any act pertaining to the profession.
 
-(2) Nothing in this section or in any other provisions of this Part of this Act shall pre- vent a person from holding any appointment referred to in subsection (1) of this section while he is undergoing training for the purpose of becoming qualified for registration under this Act and the training is done under the supervision of persons who are registered in accordance with this Act.
+(2) Nothing in this section or in any other provisions of this Part of this Act shall prevent a person from holding any appointment referred to in subsection (1) of this section while he is undergoing training for the purpose of becoming qualified for registration under this Act and the training is done under the supervision of persons who are registered in accordance with this Act.
 
 ### 13. Prohibition of falsely professing to be a registered person
 
@@ -468,7 +468,7 @@ Professional discipline
 
 (d) ordering the person to pay to the Board any costs of and incidental to the proceedings incurred by the Board; or
 
-(e) cautioning him and binding him over for a period not exceeding one year on one or more conditions as to his conduct during that period, and any such direction may, where appropriate, include provision requiring the refund of moneys paid or the handing over of documents or any other thing as the case may re- quire.
+(e) cautioning him and binding him over for a period not exceeding one year on one or more conditions as to his conduct during that period, and any such direction may, where appropriate, include provision requiring the refund of moneys paid or the handing over of documents or any other thing as the case may require.
 
 (3) In any inquiry under this section, any finding of fact which is shown to have been made in-
 
@@ -598,7 +598,7 @@ Proceedings of the Board
 
 (2) The quorum of the Board shall be seven and the quorum of any committee of the Board shall be determined by the Board.
 
-(3) At any time while the office of the chairman is vacant or the chairman is in the opinion of the Board temporarily or permanently unable to perform the functions of his office, the vice-chairman shall perform those functions and references in this Schedule to the chair- man shall be construed accordingly.
+(3) At any time while the office of the chairman is vacant or the chairman is in the opinion of the Board temporarily or permanently unable to perform the functions of his office, the vice-chairman shall perform those functions and references in this Schedule to the chairman shall be construed accordingly.
 
 (4) Subject to the provisions of any applicable standing orders, the Board shall meet whenever summoned by the chairman; and if the chairman is required so to do by notice given to him by not less than six other members, he shall summon a meeting of the Board to be held within twenty-one days from the date on which the notice is given.
 

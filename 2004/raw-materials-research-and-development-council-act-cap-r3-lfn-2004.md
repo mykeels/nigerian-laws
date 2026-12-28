@@ -174,7 +174,7 @@ The Council shall, not later than 30th September in each year, submit to the Min
 
 ## 11. Staff regulations
 
-(1) The Council may, subject to the provisions of this Act, make staff regulations relating generally to the conditions of service of the staff of the Council and without preju- dice to the generality of the foregoing, such regulations may provide for-
+(1) The Council may, subject to the provisions of this Act, make staff regulations relating generally to the conditions of service of the staff of the Council and without prejudice to the generality of the foregoing, such regulations may provide for-
 
 (a) the appointment, promotion, termination, dismissal and disciplinary control of staff of the Council; and
 
