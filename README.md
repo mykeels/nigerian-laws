@@ -681,7 +681,7 @@ Labels used in the index:
 
 - [Administration of Criminal Justice Act, 2015](./2015/administration-of-criminal-justice-act-2015.md)
 - [Immigration Act, 2015](./2015/immigration-act-2015.md) (incomplete)
-- [Standards Organisation of Nigeria Act, 2015](./2015/standards-organisation-of-nigeria-act-2015.md) (incomplete)
+- [Standards Organisation of Nigeria Act, 2015](./2015/standards-organisation-of-nigeria-act-2015.md)
 
 ## 2016
 

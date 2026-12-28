@@ -1,8 +1,6 @@
 # Standards Organisation of Nigeria Act, 2015
 
-> **Incomplete.** The text stops partway through section 5 and resumes at section 38. A scan of the full Act is at <https://faolex.fao.org/docs/pdf/nig188381.pdf>.
->
-> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Sections 5 (1) (c) to 37 were typed from the scan of Official Gazette Act No. 14 of 2015 at <https://faolex.fao.org/docs/pdf/nig188381.pdf>, retrieved 2026-12-28. The rest was not checked against the Official Gazette.
 
 ## Arrangement of Sections
 
@@ -246,17 +244,397 @@ Functions of the Council, etc
 
 (b) Undertake investigation as necessary into the quality of facilities, systems, services, materials and product, whether imported or manufactured in Nigeria;
 
-Cap.W3. LFN, 2004
+(c) evaluate quality assurance activities, including certification of systems, products and laboratories throughout Nigeria;
 
-(i) Realize and disseminate the units of physical measurements based on the International System (SI Units) under the Weights and Measures Act,
+(d) ensure reference standards for calibration and verification of measures and measuring instruments and shall, with respect to metrology—
 
-(ii) establish,keep. maintain, develop and update the Nigerian National Primary and Reference (Secondary and Tertiary) Standards of Measurements for the SI Units traceable to international standards,
+(i) realize and disseminate the units of physical measurements based on the International System (SI Units) under the Weights and Measures Act,
+
+(ii) establish, keep, maintain, develop and update the Nigerian National Primary and Reference (Secondary and Tertiary) Standards of Measurements for the SI Units traceable to international standards,
 
 (iii) ensure that working standards used in Nigeria are traceable to the National Standards kept by the Organisation,
 
 (iv) establish, develop and maintain a National Physical Laboratory for measurement expertise and infrastructure necessary to enable business, technology and academia to take advantage of the advances in the field of measurement, and
 
 (v) provide measurement and calibration services to industry and government;
+
+(e) compile an inventory of products in Nigeria requiring standardization;
+
+(f) compile Nigerian Industrial Standard Specifications;
+
+(g) develop methods for testing materials, supplies and equipment, including items purchased, whether locally manufactured or imported, for use of department of Government of the Federation or a State and private establishment;
+
+(h) establish an Import and Export Product Surveillance, Certification and Conformity Assessment Scheme;
+
+(i) establish a mandatory conformity assessment programme for locally manufactured products in Nigeria;
+
+(j) impose fees, fines or penalties on a person who contravenes any Import or Export Surveillance, Certification or Conformity Assessment Scheme;
+
+(k) register and regulate standards, marks and certification;
+
+(l) undertake registration of all manufactured products distributed, marketed and consumed throughout Nigeria;
+
+(m) undertake preparation and distribution of standard samples;
+
+(n) establish and maintain such number of laboratories or other institutions as may be necessary for the performance of its functions under this Act;
+
+(o) compile and publish general scientific or other data;
+
+(p) advise department of the Government of the Federation, State and Local on specific problems relative to standard specification;
+
+(q) carry out training and undertake the accreditation of training institutions and organizations for purposes of international standards such as ITU, IEC, ISO, OIML, or Codex, standards or systems certification throughout Nigeria;
+
+(r) coordinate all activities relative its functions throughout Nigeria and to cooperate with corresponding national or international organizations in such fields of activity as it considers necessary with a view to securing uniformity of standards specification;
+
+(s) establish a Register for National Standards, Standard Marks, Certification Systems and Licences into which all matters relating to standards referred to under this Act shall be entered;
+
+(t) undertake appropriate investigations into the production premises and raw materials and establish relevant quality assurance systems, including certification of the production sites for regulated products;
+
+(u) undertake any other activity likely to assist in the performance of the functions imposed on it under this Act; and
+
+(v) administer and enforce the provisions of this Act.
+
+(2) For purposes of uniformity of standards in Nigeria, all Regulatory Agencies or Organisations dealing with matters pertaining to or related to standards shall do so in collaboration with the Standards Organisation of Nigeria.
+
+(3) The Organisation shall undertake such research as may be necessary for the performance of its functions under this Act and, for that purpose, it shall have power to make use of research facilities available in other institutions, whether public or private upon such terms and conditions as may be agreed upon between the Organisation and the institution concerned.
+
+### Standard Library.
+
+6. The Organisation shall assemble, maintain and extend a collection of books and publications and such other matters as it considers appropriate for a standard library of the highest standing and may make the facilities of the library available to such categories of persons as it thinks fit and upon such terms and conditions as it considers necessary.
+
+### Power to charge for services.
+
+7. For all comparisons, tests or investigations performed by the Organisation under this Act, except those performed for the Government of the Federation or a State, or such other public bodies or institutions as may be approved by the Council, a fee sufficient in each case to compensate the Organisation for the entire cost of the service rendered shall be charged by the Organisation.
+
+## PART IV — STAFF OF THE ORGANISATION
+
+### Appointment, etc. of Director-General.
+
+8. (1) The President, upon the recommendation of the Minister, shall appoint the Director-General who shall be the Chief Executive and the Accounting Officer of the Organisation.
+
+(2) Any person who may be appointed, as Director-General shall have such qualifications and experience as appropriate for a person required to perform the functions conferred on the Director-General by or under this Act.
+
+(3) The Director-General shall—
+
+(a) hold office for a period of 4 years, upon such terms and conditions as may be specified in his letter of appointment; and
+
+(b) may be eligible for re-appointment for another period of 4 years and no more.
+
+### Director-General to be administrative head of Organisation.
+
+9. The Director-General shall be the Chief Executive of the Organisation and, subject to the Council's directives on financial, operational and administrative programmes, he shall be free to manage the Organisation in accordance with this Act, and the Council shall not interfere with his methods or with the manner in which he employs the material and human resources of the Organisation in order to obtain results in accordance with this Act.
+
+### Special responsibilities of the Director-General.
+
+10. Without prejudice to the generality of section 9 of this Act, the Director-General shall have responsibility for—
+
+(a) advising the Council in the formulation, implementation and review of national policies and programmes pertaining to standardization, quality control of products, science of measurement and all matters relating to metrology;
+
+(b) co-ordinating the activities of the Directors appointed under this Act;
+
+(c) initiating the investigations to be conducted by the Organisation pursuant to the powers conferred by section 5 (1)(b) of this Act;
+
+(d) representing the Organisation at national and international levels in all matters relating to standardisation, quality control and metrology; and
+
+(e) enforcing standards and discharging the powers and duties of the Organisation.
+
+### Number of Directors and their duties.
+
+11. The number of Directors to be appointed under this Act shall be determined by the Council but such Directors shall be responsible to the Director-General and shall carry out such duties as may be determined by the Director-General.
+
+### Staff regulations.
+
+12. (1) The Council shall determine or prescribe staff regulations relating generally to the conditions of service of management and other staff of the Organisation, and, without prejudice to the generality of the foregoing regulations, may provide for—
+
+(a) the appointment, promotion and disciplinary control of all staff of the Organisation; and
+
+(b) appeals by such member of staff against dismissal or other disciplinary measures.
+
+(2) Regulations made under sub-section (1) of this section may not be published in the Gazette but the Organisation shall bring such to the notice of all affected persons in such manner as it may, from time to time, determine.
+
+### Pensions.
+
+13. (1) Service in the Organisation shall be approved for the purpose of the Pension Reform Act, and all persons employed in the Organisation shall be entitled to pensions, gratuities and other retirement benefits as are prescribed thereunder, and nothing in this Act shall prevent the appointment of a person to any office on terms which preclude the grant of a pension, gratuity or other retirement benefit in respect of that office.
+
+(2) For the purposes of the application of the provisions of the Pension Reform Act, and power exercisable by a Minister or other authority of the Government of the Federation, other than the power to make regulations under section 23 of that Act is vested in and shall be exercisable by the Council.
+
+### Exemption from liability in the course of employment.
+
+14. No staff of the Organisation shall be personally liable for any act or omission done or made by him in accordance with the terms of his engagement.
+
+## PART V — FINANCIAL PROVISIONS
+
+### Fund of the Organisation.
+
+15. (1) The Organisation shall maintain a fund from which shall be defrayed all expenditure incurred by the Organization for the purposes of this Act.
+
+(2) There shall be paid or credited to the Fund of the Organisation—
+
+(a) fees and penalties charged for services by the Organisation;
+
+(b) all sums accruing to the Organisation by way of gifts, endowment or other voluntary contribution by persons or organisations;
+
+(c) foreign aid and assistance from bilateral agencies; and
+
+(d) subventions and extra budgetary allocations from the Federal Government.
+
+### Expenditure of the organisation.
+
+16. Subject to appropriation by the National Assembly, the Organisation shall, from time to time, apply the funds at its disposal to—
+
+(a) the cost of establishing and maintaining the Head Office of the Organisation at the Federal Capital Territory, Abuja and its other offices located in other places in Nigeria;
+
+(b) pay allowances and other benefits of members of the Council and of its Committees;
+
+(c) pay the emolument and entitlement of the Director-General and other members of staff of the Organisation;
+
+(d) pay the personnel, overhead, allowance, benefits and other administrative costs of the Organisation;
+
+(e) the training of members of staff of the Organisation;
+
+(f) provide scholarships and awards for specialized training of personnel;
+
+(g) publicize and promote the activities of the Organisation;
+
+(h) support national, international, scientific and professional organisations and pay annual and other contributions to such bodies; and
+
+(i) undertake any other activity in connection with all or any of the functions of the Organisation.
+
+### Annual estimates.
+
+17. The Council shall submit to the Minister, not later than 31st October each year, its programme of work and estimates of its income and expenditure for the following year.
+
+### Accounts and audits.
+
+18. (1) The Council shall keep proper accounts of the Organisation and proper records in relation to those accounts.
+
+(2) The accounts of the Organisation shall be audited, not later than six months after the end of the year to which it relates, by auditors appointed by the Organisation from the list approved by the Auditor-General of the Federation and in accordance with existing financial regulations.
+
+### Annual report.
+
+19. The Organisation shall prepare and submit to the Minister, not later than 30th June, in each year a report on the activities of the Organisation during the immediately preceding year, and shall include in such report a copy of the audited accounts of the Organisation for that year and the auditor’s report therein.
+
+### Power to borrow.
+
+20. (1) The Organisation may, from time to time, borrow, by overdraft or otherwise, such sums as it may require for the performance of its functions under this Act.
+
+(2) The Organisation shall not, without the approval of the Minister, borrow money which exceeds, at any time, the limit set by the Minister.
+
+(3) Notwithstanding subsection (1) of this section, where the sum to be borrowed is in foreign currency, the Organisation shall not borrow the sum without the prior approval of the Minister.
+
+### Power to accept gifts.
+
+21. (1) The Organisation may accept gifts of land, money or other property upon such terms and conditions, if any, as may be specified by the person or organisation making the gift.
+
+(2) The Organisation shall not accept any gift if the conditions attached by the person or organisation making the gift are inconsistent with the functions of the Organisation.
+
+### Budget and Expenditure.
+
+22. The Organisation shall cause to be prepared, not later than 30th September in each year, an estimate of the expenditure and income of the Organisation during the next succeeding year and when prepared, it shall be ratified by the Council and submitted, through the Minister, to the National Assembly for approval.
+
+## PART VI — NIGERIAN INDUSTRIAL STANDARDS
+
+### Procedure for establishment of Industrial Standards.
+
+23. (1) Whenever the Council intends to establish industrial standards under section 4 (1) (b) of this Act, it shall do so in accordance with the provision of this section.
+
+(2) Before establishing any industrial standard under this section, the Council shall—
+
+(a) inform all parties having, in its opinion, substantial interests in the industrial standard in question; and
+
+(b) thereafter constitute a committee to inquire into all the relevant aspect of the matter and make a report and, in constituting the said committee, the Council shall ensure as wide a representation on the committee as possible including, where appropriate, representative of the parties herein referred to.
+
+(3) After considering the report of the committee, the Council may establish the industrial standard if, in its opinion, that standard is of significance to the national economy and otherwise conforms to the objectives of this Act.
+
+(4) The Council shall, in order to ensure that any industrial standard established under this section is still appropriate, have it reviewed from time to time and at least not less than once in every 5 years.
+
+(5) The Council shall have power to revise or revoke any industrial standard established under this section, and for that purpose, subsections (2) and (3) of this section shall apply in relation to the revision or revocation of an industrial standard as they apply in relation to the establishment thereof.
+
+### Standards to be known as Nigerian Industrial Standards.
+
+24. (1) The industrial standards established under section 23 of this Act shall be called the “Nigerian Industrial Standards”.
+
+(2) Industrial standards other than those established under section 23 of this Act, shall not be called “Nigerian Industrial Standards.
+
+### Certificate marks.
+
+25. (1) Where the Council, after the receipt of the report of a committee set up in accordance section 23(2) of this Act, is satisfied that an item of manufacture is of particular importance or significance to the national economy, it may permit the manufacturer (hereinafter referred to as the “permitted manufacturer”) to affix a special certification mark showing that the item of manufacture is one of those falling under the Nigerian Industrial Standards.
+
+(2) The Council may charge such fee as it thinks appropriate for every permit issued under this section.
+
+(3) The Council may revise, reallocate or revoke any permit issued under subsection (1) of this section in accordance with the procedure laid down in that subsection and the issue revision, reallocation or revocation of every such permit shall be notified in the Federal Gazette.
+
+(4) For the purpose of this section, the references to item of manufacture includes references to the packages, containers and invoices relative thereto.
+
+(5) The standardisation mark and registration of products specified under Section 5 (1) (k) shall not be identical with any trade mark registered under the Trade Marks Act or so nearly resemble it as likely to be mistaken for it and no mark identical with those standardisation marks or so nearly resembling them as likely to be mistaken for them shall be registered as a trade mark under the Trade Mark Act.
+
+(6) The fact that any product complies or is alleged to comply with Nigerian Industrial Standard approved specification or has been or is alleged to have been manufactured in accordance with any such specification or that a standardisation mark is used in connection with any product shall not give rise against the Organisation or its employees thereof.
+
+(7) Where there is a conflict between the provisions of a specification declared to be a Nigerian Industrial Standards under this Act and a specification made or declared under any other written law, the Nigerian Industrial Standards shall prevail.
+
+### Offences in relation to standards.
+
+26. (1) Any person, other than the permitted manufacturer, who makes or sells or exposes for sale or uses, for the purpose of advertising, any material or document on or in which is portrayed—
+
+(a) an industrial standard in any way resembling or purporting to be any of the Nigerian Industrial Standards established under this Act, or
+
+(b) certification mark resembling or purporting to be a certification mark issued under section 25 of this Act,
+
+commits an offence and is liable on conviction to a fine not less than N1,000,000.00 or to imprisonment for a term not exceeding 2 years or both.
+
+(2) If an item of manufacture does not comply with any mandatory industrial standard and that item is sold or delivered to any person in Nigeria for consumption or sale to the public—
+
+(a) the manufacturer of the item; and
+
+(b) any person who imports or is concerned with the importation of the item that does not comply with such mandatory standard,
+
+commits an offence under this Act and is liable on conviction—
+
+(i) in the case of the manufacturer, to a fine of not less that 20% of the value of the product or N2,000,000.00 (whichever is higher) or to imprisonment for a term not less than 3 years or to both such fine and imprisonment,
+
+(ii) in the case of a seller to a fine of not less than 15% of the value of the product or N1,000,000.00 (whichever is higher) or imprisonment for a term not less than 2 years or to both, and
+
+(iii) in the case of an importer, to a fine not less than 20% CIF per shipment or N2,000,000.00 (whichever is higher) or imprisonment for a term not less than 2 years or to both.
+
+(3) Where any person is convicted of an offence under this Act, the court may—
+
+(a) in addition to any penalty imposed in respect of that offence and subject to section 30 of this Act, order that a commodity, consignment or batch of a commodity or product, any other article or material or substance in respect of which that offence was committed, be forfeited to the State; and
+
+(b) summarily inquire into and assess the monetary value of any advantage gained or likely to be gained by such person in consequence of that offence and impose on that person a fine to a maximum equal to the amount so assessed and, in a default of payment of such amount, further imprisonment for an additional period not exceeding 1 year.
+
+### Power of the Minister to declare established standards as binding.
+
+27. (1) The Minister may, from time to time, on the recommendation of the Council by—
+
+(a) order published in the Federal Gazette, or
+
+(b) publication in any two national dailies having nation-wide circulation, or
+
+(c) notice served on any affected manufacturer,
+
+declare that an industrial standard established under section 12 of this Act shall be binding.
+
+(2) Any industrial standard declared and published in the Federal Gazette by virtue of subsection (1) of this section shall be known as “Mandatory Industrial Standard”.
+
+(3) Every manufacturer of any item manufacture in respect of which a mandatory industrial standard has been declared shall ensure that the item complies with (or was manufactured in accordance with) such standard which is for the time being in force.
+
+(4) In any criminal proceeding commenced against any person under this section, the production of a certificate signed by the Director-General or any other person duly authorised by the Director-General stating that an item of manufacture does not comply with the applicable mandatory industrial standard and describing the nature of the failure to comply with the mandatory industrial standard, shall be sufficient evidence of such failure to comply.
+
+(5) For the purposes of the trial of any person charged with an offence under this section, any item of manufacture bearing the name or mark of that person shall, unless the contrary is proved, be presumed to have been manufactured by that person and the item shall be presumed to have been produced by him in the form in which it was found offered for sale.
+
+(6) Where any person is convicted of an offence under this section, the court may make such order as to the forfeiture or destruction of the item of manufacture in question as it may think appropriate in the circumstances.
+
+### Designation of ports for special entry.
+
+28. (1) The Minister, in consultation with the Minister of Finance, may, from time, to time, for the purpose of standardization, on the recommendation of the Director-General, by order published in the Federal Gazette, designate any port for the importation into Nigeria of the products specified in the order and in such case, the products named in the order shall be imported into Nigeria through only the designated port.
+
+(2) A person who contravenes subsection (1) of this section commits an offence under this Act and is liable on conviction to a fine of not less than N2,000,000.00 or to imprisonment for a term not exceeding 5 years or to both.
+
+(3) Where a person is convicted of an offence under this section, the court may make an order of forfeiture or destruction of the products in question.
+
+### Powers of Director-General in relation to hazardous products.
+
+29. (1) The Director-General may, upon being satisfied that the quality, purity or potency of any product is detrimental or hazardous to life, property and the national economy—
+
+(a) seize and detain such products for such a time as may be reasonable, but not exceeding 90 days without a court order, for the satisfaction of, and compliance with this Act;
+
+(b) prohibit any person from selling or offering for sale the suspicious product;
+
+(c) apply to court for an order of forfeiture of such product;
+
+(d) seal up the premises where such product is manufactured or stored; or
+
+(e) direct the person to rectify the deficiency in the case of a substandard, misdescribed or hazardous product subject to such conditions as may be imposed.
+
+(2) The court may order that any product seized which is hazardous or injurious to life shall be destroyed or disposed of in such manner as it thinks fit.
+
+(3) The Organisation may order the destruction of goods detained under subsection (1) of this section if the following conditions are satisfied—
+
+(a) testing indicates that the goods did not meet the relevant Nigerian Industrial Standard; and
+
+(b) it is reasonably necessary to destroy the goods because the goods are in a dangerous state or injurious to the health of human beings, animals or plants;
+
+(c) in an order under subsection (2) of this section, the Organisation may require the owner of the goods to pay the costs of the destruction of the goods including the costs of transporting and storing the goods, before destruction;
+
+(d) at least 14 days notice of the order shall be given under subsection (2) of this section either by giving the owner of the goods a written notice or by publishing a written notice in the Gazette.
+
+## PART VII — OFFENCES
+
+### Power to enter premises.
+
+30. (1) For the purposes of carrying out the functions of the Organisation under this Act, the Director-General, other officer or employee of the Organisation or any other person authorized by him in writing—
+
+(a) may stop and search any vehicle which he reasonably believes may contain any article or product or material or goods that is in contravention of this Act;
+
+(b) shall have a right of access at reasonable times to any premises including all Nigerian sea ports, airports and land borders where an industrial or commercial undertaking is being carried on, and may use reasonable force, if need be, to gain entry;
+
+(c) may, seize and detain for such length of time, not exceeding 90 days without leave of court, any article, or product or material or goods which he reasonably believes is in contravention of this Act; and
+
+(d) may, by notice in writing served on any person carrying on an industrial or commercial undertaking, require that person to furnish, in such form as he may direct, information on such matters as may be specified by him.
+
+(2) An article, item, product or material seized under this section shall be kept or stored in such a place (including the place of seizure) as the Director-General may direct.
+
+(3) A person required to furnish returns under subsection (1) (d) of this section shall, within any period specified in such notice, comply with directives contained therein.
+
+(4) For the purposes of carrying out duties under this Act, every officer of the Organisation shall have the powers, rights, privileges and protection equivalent to that of a police officer.
+
+### Evasion of fees, levies, etc.
+
+31. (1) A person who, by any means, evades or attempts to evade, or neglects or omits to pay any levy, charge or fee payable under this Act commits an offence and is liable on conviction to a fine of not less than N1,000,000.00 or to imprisonment for a term of not less than 9 months or to both, and is, in addition, liable to pay to the Organisation a penalty double the amount of the levies, charges or fees he evaded or attempted to evade, neglected or omitted to pay.
+
+(2) A person who refuses, neglects or fails to comply with any directive lawfully given by the Organisation in exercise of its power under this Act, or who fails to comply with any provision of this Act or of any regulation made under this Act, commits an offence and, unless another penalty is established for such offence in this Act, is, in addition to the forfeiture of any article or product seized, liable on conviction to a fine of not less than N1,000,000.00, or to imprisonment and, in the case of a continuing offence, to a further fine not less than N250,000.00 for every day during which the offence continues.
+
+(3) Where a person refuses or neglects to obey any directive lawfully given under this Act or the regulations made under this Act, the Organisation may, irrespective of whether any proceeding has been instituted against, or any punishment imposed on such a person for the refusal or neglect, do or cause to be done all such acts as are, in its opinion, reasonable or necessary for the purpose of carrying out such directive.
+
+(4) The powers conferred by this section include the power to hire and employ such persons as are necessary and proper for making good, loss or damage that has been caused by any refusal or neglect of the person to whom the directive has been given.
+
+(5) Any expenses incurred by the Organisation in the exercise of its powers under this section shall be recoverable from the person to whom the directive has been given.
+
+### Offences.
+
+32. (1) If any person required to furnish returns pursuant to section 30 (1) of this Act fails to furnish those returns as required under this Act, he commits an offence and is liable on conviction to a fine not exceeding N1,000,000.00 or imprisonment for a period not exceeding one year or to both.
+
+(2) If a person, in purported compliance with a requirement to furnish returns, knowingly or recklessly makes any statement in the return which is false in a material particular, he commits an offence and is liable on conviction to a fine not exceeding N1,000,000.00 or imprisonment for a term not exceeding 1 year or both.
+
+(3) A person who wilfully obstructs, interferes with, assaults or resists any officer or employee of the Organisation in the execution of his duty under this Act or who aids, invites, induces or abets any other person to obstruct, interfere with, assault or resist any officer or employee commits an offence and is liable on conviction to a fine not exceeding N1,000,000.00 or imprisonment for a term not exceeding one year or both.
+
+(4) Where a penalty is not elsewhere prescribed in this Act, any person who commits an offence under this Act is liable on conviction to a fine of not less than N500,000.00 or to imprisonment for a term of not less than 9 months or both.
+
+(5) The provisions of this Act are, in addition to and not in derogation of, any penalty for offences imposed on the conviction of any person for an offence under this Act or other enactment or law.
+
+### Offences by bodies corporate.
+
+33. Where an offence under this Act which has been committed by a body corporate is proved to have been committed with the consent or connivance of, or to be attributable to any neglect on the part of, any director, manager, secretary or other official of the body corporate, or any person purporting to act in any such capacity, he as well as the body corporate is deemed to be guilty of that offence and is liable to be proceeded against and punished.
+
+## PART VIII — LEGAL PROCEEDINGS
+
+### Legal proceedings.
+
+34. (1) Subject to the provision of section 174 of the Constitution of the Federal Republic of Nigeria, the Organisation shall be charged with the responsibility for—
+
+(a) prosecuting offenders under this Act; and
+
+(b) conducting such proceedings as may be necessary for the enforcement and due administration of this Act.
+
+(2) Subject to subsection (1) of this section, a staff of the Organisation who is a Legal Officer within the meaning of the Legal Practitioners Act, shall, while in the employment of the Organisation be entitled to represent the Council or the Organisation as a Legal practitioner for the purpose and in the course of his employment.
+
+(3) Proceedings under this section may be undertaken by the Organisation or by a person authorized by it in that behalf in the Federal High Court.
+
+### Jurisdiction and prosecution of Offences.
+
+35. (1) All offences under this Act may be tried by the Federal High Court.
+
+(2) Where a provision is made in this Act for a Criminal sanction to be imposed in case of an act, omission or default without reference therein to the default being an offence, or without reference to conviction thereof in a court, as the case may be, the reference to the act, omission or default shall be construed as referable to an offence, and the expression “offences” as used in this section shall have effect in relation to any act, omission or default.
+
+### Application of fines.
+
+36. The court imposing a fine under this Act may direct that the whole or any part thereof be applied in or towards payment of the costs of the proceedings, or in or towards compensating the Organisation and subject to any such direction, all fines under this Act shall notwithstanding anything in any other enactment to be paid into the Fund of the Organisation or into the appropriate Consolidated Revenue Fund.
+
+### Application to the Federal High Court for direction.
+
+37. (1) The Organisation may apply to the court for directions in respect of any matter concerning its duties, powers and functions under this Act and, on such application, the court may give a direction and make such further order or orders as it deems fit in the circumstance.
+
+(2) The Organisation may conduct inquiries with respect to the compliance with the provisions of this Act by any authorized person or body.
 
 ### Indemnity of members and employees of the Organisation.
 
@@ -527,3 +905,5 @@ Clerk to the National Assembly
 ## Reference
 
 This document was obtained from [this Law Nigeria web page](http://www.lawnigeria.com/LFN/S/Standards-Organisation-of-Nigeria-Act-2015.php)
+
+Sections 5 (1) (c) to 37 were obtained from [this PDF](https://faolex.fao.org/docs/pdf/nig188381.pdf) published by FAOLEX.
