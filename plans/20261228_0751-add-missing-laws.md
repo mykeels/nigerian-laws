@@ -267,14 +267,28 @@ Of the 546 files, 302 say "No Subsidiary Legislation", 73 mention some, and 171 
 ### Phase 1: tooling
 
 - [x] `scripts/audit.py`: report broken README links, unlisted files, almost empty files, duplicate bodies, and sections listed but absent from the body.
-- [ ] `scripts/import_law.py`: turn a PLAC page or PDF into the standard template, recording source URL and retrieval date.
-- [ ] Install a PDF text extractor (`pdftotext` and `pandoc` are missing here; `tesseract` is available for scans). Check each PDF for a text layer before using OCR.
+- [x] `scripts/import_law.py`: turn a PLAC PDF into the standard template, recording source URL and retrieval date. It checks that no letters or digits are lost, and that sections match the arrangement.
+- [x] Install a PDF text extractor: PyMuPDF, in `scripts/.venv`. Some PDFs mix text pages with picture pages. Tesseract reads the clean prose pages; tables and forms are transcribed by hand or marked as not transcribed.
 - [ ] Add a `status` field: in force, repealed (by what), or unknown.
 
 ### Phase 2: repair what looks present but isn't (B and C, 38 files)
 
 - [ ] Start with the Constitution, Police Act, NAFDAC Act, Personal Income Tax Act and Petroleum Profits Tax Act.
 - [ ] Then the rest of B and C.
+
+Progress, 2026-12-28. 24 of the 38 files were filled from PLAC PDFs:
+
+- **B1:** H1, H3, M22, N1, N40, N67, N107, N135, O8, P14, P19, P29, P39, R9, S18, T1
+- **C:** P8, P13, N65, N129, P38, W5, N137, A13
+- **Still incomplete, and labelled:** H1 (the PDF drops the start of section 2 (3)), P19, P29 and P39 (tables or forms not transcribed)
+
+Still to do:
+
+- **C23** (Constitution): PLAC's PDF is a scan with no text. Find a text copy.
+- **T10, D3, N109, U3:** no PDF at the usual PLAC address (404). Look for them in the index.
+- **M11** (Merchant Shipping): 731 pages, with some picture pages.
+- **B2** (7 later Acts) and the 2016 bee import amendment.
+- Read the 24 against their PDFs. The PDFs have scanning errors of their own, such as "feel" for "feet" and "subsection (I)" for "subsection (1)". These were left as they are.
 
 ### Phase 3: major laws in current use
 
@@ -309,7 +323,7 @@ Of the 546 files, 302 say "No Subsidiary Legislation", 73 mention some, and 171 
 
 1. **Year folders:** file by year of enactment, with LFN 2004 Acts staying in `2004/` (recommended)?
 
-Before bulk copying, check PLAC's terms of use.
+**Terms of use, checked 2026-12-28:** PLAC posts a copyright line but no terms against reuse. Section 3 (b) of the Copyright Act 2022 says official legislative texts are not eligible for copyright, "except their compilations". So copy individual laws to fill gaps, but don't mirror PLAC's whole collection.
 
 ## Done when
 
