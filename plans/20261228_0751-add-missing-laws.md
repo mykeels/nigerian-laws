@@ -113,7 +113,7 @@ The other 3 broken links are not missing laws: the 1973 MARPOL file and the Free
 | 67 | 2007 | Federal Road Safety Commission (Establishment) Act, 2007 - NO. 22 2007 | [NASS 5898](https://nass.gov.ng/documents/download/5898) |
 | 68 | 2008 | Certain Political, Public and Judicial Office Holders (Salaries and Allowances, etc) (Amendment) Act, No. 1, 2008 | [NASS 5855](https://nass.gov.ng/documents/download/5855) |
 | 69 | 2008 | Electric Power Sector Reform Act, 2008 | [NASS 5862](https://nass.gov.ng/documents/download/5862) |
-| 70 | 2010 | Constitution of The Federal Republic of Nigeria (Third Alteration) Act, 2010 | [NASS 5857](https://nass.gov.ng/documents/download/5857) |
+| 70 | 2010 | Constitution of The Federal Republic of Nigeria (Third Alteration) Act, 2010 | Out of scope, see decision 4 |
 | 71 | 2011 | Electoral (Amendment) Act (No.2), 2011 | [NASS 5904](https://nass.gov.ng/documents/download/5904) |
 | 72 | 2011 | Evidence Act No. 18, 2011 | [NASS 5945](https://nass.gov.ng/documents/download/5945) |
 | 73 | 2016 | The High Court Of The Federal Capital Territory, Abuja (Number Of Judges) (Amendment) Act, 2016 | [NASS 9411](https://nass.gov.ng/documents/download/9411) |
@@ -125,7 +125,7 @@ These hold only a heading and a source link, or one stray line. They look presen
 
 ### B1. 2004 (18)
 
-- Constitution of the Federal Republic of Nigeria (Promulgation) Act, C23
+- Constitution of the Federal Republic of Nigeria (Promulgation) Act, C23 (out of scope, see decision 4)
 - Harmful Waste (Special Criminal Provisions, etc.) Act, H1
 - Hides and Skin Act, H3
 - Motor Vehicles (Third Party Insurance) Act, M22
@@ -147,7 +147,7 @@ These hold only a heading and a source link, or one stray line. They look presen
 ### B2. Later years (7)
 
 - 2007: Chartered Institute of Bankers of Nigeria Act, No. 5
-- 2010: Asset Management Corporation of Nigeria Act; Constitution First Alteration Act; Constitution Second Alteration Act
+- 2010: Asset Management Corporation of Nigeria Act; Constitution First and Second Alteration Acts (out of scope, see decision 4)
 - 2011: Terrorism (Prevention) Act
 - 2016: Advertising Practitioners (Registration) Amendment Act; Pan-African Parliament Treaty Amendment Act
 
@@ -219,7 +219,7 @@ Sources: PLAC's Acts page (P), the NASS list (N, with its download ID), or as li
 | 2018-2019 | Federal Competition and Consumer Protection Act 2018 (P); Nigerian Correctional Service Act 2019 (P); Finance Act 2019 (P) |
 | 2020-2021 | [Companies and Allied Matters Act 2020](https://en.wikipedia.org/wiki/Companies_and_Allied_Matters_Act,_2020); Nigeria Police Act 2020 (P); Petroleum Industry Act 2021 (P) |
 | 2022 | Electoral Act; Money Laundering (Prevention and Prohibition) Act; Terrorism (Prevention and Prohibition) Act; Proceeds of Crime (Recovery and Management) Act; Copyright Act; Nigeria Startup Act; Civil Aviation Act; Nigerian Meteorological Agency Act; Advertising Regulatory Council of Nigeria Act; Pharmacy Council of Nigeria Act; Nigerian Law Reform Commission Act; Nigerian Council for Management Development Act; Raw Materials Research and Development Council Act; Chartered Institute of Social Work Practitioners Act (all P) |
-| 2023 | Constitution Fifth Alteration Acts (P has Nos. 1-6, 8-10, 12, 15-17, 23, 32, 34, 37); Electricity Act; Nigeria Data Protection Act; Students Loans (Access to Higher Education) Act; National Social Investment Programme Agency Act (all P) |
+| 2023 | Electricity Act; Nigeria Data Protection Act; Students Loans (Access to Higher Education) Act; National Social Investment Programme Agency Act (all P) |
 | 2024-2025 | Nigeria Tax Act 2025 (N 11249); Nigeria Tax Administration Act 2025 (N 11250); Nigeria Revenue Service Act 2025 (N 11251); Joint Revenue Board Act 2025 (N 11247); [Investments and Securities Act 2025](https://sec.gov.ng/documents/1319/Investments_and_Securities_Act_2025_x9rSXtI.pdf); North-Central, North-West, South-East, South-South and South-West Development Commission Acts (P); Nigeria Police Force Training Institutions Act 2025 (N 11298); African Union Convention on Internally Displaced Persons Act 2025 (N 11297) |
 | 2026 | Electoral Act 2026 (P, N 11248) |
 
@@ -273,10 +273,10 @@ Of the 546 files, 302 say "No Subsidiary Legislation", 73 mention some, and 171 
 
 ### Phase 2: repair what looks present but isn't (B and C, 38 files)
 
-- [ ] Start with the Constitution, Police Act, NAFDAC Act, Personal Income Tax Act and Petroleum Profits Tax Act.
+- [ ] Start with the Police Act, NAFDAC Act, Personal Income Tax Act and Petroleum Profits Tax Act.
 - [ ] Then the rest of B and C.
 
-Progress, 2026-12-28. 24 of the 38 files were filled from PLAC PDFs:
+Progress, 2026-12-28. 24 of the 38 files were filled, and 3 were replaced by links to the constitution repository. The 24 came from PLAC PDFs:
 
 - **B1:** H1, H3, M22, N1, N40, N67, N107, N135, O8, P14, P19, P29, P39, R9, S18, T1
 - **C:** P8, P13, N65, N129, P38, W5, N137, A13
@@ -284,15 +284,14 @@ Progress, 2026-12-28. 24 of the 38 files were filled from PLAC PDFs:
 
 Still to do:
 
-- **C23** (Constitution): PLAC's PDF is a scan with no text. Find a text copy.
 - **T10, D3, N109, U3:** no PDF at the usual PLAC address (404). Look for them in the index.
 - **M11** (Merchant Shipping): 731 pages, with some picture pages.
-- **B2** (7 later Acts) and the 2016 bee import amendment.
+- **B2** (5 later Acts, without the two constitution alterations) and the 2016 bee import amendment.
 - Read the 24 against their PDFs. The PDFs have scanning errors of their own, such as "feel" for "feet" and "subsection (I)" for "subsection (1)". These were left as they are.
 
 ### Phase 3: major laws in current use
 
-- [ ] Constitution alterations, CAMA 2020, Evidence Act 2011
+- [ ] CAMA 2020, Evidence Act 2011
 - [ ] The four 2025 tax Acts, Petroleum Industry Act 2021, Electricity Act 2023
 - [ ] Electoral Act 2026, Data Protection Act 2023, Police Act 2020, FCCPA 2018, Cybercrimes Act and its amendment
 
@@ -318,6 +317,7 @@ Still to do:
 1. **Repealed laws:** keep them, labelled as repealed, with the repealing law named where known. Update the README, which currently says they are left out.
 2. **Unofficial copies:** PLAC and National Assembly copies are acceptable when no Gazette copy is found, but must be clearly labelled as unofficial (see "Every imported law").
 3. **Appropriation Acts:** leave them out, including supplementary, amendment, FCT and NDDC budgets. Add a README note saying so, with a link to where they are published. Finance Acts stay in scope because they change tax law.
+4. **Constitution:** leave out the Constitution and all its alterations. They are kept in [nigerian-constitution](https://github.com/mykeels/nigerian-constitution), and the README links there.
 
 ## Decisions needed
 

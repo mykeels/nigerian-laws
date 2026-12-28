@@ -16,6 +16,7 @@ Laws are listed below by year. The 2004 list is the consolidated Laws of the Fed
 
 - **Unofficial copies.** These texts come from public websites, not the Official Gazette, and may contain errors. Each file names its source. Check the Official Gazette before relying on any of them.
 - **Repealed laws** are kept, and labelled where we know they were repealed. An unlabelled law may still have been repealed or amended.
+- **The Constitution** has its own repository, [nigerian-constitution](https://github.com/mykeels/nigerian-constitution), with the current text and [every alteration](https://github.com/mykeels/nigerian-constitution/blob/master/amendments/README.md) since 1999.
 - **Appropriation Acts** (annual budgets) are not included. The [National Assembly](https://nass.gov.ng/documents/magazine) and [PLAC](https://placng.org/i/acts/) publish them.
 
 Labels used in the index:
@@ -138,7 +139,7 @@ Labels used in the index:
 - [Companies Income Tax Act - CAP. C21 L.F.N. 2004](./2004/companies-income-tax-act-cap-c21-lfn-2004.md)
 - [Compulsory, Free Universal Basic Education Act, 2004](./2004/compulsory-free-universal-basic-education-act-2004.md)
 - [Computer Professionals (Registration Council of Nigeria) Act - CAP. C22 L.F.N. 2004](./2004/computer-professionals-registration-council-of-nigeria-act-cap-c22-lfn-2004.md)
-- [Constitution of the Federal Republic of Nigeria (Promulgation) Act - CAP. C23 L.F.N. 2004](./2004/constitution-of-the-federal-republic-of-nigeria-promulgation-act-c23-lfn-2004.md) (text missing)
+- [Constitution of the Federal Republic of Nigeria (Promulgation) Act - CAP. C23 L.F.N. 2004](https://github.com/mykeels/nigerian-constitution/blob/master/amendments/00-original-1999.md) (in the nigerian-constitution repository)
 - Consular Conventions Act - CAP. C24 L.F.N. 2004 (not yet added)
 - [Consumer Protection Council Act - CAP. C25 L.F.N. 2004](./2004/consumer-protection-council-act-cap-c25-lfn-2004.md)
 - [Control of Advertisement (Federal Highways) Act - CAP. C26 L.F.N. 2004](./2004/control-of-advertisement-federal-highways-act-cap-c26-lfn-2004.md)
@@ -642,9 +643,9 @@ Labels used in the index:
 ## 2010
 
 - [Asset Management Corporation of Nigeria Act, 2010](./2010/asset-management-corporation-of-nigeria-act-2010.md) (text missing)
-- [Constitution of the Federal Republic of Nigeria (First Alteration) Act, 2010](./2010/constitution-of-the-federal-republic-of-nigeria-first-alteration-act-2010.md) (text missing)
-- [Constitution of the Federal Republic of Nigeria (Second Alteration) Act, 2010](./2010/constitution-of-the-federal-republic-of-nigeria-second-alteration-act-2010.md) (text missing)
-- Constitution of the Federal Republic of Nigeria (Third Alteration) Act, 2010 (not yet added)
+- [Constitution of the Federal Republic of Nigeria (First Alteration) Act, 2010](https://github.com/mykeels/nigerian-constitution/blob/master/amendments/01-first-alteration-2010.md) (in the nigerian-constitution repository)
+- [Constitution of the Federal Republic of Nigeria (Second Alteration) Act, 2010](https://github.com/mykeels/nigerian-constitution/blob/master/amendments/02-second-alteration-2010.md) (in the nigerian-constitution repository)
+- [Constitution of the Federal Republic of Nigeria (Third Alteration) Act, 2010](https://github.com/mykeels/nigerian-constitution/blob/master/amendments/03-third-alteration-2010.md) (in the nigerian-constitution repository)
 - [Electoral Act, 2010](./2010/electoral-act-2010.md)
 - [Employee's Compensation Act, 2010](./2010/employees-compensation-act-2010.md)
 - [Federal Capital Territory Abuja Area Courts (Repeal and Enactment) Act, 2010](./2010/federal-capital-territory-abuja-area-courts-repeal-and-enactment-act-2010.md)

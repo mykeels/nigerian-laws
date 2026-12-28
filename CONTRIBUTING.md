@@ -39,7 +39,7 @@ Add these labels under the title where they apply:
 | `> **Incomplete.** ...` | Part of the law is missing |
 | `> **Wrong text.** ...` | The file holds a different law |
 
-Repealed laws stay in the collection. Annual Appropriation Acts are left out.
+Repealed laws stay in the collection. Annual Appropriation Acts are left out. The Constitution and its alterations belong in [nigerian-constitution](https://github.com/mykeels/nigerian-constitution).
 
 ## Rules for legal text
 
