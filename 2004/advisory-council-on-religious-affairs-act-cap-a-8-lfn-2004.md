@@ -1,56 +1,42 @@
-# ARRANGEMENT OF SECTIONS
+# Advisory Council on Religious Affairs Act
 
-1
+CAP. A8 L.F.N. 2004
 
-Establishment of the Advisory Council on Religious Affairs
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-2
+## Arrangement of Sections
 
-Membership of the Council
+1. Establishment of the Advisory Council on Religious Affairs
 
-3
+2. Membership of the Council
 
-Functions of the Council
+3. Functions of the Council
 
-4
+4. Secretariat of the Council
 
-Secretariat of the Council
+5. Proceedings of the Council
 
-5
+6. Committees
 
-Proceedings of the Council
+7. Financial provisions and audit
 
-6
+8. Annual report
 
-Committees
+9. Interpretation
 
-7
-
-Financial provisions and audit
-
-8
-
-Annual report
-
-9
-
-Interpretation
-
-10
-
-Short title
+10. Short title
 
 CITATION
 
 An Act to provide for the establishment of an Advisory Council on Religious Affairs charged with responsibility for fostering religious harmony in the Country.
 
-COMMENCEMNENT:     2ndOctober, 1987
+COMMENCEMNENT: 2ndOctober, 1987
 
-Establishment of the Advisory Council on Religious Affairs
+## Establishment of the Advisory Council on Religious Affairs
 
 1. There is hereby established a body to be known as the Advisory Council on Religious Affairs (in this Act referred to as "the Council") which shall perform such functions as may be assigned to it under this Act.
 
-Membership of the Council
+## Membership of the Council
 
 2. (1) The Council shall consist of 12 members to represent the Christian groups and 12 members to represent the Muslim groups to be appointed by the President.
 
@@ -58,7 +44,7 @@ Membership of the Council
 
 (3) The Council shall appoint from amongst its members on rotational basis a member to be the Chairman of the Council and another member as the Secretary, provided that both the Chairman and Secretary shall not be members of the same group.
 
-Functions of the Council
+## Functions of the Council
 
 3. The Council shall be charged with the following functions, that is-
 
@@ -74,13 +60,13 @@ Functions of the Council
 
 (f) making recommendations on such other matters as the Federal Government may from time to time refer to the Council.
 
-Secretariat of the Council
+## Secretariat of the Council
 
 4. (1) There shall be established a Secretariat for the Council to be situated at the Federal Ministry of Internal Affairs, Abuja.
 
 (2) Subject to the provisions of this Act, the Council shall operate as an autonomous body and the Ministry of Internal Affairs shall provide it with all reasonable facilities for its Secretarial.
 
-Proceedings of the Council
+## Proceedings of the Council
 
 5. (1) The Council shall have power to regulate its proceedings and may make standing orders for that purpose and subject to any standing orders and to subsection (2) or this section, may function notwithstanding-
 
@@ -102,7 +88,7 @@ Committees
 
 (3) The quorum of any committee set up by the Council shall be as may be determined by the Council.
 
-Financial provisions and audit
+## Financial provisions and audit
 
 7. (1) The Council shall establish and maintain a fund from which shall be defrayed all expenditure incurred by the Council.
 
@@ -118,11 +104,11 @@ Financial provisions and audit
 
 (5) The accounts of the Council shall be audited by an auditor appointed by the Council from the list and in accordance with the guidelines supplied by the Auditor-General for the Federation.
 
-Annual report
+## Annual report
 
 8. The Council shall prepare and submit to the President in December of each year a report of the activities of the Council during the year.
 
-Interpretation
+## Interpretation
 
 9. In this Act, unless the context otherwise requires-
 
@@ -134,11 +120,11 @@ Interpretation
 
 "Ministry" shall be construed accordingly.
 
-Short title
+## Short title
 
 10. This Act may be cited as the Advisory Council on Religious Affairs Act.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

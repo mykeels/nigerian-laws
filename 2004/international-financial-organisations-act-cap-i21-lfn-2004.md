@@ -1,6 +1,10 @@
-# 
+# International Financial Organisations Act
 
-ARRANGEMENT OF SECTIONS
+CAP. I21 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 1. Short title.
 
@@ -20,13 +24,13 @@ An Act to enable Nigeria to become a member of the International Monetary Fund, 
 
 [1960 No. 47.]
 
-[30th September, 1960]                                                                       [Commencement.]
+[30th September, 1960] [Commencement.]
 
-1. Short title
+## 1. Short title
 
 This Act may be cited as the International Financial Organisations Act.
 
-2. Interpretation
+## 2. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -52,15 +56,15 @@ In this Act, unless the context otherwise requires-
 
 "Minister" means the Minister charged with responsibility for matters relating to finance.
 
-3. Authorisation for signing of the agreements
+## 3. Authorisation for signing of the agreements
 
 Subject to the provisions of section 6 of this Act, the Minister is hereby authorised on behalf of the Federal Government to sign the Fund Agreement, the Bank Agreement, the Corporation Agreement and the Association Agreement and to deposit, in the cases of the Fund Agreement and the Bank Agreement, with the Government of the United States, and, in the cases of the Corporation Agreement and the Association Agreement, with the Bank, instruments of acceptance of the said agreements and of the terms and conditions respectively prescribed thereunder, relating to the admission of the Federal Government to membership, or by instruments under his hand, to empower such person as may be named in such instruments to sign the said Agreements and to deposit the said instruments of acceptance as aforesaid.
 
-4. Financial provisions
+## 4. Financial provisions
 
 (1) There shall be paid out of the Development Fund or the Consolidated Revenue Fund, on the warrant of the Minister, all sums required for the purposes of paying-
 
-(a) the subscription payable to the Fund in accordance with section 2 of Article II of the Fund Agreement and the Resolution of the Board of Governors of the  Fund relating to membership of the Federation in the Fund;
+(a) the subscription payable to the Fund in accordance with section 2 of Article II of the Fund Agreement and the Resolution of the Board of Governors of the Fund relating to membership of the Federation in the Fund;
 
 (b) any sums payable to the Fund under paragraph (b) or paragraph (d) of section 8 of Article IV of the Fund Agreement (which relates to changes in the par or foreign exchange values of currencies of members);
 
@@ -86,13 +90,13 @@ Subject to the provisions of section 6 of this Act, the Minister is hereby autho
 
 (3) Any sums received by the Federal Government from the Fund (other than sums received by reasons of the operations or transactions under Article V of the Fund Agreement), any sums received by the Federal Government from the Bank or the Corporation), any sums received by the Federal Government from the Bank or the Corporation on account of its subscriptions to the capital stock thereof and any sums received by the Federal Government from the Association on account of its subscription therein or of supplementary resources provided by it, shall be paid into the Consolidated Revenue Fund of the Federation.
 
-5. Status and immunities of organisations
+## 5. Status and immunities of organisations
 
 (1) The juridical personality of the Fund, the Bank, the Corporation and the Association is recognised by the Federation and in particular the capacity to contract, to acquire and dispose of immovable and movable property, and to institute legal proceedings; the provision regarding judicial process contained in section 3 of Article IX of the Fund Agreement, in section 3 of Article VIII of the Bank Agreement, in section 3 of Article VI of the Corporation Agreement and in section 3 of Article VI of the Corporation Agreement and in section 3 of Article VIII of the Association Agreement respectively, shall and in section 3 of Article VIII of the Association Agreement respectively, shall have the force of law in Nigeria.
 
-(2) Without prejudice to the powers conferred by section 3 of the Diplomatic Immunities and Privileges Act, the President shall by order make such provisions as are necessary for carrying into effect any of the provisions of the Fund Agreement, the Bank Agreement, the Corporation Agreement and the Association Agreement, relating to the status, immunities and privileges of the Fund, the Bank, the Corporation and the  Association and their respective governors, executive directors, directors, alternates, officers and employees, or any of the provisions of the Fund Agreement as to the unenforceability of exchange contracts.
+(2) Without prejudice to the powers conferred by section 3 of the Diplomatic Immunities and Privileges Act, the President shall by order make such provisions as are necessary for carrying into effect any of the provisions of the Fund Agreement, the Bank Agreement, the Corporation Agreement and the Association Agreement, relating to the status, immunities and privileges of the Fund, the Bank, the Corporation and the Association and their respective governors, executive directors, directors, alternates, officers and employees, or any of the provisions of the Fund Agreement as to the unenforceability of exchange contracts.
 
-6. Certain provisions not to take effect
+## 6. Certain provisions not to take effect
 
 For the avoidance of doubts as to the effect of certain provisions of this Act, all references to, and all acts authorised to be done in relation to the Association in this Act, shall not have effect or be done, as the case may be, unless and until the President declares by notice in the Federal Gazette that the Association is established and thereafter all such references and all such acts shall have effect or be done, as the case may be, as from such day as the President shall declare by the same or a subsequent notice in the Federal Gazette.
 

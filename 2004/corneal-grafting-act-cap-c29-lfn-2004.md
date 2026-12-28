@@ -1,6 +1,10 @@
-# 
+# Corneal Grafting Act
 
-ARRANGEMENT OF SECTIONS
+CAP. C29 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 1. Removal of eyes of deceased persons.
 
@@ -14,9 +18,9 @@ CITATION
 
 An Act to make provision for the use of the eyes of a deceased person for therapeutic purposes.
 
-COMMENCEMENT                                                 [5th May, 1973]
+COMMENCEMENT [5th May, 1973]
 
-1. Removal of eyes of deceased persons
+## 1. Removal of eyes of deceased persons
 
 (1) If any person, either in writing at any time or orally in the presence of two or more witnesses during his last illness, has expressed a request that his eyes be used for therapeutic purposes after his death, the person lawfully in possession of his body after his death may, unless he has reason to believe that the request was subsequently withdrawn, authorise the removal of the eyes from the body for use for those purposes.
 
@@ -36,11 +40,11 @@ COMMENCEMENT                                  
 
 (7) Nothing in this section shall be construed as rendering unlawful any dealing with, or with any part of, the body of a deceased person which would have been lawful if this Act had not been made.
 
-2. Interpretation
+## 2. Interpretation
 
 In this Act, "registered medical practitioner" means a medical practitioner duly registered under the provisions of the Medical and Dental Practitioners Act.
 
-3. Short title
+## 3. Short title
 
 This Act may be cited as the Corneal Grafting Act.
 
@@ -48,7 +52,7 @@ CORNEAL GRAFTING ACT
 
 -----------------------------------------
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

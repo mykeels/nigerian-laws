@@ -1,6 +1,10 @@
-# 
+# Nigerian Atomic Energy Commission Act
 
-ARRANGEMENT OF SECTIONS
+CAP. N91 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 1. Establishment of the Nigerian Atomic Energy Commission.
 
@@ -28,21 +32,21 @@ ARRANGEMENT OF SECTIONS
 
 13. Short title.
 
-SCHEDULE
+### Schedule
 
-Supplementary provisions relating to the proceedings of the Commission
+Supplementary provisions relating to the proceedings of the Commission
 
 NIGERIAN ATOMIC ENERGY COMMISSION ACT
 
 An Act to establish the Nigerian Atomic Energy Commission for the development of atomic energy and all matters relating to the peaceful use of atomic energy.
 
-[24th August, 1976]             [Commencement.]
+[24th August, 1976] [Commencement.]
 
-1. Establishment of the Nigerian Atomic Energy Commission
+## 1. Establishment of the Nigerian Atomic Energy Commission
 
 There is hereby established a body to be known as the Nigerian Atomic Energy Commission (in this Act referred to as "the Commission") which shall be a body corporate with perpetual succession and a common seal.
 
-2. Functions of the Commission
+## 2. Functions of the Commission
 
 (1) Subject to this Act, the Commission is hereby charged with responsibility for the promotion of the development of atomic energy and for all matters relating to the peaceful uses of atomic energy, and without prejudice to the generality of the foregoing, the Commission shall have power to-
 
@@ -64,21 +68,21 @@ There is hereby established a body to be known as the Nigerian Atomic Energy Com
 
 (a) sueand be sued in its corporate name;
 
-(b) holdand manage movable and immovable property; and
+(b) hold and manage movable and immovable property; and
 
 (c) enter into contract.
 
 (3) The provisions of subsections (I) and (2) of this section relate only to the capacity of the Commission as a statutory corporation and nothing in those provisions shall be construed as authorising the disregard by the Commission of any enactment or law, including, in particular, the applicable provisions of the Minerals and Mining Act.
 
-3. Commission to act under directions
+## 3. Commission to act under directions
 
 (1) The President may, for all or any of the purposes of this Act, initiate or approve policy; and accordingly, the President may give to the Commission directions of a general or special nature as to the manner in which the Commission is to exercise its powers and it shall be the duty of the Commission to give effect to any such directions.
 
 (2) No policy initiated by the Commission shall be implemented without prior reference to and approval by the President and the President may, if he thinks it necessary, consult with the Commission before approving any policy but the question whether there was any such consultation or what was decided, shall not be inquired into by any court.
 
-4. Composition, etc., of the Commission
+## 4. Composition, etc., of the Commission
 
-(1) The Commission shall consist of a chairman and not less than five and not more than eight other  members all of whom shall be appointed by the President.
+(1) The Commission shall consist of a chairman and not less than five and not more than eight other members all of whom shall be appointed by the President.
 
 (2) A member who is not a public officer-
 
@@ -90,7 +94,7 @@ There is hereby established a body to be known as the Nigerian Atomic Energy Com
 
 (3) The supplementary provisions set out in the Schedule to this Act, shall have effect with respect to the proceedings of the Commission and the other matters therein mentioned.
 
-5. Secretary and other staff of the Commission
+## 5. Secretary and other staff of the Commission
 
 (1) There shall be appointed by the Commission a secretary who shall conduct its correspondence and keep its records and exercise such other functions as the chairman may, from time to time, direct.
 
@@ -98,7 +102,7 @@ There is hereby established a body to be known as the Nigerian Atomic Energy Com
 
 Provided that no pensions scheme shall be put into operation without the prior approval in writing of the Federal Civil Service Commission.
 
-6. Financial provisions
+## 6. Financial provisions
 
 (1) There shall be made to the Commission out of moneys provided by the Federal Government payments for the purposes of this Act, either by way of grant or by way of loan or both, of such amounts and on such terms as may be approved by the President and the funds of the Commission shall consist of any payments so made and of all other moneys received by the Commission in the course of its activities under this Act.
 
@@ -108,11 +112,11 @@ Provided that no pensions scheme shall be put into operation without the prior a
 
 (4) The National Assembly may, if it thinks fit, modify the requirements of subsections (2) and (3) of this section in such respect as the National Assembly may determine.
 
-7. Annual report
+## 7. Annual report
 
 The Commission shall prepare and submit to the President, not later than 30 June in each financial year, a report in such form as the President may direct on the activities of the Commission during the immediately preceding financial year and shall, unless the terms of any direction of the National Assembly given pursuant to subsection (4) of section 6 of this Act render it unnecessary or impossible for the Commission to do so, include in the report a copy of the audited accounts of the Commission for that year and of the auditors' report on the accounts.
 
-8. Compulsory acquisition of land
+## 8. Compulsory acquisition of land
 
 (1) Whenever there is any hindrance to the acquisition by the Commission of any land required for any purpose of the Commission under this Act, the President, on the application of the Commission and after such enquiry as he may think fit, may declare that the land is required for the service of the Commission.
 
@@ -138,7 +142,7 @@ the President may vest the land in the Commission by means of a certificate unde
 
 shall be a sufficient description of the land for the purposes of an application under that subsection.
 
-9. Restriction on disclosure of information relating to nuclear installation, etc.
+## 9. Restriction on disclosure of information relating to nuclear installation, etc.
 
 (1) Without prejudice to the generality of the application of the Official Secrets Act, any person who, without the consent of the President communicates to any other person, except an authorised person, any document, drawing, photograph, plan, model or other information whatsoever which to his knowledge describes, represents or illustrates-
 
@@ -152,7 +156,7 @@ is guilty of an offence under this Act and liable on conviction to imprisonment 
 
 (2) In this section, "authorised person" means, in relation to information on any subject to which this section applies, a person to whom by virtue of a general authority granted by the President information on that subject may be communicated.
 
-10. Duty to prevent nuclear damage
+## 10. Duty to prevent nuclear damage
 
 It shall be the duty of the Commission to ensure that no nuclear damage results from-
 
@@ -162,9 +166,9 @@ It shall be the duty of the Commission to ensure that no nuclear damage results 
 
 (c) any waste discharged (in whatever form) on or from such premises:
 
-Provided that the liability of the Commission for nuclear damage under paragraph (b) of this section shall be subject to the terms of any agreement relating to the carriage referred to in that paragraph.
+Provided that the liability of the Commission for nuclear damage under paragraph (b) of this section shall be subject to the terms of any agreement relating to the carriage referred to in that paragraph.
 
-11. Regulations
+## 11. Regulations
 
 The President may make regulations generally for the purposes of this Act, and, without prejudice to the generality of the foregoing, the regulations may make provisions for-
 
@@ -178,7 +182,7 @@ The President may make regulations generally for the purposes of this Act, and, 
 
 (e) prohibiting or restricting access by persons to any land or premises held or occupied by the Commission.
 
-12. Interpretation
+## 12. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -212,19 +216,21 @@ In this Act, unless the context otherwise requires-
 
 "waste" means such radioactive products as constitute scrap material or an effluent or other unwanted surplus substance.
 
-13. Short title
+## 13. Short title
 
 This Act may be cited as the Nigerian Atomic Energy Commission Act.
 
-SCHEDULE [Section 4 (3).]
+## Schedule
 
-Supplementary provisions relating to the proceedings of the Commission
+[Section 4 (3).]
+
+Supplementary provisions relating to the proceedings of the Commission
 
 Proceedings
 
 1. Subject to this Act and to section 27 of the Interpretation Act (which provides for decisions of a statutory body to be taken by a majority of its members and for the chairman to have a second or casting vote) the Commission may make standing orders regulating the proceedings of the Commission or any committee thereof.
 
-2. Every meeting of the Commission shall be presided over by the chairman or, if the chairman is unable to attend any particular meeting, by another member appointed by the Presi- dent, to act as chairman for that particular meeting.
+2. Every meeting of the Commission shall be presided over by the chairman or, if the chairman is unable to attend any particular meeting, by another member appointed by the President, to act as chairman for that particular meeting.
 
 3. The quorum at a meeting of the Commission shall be the chairman (or, in an appropriate case, the person appointed to act as chairman under paragraph 2 of this Schedule) and three other members.
 
@@ -252,7 +258,7 @@ Miscellaneous
 
 10. Any member of the Commission or a committee thereof who has a personal interest in any contract or arrangement entered into or proposed to be considered by the Commission or committee shall forthwith disclose his interest to the Commission or committee and shall not vote on any question relating to the contract or arrangement.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

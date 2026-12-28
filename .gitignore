@@ -1,2 +1,7 @@
 .DS_STORE
 src/
+__pycache__/
+
+# Kept on the maintainer's machine only
+/CLAUDE.md
+/scripts/

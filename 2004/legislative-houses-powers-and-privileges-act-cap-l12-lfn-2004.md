@@ -1,6 +1,10 @@
-# 
+# Legislative Houses (Powers and Privileges) Act
 
-ARRANGEMENT OF SECTIONS
+CAP. L12 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 1. Short title.
 
@@ -90,13 +94,13 @@ An Act to declare and define certain powers, privileges and immunities of the Le
 
 [16 of 1953. 30 of 1957.)
 
-[30th April, 1953]                                                                                  [Commencement.)
+[30th April, 1953] [Commencement.)
 
-1. Short title
+## 1. Short title
 
 This Act may be cited as the Legislative Houses (Powers and Privileges) Act.
 
-2. Interpretation
+## 2. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -122,7 +126,7 @@ In this Act, unless the context otherwise requires-
 
 Freedom of speech
 
-3. Immunity from proceedings
+## 3. Immunity from proceedings
 
 No civil or criminal proceedings may be instituted against any member of a Legislative House-
 
@@ -132,7 +136,7 @@ No civil or criminal proceedings may be instituted against any member of a Legis
 
 Evidence before committees
 
-4. Power of committee to order attendance of witnesses
+## 4. Power of committee to order attendance of witnesses
 
 A committee of a Legislative House authorised by the standing orders thereof or by a resolution of the House to send for persons, papers and records may order any person-
 
@@ -140,7 +144,7 @@ A committee of a Legislative House authorised by the standing orders thereof or 
 
 (b) to attend before it and to produce any paper, book, record or other document in the possession or control of such person.
 
-5. Issue and service of summons to attend
+## 5. Issue and service of summons to attend
 
 (1) Any order to attend, to give evidence or to produce documents before a committee of a Legislative House in accordance with section 4 of this Act shall be notified to the person required to attend or to produce documents, by a summons under the hand of the Clerk of the House issued by the direction of the President or Speaker thereof.
 
@@ -152,7 +156,7 @@ A committee of a Legislative House authorised by the standing orders thereof or 
 
 Provided that the President or Speaker may, if he is satisfied that for any reason personal service of a summons cannot be effected, order that service be effected by forwarding the same by registered post addressed to the person to whom it is directed at his last known place of abode or business.
 
-6. Power to issue warrant to compel attendance
+## 6. Power to issue warrant to compel attendance
 
 (1) If a person to whom a summons under section 5 of this Act is directed does not attend before the committee at the time and place mentioned therein, the President or Speaker, as the case may be, of the Legislative House may, upon being satisfied that the summons was duly served or that the person to whom the summons is directed wilfully avoids service, issue a warrant to apprehend him and bring him, at a time and place to be stated in the warrant, before the committee.
 
@@ -160,11 +164,11 @@ Provided that the President or Speaker may, if he is satisfied that for any reas
 
 (3) The President or Speaker, as the case may be, on issuing a warrant for the arrest of any person under this section, may if he thinks fit, by endorsement on the warrant, direct that the person named in the warrant be released after arrest on his entering into such a recognisance before a magistrate for his appearance before the committee of the Legislative House as may be required in the endorsement.
 
-7. Witness may be examined on oath
+## 7. Witness may be examined on oath
 
 A committee of a Legislative House, if authorised by standing orders or resolution of that House to send for persons, papers and records, may require that any facts, matters and things relating to the subject of inquiry before such committee be verified or ascertained by the oral examination of witnesses, and may cause any such witnesses to be examined on oath, which the chairman of the committee or the Clerk thereof is hereby authorised to administer.
 
-8. Privilege of witnesses
+## 8. Privilege of witnesses
 
 (1) Every person summoned to attend, to give evidence or to produce any paper, book, record or other document before a committee of a Legislative House shall be entitled in respect of such evidence or the disclosure of any communication or the production of any such paper, book, record or other document to the same privilege as before a court of law.
 
@@ -174,15 +178,15 @@ A committee of a Legislative House, if authorised by standing orders or resoluti
 
 (b) to give before any committee of a Legislative House evidence on any matter, if such paper, book, record or other document or such evidence is stated by the public officer to form part of or to relate to the unpublished official records of any naval, military, air force or civil department, or to relate to any affairs of State.
 
-9. Answers in committee not to be admissible in proceedings
+## 9. Answers in committee not to be admissible in proceedings
 
 An answer by a person to a question put by a committee of a Legislative House shall not, except in the case of criminal proceedings for an offence against section 117 of the Criminal Code or an offence against this Act, be in any proceedings, civil or criminal, admissible in evidence against him.
 
 [Cap. C38.]
 
-10. False evidence
+## 10. False evidence
 
-Any person who before a committee of a Legislative House knowingly gives a false            answer to any question material to the subject of the inquiry of the committee which may be put to him during the course of his examination shall-
+Any person who before a committee of a Legislative House knowingly gives a false answer to any question material to the subject of the inquiry of the committee which may be put to him during the course of his examination shall-
 
 (a) if the answer was given on oath, be deemed to be guilty of an offence against section 117 of the Criminal Code and shall be liable on conviction to the punishment therefore prescribed by that Code;
 
@@ -190,7 +194,7 @@ Any person who before a committee of a Legislative House knowingly gives a false
 
 (b) if the answer was given otherwise than on oath, be guilty of an offence and shall be liable on conviction to imprisonment for twelve months.
 
-11. Refusal to answer or failure to attend
+## 11. Refusal to answer or failure to attend
 
 Any person who -
 
@@ -200,11 +204,11 @@ Any person who -
 
 shall be guilty of an offence and shall be liable on conviction to a fine of fifty naira or to imprisonment for three months or to both such fine and imprisonment.
 
-12. Fabricating evidence
+## 12. Fabricating evidence
 
 Any person who presents to a committee of a Legislative House any false, untrue, fabricated or falsified document with intent to deceive the committee shall be guilty of an offence and shall be liable on conviction to a fine of two hundred naira or imprisonment for twelve months or to both such fine and imprisonment.
 
-13. Proceedings to be deemed judicial proceedings for certain purposes
+## 13. Proceedings to be deemed judicial proceedings for certain purposes
 
 The proceedings before a committee of a Legislative House authorised by standing orders or resolution of the House to send for persons, papers and records shall be deemed to be a judicial proceeding for the purposes of sections 121, 122 and 123 of the Criminal Code.
 
@@ -212,13 +216,13 @@ The proceedings before a committee of a Legislative House authorised by standing
 
 Conduct of strangers
 
-14. Entry to Chamber or precincts of Legislative Houses
+## 14. Entry to Chamber or precincts of Legislative Houses
 
-(1) No stranger in respect of a Legislative House shall be entitled to enter or remain within the Chamber or precincts of the Legislative House without the authority of the      President or Speaker, as the case may be, of the House.
+(1) No stranger in respect of a Legislative House shall be entitled to enter or remain within the Chamber or precincts of the Legislative House without the authority of the President or Speaker, as the case may be, of the House.
 
 (2) Notwithstanding the provisions of subsection (1) of this section, where two or more Legislative Houses sit in session for the transaction of business in the same place, then while anyone of those Legislative Houses is sitting, no person who is not a member or officer of that House shall be entitled to enter or remain within the Chamber or precincts of the House without the authority of the President or Speaker, as the case may be, of the House.
 
-15. Offences relating to admittance to the Chamber or precincts
+## 15. Offences relating to admittance to the Chamber or precincts
 
 Any person who-
 
@@ -228,7 +232,7 @@ Any person who-
 
 (c) attends any silting of a Legislative House as representative of any newspaper or journal after a general permission granted under the standing orders of the House to the representative or representatives of that newspaper or journal has been revoked, shall be guilty of an offence and shall be liable on conviction to a tine of fifty naira or to imprisonment for three months or to both such fine and imprisonment.
 
-16. Obstructing members or officers, and creating disturbances, etc.
+## 16. Obstructing members or officers, and creating disturbances, etc.
 
 Any stranger in respect of a Legislative House who-
 
@@ -240,7 +244,7 @@ Any stranger in respect of a Legislative House who-
 
 (d) sits or votes in that Legislative House, shall be guilty of an offence and liable on conviction to a fine of one hundred naira or to imprisonment for six months or to both such fine and imprisonment.
 
-17. Power of arrest
+## 17. Power of arrest
 
 An officer of a Legislative House may, without an order from a magistrate and without a warrant, arrest-
 
@@ -248,11 +252,11 @@ An officer of a Legislative House may, without an order from a magistrate and wi
 
 (b) any person within the Chamber or precincts of the Legislative House whom he reasonably suspects of having committed an offence contrary to either of the said sections.
 
-18. Strangers may be removed on orders of President or Speaker
+## 18. Strangers may be removed on orders of President or Speaker
 
-The President or Speaker, as the case may be, of a Legislative House may at any time, order any stranger in respect of that House to withdraw from the Chamber and precincts of the House, and if any such person shall fail to obey such order he may be forcibly re- moved from the Chamber and precincts of the House by any officer of the House and no proceedings shall lie in any court against the President or Speaker, as the case may be, or such officer in respect of such removal.
+The President or Speaker, as the case may be, of a Legislative House may at any time, order any stranger in respect of that House to withdraw from the Chamber and precincts of the House, and if any such person shall fail to obey such order he may be forcibly removed from the Chamber and precincts of the House by any officer of the House and no proceedings shall lie in any court against the President or Speaker, as the case may be, or such officer in respect of such removal.
 
-19. Influencing members
+## 19. Influencing members
 
 Any person who-
 
@@ -262,11 +266,11 @@ Any person who-
 
 Conduct of members
 
-20. Acceptance of bribes by members
+## 20. Acceptance of bribes by members
 
 Any member of a Legislative House who accepts or agrees to accept or obtains or attempts to obtain for himself or for any other person any bribe, fee, compensation, reward or benefit of any kind for speaking, voting or acting as such member or for refraining from so spoken, voted or acted or having so refrained shall be guilty of an offence and liable on conviction to a fine of four hundred naira or to imprisonment for two years or to both such fine and imprisonment.
 
-21. Contempt of a Legislative House by members
+## 21. Contempt of a Legislative House by members
 
 (1) Any member of a Legislative House who-
 
@@ -286,13 +290,13 @@ Provided that such period shall not extend beyond the last day of the meeting ne
 
 (4) Nothing in this section contained shall be construed to preclude the bringing of proceedings, civil or criminal, against any member in respect of any act or thing done contrary to paragraph (b) or (c) of subsection (1) of this section.
 
-22. Suspended member excluded from Chamber and precincts
+## 22. Suspended member excluded from Chamber and precincts
 
 A member of a Legislative House who has been suspended from the service of that House shall not enter or remain within the Chamber or precincts of the House while such suspension remains in force, and, if any such member is found within the Chamber or precincts of the House in contravention of this section, he may be forcibly removed therefrom by any officer of the House and no proceedings shall lie in any court against such officer in respect of such removal.
 
 Evidence of proceedings
 
-23. Restriction on evidence as to certain matters
+## 23. Restriction on evidence as to certain matters
 
 No evidence relating to any of the following matters, that is to say-
 
@@ -302,7 +306,7 @@ No evidence relating to any of the following matters, that is to say-
 
 Publications and reports
 
-24. Publication of certain statements and writings an offence
+## 24. Publication of certain statements and writings an offence
 
 (1) Any person who-
 
@@ -314,11 +318,11 @@ Publications and reports
 
 (2) In this section "publish", in relation to any writing, means exhibiting in public, or causing to be read or seen, or showing or delivering, or causing to be shown or delivered, with the intent that the writing may be read or seen by any person.
 
-25. Printing false copies of laws or proceedings
+## 25. Printing false copies of laws or proceedings
 
 Any person who prints or causes to be printed a copy of any Act or law now or hereafter in force, or a copy of any report, paper, minutes or votes or proceedings of a Legislative House as purporting to have been printed by the Government Printer or by or under the authority of a Legislative House or by the President or Speaker, as the case may be, of a Legislative House, and the same is not so printed, or tenders in evidence any such copy as purporting to be so printed having reasonable cause to know that it is not so printed, shall be guilty of an offence and shall be liable on conviction to a fine of two hundred naira or imprisonment for twelve months or to both such fine and imprisonment.
 
-26. Protection of persons responsible for publications authorised by a Legislative House
+## 26. Protection of persons responsible for publications authorised by a Legislative House
 
 (1) Any person, being a defendant in any civil or criminal proceedings instituted for or on account of or in respect of the publication by such person or by his servant, by order or under the authority of a Legislative House, of any reports, papers, minutes, votes or proceedings, may, on giving to the plaintiff or prosecutor, as the case may be, twenty-four hours' written notice of his intention, bring-
 
@@ -328,17 +332,17 @@ Any person who prints or causes to be printed a copy of any Act or law now or he
 
 (2) The court shall thereupon immediately stay such civil or criminal proceedings and the same and every process issued therein shall be deemed to be finally determined.
 
-27. Publication of extracts of proceedings without malice
+## 27. Publication of extracts of proceedings without malice
 
 In any civil or criminal proceedings for printing any extract from or an abstract of any report, paper, votes or proceedings published by or under the authority of a Legislative House, if the court or jury, as the case may be, be satisfied that such extract or abstract was published bona fide and without malice, judgment or verdict, as the case maybe, shall be entered for the defendant or accused.
 
 Miscellaneous
 
-28. Powers of President or Speaker to be supplementary to powers otherwise conferred
+## 28. Powers of President or Speaker to be supplementary to powers otherwise conferred
 
 The powers of the President or Speaker, as the case may be, of a Legislative House conferred by this Act shall be supplementary to any powers conferred on him by the Constitution, or by standing orders.
 
-29. Notification of arrest of member of House of Representatives
+## 29. Notification of arrest of member of House of Representatives
 
 Where a member of the National Assembly is-
 
@@ -350,19 +354,19 @@ Where a member of the National Assembly is-
 
 (ii) for any other purpose with the consent of the President or Governor given on such terms as he may think fit.
 
-30. Courts not to exercise jurisdiction over acts of President, Speaker or officer
+## 30. Courts not to exercise jurisdiction over acts of President, Speaker or officer
 
 Neither the President or Speaker, as the case may be, of a Legislative House nor any officer of a Legislative House shall be subject to the jurisdiction of any court in respect of the exercise of any power conferred on or vested in him by or under this Act or the standing orders of the Legislative House, or by the Constitution.
 
-31. Civil process not to be served in Chamber or precincts
+## 31. Civil process not to be served in Chamber or precincts
 
 Notwithstanding anything in any written law, no process issued by any court in Nigeria in the exercise of its civil jurisdiction shall be served or executed within the Chamber or precincts of a Legislative House while that House is sitting or through the President, Speaker or any officer of a Legislative House.
 
-32. Restriction on prosecutions
+## 32. Restriction on prosecutions
 
 No prosecution shall be instituted for an offence under this Act except by the Attorney-General of the Federation upon information given to him in writing by the President of the Senate or Speaker of the House of Representatives, or by the Attorney-General of a State upon information given to such officer by the Speaker of the Legislative House of a State.
 
-33. Seditious meetings, etc.
+## 33. Seditious meetings, etc.
 
 (1) Subject to the provisions of this section, no meeting of more than fifty persons shall be convened or held within a radius of one mile of a Legislative House during any sitting day; and any meeting convened or held contrary to the provisions of this subsection, shall be deemed to be a seditious meeting.
 
@@ -372,7 +376,7 @@ No prosecution shall be instituted for an offence under this Act except by the A
 
 LEGISLATIVE HOUSES (POWERS AND PRIVILEGES) ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

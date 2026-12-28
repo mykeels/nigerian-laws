@@ -1,6 +1,10 @@
-# 
+# Trade Unions (International Affiliation) Act
 
-ARRANGEMENT OF SECTIONS
+CAP. T15 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 TRADE UNIONS (INTERNATIONAL AFFILIATION) ACT
 
@@ -8,9 +12,9 @@ An Act to specify the international trade unions with which the Central Labour O
 
 [1996 No. 29.]
 
-[23rd October, 1996]               [Comrnencement.]
+[23rd October, 1996] [Comrnencement.]
 
-1. Affiliation of international labour organisation, etc.
+1. Affiliation of international labour organisation, etc.
 
 (1) As from the commencement of this Act, any trade union or the Central Labour Organisation may affiliate with any international labour organisation or trade secretariat in accordance with the provisions of this Act.
 
@@ -20,7 +24,7 @@ An Act to specify the international trade unions with which the Central Labour O
 
 (4) Where the Minister, for whatever reason, refuses, objects or withholds his approval of the affiliation of a trade union or the Central Labour Organisation he shall cause the reason for such refusal, objection or his disapproval to be communicated to the trade union or the Central Labour Organisation within the period specified in subsection (2) of this section.
 
-(5) A trade union or the Central Labour Organisation whose application for affiliation has been refused, objected to or withheld, shall in the first instance make further representation to the Minister and on any further refusal, have a right of appeal to the National Industrial Court.
+(5) A trade union or the Central Labour Organisation whose application for affiliation has been refused, objected to or withheld, shall in the first instance make further representation to the Minister and on any further refusal, have a right of appeal to the National Industrial Court.
 
 [1999 No.2.]
 
@@ -28,15 +32,15 @@ An Act to specify the international trade unions with which the Central Labour O
 
 In this Act, unless the context otherwise requires-
 
-"Minister" means the Minister charged with the responsibility for trade unions matters.
+"Minister" means the Minister charged with the responsibility for trade unions matters.
 
 3. Short title
 
 In this Act may be cited as the Trade Unions (International Affiliation) Act.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
-NoSubsidiary Legislation
+No Subsidiary Legislation
 
 ## Reference
 

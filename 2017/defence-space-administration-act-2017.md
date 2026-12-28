@@ -1,6 +1,8 @@
-# 
+# Defence Space Administration Act, 2017
 
-ARRANGEMENT OF SECTIONS
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 Section:
 
@@ -40,7 +42,7 @@ Section:
 
 15. Tour of duty duration.
 
-### PART V: FINANCIAL PROVISIONS
+## PART V : FINANCIAL PROVISIONS
 
 16. Establishment, etc. Of the Defence Space Development fund
 
@@ -56,13 +58,13 @@ Section:
 
 22. Power to accept gifts.
 
-### PART VI – TRANSFER OF PROPERTY TO THE ADMINISTRATION
+## PART VI – TRANSFER OF PROPERTY TO THE ADMINISTRATION
 
 23. Implementation of Policies.
 
 24. Restriction on the disposal of landed property.
 
-### PART VII – MISCELLANEOUS
+## PART VII – MISCELLANEOUS
 
 25. Establishment of Committees.
 
@@ -70,17 +72,17 @@ Section:
 
 27. Citation.
 
-Schedule
+## Schedule
 
 DEFENCE SPACE ADMINISTRATION ACT, 2016
 
 Act to establish the Defence Space Administration, develop satellite technology, ensure security of the nations cyber activities and for related matters.
 
-[ 3RD FEBRUARY, 2017]            Commencement
+[ 3RD FEBRUARY, 2017] Commencement
 
 ENACTED by the National Assembly of the Federal Republic of Nigeria:
 
-### PART I: ESTABLISHMENT OF THE ADMINISTRATION
+### PART I : ESTABLISHMENT OF THE ADMINISTRATION
 
 Establishment of the Administration
 
@@ -152,7 +154,7 @@ The Objects of the Administration
 
 (l) do such acts or things that are incidental to the attainment of the powers listed in this section as are considered necessary to promote the objects of the Administration.
 
-### PART II: ESTABLISHMENT AND COMPOSITION OF THE GOVERNING COUNCIL
+### PART II : ESTABLISHMENT AND COMPOSITION OF THE GOVERNING COUNCIL
 
 Establishment of the Governing Council.
 
@@ -232,7 +234,7 @@ Tenure of office of members of the Council.
 
 (2) For the Chief of the Defence Space Administration, whose removal from office shall be in accordance with military posting, on the recommendation of the CDS and Council to Mr. President and Commander-in-Chief of the Armed Forces of Federal Republic of Nigeria for approval.
 
-### PART III: STRUCTURE OF THE ADMINISTRATION HEADQUARTERS, OFFICES AND DIRECTORATES OF THE ADMINISTRATION
+### PART III : STRUCTURE OF THE ADMINISTRATION HEADQUARTERS, OFFICES AND DIRECTORATES OF THE ADMINISTRATION
 
 Structure of the Administration Headquarters, Offices and Directorates of the Administration.
 
@@ -294,7 +296,7 @@ Defence Space School (DSS).
 
 (2) The DSS shall be headed by a Commandant, a senior military officer with an establishment rank of Major-General or its equivalent whose appointment and removal from office shall be in accordance with military posting, and who shall work with the Chief in actualizing the Defence Space Policy in accordance with the provisions of this Act.
 
-### PART IV: PRINCIPAL OFFICERS AND OTHER STAFF OF THE AGENCY
+### PART IV : PRINCIPAL OFFICERS AND OTHER STAFF OF THE AGENCY
 
 Appointment and Functions of the Chief of Defence Space Administration
 
@@ -370,7 +372,7 @@ Tour of duty duration.
 
 15. For continuation in projects, Personnel who are trained space specialists posted to the Administration should have a minimum of 3 years tour of duty to enable them acquire requisite training, experience and application in Space Science and Technology.
 
-### PART V: FINANCIAL PROVISIONS
+### PART V : FINANCIAL PROVISIONS
 
 Establishment of the Defence Space Development Fund.
 
@@ -420,7 +422,7 @@ Power to accept gifts.
 
 22. The Administration may accept gift of land, money, property or loan, upon such terms and conditions if any, as may be specified by the person or organization making the gift provided that the conditions attached by the person making the gifts are not inconsistent with the objects of the Administration and the Federal Government policy.
 
-### PART VI: TRANSFER OF PROPERTY TO THE ADMINISTRATION
+### PART VI : TRANSFER OF PROPERTY TO THE ADMINISTRATION
 
 Implementation of Policies.
 
@@ -434,7 +436,7 @@ Restriction on the disposal of landed property.
 
 24. All landed property of the Administration shall not be disposed of or charged except with the resolution of the Council.
 
-### PART VII: MISCELLANEOUS
+### PART VII : MISCELLANEOUS
 
 Establishment of Committees.
 
@@ -522,7 +524,7 @@ Citation.
 
 27. This Act be cited as the Defence Space Administration Act, 2016.
 
-SCHEDULE                      (Section 12)
+SCHEDULE (Section 12)
 
 Other Principal Officers of the Administration
 

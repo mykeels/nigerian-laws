@@ -1,6 +1,10 @@
-# 
+# Lagos International Trade Fair Complex Management Board Act
 
-ARRANGEMENT OF SECTIONS
+CAP. L2 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 Establishment of the Lagos International Trade Fair Complex Management Board, etc.
 
@@ -48,11 +52,11 @@ Establishment of the Lagos International Trade Fair Complex Management Board, et
 
 22. Short title.
 
-First Schedule
+### First Schedule
 
 Delineation of land vested in Federal Government
 
-Second Schedule
+### Second Schedule
 
 Proceedings of the Board
 
@@ -64,19 +68,19 @@ An Act to establish the Lagos International Trade Fair Complex Management Board 
 
 Establishment of the Lagos International Trade Fair Complex Management Board, etc.
 
-1. Vesting and validation of title to land
+## 1. Vesting and validation of title to land
 
 (1) The title to all that parcel of land, buildings, monuments and structures situated in Lagos State and known as the Lagos International Trade Fair Complex, more clearly described in the First Schedule to this Act, is by virtue of this Act and without further assurance, vested in the Federal Government of Nigeria.
 
 (2) The title to the land so vested by subsection (1) of this section is hereby validated.
 
-2. Establishment of the Lagos International Trade Fair Complex Management Board
+## 2. Establishment of the Lagos International Trade Fair Complex Management Board
 
 (1) There is hereby established a body to be known as the Lagos International Trade Fair Complex Management Board (in this Act referred to as “the Board”) which shall have the functions conferred on it pursuant to this Act.
 
 (2) The Board shall be a body corporate with perpetual succession and a common seal and may sue or be sued in its corporate name.
 
-3. Membership of the Board
+## 3. Membership of the Board
 
 (1) The Board shall consist of a chairman and representative each of the following, that is—
 
@@ -96,7 +100,7 @@ Establishment of the Lagos International Trade Fair Complex Management Board, et
 
 (3) The provisions of the Second Schedule to this Act shall have effect with respect to the proceedings of the Board and the matters contained therein
 
-4. Functions of the Board
+## 4. Functions of the Board
 
 The functions of the Board shall be—
 
@@ -122,7 +126,7 @@ The functions of the Board shall be—
 
 (k) to carry out such other activities which are necessary and expedient for the discharge of all or any of the functions conferred on it pursuant to this Act.
 
-5. Tenure of office of members of the Board
+## 5. Tenure of office of members of the Board
 
 (1) Subject to the provisions of this Act, a person appointed to be a member of the Board, not being a public officer, shall hold office for a period of three years from the date of this appointment and shall be eligible for re-appointment for a further term of three years and no more.
 
@@ -130,13 +134,13 @@ The functions of the Board shall be—
 
 (3) Members of the Board shall be paid such remuneration and allowances as the President may, from time to time, determine.
 
-6. Removal from office of members of the Board
+## 6. Removal from office of members of the Board
 
 (1) The Minister may, at any time, remove any member of the Board from office if the Minister is of the opinion that it is not in the interest of the Board for the member to continue in office and shall notify the member in writing to that office.
 
 (2) Where the Board is satisfied that the continued presence on the Board of any member is not in the national interest of the Board, the Board may recommend to the Minister that the member concerned be removed from office.
 
-7. Executive director of the Board
+## 7. Executive director of the Board
 
 (1) There shall be appointed for the Board, by the President, on the recommendation of the Minister, an executive director who shall have appropriate qualifications.
 
@@ -146,11 +150,11 @@ The functions of the Board shall be—
 
 (4) Subject to this section, the executive director shall hold office on such terms as to emolument and otherwise as may be specified in his letter of appointment.
 
-8. Power to delegate to executive director
+## 8. Power to delegate to executive director
 
 The Board may delegate to the executive director such of its functions under this Act as may be necessary to enable him transact the day-to-day business of the Complex.
 
-9. Staff of the Board
+## 9. Staff of the Board
 
 (1) Subject to this Act, the Board may appoint such other person as members of its staff as it considers necessary.
 
@@ -158,7 +162,7 @@ The Board may delegate to the executive director such of its functions under thi
 
 (3) Notwithstanding the provisions of subsection (1) of this section, employees of the Board may be appointed by way of transfer or secondment from any of the public services in the Federation.
 
-10. Application of pensions
+## 10. Application of pensions
 
 (1) It is hereby declared that service in the Board shall be pensionable under the Pensions Act and accordingly employees of the Board, shall, in respect of their service in the Board, be entitled to pensions, gratuities and other retirement benefits as are prescribed thereunder.
 
@@ -168,7 +172,7 @@ The Board may delegate to the executive director such of its functions under thi
 
 (4) Subject to subsection (2) of this section, the Pensions Act shall in its application by virtue of subsection (3) of this section to any office, have effect as if the office were in the civil service of the Federation within the meaning of the Constitution of the Federal Republic of Nigeria 1999.
 
-11. Fund of the Board
+## 11. Fund of the Board
 
 (1) The Board shall establish and maintain a fund from which shall be defrayed all expenditure incurred by the Board.
 
@@ -188,7 +192,7 @@ The Board may delegate to the executive director such of its functions under thi
 
 (b) requiring the keeping of proper accounts and records for the purpose of the fund in such form as may be specified in the rules.
 
-12. Expenditure of the Board
+## 12. Expenditure of the Board
 
 The Board may, from time to time, apply the proceeds of the fund established pursuant to section 11 of this Act to—
 
@@ -196,7 +200,7 @@ The Board may, from time to time, apply the proceeds of the fund established pur
 
 (b) the payment of the salaries, fees and other remuneration, allowances, pensions and gratuities payable to members or employees of the Complex, so however that no payment of any kind under this paragraph shall be made to any person who is in receipt of emoluments from the Government of the Federation or of a State.
 
-13. Powers of the Board to enter into contracts, to hold property and to invest
+## 13. Powers of the Board to enter into contracts, to hold property and to invest
 
 (1) The Board may enter into such contracts as may be necessary or expedient for giving effect to the provisions of this Act.
 
@@ -204,19 +208,19 @@ The Board may, from time to time, apply the proceeds of the fund established pur
 
 (3) The Board may invest its funds in such manner and to such extent as it thinks necessary or expedient.
 
-14. Power to borrow
+## 14. Power to borrow
 
 (1) Subject to subsection (2) of this section, the Board may, for the purpose of giving effect to this Act, borrow any sum of money from any source.
 
 (2) Subject as herein provided, the Board may, from time to time, borrow by way of overdraft or otherwise however such sums as it may require in the exercise of its functions under this Act whereby the amount in the aggregate outstanding on any loan or on all loans at any time is not more than N5,000,000 so however that the Board shall not, without the approval of the Minister, borrow sums of money where the amount in the aggregate outstanding as aforesaid at any time exceeds N2,500,000.
 
-15. Power to accept gifts
+## 15. Power to accept gifts
 
 (1) The Board may accept gifts of land, money or other property upon such terms and conditions, if any, as may be specified by the person making the gift.
 
 (2) The Board shall not accept any gift if the conditions attached by the person making the gift are inconsistent with the functions of the Board.
 
-16. Power to make staff regulations
+## 16. Power to make staff regulations
 
 (1) The Board may, subject to the provisions of this Act, make staff regulations relating generally to the conditions of service of its employees, or without prejudice to the generality of the foregoing, such regulations may provide for—
 
@@ -226,7 +230,7 @@ The Board may, from time to time, apply the proceeds of the fund established pur
 
 (2) Staff regulations made under subsection (1) of this section, shall not have effect until approved by the Minister and when so approved they may not be published in the Gazette but the Board shall cause them to be brought to the notice of all affected persons in such manner as it may, from time to time, determine.
 
-17. Annual estimates, accounts and audit
+## 17. Annual estimates, accounts and audit
 
 (1) The Board shall cause to be kept proper accounts and six months before the end of each year, an estimate of the expenditure and income of the Complex during the next succeeding year and when prepared they shall be submitted through the Minister for approval by the President.
 
@@ -234,11 +238,11 @@ The Board may, from time to time, apply the proceeds of the fund established pur
 
 (3) The Board shall keep proper accounts in respect of each year (and proper records in relation thereto) and shall cause its accounts to be audited within six months after the end of each year by auditors appointed from the list and in accordance with the guidelines supplied by the Auditor-General for the Federation.
 
-18. Annual reports
+## 18. Annual reports
 
 The Board shall, not later than six months after the end of each year, submit through the Minister to the President a report on the activities of the Complex and its administration during the immediately preceding year and shall include in such report the audited accounts of the Complex and the auditor’s comments thereon.
 
-19. Indemnity of employees of the Board
+## 19. Indemnity of employees of the Board
 
 (1) No suit shall be commenced against the Board before the expiration of a period of one month after written notice of intention to commence the suit shall have been served upon the Board by the intending plaintiff or his agent and the notice shall clearly and explicitly state—
 
@@ -262,7 +266,7 @@ The Board shall, not later than six months after the end of each year, submit th
 
 (2) The Board shall give the Minister such information and returns relating to any of its activities, actual or proposed, as the Minister may, from time to time, require.
 
-21. Interpretation
+## 21. Interpretation
 
 In this Act, unless the context otherwise requires—
 
@@ -278,77 +282,49 @@ In this Act, unless the context otherwise requires—
 
 “Minister” means the Minister charged with responsibility for commerce.
 
-22. Short title
+## 22. Short title
 
-This Act may be cited as the Lagos International Trade Fair Complex        Management Board Act.
+This Act may be cited as the Lagos International Trade Fair Complex Management Board Act.
 
-Schedules
+## Schedules
 
-First Schedule
+## First Schedule
 
-All the two parcels of land known as the Lagos International Trade Fair Complex located at OlutiVillage , Ojo Local Government Area, LagosState containing areas of approximately 758.3 acres and approximately 59.47 acres, the boundaries of which are described below:
+All the two parcels of land known as the Lagos International Trade Fair Complex located at OlutiVillage , Ojo Local Government Area, Lagos State containing areas of approximately 758.3 acres and approximately 59.47 acres, the boundaries of which are described below:
 
 Parcel A – Starting from a concrete pillar marked ––PBG– 560, the co-ordinates of which are 896246.85 feet North and 305125 feet East. The boundaries run in straight lines, the bearing and lengths of which are as follows—
 
-From Bearings Lengths To
-
-PBG 560 174 56’ 543.3’ PBG561
-
-PBG 561 174 56’ 548.0’ PBG562
-
-PBG 562 174 56’ 359.4’ PBG563
-
-PBG 563 174 56’ 1176.1’ PBG564
-
-PBG 564 174 36’ 397.3’ PBG565
-
-PBG 565 174 12’ 518.7’ PBG566
-
-PBG 566 174 56’ 502.2’ PBG567
-
-PBG 567 174 55’ 1047.5’ PBG568
-
-PBG 568 96 53’ 954.1’ PBG984
-
-PBG 984 98 10’ 829.9’ PBG983
-
-PBG 983 98 26’ 829.2’ PBG982
-
-PBG 982 98 20’ 829.7’ PBG981
-
-PBG 981 98 50’ 1102.0’ PBG914
-
-PBG 914 98 50’ 560.5’ PBG913
-
-PBG 913 97 41’ 828.4’ PBG912
-
-PBG 912 00 40’ 223.9’ PBG904
-
-PBG 904 358 55’ 526.8’ PBG905
-
-PBG 905 359 47’ 655.9’ PBG906
-
-PBG 906 359 29’ 1453.9’ PBG907
-
-PBG 907 359 39’ 712.0’ PBG908
-
-PBG 908 359 24’ 1092.4’ PBG96A
-
-PBG 96A 359 31’ 327.9’ PBG96
-
-PBG 96 287 09’ 1201.7’ PBG95
-
-PBG 95 298 09’ 1050.0’ PBG94
-
-PBG 94 285 38’ 640.5 PBG93
-
-PBG 93 278 26’ 1078.7’ PBG92
-
-PBG 92 269 22’ 1075.2 PBG41
-
-PBG 41 263 42’ 1032.7 PBG42
-
-PBG 42 263 10’ 155.9’ PBG560
+| From | Bearings | Lengths | To |
+| --- | --- | --- | --- |
+| PBG 560 | 174 56’ | 543.3’ | PBG561 |
+| PBG 561 | 174 56’ | 548.0’ | PBG562 |
+| PBG 562 | 174 56’ | 359.4’ | PBG563 |
+| PBG 563 | 174 56’ | 1176.1’ | PBG564 |
+| PBG 564 | 174 36’ | 397.3’ | PBG565 |
+| PBG 565 | 174 12’ | 518.7’ | PBG566 |
+| PBG 566 | 174 56’ | 502.2’ | PBG567 |
+| PBG 567 | 174 55’ | 1047.5’ | PBG568 |
+| PBG 568 | 96 53’ | 954.1’ | PBG984 |
+| PBG 984 | 98 10’ | 829.9’ | PBG983 |
+| PBG 983 | 98 26’ | 829.2’ | PBG982 |
+| PBG 982 | 98 20’ | 829.7’ | PBG981 |
+| PBG 981 | 98 50’ | 1102.0’ | PBG914 |
+| PBG 914 | 98 50’ | 560.5’ | PBG913 |
+| PBG 913 | 97 41’ | 828.4’ | PBG912 |
+| PBG 912 | 00 40’ | 223.9’ | PBG904 |
+| PBG 904 | 358 55’ | 526.8’ | PBG905 |
+| PBG 905 | 359 47’ | 655.9’ | PBG906 |
+| PBG 906 | 359 29’ | 1453.9’ | PBG907 |
+| PBG 907 | 359 39’ | 712.0’ | PBG908 |
+| PBG 908 | 359 24’ | 1092.4’ | PBG96A |
+| PBG 96A | 359 31’ | 327.9’ | PBG96 |
+| PBG 96 | 287 09’ | 1201.7’ | PBG95 |
+| PBG 95 | 298 09’ | 1050.0’ | PBG94 |
+| PBG 94 | 285 38’ | 640.5 | PBG93 |
+| PBG 93 | 278 26’ | 1078.7’ | PBG92 |
+| PBG 92 | 269 22’ | 1075.2 | PBG41 |
+| PBG 41 | 263 42’ | 1032.7 | PBG42 |
+| PBG 42 | 263 10’ | 155.9’ | PBG560 |
 
 (the starting point)
 
@@ -356,39 +332,27 @@ All property beacons are concrete pillars, all bearings and lengths are approxim
 
 Parcel B – Starting from a concrete pillar marked PBG 39, the coordinates of which are 896246.85 feet North and 30125 East. The boundaries run in straight lines, the bearings and lengths of which are as follows—
 
-From Bearings Lengths To
-
-PBG 39 89 41’1034.4’ PBG 40
-
-PBG 40 89 21’1120.1’ PBG 77
-
-PBG 77 89 26’1119.6’ PBG 78
-
-PBG 78 105 37’ 659.7’PBG 80
-
-PBG 80 107 45’ 1126.4’ PBG 988
-
-PBG 988 359 30’ 49.5’PBG 980
-
-PBG 980 289 16’ 1089.9’ PBG 979
-
-PBG 979 337 35’ 1380.6’ PBG 986
-
-PBG 986 262 30’ 1200.2PBG 977
-
-PBG 977 262 30’ 1200.2’ PBG 985
-
-PBG 985 262 30’ 1200.2’ PBG 976
-
-PBG 976 174 57’ 149.8’PBG 987
-
-PBG 987 83 16’149.8’PBG 39
+| From | Bearings | Lengths | To |
+| --- | --- | --- | --- |
+| PBG 39 | 89 41’ | 1034.4’ | PBG 40 |
+| PBG 40 | 89 21’ | 1120.1’ | PBG 77 |
+| PBG 77 | 89 26’ | 1119.6’ | PBG 78 |
+| PBG 78 | 105 37’ | 659.7’ | PBG 80 |
+| PBG 80 | 107 45’ | 1126.4’ | PBG 988 |
+| PBG 988 | 359 30’ | 49.5’ | PBG 980 |
+| PBG 980 | 289 16’ | 1089.9’ | PBG 979 |
+| PBG 979 | 337 35’ | 1380.6’ | PBG 986 |
+| PBG 986 | 262 30’ | 1200.2 | PBG 977 |
+| PBG 977 | 262 30’ | 1200.2’ | PBG 985 |
+| PBG 985 | 262 30’ | 1200.2’ | PBG 976 |
+| PBG 976 | 174 57’ | 149.8’ | PBG 987 |
+| PBG 987 | 83 16’ | 149.8’ | PBG 39 |
 
 (the starting point)
 
 All property beacons are concrete pillars, all bearings and lengths are approximate and all bearings are referred to the True North.
 
-Second Schedule
+## Second Schedule
 
 PROCEEDINGS OF THE BOARD
 
@@ -402,7 +366,7 @@ The quorum of the Board shall be the chairman and four other members and the quo
 
 (3) Where the Board desires to obtain the advice of any person on a particular matter, the Board may co-opt him as a member for such period as it thinks fit, but a person who is a member by virtue of this sub-paragraph shall not be entitled to vote at any meeting of the Board and shall not count towards the quorum.
 
-(4) Notwithstandinganything in the foregoing provisions of this paragraph, the first meeting of the Board shall be summoned by the Minister who may give such directives as to the procedure to be followed at that meeting as he may deem fit.
+(4) Notwithstanding anything in the foregoing provisions of this paragraph, the first meeting of the Board shall be summoned by the Minister who may give such directives as to the procedure to be followed at that meeting as he may deem fit.
 
 Committees
 
@@ -430,7 +394,7 @@ Miscellaneous
 
 LAGOS INTERNATIONAL TRADE FAIR COMPLEX MANAGEMENT BOARD ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

@@ -1,10 +1,12 @@
-# 
+# Employee's Compensation Act, 2010
 
-EXPLANATORY MEMORANDUM
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Explanatory Memorandum
 
 This Act repeals the Workmen's Compensation Act Cap. W6 Laws of the Federation of Nigeria, 2004 and makes comprehensive provisions for payment of compensation to employees who suffer from occupational diseases or sustain injuries arising from accident at workplace or in the course of employment.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 SECTION - PART 1 PRELIMINARY PROVISIONS
 
@@ -140,7 +142,7 @@ IS. Compensation not assignable or liable to attachment
 
 60. Accounts and audit
 
-61. Annualreports, etc.
+61. Annual reports, etc.
 
 ### PART VIII ESTABLISHMENT OF THE INVESTMENT COMMITTEE, ETC
 
@@ -172,7 +174,7 @@ IS. Compensation not assignable or liable to attachment
 
 74. Citation
 
-Schedules
+### Schedules
 
 EMPLOYEE'S COMPENSATION ACT, 2010
 
@@ -180,9 +182,9 @@ An Act to repeal the Workmen's Compensation Act Cap. W6 LFN, 2004 and to make pr
 
 ENACTED by the National Assembly of the Federal Republic of Nigeria
 
-### PART I - PRELIMINARY PROVISIONS
+## PART I - PRELIMINARY PROVISIONS
 
-Objectives of the Act
+### Objectives of the Act
 
 1. The objectives of the Act are to --
 
@@ -198,7 +200,7 @@ Objectives of the Act
 
 (f) combine efforts and resources of relevant stakeholders for the prevention of workplace disabilities, including the enforcement of occupational safety and health standards.
 
-Scope and application, etc.
+### Scope and application, etc.
 
 2. (1) Subject to the provisions of sections 3 and 70 of this Act, this Act shall apply to all employers and employees in the public and private sectors in the Federal Republic of Nigeria.
 
@@ -206,11 +208,11 @@ Scope and application, etc.
 
 Objectives of the Act, Scope and application. etc.
 
-3. Without prejudice to the generality of the provisions of section 2 of this Act,  this Act shall not apply to any member of the armed forces of the Federal Republic of Nigeria other than a person employed in a civilian capacity.
+3. Without prejudice to the generality of the provisions of section 2 of this Act, this Act shall not apply to any member of the armed forces of the Federal Republic of Nigeria other than a person employed in a civilian capacity.
 
-### PART 11- PROCEDURES FOR MAKING CLAIMS
+## PART 11 - PROCEDURES FOR MAKING CLAIMS
 
-Employee's notification of injury
+### Employee's notification of injury
 
 4. (1)In every case of an injury or disabling occupational disease to an employee in a workplace within the scope of this Act, the employee, or in case of death the dependant, shall within 14 days of the occurrence or receipt of the information of the occurrence, inform the employer by giving information of the disease or injury to a manager, supervisor, first aid attendant, agent in charge of the work where the injury occurred or other appropriate representative of the employer, and the information shall include -
 
@@ -260,7 +262,7 @@ Employer's obligation to report death, injury or disease of an employee
 
 (8) The Board may make rules of procedures for making claims for compensation under this Act.
 
-Application for compensation
+### Application for compensation
 
 6. (1) An application for compensation shall be made on the form prescribed by the Board and shall be signed by the employee or the deceased employee's dependant.
 
@@ -280,9 +282,9 @@ Application for compensation
 
 (b) the application is re- filed.
 
-### PART III - COMPENSATION FOR DEATH, INJURY OR DISEASE
+## PART III - COMPENSATION FOR DEATH, INJURY OR DISEASE
 
-Compensation for Injury
+### Compensation for Injury
 
 7. (1) Any employee, whether or not in a workplace, who suffers any disabling injury arising out of or in the course of employment shall be entitled to payment of compensation in accordance with Part IV of this Act.
 
@@ -302,7 +304,7 @@ provided that the employer has prior notification of such place.
 
 (5) Where an injury or disease is superimposed on an already existing disability, compensation shall be allowed only for the proportion of the disability following the personal injury or disease that may reasonably be attributed to the personal injury or disease, the measure of the disability attributable to the personal injury or disease shall, unless the contrary is shown, be the amount of the difference between the employee's disability before and disability after the occurrence of the personal injury or disease.
 
-Compensation for mental stress
+### Compensation for mental stress
 
 8. (1) Subject to sub-section (2) of this section, an employee shall be entitled to compensation for mental stress not resulting from an injury for which the employee is otherwise entitled to compensation, only if the mental stress is -
 
@@ -316,7 +318,7 @@ Compensation for mental stress
 
 (2) of this section, the Board may appoint a Medical Board of Inquiry consisting of relevant specialists to review the situation to determine whether or not the employee is entitled to compensation for mental stress.
 
-Compensation for occupational disease
+### Compensation for occupational disease
 
 9. (1) Where--
 
@@ -346,7 +348,7 @@ Compensation for occupational disease
 
 (8) For the purposes of ascertaining occupational disease under this section. the Board may appoint a Medical Board of Inquiry consisting of relevant specialists to review the situation to determine whether or not the employee is entitled to compensation.
 
-Compensation for hearing impairment
+### Compensation for hearing impairment
 
 10. (1) Where an employee suffers from hearing impairment of non-traumatic origin, but arising out of or in the course of employment under this Act, the employee shall be entitled to compensation under this Act.
 
@@ -378,7 +380,7 @@ Compensation for hearing impairment
 
 (8) For the purposes of sub-section (7) of this section, the Board may, in consultation with the Nigerian Medical and Dental Practitioners Council and other relevant professional bodies, make rules, regulations and guidelines for accreditation of medical practitioners and other specialists.
 
-Compensation for injuries occurring outside the normal workplace
+### Compensation for injuries occurring outside the normal workplace
 
 11. Where the injury to an employee occurs while the employee is working outside the normal workplace which would otherwise entitle the employee to compensation under this Act if the injury occurred in the workplace, compensation shall be paid to the employee under this Act if -
 
@@ -388,7 +390,7 @@ Compensation for injuries occurring outside the normal workplace
 
 (c) The employee has the authority or permission of the employer to work outside normal work place.
 
-Limitation of actions, subrogation, etc.
+### Limitation of actions, subrogation, etc.
 
 12. (1) The provisions of this Act are in lieu of any right of action, statutory or otherwise, founded on a breach of duty of care or any other cause of action, whether that duty or cause of action is imposed by or arises by reason of law or contract, express or implied, to which an employee, dependant or member of the family of the employee is or may be entitled against the employer of the employee, or against any employer within the scope of this Act, or against any employee, in respect of any death, injury or disability arising out of and in the course of employment and where no action in respect of it lies.
 
@@ -416,13 +418,13 @@ Limitation of actions, subrogation, etc.
 
 (b) remuneration paid by an employer during the period of disability for which regard has been had by the Board, or would have been had if the employee had elected to claim compensation, in fixing the amount of a periodical payment of compensation.
 
-Compensation cannot be waived
+### Compensation cannot be waived
 
 13. (1) No employee shall agree with his employer to waive or to forego any benefit or right to compensation to which the employee or the dependants are or may become entitled under this Act.
 
 (2) Any agreement in whatever form between the employer and the employee in contravention of sub-section (1) of this section shall be void and unenforceable.
 
-Contribution by employees for compensation prohibited
+### Contribution by employees for compensation prohibited
 
 14. (1) No employer shall, either directly or indirectly, deduct from the remuneration of an employee any part of a sum which the employer is or may become liable to pay into the Fund established under section 56 of this Act, or to require or permit the employee to contribute in any manner towards indemnifying the employer against a liability which the employer has incurred or may incur under this Act.
 
@@ -442,15 +444,15 @@ Compensation not assignable or liable to attachment
 
 15. A sum payable as compensation or by way of computation of a periodic payment in respect of it shall not be assigned, charged or attached, nor shall it pass by operation of the law except to a personal representative, and a claim shall not be set off against it except for money advanced by way of financial or other social welfare assistance owing to the Federal, State or Local Government, or for money owing to the Board.
 
-Vocational rehabilitation, etc.
+### Vocational rehabilitation, etc.
 
 16. (1) The Board may, in getting an injured employee back to work or in assisting to lessen or remove a resulting disability, take any measure and etc make the expenditures from the Fund that it considers necessary or expedient, regardless of the date on which the employee first became entitled to compensation.
 
 (2) The Board may, where it considers it necessary, provide counseling services to dependants.
 
-### PART IV -SCALE OF COMPENSATION
+## PART IV -SCALE OF COMPENSATION
 
-Compensation in fatal cases
+### Compensation in fatal cases
 
 17. (1) Where death results from the injury of an employee, compensation shall be paid to the dependants of the deceased-
 
@@ -484,7 +486,7 @@ Compensation in fatal cases
 
 (ii) the compensation is payable only to a spouse, a child or children or a parent or parents; but the employee leaves a spouse, child or parent who, though not dependent on the remuneration of the employee at the time of the death of the employee, had a reasonable expectation of pecuniary benefit from the continuation of the life of the employee, the Board shall make monthly payment of an amount to be determined by the Board to such spouse, child or children, parent or parents; and
 
-(g) where the employee leaves no dependent widow or widower, or the widow or widower subsequently dies, and the Board considers it desirable to continue the existing household, and when a suitable person acts as a foster parent or an administrator of the estate of the deceased employee inkeeping up the household and taking care of and maintaining the children entitled to compensation, in a manner satisfactory to the Board, the same allowance shall be payable to the foster parent or administrator and on behalf of the children as would have been payable to a widow or widower and children, and shall be continued as long as those conditions continue.
+(g) where the employee leaves no dependent widow or widower, or the widow or widower subsequently dies, and the Board considers it desirable to continue the existing household, and when a suitable person acts as a foster parent or an administrator of the estate of the deceased employee in keeping up the household and taking care of and maintaining the children entitled to compensation, in a manner satisfactory to the Board, the same allowance shall be payable to the foster parent or administrator and on behalf of the children as would have been payable to a widow or widower and children, and shall be continued as long as those conditions continue.
 
 (2) Where a disabled spouse ceases to be disabled, or a widow or widower with dependent children no longer has dependent children or there is a reduction in the number of dependent children, the spouse, widow, widower or children shall be entitled to the same category of benefits as would have been payable if the death of the employee had occurred on the date the disabled spouse ceases to be disabled or the widow or widower no longer has dependent children or the number of dependent children is reduced, as the case may be.
 
@@ -542,15 +544,15 @@ Compensation in fatal cases
 
 (13) Where a situation arises that is not expressly covered by this section, or where some special additional facts are present that would, in the opinion of the Board, make the strict application of this section inappropriate, the Board may make rules and take decisions it considers fair in the circumstances.
 
-Compensation relating to enemy warlike actions
+### Compensation relating to enemy warlike actions
 
 18. Where death, injury, disability or disease of an employee occurs in the course of the employment as a direct result of enemy warlike action or counteraction and provision has been made for compensation in respect of such action for the employee or the deceased employee's dependants by the Government, the employee, or his or her dependants are entitled to compensation under this Act only when the compensation provided by the Government is less than that provided by the Act, and shall be only to the extent of the difference.
 
-Period for making payments
+### Period for making payments
 
 19. The Board shall make monthly payments under this Act for the life of the person to whom the payment is to be made, unless a shorter period applies under the provisions of this Act, or as the Board may, from time to time by regulations, specify.
 
-Proof of existence of dependants
+### Proof of existence of dependants
 
 20. The Board may, from time to time, require the proof of the existence and condition of dependants in receipt of compensation payments that is deemed necessary by the Board, and pending the receipt of that proof, the Board may withhold further payments.
 
@@ -560,7 +562,7 @@ Permanent total disability
 
 (2) The compensation awarded under this section shall be payable monthly.
 
-Permanent partial disability or disfigurement
+### Permanent partial disability or disfigurement
 
 22. (1) Subject to this Act, if a permanent partial disability results from the injury of the employee, the Board shall -
 
@@ -590,7 +592,7 @@ Permanent partial disability or disfigurement
 
 (8) Where the employee has suffered a serious and permanent disfigurement which the Board considers is capable of impairing the employee's earning capacity, a lump sum in compensation may he paid, although the amount the employee was earning before the injury has not been diminished.
 
-Period of payment for permanent total or partial disability
+### Period of payment for permanent total or partial disability
 
 23. The compensation payable under section 21, 22, 24 or 25 of this Act may be paid to an employee, only if the employee is-
 
@@ -610,19 +612,19 @@ Period of payment for permanent total or partial disability
 
 (iii) the date the employee would retire, as may be determined by the Board.
 
-Temporary total disability
+### Temporary total disability
 
-24. (1) Subject to section 28(4) of this Act, if a temporary total disability results from an employee's injury, the Board may pay the employee compensation of a lump sum in accordance with Second Schedule to  this Act or any regulation made pursuant to section 22(3) of this Act.
+24. (1) Subject to section 28(4) of this Act, if a temporary total disability results from an employee's injury, the Board may pay the employee compensation of a lump sum in accordance with Second Schedule to this Act or any regulation made pursuant to section 22(3) of this Act.
 
 (2) The payment referred to in sub-section (1) of this section shall not be in respect of any disability that lasts for a period of more than 12 months.
 
-Temporary partial disability
+### Temporary partial disability
 
 25. (1) Subject to section 28(4) of this Act, if a temporary partial disability results from an employee's injury, the Board may pay the employee of a lump sum in accordance with the Second Schedule 10 this Act or regulations made under section 22(3) of this Act.
 
 (2) The payment referred to in sub-section (1) of this section shall not be in respect of any disability that lasts for a period of more than 12 months.
 
-Health care and disability support
+### Health care and disability support
 
 26. (1) In addition to the other compensation provided by this Act, the Board may provide for the injured employee any medical, surgical, hospital, nursing and other care or treatment, transport, medicines. crutches and apparatus, including artificial members, that it may consider reasonably necessary at the time of the injury, and thereafter during the disability, to cure and relieve from the effects of the injury or alleviate those effects, the Board may adopt rules and regulations with respect to furnishing health care to injured employees entitled to it and for the payment of it.
 
@@ -646,7 +648,7 @@ Health care and disability support
 
 (9) Where an injury to an employee results in serious impairment of the sight of the employee, the Board may, to protect the remaining vision of the employee, provide the employee with protective eye glasses.
 
-Duty of accredited medical practitioner and other specialists
+### Duty of accredited medical practitioner and other specialists
 
 27. (1) Every medical practitioner or accredited medical practitioner attending or consulted on a case of injury or alleged case of injury to an employee in a workplace within the scope of this Act shall -
 
@@ -666,7 +668,7 @@ Duty of accredited medical practitioner and other specialists
 
 (b) accredited medical practitioner or person providing the medical service was first aware that the Board may be liable for his services, whichever first occurs.
 
-(4) An accredited medical practitioner or other person authorized to render health care under this Act shall confine his or her treatment to injuries to the parts of the body he or she is authorized to treat under the Medical and Dental Practitioners Act under which he or she is permitted  to practises, and any unauthorized treatment shall not be paid for by the Board.
+(4) An accredited medical practitioner or other person authorized to render health care under this Act shall confine his or her treatment to injuries to the parts of the body he or she is authorized to treat under the Medical and Dental Practitioners Act under which he or she is permitted to practises, and any unauthorized treatment shall not be paid for by the Board.
 
 (5) An accredited medical practitioner or other person who fails to submit prompt, adequate and accurate reports and accounts as required by this Act or the Board, commits an offence under this Act, and the accreditation to render health care pursuant to this Act may be cancelled by the Board or suspended for a period to be determined by the Board.
 
@@ -678,7 +680,7 @@ Duty of accredited medical practitioner and other specialists
 
 (c) the injured employee who seeks treatment from him or her of the cancellation or supervision.
 
-Retirement benefits
+### Retirement benefits
 
 28. (1) This section applies to an employee who is receiving periodic payments under section 21 or 22 of this Act.
 
@@ -700,17 +702,17 @@ Retirement benefits
 
 (8) An application made under sub-section (4) or (6) of this section shall be made in a form prescribed by the Board.
 
-Payment of retirement benefits
+### Payment of retirement benefits
 
 29. Any amount set aside as retirement benefit under section 28 of this Act shall be paid to the employee as part of his or her accrued retirement benefits in accordance with the provisions of the Pension Reform Act 2004.
 
-Reconsidering benefits
+### Reconsidering benefits
 
 30. The Board may make rules for the reconsideration of benefits payable under this Act.
 
-### PART V - POWERS AND FUNCTIONS OF THE BOARD
+## PART V - POWERS AND FUNCTIONS OF THE BOARD
 
-Powers of the Board
+### Powers of the Board
 
 31. The Board shall -
 
@@ -724,7 +726,7 @@ Powers of the Board
 
 (e) do such other things which, in the opinion of the Board, are necessary to ensure the efficient performance of the Board under this Act.
 
-Functions of the Board
+### Functions of the Board
 
 32. The Board shall -
 
@@ -744,11 +746,11 @@ Functions of the Board
 
 (2) No investment shall be undertaken by the Board under this Act unless there is evidence to show that such investment is safe and not susceptible to market failures.
 
-### PART VI EMPLOYERS' ASSESSMENT AND CONTRIBUTIONS
+## PART VI EMPLOYERS' ASSESSMENT AND CONTRIBUTIONS
 
-### PART VI EMPLOYERS' ASSESSMENT AND CONTRIBUTIONS
+## PART VI EMPLOYERS' ASSESSMENT AND CONTRIBUTIONS
 
-Employers' contribution to the Fund
+### Employers' contribution to the Fund
 
 33. (1) Every employer shall, within the first 2 years of the commencement of this Act, make a minimum monthly contribution of 1.0 per cent of the total monthly payroll into the Fund.
 
@@ -758,7 +760,7 @@ Employers' contribution to the Fund
 
 (b) for different assessment rates applicable to each class and subclass of industry, sector or workplace mentioned under paragraph (a) of this sub-section.
 
-Assessments
+### Assessments
 
 34. (1)The Board shall assess employers for such sums in such manner, form Assessments, and procedure as the Board may, from time to time, determine for the due administration of this Act.
 
@@ -770,25 +772,25 @@ Assessments
 
 (3) The Board may, by order, establish a minimum assessment.
 
-Assessment Payable
+### Assessment Payable
 
 35. (1) Payment of any assessment made under section 33 of this Act shall be due on the 151 January in the year for which it relates.
 
 (2) The Board may provide for the payment of the amount of assessment by installment, in which case the assessment for the year is payable on the dates determined by the Board.
 
-Liability for assessment, etc
+### Liability for assessment, etc
 
 36. (1) The Board shall have a cause of action for any unpaid assessment and shall be entitled to the costs of any action to recover the unpaid assessment.
 
 (2) If, for any reason, an employer liable to assessment is not assessed by the Board, the employer shall be liable for the amount for which the employer should have been assessed, or as much as the Board considers reasonable, and payment of that amount may be enforced as if the employer had been assessed for that amount.
 
-Assessment rates
+### Assessment rates
 
 37.(1) The Board may provide for different assessment rates applicable to each class and sub-class of industry classified under section 38 of this Act.
 
 (2) Publication in the Federal Gazette of a statement of percentages and rates fixed by the Board applicable to specific industries constitutes an assessment upon, and notice to, each employer in those industries for the period named in the Federal Gazette.
 
-Employer classification
+### Employer classification
 
 38. (1) For the purposes of this section, the Board may establish classes and subclasses of industries as it deems appropriate
 
@@ -822,7 +824,7 @@ Employer classification
 
 (4) If the Board exercises authority under sub-section (3) of this section. It may make the adjustment and disposition of the funds, reserves and accounts of the classes and sub-classes affected as the Board considers just and expedient.
 
-Employer to provide estimate of payrolls
+### Employer to provide estimate of payrolls
 
 39. (1) Every employer shall -
 
@@ -842,7 +844,7 @@ Employer to provide estimate of payrolls
 
 (4) If an employer does not comply with sub-section (1) of this section, or if a statement made in pursuance of its requirements is not true and accurate, the employer, for every failure to comply and for every such statement shall be liable to imprisonment for a term not exceeding one year or fine of not less than N 100,000 or to both imprisonment and fine for an individual or a fine of not less than N1,000,000 for a body corporate and in addition, each director. manager or officer of the body corporate shall be deemed to have committed the offence and shall be liable on conviction to imprisonment for a term not exceeding one year or a fine of N100,000 or to both such imprisonment and fine.
 
-Statement and estimate of earnings
+### Statement and estimate of earnings
 
 40. (1) Every employer shall, not later than the last day of February in each year or at such other time as may be required by the Board, provide, in a manner to be determined by the Board, a statement -
 
@@ -866,7 +868,7 @@ Statement and estimate of earnings
 
 (7) Where the activity or business of the employer is carried on in more than one industry, the Board may require separate statements for each industry.
 
-Employer's experience accounts
+### Employer's experience accounts
 
 41. (1) The Board shall maintain experience accounts for each employer,
 
@@ -880,17 +882,17 @@ indicating the assessments levied and the cost of all claims chargeable in respe
 
 (3) Where an employee suffers a work-related disability, the disabled employee's employer may, within 24 months of the disability arising, request that sub-section (2) of this section be applied by the Board.
 
-Super assessment
+### Super assessment
 
 42. (1) If, in any year or other period determined by the Board, the claims cost charged to the experience account of an employer are in excess of 105 per cent of the ordinary assessment of that employer for the same year, the Board may, within 4 years, assess and levy the employer in that year a super-assessment of an amount directed by the Board, but not exceeding 133 per cent of the employer's ordinary assessment for the year, having regard to the amount of the excess and the extent of the amounts previously charged against that employer's experience account.
 
 (2) Where the Board has levied an assessment under sub-section (1) of this section, the employer shall continue to be liable for the ordinary assessment for the year.
 
-Merit rating
+### Merit rating
 
 43. The Board may, by a decision adopt a system of merit rating for employers.
 
-Liability for assessment of independent contractors and sub-contractors
+### Liability for assessment of independent contractors and sub-contractors
 
 44. (1) Where any person or organization employs an independent contractor to perform any work in a workplace, both the person or organization and the independent contractor shall be liable-
 
@@ -918,7 +920,7 @@ contractor and the sub-contractor shall be liable -
 
 (4) of this section and pays its liability under sub-section (2) of this section, the sub-contractor shall become indebted to the contractor for that amount and the contractor shall have a cause of action against the sub-contractor in respect of that debt.
 
-Security for payment of assessment or provision of security
+### Security for payment of assessment or provision of security
 
 45. (1) The Board may serve notice on an employer requiring the employer to provide security, in an amount and form deemed appropriate by the Board, for the payment of assessments that are or might be levied against an employer.
 
@@ -926,11 +928,11 @@ Security for payment of assessment or provision of security
 
 (3) The employer shall, within 30 days after being served with a notice to do so, provide the security required by the Board.
 
-Penalty for non-payment of assessment or provision of security
+### Penalty for non-payment of assessment or provision of security
 
 46. If an assessment is not paid when required by the Board, or security is not provided when required, the Board may assess a penalty in an amount equal to 10 per cent of the unpaid assessment or the value of the security required, the payment of which may be enforced in the same manner as the payment of an assessment.
 
-Decision of the Board
+### Decision of the Board
 
 47. If an employer -
 
@@ -940,7 +942,7 @@ Decision of the Board
 
 (c) contravenes any decisions of the Board, the employer commits an offence under this Act.
 
-Provisional assessment
+### Provisional assessment
 
 48. (1) Where-
 
@@ -950,25 +952,25 @@ Provisional assessment
 
 (2) If it is later determined that the assessment under sub-section (I) of this section, is different from the required assessment, the employer or the Board shall be liable to pay to the other the difference.
 
-Temporary industry
+### Temporary industry
 
-49. (1) Where an employer engages in any industry within the scope of this Act and has not been assessed in respect of it, the Board, if it considers that the industry is to carryon business temporarily, may require the employer to pay or to give security for the payment to the Fund of a sum sufficient to pay the assessment for which the employer may be liable if the industry had been in existence when the last preceding assessment was made.
+49. (1) Where an employer engages in any industry within the scope of this Act and has not been assessed in respect of it, the Board, if it considers that the industry is to carry on business temporarily, may require the employer to pay or to give security for the payment to the Fund of a sum sufficient to pay the assessment for which the employer may be liable if the industry had been in existence when the last preceding assessment was made.
 
 (2) Every employer who defaults in complying with the requirement under sub-section (l) of this section commits an offence under this Act.
 
-Employer commencing or recommencing a business
+### Employer commencing or recommencing a business
 
 50. When an employer commences or recommences a business, the employer shall provide, within 30 days of commencement or recommencement, to the Board the statements required under section 51 of this Act.
 
-Employer ceasing to be an employer
+### Employer ceasing to be an employer
 
 51. A person who ceases to be an employer shall notify the Board within 30 days of cessation and shall provide a statement of the total payroll for the year.
 
-Records of remuneration and operations
+### Records of remuneration and operations
 
 52. Every employer shall keep an accurate account of all remuneration paid to its employees and of any other particular of its operations as may be required by the Board.
 
-Examination
+### Examination
 
 53. (1) Any person authorized by the Board may examine the books and accounts of any employer as the Board deems necessary for administering this Act.
 
@@ -984,7 +986,7 @@ Examination
 
 (7) In this section, an employer includes a person who the Board considers to be an employer or a principal.
 
-Enforcement powers
+### Enforcement powers
 
 54. An officer of the Board may, for the purposes of carrying out his or her duties under this Act and any regulation made thereunder or pursuant to any enactment or law -
 
@@ -1002,7 +1004,7 @@ Enforcement powers
 
 (g) the report arising out of any enquiry, inspection or examination shall be the property of the Board and shall be held in confidence.
 
-Right of appeal
+### Right of appeal
 
 55. (1) A person aggrieved by any decision of the Board may appeal to the Board for a review of such decision.
 
@@ -1012,9 +1014,9 @@ Right of appeal
 
 (4) An appeal shall lie from any decision of the Board under sub-section (1) of this section to the National Industrial Court.
 
-### PART VII – FINANCIAL PROVISIONS
+## PART VII – FINANCIAL PROVISIONS
 
-Establishment of the Compensation Fund
+### Establishment of the Compensation Fund
 
 56. (1) There is established the Employees' Compensation Fund (in this Act referred to as "the Fund") into which shall be credited all moneys, funds or contributions by employers for adequate compensation to employees or their dependants for any death, injury, disability or disease arising out of or in the course of employment.
 
@@ -1032,11 +1034,11 @@ Establishment of the Compensation Fund
 
 (f) any other money that may accrue to the Fund from any other source.
 
-Management of the Fund, etc.
+### Management of the Fund, etc.
 
 57. Subject to this Act, the Fund established under section 56 of this Act shall be managed by the Nigeria Social Insurance Trust Fund Management Board established under the Nigeria Social Insurance Trust Fund Act [1993 No. 73] (in this Act referred to as "the Board").
 
-Expenditures of the Fund
+### Expenditures of the Fund
 
 58. The money in the Fund established under section 56 of this Act shall be applied or expended for -
 
@@ -1052,15 +1054,15 @@ Expenditures of the Fund
 
 (f) carrying out any activity or doing anything with respect to any of the functions of the Board.
 
-Annual estimates, etc.
+### Annual estimates, etc.
 
 59. The Board shall cause to be prepared not later than 31st day of August in each year, an estimate of its income and expenditures lor the succeeding year.
 
-Accounts and audit
+### Accounts and audit
 
 60. The Board shall cause to be kept proper accounts and records of the Fund and such account shall not later than 4 months after the end of each year, be audited by auditors appointed by the Board from the list and in accordance with the guidelines supplied by the Auditor-General for the Federation.
 
-Annual reports, etc.
+### Annual reports, etc.
 
 61. The Board shall not later than 6 months after the end of each year, submit to the President through the Minister, a report on the activities and administration of the Fund during the immediate preceding year and shall -
 
@@ -1068,9 +1070,9 @@ Annual reports, etc.
 
 (b) cause such report to be published and distributed to all the social partners and the National Assembly.
 
-### PART VIII ESTABLISHMENT OF THE INDEPENDENT INVESTMENT COMMITTEE, ETC
+## PART VIII ESTABLISHMENT OF THE INDEPENDENT INVESTMENT COMMITTEE, ETC
 
-Establishment of the Investment Committee
+### Establishment of the Investment Committee
 
 62. (1) There is established the Independent Investment Committee (in this Act referred to as "the Investment Committee") which shall consist of -
 
@@ -1098,7 +1100,7 @@ Establishment of the Investment Committee
 
 (4) of this section and its recommendation thereon to the National Labour Council and the Minister.
 
-Functions of the Investment Committee
+### Functions of the Investment Committee
 
 63. The Investment Committee shall -
 
@@ -1108,13 +1110,13 @@ Functions of the Investment Committee
 
 (c) carry out any duty or activity as the Board may, from time to time, direct.
 
-### PART IX- MISCELLANEOUS PROVISIONS
+## PART IX - MISCELLANEOUS PROVISIONS
 
-Power to make regulations
+### Power to make regulations
 
 64. The Minister may, on the recommendation of the Board, make regulations generally for giving full effect to the provisions of this Act.
 
-Providing false information
+### Providing false information
 
 65. A person required under the Act to provide information to the Board who knowingly provides the Board with any false or misleading information is guilty of an offence and is liable on -
 
@@ -1122,7 +1124,7 @@ Providing false information
 
 (b) each subsequent conviction to imprisonment for a term not exceeding one year or to a fine not exceeding N500,OOO or
 
-Confidentiality
+### Confidentiality
 
 66. (1) No member, employee, agent of the Board or person authorized to make an examination or inquiry under this Act shall disclose or allow to be disclosed, except in the performance of their duties or under authority of the Board, any information obtained in the administration of this Act.
 
@@ -1130,11 +1132,11 @@ Confidentiality
 
 (3) Any person who violates the provisions of this section commits an offence under this Act.
 
-Non-Compellability
+### Non-Compellability
 
 67. No member, employee or agent of the Board shall be required to testify in a civil suit to which the Board is not a party with regard to information obtained in the discharge of a duty or obligation under this Act except when required to do so by the court or in such other circumstances as may be prescribed by the Board from time to time.
 
-Records and notices
+### Records and notices
 
 68. (1) Where the Board sends a notice to an employer that requires to be posted in the employer's workplace, the employer shall post such notices in such prominent location in the workplace readily accessible to the employees.
 
@@ -1142,11 +1144,11 @@ Records and notices
 
 (3) Any order, notice or other document served under sub-section (2) shall be deemed to be served on the date that the post office receipt was signed by the employer.
 
-Illiteracy
+### Illiteracy
 
 69. The Board may waive any requirement under this Act for an illiterate person to provide written notice and may accept instead notice in any form the Board deems appropriate.
 
-Priority as to amounts due to the Fund in the case of employer's insolvency
+### Priority as to amounts due to the Fund in the case of employer's insolvency
 
 70. (1) Notwithstanding anything contained in this Act, where an employer becomes insolvent, any amount due or required by an employer to be paid to the Fund on an assessment made under this Act or on a judgment for it, shall constitute a lien in favour of the Fund payable in priority over all liens, charges or mortgages of every person, wherever created or to be created, with respect to the property or proceeds or property, real, personal or mixed, used in or in connection with or produced in or by the industry with respect to which the employer was assessed or the amount became payable, excepting liens for wages due to employees by their employers.
 
@@ -1156,7 +1158,7 @@ Priority as to amounts due to the Fund in the case of employer's insolvency
 
 property is used in, or in connection with the industry in respect of which the employer was assessed or the amount became payable, or was so used within the period in respect of which assessment are unpaid.
 
-General penalty
+### General penalty
 
 71. (1) Any person who contravenes any provision of this Act for which no specific penalty is provided, commits an offence and shall be liable on conviction to a fine of N20, 000 for the first case of non-compliance or imprisonment for a term not exceeding 1 year or N 100, 000 [or every subsequent case of non-compliance or to both such imprisonment and fine.
 
@@ -1168,7 +1170,7 @@ General penalty
 
 (c) person who was purporting to act in such capacity mentioned in paragraphs (a) and (b) of this sub-section, shall be deemed to have committed the offence unless he proves that the act or omission constituting the offence took place without his knowledge, consent, connivance or neglect or he took reasonable steps to prevent the commission of the offence.
 
-Repeal of Cap. 470 LFN and Savings
+### Repeal of Cap. 470 LFN and Savings
 
 72. (1) The Workmen's Compensation Act, Cap W6 LFN 2004 is repealed.
 
@@ -1176,7 +1178,7 @@ Repeal of Cap. 470 LFN and Savings
 
 (3) Every order, requirement, certificate, notice, direction, decision, authorization, consent, application, request or thing made, issued, given or done under any enactment repealed by this Act shall, if in force at the commencement of this Act, continue to be in force and have effect as if made, issued, given or done under the corresponding provision of this Act.
 
-lnterpretation
+### lnterpretation
 
 73. In this Act-
 
@@ -1234,13 +1236,13 @@ lnterpretation
 
 "work-related" in reference to a disability of an employee means a disability arising out of and in the course of employment of an employee.
 
-Citation
+### Citation
 
 74. This Act may be cited as the Employees' Compensation Act, 2010.
 
-SCHEDULES
+## Schedules
 
-FIRST SCHEDULE
+## First Schedule
 
 List of Occupational Diseases
 
@@ -1312,7 +1314,7 @@ List of Occupational Diseases
 
 1.1.32 Diseases caused by any other chemical agents not mentioned in the preceding items 1.1.1. to 1.1.31. where a link between the exposure of an employee to these chemical agents ancl the diseases suffered is established.
 
-1.2   Diseases caused by physical agents
+1.2 Diseases caused by physical agents
 
 1.2.1. Hearing impairment caused by noise
 
@@ -1372,7 +1374,7 @@ List of Occupational Diseases
 
 (b) forceful exertion
 
-(c) excessivemechanical force concentration
+(c) excessive mechanical force concentration
 
 (d) awkward or non-neutral postures
 
@@ -1418,123 +1420,47 @@ Local or environmental cold may potentate risk
 
 4.1. Miners’ nystamus
 
-SECOND SCHEDULE
+## Second Schedule
 
 PERCENTAGE OF DISABILITY
 
-Injury
+| Injury | Percentage of Disability |
+| --- | --- |
+| Loss of limb | 100 |
+| Loss of both hands or all finger and thumbs | 100 |
+| Loss of both feet | 100 |
+| Total loss of sight | 100 |
+| Total paralysis | 100 |
+| Injuries resulting in being permanently bedridden | 100 |
+| Any other injury resulting in having permanent total disability | 100 |
+| Loss of arm at shoulder | 80 |
+| Loss of arm between elbow and shoulder | 70 |
+| Loss of arm at elbow | 70 |
+| Loss of arm between wrist and elbow | 70 |
+| Loss of arm at wrist | 70 |
+| Loss of 4 fingers | 50 |
+| Loss of thumb | 50 |
+| Loss of index finger | |
+| Loss of middle finger | |
+| Loss of ring finger | |
+| Loss of little finger | |
+| Loss of metacarpals | |
+| Loss of leg – at or above knee | 75 |
+| Loss of leg – at or below knee | 60 |
+| Loss of foot | 40 |
+| Loss of toes – | |
+| Loss of sight of one eye | 30 |
+| Loss of hearing of one ear | 10 |
+| Total loss of hearing | 100 |
+| Loss of remaining eye by one-eyed employee | 100 |
+| Loss of remaining arm by one-armed employee | 100 |
+| Loss of remaining leg by one-legged employee | 100 |
 
-Percentage of Disability
+(1) Total permanent loss of the use of a member shall be treated as loss of such member
 
-Loss of limb
+(2) In the case of a right-handed employee, an injury to the left arm or hand and in the case of a left-handed employee, to right arm or hand shall be rated at 90% of the above percentages.
 
-100
-
-Loss of both hands or all finger and thumbs
-
-100
-
-Loss of both feet
-
-100
-
-Total loss of sight
-
-100
-
-Total paralysis
-
-100
-
-Injuries resulting in being permanently bedridden
-
-100
-
-Any other injury resulting in having permanent total disability
-
-100
-
-Loss of arm at shoulder
-
-80
-
-Loss of arm between elbow and shoulder
-
-70
-
-Loss of arm at elbow
-
-70
-
-Loss of arm between wrist and elbow
-
-70
-
-Loss of arm at wrist
-
-70
-
-Loss of 4 fingers
-
-50
-
-Loss of thumb
-
-50
-
-Loss of index finger
-
-Loss of middle finger
-
-Loss of ring finger
-
-Loss of little finger
-
-Loss of metacarpals
-
-Loss of leg – at or above knee
-
-75
-
-Loss of leg – at or below knee
-
-60
-
-Loss of foot
-
-40
-
-Loss of toes –
-
-Loss of sight of one eye
-
-30
-
-Loss of hearing of one ear
-
-10
-
-Total loss of hearing
-
-100
-
-Loss of remaining eye by one-eyed employee
-
-100
-
-Loss of remaining arm by one-armed employee
-
-100
-
-Loss of remaining leg by one-legged employee
-
-100
-
-(1) Totalpermanent loss of the use of a member shall be treated as loss of such member
-
-(2) Inthe case of a right-handed employee, an injury to the left arm or hand and in the case of a left-handed employee, to right arm or hand shall be rated at 90% of the above percentages.
-
-(3) Wherethere is loss of 2 or more parts of the hand, the percentage of incapacity shall not be more than for loss of the whole hand and necessary lesser percentage shall be applied accordingly.
+(3) Where there is loss of 2 or more parts of the hand, the percentage of incapacity shall not be more than for loss of the whole hand and necessary lesser percentage shall be applied accordingly.
 
 ## Reference
 

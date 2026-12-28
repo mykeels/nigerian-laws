@@ -1,4 +1,10 @@
-# 
+# Public Enterprises (Privatisation and Commercialisation) Act
+
+CAP. P38 L.F.N. 2004
+
+> **Incomplete.** Only part of this law is here.
+>
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 2. Tafawa Balewa Square Management Committee.
 

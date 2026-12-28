@@ -1,6 +1,10 @@
-# 
+# Advertising Practitioners (Registration, etc.) Act
 
-ARRANGEMENT OF SECTIONS
+CAP. A7 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 ### Part
 
@@ -58,7 +62,7 @@ An Act to establish a council for advertising practitioners and to make provisio
 
 COMMENCEMENT: 27th December, 1988
 
-### PART I: Establishment of the Advertising Practitioners Council of Nigeria, etc.
+## PART I : Establishment of the Advertising Practitioners Council of Nigeria, etc.
 
 1. There is hereby established for advertising practitioners a body to be known as the Advertising Practitioners Council of Nigeria (in this Act referred to as "the Council") which shall be charged with the general duty of-
 
@@ -114,7 +118,7 @@ Fund of the Council
 
 (i) the remuneration and allowances of the Registrar and other employees of the Council;
 
-(ii) such reasonable travelling and subsistence allowance of members of the Council in respect of the time spent on the business of the Council as    the Council, may, with the approval of the Minister, determine; and
+(ii) such reasonable travelling and subsistence allowance of members of the Council in respect of the time spent on the business of the Council as the Council, may, with the approval of the Minister, determine; and
 
 (iii) any other expenses incurred by the Council in the discharge of its functions under this Act.
 
@@ -140,7 +144,7 @@ Registrar and other staff of the Council
 
 (5) The Registrar and other employees of the Council shall hold office on such terms and conditions as the Council may, with the approval of the Minister, determine.
 
-### PART II: Registration
+## PART II : Registration
 
 Preparation and maintenance of register
 
@@ -226,7 +230,7 @@ Registration
 
 (6) The Council shall, from time to time, publish in the Federal Gazette particulars of the qualifications for the time being accepted for registration.
 
-### PART III: Training
+## PART III : Training
 
 Approval of courses
 
@@ -244,11 +248,11 @@ Approval of courses
 
 (b) afford each such person an opportunity of making to the Council representation with regard to the proposal; and
 
-(c) take into consideration any representations made in respect of the proposal in pursuance of paragraph (b) ofthis subsection.
+(c) take into consideration any representations made in respect of the proposal in pursuance of paragraph (b) of this subsection.
 
 (3) In respect of any period during which the approval of the Council under this section for a course, institution or qualification is withdrawn, the course, institution or qualification shall not be treated as approved under this section but the withdrawal of such an approval shall not prejudice the registration or eligibility for registration of any person who by virtue of the approval was registered or eligible for registration immediately before the approval was withdrawn.
 
-(4) The giving or withdrawal of an approval under this section shall have effect from such date, after the execution of the instrument signifying the giving or withdrawal of the approval, as the Council may specify in the instrument, and the Council shall-
+(4) The giving or withdrawal of an approval under this section shall have effect from such date, after the execution of the instrument signifying the giving or withdrawal of the approval, as the Council may specify in the instrument, and the Council shall-
 
 (a) as soon as may be, publish a copy of every instrument in the Federal Gazette; and
 
@@ -278,7 +282,7 @@ Power of the Council to consider matters relating to training, etc.
 
 (2) The Minister may require the Council to advise him on any matter referred to in subsection (1) of this section.
 
-### PART IV: Privileges of Registered Persons and Offences by Unregistered Persons
+## PART IV : Privileges of Registered Persons and Offences by Unregistered Persons
 
 Certificate invalid if given by unregistered person
 
@@ -320,7 +324,7 @@ Burden of proof
 
 21. In any criminal proceedings against any person upon a charge of having performed an act which constitutes an offence if performed by an unregistered person, the person charged shall be deemed to be unregistered unless he proves the contrary.
 
-### PART V: Discipline
+## PART V : Discipline
 
 Establishment of the Disciplinary Committee and Investigating Panel
 
@@ -334,7 +338,7 @@ Establishment of the Disciplinary Committee and Investigating Panel
 
 (b) deciding whether the case should be referred to the Disciplinary Committee.
 
-(4) TheInvestigating Panel shall be appointed by the Council and shall consist of five members of the Council.
+(4) The Investigating Panel shall be appointed by the Council and shall consist of five members of the Council.
 
 (5) The provisions of the Second Schedule to this Act shall, in so far as is applicable to the Disciplinary Committee and the Investigating Panel respectively, have effect with respect to those bodies.
 
@@ -452,7 +456,7 @@ Appeal to the Court of Appeal 28. (1) Where the Disciplinary Committee-
 
 (d) make such other order as to costs or otherwise as may to it seem just, but no proceedings before the Disciplinary Committee shall be set aside by reason only of informality in those proceedings which did not embarrass or prejudice the appellant.
 
-### PART VI: Supplementary
+## PART VI : Supplementary
 
 Regulations
 
@@ -488,11 +492,11 @@ Short title
 
 31. This Act may be cited as the Advertising Practitioners (Registration, etc.) Act.
 
-SCHEDULES
+## Schedules
 
 FIRST SCHEDULE: Section 2 (2)
 
-Qualificationand Tenure of Office of Members
+Qualification and Tenure of Office of Members
 
 1. (1) A person, other than a person appointed under section 2 (1) (d) of this Act, shall not be a member of the Council unless he is a citizen of Nigeria and is registered as a member of the profession.
 
@@ -564,7 +568,7 @@ The Disciplinary Committee
 
 (f) for requiring in a case where it is alleged that the person who is the subject of the proceedings is guilty of infamous conduct in any professional respect, that where the Disciplinary Committee judges that the allegation has not been proved, it shall record a finding that the person is not guilty of such conduct in respect of the matter to which the allegation relates;
 
-(g) for publishing in the Federal Gazette ofnotice of any direction of the Disciplinary Committee which has taken effect, providing that, a person's name shall be struck off from the register.
+(g) for publishing in the Federal Gazette of notice of any direction of the Disciplinary Committee which has taken effect, providing that, a person's name shall be struck off from the register.
 
 2. (1) For the purpose of advising the Disciplinary Committee on questions of law arising in proceedings before it, there shall in such proceedings be an assessor to the Disciplinary Committee who shall be appointed by the Council on the recommendation of the Attorney-General of the Federation and shall be a legal practitioner of not less than seven years' standing.
 
@@ -596,21 +600,19 @@ Miscellaneous
 
 10. Any expenses of the Disciplinary Committee, the Investigating Panel or the Standards Panel shall be defrayed by the Council.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
-List of Subsidiary Legislation
+### List of Subsidiary Legislation
 
 1. Advertising Practitioners (Disciplinary Committee) Rules: S.1. 2 of 1999
 
-ARRANGEMENT OF RULES
+### Arrangement of Rules
 
 RULE NO.
 
 RULE TITLE
 
-1
-
-Reference of case to Committee
+1. Reference of case to Committee
 
 2
 
@@ -668,9 +670,9 @@ ADVERTISING PRACTITIONERS (DISCIPLINARY COMMITTEE) RULES: UNDER PARAGRAPH 1, SEC
 
 Proceedings before the Committee
 
-Reference of case to Committee
+### Reference of case to Committee
 
-1. Inany case where in pursuance of section 21 (3) of the Act the Panel is of the opinion that a prima facie case is made against an advertising practitioner, the Panel shall prepare a report of the case and formulate any appropriate charge or charges and forward them to the Secretary together with all the documents considered by the Panel.
+1. In any case where in pursuance of section 21 (3) of the Act the Panel is of the opinion that a prima facie case is made against an advertising practitioner, the Panel shall prepare a report of the case and formulate any appropriate charge or charges and forward them to the Secretary together with all the documents considered by the Panel.
 
 ### Parties and appearance
 
@@ -716,11 +718,11 @@ False evidence
 
 Findings and costs
 
-9. If after the hearing, the Committee adjudges that the charge of professional        misconduct has not been proved, the Committee-
+9. If after the hearing, the Committee adjudges that the charge of professional misconduct has not been proved, the Committee-
 
 (a) shall record a finding that the respondent is not guilty of such conduct in respect of the matters to which the charge relates;
 
-(b) may, nevertheless, order any party (except the complainant) to pay the costs of the proceedings if, having     regard to his conduct and to all the circumstances of the case, the Committee thinks fit so to order.
+(b) may, nevertheless, order any party (except the complainant) to pay the costs of the proceedings if, having regard to his conduct and to all the circumstances of the case, the Committee thinks fit so to order.
 
 Publication of Committee's findings
 
@@ -758,7 +760,7 @@ Citation
 
 SCHEDULE: [Rule 3.]
 
-HEARING NOTICE
+### HEARING NOTICE
 
 Notice of Hearing by the Advertising Practitioners Disciplinary Committee
 

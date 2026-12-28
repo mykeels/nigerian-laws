@@ -1,14 +1,18 @@
-# 
+# Nigerian Christian Pilgrim Commission (Establishment) Act, 2007
+
+Act No. 32 of 2007
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 ______________________________________________
 
-EXPLANATORY MEMORANDUM
+## Explanatory Memorandum
 
-ThisAct repeals the Nigeria Pilgrim Act, 1989 Cap 346, Laws of the Federation, 1990 and establishes the Nigerian Christian Pilgrim Commission (Establishment) Act, 2007 with the responsibility for coordinating, supervising, licensing, regulating and performing oversight function over the affairs of Christian pilgrims nationwide.
+This Act repeals the Nigeria Pilgrim Act, 1989 Cap 346, Laws of the Federation, 1990 and establishes the Nigerian Christian Pilgrim Commission (Establishment) Act, 2007 with the responsibility for coordinating, supervising, licensing, regulating and performing oversight function over the affairs of Christian pilgrims nationwide.
 
 ______________________________________________
 
-ARRANGEMENTOF SECTIONS
+## Arrangement of Sections
 
 1. Establishment of the National Christian Pilgrim Commission.
 
@@ -32,7 +36,7 @@ ARRANGEMENTOF SECTIONS
 
 11. Financial Provisions.
 
-12     Registration of Pilgrim Travel Agencies
+12 Registration of Pilgrim Travel Agencies
 
 13. Register of pilgrims travel agencies.
 
@@ -56,19 +60,19 @@ ARRANGEMENTOF SECTIONS
 
 CITATION
 
-AnAct to re-organize the role of the Federal Government in the co-ordination of Christian Pilgrim matters, the consequential repeal of the Nigerian Pilgrims Act, 1989 and to establish  a National Pilgrim Commission that will licence, regulate, perform oversight and supervisory functions over other bodies and agencies and for related matters.
+An Act to re-organize the role of the Federal Government in the co-ordination of Christian Pilgrim matters, the consequential repeal of the Nigerian Pilgrims Act, 1989 and to establish a National Pilgrim Commission that will licence, regulate, perform oversight and supervisory functions over other bodies and agencies and for related matters.
 
 COMMENCEMENT [28th of May 2007]
 
-ENACTEDby the National Assembly of the Federal Republic of Nigeria-
+ENACTED by the National Assembly of the Federal Republic of Nigeria-
 
-Establishmentof the National Christian Pilgrim Commission.
+## Establishment of the National Christian Pilgrim Commission.
 
 1.-(1)There is established a body to be known as the “Nigerian Christian Pilgrim Commission" which shall be a body corporate with perpetual succession and a common seal.
 
 (2) The Commission may sue and be sued in its corporate name, hold, acquire and dispose of any property, movable or immovable.
 
-Compositionof the Commission.
+## Composition of the Commission.
 
 2.-(1) The commission shall consist of-
 
@@ -100,7 +104,7 @@ Compositionof the Commission.
 
 (5) The supplementary provision contained in the Schedule to this Act may be applied to the proceedings of the Commission and its organs.
 
-Functionsof the Commission.
+## Functions of the Commission.
 
 3. The Commission shall -
 
@@ -126,7 +130,7 @@ Functionsof the Commission.
 
 (i) do such other things that are conducive or incidental to the discharge of the foregoing functions provided that this subsection shall not be interpreted to be conferring any additional functions on the Commission.
 
-Tenureof office of members of the Commission.
+## Tenure of office of members of the Commission.
 
 4.(1) The Chairman and members of the Commission shall hold office for a term of five years, renewable for a further and final term of five years;
 
@@ -146,13 +150,13 @@ Tenureof office of members of the Commission.
 
 (d) he is guilty of serious misconduct in relation-to his duties.
 
-5. Cessation of membership.
+## 5. Cessation of membership.
 
-PilgrimSavings Scheme.
+## Pilgrim Savings Scheme.
 
 6. The Commission may regulate/supervise the establishment of Pilgrim Savings Scheme by those who want to adopt the approach, and the Commission may set up a Board of Trustees, for the savings schemes, comprising of persons of high integrity who are not members of the Commission.
 
-Secretaryof the Commission.
+## Secretary of the Commission.
 
 7.-(1) There shall be an Administrative/Accounting Officer of the Commission to be known as the Secretary not below the rank of Director equivalent in the Federal Civil Service.
 
@@ -162,21 +166,21 @@ Secretaryof the Commission.
 
 (4) Subject to the provisions of this section, the Secretary shall hold office on such term as to emoluments and otherwise the National Income Salaries and Wages Commission may determine.
 
-Otheremployees of the Commission.
+## Other employees of the Commission.
 
 8. The Commission may appoint such other persons to be employees of the Commission as the Commission may determine, to assist the Secretary in the discharge of the functions under this Act.
 
-Remunerationand tenure of employees.
+## Remuneration and tenure of employees.
 
 9. The Commission shall determine the remuneration and allowances of employees in consultation with National Income, Salaries and Wages Commission.
 
-Pensions
+## Pensions
 
 10.(1) Service in the Commission shall be approved service for the purpose of the Pensions Act and, accordingly, officers and other persons employed in the Commission shall in respect of their service in the Commission be entitled to pensions, gratuities and other retirement benefits as are prescribed there under, so that nothing in this Act shall prevent the appointment of a person to any office on terms which preclude the grant of pensions and gratuity in respect of that office.
 
 (2) For the purpose of the application of the provisions of the Pensions Act, any power exercisable there under by a Minister or other authority of the Federal Government (not being power to make regulations under Section 23 thereof) is hereby vested in and shall be exercised by the Commission and not by any other person or authority.
 
-Financial Provisions.
+## Financial Provisions.
 
 11.-(1) The funds of the Commission shall consist of -
 
@@ -196,7 +200,7 @@ Financial Provisions.
 
 (5) The Commission shall open and operate bank accounts and may take advances, borrow money or undertake financial transaction in accordance with extant financial regulation.
 
-Registrationof Pilgrim Travel Agencies
+Registration of Pilgrim Travel Agencies
 
 12.(1) Persons experienced in the handling of Pilgrimages within the meaning of this Act may apply to the Commission for license to establish pilgrim travel agencies or if established as such by any means before the commencement of this Act they may apply for registration hereunder; and subject thereto no Pilgrims Travel Agency shall be recognised by the Commission or be entitled to operate as an agency unless and until so registered under this Act.
 
@@ -204,21 +208,21 @@ Registrationof Pilgrim Travel Agencies
 
 (3) Every applicant shall deposit with the Commission, in addition to any payment as a registration fee, an amount to be fixed from time to time by the Commission:
 
-PROVIDEDthat if the application is refused, the amount deposited but not the registration fee shall be returned to the applicant.
+PROVIDED that if the application is refused, the amount deposited but not the registration fee shall be returned to the applicant.
 
 (4) The Secretary shall prepare and maintain a register of every agency licensed by the Commission under this Act, and the register shall be kept in such form as the Commission may approve; and when so prepared, the Secretary shall thereafter amend it from time to time as Commission may require, and save in respect of the first pilgrimage after the commencement of this Act, not later than six months before the commencement of a pilgrimage, the Secretary shall, as directed by the Commission, publish the name and addresses of all agencies licensed for the purposes of the pilgrimage.
 
-Delegationof functions.
+Delegation of functions.
 
 13.-(1) The Commission may in respect of a pilgrimage, delegate any of its functions in section 3 of this Act to the Authority charged with the responsibility for the general care and welfare of pilgrims in any of the States of the Federation and the Federal Capital Territory, if satisfied that it is in the best interest of the pilgrims to do so.
 
 (2) Where the Commission delegates its functions under sub-section (1) of this section, it shall be subject to any conditions which the Commission may reasonably impose and the agency shall be deemed to have applied for and been granted a license under this Act and the provisions as to registration shall have effect accordingly.
 
-Reportof pilgrimage by the Commission
+Report of pilgrimage by the Commission
 
 14. The Commission shall, not later than three months after pilgrimage, prepare and submit to the President, a report on the pilgrimage for each year.
 
-Powerto defer Pilgrimage in certain cases.
+Power to defer Pilgrimage in certain cases.
 
 15. Where the Commission is satisfied that a person has committed an offence or misconduct, specified by the Commission in the regulations made pursuant to section 18 of this Act, the Commission may, disqualify that person from undertaking any pilgrimage organized or supervised by the Commission pursuant to this Act and the disqualification shall have effect for such period as the Commission may specify.
 
@@ -286,7 +290,7 @@ Interpretation.
 
 "State"means any State Government, or organ of such a State Government, of the Federal Republic of Nigeria.
 
-ItIs Declared In This Act-
+It Is Declared In This Act-
 
 (a) any reference to the singular shall include the plural and vice versa; and
 

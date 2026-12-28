@@ -1,6 +1,10 @@
-# 
+# Federal Mortgage Bank of Nigeria Act
 
-ARRANGEMENT OF SECTIONS
+CAP. F16 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 ### PART I - Establishment of Federal Mortgage Bank of Nigeria and its Board of Directors
 
@@ -28,13 +32,13 @@ ARRANGEMENT OF SECTIONS
 
 10. Secretary and other staff of the Mortgage Bank.
 
-### PART IV -  Capital of the Bank, etc.
+### PART IV - Capital of the Bank, etc.
 
 11. Capital.
 
 12. General reserve fund.
 
-### PART V -  FinancialProvisions
+### PART V - Financial Provisions
 
 13. Borrowing powers.
 
@@ -62,7 +66,7 @@ ARRANGEMENT OF SECTIONS
 
 24. Short title.
 
-SCHEDULE
+### Schedule
 
 Proceedings of the Board
 
@@ -70,13 +74,13 @@ FEDERAL MORTGAGE BANK OF NIGERIA ACT
 
 An Act to establish the Federal Mortgage Bank of Nigeria to provide long-term credit facilities to mortgage institutions in Nigeria and encourage and promote the development of mortgage institutions at the rural, local, State and Federal levels.
 
-August, 1993]                                             [Commencement. ]
+August, 1993] [Commencement. ]
 
-### PART I
+## PART I
 
 Establishment of the Federal Mortgage Bank of Nigeria and its Board of Directors
 
-1. Establishment of the Federal Mortgage Bank of Nigeria
+### 1. Establishment of the Federal Mortgage Bank of Nigeria
 
 (1) There is hereby established a mortgage bank to be known as the Federal Mortgage Bank of Nigeria (in this Act referred to as "the Mortgage Bank").
 
@@ -88,7 +92,7 @@ Establishment of the Federal Mortgage Bank of Nigeria and its Board of Directors
 
 (c) may for the purpose of its functions and subject to the Land Use Act, acquire, hold or dispose of property, whether movable or immovable.
 
-2. Establishment of the Board of Directors
+### 2. Establishment of the Board of Directors
 
 (1) There is hereby established for the Mortgage Bank a board of directors (in this Act referred to as "the Board") which shall comprise-
 
@@ -108,9 +112,9 @@ Establishment of the Federal Mortgage Bank of Nigeria and its Board of Directors
 
 (3) The members of the Board shall be paid such allowances as the Mortgage Bank in a general meeting may, from time to time, approve.
 
-(4) The provisions of the Schedule to this Act shall have effect with respect to the proceedings of the Board and the other matters mentionedtherein.
+(4) The provisions of the Schedule to this Act shall have effect with respect to the proceedings of the Board and the other matters mentioned therein.
 
-3. Tenure of Office
+### 3. Tenure of Office
 
 (1) A member of the Board appointed, otherwise than by office, shall hold office for a term of four years, and subject to the provisions of subsection (2) of this section, shall be eligible for reappointment for only one further term of four years.
 
@@ -118,7 +122,7 @@ Establishment of the Federal Mortgage Bank of Nigeria and its Board of Directors
 
 (a) he resigns as a member by notice in writing under his hand addressed to the Minister; or
 
-(b) he becomes bankrupt, suspends payment of his debts or compounds with his creditors;            or
+(b) he becomes bankrupt, suspends payment of his debts or compounds with his creditors; or
 
 (c) he is convicted of an offence involving dishonesty or fraud; or
 
@@ -128,7 +132,7 @@ Establishment of the Federal Mortgage Bank of Nigeria and its Board of Directors
 
 (f) the Minister is satisfied that it is not in the interest of the Mortgage Bank for the member to continue in office and notifies the member in writing to that effect.
 
-4. Removal from office of members of the Board
+### 4. Removal from office of members of the Board
 
 (1) If it appears to the Board that a member of the Board, other than an ex-officio member, should be removed from office on the grounds of misconduct or inability to perform the functions of his office, the Board shall make a recommendation through the Minister to the President.
 
@@ -136,15 +140,15 @@ Establishment of the Federal Mortgage Bank of Nigeria and its Board of Directors
 
 (3) Notwithstanding the provisions of subsection (1) of this section, the President may remove a member of the Board from office if he is satisfied that it is in the public interest so to do.
 
-### PART II
+## PART II
 
 Functions and Powers
 
-5. Functions of the Mortgage Bank
+### 5. Functions of the Mortgage Bank
 
 The functions of the Mortgage Bank shall be to-
 
-(a) provide long-term credit facilities to mortgage institutions in Nigeria at such rates and  such terms as may be determined by the Board in accordance with the policy directed by the Federal Government, being rates and terms designed to enable the mortgage institutions to grant comparable facilities to Nigerian individuals desiring to acquire houses of their own;
+(a) provide long-term credit facilities to mortgage institutions in Nigeria at such rates and such terms as may be determined by the Board in accordance with the policy directed by the Federal Government, being rates and terms designed to enable the mortgage institutions to grant comparable facilities to Nigerian individuals desiring to acquire houses of their own;
 
 (b) license and encourage the emergence and growth of the required number of viable secondary mortgage institutions to service the need of housing delivery in all parts of Nigeria;
 
@@ -152,31 +156,31 @@ The functions of the Mortgage Bank shall be to-
 
 (d) supervise and control the activities of mortgage institutions in Nigeria;
 
-(e) collect, manage and administer the National Housing Fund in accordance with the  provisions of the National Housing Fund Act;
+(e) collect, manage and administer the National Housing Fund in accordance with the provisions of the National Housing Fund Act;
 
-(f) do anything and enter into any transaction which in the opinion of the Board is necessary to  ensure the proper performance of its functions under this Act.
+(f) do anything and enter into any transaction which in the opinion of the Board is necessary to ensure the proper performance of its functions under this Act.
 
-6. Powers of the Mortgage Bank
+### 6. Powers of the Mortgage Bank
 
 (1) Without prejudice to the generality of section 5 of this Act, the Mortgage Bank shall have power to-
 
-(a) accept deposits and savings from mortgage institutions and other institutional   depositors;
+(a) accept deposits and savings from mortgage institutions and other institutional depositors;
 
-(b) issue its own securities, including debentures and bonds under Federal Government  guarantees and issue promissory notes and other bills of exchange for the purpose of raising funds from financial institutions;
+(b) issue its own securities, including debentures and bonds under Federal Government guarantees and issue promissory notes and other bills of exchange for the purpose of raising funds from financial institutions;
 
-(c) establish a sinking fund for the redemption of securities by the Mortgage Bank and  provide for contributions by it to the sinking fund;
+(c) establish a sinking fund for the redemption of securities by the Mortgage Bank and provide for contributions by it to the sinking fund;
 
-(d) carry out research aimed at improving housing patterns and standards in both urban  and rural areas of Nigeria;
+(d) carry out research aimed at improving housing patterns and standards in both urban and rural areas of Nigeria;
 
-(e) carry out research on mortgage finance activities and the building construction industry  in Nigeria;
+(e) carry out research on mortgage finance activities and the building construction industry in Nigeria;
 
 (f) organise and operate, in collaboration with reputable insurance companies, a mortgage protection system designed to guarantee liquidity to mortgage institutions as well as afford them the opportunity of having liberal premium terms; and
 
-(g) do anything and enter into any transaction which in its opinion is necessary to ensure   the proper performance of its functions under this Act.
+(g) do anything and enter into any transaction which in its opinion is necessary to ensure the proper performance of its functions under this Act.
 
 (2) The liability of the Mortgage Bank, which may be incurred in connection with the exercise of the Mortgage Bank's powers under subsection (1) of this section, shall be re-discountable with the Central Bank of Nigeria.
 
-7. Functions of the Board
+### 7. Functions of the Board
 
 The Board shall, subject to the general direction of the Minister, be responsible for-
 
@@ -194,25 +198,25 @@ The Board shall, subject to the general direction of the Minister, be responsibl
 
 (g) appointing and approving fees for external auditors; and
 
-(h) carrying out such other activities connected with or incidental to the other functions of  the Board.
+(h) carrying out such other activities connected with or incidental to the other functions of the Board.
 
-8. Powers of the Board
+### 8. Powers of the Board
 
 The Board shall have power-
 
 (a) to acquire offices and other premises for the use of the Mortgage Bank;
 
-(b) to fix terms and conditions of service including remuneration of the employees of the  Mortgage Bank;
+(b) to fix terms and conditions of service including remuneration of the employees of the Mortgage Bank;
 
-(c) establish such zonal and other branches of the Mortgage Bank as it may deem necessary  for the proper performance of its functions; and
+(c) establish such zonal and other branches of the Mortgage Bank as it may deem necessary for the proper performance of its functions; and
 
 (d) to do such other things as are necessary for the successful performance of its functions under this Act.
 
-### PART III
+## PART III
 
 Staff of the Mortgage Bank
 
-9. Managing Director and Executive Directors of the Mortgage Bank
+### 9. Managing Director and Executive Directors of the Mortgage Bank
 
 (1) There shall be appointed for the Mortgage Bank, by the President, the following officers, that is-
 
@@ -226,7 +230,7 @@ Staff of the Mortgage Bank
 
 (4) Subject to subsection (3) of this section, the Managing Director and Executive Directors shall each hold office on such terms and conditions as may be specified in their letters of appointment.
 
-10. Secretary and other staff of the Mortgage Bank
+### 10. Secretary and other staff of the Mortgage Bank
 
 (1) The Board shall appoint a Secretary to the Mortgage Bank who shall-
 
@@ -240,11 +244,11 @@ Staff of the Mortgage Bank
 
 (3) The terms and conditions of service (including remuneration, allowances and pension benefits) of the secretary to the Mortgage Bank and other employees of the Mortgage Bank shall be as may be determined by the Board.
 
-### PART IV
+## PART IV
 
 Capital of the Mortgage Bank, etc.
 
-11. Capital
+### 11. Capital
 
 (1) The capital of the Mortgage Bank shall consist of equity and loan capital.
 
@@ -252,7 +256,7 @@ Capital of the Mortgage Bank, etc.
 
 (3) The loan capital of the Mortgage Bank shall be provided by the Federal Government in such amount and on such terms as may be determined by the Minister.
 
-12. General reserve fund
+### 12. General reserve fund
 
 (1) The Mortgage Bank shall establish a general reserve fund to which shall be allocated from the net profits of the Mortgage Bank at the end of each financial year of the Mortgage Bank-
 
@@ -264,11 +268,11 @@ Capital of the Mortgage Bank, etc.
 
 (3) The remainder of the net profits, if any, shall be paid to the shareholders.
 
-### PART V
+## PART V
 
 Financial Provisions
 
-13. Borrowing powers
+### 13. Borrowing powers
 
 (1) Without prejudice to section 6 of this Act, the Mortgage Bank shall not, except with the approval of the Minister, borrow from any source any money exceeding its share capital.
 
@@ -278,11 +282,11 @@ Financial Provisions
 
 (4) The Federal Government may guarantee foreign loans in such manner and on such terms as it may deem fit and ensure the redemption and the repayment by the Mortgage Bank.
 
-14. Funds of the Mortgage Bank
+### 14. Funds of the Mortgage Bank
 
 (1) Without prejudice to section 13 of this Act, the Mortgage Bank shall maintain a fund which shall consist of-
 
-(a) such sums as may, from time to time, be provided by the Federal Government for the  purpose of this section by way of grant or loan or otherwise;
+(a) such sums as may, from time to time, be provided by the Federal Government for the purpose of this section by way of grant or loan or otherwise;
 
 (b) such sums as may be paid to the Mortgage Bank in the course of its operations;
 
@@ -294,47 +298,47 @@ Financial Provisions
 
 (f) such other moneys as may, from time to time, accrue to the Mortgage Bank.
 
-15. Expenditure of the Mortgage Bank
+### 15. Expenditure of the Mortgage Bank
 
 The Mortgage Bank may, from time to time, apply the proceeds of the fund established in pursuance of section 14 (1) of this Act-
 
 (a) to the cost of administration of the Mortgage Bank;
 
-(b) to paying or reimbursing members of the Board or of any committee set up by the  Board for expenses as may be expressly authorised by the Board;
+(b) to paying or reimbursing members of the Board or of any committee set up by the Board for expenses as may be expressly authorised by the Board;
 
-(c) to the payment of the salaries, fees or other remuneration, allowances, pensions and  gratuities payable to the officers and other employees of the Mortgage Bank;
+(c) to the payment of the salaries, fees or other remuneration, allowances, pensions and gratuities payable to the officers and other employees of the Mortgage Bank;
 
 (d) for the maintenance of any property vested in the Mortgage Bank;
 
 (e) to the payment of all expenses incurred on behalf of the Mortgage Bank; and
 
-(f) to and in connection with performing all or any of the functions of the Mortgage Bank  and the Board.
+(f) to and in connection with performing all or any of the functions of the Mortgage Bank and the Board.
 
-16. Annual accounts of the Mortgage Bank
+### 16. Annual accounts of the Mortgage Bank
 
 (1) The Board shall, in respect of each year, keep proper accounts of the revenue and expenditure of the Mortgage Bank and of all deposits received and repaid and interests credited to depositors during the year, from 1 January to the 31 December of the same year, together with a statement of the assets and liabilities of the Mortgage Bank.
 
 (2) The accounts of the Mortgage Bank kept under subsection (1) of this section shall, after being audited and certified by an auditor appointed from the list and in accordance with guidelines supplied by the Auditor-General for the Federation, be submitted to the Minister and shall thereafter be published by the Mortgage Bank in selected national newspapers for general information.
 
-17. Annual report
+### 17. Annual report
 
 The Mortgage Bank shall prepare and submit to the President through the Minister, in such form as the Minister may direct and not later than 30 June in each year, a report on the activities of the Mortgage Bank during the immediately preceding year and shall include in the report a copy of the audited accounts of the Mortgage Bank for that year and the Auditor-General's report thereon.
 
-### PART VI
+## PART VI
 
 Miscellaneous
 
-18. Offices and branches
+### 18. Offices and branches
 
 The Bank may, subject to the approval of the Board, open offices and branches in such parts of Nigeria as the Board may decide and appoint agents and correspondents in accordance with the decision of the Board.
 
-19. Exemptions
+### 19. Exemptions
 
 (1) The Mortgage Bank shall be exempt from the payment of income tax, and the provisions of any enactment relating to taxation of companies shall not apply to the Mortgage Bank.
 
 (2) The provisions of the Banks and Other Financial Institutions Act shall not apply to the Bank.
 
-20. Service of documents
+### 20. Service of documents
 
 A summons, notice or other document required or authorised to be served on the Mortgage Bank under the provisions of this Act or any other enactment or law may be served by-
 
@@ -342,7 +346,7 @@ A summons, notice or other document required or authorised to be served on the M
 
 (b) by sending it by registered post addressed to the Managing Director at the principal office of the Mortgage Bank.
 
-21. Repeal, Savings, etc.
+### 21. Repeal, Savings, etc.
 
 (1) The Federal Mortgage Bank Act (in this section referred to as "the repealed enactment") is hereby repealed and the Board established thereunder is hereby dissolved.
 
@@ -362,7 +366,7 @@ A summons, notice or other document required or authorised to be served on the M
 
 (7) Notwithstanding the repeal of the enactment referred to in this section, if the Board thinks it expedient that any vacancy in the Mortgage Bank or Company should be filled by a person holding office at the commencement of this Act in the Mortgage Bank, it may employ that person by way of transfer to the Bank and the previous service in the Mortgage Bank by the person shall count as service for the purposes of any pension subsequently payable by the Bank.
 
-22. Regulations
+### 22. Regulations
 
 The Board may make regulations with respect to any of the following matters, that is-
 
@@ -378,7 +382,7 @@ The Board may make regulations with respect to any of the following matters, tha
 
 (f) any other matter that may be incidental or supplemental to the functions of the Mortgage Bank under this Act.
 
-23. Interpretation
+### 23. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -402,11 +406,11 @@ In this Act, unless the context otherwise requires-
 
 "Mortgage institution" means any person whose principal business is the advancing of money on the security of a mortgage.
 
-24. Short title
+### 24. Short title
 
-This Act may be cited as the Federal Mortgage Bank of NigeriaAct.
+This Act may be cited as the Federal Mortgage Bank of Nigeria Act.
 
-SCHEDULE
+## Schedule
 
 [Section 2 (4).]
 
@@ -416,9 +420,9 @@ Proceedings of the Board
 
 (a) the holding of meetings;
 
-(b) noticesto be given of those meetings and the proceedings thereat;
+(b) notices to be given of those meetings and the proceedings thereat;
 
-(c) the keeping of minutes, and the custody, production and inspection of those minutes;  and
+(c) the keeping of minutes, and the custody, production and inspection of those minutes; and
 
 (d) the opening, keeping, closing and auditing of accounts.
 
@@ -456,7 +460,7 @@ Miscellaneous
 
 FEDERAL MORTGAGE BANK OF NIGERIA ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

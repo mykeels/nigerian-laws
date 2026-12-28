@@ -1,16 +1,20 @@
-# 
+# Finance (Control and Management) Act
 
-EXPLANATORY MEMORANDUM
+CAP. F26 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Explanatory Memorandum
 
 An Act to provide for the control and management of the public finances of the Federation and for matters connected therewith.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Short title.
 
 2. Interpretation.
 
-### PART I- General supervision and control
+### PART I - General supervision and control
 
 3. Legislative control and management of the public finances.
 
@@ -56,7 +60,7 @@ ARRANGEMENT OF SECTIONS
 
 20. Interest and investment fluctuation to accrue to certain funds.
 
-21. Interest and investment fluctuation to accrue to Consolidated Revenue Fund in certain cases.
+21. Interest and investment fluctuation to accrue to Consolidated Revenue Fund in certain cases.
 
 22. Fluctuation in value of investments.
 
@@ -68,7 +72,7 @@ Miscellaneous
 
 24. Annual accounts of all funds.
 
-SCHEDULES
+### Schedules
 
 FIRST SCHEDULE - Public Funds of the Federation
 
@@ -80,13 +84,13 @@ FINANCE (CONTROL AND MANAGEMENT) ACT
 
 An Act to provide for the control and management of the public finances of the Federation and for matters connected therewith.
 
-[31st July, 1958]                                                        [Commencement.]
+[31st July, 1958] [Commencement.]
 
-1. Short title
+## 1. Short title
 
 This Act may be cited as the Finance (Control and Management) Act.
 
-2. Interpretation
+## 2. Interpretation
 
 (1) In this Act, unless the context otherwise requires-
 
@@ -118,27 +122,27 @@ This Act may be cited as the Finance (Control and Management) Act.
 
 (3) A reference to the Minister in this Act in relation to the signing or issue of a warrant shall imply a similar authority enabling the President to sign or issue such warrant.
 
-### PART I - General supervision and control
+## PART I - General supervision and control
 
-3. Legislative control and management of the public finances
+### 3. Legislative control and management of the public finances
 
 The Minister shall so supervise the expenditure and finances of the Federation as to ensure that a full account is made to the Legislature and its financial control is maintained and for such purpose shall, subject to the provisions of the Constitution of the Federal Republic of Nigeria 1999 and of this Act, have the management of the Consolidated Revenue Fund and the supervision and control of all matters relating to the financial affairs of the Federation which are not by law assigned to any other Minister.
 
 [Cap. C23.]
 
-4. Minister's instructions to be complied with, and powers to inspect, etc.
+### 4. Minister's instructions to be complied with, and powers to inspect, etc.
 
 (1) Every person concerned in or responsible for the collection, receipt, custody, issue or payment of public moneys, stores, stamps, investments, securities, or negotiable instruments, whether the property of Government or on deposit with or entrusted to Government or any public officer in his official capacity either alone or jointly with any public officer or any other person, shall obey all instructions that may, from time to time, be issued by the Minister or by direction of the Minister in respect to the custody and handling of the same and accounting therefore.
 
 (2) The Permanent Secretary exercising supervision over any department of Government for which the Minister is charged with responsibility, and any other officer subordinate to such Permanent Secretary, shall be entitled to inspect all offices and shall be given access at all times thereto and shall be given all available information he may require with regard to the moneys and property specified in subsection (1) of this section and to all documents and records in respect thereof, so far as may in any way be necessary in the opinion of the Minister for the purpose of compliance with the provisions of subsection (1) of this section and section 3 of this Act.
 
-### PART II - The Consolidated Revenue Fund
+## PART II - The Consolidated Revenue Fund
 
-5. Management of Consolidated Fund
+### 5. Management of Consolidated Fund
 
 The management of the Consolidated Revenue Fund shall be conducted in accordance with the Financial Provisions of the Constitution and this Act.
 
-6. Authorised issues from the Fund
+### 6. Authorised issues from the Fund
 
 (1) It shall be lawful for the Minister to authorise by warrant the issue from the Consolidated Revenue Fund of moneys necessary to meet statutory expenditure or to meet the cost of any purpose for which any sum has been appropriated in accordance with any Act.
 
@@ -146,23 +150,23 @@ The management of the Consolidated Revenue Fund shall be conducted in accordance
 
 (3) Notwithstanding the issue of a warrant, the President or the Minister may limit or suspend expenditure (not being statutory expenditure) with or without cancellation of the warrant if in his opinion financial exigencies or the public interest require.
 
-7. Erroneous receipts
+### 7. Erroneous receipts
 
 The repayment of any moneys received in error by the Consolidated Revenue Fund is hereby charged on the Fund, and the Minister may by warrant authorise an issue to effect such repayment.
 
-8. Losses
+### 8. Losses
 
 Where a loss has occurred of any moneys forming part of the Consolidated Revenue Fund, or it is necessary to make a further issue therefrom in respect of moneys already issued therefrom which have been misappropriated or lost, or it is necessary to make an issue therefrom to effect the replacement of any Government property which has been misappropriated or lost, then, subject to any express provision of this or any other Act, an adjustment of the Fund or an issue from the Fund for such purpose shall only be effected by the issue of a warrant by the Minister under the authority of an appropriation or supplementary Appropriation Act.
 
-### PART III - Investments
+## PART III - Investments
 
-9. Authorisation of investments
+### 9. Authorisation of investments
 
 (1) The Consolidated Revenue Fund, and any other public fund of the Federation subject to any express provisions of law regulating any such public fund, may in part consist of deposits with a bank, or with the Joint Consolidated Fund, either at call or subject to notice not exceeding six months, or of any investments in which a trustee in Nigeria may lawfully invest trust funds, and the disposition of moneys of the Consolidated Revenue Fund or of such other public fund (subject as aforesaid) for any such purpose shall need no legislative authority other than that contained in this section and maybe made by the Accountant-General or the State Agents for Overseas Governments and Administration in accordance with specific instructions issued by the Minister.
 
 (2) No moneys deposited or invested otherwise than in accordance with subsection (1) of this section may form part of the Consolidated Revenue Fund, or of any other public fund of the Federation, and the disposition of any moneys from that Fund or those funds for any purpose other than the form of deposit or investment specified in that sub-section shall be made in accordance with the procedure prescribed in this Act or in accordance with the provisions of law regulating the fund in question.
 
-10. Investments General. Procedure concerning these
+### 10. Investments General. Procedure concerning these
 
 (1) The Accountant-General shall maintain under the designation of Investments General a record of certain investments.
 
@@ -178,27 +182,27 @@ Provided that the Minister shall not designate any fund in respect of which by v
 
 [First Schedule.]
 
-11. Income of Investments General
+### 11. Income of Investments General
 
 (1) All income accruing to Investments General shall accrue to the Consolidated Revenue Fund and shall be included in the annual statement of revenue of the Federation for each financial year.
 
 (2) This section shall come into operation in respect of investments included in the record of Investments General at any time during the period of twelve months ending the 31st day of March, 1959, and in respect of all interest accruing within such period.
 
-12. Fluctuation in value of Investments General
+### 12. Fluctuation in value of Investments General
 
 (1) The Accountant-General shall in each year value any securities forming part of Investments General by assigning thereto the mean market price of such securities at the close of business on the last day in the year for which such information is available.
 
 (2) Any appreciation or depreciation arising from the valuation of such securities, together with any profits or losses arising from the sale or redemption of such securities, shall be credited or debited direct to the Consolidated Revenue Fund, and be shown as an addition to or deduction from the opening balance of the Consolidated Revenue Fund in the annual statement of assets and liabilities of the Federation.
 
-### PART IV - Legislative authorisation of expenditure
+## PART IV - Legislative authorisation of expenditure
 
-13. Annual estimates in Appropriation Bill
+### 13. Annual estimates in Appropriation Bill
 
 (1) In accordance with the provisions of the Constitution, the Minister shall cause to be prepared in each financial year estimates of the revenues and expenditure of the Federation for the next following financial year, which shall be presented to the President for approval and when approved by him shall be laid before each House of the National Assembly at a meeting commencing before the 1st day of January of the financial year to which they relate.
 
 (2) The heads of expenditure contained in the estimates (other than expenditure charged upon the Consolidated Revenue Fund of the Federation by the Constitution) shall be included in a bill to be known as an Appropriation Bill, providing for the issue from the Consolidated Revenue Fund of the sums necessary to meet that expenditure and the appropriation of those sums for the purposes specified therein.
 
-14. Supplementary provision
+### 14. Supplementary provision
 
 If in respect of any financial year it is found that-
 
@@ -206,31 +210,31 @@ If in respect of any financial year it is found that-
 
 (b) a need has arisen for expenditure for a purpose for which no amount has been appropriated by the Act, a supplementary estimate showing the sums required shall be laid before each House of the National Assembly and the heads of any such expenditure shall be included in a Supplementary Appropriation Bill.
 
-15. Contingencies Fund
+### 15. Contingencies Fund
 
 (1) There shall be provided out of the Consolidated Revenue Fund upon the corning into operation of this Act the sum of one hundred million naira or such other sums as may be approved by the National Assembly for the establishment of a fund to be known as the Contingencies Fund.
 
 (2) The Contingencies Fund may be utilised for making moneys available to meet expenditure (other than statutory expenditure as aforesaid) which is not provided for in the Appropriation Act for the current year, and which although otherwise falling to be met out of the Consolidated Revenue Fund cannot be postponed, or cannot without serious injury to the public interest be postponed, until a supplementary Appropriation Act providing for it can be passed into law.
 
-16. Unexpended votes to lapse
+### 16. Unexpended votes to lapse
 
 Subject to any express provision of an Appropriation Act or supplementary Appropriation Act, moneys appropriated thereby and not expended shall lapse and accrue to the Consolidated Revenue Fund at the expiration of the year in respect of which they are appropriated.
 
-17. Provision if Appropriation Act not in force
+### 17. Provision if Appropriation Act not in force
 
 (1) If the Appropriation Act has not come into operation at the commencement of any financial year, the President may authorise the withdrawal of moneys from the Consolidated Revenue Fund of the Federation for the purpose of meeting expenditure necessary to carry on the services of the Government of the Federation for a period not exceeding six months or until the Appropriation Act comes into operation whichever is earlier.
 
 (2) Any moneys so authorised to be withdrawn shall not exceed the amount authorised to be withdrawn under the provisions of the Appropriation Act passed by the National Assembly for the corresponding period in the immediately preceding financial year and shall be set off against the amount respectively provided in the Appropriation Act upon the same coming into operation.
 
-### PART V - Other public funds of the Federation
+## PART V - Other public funds of the Federation
 
-18. Specification of certain public funds allocated by law
+### 18. Specification of certain public funds allocated by law
 
 (1) The public funds specified in Part I of the First Schedule to this Act shall be deemed to have been established with effect from the 1st day of April, 1958, and subject to the provisions of sections 20 and 21 of this Act and the express provisions of law regulating any such fund, the balances in such funds on that day, and the receipts and earnings and other items respectively accruing to such funds since that date, shall be deemed to be allocated by law for the purposes therein specified in respect of each such fund.
 
 [First Schedule. Part I.]
 
-(2) Whenever moneys are allocated by law to establish a fund or whenever it shall  appear to the Minister that any public fund which is the property of the Federation or which comes into the possession of the Federation or of any public officer on behalf of the Federation, but which is not specified in the First Schedule to this Act, is by the provisions of law regulating such fund allocated for a specific purpose, and that for that reason such fund should not form part of the Consolidated Revenue Fund, the Minister shall by order amend Part II of the First Schedule to this Act by the addition of the title of such fund and a reference to the specific purpose to which it is allocated.
+(2) Whenever moneys are allocated by law to establish a fund or whenever it shall appear to the Minister that any public fund which is the property of the Federation or which comes into the possession of the Federation or of any public officer on behalf of the Federation, but which is not specified in the First Schedule to this Act, is by the provisions of law regulating such fund allocated for a specific purpose, and that for that reason such fund should not form part of the Consolidated Revenue Fund, the Minister shall by order amend Part II of the First Schedule to this Act by the addition of the title of such fund and a reference to the specific purpose to which it is allocated.
 
 [First Schedule. Part II.]
 
@@ -242,15 +246,15 @@ Subject to any express provision of an Appropriation Act or supplementary Approp
 
 (5) The Minister may by Order amend the First Schedule to this Act by the deletion therefrom of the particulars relating to any fund which may lawfully be absorbed into and form part of the Consolidated Revenue Fund or which has otherwise ceased to exist.
 
-19. Carrying forward of annual balance
+### 19. Carrying forward of annual balance
 
 Subject to the provisions of any law regulating any public fund, the balance remaining in such fund at the end of each financial year shall during the continuance of the existence of such fund be carried forward to the credit of that fund at the beginning of the next financial year.
 
-20. Interest and investment fluctuation to accrue to certain funds
+### 20. Interest and investment fluctuation to accrue to certain funds
 
 Unless by the provisions of law regulating any fund specified in the First Schedule to this Act it is provided that interest earned by that fund shall accrue to the Consolidated Revenue Fund, that interest, and all receipts, earnings and other items accruing in respect of such fund, shall be credited to the fund itself, and any appreciation or depreciation in the value of any investments of such fund arrived at in accordance with section 22 of this Act shall similarly be taken to the account of that fund.
 
-21. Interest and investment fluctuation to accrue to Consolidated Revenue Fund in  certain cases-
+### 21. Interest and investment fluctuation to accrue to Consolidated Revenue Fund in certain cases-
 
 (1) Whereby the provisions of law regulating any fund specified in the First Schedule to this Act it is provided that interest earned by that fund shall accrue to the Consolidated Revenue Fund, any depreciation in the value of investments of that fund and any losses on the sale or redemption of such investments shall be borne by the Consolidated Revenue Fund and any appreciation in the value of investments of such fund, and any profit on the sale or redemption of such investments, shall similarly accrue to the Consolidated Revenue Fund, save that any appreciation or depreciation in the value of investments and profit or loss on the sale or redemption of investment forming a part of the Reserve Fund referred to in that Schedule shall be taken to the account to the Reserve Fund itself.
 
@@ -268,7 +272,7 @@ Unless by the provisions of law regulating any fund specified in the First Sched
 
 (f) Contingencies Fund.
 
-22. Fluctuation in value of investments
+### 22. Fluctuation in value of investments
 
 (1) The Accountant-General shall in each year value any securities, other than those forming part of Investments General as provided for in section 10 to this Act, held by any of the funds specified in the First Schedule to this Act by assigning thereto the mean market price of such securities at the close of business on the last day in the year for which such information is available.
 
@@ -276,7 +280,7 @@ Unless by the provisions of law regulating any fund specified in the First Sched
 
 (2) Any appreciation or depreciation in the valuation of such securities so assigned, together with any profits or losses arising from the sale or redemption of such securities, shall be credited or debited direct to the Consolidated Revenue Fund or to the fund in question in accordance with the provisions of section 20 or 21 of this Act as the case may be.
 
-23. Rules for management of funds
+### 23. Rules for management of funds
 
 (1) Disbursement from any funds specified in the First Schedule to this Act (other than the Development Fund and the Contingencies Fund) shall be made in accordance with rules to be made by the Minister and approved by Resolution of the National Assembly.
 
@@ -288,15 +292,15 @@ Provided that such further rules shall cease to have effect if a Resolution at t
 
 [First, Second and Third Schedule.]
 
-### PART VI - Miscellaneous
+## PART VI - Miscellaneous
 
-24. Annual accounts of all funds
+### 24. Annual accounts of all funds
 
 The Accountant-General shall sign and present to the Auditor-General for the Federation accounts showing fully the financial position on the last day of each financial year of the Consolidated Revenue Fund and of the funds specified in the First Schedule to this Act and such accounts shall form part of the accounts referred to in section 85 of the Constitution but the accounts relating to the University College Capital Account referred to in the First Schedule to this Act shall be signed and presented as soon as may be practicable to do so after the close of the financial year.
 
 [Cap. C23.]
 
-SCHEDULES
+## Schedules
 
 FIRST SCHEDULE - [Section 18.]
 
@@ -396,7 +400,7 @@ The Fund established by section 1 of the Armed Forces Comfort Fund Act for the p
 
 (9) cabotage Vessel Financing Fund (Inserted by the Coastal and Inland Shipping (Cabotage) Act, 2003
 
-The fund established by section 45 of the coastal and Inland Shipping (Cabotage) Act, 2003”
+The fund established by section 45 of the coastal and Inland Shipping (Cabotage) Act, 2003”
 
 ### PART III - Treasury funds deemed to be public funds
 
@@ -408,7 +412,7 @@ An amount of two million naira, to provide for advances lawfully made to members
 
 An amount of two hundred thousand naira, to provide for acceptance and repayment of deposits and for non-personal advances and to provide for payments on behalf of other administrations.
 
-SECOND SCHEDULE
+## Second Schedule
 
 [Section 23.]
 
@@ -442,7 +446,7 @@ Rules for the operation of the Development Fund
 
 [L. N. 50 of 1959. L.N. 77 of 1962.]
 
-(2) When in any financial year the provisions included for any sub-head in the capital estimates or supplementary capital estimates of the immediately preceding year was not fully expended, the Minister of Finance may by warrant authorise the expenditure of the unspent balance of the sum or sums authorised for that sub-head in the immediately preceding financial year, provided that the amount so authorised shall not when added to the expenditure in- curred in previous years and to the provision already made in the current year exceed the latest figure for the estimated total cost of the corresponding sub-head included in any capital estimates or supplementary capital estimates approved by the National Assembly.
+(2) When in any financial year the provisions included for any sub-head in the capital estimates or supplementary capital estimates of the immediately preceding year was not fully expended, the Minister of Finance may by warrant authorise the expenditure of the unspent balance of the sum or sums authorised for that sub-head in the immediately preceding financial year, provided that the amount so authorised shall not when added to the expenditure incurred in previous years and to the provision already made in the current year exceed the latest figure for the estimated total cost of the corresponding sub-head included in any capital estimates or supplementary capital estimates approved by the National Assembly.
 
 (3) When in any financial year provision is made in the capital estimates or supplementary capital estimates under any Head for increased costs, the Minister of Finance may by warrant increase the authorised expenditure under any sub-head of that Head provided that the total additional expenditure so authorised does not exceed the amount provided for increased costs.
 
@@ -480,7 +484,7 @@ Rules for the operation of the Development Fund
 
 9. Any issue from the Fund authorised in accordance with the provisions of rule 7 of this Schedule, shall be submitted to the National Assembly for approval in the manner prescribed by rule 6 of this Schedule during its next ensuing meeting.
 
-THIRD SCHEDULE
+## Third Schedule
 
 [Section 23.]
 
@@ -504,7 +508,7 @@ Rules for the operation of the Contingencies Fund
 
 FINANCE (CONTROL AND MANAGEMENT) ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

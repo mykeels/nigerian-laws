@@ -1,6 +1,10 @@
-# 
+# Federal Urban Mass Transit Agency Act
 
-ARRANGEMENT OF SECTIONS
+CAP. F24 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 1. Establishment of the Federal Urban Mass Transit Agency.
 
@@ -42,7 +46,7 @@ ARRANGEMENT OF SECTIONS
 
 20. Short title.
 
-SCHEDULE
+### Schedule
 
 FEDERAL URBAN MASS TRANSIT AGENCY ACT
 
@@ -50,9 +54,9 @@ An Act to establish the Federal Urban Mass Transit Agency and to provide, among 
 
 [1993 No. 67.]
 
-[3rd August, 1993]                                                                                 [Commencement.]
+[3rd August, 1993] [Commencement.]
 
-1. Establishment of the Federal Urban Mass Transit Agency
+## 1. Establishment of the Federal Urban Mass Transit Agency
 
 (1) There is hereby established in the Presidency, a body to be known as the Federal Urban Mass Transit Agency (in this Act referred to as "the Agency").
 
@@ -62,7 +66,7 @@ An Act to establish the Federal Urban Mass Transit Agency and to provide, among 
 
 (b) may sue and be sued in its corporate name.
 
-2. Composition of the Governing Board of the Agency
+## 2. Composition of the Governing Board of the Agency
 
 (1) There is hereby established for the Agency, a governing board (in this Act referred to as "the Board") which shall consist of the following-
 
@@ -90,7 +94,7 @@ An Act to establish the Federal Urban Mass Transit Agency and to provide, among 
 
 [Schedule.]
 
-3. Functions of the Agency
+## 3. Functions of the Agency
 
 (1) Subject to this Act, the Agency shall perform the following functions, that is-
 
@@ -110,7 +114,7 @@ An Act to establish the Federal Urban Mass Transit Agency and to provide, among 
 
 (h) perform such other functions which may be assigned to it from time to time by the President.
 
-4. Objectives of the Agency
+## 4. Objectives of the Agency
 
 It shall be the objective of the Agency to-
 
@@ -120,11 +124,11 @@ It shall be the objective of the Agency to-
 
 (c) modernise and lay a solid foundation for orderly and comprehensive programme of urban mass transit system in Nigeria and promote the development of economic growth and employment generation and other multiplier effects.
 
-5. Tenure of office of the executive chairman and members
+## 5. Tenure of office of the executive chairman and members
 
-The executive chairman and the other members appointed by the President shall hold office for a period of five years in the first instance and shall be eligible for re- appointment for a further period of five years and no more.
+The executive chairman and the other members appointed by the President shall hold office for a period of five years in the first instance and shall be eligible for re-appointment for a further period of five years and no more.
 
-6. Removal of members from office
+## 6. Removal of members from office
 
 A member of the Agency-
 
@@ -134,11 +138,11 @@ A member of the Agency-
 
 (c) shall be paid such allowances as the President, may, from time to time, determine.
 
-7. Liaison with other bodies
+## 7. Liaison with other bodies
 
 The Agency shall liaise and work in close co-operation with other relevant Ministries, Government Agencies at the Federal, State and local governments and co-operate with all international, private and public institutions, enterprises and individuals concerned with the realisation of the objectives of the Agency.
 
-8. Organisational structure of the Agency
+## 8. Organisational structure of the Agency
 
 (1) The Agency shall be divided into the following departments, that is-
 
@@ -156,7 +160,7 @@ The Agency shall liaise and work in close co-operation with other relevant Minis
 
 (2) The departments established under subsection (1) of this section shall each be headed by a director who shall be appointed by the Board.
 
-9. Appointment of secretary and other employees of the Agency
+## 9. Appointment of secretary and other employees of the Agency
 
 (1) There shall be appointed by the executive chairman, with the approval of the Board, a secretary who shall be qualified to practice as a legal practitioner in Nigeria and has been so qualified for not less than 8 years.
 
@@ -178,7 +182,7 @@ The Agency shall liaise and work in close co-operation with other relevant Minis
 
 [Cap. C23.]
 
-10. Pensions
+## 10. Pensions
 
 (1) Service in the Agency shall be approved service for the purpose of the Pensions Act and, accordingly officers and other employees of the Agency shall be entitled to pensions, gratuities and other retirement benefits as are prescribed under the Pensions Act.
 
@@ -188,7 +192,7 @@ The Agency shall liaise and work in close co-operation with other relevant Minis
 
 (3) For the purposes of the application of the provisions of the Pensions Act, any power exercisable thereunder by a Minister or other authority of the Government of the Federation other than the power to make regulations under section 23 thereof is hereby vested in and shall be exercisable by the Agency and not by any other person or authority.
 
-11. Fund of the Agency
+## 11. Fund of the Agency
 
 (1) The Agency shall establish and maintain a fund from which shall be defrayed all expenditure incurred by the Agency.
 
@@ -208,7 +212,7 @@ The Agency shall liaise and work in close co-operation with other relevant Minis
 
 (b) requiring the keeping of proper accounts and records for the purposes of the fund in such form as may be specified in the rules.
 
-12. Expenditure of the Agency
+## 12. Expenditure of the Agency
 
 The Agency may, from time to time, apply the proceeds of the fund established pursuant to section 11 of this Act to-
 
@@ -216,17 +220,17 @@ The Agency may, from time to time, apply the proceeds of the fund established pu
 
 (b) the payment of the salaries, fees and other remuneration, allowances, pensions and gratuities payable to members or employees of the Agency, so however that no payment of any kind under this paragraph shall be made to any person who is in receipt of emoluments from the Government of the Federation or of a State.
 
-13. Power to accept gifts
+## 13. Power to accept gifts
 
 (1) The Agency may accept gifts of land, money or other property upon such terms and conditions, if any, as may be specified by the person making the gift.
 
 (2) The Agency shall not accept any gift if the conditions attached by the person making the gift are inconsistent with the functions of the Agency.
 
-14. Power to borrow
+## 14. Power to borrow
 
 The Agency may, with the consent of the President, borrow, on such terms and conditions as the Board may determine, such sums of money as the Board may require in the exercise of the functions conferred on it under this Act.
 
-15. Annual estimates, accounts and audit
+## 15. Annual estimates, accounts and audit
 
 (1) The Board shall cause to be prepared not later than six months before the end of each year or such other time as the President may direct, an estimate of the expenditure and income of the Agency during the next succeeding year and when prepared they shall be submitted to the President.
 
@@ -234,19 +238,19 @@ The Agency may, with the consent of the President, borrow, on such terms and con
 
 (3) The accounts of the Agency shall be audited within six months after the end of each year by auditors appointed by the Board from the list and in accordance with the guidelines supplied by the Auditor-General of the Federation.
 
-16. Annualreports
+## 16. Annual reports
 
 The Board shall, not later than six months after the end of each year, submit to the President and its administration during the immediately preceding year and shall include in such report the audited accounts of the Agency and the auditors' comments thereon.
 
-17. Directives by the President
+## 17. Directives by the President
 
 The President, may, from time to time, give to the Board directives of a general nature as to the manner in which the Agency shall exercise its functions under this Act and it shall be the duty of the Board to give effect to such directives.
 
-18. Regulations
+## 18. Regulations
 
 The executive chairman of the Agency may, with the approval of the Board, make regulations for carrying into effect the provisions of this Act.
 
-19. Interpretation
+## 19. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -254,11 +258,13 @@ In this Act, unless the context otherwise requires-
 
 "Functions" includes duties and powers.
 
-20. Short title
+## 20. Short title
 
 The Act may be cited as the Federal Urban Mass Transit Agency Act.
 
-SCHEDULE [Section 2 (2).]
+## Schedule
+
+[Section 2 (2).]
 
 Supplementary provisions relating to the Board
 
@@ -292,7 +298,7 @@ Miscellaneous
 
 11. The fixing of the seal of the Agency shall be authenticated by the signature of the executive chairman and of any other person authorised in that behalf by the Board.
 
-12. Anycontract or instrument which, if made or executed by any person not being a body corporate would not be required to be under seal, may be made or executed on behalf of the Agency by any person generally or specially authorised to act for that purpose by the Board.
+12. Any contract or instrument which, if made or executed by any person not being a body corporate would not be required to be under seal, may be made or executed on behalf of the Agency by any person generally or specially authorised to act for that purpose by the Board.
 
 13. Any document purporting to be a contract, instrument or other document duly signed or sealed on behalf of the Board shall be received in evidence and shall, unless the contrary is proved, be presumed to have been so signed and sealed.
 
@@ -306,7 +312,7 @@ Miscellaneous
 
 FEDERAL URBAN MASS TRANSIT AGENCY ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

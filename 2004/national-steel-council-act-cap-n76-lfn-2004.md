@@ -1,6 +1,10 @@
-# 
+# National Steel Council Act
 
-ARRANGEMENT OF SECTIONS
+CAP. N76 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 1. Establishment of National Steel Council.
 
@@ -28,31 +32,31 @@ ARRANGEMENT OF SECTIONS
 
 13. Short title.
 
-SCHEDULES
+### Schedules
 
-FIRST SCHEDULE
+### First Schedule
 
-Supplementary provisions relating to the Council
+Supplementary provisions relating to the Council
 
-SECOND SCHEDULE
+### Second Schedule
 
 Transitional and savings provisions relating to the employees and assets and liabilities of the dissolved authority
 
 NATIONAL STEEL COUNCIL ACT
 
-An Actto establish the National Steel Council to be responsible for the  central planning of the iron and steel industry, to provide for the exploration for iron ore and other related minerals and for other matters ancillary  thereto.
+An Act to establish the National Steel Council to be responsible for the central planning of the iron and steel industry, to provide for the exploration for iron ore and other related minerals and for other matters ancillary thereto.
 
 [1979 No. 60.]
 
-[18th September, 1979]               [Commencement.]
+[18th September, 1979] [Commencement.]
 
-1. Establishment of National Steel Council
+## 1. Establishment of National Steel Council
 
 (1) There is hereby established a body to be known as the National Steel Council (in this Act referred to as "the Council"), which shall have the functions assigned to it by this Act.
 
 (2) The Council shall be a body corporate with perpetual succession and a common seal and may sue or be sued in its corporate name.
 
-2. Membership and tenure thereof
+## 2. Membership and tenure thereof
 
 (1) The Council shall consist of a chairman, to be appointed by the President, on the advice of the Minister and the following other members, that is-
 
@@ -62,7 +66,7 @@ An Actto establish the National Steel Council to be responsible for the  cen
 
 (ii) Finance; and
 
-(iii) Powerand Steel;
+(iii) Power and Steel;
 
 (b) the chairman of the board of directors of the companies specified in subsection (2) of this section, being companies set up by the Federal Government-
 
@@ -74,7 +78,7 @@ An Actto establish the National Steel Council to be responsible for the  cen
 
 (d) four persons to be appointed by the Minister, being persons who by reason of their ability, experience or speciaiised knowledge of the steel industry or of professional or business attainments, are in his opinion, capable of making useful contributions to the work of the Council.
 
-(2) The companies referred to in paragraph (b) ofsubsection (I) of this section are as follows, that is to say-
+(2) The companies referred to in paragraph (b) of subsection (I) of this section are as follows, that is to say-
 
 (a) the Ajaokuta Steel Company Limited;
 
@@ -86,15 +90,15 @@ An Actto establish the National Steel Council to be responsible for the  cen
 
 (e) the Oshogbo Steel Company Limited; and
 
-(f) the Associated Ores Mining Company Limited, and the Minister may, by order published in the Federal Gazette, add to, delete from or otherwise amend the foregoing list of companies and references to companies in paragraph (b) ofsubsection (I) of this section shall be construed accordingly.
+(f) the Associated Ores Mining Company Limited, and the Minister may, by order published in the Federal Gazette, add to, delete from or otherwise amend the foregoing list of companies and references to companies in paragraph (b) of subsection (I) of this section shall be construed accordingly.
 
-(3) Subject to subsection (4) of this section, a person appointed as a member of the Council (not being an ex-officio member), shall hold office for three years and shall be eligible for reappointment for one further period of three years.
+(3) Subject to subsection (4) of this section, a person appointed as a member of the Council (not being an ex-officio member), shall hold office for three years and shall be eligible for reappointment for one further period of three years.
 
-(4) The appointing authority may terminate the appointment of a member (not being an ex officio member), on grounds of misbehaviour or inability to discharge the duties of his office, by reason of physical or mental incapacity.
+(4) The appointing authority may terminate the appointment of a member (not being an ex officio member), on grounds of misbehaviour or inability to discharge the duties of his office, by reason of physical or mental incapacity.
 
 (5) The supplementary provisions contained in the First Schedule of this Act shall have effect with respect to the proceedings of the Council and the other matters therein mentioned.
 
-3. Functions of the Council
+## 3. Functions of the Council
 
 The Council shall have responsibility for the following, that is-
 
@@ -116,11 +120,11 @@ The Council shall have responsibility for the following, that is-
 
 (i) carrying on such other activities as may be conducive to the discharge of the functions vested on the Council under or pursuant to this Act.
 
-4. Power of the Minister to give directions to the Council
+## 4. Power of the Minister to give directions to the Council
 
 Subject to this Act, the Minister may give to the Council directions of a general character or relating generally to particular matters (but not to any individual person or case), with regard to the exercise by the Council of its functions under this Act, and it shall be the duty of the Council to comply with the directions.
 
-5. Executive Secretary and other members of staff of the Council
+## 5. Executive Secretary and other members of staff of the Council
 
 (1) There shall be appointed by the President, on the recommendation of the Minister, an Executive Secretary of the Council, who shall be the chief executive officer of the Council and shall be responsible for the execution of the policies of the Council and the day-to day running of the affairs of the Council.
 
@@ -128,9 +132,9 @@ Subject to this Act, the Minister may give to the Council directions of a genera
 
 (3) The Council may, subject to such conditions as it may think fit, delegate any of its powers relating to the appointment of, or the exercise of disciplinary control (including dismissal) over, its employees to the Executive Secretary or any other employee of the Council.
 
-6. Application of Pensions Act
+## 6. Application of Pensions Act
 
-(1) The Federal Civil Service Commission may, by order published in the Federal Gazette, declare the office of the Executive Secretary or of any other employee of the Council to be a pensionable office for the purposes of the Pensions Act.
+(1) The Federal Civil Service Commission may, by order published in the Federal Gazette, declare the office of the Executive Secretary or of any other employee of the Council to be a pensionable office for the purposes of the Pensions Act.
 
 (2) Subject to subsections (3) and (4) of this section, the Pensions Act shall, in its application by virtue of subsection (1) of this section to any office, have effect as if the office were in the public service of the Federation within the meaning of the Constitution of the Federal Republic of Nigeria 1999.
 
@@ -142,7 +146,7 @@ Subject to this Act, the Minister may give to the Council directions of a genera
 
 (4) Nothing in the foregoing provisions shall prevent the appointment of a person to any office on terms which preclude the granting of a pension or gratuity in respect of service in that office,
 
-7. Financial provisions
+## 7. Financial provisions
 
 (1) The Council shall establish and maintain a fund from which shall be defrayed all expenditure incurred by the Council.
 
@@ -154,27 +158,27 @@ Subject to this Act, the Minister may give to the Council directions of a genera
 
 (c) all other sums accruing to the Council from any other source.
 
-8. Annual estimates, accounts and audit
+## 8. Annual estimates, accounts and audit
 
 (1) The Council shall cause to be prepared, not later than 31 October in each year, an estimate of the expenditure and income of the Council during the next succeeding financial year and when so prepared, it shall be submitted to the Minister for approval.
 
 (2) The Council shall keep proper accounts and proper records in relation thereto and the accounts shall be audited, as soon as may be, after the end of each financial year by auditors appointed from the list and in accordance with the guidelines supplied by the Auditor-General for the Federation and the fees of the auditors and the expenses of the audit generally, shall be paid from the funds of the Council.
 
-9. Dissolutionof Nigeria Steel Development Authority, transfer of its assets and liabilities, etc.
+## 9. Dissolution of Nigeria Steel Development Authority, transfer of its assets and liabilities, etc.
 
 (1) The Nigeria Steel Development Authority, established under the Nigeria Steel Development Authority Act, 1971 is hereby dissolved and the said Act is hereby repealed and the Nigeria Steel Development Authority (Amendment) Act 1974, is hereby consequentially repealed.
 
 (2) The transitional and savings provisions in the Second Schedule to this Act, shall have effect in relation to the employees, assets and liabilities of the Authority dissolved under this section and the other matters mentioned therein, notwithstanding anything to the contrary in this Act or any other enactment.
 
-10. Annual reports
+## 10. Annual reports
 
 The Council shall prepare and submit to the Minister not later than 30 June in each financial year, a report in such form as the Minister may direct on the activities of the Council during the immediately preceding financial year and the Council shall include in such a report a copy of its audited accounts for that year and auditors' report thereon.
 
-11. Regulations
+## 11. Regulations
 
 The President may make regulations generally for carrying into effect the provisions of this Act and the due administration thereof.
 
-12. Interpretation
+## 12. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -188,17 +192,19 @@ In this Act, unless the context otherwise requires-
 
 "Minister" means the Minister charged with responsibility for steel.
 
-13. Short title
+## 13. Short title
 
 This Act may be cited as the National Steel Council Act.
 
-SCHEDULES
+## Schedules
 
-FIRST SCHEDULE [Section 2 (5).]
+## First Schedule
 
-Supplementary provisions relating to the Council
+[Section 2 (5).]
 
-Proceedings of the Council
+Supplementary provisions relating to the Council
+
+Proceedings of the Council
 
 1. Subject to this Act and to section 27 of the Interpretation Act (which provides for the decisions of a statutory body to be taken by a majority of the members of the body and for the person presiding to have a second or casting vote), the Council may make standing orders regulating the proceedings of the Councilor of any committee thereof.
 
@@ -208,15 +214,15 @@ Proceedings of the Council
 
 4. At any time while the office of the chairman either is vacant or the chairman is, in the opinion of the Council, permanently or temporarily unable to perform the functions of his office, the deputy chairman shall perform those functions, and references in this Schedule to the chairman, shall be construed accordingly.
 
-S. (1) Subjectto the provisions of any standing orders of the Council, the Council shall meet whenever it is summoned by the chairman; and if the chairman is required to do so by notice given to him by not less than three other members he shall summon a meeting of the Council to be held within fourteen days from the date on which the notice is given.
+S. (1) Subject to the provisions of any standing orders of the Council, the Council shall meet whenever it is summoned by the chairman; and if the chairman is required to do so by notice given to him by not less than three other members he shall summon a meeting of the Council to be held within fourteen days from the date on which the notice is given.
 
 (2) At any meeting of the Council, the chairman or in his absence, the deputy chairman shall preside, but if both are absent, the members present at the meeting shall appoint one of their number to preside at that meeting.
 
 (3) Notwithstanding anything in the foregoing provisions of this paragraph, the first meeting of the Council shall be summoned by the Minister.
 
-6. (1) The chief executive officer (howsoever designated), of any company referred to in paragraph (b) ofsection 2 (I) of this Act, shall have a right to attend meetings of the Council and participate in its proceedings, but shall not be entitled to vote thereat or count towards a quorum.
+6. (1) The chief executive officer (howsoever designated), of any company referred to in paragraph (b) of section 2 (I) of this Act, shall have a right to attend meetings of the Council and participate in its proceedings, but shall not be entitled to vote thereat or count towards a quorum.
 
-(2) Without prejudice to sub-paragraph (I) of this paragraph, where the Council desires to obtain the advice of any person on a particular matter, the Council may co-opt him as a member for such period as it thinks fit, but a person who is a member by virtue of this sub- paragraph shall not be entitled to vote or count towards a quorum.
+(2) Without prejudice to sub-paragraph (I) of this paragraph, where the Council desires to obtain the advice of any person on a particular matter, the Council may co-opt him as a member for such period as it thinks fit, but a person who is a member by virtue of this sub-paragraph shall not be entitled to vote or count towards a quorum.
 
 Committee
 
@@ -240,19 +246,21 @@ Miscellaneous
 
 11. Any member of the Council, and any person holding office on a committee of the Council, who has a personal interest in any contract or arrangement entered into or proposed to be entered into by the Councilor a committee, shall forthwith disclose his interest to the Council and shall not vote on any question relating to the contract or arrangement.
 
-SECOND SCHEDULE [Section 9 (2).]
+## Second Schedule
 
-Transitional and savings provisions relating to the employees and assets  and liabilities of the dissolved authority
+[Section 9 (2).]
+
+Transitional and savings provisions relating to the employees and assets and liabilities of the dissolved authority
 
 1. By virtue of this Act, there shall, on the appointed day, be vested in- (a) the Council; and
 
-(b) the companies referred to in paragraph (b) of section 2 (1) of this Act (in this Schedule referred to as "the beneficiary companies"),all assets, funds, resources and other movable or immovable property, which immediately before the appointed day were vested in the Nigeria Steel Development Authority (hereinafter in this Schedule referred to as the "dissolved Authority") and in accordance with such formula for apportionment between the bodies herein first mentioned, as the Minister may deem appropriate.
+(b) the companies referred to in paragraph (b) of section 2 (1) of this Act (in this Schedule referred to as "the beneficiary companies"),all assets, funds, resources and other movable or immovable property, which immediately before the appointed day were vested in the Nigeria Steel Development Authority (hereinafter in this Schedule referred to as the "dissolved Authority") and in accordance with such formula for apportionment between the bodies herein first mentioned, as the Minister may deem appropriate.
 
 2. As from the appointed day and subject as provided in paragraph 1 above-
 
 (a) the rights, interests, obligations and liabilities of the dissolved Authority existing immediately before the appointed day under any contract or instrument, or at law or in equity shall by virtue of this Act be deemed to have been assigned to and vested in the Councilor, as the case may be, the beneficiary companies;
 
-(b) any such contract or instrument as is mentioned in sub-paragraph (a) of this paragraph, shall be of the same force and effect against or in favour of the Councilor, as the case may be, of any of the beneficiary companies and shall be enforceable as fully and effectively as if instead of the dissolved Authority, the Council or the relevant beneficiary company had been named therein or had been a party thereto; and
+(b) any such contract or instrument as is mentioned in sub-paragraph (a) of this paragraph, shall be of the same force and effect against or in favour of the Councilor, as the case may be, of any of the beneficiary companies and shall be enforceable as fully and effectively as if instead of the dissolved Authority, the Council or the relevant beneficiary company had been named therein or had been a party thereto; and
 
 (c) the Council, or as the case may be, the relevant beneficiary company, shall be subject to all the obligations and liabilities to which the dissolved Authority was subject immediately before the appointed day and all persons shall, as from the appointed day, have the same rights, powers and remedies against the Councilor the relevant beneficiary company as they had against the dissolved Authority immediately before the appointed day.
 
@@ -262,7 +270,7 @@ Transitional and savings provisions relating to the employees and assets  a
 
 5. For the purposes of paragraph 4 of this Schedule, the terms and conditions comprised in any transferred appointment, shall not be construed as being less favourable merely because they are not in all respects identical or superior to the terms and conditions enjoyed by any person concerned, immediately before the appointed day, if the first-mentioned terms and conditions taken as a whole offer substantially equivalent or greater benefits.
 
-6. Within the twelve months next after the making of this Act, the Minister, if he thinks fit, may by order published in the Federal Gazette make additional transitional or saving provisions, for the better carrying out of the objectives of this Schedule.
+6. Within the twelve months next after the making of this Act, the Minister, if he thinks fit, may by order published in the Federal Gazette make additional transitional or saving provisions, for the better carrying out of the objectives of this Schedule.
 
 7. In this Schedule-
 
@@ -272,9 +280,9 @@ Transitional and savings provisions relating to the employees and assets  a
 
 "dissolved Authority" has the meaning assigned thereto by paragraph 1 of this Schedule.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
-No Subsidiary Legislation
+No Subsidiary Legislation
 
 ## Reference
 

@@ -1,206 +1,128 @@
-# FIRE ARMS ACT
+# Firearms Act
 
-Arrangement of Sections
+CAP. F28 L.F.N. 2004
 
-### Part I: Introductory
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-1.
+## Arrangement of Sections
 
-Short title.
+### Part I : Introductory
 
-2.
+1. Short title.
 
-Interpretation.
+2. Interpretation.
 
-### Part II: Licensing
+### Part II : Licensing
 
-3.
+3. Prohibited firearms.
 
-Prohibited firearms.
+4. Personal firearms.
 
-4.
+5. Muzzle-loading firearms may be prohibited except under licence.
 
-Personal firearms.
+6. Muzzle-loading firearms prohibited in Lagos except under licence.
 
-5.
+7. Licences and permits not granted as of right.
 
-Muzzle-loading firearms may be prohibited except under licence.
+8. Safe custody of firearms.
 
-6.
+9. Ammunition.
 
-Muzzle-loading firearms prohibited in Lagos except under licence.
+### Part III : Sale and Transfer
 
-7.
+10. Prohibition on dealing in arms or ammunition except by registered dealer.
 
-Licences and permits not granted as of right.
+11. Registered dealers' armouries.
 
-8.
+12. Sale only to person holding licence.
 
-Safe custody of firearms.
+13. Stamping of all firearms sold.
 
-9.
+### Part IV : Public Armouries
 
-Ammunition.
+14. Establishment of public armouries.
 
-### Part III: Sale and Transfer
+15. Deposit in and withdrawal from public armoury.
 
-10.
+16. Disposal in certain cases of deposited arms or ammunition.
 
-Prohibition on dealing in arms or ammunition except by registered dealer.
+17. Damage or loss.
 
-11.
+### Part V : Import and Export
 
-Registered dealers' armouries.
+18. Import and export through prescribed ports.
 
-12.
+19. Import and export of prohibited firearms and ammunition.
 
-Sale only to person holding licence.
+20. Restriction on import of personal firearms and ammunition.
 
-13.
+21. Import by post prohibited.
 
-Stamping of all firearms sold.
+22. Restrictions on export of firearms and ammunition.
 
-### Part IV: Public Armouries
+### Part VI : Manufacture and Repair of Arms
 
-14.
+23. Manufacture prohibited.
 
-Establishment of public armouries.
+24. Permits for repair of personal firearms.
 
-15.
+25. Permits for repair of muzzle-loading firearms.
 
-Deposit in and withdrawal from public armoury.
+26. Dealer may repair.
 
-16.
+27. Shortening of smooth-bore firearms prohibited.
 
-Disposal in certain cases of deposited arms or ammunition.
+### Part VII : Enforcement of Act
 
-17.
+28. Penalties.
 
-Damage or loss.
+29. Production of licence.
 
-### Part V: Import and Export
+30. Time for compliance.
 
-18.
+31. Power to break open container.
 
-Import and export through prescribed ports.
+32. Protection of public officers.
 
-19.
+### Part VIII : Regulations and Other Powers
 
-Import and export of prohibited firearms and ammunition.
+33. Power to make regulations.
 
-20.
+34. Power to amend Schedule.
 
-Restriction on import of personal firearms and ammunition.
+35. Delegation.
 
-21.
+36. President may prohibit possession or dealing.
 
-Import by post prohibited.
+37. Seizure of unclaimed arms and ammunition.
 
-22.
+### Part IX : Savings and Repeal
 
-Restrictions on export of firearms and ammunition.
+38. Exemption from necessity for firearms licence.
 
-### Part VI: Manufacture and Repair of Arms
+39. Armed forces and police.
 
-23.
+40. Repeal.
 
-Manufacture prohibited.
+41. Transitional.
 
-24.
+### Schedule
 
-Permits for repair of personal firearms.
+## Part I : Prohibited firearms
 
-25.
+## Part II : Personal firearms
 
-Permits for repair of muzzle-loading firearms.
-
-26.
-
-Dealer may repair.
-
-27.
-
-Shortening of smooth-bore firearms prohibited.
-
-### Part VII: Enforcement of Act
-
-28.
-
-Penalties.
-
-29.
-
-Production of licence.
-
-30.
-
-Time for compliance.
-
-31.
-
-Power to break open container.
-
-32.
-
-Protection of public officers.
-
-### Part VIII: Regulations and Other Powers
-
-33.
-
-Power to make regulations.
-
-34.
-
-Power to amend Schedule.
-
-35.
-
-Delegation.
-
-36.
-
-President may prohibit possession or dealing.
-
-37.
-
-Seizure of unclaimed arms and ammunition.
-
-### Part IX: Savings and Repeal
-
-38.
-
-Exemption from necessity for firearms licence.
-
-39.
-
-Armed forces and police.
-
-40.
-
-Repeal.
-
-41.
-
-Transitional.
-
-Schedule
-
-### Part I: Prohibited firearms
-
-### Part II: Personal firearms
-
-### Part III: Muzzle-Loading firearms
+## Part III : Muzzle-Loading firearms
 
 Firearms Act
 
 An Act to make provision for regulating the possession of and dealing in firearms and ammunition including muzzle-loading firearms, and for matters ancillary thereto.
 
-[1st day of February 1959]           [Commencement]
+[1st day of February 1959] [Commencement]
 
-### Part I: Introductory
+## Part I : Introductory
 
-1. This Act may be cited as the Firearms Act.
+1. This Act may be cited as the Firearms Act.
 
 2. In this Act, unless the context otherwise requires-
 
@@ -210,7 +132,7 @@ An Act to make provision for regulating the possession of and dealing in firearm
 
 "public armoury" means a place or building established or recognised as a public armoury in accordance with section 14.
 
-### Part II: Licensing
+## Part II : Licensing
 
 3. No person shall have in his possession or under his control any firearm of one of the categories specified in Part I of the Schedule hereto (hereinafter referred to as a prohibited firearm) except in accordance with a licence granted by the President acting in his discretion.
 
@@ -260,13 +182,13 @@ Provided that the Inspector-General of Police may, if he thinks fit, seize such 
 
 (b) lead shot for use only as a weight or weights;
 
-(c) blank cartridges (other than those for humane killers) not exceeding 2.54 centimetres in diameter.
+(c) blank cartridges (other than those for humane killers) not exceeding 2.54 centimetres in diameter.
 
-### Part III: Sale and Transfer
+## Part III : Sale and Transfer
 
 10. (1) No person shall by way of trade or business buy or sell or transfer or expose for sale or transfer or have in his possession for sale or transfer any firearm unless he is registered as a firearms dealer.
 
-(2) No person shall by way of trade or business buy or sell or transfer or expose for sale or transfer or have in his possession for sale or transfer any ammunition, other than the ammunition specified in paragraphs (a) to (c)of sub-section (2) of section 9 of this Act unless he is registered as a firearms dealer.
+(2) No person shall by way of trade or business buy or sell or transfer or expose for sale or transfer or have in his possession for sale or transfer any ammunition, other than the ammunition specified in paragraphs (a) to (c)of sub-section (2) of section 9 of this Act unless he is registered as a firearms dealer.
 
 (3) For the purpose of this section the Inspector-General of Police shall cause to be kept a register or registers of firearms dealers and shall upon due application enter therein the name of any person applying to be registered and each place where such person carries on business as such dealer:
 
@@ -294,9 +216,9 @@ Provided that regulations made in accordance with section 33 of this Act, may pe
 
 (2) No person, whether a registered firearms dealer or not, shall alter or render illegible the maker's name or number or other prescribed particulars stamped upon a firearm without the previous consent in writing of the Inspector-General of Police.
 
-### Part IV: Public Armouries
+## Part IV : Public Armouries
 
-14. The President may, by notice in the Federal Gazette, establish or recognise public armouries for the deposit of firearms and ammunition and prescribe the officers to be in charge thereof.
+14. The President may, by notice in the Federal Gazette, establish or recognise public armouries for the deposit of firearms and ammunition and prescribe the officers to be in charge thereof.
 
 15. Firearms and ammunition may be deposited in a public armoury in accordance with regulations made under section 33 of this Act and shall not be withdrawn therefrom save in accordance with such regulations.
 
@@ -306,7 +228,7 @@ Provided that regulations made in accordance with section 33 of this Act, may pe
 
 (3) Notwithstanding the provisions of subsections (1) and (2) of this section, the officer in charge of a public armoury may in his discretion in either such case permit deposit for a further period not exceeding twelve months if in his opinion the owner has the intention of removing or disposing of such firearm or ammunition lawfully and is likely to have an opportunity to do so.
 
-(4) After giving two months' notice in the Federal Gazette of his intention to do so, the officer in charge of a public armoury may, in such manner as may be directed by the Inspector- General of Police, dispose of any firearm or ammunition-
+(4) After giving two months' notice in the Federal Gazette of his intention to do so, the officer in charge of a public armoury may, in such manner as may be directed by the Inspector- General of Police, dispose of any firearm or ammunition-
 
 (a) which is deposited in contravention of subsection (1) or (2), as modified by subsection (3) of this section; or
 
@@ -318,7 +240,7 @@ Provided that regulations made in accordance with section 33 of this Act, may pe
 
 (2) No compensation shall be made to the owner of any firearms or ammunition deposited in a public armoury by reason of any damage occasioned thereto by any natural or accidental cause.
 
-### Part V: Import and Export
+## Part V : Import and Export
 
 18. No person shall import any firearms or ammunition into Nigeria by sea or by air or export the same therefrom by sea or by air except through a port which is a port for the purposes of the customs laws or an airport duly designated under the civil aviation laws nor import or export the same by land except through a prescribed town adjacent to the land frontier or by the shortest route from the nearest part of the frontier to such a prescribed town.
 
@@ -334,7 +256,7 @@ Provided that the Inspector-General of Police may in his discretion require the 
 
 (c) he imports the same as part of his personal effects and is in transit to some country outside Nigeria and either surrenders the same to the customs or police authority while he is in Nigeria or obtains a permit for temporary possession during such period of transit; or
 
-(d) he is a registered firearms dealer, or a person referred to in paragraph (c), (d) or (e) of subsection (2) of section 38 of this Act, and imports the same in accordance with an import licence duly granted by the Inspector-General of Police who may grant or refuse the same in his discretion, subject to a like appeal as that provided for in section 7 of this Act, and who may impose such terms and conditions as he may think fit; or
+(d) he is a registered firearms dealer, or a person referred to in paragraph (c), (d) or (e) of subsection (2) of section 38 of this Act, and imports the same in accordance with an import licence duly granted by the Inspector-General of Police who may grant or refuse the same in his discretion, subject to a like appeal as that provided for in section 7 of this Act, and who may impose such terms and conditions as he may think fit; or
 
 (e) he gives an undertaking in writing that he will forth-with apply for a licence in accordance with section 4 of this Act and surrenders such firearm or ammunition for deposit in a public armoury pending a decision upon such application.
 
@@ -342,7 +264,7 @@ Provided that the Inspector-General of Police may in his discretion require the 
 
 22. No person shall export or cause to be exported any firearms or ammunition referred to in Part II or Part III of the Schedule to this Act unless he declares the same to a customs officer or other prescribed officer at the time of export and produces the licence or permit held in respect thereof for surrender or endorsement, or otherwise satisfies such customs or other prescribed officer that he is lawfully in possession thereof.
 
-### Part VI: Manufacture and Repair of Arms
+## Part VI : Manufacture and Repair of Arms
 
 23. Subject to the provisions of sections 24 to 26 of this Act, no person shall manufacture, assemble or repair any firearms or ammunition except at a public armoury or at arsenals established for the purposes of the armed forces with the consent of the President, acting in his discretion.
 
@@ -354,9 +276,9 @@ Provided that the Inspector-General of Police may in his discretion require the 
 
 27. No person shall shorten the barrel of a smooth-bore firearm to a length of less than twenty inches from the muzzle to the point at which the charge is exploded on firing, and no person shall have in his possession or under his control any smooth-bore firearm which has been so shortened, or manufacture a smooth-bore firearm having such a barrel of less than twenty inches or have in his possession or under his control any firearms manufactured in contravention of this section.
 
-### Part VII: Enforcement of Act
+## Part VII : Enforcement of Act
 
-28. (1) Any person who contravenes any of the provisions 1966 No.31. of this Act specified in paragraphs (a), and (c) of this section, shall be guilty of an offence and shall be liable on conviction-
+28. (1) Any person who contravenes any of the provisions 1966 No.31. of this Act specified in paragraphs (a), and (c) of this section, shall be guilty of an offence and shall be liable on conviction-
 
 (a) as to any offences under any of the following-
 
@@ -404,9 +326,9 @@ to a fine of one thousand naira or imprisonment for a term of two years or to bo
 
 (3) In addition to the penalties prescribed in subsection (1) or (2) of this section, any court of law may order the forfeiture of any firearm or ammunition to which the offence relates and any such forfeited firearm or ammunition shall be disposed of in accordance with the instructions of the Inspector-General of Police.
 
-(4) A person charged with an offence under the provisions of subsection (1) (a), (b) or (c) of this section may be tried summarily in any part of Nigeria.
+(4) A person charged with an offence under the provisions of subsection (1) (a), (b) or (c) of this section may be tried summarily in any part of Nigeria.
 
-(5) Every magistrate shall, without prejudice to any enactment relating to the jurisdiction of any other court of law, have and exercise jurisdiction for the summary trial of any person charged with an offence under the provisions of subsection (1)(a),(b)or (c) of this section and may impose the penalties prescribed herein notwithstanding anything to the contrary contained in any other enactment.
+(5) Every magistrate shall, without prejudice to any enactment relating to the jurisdiction of any other court of law, have and exercise jurisdiction for the summary trial of any person charged with an offence under the provisions of subsection (1)(a),(b)or (c) of this section and may impose the penalties prescribed herein notwithstanding anything to the contrary contained in any other enactment.
 
 29. The holder of any licence or permit granted in accordance with the provisions of this Act shall produce the same, and if so required any firearm or ammunition to which such licence or permit relates, upon the request of a police officer, and in default shall be liable upon conviction to a fine of one hundred naira or imprisonment for six months.
 
@@ -418,7 +340,7 @@ to a fine of one thousand naira or imprisonment for a term of two years or to bo
 
 (2) Where any proceedings whether civil or criminal are brought against any public officer in respect of any act done in pursuance of the provisions of this Act or any regulations made hereunder it shall be a good defence to prove that there was reasonable and probable cause for the act in respect of which such proceedings are brought.
 
-### Part VIII: Regulations and other powers
+## Part VIII : Regulations and other powers
 
 33. (1) The President, after consultation with the make National Council of Ministers, may by regulations provide for-
 
@@ -436,7 +358,7 @@ to a fine of one thousand naira or imprisonment for a term of two years or to bo
 
 (g) the conditions or circumstances in which deposit shall be made or may be made in a public armoury and the conditions of and method for withdrawal therefrom;
 
-(h) the conditions under which the provisions of this Act may be modified in respect of rifle clubs in accordance with section 38 of this Act;
+(h) the conditions under which the provisions of this Act may be modified in respect of rifle clubs in accordance with section 38 of this Act;
 
 (i) the total or partial exemption from the provisions of this Act of any type of air-gun, air-rifle or air-pistol (and ammunition therefor) the use or possession of which is considered to involve no danger or little danger, and any conditions to be attached to such exemption;
 
@@ -452,7 +374,7 @@ to a fine of one thousand naira or imprisonment for a term of two years or to bo
 
 34. The President, after consultation with the National Council of Ministers, may by order amend any part of the Schedule. Schedule.
 
-35. The Inspector-General may by notice in the Federal Gazette delegate all or any of the powers or duties conferred upon him by this Act, other than this power of delegation, to any police officer or police officers, subject to such conditions, exceptions and qualifications and in respect of such parts of the Federation as may therein be prescribed, and during the period of such a delegation a reference in this Act to the inspector-General of Police shall be deemed to include a reference to any police officer or police officers to whom the relevant power or duty has been delegated.
+35. The Inspector-General may by notice in the Federal Gazette delegate all or any of the powers or duties conferred upon him by this Act, other than this power of delegation, to any police officer or police officers, subject to such conditions, exceptions and qualifications and in respect of such parts of the Federation as may therein be prescribed, and during the period of such a delegation a reference in this Act to the inspector-General of Police shall be deemed to include a reference to any police officer or police officers to whom the relevant power or duty has been delegated.
 
 36. (1) The President if he thinks fit may at any time by proclamation prohibit the possession of or dealing in any firearms or ammunition, either throughout the Federation or in any part thereof, and either absolutely or except subject to such restrictions or conditions as may be specified.
 
@@ -460,7 +382,7 @@ to a fine of one thousand naira or imprisonment for a term of two years or to bo
 
 37. A police officer may seize any firearm or ammunition of which the owner is unknown or cannot be traced, and shall in such case deposit the same in a public armoury.
 
-### Part IX: Savings and Repeal
+## Part IX : Savings and Repeal
 
 38. (1) The provisions of this section shall have effect notwithstanding the provisions of Part II of this Act.
 
@@ -488,45 +410,29 @@ to a fine of one thousand naira or imprisonment for a term of two years or to bo
 
 41. Any licence or permit granted in accordance with the Transitional. Arms Ordinance or the Explosives (Import, Control and Sale) Ordinance 1947, shall for a period of twelve months after the date that this Act comes into operation or for the period for which such licence or permit was granted (whichever shall sooner expire) shall be as valid and effectual as though granted in accordance with this Act.
 
-Schedule
+## Schedule
 
-(Sections 2, 3-5, 9, 24-26, 34)
+(Sections 2, 3-5, 9, 24-26, 34)
 
-### Part I: Prohibited Firearms
+### Part I : Prohibited Firearms
 
-1.
+1. Artillery.
 
-Artillery.
+2. Apparatus for the discharge of any explosive or gas-diffusing projectile.
 
-2.
+3. Rocket weapons.
 
-Apparatus for the discharge of any explosive or gas-diffusing projectile.
+4. Bombs and grenades.
 
-3.
+5. Machine-guns and machine-pistols.
 
-Rocket weapons.
+6. Military rifles, namely those of calibres 7.62 mm, 9 mm. 300 inches and .303 inches.
 
-4.
+7. Revolvers and pistols whether rifled or unrifled (including flint-lock pistols and cap pistols).
 
-Bombs and grenades.
+8. Any other firearm not specified in Part II or Part III of this Schedule.
 
-5.
-
-Machine-guns and machine-pistols.
-
-6.
-
-Military rifles, namely those of calibres 7.62 mm, 9 mm. 300 inches and .303 inches.
-
-7.
-
-Revolvers and pistols whether rifled or unrifled (including flint-lock pistols and cap pistols).
-
-8.
-
-Any other firearm not specified in Part II or Part III of this Schedule.
-
-### Part II: Personal Firearms
+### Part II : Personal Firearms
 
 1. Shotguns other than-
 
@@ -550,261 +456,147 @@ Muzzle-Loading Firearms
 
 3. Cap guns}
 
-Subsidiary Legislation
+## Subsidiary Legislation
 
-List of subsidiary Legislation
+### List of Subsidiary Legislation
 
-1.
+1. Firearms Regulations
 
-Firearms Regulations
+2. Public Armouries and Charge Officers Notice
 
-2.
+3. Firearms (Public Armouries) Notice
 
-Public Armouries and Charge Officers Notice
+4. Firearms (Delegation of powers of Inspector-General) Notice
 
-3.
-
-Firearms (Public Armouries) Notice
-
-4.
-
-Firearms (Delegation of powers of Inspector-General) Notice
-
-5.
-
-Firearms (Restriction) (Lagos State) Order
+5. Firearms (Restriction) (Lagos State) Order
 
 Firearms Regulations
 
-Arrangement of Regulations
+### Arrangement of Regulations
 
 Firearms Regulations
 
-Arrangement of Regulations
+### Arrangement of Regulations
 
-### Part I: Introductory
+#### Part I : Introductory
 
-1.
+1. Short title.
 
-Short title.
+2. Interpretation.
 
-2.
+#### Part II : Licensing, etc
 
-Interpretation.
+3. Duration and renewal of licence, etc.
 
-### Part II: Licensing, etc
+4. Register of firearms and licences.
 
-3.
+5. Issue of permits for withdrawal of firearm from armoury and purchase of ammunition.
 
-Duration and renewal of licence, etc.
+6. Firearm withdrawn from armoury to be produced to licensing authority.
 
-4.
+7. Making of firearms.
 
-Register of firearms and licences.
+8. Applicant for licence for personal firearm to apply to his local licensing authority.
 
-5.
+9. Procedure on non-renewal or revocation of licence or permit or on disposal of firearm.
 
-Issue of permits for withdrawal of firearm from armoury and purchase of ammunition.
+10. Procedure when holder of licence leaves Nigeria.
 
-6.
+11. Returns.
 
-Firearm withdrawn from armoury to be produced to licensing authority.
+#### Part III : Sale and Transfer
 
-7.
+12. Application for registration as firearms dealer.
 
-Making of firearms.
+13. Construction of registered dealer's armoury.
 
-8.
+14. Appointment of watchmen.
 
-Applicant for licence for personal firearm to apply to his local licensing authority.
+15. Inspection by person in charge.
 
-9.
+16. Records to be kept by a registered firearms dealer.
 
-Procedure on non-renewal or revocation of licence or permit or on disposal of firearm.
+17. Withdrawal of firearms and ammunition from registered dealer's armoury.
 
-10.
+#### Part IV : Public Armouries
 
-Procedure when holder of licence leaves Nigeria.
+18. Records to be kept at public armoury
 
-11.
+19. Permit for owner to inspect and maintain firearms and ammunition deposited in public armoury.
 
-Returns.
+20. Withdrawal of firearms and ammunition from public armoury.
 
-### Part III: Sale and Transfer
+#### Part V : Import and Export
 
-12.
+21. Deposit of imported firearms and ammunition in public armoury.
 
-Application for registration as firearms dealer.
+22. Declaration by importers.
 
-13.
+23. Cost of transmission of firearms or ammunition through official channels.
 
-Construction of registered dealer's armoury.
+24. Duration of transit permits.
 
-14.
+25. Escorts to consignments of firearms or ammunition.
 
-Appointment of watchmen.
+26. Police guard at request of customs officer.
 
-15.
+#### Part VI : Manufacture and Repair of Firearms
 
-Inspection by person in charge.
+27. Conditions of permit to repair firearms.
 
-16.
+28. Firearms repairer to maintain armoury.
 
-Records to be kept by a registered firearms dealer.
+29. Situation of repair workshops.
 
-17.
+30. Safeguarding of firearms.
 
-Withdrawal of firearms and ammunition from registered dealer's armoury.
+31. Records to be kept by firearms repairer.
 
-### Part IV: Public Armouries
+32. Licence to be produced before accepting firearm for repair.
 
-18.
+33. Prohibition of conversion of flint lock guns into cap guns.
 
-Records to be kept at public armoury
+34. Inspection of premises.
 
-19.
+35. Repairs to firearms by registered dealer.
 
-Permit for owner to inspect and maintain firearms and ammunition deposited in public armoury.
+36. Application for permit to manufacture and repair firearms.
 
-20.
+37. Plans of new premises to be submitted.
 
-Withdrawal of firearms and ammunition from public armoury.
+38. Conditions of permit to manufacture and repair firearms.
 
-### Part V: Import and Export
+39. Capacity of armoury.
 
-21.
+40. Proving ground for firearms.
 
-Deposit of imported firearms and ammunition in public armoury.
+41. Design and materials.
 
-22.
+42. Stamping of firearms by manufacturer.
 
-Declaration by importers.
+43. Records to be kept by manufacturer.
 
-23.
+44. Firearms repairer includes firearms manufacturer and repairer.
 
-Cost of transmission of firearms or ammunition through official channels.
-
-24.
-
-Duration of transit permits.
-
-25.
-
-Escorts to consignments of firearms or ammunition.
-
-26.
-
-Police guard at request of customs officer.
-
-### Part VI: Manufacture and Repair of Firearms
-
-27.
-
-Conditions of permit to repair firearms.
-
-28.
-
-Firearms repairer to maintain armoury.
-
-29.
-
-Situation of repair workshops.
-
-30.
-
-Safeguarding of firearms.
-
-31.
-
-Records to be kept by firearms repairer.
-
-32.
-
-Licence to be produced before accepting firearm for repair.
-
-33.
-
-Prohibition of conversion of flint lock guns into cap guns.
-
-34.
-
-Inspection of premises.
-
-35.
-
-Repairs to firearms by registered dealer.
-
-36.
-
-Application for permit to manufacture and repair firearms.
-
-37.
-
-Plans of new premises to be submitted.
-
-38.
-
-Conditions of permit to manufacture and repair firearms.
-
-39.
-
-Capacity of armoury.
-
-40.
-
-Proving ground for firearms.
-
-41.
-
-Design and materials.
-
-42.
-
-Stamping of firearms by manufacturer.
-
-43.
-
-Records to be kept by manufacturer.
-
-44.
-
-Firearms repairer includes firearms manufacturer and repairer.
-
-### Part VII
+#### Part VII
 
 General
 
-45.
+45. Forms.
 
-Forms.
+46. Fees for licences, etc.
 
-46.
+47. Prescribed towns.
 
-Fees for licences, etc.
+48. Offences and penalties.
 
-47.
+49. Conditions of modification of Act in respect of rifle clubs.
 
-Prescribed towns.
+50. Power to waive certain conditions.
 
-48.
+51. Exemption of air guns.
 
-Offences and penalties.
-
-49.
-
-Conditions of modification of Act in respect of rifle clubs.
-
-50.
-
-Power to waive certain conditions.
-
-51.
-
-Exemption of air guns.
-
-52.
-
-Revocation of Arms Regulations.
+52. Revocation of Arms Regulations.
 
 First Schedule: Forms
 
@@ -816,9 +608,9 @@ Firearms Regulations
 
 under section 33
 
-1st day of February 1959
+1st day of February 1959
 
-### Part I. Introductory
+### Part I . Introductory
 
 1. These regulations may be cited as the Firearms Regulations.
 
@@ -834,7 +626,7 @@ under section 33
 
 "registered dealer" means a firearms dealer registered as such under section 10 of the Act.
 
-### Part II: Licensing etc
+### Part II : Licensing etc
 
 3. (1) A licence shall, unless forfeited, remain in operation until the 31st December of the year in which it was granted.
 
@@ -896,7 +688,7 @@ under section 33
 
 the door and fastenings of the armoury as soon as possible after sunrise, to ascertain that no unlawful entry has been made.
 
-16. A registered dealer shall keep up to date the following records
+16. A registered dealer shall keep up to date the following records
 
 (a) a file containing a record of licences for the import of arms and ammunition for which application has been made to the authorised police officer and the result of such applications;
 
@@ -930,7 +722,7 @@ the door and fastenings of the armoury as soon as possible after sunrise, to asc
 
 (e) a file of the documents relating to all dealings in firearms and ammunition between the registered dealer and individuals;
 
-(f) a register of all dealings in firearms and ammunition between the registered dealer and any individuals, which shall be maintained under the same headings as in paragraph (d) of this regulation.
+(f) a register of all dealings in firearms and ammunition between the registered dealer and any individuals, which shall be maintained under the same headings as in paragraph (d) of this regulation.
 
 17. (1) The person in charge of a registered dealer's armoury shall not permit any firearm or ammunition to be withdrawn from the armoury unless-
 
@@ -938,13 +730,13 @@ the door and fastenings of the armoury as soon as possible after sunrise, to asc
 
 (b) the person wishing to withdraw the firearm or ammunition has produced to him-
 
-(i) in the case of a firearm, a valid licence in respect thereof together with two copies of a valid permit to withdraw the firearm issued under regulation 5 of these Regulations;
+(i) in the case of a firearm, a valid licence in respect thereof together with two copies of a valid permit to withdraw the firearm issued under regulation 5 of these Regulations;
 
 (ii) in the case of ammunition, a valid permit to purchase or withdraw the ammunition issued under regulation 5 of these Regulations.
 
 (2) Where a firearm has been withdrawn from a registered dealer's armoury by a person holding a licence in respect thereof, the person in charge of the armoury shall retain one copy of the permit to withdraw the firearm and shall, within three days of such withdrawal, forward the other copy of the permit to the licensing authority which issued the permit.
 
-### Part IV: Public Armouries
+### Part IV : Public Armouries
 
 18. (1) At every public armoury, the officer in charge thereof shall keep up to date the following records-
 
@@ -982,7 +774,7 @@ the door and fastenings of the armoury as soon as possible after sunrise, to asc
 
 (2) Where a firearm has been withdrawn from a public armoury by a person holding a licence in respect thereof, the officer in charge of the armoury shall retain one copy of the permit to withdraw the firearm and shall, within three days of such withdrawal, forward the other copy of the permit to the licensing authority who issued the permit.
 
-### Part V: Import and Export
+### Part V : Import and Export
 
 21. All firearms and ammunition imported into Nigeria shall be deposited, in accordance with any requirements of the Director of Customs and Excise, at the place of entry in a public armoury:
 
@@ -990,7 +782,7 @@ Provided that this regulation shall not apply to any firearms or ammunition impo
 
 22. (1) Every importer of firearms or ammunition completing a declaration in accordance with paragraph (b) of section 20 of the Act shall do so in the prescribed form.
 
-(2) The duration of any permit issued under paragraph (b) of section 20 of the Act for the temporary possession of any firearm or ammunition following a declaration as aforesaid shall not exceed thirty days.
+(2) The duration of any permit issued under paragraph (b) of section 20 of the Act for the temporary possession of any firearm or ammunition following a declaration as aforesaid shall not exceed thirty days.
 
 (3) The authorised police officer shall maintain a register in which shall be recorded-
 
@@ -1004,7 +796,7 @@ Provided that this regulation shall not apply to any firearms or ammunition impo
 
 23. The importer of any firearm or ammunition required under section 20 of the Act to surrender such firearm or ammunition for transmission through official channels to a specified authority or public armoury, shall bear all costs in connection with such transmission, and shall pay such costs in advance.
 
-24. The duration of any permit issued under paragraph (c) of section 20 of the Act for the temporary possession of any firearm or ammunition during a period of transit shall not exceed three months.
+24. The duration of any permit issued under paragraph (c) of section 20 of the Act for the temporary possession of any firearm or ammunition during a period of transit shall not exceed three months.
 
 25. The Inspector-General of Police, if he is of the opinion that any consignment of firearms or ammunition in transit in Nigeria requires any special safeguards, may provide a police guard for such consignment at the cost of the owner, or the agent of the owner, of such consignment as a condition of any licence or permit.
 
@@ -1014,7 +806,7 @@ Provided that this regulation shall not apply to any firearms or ammunition impo
 
 Manufacture and Repair of Firearms
 
-27. The requirements contained in regulations 28 to 35 of these Regulations inclusive shall, subject to the provisions of regulation 50, be conditions of every permit issued under section 24 or 25 of the Act.
+27. The requirements contained in regulations 28 to 35 of these Regulations inclusive shall, subject to the provisions of regulation 50, be conditions of every permit issued under section 24 or 25 of the Act.
 
 28. Every firearms repairer shall maintain an armoury which shall comply with the requirements for a registered dealer's armoury as set out in regulation 13 of these Regulations.
 
@@ -1058,7 +850,7 @@ Manufacture and Repair of Firearms
 
 37. Detailed plans and specifications shall be submitted to the Chief Inspector appointed under section 64 of the Factories Act, in such detail as he may require, in addition to the form of application for registration provided for in that Act, before the construction of any new premises intended to be used as a manufactory of firearms is commenced.
 
-38. The requirements contained in regulations 39 to 43 of these Regulations inclusive shall, subject to the provisions of regulation 50, be conditions of every permit issued under section 25 of the Act in addition to the conditions required by regulation 27 of these Regulations.
+38. The requirements contained in regulations 39 to 43 of these Regulations inclusive shall, subject to the provisions of regulation 50, be conditions of every permit issued under section 25 of the Act in addition to the conditions required by regulation 27 of these Regulations.
 
 39. The armoury in any place for the manufacture of firearms shall be constructed having a minimum storage capacity of twice the estimated maximum monthly output of firearms of the manufactory.
 
@@ -1088,13 +880,13 @@ Manufacture and Repair of Firearms
 
 (c) a file of all dealings in firearms between the manufacturer and any other firearms manufacturer or registered firearms dealer;
 
-(d) a register of dealings in firearms made between the aforesaid in which shall be entered the particulars required by paragraphs (d) (i), (ii), (iii) and (iv) of regulation 16 of these Regulations;
+(d) a register of dealings in firearms made between the aforesaid in which shall be entered the particulars required by paragraphs (d) (i), (ii), (iii) and (iv) of regulation 16 of these Regulations;
 
 (e) a file of all permits authorising withdrawals from the armoury.
 
 44. In this Part, unless the context otherwise requires, a reference to a firearms repairer shall be deemed to include a reference to a firearms manufacturer and repairer.
 
-### Part VII: General
+### Part VII : General
 
 45. The forms set out in the First Schedule to these Regulations are prescribed for the purposes stated in their respective titles.
 
@@ -1148,91 +940,51 @@ Manufacture and Repair of Firearms
 
 (2) Notwithstanding the provisions of regulation 45 of these Regulations and the revocation effected by paragraph (1) of this regulation, the forms set out in the First Schedule to the Arms Regulations hereby revoked may, for the purposes of the Act and regulations made there under, be used with such adaptations and modifications as may be necessary.
 
-First Schedule
+### First Schedule
 
 Regulation 45
 
 Forms
 
-1.
+1. Register of Firearms.
 
-Register of Firearms.
+2. Application for permission to bear a Prohibited/Personal Firearm.
 
-2.
+3. Licence to bear arms.
 
-Application for permission to bear a Prohibited/Personal Firearm.
+4. Application to withdraw Firearms and/or Ammunition from a Public Registered Dealer's Armoury.
 
-3.
+5. Permit to withdraw Arms and/or Ammunition from a Public Registered Dealer's Armoury.
 
-Licence to bear arms.
+6. Notification by Arms Licence holder of intention to leave Nigeria.
 
-4.
+7. Monthly return of Licensed Firearms.
 
-Application to withdraw Firearms and/or Ammunition from a Public Registered Dealer's Armoury.
+8. Half Yearly Return of Licensed and Unlicensed Firearms.
 
-5.
+9. Application for Registration in the Register of Firearms Dealers.
 
-Permit to withdraw Arms and/or Ammunition from a Public Registered Dealer's Armoury.
+10. Notification of Registration under section 10 of the Firearms Act.
 
-6.
+11. Receipt for Firearms deposited in a Public Armoury
 
-Notification by Arms Licence holder of intention to leave Nigeria.
+12. Permit for temporary possession of Firearms and Ammunition issued subject to undertaking made by Importer.
 
-7.
+13. Permit to import Firearms and/or Ammunition subject to transmission by official channels to a specified authority or Public Armoury.
 
-Monthly return of Licensed Firearms.
+14. Permit for temporary possession of Firearms and/or Ammunition in transit as part of personal effects.
 
-8.
+15. Licence to Import Firearms and Ammunition.
 
-Half Yearly Return of Licensed and Unlicensed Firearms.
+16. Licence to Export Firearms and Ammunition.
 
-9.
+17. Application for permit to carry on a business for the Repair of Firearms.
 
-Application for Registration in the Register of Firearms Dealers.
+18. Permit to carry on a business for the Repair of Firearms.
 
-10.
+19. Application for permit to carry on a business for the Manufacture and Repair of Firearms.
 
-Notification of Registration under section 10 of the Firearms Act.
-
-11.
-
-Receipt for Firearms deposited in a Public Armoury
-
-12.
-
-Permit for temporary possession of Firearms and Ammunition issued subject to undertaking made by Importer.
-
-13.
-
-Permit to import Firearms and/or Ammunition subject to transmission by official channels to a specified authority or Public Armoury.
-
-14.
-
-Permit for temporary possession of Firearms and/or Ammunition in transit as part of personal effects.
-
-15.
-
-Licence to Import Firearms and Ammunition.
-
-16.
-
-Licence to Export Firearms and Ammunition.
-
-17.
-
-Application for permit to carry on a business for the Repair of Firearms.
-
-18.
-
-Permit to carry on a business for the Repair of Firearms.
-
-19.
-
-Application for permit to carry on a business for the Manufacture and Repair of Firearms.
-
-20.
-
-Permit to carry on a business for the Manufacture and Repair of Firearms referred to in Part III of the Schedule.
+20. Permit to carry on a business for the Manufacture and Repair of Firearms referred to in Part III of the Schedule.
 
 ## Reference
 

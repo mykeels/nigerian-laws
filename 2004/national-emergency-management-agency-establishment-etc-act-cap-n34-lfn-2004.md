@@ -1,6 +1,10 @@
-# 
+# National Emergency Management Agency (Establishment, etc.) Act
 
-ARRANGEMENT OF SECTIONS
+CAP. N34 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 ### PART I
 
@@ -88,13 +92,13 @@ An Act to establish a National Emergency Management Agency and a State Emergency
 
 [1999 No. 12.]
 
-[23rd March, 1999]                                                                               [Commencement.]
+[23rd March, 1999] [Commencement.]
 
-### PART I
+## PART I
 
 Establishment, etc., of the National Emergency Management Agency and the Governing Council
 
-1. Establishment of the National Emergency Management Agency, etc.
+### 1. Establishment of the National Emergency Management Agency, etc.
 
 (1) There is hereby established a body to be known as the National Emergency Management Agency (in this Act referred to as “the Agency”).
 
@@ -104,7 +108,7 @@ Establishment, etc., of the National Emergency Management Agency and the Governi
 
 (b) may sue and be sued in its corporate name.
 
-2. Establishment and membership of the Governing Council of the Agency
+### 2. Establishment and membership of the Governing Council of the Agency
 
 (1) There is hereby established for the management of the Agency a governing council (in this Act referred to as “the Council”).
 
@@ -148,7 +152,7 @@ Establishment, etc., of the National Emergency Management Agency and the Governi
 
 [Schedule.]
 
-3. Tenure of office
+### 3. Tenure of office
 
 Subject to the provisions of section 4 of this Act, a member of the Council, other than ex-officio members, shall hold office—
 
@@ -156,7 +160,7 @@ Subject to the provisions of section 4 of this Act, a member of the Council, oth
 
 (b) on such terms and conditions as may be specified in his letter of appointment.
 
-4. Cessation of membership
+### 4. Cessation of membership
 
 (1) Notwithstanding the provisions of section 3 of this Act a person shall cease to hold office as a member of the Council if—
 
@@ -168,7 +172,7 @@ Subject to the provisions of section 4 of this Act, a member of the Council, oth
 
 (e) he is guilty of a serious misconduct in relation to his duties; or
 
-(f) in the case of a person possessed of professional qualifications, he is disqualified or suspended, other than at his own request, from practising his profession in any part of the world by an order of  a competent authority made in respect of that member; or
+(f) in the case of a person possessed of professional qualifications, he is disqualified or suspended, other than at his own request, from practising his profession in any part of the world by an order of a competent authority made in respect of that member; or
 
 (g) he resigns his appointment by a letter addressed to the President.
 
@@ -176,15 +180,15 @@ Subject to the provisions of section 4 of this Act, a member of the Council, oth
 
 (3) A member of the Council may be removed by the President if he is satisfied that it is not in the interest of the Agency or the interest of the public that the member continues in office.
 
-5. Allowances of members
+### 5. Allowances of members
 
 There shall be paid to every member of the Council such allowances and expenses as the Federal Government may, from time to time, direct.
 
-### PART II
+## PART II
 
 Functions and powers of the Agency, etc.
 
-6. Functions of the Agency
+### 6. Functions of the Agency
 
 (1) The Agency shall—
 
@@ -222,7 +226,7 @@ Functions and powers of the Agency, etc.
 
 “Natural or other disasters” include any disaster arising from any crisis, epidemic, drought, flood, earthquake, storm, train, roads, aircraft, oil spillage or other accidents and mass deportation or repatriation of Nigerians from any other country.
 
-7. Powers of the Council
+### 7. Powers of the Council
 
 The Council shall have power to—
 
@@ -234,13 +238,13 @@ The Council shall have power to—
 
 (d) do such other things which in the opinion of the Agency are necessary to ensure the efficient performance of the functions of the Agency.
 
-### PART III
+## PART III
 
 Establishment of State Emergency Management Committees, etc.
 
-8. Establishment of State Committees
+### 8. Establishment of State Committees
 
-(1) There is hereby established for each State of  the Federation, a State Emergency Management Committee (in this Act referred to as “the State Committee”).
+(1) There is hereby established for each State of the Federation, a State Emergency Management Committee (in this Act referred to as “the State Committee”).
 
 (2) The State Committee shall consist of—
 
@@ -280,7 +284,7 @@ Establishment of State Emergency Management Committees, etc.
 
 (a) be persons of proven integrity;
 
-(b) other than ex-officio members, hold office on  such term as may be specified by the Governor of the State;
+(b) other than ex-officio members, hold office on such term as may be specified by the Governor of the State;
 
 (c) be appointed by the Governor of the State; and
 
@@ -290,7 +294,7 @@ Establishment of State Emergency Management Committees, etc.
 
 (5) The provisions of section 4 of this Act shall apply mutatis mutandis to the State Committee.
 
-9. Functions of State Committee
+### 9. Functions of State Committee
 
 The State Committee shall—
 
@@ -302,11 +306,11 @@ The State Committee shall—
 
 (d) be accountable to the Agency for all funds accruing to it for purposes of discharging its functions under this Act.
 
-### PART IV
+## PART IV
 
 Staff
 
-10. Appointment of Director-General of the Agency
+### 10. Appointment of Director-General of the Agency
 
 (1) There shall be for the Agency a Director-General, who shall be appointed by the President.
 
@@ -318,13 +322,13 @@ Staff
 
 (3) The Director-General shall hold office on such terms and conditions as are specified in his letter of appointment.
 
-11. Appointment of other staff of the Agency
+### 11. Appointment of other staff of the Agency
 
 (1) The Council shall appoint for the Agency such number of employees as may in the opinion of the Council be expedient and necessary for the proper and efficient performance of the functions of the Agency.
 
 (2) The terms and conditions of service (including remuneration, allowances, benefits and pensions) of the employees of the Agency shall be as determined by the Council after consultation with the Federal Civil Service Commission.
 
-12. Service in the Agency to be pensionable
+### 12. Service in the Agency to be pensionable
 
 (1) Service in the Agency shall be approved service for the purposes of the Pensions Act.
 
@@ -336,11 +340,11 @@ Staff
 
 [Cap. P4.]
 
-### PART V
+## PART V
 
 Financial provisions
 
-13. Fund of the Agency
+### 13. Fund of the Agency
 
 (1) The Agency shall establish and maintain a fund from which shall be defrayed all expenditure incurred by the Agency.
 
@@ -370,7 +374,7 @@ Financial provisions
 
 (b) requiring the keeping of proper accounts and records for the purpose of the fund in such form as may be specified in the rules.
 
-14. Expenditure of the Agency
+### 14. Expenditure of the Agency
 
 The Agency shall apply the proceeds of the fund established pursuant to section 13 of this Act to—
 
@@ -384,41 +388,41 @@ The Agency shall apply the proceeds of the fund established pursuant to section 
 
 (e) undertaking such other activities as are connected with all or any of the functions of the Agency under this Act.
 
-15. Gifts to the Agency
+### 15. Gifts to the Agency
 
 (1) The Agency may accepts gifts of land, money or other property on such terms and conditions, if any, as may be specified by the person or organisation making the gift.
 
 (2) The Agency shall not accept any gift if the conditions attached by the person or organisation making the gift are inconsistent with the functions of the Agency under this Act.
 
-16. Award of contracts
+### 16. Award of contracts
 
 (1) The Agency shall have power to award contracts not exceeding the sum of N30 million for the performance of any of its functions under this Act.
 
 (2) The Agency shall not award a contract exceeding the said sum of N30 million without the prior approval of the President.
 
-17. Power to borrow
+### 17. Power to borrow
 
 (1) The Agency may, with the consent of the President, borrow on such terms and conditions as the Agency may determine, such sums of money as the Agency may require in the exercise of its functions under this Act.
 
 (2) The Agency shall not, without the approval of the President, borrow money which exceeds, at any time, the limit set by the President.
 
-(3) Notwithstanding subsection (2) of this section, where the sum to be borrowed is in foreign currency, whether or not it exceeds the  limit set by the President, the Council shall not borrow the sum without the prior approval of the President.
+(3) Notwithstanding subsection (2) of this section, where the sum to be borrowed is in foreign currency, whether or not it exceeds the limit set by the President, the Council shall not borrow the sum without the prior approval of the President.
 
-18. Annual estimates and expenditure
+### 18. Annual estimates and expenditure
 
 (1) The Council shall, not later than 30 September in each year, submit to the President an estimate of the expenditure and income of the Agency during the next succeeding year.
 
 (2) The Council shall cause to be kept proper accounts of the Agency in respect of each year and proper records in relation thereto and shall cause the accounts to be audited not later than six months after the end of each year by auditors appointed from the list and in accordance with the guidelines supplied by the Auditor-General for the Federation.
 
-19. Annual report
+### 19. Annual report
 
 The Council shall prepare and submit to the President, not later than 30 June in each year, a report in such form as the President may direct on the activities of the Agency during the immediately preceding year, and shall include in the report a copy of the audited accounts of the Agency for that year and the auditor’s report thereon.
 
-### PART VI
+## PART VI
 
 Miscellaneous
 
-20. Requisition, etc.
+### 20. Requisition, etc.
 
 (1) In the exercise of its functions under this Act, the Agency may demand by requisition from any organisation, any available equipment, facilities or personnel which may assist in a speedy and effective search and rescue operation and any other form of disaster operation during a period of emergency.
 
@@ -434,7 +438,7 @@ Miscellaneous
 
 (3) The Agency shall provide compensation for loss or damage arising from the use of any equipment, facility or personnel required under this section of this Act.
 
-21. Offices and premises of the Agency
+### 21. Offices and premises of the Agency
 
 (1) For the purposes of providing offices and premises necessary for the performance of its functions under this Act, the Agency may, subject to the Land Use Act—
 
@@ -448,11 +452,11 @@ Miscellaneous
 
 [Cap. L5.]
 
-22. Directives by the President
+### 22. Directives by the President
 
 Subject to the provisions of this Act, the President may give to the Agency directives of a general nature or relating generally to matters of policy with regard to the performance by the Agency of its functions and it shall be the duty of the Agency to comply with the directives.
 
-23. Repeal of Cap. 257 L.F.N. 1990 and saving provision
+### 23. Repeal of Cap. 257 L.F.N. 1990 and saving provision
 
 (1) The National Emergency Relief Agency Act is hereby repealed and accordingly the Agency established under that Act (in this section referred to as “the dissolved Agency”) is consequentially dissolved.
 
@@ -460,23 +464,23 @@ Subject to the provisions of this Act, the President may give to the Agency dire
 
 (3) As from the date of commencement of this Act—
 
-(a) all rights, interests, obligations and liabilities of the dissolved Agency existing before the commencement of this Act under  any contract or instrument, or in law or in equity, shall by virtue of this Act be assigned to and vested in the Agency established by this Act;
+(a) all rights, interests, obligations and liabilities of the dissolved Agency existing before the commencement of this Act under any contract or instrument, or in law or in equity, shall by virtue of this Act be assigned to and vested in the Agency established by this Act;
 
 (b) any contract or instrument as is mentioned in paragraph (a) of this subsection shall be of the same force and effect against or in favour of the Agency established by this Act and shall be enforceable as fully and effectively as if instead of the dissolved Agency, the Agency established by this Act had been named therein or had been a party thereto;
 
-(c) the Agency established by this Act shall be subject to all the obligations and liabilities to which the dissolved Agency was subject immediately before the commencement of this Act and all other persons shall have the same rights, powers and remedies against the Agency as they had  against the dissolved Agency immediately before the commencement of this Act.
+(c) the Agency established by this Act shall be subject to all the obligations and liabilities to which the dissolved Agency was subject immediately before the commencement of this Act and all other persons shall have the same rights, powers and remedies against the Agency as they had against the dissolved Agency immediately before the commencement of this Act.
 
-(4) Any proceedings or cause of action pending or existing immediately before the commencement of this Act by or against the dissolved Agency in respect of any right, interest, obligation or liability of the dissolved  Agency may be commenced or continued, as the case may be, and any determination of any court of law, tribunal or other authority or person may be enforced by or against the Agency to the same extent that the proceedings, cause of action or determination might have been continued, commenced or enforced by or against the dissolved Agency as if this Act had not been made.
+(4) Any proceedings or cause of action pending or existing immediately before the commencement of this Act by or against the dissolved Agency in respect of any right, interest, obligation or liability of the dissolved Agency may be commenced or continued, as the case may be, and any determination of any court of law, tribunal or other authority or person may be enforced by or against the Agency to the same extent that the proceedings, cause of action or determination might have been continued, commenced or enforced by or against the dissolved Agency as if this Act had not been made.
 
 (5) Notwithstanding the provisions of this Act but subject to such directions as may be issued by the Agency established by this Act, a person who immediately before the commencement of this Act held office in the dissolved Agency shall be deemed to have been transferred to the Agency established by this Act on terms and conditions not less favourable than those obtaining immediately before the commencement of this Act, and service in the dissolved Agency shall be deemed to be service in the Agency established by this Act for purposes of pension.
 
 (6) The President, if he thinks fit, may, within twelve months after the commencement of this Act, by order published in the Gazette, make additional transitional or savings provisions for the better carrying out of the objectives of this section.
 
-24. Regulations
+### 24. Regulations
 
 The Agency may, with the approval of the President, make regulations, generally for the purposes of giving full effect to this Act.
 
-25. Interpretation
+### 25. Interpretation
 
 In this Act, unless the context otherwise requires—
 
@@ -492,11 +496,11 @@ In this Act, unless the context otherwise requires—
 
 “Vice-President” means the Vice-President of the Federal Republic of Nigeria.
 
-26. Short title
+### 26. Short title
 
 This Act may be cited as the National Emergency Management Agency (Establishment, etc.) Act.
 
-Schedule
+## Schedule
 
 SUPPLEMENTARY PROVISIONS RELATING TO THE COUNCIL, ETC.
 
@@ -542,7 +546,7 @@ Miscellaneous
 
 NATIONAL EMERGENCY MANAGEMENT AGENCY (ESTABLISHMENT, ETC.) ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

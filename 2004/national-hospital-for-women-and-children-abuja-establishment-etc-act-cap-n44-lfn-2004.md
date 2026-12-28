@@ -1,26 +1,22 @@
-# 
+# National Hospital for Women and Children, Abuja (Establishment, etc.) Act
 
-Arrangement of Sections
+CAP. N44 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 ### Part I
 
 Establishment of the National Hospital for Women and Children, Abuja and the Board of Management
 
-1.
+1. Establishment of the National Hospital for Women and Children, Abuja.
 
-Establishment of the National Hospital for Women and Children, Abuja.
+2. Establishment of the Board of Management of the Hospital.
 
-2.
+3. Membership of the Board.
 
-Establishment of the Board of Management of the Hospital.
-
-3.
-
-Membership of the Board.
-
-4.
-
-Tenure of office.
+4. Tenure of office.
 
 5
 
@@ -34,113 +30,71 @@ Allowances of members.
 
 Functions and Powers of the Board Etc.
 
-7.
+7. Functions of the Board.
 
-Functions of the Board.
-
-8.
-
-Powers of the Board.
+8. Powers of the Board.
 
 ### Part III
 
 Staff of the Hospital
 
-9.
+9. Chief Medical Director of the Hospital.
 
-Chief Medical Director of the Hospital.
+10. Appointment of Directors and other staff of the Hospital.
 
-10.
+11. Service in the Hospital to be pensionable.
 
-Appointment of Directors and other staff of the Hospital.
-
-11.
-
-Service in the Hospital to be pensionable.
-
-12.
-
-Establishment of the Medical Advisory Committee, etc.
+12. Establishment of the Medical Advisory Committee, etc.
 
 ### Part IV
 
 Financial Provisions
 
-13.
+13. Fund of the Hospital.
 
-Fund of the Hospital.
+14. Expenditure of the Hospital.
 
-14.
+15. Power to accept gifts.
 
-Expenditure of the Hospital.
+16. Annual estimates and expenditure.
 
-15.
+17. Annual report.
 
-Power to accept gifts.
+18. Power to borrow.
 
-16.
+19. Exemption from tax.
 
-Annual estimates and expenditure.
-
-17.
-
-Annual report.
-
-18.
-
-Power to borrow.
-
-19.
-
-Exemption from tax.
-
-20.
-
-Exemption from customs duties, etc.
+20. Exemption from customs duties, etc.
 
 ### Part V
 
 General
 
-21.
+21. Discipline of students.
 
-Discipline of students.
+22. Removal and discipline of clinical, administrative and technical staff.
 
-22.
-
-Removal and discipline of clinical, administrative and technical staff.
-
-23.
-
-Discipline of junior staff.
+23. Discipline of junior staff.
 
 ### Part VI
 
 Miscellaneous
 
-24.
+24. Regulations.
 
-Regulations.
+25. Power to give directives.
 
-25.
+26. Interpretation.
 
-Power to give directives.
+27. Citation.
 
-26.
-
-Interpretation.
-
-27.
-
-Citation.
-
-NATIONAL HOSPITAL FOR WOMEN AND CHILDREN, ABUJA (ESTABLISHMENT, ETC.) DECREE NO 36 OF 1999
+NATIONAL HOSPITAL FOR WOMEN AND CHILDREN, ABUJA (ESTABLISHMENT, ETC.) DECREE NO 36 OF 1999
 
 10th May 1999
 
 The Federal Military Government hereby decree as follows:-
 
-### Part I
+## Part I
 
 Establishment of the National Hospital for Women and Children, Abuja and the Board of Management
 
@@ -228,7 +182,7 @@ Establishment of the National Hospital for Women and Children, Abuja and the Boa
 
 6. There shall be paid to every member of the Board such allowances and expenses as the Federal Government may, from time to time, direct.
 
-### Part II
+## Part II
 
 Functions and Powers of the Board Etc.
 
@@ -258,7 +212,7 @@ Functions and Powers of the Board Etc.
 
 (f) Do such other things which in the opinion of the Board are necessary to ensure the efficient performance of the functions ions of the Hospital.
 
-### Part III
+## Part III
 
 Staff of the Hospital
 
@@ -324,7 +278,7 @@ Staff of the Hospital
 
 (3) Notwithstanding anything to the contrary, they may, from time to time, appoint consultants outside the Ho to perform such medical duties as the Board or the Chief Medical Director may assign to such consultants.
 
-### Part IV
+## Part IV
 
 Financial Provisions
 
@@ -376,7 +330,7 @@ Financial Provisions
 
 20. The Hospital shall not pay customs duty on or be restricted or prohibited from importing any equipment, material, supply and any other thing required by the Hospital for purposes of this Decree.
 
-### Part V
+## Part V
 
 General
 
@@ -452,7 +406,7 @@ General
 
 (4) Any person aggrieved by a decision of the Chief Medical Director made under subsection (3) of this section may, within a period of 21 days from the date of the letter communicating the decision to him, address a petition to the Board to reconsider his case.
 
-### Part VI
+## Part VI
 
 Miscellaneous
 
@@ -490,13 +444,13 @@ Miscellaneous
 
 27. This Decree may be cited as the National Hospital for Women and Children, Abuja (Establishment, Etc.), Decree 1999.
 
-Schedule
+## Schedule
 
 Supplementary Provisions Relating to the Board
 
 Proceedings of the Board
 
-1          (1) Subject to this Decree and section 27 of Interpretation Act, the Board may make standing orders regulating its proceedings or those of any of its committees.
+1 (1) Subject to this Decree and section 27 of Interpretation Act, the Board may make standing orders regulating its proceedings or those of any of its committees.
 
 (2) The quorum of the Board shall be the Chairman or person presiding at the meeting and 5 other member's of the Bo 2 of whom shall be ex-officio members, and the quorum of committee of the Board shall be as determined by the Board.
 

@@ -1,4 +1,10 @@
-# ARRANGEMENT OF SECTIONS
+# Nigerian Institute of Social and Economic Research Act
+
+CAP. N115 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 1. Establishment of the Nigerian Institute of Social and Economic Research.
 
@@ -14,7 +20,7 @@
 
 7. Offices and premises.
 
-8. Application of  Pensions Act, etc.
+8. Application of Pensions Act, etc.
 
 9. Financial provisions.
 
@@ -30,11 +36,11 @@
 
 15. Short title.
 
-FIRST SCHEDULE
+### First Schedule
 
 Supplementary provisions relating to the Council, etc.
 
-SECOND SCHEDULE
+### Second Schedule
 
 Transitional provisions relating to the employees, assets and liabilities of the Nigerian Institute of Social and Economic Research, Ibadan
 
@@ -42,9 +48,9 @@ NIGERIAN INSTITUTE OF SOCIAL AND ECONOMIC RESEARCH ACT
 
 An Act to establish the Nigerian Institute of Social and Economic Research as an autonomous institution under a governing council and to confer on it, amongst other things, the functions of providing consultancy services to the Federal and State Governments in the field of economic and social development and to conduct research into the social and economic problems of Nigeria.
 
-[14th December, 1997]               [Commencement.]
+[14th December, 1997] [Commencement.]
 
-1. Establishment of the Nigerian Institute of Social and Economic Research
+## 1. Establishment of the Nigerian Institute of Social and Economic Research
 
 (1) There is hereby established an institute to be known as the Nigerian Institute of Social and Economic Research (in this Act referred to as "the Institute").
 
@@ -54,7 +60,7 @@ An Act to establish the Nigerian Institute of Social and Economic Research as an
 
 (4) The provisions of the First Schedule to this Act shall have effect with respect to the proceedings of the Council and the other matters therein mentioned.
 
-2. Membership of the Council
+## 2. Membership of the Council
 
 The Council shall consist of the following members-
 
@@ -74,7 +80,7 @@ The Council shall consist of the following members-
 
 (h) two persons to represent interests not otherwise represented in this section, to be appointed by the Minister.
 
-3. Functions of the Council
+## 3. Functions of the Council
 
 Without prejudice to the generality of section 1 (3) of this Act, it shall be the duty of the Council-
 
@@ -86,7 +92,7 @@ Without prejudice to the generality of section 1 (3) of this Act, it shall be th
 
 (d) to carry out such other activities as are necessary and expedient for the full discharge of any of the functions conferred on it under or pursuant to this Act.
 
-4. Functions of the Institute
+## 4. Functions of the Institute
 
 Subject to section 3 of this Act, the Institute shall have the following functions, that is-
 
@@ -98,7 +104,7 @@ Subject to section 3 of this Act, the Institute shall have the following functio
 
 (d) to co-operate with Nigerian universities, research institutes and other institutions in the mobilisation of the country's research potential for the task of national development and dissemination of research findings for the use of policy makers at all levels.
 
-5. The Director of the Institute and other staff
+## 5. The Director of the Institute and other staff
 
 (1) There shall be a Director of the Institute who shall be appointed by the President on the recommendation of the Minister.
 
@@ -108,13 +114,13 @@ Subject to section 3 of this Act, the Institute shall have the following functio
 
 (4) The remuneration and the tenure of office of the employees of the Institute (other than the Director) shall be determined by the Council after consultation with the Federal Civil Service Commission.
 
-6. Power to accept gifts
+## 6. Power to accept gifts
 
 (1) Subject to subsection (2) of this section, the Council may accept gifts of land, money or other property upon such trusts and conditions, if any, as may be specified by the person making the gift.
 
 (2) The Council shall not accept any gift if the conditions attached by the person making the gift are inconsistent with the functions of the Council under this Act.
 
-7. Offices and premises
+## 7. Offices and premises
 
 (1) For the purpose of providing offices and premises necessary for the performance of its functions, the Council may-
 
@@ -124,9 +130,9 @@ Subject to section 3 of this Act, the Institute shall have the following functio
 
 (2) The Council may, with the approval of the Minister, sell or lease any land, offices or premises held by it and no longer required for the performance of its functions.
 
-8. Application of Pensions Act, etc.
+## 8. Application of Pensions Act, etc.
 
-(1) The Federal Civil Service Commission may by order published in the Federal Gazette declarethe office of the Director or of any person employed by the Council to be a pensionable office for the purposes of the Pensions Act.
+(1) The Federal Civil Service Commission may by order published in the Federal Gazette declare the office of the Director or of any person employed by the Council to be a pensionable office for the purposes of the Pensions Act.
 
 (2) Subject to subsections (3) and (4) of this section, the Pensions Act shall, in its application by virtue of the foregoing subsection to any office, have effect as if the office were in the public service of the Federation within the meaning of the Constitution of the Federal Republic of Nigeria 1999.
 
@@ -134,7 +140,7 @@ Subject to section 3 of this Act, the Institute shall have the following functio
 
 (4) Nothing in the foregoing provisions of this section shall prevent the appointment of a person to any office on terms which preclude the grant of a pension or gratuity in respect of service in that office.
 
-9. Financial provisions
+## 9. Financial provisions
 
 (1) The Council shall submit to the Minister not later than the 31st of October in each financial year an estimate of its revenue and expenditure.
 
@@ -148,49 +154,51 @@ Subject to section 3 of this Act, the Institute shall have the following functio
 
 (c) all subscriptions, fees and charges for services rendered by the Institute and all other sums that may accrue to the Institute from any source.
 
-10. Accounts and audit
+## 10. Accounts and audit
 
 (1) The Council shall keep proper accounts and proper records in relation thereto and shall prepare in respect of each financial year a statement of accounts in such form as the Minister may direct.
 
 (2) The Council shall as soon as may be after the end of the financial year to which the accounts relate cause its accounts to be audited by qualified auditors approved by the Minister from the list and in accordance with guidelines supplied by the Auditor-General for the Federation.
 
-11. Annual reports
+## 11. Annual reports
 
 (1) The Institute shall prepare and submit to the Minister not later than the 30th of June in each financial year a report in such form as the Minister may direct on the activities of the Institute during the immediately preceding financial year, and shall include in the report a copy of the audited accounts of the Institute for that year and of the auditors' report on the accounts.
 
 (2) The Minister shall submit the report and any recommendations made by him thereto to the President.
 
-12. Power of the Minister to give directions to the Council
+## 12. Power of the Minister to give directions to the Council
 
 The Minister may give to the Council directions of a general character or relating generally to particular matters (but not to any individual or case) with regard to any of the functions of the Council or the Institute under this Act, and it shall be the duty of the Council to comply with such directions or cause them to be complied with.
 
-13. Transitional provisions
+## 13. Transitional provisions
 
 The transitional provisions in the Second Schedule to this Act shall have effect notwithstanding any other provisions of this Act or any provisions of the University of Ibadan Act or statutes made thereunder.
 
-14. Interpretation
+## 14. Interpretation
 
 In this Act, unless the context otherwise requires-
 
-"Council" means the Council established by section 1 (2) of this Act;
+"Council" means the Council established by section 1 (2) of this Act;
 
-"Director" means the Director appointed pursuant to section 5 of this Act;
+"Director" means the Director appointed pursuant to section 5 of this Act;
 
-"Institute" means the Nigerian Institute of Social and Economic Research established by section 1(1) of this Act;
+"Institute" means the Nigerian Institute of Social and Economic Research established by section 1(1) of this Act;
 
-"Minister" means the Minister responsible for economic development.
+"Minister" means the Minister responsible for economic development.
 
-15. Short title
+## 15. Short title
 
 This Act may be cited as the Nigerian Institute of Social and Economic Research Act.
 
-FIRST SCHEDULE [Section 1 (4).]
+## First Schedule
+
+[Section 1 (4).]
 
 Supplementary provisions relating to the Council, etc.
 
 Terms of service
 
-1. (1) A member of the Council holding office by virtue of section 2 (g) and (h) of this Act shall hold office for a term of three years and subject to the provisions of sub-paragraph (2) of this paragraph shall be eligible for reappointment.
+1. (1) A member of the Council holding office by virtue of section 2 (g) and (h) of this Act shall hold office for a term of three years and subject to the provisions of sub-paragraph (2) of this paragraph shall be eligible for reappointment.
 
 (2) The office of a member of the Council mentioned in sub-paragraph (1) of this paragraph shall become vacant if-
 
@@ -198,7 +206,7 @@ Terms of service
 
 (b) the Minister is satisfied that it is not in the interest of the Institute for the person appointed to continue in office and notifies the member in writing to that effect.
 
-2. Members of the Council not being ex-officio members may be paid such travelling and other allowances as may, from time to time, be approved by the Minister.
+2. Members of the Council not being ex-officio members may be paid such travelling and other allowances as may, from time to time, be approved by the Minister.
 
 3. The Council may act notwithstanding any vacancy in its membership or any defect in the appointment of a member or the absence of a member.
 
@@ -212,7 +220,7 @@ Committees
 
 (b) not more than five persons (who may not all be members of the Council), so however that any non-member of the Council co-opted to serve on any committee shall enjoy all the rights and privileges of a member except the right to vote and to count towards a quorum.
 
-(3) In this paragraph "chairman" means the chairman of a committee.
+(3) In this paragraph "chairman" means the chairman of a committee.
 
 Proceedings of the Council
 
@@ -224,13 +232,13 @@ Proceedings of the Council
 
 6. (1) Every question put before the Council at a meeting shall be decided by a majority of the votes of the members present and voting.
 
-(2) The quorum for meetings of the Council shall be six of whom at least two shall be persons appointed under section 2 (b), (c) and (d) ofthis Act.
+(2) The quorum for meetings of the Council shall be six of whom at least two shall be persons appointed under section 2 (b), (c) and (d) of this Act.
 
 (3) The chairman shall at any meeting, have a vote and in the case of an equality of votes, may exercise a casting vote.
 
 7. (1) The chairman shall preside at all meetings of the Council but if he is absent from any meeting of the Council the members present shall elect one of their number to preside at that meeting.
 
-(2) During the chairman's absence on leave or if the chairman is otherwise not available, or is unable to perform his functions, the Minister may appoint any member of the Council to act as chairman for a specifiedperiod.
+(2) During the chairman's absence on leave or if the chairman is otherwise not available, or is unable to perform his functions, the Minister may appoint any member of the Council to act as chairman for a specified period.
 
 8. The validity of any proceedings of the Council or of any of its committees shall not be affected-
 
@@ -240,7 +248,7 @@ Proceedings of the Council
 
 (c) by reason of the fact that any person not entitled to do so took part in the proceedings.
 
-9. Subject to the provisions of this Act, the Council may make standing orders with respect to the holding of meetings, the nature of notice to be given, the proceedings thereat, the keeping of minutes of such proceedings and the custody and production for inspection of such minutes.
+9. Subject to the provisions of this Act, the Council may make standing orders with respect to the holding of meetings, the nature of notice to be given, the proceedings thereat, the keeping of minutes of such proceedings and the custody and production for inspection of such minutes.
 
 Miscellaneous
 
@@ -254,7 +262,9 @@ Miscellaneous
 
 (3) Any document purporting to be a document duly executed under the seal of the Council shall be received in evidence and shall, unless the contrary is proved, be presumed to be so executed.
 
-SECOND SCHEDULE [Section 13.]
+## Second Schedule
+
+[Section 13.]
 
 Transitional provisions relating to the employees, assets and liabilities of the
 
@@ -264,9 +274,9 @@ Nigerian Institute of Social and Economic Research, Ibadan
 
 2. As from the date of commencement of this Act-
 
-(a) all rights, interests, obligations and liabilities of the old Institute existing immediately before the commencement of this Act under any contract or instrument, or at law or in equity apart from any contract or instrument shall, by virtue of this Act, be assigned and vested in the Council;
+(a) all rights, interests, obligations and liabilities of the old Institute existing immediately before the commencement of this Act under any contract or instrument, or at law or in equity apart from any contract or instrument shall, by virtue of this Act, be assigned and vested in the Council;
 
-(b) any such contract or instrument as mentioned in sub-paragraph (a) of this paragraph shall be of the same force and effect against or in favour of the Council and shall be enforceable as fully and effectively as if instead of the old Institute, the Council had been named therein or had been a party thereto; and
+(b) any such contract or instrument as mentioned in sub-paragraph (a) of this paragraph shall be of the same force and effect against or in favour of the Council and shall be enforceable as fully and effectively as if instead of the old Institute, the Council had been named therein or had been a party thereto; and
 
 (c) the Council shall be subject to all obligations and liabilities to which the old Institute was subject immediately before the date of commencement of this Act, and all other persons shall as from the date of commencement of this Act have the same rights, powers and remedies against the Council as they had against the old Institute immediately before the date of commencement of this Act.
 
@@ -274,11 +284,11 @@ Nigerian Institute of Social and Economic Research, Ibadan
 
 4. Notwithstanding the provisions of the University of lbadan Act or of any statutes made thereunder or any provision of this Act but subject to such directions as may be issued by the Council, any person who immediately before the date of commencement of this Act held office under the old Institute shall be deemed to have been transferred to the new Institute established under this Act on terms and conditions not less favourable than those obtaining immediately before the commencement of this Act; and service under the old Institute shall be deemed to be service under the new Institute established under this Act for pensions purposes.
 
-5. Within the twelve months next after the commencement of this Act, the Minister, if he thinks fit, may by order in the Federal Gazette make additional transitional or saving provisions for the better carrying out of the objectives of this Schedule.
+5. Within the twelve months next after the commencement of this Act, the Minister, if he thinks fit, may by order in the Federal Gazette make additional transitional or saving provisions for the better carrying out of the objectives of this Schedule.
 
 NIGERIAN INSTITUTE OF SOCIAL AND ECONOMIC RESEARCH ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

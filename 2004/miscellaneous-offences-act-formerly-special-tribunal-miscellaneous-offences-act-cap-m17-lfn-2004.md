@@ -1,6 +1,10 @@
-# 
+# Miscellaneous Offences Act
 
-ARRANGEMENT OF SECTIONS
+CAP. M17 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 Offences and penalties
 
@@ -18,11 +22,11 @@ MISCELLANEOUS OFFENCES ACT
 
 An Act to create a number of miscellaneous offences with stiff penalties and for the trial of such offenders.
 
-Commencement:  31st December, 1983
+Commencement: 31st December, 1983
 
 Offences and Penalties
 
-1. Offences triable by Federal High Court
+## 1. Offences triable by Federal High Court
 
 (1) The Federal High Court shall have power to try any person for any of the offences specified under this section and to impose the penalty relating thereto.
 
@@ -78,7 +82,7 @@ Importing or exporting of mineral or mineral ore
 
 (8) Any person who-
 
-(a) with intent to defraud the Federal Government of the revenue accruing there- from and without the permission of the appropriate authority, imports into or exports out of Nigeria any mineral or mineral ore, the importation or exportation of which is prohibited, controlled or subject to certain condition in any law in force in Nigeria; or
+(a) with intent to defraud the Federal Government of the revenue accruing therefrom and without the permission of the appropriate authority, imports into or exports out of Nigeria any mineral or mineral ore, the importation or exportation of which is prohibited, controlled or subject to certain condition in any law in force in Nigeria; or
 
 (b) without lawful authority, mines, purchases or otherwise comes into possession of a mineral or mineral ore, shall be guilty of an offence and liable on conviction to be sentenced to imprisonment for life; and-
 
@@ -148,7 +152,7 @@ Provided that the quantity of the drug in question shall be taken into account b
 
 (c) the passport of any person convicted of an offence involving importation or exportation under this subsection shall be forfeited to the Federal Government and shall not be returned to such person until after five years from the date of pronouncement of the sentence imposed upon such person or until such person has served the sentence imposed upon him, whichever last occurs;
 
-(d) for the purposes of paragraph (a) of this subsection, the drug popularly known as cocaine, LSD, heroin or any other similar drug shall be deemed to be ex- ported out of Nigeria at the time when it is brought to any of the customs area, customs station, customs port or customs airport.
+(d) for the purposes of paragraph (a) of this subsection, the drug popularly known as cocaine, LSD, heroin or any other similar drug shall be deemed to be exported out of Nigeria at the time when it is brought to any of the customs area, customs station, customs port or customs airport.
 
 Cheating at examination
 
@@ -196,13 +200,13 @@ Attempt to commit offence, etc.
 
 (b) where a person is charged with any of the offences specified under this section, but the evidence establishes an attempt to commit that offence, he may be convicted of having attempted to commit that offence although the attempt is not separately charged and shall be liable to the same punishment as prescribed for the offence under this section.
 
-2. Powers of arrest, issue of search warrants, etc.
+## 2. Powers of arrest, issue of search warrants, etc.
 
 (1) Any person who commits an offence under this Act shall be arrested without warrant by a police officer or customs officer, as the case may be.
 
-(2) Notwithstandingthe provisions of any other enactment conferring power to search, if the Judge of the Federal High Court is satisfied that there is reasonable ground to suspect that there may be found in any building or other place whatsoever, any money or other property or any books, records, accounts, statements or information in any other form whatsoever which, in his opinion, are or may be material to the subject-matter of any trial under this Act, he may issue a warrant under his hand authorising any police officer to search, if necessary by force, the said building or other place or any part thereof, and to search for, seize and remove any such thing as aforesaid found therein.
+(2) Notwithstanding the provisions of any other enactment conferring power to search, if the Judge of the Federal High Court is satisfied that there is reasonable ground to suspect that there may be found in any building or other place whatsoever, any money or other property or any books, records, accounts, statements or information in any other form whatsoever which, in his opinion, are or may be material to the subject-matter of any trial under this Act, he may issue a warrant under his hand authorising any police officer to search, if necessary by force, the said building or other place or any part thereof, and to search for, seize and remove any such thing as aforesaid found therein.
 
-3. Offence by body corporate, evidence of accomplices, etc.
+## 3. Offence by body corporate, evidence of accomplices, etc.
 
 (1) Where an offence under this Act which has been committed by a body corporate is proved to have been committed with the connivance of or to be attributable to any neglect on the part of a director, manager, secretary or other similar officer of the body corporate, or any person purporting to act in any such capacity, he, as well as the body corporate, where practicable, shall be deemed to be guilty of that offence and shall be liable to be proceeded against and punished accordingly.
 
@@ -228,13 +232,13 @@ In this Act, unless the context otherwise requires-
 
 "Public building" means any building, structure or edifice belonging to, occupied by or operated on behalf of the Government of the Federation or of a State or any department or statutory corporation thereof; and "public property" shall be construed accordingly.
 
-5. Short title
+## 5. Short title
 
 This Act may be cited as the Miscellaneous Offences Act.
 
 MISCELLANEOUS OFFENCES ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

@@ -1,12 +1,16 @@
-# ___________________________________________
+# National Lottery Act, 2005
 
-EXPLANATORY MEMORANDUM
+Act No. 7 of 2005
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Explanatory Memorandum
 
 This Act provides for the operation of the national lottery and the establishment of the National Lottery Regulatory Commission charged with responsibility for the regulation of the business of national lottery in Nigeria as well as the establishment of a National Lottery Trust Fund.
 
 ___________________________________________
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 ### PART I - ESTABLISHMENT OF THE NATIONAL LOTTERY REGULATORY COMMISSION AND ITS GOVERNING BOARD, ETC.
 
@@ -144,23 +148,23 @@ ARRANGEMENT OF SECTIONS
 
 58. Short title.
 
-SCHEDULES
+### Schedules
 
-FIRST SCHEDULE
+### First Schedule
 
 Supplementary Provisions Relating to the Commission
 
-SECOND SCHEDULE
+### Second Schedule
 
 Supplementary Provisions Relating to the Trust Fund
 
-NATIONALLOTTERY ACT 2005
+NATIONAL LOTTERY ACT 2005
 
 An Act to Provide For the National Lottery, Establishment of the National Lottery Regulatory Commission and the National Lottery Trust Fund; and for Related Matters.
 
 ENACTED by the National Assembly of the Federal Republic of Nigeria -
 
-### PART I - ESTABLISHMENT OF THE NATIONAL WTTERY REGULATORY COMMISSION AND ITS GOVERNING BOARD, ETC.
+## PART I - ESTABLISHMENT OF THE NATIONAL WTTERY REGULATORY COMMISSION AND ITS GOVERNING BOARD, ETC.
 
 (1) There is established a body to be known as the National Lottery Regulatory Commission (in this Act referred to as "the Commission").
 
@@ -234,7 +238,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria -
 
 (e) do such other things which in its opinion are necessary to ensure the efficient performance of the functions of the Commission under this Act.
 
-### PART II - FUNCTIONS OF THE COMMISSION
+## PART II - FUNCTIONS OF THE COMMISSION
 
 7. The Commission shall –
 
@@ -250,7 +254,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria -
 
 (f) perform such other duties as may be directed by the President, from time to time, and as are necessary or expedient to ensure the efficient performance of the functions of the Commission under this Act.
 
-### PART III - STAFF OF THE COMMISSION
+## PART III - STAFF OF THE COMMISSION
 
 8. (1) There shall be for die Commission, a Director-General who shall -
 
@@ -280,7 +284,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria -
 
 10. Service in the Commission shall be subject to the provisions of the Pension Reform Act, and accordingly, officers and employees of the Commission shall be entitled to pensions and other retirement benefits as are prescribed under the Pension Reform Act.
 
-### PART IV - FINANCIAL PROVISIONS
+## PART IV - FINANCIAL PROVISIONS
 
 11. The Commission shall establish and maintain a fund to which shall be paid and credited -
 
@@ -324,7 +328,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria -
 
 16. The Commission may, with the approval of the President, borrow by way of loan, overdraft or otherwise from any source such sums as it may require for the performance of its functions and meeting its obligations under this Act.
 
-### PART V - OPERATION OF NATIONAL LOTTERY, ETC.
+## PART V - OPERATION OF NATIONAL LOTTERY, ETC.
 
 National Lottery License
 
@@ -358,7 +362,7 @@ National Lottery License
 
 21(1) Notwithstanding section 20 of this Act, a license granted under this Act may be revoked by the President if -
 
-(a) the licensee is no longer a fit and proper person to carryon the business of a national lottery, whether arising from insolvency, liquidation or any other valid reason;
+(a) the licensee is no longer a fit and proper person to carry on the business of a national lottery, whether arising from insolvency, liquidation or any other valid reason;
 
 (b) there has been a contravention or a breach of any of the conditions contained in the license;
 
@@ -414,7 +418,7 @@ Miscellaneous Provisions Relating to a Licensee
 
 (b) may require from an employee or contractor of the licensee any information, assistance or explanation necessary for the performance of the duties of the auditor in relation to the audit.
 
-Sale of Lottery Tickets
+### Sale of Lottery Tickets
 
 29. A ticket of any lottery under this Act shall be sold on behalf of a licensee through personal application, postage or electronic transmission -
 
@@ -454,7 +458,7 @@ Sale of Lottery Tickets
 
 (b) any sales agent of the licensee or operator with respect to any commission payment received under an agreement with licensee or operator.
 
-Unclaimed Prizes
+### Unclaimed Prizes
 
 31.(1) Subject to this Act and any other condition in the license, the licensee shall undertake all best endeavors to find and make payment to all prize winners.
 
@@ -524,7 +528,7 @@ General Provisions on National Lottery
 
 (f) keep a house or place for the purpose of conducting a lottery, whether the house or place is used for any other purpose.
 
-### PART VI - ESTABLISHMENT OF THE NATIONAL LOTTERY TRUST FUND AND IT’S BOARD OF TRUSTEES
+## PART VI - ESTABLISHMENT OF THE NATIONAL LOTTERY TRUST FUND AND IT’S BOARD OF TRUSTEES
 
 35(1) There is established a fund to be known as the National Lottery Trust Fund (in this Act referred to as "the Trust Fund") into which shall be credited a percentage of the bet proceeds of a national lottery as prescribed under section 24 of this Act.
 
@@ -596,7 +600,7 @@ General Provisions on National Lottery
 
 (e) for and in connection with all or any of its functions made under this Act.
 
-### PART VII - POWERS OF THE BOARD OF TRUSTEES AND FUNCTIONS OF THE TRUST FUND
+## PART VII - POWERS OF THE BOARD OF TRUSTEES AND FUNCTIONS OF THE TRUST FUND
 
 41. The Board of Trustees shall have power to -
 
@@ -616,7 +620,7 @@ General Provisions on National Lottery
 
 (d) carry out other activities as are necessary or expedient to ensure the effective performance of its functions under this Act.
 
-### PART VIII - STAFF OF THE TRUST FUND
+## PART VIII - STAFF OF THE TRUST FUND
 
 43 (1) There shall be for the Trust Fund, a Secretary who shall -
 
@@ -632,7 +636,7 @@ General Provisions on National Lottery
 
 (b) on such terms and conditions as may be specified in his letter of appointment.
 
-(3) Notwithstandingthe provisions of subsection (2) of this section, the Secretary may -
+(3) Notwithstanding the provisions of subsection (2) of this section, the Secretary may -
 
 (a) resign his appointment by a notice in writing under his hand, addressed to the President through the Board of Trustees; or
 
@@ -658,7 +662,7 @@ General Provisions on National Lottery
 
 49. The Trust Fund may, with the approval of the President, on the recommendation of the Board of Trustees, borrow by way of loan, overdraft or otherwise from any source such sums as it may require for the performance of its functions and meeting its obligations under this Act.
 
-### PART IX - LEGAL PROCEEDINGS
+## PART IX - LEGAL PROCEEDINGS
 
 50(1) Subject to the provisions of this Act, the provisions of the Public Officers Protection Act shall apply in relation to any suit instituted against any member or officer or employee of the Commission or the Trust Fund.
 
@@ -688,17 +692,17 @@ General Provisions on National Lottery
 
 53. A member of the Board or Board of Trustees, the Director-General or any officer or employee of the Trust Fund shall be indemnified out of the assets of the Commission or the Trust Fund against any liability incurred by him in defending any proceeding, whether civil or criminal, if the proceeding is brought against him in his capacity as a member, Director-General, Secretary or officer or other employee of the Commission or the Trust Fund, as the case may be.
 
-### PART X - MISCELLANEOUS PROVISIONS
+## PART X - MISCELLANEOUS PROVISIONS
 
 54. The President may give to the Commission or the Trust Fund, the Director-General of the Commission or the Secretary of the Trust Fund such directives of a general nature or relating generally to matters of policy with regard to rue exercise of its or his functions under this Act as he may consider necessary and the Commission or the Trust Fund, the Director-General of the Commission or the Secretary of the Trust Fund shall comply with the directives or cause them to be complied with.
 
-55(1) The Board may, with the approval of the President, make such regulations as in its  opinion are necessary or expedient for giving full effect to the provisions of this Act and for the due administration of its provisions relating to the Commission.
+55(1) The Board may, with the approval of the President, make such regulations as in its opinion are necessary or expedient for giving full effect to the provisions of this Act and for the due administration of its provisions relating to the Commission.
 
 (2) The Board of Trustees of the Trust Fund may, with the approval of the President make such regulations as in its opinion are necessary or expedient for giving full effect to the provisions of this Act and for the due administration of its provisions relating to tile Trust Fund.
 
 (3) Without prejudice to the generality of subsection (1) of this section, the Board or the Board of Trustees may issue guidelines to give full effect to the respective relevant provisions of this Act.
 
-56(1) A member of the Board or the Board of Trustees, tile Director-General or the Secretary  or any other officer or employee of the Commission or the Trust Fund shall -
+56(1) A member of the Board or the Board of Trustees, tile Director-General or the Secretary or any other officer or employee of the Commission or the Trust Fund shall -
 
 (a) not, for his personal gain, make use of any information which has come to his knowledge in the exercise of his powers or is obtained by him in the ordinary course of his duty as a member of the Board or as the Director-General. Secretary, officer or employee of the Commission or the Trust Fund;
 
@@ -750,7 +754,7 @@ General Provisions on National Lottery
 
 (c) entitlement to receive any payment as a result of money advanced;
 
-"Relevantperiod" means the financial year of the licensee as required and governed by the Companies and Allied Matters Act;
+"Relevant period" means the financial year of the licensee as required and governed by the Companies and Allied Matters Act;
 
 "Secretary"means the Secretary of the Trust Fund appointed under section 43 of this Act;
 
@@ -758,11 +762,11 @@ General Provisions on National Lottery
 
 "Trust Fund" means the National Lottery Trust Fund established under section 35 of this Act;
 
-"Unclaimedprizes" means prizes payable in respect of wining tickets in a lottery which have not been claimed by the ticket owner within the claim period specified in the lottery rules.
+"Unclaimed prizes" means prizes payable in respect of wining tickets in a lottery which have not been claimed by the ticket owner within the claim period specified in the lottery rules.
 
 58. This Act may be cited as tile National Lottery Act, 2005. Short title
 
-FIRST SCHEDULE
+## First Schedule
 
 SUPPLEMENTARY PROVISIONS RELATING TO THE COMMISSION
 
@@ -814,7 +818,7 @@ Miscellaneous
 
 (b) shall not vote on any question relating to the contract or arrangement.
 
-SECOND SCHEDULE
+## Second Schedule
 
 SUPPLEMENTARY PROVISIONS RELATING TO THE TRUST FUND
 

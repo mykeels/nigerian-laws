@@ -1,6 +1,10 @@
-# 
+# Inland Fisheries Act
 
-ARRANGEMENT OF SECTIONS
+CAP. I10 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 1. Licensing of fishing craft.
 
@@ -40,15 +44,15 @@ INLAND FISHERIES ACT
 
 An Act to provide for the licensing of fishing craft and the regulation of fishing on the inland waters of Nigeria and for matters connected therewith.
 
-[28th December, 1992]                                                               [Commencement.]
+[28th December, 1992] [Commencement.]
 
-1. Licensing of fishing craft
+## 1. Licensing of fishing craft
 
 (1) As from the commencement of this Act no person shall operate a motor fishing craft (in this Act referred to as a "craft") within the inland waters of Nigeria unless a licence in respect of that craft has been issued to the owner or operator of the craft under this Act.
 
 (2) A person who operates or causes to be operated a craft in contravention of sub-section (1) of this section commits an offence and is liable on conviction to a fine not exceeding N500 or imprisonment for a term of six months or to both such fine and imprisonment.
 
-2. Application for a licence
+## 2. Application for a licence
 
 (1) An application for a licence under this Act shall be made in a writing to the Commissioner in such form and manner as may be prescribed by the Commissioner and shall-
 
@@ -72,7 +76,7 @@ An Act to provide for the licensing of fishing craft and the regulation of fishi
 
 (b) to supply such other information as he may require to enable him to reach a decision on the application.
 
-3. Issuance and validity of licence
+## 3. Issuance and validity of licence
 
 (1) The Commissioner shall issue to a successful applicant a licence for the craft subject to such conditions as he may deem necessary.
 
@@ -82,25 +86,25 @@ An Act to provide for the licensing of fishing craft and the regulation of fishi
 
 (4) The holder of a licence under this Act shall, not later than one month before its expiration, apply to the Commissioner for a licence to take effect from the expiry of the current licence.
 
-4. Identification mark on fishing craft
+## 4. Identification mark on fishing craft
 
 (1) The owner or operator of a craft shall exhibit the registration number of the craft on both sides of the craft in bold letters with a prefix reflecting the State of registration.
 
 (2) A person who fails to exhibit a registration number on his craft as required under subsection (1) of this section commits an offence and is liable on conviction to a fine of N250 or imprisonment for a term of three months or to both such fine and imprisonment.
 
-5. Restriction on use of fishing gear, etc.
+## 5. Restriction on use of fishing gear, etc.
 
 (1) No person shall fish with a gear constructed with net webbing of less than 76 millimetres except where the gear consists of-
 
-(a) pelagic trawl nets used for freshwater sardines, that is, clupeids, which are used with outboard engines of not more than 25 horsepower capable of operating trawl net with three millimetres cod-end; or
+(a) pelagic trawl nets used for fresh water sardines, that is, clupeids, which are used with outboard engines of not more than 25 horsepower capable of operating trawl net with three millimetres cod-end; or
 
-(b) lift nets used for freshwater sardines constructed with three to five millimetres stretched mesh webbing.
+(b) lift nets used for fresh water sardines constructed with three to five millimetres stretched mesh webbing.
 
 (2) No single fishing unit shall operate with a single net or a combination of nets exceeding 500 metres of three millimetres mesh size and above.
 
 (3) A person who contravenes a provision of subsection (1) or (2) of this section commits an offence and is liable on conviction to a fine of N500 or imprisonment for a term of six months or to both such fine and imprisonment and, in addition, the net and catch shall be forfeited to the government of the State in which the offence was committed.
 
-6. Prohibition of unorthodox fishing methods
+## 6. Prohibition of unorthodox fishing methods
 
 (1) Except for electro-fishing and the use of chemicals for the purpose of research, no person shall take or destroy or attempt to take or destroy any fish within the inland waters of Nigeria by any of the following methods, that is-
 
@@ -112,7 +116,7 @@ An Act to provide for the licensing of fishing craft and the regulation of fishi
 
 (2) A person who contravenes a provision of subsection (1) of this section commits an offence and is liable on conviction to a fine of N3,000 or imprisonment for a term of two years or to both such fine and imprisonment.
 
-7. Declaration of catch, etc.
+## 7. Declaration of catch, etc.
 
 (1) The operator of a craft in respect of which a licence has been issued under this Act shall-
 
@@ -124,7 +128,7 @@ An Act to provide for the licensing of fishing craft and the regulation of fishi
 
 (2) A person who contravenes a provision of subsection (1) of this section is guilty of an offence and is liable on conviction to a fine of N500 or imprisonment for a term of three months or both such fine and imprisonment.
 
-8. Prohibition of export or import of live fish, etc.
+## 8. Prohibition of export or import of live fish, etc.
 
 (1) No person shall export or import a live fish or any other aquatic animal without the permission of the Minister.
 
@@ -132,13 +136,13 @@ An Act to provide for the licensing of fishing craft and the regulation of fishi
 
 (3) Notwithstanding the provisions of subsection (1) of this section, the Minister may, from time to time, export or import specialised specie of fish or other aquatic animal for the purpose of exchange of fishery information or for research.
 
-9. Closed areas and seasons
+## 9. Closed areas and seasons
 
 (1) A Commissioner may at his discretion declare as closed, for the purpose of fishing within the jurisdiction of a State, such area or season as he may deem fit and the Minister may at his discretion declare as closed, for the same purpose, a body of water shared by two or more States.
 
 (2) A person who fishes in a closed area or during a closed season in contravention of subsection (1) of this section commits an offence and is liable on conviction to a fine of N3,000 or imprisonment for a term of two years or to both such fine and imprisonment.
 
-10. Construction of dams, weirs, barriers, etc.
+## 10. Construction of dams, weirs, barriers, etc.
 
 (1) The appropriate authority shall regulate and control the building of dams, weirs or other fixed barriers or obstructions to ensure a free movement of fish, and where permission is granted to a person to build a dam, weir or other fixed barrier or obstruction, fish ladders shall be built to ensure free movement of fish.
 
@@ -146,13 +150,13 @@ An Act to provide for the licensing of fishing craft and the regulation of fishi
 
 (3) In this section, "appropriate authority" means the body charged with the responsibility for matters relating to the construction of dams and other fixed barriers.
 
-11. Protection of fish or fish products against contamination and infection
+## 11. Protection of fish or fish products against contamination and infection
 
 (1) No person shall spray noxious chemicals on fish or fish products and no contaminated, infected or spoiled fish shall be sold or offered for sale.
 
 (2) A person who contravenes a provision of subsection (1) of this section commits an offence and is liable on conviction to a fine of N200 or imprisonment for a term of two months or to both such fine and imprisonment and, in addition, the contaminated, infected or spoiled fish or fish product shall be destroyed.
 
-12. Offences by bodies corporate, etc.
+## 12. Offences by bodies corporate, etc.
 
 Where an offence under this Act is committed by a body corporate or firm or other association of individuals-
 
@@ -166,7 +170,7 @@ Where an offence under this Act is committed by a body corporate or firm or othe
 
 (e) every person who was purporting to act in a capacity referred to in paragraphs (a) to (d) of this section, is severally guilty of that offence and liable to be proceeded against and punished for that offence in the same manner as if he had himself committed the offence unless he proves that the act or omission constituting the offence took place without his knowledge, consent or connivance.
 
-13. Enforcement
+## 13. Enforcement
 
 (1) The provisions of this Act shall be enforced by such officers as may be authorised by the Minister or Commissioner, as the case may be.
 
@@ -182,11 +186,11 @@ Where an offence under this Act is committed by a body corporate or firm or othe
 
 (4) A craft or fishing apparatus taken from an alleged offender under paragraph (c) of subsection (2) of this section may be detained pending the sale of the catch, and the proceeds of the sale shall be retained pending the trial.
 
-14. Return of craft, apparatus, etc., to lawful owner
+## 14. Return of craft, apparatus, etc., to lawful owner
 
 Any craft, fishing apparatus or money detained or retained under subsection (4) of section 13 of this Act shall, unless forfeited under the provisions of this Act, be returned to the person from whom it was taken or to its lawful owner.
 
-15. Regulations
+## 15. Regulations
 
 Subject to the provisions of this Act, the Minister may make regulations-
 
@@ -202,7 +206,7 @@ Subject to the provisions of this Act, the Minister may make regulations-
 
 (2) The Minister or Commissioner, as the case may be, shall determine whether enclosures, including pens and cages used for fish, shall attract a licence fee or not.
 
-16. Interpretation
+## 16. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -230,7 +234,7 @@ In this Act, unless the context otherwise requires-
 
 "Motor fishing craft" means a vessel which is used for or equipped to be used for fishing.
 
-17. Short title
+## 17. Short title
 
 This Act may be cited as the Inland Fisheries Act.
 

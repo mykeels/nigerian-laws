@@ -1,6 +1,10 @@
-# 
+# Institute of Chartered Chemists of Nigeria Act
 
-ARRANGEMENT OF SECTIONS
+CAP. I12 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 1. Establishment of the Institute of Chartered Chemists of Nigeria.
 
@@ -44,13 +48,13 @@ ARRANGEMENT OF SECTIONS
 
 21. Short title.
 
-SCHEDULES
+### Schedules
 
-FIRST SCHEDULE
+### First Schedule
 
 Supplementary provisions relating to the Council and the Institute
 
-SECOND SCHEDULE
+### Second Schedule
 
 Supplementary provisions relating to the Disciplinary Tribunal and Investigating Panel of the Tribunal
 
@@ -60,9 +64,9 @@ An Act to establish the Institute of Chartered Chemists of Nigeria and make prov
 
 [1993 No. 91.]
 
-[23rd August, 1993]                                                                              [Commencement.]
+[23rd August, 1993] [Commencement.]
 
-1. Establishment of the Institute of Chartered Chemists of Nigeria
+## 1. Establishment of the Institute of Chartered Chemists of Nigeria
 
 (1) There is hereby established a body to be known as the Institute of Chartered
 
@@ -78,7 +82,7 @@ Chemists of Nigeria (in this Act referred to as "the Institute") which shall be 
 
 [Cap. L5.]
 
-2. Governing Council of the Institute and membership, etc.
+## 2. Governing Council of the Institute and membership, etc.
 
 (1) There is hereby established for the Institute a Governing Council of the Institute (in this Act referred to as "the Council") which shall be charged with responsibility for the administration and general management of the Institute.
 
@@ -90,7 +94,7 @@ Chemists of Nigeria (in this Act referred to as "the Institute") which shall be 
 
 (d) ten persons to be elected by the Institute;
 
-(e) pastPresidents of the Institute who shall be entitled to serve on the Council for a maximum period of three years from the expiration of their terms of office as President of the Institute;
+(e) past Presidents of the Institute who shall be entitled to serve on the Council for a maximum period of three years from the expiration of their terms of office as President of the Institute;
 
 (f) two persons to represent institutions of higher learning in Nigeria offering courses leading to approved qualifications, to be appointed by the Minister of Health in rotation; and
 
@@ -100,17 +104,17 @@ Chemists of Nigeria (in this Act referred to as "the Institute") which shall be 
 
 [First Schedule.]
 
-3. Election of President and Vice-President of the Institute
+## 3. Election of President and Vice-President of the Institute
 
 (1) There shall be for the Institute a President and a Vice-President who shall be fellows of the Institute, to be elected by the Council and hold office each for a term of two years from the date of election.
 
 (2) The President shall be chairman at meetings of the Institute, so however that, in the event of the death, incapacity or inability for any reason of the President, the Vice- President shall act in his stead for the unexpired portion of the term of office, or as the case may require, and references in this Act to the President shall be construed accordingly.
 
-(3) The President and the Vice-President shall respectively be chairman and vice- chairman of the Council established by section 2 of this Act.
+(3) The President and the Vice-President shall respectively be chairman and vice-chairman of the Council established by section 2 of this Act.
 
 (4) If the President or Vice-President ceases to be a member of the Institute he shall ipso facto cease to hold any of the offices designated under this section.
 
-4. Admission into the Institute
+## 4. Admission into the Institute
 
 (1) Subject to the provisions of this Act, members admitted to the Institute shaH-(a) be enrolled as chemists in the category of-
 
@@ -154,7 +158,7 @@ Chemists of Nigeria (in this Act referred to as "the Institute") which shall be 
 
 (4) Where a person is enrolled or registered by the Institute, he shall be entitled to the use of such letters after his name as may be authorised by the Council according to whether he is a fellow, associate, professional member or registered chemist and when so enrolled or registered, he shall receive a certificate in such form as the Council may, from time to time, approve.
 
-5. Fund of the Council
+## 5. Fund of the Council
 
 (1) The Council shall establish and maintain a fund for the Institute.
 
@@ -184,7 +188,7 @@ Chemists of Nigeria (in this Act referred to as "the Institute") which shall be 
 
 (8) The Council shall prepare and submit to the Minister not later than twelve months after its establishment and once in each year thereafter a report on the activities of the Council in the last preceding year and shall include in the report a copy of the audited accounts of the Council for that year and of the auditor's report thereon.
 
-6. Appointment of Registrar, etc., and preparation of the register
+## 6. Appointment of Registrar, etc., and preparation of the register
 
 1. (a) It shall be the duty of the Council to appoint-a fit and proper person who shall be a member of the Institute to be the Registrar for the purposes of this Act; and
 
@@ -202,9 +206,9 @@ Chemists of Nigeria (in this Act referred to as "the Institute") which shall be 
 
 (c) authorising a registered person to have any qualification which is in relation to chemists, either an approved qualification for the purposes of this Act, registered in relation to his name in addition to or, as he may elect, in substitution for any other qualifications so registered;
 
-(d) specifyingthe fees, including any annual subscription, to be paid to the Institute in respect of the entry of names on the register, and authorising the Registrar to refuse to enter a name on the register until any fee specified for the entry has been paid;
+(d) specifying the fees, including any annual subscription, to be paid to the Institute in respect of the entry of names on the register, and authorising the Registrar to refuse to enter a name on the register until any fee specified for the entry has been paid;
 
-(e) specifyinganything falling to be specified under the foregoing provisions of this section.
+(e) specifying anything falling to be specified under the foregoing provisions of this section.
 
 5. Any rules made for the purposes of paragraph (d) of subsection (4) of this section shall not come into force until they are confirmed at a special meeting of the Institute convened for the purpose or at the next annual general meeting, as the case may be.
 
@@ -224,7 +228,7 @@ Chemists of Nigeria (in this Act referred to as "the Institute") which shall be 
 
 Provided that the Council may, for any reason which seems to it sufficient, direct the Registrar to restore to the appropriate part of the register any particulars removed therefrom under this subsection.
 
-7. Publication of register and list of corrections
+## 7. Publication of register and list of corrections
 
 (1) It shall be the duty of the Registrar-
 
@@ -238,7 +242,7 @@ Provided that the Council may, for any reason which seems to it sufficient, dire
 
 (3) Where in accordance with subsection (2) of this section, a person is in any proceeding shown to have been or not to have been registered at a particular date, he shall, unless the contrary is proved, be taken for the purposes of the proceeding as having at all material times thereafter continued to be or not to be so registered.
 
-8. Registration of members of the profession
+## 8. Registration of members of the profession
 
 (1) Subject to section 15 of this Act and to rules made under section 6 of this Act, a person shall be entitled to be registered as a member of the profession if-
 
@@ -262,7 +266,7 @@ Provided that the Council may, for any reason which seems to it sufficient, dire
 
 (5) The Council shall, from time to time, publish in the Gazette particulars of qualifications for the time being acceptable for registration by the Institute.
 
-9. Approval of qualifications, etc.
+## 9. Approval of qualifications, etc.
 
 (1) The Council may approve any qualification for the purposes of this Act and may for those purposes approve-
 
@@ -280,13 +284,13 @@ Provided that the Council may, for any reason which seems to it sufficient, dire
 
 (3) As respects any period during which the approval of the Council under this section for a course, qualification or institution is withdrawn, the course, qualification or institution shall not be treated as approved under this section; but the withdrawal of such an approval shall not prejudice the registration or eligibility for registration of any person who, by virtue of the approval, was registered or eligible for registration immediately before the approval was withdrawn.
 
-(4) The giving or withdrawal of an approval  under this section shall have effect from such date, either before or after the execution of the instrument signifying the giving or withdrawal of the approval, as the Council may specify in the instrument and the Council shall-
+(4) The giving or withdrawal of an approval under this section shall have effect from such date, either before or after the execution of the instrument signifying the giving or withdrawal of the approval, as the Council may specify in the instrument and the Council shall-
 
-(a) as soon as may be, publish a copy of every such instrument in the  Gazette; and
+(a) as soon as may be, publish a copy of every such instrument in the Gazette; and
 
 (b) not later than seven days before its publication, send a copy of the instrument to the Minister of Health.
 
-10. Supervision of instruction, etc.
+## 10. Supervision of instruction, etc.
 
 (1) The Council shall, subject to the provisions of section II of this Act, keep itself informed of the nature of-
 
@@ -296,15 +300,15 @@ Provided that the Council may, for any reason which seems to it sufficient, dire
 
 (2) It shall be the duty of the person appointed under subsection (1) of this section to report to the Council on-
 
-(a) the adequacy or otherwise of the instruction given to persons attending ap- proved courses of training at institutions visited by him;
+(a) the adequacy or otherwise of the instruction given to persons attending approved courses of training at institutions visited by him;
 
 (b) the adequacy or otherwise of the examinations conducted at any institution inspected by him; and
 
-(c) anyother matter relating to the institutions or examinations on which the Council may, either generally or in a particular case, request him to report, but the person shall not interfere with the giving of any instruction or the holding of any examination.
+(c) any other matter relating to the institutions or examinations on which the Council may, either generally or in a particular case, request him to report, but the person shall not interfere with the giving of any instruction or the holding of any examination.
 
 (3) On receipt of a report made in pursuance of this section, the Council may, if it thinks tit and shall, if so required by the Institute, send a copy of the report to the person appearing to the Council to be in charge of the institution or responsible for the examinations to which the report relates, requesting that person to make observations on the report to the Council within such period as may be specified in the request, not being less than one month beginning with the date of the request.
 
-11. Establishment of Disciplinary Tribunal and Investigating Panel
+## 11. Establishment of Disciplinary Tribunal and Investigating Panel
 
 (1) There shall be established a body to be known as the Chartered Chemists Disciplinary Tribunal (in this Act referred to as "the Tribunal"), which shall be charged with the duty of considering and determining any case referred to it by the Panel established under subsection (3) of this section, and any other case of which the Tribunal has cognisance under the following provisions of this Act.
 
@@ -320,13 +324,13 @@ Provided that the Council may, for any reason which seems to it sufficient, dire
 
 (4) The Panel shall be appointed by the Council and shall consist of two members of the Council and one member of the profession who is not a member of the Council.
 
-(5) The provisions of the Second Schedule to this Act shall, so far  as they are applicable to the Tribunal and Panel respectively, have effect with respect to those bodies.
+(5) The provisions of the Second Schedule to this Act shall, so far as they are applicable to the Tribunal and Panel respectively, have effect with respect to those bodies.
 
 [Second Schedule.]
 
 (6) The Council may make rules not inconsistent with this Act as to acts which constitute professional misconduct.
 
-12. Penalties for unprofessional conduct
+## 12. Penalties for unprofessional conduct
 
 (1) Where-
 
@@ -334,7 +338,7 @@ Provided that the Council may, for any reason which seems to it sufficient, dire
 
 (b) a person registered under this Act is convicted, by any court in Nigeria or elsewhere having power to award punishment for an offence (whether or not such offence is punishable with imprisonment) which in the opinion of the Tribunal is incompatible with the status of a member of the profession; or
 
-(c) the Tribunal is satisfied that the name of any person has been fraudulently registered, the Tribunal may, if it thinks fit, give a direction  reprimanding that person or ordering the Registrar to strike his name off the relevant part of the register.
+(c) the Tribunal is satisfied that the name of any person has been fraudulently registered, the Tribunal may, if it thinks fit, give a direction reprimanding that person or ordering the Registrar to strike his name off the relevant part of the register.
 
 (2) The Tribunal may, if it thinks fit, defer its decision as to the giving of a direction under subsection (1) of this section until a subsequent meeting of the Tribunal.
 
@@ -360,13 +364,13 @@ Provided that the Council may, for any reason which seems to it sufficient, dire
 
 (10) A direction under this section for the removal of a person's name from the register, may prohibit an application under subsection (9) of this section by that person until the expiration of such period from the date of the direction (and where he has duly made such an application, from the date of his last application) or as may be specified in the direction.
 
-13. Application of Act to unregistered persons
+## 13. Application of Act to unregistered persons
 
 (1) Any person not being a member of the Chemical Society of Nigeria who, but for this Act, would have been qualified to apply for and obtain membership of the Chemical Society of Nigeria may, within a period of three months from the commencement of this Act, apply for the membership of the Institute in such a manner as may be prescribed by the Council.
 
 (2) Where an application under subsection (1) of this section is approved by the Council, the applicant shall be enrolled or registered, as the case may be, according to his qualification.
 
-14. When persons are deemed to practise as members of the profession
+## 14. When persons are deemed to practise as members of the profession
 
 (1) Subject to section (2) of this section, a person shall be deemed to practise as a chemist if, in consideration of remuneration to be received, and whether by himself or in partnership with any person, he-
 
@@ -378,7 +382,7 @@ Provided that the Council may, for any reason which seems to it sufficient, dire
 
 (2) Nothing in this section shall be construed so as to apply to persons who, while in the employment of any government or person, are required under the terms or in the course of such employment, to perform the duties of a chemist.
 
-15. Rules as to articles, etc.
+## 15. Rules as to articles, etc.
 
 (1) The Council may make rules for-
 
@@ -400,25 +404,25 @@ Provided that the Council may, for any reason which seems to it sufficient, dire
 
 (3) Rules when made shall, if the chairman of the Council so directs, be published in the Gazette.
 
-16. Provision of a library
+## 16. Provision of a library
 
 The Institute shall-
 
-(a) provide and maintain a library comprising books and publications for the pro- motion and advancement of knowledge of the profession, and such other books and publications as the Council may think necessary for the purpose;
+(a) provide and maintain a library comprising books and publications for the promotion and advancement of knowledge of the profession, and such other books and publications as the Council may think necessary for the purpose;
 
-(b) encourageresearch into chemical methods and allied subjects to the extent that the Council may, from time to time, determine.
+(b) encourage research into chemical methods and allied subjects to the extent that the Council may, from time to time, determine.
 
-17. Powers of the Minister to give directives to the Council
+## 17. Powers of the Minister to give directives to the Council
 
 The Minister may give to the Council directions of a general character or relating generally to particular matters (but not to any individual person or case) with regard to the exercise by the Council of its functions and it shall be the duty of the Council to comply with the directives.
 
-18. Regulations
+## 18. Regulations
 
 (1) Any regulations made under this Act shall be published in the Gazette as soon as may be after they are made, and the Minister shall as soon as may be after they are so published lay a copy of any such regulation before the President of the Federal Republic of Nigeria.
 
 (2) Rules made for the purposes of this Act shall be subject to confirmation by the Institute at its next annual meeting or at any special meeting of the Institute convened for the purpose, and if then annulled shall cease to have effect on the day after the date of annulment, but without prejudice to anything done in pursuance or intended pursuance of the rules.
 
-19. Offences and penalties
+## 19. Offences and penalties
 
 (1) If any person for the purpose of procuring the registration of any name, qualification or other matter-
 
@@ -426,13 +430,13 @@ The Minister may give to the Council directions of a general character or relati
 
 (b) recklessly makes a statement which is false in a material particular, he is guilty of an offence.
 
-(2) If, on or after the relevant date, any person who is not a member of the Institute practises as a chemist for or in expectation of reward or takes or uses any name, title, addition or description implying that he is in practice as a chemist, he is guilty of an of- fence.
+(2) If, on or after the relevant date, any person who is not a member of the Institute practises as a chemist for or in expectation of reward or takes or uses any name, title, addition or description implying that he is in practice as a chemist, he is guilty of an offence.
 
 (3) In the case of a person falling within section 13 of this Act-
 
 (a) the provisions of subsection (2) of this section shall not apply in respect of anything done by him during the period of three months mentioned in that section; and
 
-(b) ifwithin that period he duly applies for membership of the Institute, then unless within that period he is notified that his application has not been approved, the provisions of subsection (2) of this section shall not apply in respect of anything done by him between the end of that period and the date on which he is registered or is notified as aforesaid.
+(b) if within that period he duly applies for membership of the Institute, then unless within that period he is notified that his application has not been approved, the provisions of subsection (2) of this section shall not apply in respect of anything done by him between the end of that period and the date on which he is registered or is notified as aforesaid.
 
 (4) If the Registrar or any other person employed by or on behalf of the Institute wilfully makes any falsification in any matter relating to the register, he is guilty of an offence.
 
@@ -444,7 +448,7 @@ The Minister may give to the Council directions of a general character or relati
 
 (6) Where an offence under this section which has been committed by a body corporate is proved to have been committed with the consent or connivance of or to be attributable to any neglect on the part of any director, manager, secretary or other similar officer of the body corporate or any person purporting to act in any such capacity, he, as well as the body corporate, shall be deemed to be guilty of the offence and shall be liable to be proceeded against and punished accordingly.
 
-20. Interpretation
+## 20. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -466,13 +470,13 @@ In this Act, unless the context otherwise requires-
 
 "Tribunal" has the meaning assigned thereto by section 11 of this Act.
 
-21. Short title
+## 21. Short title
 
 This Act may be cited as the Institute of Chartered Chemists of Nigeria Act.
 
-SCHEDULES
+## Schedules
 
-FIRST SCHEDULE
+## First Schedule
 
 [Section 2 (3).]
 
@@ -536,7 +540,7 @@ Miscellaneous
 
 10. Any member of the Institute or of the Council, and any person holding office on a committee of the Council, who has a personal interest in any contract or arrangement entered into or proposed to be considered by the Council on behalf of the Institute, or on behalf of the Councillor a committee thereof, shall forthwith disclose his interest to the President of the Institute or to the Council, as the case may be, and shall not vote on any question relating to the contract or arrangement.
 
-SECOND SCHEDULE
+## Second Schedule
 
 [Section 11 (5).]
 
@@ -568,7 +572,7 @@ The Disciplinary Tribunal
 
 (a) to make any statement before the Tribunal tending to incriminate himself; or
 
-(b) toproduce any document under such a writ which he could not be compelled to produce at the trial of an action.
+(b) to produce any document under such a writ which he could not be compelled to produce at the trial of an action.
 
 4. For the purpose of advising the Tribunal on questions of law arising in the proceedings before it, there shall in all such proceedings be an assessor to the Tribunal who shall be appointed by the Council on the nomination of the Attorney-General of the Federation and shall be a legal practitioner of not less than ten years' standing.
 
@@ -576,7 +580,7 @@ The Disciplinary Tribunal
 
 (a) where an assessor advises the Tribunal on any question of law as to evidence, procedure or any other matters specified by the rules, he shall do so in the presence of every party or person representing a party to the proceedings who appears thereat or, if the advice is tendered while the Tribunal is deliberating in private, that every such party or person as aforesaid shall be informed what advice the assessor has tendered;
 
-(b) every such party or person as aforesaid shall be informed if in any case the Tribunal does not accept the advice of the assessor on such a question as afore- said.
+(b) every such party or person as aforesaid shall be informed if in any case the Tribunal does not accept the advice of the assessor on such a question as aforesaid.
 
 (2) An assessor may be appointed under this paragraph either generally or for any particular proceedings or class of proceedings and shall hold and vacate office in accordance with the terms of the instrument by which he is appointed.
 
@@ -602,7 +606,7 @@ Miscellaneous
 
 INSTITUTE OF CHARTERED CHEMISTS OF NIGERIA ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

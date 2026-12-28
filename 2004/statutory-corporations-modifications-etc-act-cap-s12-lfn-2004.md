@@ -1,6 +1,10 @@
-# 
+# Statutory Corporations (Modifications, etc.) Act
 
-ARRANGEMENT OF SECTIONS
+CAP. S12 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 1. Statutory corporations, etc., affected
 
@@ -10,7 +14,7 @@ ARRANGEMENT OF SECTIONS
 
 4. Short title.
 
-SCHEDULE
+### Schedule
 
 Statutory corporations and companies affected
 
@@ -18,15 +22,15 @@ STATUTORY CORPORATIONS (MODIFICATIONS, ETC.) ACT
 
 An Act to effect a reconstitution of the board of the statutory corporations affected to re-designate the chief executive as managing director who shall be a full member but not the chairman of the board.
 
-[29th May, 1985]                      [Commencement]
+[29th May, 1985] [Commencement]
 
-1. Statutory corporations, etc., affected
+## 1. Statutory corporations, etc., affected
 
 (1) The statutory corporations and companies controlled by the Federal Government mentioned in the Schedule to this Act (in this Act individually referred to as "corporation affected") shall operate and have effect subject to this Act; and where constituted under any special enactment, that enactment shall be affected by this Act and be deemed to have been amended to the extent necessary to give effect hereto.
 
 (2) For the purposes of subsection (1) of this section the Nigerian Railway Corporation Act shall have effect subject to this Act.
 
-2. Redesignation of chief executive and minor modification of the boards of corporations affected
+## 2. Redesignation of chief executive and minor modification of the boards of corporations affected
 
 (1) The chief executive of each corporation, by whatever name heretofore called, shall on the making of this Act, be known and referred to as the managing director of that corporation.
 
@@ -38,17 +42,19 @@ An Act to effect a reconstitution of the board of the statutory corporations aff
 
 Provided that for the purposes of this subsection, the number of years during which any person who, at the date of the making of this Act, was the managing director of a corporation affected had held such office, shall be taken into account in computing his total number of years in such office.
 
-3. Special provisions as to registered companies
+## 3. Special provisions as to registered companies
 
 (1) Where the corporation affected is a company registered under the Companies and Allied Matters Act, the managing director shall lodge with the Corporate Affairs Commission a copy of this Act together with a certificate relating to that corporation stating that it is a corporation affected, and the Commission shall file the copy and certificate without fee and when so filed, the memorandum and articles of association of the company shall be deemed to be amended to the extent necessary to give effect to this Act.
 
 (2) A certificate for the purposes of this section shall be signed by the managing director of the company.
 
-4. Short title
+## 4. Short title
 
 This Act may be cited as the Statutory Corporations (Modification, etc.) Act.
 
-SCHEDULE [Section 1 (1 ).]
+## Schedule
+
+[Section 1 (1 ).]
 
 Statutory corporations and companies affected
 
@@ -66,7 +72,7 @@ Statutory corporations and companies affected
 
 (g) Nigerian National Shipping Line Limited.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

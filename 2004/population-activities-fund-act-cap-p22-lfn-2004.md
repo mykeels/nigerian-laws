@@ -1,6 +1,10 @@
-# 
+# Population Activities Fund Act
 
-ARRANGEMENT OF SECTIONS
+CAP. P22 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 ### PART I
 
@@ -40,7 +44,7 @@ Financial provisions
 
 Miscellaneous
 
-SCHEDULE
+### Schedule
 
 Supplementary provisions relating to the Council
 
@@ -48,13 +52,13 @@ POPULATION ACTIVITIES FUND ACT
 
 An Act to establish the Population Activities Fund to provide grants to Federal and State Government agencies, local governments and non-governmental organisations for population related projects and for matters connected therewith.
 
-[9th November, 1994]     [Commencement.]
+[9th November, 1994] [Commencement.]
 
-### PART I
+## PART I
 
-Establishment of the Population Activities Fund
+### Establishment of the Population Activities Fund
 
-1. Establishment of the Population Activities Fund
+### 1. Establishment of the Population Activities Fund
 
 (1) There is hereby established for the purpose of providing the Federal and State Government agencies, local governments and non-governmental organisations grants for population related projects a fund to be known as the Population Activities Fund (in this Act referred to as "the Fund").
 
@@ -92,7 +96,7 @@ Establishment of the Population Activities Fund
 
 (3) The supplementary provisions contained in the Schedule to this Act shall have effect with respect to the proceedings of the Council and the other matters therein mentioned.
 
-3. Objectives of the Fund
+### 3. Objectives of the Fund
 
 The objectives of the Fund shall be-
 
@@ -100,7 +104,7 @@ The objectives of the Fund shall be-
 
 (b) the promotion of family planning through health education;
 
-(c) the establishment of secondary centres for reproduction healthcare in specific States of the Federation;
+(c) the establishment of secondary centres for reproduction health care in specific States of the Federation;
 
 (d) the establishment of research centres in specific teaching hospitals;
 
@@ -108,7 +112,7 @@ The objectives of the Fund shall be-
 
 (f) the establishment of population information units in the Federal Ministry of Information and Culture for the dissemination of population activities in Nigeria;
 
-(g) thedevelopment of population education in the Nigerian Education Research and Development Council;
+(g) the development of population education in the Nigerian Education Research and Development Council;
 
 (h) the monitoring of demographic impact of the national population programme through a survey system;
 
@@ -120,7 +124,7 @@ The objectives of the Fund shall be-
 
 (l) the carrying out of such other activities as are necessary and expedient for the purpose of achieving the objectives set out in this section of this Act.
 
-4. Functions of the Council
+### 4. Functions of the Council
 
 (1) Without prejudice to the generality of this Act, it shall be the responsibility of the Council to-
 
@@ -134,15 +138,15 @@ The objectives of the Fund shall be-
 
 (e) carry out such other activities as are necessary and expedient for the full discharge of any of the functions and duties conferred on the und or Agency by this Act.
 
-### PART II
+## PART II
 
 Establishment of the Population Research Fun
 
-5. Establishment and functions of the Population Research Fund
+### 5. Establishment and functions of the Population Research Fund
 
 There is hereby established for the purpose of conducting research into various areas of population, a Population Research Fund (in this Act referred to as "the Research Fund").
 
-6. Establishment and membership of the Governing Board of the Research Fund
+### 6. Establishment and membership of the Governing Board of the Research Fund
 
 There is hereby established for the purposes of the Research Fund a Governing Board (in this Act referred to as "the Board") which shall consist of the following, that is-
 
@@ -158,17 +162,17 @@ There is hereby established for the purposes of the Research Fund a Governing Bo
 
 (f) the Director of Research, National Planning Commission;
 
-(g) one representative of the Federal Office of Statistics who shall be an officer not below the rank of aDirector;
+(g) one representative of the Federal Office of Statistics who shall be an officer not below the rank of a Director;
 
 (h) the Executive Director of the Population Activities Fund Agency established by section 7 of this Act; and
 
 (i) the Manager of the Research Fund.
 
-### PART III
+## PART III
 
 Establishment of the Population Activities Fund Agency
 
-7. Establishment and functions of the Population Activities Fund Agency
+### 7. Establishment and functions of the Population Activities Fund Agency
 
 (1) There is hereby established a body to be known as the Population Activities Fund Agency (in this Act referred to as "the Agency") which shall be a body corporate with perpetual succession and may sue and be sued in its corporate name.
 
@@ -190,7 +194,7 @@ Establishment of the Population Activities Fund Agency
 
 (h) utilising the Fund, in general, on population related activities not otherwise stated in the provision of this Act.
 
-8. Executive Director of the Agency
+### 8. Executive Director of the Agency
 
 (1) There shall be appointed by the President, on the recommendation of the Minister, an Executive Director for the Agency who shall have appropriate qualification and experience.
 
@@ -206,17 +210,17 @@ Establishment of the Population Activities Fund Agency
 
 (c) the carrying out of such other functions as may be assigned to him from time to time by the Council.
 
-(5) The Agency may appoint such other employees as it may require to   assist the Executive Director in the exercise of his functions under this Act.
+(5) The Agency may appoint such other employees as it may require to assist the Executive Director in the exercise of his functions under this Act.
 
 (6) Employees of the Agency shall be public officers in the service of the government of the Federation within the meaning of the Constitution of the Federal Republic of Nigeria 1999.
 
 (7) The remuneration and terms of office of the other employees of the Agency shall be determined by the Agency after consultation with the Minister.
 
-### PART IV
+## PART IV
 
 Financial provisions
 
-9. Expenditure of the Fund
+### 9. Expenditure of the Fund
 
 (1) The Fund shall be applied towards the realisation of the objectives of this Act.
 
@@ -272,7 +276,7 @@ The Agency may, subject to the provisions of this Act and the conditions of any 
 
 The Agency shall not later than three months before the end of each year, submit to the Minister a report on the activities and the administration the Agency in relation to the Fund during the immediately preceding year and shall include in such reports the auditor's reports thereon.
 
-### PART V
+## PART V
 
 Miscellaneous
 
@@ -288,23 +292,25 @@ The Minister may make such regulations as he deems to be necessary or expedient 
 
 In this Act, unless the context otherwise requires-
 
-"Agency" means the Population Activities Fund Agency established by section 7 of this Act;
+"Agency" means the Population Activities Fund Agency established by section 7 of this Act;
 
-"Council" means the Governing Council of the Fund established by section 2 of this Act;
+"Council" means the Governing Council of the Fund established by section 2 of this Act;
 
-"Executive Director" means the Executive Director to the Fund appointed by section 8 of this Act;
+"Executive Director" means the Executive Director to the Fund appointed by section 8 of this Act;
 
-"Fund" means the Population Activities Fund established by section 1 of this Act;
+"Fund" means the Population Activities Fund established by section 1 of this Act;
 
-"Minister" means the Minister charged with the responsibility for matters relating to health; and "Ministry" shall be construed accordingly;
+"Minister" means the Minister charged with the responsibility for matters relating to health; and "Ministry" shall be construed accordingly;
 
-"Research Fund" means the Population Research Fund established by section 5 of this Act.
+"Research Fund" means the Population Research Fund established by section 5 of this Act.
 
 20. Citation
 
 This Act may be cited as the Population Activities Fund Act.
 
-SCHEDULE [Section 2 (3).]
+## Schedule
+
+[Section 2 (3).]
 
 Supplementary provisions relating to the Council
 
@@ -338,7 +344,7 @@ Miscellaneous
 
 5. The validity of any proceeding of the Council or of a committee thereof shall not be adversely affected by any vacancy in the membership of the Council or committee, or by reason that a person not entitled to do so took part in the proceedings of the Council or committee.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

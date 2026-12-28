@@ -1,6 +1,10 @@
-# 
+# Professional Bodies (Special Provisions) Act
 
-ARRANGEMENT OF SECTIONS
+CAP. P33 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 1. Provisions for facilities to practise certain professions in Nigeria by non-Nigerians.
 
@@ -8,17 +12,17 @@ ARRANGEMENT OF SECTIONS
 
 3. Short title.
 
-SCHEDULE
+### Schedule
 
 List of professions
 
-An Act to vest in the Federal Government the power to permit the practice of the professions listed out in the Schedule in Nigeria by non-Nigerians and to give the President the power to lay down the conditions of such practice.
+An Act to vest in the Federal Government the power to permit the practice of the professions listed out in the Schedule in Nigeria by non-Nigerians and to give the President the power to lay down the conditions of such practice.
 
-[7th February, 1972]                            [Commencement.)
+[7th February, 1972] [Commencement.)
 
-1. Provisions for facilities to practise certain professions in Nigeria by non-Nigerians
+## 1. Provisions for facilities to practise certain professions in Nigeria by non-Nigerians
 
-(1) If the President is satisfied that it is desirable in the public interest so to do he may, notwithstanding anything to the contrary in any enactment, by order published in the Federal Gazette permit the practice in Nigeria of any of the professions specified in the Schedule to this Act by persons other than citizens of Nigeria.
+(1) If the President is satisfied that it is desirable in the public interest so to do he may, notwithstanding anything to the contrary in any enactment, by order published in the Federal Gazette permit the practice in Nigeria of any of the professions specified in the Schedule to this Act by persons other than citizens of Nigeria.
 
 (2) Without prejudice to the generality of the foregoing subsection (1) of this section, the President may by the said order (after such consultation) and with a view to facilitating the practice of such profession in Nigeria-
 
@@ -38,19 +42,19 @@ An Act to vest in the Federal Government the power to permit the practice of t
 
 (4) Any enactment to which any of the foregoing provisions relate shall, unless it is hereafter otherwise expressly provided, be construed subject to this Act.
 
-2. Interpretation
+## 2. Interpretation
 
 In this Act, unless the context otherwise requires-
 
-"enactment" includes law or any subsidiary instrument made thereunder; and
+"enactment" includes law or any subsidiary instrument made thereunder; and
 
-"person" means any individual or class of individuals duly qualified to practise any of the professions set out under the Schedule to this Act.
+"person" means any individual or class of individuals duly qualified to practise any of the professions set out under the Schedule to this Act.
 
-3. Short title
+## 3. Short title
 
 This Act may be cited as the Professional Bodies (Special Provisions) Act.
 
-SCHEDULE
+## Schedule
 
 List of professions
 
@@ -76,7 +80,7 @@ List of professions
 
 2. Other professions which the President may by order specify.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

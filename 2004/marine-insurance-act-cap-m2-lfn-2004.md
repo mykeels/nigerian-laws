@@ -1,276 +1,158 @@
-# 
+# Marine Insurance Act
 
-Arrangement of sections
+CAP. M2 L.F.N. 2004
 
-1.
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-Short title, etc.
+## Arrangement of Sections
+
+1. Short title, etc.
 
 Preliminary
 
-2.
+2. Interpretation.
 
-Interpretation.
+3. Marine insurance defined.
 
-3.
+4. Mixed sea and land risks.
 
-Marine insurance defined.
-
-4.
-
-Mixed sea and land risks.
-
-5.
-
-Marine adventure and maritime perils defined.
+5. Marine adventure and maritime perils defined.
 
 Insurable Interest
 
-6.
+6. Avoidance of wagering or gaming contracts.
 
-Avoidance of wagering or gaming contracts.
+7. Insurable interest defined
 
-7.
+8. When interest attaches.
 
-Insurable interest defined
-
-8.
-
-When interest attaches.
-
-9.
-
-Defeasible or contingent interest.
+9. Defeasible or contingent interest.
 
 10.
 
 ### Partial interest.
 
-11.
+11. Re-insurance
 
-Re-insurance
+12. Bottomry.
 
-12.
+13. Master's and seamen's wages.
 
-Bottomry.
+14. Advance freight.
 
-13.
+15. Charges of insurance.
 
-Master's and seamen's wages.
+16. Quantum of interest.
 
-14.
-
-Advance freight.
-
-15.
-
-Charges of insurance.
-
-16.
-
-Quantum of interest.
-
-17.
-
-Assignment of interest.
+17. Assignment of interest.
 
 Insurable Value
 
-18.
-
-Measure of insurable value.
+18. Measure of insurable value.
 
 Disclosure and representations
 
-19.
+19. Insurance is uberrimae fidei.
 
-Insurance is uberrimae fidei.
+20. Disclosure by assured.
 
-20.
+21. Disclosure by agent effecting insurance.
 
-Disclosure by assured.
+22. Representations pending negotiation of contract.
 
-21.
-
-Disclosure by agent effecting insurance.
-
-22.
-
-Representations pending negotiation of contract.
-
-23.
-
-When contract deemed to be concluded.
+23. When contract deemed to be concluded.
 
 The Policy
 
-24.
+24. Contract to be embodied in policy.
 
-Contract to be embodied in policy.
+25. What policy must specify.
 
-25.
+26. Signature of insurer.
 
-What policy must specify.
+27. Voyage and time policies.
 
-26.
+28. Designation of subject-matter.
 
-Signature of insurer.
+29. Valued policy.
 
-27.
+30. Unvalued policy.
 
-Voyage and time policies.
+31. Floating policy by ship or ships.
 
-28.
-
-Designation of subject-matter.
-
-29.
-
-Valued policy.
-
-30.
-
-Unvalued policy.
-
-31.
-
-Floating policy by ship or ships.
-
-32.
-
-Premium to be arranged.
+32. Premium to be arranged.
 
 Double Insurance
 
-33.
-
-Double insurance.
+33. Double insurance.
 
 Warranties, etc
 
-34.
+34. Nature of warranty.
 
-Nature of warranty.
+35. When breach of warranty excused.
 
-35.
+36. Express warranties.
 
-When breach of warranty excused.
+37. Warranty of neutrality.
 
-36.
+38. No implied warranty of nationality.
 
-Express warranties.
+39. Warranty of good safety.
 
-37.
+40. Warranty of seaworthiness of ship.
 
-Warranty of neutrality.
+41. No implied warranty that goods are seaworthy.
 
-38.
-
-No implied warranty of nationality.
-
-39.
-
-Warranty of good safety.
-
-40.
-
-Warranty of seaworthiness of ship.
-
-41.
-
-No implied warranty that goods are seaworthy.
-
-42.
-
-Warranty of legality.
+42. Warranty of legality.
 
 The Voyage
 
-44.
+44. Alteration of port of departure.
 
-Alteration of port of departure.
+45. Sailing for different destination.
 
-45.
+46. Change of voyage.
 
-Sailing for different destination.
+47. Deviation.
 
-46.
+48. Several ports of discharge.
 
-Change of voyage.
-
-47.
-
-Deviation.
-
-48.
-
-Several ports of discharge.
-
-50.
-
-Excuses for deviation or delay.
+50. Excuses for deviation or delay.
 
 Assignment of policy
 
-51.
+51. When and how policy is assignable.
 
-When and how policy is assignable.
-
-52.
-
-Assured who has no interest cannot assign.
+52. Assured who has no interest cannot assign.
 
 The Premium
 
-53.
+53. When premium payable.
 
-When premium payable.
+54. Policy effected through broker.
 
-54.
-
-Policy effected through broker.
-
-55.
-
-Effect of receipt on policy.
+55. Effect of receipt on policy.
 
 Loss and Abandonment
 
-56.
+56. Included and excluded losses.
 
-Included and excluded losses.
+57. Total and partial loss.
 
-57.
+58. Actual total loss.
 
-Total and partial loss.
+59. Missing ship.
 
-58.
+60. Effect of transhipment, etc.
 
-Actual total loss.
+61. Constructive total loss defined.
 
-59.
+62. Effect of constructive total loss.
 
-Missing ship.
+63. Notice of abandonment.
 
-60.
-
-Effect of transhipment, etc.
-
-61.
-
-Constructive total loss defined.
-
-62.
-
-Effect of constructive total loss.
-
-63.
-
-Notice of abandonment.
-
-64.
-
-Effect of abandonment.
+64. Effect of abandonment.
 
 ### Partial losses including salvage and general average and particular charges
 
@@ -278,23 +160,15 @@ Effect of abandonment.
 
 ### Particular average loss.
 
-66.
+66. Salvage charges.
 
-Salvage charges.
-
-67.
-
-General average loss.
+67. General average loss.
 
 Measure of indemnity
 
-68.
+68. Extent of liability of insurer for loss.
 
-Extent of liability of insurer for loss.
-
-69.
-
-Total loss.
+69. Total loss.
 
 70.
 
@@ -308,91 +182,55 @@ Total loss.
 
 ### Partial loss of goods, merchandise, etc.
 
-73.
+73. Apportionment of valuation.
 
-Apportionment of valuation.
+74. General average contributions and salvage charges.
 
-74.
+75. Liabilities to third parties.
 
-General average contributions and salvage charges.
-
-75.
-
-Liabilities to third parties.
-
-76.
-
-General provisions as to measure of indemnity.
+76. General provisions as to measure of indemnity.
 
 77.
 
 ### Particular average warranties.
 
-78.
+78. Successive losses.
 
-Successive losses.
-
-79.
-
-Suing and labouring clause.
+79. Suing and labouring clause.
 
 Rights of Insurer on Payment
 
-80.
+80. Right of subrogation.
 
-Right of subrogation.
+81. Right of contribution.
 
-81.
+82. Effect of under insurance.
 
-Right of contribution.
+Return of Premium
 
-82.
+83. Enforcement of return.
 
-Effect of under insurance.
+84. Return by agreement.
 
-Return of  Premium
-
-83.
-
-Enforcement of return.
-
-84.
-
-Return by agreement.
-
-85.
-
-Return for failure of consideration.
+85. Return for failure of consideration.
 
 Mutual Insurance
 
-86.
-
-Modification in case of mutual insurance.
+86. Modification in case of mutual insurance.
 
 Supplemental
 
-87.
+87. Ratification by assured.
 
-Ratification by assured.
+88. Implied obligations varied by agreement or usage.
 
-88.
+89. Slip as evidence.
 
-Implied obligations varied by agreement or usage.
+90. Gambling on loss by maritime perils prohibited.
 
-89.
+91. Repeals and savings.
 
-Slip as evidence.
-
-90.
-
-Gambling on loss by maritime perils prohibited.
-
-91.
-
-Repeals and savings.
-
-First Schedule
+### First Schedule
 
 Form of Policy
 
@@ -440,7 +278,7 @@ The question of what is reasonable shall be a question of fact.
 
 (a) any ship goods or other moveables are exposed to maritime perils, such property being referred to in this Act as insurable property;
 
-(b) theearning or acquisition of any freight, passage money, commission, profit, or other pecuniary benefit, or the security for any advances, loan, or disbursements, is endangered by the exposure of insurable property to maritime perils;
+(b) the earning or acquisition of any freight, passage money, commission, profit, or other pecuniary benefit, or the security for any advances, loan, or disbursements, is endangered by the exposure of insurable property to maritime perils;
 
 (c) any liability to a third party may be incurred by the owner of, or other person interested in or responsible for, insurable property, by reason of maritime perils.
 
@@ -452,21 +290,21 @@ Insurable Interest
 
 (2) A contract of marine insurance shall be deemed to be a gaming or wagering contract-
 
-(a) wherethe assured has not an insurable interest as defined by this Act, and the contract is entered into with no expectation of acquiring such an interest; or
+(a) where the assured has not an insurable interest as defined by this Act, and the contract is entered into with no expectation of acquiring such an interest; or
 
-(b) wherethe policy is made "interest or no interest," or "without further proof of interest than the policy itself," or "without benefit of salvage to the insurer," or subject to any other like term:
+(b) where the policy is made "interest or no interest," or "without further proof of interest than the policy itself," or "without benefit of salvage to the insurer," or subject to any other like term:
 
 Provided that, where there is no possibility of salvage, a policy may be effected without benefit of salvage to the insurer.
 
 7. (1) Subject to the provisions of this Act every person has an insurable interest who is interested in a marine adventure.
 
-(2)`  In particular a person is interested in a marine adventure where he stands in any legal or equitable relation to the adventure or to any insurable property at risk therein, in consequence of which he may benefit by the safety or due arrival of insurable property, or may be prejudiced by its loss, or damage thereto, or by the detention thereof, or may incur liability in respect thereof.
+(2)` In particular a person is interested in a marine adventure where he stands in any legal or equitable relation to the adventure or to any insurable property at risk therein, in consequence of which he may benefit by the safety or due arrival of insurable property, or may be prejudiced by its loss, or damage thereto, or by the detention thereof, or may incur liability in respect thereof.
 
 8. (1) The assured must be interested in the subject-matter insured at the time of the loss though he need not be interested when the insurance is effected:
 
 Provided that where the subject-matter is insured "lost or not lost", the assured may recover although he may not have acquired his interest until after the loss, unless at the time of effecting the contract of insurance the assured was aware of the loss, and the insurer was not.
 
-(2) Wherethe assured has no interest at the time of the loss, he cannot acquire interest by any act or election after he is aware of the loss.
+(2) Where the assured has no interest at the time of the loss, he cannot acquire interest by any act or election after he is aware of the loss.
 
 9.(1) A defeasible interest shall be insurable, as also shall be a contingent interest.
 
@@ -492,13 +330,13 @@ Provided that where the subject-matter is insured "lost or not lost", the assure
 
 17. (1) When the assured assigns or otherwise parts with his interest in the subject-matter insured, he shall not thereby transfer to the assignee his rights under the contract of insurance, unless there is an express or implied agreement with the assignee to that effect.
 
-(2) Nothingin this section shall affect a transmission of interest by operation of law.
+(2) Nothing in this section shall affect a transmission of interest by operation of law.
 
 Insurable Value
 
 18. Subject to the express provision or valuation in the policy, the insurable value of the subject-matter insured shall be `ascertained as follows-
 
-(a) ininsurance on ship, the insurable value which, in the case of a steamship, includes also the machinery, boilers, and coals and engine stores if owned by the assured, and, in the case of a ship engaged in a special trade, the ordinary fittings requisite for that trade, is the value, at the commencement of the risk, of the ship, including her outfit, provisions and stores for the officers and crew, money advanced for seamen's wages, and other disbursements (if any) incurred to make the ship fit for the voyage or adventure contemplated by the policy plus the charges of insurance upon the whole;
+(a) in insurance on ship, the insurable value which, in the case of a steamship, includes also the machinery, boilers, and coals and engine stores if owned by the assured, and, in the case of a ship engaged in a special trade, the ordinary fittings requisite for that trade, is the value, at the commencement of the risk, of the ship, including her outfit, provisions and stores for the officers and crew, money advanced for seamen's wages, and other disbursements (if any) incurred to make the ship fit for the voyage or adventure contemplated by the policy plus the charges of insurance upon the whole;
 
 (b) in insurance on freight, whether paid in advance or otherwise, the insurable value is the gross amount of the freight at the risk of the assured, plus the charges of insurance;
 
@@ -512,21 +350,21 @@ Disclosure and representations
 
 20. (1) Subject to the provision of this section, the assured shall disclose to the insurer, before the contract is concluded, every material circumstance which is known to the assured, and the assured shall be deemed to know every circumstance which, in the ordinary course of business, ought to be known by him. If the assured fails to make such disclosure, the insurer may avoid the contract.
 
-(2) Everycircumstance is material which would influence the judgment of a prudent insurer in fixing the premium, or determining whether he will take the risk.
+(2) Every circumstance is material which would influence the judgment of a prudent insurer in fixing the premium, or determining whether he will take the risk.
 
 (3) In the absence of inquiry the following circumstances need not be disclosed, namely-
 
 (a) any circumstance which diminishes the risk;
 
-(b) any circumstance which is known or presumed to be known to the insurer, and for the purposes of this paragraph, the    presumption shall extend and apply to matters of common notoriety or knowledge, and to matters which an insurer in the ordinary course of his business, as such, ought to know;
+(b) any circumstance which is known or presumed to be known to the insurer, and for the purposes of this paragraph, the presumption shall extend and apply to matters of common notoriety or knowledge, and to matters which an insurer in the ordinary course of his business, as such, ought to know;
 
 (c) any circumstance as to which information is waived by the insurer;
 
 (d) any circumstance which is superfluous to disclose by reason of any express or implied warranty
 
-(4) For the purposes of this section, "circumstance" includes any communication made to, or information received by, the assured; and whether any particular  circumstance which is not disclosed, is material or not is, in each case a question of fact.
+(4) For the purposes of this section, "circumstance" includes any communication made to, or information received by, the assured; and whether any particular circumstance which is not disclosed, is material or not is, in each case a question of fact.
 
-21. Subject to the provisions of section 20 of this Act, (which refers to circumstances not requiring to be disclosed by an assured),   where an insurance is effected for the assured by an agent, the agent shall disclose to the insurer-
+21. Subject to the provisions of section 20 of this Act, (which refers to circumstances not requiring to be disclosed by an assured), where an insurance is effected for the assured by an agent, the agent shall disclose to the insurer-
 
 (a) every material circumstance which is known to the agent, who shall be deemed to know every circumstance which, in the ordinary course of business, ought to be known by or to have been communicated to the agent; and
 
@@ -552,7 +390,7 @@ The Policy
 
 24. (1) Subject to the provisions of any statute, a contract of marine insurance shall not be admissible in evidence unless it is embodied in a marine policy in accordance with the form in the First Schedule to this Act or to the like effect.
 
-(2) Thepolicy may be executed and issued either at the time when the contract is concluded, or afterwards; and subject to the provisions of this Act and unless the context of the policy otherwise requires, the terms and expressions mentioned in the First Schedule to this Act shall be construed as having the scope and meaning in that Schedule assigned to them.
+(2) The policy may be executed and issued either at the time when the contract is concluded, or afterwards; and subject to the provisions of this Act and unless the context of the policy otherwise requires, the terms and expressions mentioned in the First Schedule to this Act shall be construed as having the scope and meaning in that Schedule assigned to them.
 
 (3) Nothing in this section shall affect the operation of a contract for such insurance as is mentioned in section 368 of the Merchant Shipping Act.
 
@@ -568,13 +406,13 @@ The Policy
 
 28. (1) The subject-matter insured shall be designated in a marine policy with reasonable certainty; but the nature and extent of the interest of the assured in the subject-matter insured need not be specified in the policy.
 
-(2) Wherethe policy designates the subject-matter insured in general terms, it shall be construed to apply to the interest intended by the assured to be covered.
+(2) Where the policy designates the subject-matter insured in general terms, it shall be construed to apply to the interest intended by the assured to be covered.
 
 (3) In the application of this section, regard shall be had to any usage regulating the designation of the subject-matter insured.
 
 29. (1) A policy may be either valued or unvalued, and for the purposes of this section, a valued policy is a policy which specifies the agreed value of the subject-matter insured.
 
-(2) Subjectto the provisions of this Act, and in the absence of fraud, the value fixed by the policy is, as between the insurer and assured, conclusive of the insurable value of the subject intended to be insured, whether the loss is total or partial.
+(2) Subject to the provisions of this Act, and in the absence of fraud, the value fixed by the policy is, as between the insurer and assured, conclusive of the insurable value of the subject intended to be insured, whether the loss is total or partial.
 
 (3) Unless the policy otherwise provides, the value fixed by the policy is not conclusive for the purposes of determining whether there has been a constructive total loss.
 
@@ -584,25 +422,25 @@ The Policy
 
 (2) The subsequent declaration or declarations may be made by indorsement on the policy, or in other customary manner.
 
-(3) Unlessthe policy otherwise provides, the declarations shall be made in the order of dispatch or shipment. In the case of goods they shall comprise all consignments within the terms of the policy, and the value of the goods or other property shall be honestly stated; but any omission or erroneous declaration may be rectified even after loss or arrival, provided the omission or declaration was made in good faith.
+(3) Unless the policy otherwise provides, the declarations shall be made in the order of dispatch or shipment. In the case of goods they shall comprise all consignments within the terms of the policy, and the value of the goods or other property shall be honestly stated; but any omission or erroneous declaration may be rectified even after loss or arrival, provided the omission or declaration was made in good faith.
 
 (4) Unless the policy otherwise provides, where a declaration of value is not made until after notice of loss or arrival, the policy shall be treated as an unvalued policy as regards the subject-matter of that declaration.
 
 32. (1) Where an insurance is effected at a premium to, and no arrangement is made, a reasonable premium shall be payable.
 
-(2) Wherean insurance is effected on the terms that an additional premium is to be arranged in a given event, and that event happens but no arrangement is made, then a reasonable additional premium shall be payable.
+(2) Where an insurance is effected on the terms that an additional premium is to be arranged in a given event, and that event happens but no arrangement is made, then a reasonable additional premium shall be payable.
 
-Double Insurance
+## Double Insurance
 
 33. (1) Where two or more policies are effected by or on behalf of the assured on the same adventure and interest or any part thereof, and the sums insured exceed the indemnity allowed by this Act, the assured is said to be over-insured by double insurance.
 
-(2) Wherethe assured is over-insured by double insurance-
+(2) Where the assured is over-insured by double insurance-
 
-(a) theassured, unless the policy otherwise provides, may claim payment from the insurers in such order as he may think fit, provided that he shall not be entitled to receive any sum m excess of the indemnity allowed by this Act;
+(a) the assured, unless the policy otherwise provides, may claim payment from the insurers in such order as he may think fit, provided that he shall not be entitled to receive any sum m excess of the indemnity allowed by this Act;
 
-(b) wherethe policy under which the assured claims is a valued policy, the assured shall give credit as against the valuation for any sum received by him under any other policy without regard to the actual value of the subject-matter insured;
+(b) where the policy under which the assured claims is a valued policy, the assured shall give credit as against the valuation for any sum received by him under any other policy without regard to the actual value of the subject-matter insured;
 
-(c) wherethe policy under which the assured claims is an unvalued policy he shall give credit, as against the full insurable value, for any sum received by him under any other policy;
+(c) where the policy under which the assured claims is an unvalued policy he shall give credit, as against the full insurable value, for any sum received by him under any other policy;
 
 (d) where the assured receives any sum in excess of the indemnity allowed by this Act, he shall be deemed to hold such sum in trust for the insurers, according to their right of contribution among themselves.
 
@@ -618,9 +456,9 @@ Warranties, etc
 
 36. (1) An express warranty may be in any form of words from which the intention to warrant is to be inferred.
 
-(2) Anexpress warranty shall be included in or written upon the policy, or be contained in some document incorporated by reference into the policy.
+(2) An express warranty shall be included in or written upon the policy, or be contained in some document incorporated by reference into the policy.
 
-(3) Anexpress warranty shall not exclude an implied warranty, unless it is inconsistent therewith.
+(3) An express warranty shall not exclude an implied warranty, unless it is inconsistent therewith.
 
 37. (1) Where insurable property, whether ship or goods, is expressly warranted neutral, there is an implied condition that the property shall have a neutral character at the commencement of the risk, and that, so far as the assured can control the matter, its neutral character shall be preserved during the risk.
 
@@ -632,7 +470,7 @@ Warranties, etc
 
 40. (1) In a voyage policy there is an implied warranty that at the commencement of the voyage the ship shall be seaworthy for the purpose of the particular adventure insured.
 
-(2) Wherethe policy attaches while the ship is in port, there is also an implied warranty that she shall, at the commencement of the risk, be reasonably fit to encounter the ordinary perils of the port.
+(2) Where the policy attaches while the ship is in port, there is also an implied warranty that she shall, at the commencement of the risk, be reasonably fit to encounter the ordinary perils of the port.
 
 (3) Where the policy relates to a voyage which is performed in different stages, during which the ship requires different kinds of or further preparation or equipment, there is an implied warranty that at the commencement of each stage the ship is seaworthy in respect of such preparation or equipment for the purposes of that stage.
 
@@ -650,7 +488,7 @@ The Voyage
 
 43. (1) Where the subject-matter is insured by a voyage policy "at and from" or "from" a particular place, it is not necessary that the ship should be at that place when the contract is concluded; but there is an implied condition that the adventure shall be commenced within a reasonable time, and that if the adventure is not commenced the insurer may avoid the contract.
 
-(2) Theimplied condition may be negated by showing that the delay was caused by circumstances known to the insurer before the contract was concluded, or by showing that he waived the condition.
+(2) The implied condition may be negated by showing that the delay was caused by circumstances known to the insurer before the contract was concluded, or by showing that he waived the condition.
 
 44. Where the place of departure is specified by the policy, and the ship instead of sailing from that place sails from any other place, the risk shall not attach.
 
@@ -662,9 +500,9 @@ The Voyage
 
 47. (1) Where a ship, without lawful excuse, deviates from the voyage contemplated by the policy, the insurer is discharged from liability as from the time of deviation, and it is immaterial that the ship may have regained her route before any loss occurs.
 
-(2) Thereis a deviation from the voyage contemplated by the policy-
+(2) There is a deviation from the voyage contemplated by the policy-
 
-(a) where the course of the voyage is specifically designated by the policy, and that course is departed from;   or
+(a) where the course of the voyage is specifically designated by the policy, and that course is departed from; or
 
 (b) where the course of the voyage is not specifically designated by the policy, but the usual and customary course is departed from.
 
@@ -672,27 +510,27 @@ The Voyage
 
 48. (1) Where several ports of discharge are specified by the policy, the ship may proceed to all or any of them, but, in the absence of any usage or sufficient cause to the contrary, she shall proceed to them or such of them as she goes to, in the order designated by the policy; and if she does not, there is a deviation.
 
-(2) Wherethe policy is to "ports of discharge" within a given area and they are not named, the ship shall, in the absence of any usage or sufficient cause to the contrary, proceed to them or such of them as she goes to, in their geographical order; and if she does not, there is a deviation.
+(2) Where the policy is to "ports of discharge" within a given area and they are not named, the ship shall, in the absence of any usage or sufficient cause to the contrary, proceed to them or such of them as she goes to, in their geographical order; and if she does not, there is a deviation.
 
 49. In the case of a voyage policy, the adventure insured shall be prosecuted throughout its course with reasonable dispatch, and, if without lawful excuse it is not so prosecuted, the insurer shall be discharged from liability as from the time when the delay became unreasonable.
 
 50. (1) Deviation or delay in prosecuting the voyage contemplated by the policy is excused-
 
-(a) whereauthorised by any special term in the policy; or
+(a) where authorised by any special term in the policy; or
 
-(b) wherecaused by circumstances beyond the control of the master and his employer; or
+(b) where caused by circumstances beyond the control of the master and his employer; or
 
-(c) wherereasonably necessary in order to comply with an express or implied warranty; or
+(c) where reasonably necessary in order to comply with an express or implied warranty; or
 
-(d) wherereasonably necessary for the safety of the ship or subject-matter insured; or
+(d) where reasonably necessary for the safety of the ship or subject-matter insured; or
 
 (e) for the purpose of saving human life, or aiding a ship in distress where human life may be in danger; or
 
-(f) wherereasonably necessary for the purpose of obtaining medical or surgical aid for any person on board the ship; or
+(f) where reasonably necessary for the purpose of obtaining medical or surgical aid for any person on board the ship; or
 
 (g) where caused by the barratious conduct of the master or crew, if barratry is one of the perils insured against.
 
-(2) Whenthe cause excusing the deviation or delay ceases to operate, the ship shall resume her course, and prosecute her voyage with reasonable dispatch.
+(2) When the cause excusing the deviation or delay ceases to operate, the ship shall resume her course, and prosecute her voyage with reasonable dispatch.
 
 Assignment of policy
 
@@ -704,7 +542,7 @@ Assignment of policy
 
 52. (1) Where the assured has parted with or lost his interest in the subject-matter insured, and has not, before or interest at the time of so doing, expressly or impliedly agreed to cannot assign the policy, any subsequent assignment of the policy assign shall be inoperative.
 
-(2) Nothingin this section shall be construed so as to affect the assignment of a policy after loss.
+(2) Nothing in this section shall be construed so as to affect the assignment of a policy after loss.
 
 The Premium
 
@@ -720,19 +558,19 @@ The Premium
 
 (2) In particular-
 
-(a) theinsurer shall not be liable for any loss attributable to the wilful misconduct of the assured, but unless the policy otherwise provides, he shall be liable for any loss proximately caused by a peril insured against, even though the loss would not have happened but for the misconduct or negligence of the master or crew;
+(a) the insurer shall not be liable for any loss attributable to the wilful misconduct of the assured, but unless the policy otherwise provides, he shall be liable for any loss proximately caused by a peril insured against, even though the loss would not have happened but for the misconduct or negligence of the master or crew;
 
-(b) unlessthe policy otherwise provides, the insurer on ship or goods shall not be liable for any loss proximately caused by delay, although the delay be caused by a peril insured against;
+(b) unless the policy otherwise provides, the insurer on ship or goods shall not be liable for any loss proximately caused by delay, although the delay be caused by a peril insured against;
 
-(c) unlessthe policy otherwise provides, the insurer shall not be liable for ordinary wear and tear, ordinary leakage and breakage, inherent vice or nature of the subject-matter insured, or for any loss proximately caused by rats or vermin, or for any injury to machinery not proximately caused by maritime perils.
+(c) unless the policy otherwise provides, the insurer shall not be liable for ordinary wear and tear, ordinary leakage and breakage, inherent vice or nature of the subject-matter insured, or for any loss proximately caused by rats or vermin, or for any injury to machinery not proximately caused by maritime perils.
 
 57. (1) A total loss may be either an actual total loss, or a constructive total loss; and any loss other than a total loss, is a partial loss.
 
-(2) Unlessa different intention appears from the terms of the policy, an insurance against total loss includes a constructive, as well as an actual total loss.
+(2) Unless a different intention appears from the terms of the policy, an insurance against total loss includes a constructive, as well as an actual total loss.
 
-(3) Wherethe assured brings an action for a total loss and the evidence proves only a partial loss, he may, unless the policy otherwise provides, recover for a partial loss.
+(3) Where the assured brings an action for a total loss and the evidence proves only a partial loss, he may, unless the policy otherwise provides, recover for a partial loss.
 
-(4) Wheregoods reach their destination in specie, but by reason of obliteration of marks, or otherwise, they are incapable of  identification, the loss, if any, is partial, and not total.
+(4) Where goods reach their destination in specie, but by reason of obliteration of marks, or otherwise, they are incapable of identification, the loss, if any, is partial, and not total.
 
 58. (1) Where the subject-matter insured is destroyed, or so damaged as to cease to be a thing of the kind insured, or where the assured is irretrievably deprived thereof, there is an actual total loss.
 
@@ -744,9 +582,9 @@ The Premium
 
 61. (1) Subject to any express provision in the policy, there is a constructive total loss where the subject-matter insured is reasonably abandoned on account of its actual total loss appearing to be unavoidable, or because it could not be preserved from actual total loss without an expenditure, which would exceed its value when the expenditure had been incurred.
 
-(2) Inparticular, there is a constructive total loss-
+(2) In particular, there is a constructive total loss-
 
-(a) wherethe assured is deprived of the possession of his ship or goods by a peril insured against; and
+(a) where the assured is deprived of the possession of his ship or goods by a peril insured against; and
 
 (i) it is unlikely that he can recover the ship or goods as the case may be, or
 
@@ -760,15 +598,15 @@ The Premium
 
 63. (1) Subject to the provisions of this section, where the assured elects to abandon the subject-matter insured to the insurer, he shall give notice of abandonment, and if he fails to give notice of abandonment, the loss shall be treated as a partial loss.
 
-(2) Noticeof abandonment may be given in writing, or by word of mouth, or partly in writing and partly by word of mouth, and may be given in terms which indicate the intention of the assured to abandon his insured interest in the subject-matter insured unconditionally to the insurer.
+(2) Notice of abandonment may be given in writing, or by word of mouth, or partly in writing and partly by word of mouth, and may be given in terms which indicate the intention of the assured to abandon his insured interest in the subject-matter insured unconditionally to the insurer.
 
-(3) Noticeof abandonment shall be given with reasonable diligence after the receipt of reliable information of the loss, but where the information is of a doubtful character the assured is entitled to a reasonable time to make inquiry.
+(3) Notice of abandonment shall be given with reasonable diligence after the receipt of reliable information of the loss, but where the information is of a doubtful character the assured is entitled to a reasonable time to make inquiry.
 
-(4) Wherenotice of abandonment is properly given, the rights of the assured shall not be prejudiced by the fact that the insurer refuses to accept the abandonment.
+(4) Where notice of abandonment is properly given, the rights of the assured shall not be prejudiced by the fact that the insurer refuses to accept the abandonment.
 
-(5) Theacceptance of abandonment may be either express or implied from the conduct of the insurer, but the mere silence of the insurer after notice shall not be construed as an acceptance.
+(5) The acceptance of abandonment may be either express or implied from the conduct of the insurer, but the mere silence of the insurer after notice shall not be construed as an acceptance.
 
-(6) Wherenotice of abandonment is accepted the abandonment is irrevocable, and the acceptance of the notice shall be construed as conclusive admission of liability for the loss and the sufficiency of the notice.
+(6) Where notice of abandonment is accepted the abandonment is irrevocable, and the acceptance of the notice shall be construed as conclusive admission of liability for the loss and the sufficiency of the notice.
 
 (7) Notice of abandonment shall be unnecessary where, at the time when the assured receives the information of the loss, there would be no possibility of benefit to the insurer if notice were given to him.
 
@@ -778,13 +616,13 @@ The Premium
 
 64. (1) Where there is a valid abandonment the insurer shall be entitled to take over the interest of the assured in whatever may remain of the subject-matter insured, and all proprietary rights incidental thereto.
 
-(2) Uponthe abandonment of a ship, the insurer thereof shall be entitled to any freight in course of being earned, and which is earned by her subsequent to the casualty causing the loss, less the expenses of earning it incurred after the casualty; and, where the ship is carrying the owner's goods, the insurer shall be entitled to a reasonable remuneration for the carriage of them subsequent to the casualty causing the loss.
+(2) Upon the abandonment of a ship, the insurer thereof shall be entitled to any freight in course of being earned, and which is earned by her subsequent to the casualty causing the loss, less the expenses of earning it incurred after the casualty; and, where the ship is carrying the owner's goods, the insurer shall be entitled to a reasonable remuneration for the carriage of them subsequent to the casualty causing the loss.
 
 ### Partial Losses (including salvage and general average and particular charges)
 
 65. (1) A particular average loss is a partial loss of the Particular subject-matter insured, caused by a peril insured against, and which is not a general average loss.
 
-(2) Expensesincurred by or on behalf of the assured for the safety or preservation of the subject-matter insured other than general average and salvage charges, are called particular charges, and are not included in particular average.
+(2) Expenses incurred by or on behalf of the assured for the safety or preservation of the subject-matter insured other than general average and salvage charges, are called particular charges, and are not included in particular average.
 
 66. (1) Subject to any express provision in the policy, salvage charges incurred in preventing a loss by perils insured against may be recovered as a loss by those perils,
 
@@ -792,11 +630,11 @@ The Premium
 
 67. (1) A general average loss is a loss caused by or directly consequential on a general average act, and includes a general average expenditure as well as a general average sacrifice.
 
-(2) Thereis a general average act where any extraordinary sacrifice or expenditure is voluntarily and reasonably made or incurred in time of peril for the purpose of preserving the property imperilled in the common adventure.
+(2) There is a general average act where any extraordinary sacrifice or expenditure is voluntarily and reasonably made or incurred in time of peril for the purpose of preserving the property imperilled in the common adventure.
 
-(3) Wherethere is a general average loss, the party on whom it falls shall be entitled, subject to the conditions imposed by maritime law, to a rateable contribution, called a general average contribution, from the other parties interested.
+(3) Where there is a general average loss, the party on whom it falls shall be entitled, subject to the conditions imposed by maritime law, to a rateable contribution, called a general average contribution, from the other parties interested.
 
-(4) Subjectto any express provision in the policy, where the assured has incurred a general average expenditure, he may recover from the insurer in respect of the proportion of the loss which falls upon him; and, in the case of a general average sacrifice, he may recover from the insurer in respect of the whole loss without having enforced his right of contribution from the other parties liable to contribute.
+(4) Subject to any express provision in the policy, where the assured has incurred a general average expenditure, he may recover from the insurer in respect of the proportion of the loss which falls upon him; and, in the case of a general average sacrifice, he may recover from the insurer in respect of the whole loss without having enforced his right of contribution from the other parties liable to contribute.
 
 (5) Subject to any express provision in the policy, where the assured has paid, or is liable to pay, a general average contribution in respect of the subject insured, he may recover therefore from the insurer.
 
@@ -808,11 +646,11 @@ Measure of indemnity
 
 68. (1) Where there is a loss recoverable under the policy, the insurer, or each insurer if there are more insurers than one, shall be liable for such proportion of the measure of indemnity as the amount of his subscription bears to the value fixed by the policy in the case of a valued policy, or to the insurable value in the case of an unvalued policy.
 
-(2) Forthe purposes of this section "measure of indemnity" means the sum which the assured may recover in respect of a loss on a policy by which he is insured, being in the case of a valued policy the full extent of the value fixed by the policy, and in the case of an unvalued policy, the full extent of the insurable value.
+(2) For the purposes of this section "measure of indemnity" means the sum which the assured may recover in respect of a loss on a policy by which he is insured, being in the case of a valued policy the full extent of the value fixed by the policy, and in the case of an unvalued policy, the full extent of the insurable value.
 
 69. Subject to the provisions of this Act and to any express provision in the policy, where there is a total loss of the subject-matter insured-
 
-(a) ifthe policy is a valued policy, the measure of indemnity shall be the sum fixed by the       policy;
+(a) if the policy is a valued policy, the measure of indemnity shall be the sum fixed by the policy;
 
 (b) if the policy is an unvalued policy, the measure of indemnity shall be the insurable value of the subject-matter insured.
 
@@ -820,17 +658,17 @@ Measure of indemnity
 
 (a) where the ship has been repaired, the assured shall be entitled to the reasonable cost of the repairs, less the customary deductions, but not exceeding the sum insured in respect of any one casualty;
 
-(b) wherethe ship has been only partially repaired, the assured shall be entitled to the reasonable cost of such repairs, computed as above, and be indemnified for the reasonable depreciation, if any, arising from the unrepaired damage, provided that the aggregate amount shall not exceed the cost of repairing the whole damage, computed as above;
+(b) where the ship has been only partially repaired, the assured shall be entitled to the reasonable cost of such repairs, computed as above, and be indemnified for the reasonable depreciation, if any, arising from the unrepaired damage, provided that the aggregate amount shall not exceed the cost of repairing the whole damage, computed as above;
 
-(c) wherethe ship has not been repaired, and has not been sold in her damaged state during the risk, the assured shall be entitled to be indemnified for the reasonable depreciation arising from the unrepaired damage, but not exceeding the reasonable cost of repairing such damage, computed as above.
+(c) where the ship has not been repaired, and has not been sold in her damaged state during the risk, the assured shall be entitled to be indemnified for the reasonable depreciation arising from the unrepaired damage, but not exceeding the reasonable cost of repairing such damage, computed as above.
 
 71. Subject to any express provision in the policy, where there is a partial loss of freight, the measure of indemnity shall be such proportion of the sum fixed by the policy in the case of a valued policy, or of the insurable value in the case of an unvalued policy, as the proportion of freight lost by the assured bears to the whole freight at the risk of the assured under the policy.
 
 72. (1) Where there is a partial loss of goods, merchandise or other moveables, the measure of indemnity, subject to any express provision in the policy, shall be as follows-
 
-(a) wherepart of the goods, merchandise or other moveables insured by a valued policy is totally lost, the measure of indemnity shall be such proportion of the sum fixed by the policy as the insurable value of the part lost bears to the insurable value of the whole, ascertained as in the case of an unvalued policy;
+(a) where part of the goods, merchandise or other moveables insured by a valued policy is totally lost, the measure of indemnity shall be such proportion of the sum fixed by the policy as the insurable value of the part lost bears to the insurable value of the whole, ascertained as in the case of an unvalued policy;
 
-(b) wherepart of the goods, merchandise, or other moveables insured by an unvalued policy is totally lost, the measure of indemnity shall be the insurable value of the part lost, ascertained as in case of total loss;
+(b) where part of the goods, merchandise, or other moveables insured by an unvalued policy is totally lost, the measure of indemnity shall be the insurable value of the part lost, ascertained as in case of total loss;
 
 (c) where the whole or any part of the goods or merchandise insured has been delivered damaged at its destination, the measure of indemnity shall be such proportion of the sum fixed by the policy in the case of a valued policy, or of the insurable value in the case of an unvalued policy, as the difference between the gross sound and damaged values at the place of arrival bears to the gross sound value.
 
@@ -892,7 +730,7 @@ Return of premium
 
 83. Where the premium or a proportionate part thereof is, by this Act declared to be returnable-
 
-(a) ifalready paid, it may be recovered by the assured from the insurer; and
+(a) if already paid, it may be recovered by the assured from the insurer; and
 
 (b) if unpaid, it may be retained by the assured or his agent.
 
@@ -900,23 +738,23 @@ Return of premium
 
 85. (1) Where the consideration for the payment of the premium totally fails, and there has been no fraud or illegality on the part of the assured or his agents, the premium shall thereupon be returned to the assured.
 
-(2) Wherethe consideration for the payment of the premium is apportionable and there is a total failure of any apportionable part of the consideration, a proportionate part of the premium shall, under the like conditions be returned to the assured.
+(2) Where the consideration for the payment of the premium is apportionable and there is a total failure of any apportionable part of the consideration, a proportionate part of the premium shall, under the like conditions be returned to the assured.
 
 (3) In particular-
 
 (a) where a policy is void, or is avoided by the insurer as from the commencement of the risk, the premium shall be returnable, provided that there has been no fraud or illegality on the part of the assured; but if the risk is not apportionable, and has once attached, the premium shall not be returnable;
 
-(b) wherethe subject-matter insured, or part thereof, has never been imperilled, the premium, or, as the case may be, a proportionate part thereof, shall be returnable:
+(b) where the subject-matter insured, or part thereof, has never been imperilled, the premium, or, as the case may be, a proportionate part thereof, shall be returnable:
 
 Provided that where the subject matter has been insured "lost or not lost" and has arrived in safety at the time when the contract is concluded, the premium shall not be returnable unless, at such time, the insurer knew of the safe arrival;
 
-(c) wherethe assured has no insurable interest throughout the currency of the risk, the premium shall be returnable, but nothing in this paragraph shall be construed to apply to a policy effected by way of gaming or wagering;
+(c) where the assured has no insurable interest throughout the currency of the risk, the premium shall be returnable, but nothing in this paragraph shall be construed to apply to a policy effected by way of gaming or wagering;
 
-(d) wherethe assured has a defeasible interest which is terminated during the currency of the risk, the premium shall not be returnable;
+(d) where the assured has a defeasible interest which is terminated during the currency of the risk, the premium shall not be returnable;
 
-(e) wherethe assured has over-insured under an unvalued policy, a proportionate part of the premium shall be returnable.
+(e) where the assured has over-insured under an unvalued policy, a proportionate part of the premium shall be returnable.
 
-(4) Subjectto the foregoing provisions of this section, where the assured has over-insured by double insurance, a proportionate part of the several premiums shall be returnable:
+(4) Subject to the foregoing provisions of this section, where the assured has over-insured by double insurance, a proportionate part of the several premiums shall be returnable:
 
 Provided that, if the policies are effected at different times, and any earlier policy has at anytime borne the entire risk, or if a claim has been paid on the policy in respect of the full sum insured thereby, no premium shall be returnable in respect of that policy, and when the double insurance is effected knowingly by the assured no premium shall be returnable.
 
@@ -924,11 +762,11 @@ Mutual Insurance
 
 86. (1) Where two or more persons mutually agree to insure each other against marine losses there is said to be a mutual insurance.
 
-(2) Theprovision of this Act relating to the premium shall not apply to mutual insurance, but a guarantee, or such other arrangement as may be agreed upon, may be substituted for the premium.
+(2) The provision of this Act relating to the premium shall not apply to mutual insurance, but a guarantee, or such other arrangement as may be agreed upon, may be substituted for the premium.
 
-(3) Theprovisions of this Act, in so far as they may be modified by the agreement of the parties, may in the case of mutual insurance be modified by the terms of the policies issued by the association, or by the rules and regulations of the association.
+(3) The provisions of this Act, in so far as they may be modified by the agreement of the parties, may in the case of mutual insurance be modified by the terms of the policies issued by the association, or by the rules and regulations of the association.
 
-(4) Subjectto the exceptions mentioned in this section, the provisions of this Act apply to a mutual insurance.
+(4) Subject to the exceptions mentioned in this section, the provisions of this Act apply to a mutual insurance.
 
 Supplemental
 
@@ -936,21 +774,21 @@ Supplemental
 
 88. (1) Where any right, duty, or liability would arise under a contract of marine insurance by implication of law, it may be negatived or varied by express agreement, or usage, if the usage is such as to bind both parties to the contract.
 
-(2) Theprovisions of this section shall extend to any right, duty, or liability declared by this Act which may be lawfully modified by agreement.
+(2) The provisions of this section shall extend to any right, duty, or liability declared by this Act which may be lawfully modified by agreement.
 
 89. Where there is a duly stamped policy, reference may be made to the slip or covering note, in any legal proceeding.
 
 90. (1) If-
 
-(a) anyperson effects a contract of marine insurance without having any bona fide interest, direct or indirect, either in the safe arrival of the ship in relation to which the contract is made or in the safety or preservation of the subject-matter insured, or a bona fide expectation of acquiring such an interest; or
+(a) any person effects a contract of marine insurance without having any bona fide interest, direct or indirect, either in the safe arrival of the ship in relation to which the contract is made or in the safety or preservation of the subject-matter insured, or a bona fide expectation of acquiring such an interest; or
 
-(b) anyperson in the employment of the owner of a ship, not being a part owner of the ship, effects a contract of marine insurance in relation to the ship and the contract is made "interest or no interest," or "without further proof of interest than the policy itself," or "without benefit of salvage to the insurer," or subject to any other like term, the contract shall be deemed to be a contract by way of gambling on loss by maritime perils, and the person effecting it shall be guilty of an offence, and liable, on summary conviction, to imprisonment for a term not exceeding six months or to a fine not exceeding two hundred naira, and in either case to forfeit to the State any money he may have received under the contract.
+(b) any person in the employment of the owner of a ship, not being a part owner of the ship, effects a contract of marine insurance in relation to the ship and the contract is made "interest or no interest," or "without further proof of interest than the policy itself," or "without benefit of salvage to the insurer," or subject to any other like term, the contract shall be deemed to be a contract by way of gambling on loss by maritime perils, and the person effecting it shall be guilty of an offence, and liable, on summary conviction, to imprisonment for a term not exceeding six months or to a fine not exceeding two hundred naira, and in either case to forfeit to the State any money he may have received under the contract.
 
-(2) Anybroker or other person through whom, and any insurer with whom, any such contract is effected shall be guilty of an offence and liable on summary conviction to the like penalties, if he acted knowing that the contract was by .way of gambling on loss by maritime perils within the meaning of this section.
+(2) Any broker or other person through whom, and any insurer with whom, any such contract is effected shall be guilty of an offence and liable on summary conviction to the like penalties, if he acted knowing that the contract was by .way of gambling on loss by maritime perils within the meaning of this section.
 
-(3) Proceedingsunder this section shall not be instituted without the consent of a Law Officer.
+(3) Proceedings under this section shall not be instituted without the consent of a Law Officer.
 
-(4) Proceedingsshall not be instituted under this section against a person (other than a person in the employment of the owner of the ship in relation to which the contract was made) alleged to have effected a contract by way of gambling on loss by maritime perils until an opportunity has been afforded him of showing that the contract was not such a contract as aforesaid, and any information given by that person for that purpose shall not be admissible in evidence against him in any prosecution under this section.
+(4) Proceedings shall not be instituted under this section against a person (other than a person in the employment of the owner of the ship in relation to which the contract was made) alleged to have effected a contract by way of gambling on loss by maritime perils until an opportunity has been afforded him of showing that the contract was not such a contract as aforesaid, and any information given by that person for that purpose shall not be admissible in evidence against him in any prosecution under this section.
 
 (5) If proceedings under this section are taken against any person (other than a person in the employment of the owner of the ship in relation to which the contract was made) for effecting such a contract, and the contract was made "interest or no interest," or "without further proof of interest than the policy itself," or "without benefit of salvage to the insurer," or subject to any other like term, the contract shall be deemed to be a contract by way of gambling on loss by maritime perils unless the contrary is proved.
 
@@ -962,11 +800,11 @@ Supplemental
 
 91. (1) The enactments mentioned in the Second Schedule in so far as they are in force in and form part of the laws of Nigeria, are hereby repealed to the extent specified in that Schedule.
 
-(2) Nothingin this Act or in any repeal effected thereby, shall affect-
+(2) Nothing in this Act or in any repeal effected thereby, shall affect-
 
 (a) the provisions of the Stamp Duties Act or any enactment for the time being in force relating to the revenue;
 
-(b) theprovisions of the Companies and Allied Matters Act or any enactment amending or substituted for the same;
+(b) the provisions of the Companies and Allied Matters Act or any enactment amending or substituted for the same;
 
 (c) the provisions of any statute not expressly repealed by this Act
 
@@ -976,7 +814,7 @@ Supplemental
 
 (5) For the purposes of subsections (3) and (4) of this section, "State" includes the Federal Capital Territory Abuja.
 
-Schedules
+## Schedules
 
 Form of Policy
 
@@ -986,11 +824,11 @@ every other person or persons to whom the same doth, may, or shall appertain, in
 
 .......................................................................................................
 
-Upon any kind of goods and merchandise, and also upon the body, tackle, apparel, ordnance, munitions, artillery, boat, and other furniture, of and in the good ship or vessel called the ............. whereof is master under God, for this present voyage,. ..................... or whosoever else shall go for master in the said ship, or by whatsoever other name or names the said ship, or the master thereof, is or shall be named or called; beginning the adventure upon the said goods and merchandises from the loading thereof aboard the said ship ................ upon the said ship, etc., and so shall continue and endure, during her abode there, upon the said ship, etc. And further, until the said ship with all her ordnance, tackle, apparel, etc., and goods and merchandises whatsoever shall be arrived at ........................upon the said ship, etc., until she hath moored at anchor twenty-four hours in good safety; and upon the goods and merchandises, until the same be there discharged and safely landed. And it shall be lawful for the said ship, etc., in this voyage, to proceed and sail to and touch and stay at any ports or places whatsoever ......................... without prejudice to this insurance. The said ship, etc., goods and merchandises, etc., for so much as concerns the assured by agreement between the assured and assurers in this policy, are and shall be valuedat.....................................................................................
+Upon any kind of goods and merchandise, and also upon the body, tackle, apparel, ordnance, munitions, artillery, boat, and other furniture, of and in the good ship or vessel called the ............. whereof is master under God, for this present voyage,. ..................... or whosoever else shall go for master in the said ship, or by whatsoever other name or names the said ship, or the master thereof, is or shall be named or called; beginning the adventure upon the said goods and merchandises from the loading thereof aboard the said ship ................ upon the said ship, etc., and so shall continue and endure, during her abode there, upon the said ship, etc. And further, until the said ship with all her ordnance, tackle, apparel, etc., and goods and merchandises whatsoever shall be arrived at ........................upon the said ship, etc., until she hath moored at anchor twenty-four hours in good safety; and upon the goods and merchandises, until the same be there discharged and safely landed. And it shall be lawful for the said ship, etc., in this voyage, to proceed and sail to and touch and stay at any ports or places whatsoever ......................... without prejudice to this insurance. The said ship, etc., goods and merchandises, etc., for so much as concerns the assured by agreement between the assured and assurers in this policy, are and shall be valued at.....................................................................................
 
 Touching the adventures and perils which we the assurers are contented to bear and do take upon us in this voyage: they are of the seas, men of war, fire, enemies, pirates, rovers, thieves, jettisons, letters of mart and counter-mart, surprisals, takings at sea, arrests, restraints, and detainments of all kings, princes, and people, of what nation, condition, or quality soever, barratry of the master and mariners, and of all other perils, losses, and misfortunes, that have or shall come to the hurt, detriment, or damage of the said goods and merchandises, and ship, etc., or any part thereof. And in case of any loss or misfortune it shall be lawful to the assured, their factors, servants and assigns, to sue, labour, and travel for, in and about the defence, safeguards, and recovery of the said goods and merchandises, and ship, etc., or any part thereof, without prejudice to this insurance; to the charges whereof we, the assurers, will contribute each one according to the rate and quantity of his sum herein assured. And it is especially declared and agreed that no acts of the insurer or insured in recovering, saving, or preserving the property insured shall be considered as a waiver, or acceptance of abandonment. And it is agreed by us, the insurers, that this writing or policy of assurance shall be of as much force and effect as the surest writing or policy of assurance heretofore made in any place in Nigeria. And so we, the assurers, are contended, and do hereby promise and bind ourselves, each one for his own part, our heirs, executors, and goods to the assured, their executors, administrators, and assigns, for the true performance of the premises, confessing ourselves paid the consideration due unto us for this assurance by the assured, at and after the rate of.......................................................................................
 
-In Witness whereof we, the assurers, have subscribed our names and sums assuredin .................................................................................................
+In Witness whereof we, the assurers, have subscribed our names and sums assured in .................................................................................................
 
 N.B. - Corn, fish, salt, fruit, flour and seed are warranted free from average, unless general, or the ship be stranded; and sugar, tobacco, hemp, flax, hides and skins are warranted free from average, under ten naira per cent, and all other goods, also the ship and freight, are warranted free from average, under six naira per cent unless general, or the ship be stranded.
 

@@ -1,6 +1,10 @@
-# 
+# National Honours Act
 
-ARRANGEMENT OF SECTIONS
+CAP. N43 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 1. Power to provide by warrant for award of honours.
 
@@ -12,15 +16,15 @@ NATIONAL HONOURS ACT
 
 An Act to make provisions for the award of National honours by a warrant, issued by the President, for matters connected therewith.
 
-[1st October, 1963]                             [Commencement.]
+[1st October, 1963] [Commencement.]
 
-1. Power to provide by warrant for award of honours
+## 1. Power to provide by warrant for award of honours
 
 (1) Subject to the provisions of subsections (4) and (6) of this section, the President may, by warrant, make provision for the award of titles of honour, decorations and dignities (in this Act collectively referred to as “honours”).
 
 (2) Without prejudice to the generality of the powers conferred by the foregoing subsection, a warrant under this section may contain provisions—
 
-(a) establishing the honours which may be awarded  in pursuance of the warrant and specifying different ranks within each honour;
+(a) establishing the honours which may be awarded in pursuance of the warrant and specifying different ranks within each honour;
 
 (b) providing for the precedence to be accorded to different honours and different ranks of honours;
 
@@ -30,7 +34,7 @@ An Act to make provisions for the award of National honours by a warrant, issued
 
 (e) prescribing the insignia by which an honour or rank of an honour is to be distinguished;
 
-(f) providing for the deprivation of an honour in  a case where a recipient conducts himself in a manner which the President considers to be inconsistent with the honour.
+(f) providing for the deprivation of an honour in a case where a recipient conducts himself in a manner which the President considers to be inconsistent with the honour.
 
 (3) A warrant under this section may make different provisions for different circumstances, and may be revoked or varied by a subsequent warrant.
 
@@ -42,7 +46,7 @@ An Act to make provisions for the award of National honours by a warrant, issued
 
 (7) Notwithstanding subsection (4) of this section, the power to make awards in pursuance of a warrant under this section shall, in so far as it relates to police medals, be exercisable by the Nigeria Police Council.
 
-2. Offences
+## 2. Offences
 
 If a person who is not entitled in pursuance of a warrant under this Act to a particular honour or rank of an honour for which provision is made by the warrant—
 
@@ -50,15 +54,15 @@ If a person who is not entitled in pursuance of a warrant under this Act to a pa
 
 (b) wears or otherwise uses any insignia so specified or an emblem so nearly resembling any such insignia as to be likely to deceive; or
 
-(c) by any other means represents himself to be a  person who is or was entitled to the honour or rank, he shall be guilty of an offence and liable on conviction to imprisonment for a term not exceeding six months or a fine not exceeding N100 or both.
+(c) by any other means represents himself to be a person who is or was entitled to the honour or rank, he shall be guilty of an offence and liable on conviction to imprisonment for a term not exceeding six months or a fine not exceeding N100 or both.
 
-3. Short title
+## 3. Short title
 
 This Act may be cited as the National Honours Act.
 
 NATIONAL HONOURS ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 This Warrant may be cited as the Honours (Fire Services) Warrant.
 

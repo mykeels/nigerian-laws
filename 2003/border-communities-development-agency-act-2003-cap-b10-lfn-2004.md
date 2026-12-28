@@ -1,8 +1,12 @@
-# BORDER COMMUNITIES DEVELOPMENT AGENCY (ESTABLISHMENT, ETC.) ACT, 2003
+# Border Communities Development Agency Act, 2003
+
+CAP. B10 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 [Consolidated with the Border Communities Development Agency (Establishment, Etc.,) (Amendment) Act, 2006]
 
-EXPLANATORY MEMORANDUM
+## Explanatory Memorandum
 
 An Act to establish the Border Communities Development Agency and to provide for among other things:
 
@@ -12,9 +16,9 @@ An Act to establish the Border Communities Development Agency and to provide for
 
 (c) the removal from office of members of the Board and the Executive Secretary of the Agency should the need to do so arises at any time before the expiration of their tenure.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
-## PART I
+### PART I
 
 Establishment of the Border Communities Development Agency, etc.
 
@@ -22,13 +26,13 @@ Establishment of the Border Communities Development Agency, etc.
 
 2. Establishment of the Governing Board of the Agency.
 
-## PART II - Functions and Powers of the Agency
+### PART II - Functions and Powers of the Agency
 
 3. Functions and powers of the Agency.
 
 4. Offices and premises of the Agency.
 
-## PART III - Staff of the Agency
+### PART III - Staff of the Agency
 
 5. Appointment of the Executive Secretary of the Agency.
 
@@ -38,7 +42,7 @@ Establishment of the Border Communities Development Agency, etc.
 
 8. Pensions.
 
-## PART IV - Financial Provisions
+### PART IV - Financial Provisions
 
 9. Funds of the Agency.
 
@@ -50,7 +54,7 @@ Establishment of the Border Communities Development Agency, etc.
 
 14. Annual reports.
 
-## PART V - Legal Proceedings
+### PART V - Legal Proceedings
 
 15. Limitation of suits against officers of the Agency.
 
@@ -74,13 +78,13 @@ Establishment of the Border Communities Development Agency, etc.
 
 25. Short title.
 
-SCHEDULES
+### Schedules
 
-FIRST SCHEDULE
+### First Schedule
 
 Offices of the Agency
 
-SECOND SCHEDULE
+### Second Schedule
 
 Supplementary Provisions relating to the Board, etc.
 
@@ -92,15 +96,15 @@ An Act to establish the Border Communities Development Agency; and for related m
 
 [2003 No. 23, 2006 No. 38.]
 
-[10th July, 2003]       [Commencement.]
+[10th July, 2003] [Commencement.]
 
 ## PART I - Establishment of the Border Communities Development Agency, etc.
 
-1. Establishment of the Border Communities Development Agency
+### 1. Establishment of the Border Communities Development Agency
 
 (1) There is established an agency to be known as the Border Communities Development Agency (in this Act referred to as "the Agency").
 
-(2) The Agency­­−
+(2) The Agency−
 
 (a) shall be a body corporate with perpetual succession, and a common seal; and
 
@@ -110,7 +114,7 @@ An Act to establish the Border Communities Development Agency; and for related m
 
 [First Schedule.]
 
-2. Establishment of the Governing Board of the Agency
+### 2. Establishment of the Governing Board of the Agency
 
 (1) There is established for the Agency a governing board which shall provide the general policy guidelines for the day-to-day administration of the Agency and shall comprise−
 
@@ -122,35 +126,35 @@ An Act to establish the Border Communities Development Agency; and for related m
 
 (i) the Ministry of Foreign Affairs;
 
-(ii) theFederal Ministry of Works and Housing;
+(ii) the Federal Ministry of Works and Housing;
 
-(iii)    the Federal Ministry of Internal Affairs;
+(iii) the Federal Ministry of Internal Affairs;
 
-(iv)  the Federal Ministry of Finance;
+(iv) the Federal Ministry of Finance;
 
-(v )   the Federal Ministry of Defence;
+(v ) the Federal Ministry of Defence;
 
-(vi)  the Federal Ministry of Water Resources;
+(vi) the Federal Ministry of Water Resources;
 
-(vii)  the Federal Ministry of Health and Human Resources; and
+(vii) the Federal Ministry of Health and Human Resources; and
 
 (viii) the Federal Ministry of Education;
 
-(ix)  the Federal Ministry of Power and Steel;
+(ix) the Federal Ministry of Power and Steel;
 
 [2006 No. 38, s.2 (a).]
 
-(xi)   the Federal Ministry of Science and Technology;
+(xi) the Federal Ministry of Science and Technology;
 
 [2006 No.38,s.2 (a).]
 
-(xi)   the Federal Ministry of Environment;
+(xi) the Federal Ministry of Environment;
 
 (xii) the Federal Ministry of Agriculture and Rural Development; and
 
 [2006 No.38, s. 2 (a).]
 
-(xiii)  the Ministry of Police Affairs;
+(xiii) the Ministry of Police Affairs;
 
 [2006 No. 38, s. 2(a).]
 
@@ -176,13 +180,13 @@ An Act to establish the Border Communities Development Agency; and for related m
 
 (3) Members of the Board other than ex officio members−
 
-(a)         shall hold office on such terms and conditions as may be specified in their letters of appointment;
+(a) shall hold office on such terms and conditions as may be specified in their letters of appointment;
 
-(b)         shall hold office for a term of four years in the first instance and may be re-appointed thereafter for a further term of four years and no more.
+(b) shall hold office for a term of four years in the first instance and may be re-appointed thereafter for a further term of four years and no more.
 
 [2006 No. 38, s. 2(c).]
 
-(4)   With the exception of the Executive Secretary, all members of the Board including ex officio members shall serve on a part-time basis.
+(4) With the exception of the Executive Secretary, all members of the Board including ex officio members shall serve on a part-time basis.
 
 [2006 No. 38, s. 2 (c)]
 
@@ -204,7 +208,7 @@ a. he becomes bankrupt, suspends payment or compounds with his creditors; or
 
 b. he is convicted of a felony or any offence involving dishonesty or fraud; or
 
-c.      he becomes of unsound mind, or incapable of carrying out his duties; or
+c. he becomes of unsound mind, or incapable of carrying out his duties; or
 
 d. he is guilty of a serious misconduct in relation to his duties; or
 
@@ -218,9 +222,9 @@ e. in the case of a person in possession of professional qualifications, having 
 
 [2006 No. 38, s. 2 (c). Second Schedule.
 
-## PART II  - Functions and Powers of the Agency
+## PART II - Functions and Powers of the Agency
 
-3. Functions and powers of the Agency
+### 3. Functions and powers of the Agency
 
 (1) The Agency shall−
 
@@ -250,7 +254,7 @@ e. in the case of a person in possession of professional qualifications, having 
 
 (l) do such other things which it deems expedient in the performance of its functions under this Act.
 
-4. Offices and premises of the Agency
+### 4. Offices and premises of the Agency
 
 For the purposes of providing offices and premises necessary for the performance of its functions under this Act, the Agency may subject to the Land Use Act, take lease of any interest in land or other property and may sell or dispose of such interest held by it.
 
@@ -258,7 +262,7 @@ For the purposes of providing offices and premises necessary for the performance
 
 ## PART II - Staff of the Agency
 
-5. Appointment of the Executive Secretary of the Agency
+### 5. Appointment of the Executive Secretary of the Agency
 
 (1) There shall be for the Agency, an Executive Secretary who shall be a member of, and Secretary to the Board and shall be appointed by the President of the Federal Republic of Nigeria.
 
@@ -282,41 +286,41 @@ Removal of Executive Secretary from office by the President
 
 [2006 No. 38, s. 4 (b).]
 
-6. Other staff of the Agency
+### 6. Other staff of the Agency
 
 (1) The Board shall appoint, for the Agency, such officers and other employees as it may, from time to time deem necessary for the purpose of the Agency.
 
 (2) The terms and conditions of service (including remuneration, allowances, benefits and pensions) of officers and employees of the Agency shall be determined by the Board.
 
-(3) TheBoard shall appoint for the Agency a Secretary who shall possess such qualification and experience as are appropriate for a person required to perform the functions of that office under this Act.
+(3) The Board shall appoint for the Agency a Secretary who shall possess such qualification and experience as are appropriate for a person required to perform the functions of that office under this Act.
 
-(4) Subjectto the provisions of this section, the Secretary shall hold office on such terms as to emoluments and otherwise as may be specified in his letter of appointment.
+(4) Subject to the provisions of this section, the Secretary shall hold office on such terms as to emoluments and otherwise as may be specified in his letter of appointment.
 
-7. Appointment of Heads of Departments of the Agency
+### 7. Appointment of Heads of Departments of the Agency
 
-(1) TheCommission may appoint Heads of Departments for the Agency who shall be professionals in border issues and such other persons to be officers and employees of the Agency to assist the Secretary in the exercise of the functions of the Agency under this Act.
+(1) The Commission may appoint Heads of Departments for the Agency who shall be professionals in border issues and such other persons to be officers and employees of the Agency to assist the Secretary in the exercise of the functions of the Agency under this Act.
 
 (2) The remuneration and tenure of office of the Heads of Departments and the other officers and employees of the Agency shall be determined by the Board after consultation with the Federal Civil Service Commission.
 
 (3) Notwithstanding the provisions of subsection (1) of this section, the Heads of Departments or any of the officers and employees of the Agency may be appointed by the Agency by way of transfer or secondment from any of the Public Service in the Federation.
 
-8. Pensions
+### 8. Pensions
 
 (1) Service in the Agency shall be approved service for the purpose of the Pension Act and accordingly, employees of the Agency shall be entitled to pensions, gratuities and other retirement benefits as are prescribed under the Pensions Act.
 
-(2)   Notwithstanding the provisions of subsection (1) of this section, nothing in this Act shall prevent the appointment of a person to any office on terms, which preclude the grant of a pension, gratuity or other retirement benefit in respect of that office.
+(2) Notwithstanding the provisions of subsection (1) of this section, nothing in this Act shall prevent the appointment of a person to any office on terms, which preclude the grant of a pension, gratuity or other retirement benefit in respect of that office.
 
 (3) For the purpose of the application of the provisions of the Pensions Act, any power exercisable by a Minister or other authority of the Federal Government other than the power to make regulations under section 23 of the Pensions Act is vested in and shall be exercisable by the Board and not by any other person or authority.
 
 ## PART IV - Financial Provisions
 
-9. Funds of the Agency
+### 9. Funds of the Agency
 
-(1) TheAgency shall establish and maintain a fund into which shall be paid and credited−
+(1) The Agency shall establish and maintain a fund into which shall be paid and credited−
 
 (a) a take-off grant from the Federal Government;
 
-(b)  annual subvention from the Federal Government;
+(b) annual subvention from the Federal Government;
 
 (c) such counter-part funding as may be provided, from time to time, by a State or Local Government;
 
@@ -346,31 +350,31 @@ The Agency may, from time to time, apply the proceeds of the Agency-
 
 (1) The Agency may, from time to time, borrow by overdraft or otherwise such sums as it may require for the performance of its functions under this Act.
 
-(2) TheAgency shall not without the approval of the President, borrow money which exceeds at any time the amount set by the President.
+(2) The Agency shall not without the approval of the President, borrow money which exceeds at any time the amount set by the President.
 
 (3) Notwithstanding subsection (1) of this section, where the sum to be borrowed is in foreign currency, the Agency shall not borrow the sum without the prior approval of the President.
 
 12. Annual estimates and expenditure
 
-(1) TheAgency shall not later than 30th September in each year, submit to the President an estimate of its expenditure and income including payments to the Agency for the next succeeding year.
+(1) The Agency shall not later than 30th September in each year, submit to the President an estimate of its expenditure and income including payments to the Agency for the next succeeding year.
 
-(2) TheAgency shall keep proper accounts in respect of each year and proper records in relation to those accounts and shall cause the accounts to be audited within six months after the end of each year by auditors appointed from the list and in accordance with the guidelines supplied by the Auditor-General for the Federation.
+(2) The Agency shall keep proper accounts in respect of each year and proper records in relation to those accounts and shall cause the accounts to be audited within six months after the end of each year by auditors appointed from the list and in accordance with the guidelines supplied by the Auditor-General for the Federation.
 
 13. Annual reports
 
-(1) TheAgency shall prepare and submit to the Federal Executive Council, through the President, not later than six months after the end of each year, a report in such form as he may direct on the activities of the Agency during the immediate preceding year and shall include in the report a copy of the audited accounts of the Agency for that year and the Auditor's report on the accounts.
+(1) The Agency shall prepare and submit to the Federal Executive Council, through the President, not later than six months after the end of each year, a report in such form as he may direct on the activities of the Agency during the immediate preceding year and shall include in the report a copy of the audited accounts of the Agency for that year and the Auditor's report on the accounts.
 
-(2) ThePresident shall upon receipt of the report referred to in subsection (1) of this section cause a copy of the report and audited accounts of the Agency to be submitted to each House of the National Assembly.
+(2) The President shall upon receipt of the report referred to in subsection (1) of this section cause a copy of the report and audited accounts of the Agency to be submitted to each House of the National Assembly.
 
 ## PART V - Legal Proceedings
 
-14.   Limitation of suits against officers of the Agency
+14. Limitation of suits against officers of the Agency
 
 The provisions of the Public Officers Protection Act shall apply in relation to any suit instituted against any officer or employee of the Agency.
 
 Cap. P41.]
 
-15.   Services of documents
+15. Services of documents
 
 A notice, summons or other documents required or authorised to be served upon the Agency under the provisions of this Act or any other law or enactment may be served by delivering it to the Executive Secretary or by sending it by registered post addressed to the Executive Secretary at the principal office of the Agency.
 
@@ -394,9 +398,9 @@ The Agency may with the approval of the President, make such regulations as in i
 
 20. Power to accept gifts
 
-(1) TheAgency may accept any gift of land, money or other property on such terms and conditions, if any, as may be specified by the person or organisation making the gift.
+(1) The Agency may accept any gift of land, money or other property on such terms and conditions, if any, as may be specified by the person or organisation making the gift.
 
-(2) TheAgency shall not accept any gift if the conditions attached by the person or organisation offering the gift are inconsistent with the functions of the Agency.
+(2) The Agency shall not accept any gift if the conditions attached by the person or organisation offering the gift are inconsistent with the functions of the Agency.
 
 21. Investment
 
@@ -444,9 +448,9 @@ This Act may be cited as the Border Communities Development Agency (Establishmen
 
 ____________________________________________________________________
 
-SCHEDULES
+## Schedules
 
-FIRST EDULESCH  - [Section 1 (3).]
+FIRST EDULESCH - [Section 1 (3).]
 
 Offices of the Agency
 
@@ -484,7 +488,7 @@ The fixing of the seal of the Agency shall be authenticated by the signature of 
 
 BORDER COMMUNITIES DEVELOPMENT AGENCY (ESTABLISHMENT, ETC.) ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

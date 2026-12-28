@@ -1,18 +1,18 @@
-# BANKS (MOTOR VEHICLE LOANS) (MISCELLANEOUS PROVISIONS) ACT
+# Banks (Motor Vehicle Loans) (Miscellaneous Provisions) Act
 
-ARRANGEMENT OF SECTIONS
+CAP. B4 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 Section
 
 Section
 
-1
+1. Offences and penalty for unauthorized sale of a motor vehicle on which a loan is outstanding
 
-Offences and penalty for unauthorized sale of a motor vehicle on which a loan is outstanding
-
-2
-
-Disclosure of certain particulars to the licensing authority
+2. Disclosure of certain particulars to the licensing authority
 
 2
 
@@ -30,15 +30,15 @@ CITATION
 
 An Act to prohibit the sale, disposal or parting with possession of a motor vehicle on which a bank loan is still outstanding and to require the licensing authority to enter all particulars on the loan in the register.
 
-COMMENCEMENT:  4thApril, 1979
+COMMENCEMENT: 4thApril, 1979
 
-Offences and penalty for unauthorized sale of a motor vehicle on which a loan is outstanding
+## Offences and penalty for unauthorized sale of a motor vehicle on which a loan is outstanding
 
 1. (1) As from the commencement of this Act, it shall be an offence for any person to sell, dispose or otherwise part with the possession of a motor vehicle on which a loan obtained from a bank is still outstanding without first obtaining the consent in writing of the bank prior to the sale or disposal.
 
 (2) Any person who fails to comply with the provisions of subsection (1) of this section shall be guilty of an offence and liable on conviction to a fine of N200 or six months' imprisonment or to both such fine and imprisonment.
 
-Disclosure of certain particulars to the licensing authority
+## Disclosure of certain particulars to the licensing authority
 
 2. (1) As from the commencement of this Act, any person who purchases a motor vehicle with a loan granted by a bank shall disclose to the licensing authority the particulars of the loan, the name and address of the bank making the loan and such other particulars as may be prescribed:
 
@@ -70,7 +70,7 @@ Short title
 
 5. This Act may be cited as the Banks (Motor Vehicle Loans) (Miscellaneous Provisions) Act.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

@@ -1,6 +1,10 @@
-# 
+# Nigerian Airspace Management Agency (Establishment, etc.) Act
 
-ARRANGEMENT OF SECTIONS
+CAP. N90 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 ### PART I - Establishment of the Nigerian Airspace management agency
 
@@ -52,7 +56,7 @@ __________________________________
 
 NIGERIAN AIR SPACE MANAGEMENT AUTHORITY
 
-### Part I - Establishment of the Nigerian Airspace Management Agency
+## Part I - Establishment of the Nigerian Airspace Management Agency
 
 1. Establishment of the Nigerian Airspace Management Agency
 
@@ -66,9 +70,9 @@ NIGERIAN AIR SPACE MANAGEMENT AUTHORITY
 
 (c) Own, hold or dispose of property (whether movable or immovable).
 
-### PART II - Establishment and membership of the Governing Board, etc.
+## PART II - Establishment and membership of the Governing Board, etc.
 
-2. Establishment and membership of the Governing Board
+### 2. Establishment and membership of the Governing Board
 
 (1) There is hereby established for the Agency a Governing Board (in this Act referred to as “the Board) which shall, subject to this Act, have general control of the Agency.
 
@@ -98,13 +102,13 @@ NIGERIAN AIR SPACE MANAGEMENT AUTHORITY
 
 (4) The supplementary provisions set out in the Schedule to this Act shall have effect with respect to the proceedings of the Board and the other matters contained therein.
 
-3. Tenure of office
+### 3. Tenure of office
 
 Subject to the provisions of section 5 of this Act, a member of the Board, other than ex-officio members, shall hold office—
 
-### PART III - Functions of the Agency
+## PART III - Functions of the Agency
 
-7. Functions of the Agency
+### 7. Functions of the Agency
 
 (1) The Agency shall-
 
@@ -146,11 +150,11 @@ Subject to the provisions of section 5 of this Act, a member of the Board, other
 
 (s) co-ordinate the implementation of search and rescue services; and
 
-(t) discharge the operational, technical and financial air traffic service commitments arising from  Nigeria’s membership of international organization and other air navigation  agencies.
+(t) discharge the operational, technical and financial air traffic service commitments arising from Nigeria’s membership of international organization and other air navigation agencies.
 
-### PART IV - Staff of the Agency
+## PART IV - Staff of the Agency
 
-8. ManagingDirector of the Agency
+### 8. Managing Director of the Agency
 
 (1) There shall be for the Agency a Managing Director who shall be appointed by the President on the recommendation of the minister and on such terms and conditions as may be specified in his letter of appointment or as may be determined, from time to time, by the Government of the Federation.
 
@@ -158,13 +162,13 @@ Subject to the provisions of section 5 of this Act, a member of the Board, other
 
 (a) the chief executive and accounting officer of the Agency;
 
-(b) responsible  to the Board for the day-to-day administration of the Agency;
+(b) responsible to the Board for the day-to-day administration of the Agency;
 
-(c) appointed for a term of five years in the first instance and may be re-appointed for a  further term of five years subject to satisfactory performance;
+(c) appointed for a term of five years in the first instance and may be re-appointed for a further term of five years subject to satisfactory performance;
 
-(d) a person who possesses relevant and adequate professional qualifications in a  senior management cadre and shall have been so qualified for a period of not less than fifteen years.
+(d) a person who possesses relevant and adequate professional qualifications in a senior management cadre and shall have been so qualified for a period of not less than fifteen years.
 
-9. Appointmentof secretary and other staff of the Board
+### 9. Appointment of secretary and other staff of the Board
 
 (1) The Board shall appoint for the Agency a secretary who shall-
 
@@ -182,7 +186,7 @@ Subject to the provisions of section 5 of this Act, a member of the Board, other
 
 (5) the terms and conditions of service (including remuneration, allowances, benefits and pensions) of the employees of the Agency shall be as determined by the Board.
 
-10. Servicein the Agency to be pensionable
+### 10. Service in the Agency to be pensionable
 
 (1) Service in the Agency shall be approved service for the purposes of the pensions Act.
 
@@ -192,9 +196,9 @@ Subject to the provisions of section 5 of this Act, a member of the Board, other
 
 (4) For the purposes of the application of the provision of the pensions Act, any power exercisable thereunder by the minister or other authority of the government of the federation, other than the power to make regulations under section 23 thereof, is hereby vested in and shall be exercisable by the Board and not by any other person or authority.
 
-### PART V - Financial provisions
+## PART V - Financial provisions
 
-11. Fund of the Agency
+### 11. Fund of the Agency
 
 There shall be established and maintained for the Agency a fund into which shall be paid and credited-
 
@@ -206,7 +210,7 @@ There shall be established and maintained for the Agency a fund into which shall
 
 (ii) Over flight charges;
 
-(iii) Charges on  Class B messages;
+(iii) Charges on Class B messages;
 
 (iv) 30 per cent of the air ticket sales charge;
 
@@ -230,9 +234,9 @@ There shall be established and maintained for the Agency a fund into which shall
 
 (g) all other sums which may, from time to time, accrue to the agency.
 
-12. Expenditure of the agency
+### 12. Expenditure of the agency
 
-The agency shall from time to time, apply the funds at its disposal to-­
+The agency shall from time to time, apply the funds at its disposal to-
 
 (a) The cost of administration and maintenance of the agency;
 
@@ -246,13 +250,13 @@ The agency shall from time to time, apply the funds at its disposal to-­
 
 (f) Undertake such other activities as are connected with all or any of the functions of the Agency under this act.
 
-13. Powerto accept gifts
+13. Power to accept gifts
 
 (1) The agency may accept gifts of land, money or other property on such terms and conditions, if any, as may be specified by the person or organization making the gift.
 
 (2) The agency shall not accept any gift if the condition attached by the person or organization making the gift are inconsistent with the functions of the agency under this act.
 
-14. Annualestimates and expenditure
+14. Annual estimates and expenditure
 
 (1) The board shall, not later than 30 September in each year, submit to the president, through the minister an estimate of the expenditure and income of the Agency during the next succeeding year.
 
@@ -276,15 +280,15 @@ The Board shall prepare and submit to the President, through the Minister, not l
 
 (6) The Board may invest any surplus funds in such securities as may be approved by the Ministers.
 
-17. Exemptionfrom tax
+17. Exemption from tax
 
 (1) The Agency shall be exempted from the payment of tenement rates and income tax, on any income accruing from investments made by the Board or otherwise howsoever.
 
 (2) The provisions of any enactment relating to the taxation of companies or trust funds shall not apply to the Board or the Agency.
 
-### PART VI
+## PART VI
 
-18. Powerto obtain information
+18. Power to obtain information
 
 (1) For the purpose of obtaining required information for the proper discharge of the function conferred upon it under this Part of this Act, any authorised officer of the Agency may be notice in writing—
 
@@ -292,47 +296,47 @@ The Board shall prepare and submit to the President, through the Minister, not l
 
 (b) Specify the times at which, the form and manner in which, any information required under paragraph (a) of this subsection shall be made.
 
-(2) In this section “ authorised office” means the Managing Director or any other Officer of the Agency  specially or generally  authorisedby the Managing Director to carry out the function of an authorised officer  under this section  of this Act.
+(2) In this section “ authorised office” means the Managing Director or any other Officer of the Agency specially or generally authorised by the Managing Director to carry out the function of an authorised officer under this section of this Act.
 
 19. Penalties for refusal to give information
 
-(1) if any person fails to give information as required under  section 18 of this Act, he  is guilty of an offence and is liable on conviction to a fine  or imprisonment as  stipulated in the  regulations made under the civil Aviation Act.
+(1) if any person fails to give information as required under section 18 of this Act, he is guilty of an offence and is liable on conviction to a fine or imprisonment as stipulated in the regulations made under the civil Aviation Act.
 
-(2) if any person knowingly makes a statement in any particulars given  as aforesaid,  which is false in a material particular he shall be guilty of an offence and liable on conviction to a fine or imprisionment, or both such fine and fine and imprisionment as are stipulated in the  regulations.
+(2) if any person knowingly makes a statement in any particulars given as aforesaid, which is false in a material particular he shall be guilty of an offence and liable on conviction to a fine or imprisionment, or both such fine and fine and imprisionment as are stipulated in the regulations.
 
 20. Restriction on disclosure of information
 
-(1) No estimates, returns or information relating to an air transport undertalking obtained under the foregoing provisions of this Act shall, without the prior consent in writing of the person carring of the undertaking which is the subject of  the estimate ,returns or information, be disclose except-
+(1) No estimates, returns or information relating to an air transport undertalking obtained under the foregoing provisions of this Act shall, without the prior consent in writing of the person carring of the undertaking which is the subject of the estimate ,returns or information, be disclose except-
 
 (a) In accordance with directions given by the agency, for the purpose of the exercise of any of its functions under this Act; or
 
-(b) For the purpose of any proceedings for an offence under  this Act or any report of those proceedings.
+(b) For the purpose of any proceedings for an offence under this Act or any report of those proceedings.
 
-(2) If any  person discloses any estimates. Returns or any information in contravention of the provisions of this section of this Act he commits an offence and is liable on convicton to a fine or imprisionment as stipulated in the regulation made under the Civil Aviation Act.
+(2) If any person discloses any estimates. Returns or any information in contravention of the provisions of this section of this Act he commits an offence and is liable on convict on to a fine or imprisionment as stipulated in the regulation made under the Civil Aviation Act.
 
 21. Service of notice
 
 (1) Any notice required or authorised by or under this part of this Act, to br served on any person may be servaed either-
 
-(a) by delivering it to the person concerned;  or
+(a) by delivering it to the person concerned; or
 
 (b) by leaving it at his proper address; or
 
 (c) by post and address to the person at his principal office, however, where a notice is served by post otherwise than in registered letter, service shall not be deemed to have been effected, if it is proved that notice was not received by the person to whom it was addressed.
 
-(2) Any notice  required or authorised to be served upon a body corporate shall be deemed to been dully served if it is served on the secretary to the body corporate.
+(2) Any notice required or authorised to be served upon a body corporate shall be deemed to been dully served if it is served on the secretary to the body corporate.
 
-(3) For the purpose of this section  the proper address of any person on whom such a notice as aforesaid is to be served shall-
+(3) For the purpose of this section the proper address of any person on whom such a notice as aforesaid is to be served shall-
 
 2. In this section “authorized officer” means the Managing Director or any other officer of the Agency specially or generally authorized by the Managing Director to carry out the function of an authorized officer under this section of this act.
 
-19. Penaltiesfor refusal to give information
+19. Penalties for refusal to give information
 
 (1) If any person fails to give information as required under section 18 of this Act, he is guilty of an offence and is liable on conviction to a fine or imprisonment as stipulated in the regulation made under the Civil Aviation Act.
 
 (2) If any person knowingly makes a statement in any particulars given as aforesaid, which is false in a material particular, he shall be guilty of an offence and liable on conviction to a fine or imprisonment, or both such fine and imprisonment as are stipulated in the regulations.
 
-20. Restrictionon disclosure of information
+20. Restriction on disclosure of information
 
 (1) no estimates, returns or information relating to an air transport undertaking obtained under the foregoing provisions of the Act shall without the prior consent in writing of the person carrying on the undertaking which is the subject of the estimate returns or information be disclosed except-
 
@@ -342,7 +346,7 @@ The Board shall prepare and submit to the President, through the Minister, not l
 
 (2) If any person discloses any estimates return or any information in contravention of the provisions of this section of this Act, he commits an offence and is liable on conviction to a fine or imprisonment as stipulated in the regulations made under Civil Aviation Act.
 
-21. Serviceof notice
+21. Service of notice
 
 (1) Any notice required or authorized by or under this part of this Act to be served on any person may be served either-
 
@@ -362,13 +366,13 @@ The Board shall prepare and submit to the President, through the Minister, not l
 
 (4) Where the name of a person carrying on an air transport undertaking at any premises is not known then, if any such notice as aforesaid is sent by post in a registered letter so addressed as to show the name in which and the premises at which the undertaking is carried on, the letter shall be deemed for the purpose of this section to be properly addressed.
 
-22. Powerto acquire land
+22. Power to acquire land
 
 (1) The Agency may subject to the Land Use Act, acquire any land for the purpose of discharging its functions under this Act.
 
 (2) If there is any hindrance to the acquisition of any land by the Agency under this Act (including any failure by the Agency to reach an agreement as to the amount to be paid in respect of the acquisition) the Agency may apply to the Minister for declaration under subsection 930 of this section.
 
-(3) The minister on receiving an application from the Agency and after such enquiry as he may think fit, request  the Governor of the State in which the land is situated to declare that the land is required for the services of the Agency and accordingly for an overriding public purpose.
+(3) The minister on receiving an application from the Agency and after such enquiry as he may think fit, request the Governor of the State in which the land is situated to declare that the land is required for the services of the Agency and accordingly for an overriding public purpose.
 
 (4) Where a declaration is made under subsection (3) of this section, the land to which the declaration relates shall be deemed to be land required for the public purpose of the federation within the meaning of the Land Use Act and the Agency shall acquire the land accordingly.
 
@@ -384,7 +388,7 @@ the Governor may vest the land in the Agency by issuing a certificate of occupan
 
 (7) A plan of any land referred to in subsection (2) of this section-
 
-(a) Containingmeasurement of the boundaries of the land;
+(a) Containing measurement of the boundaries of the land;
 
 (b) Showing the relationship of the land to any sufficient identifying marks; and
 
@@ -408,15 +412,15 @@ shall be a sufficient description of the land for the purpose of an application 
 
 (3) in the discharge of its functions pursuant to subsection(1) of this section, the officer, agents, workmen and servants of the Agency may remain on any such land for such reasonable time as may enable them to execute and do all such work and things as may be necessary.
 
-24. Compensationfor damages, etc.
+24. Compensation for damages, etc.
 
 1. In the exercise of the powers conferred upon it by section of this Act, the Agency, its officers, servant and agents shall do as little damages as may be necessary and the authority shall pay compensation for any damage done to any building, crops and economic trees.
 
 2. in the case of disrupt as to the amount of compensation payable, the same shall be determined by a magistrate or district judge exercising jurisdiction in the place where the land is situated or the High Court within whose area of jurisdiction the land is situated, as the case may require, and such decision shall be final and binding.
 
-### PART VI - Miscellaneous provisions
+## PART VI - Miscellaneous provisions
 
-25. Limitationof suites against the Agency, etc.
+25. Limitation of suites against the Agency, etc.
 
 (1) Subject to the provision of this Act, the provision of the Public Officers Protection Act shall apply in relation to any suit instituted against any officer or employee of the Agency.
 
@@ -428,25 +432,25 @@ shall be a sufficient description of the land for the purpose of an application 
 
 (5) No suit shall be commenced against a member of the Board, the Managing Director, officer or employee of the Agency before the expiration of a period of one month after written notice of intention to commence the suit shall have been served upon the Agency by the intending plaintiff or his agent.
 
-(6) The notice referred to in subsection(3) of this section  shall clearly and explicitly state the cause of action, the particulars of the claim, the name and place of abode of the intending plaintiff and the relief which he claims.
+(6) The notice referred to in subsection(3) of this section shall clearly and explicitly state the cause of action, the particulars of the claim, the name and place of abode of the intending plaintiff and the relief which he claims.
 
 26. Service of documents
 
 A notice, summons or other documents required or authorized to be served upon the Agency under the provisions of this Act or any other law or enactment may be served by delivering it to the Managing Director or by sending it by registered post and address to the Managing Director at the principal office of the Agency.
 
-27. Restrictionon execution against property of Agency
+27. Restriction on execution against property of Agency
 
 (1) In any action or suit against the Agency, no execution or attachment of process in the nature thereof shall be issued against the Agency.
 
 (2) Any sum of money which may be the judgment of any court be awarded against the Agency shall subject to any direction given by the court where notice of appeal of the said judgment has been given, be paid from the general reserve fund of the Agency.
 
-28. Indemnityof officers
+28. Indemnity of officers
 
 A member of the Board, the Managing Director, any officer or employee of the Agency, shall be indemnified out of the assets of the agency against any proceeding, whether civil or criminal, in which judgment is given in his favor, or in which he is acquitted, if any such proceeding is brought against him in his capacity as a member of the Board, the Managing Director, officer or employee of the Agency.
 
-29. Offencesby body corporate
+29. Offences by body corporate
 
-(1) where an offence under this Act which has been committed by a body corporate is proved to have been committed on the instigation or with the connivance of or to be attributable to any neglect on the part of a Director, Managing  Director, Secretary, Head of branch or Project Manager or similar officer of the body corporate, or any person purporting to act in any such capacity, he as well as the body corporate, where practicable shall be deemed to have committed that offence and liable to be proceeded against and punished accordingly.
+(1) where an offence under this Act which has been committed by a body corporate is proved to have been committed on the instigation or with the connivance of or to be attributable to any neglect on the part of a Director, Managing Director, Secretary, Head of branch or Project Manager or similar officer of the body corporate, or any person purporting to act in any such capacity, he as well as the body corporate, where practicable shall be deemed to have committed that offence and liable to be proceeded against and punished accordingly.
 
 (2) Where a person is convicted of an offense under subsection (1) of this section, he shall-
 
@@ -472,7 +476,7 @@ The Minister may give to the Agency directives of a general character with regar
 
 The Board may with approval of the Minister make regulations and bye-laws generally for the purpose of carrying out or giving full effect to the provisions of this Act.
 
-34. Transferof functions
+34. Transfer of functions
 
 (1) on the commencement of this Act-
 
@@ -482,9 +486,9 @@ The Board may with approval of the Minister make regulations and bye-laws genera
 
 (2) For the purposes of the transfer effected by subsection (1) of this section and the transfer of certain functions from the Minister to the Agency by this Act-
 
-(a) The provisions of the civil aviation Act or any other enactment concerned with or relating to civil aviation(including subsidiary instruments)made  there under, and
+(a) The provisions of the civil aviation Act or any other enactment concerned with or relating to civil aviation(including subsidiary instruments)made there under, and
 
-(b) the provisions of any contract or  instrument connected therewith shall be read and construed with such modifications (including additions, alterations ,omissions or repeals) as would bring them into conformity with the general intendment of this act.
+(b) the provisions of any contract or instrument connected therewith shall be read and construed with such modifications (including additions, alterations ,omissions or repeals) as would bring them into conformity with the general intendment of this act.
 
 35. Savings and transfer of liabilities, staff, etc.
 
@@ -494,7 +498,7 @@ The Board may with approval of the Minister make regulations and bye-laws genera
 
 (3) The agency established by this act shall to all obligation and liabilities to which the directorate existing before the commencement of this act were subject immediately before the commencement of this act and all other person shall have the same right powers and remedies against the agency establishment by this act as they had against the directorate existing before the commencement of this act.
 
-(4) Any proceeding pending or cause of action existing immediately before the commencement of this act, by or against the directorate existing before the commencement of this act respect of any right  ,interest obligation or liability of the directorate may be continued or as the case may be, commenced in any court Law, tribunal or other authority or person and any determination of a court law, tribunal or other authority or person may be enforced by the agency establishment by this, to the same extent that such proceeding or cause action or determination might have been continued , commenced or enforced by or against the directorate existing before the commencement of this act.
+(4) Any proceeding pending or cause of action existing immediately before the commencement of this act, by or against the directorate existing before the commencement of this act respect of any right ,interest obligation or liability of the directorate may be continued or as the case may be, commenced in any court Law, tribunal or other authority or person and any determination of a court law, tribunal or other authority or person may be enforced by the agency establishment by this, to the same extent that such proceeding or cause action or determination might have been continued , commenced or enforced by or against the directorate existing before the commencement of this act.
 
 (5) All assets, funds resources and other movable or immovable property which immediately before the commencement of this act, were vested in the directorate existing before the commencement of this act shall by virtue of this act without further assurance be vested in the agency established by this act.
 
@@ -542,7 +546,7 @@ The Board may with approval of the Minister make regulations and bye-laws genera
 
 This act may be cited as the Nigerian airspace management agency (Established, etc.) act.
 
-SCHEDULE
+## Schedule
 
 [SECTION 2(4).1
 
@@ -582,7 +586,7 @@ Committees
 
 (c) Reason that a person not entailed to do so took part in the proceeding of the board or committee.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 (No subsidiary legislations)
 

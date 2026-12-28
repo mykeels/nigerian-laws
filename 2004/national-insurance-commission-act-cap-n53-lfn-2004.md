@@ -1,310 +1,182 @@
-# 
+# National Insurance Commission Act
 
-Arrangement of Sections
+CAP. N53 L.F.N. 2004
 
-### Part I: Establishment, Etc. of the National Insurance Commission and its Governing Board
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-1.
+## Arrangement of Sections
 
-Establishment, etc of the National Insurance Commission.
+### Part I : Establishment, Etc. of the National Insurance Commission and its Governing Board
 
-2.
+1. Establishment, etc of the National Insurance Commission.
 
-Governing Board of the Commission.
+2. Governing Board of the Commission.
 
-3.
+3. Tenure of office.
 
-Tenure of office.
+4. Removal from office.
 
-4.
+5. Allowance of members of the Board.
 
-Removal from office.
+### Part II : Objects, Functions
 
-5.
+6. Objects of the Commission.
 
-Allowance of members of the Board.
+7. Functions of the Commission.
 
-### Part II: Objects, Functions
+8. Powers of the Commission.
 
-6.
+9. Powers of the Board.
 
-Objects of the Commission.
+### Part III : Staff of the Commission
 
-7.
+10. Appointment of Commissioner of Insurance.
 
-Functions of the Commission.
+11. Appointment, etc. of Deputy Commissioners.
 
-8.
-
-Powers of the Commission.
-
-9.
-
-Powers of the Board.
-
-### Part III: Staff of the Commission
-
-10.
-
-Appointment of Commissioner of Insurance.
-
-11.
-
-Appointment, etc. of Deputy Commissioners.
-
-12.
-
-Disqualification for appointment as Commissioner
+12. Disqualification for appointment as Commissioner
 
 or Deputy Commissioner.
 
-13.
-
-Commissioner and Deputy Commissioners to be fully
+13. Commissioner and Deputy Commissioners to be fully
 
 devoted to the service of the Commission.
 
-14.
+14. Directors and other employees of the Commission.
 
-Directors and other employees of the Commission.
+15. Condition of service of staff.
 
-15.
+### Part IV : Financial Provisions
 
-Condition of service of staff.
+16. Resources of the Commission.
 
-### Part IV: Financial Provisions
+17. Funds of the Commission.
 
-16.
+18. Operating Fund.
 
-Resources of the Commission.
+19. Education Fund.
 
-17.
+20. Security and Development Fund.
 
-Funds of the Commission.
+21. General Reserve Fund.
 
-18.
+22. Power to accept gifts.
 
-Operating Fund.
+23. Annual estimates, accounts and audits.
 
-19.
+24. Annual reports.
 
-Education Fund.
+### Part V : Collection of Levy from Insurers, etc.
 
-20.
+25. Returns for collection of levy.
 
-Security and Development Fund.
+26. Further Returns. etc.
 
-21.
+27. Assessment by the Commission.
 
-General Reserve Fund.
+28. Appeal to the Minister.
 
-22.
+29. Failure to pay sum due to or any installment thereof and recovery.
 
-Power to accept gifts.
+30. Offences under this Part.
 
-23.
+### Part VI : Supervision
 
-Annual estimates, accounts and audits.
+31. Establishment, etc. and staff of the Inspectorate Department.
 
-24.
+32. Powers of inspectors.
 
-Annual reports.
+33. Duty of Insurance Institution to produce books, etc. to Inspector.
 
-### Part V: Collection of Levy from Insurers, etc.
+34. Report of Inspection.
 
-25.
+35. Special Inspection.
 
-Returns for collection of levy.
+36. Actuarial Investigation.
 
-26.
+37. Other Forms of Supervision: General.
 
-Further Returns. etc.
+38. Requirement about investment.
 
-27.
+39. Power to obtain information and production of documents.
 
-Assessment by the Commission.
+40. Residual Powers to impose requirements to protect policy holders.
 
-28.
+### Part VII : Failing and Failed Insurers, etc.
 
-Appeal to the Minister.
+41. Failing insurance institutions.
 
-29.
+42. Control of failing insurance institutions.
 
-Failure to pay sum due to or any installment thereof and recovery.
+43. Management of failing insurance institutions.
 
-30.
+44. Application for order for revocation of certificate of insurance institution.
 
-Offences under this Part.
+45. Duty to notify insurance institution or person to be affected.
 
-### Part VI: Supervision
+46. Application to the Federal High Court for Winding Up.
 
-31.
+47. Merger of failing insurance institutions.
 
-Establishment, etc. and staff of the Inspectorate Department.
+48. Prosecution of Insurer by Failed Banks Tribunal.
 
-32.
+### Part VIII : Miscellaneous
 
-Powers of inspectors.
+49. Power to require for certain information.
 
-33.
+50. Power of entry and search.
 
-Duty of Insurance Institution to produce books, etc. to Inspector.
+51. Legal proceedings.
 
-34.
+52. Offences by Directors, etc. of Insurance Institutions, etc.
 
-Report of Inspection.
+53. Directors, etc. contributing to failure, etc. of Insurance Institutions.
 
-35.
+54. Inducement to acquire, etc. Insurance Business.
 
-Special Inspection.
+55. Compounding of offences.
 
-36.
+56. Recovering of sums involved in commission of offence.
 
-Actuarial Investigation.
+57. Offences by body corporate.
 
-37.
+58. Jurisdiction and prosecution.
 
-Other Forms of Supervision: General.
+59. Obstruction of public officers.
 
-38.
+60. Misrepresentation by public officers.
 
-Requirement about investment.
+61. Application of the Insurance Decree 1997.
 
-39.
+62. Power of the Minister to give directives.
 
-Power to obtain information and production of documents.
+63. Repeal, savings, etc. of 1989 No. 20.
 
-40.
+64. Regulations.
 
-Residual Powers to impose requirements to protect policy holders.
+65. Interpretation.
 
-### Part VII: Failing and Failed Insurers, etc.
+66. Citation.
 
-41.
-
-Failing insurance institutions.
-
-42.
-
-Control of failing insurance institutions.
-
-43.
-
-Management of failing insurance institutions.
-
-44.
-
-Application for order for revocation of certificate of insurance institution.
-
-45.
-
-Duty to notify insurance institution or person to be affected.
-
-46.
-
-Application to the Federal High Court for Winding Up.
-
-47.
-
-Merger of failing insurance institutions.
-
-48.
-
-Prosecution of Insurer by Failed Banks Tribunal.
-
-### Part VIII: Miscellaneous
-
-49.
-
-Power to require for certain information.
-
-50.
-
-Power of entry and search.
-
-51.
-
-Legal proceedings.
-
-52.
-
-Offences by Directors, etc. of Insurance Institutions, etc.
-
-53.
-
-Directors, etc. contributing to failure, etc. of Insurance Institutions.
-
-54.
-
-Inducement to acquire, etc. Insurance Business.
-
-55.
-
-Compounding of offences.
-
-56.
-
-Recovering of sums involved in commission of offence.
-
-57.
-
-Offences by body corporate.
-
-58.
-
-Jurisdiction and prosecution.
-
-59.
-
-Obstruction of public officers.
-
-60.
-
-Misrepresentation by public officers.
-
-61.
-
-Application of the Insurance Decree 1997.
-
-62.
-
-Power of the Minister to give directives.
-
-63.
-
-Repeal, savings, etc. of 1989 No. 20.
-
-64.
-
-Regulations.
-
-65.
-
-Interpretation.
-
-66.
-
-Citation.
-
-Schedule
+### Schedule
 
 ________________________________________
 
 National Insurance Commission Act
 
-[COMMENCEMENT]                      [10th January, 1997]
+[COMMENCEMENT] [10th January, 1997]
 
 The Federal Military Government hereby decrees as follows:-
 
-### Part I
+## Part I
 
 Establishment, etc. of the National Insurance Commission and its Governing Board
 
 1. (1) There is hereby established a body to be known as the National Insurance Commission (in this Decree referred to as "the Commission").
 
-(2) TheCommission shall be a body corporate with perpetual succession and a common seal and may sue and be sued in its corporate name.
+(2) The Commission shall be a body corporate with perpetual succession and a common seal and may sue and be sued in its corporate name.
 
-(3) Subjectto the Land Use Act and this Decree, the Commission may acquire, hold or dispose of any movable or immovable property for the purpose of its functions under this Decree.
+(3) Subject to the Land Use Act and this Decree, the Commission may acquire, hold or dispose of any movable or immovable property for the purpose of its functions under this Decree.
 
 2. (1) There is hereby established for the Commission a Governing Board which shall be responsible for managing and superintending the affairs of the Commission and consist of -
 
@@ -314,31 +186,31 @@ Establishment, etc. of the National Insurance Commission and its Governing Board
 
 (i) the Federal Ministry of Finance not below the rank of a Director,
 
-(ii) theCentral Bank of Nigeria not below the rank of a Director,
+(ii) the Central Bank of Nigeria not below the rank of a Director,
 
-(iii) theChartered Insurance Institute of Nigeria,
+(iii) the Chartered Insurance Institute of Nigeria,
 
-(iv) theFederal Ministry of Commerce and Tourism;
+(iv) the Federal Ministry of Commerce and Tourism;
 
-(c) threepart-time members to represent the interest of the public;
+(c) three part-time members to represent the interest of the public;
 
-(d) theCommissioner of Insurance; and
+(d) the Commissioner of Insurance; and
 
 (h) the two Deputy Commissioners of the Commission.
 
-(2) TheChairman and members of the Commission other than ex-officio members shall be appointed by the Head of State, Commander-in-Chief of the Armed Forces.
+(2) The Chairman and members of the Commission other than ex-officio members shall be appointed by the Head of State, Commander-in-Chief of the Armed Forces.
 
-(3) Nomember of the Board shall have the right to appoint any proxy to represent him at a meeting of the Board.
+(3) No member of the Board shall have the right to appoint any proxy to represent him at a meeting of the Board.
 
-(4) Thesupplementary provisions set out in the Schedule to this Decree shall have effect with respect to the proceedings of the Board and the other matters mentioned therein.
+(4) The supplementary provisions set out in the Schedule to this Decree shall have effect with respect to the proceedings of the Board and the other matters mentioned therein.
 
 3. (1) A member of the Board appointed, otherwise than by office, shall hold office for a period of four years, and subject to the provisions of subsection (2) of this section, may be re-appointed for one further period of four years and no more.
 
 (2) A member of the Board, other than an ex-offico member, shall cease to be a member of the Board if -
 
-(a) heresigns as a member of the Board by notice in writing under his hand addressed to the Head of State, Commander-in-Chief of the Armed Forces;
+(a) he resigns as a member of the Board by notice in writing under his hand addressed to the Head of State, Commander-in-Chief of the Armed Forces;
 
-(b) theHead of State, Commander-in-Chief of the Armed Forces is satisfied that it is not in the interest of the Commission for the person appointed to continue in office and notifies the member in writing to that effect; or
+(b) the Head of State, Commander-in-Chief of the Armed Forces is satisfied that it is not in the interest of the Commission for the person appointed to continue in office and notifies the member in writing to that effect; or
 
 (c) he is removed from office under section 4 of this Decree.
 
@@ -348,7 +220,7 @@ Establishment, etc. of the National Insurance Commission and its Governing Board
 
 5. The Chairman and other members of the Board shall be paid such allowances and incidental expenses as may be approved by the Federal Government from time to time.
 
-### Part II
+## Part II
 
 Object, Functions and Powers
 
@@ -356,15 +228,15 @@ Object, Functions and Powers
 
 7. The Commission shall -
 
-(a) establishstandards for the conduct of insurance business in Nigeria;
+(a) establish standards for the conduct of insurance business in Nigeria;
 
-(b) approverates of insurance premiums to be paid in respect of all classes of insurance business;
+(b) approve rates of insurance premiums to be paid in respect of all classes of insurance business;
 
-(c) approverates of commissions to be paid in respect of all classes of insurance business;
+(c) approve rates of commissions to be paid in respect of all classes of insurance business;
 
-(d) ensureadequate protection of strategic Government assets and other properties;
+(d) ensure adequate protection of strategic Government assets and other properties;
 
-(e) regulatetransactions between insurers and reinsurers in Nigeria and those outside Nigeria;
+(e) regulate transactions between insurers and reinsurers in Nigeria and those outside Nigeria;
 
 (f) actas adviser to the Federal Government on all insurance related matters;
 
@@ -374,29 +246,29 @@ Object, Functions and Powers
 
 (i) publish, for sale and distribution to the public, annual reports and statistics on the insurance industry;
 
-(j) liaise with and advise Federal Ministries, Extra Ministerial Departments, statutory bodies and other Government   agencies on all matters relating to insurance contained in any technical agreements to which Nigeria is a signatory;
+(j) liaise with and advise Federal Ministries, Extra Ministerial Departments, statutory bodies and other Government agencies on all matters relating to insurance contained in any technical agreements to which Nigeria is a signatory;
 
-(k) contributeto the educational programmes of the Chartered Insurance Institute of Nigeria and the West African Insurance Institute; and
+(k) contribute to the educational programmes of the Chartered Insurance Institute of Nigeria and the West African Insurance Institute; and
 
-(l) carryout such other activities connected or incidental to its other functions under this Decree.
+(l) carry out such other activities connected or incidental to its other functions under this Decree.
 
 8. The Commission shall have power to -
 
 (a) establish a bureau to which complaints, against any insurer, reinsurer, insurance broker or loss adjuster (in this Decree referred to as "insurance institution") may be submitted by members of the public;
 
-(b) requestsor call for information from Federal Ministries, Extra-Ministerial Departments, statutory bodies and other Government agencies on matters relating to insurance;
+(b) requests or call for information from Federal Ministries, Extra-Ministerial Departments, statutory bodies and other Government agencies on matters relating to insurance;
 
 (c) borrow such sums of money as the Commission may, from time to time, require for performing its functions under this Decree;
 
-(d) acquireoffices and other premises for the use of the Commission;
+(d) acquire offices and other premises for the use of the Commission;
 
-(e) establishsuch zonal and other offices of the Commission as it may deem necessary for the proper performance of its functions under this Decree; and
+(e) establish such zonal and other offices of the Commission as it may deem necessary for the proper performance of its functions under this Decree; and
 
 (f) do such other things as are necessary for the successful performance of its functions under this Decree.
 
 9. The Board shall have power -
 
-(a) tomanage and supervise the affairs of the Commission;
+(a) to manage and supervise the affairs of the Commission;
 
 (b) for the overall policy and general administration of the Commission and act in the name of the Commission;
 
@@ -404,7 +276,7 @@ Object, Functions and Powers
 
 (d) to do such other things and enter into such transactions which in its opinion are necessary to ensure the efficient performance of its functions under this Decree or any other enactment.
 
-### Part III
+## Part III
 
 Staff of the commission
 
@@ -414,19 +286,19 @@ Staff of the commission
 
 (a) a recognized professional qualification in insurance or related course;
 
-(b) notless than 15 years post qualification experience in the insurance industry.
+(b) not less than 15 years post qualification experience in the insurance industry.
 
-(3) TheCommissioner shall -
+(3) The Commissioner shall -
 
 (a) be the chief executive of the Commission; and
 
-(b) beresponsible for -
+(b) be responsible for -
 
 (i) the execution of the policies of the Commission as formulated by the Board,
 
-(ii) theday-to-day administration of the Commission; and
+(ii) the day-to-day administration of the Commission; and
 
-(c) holdoffice for a period of 4 years in the first instance and may be re-appointed for a further period of 4 years and no more, and on such other terms and conditions, including emoluments and allowances, as may be specified in his letter of appointment.
+(c) hold office for a period of 4 years in the first instance and may be re-appointed for a further period of 4 years and no more, and on such other terms and conditions, including emoluments and allowances, as may be specified in his letter of appointment.
 
 11. (1) There shall be for the Commission -
 
@@ -440,33 +312,33 @@ Staff of the commission
 
 (i) a recognized professional qualification in insurance or related course,
 
-(ii) notless than 12 years post-qualification experience in the insurance industry, and
+(ii) not less than 12 years post-qualification experience in the insurance industry, and
 
-(iii) spentthe last 7 years of the 12 years referred to in sub-paragraph (ii) of this paragraph at senior management level; or
+(iii) spent the last 7 years of the 12 years referred to in sub-paragraph (ii) of this paragraph at senior management level; or
 
 (b) asa Deputy Commissioner of Finance and Administration unless he has -
 
 (i) a recognized professional qualification in finance, accounting or administration;
 
-(ii) notless than 12 years post qualification experience in finance management and administration;
+(ii) not less than 12 years post qualification experience in finance management and administration;
 
-(iii) spentthe last 7 years of the 12 years referred to sub-paragraph (ii) of this paragraph at a senior management level.
+(iii) spent the last 7 years of the 12 years referred to sub-paragraph (ii) of this paragraph at a senior management level.
 
-(3) TheDeputy Commissioner of Technical Operations shall -
+(3) The Deputy Commissioner of Technical Operations shall -
 
-(a) beresponsible to the Commissioner for the day-to-day administration and coordination of all the technical operations of the Commission; and
+(a) be responsible to the Commissioner for the day-to-day administration and coordination of all the technical operations of the Commission; and
 
-(b) performsuch other duties as the Commissioner or the Board may, from time to time, assign to him.
+(b) perform such other duties as the Commissioner or the Board may, from time to time, assign to him.
 
-(4) TheDeputy Commissioner of Finance and Administration shall -
+(4) The Deputy Commissioner of Finance and Administration shall -
 
 a) be responsible to the Commissioner for the day-to-day control of the financial affairs and administration of the Commission; and
 
-(b) performsuch other functions as the Commissioner or the Board may, from time to time, assign to him.
+(b) perform such other functions as the Commissioner or the Board may, from time to time, assign to him.
 
 (5) A Deputy Commissioner appointed under subsection (1)(a) or (b) of this section shall hold office for a period of 5 years in the first instance, and may be re-appointed for a further period of 5 years and no more and on such terms and conditions, including emolument and allowances, as may be specified in his letter of appointment.
 
-(6) Whenthe office of the Commissioner is vacant or the Commissioner is for any reason absent or otherwise unable to perform his functions as Commissioner, the Minister shall appoint any of the two Deputy Commissioners to act as the Commissioner.
+(6) When the office of the Commissioner is vacant or the Commissioner is for any reason absent or otherwise unable to perform his functions as Commissioner, the Minister shall appoint any of the two Deputy Commissioners to act as the Commissioner.
 
 (7) A Deputy Commissioner acting on behalf of the Commissioner under subsection (6) of this section shall perform all the functions and have all the rights and privileges of the Commissioner.
 
@@ -476,11 +348,11 @@ a) be responsible to the Commissioner for the day-to-day control of the financia
 
 (b) is convicted of any offence involving dishonesty or any other offence the maximum penalty of which exceeds imprisonment for a term of 6 months; or
 
-(c) isguilty of a serious misconduct in relation to his duties under this Decree; or
+(c) is guilty of a serious misconduct in relation to his duties under this Decree; or
 
 (d) is disqualified or suspended from practising his profession in Nigeria by order of a competent authority made in respect of him personally; or
 
-(e) becomesbankrupt or suspends payments or compounds with his creditors.
+(e) becomes bankrupt or suspends payments or compounds with his creditors.
 
 13. The Commissioner and Deputy Commissioners shall be full time Commissioner and shall, while holding office in the Commission, not occupy or hold any other office or engage in any employment whether remunerated or not, but the Commissioner or Deputy Commissioners may, by virtue of their office, be appointed, with the approval of the Board to -
 
@@ -492,17 +364,17 @@ a) be responsible to the Commissioner for the day-to-day control of the financia
 
 14. (1) Subject to sections 10 and 11 of this Decree, the Board shall, from time to time, appoint for the Commission such number of Directors and other employees as may appear to it expedient and necessary for the proper and efficient performance of the functions conferred on the Commission under this Decree.
 
-(2) TheCommission shall pay its employees such remuneration and allowances, pensions and gratuities and other benefits as it may, with the approval of the Minister, determine.
+(2) The Commission shall pay its employees such remuneration and allowances, pensions and gratuities and other benefits as it may, with the approval of the Minister, determine.
 
 15. (1) The Commission may, with the approval of the Minister, make rules relating generally to the conditions of service of employees of the Commission, and without prejudice to the generality of the foregoing, the rules may provide for -
 
-(a) theappointment and disciplinary control of all employees of the Commission; and
+(a) the appointment and disciplinary control of all employees of the Commission; and
 
-(b) appealsby the employees against dismissal or other disciplinary measures.
+(b) appeals by the employees against dismissal or other disciplinary measures.
 
-(2) Rulesmade under subsection (1) of this section need not be published in the Gazette but the Commission shall cause them to be brought to the notice of all affected persons in such manner as it may, from time to time, determine.
+(2) Rules made under subsection (1) of this section need not be published in the Gazette but the Commission shall cause them to be brought to the notice of all affected persons in such manner as it may, from time to time, determine.
 
-### Part IV
+## Part IV
 
 Financial Provisions
 
@@ -512,15 +384,15 @@ Financial Provisions
 
 (b) one per cent levy on every insurance institution;
 
-(c) incomefrom investments of the Commission;
+(c) income from investments of the Commission;
 
-(d) moneyborrowed from such sources as may be approved by the Board;
+(d) money borrowed from such sources as may be approved by the Board;
 
-(e) feesand penalties payable by insurance institutions and other persons; and
+(e) fees and penalties payable by insurance institutions and other persons; and
 
 (f) all sums of money accruing to the Commission by way of gifts, testamentary dispositions and endowments and contributions from any other source whatsoever.
 
-(2) Thelevy imposed under subsection (1) (b) of this section shall be based -
+(2) The levy imposed under subsection (1) (b) of this section shall be based -
 
 (a) in the case of an insurer or a reinsurer, on its gross premium income;
 
@@ -528,13 +400,13 @@ Financial Provisions
 
 (c) in the case of a loss adjuster, on its gross fees.
 
-(3) Everysum payable by any insurer, reinsurer, insurance broker or loss adjuster under this Decree shall be payable on or before the 30th September of each year.
+(3) Every sum payable by any insurer, reinsurer, insurance broker or loss adjuster under this Decree shall be payable on or before the 30th September of each year.
 
 17. (1) The Commission shall establish and maintain the following funds, that is -
 
-(a) anoperating fund;
+(a) an operating fund;
 
-(b) aneducation fund;
+(b) an education fund;
 
 (c) a security and insurance development fund; and
 
@@ -562,9 +434,9 @@ Financial Provisions
 
 19. The Commission shall apply the proceeds of the education fund established in pursuance of subsection (1)(b) of section 17 of this Decree as contribution to -
 
-(a) theChartered Insurance Institute of Nigeria;
+(a) the Chartered Insurance Institute of Nigeria;
 
-(b) theWest African Insurance Institute;
+(b) the West African Insurance Institute;
 
 (c) such other insurance educational institutions as the Board may, from time to time, determine, to assist the institutions in the education of professionals required for the insurance industry.
 
@@ -576,7 +448,7 @@ Financial Provisions
 
 22. (1) The Commission may, within and outside Nigeria, accept gifts of land, money or other property or things upon such terms and conditions, if any, as may be specified by the person or organisation making the gift.
 
-(2) TheCommission shall not accept any gift if the conditions attached by the person or organisation making the gift to the acceptance thereof are inconsistent with the aims and objectives of the Commission under this Decree.
+(2) The Commission shall not accept any gift if the conditions attached by the person or organisation making the gift to the acceptance thereof are inconsistent with the aims and objectives of the Commission under this Decree.
 
 23. (1) The Commission shall cause to be prepared and submitted to the Board, not later than 3 months to the end of the year or soon thereafter, an estimate of the expenditure and income of the Commission during the next succeeding year.
 
@@ -584,7 +456,7 @@ Financial Provisions
 
 24. The Board shall not later than 30th September in each year submit to the Minister a report on the activities of the Commission and its administration during the immediately preceding year and shall include in such report the audited accounts of the Commission and the auditors report thereon.
 
-### Part V: Collection of Levy from Insurers
+## Part V : Collection of Levy from Insurers
 
 25. Any insurance institution which is liable to pay a levy under this Decree shall furnish to the Commission not later than 31st March of each year return in such form as may be approved by the Commission and containing such particulars as are specified therein.
 
@@ -592,29 +464,29 @@ Financial Provisions
 
 (2) For the purpose of inquiring into or ascertaining the liability of an insurance institution under this Decree, the Commission may, by notice in writing, require the insurance institution to -
 
-(a) furnishit with such information as it may require; or
+(a) furnish it with such information as it may require; or
 
 (b) attend and give evidence before it or before an officer authorised by it for that purpose; or
 
-(c) produceany book of account, documents and other papers relating thereto in the custody or under the control of an insurance institution or any person under its supervision or control.
+(c) produce any book of account, documents and other papers relating thereto in the custody or under the control of an insurance institution or any person under its supervision or control.
 
 27. (1) The Commission shall at the beginning of each year assess and furnish to the insurance institution, the sum payable as contribution to the Commission for the year.
 
-(2) Anassessment made pursuant to subsection (1) of this section may be confirmed, varied or modified by the Commission, upon being shown a balance sheet duly audited showing the financial position of the insurance institution for the close of the previous year.
+(2) An assessment made pursuant to subsection (1) of this section may be confirmed, varied or modified by the Commission, upon being shown a balance sheet duly audited showing the financial position of the insurance institution for the close of the previous year.
 
 28. (1) An insurance institution aggrieved by an assessment or a decision made by the Commission pursuant to section 27 of this Decree may appeal to the Minister within 28 days of his receiving the notification of assessment.
 
-(2) Thedecision of the Minister on an appeal under subsection (1) of this section shall be final and binding and shall not be the subject of any action or proceeding in any court or tribunal.
+(2) The decision of the Minister on an appeal under subsection (1) of this section shall be final and binding and shall not be the subject of any action or proceeding in any court or tribunal.
 
 29. (1) Any sum payable under this Decree or any installment thereof unpaid, including any additional sum, may be sued for and recovered in a court by the Commission or by any officer authorised in that behalf by the Commission.
 
-(2) Wherean insurance institution is liable to pay any sum of money or installment under this Decree and fails to pay the sum payable on or before the date on which the sum is due and payable, the insurance institution shall, in addition to the inability to pay the sum or installment, be liable to pay an additional sum at the rate of 21/2 per centum above the Central Bank of Nigeria minimum discount rate.
+(2) Where an insurance institution is liable to pay any sum of money or installment under this Decree and fails to pay the sum payable on or before the date on which the sum is due and payable, the insurance institution shall, in addition to the inability to pay the sum or installment, be liable to pay an additional sum at the rate of 21/2 per centum above the Central Bank of Nigeria minimum discount rate.
 
-(3) Theadditional sum or installment payable under subsection (2) of this section shall be computed from the date on which the sum became due and payable.
+(3) The additional sum or installment payable under subsection (2) of this section shall be computed from the date on which the sum became due and payable.
 
 (4) Any sum or additional sum payable under this Decree shall be deemed to become due and payable as a debt due to the Commission and may be recovered pursuant to this section.
 
-(5) Failureby an insurance institution to pay any sum or additional sum due under this Decree shall constitute a ground for the cancellation of its certificate of registration under the Insurance Decree 1997.
+(5) Failure by an insurance institution to pay any sum or additional sum due under this Decree shall constitute a ground for the cancellation of its certificate of registration under the Insurance Decree 1997.
 
 (6) For the purposes of implementation of the provisions of subsection (5) of this section the Commission may exercise its powers thereof without recourse to the provisions of subsection (1) of this section.
 
@@ -624,13 +496,13 @@ Financial Provisions
 
 (b) fails to pay to the Commission within such period as may be prescribed any sum due under this Decree; or
 
-(c) failsto make any returns, as the case may be,
+(c) fails to make any returns, as the case may be,
 
 is guilty of an offence under this Decree and liable on conviction to a fine not exceeding 500,000.
 
-(2) Thecourt before which an insurance institution is convicted of an offence under this Decree may, without prejudice to any civil remedy, order the insurance institution to pay to the Commission any sum together with any interest or penalty thereon certified to be due from the insurance institution to the Commission at the date of conviction and such amount may be recovered in the same manner as a fine and paid to the Commission.
+(2) The court before which an insurance institution is convicted of an offence under this Decree may, without prejudice to any civil remedy, order the insurance institution to pay to the Commission any sum together with any interest or penalty thereon certified to be due from the insurance institution to the Commission at the date of conviction and such amount may be recovered in the same manner as a fine and paid to the Commission.
 
-### Part VI: Supervision
+## Part VI : Supervision
 
 Inspection
 
@@ -654,59 +526,59 @@ Inspection
 
 (b) have a right of access at all times to the books, accounts, documents and vouchers of an insurance institution;
 
-(c) intervenein the checking of the cash in hand, cash accounts and otherwise verify the liquid and other assets of the insurance institution;
+(c) intervene in the checking of the cash in hand, cash accounts and otherwise verify the liquid and other assets of the insurance institution;
 
-(d) checkall the main and auxiliary books of accounts, registers, computer records and other papers and correspondence connected with the insurance institution's business;
+(d) check all the main and auxiliary books of accounts, registers, computer records and other papers and correspondence connected with the insurance institution's business;
 
-(e) verifythe investment of the capital and statutory reserves of the insurance institution;
+(e) verify the investment of the capital and statutory reserves of the insurance institution;
 
 (f) verify the legality or otherwise of any insurance business transacted by the insurance institution;
 
-(g) havethe power to require from any director, manager and officer of an insurance institution such information and explanation as he may deem necessary in each case.
+(g) have the power to require from any director, manager and officer of an insurance institution such information and explanation as he may deem necessary in each case.
 
-(2) Inexercising the powers under subsection (1) of this section, an inspector shall exercise reasonable care to avoid undue hindrance to the day-to-day activities of an insurance institution.
+(2) In exercising the powers under subsection (1) of this section, an inspector shall exercise reasonable care to avoid undue hindrance to the day-to-day activities of an insurance institution.
 
 33. (1) It shall be the duty of every insurance institution to produce and give an inspector such book, account, document, voucher, information and explanation as the inspector may require for the purposes of section 32 of this Decree.
 
-(2) Aninsurance institution which -
+(2) An insurance institution which -
 
-(a) wilfullyrefuses to -
+(a) wilfully refuses to -
 
 (i) produce any book, account, document or voucher, or
 
-(ii) giveany information or explanation required by an inspector; or
+(ii) give any information or explanation required by an inspector; or
 
 (b) negligently,wilfully or with intent to defraud -
 
 (i) produces any book, account, document or voucher, or
 
-(ii) givesany information or explanation, which is false in any material particular, is guilty of an offence.
+(ii) gives any information or explanation, which is false in any material particular, is guilty of an offence.
 
-(3) Aninsurance institution which is guilty of an offence under subsection (2) of this section is liable on conviction to a fine of 250,000 and in the case of a continuous offence, to an additional fine of 1,000 for each day during which the offence continues.
+(3) An insurance institution which is guilty of an offence under subsection (2) of this section is liable on conviction to a fine of 250,000 and in the case of a continuous offence, to an additional fine of 1,000 for each day during which the offence continues.
 
 34. (1) An inspector shall, on completing a routine inspection under section 32 of this Decree, make a report of the inspection to the Commissioner.
 
-(2) TheCommissioner shall -
+(2) The Commissioner shall -
 
 (a) submit every report made to him under subsection (1) of this section to the Board for consideration; and
 
-(b) forwarda copy of the report, together with any recommendation by the Board, to the insurance institution concerned with instruction that it be placed before a meeting of the Board of directors or of the partners specially convened for the purpose of considering the report and recommendation.
+(b) forward a copy of the report, together with any recommendation by the Board, to the insurance institution concerned with instruction that it be placed before a meeting of the Board of directors or of the partners specially convened for the purpose of considering the report and recommendation.
 
 (3) The insurance institution shall within 14 days of receiving the report under subsection (2) of this section forward to the Commission, the Board of director's or partners reactions to the report and its proposals for implementing the recommendations of the Board.
 
-(4) Aninsurance institution which fails to comply with the provisions of subsection (3) of this section is guilty of an offence and liable on conviction to a fine of 2,500 for each day during which the offence continues and if the offence continues for more than 60 days, the Commission may, in addition to the fine suspend the registration of the insurance institution.
+(4) An insurance institution which fails to comply with the provisions of subsection (3) of this section is guilty of an offence and liable on conviction to a fine of 2,500 for each day during which the offence continues and if the offence continues for more than 60 days, the Commission may, in addition to the fine suspend the registration of the insurance institution.
 
 35. (1) The Commissioner may, at any time with the approval of the Board, order a special inspection or investigation of the books and affairs of an insurance institution where he suspects, or is satisfied that -
 
 (a) it is in the public interest so to do; or
 
-(b) theinsurance institution has been carrying on its business in a manner detrimental to the interest of its policy holders; or
+(b) the insurance institution has been carrying on its business in a manner detrimental to the interest of its policy holders; or
 
-(c) theinsurance institution does not have sufficient assets to cover its liabilities to the insuring public and it is necessary to do so; or
+(c) the insurance institution does not have sufficient assets to cover its liabilities to the insuring public and it is necessary to do so; or
 
-(d) theinsurance institution has been contravening the provisions of the Decree or the Insurance Decree 1997; or
+(d) the insurance institution has been contravening the provisions of the Decree or the Insurance Decree 1997; or
 
-(e) anapplication is made therefore by -
+(e) an application is made therefore by -
 
 (i) a director, shareholder or partner of the insurance institution,
 
@@ -714,47 +586,47 @@ Inspection
 
 (2) For the purpose of subsection (1) of this section, the Commission shall have power to appoint one or more qualified persons, other than the officers of the Commission to conduct the special inspection or investigation, under conditions of confidentiality, of the books and affairs of the insurance institution.
 
-(3) Nothingin this section or in any other section of this Decree shall be construed as precluding the Commission from appointing one or more officers of the Commission apart from those mentioned in subsection (2) of this section and ascribing to those officers such other designations as it deem fit, and from directing or requiring all or any of the officers to exercise all or any of the powers conferred on the Inspectorate Department.
+(3) Nothing in this section or in any other section of this Decree shall be construed as precluding the Commission from appointing one or more officers of the Commission apart from those mentioned in subsection (2) of this section and ascribing to those officers such other designations as it deem fit, and from directing or requiring all or any of the officers to exercise all or any of the powers conferred on the Inspectorate Department.
 
-(4) Aninspector shall not later than 30 days after completing an inspection or investigation under this section submit a report to the Commissioner.
+(4) An inspector shall not later than 30 days after completing an inspection or investigation under this section submit a report to the Commissioner.
 
-(5) Theprovisions of section 34 of this Decree shall apply to a report submitted under subsection (4) of this section.
+(5) The provisions of section 34 of this Decree shall apply to a report submitted under subsection (4) of this section.
 
-(6) Aninsurance institution which fails to comply with the provisions of section 34 of this Decree in respect of a report submitted under subsection (4) of this section is guilty of an offence and liable on conviction to a fine of 1,000 for each day during which the offence continues and if the offence continues for more than 60 days, the Commission shall in addition suspend the certificate of registration of the insurance institution.
+(6) An insurance institution which fails to comply with the provisions of section 34 of this Decree in respect of a report submitted under subsection (4) of this section is guilty of an offence and liable on conviction to a fine of 1,000 for each day during which the offence continues and if the offence continues for more than 60 days, the Commission shall in addition suspend the certificate of registration of the insurance institution.
 
 (7) In this section -
 
 (a) "inspector"includes a person appointed under subsection (2) of this section;
 
-(b) aninspector carrying out an inspection or investigation has the same powers as are conferred on an inspector under section 32 of this Decree.
+(b) an inspector carrying out an inspection or investigation has the same powers as are conferred on an inspector under section 32 of this Decree.
 
-Actuarial Investigation
+### Actuarial Investigation
 
 36. The Commission shall appoint actuaries or secure the services of actuarial consultants to advise and assist the Commission on all actuarial matters relating to the relevant insurance institutions under this Decree.
 
-(2) Anactuary appointed or secured under subsection (1) of this section shall in every 5 years make an investigation into the financial condition of insurance institutions.
+(2) An actuary appointed or secured under subsection (1) of this section shall in every 5 years make an investigation into the financial condition of insurance institutions.
 
-(3) Thevalue of any asset and the amount of any liability shall, for the purposes of an investigation under subsection (2) of this section, be determined in accordance with the applicable valuation regulations.
+(3) The value of any asset and the amount of any liability shall, for the purposes of an investigation under subsection (2) of this section, be determined in accordance with the applicable valuation regulations.
 
-(4) Thereport of every investigation made under this section shall be made to the Commissioner.
+(4) The report of every investigation made under this section shall be made to the Commissioner.
 
 Intervention
 
 37. The Commission may exercise the powers of intervention specified in sections 38, 39, 40 and 41 of this Decree if-
 
-(a) itconsiders the exercise desirable for protecting policy holders or potential policy holders of an insurance institution against the risk that the insurance institution may be unable to meet its liabilities or fulfill the reasonable expectations of policy-holders or potential policy holders; or
+(a) it considers the exercise desirable for protecting policy holders or potential policy holders of an insurance institution against the risk that the insurance institution may be unable to meet its liabilities or fulfill the reasonable expectations of policy-holders or potential policy holders; or
 
-(b) itappears to the Commission that the insurance institution has failed to satisfy an obligation to which it is subject by virtue of this Decree; or
+(b) it appears to the Commission that the insurance institution has failed to satisfy an obligation to which it is subject by virtue of this Decree; or
 
-(c) itappears to the Commission that the insurance institution has furnished misleading or inaccurate information to the Commission under this Decree or the Insurance Decree 1997; or
+(c) it appears to the Commission that the insurance institution has furnished misleading or inaccurate information to the Commission under this Decree or the Insurance Decree 1997; or
 
-(d) thereexists such other condition or circumstance, as the Commission may determine, which makes it necessary for the Commission to exercise any of those powers.
+(d) there exists such other condition or circumstance, as the Commission may determine, which makes it necessary for the Commission to exercise any of those powers.
 
 38. (1) The Commission may require an insurance institution-
 
 (a) not to make investments of a specified class or description;
 
-(b) torealize, before the expiration of a specified period or such longer period as the Commission may allow, the whole or a specified proportion of investments of a specified class or description.
+(b) to realize, before the expiration of a specified period or such longer period as the Commission may allow, the whole or a specified proportion of investments of a specified class or description.
 
 (2) A requirement under subsection (1) of this section shall not apply to the assets of an insurance institution where their value exceeds the amount of the liabilities of the business carried on by the insurance institution.
 
@@ -762,15 +634,15 @@ Intervention
 
 (a) require an insurance institution to furnish it with information about such matters as it may specify; or
 
-(b) requirean insurance institution to produce, at such time and place as it may specify, such books and papers as it may specify.
+(b) require an insurance institution to produce, at such time and place as it may specify, such books and papers as it may specify.
 
-(2) Thepower conferred on the Commission under subsection (1) of this section to require an insurance institution to produce books and papers includes power -
+(2) The power conferred on the Commission under subsection (1) of this section to require an insurance institution to produce books and papers includes power -
 
 (a) if the books and papers are produced -
 
-(i) totake copies of or extracts from them;
+(i) to take copies of or extracts from them;
 
-(b) torequire a person who is or was at any time, a director, partner, controller, auditor or employee of the insurance institution, to provide an explanation of any of them;
+(b) to require a person who is or was at any time, a director, partner, controller, auditor or employee of the insurance institution, to provide an explanation of any of them;
 
 (c) if the books or papers are not produced, to require the person who was required to produce them, to state to the best of his knowledge and belief where they are.
 
@@ -778,13 +650,13 @@ Intervention
 
 40. The Commission may require an insurance institution to take such action as appears to it to be appropriate for the purpose of protecting policy-holders or potential policy -holders of an insurance institution against the risk that the insurance institution may be unable to meet its liabilities or fulfill the reasonable expectation of policy holders or potential policy- holders.
 
-### Part VII
+## Part VII
 
 Failing and Failed Insurers, etc.
 
 41. (1) Where -
 
-(a) aninsurance institution informs the Commission that -
+(a) an insurance institution informs the Commission that -
 
 (i) it is likely to become unable to meet its obligations under the Insurance Decree 1997, or
 
@@ -798,61 +670,61 @@ Failing and Failed Insurers, etc.
 
 (ii) has failed to maintain the statutory reserves, or
 
-(iii) hasfailed to maintain adequate management control; or
+(iii) has failed to maintain adequate management control; or
 
-(iv) hasfailed generally to comply with the provisions of this Decree or the Insurance Decree 1997 or of regulations made there-under; the Commission may by order in writing exercise any one or more of the powers specified in subsection (2) of this section.
+(iv) has failed generally to comply with the provisions of this Decree or the Insurance Decree 1997 or of regulations made there-under; the Commission may by order in writing exercise any one or more of the powers specified in subsection (2) of this section.
 
-(2) TheCommission may by order in writing under subsection (1) of this section -
+(2) The Commission may by order in writing under subsection (1) of this section -
 
-(a) prohibitthe insurance institution from transacting any further business for such period as may be set out in the order, and make the prohibition subject to such exceptions, and impose such conditions in relation to the explanations as may be set out in the order, and from time to time, by further order similarly made, extend that period;
+(a) prohibit the insurance institution from transacting any further business for such period as may be set out in the order, and make the prohibition subject to such exceptions, and impose such conditions in relation to the explanations as may be set out in the order, and from time to time, by further order similarly made, extend that period;
 
-(b) requirethe insurance institution to take any step or any action or to do or not to do any act or thing whatsoever, in relation to the insurance institution or its business or its directors, partners or officers which the Commission consider necessary and which is set out in the order, within such time as may be stipulated therein;
+(b) require the insurance institution to take any step or any action or to do or not to do any act or thing whatsoever, in relation to the insurance institution or its business or its directors, partners or officers which the Commission consider necessary and which is set out in the order, within such time as may be stipulated therein;
 
-(c) removefor reasons to be recorded in writing, with effect from such date as may be set out in the order, any manager or officer of the insurance institution, notwithstanding anything in any written law, or any limitations contained in the Memorandum and Articles of Association or partnership agreement of the insurance institution;
+(c) remove for reasons to be recorded in writing, with effect from such date as may be set out in the order, any manager or officer of the insurance institution, notwithstanding anything in any written law, or any limitations contained in the Memorandum and Articles of Association or partnership agreement of the insurance institution;
 
-(d) inrespect of an insurance institution, notwithstanding anything in any written law or any limitations contained in the Memorandum and Articles of Association or other agreement of the insurance institution and in particular, notwithstanding any limitation therein as to the minimum number of directors, for reasons to be recorded in writing -
+(d) in respect of an insurance institution, notwithstanding anything in any written law or any limitations contained in the Memorandum and Articles of Association or other agreement of the insurance institution and in particular, notwithstanding any limitation therein as to the minimum number of directors, for reasons to be recorded in writing -
 
 (i) remove from office, with effect from such date as may be set out in the order, any director of the insurance institution, or
 
-(ii) appointany person or persons as a director or directors, of the insurance institution and provide in the order for the person or persons so appointed to be paid by the insurance institution such remuneration as may be set out in the order;
+(ii) appoint any person or persons as a director or directors, of the insurance institution and provide in the order for the person or persons so appointed to be paid by the insurance institution such remuneration as may be set out in the order;
 
-(e) appointany person to advise the insurance institution in relation to the proper conduct of its business, and provide in the order for the person so appointed to be paid by the insurance institution such remuneration as may be set out in the order.
+(e) appoint any person to advise the insurance institution in relation to the proper conduct of its business, and provide in the order for the person so appointed to be paid by the insurance institution such remuneration as may be set out in the order.
 
 (f) all appointments and removals to be undertaken by the Commission under this section shall be subject to the prior approval of the Minister.
 
 42. (1) If, after exercising any of the powers set out in section 41 of this Decree as in the opinion of the Commission may be appropriate in the circumstance, the state of affairs of the insurance institution concerned does not improve significantly, the Commission may, with the approval of the Minister -
 
-(a) assumecontrol of the whole property and affairs of the insurance institution, and carry on the whole of its business and affairs; or
+(a) assume control of the whole property and affairs of the insurance institution, and carry on the whole of its business and affairs; or
 
 (b) assume control of such part of its property, business and affairs as the Commission considers necessary; or
 
-(c) appointpersons to do so on behalf of the Commission.
+(c) appoint persons to do so on behalf of the Commission.
 
-(2) Wherethe Commission or an appointed person has assumed control of the business of an insurance institution in pursuance of subsection (1) of this section, the insurance institution shall submit its business to the control of the Commission and shall provide the Commission or the appointed person with such facilities as the Commission or the appointed person may require to carry on the business of the insurance institution and notwithstanding the provisions of this section, all insurance institutions shall co-operate with the Commission at all times.
+(2) Where the Commission or an appointed person has assumed control of the business of an insurance institution in pursuance of subsection (1) of this section, the insurance institution shall submit its business to the control of the Commission and shall provide the Commission or the appointed person with such facilities as the Commission or the appointed person may require to carry on the business of the insurance institution and notwithstanding the provisions of this section, all insurance institutions shall co-operate with the Commission at all times.
 
-(3) Aninsurance institution which fails to comply with the provisions of subsection (2) of this section or with any requirement of the Commission or any appointed person under subsection (1) of this section, is guilty of an offence and liable on conviction to a fine of 500,000 and, in addition, to a fine not exceeding 5,000 for each day during which the default continues.
+(3) An insurance institution which fails to comply with the provisions of subsection (2) of this section or with any requirement of the Commission or any appointed person under subsection (1) of this section, is guilty of an offence and liable on conviction to a fine of 500,000 and, in addition, to a fine not exceeding 5,000 for each day during which the default continues.
 
-(4) Theinsurance institution may however within 30 days from the date in which the Commission shall have taken over the operation of the insurance institution lodge an appeal through the Director-General to the Minister whose decision on the appeal shall be final.
+(4) The insurance institution may however within 30 days from the date in which the Commission shall have taken over the operation of the insurance institution lodge an appeal through the Director-General to the Minister whose decision on the appeal shall be final.
 
 43. (1) Where the Commission or an appointed person has assumed control of the business of the insurance institution in pursuance of section 42 of this Decree, the Commission or the appointed person shall remain in control and continue to carry on the business of the insurance institution in the name and on behalf of the insurance institution until such time as -
 
-(a) theCommission is satisfied that adequate provision has been made for the settlement of all outstanding liabilities;
+(a) the Commission is satisfied that adequate provision has been made for the settlement of all outstanding liabilities;
 
 (b) in the opinion of the Commission, it is no longer necessary for the Commission to remain in control of the business of the insurance institution.
 
-(2) Thecost and expenses of the Commission or the remuneration of an appointed person, as the case may be, shall be payable from the funds and properties of the insurance institution as a first charge on the funds of the insurance institution.
+(2) The cost and expenses of the Commission or the remuneration of an appointed person, as the case may be, shall be payable from the funds and properties of the insurance institution as a first charge on the funds of the insurance institution.
 
 44. Notwithstanding, anything contained in any law or Memorandum and Articles of Association or other agreement of the insurance institution, where the Commission or an appointed person has, pursuant to an order under section 42 of this Decree, assumed control of an insurance institution whose paid-up capital is lost or unrepresented by available assets, the Commission may, with the approval of the Minister, apply to the Head of State, Commander-in-Chief of the Armed Forces for the revocation of the licence of the insurance institution concerned.
 
 45. (1) No order under section 42 or 43 of this Decree shall be made unless -
 
-(a) theinsurance institution in respect of which the order is to be made; and
+(a) the insurance institution in respect of which the order is to be made; and
 
 (b) in the case of an order under paragraph (c) or (d) of subsection (2) of section 41 of this Decree, the director, manager or officer who is to be removed from office, has been given a reasonable opportunity of making representations against or otherwise in respect of the proposed order.
 
-(2) TheCommission shall not make an order under subsection (1) of this section if in its opinion any delay would be detrimental to the interest of the insurance institution, policy-holders, creditors or the public generally.
+(2) The Commission shall not make an order under subsection (1) of this section if in its opinion any delay would be detrimental to the interest of the insurance institution, policy-holders, creditors or the public generally.
 
-(3) Anorder made in consequence of a representation may either be confirmed, modified, altered, varied or replaced by the Minister.
+(3) An order made in consequence of a representation may either be confirmed, modified, altered, varied or replaced by the Minister.
 
 46. (1) Where the Commission makes an order revoking the certificate of registration of an insurance institution and requiring the business of the insurance institution to be wound up, the insurance institution shall within 14 days of the date of the order, apply to the Court for an order winding up the affairs of the insurance institution and the Court shall hear the application in priority to all other matters.
 
@@ -862,29 +734,29 @@ Failing and Failed Insurers, etc.
 
 (a) a failing insurance institution shall merge or consolidate with any other insurance institution, subject to such conditions as it may deem fit to impose;
 
-(b) aninsurance institution merged or consolidated with a failing insurance institution shall settle the financial liabilities of the failing insurance institution;
+(b) an insurance institution merged or consolidated with a failing insurance institution shall settle the financial liabilities of the failing insurance institution;
 
-(c) anyasset of the failing insurance institution shall be transferred to and be vested in the insurance institution concerned with the merger or consolidation.
+(c) any asset of the failing insurance institution shall be transferred to and be vested in the insurance institution concerned with the merger or consolidation.
 
 48. Without prejudice to such actions as the Commission may undertake in order to deal with a failing or failed insurer as set out under the provisions of Part VII of this Decree, the Commission may in such circumstance as it deems appropriate, with the prior approval of the Minister, refer such failing or failed insurer and any persons connected therewith to be prosecuted under the Failed Banks (Recovery of Debts) and Financial Malpractices in Banks Decree 1994, as amended.
 
-### Part VII
+## Part VII
 
 Miscellaneous
 
 49. (1) In addition to any of its powers under this Decree, the Commission may -
 
-(a) requireany person having access thereto, at all reasonable times, to supply, in such forms as the Commission may, from time to time, direct information relating to or touching or concerning matters affecting the insurance industry in Nigeria; and
+(a) require any person having access thereto, at all reasonable times, to supply, in such forms as the Commission may, from time to time, direct information relating to or touching or concerning matters affecting the insurance industry in Nigeria; and
 
-(b) issueguidelines to insurance institutions.
+(b) issue guidelines to insurance institutions.
 
-(2) TheCommission shall take account of matters of confidential nature supplied to the Commission under this section, but where the Commission is satisfied that it is in the national interest and that the person supplying the information does not object to a proposal to publish it within a reasonable time of becoming aware of it, the Commission may, from any information in its possession, compile and publish statistical data, and anything relevant thereto, on the insurance industry.
+(2) The Commission shall take account of matters of confidential nature supplied to the Commission under this section, but where the Commission is satisfied that it is in the national interest and that the person supplying the information does not object to a proposal to publish it within a reasonable time of becoming aware of it, the Commission may, from any information in its possession, compile and publish statistical data, and anything relevant thereto, on the insurance industry.
 
 (3) A person, lawfully required to supply information for the purpose of this section who -
 
-(a) suppliesinformation which he knows to be false or supplies the information recklessly as to its truth or falsify; or
+(a) supplies information which he knows to be false or supplies the information recklessly as to its truth or falsify; or
 
-(b) withoutreasonable excuse (the proof of the reasonableness to lie on him) fails to comply with any requirement of the Commission under paragraph (a) of subsection (1) of this section, is guilty of an offence.
+(b) without reasonable excuse (the proof of the reasonableness to lie on him) fails to comply with any requirement of the Commission under paragraph (a) of subsection (1) of this section, is guilty of an offence.
 
 (4) A person guilty of an offence under subsection (3) of this section is liable on conviction to -
 
@@ -896,47 +768,47 @@ Miscellaneous
 
 50. For the purpose of this Decree, an inspector or such other person appointed in writing by the Commission to exercise powers under this Decree may, at all reasonable times and on production of that authority -
 
-(a) enterand search any building or place in which he has reason to believe there are any books of account, documents or other papers relating to any insurance institution under this Decree; and
+(a) enter and search any building or place in which he has reason to believe there are any books of account, documents or other papers relating to any insurance institution under this Decree; and
 
 (b) inspector take any such book of account, documents or other papers.
 
-(2) Anyperson who without reasonable excuse obstructs or hinders a person in pursuance of an authority under subsection (1) of this section is guilty of an offence and liable on conviction to a fine of 250,000.
+(2) Any person who without reasonable excuse obstructs or hinders a person in pursuance of an authority under subsection (1) of this section is guilty of an offence and liable on conviction to a fine of 250,000.
 
 51. (1) No suit shall be commenced against the Commission before the expiration of a period of 30 days after written notice of intention to commence the suit shall have been served on the Commission by the intending plaintiff or his agent and the notice shall clearly and explicitly state -
 
-(a) thecause of action;
+(a) the cause of action;
 
-(b) theparticulars of the claim;
+(b) the particulars of the claim;
 
-(c) thename and place of abode of the intending plaintiff; and
+(c) the name and place of abode of the intending plaintiff; and
 
 (d) the relief which it claims.
 
-(2) Thenotice referred to in subsection (1) of this section and any summons, notice or other documents required or authorized to be served on the Commission under this Decree or any other enactment or law, may be served by -
+(2) The notice referred to in subsection (1) of this section and any summons, notice or other documents required or authorized to be served on the Commission under this Decree or any other enactment or law, may be served by -
 
-(a) deliveringit to the Commissioner; or
+(a) delivering it to the Commissioner; or
 
-(b) sendingit by registered post addressed to the Commissioner at the head office of the Commission.
+(b) sending it by registered post addressed to the Commissioner at the head office of the Commission.
 
 (3) In an action or suit against the Commission, no execution or attachment or process in the nature thereof shall be issued against the Commission, but any sums of money which may, by the judgment of the Court, be awarded against the Commission shall, subject to any directives given by the Commission, be paid from the general reserve of the Commission.
 
 52. (1) A person who, being a director, partner, an officer or employee of an insurance institution -
 
-(a) failsto take all reasonable care to secure -
+(a) fails to take all reasonable care to secure -
 
 (i) compliance with the provisions of this Decree and the Insurance Decree 1997, or
 
-(ii) theauthenticity of any statement, information, book or any document whatsoever submitted, pursuant to the provisions of this Decree; or
+(ii) the authenticity of any statement, information, book or any document whatsoever submitted, pursuant to the provisions of this Decree; or
 
 (b) knowingly,recklessly, negligently, wilfully or otherwise, approves or pays or is in anyway connected with the approval or payment of an insurance claim which is false; or
 
-(c) receivesor participates in sharing, for personal gratification, any money, property or other benefits, towards or after the approval or payment of an insurance claim which is false,
+(c) receives or participates in sharing, for personal gratification, any money, property or other benefits, towards or after the approval or payment of an insurance claim which is false,
 
 is guilty of an offence and liable on conviction to a fine not exceeding 250,000 or to imprisonment for a term not exceeding 2 years or to both such fine and imprisonment.
 
-(2) Aninsurance institution which fails to make a report to the Commission of a claim which it knows to be false or has reason to suspect is false is guilty of an offence and liable on conviction to a fine of 500,000.
+(2) An insurance institution which fails to make a report to the Commission of a claim which it knows to be false or has reason to suspect is false is guilty of an offence and liable on conviction to a fine of 500,000.
 
-(3) Anyperson who knowingly, recklessly, negligently, wilfully or otherwise makes an insurance claim which is false is guilty of an offence and liable on conviction to a fine of 250,000 or to imprisonment for a term of 3 years or to both such fine and imprisonment.
+(3) Any person who knowingly, recklessly, negligently, wilfully or otherwise makes an insurance claim which is false is guilty of an offence and liable on conviction to a fine of 250,000 or to imprisonment for a term of 3 years or to both such fine and imprisonment.
 
 53. Where an insurance institution is failing or has failed, any person who, being a director, partner, officer or employee of the insurance institution, is found to have contributed in any way whatsoever to the failing or failure of the insurance institution, is guilty of an offence and liable on conviction to a fine of 100,000 or imprisonment for a term of 3 years or to both such fine and imprisonment.
 
@@ -950,17 +822,17 @@ is guilty of an offence and liable on conviction to a fine not exceeding 250,000
 
 56. (1) Where an insurance institution or any other person is found guilty of an offence under this Decree, the Court, shall, in addition to the imposition of the penalty specified for the offence, make an order for the payment to the Commission of the amount involved in the commission of the offence.
 
-(2) Wherethe Court makes an order under subsection (1) of this section and the person fails to comply within the time specified in the order, the Court shall make an order to levy execution on all the property of the person.
+(2) Where the Court makes an order under subsection (1) of this section and the person fails to comply within the time specified in the order, the Court shall make an order to levy execution on all the property of the person.
 
-(3) Anyamount paid or recovered under this section shall be used to compensate any person who, the Commission is satisfied, suffered in any way as a result of the insurance transaction connected with the offence.
+(3) Any amount paid or recovered under this section shall be used to compensate any person who, the Commission is satisfied, suffered in any way as a result of the insurance transaction connected with the offence.
 
-(4) Wherethe amount referred to in subsection (3) of this section is not fully utilized for the purpose specified in that subsection, the balance shall be paid into the security and development fund established under section 20 of this Decree.
+(4) Where the amount referred to in subsection (3) of this section is not fully utilized for the purpose specified in that subsection, the balance shall be paid into the security and development fund established under section 20 of this Decree.
 
 57. (1) Where an offence under this Decree has been committed by a body corporate or firm or other association of individuals, a person who at the time of the commission of the offence -
 
 (a) was an officer thereof; or
 
-(b) waspurporting to act in the capacity of an officer thereof,
+(b) was purporting to act in the capacity of an officer thereof,
 
 is guilty of the offence and liable to be prosecuted and punished for the offence in like manner as if he had himself committed the offence, unless he proves that the act or omission constituting the offence took place without his knowledge, consent or connivance.
 
@@ -974,7 +846,7 @@ is guilty of the offence and liable to be prosecuted and punished for the offenc
 
 58. (1) An offence under this Decree shall, subject to the Rules of Court, be tried in the Federal High Court and references in this Decree to "Court" or "the Court" shall be construed accordingly.
 
-(2) Prosecutionfor offences under this Decree shall be instituted before the Court in the name of the Federal Republic of Nigeria by the Attorney-General of the Federation or such officer in the Federal Ministry of Justice as he may authorise so to do, and in addition thereto, he may -
+(2) Prosecution for offences under this Decree shall be instituted before the Court in the name of the Federal Republic of Nigeria by the Attorney-General of the Federation or such officer in the Federal Ministry of Justice as he may authorise so to do, and in addition thereto, he may -
 
 (a) after consultation with the Attorney-General of any State in the Federation, authorise the Attorney-General or any officer in the Ministry of Justice of that State; or
 
@@ -990,9 +862,9 @@ is guilty of the offence and liable to be prosecuted and punished for the offenc
 
 60. (1) A public officer is guilty of an offence if, in the discharge of his duties under this Decree, he presents to another public officer, who is to take a decision thereon or do any other act in relation thereto, information which is false in any material particular, unless he proves that -
 
-(a) suchinformation was supplied to him by another person; and
+(a) such information was supplied to him by another person; and
 
-(b) heexercised all such diligence to prevent the commission of the offence as he ought to have exercised, having regard to the nature of his functions in that capacity and in all the circumstances.
+(b) he exercised all such diligence to prevent the commission of the offence as he ought to have exercised, having regard to the nature of his functions in that capacity and in all the circumstances.
 
 (2) A public officer who is guilty of an offence under subsection (I) of this section is liable on conviction to a fine of not less than 250,000 or not exceeding 500,000 or to imprisonment for a term of 3 years or to both such fine and imprisonment.
 
@@ -1002,21 +874,21 @@ is guilty of the offence and liable to be prosecuted and punished for the offenc
 
 63. (1) The Insurance Special Supervision Fund Decree 1989 is hereby repealed and the Fund established there-under is consequently dissolved.
 
-(2) Withoutprejudice to section 6 of the Interpretation Act, the repeal of the enactment specified in subsection (1) of this section shall not affect anything done under or pursuant to that enactment.
+(2) Without prejudice to section 6 of the Interpretation Act, the repeal of the enactment specified in subsection (1) of this section shall not affect anything done under or pursuant to that enactment.
 
-(3) Therights, interests, obligations and liabilities of the fund existing before the commencement of this Decree under any contract or instrument, or in law or in equity apart from any contract or instrument, shall by virtue of this Decree be assigned to and vested in the Commission established by this Decree.
+(3) The rights, interests, obligations and liabilities of the fund existing before the commencement of this Decree under any contract or instrument, or in law or in equity apart from any contract or instrument, shall by virtue of this Decree be assigned to and vested in the Commission established by this Decree.
 
-(4) Anysuch contract or instrument as is mentioned in subsection (3) of this section shall be of the same force and effect against or in favour of the Commission established by this Decree and shall be enforceable as fully and effectively as if instead of the Fund the Commission established by this Decree has been named therein or had been a party thereto.
+(4) Any such contract or instrument as is mentioned in subsection (3) of this section shall be of the same force and effect against or in favour of the Commission established by this Decree and shall be enforceable as fully and effectively as if instead of the Fund the Commission established by this Decree has been named therein or had been a party thereto.
 
-(5) TheCommission established by this Decree shall be subject to all the obligations and liabilities to which the Fund was subject immediately before the commencement of this Decree and all other persons shall have the same rights, powers and remedies against the Commission established by this Decree as they had against the Fund immediately before the commencement of this Decree.
+(5) The Commission established by this Decree shall be subject to all the obligations and liabilities to which the Fund was subject immediately before the commencement of this Decree and all other persons shall have the same rights, powers and remedies against the Commission established by this Decree as they had against the Fund immediately before the commencement of this Decree.
 
-(6) Anyproceeding or cause of action pending or existing immediately before the commencement of this Decree by or against the Fund in respect of any right, interest, obligation or liability of the Fund may be continued or, as the case may be, commenced and any determination of a court of law, tribunal or other authority or person may be enforced by or against the Commission established by this Decree to the same extent that such proceeding, cause of action or determination might have been continued, commenced or enforced by or against the Fund as if this Decree had not been made.
+(6) Any proceeding or cause of action pending or existing immediately before the commencement of this Decree by or against the Fund in respect of any right, interest, obligation or liability of the Fund may be continued or, as the case may be, commenced and any determination of a court of law, tribunal or other authority or person may be enforced by or against the Commission established by this Decree to the same extent that such proceeding, cause of action or determination might have been continued, commenced or enforced by or against the Fund as if this Decree had not been made.
 
-(7) Allassets, funds, resources and other movable property which immediately before the commencement of this Decree were vested in the Fund shall by virtue of this Decree and without further assurance, be vested in the Commission established by this Decree.
+(7) All assets, funds, resources and other movable property which immediately before the commencement of this Decree were vested in the Fund shall by virtue of this Decree and without further assurance, be vested in the Commission established by this Decree.
 
-(8) Notwithstandingthe repeal of the enactment referred to in subsection (1) of this section, if the Commission established by this Decree thinks it expedient that any vacancy in the Commission established by this Decree should be filled by a person holding office at the commencement of this Decree in the Fund, it may employ such person by way of transfer to the Commission established by this Decree and the previous service in the Fund by such person shall count as service for the purposes of any pensions subsequently payable by the Commission established by this Decree.
+(8) Notwithstanding the repeal of the enactment referred to in subsection (1) of this section, if the Commission established by this Decree thinks it expedient that any vacancy in the Commission established by this Decree should be filled by a person holding office at the commencement of this Decree in the Fund, it may employ such person by way of transfer to the Commission established by this Decree and the previous service in the Fund by such person shall count as service for the purposes of any pensions subsequently payable by the Commission established by this Decree.
 
-(9) TheMinister may, if he thinks fit, within twelve months after the commencement of the Decree, by order published in the Gazette, make additional transitional provisions for the better implementation of the provisions of this section.
+(9) The Minister may, if he thinks fit, within twelve months after the commencement of the Decree, by order published in the Gazette, make additional transitional provisions for the better implementation of the provisions of this section.
 
 64. The Commission may, with the approval of the Minister, make regulations for carrying into effect the provisions of this Decree.
 
@@ -1044,7 +916,7 @@ is guilty of the offence and liable to be prosecuted and punished for the offenc
 
 66. This Decree may be cited as the National Insurance Commission Decree 1997.
 
-Schedule
+## Schedule
 
 Section 2(4)
 
@@ -1056,7 +928,7 @@ Proceedings of the Board
 
 2. (1) There shall be at least four ordinary meetings of the Board in one calendar year and subject thereto, the Board shall meet whenever it is summoned by the Chairman, and if the Chairman is requested to do so by notice given to him by not less than 3 other members, he shall summon a meeting of the Board to be held within 14 days from the date on which the notice is given.
 
-(2) Everymeeting of the Board shall be presided over by the Chairman and if the Chairman is unable to attend a particular meeting, the members present at the meeting shall elect one of their member to preside at the meeting.
+(2) Every meeting of the Board shall be presided over by the Chairman and if the Chairman is unable to attend a particular meeting, the members present at the meeting shall elect one of their member to preside at the meeting.
 
 3. The quorum at the meeting of the Board shall consist of the Chairman (or in an appropriate case, the person presiding at the meeting pursuant to paragraph 2 of this Schedule) and four other members at least two of whom shall be members appointed pursuant to paragraph (b), (i), (ii) and (iii) of section 2(1) of this Decree.
 
@@ -1086,17 +958,17 @@ Miscellaneous
 
 15. The validity of any proceedings of the Board or its committees shall not be affected by -
 
-(a) anyvacancy in the membership of the Board or its committees; or
+(a) any vacancy in the membership of the Board or its committees; or
 
-(b) reasonthat a person not entitled to do so took part in the proceedings; or
+(b) reason that a person not entitled to do so took part in the proceedings; or
 
-(c) anydefect in the appointment of a member.
+(c) any defect in the appointment of a member.
 
 16. Any member of the Board and any person holding office on a committee of the Board, who has a personal interest in any contract or arrangement entered into or proposed to be considered by the Board or a committee thereof -
 
-(a) shallforthwith disclose his interest to the Board or committee, as the case may be; and
+(a) shall forthwith disclose his interest to the Board or committee, as the case may be; and
 
-(b) shallnot vote on any question relating to the contract or arrangement.
+(b) shall not vote on any question relating to the contract or arrangement.
 
 Made at Abuja this 10th day of January 1997
 

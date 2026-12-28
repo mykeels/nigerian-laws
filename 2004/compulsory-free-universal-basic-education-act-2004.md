@@ -1,8 +1,10 @@
-# 
+# Compulsory, Free Universal Basic Education Act, 2004
 
-ARRANGEMENT OF SECTIONS
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-### PART I- COMPULSORY, FREE UNIVERSAL BASIC EDUCATION, ETC.
+## Arrangement of Sections
+
+### PART I - COMPULSORY, FREE UNIVERSAL BASIC EDUCATION, ETC.
 
 1. Federal Government intervention for uniform and qualitative basic education.
 
@@ -26,7 +28,7 @@ ARRANGEMENT OF SECTIONS
 
 10. Appointment of Executive Secretary and other staff of the Commission, etc.
 
-### PART III- FINANCING OF THE UNIVERSAL BASIC EDUCATION
+### PART III - FINANCING OF THE UNIVERSAL BASIC EDUCATION
 
 11. Financing of the Universal Basic Education.
 
@@ -46,11 +48,11 @@ Schedule.
 
 COMPULSORY, FREE UNIVERSAL BASIC EDUCATION ACT 2004
 
-[COMMENCEMENT                             -                  26th May, 2004]
+[COMMENCEMENT - 26th May, 2004]
 
 ENACTED by the National Assembly of the Federal Republic of Nigeria -
 
-### PART I – COMPULSORY FREE UNIVERSAL BASIC EDUCATION, ETC
+## PART I – COMPULSORY FREE UNIVERSAL BASIC EDUCATION, ETC
 
 1. Without prejudice to the provisions of item 30 of Part II of the Second Schedule and item 2 (a) of the Fourth Schedule to the 1999 Constitution dealing with primary school education, the Federal Government's intervention under this Act shall only be an assistance to the States and Local Government's in Nigeria for the purposes of uniform and qualitative basic education throughout Nigeria.
 
@@ -78,13 +80,13 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria -
 
 4.-(1) Every parent shall ensure that his child receives full-time education suitable to his age, ability and aptitude by regular attendance at school.
 
-(2) Theprovisions of sections 2 (2) and 4 (1) of this Act shall not apply to any parent who, for the time being, is resident outside Nigeria.
+(2) The provisions of sections 2 (2) and 4 (1) of this Act shall not apply to any parent who, for the time being, is resident outside Nigeria.
 
 5. The provisions of sections 2 and 3 of this Act shall not apply to any child who is resident outside Nigeria and who has not received such education.
 
 6. The Magistrate Court or any other State Court of competent jurisdiction shall have jurisdiction to hear and determine cases arising under section 2 of this Act and to impose the punishment specified.
 
-### PART II - ESTABLISHMENT AND MEMBERSHIP OF THE UNIVERSAL BASIC EDUCATION COMMISSION, ETC.
+## PART II - ESTABLISHMENT AND MEMBERSHIP OF THE UNIVERSAL BASIC EDUCATION COMMISSION, ETC.
 
 7.-(1) There is established a body to be known as the Universal Basic Education Commission (in this Act referred to as "the Commission") which shall have a Board with the following as members -
 
@@ -124,9 +126,9 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria -
 
 (h) two Deputy Executive Secretaries (Technical and Services) who shall assist the Executive Secretary.
 
-(2) TheChairman and other members of the Commission shall be appointed by the President on the recommendation of the Minister.
+(2) The Chairman and other members of the Commission shall be appointed by the President on the recommendation of the Minister.
 
-(3) Thesupplementary provisions set out in the Schedule to this Act shall have effect with respect to the proceedings of the Commission and the other matters contained therein,
+(3) The supplementary provisions set out in the Schedule to this Act shall have effect with respect to the proceedings of the Commission and the other matters contained therein,
 
 8. (1) The Chairman and members, other than ex-officio, Executive Secretary arid his two Deputies shall hold office for a term of 4 years in the first instance and may be re-appointed for a further term of 4 years upon satisfactory performance and no more.
 
@@ -136,15 +138,15 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria -
 
 9. The functions of the Commission shall be to-
 
-(a) formulatethe policy guidelines for the successful operation of the universal basic education programme in the Federation;
+(a) formulate the policy guidelines for the successful operation of the universal basic education programme in the Federation;
 
-(b) receiveblock grant from the Federal Government and allocate to the States and Local Governments and other relevant agencies implementing the Universal Basic Education in accordance with an approved formula as may be laid down by the Board of the Commission and approved by the Federal Executive Council; Provided that the Commission shall not disburse such grant until it is satisfied that the earlier disbursements have been applied in accordance with the provisions of this Act;
+(b) receive block grant from the Federal Government and allocate to the States and Local Governments and other relevant agencies implementing the Universal Basic Education in accordance with an approved formula as may be laid down by the Board of the Commission and approved by the Federal Executive Council; Provided that the Commission shall not disburse such grant until it is satisfied that the earlier disbursements have been applied in accordance with the provisions of this Act;
 
-(c) prescribethe minimum standards for basic education throughout Nigeria in line with the National Policy on Education and the directive of the National Council on Education and ensure the effective monitoring of the standards ;
+(c) prescribe the minimum standards for basic education throughout Nigeria in line with the National Policy on Education and the directive of the National Council on Education and ensure the effective monitoring of the standards ;
 
-(d) enquireinto and advise the Federal Government on the funding and orderly development of basic education in Nigeria;
+(d) enquire into and advise the Federal Government on the funding and orderly development of basic education in Nigeria;
 
-( e) collateand prepare after consultation with the States and Local Governments, and other relevant stakeholders, periodic master plans for a balanced and coordinated development of basic education in Nigeria including areas of possible intervention in the provision of adequate basic education facilities which include-
+( e) collate and prepare after consultation with the States and Local Governments, and other relevant stakeholders, periodic master plans for a balanced and coordinated development of basic education in Nigeria including areas of possible intervention in the provision of adequate basic education facilities which include-
 
 (i) proposals to the Minister for equal and adequate basic education opportunity in Nigeria;
 
@@ -152,7 +154,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria -
 
 (iii) ensure that the Basic National Curricula and Syllabi and other necessary instructional materials are in use in early childhood care and development centres, primary and junior secondary schools in Nigeria ;
 
-(f) carryout in concert with the States and Local Governments at regular intervals, a personnel audit of teaching and non-teaching staff of all basic education institutions in Nigeria;
+(f) carry out in concert with the States and Local Governments at regular intervals, a personnel audit of teaching and non-teaching staff of all basic education institutions in Nigeria;
 
 (g) monitor Federal inputs into the implementation of basic education;
 
@@ -166,7 +168,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria -
 
 (I) establish a basic education data bank and conduct research on basic education in Nigeria;
 
-(m) supportnational capacity building for teachers and managers of basic education in Nigeria;· .
+(m) support national capacity building for teachers and managers of basic education in Nigeria;· .
 
 (n) carry out mass mobilization and sensitization of the general public and enter into partnerships with communities and all stake-holders in basic education with the aim of achieving the overall objectives of the Compulsory Free Universal Basic Education in Nigeria;
 
@@ -186,7 +188,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria -
 
 (e) have terms and conditions of service as specified in his letter of appointment.
 
-(2) Thereshall be appointed two Deputy Executive Secretaries (Technical and Services) to assist the Executive Secretary both of whom shall-
+(2) There shall be appointed two Deputy Executive Secretaries (Technical and Services) to assist the Executive Secretary both of whom shall-
 
 (a) be appointed by the President on the recommendation of the Minister ;
 
@@ -194,17 +196,17 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria -
 
 (c) have terms and conditions of service, etc. as are specified in their letters of appointment.
 
-(3) TheCommission shall employ directly or on secondment from any civil or public service or any other body in the Federation or State, such number of employees as may, in the opinion of the Commission, be required to assist the Commission in the discharge of its functions under this Act and pay to persons so employed such remuneration (including allowances) as are applicable to other officers of equivalent rank in the civil service of the Federation or as may from time to time be determined by the Board.
+(3) The Commission shall employ directly or on secondment from any civil or public service or any other body in the Federation or State, such number of employees as may, in the opinion of the Commission, be required to assist the Commission in the discharge of its functions under this Act and pay to persons so employed such remuneration (including allowances) as are applicable to other officers of equivalent rank in the civil service of the Federation or as may from time to time be determined by the Board.
 
-(4) Employmentunder this section shall be in accordance with the provisions of section 14 (3) of the Constitution of the Federal Republic of Nigeria, 1999.
+(4) Employment under this section shall be in accordance with the provisions of section 14 (3) of the Constitution of the Federal Republic of Nigeria, 1999.
 
-(5) Servicein the Commission shall be approved service for the purposes of the Pensions Act, 1990.
+(5) Service in the Commission shall be approved service for the purposes of the Pensions Act, 1990.
 
 (6) Nothing in subsection (3) of this section prevents the appointment of a person to an office on terms, which preclude the grant of pension and gratuity in respect of that office.
 
-(7) Forthe purpose of the application of the provisions of the Pensions Act, any power exercisable by the Minister or other authority of the Government of the Federation, other than the power to make regulations under section 23 of the Pensions Act is vested in and shall be exercisable by the Commission, and not by any other person or authority.
+(7) For the purpose of the application of the provisions of the Pensions Act, any power exercisable by the Minister or other authority of the Government of the Federation, other than the power to make regulations under section 23 of the Pensions Act is vested in and shall be exercisable by the Commission, and not by any other person or authority.
 
-### PART III - FINANCING OF THE UNIVERSAL BASIC EDUCATION
+## PART III - FINANCING OF THE UNIVERSAL BASIC EDUCATION
 
 11. (1) The implementation of the Universal Basic Education shall be financed from-
 
@@ -216,23 +218,23 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria -
 
 (2) For any State to qualify for the Federal Government block grant pursuant to sub-section 1(l) of this section, such State shall contribute not less than 50% of the total cost of projects as its commitment in the execution of the project.
 
-(3) theadministration and disbursement of funds shall be through the State Universal Basic Education Board.
+(3) the administration and disbursement of funds shall be through the State Universal Basic Education Board.
 
-### PART IV - ESTABLISHMENT, ETC. OF STATES BASIC EDUCATION BOARD AND LOCAL GOVERNMENT EDUCATION AUTHORITY
+## PART IV - ESTABLISHMENT, ETC. OF STATES BASIC EDUCATION BOARD AND LOCAL GOVERNMENT EDUCATION AUTHORITY
 
 12. (1) There shall be established for each State, a State Universal Basic Education Board (in this Act referred to as the "Education Board").
 
-(2) Thestructure, functions, composition and tenure of office of the Chairman and members of the Education Board shall be prescribed by a law enacted for that purpose, by the House of Assembly of the State.
+(2) The structure, functions, composition and tenure of office of the Chairman and members of the Education Board shall be prescribed by a law enacted for that purpose, by the House of Assembly of the State.
 
 13. (1) There shall be established, for each Local Government Area of a State and each Area Council of the Federal Capital Territory, Abuja, a Local Government Education. Authority (in this Act referred to as "the Local Education Authority") which shall be subject to the supervision of the Education Board.
 
-(2) Thestructure, functions, composition and tenure of office of the Chairman and members of the Education Board shall be prescribed by a law enacted for that purpose, by the House of Assembly of the State.
+(2) The structure, functions, composition and tenure of office of the Chairman and members of the Education Board shall be prescribed by a law enacted for that purpose, by the House of Assembly of the State.
 
 14 (1) The National Primary Education Commission Act is repealed.
 
-(2) Thereshall be vested in the Commission all assets and liabilities, funds, resources and other movable and in-movable properties which immediately before the commencement of this Act were vested in or were in the possession or under the control of the National Primary Education Commission.
+(2) There shall be vested in the Commission all assets and liabilities, funds, resources and other movable and in-movable properties which immediately before the commencement of this Act were vested in or were in the possession or under the control of the National Primary Education Commission.
 
-(3) Notwithstandingthe dissolution of the National Primary Education Commission, if it is expedient that any vacancy in the Commission should be filled by a person holding office immediately before the commencement of this Act in the National Primary Education Commission, it shall retain the services of the person and the previous services by such person shall count as service for the purpose of seniority.
+(3) Notwithstanding the dissolution of the National Primary Education Commission, if it is expedient that any vacancy in the Commission should be filled by a person holding office immediately before the commencement of this Act in the National Primary Education Commission, it shall retain the services of the person and the previous services by such person shall count as service for the purpose of seniority.
 
 15. (1) In this Act-
 
@@ -272,19 +274,19 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria -
 
 16. This Act may be cited as the Compulsory, Free Universal Basic Education Citation Act, 2004.
 
-SCHEDULE
+## Schedule
 
-SupplementaryProvisions Relating to the Commission, etc.
+Supplementary Provisions Relating to the Commission, etc.
 
 1. (1) Subject to this Act and Section 27 of the Interpretation Act, the Commission may make standing orders regulating its proceedings, or those of any of its Committees.
 
-(2) Thequorum of the Commission shall be 1/3 of the members including the Chairman or the person presiding at the meeting.
+(2) The quorum of the Commission shall be 1/3 of the members including the Chairman or the person presiding at the meeting.
 
 2. (1) The Commission shall meet whenever it is summoned by the Chairman or if the Chairman is required to do so by notice given to him by 1/3 of the members, he shall summon a meeting of the Commission to be held within 14 days from the date on which the notice is given.
 
-(2) Atany meeting of the Commission, the Chairman shall preslde 'but if he is absent, the members present at the meeting shall appoint one of them to preside at that meeting.
+(2) At any meeting of the Commission, the Chairman shall preslde 'but if he is absent, the members present at the meeting shall appoint one of them to preside at that meeting.
 
-(3) Wherethe Commission desires to obtain the advice of any person on a particular matter, the Commission may co-opt such a person for such period as it deems fit, but a person who is so co- opted by virtue of this sub-paragraph shall not be entitled to vote at any meeting of the Commission and shall not count towards a quorum.
+(3) Where the Commission desires to obtain the advice of any person on a particular matter, the Commission may co-opt such a person for such period as it deems fit, but a person who is so co-opted by virtue of this sub-paragraph shall not be entitled to vote at any meeting of the Commission and shall not count towards a quorum.
 
 3. (1) The Commission may appoint one or more committees to carry out, on behalf of the Commission, such functions as the Commission may determine.
 
@@ -294,7 +296,7 @@ SupplementaryProvisions Relating to the Commission, etc.
 
 4. (1) The fixing of the seal of the Commission shall be authenticated by the signatures of the Chairman or any other member of the Commission generally or specifically authorized by the Board of the Commission to act for that purpose.
 
-(2) Anycontract or instrument which, if made or executed by a person not being a body corporate, would not be required to be under seal may be made or executed on behalf of the Commission by the Chairman or any person, generally or specifically authorized by the Board of the Commission to act for that purpose.
+(2) Any contract or instrument which, if made or executed by a person not being a body corporate, would not be required to be under seal may be made or executed on behalf of the Commission by the Chairman or any person, generally or specifically authorized by the Board of the Commission to act for that purpose.
 
 (3) A document purporting to be a document duly executed under the seal of the Commission shall be received in evidence and shall, unless and until the contrary is proved, be presumed to be so executed.
 
@@ -304,7 +306,7 @@ SupplementaryProvisions Relating to the Commission, etc.
 
 (b) a defect in the appointment of a member of the Board of the Commission or Committee; or
 
-(c) reasonthat a person not entitled to do so took part in the proceedings of the Board of the Commission or Committee.
+(c) reason that a person not entitled to do so took part in the proceedings of the Board of the Commission or Committee.
 
 I certify that this Bill has been carefully compared by me with the decision reached by the National Assembly and found by me to be true and correct decision of the Houses and is in accordance with the provisions of the Acts Authentication Act Cap. 4, Laws of the Federation of Nigeria 1990.
 

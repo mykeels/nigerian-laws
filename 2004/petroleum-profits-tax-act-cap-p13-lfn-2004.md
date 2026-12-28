@@ -1,14 +1,22 @@
-# "petroleum" meansany mineral oil or relative hydrocarbon and natural gas existing in its natural condition in Nigeria but does not include liquified natural gas, coal, bituminous shales or other stratified deposits from which oil can be extracted by destructive distillation;
+# Petroleum Profits Tax Act
 
-(d) Subjectto such conditions as the Board may specify, the Board may by notice in the Federal Gazettte direct that any information, return or documents required to be supplied to such other person whether within or outside Nigeria as the Board may direct;
+CAP. P13 L.F.N. 2004
 
-(e) theBoard may by notice in the Federal Gazette or in writing authorize any person within or without Nigeria to –
+> **Incomplete.** Only part of this law is here.
+>
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-(i) performor exercise, on behalf of the Board, any power or duty conferred upon the Board other than the powers or duties specified in the First Schedule; and
+"petroleum" means any mineral oil or relative hydrocarbon and natural gas existing in its natural condition in Nigeria but does not include liquified natural gas, coal, bituminous shales or other stratified deposits from which oil can be extracted by destructive distillation;
 
-(2) TheBoard may, from time to time, specify the form of returns, claims, statements and notices under this Act.
+(d) Subject to such conditions as the Board may specify, the Board may by notice in the Federal Gazette direct that any information, return or documents required to be supplied to such other person whether within or outside Nigeria as the Board may direct;
 
-TheseRules may be cited as the Chargeable Persons Partnership (Monipulo Limited and Brass Exploration Unlimited) Rules 2002.
+(e) the Board may by notice in the Federal Gazette or in writing authorize any person within or without Nigeria to –
+
+(i) perform or exercise, on behalf of the Board, any power or duty conferred upon the Board other than the powers or duties specified in the First Schedule; and
+
+(2) The Board may, from time to time, specify the form of returns, claims, statements and notices under this Act.
+
+These Rules may be cited as the Chargeable Persons Partnership (Monipulo Limited and Brass Exploration Unlimited) Rules 2002.
 
 ## Reference
 

@@ -1,8 +1,12 @@
-# INDIAN HEMP ACT
+# Indian Hemp Act
+
+CAP. I6 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 ARRANGEMENTS OF SECTIONS
 
-### PART I
+## PART I
 
 Offences
 
@@ -20,7 +24,7 @@ Offences
 
 7. Use of premises for sale, smoking, etc., of Indian hemp.
 
-### PART II
+## PART II
 
 Supplementary
 
@@ -40,15 +44,15 @@ Supplementary
 
 15. Short title, interpretation, etc.
 
-SCHEDULE
+## Schedule
 
 Amendments of Dangerous Drugs Act
 
 INDIAN HEMP ACT
 
-An Act to make the planting, cultivation, importation, etc. of Indian hemp an of- fence and to make provisions for other related matters.
+An Act to make the planting, cultivation, importation, etc. of Indian hemp an offence and to make provisions for other related matters.
 
-[31st March, 1966]                                                                                 [Commencement.]
+[31st March, 1966] [Commencement.]
 
 ### PART I
 
@@ -194,15 +198,15 @@ Where, in any proceedings for any offence under this Act involving the doing of 
 
 [Cap. D1.]
 
-(a) Section 17               (Powers of inspection);
+(a) Section 17 (Powers of inspection);
 
 (b) Section 19 (4) (Attempt to commit offence, incitement etc.);
 
 (c) Section 19 (5) (Offences by companies);
 
-(d) Section 20               (Burden of proof);
+(d) Section 20 (Burden of proof);
 
-(e) Section 21               (Power of arrest),
+(e) Section 21 (Power of arrest),
 
 shall apply in relation to offences under this Act as they apply in relation to offences against the Dangerous Drugs Act.
 
@@ -214,13 +218,13 @@ shall apply in relation to offences under this Act as they apply in relation to 
 
 (3) In this Act, any reference to a person having anything in his possession includes a reference to his having it under his control, and references to possession shall be construed accordingly.
 
-(4) Notwithstanding anything to the contrary in the Interpretation Act, the appropriate penalty prescribed in respect of an offence by this Act, as amended, shall be applicable in respect of any person who after the commencement of this Act is convicted of that of- fence whether or not the offence was committed before the commencement of this Act.
+(4) Notwithstanding anything to the contrary in the Interpretation Act, the appropriate penalty prescribed in respect of an offence by this Act, as amended, shall be applicable in respect of any person who after the commencement of this Act is convicted of that offence whether or not the offence was committed before the commencement of this Act.
 
 [Cap. I23.]
 
 INDIAN HEMP ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

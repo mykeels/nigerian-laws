@@ -1,6 +1,10 @@
-# 
+# Money Laundering (Prohibition) Act, 2011
 
-ARRANGEMENTOF SECTIONS
+Act No. 7 of 2011
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 ### PART I – PROHIBITION OF MONEY LAUNDERING
 
@@ -66,9 +70,9 @@ An Act to repeal the Money Laundering (Prohibition) Act, 2004 and enact the Mone
 
 ENACTED by the National Assembly of the Federal Republic of Nigeria.
 
-### PART I – PROHIBITION OF MONEY LAUNDERING
+## PART I – PROHIBITION OF MONEY LAUNDERING
 
-Limitation to make or accept cash payment.
+### Limitation to make or accept cash payment.
 
 1. No person or body corporate shall, except in a transaction through a financial institution, make or accept cash payment of a sum exceeding –
 
@@ -76,7 +80,7 @@ Limitation to make or accept cash payment.
 
 (b) N10,000,000.00 or its equivalent in the case of a body corporate.
 
-Duty to report international transfer of funds and securities.
+### Duty to report international transfer of funds and securities.
 
 2. (1) A transfer to or from a foreign country of funds or securities by a person or body corporate including a Money Service Business of a sum exceeding US$10,000 or its equivalent shall be reported to the Central Bank of Nigeria, Securities Exchange Commission or the Commission in writing within 7 days from the date of the transaction.
 
@@ -88,7 +92,7 @@ Duty to report international transfer of funds and securities.
 
 (5) Any person who falsely declares or fails to make a declaration to the Nigerian Customs Service pursuant to section 12 of the Foreign Exchange (Monitoring and Miscellaneous Provisions) Act, commits an offence and shall be liable on conviction to forfeit not less than 25% of the undeclared funds or negotiable instrument or to imprisonment of not less than 2 years or to both.
 
-Identification of customers.
+### Identification of customers.
 
 3. (1) A Financial Institution and a Designated Non-Financial Institution shall –
 
@@ -126,7 +130,7 @@ Identification of customers.
 
 (b) obtain senior management approval before establishing and during any business relationship with the Public Officer.
 
-Duties incumbent upon casinos.
+### Duties incumbent upon casinos.
 
 4. (1) A casino shall –
 
@@ -140,7 +144,7 @@ Duties incumbent upon casinos.
 
 (2) A register kept under subsection (1) (b) of this section shall be preserved for at least 5 years after the last transaction recorded in the register.
 
-Occasional cash transaction by designated non-financial institutions.
+### Occasional cash transaction by designated non-financial institutions.
 
 5. (1) A Designated Non-Financial Institution whose business involves the one of cash transaction shall –
 
@@ -168,7 +172,7 @@ Occasional cash transaction by designated non-financial institutions.
 
 (b) suspension, revocation or withdrawal of license by the appropriate licensing authority as the circumstances may demand.
 
-Special surveillance on certain transactions.
+### Special surveillance on certain transactions.
 
 6. (1) Where a transaction –
 
@@ -178,7 +182,7 @@ Special surveillance on certain transactions.
 
 (c) appears to have no economic justification or lawful objective; or
 
-(d) in the opinion of the Financial Institution or Designated Non-Financial Institution  involves terrorist financing or is inconsistent with the known transaction pattern of the account or business relationship, that transaction shall be deemed to be suspicious and the Financial Institution involved in such transaction shall seek information from the customer as to the origin and destination of the fund, the aim of the transaction and the identity of the beneficiary.
+(d) in the opinion of the Financial Institution or Designated Non-Financial Institution involves terrorist financing or is inconsistent with the known transaction pattern of the account or business relationship, that transaction shall be deemed to be suspicious and the Financial Institution involved in such transaction shall seek information from the customer as to the origin and destination of the fund, the aim of the transaction and the identity of the beneficiary.
 
 (2) A Financial Institution or Designated Non-Financial Institution shall within 7 days after the transaction referred to in subsection (1) of this section –
 
@@ -204,9 +208,9 @@ Special surveillance on certain transactions.
 
 (9) A financial institution or Designated Non-Financial Institution which fails to comply with the provisions of subsection (1) and (2) of this section commits an offence and is liable on conviction to a fine of N1,000,000 for each day during which the offence continues.
 
-(10) Thedirectors, officers and employees of Financial Institutions and Designated Non-Financial Institutions who carry out their duties under this Act in good faith shall not be liable to any civil or criminal liability or have any criminal or civil proceedings brought against them by their customers.
+(10) The directors, officers and employees of Financial Institutions and Designated Non-Financial Institutions who carry out their duties under this Act in good faith shall not be liable to any civil or criminal liability or have any criminal or civil proceedings brought against them by their customers.
 
-Preservation of records.
+### Preservation of records.
 
 7. A Financial Institution and Designated Non-Financial Institution shall preserve and keep at the disposal of the authorities specified in section 8 of this Act –
 
@@ -214,11 +218,11 @@ Preservation of records.
 
 (b) the record and the other related information of a transaction carried out by a customer and the report provided for in section 6 of this Act shall be preserved, for a period of at least 5 years after carrying out the transaction or making of the report as the case may be.
 
-Communication of information.
+### Communication of information.
 
 8. The records referred to in section 7 of this Act shall be communicated on demand to the Central Bank of Nigeria, or the National Drug Law Enforcement Agency (in this Act referred to as the “Agency”) and such other regulatory authorities, judicial persons as the Commission may, from time to time, by order published in the gazette, specify.
 
-Arousing awareness among employees of financial institutions.
+### Arousing awareness among employees of financial institutions.
 
 9. (1) Every Financial Institution and Designated Non-Financial Institution shall develop programmes to combat the laundering of the proceeds of a crime or other illegal act, and these shall include –
 
@@ -232,7 +236,7 @@ Arousing awareness among employees of financial institutions.
 
 (2) Notwithstanding the provision of this Act, the Central Bank of Nigeria, may impose a penalty of not less than N1,000,000.00 or the suspension of any license issued to the Financial Institution or Designated Non-Financial Institution for failure to comply with the provisions of subsection (1) of this section.
 
-Mandatory disclosure by financial institution.
+### Mandatory disclosure by financial institution.
 
 10. (1) Notwithstanding anything to the contrary in any other law or regulation, a Financial Institution or Designated Non-Financial Institution shall report to the Commission in writing within 7 and 30 days respectively any single transaction, lodgment or transfer of funds in excess of –
 
@@ -248,7 +252,7 @@ Mandatory disclosure by financial institution.
 
 (3) Any Financial Institution or Designated Non-Financial Institution that contravenes the provisions of this section, commits an offence and is liable on conviction to a fine of not less than N250,000 and not more than N1,000,000 for each day the contravention continues.
 
-Prohibition of numbered or anonymous accounts.
+### Prohibition of numbered or anonymous accounts.
 
 11. (1) The opening or maintaining of numbered or anonymous accounts by any person, Financial Institution or corporate body is prohibited.
 
@@ -258,13 +262,13 @@ Prohibition of numbered or anonymous accounts.
 
 (b) in the case of a Financial Institution or corporate body, a fine of not less than N10 million but not more than N50 million.
 
-Liability of Directors, etc. of financial institutions
+### Liability of Directors, etc. of financial institutions
 
 12. Where funds are blocked under subsection 7 of section 6 of this Act and there is evidence of conspiracy with the owner of the funds, the Financial Institution or the Designated Non-Financial Institution involved shall not be relieved of liability under this Act and criminal proceedings for all offences arising there from, may be brought against its director and employees involved in the conspiracy.
 
-Surveillance of bank accounts.
+### Surveillance of bank accounts.
 
-13. (1) The Commission, Agency, Central Bank of Nigeria or other regulatory authorities pursuant to an order of the Federal High Court obtained upon an ex-parte application supported by  sworn declaration made by the Chairman of the Commission or an authorised officer of the Central Bank of Nigeria or other regulatory authorities justifying the request, may in order to identify and locate proceeds, properties, objects or other things related to the commission of an offence under this Act, the Economic and Financial Crimes Commission (Establishment) Act or any other law –
+13. (1) The Commission, Agency, Central Bank of Nigeria or other regulatory authorities pursuant to an order of the Federal High Court obtained upon an ex-parte application supported by sworn declaration made by the Chairman of the Commission or an authorised officer of the Central Bank of Nigeria or other regulatory authorities justifying the request, may in order to identify and locate proceeds, properties, objects or other things related to the commission of an offence under this Act, the Economic and Financial Crimes Commission (Establishment) Act or any other law –
 
 (a) place any bank account or any other account comparable to a bank account under surveillance;
 
@@ -278,13 +282,13 @@ Surveillance of bank accounts.
 
 (4) Banking secrecy or preservation of customer confidentiality shall not be invoked as a ground for objecting to the measures set out in subsection (1) and (2) of this section or for refusing to be a witness to facts likely to constitute an offence under this Act, the Economic and Financial Crimes Commission (Establishment, Etc) Act or any other law.
 
-Determination of flow of transactions.
+### Determination of flow of transactions.
 
 14. The Commission shall in consultation with the Central Bank and the Corporate Affairs Commission determine the flow of transaction and the identities of beneficiaries under this Act including the beneficiaries of individual accounts and of corporate accounts.
 
-### PART II – OFFENCES
+## PART II – OFFENCES
 
-Money laundering offences.
+### Money laundering offences.
 
 15. (1) Any person who –
 
@@ -298,7 +302,7 @@ Money laundering offences.
 
 (2) A person who commits an offence under subsection (1) of this section, shall be subject to the penalties specified in that subsection notwithstanding that the various acts constituting the offence were committed in different countries or places.
 
-Other offences.
+### Other offences.
 
 16. (1) Without prejudice to the penalties provided under section 15 of this Act, any person who –
 
@@ -330,7 +334,7 @@ Other offences.
 
 (4) Where as a result of a serious oversight or a flaw in its internal control procedures, a Financial Institution or a person designated under subsection (1) (a) of section 9 of this Act, fails to meet any of the obligations imposed by this Act, the disciplinary authority responsible for the Financial Institution or the person’s professional body may, in addition to any penalty in this Act take such disciplinary action against the Financial Institution or persons as is in conformity with its professional and administrative regulations.
 
-Retention of proceeds of a criminal conduct.
+### Retention of proceeds of a criminal conduct.
 
 17. A person who –
 
@@ -338,7 +342,7 @@ Retention of proceeds of a criminal conduct.
 
 (b) knowing that any property either in whole or in part directly or indirectly represents another person’s proceeds of a criminal conduct, acquires or uses that property or possession of it, commits offence under this Act and is liable on conviction to imprisonment for a term not less than 5 years or to a fine equivalent to 5 times the value of the proceeds of the criminal conduct or both such imprisonment and fine.
 
-Conspiracy, aiding and abetting.
+### Conspiracy, aiding and abetting.
 
 18. A person who –
 
@@ -348,25 +352,25 @@ Conspiracy, aiding and abetting.
 
 (c) incites, procures or induces any other person by any means whatsoever to commit an offence, under this Act, commits an offence and is liable on conviction to the same punishment as is prescribed for that offence under this Act.
 
-Offences by a body corporate.
+### Offences by a body corporate.
 
 19. (1) Where an offence under this Act which has been committed by a body corporate is proved to have been committed on the instigation or with the connivance of or attributable to any neglect on the part of a director, manager, secretary, or other similar officer of the body corporate, or any person purporting to act in any such capacity, he, as well as the body corporate where applicable shall be guilty of that offence and shall be liable to be proceeded against and punished accordingly.
 
 (2) Where a body corporate is convicted of an offence under this Act, the court may order that the body corporate shall thereupon and without any further assurances, but for such order, be wound up and all its assets and properties forfeited to the Federal Government.
 
-### PART III – MISCELLANEOUS
+## PART III – MISCELLANEOUS
 
-Trial of offences.
+### Trial of offences.
 
 20. (1) The Federal High Court shall have exclusive jurisdiction to try offences under this Act.
 
 (2) In any trial for an offence under this Act, the fact that an accused person is in possession of pecuniary resources or property for which he cannot satisfactorily account and which is disproportionate to his known source of income, or that he had at or about the time of the alleged offence obtained an accretion to his pecuniary resources of property for which he cannot satisfactorily account, may be proved and may be taken into consideration by the Federal High Court as corroborating the testimony of any witness in such trial.
 
-Power to demand and obtain records.
+### Power to demand and obtain records.
 
 21. For the purpose of this Act, the Director of Investigation or an officer of the Ministry, Commission or Agency duly authorised in that behalf may demand, obtain and inspect the books and records of the Financial Institution or Designated Non-Financial Institution to confirm compliance with the provision of this Act.
 
-Obstruction of the Commission or authorised officers.
+### Obstruction of the Commission or authorised officers.
 
 22. A person who willfully obstructs the officers of the Ministry, the Commission, the Agency or ay authorised officer in the exercise of the powers conferred on the Ministry, the Commission, or the Agency by this Act commits an offence and is liable on conviction –
 
@@ -374,17 +378,17 @@ Obstruction of the Commission or authorised officers.
 
 (b) in the case of a financial institution or other body corporate, to a fine of N1,000,000.
 
-Repeal of section 13 Cap N30 LFN 2004.
+### Repeal of section 13 Cap N30 LFN 2004.
 
 23. Section 13 of the National Drug Law Enforcement Agency Act is repealed.
 
-Repeal of the Money Laundering (Prohibition) Act, 2004.
+### Repeal of the Money Laundering (Prohibition) Act, 2004.
 
 24. (1) The Money Laundering (Prohibition) Act 2004 is repealed.
 
 (2) The repeal of the enactment specified in subsection (1) of this section shall not affect anything done or purported to be done under or pursuant to that enactment.
 
-Interpretation.
+### Interpretation.
 
 25. In this Act –
 
@@ -430,7 +434,7 @@ Interpretation.
 
 (iii) exchange interest rate and index instruments,
 
-(iv) transferablesecurities, and
+(iv) transferable securities, and
 
 (v) commodity futures trading;
 
@@ -444,7 +448,7 @@ Interpretation.
 
 (l) money changing.
 
-Citation.
+### Citation.
 
 26. This Act may be cited as the Money Laundering (Prohibition) Act.
 

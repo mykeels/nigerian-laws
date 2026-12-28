@@ -1,6 +1,10 @@
-# 
+# Statutory Corporations (Pensionable Officers)(Retiring Age Limit) Act
 
-ARRANGEMENT OF SECTIONS
+CAP. S13 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 1. Age limit for all statutory corporations pensionable officers, etc.
 
@@ -16,9 +20,9 @@ STATUTORY CORPORATIONS PENSIONABLE OFFICERS (RETIRING AGE LIMIT) ACT
 
 An Act to provide for the retiring age of officers of statutory corporations subject to extension from year to year by the relevant authority.
 
-[24th May, 19727]     [Commencement.]
+[24th May, 19727] [Commencement.]
 
-1. Age limit for all statutory corporations pensionable officers, etc.
+## 1. Age limit for all statutory corporations pensionable officers, etc.
 
 (1) The retiring age limit for all pensionable officers of statutory corporations shall be sixty years.
 
@@ -28,7 +32,7 @@ An Act to provide for the retiring age of officers of statutory corporations sub
 
 (4) The foregoing provisions of this section shall have effect notwithstanding anything whatsoever to the contrary, particularly anything to the contrary in any enactment, law, regulation, rule, bye-law, order or any other instrument prescribed in relation to the conditions of service of the staff of such corporation or otherwise provided for, and such enactment, law or instrument shall be construed subject as provided under this Act with any necessary modifications.
 
-2. Power to extend services from year to year
+## 2. Power to extend services from year to year
 
 (1) Where the officer has attained the retiring age limit or immediately before his attainment of that age; on being satisfied-
 
@@ -38,17 +42,17 @@ An Act to provide for the retiring age of officers of statutory corporations sub
 
 (2) The statutory corporation may, subject to the provisions of this Act, by regulations, bye-laws, orders or other subsidiary instruments, make provisions for the conditions under which the services of pensionable officers may, subject to the foregoing provisions of this Act, be extended or continued beyond the retiring age limit.
 
-3. Interpretation
+## 3. Interpretation
 
 In this Act, unless the context otherwise requires-
 
-"statutory corporation" means a corporation established by or under any enactment;
+"statutory corporation" means a corporation established by or under any enactment;
 
-"pensionable officer" means any person employed as a member of the staff of a statutory corporation who under the conditions of service of the corporation or within the terms of his employment is entitled to a grant of pensions, gratuities, compensation, allowances, or other superannuation benefits by virtue of his employment; and
+"pensionable officer" means any person employed as a member of the staff of a statutory corporation who under the conditions of service of the corporation or within the terms of his employment is entitled to a grant of pensions, gratuities, compensation, allowances, or other superannuation benefits by virtue of his employment; and
 
-"relevant authority" means the board or authority of the statutory corporation (howsoever named) empowered under any enactment or law or as the case may be, authorized in that behalf to deal with matters concerning the conditions of service of the staff of the corporation.
+"relevant authority" means the board or authority of the statutory corporation (howsoever named) empowered under any enactment or law or as the case may be, authorized in that behalf to deal with matters concerning the conditions of service of the staff of the corporation.
 
-4. Application
+## 4. Application
 
 This Act-
 
@@ -60,11 +64,11 @@ This Act-
 
 (d) shall not be so construed as to affect any action or proceedings begun, instituted or pending before a court of law at the commencement of this Act; and any action or proceedings begun or instituted after that date shall, accordingly, abate.
 
-5. Short title
+## 5. Short title
 
 This Act may be cited as the Statutory Corporations Pensionable Officer (Retiring Age Limit) Act.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

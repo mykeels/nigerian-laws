@@ -1,8 +1,12 @@
-# COURT OF APPEAL ACT
+# Court of Appeal Act
 
-ARRANGEMENT OF SECTIONS
+CAP. C36 L.F.N. 2004
 
-### Part I: General
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
+
+### Part I : General
 
 1. Number of Justices of the Court of Appeal.
 
@@ -30,7 +34,7 @@ ARRANGEMENT OF SECTIONS
 
 13. Right of audience.
 
-### Part II: Appeals in Civil cases
+### Part II : Appeals in Civil cases
 
 14. Application of Part II
 
@@ -48,19 +52,19 @@ ARRANGEMENT OF SECTIONS
 
 21. Powers of Court of Appeal
 
-### Part III: Appeals in Criminal Cases from a Court sitting as a Court of first instance
+### Part III : Appeals in Criminal Cases from a Court sitting as a Court of first instance
 
 22. Suspension of order for restoration or payment of compensation or expenses.
 
 22. in special cases.
 
-### Part IV: Appeals in Criminal cases from a Court sitting in its appellate jurisdiction
+### Part IV : Appeals in Criminal cases from a Court sitting in its appellate jurisdiction
 
 23. Application of Part IV
 
 24. Determination of an appeal.
 
-### Part V: Procedure
+### Part V : Procedure
 
 25. Time for appealing.
 
@@ -76,7 +80,7 @@ ARRANGEMENT OF SECTIONS
 
 31. Interpretation.
 
-### Part VI: Supplemental
+### Part VI : Supplemental
 
 32. Short title.
 
@@ -86,9 +90,9 @@ An Act to establish the Court of Appeal as an intermediate Court between the Hig
 
 [NOTE: (Court of Appeal Amendment Act, 1993 – changed number of justices from forty one to fifty while the Court of Appeal Amendment Act, 2005 further increased it to seventy)]
 
-[Commencement                                 1st day of October 1976]
+[Commencement 1st day of October 1976]
 
-### Part I: General
+## Part I : General
 
 1. The number of the Justices of the Court of Appeal, including the President of that Court, shall be seventy.
 
@@ -124,7 +128,7 @@ An Act to establish the Court of Appeal as an intermediate Court between the Hig
 
 9. The Court of Appeal shall be duly constituted for the purpose of hearing and determining any appeal if it consists of at least three Justices:
 
-Providedthat nothing in this section shall preclude a Justice who does not concur in the opinion of the other Justices from delivering a dissenting opinion.
+Provided that nothing in this section shall preclude a Justice who does not concur in the opinion of the other Justices from delivering a dissenting opinion.
 
 10. A single Justice of the Court of Appeal may exercise any power vested in the Court of Appeal other than the power of final determination of any cause or matter:
 
@@ -140,7 +144,7 @@ Provided that-
 
 13. Subject to the provisions of any other enactment, in all proceedings before the Court of Appeal, the parties may appear in person or be represented by legal practitioners.
 
-### Part II: Appeals in Civil Cases
+## Part II : Appeals in Civil Cases
 
 14. This Part of this Act shall apply to the exercise of the jurisdiction of the Court of Appeal to hear appeals in civil causes or matters.
 
@@ -154,13 +158,13 @@ Provided that-
 
 18. An appeal under this Part of this Act shall not operate as a stay of execution, but the Court of Appeal may order a stay of execution either unconditionally or upon the performance of such conditions as may be imposed in accordance with rules of court.
 
-### Part III: Appeals in Criminal cases from a Court sitting as a Court of First instance
+## Part III : Appeals in Criminal cases from a Court sitting as a Court of First instance
 
 19. This Part of this Act shall apply to the exercise of the jurisdiction of the Court of Appeal to hear appeals in criminal causes or matters from decisions of the court below sitting at first instance.
 
 20. (1) The Court of Appeal on any appeal under this Part of this Act against conviction or against an order of acquittal, discharge or dismissal, shall allow the appeal if it thinks that the verdict should be set aside on the ground that it is unreasonable or cannot be supported having regard to the evidence, or that the judgment of the court below should be set aside on the ground of a wrong decision on any question of law or that on any ground there was a miscarriage of justice and in any other case, the Court of Appeal shall, subject to the provisions of subsection (3) of this section and section 21 of this Act, dismiss the appeal:
 
-Providedthat the Court of Appeal may, notwithstanding that it is of opinion that the point raised in the appeal might be decided in favour of the appellant, dismiss the appeal if it considers that no substantial miscarriage of justice has actually occurred.
+Provided that the Court of Appeal may, notwithstanding that it is of opinion that the point raised in the appeal might be decided in favour of the appellant, dismiss the appeal if it considers that no substantial miscarriage of justice has actually occurred.
 
 (2) Subject to the provisions of this Act, the Court of Appeal shall, if it allows an appeal against conviction, quash the conviction and direct a judgment and verdict of acquittal to be entered or order the appellant to be re-tried by a court of competent jurisdiction.
 
@@ -180,13 +184,13 @@ Providedthat the Court of Appeal may, notwithstanding that it is of opinion that
 
 (3) The Court of Appeal may by order annul or vary any order made by the court before which the appellant was convicted for the payment of compensation or of any other expenses of the prosecution or for the imprisonment or other punishment imposed on the person convicted or for the restoration of any property to any person although the conviction is not quashed, and the order, if annulled, shall not take effect, and, if varied, shall take effect as so varied.
 
-### Part IV: Appeals in Criminal cases from a Court sitting in its appellate jurisdiction
+## Part IV : Appeals in Criminal cases from a Court sitting in its appellate jurisdiction
 
 23. This Part of this Act shall apply to the exercise of the jurisdiction of the Court of Appeal to hear appeals from decisions of the court below in criminal causes or matters in which an appeal has been brought to the court below from some other court.
 
 24. On the hearing of an appeal under this Part of this Act, the Court of Appeal may exercise any power that could have been exercised by the court below or may order the case to be re-tried by a court of competent jurisdiction.
 
-### Part V: Procedure
+## Part V : Procedure
 
 25. (1) Where a person desires to appeal to the Court of Appeal, he shall give notice of appeal or notice of his application for leave to appeal in such manner as may be directed by rules of court within the period prescribed by the provision of subsection (2) of this section that is applicable to the case.
 
@@ -220,7 +224,7 @@ Provided that in no case shall a sentence be increased by reason of or in consid
 
 (3) The right of an appellant who is in custody to be present at the hearing of his appeal shall be subject to his paying all expenses of and incidental to his transfer to and from the place where the Court of Appeal sits for the determination of his appeal:
 
-Providedthat the Court of Appeal may direct that he be brought before the Court of Appeal in any case where, in the opinion of the Court of Appeal, his presence is advisable for the due determination of the appeal, in which event such expenses as aforesaid shall be defrayed out of general revenue.
+Provided that the Court of Appeal may direct that he be brought before the Court of Appeal in any case where, in the opinion of the Court of Appeal, his presence is advisable for the due determination of the appeal, in which event such expenses as aforesaid shall be defrayed out of general revenue.
 
 (4) An appellant who does not appear at the hearing of his appeal or application for leave to appeal by counsel, may present his appeal or argument in writing and any appeal or argument so presented shall be considered by the Court of Appeal.
 
@@ -232,7 +236,7 @@ Providedthat the Court of Appeal may direct that he be brought before the Court 
 
 30. If it appears to the Registrar that any notice of appeal against a conviction purporting to be on a ground of appeal which involves a question of law alone does not show any substantial ground of appeal, the Registrar may refer the appeal to any Justice of the Court of Appeal and such Justice may, if he is of the same opinion, direct the Registrar to refer the appeal to the Court of Appeal for summary determination, and, when the case is so referred, the Court of Appeal may if it considers that the appeal is frivolous or vexatious, and can be determined without adjourning the same for a full hearing, dismiss the appeal summarily without calling on any persons to attend the hearing or to appear for the State thereon.
 
-### Part VI: Supplemental
+## Part VI : Supplemental
 
 31. In this Act, unless the context otherwise requires-
 
@@ -242,9 +246,9 @@ Providedthat the Court of Appeal may direct that he be brought before the Court 
 
 "cause"includes any action, suit or other original proceeding between a plaintiff and a defendant or an applicant and a respondent, and any criminal proceeding;
 
-"Courtof Appeal" means the Court of Appeal established by section 217 of the Constitution of the Federal Republic of Nigeria;
+"Court of Appeal" means the Court of Appeal established by section 217 of the Constitution of the Federal Republic of Nigeria;
 
-"courtbelow" means the court from which an appeal is brought;
+"court below" means the court from which an appeal is brought;
 
 "Justice"means a Justice of the Court of Appeal and includes the President of that Court;
 
@@ -252,7 +256,7 @@ Providedthat the Court of Appeal may direct that he be brought before the Court 
 
 "matter"includes any proceeding in a court not in a cause;
 
-"thePresident" means the President of the Court of Appeal;
+"the President" means the President of the Court of Appeal;
 
 "Registrar"means the Chief Registrar of the Court of Appeal, any Senior Registrar or Registrar of the Court of Appeal or any other officer of the Court of Appeal by whatever title called exercising functions analogous to those of a Registrar of the Court of Appeal;
 

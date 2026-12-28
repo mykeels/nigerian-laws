@@ -1,216 +1,140 @@
-# 
+# Copyright Act
+
+CAP. C28 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 ___________________________________
 
 This copy integrates the following amendments
 
-1. Copyright (Amendment) Act No 98 of 1992
+1. Copyright (Amendment) Act No 98 of 1992
 
-2. Copyright (Amendment) Act No 42 of 1999
+2. Copyright (Amendment) Act No 42 of 1999
 
 And the following subsidiary legislations
 
 ____________________________________
 
-Arrangement of Section
+## Arrangement of Section
 
 ### Part 1
 
 Copyright
 
-1
+1. Works eligible for copyright.
 
-Works eligible for copyright.
+2. Copyright by virtue of nationality or domicile.
 
-2
+3. Copyright by reference to country of origin.
 
-Copyright by virtue of nationality or domicile.
+4. Copyright in works of government, State Authorities and international bodies.
 
-3
+5. General nature of copyright.
 
-Copyright by reference to country of origin.
+6. Nature of copyright in sound recording.
 
-4
+7. Nature of copyright in broadcast.
 
-Copyright in works of government, State Authorities and international bodies.
+8. Broadcasting of works incorporated in cinematograph films.
 
-5
+9. First ownership of copyright.
 
-General nature of copyright.
+10. Assignment and licence.
 
-6.
+11. Right to claim ownership.
 
-Nature of copyright in sound recording.
+12. Right to share in proceeds of sale.
 
-7.
+13. Duty of printer, etc. to keep register.
 
-Nature of copyright in broadcast.
+14. Infringement of copyright.
 
-8.
+15. Action of infringement.
 
-Broadcasting of works incorporated in cinematograph films.
+16. Conversion rights.
 
-9.
+17. Infringement actionable as breach of statutory duty.
 
-First ownership of copyright.
+18. Criminal liability.
 
-10.
-
-Assignment and licence.
-
-11.
-
-Right to claim ownership.
-
-12.
-
-Right to share in proceeds of sale.
-
-13.
-
-Duty of printer, etc. to keep register.
-
-14.
-
-Infringement of copyright.
-
-15.
-
-Action of infringement.
-
-16.
-
-Conversion rights.
-
-17.
-
-Infringement actionable as breach of statutory duty.
-
-18.
-
-Criminal liability.
-
-19.
-
-Offence by bodies corporate.
+19. Offence by bodies corporate.
 
 20
 
 Penalties for making false entries.
 
-21.
+21. Civil and criminal actions may be simultaneous.
 
-Civil and criminal actions may be simultaneous.
-
-22.
-
-Order for inspection and seizure.
+22. Order for inspection and seizure.
 
 ### Part 11
 
 Neighbouring Rights
 
-23.
+23. Performer’s right.
 
-Performer’s right.
+24. Duration of performer’s right
 
-24.
+25. Infringement of performer’s right.
 
-Duration of performer’s right
+26. Infringement of performer’s right actionable.
 
-25.
+27. Criminal liability in respect of infringement of performer’s right.
 
-Infringement of performer’s right.
+28. Protection of expressions of folklore.
 
-26.
-
-Infringement of performer’s right actionable.
-
-27.
-
-Criminal liability in respect of infringement of performer’s right.
-
-28.
-
-Protection of expressions of folklore.
-
-29.
-
-Infringement of folklore.
+29. Infringement of folklore.
 
 ### Part 111
 
 Administration of Copyright
 
-30.
+30. Establishment of the Nigerian Copyright Commission.
 
-Establishment of the Nigerian Copyright Commission.
+31. Establishment, membership and functions of the Governing Board.
 
-31.
-
-Establishment, membership and functions of the Governing Board.
-
-32.
-
-Appointment of the Director and other staff of the Commission.
+32. Appointment of the Director and other staff of the Commission.
 
 ### Part IV
 
 Miscellaneous
 
-33.
+33. Reciprocal extension of protection.
 
-Reciprocal extension of protection.
+34. Admission of affidavit evidence.
 
-34.
+35. Presumptions.
 
-Admission of affidavit evidence.
+36. Restriction of importation of printed copies.
 
-35.
+37. Regulations.
 
-Presumptions.
+38. Jurisdiction.
 
-36.
+39. Interpretation.
 
-Restriction of importation of printed copies.
+40. Repeals and transitional, etc. provisions.
 
-37.
+41. Short title.
 
-Regulations.
-
-38.
-
-Jurisdiction.
-
-39.
-
-Interpretation.
-
-40.
-
-Repeals and transitional, etc. provisions.
-
-41.
-
-Short title.
-
-First Schedule
+### First Schedule
 
 Terms of Copyright
 
-Second Schedule
+### Second Schedule
 
 Exceptions from Copyright Control
 
-Third Schedule
+### Third Schedule
 
 Special Exceptions in respect of Records of Sound Recording
 
-Fourth Schedule
+### Fourth Schedule
 
 Compulsory Licences for Translation and Reproduction of Certain Works
 
-Fifth Schedule
+### Fifth Schedule
 
 Transition and Savings Provision
 
@@ -220,11 +144,11 @@ CITATION
 
 An Act to make provisions for the definition, protection, transfer, infringement of and remedy and penalty thereof of the copyright in literary works, musical works, artistic works, cinematograph films, sound recordings, broadcast, and other ancillary matters.
 
-### Part 1
+## Part 1
 
 Copyright
 
-Works eligible for copyright.
+### Works eligible for copyright.
 
 1. (1) subject to this section, the following shall be eligible for copyright-
 
@@ -250,7 +174,7 @@ Works eligible for copyright.
 
 (4) A work shall not be ineligible for copyright by reason only that the making of the work or the doing of any act in relation to the work involved an infringement of copyright in some other work.
 
-Copyright by virtue of nationality or domicile.
+### Copyright by virtue of nationality or domicile.
 
 2. (1) Copyright shall be conferred by this section on every work eligible for copyright of which the author or, in the case of a work of joint authorship, any of the authors is at the time when the work is made, a qualified person, that is to say-
 
@@ -266,7 +190,7 @@ Provided that, when the author becomes known, the term of copyright shall be cal
 
 (4) In the case of a work of joint authorship, a reference in the First Schedule to this Act to the death of the author shall be taken to refer to the author who dies last, whether or not he is a qualified person within subsection (1) of this section.
 
-Copyright by reference to country of origin.
+### Copyright by reference to country of origin.
 
 3. (1) Copyright shall be conferred by this section on every work, which is eligible for copyright and which-
 
@@ -278,7 +202,7 @@ and which has not been the subject of copyright conferred by section 2 of this A
 
 (2) Copyright conferred on a work by this section shall have some duration as is provided by section 2 of this Act in relation to the same type of work.
 
-Copyright in works of government, State Authorities and international bodies.
+### Copyright in works of government, State Authorities and international bodies.
 
 4. (1) Copyright shall be conferred by this section on every work, which is eligible for copyright and is made by or under the direction or control of the Government, a State authority or prescribed international body.
 
@@ -296,7 +220,7 @@ a Country that is, a party to an obligation in a treaty or other international a
 
 (2) Where the question arises as to whether a country is a party to an obligation in a treaty or other international agreement to which Nigeria is also a party, a certificate from the Commission to that effect shall be conclusive proof of that fact.
 
-General nature of copyright.
+### General nature of copyright.
 
 5. (1) Subject to the exceptions specified in the Second Schedule to this Act, copyright in a work shall be exclusive right to control the doing in Nigeria of any of the following acts, that is-
 
@@ -346,7 +270,7 @@ General nature of copyright.
 
 (3) Copyright in a work of architecture shall also include the exclusive right to control the erection of any building which reproduces the whole or a substantial part of the work either in its original form or in any form recognisably derived from the original, but not the right to control the reconstruction in the same style as the original of a building to which the copyright relates.
 
-Nature of copyright in sound recording.
+### Nature of copyright in sound recording.
 
 6. (1) Copyright in a sound recording shall be exclusive right to control in Nigeria-
 
@@ -356,7 +280,7 @@ Nature of copyright in sound recording.
 
 (2) The exception specified in paragraphs (a), (h), (k), (l), and (p) of the Second Schedule to this Act shall apply to the copyright in sound recording in like manner as they apply to copyright in literary, musical or artistic work or a cinematograph film.
 
-Nature of copyright in broadcast.
+### Nature of copyright in broadcast.
 
 7. (1) Subject to this section, copyright in a broadcast shall be the exclusive right to control the doing Nigeria of any of the following acts, that is-
 
@@ -368,13 +292,13 @@ Nature of copyright in broadcast.
 
 (2) The copyright in a television broadcast shall include the right to control the taking of still photographs from the broadcast.
 
-Broadcasting of works incorporated in cinematograph films.
+### Broadcasting of works incorporated in cinematograph films.
 
 8. (1) Where the owner of the copyright in any literary, musical or artistic work authorises a person to incorporate the work in a cinematograph film and a broadcasting authority broadcasts the film, the owner of the copyright shall, in the absence of any express agreement to the contrary between the owner and that person, be deemed to have authorised the broadcast.
 
 (2) Notwithstanding subsection (10 of this section, where a broadcasting authority broadcasts a cinematograph film in which a musical work is incorporated, the owner of the right to broadcast the musical work shall, subject to this Act, be entitled to receive fair compensation from the broadcasting authority.
 
-First ownership of copyright.
+### First ownership of copyright.
 
 9. (1) Copyright conferred by sections 2 and 3 of this Act, shall vest initially in the author.
 
@@ -392,7 +316,7 @@ the copyright shall belong in the first instance to the author, unless otherwise
 
 (5) Copyright conferred by section 4 of this Act, shall vest initially in the Government on behalf of the Federal Republic of Nigeria, in the State authority on behalf of the State in question, or in the international body in question, as the case may be, and not in the author.
 
-Assignment and licence.
+### Assignment and licence.
 
 10. (1) Subject to the provisions of this section, copyright shall be transmitted by assignment, by testamentary disposition or by operation of law, as movable property.
 
@@ -414,7 +338,7 @@ Assignment and licence.
 
 (8) A testamentary disposition of material on which a work is first written or otherwise recorded shall, in the absence of any contrary indication, be presumed to include any copyright or prospective copyright in the work which is vested in the deceased.
 
-Right to claim ownership.
+### Right to claim ownership.
 
 11. (1) The author of a work in which copyright subsists has the right -
 
@@ -426,7 +350,7 @@ Right to claim ownership.
 
 (3) For the purpose of this section, "author" includes his heirs and successors-in-title.
 
-Right to share in proceeds of sale.
+### Right to share in proceeds of sale.
 
 12. (1) Notwithstanding any assignment or sale of original work, the authors or graphic works, three-dimensional works and manuscript shall have an inalienable right to share in the proceeds of any sale of that work or manuscript by public auction or through a dealer whatever the method used by the latter to carry out the operation.
 
@@ -438,7 +362,7 @@ Right to share in proceeds of sale.
 
 (5) In this section, "author" includes heirs and successors-in-title.
 
-Duty of printer, etc. to keep register.
+### Duty of printer, etc. to keep register.
 
 13. Publishers, printers, producers or manufacturers of works in which copyright subsists shall keep a register of all works produced by them showing the following, that is-
 
@@ -450,7 +374,7 @@ Duty of printer, etc. to keep register.
 
 (d) the quantity of work produced.
 
-Infringement of copyright.
+### Infringement of copyright.
 
 14. (1) Copyright is infringed by any person who without the licence or authorisation of the owner of the copyright-
 
@@ -474,7 +398,7 @@ Infringement of copyright.
 
 (b) the public records of a State, being records for storage or custody of which provision is made by law, the copyright in the work is not infringed by the making or the supplying to any person, of any reproduction of the work in pursuance of that Act or law.
 
-Action of infringement.
+### Action of infringement.
 
 15. (1) Subject to this Act, infringement of copyright shall be actionable at the suite of the owner, assignee or an exclusive licensee of the copyright, as the case may be, in the Federal High Court exercising jurisdiction in the place where the infringement occurred; and in any action for such infringement, all such relief by way of damages, injunction, accounts or otherwise shall be available in any corresponding proceedings in respect of infringement of other proprietary rights.
 
@@ -508,13 +432,13 @@ unless it is approved under section 32B of this Act to operate as a collecting s
 
 16. All infringement copies of any work in which copyright subsists, or of any substantial part thereof, and all plates, master tapes, machines, equipment or contrivances used, or intended to be used for the production of such infringing copies shall be deemed to be the property of the owner, assignee or exclusive licensee, as the case may be, of the copyright, who accordingly may take proceedings for the recovery of the possession thereof or in respect of the conversion thereof.
 
-Infringement actionable as breach of statutory duty.
+### Infringement actionable as breach of statutory duty.
 
 17. (1) An infringement of the rights conferred by section 9 and 11of this Act is actionable as a breach of statutory duty owed to the person entitled to the right.
 
 (2) In proceedings for infringement of the rights conferred by the said section 9 and 11of this Act, the person whose rights have been infringed shall be entitled to an award of damages, injunction and any other remedies as the court may deem fit to award in the circumstances.
 
-Criminal liability.
+### Criminal liability.
 
 18. (1) Any person who-
 
@@ -574,7 +498,7 @@ any anti-piracy device prescribed under this section commits an offence and is l
 
 (5) The Commission shall have power, with the consent of the Minister, to make regulations specifying the conditions necessary to give effect to the purpose of this section.
 
-Offence by bodies corporate.
+### Offence by bodies corporate.
 
 19. (1) Where an offence under this Act has been committed by a body corporate, the body corporate and every person who at the time the offence was committed was in charge of, or was responsible to the body corporate shall be deemed to be guilty of such offence and shall be liable to be proceeded against and punished accordingly:
 
@@ -598,13 +522,13 @@ Penalties for making false entries.
 
 (c) produces or tenders, or causes to be produced or tendered under this section and be liable on conviction to a fine not exceeding N10,000.
 
-Civil and criminal actions may be simultaneous.
+### Civil and criminal actions may be simultaneous.
 
 21. Notwithstanding the provisions of any law to the contrary, it shall be permissible for both criminal and civil actions to be taken simultaneously in respect of the same infringement under this Act.
 
-Order for inspection and seizure.
+### Order for inspection and seizure.
 
-22. (1) In any action for infringement of any right under this Act, where an ex parte application is made to the court, supported by affidavit, that there is reasonable cause for suspecting that there is in any house or premises any infringing copy or any plate, film or contrivance used or intended to be used for making infringing copies ir capable of being used for the purpose of making copies or any other article, book or document by means of or in relation to which any infringement under this Act has been commited, the court may issue an order upon such terms as it deems just, authorising the applicant to enter the house or premises at any reasonable time by day or night accompanied by a police officer not below the rank of an Assistant Superintendent of Police, and
+22. (1) In any action for infringement of any right under this Act, where an ex parte application is made to the court, supported by affidavit, that there is reasonable cause for suspecting that there is in any house or premises any infringing copy or any plate, film or contrivance used or intended to be used for making infringing copies ir capable of being used for the purpose of making copies or any other article, book or document by means of or in relation to which any infringement under this Act has been commited, the court may issue an order upon such terms as it deems just, authorising the applicant to enter the house or premises at any reasonable time by day or night accompanied by a police officer not below the rank of an Assistant Superintendent of Police, and
 
 (a) seize, detain and preserve any such infringing copy or contrivance;
 
@@ -612,7 +536,7 @@ Order for inspection and seizure.
 
 (2) Any person who knowingly gives false information under this section shall be guilty of an offence and liable on conviction to fine of N1,000.
 
-### Part 11
+## Part 11
 
 Neighbouring Rights
 
@@ -662,11 +586,11 @@ Provided that where the consent sought is to make a recording of the work for re
 
 27. (1) Notwithstanding the provisions of section 25 of this Act, a person who does any of the acts set out in the said section 25 shall, unless he proves to the satisfaction of the court that he did not know that this conduct was an infringement of the performer’s right, be liable on conviction-
 
-(a) in the case of an individual, to a fine not exceeding N10,000;
+(a) in the case of an individual, to a fine not exceeding N10,000;
 
-(b) in the case of a body corporate, to a fine of N50,000;
+(b) in the case of a body corporate, to a fine of N50,000;
 
-(c) in all other cases, to a fine of N100 for each copy dealt with in contravention or to imprisonment for twelve months or to both such fine and imprisonment.
+(c) in all other cases, to a fine of N100 for each copy dealt with in contravention or to imprisonment for twelve months or to both such fine and imprisonment.
 
 (2) A court before which an offence under this section is tried shall order that the recording or any other part thereof be delivered to the performer.
 
@@ -730,11 +654,11 @@ Criminal liability in respect of infringement of folklore.
 
 (3) A court before which an offence under this section is tried may order that the infringing or offending article be delivered to the Commission.
 
-### Part 111
+## Part 111
 
 Administration of Copyright
 
-Establishment of the Nigerian Copyright Commission.
+### Establishment of the Nigerian Copyright Commission.
 
 30. (1) There is hereby established a body to be known as the Nigeria Copyright Commission (hereinafter referred to as "the Commission")
 
@@ -756,7 +680,7 @@ Establishment of the Nigerian Copyright Commission.
 
 (6) Any person aggrieved by a decision of the Panel shall have a right of appeal to the Federal High Court.
 
-Establishment, membership and functions of the Governing Board.
+### Establishment, membership and functions of the Governing Board.
 
 31. (1) The Commission shall have a governing board (hereafter referred to as "the Board") which shall consist of the following members –
 
@@ -790,7 +714,7 @@ Establishment, membership and functions of the Governing Board.
 
 (3) The Board shall adopt rules governing its procedure and method of operation.
 
-Appointment of the Director and other staff of the Commission.
+### Appointment of the Director and other staff of the Commission.
 
 32. (1) There shall be for the Commission a Director- General who shall be the Chief Executive and shall be appointed by the president, Commander-in-Chief of the Armed Forces on the recommendation of the Minister.
 
@@ -804,13 +728,13 @@ Appointment of the Director and other staff of the Commission.
 
 (c) as regards any staff in whose case it decides so to do, to pay to or in respect of such staff such pensions and gratuities as are payable to persons of equivalent grade in the public service of the Federation.
 
-### Part IV
+## Part IV
 
 Miscellaneous
 
-Reciprocal extension of protection.
+### Reciprocal extension of protection.
 
-33. Where any country is a party to a treaty or other international agreement to which Nigeria is also a party and the Minister is satisfied that the country in question provides for protection of copyright in works which are protected under this Act, the Minister may by Order in the Federal Gazette extend the application of this Act in respect of any or all the works referred to in section 1 (1) of this Act-
+33. Where any country is a party to a treaty or other international agreement to which Nigeria is also a party and the Minister is satisfied that the country in question provides for protection of copyright in works which are protected under this Act, the Minister may by Order in the Federal Gazette extend the application of this Act in respect of any or all the works referred to in section 1 (1) of this Act-
 
 (a) to individuals who are citizens of or domiciled in that country;
 
@@ -820,7 +744,7 @@ Reciprocal extension of protection.
 
 (d) to broadcast and sound recordings made in that country.
 
-Admission of affidavit evidence.
+### Admission of affidavit evidence.
 
 34. (1) An affidavit made before a Commissioner for Oaths, notary public or other person competent to administer an oath in terms of the law of the country where the oath is made which-
 
@@ -844,7 +768,7 @@ shall be admitted as evidence of the facts stated therein without further proof 
 
 (2) The court before which an affidavit is produced under subsection (1) of this section shall presume, until the contrary is proved, that the statements made therein are true.
 
-Presumptions
+### Presumptions
 
 35. In any action for an infringement of copyright in a work, the following shall be presumed, in the absence of any evidence to the contrary-
 
@@ -860,7 +784,7 @@ Presumptions
 
 (f) that it was published or produced at the place and on the date appearing on the work.
 
-Restriction of importation of printed copies
+### Restriction of importation of printed copies
 
 36. (1) The owner of a copyright in any published literary, artistic or musical work or sound recording, may give notice in writing to the Department of Customs and Excise (in this section referred to as "the Department")
 
@@ -890,7 +814,7 @@ Provided that, where the owner has suffered loss as a result of any such act or 
 
 (9) This section shall have effect as if it formed part of the Customs and Excise Management Act.
 
-### Part IV
+## Part IV
 
 Miscellaneous Regulations.
 
@@ -908,7 +832,7 @@ prescribing the public officer or other authority by whom licences may be grante
 
 (4) The Commission shall, with the consent of the Minister, have power to make regulations specifying the conditions necessary for the operation of a business involving the production, public exhibition, hiring or rental of any work in which copyright subsists under this Act.
 
-Jurisdiction.
+### Jurisdiction.
 
 38. The Federal High Court shall have exclusive jurisdiction for the trial of offences or disputes under this Act.
 
@@ -940,7 +864,7 @@ Powers of the Minister give directives.
 
 38D. The Minister may give to the Commission directives a general or special character with respect to any of the functions of the Commission under this Act and it shall be the duty of the Commission to comply with such directives.
 
-Interpretation.
+### Interpretation.
 
 39. (1) In this Act, unless the context otherwise requires-
 
@@ -1042,7 +966,7 @@ Interpretation.
 
 (a) in section 36 of this Act, a period of twelve months; and
 
-(b) elsewhere in this Act, a calendar year, that is to say, a period of twelve months beginning on 1st January and ending of 31st December.
+(b) elsewhere in this Act, a calendar year, that is to say, a period of twelve months beginning on 1st January and ending of 31st December.
 
 (2) The following provisions shall apply with respect to publication, that is to say-
 
@@ -1052,7 +976,7 @@ Interpretation.
 
 (c) a publication in any country shall not be treated as being other than the first publication by reason only of an earlier publication elsewhere if the two publications took place within a period of not more than thirty days.
 
-Repeals and transitional, etc. provisions.
+### Repeals and transitional, etc. provisions.
 
 40. (1) The Copyright Act 1970 is hereby repealed.
 
@@ -1060,11 +984,11 @@ Repeals and transitional, etc. provisions.
 
 (3) The transitional and saving provisions in the Fifth Schedule to this Act shall have effect notwithstanding subsection (1) of this section or any other provisions of this Act
 
-Short title.
+### Short title.
 
 41. This Act may be cited as the Copyright Act.
 
-First Schedule
+## First Schedule
 
 Terms of Copyright
 
@@ -1072,31 +996,23 @@ Type of work
 
 Date of expiration
 
-1.
-
-Literary, musical or artistic works other than photographs.
+1. Literary, musical or artistic works other than photographs.
 
 Seventy years after the end of the year in which the author dies; in the case of government or a body corporate, seventy years after the end of the year in which the work was first published.
 
-2.
-
-Cinematograph films and photographs.
+2. Cinematograph films and photographs.
 
 Fifty years after the end of the year in which the work was first published.
 
-3.
-
-Sound recordings.
+3. Sound recordings.
 
 Fifty years after the end of the year in which the recording was first made.
 
-4.
-
-Broadcasts.
+4. Broadcasts.
 
 Fifty years after the end of the year in which the broadcasting first took place.
 
-Second Schedule
+## Second Schedule
 
 Exceptions from Copyright Control
 
@@ -1190,9 +1106,9 @@ Provided that paragraph 1 of this Schedule-
 
 9. Nothing in this Schedule shall be construed as authorising the importation of records which could not lawfully be imported apart from this Schedule; and accordingly, for the purposes of any provision of this act relating to imported articles, where the question arises whether the making of a record outside Nigeria would have constituted an infringement of copyright if the record had been made in Nigeria, that question shall be determined as if paragraph 1 of this schedule had not been enacted.
 
-10. In this Schedule "prescribed" means prescribed by Regulations made under this Schedule by the Commission and any such Regulations made for the purpose of sub-paragraph (d) of paragraph 1 of this Schedule may provide that the taking of such steps as the Commission  considers most convenient for ensuring the receipt of the royalties (by the owner of the copyright) shall be treated as constituting payment of the royalties in accordance with that paragraph.
+10. In this Schedule "prescribed" means prescribed by Regulations made under this Schedule by the Commission and any such Regulations made for the purpose of sub-paragraph (d) of paragraph 1 of this Schedule may provide that the taking of such steps as the Commission considers most convenient for ensuring the receipt of the royalties (by the owner of the copyright) shall be treated as constituting payment of the royalties in accordance with that paragraph.
 
-Fourth Schedule
+## Fourth Schedule
 
 Compulsory Licences for Translation and Reproduction of Certain Works
 
@@ -1318,7 +1234,7 @@ by the owner of the right of reproduction or by any person authorised by him in 
 
 for broadcasting such translation for the purpose of teaching or dissemination of the results of specialised, technical or scientific research to the experts in any particular field.
 
-Fifth Schedule
+## Fifth Schedule
 
 Transitional and Savings Provisions
 

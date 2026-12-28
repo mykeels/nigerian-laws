@@ -1,4 +1,12 @@
-# [Cap. M22]
+# Motor Vehicles (Third Party Insurance) Act
+
+CAP. M22 L.F.N. 2004
+
+> **Text missing.** The text of this law has not been added yet.
+>
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+[Cap. M22]
 
 ## Reference
 

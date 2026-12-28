@@ -1,16 +1,20 @@
-# 
+# National Gallery of Art Act
+
+CAP. N41 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 __________________________________________
 
-EXPLANATORY MEMORANDUM
+## Explanatory Memorandum
 
 This Act [which has been amended by the National Gallery of Art (Amendment) Act, 2004] establishes the National Gallery of Arts and other matters pursuant thereto
 
 __________________________________________
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
-1. Establishment of the National Gallery of Art.
+1. Establishment of the National Gallery of Art.
 
 2. Policy body of the gallery.
 
@@ -48,9 +52,9 @@ ARRANGEMENT OF SECTIONS
 
 19. Short title.
 
-SCHEDULE
+### Schedule
 
-Supplementary provisions relating to the Board
+Supplementary provisions relating to the Board
 
 NATIONAL GALLERY OF ART ACT
 
@@ -58,11 +62,11 @@ An Act to establish the National Gallery of Arts to serve as a repository for ar
 
 [I 993 No. 86.]
 
-[25th August, 1993]                     [Commencement.]
+[25th August, 1993] [Commencement.]
 
-National Gallery of Art Act
+National Gallery of Art Act
 
-1. Establishment of the National Gallery of Art
+## 1. Establishment of the National Gallery of Art
 
 (1) There is hereby established a body to be known as the National Gallery of Art (in this Act referred to as "the gallery").
 
@@ -76,11 +80,11 @@ National Gallery of Art Act
 
 (4) The gallery shall be a body corporate and shall have power to sue and be sued in its corporate name.
 
-2. Policy body of the gallery
+## 2. Policy body of the gallery
 
 The policy-making body of the gallery shall be the Board of Management (in this Act referred to as "the Board").
 
-3. Composition of the Board
+## 3. Composition of the Board
 
 (1) The Board of Management of the gallery shall consist of-
 
@@ -94,7 +98,7 @@ The policy-making body of the gallery shall be the Board of Management (in this 
 
 (e) one representative of the National Commission for Museums and Monuments;
 
-(f) onerepresentative of the National Council for Arts and Culture;
+(f) one representative of the National Council for Arts and Culture;
 
 (g) one representative of the Nigerian Institute of Architects;
 
@@ -104,7 +108,7 @@ The policy-making body of the gallery shall be the Board of Management (in this 
 
 (3) The provisions set out in the Schedule to this Act shall have effect with respect to the proceedings of the Board and the other matters contained therein.
 
-4. Tenure of office
+## 4. Tenure of office
 
 (1) A member of the Board shall hold office for a period of four years and on the conditions provided in the letter appointing the member, so however that-
 
@@ -116,11 +120,11 @@ The policy-making body of the gallery shall be the Board of Management (in this 
 
 (3) There shall be paid to the members of the Board such remuneration, travelling and subsistence allowances in respect of any period of time spent on the business of the Board of Management as the President may determine.
 
-5. Committees
+## 5. Committees
 
 There shall be established by the Board such working committees as may be necessary for the planning and organisation of the different activities of the gallery and the chairman of any of one such committee shall be a member of the Board.
 
-6. Functions of the gallery
+## 6. Functions of the gallery
 
 The gallery is charged with the responsibility of-
 
@@ -134,17 +138,17 @@ The gallery is charged with the responsibility of-
 
 (e) sponsoring and encouraging research into all aspects of arts;
 
-(f) organising workshops, lectures, seminars, and conferences on the theory, practice and appreciation of arts;
+(f) organising workshops, lectures, seminars, and conferences on the theory, practice and appreciation of arts;
 
 (g) establishing and maintaining a documentation centre on arts and artists; and
 
 (h) promoting excellence in the theory and practice of arts through the award of grants to artists and arts scholars.
 
-7. Power of Minister to give directives
+## 7. Power of Minister to give directives
 
 The Minister may give to the Board directives of a general character relating to particular matters with regard to the exercise by the Board of its functions under this Act and it shall be the duty of the Board to comply with the directives.
 
-8. Contents of the gallery
+## 8. Contents of the gallery
 
 The gallery shall contain examples of the following-
 
@@ -168,7 +172,7 @@ The gallery shall contain examples of the following-
 
 (j) works of art.
 
-9. Powers of the gallery
+## 9. Powers of the gallery
 
 The gallery shall have power to-
 
@@ -176,7 +180,7 @@ The gallery shall have power to-
 
 (b) sell, let, lease or otherwise dispose of property vested in the gallery but no work of art in the collection of the gallery shall be sold or disposed of in anyway.
 
-10. Fund of the gallery
+## 10. Fund of the gallery
 
 (1) The gallery shall establish and maintain a fund which shall be applied towards the promotion of the objectives of the gallery.
 
@@ -190,7 +194,7 @@ The gallery shall have power to-
 
 (d) such funds as may be collected or received by the gallery from other sources and the gallery's own sources of revenue.
 
-11. Power of the Board to accept gifts
+## 11. Power of the Board to accept gifts
 
 (1) The Board shall have power-
 
@@ -206,7 +210,7 @@ The gallery shall have power to-
 
 (3) A contribution made or raised shall be considered a deductible expense in computing business profit for tax purposes.
 
-12. Director and other staff of the gallery
+## 12. Director and other staff of the gallery
 
 (1) The President shall appoint a director for the gallery who shall-
 
@@ -214,19 +218,19 @@ The gallery shall have power to-
 
 (b) be responsible for the day-to-day administration of the gallery;
 
-(c) keep records  and conduct correspondence of the gallery  ; and
+(c) keep records and conduct correspondence of the gallery ; and
 
-(d) carry out such other duties as the Board may, from time to time, direct.
+(d) carry out such other duties as the Board may, from time to time, direct.
 
 (2) The Board may appoint such other staff to assist the gallery in the performance of its functions under this Act.
 
-13. Service in the gallery to be pensionable
+## 13. Service in the gallery to be pensionable
 
 (1) Notwithstanding the provisions of the Pensions Act, service in the gallery shall be approved service for the purposes of that Act and accordingly, officers and other persons employed in the gallery shall be entitled to such pensions, gratuities and other retirement benefits as are prescribed under the Pensions Act, so however that nothing in this Act shall prevent the appointment of a person to any office on terms which preclude the grant of a pension and gratuity in respect of that office.
 
-(2) For the purposes of the application of the provisions of the Pensions Act, any power exercisable under the Act by a Minister or other authority of the Government of the Federation, other than the power to make regulations under section 23 of the Act, is hereby vested in and shall be exercisable by the gallery and not by any other person or authority.
+(2) For the purposes of the application of the provisions of the Pensions Act, any power exercisable under the Act by a Minister or other authority of the Government of the Federation, other than the power to make regulations under section 23 of the Act, is hereby vested in and shall be exercisable by the gallery and not by any other person or authority.
 
-14. Annual estimates and accounts
+## 14. Annual estimates and accounts
 
 (1) The Board shall not, later than 31 October in each year, cause to be prepared and submitted to the President for consideration and approval, an estimate of the income and expenditure of the gallery for the next succeeding year.
 
@@ -234,11 +238,11 @@ The gallery shall have power to-
 
 (3) The accounts of the gallery shall be audited not later than six months after the end of each year by auditors appointed by the Board from the list of auditors and in accordance with the guidelines supplied by the Auditor-General for the Federation.
 
-15. Annual report
+## 15. Annual report
 
 The gallery shall, not later than 30 September in each year, prepare and submit to the President through the Board, a report on the activities of the gallery during the preceding year, in such form as the Minister shall determine.
 
-16. Power of State to establish, etc., gallery
+## 16. Power of State to establish, etc., gallery
 
 The Government of a State or a local government may establish a gallery for the State or local government area and shall have power to make laws or bye-laws for the-
 
@@ -250,11 +254,11 @@ The Government of a State or a local government may establish a gallery for the 
 
 (d) disbursement of funds raised for works of art.
 
-17. Regulations
+## 17. Regulations
 
 The Minister may make regulations as may be necessary or expedient for giving full effects to the provisions of this Act.
 
-18. Interpretation
+## 18. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -262,17 +266,17 @@ In this Act, unless the context otherwise requires-
 
 "Minister" means the Minister charged with responsibility for art.
 
-19. Short title
+## 19. Short title
 
 This Act may be cited as the National Gallery of Art Act.
 
-SCHEDULE
+## Schedule
 
 [Section 3 (3).]
 
-Supplementary provisions relating to the Board and the Agency
+Supplementary provisions relating to the Board and the Agency
 
-Proceedings of the Board
+Proceedings of the Board
 
 1. Subject to this Act and section 27 of the Interpretation Act, the Board may make standing orders regulating the proceedings of the Board and any committee thereof.
 
@@ -284,13 +288,13 @@ Proceedings of the Board
 
 Committees
 
-5. (1) Subject to its standing orders, the Board may appoint such number of standing and ad hoc committees as it thinks fit to consider and report on any matter with which the gallery is concerned.
+5. (1) Subject to its standing orders, the Board may appoint such number of standing and ad hoc committees as it thinks fit to consider and report on any matter with which the gallery is concerned.
 
 (2) Every committee appointed under the provisions of sub-paragraph (I) of this paragraph shall be presided over by a member of the Board and shall be made up of such number of persons, not necessarily members of the Board, as the Board may determine in each case.
 
 6. The decision of a committee shall be of no effect until it is confirmed by the Board.
 
-National Gallery of Art Act
+National Gallery of Art Act
 
 Miscellaneous
 
@@ -310,7 +314,7 @@ Miscellaneous
 
 11. A member of the Board or committee who has a personal interest in a contract or an arrangement entered into or proposed to be considered by the Board or committee shall forthwith disclose his interest to the Board or committee and shall not vote on any question relating to the contract or arrangement.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

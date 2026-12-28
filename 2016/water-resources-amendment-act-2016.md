@@ -1,8 +1,12 @@
-# EXPLANATORY MEMORANDUM
+# Water Resources (Amendment) Act, 2016
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Explanatory Memorandum
 
 This Act amends the Water Resources Act Cap. WS, Laws of the Federation of Nigeria. 2004 to review upward the stipulated fines and penalties for offences under the Act.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 Section:
 
@@ -20,11 +24,11 @@ Commencement.
 
 ENACTED by the National Assembly of the Federal Republic of Nigeria—
 
-Amendment of Cap. W2. LFN, 2004
+## Amendment of Cap. W2. LFN, 2004
 
 1. The Water Resources Act Cap. W2, Laws of the Federation of Nigeria. 2004 (in this Act referred to as “the Principal Act” is amended as set out in this Act.
 
-Amendment of section 18 (1)
+## Amendment of section 18 (1)
 
 2. Section 18 (1) of the Principal Act is amended by amended by substituting for—
 
@@ -36,7 +40,7 @@ Amendment of section 18 (1)
 
 (b) the words. “six months”, the words, “one year”
 
-Citation.
+## Citation.
 
 3. This Act may be cited as the Water Resources (Amendment) Act. 2016.
 

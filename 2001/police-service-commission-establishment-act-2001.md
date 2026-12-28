@@ -1,12 +1,16 @@
-# THE POLICE SERVICE COMMISSION (ESTABLISHMENT) ACT
+# Police Service Commission (Establishment) Act, 2001
 
-EXPLANATORY MEMORANDUM
+Act No. 1 of 2001
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Explanatory Memorandum
 
 This Act Establishes the Police Service Commission, which is charge with responsibility, among other things to appoint persons to offices (Other than the office of the Inspector-General of Police) in Nigeria Police Force and to dismiss and exercise disciplinary control over any person holding office in the Nigeria Police Force (other than the Inspector –General of Police).
 
 [Published as supplement to the Federal Republic of Nigeria Official Gazette No 15, Vol. 87 of 14th March 2001 as Act No 1 of 2001.]
 
-ARRANGEMENT OF CLAUSES
+## Arrangement of Clauses
 
 1. Establishment of the Police Service Commission
 
@@ -38,7 +42,7 @@ ARRANGEMENT OF CLAUSES
 
 15. Annual Estimates and Expenditure
 
-16     Quarterly Report
+16 Quarterly Report
 
 17. Annual Report
 
@@ -52,7 +56,7 @@ ARRANGEMENT OF CLAUSES
 
 22. Restriction on Execution against Property of the Commission
 
-23. Indemnityof Officers
+23. Indemnity of Officers
 
 24. Transitional Provisions
 
@@ -62,7 +66,7 @@ ARRANGEMENT OF CLAUSES
 
 27. Citation
 
-SCHEDULE
+### Schedule
 
 POLICE SERVICE COMMISSION (ESTABLISHMENT) ACT 2001, 2001 No. 1
 
@@ -72,9 +76,9 @@ An act to establish the Police Service Commission, which shall be charged with r
 
 ENACTED BY THE NATIONAL ASSEMBLY OF THE FEDERAL REPUBLIC OF NIGERIA –
 
-### PART I-ESTABLISHMENT, ETC OF THE POLICE SERVICE COMMISSION
+## PART I -ESTABLISHMENT, ETC OF THE POLICE SERVICE COMMISSION
 
-PoliceService Commission
+Police Service Commission
 
 1. - (1) There is hereby established a body to be known as the Police Service Establishment of the Commission (In this Act referred to as “the Commission”).
 
@@ -144,9 +148,9 @@ Management
 
 (2) A member may resign his appointment by a notice in writing under his hand addressed to the President and that member shall on the date of the receipt of the notice by the President cease to be a member of the Commission.
 
-### PART II - FUNCTIONS AND POWERS OF THE COMMISSION
+## PART II - FUNCTIONS AND POWERS OF THE COMMISSION
 
-Functions of the Commission
+### Functions of the Commission
 
 6.-(1) The Commission shall-
 
@@ -166,17 +170,17 @@ Functions of the Commission
 
 (2) The Commission shall not be subject to the direction, control or supervision of any other authority or person in performance of its functions other than as is prescribed in this Act.
 
-Powers of the Commission
+### Powers of the Commission
 
 7. The Commission shall have power to-
 
-(a) pay the staff of the Commission such remuneration and allowances as are payable to persons of equivalent grades in the  Civil Service of the Federation;
+(a) pay the staff of the Commission such remuneration and allowances as are payable to persons of equivalent grades in the Civil Service of the Federation;
 
 (b) enter into such contracts as may be necessary or expedient for the discharge of its functions and ensure the efficient performance of the functions of the Commission; and
 
 (c) do such other things as are necessary and expedient for the efficient performance of the functions of the Commission.
 
-Powersof the delegation
+### Powers of the delegation
 
 8. The Commission may, subject to such conditions as it may think fit, delegate any of its powers under this Act-
 
@@ -184,11 +188,11 @@ Powersof the delegation
 
 (b) to a Committee consisting of such number of persons, one of whom shall be named as Chairman, as may be prescribed by the Commission .
 
-### PART III-STRUCTURE OF THE COMMISSION
+## PART III -STRUCTURE OF THE COMMISSION
 
 Departments
 
-9.-(1) There shall be establishment in the headquarters of the     Establishment of Commission the following Departments-
+9.-(1) There shall be establishment in the headquarters of the Establishment of Commission the following Departments-
 
 (a) the Department of Administration and Personnel Management;
 
@@ -202,9 +206,9 @@ Departments
 
 (2) The Commission may, with the approval of the President, Increase the number of Departments as it may deem necessary and expedient to facilitate the realization of the objectives of the Commission.
 
-### PART IV-STAFF
+## PART IV -STAFF
 
-Appointment of Secretary to the Commission etc.
+### Appointment of Secretary to the Commission etc.
 
 10.-(1)There shall be for the Commission, a Secretary to the Commission who shall-
 
@@ -246,9 +250,9 @@ Service in the Commission to be Pensionable,
 
 (4) For the purposes of the application of the provisions of the Pensions Act, any power exercisable there under by the Minister or other authority of the Government of the Federation, other than the power to make regulations under Section 23 thereof, is hereby vested in and shall be exercisable by the Commission and not by any other person or authority.
 
-### PART V-FINANCIAL PROVISIONS.
+## PART V -FINANCIAL PROVISIONS.
 
-Funds of the Commission
+### Funds of the Commission
 
 12.-(1) The Commission shall establish and maintain a fund from which shall be defrayed all expenditure incurred by the Commission.
 
@@ -266,9 +270,9 @@ Funds of the Commission
 
 (b) requiring the keeping of proper accounts and records for the purpose of the Fund in such form as may be specified in the rules.
 
-Expenditure of the Commission
+### Expenditure of the Commission
 
-13. The Commission shall apply the proceeds of the Fund established       pursuant to Section 12 of this Act to-
+13. The Commission shall apply the proceeds of the Fund established pursuant to Section 12 of this Act to-
 
 (a) the cost of administration of the Commission;
 
@@ -282,13 +286,13 @@ Expenditure of the Commission
 
 (f) undertake such other activities as are connected with all or any of the functions of the Commission under this Act.
 
-Gifts to the Commission
+### Gifts to the Commission
 
-14.-(1)The Commission may accept gifts of land, money or other property on        such terms and conditions, if any, as may be specified by the person or organization making the gift.
+14.-(1)The Commission may accept gifts of land, money or other property on such terms and conditions, if any, as may be specified by the person or organization making the gift.
 
 (2) The Commission shall not accept any gift if the conditions attached thereto are inconsistent with the functions of the Commission under this act.
 
-AnnualEstimates and expenditure
+### Annual Estimates and expenditure
 
 15. - (1) The Commission shall, not later than 30th September in each year, submit to the President an estimate of the expenditure and income of the Commission during the next succeeding year.
 
@@ -298,13 +302,13 @@ Quarterly Report
 
 16. The Commission shall, at the end of every quarter in each year submit to the President a report on the activities and administration of the Commission.
 
-Annual Report.
+### Annual Report.
 
 17.-(1)The Commission shall prepare and submit to the President, not later than 30th June in each year, a report in such form as the President may direct on the activities of the Commission during the immediately preceeding year, and shall include in the report a copy of the audited accounts of the Commission for that year and the auditor’s report thereon
 
 (2) The President, upon receipt of the report referred to in subsection (1) of this section, cause a copy of the report and the audited accounts of the Commission and the auditor’s report thereon to be submitted to each House of the National Assembly.
 
-### PART VI MISCELLANEOUS
+## PART VI MISCELLANEOUS
 
 Offices and the Commission
 
@@ -316,7 +320,7 @@ Offices and the Commission
 
 (2) The Commission may, subject to the Land Use Act, sell or lease out any office or premises held by it, which office or premises is no longer required for the performance of its functions under this Act.
 
-Directives by the President
+### Directives by the President
 
 19. Subject to the provisions of this Act, the President, may give to the Commission directives of a general nature or relating generally to matters of policy with regard to the performance by the Commission of its functions and it shall be the duty of the Commission to comply with the directives.
 
@@ -334,25 +338,25 @@ Limitations of Suits against the Commission
 
 (4) the notice referred to in Subsection(3) of this section shall clearly and explicitly state the cause of action, the particulars of the claim, the name and place of abode of the intending plaintiff and the relief, which he claims.
 
-Serviceof Documents.
+### Service of Documents.
 
-21.-   A notice, summons or other document required or authorized to be served upon the Commission under the provisions of this Act or any other law or enactment may be served by delivering it to the Secretary or by sending it by registered post and addressed to the Secretary at the principal office of the Commission.
+21.- A notice, summons or other document required or authorized to be served upon the Commission under the provisions of this Act or any other law or enactment may be served by delivering it to the Secretary or by sending it by registered post and addressed to the Secretary at the principal office of the Commission.
 
-Restrictionon execution against property of the Commission
+### Restriction on execution against property of the Commission
 
 22.-(1) In any action or suit against the Commission, no execution or attachment of process in the nature thereof shall be issued against the Commission.
 
-(2) Any sum of money which may by the judgement of any court be awarded against property of the Commission shall, subject to any direction given by court where notice of appeal   of the said judgement has been given, be paid from the general reserve fund of the Commission.
+(2) Any sum of money which may by the judgement of any court be awarded against property of the Commission shall, subject to any direction given by court where notice of appeal of the said judgement has been given, be paid from the general reserve fund of the Commission.
 
-Indemnityof Officers.
+### Indemnity of Officers.
 
 23. A member of the Commission, the Secretary, any officer or employee of the Commission shall be indemnified out of the assets of the Commission against any proceeding, whether civil or criminal, in which judgement is given in his favour or in which is acquitted, if any such proceeding is brought against him in his capacity as a member of the Commission, the Secretary, officer or employee of the Commission.
 
-24. Any person who, immediately before the coming into force of this Act is the holder of     Transitional any office in the Nigeria Police Force shall on the commencement of this Act, continue in provisions office and be deemed to have  been appointed to his office by the Commission under this Act.
+24. Any person who, immediately before the coming into force of this Act is the holder of Transitional any office in the Nigeria Police Force shall on the commencement of this Act, continue in provisions office and be deemed to have been appointed to his office by the Commission under this Act.
 
 25. The Commission may, with the approval of the President make regulations, Regulations generally for the purposes of giving full effect to this Act.
 
-Interpretations.
+### Interpretations.
 
 26. In this Act, unless the context otherwise requires
 
@@ -364,7 +368,7 @@ Interpretations.
 
 “ Secretary” means Secretary to the Commission appointed pursuant to Section 10 of this Act.
 
-Citation
+### Citation
 
 27. This Act may be cited as the Police Service Commission (Establishment Etc.) Act, 2001.
 
@@ -386,7 +390,7 @@ Proceedings of the Commission
 
 COMMITTEES
 
-3.-(1) The Commission may appoint one or more Committees to carryout, on behalf of the Commission, such functions as the Commission may determine.
+3.-(1) The Commission may appoint one or more Committees to carry out, on behalf of the Commission, such functions as the Commission may determine.
 
 (2) A Committee appointed under this paragraph shall consist of such number of persons as may be determined by the Commission and a person shall hold office on the Committee in accordance with the terms of his appointment.
 
@@ -396,7 +400,7 @@ MISCELLANEOUS
 
 4.-(1) The fixing of the seal of the Commission shall be authenticated by the signatures of the Chairman or any other member of the Commission generally or specifically authorized by the Commission to act for that purpose and the Secretary.
 
-(2) Any contract or instrument which, if made or executed by a person not being a body  corporate, would not be required to be under seal may be made or executed on behalf of the Commission by the Secretary or any person generally or specifically authorized by the Commission to act for that purpose.
+(2) Any contract or instrument which, if made or executed by a person not being a body corporate, would not be required to be under seal may be made or executed on behalf of the Commission by the Secretary or any person generally or specifically authorized by the Commission to act for that purpose.
 
 (3) A document purporting to be duly executed under the seal of the Commission shall be received in evidence and shall, unless and until the contrary is proved, be presumed to be so executed.
 

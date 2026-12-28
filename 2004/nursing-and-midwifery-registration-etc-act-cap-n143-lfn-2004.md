@@ -1,16 +1,24 @@
-# FORM E
+# Nursing and Midwifery (Registration, etc.) Act
+
+CAP. N143 L.F.N. 2004
+
+> **Incomplete.** Only part of this law is here.
+>
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+FORM E
 
 [Regulation11 (3) (c)]
 
-Applicationto sit for examination in the case of subjects leading to inclusion in supplementary part of the register
+Application to sit for examination in the case of subjects leading to inclusion in supplementary part of the register
 
-Tothe Secretary-General
+To the Secretary-General
 
-Nursingand Midwifery Council of Nigeria
+Nursing and Midwifery Council of Nigeria
 
 Lagos
 
-(Thisform is to be completed on behalf of the candidate by the principal/Senior Tutor and Matron/Senior Nursing Superintendent)
+(This form is to be completed on behalf of the candidate by the principal/Senior Tutor and Matron/Senior Nursing Superintendent)
 
 I hereby certify that………………………………………………………………………………………………………………………………….. (here state name of candidate)
 
@@ -22,15 +30,15 @@ Entered………………………………………………………………�
 
 On…………………………………………………………………………..and has completed the stipulated training as indicated hereunder.
 
-*He/She is sitting for the ………………………………………………………………attempt and during the period of training *he/she had………………………………………………days of Sick-Leave and ………………………..days of Vacation Leave.
+\*He/She is sitting for the ………………………………………………………………attempt and during the period of training \*he/she had………………………………………………days of Sick-Leave and ………………………..days of Vacation Leave.
 
-Duringthe whole time, his/her conduct has been satisfactory.
+During the whole time, his/her conduct has been satisfactory.
 
-CLINICALEXPERIENCE (in weeks)
+CLINICAL EXPERIENCE (in weeks)
 
 *Delete words not applicable
 
-Applicationfor restoration of name to the register of nurses
+Application for restoration of name to the register of nurses
 
 To the Registrar,
 
@@ -48,7 +56,7 @@ I, …………………………………………………………………�
 
 (c) That on ………………………….day of ……………………………………20……………………………….. I was accused of……………………………………………………by …………………………………………………………
 
-(herestate the accuser)
+(here state the accuser)
 
 (d) That an inquiry was conducted following which the Nursing Council of Nigeria directed the removal of my name from the Register of Nurses.
 
@@ -76,11 +84,11 @@ FORM J
 
 [Regulation 20 (2)]
 
-Statutorydeclaration in support of application for restoration of names to nurses register
+Statutory declaration in support of application for restoration of names to nurses register
 
-I,theundersigned………………………………………………………………………………………………………………….
+I,the undersigned………………………………………………………………………………………………………………….
 
-of…………………………………………………………………………………………………………………………………………….declarethat the following are the facts of my case and the grounds on which I seek the restoration to the Register of Nurses –
+of…………………………………………………………………………………………………………………………………………….declare that the following are the facts of my case and the grounds on which I seek the restoration to the Register of Nurses –
 
 1. On the …… day of ………………………………………………20…………………… my name was duly entered in the Register of Nurses by virtue of the following qualification:…………………..
 
@@ -110,7 +118,7 @@ of……………………………………………………………………
 
 Signed………………………………………….……………………
 
-Declaredat…………………day of ……………………………..20…………………………
+Declared at…………………day of ……………………………..20…………………………
 
 Before me
 
@@ -126,7 +134,7 @@ FORM K
 
 [Regulation 20 (3).]
 
-Certificatein support of application for restoration of name to
+Certificate in support of application for restoration of name to
 
 I,…………………………………………………………………………………………………………………………………………………
 
@@ -136,11 +144,11 @@ certify as:
 
 1. That I have been acquainted with…………..……………………………………………………………………..
 
-(herestate name of Applicant)
+(here state name of Applicant)
 
 Since*…………………………………………………………………………………………………………………………
 
-2. That thesaid…………………………………………………………………………………………………………………….
+2. That the said…………………………………………………………………………………………………………………….
 
 Is the person whose name formerly stood in the Nurses Register with the following address and qualification:
 
@@ -168,7 +176,7 @@ _________________________________________________________________________
 
 ________________________________
 
-SECOND SCHEDULE
+## Second Schedule
 
 [Regulation 24.]
 

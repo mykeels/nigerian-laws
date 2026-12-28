@@ -1,6 +1,10 @@
-# 
+# Medical Rehabilitation Therapists (Registration, etc.) Act
 
-ARRANGEMENT OF SECTIONS
+CAP. M9 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 The Board
 
@@ -68,29 +72,29 @@ Discipline
 
 28. Short title.
 
-SCHEDULES
+### Schedules
 
-FIRST SCHEDULE
+### First Schedule
 
 Membership of the Board, etc.
 
-SECOND SCHEDULE
+### Second Schedule
 
 Supplementary provisions relating to the Disciplinary Committee and the Investigating Panel
 
-THIRD SCHEDULE
+### Third Schedule
 
-Accepted minimum qualification for the purpose of registration on  the register established under this Act
+Accepted minimum qualification for the purpose of registration on the register established under this Act
 
 MEDICAL REHABILITATION THERAPISTS (REGISTRATION, ETe.) ACT
 
 An Act to establish the Medical Rehabilitation Therapists Registration Board and to make incidental provisions therefore.
 
-[30th September, 1988]                                              [Commencement.]
+[30th September, 1988] [Commencement.]
 
 The Board
 
-1. Establishment of the Medical Rehabilitation Therapists Registration Board
+## 1. Establishment of the Medical Rehabilitation Therapists Registration Board
 
 There is hereby established for physiotherapists, chiropractors, occupational therapists, osteopaths and speech therapists a body to be known as the Medical Rehabilitation Therapists Registration Board (in this Act referred to as the "Board") which shall be charged with the duty to—
 
@@ -102,7 +106,7 @@ There is hereby established for physiotherapists, chiropractors, occupational th
 
 (d) performing the other functions conferred on the Board by this Act.
 
-2. Membership of the Board
+## 2. Membership of the Board
 
 (1) The Board shall comprise the following members-
 
@@ -128,7 +132,7 @@ There is hereby established for physiotherapists, chiropractors, occupational th
 
 (3) The provisions of the First Schedule to this Act shall have effect with respect to the matters therein mentioned.
 
-3. Fund of the Board
+## 3. Fund of the Board
 
 (1) The fund of the Board shall consist 01'-
 
@@ -144,17 +148,17 @@ There is hereby established for physiotherapists, chiropractors, occupational th
 
 (c) any other expenses incurred by the Board in the discharge of its functions under this Act.
 
-4. Financial provisions
+## 4. Financial provisions
 
 (1) The Board shall prepare and submit to the Minister not later than the 30th day of September of the year in which this Act comes into force (so however that the Minister may, if he considers it necessary, extend the period) and of each subsequent year, an estimate of its income and expenditure during the next succeeding financial year.
 
 (2) The Board shall keep proper accounts in respect of each financial year and proper records in relation to those accounts and shall cause its accounts to be audited within six months after the end of each financial year to which the accounts relate.
 
-Control of the Board by the Minister
+## Control of the Board by the Minister
 
 5. The Minister may give to the Board directions of a general character or relating generally to particular matters (but not to any individual person or case) with regard to the exercise by the Board of its functions and it shall be the duty of the Board to comply with the directions.
 
-6. Registrar and other staff of the Board
+## 6. Registrar and other staff of the Board
 
 (1) It shall be the duty of the Board to appoint a member of any of the professions who has been qualified as a member of that profession for not less than twelve years to be the registrar for the purposes of this Act.
 
@@ -168,7 +172,7 @@ Control of the Board by the Minister
 
 Registration
 
-7. Preparation and maintenance of register
+## 7. Preparation and maintenance of register
 
 (1) It shall be the duty of the registrar to prepare and maintain, in accordance with rules made by the Board under this section, a register of the names, addresses, approved qualifications and of such other particulars as may be specified of all persons who are entitled in accordance with the provisions of this Act to be registered as members of the relevant profession and who apply in the specified manner to be so registered.
 
@@ -198,7 +202,7 @@ Registration
 
 (b) upon the expiration of that period sends in like manner to the person in question a second letter and receives no reply to that letter within three months from the date of posting it, the registrar may remove the particulars relating to the person in question from the register but the Board may direct the registrar to restore to the register any particulars removed there from under this subsection.
 
-8. Publication of register and list of corrections
+## 8. Publication of register and list of corrections
 
 (1) It shall be the duty of the registrar-
 
@@ -212,7 +216,7 @@ Registration
 
 (3) A document purporting to be a print of an edition of a register published under this section by authority of the registrar in the current year or documents purporting to be prints of an edition of a register so published in the current year, shall (without prejudice to any other mode of proof) be admissible in any proceedings as evidence that any person specified in the document, or the documents read together, as being registered is so registered and that any person not so specified is not so registered.
 
-9. Registration
+## 9. Registration
 
 (1) Subject to section 26 of this Act and to rules made under section 7 (2) hereof, a person shall be entitled to be registered under this Act and being so registered to receive a registration certificate if-
 
@@ -242,7 +246,7 @@ Registration
 
 (5) Subject to section 26 of this Act and to rules made under section 7 (2) hereof, a person shall be entitled to be temporarily registered under this Act in cases specified in section 10 of this Act.
 
-10. Temporary registration
+## 10. Temporary registration
 
 (1) Where a person satisfies the Board-
 
@@ -296,7 +300,7 @@ Training
 
 (b) not later than seven days before its publication as aforesaid send a copy of the instrument to the Minister.
 
-12. Supervision of instruction and examinations leading to approved qualifications
+## 12. Supervision of instruction and examinations leading to approved qualifications
 
 (1) It shall be the duty of the Board to keep itself informed of the nature of-
 
@@ -314,7 +318,7 @@ Training
 
 (3) On receiving a report made in pursuance of this section, the Board shall as soon as may be, send a copy of the report to the person appearing to the Board to be in charge of the institution or responsible for the examinations to which the report relates not being more than one month beginning with the date of the request.
 
-13. Power of the Board to consider matters relating to training
+## 13. Power of the Board to consider matters relating to training
 
 (1) The Board may consider and if it thinks fit, report to the Minister upon all matters relating to the professional and technical training and other qualifications required for admission to the profession under this Act and the conditions of practice after registration.
 
@@ -322,25 +326,25 @@ Training
 
 Privileges of registered persons and offences by unregistered persons
 
-14. Certificate invalid if given by unregistered person
+## 14. Certificate invalid if given by unregistered person
 
 A certificate required by any written law from any class of persons for whom a register is maintained under this Act shall not be valid unless the person signing it is registered in accordance with this Act.
 
-15. Appointment not to be held by unregistered person
+## 15. Appointment not to be held by unregistered person
 
 (1) Subject to the provisions of this Act, no person, not being registered on the register, shall be entitled to hold any appointment in the public or private establishment, body or institution, if the holding of such appointment involves the performance by him in Nigeria of any duty pertaining to the relevant profession for gain.
 
 (2) Nothing in this section or in any other provisions of this Act shall prevent a person from holding any appointment referred to in subsection (1) of this section while he is undergoing training for the purpose of becoming qualified for registration under this Act under the supervision of persons who are registered on the appropriate register.
 
-16. Prohibition of falsely professing to be a registered person
+## 16. Prohibition of falsely professing to be a registered person
 
 Any person, not being registered on the register established under section 7 of this Act, who holds himself out to be so registered or uses any name, title, description or symbol calculated to lead any person to infer that he is so registered, shall be guilty of an offence and liable on conviction for a first offence to a fine of not less than one hundred naira and not more than two hundred naira or to imprisonment for a term of six months or to both such tine and imprisonment and on conviction for a second or any subsequent offence to imprisonment for a term of not less than one year and not more than three years.
 
-17. Recovery of fees
+## 17. Recovery of fees
 
 No remuneration shall be recoverable by legal proceedings in respect of any act pertaining to the profession of a registered person when performed by a person who is prohibited from performing such act for gain.
 
-18. Miscellaneous supplementary provisions
+## 18. Miscellaneous supplementary provisions
 
 (1) If any person for the purpose of procuring the registration of any name, qualification or other matter-
 
@@ -354,13 +358,13 @@ No remuneration shall be recoverable by legal proceedings in respect of any act 
 
 (4) When an offence under this Act which has been committed by a body corporate is proved to have been committed with the connivance or to be attributable to any neglect on the part of any director, manager, secretary or other similar officer of the body corporate or any person purporting to act in any such capacity, he as well as the body corporate shall be deemed to be guilty of that offence and shall be liable to be prosecuted and punished accordingly.
 
-19. Burden of proof
+## 19. Burden of proof
 
 In any criminal proceedings against any person upon a charge of having performed an act which constitutes an offence if performed by an unregistered person, the person charged shall be deemed to be unregistered unless he proves the contrary,
 
 Discipline
 
-20. Establishment of the Disciplinary Committee and the Investigating Panel
+## 20. Establishment of the Disciplinary Committee and the Investigating Panel
 
 (1) There shall be established a Disciplinary Committee 10 be known as the Medical Rehabilitation Therapists Practitioners Disciplinary Committee (in this Act referred to as "the Disciplinary Committee") which shall be charged with the duty of considering and determining any case referred to it by the Panel established by the following provisions of this Act.
 
@@ -378,7 +382,7 @@ Provided that a member of the Disciplinary Committee shall not be a member of th
 
 (5) The provisions of the Second Schedule to this Act shall so far as applicable to the Disciplinary Committee and the Investigating Panel respectively have effect with respect to those bodies.
 
-21. Proceedings of the Disciplinary Committee
+## 21. Proceedings of the Disciplinary Committee
 
 (1) At any meeting of the Disciplinary Committee three members shall form a quorum.
 
@@ -388,7 +392,7 @@ Provided that a member of the Disciplinary Committee shall not be a member of th
 
 (4) At all meetings of the Disciplinary Committee each member present shall have one vote on a question proposed for decision by the Disciplinary Committee and, in the event of an equality of votes, the chairman shall have, in addition to a deliberate vote, a casting vote.
 
-22. Penalties for unprofessional conduct
+## 22. Penalties for unprofessional conduct
 
 (1) Where-
 
@@ -420,7 +424,7 @@ Provided that a member of the Disciplinary Committee shall not be a member of th
 
 (5) A certificate under the hand of the chairman that any costs have been ordered to be paid by a person under this section shall be conclusive evidence thereof.
 
-23. Restoration of registration
+## 23. Restoration of registration
 
 (1) Where the name of a person has been struck off from the register in pursuance of a direction given under section 22 of this Act, the Disciplinary Committee may, if it thinks fit, at any time direct the restoration of the name of such person to the register.
 
@@ -428,15 +432,15 @@ Provided that a member of the Disciplinary Committee shall not be a member of th
 
 (3) There shall be payable to the Board by any person on the restoration of his name to a register in pursuance of a direction given under this section the like as would be payable by that person on first becoming registered on that register.
 
-24. Striking off entries from the register on grounds of fraud or error
+## 24. Striking off entries from the register on grounds of fraud or error
 
 (1) If it is proved to the satisfaction of the Disciplinary Committee that any entry made in a register has been fraudulently or incorrectly made, the Disciplinary Committee may direct that the entry shall be struck off from the register.
 
-(2) A person may be registered in pursuance of any provisions of this Act notwithstanding that his name had been struck off in pursuance of a direction given under sub- section (1) of this section, but if it was so struck off on the ground of fraud, he shall not be registered except an application in that behalf is made to the Disciplinary Committee; and on any such application, the Disciplinary Committee may, if it thinks fit, direct that he shall not be registered or shall not be registered until the expiration of such period as may be specified in the direction.
+(2) A person may be registered in pursuance of any provisions of this Act notwithstanding that his name had been struck off in pursuance of a direction given under sub-section (1) of this section, but if it was so struck off on the ground of fraud, he shall not be registered except an application in that behalf is made to the Disciplinary Committee; and on any such application, the Disciplinary Committee may, if it thinks fit, direct that he shall not be registered or shall not be registered until the expiration of such period as may be specified in the direction.
 
 (3) Any reference in this Act to the striking off from or the restoration to a register of the name of a person shall be construed as including a reference to the striking off from or the restoration to the register of any other registrable particulars relating to that person.
 
-25. Appeal to the Court of Appeal
+## 25. Appeal to the Court of Appeal
 
 (1) Where the Disciplinary Committee-
 
@@ -470,7 +474,7 @@ Any power to make regulations, rules or orders conferred under this Act shall in
 
 (b) different provisions for different circumstances.
 
-27. Interpretation
+## 27. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -492,13 +496,13 @@ In this Act, unless the context otherwise requires-
 
 "Student" means a person, receiving basic training in any of the professions covered by this Act in an approved training institution.
 
-28. Short title
+## 28. Short title
 
 This Act may be cited as the Medical Rehabilitation Therapists (Registration, etc.) Act.
 
-SCHEDULES
+## Schedules
 
-FIRST SCHEDULE
+## First Schedule
 
 [Section 2 (3).]
 
@@ -552,7 +556,7 @@ Miscellaneous
 
 (2) Any contract or instrument which if made or executed by a person not being a body corporate, would not be required to be under seal may be made or executed on behalf of the Board by any person generally or specially authorised to act for that purpose by the Board.
 
-SECOND SCHEDULE
+## Second Schedule
 
 [Section 20 (5)
 
@@ -606,7 +610,7 @@ The quorum of the Panel shall be three.
 
 9. Any expenses of the Disciplinary Committee or the Investigating Panel shall be defrayed by the Board.
 
-THIRD SCHEDULE
+## Third Schedule
 
 [Section 9 (4).]
 

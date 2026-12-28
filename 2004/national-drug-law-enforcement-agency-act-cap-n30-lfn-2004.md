@@ -1,24 +1,28 @@
-# 
+# National Drug Law Enforcement Agency Act
 
-ARRANGEMENT OF SECTIONS
+CAP. N30 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 ### PART 1 - Establishment of the National Drug Law Enforcement Agency, etc
 
-1. Establishmentof the National Drug Law Enforcement Agency
+1. Establishment of the National Drug Law Enforcement Agency
 
-2. Compositionand proceedings etc., of the Agency
+2. Composition and proceedings etc., of the Agency
 
-3. Functionsof the Agency
+3. Functions of the Agency
 
-4. Specialpowers of the Agency
+4. Special powers of the Agency
 
 5. The secretariat, appointment of secretary and other staff of the Agency
 
-6. Applicationof the Pensions Acts.
+6. Application of the Pensions Acts.
 
-7. Establishmentof special units etc.
+7. Establishment of special units etc.
 
-8. Specialduties of the units
+8. Special duties of the units
 
 9. Training programme.
 
@@ -28,87 +32,87 @@ ARRANGEMENT OF SECTIONS
 
 11. Importation,etc., of cocaine, heroine or similar drugs, etc.
 
-12. Occupierunlawfully permitting use of premises.
+12. Occupier unlawfully permitting use of premises.
 
-13. Offenderbeing armed
+13. Offender being armed
 
 14. Conspiracy, etc.
 
-15. Unlawfulassumption of character of officer of the Agency
+15. Unlawful assumption of character of officer of the Agency
 
-16. Tamperingwith drug
+16. Tampering with drug
 
-17. Escapeor permitting escape
+17. Escape or permitting escape
 
-18. Preventinga person from attending as a witness.
+18. Preventing a person from attending as a witness.
 
-19. Unlawfulpossession of cocaine, etc.
+19. Unlawful possession of cocaine, etc.
 
-20. Offencesin relation to drug abuse and penalties .
+20. Offences in relation to drug abuse and penalties .
 
-21. Whatconstitutes exportation etc.
+21. What constitutes exportation etc.
 
-22. Offenceof exportation of narcotic, drugs, etc
+22. Offence of exportation of narcotic, drugs, etc
 
 23. Attempts
 
-24. Offencesby bodies corporate
+24. Offences by bodies corporate
 
 25. Commercial carrier
 
 26. Jurisdiction, etc.
 
-27. Forfeitureafter conviction in certain cases
+27. Forfeiture after conviction in certain cases
 
 28. Forfeited property
 
 29. Foreign assets
 
-30. Forfeitureof passport
+30. Forfeiture of passport
 
-31. Propertysubject to forfeiture
+31. Property subject to forfeiture
 
-32. Furtherprovisions as to forfeiture
+32. Further provisions as to forfeiture
 
-33. Seizureof property
+33. Seizure of property
 
 ### PART III - Forfeiture of assets of persons arrested for offences under this Acts
 
 34. Investigation of assets and properties of persons arrested for an offence under this Act
 
-35. Disclosureof assets and properties by an arrested person, etc.
+35. Disclosure of assets and properties by an arrested person, etc.
 
-36. Interimforfeiture order.
+36. Interim forfeiture order.
 
 37. Final order
 
-38. Finaldisposal of forfeited property
+38. Final disposal of forfeited property
 
-39. Offencesin relation to forfeiture orders
+39. Offences in relation to forfeiture orders
 
-40. Consequenceof an acquittal in respect of assets and properties
+40. Consequence of an acquittal in respect of assets and properties
 
-41. Powerto search, seize and arrest
+41. Power to search, seize and arrest
 
-42. Freezingorder on banks
+42. Freezing order on banks
 
-43. Applicationof Act to certain persons.
+43. Application of Act to certain persons.
 
 ### Part IV - Application of certain enactments
 
-44. Applicationof certain enactments
+44. Application of certain enactments
 
-45. Informationto be supplied by Nigerian diplomatic mission
+45. Information to be supplied by Nigerian diplomatic mission
 
 ### PART V - Miscellaneous and supplemental provisions
 
 46. Fund
 
-47. Accountsand audit
+47. Accounts and audit
 
 48. Annual report
 
-49. Obstructionof Agency or authorized officers
+49. Obstruction of Agency or authorized officers
 
 50. Regulations
 
@@ -118,15 +122,15 @@ ARRANGEMENT OF SECTIONS
 
 53. Short title
 
-SCHEDULES
+### Schedules
 
-FIRST SCHEDULE
+### First Schedule
 
 Supplementary provisions relating to the agency
 
 Second schedule
 
-Third Schedule
+### Third Schedule
 
 Assets Declaration Form
 
@@ -134,9 +138,9 @@ NATIONAL DRUG LAW ENFORCEMENT AGENCY ACT
 
 An Act to establish the National Drug Law Enforcement Agency to enforce laws against the cultivation, processing, sale, trafficking and use of hard drugs and to empower the Agency to investigate persons suspected to have dealings in drugs and other related matters.
 
-[29th December, 1989]                                [Commencement]
+[29th December, 1989] [Commencement]
 
-### PART 1. – Establishment of the National Drug Law Enforcement Agency, etc.
+## PART 1. – Establishment of the National Drug Law Enforcement Agency, etc.
 
 1. There is hereby established a body to be known as the National Drug Law Enforcement Agency (hereafter in this Act referred to as “the Agency”).
 
@@ -642,7 +646,7 @@ importation or exportation of any narcotic drug or psychotropic substance shall 
 
 (3) Property taken or detained under this section shall be deemed to be in the custody of the Agency, subject only to orders of a Tribunal.
 
-### Part III. –
+## Part III . –
 
 Forfeiture of Assets of Persons Arrested for Offences under this Act.
 
@@ -722,7 +726,7 @@ Provided that property may still be attached where an acquittal is merely given 
 
 34. The Agency may seek the authority of the President, Commander-in-Chief of the Armed Forces to conduct investigation on any person whose life-style appears to the Agency to be beyond his source of income and the provisions of this Act, including declaration of assets and forfeiture of assets and properties, shall apply to such person as if he were a person committing an offence under this Act.
 
-### Part IV. –
+## Part IV . –
 
 Application of Certain Enactments
 
@@ -754,7 +758,7 @@ Application of Certain Enactments
 
 (h) information about the proceeds of property derived from the commission of such offence.
 
-### Part V. –
+## Part V . –
 
 Miscellaneous and Supplemental Provisions
 
@@ -850,7 +854,7 @@ Drugs or Psychotropic Substances 1971.
 
 45. This Act may be cited as the National Drug Law Enforcement Agency Act.
 
-FIRST SCHEDULE
+## First Schedule
 
 Section 2(4)
 
@@ -898,7 +902,7 @@ interest in any contract or arrangement entered into or proposed to be
 
 considered by the Agency or committee shall forthwith disclose his interest to the Agency or committee and shall not vote on any question relating to the contract or arrangement.
 
-SECOND SCHEDULE
+## Second Schedule
 
 Section 3 (p) (iii) and 11(1)(e)(h)
 
@@ -918,7 +922,7 @@ The salts of the substances listed in this Table whenever the existence of
 
 such salts is possible. The salts of the substances listed in this Table
 
-wheneverthe existence of such salts is possible.
+whenever the existence of such salts is possible.
 
 ## Reference
 

@@ -1,6 +1,12 @@
-# CAP. C45 L.F.N. 2004
+# Customs and Excise Management Act
 
-EXPLANATORY MEMORANDUM
+CAP. C45 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+CAP. C45 L.F.N. 2004
+
+## Explanatory Memorandum
 
 This Act [which has been amended by the Customs and Exercise Management Act, 2003] seeks to regulate the management and collection of duties of customs and excise, and for purposes ancillary thereto
 
@@ -26,23 +32,23 @@ This Act [which has been amended by the Customs and Exercise Management Act, 200
 
 9. Hours of attendance.
 
-10. Unlawfulassumption of character of officer.
+10. Unlawful assumption of character of officer.
 
-11. Obstructionof officers, etc.
+11. Obstruction of officers, etc.
 
 ### PART III. - IMPORTATION. EXPORTATION AND CARRIAGE
 
 12. Customs ports.
 
-13. Provisionof office accommodation for officers of the Board.
+13. Provision of office accommodation for officers of the Board.
 
 14. Approvedwharves at customs, ports.
 
 15. Customs airports.
 
-16. Provisionof office accommodation at customs airport.
+16. Provision of office accommodation at customs airport.
 
-17. Examinationstations at customs airports.
+17. Examination stations at customs airports.
 
 18. Power to restrict the movement of goods into and out of Nigeria by land or inland waters and to appoint customs stations.
 
@@ -58,15 +64,15 @@ This Act [which has been amended by the Customs and Exercise Management Act, 200
 
 IMPORTATION OF GOODS
 
-24. Powerto prohibit goods from being imported.
+24. Power to prohibit goods from being imported.
 
-25. Savingas to goods in transit, etc.
+25. Saving as to goods in transit, etc.
 
 26. Report.
 
 27. Entry.
 
-28. Entryin absence of documents.
+28. Entry in absence of documents.
 
 29. Further provisions relating to entry in absence of documents of goods subject to ad valorem duty.
 
@@ -86,15 +92,15 @@ IMPORTATION OF GOODS
 
 PROVISIONS AS TO DUTY ON IMPORTED GOODS
 
-37. Dutyon imported goods.
+37. Duty on imported goods.
 
 38. Wreck,etc., liable to duty.
 
-39. Relieffrom duty of certain goods re-imported.
+39. Relief from duty of certain goods re-imported.
 
-40. Goodsto be warehoused without payment of duty.
+40. Goods to be warehoused without payment of duty.
 
-41. Relieffrom duty of goods entered for transit or transhipment.
+41. Relief from duty of goods entered for transit or transhipment.
 
 42. Relief duty of goods entered for transit or transhipment temporarily imported.
 
@@ -106,45 +112,45 @@ PROVISIONS AS TO DUTY ON IMPORTED GOODS
 
 OFFENCES IN RELATION TO IMPORTATION
 
-46. Forfeitureof goods improperly imported
+46. Forfeiture of goods improperly imported
 
-47. Penaltyfor improper importation of goods, etc.
+47. Penalty for improper importation of goods, etc.
 
-48. Powerto prohibit goods from being exported.
+48. Power to prohibit goods from being exported.
 
-49. Savingas to goods in transit.
+49. Saving as to goods in transit.
 
 50. Entry outwards.
 
-51. Specialprovisions relating to export of certain goods.
+51. Special provisions relating to export of certain goods.
 
-52. Exemptionfrom customs duties of goods temporarily exported.
+52. Exemption from customs duties of goods temporarily exported.
 
-53. Shortloading of goods.
+53. Short loading of goods.
 
-54. Provisionas to stores.
+54. Provision as to stores.
 
-55. Clearanceoutwards of ships and aircraft.
+55. Clearance outwards of ships and aircraft.
 
-56. Powerto refuse or cancel clearance of ship or aircraft.
+56. Power to refuse or cancel clearance of ship or aircraft.
 
-57. Powerto make regulations as to exportation, etc.
+57. Power to make regulations as to exportation, etc.
 
-58. Powerto require list of cargo exported.
+58. Power to require list of cargo exported.
 
-59. Dutyon exported goods.
+59. Duty on exported goods.
 
-60. Relieffrom export duty of goods entered for transit or transhipment.
+60. Relief from export duty of goods entered for transit or transhipment.
 
-61. Exemptionfrom excise duty of exported spirit.
+61. Exemption from excise duty of exported spirit.
 
-62. Valuationof exported goods for purpose of ad valorem duty.
+62. Valuation of exported goods for purpose of ad valorem duty.
 
-OFFENCES IN RELATION TO EXPORTAT1ON
+OFFENCES IN RELATION TO EXPORT AT1ON
 
-63. Forfeitureof goods improperly exported, etc.
+63. Forfeiture of goods improperly exported, etc.
 
-64. Penaltiesfor improper exportation of goods, etc.
+64. Penalties for improper exportation of goods, etc.
 
 CARRIAGE OF GOODS COASTWISE
 
@@ -154,15 +160,15 @@ CARRIAGE OF GOODS COASTWISE
 
 67. Transire.
 
-68. Loadingand unloading of coasting ships.
+68. Loading and unloading of coasting ships.
 
-69. Powerto examine goods carried in a coasting ship, etc.
+69. Power to examine goods carried in a coasting ship, etc.
 
-70. Offencesin connection with carriage of goods coastwise.
+70. Offences in connection with carriage of goods coastwise.
 
 ADDITIONAL PROVISIONS AS TO INFORMATION, PASSENGERS, ETC.
 
-71. Informationin relation to goods imported or exported.
+71. Information in relation to goods imported or exported.
 
 72. Persons entering or leaving Nigeria to answer questions as to baggage, etc.
 
@@ -174,77 +180,77 @@ ADDITIONAL PROVISIONS AS TO INFORMATION, PASSENGERS, ETC.
 
 GENERAL
 
-76. Controlof small craft.
+76. Control of small craft.
 
-77. Penaltyfor signalling to smugglers.
+77. Penalty for signalling to smugglers.
 
 78. Time of importation and exportation.
 
-79. Importationand exportation by post.
+79. Importation and exportation by post.
 
-80. Provisionof office accommodation at post office.
+80. Provision of office accommodation at post office.
 
 ### PART IV. -WAREHOUSES AND GOVERNMENT WAREHOUSES
 
-81. Goodseligible for warehousing on importation.
+81. Goods eligible for warehousing on importation.
 
-82. Licensingof warehouses.
+82. Licensing of warehouses.
 
-83. Procedureon warehouse ceasing to be licensed.
+83. Procedure on warehouse ceasing to be licensed.
 
-84. Warehousekeeper to provide facilities.
+84. Warehouse keeper to provide facilities.
 
-85. Timesat which goods may be warehoused.
+85. Times at which goods may be warehoused.
 
 86. Procedure on warehousing.
 
 87. Stowageand storage of warehoused goods.
 
-88. Liabilityfor production and safe custody of warehoused goods.
+88. Liability for production and safe custody of warehoused goods.
 
 89. Repacking, etc.
 
-90. Entryof warehoused goods.
+90. Entry of warehoused goods.
 
-91. Removalfrom warehouse without payment of duty.
+91. Removal from warehouse without payment of duty.
 
 92. Samp1es.
 
-93. Temporaryremoval in special circumstance.
+93. Temporary removal in special circumstance.
 
 94. Duty chargeable on warehoused goods.
 
 95. Extentionto all dutiable goods of provisions to warehousing.
 
-96. Deficiencyin warehoused goods.
+96. Deficiency in warehoused goods.
 
-97. Provisionsto deposit in a Government warehouse.
+97. Provisions to deposit in a Government warehouse.
 
-98. Generaloffences relating to warehouses and Government warehouses.
+98. General offences relating to warehouses and Government warehouses.
 
 ### PART V. – SPIRITS
 
-99. Licenceto manufacture spirits.
+99. Licence to manufacture spirits.
 
 100. Power to make regulations relating to manufacture of spirits.
 
-101. Offencesin connection with removal of spirits from the premises
+101. Offences in connection with removal of spirits from the premises
 
 102. Penalty for excess or deficiency in a spirits manufacturer’s stock.
 
-103. Penaltyor unlawful manufacture of spirits, etc.
+103. Penalty or unlawful manufacture of spirits, etc.
 
 MANUFACTURE OF METHYLATED SPIRITS
 
-104. Authorityto manufacture methylated spirits.
+104. Authority to manufacture methylated spirits.
 
 105. Power to make regulations relating to methylated spirits.
 
 106. Penalty for excess or deficiency in rnethylator’s stock.
 
-107. Prohibitionof use of methylated spirits, etc., as a beverage or medicine.
+107. Prohibition of use of methylated spirits, etc., as a beverage or medicine.
 
-108. Remissionof duty on spirits for methylation.
+108. Remission of duty on spirits for methylation.
 
 109. Meaning of “methylation”, etc.
 
@@ -254,9 +260,9 @@ MANUFACTURE OF METHYLATED SPIRITS
 
 111. Power to regulate manufacture of beer.
 
-112. Remissionof excise duty on beer for export or loading as stores.
+112. Remission of excise duty on beer for export or loading as stores.
 
-113. Offencesby brewers.
+113. Offences by brewers.
 
 114. Meaning of and method of ascertaining gravity of liquids.
 
@@ -274,7 +280,7 @@ MANUFACTURE OF METHYLATED SPIRITS
 
 119. Licence to manufacture excisable goods.
 
-120. Powerto make regulations.
+120. Power to make regulations.
 
 ### PART IX. - EXCISE LICENCES, ENTRIES, ETC.- GENERAL
 
@@ -284,11 +290,11 @@ MANUFACTURE OF METHYLATED SPIRITS
 
 123. Effect of revocation, etc., of licence.
 
-124. Provisionof facilities for excise control.
+124. Provision of facilities for excise control.
 
-125. Provisionsas to books, etc.
+125. Provisions as to books, etc.
 
-126. Provisionsrelating to the furnishing of information by manufacturers.
+126. Provisions relating to the furnishing of information by manufacturers.
 
 127. Entry of goods leaving premises.
 
@@ -298,13 +304,13 @@ GENERAL PROVISIONS AS TO ENTRY OF PREMISES, ETC.
 
 129. New or further entries of same premises.
 
-130. Offencesin connection with entries
+130. Offences in connection with entries
 
 GENERAL PROVISIONS AS TO EXCISE TRADERS
 
 131. Power of entry upon premises of excise trader.
 
-132. Powerto require information from trader.
+132. Power to require information from trader.
 
 133. Power to prohibit use of certain substances in excisable goods.
 
@@ -314,21 +320,21 @@ GENERAL PROVISIONS AS TO EXCISE TRADERS
 
 ### PART X. - DUTIES AND DRAWBACKS
 
-136. Determinationof disputes as to duties.
+136. Determination of disputes as to duties.
 
-137. Remissionof duty on goods lost or destroyed, etc.
+137. Remission of duty on goods lost or destroyed, etc.
 
 138. Power to grant drawback.
 
-139. Drawbackon goods damaged or destroyed after shipment.
+139. Drawback on goods damaged or destroyed after shipment.
 
 140. Time limit on payment of drawback, etc.
 
-141. Offencesin connection with claims for drawback
+141. Offences in connection with claims for drawback
 
-142. Recoveryof duties.
+142. Recovery of duties.
 
-143. Calculationof duties, drawbacks, etc.
+143. Calculation of duties, drawbacks, etc.
 
 ### PART XI. - GENERAL
 
@@ -370,23 +376,23 @@ GENERAL OFFENCES
 
 161. Untrue, declarations, etc.
 
-162. Counterfeitingdocuments, etc.
+162. Counterfeiting documents, etc.
 
 163. False scales, etc.
 
 164. Penalty for fraudulent evasion of duty
 
-165. Punishmentwhere offenders armed or disguised.
+165. Punishment where offenders armed or disguised.
 
 166. Penalty for assembling to contravene provisions of the customs or excise laws.
 
 ### PART XII. - FORFEITURE AND LEGAL PROCEEDINGS
 
-167. Provisionsas to detention, seizure and condemnation of goods, etc.
+167. Provisions as to detention, seizure and condemnation of goods, etc.
 
-168. Forfeitureof excisable goods.
+168. Forfeiture of excisable goods.
 
-169. Forfeitureof ships, etc., used in connection with goods liable to forfeiture.
+169. Forfeiture of ships, etc., used in connection with goods liable to forfeiture.
 
 170. Penalty for failure of master, etc to bring to or stop when required.
 
@@ -402,7 +408,7 @@ GENERAL OFFENCES
 
 GENERAL PROVISIONS AS TO LEGAL PROCEEDINGS
 
-176. Institutionof proceedings.
+176. Institution of proceedings.
 
 177. Proceedings under customs and excise laws to have priority over other proceedings.
 
@@ -436,11 +442,11 @@ GENERAL PROVISIONS AS TO LEGAL PROCEEDINGS
 
 191. Sales under the customs laws.
 
-192. Recoveryof Board’s expenses in refunding excess payments of duty.
+192. Recovery of Board’s expenses in refunding excess payments of duty.
 
 193. Savings.
 
-194. Establishmentof the Customs and Excise Preventive Service.
+194. Establishment of the Customs and Excise Preventive Service.
 
 195. Possession of arms by members of the Customs arid Excise Preventive Service, Etc.
 
@@ -454,7 +460,7 @@ CITATION
 
 An Act to regulate the management and collection of duties of customs and excise, and for purposes ancillary thereto
 
-[COMMENCEMENT                    [1st April, 1959]
+[COMMENCEMENT [1st April, 1959]
 
 ### PART I. — PRELIMINARY
 
@@ -536,7 +542,7 @@ An Act to regulate the management and collection of duties of customs and excise
 
 3. (1) The Board referred to under this Act is the Customs, Immigration and Prisons Services Board established under section 1 of the Customs, Immigration and Prisons Services Board Act.
 
-(2) Theconstitution, proceedings and functions of that Board are provided for under, sections 2 and 3 of that Act.
+(2) The constitution, proceedings and functions of that Board are provided for under, sections 2 and 3 of that Act.
 
 4. (1) The Board shall, subject to the general control of the Minister, be charged with the duty of controlling and managing the administration of the customs and excise laws and shall collect the revenues of customs and excise and account for them in such manner as may be directed.
 
@@ -570,7 +576,7 @@ he shall be liable to a fine of two hundred naira or to imprisonment for six mon
 
 9. (1) The Board may, by notice in the Federal Gazette —
 
-(a) prescribe the hours between which offices of customs and excise are to be open or officers  are to be available for the performance of particular duties; and
+(a) prescribe the hours between which offices of customs and excise are to be open or officers are to be available for the performance of particular duties; and
 
 (b) direct the form and manner in which a request for an extension of the hours prescribed under paragraph (a) this subsection shall be made to the proper officer and the fees which shall be paid for any such extension granted.
 
@@ -622,7 +628,7 @@ Provided that nothing in this subsection shall prohibit the landing or unloading
 
 (b) at any time for reasonable cause, revoke or vary the terms of any approval given under this section.
 
-(2) Any appointment or allowance of a place at customs port as an approved place of unloading, an approved place of loading or a sufferance wharf in force immediately before the commencement of this Act shall have effect as if it were an approval of that place as an approved wharf under  this section on the same terms as that appointment or allowance.
+(2) Any appointment or allowance of a place at customs port as an approved place of unloading, an approved place of loading or a sufferance wharf in force immediately before the commencement of this Act shall have effect as if it were an approval of that place as an approved wharf under this section on the same terms as that appointment or allowance.
 
 (3) Any person who contravenes or fails to comply with any conditions or restriction imposed under this section shall be liable to a fine of two hundred naira.
 
@@ -1286,7 +1292,7 @@ WAREHOUSES
 
 81. The Minister may, by notice in the Federal Gazette Goods declare what goods may be warehoused without payment of duty.
 
-82. (1) The Board may, on application, license any building as a warehouses for the deposit of goods permitted to be warehoused without payment of duty; and it may, without assigning reason; refuse to issue any such 1icence and may, subject to a refund of the proportionate part of the license fee, at any time for reasonable cause revoke any license which has been issued.
+82. (1) The Board may, on application, license any building as a warehouses for the deposit of goods permitted to be warehoused without payment of duty; and it may, without assigning reason; refuse to issue any such licence and may, subject to a refund of the proportionate part of the license fee, at any time for reasonable cause revoke any license which has been issued.
 
 (2) The Board may license any building as either —
 
@@ -1362,7 +1368,7 @@ Provided that the Board may, if it thinks fit, permit such goods to be re-wareho
 
 (c) for use as stores, where so eligible;
 
-(d) subject to such conditions as the Board sees fit to impose, for removal to another  warehouse.
+(d) subject to such conditions as the Board sees fit to impose, for removal to another warehouse.
 
 (3) Goods shall be deemed to have been duly entered under this section when the entry has been signed by the proper officer.
 
@@ -2120,7 +2126,7 @@ FORFEITURE
 
 170. (1) If any ship, aircraft or vehicle which is liable to forfeiture or inspection under the customs and excise laws does not bring to or stop when required so to do by an officer and so remain for such period as the officer may require, the master of ship, commander of the aircraft or person in charge of the vehicle shall be liable to a fine of two hundred naira.
 
-(2) Where any ship 1iable to forfeiture or inspection under subsection (1) of this section has failed to bring to when required so to do by a Government ship and, after the commanding officer of such Government ship has hoisted the proper ensign and caused a shot to be fired as a signal, the ship liable to forfeiture or inspection still fails to bring to, such Government ship may, on the instruction of the commanding officer, fire upon the ship liable to forfeiture or inspection with any weapon lawfully carried.
+(2) Where any ship liable to forfeiture or inspection under subsection (1) of this section has failed to bring to when required so to do by a Government ship and, after the commanding officer of such Government ship has hoisted the proper ensign and caused a shot to be fired as a signal, the ship liable to forfeiture or inspection still fails to bring to, such Government ship may, on the instruction of the commanding officer, fire upon the ship liable to forfeiture or inspection with any weapon lawfully carried.
 
 (3) In this section “Government ship” means a ship lawfully armed in the service of the Government of the Federation.
 
@@ -2310,7 +2316,7 @@ GENERAL PROVISIONS AS TO LEGAL PROCEEDINGS
 
 “Regulations” means regulations made under section 194 of this Act.
 
-FIRST SCHEDULE
+## First Schedule
 
 VALUE OF IMPORTED GOODS
 
@@ -2454,11 +2460,11 @@ VALUE OF IMPORTED GOODS
 
 (b) a deposit or some other appropriate instrument, covering the ultimate payment of any customs duty that may be payable; or
 
-(c) any other form of guarantee whic1'l:.inthe opinion of the Board, is sufficient to ensure payment of any customs duty that may be payable on the delayed valuation.
+(c) any other form of guarantee whic1'l:.in the opinion of the Board, is sufficient to ensure payment of any customs duty that may be payable on the delayed valuation.
 
 (2) Delay in the final determination of customs value as stated in sub-paragraph (I) of this paragraph shall not be later than 30 days from the date of valuation commenced.
 
-11.-   An information which is by nature confidential or which is provided on a confidential basis for the purposes of Customs valuation shall be treated as strictly confidential by the Board, to be disclosed only-
+11.- An information which is by nature confidential or which is provided on a confidential basis for the purposes of Customs valuation shall be treated as strictly confidential by the Board, to be disclosed only-
 
 (a) on the specific permission of the person or government providing such information ; or
 
@@ -2538,7 +2544,7 @@ VALUE OF IMPORTED GOODS
 
 (ix) they are associated in business with each other as sole agent, sole distributor or sole concessionaire, however described and fall into any of the proceeding provisions of this sub-paragraph."
 
-SECOND SCHEDULE
+## Second Schedule
 
 FORM OF WARRANT OF DISTRESS
 
@@ -2554,7 +2560,7 @@ Collector (or as the case may be)
 
 Customs and Excise Management Act
 
-THIRD SCHEDULE
+## Third Schedule
 
 PROVISIONS RELATING TO FORFEITURE
 
@@ -2650,11 +2656,11 @@ Provided that where the said amount includes any sum on account of any duty char
 
 CUSTOMS AND EXCISE MANAGEMENT ACT
 
-CHAPTER 84
+### CHAPTER 84
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
-List of Subsidiary Legislation
+### List of Subsidiary Legislation
 
 PAGE
 
@@ -2698,9 +2704,9 @@ PAGE
 
 The measurements in these Regulations are in English measurements but should be converted to the metric system of measurement when intended to be applied.
 
-BREWING REGULATIONS
+### BREWING REGULATIONS
 
-ARRANGEMENT OF REGULATIONS
+#### Arrangement of Regulations
 
 1. Short title.
 
@@ -2850,11 +2856,11 @@ G —BOARD’S DISCRETIONARY POWER IN SPECIAL CIRCUMSTANCES
 
 14. Notwithstanding anything contained in these Regulations, the Board may permit such deviation from the customary operations in the course of brewing and the keeping of the brewing book as it may consider necessary to meet the exigencies of any case to which these Regulations may not be conveniently applicable.
 
-DRAWBACK (CUSTOMS) REGULATIONS  - under section 137
+DRAWBACK (CUSTOMS) REGULATIONS - under section 137
 
 Commencement: 1st April, 1959
 
-### PART I ―GENERAL
+#### PART I ―GENERAL
 
 1. (1) These regulations may be cited as the Drawback (Customs) Regulations.
 

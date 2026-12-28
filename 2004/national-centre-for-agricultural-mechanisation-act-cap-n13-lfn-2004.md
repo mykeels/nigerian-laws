@@ -1,6 +1,10 @@
-# NATIONAL CENTRE FOR AGRICULTURAL MECHANISATION ACT
+# National Centre for Agricultural Mechanisation Act
 
-ARRANGEMENT OF SECTIONS
+CAP. N13 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 ### PART I
 
@@ -42,23 +46,23 @@ Financial provisions
 
 Miscellaneous
 
-SCHEDULE
+### Schedule
 
 Proceedings of the Board, etc.
 
 An Act to establish the National Centre for Agricultural Mechanisation, amongst others, to accelerate agricultural mechanisation in Nigeria, utilising mechanisation in Nigeria, utilising local materials, skills and facilities and matters connected therewith.
 
-[10th October, 1990]          [Commencement.]
+[10th October, 1990] [Commencement.]
 
-### PART I
+## PART I
 
-Establishment of the National Centre for Agricultural Mechanisation
+### Establishment of the National Centre for Agricultural Mechanisation
 
-1. Establishment of the National Centre for Agricultural Mechanisation
+### 1. Establishment of the National Centre for Agricultural Mechanisation
 
 There is hereby established a body to be known as the National Centre for Agricultural Mechanisation (in this Act referred to as "the Centre").
 
-2. Objectives of the Centre
+### 2. Objectives of the Centre
 
 (1) The Centre shall have the general objective of accelerating mechanisation in the agricultural sector of the economy in order to increase the quantity and quality of agricultural products in Nigeria.
 
@@ -66,7 +70,7 @@ There is hereby established a body to be known as the National Centre for Agricu
 
 (a) encourage and engage in adaptive and innovative research towards the development of indigenous machines for farming and processing techniques;
 
-(b) design and develop simple and low-cost equipment which can be manufactured with local materials, skills and facilities;
+(b) design and develop simple and low-cost equipment which can be manufactured with local materials, skills and facilities;
 
 (c) standardise and certify in collaboration with the Standards Organisation of Nigeria agricultural machines, equipment and engineering practices in use in Nigeria;
 
@@ -82,7 +86,7 @@ There is hereby established a body to be known as the National Centre for Agricu
 
 (3) The Centre may carry out such other activities as are necessary or expedient for the full discharge of any of the functions of the Centre under this Act.
 
-3. Establishment of the National Centre for Agricultural Mechanisation Management Board
+### 3. Establishment of the National Centre for Agricultural Mechanisation Management Board
 
 (1) There is hereby established a Board to be known as the National Centre for Agricultural Mechanisation Management Board (in this Act referred to as "the Board") which, subject to the provisions of this Act, shall be charged with the general management and control of the Centre.
 
@@ -108,7 +112,7 @@ There is hereby established a body to be known as the National Centre for Agricu
 
 (e) the director of the Centre.
 
-5. Tenure of office of members
+### 5. Tenure of office of members
 
 (1) Subject to the provisions of this section, a member of the Board shall hold office for four years and shall be eligible for re-appointment for a further period of four years.
 
@@ -128,19 +132,19 @@ There is hereby established a body to be known as the National Centre for Agricu
 
 (5) Soon after the office of a member of the Board becomes vacant, the authority by whom he was appointed shall appoint another person in his place in accordance with the provisions of this Act.
 
-(6) Members of the Board, other than ex-officio members, shall be paid, out of the moneys at the disposal of the Board, such remunerations and allowances as the Minister may, with the approval of the President, determine.
+(6) Members of the Board, other than ex-officio members, shall be paid, out of the moneys at the disposal of the Board, such remunerations and allowances as the Minister may, with the approval of the President, determine.
 
-6. Proceedings of the Board
+### 6. Proceedings of the Board
 
 The provisions contained in the Schedule to this Act shall have effect with respect to the proceedings of the Board and the other matters contained therein.
 
 [Schedule.]
 
-### PART II
+## PART II
 
-Powers of the Board
+### Powers of the Board
 
-7. Powers of the Board
+### 7. Powers of the Board
 
 The Board shall have power to--
 
@@ -192,7 +196,7 @@ The Board may appoint committees from among its members to—
 
 (2) Any person co-opted under subsection (l) of this section may take part in the deliberations of the Board but shall not be deemed a member of the Board for the purpose of voting at a meeting or forming a quorum.
 
-### PART III
+## PART III
 
 Director and other staff of the Centre
 
@@ -232,7 +236,7 @@ Director and other staff of the Centre
 
 13. Appointment of other staff
 
-(1) Subject to section 11  of this Act, the Board may appoint such other staff for the Centre as it may determine and pay to its staff such remuneration and allowances as are payable to persons on equivalent grades in the civil service of the Federation.
+(1) Subject to section 11 of this Act, the Board may appoint such other staff for the Centre as it may determine and pay to its staff such remuneration and allowances as are payable to persons on equivalent grades in the civil service of the Federation.
 
 (2) The power of the Board under subsection (1) of this section shall include the power to-
 
@@ -250,7 +254,7 @@ Director and other staff of the Centre
 
 (3) For the purposes of the application of the provisions of the Pensions Act, any power exercisable thereunder by a Minister or other authority of the Government of the Federation (not being the power to make regulations under section 23 thereof) shall be vested in the Board and shall not be exercisable by any other person or authority.
 
-### PART IV
+## PART IV
 
 Financial provisions
 
@@ -292,7 +296,7 @@ The Board shall cause to be prepared not later than I June in each year an estim
 
 (2) The Minister shall cause a copy of each report made to him under this section to be submitted to the President.
 
-### PART V
+## PART V
 
 Miscellaneous
 
@@ -304,31 +308,33 @@ The Minister may give to the Board directives of a general nature with regard to
 
 (1) The Board may, with the approval of the Minister, make regulations for prescribing fees to be charged for services rendered by the Centre and generally for carrying into effect the provisions of this Act and the due administration of the Centre.
 
-(2) Any regulations made under subsection (1) of this section shall be published in the Gazette.
+(2) Any regulations made under subsection (1) of this section shall be published in the Gazette.
 
 21. Interpretation
 
 In this Act, unless the context otherwise requires-
 
-"Board" means the National Centre for Agricultural Mechanisation Board established by section 3 of this Act;
+"Board" means the National Centre for Agricultural Mechanisation Board established by section 3 of this Act;
 
-"Centre" means the National Centre for Agricultural Mechanisation established by section I of this Act;
+"Centre" means the National Centre for Agricultural Mechanisation established by section I of this Act;
 
-"chairman" means the chairman of the Board;
+"chairman" means the chairman of the Board;
 
-"director" means the director of the Centre appointed under section 11 of this Act;
+"director" means the director of the Centre appointed under section 11 of this Act;
 
-"member" means a member of the Board and includes the chairman;
+"member" means a member of the Board and includes the chairman;
 
-"Minister" means the Minister charged with responsibility for matters relating to agriculture;
+"Minister" means the Minister charged with responsibility for matters relating to agriculture;
 
-"powers" include duties and functions.
+"powers" include duties and functions.
 
 22. Short title
 
 This Act may be cited as the National Centre for Agricultural Mechanisation Act.
 
-SCHEDULE [Section 6.]
+## Schedule
+
+[Section 6.]
 
 Proceedings of the Board, etc.
 
@@ -350,7 +356,7 @@ Proceedings of the Board, etc.
 
 5. The Board may act notwithstanding any vacancy in its membership or any defect in the appointment of a member or the fact that any person not entitled to do so took part in the proceedings.
 
-6. (1) Theseal of the Board shall not be used or affixed to any document, except in pursuance of a resolution duly passed at a properly constituted meeting of the Board.
+6. (1) The seal of the Board shall not be used or affixed to any document, except in pursuance of a resolution duly passed at a properly constituted meeting of the Board.
 
 (2) The fixing of the seal of the Board shall be authenticated by the signature of the chairman or the director or of some other member authorised generally or specifically to act for that purpose by the Board.
 
@@ -362,7 +368,7 @@ Proceedings of the Board, etc.
 
 8. Any member of the Board or a committee thereof who has a personal interest in any contract or arrangement entered into or proposed to be considered by the Board or a committee thereof shall forthwith disclose his interest to the Board or committee and shall not vote on any question relating to such contract or arrangement.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

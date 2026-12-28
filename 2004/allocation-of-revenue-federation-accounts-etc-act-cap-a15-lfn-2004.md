@@ -1,6 +1,10 @@
-# 
+# Allocation of Revenue (Federation Accounts, etc.) Act
 
-ARRANGEMENT OF SECTIONS
+CAP. A15 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 1. Distribution of the Federation Accounts, etc.
 
@@ -30,59 +34,30 @@ An Act to prescribe the basis for distribution of revenue accruing to the Federa
 
 [1982 No.1.]
 
-[Commencement]              [22nd January, 1982]
+[Commencement] [22nd January, 1982]
 
-1. Distribution of the Federation Accounts, etc.
+## 1. Distribution of the Federation Accounts, etc.
 
 The amount standing to the credit of the Federation Account, less the sum equivalent to 13 per cent of the revenue accruing to the Federation Account directly from any natural resources as a first line charge for distribution to the beneficiaries of the derivation funds in accordance with the Constitution shall, be distributed among the Federal and State Governments and the Local Government Councils in each State of the Federation on the following basis, that is to say-
 
-a
-
-the Federal Government
-
-56.00 per cent
-
-b
-
-the State Governments
-
-24.00 per cent
-
-c
-
-the Local Government Councils
-
-20.00 per cent
+| | | |
+| --- | --- | --- |
+| a | the Federal Government | 56.00 per cent |
+| b | the State Governments | 24.00 per cent |
+| c | the Local Government Councils | 20.00 per cent |
 
 [1992 No.106. S.I.9 of 2002.]
 
-2. Formula for distribution between the Federal and State Governments
+## 2. Formula for distribution between the Federal and State Governments
 
 (1) The 56.00 per cent specified in section 1 (a) of this Act shall be allocated to the Federal Government and utilised as follows-
 
-a
-
-Federal Government
-
-48.50 per cent
-
-b
-
-General EcologicalProblems
-
-2.00 per cent
-
-c
-
-Federal Capital Territory
-
-1.00 per cent
-
-D
-
-Development of Natural Resources
-
-3.00 per cent
+| | | |
+| --- | --- | --- |
+| a | Federal Government | 48.50 per cent |
+| b | General Ecological Problems | 2.00 per cent |
+| c | Federal Capital Territory | 1.00 per cent |
+| D | Development of Natural Resources | 3.00 per cent |
 
 [1992 No.106. S.I. 9 of 2002.]
 
@@ -96,15 +71,15 @@ Development of Natural Resources
 
 (i) for each State -
 
-(PAS)= Areal size of State x 100               Total areal size of Nigeria
+(PAS)= Areal size of State x 100 Total areal size of Nigeria
 
 (ii) for each Local Government-
 
-(PAS) = Areal size of Local Government Area x 100                  Total areal size of Nigeria
+(PAS) = Areal size of Local Government Area x 100 Total areal size of Nigeria
 
 (b) The allocation due to terrain is made on the basis of the proportional areal size of the three identified major terrain types present in the State or Local Government area respectively, which are-
 
-(i) wetlands / waterbodies;
+(i) wetlands / water bodies;
 
 (ii) plains; and
 
@@ -118,17 +93,17 @@ Development of Natural Resources
 
 (4) For the avoidance of doubt, a sum equivalent to the difference between the amount standing to the credit of the Federation Account in anyone year, less the aggregate of the sums specified in section 1 of this Act shall revert to the Federation Account to be allocated and distributed in accordance with the provisions of this Act.
 
-3. Formula for distribution between Local Government Councils
+## 3. Formula for distribution between Local Government Councils
 
 Subject to the provisions of this Act, the amount standing to the credit of local government councils in the Federation Account shall be distributed among the States of the Federation for the benefit of their local government councils using the same factors specified in this Act.
 
-4. Proportion of revenue to be paid by each State to State Joint Local Government Account
+## 4. Proportion of revenue to be paid by each State to State Joint Local Government Account
 
 (1) In addition to the allocation made from the Federation Account under section 1 of this Act to Local Government Councils, there shall be paid by each State in the Federation to the State Joint Local Government Account (as specified in subsection (5) of section 162 of the Constitution of the Federal Republic of Nigeria) in each quarter of the financial year, a sum representing 10 per cent of the internally-generated revenue for that quarter of the State concerned.
 
 (2) The 10 per cent of each State's internally-generated revenue payable to the Local Government Councils in the State, under the provision of subsection (1) of this section, shall be distributed among the Local Governments in that State on such terms and in such manner as the State House of Assembly may prescribe.
 
-5. Allocations under special Funds
+## 5. Allocations under special Funds
 
 (1) An amount equivalent to 1 per cent of the Federation Account shall be allocated to the Federal Capital Territory.
 
@@ -146,7 +121,7 @@ Subject to the provisions of this Act, the amount standing to the credit of loca
 
 [1992 No.106.]
 
-6. Establishment of Federation Account Allocation Committee and functions
+## 6. Establishment of Federation Account Allocation Committee and functions
 
 (1) There is hereby established for the Federation, a body to be known as the Federation Account Allocation Committee which shall comprise the following members, that is to say-
 
@@ -160,13 +135,13 @@ Subject to the provisions of this Act, the amount standing to the credit of loca
 
 (2) The Permanent Secretary of the Federal Ministry of Finance or such officer as may be designated by the said Minister shall be the Secretary to the Committee.
 
-(3) Thefunctions of the Committee shall be-
+(3) The functions of the Committee shall be-
 
 (a) to ensure that allocations made to the States from the Federation Account are promptly and fully paid into the treasury of each State on the basis and terms prescribed by this Act; and
 
 (b) to report annually to the National Assembly in respect of the function specified in the above paragraph.
 
-7. Establishment of Joint Local Government Account Allocation Committee for each State and functions
+## 7. Establishment of Joint Local Government Account Allocation Committee for each State and functions
 
 There is hereby established for each State in the Federation, a body to be known as the State Joint Local Government Account Allocation Committee which shall comprise the following members, that is to say-
 
@@ -184,17 +159,17 @@ There is hereby established for each State in the Federation, a body to be known
 
 (3) The functions of the Committee shall be to ensure that allocations made to the Local Government Councils in the State from the Federation Account and from the State concerned are promptly paid into the State Joint Local Government Account and distributed to Local Government Councils in accordance with the provisions of any law made in that behalf by the House of Assembly of the State.
 
-8. Limit on power of State Governments for borrowing money
+## 8. Limit on power of State Governments for borrowing money
 
 The power of State Governments for borrowing money shall not extend to money, funds or revenue allocated to Local Government Councils under this Act.
 
-9. Report by Accountants-General in the Federation
+## 9. Report by Accountants-General in the Federation
 
 (1) Not later than ninety days following the end of each financial year, the Accountant-General of the Federation shall report to each House of the National Assembly on the payments made to each State under this Act and stating whether or not the payments were correctly made under this Act.
 
 (2) Not later than ninety days following the end of each financial year, the Accountant-General of each State shall report to the House of Assembly of the State and each House of the National Assembly on the payments made to each Local Government Council in the State and stating whether or not the payments made were correctly made under this Act and under the relevant Law of the State governing such payments.
 
-10. Interpretation
+## 10. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -202,11 +177,11 @@ In this Act, unless the context otherwise requires-
 
 "Federation Account" means the Federation Account established under section 162 (1) of the Constitution.
 
-11. Short title
+## 11. Short title
 
 This Act may be cited as the Allocation of Revenue (Federation Account, etc.) Act.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

@@ -1,6 +1,8 @@
-# NATIONAL FILM AND VIDEO CENSORS BOARD (AMENDMENT) ACT, 2016
+# National Film and Video Censors Board (Amendment) Act, 2017
 
-EXPLANATORY MEMORANDUM
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Explanatory Memorandum
 
 This Act amends the National film and Video Censors Board Act, Cap. N40 Laws of the Federation of Nigeria, 200 to reduce the membership of the Governing Board and empower the Board to regulate the import and export of movies.
 

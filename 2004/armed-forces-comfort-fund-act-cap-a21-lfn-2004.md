@@ -1,6 +1,10 @@
-# 
+# Armed Forces Comfort Fund Act
 
-ARRANGEMENT OF SECTIONS
+CAP. A21 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 1. Establishment of the Armed Forces Comfort Fund.
 
@@ -16,9 +20,9 @@ ARMED FORCES COPMFORT FUND
 
 An Act to establish the Armed Forces Comfort Fund primarily for the provisions of comfort and relief to the members of the Armed Forces.
 
-[Commencement.]                      [29th December, 1971]
+[Commencement.] [29th December, 1971]
 
-1. Establishment of the Armed Forces Comfort Fund
+## 1. Establishment of the Armed Forces Comfort Fund
 
 There shall be established a fund to be known as the Armed Forces Comfort Fund (in this Act referred to as "the Fund") into which shall be paid all moneys received in terms of the Trust Deed made between the Federal Government of Nigeria and the Trustees of the Fund, that is to say-
 
@@ -40,17 +44,17 @@ The Fund shall be available and applied for the following purposes, that is-
 
 (e) for the doing of such acts and things as may seem to the Trustees expedient and necessary for the trusts declared in the Trust Deed.
 
-3. Disbursements from the Fund
+## 3. Disbursements from the Fund
 
 Disbursements from the Fund shall be made in accordance with the rules under section 28 of the Finance (Control and Management) Act.
 
-4. Short title
+## 4. Short title
 
 This Act may be cited as the Armed Forces Comfort Fund Act.
 
 ---------------------------------------
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

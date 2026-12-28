@@ -1,6 +1,10 @@
-# 
+# Federal Airports Authority of Nigeria Act
 
-ARRANGEMENT OF SECTIONS
+CAP. F5 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 ### PART I
 
@@ -86,19 +90,19 @@ Miscellaneous
 
 30. Short title.
 
-SCHEDULES
+### Schedules
 
 FEDERAL AIRPORTS AUTHORITY OF NIGERIA ACT
 
 An Act to establish the Federal Airports Authority of Nigeria.
 
-[31st August, 1995]                                              [Commencement.]
+[31st August, 1995] [Commencement.]
 
-### PART I
+## PART I
 
-Establishment of the Federal Airports Authority of Nigeria
+### Establishment of the Federal Airports Authority of Nigeria
 
-1. Establishment of the Federal Airports Authority of Nigeria, etc.
+### 1. Establishment of the Federal Airports Authority of Nigeria, etc.
 
 (1) There is hereby established a body to be known as the Federal Airports Authority of Nigeria (in this Act referred to as "the Authority").
 
@@ -106,7 +110,7 @@ Establishment of the Federal Airports Authority of Nigeria
 
 (3) As from the appointed day, there shall be transferred to the Authority all the airports maintained by the Ministry pursuant to section 6 of the Civil Aviation Act and the Authority shall maintain and manage those airports and any other airport provided by the Minister pursuant to that Act.
 
-2. Membership of the Board
+### 2. Membership of the Board
 
 (1) There is hereby established for the Authority a Governing Board which shall consist of-
 
@@ -152,11 +156,11 @@ Establishment of the Federal Airports Authority of Nigeria
 
 (4) In the absence of the Board, the powers of the Board shall be vested in an interim board as prescribed in the second schedule of this Act.
 
-### PART II
+## PART II
 
-Functions of the Authority, etc.
+### Functions of the Authority, etc.
 
-3. Functions of the Authority
+### 3. Functions of the Authority
 
 The principal functions of the Authority shall be-
 
@@ -180,23 +184,23 @@ The principal functions of the Authority shall be-
 
 (j) generally to create conditions for the development in the most economic and efficient manner of air transport and the services connected with it.
 
-4. General powers of the Authority
+### 4. General powers of the Authority
 
 Subject to this Act, the Authority shall have powers to do anything which in its opinion is calculated to facilitate the carrying out of its duties under this Act.
 
-5. Power to discontinue use of airport
+### 5. Power to discontinue use of airport
 
 The Authority shall not without the consent of the Minister discontinue the use of any airport maintained by it pursuant to this Act.
 
-6. Management of additional airport
+### 6. Management of additional airport
 
 Without prejudice to subsection (3) of section 1, the Authority may assume the management of any airport in Nigeria in addition to those transferred to it under this Act, but the Authority shall not exercise the powers herein
 
-7. Valuation of airport where use discontinued
+### 7. Valuation of airport where use discontinued
 
 Where the use of an airport is discontinued pursuant to section 5 of this Act, the Authority shall submit a valuation of the airport to the Federal Government who shall cause compensation to be made to the Authority accordingly.
 
-8. Power of Minister to issue direction to the Authority
+### 8. Power of Minister to issue direction to the Authority
 
 Notwithstanding any other provision of this Act, the Minister may give to the Authority directions to do a particular thing which it has power to do or refrain from doing a particular thing if the Minister considers it appropriate to give such directions-
 
@@ -212,17 +216,17 @@ Notwithstanding any other provision of this Act, the Minister may give to the Au
 
 (f) in order to prevent or deal with noise, vibration, pollution or other disturbance attributable to aircraft used for the purpose of civil aviation and in so far as any directions given in pursuance of this paragraph conflict with the requirements of any enactment or instrument relating to the Authority except in time of war, whether actual or imminent, or of great national emergency, those requirements shall be disregarded.
 
-### PART III
+## PART III
 
 Staff
 
-9. Managing Director of the Authority
+### 9. Managing Director of the Authority
 
 (1) There shall be appointed by the President, on the recommendation of the Minister, a Managing Director of the Authority who shall be the chief executive of the Authority and shall be responsible for the execution of the policies and the day-to-day running of the affairs of the Authority.
 
 (2) There shall be appointed by the Authority a secretary who shall be an officer but not a member of the Board, and who shall conduct its correspondence and keep its records and exercise such other functions as the Managing Director may, from time to time, direct.
 
-10. Staff generally
+### 10. Staff generally
 
 (1) Subject to this Act, the Authority may appoint such other persons as members of its staff as it considers necessary and may approve conditions of service for the staff.
 
@@ -240,17 +244,17 @@ Staff
 
 (6) A person seconded under subsection (4) of this section may elect to be transferred to the staff of the Authority in which case any previous service in the public service concerned shall count as qualifying services as defined in the Pensions Act.
 
-11. Pensions
+### 11. Pensions
 
 (1) It is hereby declared that service in employment of the Authority shall be approved service for the purpose of the Pensions Act and accordingly, officers and other persons employed in the Authority shall be entitled to pensions, gratuities and other retirement benefits as are prescribed thereunder, so however, that nothing in this Act shall prevent the appointment of a person to any office on terms which preclude the grant of a pension, gratuity or other retirement benefit in respect of that office.
 
 (2) For the purposes of application of the provisions of the Pensions Act any power exercisable thereunder by a Minister or other authority of the Government of the Federation (not being the power to make regulations under section 23 thereof) is hereby vested in and shall be exercisable by the Board and not by any other person or Authority.
 
-### PART IV
+## PART IV
 
 Financial provisions
 
-12. Sources of revenue
+### 12. Sources of revenue
 
 (1) The Authority shall maintain a fund which shall include-
 
@@ -310,23 +314,23 @@ Financial provisions
 
 (3) The Authority shall, submit annually to the Minister estimates of its revenue and expenditure in respect of the next following year.
 
-13. General duty to be financially prudent
+### 13. General duty to be financially prudent
 
 (1) It shall be the duty of the Authority so to conduct its affairs as to ensure that its revenue (including any grant made to it by the Federal Government) is not less than sufficient to meet charges properly chargeable to revenue account, taking one year with another.
 
 (2) It shall generally be the Authority's financial objective to recover the whole of its costs and to achieve a reasonable return on capital.
 
-14. Borrowing powers
+### 14. Borrowing powers
 
 (1) Subject to the other provisions of this section, the authority may, from time to time, borrow by overdraft or otherwise howsoever, such sums as it may require in the exercise of its functions under this Act.
 
 (2) The Authority shall not, without prior approval of the Minister, borrow any sum of money whereby the amount in aggregate outstanding on any loan or loans at any time exceeds such amount as is for the time being specified by the Federal Government.
 
-15. Investment of funds, etc.
+### 15. Investment of funds, etc.
 
 The Authority may invest its funds, as may at the time be financially prudent, and maintain a general reserve.
 
-16. Accounts and audit
+### 16. Accounts and audit
 
 (1) The Authority shall keep proper accounts and proper records in relation thereto and shall prepare in respect of each financial year a statement of accounts in such form as the Minister may direct, in a form which shall conform with the best commercial standards.
 
@@ -338,11 +342,11 @@ The Authority may invest its funds, as may at the time be financially prudent, a
 
 (b) detailed observations and recommendations of the auditors on all aspects of the operations of the Authority for that year.
 
-### PART V
+## PART V
 
-Power to acquire land compulsorily, etc.
+### Power to acquire land compulsorily, etc.
 
-17. Power to acquire land compulsorily
+### 17. Power to acquire land compulsorily
 
 (1) When there is any hindrance to the acquisition by the Authority of any land required for any purpose of the Authority under this Act by agreement or negotiation (including any failure by the Authority to reach agreement as to the amount to be paid in respect of the acquisition), the Minister, on the application of the Authority and after such enquiry as he may think necessary, may declare that the land is required for the service of the Authority.
 
@@ -366,7 +370,7 @@ Power to acquire land compulsorily, etc.
 
 (c) signed by the Managing Director of the Authority, shall be a sufficient description of the land for the purpose of any application under that subsection.
 
-18. Power to enter land to make survey, etc.
+### 18. Power to enter land to make survey, etc.
 
 (1) Subject to this section, the Authority may by its officers or agents with all necessary workmen and other servants enter from time to time on any land for the purpose of the discharge of the Authority's functions under this Act and, in particular, may enter upon any such land for the purpose of-
 
@@ -386,31 +390,31 @@ Power to acquire land compulsorily, etc.
 
 (6) For the avoidance of doubt, it is hereby declared that the powers conferred on the Authority under this section are in addition to and not in derogation of the powers conferred on the Minister under sections 6 (2) (b), 7 and 8 of the Civil Aviation Act.
 
-19. Compensation for damages, etc.
+### 19. Compensation for damages, etc.
 
 (1) In the exercise of the powers conferred by section 17 of this Act, the Authority, its officers, servants and agents shall do as little damage as may be, and the Authority shall pay compensation for any damage done to any buildings, crops, and/or economic trees.
 
 (2) In the case of dispute as to the amount of compensation payable the same shall be determined by a magistrate or district judge exercising jurisdiction in the place where the land is situate or the High Court within whose area of jurisdiction the land is situate, as the case may require, and such decision shall be final and binding.
 
-20. Limitations of suits against Authority
+### 20. Limitations of suits against Authority
 
 (1) Notwithstanding anything in any other enactment, no suit against the Authority or a member or any employee of the Authority for any act done in pursuance or execution of any enactment or law, or of any public duties or authority, or in respect of any alleged neglect or default in executing such enactment or law, duties or authority shall lie or be instituted in any court unless it is commenced within twelve months next after the act, neglect or default complained of or, in the case of a continuance of damage or injury, within twelve months next after the ceasing thereof.
 
 (2) No suit shall commence against the Authority before the expiration of a period of three months after written notice of intention to commence the suit shall have been served upon the Authority by the intending plaintiff or his agent; and the notice shall clearly and explicitly state the cause of action, the particulars of the claim, the name and place of abode of the intending plaintiff and the relief which he claims.
 
-21. Service of documents
+### 21. Service of documents
 
 The notice referred to in section 20 (2) of this Act and any summons, notice or other document required or authorised to be served upon the Authority under the provisions of this Act or any other enactment or law shall be served by delivering the same to the office of the Managing Director of the Authority, or by sending it by registered post addressed to the Managing Director at the principal office of the Authority.
 
-22. Protection of officers, servants and agents of the Authority
+### 22. Protection of officers, servants and agents of the Authority
 
 The Public Officers Protection Act shall apply in relation to any action, prosecution or other proceedings in respect of any act, negligence or default done or committed by any officer, servant or agent of the Authority in his capacity as such officer, servant or agent of the Authority as if the office were an office in the public service of the Federation within the meaning of the Constitution of the Federal Republic of Nigeria 1999.
 
-### PART VI
+## PART VI
 
 Miscellaneous
 
-23. Power to make bye-laws
+### 23. Power to make bye-laws
 
 (1) The Authority may, with the approval of the Minister make bye-laws in respect of any of its functions under this Act; and without prejudice to the generality of the foregoing, bye-laws may be made-
 
@@ -454,7 +458,7 @@ Miscellaneous
 
 (7) In this section "premises" includes lands, plants and ancillary works.
 
-24. Annual report
+### 24. Annual report
 
 (1) The Authority shall, not later than six months after the end of each year, make a report to the Minister on the performance of its functions under this Act during the preceding year.
 
@@ -468,11 +472,11 @@ Miscellaneous
 
 (4) The Authority shall, in addition to the information to be given under the foregoing provisions of this section, furnish in the report such returns or other information relating to the property, financial position and activities of the Authority as the Minister may, from time to time, direct.
 
-25. Exemption from payment of taxes and tenement rates
+### 25. Exemption from payment of taxes and tenement rates
 
 The Authority shall be exempted from the payment of taxes and tenement rates and any arrears whatsoever in connection thereto.
 
-26. Offences by bodies, corporate or un-incorporate
+### 26. Offences by bodies, corporate or un-incorporate
 
 Where an offence under this Act is committed by a body corporate or a firm or association of individuals-
 
@@ -484,11 +488,11 @@ Where an offence under this Act is committed by a body corporate or a firm or as
 
 (d) every person who was purporting to act in any such capacity aforesaid, shall severally be guilty of the offence and liable on conviction to be proceeded against and punished for the offence in like manner as if he had himself committed the offence, unless he proves that the act or omission constituting the offence took place without his knowledge, consent or connivance.
 
-27. Venue for trial of offences
+### 27. Venue for trial of offences
 
 Offences under this Act or any regulation made thereunder shall be triable in the Federal High Court.
 
-28. Dissolution of FCAA and NAA
+### 28. Dissolution of FCAA and NAA
 
 (1) On the commencement of this Act, the Directorate of National Air Traffic Services and division of Aeronautical Telecommunications shall cease to be part of the Authority and the functions and employees, assets and liabilities of the said Directorate of National Air Traffic Services and the division of Aeronautical Telecommunications shall be inherited by the Nigerian Airspace Management Agency.
 
@@ -532,9 +536,9 @@ Authority" means the Federal Airports Authority of Nigeria established by sectio
 
 This Act may be cited as the Federal Airports Authority of Nigeria Act.
 
-SCHEDULES
+## Schedules
 
-FIRST SCHEDULE
+## First Schedule
 
 [Section 2 (2) (d).]
 
@@ -554,7 +558,7 @@ Staff
 
 (2) Within the twelve months next after the commencement of this Act, the Minister, if he thinks fit, may by order published in the Gazette, make additional transitional and savings provisions for the better carrying out of the objectives of this Schedule.
 
-SECOND SCHEDULE
+## Second Schedule
 
 [Section 2 (4).]
 
@@ -612,7 +616,7 @@ Miscellaneous
 
 FEDERAL AIRPORTS AUTHORITY OF NIGERIA ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

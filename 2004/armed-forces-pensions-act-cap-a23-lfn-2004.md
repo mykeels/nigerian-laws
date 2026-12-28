@@ -1,6 +1,10 @@
-# 
+# Armed Forces Pensions Act
 
-ARRANGEMENT OF SECTIONS
+CAP. A23 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 ### Part/Sections
 
@@ -18,7 +22,7 @@ III/12-17
 
 Miscellaneous and Supplementary
 
-SCHEDULES
+### Schedules
 
 2ND SCHEDULE
 
@@ -60,7 +64,7 @@ Circumstances in which pension may be granted
 
 (a) at any time after serving for not less than fifteen years;
 
-(b) oncompulsory retirement under the provisions of section 5 (1) of this Act;
+(b) on compulsory retirement under the provisions of section 5 (1) of this Act;
 
 (c) on compulsory retirement for the purpose of facilitating improvements in the organisation of the armed forces by which greater efficiency or economy may be effected;
 
@@ -74,7 +78,7 @@ Provided that-
 
 (i) in respect of paragraphs (c) to (f) of this subsection, if the officer has served for not less than ten years but less than fifteen years before his retirement, he shall be entitled to only a gratuity as specified in the appropriate column of the Table in the First Schedule to this Act;
 
-(ii) ifthe officer has served for a minimum of three years but less than ten years before he is required to retire, he shall be entitled to an ex-gratia gratuity calculated on pro-rata basis at the rate often per cent for every completed year of service.
+(ii) if the officer has served for a minimum of three years but less than ten years before he is required to retire, he shall be entitled to an ex-gratia gratuity calculated on pro-rata basis at the rate often per cent for every completed year of service.
 
 (2) No pension or gratuity shall be granted under this Act to an officer holding a short service commission except-
 
@@ -136,7 +140,7 @@ Pension and gratuity to be paid to personal representatives, etc., where a servi
 
 (a) without his own default; and
 
-(b) on account of circumstances specifically attributable to the nature of his duty,  there shall be paid to his legal personal representative or, in any case where there is no legal personal representative, to any person being a trustee or heir of such serviceman a gratuity equal to one year's salary of such serviceman a gratuity which the officer would have been entitled to on the date of his death, whichever is higher.
+(b) on account of circumstances specifically attributable to the nature of his duty, there shall be paid to his legal personal representative or, in any case where there is no legal personal representative, to any person being a trustee or heir of such serviceman a gratuity equal to one year's salary of such serviceman a gratuity which the officer would have been entitled to on the date of his death, whichever is higher.
 
 (2) In addition to the gratuity payable under subsection (1) of this section, there shall be granted-
 
@@ -158,7 +162,7 @@ Provided that-
 
 (iii) a pension granted to a female child under this section shall cease upon the marriage of such child under the age of eighteen years;
 
-(iv) where a deceased serviceman leaves more than one widow, the Minister may grant a pension or pensions to one or more of such widows not exceeding in the aggregate the  total value of the pension which might be granted to a sole widow under the preceding provisions of this subsection;
+(iv) where a deceased serviceman leaves more than one widow, the Minister may grant a pension or pensions to one or more of such widows not exceeding in the aggregate the total value of the pension which might be granted to a sole widow under the preceding provisions of this subsection;
 
 (v) where a deceased serviceman leaves a widow to whom one third of his annual pensionable emolument has been granted and an only child, the Minister may grant to that only child a pension representing the balance of the deceased serviceman's pensions, that is to say, two thirds thereof.
 
@@ -170,7 +174,7 @@ Provided that-
 
 (c) a step-child or a child adopted in a manner recognized by law (including customary or Moslem law).
 
-### PART II: Disablement Provisions relating to War Service
+## PART II : Disablement Provisions relating to War Service
 
 Award for disablement
 
@@ -184,7 +188,7 @@ Retrospection
 
 11. Gratuity for war service where no eligibility otherwise where a serviceman with war service is not, on the termination of his service, eligible for a pension or gratuity under this Act, the Minister may grant to the serviceman on the termination of his service either a gratuity calculated by multiplying one tenth of the serviceman's last pay by the number of completed months of his service or a gratuity equivalent to the serviceman's salary for one year, whichever is the greater.
 
-### PART III
+## PART III
 
 Miscellaneous and Supplementary
 
@@ -202,7 +206,7 @@ Payment of public claims out of pension and gratuity
 
 (a) a sum is due to the Federal Government from a person to whom a pension or gratuity mayor has been awarded under this Act; or
 
-(b) an overpayment on account of any such pension or gratuity has been  to any person by the Federal Government, the Minister may authorize the deduction from the pension or gratuity, in respect of that sum or overpayment, of such amounts at such times as he may think fit; and the amounts so deducted shall be applied in or towards paying that sum or overpayment.
+(b) an overpayment on account of any such pension or gratuity has been to any person by the Federal Government, the Minister may authorize the deduction from the pension or gratuity, in respect of that sum or overpayment, of such amounts at such times as he may think fit; and the amounts so deducted shall be applied in or towards paying that sum or overpayment.
 
 Delegation of powers
 
@@ -214,7 +218,7 @@ Delegation of powers
 
 Regulations
 
-15. (1) TheMinister, with the approval of the President, may by regulations make provisions generally for carrying into effect the provisions of this Act and in particular, but without prejudice to the generality of the foregoing, may by regulations amend the provisions of the First and Second Schedules to this Act.
+15. (1) The Minister, with the approval of the President, may by regulations make provisions generally for carrying into effect the provisions of this Act and in particular, but without prejudice to the generality of the foregoing, may by regulations amend the provisions of the First and Second Schedules to this Act.
 
 (2) Whenever the Minister is satisfied that it is equitable that any regulation made under this section should have retrospective effect in order to confer a benefit upon or remove a disability attaching to any person, that regulation may be given retrospective effect for that purpose.
 
@@ -286,9 +290,9 @@ In this Act, unless the context otherwise requires-
 
 (2) The enactments set out in the Third Schedule to this Act are hereby repealed, so however that pensions and gratuities already granted under the repealed enactments shall continue to be paid, or as the case may require, be paid as if granted under this Act and such pension and gratuity shall accordingly be recalculated in order to take account of the provisions of the Act where applicable or, as the case may require, of the Pensions Act.
 
-SCHEDULES
+## Schedules
 
-FIRST SCHEDULE
+## First Schedule
 
 [Section 1 (1).]
 
@@ -338,7 +342,7 @@ Continuity of Service
 
 7. (1) Except as otherwise provided in the Schedule, only continuous service shall be taken into account as qualifying service or as pensionable service.
 
-(2) An officer holding a regular commission or other rank who retires from the service and who is re- engaged in the service within a period of five years from the date of his retirement, may be granted the pension or gratuity for which he would have been eligible if any break in his service immediately prior to such re-engagement had not occurred, such pension or gratuity to be in lieu of any pension or gratuity granted to him from the Consolidated Revenue Fund of the Federation or of a State of any other approved service which is required to be refunded as a condition of the application to the officer or other rank of this paragraph:
+(2) An officer holding a regular commission or other rank who retires from the service and who is re-engaged in the service within a period of five years from the date of his retirement, may be granted the pension or gratuity for which he would have been eligible if any break in his service immediately prior to such re-engagement had not occurred, such pension or gratuity to be in lieu of any pension or gratuity granted to him from the Consolidated Revenue Fund of the Federation or of a State of any other approved service which is required to be refunded as a condition of the application to the officer or other rank of this paragraph:
 
 Provided that, in calculating a pension or gratuity granted in accordance with the provisions of this paragraph, no account shall be taken for any purpose of the period during which the officer or other rank was not in the service.
 
@@ -374,7 +378,7 @@ Officer or other Rank Retiring on Account of Injuries
 
 (ii) be granted on retirement a pension appropriate to his case as shown in Table A of the Second Schedule to this Act.
 
-SECOND SCHEDULE
+## Second Schedule
 
 Officers holding Short Service Commission Retirement on account of injuries
 
@@ -382,13 +386,13 @@ Officers holding Short Service Commission Retirement on account of injuries
 
 (a) without his own default; and
 
-(b) under circumstances specifically attributable to the nature of his duty,  he may if his retirement is thereby necessitated or materially accelerated, be granted on retirement a pension appropriate to his case as shown in the applicable column of Table A of the Second Schedule to this Act.
+(b) under circumstances specifically attributable to the nature of his duty, he may if his retirement is thereby necessitated or materially accelerated, be granted on retirement a pension appropriate to his case as shown in the applicable column of Table A of the Second Schedule to this Act.
 
 Pension on Compulsory Retirement
 
-13. (1) Ifan officer holding a regular commission is compulsorily retired from the military service for the purpose of facilitating improvements in the organization of the Armed Forces by which greater efficiency or economy may be effected, he may, if he has been in the service for less than fifteen years, be granted in lieu of a gratuity under sub-paragraph (1) of paragraph 1 of this Schedule, a pension at the rate of two per centum per annum on pro-rata basis: Provided that he has completed a minimum of three years' service.
+13. (1) If an officer holding a regular commission is compulsorily retired from the military service for the purpose of facilitating improvements in the organization of the Armed Forces by which greater efficiency or economy may be effected, he may, if he has been in the service for less than fifteen years, be granted in lieu of a gratuity under sub-paragraph (1) of paragraph 1 of this Schedule, a pension at the rate of two per centum per annum on pro-rata basis: Provided that he has completed a minimum of three years' service.
 
-(2) If any other rank who has been re-engaged after completing fifteen years' service is discharged in consequence of a reduction in the establishment of the Armed Forces, he may be granted in lieu of any gratuity under paragraph 4 a pension under paragraph 1 of this Schedule as if for all the words in sub- paragraph (i) of sub-paragraph (b) thereof there were substituted the words "been in the service".
+(2) If any other rank who has been re-engaged after completing fifteen years' service is discharged in consequence of a reduction in the establishment of the Armed Forces, he may be granted in lieu of any gratuity under paragraph 4 a pension under paragraph 1 of this Schedule as if for all the words in sub-paragraph (i) of sub-paragraph (b) thereof there were substituted the words "been in the service".
 
 Application of certain existing Regulations
 
@@ -402,263 +406,40 @@ Application of certain existing Regulations
 
 TABLE
 
-Gratuity
-
-Pension
-
-Years of Service
-
-Officers
-
-Other Ranks
-
-Officers
-
-Other Ranks
-
-10
-
-(a) 100%*
-
-100%
-
-11
-
-110%
-
-110%
-
-12
-
-(b) 120%**
-
-120%
-
-13
-
-130%
-
-130%
-
-14
-
-140%
-
-140%
-
-15
-
-100%
-
-100%
-
-40%
-
-16
-
-110%
-
-110%
-
-42%
-
-42%
-
-17
-
-120%
-
-120%
-
-44%
-
-44%
-
-18
-
-130%
-
-130%
-
-46%
-
-46%
-
-19
-
-140%
-
-140%
-
-48%
-
-48%
-
-20
-
-150%
-
-150%
-
-50%
-
-50%
-
-21
-
-160%
-
-160%
-
-52%
-
-52%
-
-22
-
-170%
-
-170%
-
-54%
-
-54%
-
-23
-
-180%
-
-180%
-
-56%
-
-57%
-
-24
-
-190%
-
-190%
-
-58%
-
-58%
-
-25
-
-200%
-
-200%
-
-60%
-
-60%
-
-26
-
-210%
-
-210%
-
-62%
-
-62%
-
-27
-
-220%
-
-220%
-
-64%
-
-64%
-
-28
-
-230%
-
-230%
-
-66%
-
-66%
-
-29
-
-240%
-
-240%
-
-68%
-
-68%
-
-30
-
-250%
-
-250%
-
-70%
-
-70%
-
-31
-
-260%
-
-260%
-
-72%
-
-72%
-
-32
-
-270%
-
-270%
-
-74%
-
-74%
-
-33
-
-280%
-
-280%
-
-76%
-
-76%
-
-34
-
-290%
-
-290%
-
-78%
-
-78%
-
-35
-
-300%
-
-300%
-
-80%
-
-80%
+| Years of Service | Gratuity: Officers | Gratuity: Other Ranks | Pension: Officers | Pension: Other Ranks |
+| --- | --- | --- | --- | --- |
+| 10 | (a) 100%* | 100% | | |
+| 11 | 110% | 110% | | |
+| 12 | (b) 120%** | 120% | | |
+| 13 | 130% | 130% | | |
+| 14 | 140% | 140% | | |
+| 15 | 100% | 100% | 40% | |
+| 16 | 110% | 110% | 42% | 42% |
+| 17 | 120% | 120% | 44% | 44% |
+| 18 | 130% | 130% | 46% | 46% |
+| 19 | 140% | 140% | 48% | 48% |
+| 20 | 150% | 150% | 50% | 50% |
+| 21 | 160% | 160% | 52% | 52% |
+| 22 | 170% | 170% | 54% | 54% |
+| 23 | 180% | 180% | 56% | 57% |
+| 24 | 190% | 190% | 58% | 58% |
+| 25 | 200% | 200% | 60% | 60% |
+| 26 | 210% | 210% | 62% | 62% |
+| 27 | 220% | 220% | 64% | 64% |
+| 28 | 230% | 230% | 66% | 66% |
+| 29 | 240% | 240% | 68% | 68% |
+| 30 | 250% | 250% | 70% | 70% |
+| 31 | 260% | 260% | 72% | 72% |
+| 32 | 270% | 270% | 74% | 74% |
+| 33 | 280% | 280% | 76% | 76% |
+| 34 | 290% | 290% | 78% | 78% |
+| 35 | 300% | 300% | 80% | 80% |
 
 * For ex-servicemen affected by Act No. 13 of 1975
 
 ** For coloured servicemen
 
-SECOND SCHEDULE
+## Second Schedule
 
 [Section 9.]
 
@@ -670,9 +451,9 @@ Award: General
 
 (2) Each such reference shall be accompanied by all documents material to the consideration of the particular case, and the medical board may call for such further information as it requires.
 
-2. The disablement of a serviceman shall be accepted as being due to war service for the purpose of this  Act if the relevant service authority is satisfied that the disablement is due to a wound, injury or disease which-
+2. The disablement of a serviceman shall be accepted as being due to war service for the purpose of this Act if the relevant service authority is satisfied that the disablement is due to a wound, injury or disease which-
 
-(a) isattributable to war service; or
+(a) is attributable to war service; or
 
 (b) existed before or arose during war service and has been or remains aggravated thereby.
 
@@ -708,231 +489,73 @@ TABLE A
 
 Disability Pensions Payable
 
-Category
+| Category | Degree of Disablement | Disability Pension Payable |
+| --- | --- | --- |
+| A | Not less than 66 2/3 percent | 100 percent of last pay |
+| B | Less than 66 2/3 per cent but not less than 20 per cent | 60 per cent of last pay |
+| C | Less than 20 per cent | 20 per of last pay subject to a minimum of N30 per month |
 
-Degree of Disablement
+TABLE B Assessment of disablement due to specified injuries and certain other disablements
 
-Disability Pension Payable
-
-A
-
-Not less than 66 2/3 percent
-
-100 percent of last pay
-
-B
-
-Less than 66 2/3 per cent but not less than 20 per cent
-
-60 per cent of last pay
-
-C
-
-Less than 20 per cent
-
-20 per of last pay subject to a minimum of N30 per month
-
-TABLE BAssessment of disablement due to specified injuries and certain other disablements
-
-Descriptionof Injury
-
-AMPUTATION CASES-UPPER LIMBS
-
-Assessment per cent
-
-Loss of both hands or amputation at higher sites
-
-100
-
-Right arm per cent
-
-Left arm per cent
-
-Amputation at shoulder or below shoulder with stump less than 8 inches from tip of acromion
-
-80
-
-70
-
-Amputation from 8 inches from tip of acromion to less than 4 ½ inches below tip of olecranon
-
-70
-
-60
-
-From 4 ½ inches below tip of olecranon
-
-60
-
-50
-
-Loss of thumb
-
-40
-
-30
-
-Loss of three fingers
-
-30
-
-20
-
-Loss of two fingers
-
-20
-
-20
-
-Loss of terminal phalanges right thumb
-
-20
-
--
+| Description of Injury: Amputation Cases, Upper Limbs | Assessment per cent | |
+| --- | --- | --- |
+| Loss of both hands or amputation at higher sites | 100 | |
+| | Right arm per cent | Left arm per cent |
+| Amputation at shoulder or below shoulder with stump less than 8 inches from tip of acromion | 80 | 70 |
+| Amputation from 8 inches from tip of acromion to less than 4 ½ inches below tip of olecranon | 70 | 60 |
+| From 4 ½ inches below tip of olecranon | 60 | 50 |
+| Loss of thumb | 40 | 30 |
+| Loss of three fingers | 30 | 20 |
+| Loss of two fingers | 20 | 20 |
+| Loss of terminal phalanges right thumb | 20 | \- |
 
 In the case of a left-handed person certified to be such, the degree of disablement appropriate to an injury specified above affecting the left arm, hand, etc., shall be that indicated above as appropriate to an injury affecting the right arm, etc., and vice versa.
 
 The loss of thumb and four fingers of a hand has the same assessment as the loss of that hand.
 
-AMPUTATION CASES — LOWER LIMBS
-
-Double amputation, through thigh or through thigh on one side and loss of other foot, or double amputation below thigh to 4 inches below knees……………………………………………………………………………………
-
-Double amputation through leg lower than 4 inches below knee……….
-
-Amputation of one leg lower than 4 inches below knees and loss of other foot
-
-Modified Syme amputation, both feet………………………………………………….
-
-Amputation at hip or below hip with stump not exceeding 5 inches in length measured from tip of great trochanter………………………………….
-
-Amputation of leg below hip with stump exceeding 5 inches in length measured from tip of great trochanter but not beyond middle thigh
-
-Below middle thigh 4 inches below knee………………………………………….….
-
-.
-
-Below knee with stump exceeding 4 inches…………………………………………
-
-Modified Syme amputation, one foot……………………………………………………
-
-Loss of toes of both feet proximal to the proximal  interphalangeal joint
-
-Loss of all toes of one foot proximal to the interphalangeal joint
-
-Loss of all toes of both feet distal to the proximal interphalangeal joint…………………………………………………………………………………………………..
-
-100
-
-100
-
-100
-
-100
-
-80
-
-70
-
-70
-
-40
-
-30
-
-30
-
-20
-
-20
-
-OTHER SPECIFIC INJURIES
-
-Assessment per cent
-
-Loss of one eye, the other being normal……………………………………………..
-
-Loss of vision of one eye, the other being normal………………………………
-
-Loss of Sight………………………………………………………………………………………..
-
-Loss of hand and a foot……………………………………………………………………..
-
-40
-
-30
-
-100
-
-100
-
-OTHER DISABLEMENTS
-
-Very severe facial disfigurement
-
-100
-
-Absolute deafness
-
-100
-
-THIRDSCHEDULE: [Section 17 (2).]
-
-EnactmentsRepealed
-
-Enactment
-
-Chapter or No.
-
-1
-
-Military Pensions Act
-
-Cap 119
-
-2
-
-War Pensions Act
-
-Cap 212
-
-3
-
-Military Pensions (Amendment) Act1958
-
-No. 47 of 1958
-
-4
-
-Military Pensions (Amendment) Act1960
-
-No. 38 of 1960
-
-5
-
-Pensions and Gratuities (War Service) Act 1969
-
-No. 49 of 1969
-
-6
-
-Military Pensions (Amendment) Act 1972
-
-No. 18 of 1972
-
-7
-
-Military Pensions (Amendment) Act 1975
-
-No.13 of 1975
-
-8
-
-Military Pensions (Disability Provisions) Act 1976
-
-No. 2 of 1976
-
-SUBSIDIARY LEGISLATION
+| Amputation Cases: Lower Limbs | Assessment per cent |
+| --- | --- |
+| Double amputation, through thigh or through thigh on one side and loss of other foot, or double amputation below thigh to 4 inches below knees | 100 |
+| Double amputation through leg lower than 4 inches below knee | 100 |
+| Amputation of one leg lower than 4 inches below knees and loss of other foot | 100 |
+| Modified Syme amputation, both feet | 100 |
+| Amputation at hip or below hip with stump not exceeding 5 inches in length measured from tip of great trochanter | 80 |
+| Amputation of leg below hip with stump exceeding 5 inches in length measured from tip of great trochanter but not beyond middle thigh | 70 |
+| Below middle thigh 4 inches below knee | 70 |
+| Below knee with stump exceeding 4 inches | 40 |
+| Modified Syme amputation, one foot | 30 |
+| Loss of toes of both feet proximal to the proximal interphalangeal joint | 30 |
+| Loss of all toes of one foot proximal to the interphalangeal joint | 20 |
+| Loss of all toes of both feet distal to the proximal interphalangeal joint | 20 |
+
+| Other Specific Injuries | Assessment per cent |
+| --- | --- |
+| Loss of one eye, the other being normal | 40 |
+| Loss of vision of one eye, the other being normal | 30 |
+| Loss of Sight | 100 |
+| Loss of hand and a foot | 100 |
+
+| Other Disablements | Assessment per cent |
+| --- | --- |
+| Very severe facial disfigurement | 100 |
+| Absolute deafness | 100 |
+
+THIRD SCHEDULE: [Section 17 (2).]
+
+Enactments Repealed
+
+| | Enactment | Chapter or No. |
+| --- | --- | --- |
+| 1 | Military Pensions Act | Cap 119 |
+| 2 | War Pensions Act | Cap 212 |
+| 3 | Military Pensions (Amendment) Act1958 | No. 47 of 1958 |
+| 4 | Military Pensions (Amendment) Act1960 | No. 38 of 1960 |
+| 5 | Pensions and Gratuities (War Service) Act 1969 | No. 49 of 1969 |
+| 6 | Military Pensions (Amendment) Act 1972 | No. 18 of 1972 |
+| 7 | Military Pensions (Amendment) Act 1975 | No.13 of 1975 |
+| 8 | Military Pensions (Disability Provisions) Act 1976 | No. 2 of 1976 |
+
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

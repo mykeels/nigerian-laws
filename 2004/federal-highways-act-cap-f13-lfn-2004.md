@@ -1,6 +1,10 @@
-# 
+# Federal Highways Act
 
-ARRANGEMENT OF SECTIONS
+CAP. F13 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 Control of Federal highways
 
@@ -24,39 +28,39 @@ Offences
 
 9. Power of arrest in certain cases.
 
-10. Driversof motor vehicles to have driving licences.
+10. Drivers of motor vehicles to have driving licences.
 
-11. Offencesrelating to licences and identification marks.
+11. Offences relating to licences and identification marks.
 
-12. Drivingwithout authority of owner of motor vehicle.
+12. Driving without authority of owner of motor vehicle.
 
-13. Failureto report accidents.
+13. Failure to report accidents.
 
-14. Failureto supply, etc., information lawfully demanded.
+14. Failure to supply, etc., information lawfully demanded.
 
-15. Overloadingor driving a vehicle in an unsafe condition.
+15. Overloading or driving a vehicle in an unsafe condition.
 
-16. Useof motor vehicle for purposes other than licensed.
+16. Use of motor vehicle for purposes other than licensed.
 
-17. Offencesin respect of which penalties are not elsewhere prescribed.
+17. Offences in respect of which penalties are not elsewhere prescribed.
 
-18. Powerof police officer to retain driving licence, etc.
+18. Power of police officer to retain driving licence, etc.
 
-19. Powerto nominate driver of vehicle in public service, etc.
+19. Power to nominate driver of vehicle in public service, etc.
 
 20. Recovery of expenses incurred consequent upon damage to Federal highways.
 
 Miscellaneous and supplemental
 
-21. Powersincidental to intention to acquire land for Federal highway.
+21. Powers incidental to intention to acquire land for Federal highway.
 
-22. Powersrelative to obstruction of view on Federal highways.
+22. Powers relative to obstruction of view on Federal highways.
 
-23. Powerto enter adjacent land.
+23. Power to enter adjacent land.
 
-24. Powerto acquire land under special enactments.
+24. Power to acquire land under special enactments.
 
-25. Powerto declare road to be Federal highway.
+25. Power to declare road to be Federal highway.
 
 26. Application of Motor Vehicles (Third Party Insurance) Act to road users generally.
 
@@ -64,7 +68,7 @@ Miscellaneous and supplemental
 
 28. Interpretation.
 
-29. Shorttitle.
+29. Short title.
 
 ________________________
 
@@ -72,33 +76,33 @@ FEDERAL HIGHWAYS ACT
 
 An Act to vest the powers of management, direction and control of Federal highways throughout Nigeria in the Minister of Works and Housing, in respect of planning (including research and designing of Federal highways), the construction and maintenance, the supervision of users of such highways and the regulation of traffic thereon.
 
-[1st June, 1971]          [Commencement. ]
+[1st June, 1971] [Commencement. ]
 
 Control of Federal highways
 
-1. Minister to control, etc., Federal Highways
+## 1. Minister to control, etc., Federal Highways
 
 (1) Subject to the provisions of this Act, all Federal highways shall on the commencement of this Act, be under the management, direction and control of the Minister charged with responsibility for roads (in this Act referred to as "the Minister").
 
-(2) TheMinister shall have responsibility‐
+(2) The Minister shall have responsibility‐
 
 (a) for the planning (including research and designing) of Federal highways;
 
-(b) fortheir construction and maintenance;
+(b) for their construction and maintenance;
 
-(c) forthe supervision of users thereof; and
+(c) for the supervision of users thereof; and
 
-(d) forthe regulation of traffic thereon.
+(d) for the regulation of traffic thereon.
 
 (3) The Federal government may, subject to the provisions of this Act, delegate to the government of a State in respect of traffic on Federal highways all or any of the powers in subsection (5) of this section as may be expedient in the circumstances; and such powers may further be delegated by the government of a State to any local government within that State.
 
 (4) Where any power is delegated pursuant to subsection (3) of this section, it shall be additional to and not in derogation of any other power of the police in respect of road traffic, and the power may accordingly be sub‐delegated to and be exercised by any police officer.
 
-(5) Thepowers referred to in subsection (3) of this section, are‐
+(5) The powers referred to in subsection (3) of this section, are‐
 
-(a) restrictionon type or class of vehicle and vehicle inspection;
+(a) restriction on type or class of vehicle and vehicle inspection;
 
-(b) roaddiversion or closure where necessary as a temporary measure;
+(b) road diversion or closure where necessary as a temporary measure;
 
 (c) prohibition of parking or waiting as the case may be on Federal highways or on specific parking or waiting places and on space reasonably required for vehicles approaching or leaving premises on or immediately adjoining a Federal highway;
 
@@ -106,7 +110,7 @@ Control of Federal highways
 
 (e) generally ensuring the uninterrupted flow of vehicular and pedestrian traffic. (6) Penalties prescribed for the infringement of any regulations made by the Minister under the power conferred by this Act shall, apply and have effect in respect of powers delegated under and for the purposes of this section, to the like extent as if the regulations had been made contemporaneously with the operation of any such delegation as aforesaid under this section and had so provided.
 
-2. Power to erect toll gates, etc.
+## 2. Power to erect toll gates, etc.
 
 (1) The Minister shall have power to erect, equip and maintain toll gates on any Federal highway as and when required, with the approval of the President.
 
@@ -118,15 +122,15 @@ Control of Federal highways
 
 (5) The Minister may make such order which may be published in the Federal Gazette or issue such notice as he may deem necessary in respect of fees, dues and charges payable under this Act.
 
-(6) Forthe purposes of this Act "vehicle" includes motorcycle.
+(6) For the purposes of this Act "vehicle" includes motorcycle.
 
-(7) Anyperson who wilfully‐
+(7) Any person who wilfully‐
 
 (a) prevents or obstructs any authorised officer, agent or person in the performance of his function under this Act; or
 
 (b) fails to pay to any officer, agent or person empowered to collect any fees, dues or charges payable under this Act; or
 
-(c) withholdsany fees, dues or charges paid under this Act; or
+(c) withholds any fees, dues or charges paid under this Act; or
 
 (d) does any other fraudulent act or thing relating to the issue of receipts or collection of fees, dues or charges under this Act,
 
@@ -136,7 +140,7 @@ shall be guilty of an offence and liable on conviction to a fine not exceeding N
 
 (9) Where under this section any power is delegated and in relation thereto an act or omission is an offence under this Act and also an offence under any road traffic enactment in force in a State, the provisions of this Act as to offences shall prevail so however that where before the coming into force of this Act proceedings commenced in respect of an act or omission which is an offence under a road traffic enactment in a State and the penalty prescribed differs from any prescribed for the like offence hereunder, any prosecution may, if the case has not been disposed of on the commencement of this Act, be continued as if this Act had not been made.
 
-3. Power to acquire land for Federal highway
+## 3. Power to acquire land for Federal highway
 
 (1) The Federal Government may in consultation with the government of the State concerned, from time to time in such manner as it may prescribe, acquire land for the purposes of this Act and when so acquired such land shall be deemed to be a Federal highway within the meaning of this Act; and such land may be disposed of in accordance with the law of the area concerned; in this subsection, the reference to land includes reference to a road, other than a Federal highway, formed on land.
 
@@ -148,7 +152,7 @@ shall be guilty of an offence and liable on conviction to a fine not exceeding N
 
 (5) The acquisition of land for the purposes of this Act includes the right to obtain control over the land and to use the land for the erection of buildings and for the supervision of the user by the public.
 
-4. Drainage and other works
+## 4. Drainage and other works
 
 (1) The Minister may in the performance of his duties under this Act make and thereafter maintain in respect of any Federal highway, convenient decking and drainage work for the purpose of making good any interruptions caused to the use of the lands of adjoining owners or occupiers through which such Federal highway passes or is made, or of diverting storm or other water from a Federal highway.
 
@@ -170,33 +174,33 @@ shall be guilty of an offence and liable on conviction to a fine not exceeding N
 
 Offences
 
-5. Causing death by reckless or dangerous driving
+## 5. Causing death by reckless or dangerous driving
 
 Any person who causes the death of another person by the driving of a motor vehicle on a Federal highway recklessly, or at a speed or in a manner which is dangerous to the public, having regard to all the circumstances of the case, including the nature, condition and use of the Federal highway, and the amount of traffic which is actually at the time, or which might reasonably be expected to be, on the Federal highway, shall be guilty of an offence and liable on conviction to imprisonment for a term of seven years.
 
-6. Reckless, etc., driving on Federal highway
+## 6. Reckless, etc., driving on Federal highway
 
 (1) Any person who drives a motor vehicle on a Federal highway recklessly or negligently, or at a speed or in a manner which is dangerous to the public, having regard to all the circumstances of the case including the state, condition, and use of that highway, and to the amount of traffic which at the time is or might reasonably be expected to be on that highway shall be guilty of an offence and liable on conviction to a fine of four hundred naira or to imprisonment for two years or to both such fine and imprisonment.
 
 (2) If upon the trial of a person for an offence under section 4 of this Act, the court is not satisfied that the person's driving was the cause of the death but is satisfied that he is guilty of driving as mentioned in subsection (1) of this section, the court may convict that person of an offence under this section.
 
-7. Careless and inconsiderate driving
+## 7. Careless and inconsiderate driving
 
 (1) Any person who drives a motor vehicle on a Federal highway without due care and attention, or without reasonable consideration for other persons using the Federal highway shall be guilty of an offence and be liable on conviction to a fine of one hundred naira or in the case of a second subsequent conviction, to a fine of two hundred naira or to imprisonment for six months or to both such fine and imprisonment.
 
 (2) Where a person is charged with an offence under section 6 of this Act and the court is of the opinion that the offence is not proved, then at any time during the hearing or immediately thereafter the court may, without prejudice to any other power exercisable by the court, direct or allow a charge for an offence under this section to be preferred forthwith against that person and may thereupon proceed with that charge, so however that the person charged or his counsel shall be informed of the new charge and be given an opportunity, whether by way of cross‐examining any witness whose evidence has already been given against him or otherwise, of answering the new charge, and the court shall if it considers that he is prejudiced in his defence by reason of the new charge being so preferred, adjourn the hearing.
 
-8. Driving under influence of drink: power to disqualify from driving in certain cases
+## 8. Driving under influence of drink: power to disqualify from driving in certain cases
 
 (1) Any person who when driving or attempting to drive, or when in charge of a motor vehicle on a Federal highway is under the influence of drink or drugs to such an extent as to be incapable of having proper control of such vehicle, shall be guilty of an offence and liable on conviction to a fine of four hundred naira or to imprisonment for two years, or to both such fine and imprisonment.
 
 (2) If a person is convicted under this section or under section 4, 5 or 6 of this Act he shall, unless the court for any special reason otherwise orders, be disqualified for a period of twelve months or if the court thinks fit, for any greater period (from the date of the conviction) from holding or obtaining a driving licence.
 
-9. Power of arrest in certain cases
+## 9. Power of arrest in certain cases
 
 A police officer may arrest without warrant the driver of a motor vehicle on a Federal highway who within his view commits an offence under section 5,6, 7 or 8 of this Act, unless the driver either produces his licence to drive or produces other evidence of his identity acceptable to the police officer.
 
-10. Driversof motor vehicles to have driving licences
+## 10. Drivers of motor vehicles to have driving licences
 
 (1) A person shall not drive on a Federal highway a motor vehicle of any class or description unless, he is the holder of a valid licence authorising him to drive a motor vehicle of that class or description.
 
@@ -204,7 +208,7 @@ A police officer may arrest without warrant the driver of a motor vehicle on a F
 
 (3) A person who acts in contravention of subsection (1) or (2) of this section shall be guilty of an offence and liable on conviction to a fine of one hundred naira or in the case of a second or subsequent offence to a fine of two hundred naira or to imprisonment for six months or to both such fine and imprisonment.
 
-11. Offences relating to licences and identification marks
+## 11. Offences relating to licences and identification marks
 
 (1) Any person who for purposes incidental to user on a Federal highway (and whether or not so used)‐
 
@@ -222,15 +226,15 @@ shall be guilty of an offence.
 
 (3) In this section the burden of proof of any absence of intent to commit an offence shall lie upon the person charged therewith.
 
-12. Drivingwithout authority of owner of motor vehicle
+## 12. Driving without authority of owner of motor vehicle
 
 Any person who on a Federal highway drives a motor vehicle on any occasion without the authority express or implied of the owner shall, be guilty of an offence and liable on conviction to a fine of N100 or to imprisonment for six months, or to both such fine and imprisonment.
 
-13. Failureto report accidents
+## 13. Failure to report accidents
 
 (1) Where an accident occurs on a Federal highway by reason of the use of a motor vehicle or trailer and injury is caused to any person, property, or livestock in the charge of any person, the driver of the motor vehicle shall‐
 
-(a) immediatelystop the vehicle;
+(a) immediately stop the vehicle;
 
 (b) when requested so to do furnish his name and address, the name and address of the owner of the vehicle, the identification mark of the vehicle, and other particulars relating thereto to any person to whom or to the owner or person in charge of the property or of the livestock to which, the injury or other damage has been caused, or to any police officer;
 
@@ -240,33 +244,33 @@ Any person who on a Federal highway drives a motor vehicle on any occasion witho
 
 (2) Any person who fails to comply with any of the requirements of subsection (1) of this section shall be guilty of an offence under this Act.
 
-14. Failureto supply, etc., information lawfully demanded
+## 14. Failure to supply, etc., information lawfully demanded
 
 (1) Any person suspected of having committed an offence under this Act, and who refuses without lawful excuse to give a police officer his name and address or such other information that may reasonably be demanded of him by the police officer, or who gives a false name or address or false information, shall be guilty of an offence.
 
 (2) The owner and any other person in control or apparent control of a vehicle or of any animals on a Federal highway shall on lawful demand by a police officer, give to that officer information which the owner or other person aforesaid may have concerning any offence involving the use of the vehicle or the driving of animals on the Federal highway at the time of the offence, and the failure to comply with any such lawful demand shall itself be an offence under this Act.
 
-15. Overloadingor driving a vehicle in an unsafe condition
+## 15. Overloading or driving a vehicle in an unsafe condition
 
 Where on a Federal highway an offence relating to the overloading of a commercial vehicle or of driving a commercial vehicle in an unsafe condition or at a speed exceeding that prescribed by law is committed, the persons liable to conviction in respect of the offence shall be‐
 
-(a) thedriver;
+(a) the driver;
 
-(b) theowner if not also the driver; and
+(b) the owner if not also the driver; and
 
 (c) a bailee if not also the driver,
 
 so however that proceedings against any person as owner or bailee under paragraph (b) or (c) of this section shall not be instituted without the approval of the Attorney‐General of the Federation, and it shall be a good defence to a prosecution if the owner or bailee as aforesaid, proves to the satisfaction of the court that no act or omission on his part was conducive to the commission of the offence.
 
-16. Useof motor vehicle for purposes other than licensed
+## 16. Use of motor vehicle for purposes other than licensed
 
 Any person who uses a motor vehicle for a purpose other than that for which it is licensed shall be guilty of an offence; and save in the case of driving without a licence (in respect of which a different penalty may be imposed) nothing in this Act shall affect or diminish the liability of the driver or, as the case may be, the owner or bailee of the vehicle or as a driver under any other enactment or rule of law.
 
-17. Offences in respect of which penalties are not elsewhere prescribed
+## 17. Offences in respect of which penalties are not elsewhere prescribed
 
 Where in respect of an offence under this Act no penalty is prescribed, the court convicting may in the case of a first offence, impose a penalty by way of fine of two hundred naira or of imprisonment for a term of twelve months or both, and in respect of a second or any subsequent offence (whether of the same kind or not) the penalty shall be imprisonment for a term of eighteen months without the option of a fine unless the court otherwise considers that a fine will be appropriate in the circumstances.
 
-18. Powerof police officer to retain driving licence, etc.
+## 18. Power of police officer to retain driving licence, etc.
 
 (1) Notwithstanding any other provision of this Act, if a police officer is of the opinion on reasonable grounds that there may be difficulty in effecting service of a summons, he may demand and retain the driving licence of any person who commits or is suspected by him of having committed an offence under this Act.
 
@@ -274,11 +278,11 @@ Where in respect of an offence under this Act no penalty is prescribed, the cour
 
 (3) If a summons in respect of an offence under this Act is served on the person whose driving licence is retained by the police or that person appears personally at the nominated police station not later than three days after retention of the driving licence, he may have it returned to him upon giving to the police a receipt therefore, duly signed and dated by him.
 
-19. Powerto nominate driver of vehicle in public service, etc.
+## 19. Power to nominate driver of vehicle in public service, etc.
 
 Notwithstanding the provisions of any other enactment or rule of law, where in respect of vehicles used in the public services of the federation or of a State an offence under this Act is committed on a Federal highway, the Ministry or other department of State in whose service (Federal or otherwise) the vehicle is used, may nominate an official as the person responsible for the offence, and that person shall be deemed to be the person actually liable therefor unless the court hearing the charge is satisfied that the driver of the vehicle was in fact the person guilty of the offence.
 
-20. Recovery of expenses incurred consequent upon damage to federal highways
+## 20. Recovery of expenses incurred consequent upon damage to federal highways
 
 (1) Where any structural damage to any part of a Federal highway, or to the information of or to any decking or drainage work as part of a Federal highway, has been caused by any person whether or not that person has been charged with an offence causing such damage or with any other offence under this Act (or under any other enactment or law), the Minister shall recover the cost of making good such damage from the person causing or responsible for the damage, the owner or driver of the motor vehicle or thing that caused such damage, or all of them, jointly or, in the case of an exempt vehicle, from any of the persons aforesaid.
 
@@ -292,7 +296,7 @@ Notwithstanding the provisions of any other enactment or rule of law, where in r
 
 (6) The Minister may by regulations provide for the maintenance of places to which such vehicle or thing may be removed and such suitable facilities as may be necessary for its safe custody, and may also by regulations, prescribe the procedure for reclaiming it and for its disposal by sale or otherwise:
 
-Providedthat where a sale is made pursuant to this subsection and‐
+Provided that where a sale is made pursuant to this subsection and‐
 
 (a) the sum realised exceeds the sum stated in the certificate, the excess sum shall be refunded to the owner of the vehicle or thing;
 
@@ -312,7 +316,7 @@ Provided that where negligence leading to the damage is attributable wholly or s
 
 (8) The foregoing provisions of this section are without prejudice to the right of any person claiming to be innocent of the damage to recover from any other person through the due process of the law, the amount which he had paid pursuant to the foregoing provisions of this section.
 
-(9) Inthis section‐
+(9) In this section‐
 
 "the Director" means‐
 
@@ -324,7 +328,7 @@ so however that any such delegation shall be without prejudice to the exercise b
 
 "exempt vehicle" means any vehicle owned by or in the service of‐
 
-(a) theGovernment of the Federation or a State;
+(a) the Government of the Federation or a State;
 
 (b) any local government (howsoever called) established under the provisions of any law in force in any State;
 
@@ -334,13 +338,13 @@ so however that any such delegation shall be without prejudice to the exercise b
 
 Miscellaneous and supplemental
 
-21. Powers incidental to intention to acquire land for Federal highway
+## 21. Powers incidental to intention to acquire land for Federal highway
 
 (1) Subject to the provisions of this section, where it appears to the Minister that land in any locality is likely to be needed for the purposes of a Federal highway, the Minister may in writing authorise any person to enter upon any land in the locality for the purpose of surveying and taking necessary levels, and for that purpose the person so authorised may‐
 
 (a) dig into or bore under the subsoil and do all other acts necessary to ascertain whether the land is suitable for use as a Federal highway; and
 
-(b) clearand demarcate the boundaries of any such land.
+(b) clear and demarcate the boundaries of any such land.
 
 (2) Notwithstanding the provisions of subsection (1) of this section, the Minister may for purposes of and incidental to this Act surveyor otherwise demarcate in any State and thereafter layoff on a plan the middle line of a Federal highway, and notice of such surveyor demarcation and laying off shall be published in the Federal Gazette, and in the Gazette of any State affected or likely to be affected; if the middle line is so laid off, the Minister may not later than twelve months thereafter, exercise his power under this section within a distance of 60.35 metres on either side of such middle line.
 
@@ -352,7 +356,7 @@ Miscellaneous and supplemental
 
 (b) in any other case by a magistrate having jurisdiction in respect of the place where the land is situated.
 
-22. Powersrelative to obstruction of view on Federal highways
+## 22. Powers relative to obstruction of view on Federal highways
 
 (1) If trees are standing in a position likely in the opinion of the Minister to obstruct traffic in the event of falling on a Federal highway or likely to obstruct the view of traffic using the Federal highway, any person duly authorised in writing in that behalf by the Minister may enter on adjoining land to any necessary extent in order to fell or otherwise remove or log the trees as circumstances may require,
 
@@ -360,25 +364,25 @@ Miscellaneous and supplemental
 
 (3) An award of compensation fixed by agreement under subsection (2) of this section, shall be final, and a court shall only entertain a suit to recover compensation for any trees felled or otherwise dealt with under this section where the amount is fixed in default of agreement.
 
-23. Powerto enter adjacent land
+## 23. Power to enter adjacent land
 
 The Minister or any person authorised by him in writing may in case of any slip or other accident happening or being apprehended in any cutting, embarkment or other work under the Minister's control, enter upon any land adjoining a Federal highway and do all work necessary to repair damage thereby occasioned and for the purpose of prevention or control of slips likely to occur from adjoining land on to a Federal highway.
 
-24. Powerto acquire land under special enactments
+## 24. Power to acquire land under special enactments
 
 Where land is acquired for the purposes of this Act pursuant to section 2 of this section‐
 
-(a) underthe Land Use Act;
+(a) under the Land Use Act;
 
 (b) if the land is customary land within the meaning of the Land Use Act and a requisition in respect of such land declares it to be required by the Federal Government for the public purposes of the Federation,
 
 the provisions of that enactment pertaining to such acquisition shall have effect accordingly, and the land shall vest in the Minister without any further assurance.
 
-25. Powerto declare road to be Federal highway
+## 25. Power to declare road to be Federal highway
 
 The Minister after consultation with the government of the State concerned and with the approval of the President may, by order published in the Federal Gazette, declare any road in Nigeria (not being a Federal trunk road) to be a Federal highway, and may by the same or any other order and with the like approval, cancel, amend or vary any notice relating to Federal highways to which, on its commencement, this Act applies, or thereafter may apply.
 
-26. Application of Motor Vehicles (Third Party Insurance) Act to road users generally
+## 26. Application of Motor Vehicles (Third Party Insurance) Act to road users generally
 
 (1) The operation of the Motor Vehicles (Third Party Insurance) Act hereafter in this section referred to as "the Act" is hereby extended and that Act shall apply throughout the Federation, notwithstanding the provision of any enactment (including the Act aforesaid) or any State Law or rule of law to the contrary; and the requirements of the Act as to insurance against third party risks as set out therein and the issue and production of certificates of insurance in respect thereof shall continue to have effect in all States of the Federation, and in particular the provisions of the Act shall, in relation to any Federal highway within the meaning of this Act have effect as modified by this Act, and shall stand amended to any extent necessary.
 
@@ -388,11 +392,11 @@ The Minister after consultation with the government of the State concerned and w
 
 (4) In this section, the reference to an "enactment" includes a reference to an Act, and a Law of a State.
 
-27. Regulations
+## 27. Regulations
 
 (1) The Minister may by regulations make provisions generally for the regulation of the use of Federal highways and for the management, direction and control of Federal highways and without prejudice to the generality of the foregoing provisions may make such regulations as appear to him to be necessary‐
 
-(a) withrespect to‐
+(a) with respect to‐
 
 (i) the speed at which motor vehicles of any class or description thereof may be driven either generally on any specified Federal highway or within any defined area or place; and
 
@@ -436,9 +440,9 @@ The Minister after consultation with the government of the State concerned and w
 
 (2) Regulations may prescribe penalties for offences by way of fine not exceeding two hundred naira or by imprisonment for a term not exceeding eighteen months or by both such fine and imprisonment.
 
-28. Interpretation
+## 28. Interpretation
 
-(1) Inthis Act, unless the context otherwise requires‐
+(1) In this Act, unless the context otherwise requires‐
 
 "court" includes an area court;
 
@@ -452,7 +456,7 @@ The Minister after consultation with the government of the State concerned and w
 
 (c) Federal trunk roads within the context of item 63 of Part 1 of the Second Schedule to the Constitution of the Federal Republic of Nigeria 1999; and
 
-(d) deckingand drainage works on such land and roads;
+(d) decking and drainage works on such land and roads;
 
 "local authority" means with reference to an area, whether settled or not, a body with powers statutory or customary, of local administration;
 
@@ -464,7 +468,7 @@ The Minister after consultation with the government of the State concerned and w
 
 (3) For the purposes of the Constitution of the Federal Republic of Nigeria, 1999 land acquired under section 24 of this Act and roads declared pursuant to section 25 of this Act shall be deemed to have been duly declared as Federal trunk roads.
 
-29. Shorttitle
+## 29. Short title
 
 This Act may be cited as Federal Highways Ac
 
@@ -472,11 +476,11 @@ This Act may be cited as Federal Highways Ac
 
 FEDERAL HIGHWAYS ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 ________________________________
 
-List of Subsidiary Legislation
+### List of Subsidiary Legislation
 
 1. Federal Highways (Building Lines) Regulations.
 
@@ -494,11 +498,11 @@ List of Subsidiary Legislation
 
 ___________________________
 
-FEDERAL HIGHWAYS (BUILDING LINES) REGULATIONS
+### FEDERAL HIGHWAYS (BUILDING LINES) REGULATIONS
 
 [under section 26]
 
-[26th November, 1971]        [Commencement.]
+[26th November, 1971] [Commencement.]
 
 1. Application
 
@@ -536,11 +540,11 @@ These Regulations may be cited as the Federal Highways (Building Lines) Regulati
 
 _____________________
 
-FEDERAL HIGHWAYS (DECLARATION) ORDER
+### FEDERAL HIGHWAYS (DECLARATION) ORDER
 
 [under section 24]
 
-[17th December, 1971]                [Commencement.]
+[17th December, 1971] [Commencement.]
 
 1. Declaration of certain roads as federal highways
 
@@ -556,7 +560,7 @@ This order may be cited as the Federal Highways (Declaration) Order.
 
 ____________________
 
-SCHEDULE
+#### Schedule
 
 [Regulation 1.]
 
@@ -568,7 +572,7 @@ MAJOR NORTH‐SOUTHERLY ROUTES:
 
 A.1
 
-The road starting at the main entrance gate to Apapa Wharf and continuing thence via Iganmu‐ Western Avenue to Idi‐Oro Roundabout across to Ikorodu Road ‐ lkorodu ‐ Shagamu ‐ lbadan ‐ Oyo ‐ llorin ‐ Jebba ‐  Kontagora ‐  Yelwa‐ Koko‐Jega‐ Tambawal‐Sokoto‐Illela to the frontier with Niger Republic.
+The road starting at the main entrance gate to Apapa Wharf and continuing thence via Iganmu‐ Western Avenue to Idi‐Oro Roundabout across to Ikorodu Road ‐ lkorodu ‐ Shagamu ‐ lbadan ‐ Oyo ‐ llorin ‐ Jebba ‐ Kontagora ‐ Yelwa‐ Koko‐Jega‐ Tambawal‐Sokoto‐Illela to the frontier with Niger Republic.
 
 A.2
 
@@ -670,7 +674,7 @@ The road starting from Kano to Wudil‐Foggo and terminating at a Junction with 
 
 A.342
 
-The road starting from Aba thence to Ikot Ekpene‐Uyo‐Oron and terminating at Calabar.
+The road starting from Aba thence to Ikot Ekpene‐Uyo‐Or on and terminating at Calabar.
 
 A.343
 
@@ -718,11 +722,11 @@ The road starting at the frontier with the Republic of Dahomey and terminating a
 
 ____________
 
-FEDERAL HIGHWAYS (PROHIBITION OF LIVESTOCK AND HANDCARTS) REGULATIONS
+### FEDERAL HIGHWAYS (PROHIBITION OF LIVESTOCK AND HANDCARTS) REGULATIONS
 
 [under section 27]
 
-[15th July, 1972]         [Commencement.]
+[15th July, 1972] [Commencement.]
 
 1. Prohibition of movement of animals and handcarts on specified Federal highways
 
@@ -732,9 +736,9 @@ FEDERAL HIGHWAYS (PROHIBITION OF LIVESTOCK AND HANDCARTS) REGULATIONS
 
 (b) permit or be concerned with the buying or selling of livestock;
 
-(c) permitthe grazing of livestock;
+(c) permit the grazing of livestock;
 
-(d) operateor permit the operation of any handcart.
+(d) operate or permit the operation of any handcart.
 
 (2) Any person who fails to comply with any of the requirements of paragraph (1) of this regulation shall be guilty of an offence.
 
@@ -752,11 +756,11 @@ In these Regulations‐
 
 _____________________
 
-FEDERAL HIGHWAYS (DECLARATION) (NO. 2) ORDER
+### FEDERAL HIGHWAYS (DECLARATION) (NO. 2) ORDER
 
 [under section 24]
 
-[1st October, 1974]             [Commencement.]
+[1st October, 1974] [Commencement.]
 
 1. Declaration of certain roads as Federal highways
 
@@ -768,7 +772,7 @@ This Order may be cited as the Federal Highways (Declaration) (No.2) Order.
 
 _______________________
 
-SCHEDULE
+#### Schedule
 
 [Regulation 1.]
 
@@ -796,7 +800,7 @@ The road starting from Shagamu on the A.l Road, continuing thence to Owode‐Abe
 
 F.103
 
-The road starting from Effurun, continuing thence to Ughelli‐Uwherum‐Patani‐Mbiama ‐ Ahoada ‐ Rumukoroshe ‐ Nchia ‐ Opobo ‐ Eket ‐ Ikot Ubo and terminating at Oron (including Ekot Ferry on Qua Iboe River).
+The road starting from Effurun, continuing thence to Ughelli‐Uwherum‐Patani‐Mbiama ‐ Ahoada ‐ Rumukoroshe ‐ Nchia ‐ Opobo ‐ Eket ‐ Ikot Ubo and terminating at Or on (including Ekot Ferry on Qua Iboe River).
 
 F.104
 
@@ -842,7 +846,7 @@ The road starting from Igbogor on A.121, continuing through Okomo‐Okeluse‐Ut
 
 F.115
 
-The road starting from Ifon on A.122, continuing thence to Uzebba‐Sabon Gida Ora‐ Ozalla and terminating at Ekpoma on Trunk Road A.2
+The road starting from If on on A.122, continuing thence to Uzebba‐Sabon Gida Ora‐ Ozalla and terminating at Ekpoma on Trunk Road A.2
 
 F .116
 
@@ -850,7 +854,7 @@ The road starting from Irrua on Trunk Road A.2, continuing thence to Uromi‐Ubi
 
 F .117
 
-The road starting from Ilesha on A.122, continuing thence to Ado Ekiti‐Ikare‐Ishua‐Ibillo ‐  Auchi ‐ Agenebode ‐ Idah ‐ Nsukka Eha Amufu and terminating at Nkalagu on A.343 (including the Agenebode/Idah and the Idah/Adoro Ferries both on the River Niger).
+The road starting from Ilesha on A.122, continuing thence to Ado Ekiti‐Ikare‐Ishua‐Ibillo ‐ Auchi ‐ Agenebode ‐ Idah ‐ Nsukka Eha Amufu and terminating at Nkalagu on A.343 (including the Agenebode/Idah and the Idah/Adoro Ferries both on the River Niger).
 
 F.118
 
@@ -1234,19 +1238,19 @@ ____________________________
 
 FEDERAL HIGHWAYS (CONTROL OF TRAFFIC ETC.)
 
-(AUTHORISED OFFICERS) REGULATIONS
+### (AUTHORISED OFFICERS) REGULATIONS
 
 [made under section 27]
 
-[11th January,1982]            [Commencement.]
+[11th January,1982] [Commencement.]
 
 1. Control of traffic, etc., on Federal highway to be carried out only by authorised officers
 
 (1) Any person, not being an authorised officer, who enters upon any Federal highway for the purpose of enforcing the provisions of any enactment relating to road traffic on any such highway shall be guilty of an offence and shall be liable on conviction to a fine of N200 or imprisonment for six months or to both such fine and imprisonment.
 
-(2) Inthese Regulations, "authorised officer" means‐
+(2) In these Regulations, "authorised officer" means‐
 
-(a) anypolice officer;
+(a) any police officer;
 
 (b) any member of the Traffic Warden Service established by the Police Act;
 
@@ -1260,11 +1264,11 @@ These Regulations may be cited as the Federal Highways (Control of Traffic, etc.
 
 ______________________
 
-FEDERAL HIGHWAYS (DECLARATION) (NO. 3) ORDER
+### FEDERAL HIGHWAYS (DECLARATION) (NO. 3) ORDER
 
 [under section 24]
 
-[23rd April, 1982]        [Commencement.]
+[23rd April, 1982] [Commencement.]
 
 1. Declaration of certain roads as Federal highways
 
@@ -1276,7 +1280,7 @@ This Order may be cited as the Federal Highways (Declaration) (No.3) Order.
 
 ___________________________
 
-SCHEDULE
+#### Schedule
 
 Number of highway
 
@@ -1376,13 +1380,13 @@ The dual carriageway starting with the flyover at Obalende and terminating at th
 
 ____________________________
 
-FEDERALHIGHWAYS (PERMISSIBLE WEIGHTS AND
+FEDERAL HIGHWAYS (PERMISSIBLE WEIGHTS AND
 
-WEIGH‐BRIDGES) REGULATIONS
+### WEIGH‐BRIDGES) REGULATIONS
 
-[undersection 26]
+[under section 26]
 
-[11thMarch, 1983]                      [Commencement.]
+[11thMarch, 1983] [Commencement.]
 
 1. Conditions relating to weight of vehicles on Federal highways
 
@@ -1438,9 +1442,9 @@ These Regulations may be cited as the Federal Highways (Permissible Weights and 
 
 ______________________
 
-SCHEDULE
+#### Schedule
 
-### PART I
+##### PART I
 
 [Regulation 2 (1).]
 
@@ -1452,297 +1456,84 @@ The permissible maximum weight for various categories of heavy vehicles which ma
 
 A. For motor vehicles and trailers in each case not forming part of an articulated vehicle, the following classes of such vehicles are permitted‐
 
-Class of vehicle
-
-Permissible gross weight tonnes
-
-(a)
-
-Two‐axled vehicles‐
-
-(i) Where the distance between the axles is less than 2.65 metres
-
-14
-
-(ii) Where the distance between the axles is at least 2.65 metres
-
-16
-
-(b)
-
-Three‐axled vehicles‐
-
-Their weight shall not exceed 16 260 kilograms except as specified below:
-
-(i) Where the distance between the foremost and rearmost axle is at least 3 metres
-
-18
-
-(ii) Where the distance between the foremost and rearmost axle is at least 3. metres and the maximum axle weight is not more than 8 130 kilograms
-
-20
-
-(iii) Where the distance between the foremost and rearmost axle is at least 3.9 metres and the maximum axle weight is not more than 8 130 kilograms
-
-20
-
-(iv) Where the distance between the foremost and rearmost axle is at least 3.9 metres and the maximum axle weight is not more than 8 640 kilograms
-
-22
-
-(v) Where the distance between the foremost and rearmost axle is at least 4.6 metres and the maximum axle weight is not more than 8 640 kilograms
-
-22
-
-(vi) Where the distance between the foremost and rearmost axle is at least 4.9 metres and the maximum axle weight is not more than 9 400 kilograms
-
-24
-
-(vii) Where the distance between the foremost and rearmost axle is at least 5.1 metres and the maximum axle weight is not more than 9 400 kilograms
-
-24
-
-(c)
-
-Vehicles with four or more axles, their weight shall not exceed 18 290 kilograms except in a case below, where the weight opposite that case shall apply‐
-
-(i) Where the distance between the foremost and rearmost axle is at least 3.7 metres and the maximum axle weight is not more than 8 640 kilograms
-
-20
-
-(ii) Where the distance between the foremost and rearmost axle is at least 4.6 metres and the maximum axle weight is not more than 8 640 kilograms
-
-22
-
-(iii) Where the distance between the foremost and rearmost axle is at least4.7 metres and the maximum axle weight is not more than 8 640 kilograms
-
-24
-
-(iv) Where the distance between the foremost and rearmost axle is a least 5 metres and the maximum axle weight is not more than 9 150 kilograms
-
-24
-
-(v) Where the distance between the foremost and rearmost axle is at least 5.6 metres and the maximum axle weight is not more than 9 150 kilograms
-
-26
-
-(vi) Where the distance between the foremost and rearmost axle is at least  6 metres and the maximum axle weight is not more than 9660 kilograms
-
-26
-
-(vii) Where the distance between the foremost and rearmost axle is at least 5.9 metres and the maximum axle weight is not more than 9 150 kilograms
-
-28
-
-(viii) Where the distance between the foremost and rearmost axle is at least 6.3 metres and the maximum axle weight is not more than 9 660 kilograms
-
-28
-
-(ix) Where the distance between the foremost and rearmost axle is at least 6.3 metres and the maximum axle weight is not more than 9400 kilograms
-
-30
-
-(x) Where the distance between the foremost and rearmost axle is at least 6.4 metres and the maximum axle weight is not more than 9 660 kilograms
-
-30
+| Class of vehicle | Permissible gross weight tonnes |
+| --- | --- |
+| (a) Two‐axled vehicles‐ | |
+| (i) Where the distance between the axles is less than 2.65 metres | 14 |
+| (ii) Where the distance between the axles is at least 2.65 metres | 16 |
+| (b) Three‐axled vehicles‐ | |
+| Their weight shall not exceed 16 260 kilograms except as specified below: | |
+| (i) Where the distance between the foremost and rearmost axle is at least 3 metres | 18 |
+| (ii) Where the distance between the foremost and rearmost axle is at least 3. metres and the maximum axle weight is not more than 8 130 kilograms | 20 |
+| (iii) Where the distance between the foremost and rearmost axle is at least 3.9 metres and the maximum axle weight is not more than 8 130 kilograms | 20 |
+| (iv) Where the distance between the foremost and rearmost axle is at least 3.9 metres and the maximum axle weight is not more than 8 640 kilograms | 22 |
+| (v) Where the distance between the foremost and rearmost axle is at least 4.6 metres and the maximum axle weight is not more than 8 640 kilograms | 22 |
+| (vi) Where the distance between the foremost and rearmost axle is at least 4.9 metres and the maximum axle weight is not more than 9 400 kilograms | 24 |
+| (vii) Where the distance between the foremost and rearmost axle is at least 5.1 metres and the maximum axle weight is not more than 9 400 kilograms | 24 |
+| (c) Vehicles with four or more axles, their weight shall not exceed 18 290 kilograms except in a case below, where the weight opposite that case shall apply‐ | |
+| (i) Where the distance between the foremost and rearmost axle is at least 3.7 metres and the maximum axle weight is not more than 8 640 kilograms | 20 |
+| (ii) Where the distance between the foremost and rearmost axle is at least 4.6 metres and the maximum axle weight is not more than 8 640 kilograms | 22 |
+| (iii) Where the distance between the foremost and rearmost axle is at least4.7 metres and the maximum axle weight is not more than 8 640 kilograms | 24 |
+| (iv) Where the distance between the foremost and rearmost axle is a least 5 metres and the maximum axle weight is not more than 9 150 kilograms | 24 |
+| (v) Where the distance between the foremost and rearmost axle is at least 5.6 metres and the maximum axle weight is not more than 9 150 kilograms | 26 |
+| (vi) Where the distance between the foremost and rearmost axle is at least 6 metres and the maximum axle weight is not more than 9660 kilograms | 26 |
+| (vii) Where the distance between the foremost and rearmost axle is at least 5.9 metres and the maximum axle weight is not more than 9 150 kilograms | 28 |
+| (viii) Where the distance between the foremost and rearmost axle is at least 6.3 metres and the maximum axle weight is not more than 9 660 kilograms | 28 |
+| (ix) Where the distance between the foremost and rearmost axle is at least 6.3 metres and the maximum axle weight is not more than 9400 kilograms | 30 |
+| (x) Where the distance between the foremost and rearmost axle is at least 6.4 metres and the maximum axle weight is not more than 9 660 kilograms | 30 |
 
 B. For articulated vehicles, the following class of vehicles are permitted‐
 
-Class of articulated vehicles
-
-Inner axle spacing in metre
-
-Gross weight tones
-
-(a)
-
-Two‐axled motor vehicle with—
-
-(i) 1 axled trailer
-
-less than 2.1
-
-20
-
-(ii) 1 axled trailer
-
-at least 2. 1
-
-22
-
-(iii) 1 axled trailer
-
-at least 3.1
-
-24
-
-(iv) 2 or more axled trailer
-
-less than 2.9
-
-24
-
-(v) 2 or more axled trailer
-
-at least 2.9
-
-26
-
-(vi) 2 or more axled trailer
-
-at least 3.1
-
-28
-
-(vii) 2 or more axled trailer
-
-at least 3.6
-
-30
-
-(viii) 2 or more axled trailer
-
-at least 4.2
-
-32
-
-(b)
-
-Three or more axled motor vehicle with—
-
-(i) 1 axled trailer
-
-less than 2
-
-22
-
-(ii) 1 axled trailer
-
-at least 2
-
-24
-
-(iii) 1 axled trailer
-
-at least 2.7
-
-26
-
-(iv) 1 axled trailer
-
-at least 3
-
-28
-
-(v) 1 axled trailer
-
-at least 4
-
-30
-
-(vi) 1 axled trailer
-
-at least 4.4
-
-32
-
-(vii) 2 or more axled trailer
-
-less than 2
-
-24
-
-(viii) 2 or more axled trailer
-
-at least 2
-
-26
-
-(ix) 2 or more axled trailer
-
-at least 2.3
-
-28
-
-(x) 2 or more axled trailer
-
-at least 3.2
-
-30
-
-(xi) 2 or more axled trailer
-
-at least 4
-
-32
+| Class of articulated vehicles | Inner axle spacing in metre | Gross weight tones |
+| --- | --- | --- |
+| (a) Two‐axled motor vehicle with— | | |
+| (i) 1 axled trailer | less than 2.1 | 20 |
+| (ii) 1 axled trailer | at least 2. 1 | 22 |
+| (iii) 1 axled trailer | at least 3.1 | 24 |
+| (iv) 2 or more axled trailer | less than 2.9 | 24 |
+| (v) 2 or more axled trailer | at least 2.9 | 26 |
+| (vi) 2 or more axled trailer | at least 3.1 | 28 |
+| (vii) 2 or more axled trailer | at least 3.6 | 30 |
+| (viii) 2 or more axled trailer | at least 4.2 | 32 |
+| (b) Three or more axled motor vehicle with— | | |
+| (i) 1 axled trailer | less than 2 | 22 |
+| (ii) 1 axled trailer | at least 2 | 24 |
+| (iii) 1 axled trailer | at least 2.7 | 26 |
+| (iv) 1 axled trailer | at least 3 | 28 |
+| (v) 1 axled trailer | at least 4 | 30 |
+| (vi) 1 axled trailer | at least 4.4 | 32 |
+| (vii) 2 or more axled trailer | less than 2 | 24 |
+| (viii) 2 or more axled trailer | at least 2 | 26 |
+| (ix) 2 or more axled trailer | at least 2.3 | 28 |
+| (x) 2 or more axled trailer | at least 3.2 | 30 |
+| (xi) 2 or more axled trailer | at least 4 | 32 |
 
 C. Maximum weight for two closely‐spaced axles‐
 
-Distance between axles metres
-
-Total weight tones
-
-less than 1.02
-
-11
-
-at least 1.02
-
-16
-
-at least 1.05
-
-17
-
-at least 1.2
-
-18
-
-at least 1.35
-
-18.5
-
-at least 1.5
-
-19
-
-at least 1.85
-
-20
+| Distance between axles metres | Total weight tones |
+| --- | --- |
+| less than 1.02 | 11 |
+| at least 1.02 | 16 |
+| at least 1.05 | 17 |
+| at least 1.2 | 18 |
+| at least 1.35 | 18.5 |
+| at least 1.5 | 19 |
+| at least 1.85 | 20 |
 
 D. Maximum weight for three closely‐spaced axles‐
 
-Distance between outer axles
-
-Axle weight metres tonne
-
-less than 1.4
-
-3.66
-
-at least 1.4
-
-4
-
-at least 1.5
-
-6
-
-at least 2
-
-6.51
-
-at least 2.55
-
-7
-
-at least 3.15
-
-7.51
+| Distance between outer axles | Axle weight metres tonne |
+| --- | --- |
+| less than 1.4 | 3.66 |
+| at least 1.4 | 4 |
+| at least 1.5 | 6 |
+| at least 2 | 6.51 |
+| at least 2.55 | 7 |
+| at least 3.15 | 7.51 |
 
 _________________________________
 
-### PART II
+##### PART II
 
 [Regulation 2 (1).]
 
@@ -1750,103 +1541,26 @@ Maximum Weights for Closely‐Spaced Axles
 
 Two Closely‐Spaced Axles
 
-Distance between Axles (Metres)
-
-Permissible Combined Weight (tones)
-
-Less than
-
-At least
-
-1.0
-
--
-
-11
-
--
-
-1.02
-
-16
-
--
-
-1.05
-
-17
-
-1.2
-
-18
-
--
-
-1.35
-
-18.5
-
--
-
-1.5
-
-19
-
--
-
-1.85
-
-20
+| Distance between Axles (Metres): Less than | At least | Permissible Combined Weight (tones) |
+| --- | --- | --- |
+| 1.0 | - | 11 |
+| - | 1.02 | 16 |
+| - | 1.05 | 17 |
+| | 1.2 | 18 |
+| - | 1.35 | 18.5 |
+| - | 1.5 | 19 |
+| - | 1.85 | 20 |
 
 Three Closely-Spaced Axles
 
-Distance between Outer Axles
-
-(metres)
-
-Permissible Axle Weight (tones)
-
-Less than
-
-At least
-
-1.4
-
--
-
-3.66
-
--
-
-1.4
-
-4
-
--
-
-1.5
-
-6
-
--
-
-2
-
-6.5
-
--
-
-2.55
-
-7
-
--
-
-3.15
-
-7.5
-
--
+| Distance between Outer Axles (metres): Less than | At least | Permissible Axle Weight (tones) |
+| --- | --- | --- |
+| 1.4 | - | 3.66 |
+| - | 1.4 | 4 |
+| - | 1.5 | 6 |
+| - | 2 | 6.5 |
+| - | 2.55 | 7 |
+| - | 3.15 | 7.5 |
 
 ## Reference
 

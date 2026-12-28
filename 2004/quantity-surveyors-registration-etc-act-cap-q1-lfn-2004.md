@@ -1,6 +1,10 @@
-# 
+# Quantity Surveyors (Registration, etc.) Act
 
-ARRANGEMENT OF SECTIONS
+CAP. Q1 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 Quantity Surveyors Registration Board of Nigeria
 
@@ -66,13 +70,13 @@ Offences
 
 QUANTITY SURVEYORS (REGISTRATION, ETC.) ACT
 
-An Act to establish the Quantity Surveyors' Registration Board of Nigeria and to  provide for the registration of Quantity Surveyors; determine the standard of knowledge and skill to be obtained by a person seeking registration and matters connected therewith.
+An Act to establish the Quantity Surveyors' Registration Board of Nigeria and to provide for the registration of Quantity Surveyors; determine the standard of knowledge and skill to be obtained by a person seeking registration and matters connected therewith.
 
-[125th February, 1986]   [Commencement
+[125th February, 1986] [Commencement
 
 Quantity Surveyors Registration Board of Nigeria
 
-1. Establishment of quantity Surveyors Registration Board of Nigeria, etc.
+## 1. Establishment of quantity Surveyors Registration Board of Nigeria, etc.
 
 There is hereby established a body to be known as the Quantity Surveyors Registration Board of Nigeria (in this Act referred to as "the Board") which shall be a body corporate by
 
@@ -88,7 +92,7 @@ the name aforesaid and be charged with the general duty of--
 
 (e) performing such other functions that may be conferred on the Board by this Act.
 
-2. Compositionof the Board
+## 2. Composition of the Board
 
 (1) Subject to the provisions of this Act, the Board shall consist of the following members, that is-
 
@@ -104,13 +108,13 @@ the name aforesaid and be charged with the general duty of--
 
 [First Schedule.]
 
-3. Financial provisions
+## 3. Financial provisions
 
 (1) The Board shall prepare and submit to the Minister not later than 30 June of the year in which this Act comes into force (so however that for that year the Minister may if he considers it necessary extend the period) and of each subsequent year estimate of its expenditure and income during the next succeeding financial year.
 
 (2) The Board shall keep proper records in respect of each financial year and proper records in relation to these accounts, and shall cause the accounts to be audited as soon as may be after the end of the financial year to which the accounts relate.
 
-4. Powerto issue directions by the Minister
+## 4. Power to issue directions by the Minister
 
 (1) The Minister may give to the Board directions of a general character or relating generally to particular matters (but not to any individual person or case) with regard to the exercise by the Board of its functions and it shall be the duty of the Board to comply with the directions.
 
@@ -136,7 +140,7 @@ Preparation and maintenance of the register
 
 (d) specifying the fees to be paid to the Board in respect of the entry of names on the register and authorising the registrar to refuse to enter a name on the register until any fee specified for the entry has been paid;
 
-(e) specifying anything falling to be specified under the foregoing provisions of this section, but rules made for the purposes of paragraph (d) of this subsection shall not come into force until they are confirmed by order of the Minister.
+(e) specifying anything falling to be specified under the foregoing provisions of this section, but rules made for the purposes of paragraph (d) of this subsection shall not come into force until they are confirmed by order of the Minister.
 
 (5) The register shall-
 
@@ -152,13 +156,13 @@ Preparation and maintenance of the register
 
 (b) upon the expiration of that period sends in like manner to the person in question a second similar letter within three months from the date of posting it, the registrar may remove the particulars relating to the person in question from the relevant part of the register; but the Board may direct the registrar to restore to the appropriate part of the register any particulars removed there from under this subsection.
 
-6. Publication of register and list of corrections
+## 6. Publication of register and list of corrections
 
 (1) The registrar shall-
 
 (a) cause the register to be printed, published, and put on sale to members of the public not later than two years from the beginning of the year in which this Act comes into force; and
 
-(b) in each year after a register has been published under paragraph (a) of this subsection cause to be printed, published and put on sale as aforesaid either a corrected edition of the register or a list of alterations made to the register since it was last printed; and
+(b) in each year after a register has been published under paragraph (a) of this subsection cause to be printed, published and put on sale as aforesaid either a corrected edition of the register or a list of alterations made to the register since it was last printed; and
 
 (c) cause a print of each edition of the register and each list of corrections to be deposited at the principal offices of the Board, and the Board shall keep the register and lists so deposited open at all reasonable times for inspection by members of the public.
 
@@ -166,7 +170,7 @@ Preparation and maintenance of the register
 
 Registration
 
-7. Registration as quantity surveyors
+## 7. Registration as quantity surveyors
 
 (1) Subject to section 18 of this Act and to rules made under section 5 (4) of this Act, a person shall be entitled to be fully registered as a quantity surveyor under this Act if--
 
@@ -186,13 +190,13 @@ Registration
 
 (c) that in the country in which the qualification was granted he was under no legal disability in the practice of quantity surveying; and
 
-(d) if the Board so requires, that he has sufficient practical experience in quantity surveying, and the Board shall from time to time, publish in the Federal Gazette, particularsof the qualifications for the time being accepted as aforesaid.
+(d) if the Board so requires, that he has sufficient practical experience in quantity surveying, and the Board shall from time to time, publish in the Federal Gazette, particulars of the qualifications for the time being accepted as aforesaid.
 
 (3) Subject as aforesaid, a person shall be entitled to be temporarily registered under this Act in the cases specified in section 14 of this Act.
 
-8. Special registration
+## 8. Special registration
 
-Notwithstanding section 7 (1) of this Act but subject to section 11 and to rules made under section 5 (4) of this Act, a person shall be entitled to be fully registered under this Act if--
+Notwithstanding section 7 (1) of this Act but subject to section 11 and to rules made under section 5 (4) of this Act, a person shall be entitled to be fully registered under this Act if--
 
 (a) he has, by the date of his application for registration, had not less than seven years practical experience in quantity surveying;
 
@@ -202,7 +206,7 @@ Notwithstanding section 7 (1) of this Act but subject to section 11 and to rul
 
 (d) he is of good character; and (e) the Board considers that he is otherwise a fit and proper person to be registered.
 
-9. Approval of courses, qualifications and institutions
+## 9. Approval of courses, qualifications and institutions
 
 (1) Subject to subsection (2) of this section, the Board may approve for the purpose of section 7 of this Act-
 
@@ -212,7 +216,7 @@ Notwithstanding section 7 (1) of this Act but subject to section 11 and to rul
 
 (c) any qualification which, as a result of an examination taken in conjunction with the course of training approved by the Board under this section, is granted to candidates reaching a standard at the examination indicating in the opinion of the Board that they have sufficient knowledge and skill to practise quantity surveying as a profession.
 
-(2) The Board shall from time to time publish in the Federal Gazette a list of qualifications, courses and institutions in the profession of quantity surveying approved by it, and subject thereto the Board shall not approve for the purposes of subsection (l) (b) of this section, a qualification granted by an institution in Nigeria unless the qualification has been so published by the Board.
+(2) The Board shall from time to time publish in the Federal Gazette a list of qualifications, courses and institutions in the profession of quantity surveying approved by it, and subject thereto the Board shall not approve for the purposes of subsection (l) (b) of this section, a qualification granted by an institution in Nigeria unless the qualification has been so published by the Board.
 
 (3) The Board may, if it thinks fit, withdraw any approval given under this section in respect of any course, qualification or institution; but before withdrawing such an approval, the Board shall-
 
@@ -228,7 +232,7 @@ Notwithstanding section 7 (1) of this Act but subject to section 11 and to rul
 
 (6) The giving or withdrawal of an approval under this section shall have effect from such date, after the execution of the instrument signifying the giving or withdrawal of the approval, as the Board may specify in that instrument and the Board shall-
 
-(a) as soon as may be publish a copy of every such instrument in the Federal Gazette; and
+(a) as soon as may be publish a copy of every such instrument in the Federal Gazette; and
 
 (b) not later than seven days before its publication as aforesaid, send a copy of the instrument to the Minister for approval.
 
@@ -248,9 +252,9 @@ Notwithstanding section 7 (1) of this Act but subject to section 11 and to rul
 
 (3) On receiving a report made in pursuance of this section, the Board shall as soon as may be thereafter send a copy of the report to the person appearing to the Board to be in charge of the institution or responsible for the examinations to which the report relates, requesting that person to make observations on the report within such period as may be specified in the request, not being less than thirty days beginning with the date of the request.
 
-11. Certificate of experience
+## 11. Certificate of experience
 
-(1) A person who, after obtaining an approved qualification, satisfies the conditions mentioned in subsection (2) of this section, shall be entitled to receive free of charge a certificate of experience in the prescribed form from the person in charge of the   establishment, undertaking or organisation mentioned in that subsection.
+(1) A person who, after obtaining an approved qualification, satisfies the conditions mentioned in subsection (2) of this section, shall be entitled to receive free of charge a certificate of experience in the prescribed form from the person in charge of the establishment, undertaking or organisation mentioned in that subsection.
 
 (2) The conditions aforesaid are-
 
@@ -272,11 +276,11 @@ Notwithstanding section 7 (1) of this Act but subject to section 11 and to rul
 
 Professional discipline
 
-12. Establishment of Disciplinary Committee and Investigating Panel
+## 12. Establishment of Disciplinary Committee and Investigating Panel
 
 (1) There shall be a Committee to be known as the Registered Quantity Surveyors Disciplinary Committee (in this Act referred to as "the Disciplinary Committee") which shall be charged with the duty of considering and determining any case referred to it by the Panel established by the following provisions of this section and any other case of which the Disciplinary Committee has cognisance under the following provisions of this Act.
 
-(2) The Disciplinary Committee shall consist of the president of the Board and eight other members of the Board appointed by the Board, and shall include not less than four members of the Board holding office by virtue of paragraph (c) of subsection (1) of Section 2 of this Act or, where the number of those members is for the time being less than four, all those members.
+(2) The Disciplinary Committee shall consist of the president of the Board and eight other members of the Board appointed by the Board, and shall include not less than four members of the Board holding office by virtue of paragraph (c) of subsection (1) of Section 2 of this Act or, where the number of those members is for the time being less than four, all those members.
 
 (3) There shall be a body, to be known as the Registered Quantity Surveyors Investigating Panel (in this Act referred to as "the Panel") which shall be charged with the duty of-
 
@@ -290,7 +294,7 @@ Professional discipline
 
 [Second Schedule.]
 
-13. Penalties for unprofessional conduct, etc.
+## 13. Penalties for unprofessional conduct, etc.
 
 (1) Where-
 
@@ -306,7 +310,7 @@ Professional discipline
 
 (b) no person shall be a member of the Disciplinary Committee for the purposes of reaching a decision which has been deferred or further deferred unless he was present as a member of the Disciplinary Committee when the decision was deferred.
 
-(3) For the purposes of subsection (1) of this section, a person shall not be treated as convicted as mentioned in paragraph (b) of that subsection unless the conviction stands at a time when no appeal or further appeal is pending or may (without extension of time) be brought in connection with the conviction.
+(3) For the purposes of subsection (1) of this section, a person shall not be treated as convicted as mentioned in paragraph (b) of that subsection unless the conviction stands at a time when no appeal or further appeal is pending or may (without extension of time) be brought in connection with the conviction.
 
 (4) When the Disciplinary Committee gives a direction under subsection (1) of this section, the Disciplinary Committee shall cause notice of the direction to be served on the person to whom it relates.
 
@@ -324,7 +328,7 @@ Professional discipline
 
 Miscellaneous and general
 
-14. Temporary registration of persons not citizens of Nigeria
+## 14. Temporary registration of persons not citizens of Nigeria
 
 (1) Where a person satisfies the Board-
 
@@ -334,9 +338,9 @@ Miscellaneous and general
 
 (2) The temporary registration of a person shall continue only while he is in such employment as is mentioned in subsection (1) (a) of this section and shall cease-
 
-(a) on the termination of the period of employment specified to the period which- ever first occurs; or
+(a) on the termination of the period of employment specified to the period whichever first occurs; or
 
-(b) on the termination of the said employment before the end of that period which- ever comes first:
+(b) on the termination of the said employment before the end of that period whichever comes first:
 
 Provided that nothing in this subsection shall preclude the Board from giving a further direction under subsection (1) of this section in respect of a specified period whose commencement coincides with the termination of another such period.
 
@@ -372,23 +376,23 @@ I5. Offences
 
 (4) If the registrar or any other person employed by the Board wilfully makes any falsification in any matter relating to the register he shall be guilty of an offence.
 
-(5) A person guilty of an offence under this section shall be liable on conviction in a High Court to a fine not exceeding NI ,000 or imprisonment for a term not exceeding two years, or to both such fine and imprisonment.
+(5) A person guilty of an offence under this section shall be liable on conviction in a High Court to a fine not exceeding NI ,000 or imprisonment for a term not exceeding two years, or to both such fine and imprisonment.
 
 (6) Where an offence under this section which has been committed by a body corporate is proved to have been committed with the consent or connivance of, or, to be attributable to any neglect on the part of, any director, manager, secretary, or other similar officer of the body corporate, or any person purporting to act in any such capacity, he, as well as the body corporate, shall be deemed to be guilty of that offence and shall be liable to be proceeded against and punished accordingly.
 
-16. Miscellaneous supplementary provisions
+## 16. Miscellaneous supplementary provisions
 
 (1) Subject to the following provisions of this section, a person shall not hold an appointment requiring status as a registered quantity surveyor under this Act in the public service of the Federation or a State or in the armed forces of the Federation unless he is a quantity surveyor registered under this Act or is otherwise exempted.
 
-(2) A registered quantity surveyor under this Act shall, but to the extent only of his particular qualifications, be entitled to practise as a registered quantity surveyor through- out the Federation.
+(2) A registered quantity surveyor under this Act shall, but to the extent only of his particular qualifications, be entitled to practise as a registered quantity surveyor throughout the Federation.
 
 (3) It shall be the duty of the person in charge of each university or other institutions of higher education (including technical colleges) having attached thereto a faculty or department (howsoever called) of quantity surveying in the Federation at which there is held a course of training intended for persons who are seeking to become registered quantity surveyors under this Act to furnish to the registrar, not later than 31 March in every year, a list of the names and of such other particulars as the Board may by order specify, of all persons who attended any such course at the institution in question at any time during the preceding year.
 
-17. Recovery of fees
+## 17. Recovery of fees
 
 Without prejudice to any rule of law whereby a contract may be avoided for inconsistency with an enactment, a person other than a fully registered quantity surveyor shall not be entitled to recover by process of law, fees or other valuable consideration whatsoever in respect of any act, matter or thing done or omitted to be done by his intended pursuance of any contract while purporting to act as a registered quantity surveyor.
 
-18. Regulations, rules and orders
+## 18. Regulations, rules and orders
 
 The Minister shall have power to make regulations, rules or orders and these shall include power-
 
@@ -396,31 +400,31 @@ The Minister shall have power to make regulations, rules or orders and these sha
 
 (b) to make different provision for different circumstance.
 
-19. Interpretation, etc.
+## 19. Interpretation, etc.
 
 (l) In this Act, unless the context otherwise requires-
 
-"approved" means for the time being approved under section 9 of this Act;
+"approved" means for the time being approved under section 9 of this Act;
 
-"approved quantity surveyor qualification" means a qualification which is approved in respect of the quantity surveying profession;
+"approved quantity surveyor qualification" means a qualification which is approved in respect of the quantity surveying profession;
 
-"Board" means the Quantity Surveyors Registration Board of Nigeria established by section 1 of this Act;
+"Board" means the Quantity Surveyors Registration Board of Nigeria established by section 1 of this Act;
 
-"Disciplinary Committee" has the meaning assigned to it by section 12 (1) of this Act;
+"Disciplinary Committee" has the meaning assigned to it by section 12 (1) of this Act;
 
-"Minister" means the Minister charged with the general responsibility for matters relating to the quantity surveying profession;
+"Minister" means the Minister charged with the general responsibility for matters relating to the quantity surveying profession;
 
-"Panel" has the meaning assigned to it by section 12 (3) of this Act;
+"Panel" has the meaning assigned to it by section 12 (3) of this Act;
 
-"prescribed" means prescribed by regulations made under this Act;
+"prescribed" means prescribed by regulations made under this Act;
 
-"public service" means public service of the Federation or of a State as defined in section 318 of the Constitution or the Federal Republic of Nigeria 1999;
+"public service" means public service of the Federation or of a State as defined in section 318 of the Constitution or the Federal Republic of Nigeria 1999;
 
-"register" means the register maintained under this Act; and
+"register" means the register maintained under this Act; and
 
-"registered" shall be construed accordingly;
+"registered" shall be construed accordingly;
 
-"registrar" means the registrar appointed in pursuance of section 5 or this Act;
+"registrar" means the registrar appointed in pursuance of section 5 or this Act;
 
 "regulations" means regulations made by the Minister.
 
@@ -428,19 +432,21 @@ The Minister shall have power to make regulations, rules or orders and these sha
 
 (a) a person is fully registered if his name is for the time being entered in the part of the register maintained in respect of fully registered persons; and
 
-(b) a person is temporarily registered if his name is for the time being entered in the other part of that register, and "fully registered" and "temporarily registered" shall be construed in accordance with paragraphs (a) and (b) of this subsection.
+(b) a person is temporarily registered if his name is for the time being entered in the other part of that register, and "fully registered" and "temporarily registered" shall be construed in accordance with paragraphs (a) and (b) of this subsection.
 
-(3) Any approval, consent, direction, notice, observation, report, representation or re- quest authorised or required to be given or made by or under this Act shall be in writing and may, without prejudice to any other method of service but subject to the provisions of rules made under paragraph 2 of the Second Schedule to this Act, be served by post.
+(3) Any approval, consent, direction, notice, observation, report, representation or request authorised or required to be given or made by or under this Act shall be in writing and may, without prejudice to any other method of service but subject to the provisions of rules made under paragraph 2 of the Second Schedule to this Act, be served by post.
 
 [Second Schedule.]
 
-20. Short title
+## 20. Short title
 
 This Act may be cited as the Quantity Surveyors (Registration, etc.) Act.
 
-SCHEDULE
+## Schedule
 
-FIRST SCHEDULE [Section 2 (2).]
+## First Schedule
+
+[Section 2 (2).]
 
 Supplementary provisions relating to the Board
 
@@ -456,7 +462,7 @@ Qualifications and tenure of office of members
 
 (5) A person who has ceased to be a member of the Board shall be eligible again to become a member of the Board but shall cease to be a member after a total period of six years.
 
-(6) Where a member of the Board cease to hold office before the date when his term of office would have expired by the effluxion of time, the body or person by whom he was appointed or elected shall as soon as may be, appoint, or, as the case may be, elect a person to fill the vacancy for the residue of the term aforesaid, so however that (without prejudice to the powers conferred by subsection 1 (d) of section 2 of this Act) the foregoing provisions of this sub-paragraph shall not apply where a person holding office as a member of the Board in pursuance of that paragraph ceases to hold office at a time when the residue of his term does not exceed one year.
+(6) Where a member of the Board cease to hold office before the date when his term of office would have expired by the effluxion of time, the body or person by whom he was appointed or elected shall as soon as may be, appoint, or, as the case may be, elect a person to fill the vacancy for the residue of the term aforesaid, so however that (without prejudice to the powers conferred by subsection 1 (d) of section 2 of this Act) the foregoing provisions of this sub-paragraph shall not apply where a person holding office as a member of the Board in pursuance of that paragraph ceases to hold office at a time when the residue of his term does not exceed one year.
 
 (7) The appointment of the president shall be by election.
 
@@ -470,7 +476,7 @@ Proceedings of the Board
 
 3. (1) Subject to the provisions of this Act and of section 27 or the Interpretation Act (which provides for decisions of a statutory body to be taken by a majority of the members of the body and for the person presiding to have a second or casting vote) the Board may take standing orders regulating the proceeding of the Board or of any Committee thereof.
 
-(2) The quorum of the Board shall be seven if at least one each of the members appointed pursuant to section 2 (1) (b), (c) and (d) is present; and the quorum of any Committee of the Board shall be determined by the Board.
+(2) The quorum of the Board shall be seven if at least one each of the members appointed pursuant to section 2 (1) (b), (c) and (d) is present; and the quorum of any Committee of the Board shall be determined by the Board.
 
 4. The Board shall appoint one of its members to be the Vice-President of the Board for such period as the Board may determine, so however that a Vice-President who ceases to be a member shall cease to be Vice-President.
 
@@ -484,11 +490,13 @@ Miscellaneous
 
 6. (1) The fixing of the seal or the Board shall be authenticated by the signature of the President and to some other member authorised generally or specially by the Board to act for that purpose.
 
-(2) Any contract or instrument which, if made or executed by a person not being a bodycorporate, would not be required to be under seal may be made or executed on behalf of theBoard by any person generally or specially authorised la act for that purpose by the Board.
+(2) Any contract or instrument which, if made or executed by a person not being a body corporate, would not be required to be under seal may be made or executed on behalf of the Board by any person generally or specially authorised la act for that purpose by the Board.
 
-SECOND SCHEDULE [Section 12 (5).]
+## Second Schedule
 
-Supplementary provisions relating to the Disciplinary Committee and Investigating Panel
+[Section 12 (5).]
+
+Supplementary provisions relating to the Disciplinary Committee and Investigating Panel
 
 The Disciplinary Committee 1. The quorum of the tribunal shall be five.
 
@@ -508,9 +516,9 @@ The Disciplinary Committee 1. The quorum of the tribunal shall be five.
 
 (f) for requiring, in a case where it is alleged that the person who is the subject of the proceedings is guilty of infamous conduct in any professional respect, that where the Disciplinary Committee adjudges that the allegation has not been proved it shall record a finding that the person is not guilty of such conduct in respect of the matter to which the allegation relates;
 
-(g) for publishing in the Federal Gazette notice of any direction of the Disciplinary Committee which has taken effect providing that a person's name shall be struck off a register.
+(g) for publishing in the Federal Gazette notice of any direction of the Disciplinary Committee which has taken effect providing that a person's name shall be struck off a register.
 
-3. For the purposes of any proceedings before the Disciplinary Committee, any member of the Disciplinary Committee may administer oaths and any party to the proceedings may issue out of the registry of the Supreme Court as the case may require, writs of subpoena testificandum and duces tecum-
+3. For the purposes of any proceedings before the Disciplinary Committee, any member of the Disciplinary Committee may administer oaths and any party to the proceedings may issue out of the registry of the Supreme Court as the case may require, writs of subpoena testificandum and duces tecum-
 
 (a) to make any statement before the Disciplinary Committee tending to incriminate himself; or
 
@@ -526,7 +534,7 @@ Assessor
 
 (b) that every such party or person as aforesaid shall be informed if in any case the Disciplinary Committee does not accept the advice of the assessor on such a question as aforesaid.
 
-(3) An assessor may be appointed under this paragraph either generally or specially for any particular proceedings or class of proceedings and shall hold and vacate office in accor- dance with the terms of the instrument by which he is appointed.
+(3) An assessor may be appointed under this paragraph either generally or specially for any particular proceedings or class of proceedings and shall hold and vacate office in accordance with the terms of the instrument by which he is appointed.
 
 The Panel
 
@@ -552,19 +560,19 @@ Miscellaneous
 
 12. A person shall not, by reason only of his appointment as a legal assessor to the Disciplinary Committee or as a member of the Panel, be treated as holding an office in the public service of the Federation or of any State thereof.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
-List of Subsidiary Legislation  1. Quantity Surveyors (Disciplinary Committee) Rules.
+List of Subsidiary Legislation 1. Quantity Surveyors (Disciplinary Committee) Rules.
 
-QUANTITY SURVEYORS (DISCIPLINARY COMMITTEE) RULES
+### QUANTITY SURVEYORS (DISCIPLINARY COMMITTEE) RULES
 
-[S.I. 20 of 1992.]            under paragraph 2, Second Schedule
+[S.I. 20 of 1992.] under paragraph 2, Second Schedule
 
-[21st October, 1992           [Commencement.]
+[21st October, 1992 [Commencement.]
 
 1. Reference to the Committee
 
-In any case where in pursuance of section 12 (3) of the Act the Panel is of the opinion that a prima facie case is shown against a practitioner, the Panel shall prepare a report of the case and formulate any appropriate charge or charges and forward them to the secretary together with all the documents considered by the Panel.
+In any case where in pursuance of section 12 (3) of the Act the Panel is of the opinion that a prima facie case is shown against a practitioner, the Panel shall prepare a report of the case and formulate any appropriate charge or charges and forward them to the secretary together with all the documents considered by the Panel.
 
 2. President to convene the Committee
 
@@ -572,7 +580,7 @@ The secretary shall refer the report and the charges to the president of the Qua
 
 3. Composition of the Committee
 
-(1) Whenever any case of professional misconduct against a quantity surveyor is referred to the Committee by the Panel such a case shall be heard by the President of the Board and eight other members of the Board appointed by the Board, and shall include not less than four members of the Board holding office by virtue of paragraph (c) of subsection (1) of section 2 of the Act, or where the number of those members is for the time being less than four, all those members.
+(1) Whenever any case of professional misconduct against a quantity surveyor is referred to the Committee by the Panel such a case shall be heard by the President of the Board and eight other members of the Board appointed by the Board, and shall include not less than four members of the Board holding office by virtue of paragraph (c) of subsection (1) of section 2 of the Act, or where the number of those members is for the time being less than four, all those members.
 
 (2) The President of the Board or in his absence anyone appointed in that behaves' shall be chairman of the Committee.
 
@@ -596,7 +604,7 @@ The secretary shall refer the report and the charges to the president of the Qua
 
 (c) if the Committee so directs, the complainant, who may be represented by a legal practitioner.
 
-(2) The practitioner whose conduct is the subject matter of the proceedings may ap- pear either in person or be represented by a legal practitioner and the Committee may also employ the services of a legal practitioner to present the case before it.
+(2) The practitioner whose conduct is the subject matter of the proceedings may appear either in person or be represented by a legal practitioner and the Committee may also employ the services of a legal practitioner to present the case before it.
 
 5. Fixing of hearing day and service of notice, etc., thereof by the secretary
 
@@ -608,7 +616,7 @@ The secretary shall refer the report and the charges to the president of the Qua
 
 (1) If any party fails to appear at the hearing, the Committee may upon proof of service on such party of the notice of hearing, proceed to hear and determine the case in his absence.
 
-(2) Any party to a proceeding before the Committee, who fails to appear at the hear- ing, may within one calendar month from the pronouncement of the findings and direc- tions of the Committee and upon giving notice to every other party and to the secretary, apply to the Committee for a rehearing. The Committee, if satisfied that it is just that the case should be re-heard, may grant the application on such terms and costs or otherwise as it thinks lit.
+(2) Any party to a proceeding before the Committee, who fails to appear at the hearing, may within one calendar month from the pronouncement of the findings and directions of the Committee and upon giving notice to every other party and to the secretary, apply to the Committee for a rehearing. The Committee, if satisfied that it is just that the case should be re-heard, may grant the application on such terms and costs or otherwise as it thinks lit.
 
 7. Hearing of witnesses and reception of documents
 
@@ -616,7 +624,7 @@ The Committee may in the course of its proceedings hear such witnesses and recei
 
 8. Amendment of charges before the Committee
 
-If in the course of the proceedings it appears to the Committee that the charges for- warded to it by the Panel require to be amended or added to, the Committee may permit such amendments or additions, as it shall think fit.
+If in the course of the proceedings it appears to the Committee that the charges forwarded to it by the Panel require to be amended or added to, the Committee may permit such amendments or additions, as it shall think fit.
 
 9. Holding of proceedings in public
 
@@ -638,7 +646,7 @@ The Committee may without finding any misconduct proved against a practitioner, 
 
 14. Publications of directions of Committee
 
-Subject to the provisions of section 13 of the Act (relating to the lodging of appeal against the direction of the Committee) any direction given by the Cornrnittee in accordance with section 13 (1) of the Act shall be published in the Gazette as soon as such direction takes effect.
+Subject to the provisions of section 13 of the Act (relating to the lodging of appeal against the direction of the Committee) any direction given by the Cornrnittee in accordance with section 13 (1) of the Act shall be published in the Gazette as soon as such direction takes effect.
 
 15. Record of proceedings
 
@@ -658,27 +666,27 @@ The Committee may in any given case extend the time to do any thing under these 
 
 18. Exhibits and books
 
-The Committee may order that any books or other exhibits, produced or used at a hearing, be retained by the secretary until the time within which an appeal may be entered has expired, and if notice of appeal is given until the appeal is heard or otherwise dis- posed of.
+The Committee may order that any books or other exhibits, produced or used at a hearing, be retained by the secretary until the time within which an appeal may be entered has expired, and if notice of appeal is given until the appeal is heard or otherwise disposed of.
 
 19. lnterpretation
 
-In these Rules, unless the context otherwise requires- "Act" means the Quantity Surveyors (Registration, etc.) Act;
+In these Rules, unless the context otherwise requires- "Act" means the Quantity Surveyors (Registration, etc.) Act;
 
 [Cap. QI.]
 
-"complainant" means any person who makes allegation of professional misconduct against a quantity surveyor;
+"complainant" means any person who makes allegation of professional misconduct against a quantity surveyor;
 
-"Panel" means the Quantity Surveyors Investigating Panel;
+"Panel" means the Quantity Surveyors Investigating Panel;
 
-"practitioner" means a person registered as a quantity surveyor;
+"practitioner" means a person registered as a quantity surveyor;
 
-"secretary" means a person appointed to act as the Registrar of the Quantity Survey- ors Registration Board of Nigeria.
+"secretary" means a person appointed to act as the Registrar of the Quantity Surveyors Registration Board of Nigeria.
 
 20. Citation
 
 These Rules may be cited as the Quantity Surveyors (Disciplinary Committee) Rules.
 
-SCHEDULE
+#### Schedule
 
 Notice of hearing by the Committee
 
@@ -690,7 +698,7 @@ In the matter of the Quantity Surveyors (Registration, etc.) Act.
 
 TAKE NOTICE that the report and charges prepared by the Quantity Surveyors Investigating
 
-Panel in the above matter are fixed for hearing by the Quantity Surveyors Disciplinary Committee at           .
+Panel in the above matter are fixed for hearing by the Quantity Surveyors Disciplinary Committee at .
 
 ......................................................... on the........... day of ............ 20 ..................... .
 

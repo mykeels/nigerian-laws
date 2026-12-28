@@ -1,6 +1,10 @@
-# 
+# Teachers Registration Council of Nigeria Act
 
-ARRANGEMENT OF SECTIONS
+CAP. T3 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 1. Establishment of the Teachers Registration Council of Nigeria.
 
@@ -40,13 +44,13 @@ ARRANGEMENT OF SECTIONS
 
 19. Short title.
 
-SCHEDULES
+### Schedules
 
-FIRST SCHEDULE
+### First Schedule
 
 Supplementary provisions relating to the Council
 
-SECOND SCHEDULE
+### Second Schedule
 
 Supplementary provisions relating to the Disciplinary Committee and Investigating Panel
 
@@ -54,9 +58,9 @@ TEACHERS REGISTRATION COUNCIL OF NIGERIA ACT
 
 An Act to establish the Teachers Registration Council of Nigeria charged with the duty of determining the standards of knowledge and skill to be attained by persons seeking to become registered as teachers and for matters connected therewith.
 
-[4th May, 1993] [Commencement.]
+[4th May, 1993] [Commencement.]
 
-1. Establishment of the Teachers Registration Council of Nigeria
+## 1. Establishment of the Teachers Registration Council of Nigeria
 
 (1) There is hereby established a body to be known as the Teachers Registration Council of Nigeria (in this Act referred to as "the Council") which shall be a body corporate under that name and be charged with the general duty of-
 
@@ -76,7 +80,7 @@ An Act to establish the Teachers Registration Council of Nigeria charged with th
 
 (3) The Council may sue and be sued in its corporate name and may, subject to the Land Use Act, hold, acquire and dispose of any property, movable or immovable.
 
-2. Membership of the Council
+## 2. Membership of the Council
 
 (1) The Council shall consist of a chairman to be appointed by the President and the following other members, that is
 
@@ -140,9 +144,9 @@ An Act to establish the Teachers Registration Council of Nigeria charged with th
 
 (8) The auditor, appointed for the purpose of this section, shall not be a member of the Council.
 
-5. (1  There shall be appointed by the President for the Council a registrar.
+5. (1 There shall be appointed by the President for the Council a registrar.
 
-(2     The registrar shall be the chief executive and secretary to the Council and be responsible for the day to day administration of the Council.
+(2 The registrar shall be the chief executive and secretary to the Council and be responsible for the day to day administration of the Council.
 
 (3) The registrar shall hold office for a term of five years in the first instance and shall be eligible for re-appointment for one further term of five years and no more.
 
@@ -162,7 +166,7 @@ An Act to establish the Teachers Registration Council of Nigeria charged with th
 
 (e) specifying anything falling to be specified under the foregoing provisions of this section:
 
-Provided that rules for the purposes of paragraph (d) ofthis subsection shall not come into force until they are confirmed at a special meeting of the Council convened for the purpose thereafter or at the next general meeting of the registered members as the case may be.
+Provided that rules for the purposes of paragraph (d) of this subsection shall not come into force until they are confirmed at a special meeting of the Council convened for the purpose thereafter or at the next general meeting of the registered members as the case may be.
 
 (7) It shall be the duty of the registrar to-
 
@@ -186,7 +190,7 @@ the registrar may remove the particulars relating to the person in question from
 
 (a) to cause the register to be printed, published and put on sale to members of the public not later than two years from the appointed day; and
 
-(b     thereafter in each year after that in which the register is first published under paragraph (a) of this subsection, to cause to be printed, published and put on sale as aforesaid, either a corrected edition of the register or list of corrections made to the register since it was last printed; and
+(b thereafter in each year after that in which the register is first published under paragraph (a) of this subsection, to cause to be printed, published and put on sale as aforesaid, either a corrected edition of the register or list of corrections made to the register since it was last printed; and
 
 (c) to cause a print of each edition of the register and of each list of corrections to be deposited at the principal office of the Council,
 
@@ -210,7 +214,7 @@ and it shall be the duty of the Council to keep the register and lists so deposi
 
 (c) he has not been convicted in Nigeria or elsewhere of an offence involving fraud or dishonesty.
 
-(3) The Council shall, from time to time, publish in the Federal Gazette particulars of qualifications for the time being accepted by the Council for purposes of registration.
+(3) The Council shall, from time to time, publish in the Federal Gazette particulars of qualifications for the time being accepted by the Council for purposes of registration.
 
 (1) The Council may approve an institution for the purposes of this Act, and may for those purposes approve-
 
@@ -224,7 +228,7 @@ and it shall be the duty of the Council to keep the register and lists so deposi
 
 (b) give each such person an opportunity of making representation to the Council with regard to the proposal; and
 
-(c) take into consideration any representation made in respect of the proposal in pursuance of paragraph (b) ofthis subsection.
+(c) take into consideration any representation made in respect of the proposal in pursuance of paragraph (b) of this subsection.
 
 (3) Any period during which the approval of the Council under this section for a course, qualification or institution is withdrawn, the course, qualification or institution shall not be treated as approved under this section; but the withdrawal of such an approval shall not prejudice the registration or eligibility for registration of any person who by virtue of the approval was registered or eligible for registration immediately before the approval was withdrawn.
 
@@ -234,7 +238,7 @@ and it shall be the duty of the Council to keep the register and lists so deposi
 
 (b) not later than seven days before its publication as aforesaid, send a copy of the instrument to the Minister.
 
-8. Supervision of instructions and examinations leading to approved qualifications
+## 8. Supervision of instructions and examinations leading to approved qualifications
 
 (1) It shall be the duty of the members of the Council to keep themselves informed of the nature of—
 
@@ -270,7 +274,7 @@ and for the purposes of performing that duty, the Council may appoint, either fr
 
 (6) The Council may make rules not inconsistent with this Act as to acts which constitute professional misconduct.
 
-10. Penalties for unprofessional conduct, etc.
+## 10. Penalties for unprofessional conduct, etc.
 
 (1) Where-
 
@@ -306,13 +310,13 @@ and shall not take effect except in accordance with the foregoing provisions of 
 
 (7) A person whose name is removed from the register in pursuance of a direction of the Committee under this section, shall not be entitled to be registered again except in pursuance of a direction in that behalf given by the Committee on the application of that person; and a direction under this section for the removal of a person's name from the register, may prohibit an application under this subsection by that person until the expiration of such period from the date of the direction (and where he has duly made such an application, from the date of his last application) as may be specified in the direction.
 
-11. Duty to report
+## 11. Duty to report
 
 (1) It shall be the duty of the head of an educational institution to report any misconduct by a egistered member to the Panel.
 
 (2) A person in breach of the provisions of subsection C I) of this section shall be guilty of an offence and liable on conviction to a fine of NI 000 or to imprisonment for a term of three months.
 
-12. When person is deemed a registered member
+## 12. When person is deemed a registered member
 
 A person shall be deemed to practice as a registered teacher if, in consideration of remuneration received or to be received, and whether by himself or in partnership with any other person-
 
@@ -320,7 +324,7 @@ A person shall be deemed to practice as a registered teacher if, in consideratio
 
 (b) he renders any other service which may by regulations made by the Council with the approval of the Minister be designated as service constituting teaching.
 
-13. Rules as to practising fees, etc.
+## 13. Rules as to practising fees, etc.
 
 (1) The Council may make rules-
 
@@ -334,11 +338,11 @@ A person shall be deemed to practice as a registered teacher if, in consideratio
 
 (3) Rules when made under this section shall, if the chairman of the Council so directs, be published in the newspapers.
 
-14. Honorary membership
+## 14. Honorary membership
 
 The Council may, if it thinks fit, award honorary membership of the profession to persons whom it considers worthy of such honour, on terms and conditions as may be prescribed by the Council.
 
-15. Provision of library facilities, etc.
+## 15. Provision of library facilities, etc.
 
 The Council shall-
 
@@ -346,11 +350,11 @@ The Council shall-
 
 (b) encourage research into teaching methods and allied subjects to the extent that the Council may, from time to time, consider necessary.
 
-16. Regulations and rules
+## 16. Regulations and rules
 
 Any regulations made under this Act shall be published in the newspaper as soon as may be after they are made.
 
-17. Offences
+## 17. Offences
 
 (1) If any person for the purpose of procuring the registration of any name, qualification or other matter-
 
@@ -378,31 +382,33 @@ Provided that, in the case of a person falling within section 10 of this Act-
 
 (6) Where an offence under this section which has been committed by a body corporate is proved to have been committed with the consent or connivance of, or to be attributable to any neglect on the part of any director, manager, secretary or other similar officer of the body corporate, or any person purporting to act in any such capacity, he, as well as the body corporate, shall be deemed to be guilty of that offence and shall be liable to be proceeded against and punished accordingly.
 
-18. Interpretation
+## 18. Interpretation
 
 In this Act, unless the context otherwise requires-
 
-"Committee" means the Teachers Disciplinary Committee established by section 9 of this Act;
+"Committee" means the Teachers Disciplinary Committee established by section 9 of this Act;
 
-"Council" means the Teachers Registration Council of Nigeria established by section 1 of this Act;
+"Council" means the Teachers Registration Council of Nigeria established by section 1 of this Act;
 
-"fees" includes annual subscriptions;
+"fees" includes annual subscriptions;
 
-"member" means a member of the Council and includes the chairman;
+"member" means a member of the Council and includes the chairman;
 
-"Panel" means the Teachers Investigating Panel established by section 9 of this Act;
+"Panel" means the Teachers Investigating Panel established by section 9 of this Act;
 
 "register" means the register maintained in pursuance of section 4 of this Act;
 
 "Minister" means the Minister charged with responsibility for matters relating to education.
 
-19. Short title
+## 19. Short title
 
 This Act may be cited as the Teachers Registration Council of Nigeria Act.
 
-SCHEDULES
+## Schedules
 
-FIRST SCHEDULE [Section 2 (2) and 3.]
+## First Schedule
+
+[Section 2 (2) and 3.]
 
 Supplementary provisions relating to the Council
 
@@ -462,7 +468,9 @@ Miscellaneous
 
 9. A person shall not by reason only of his membership of the Council be required to disclose any interest relating solely to the audit of the accounts of the Council.
 
-SECOND SCHEDULE [Section 9 (5).]
+## Second Schedule
+
+[Section 9 (5).]
 
 Supplementary provisions relating to the Disciplinary Committee and Investigating Panel
 
@@ -488,7 +496,7 @@ l. The quorum of the Committee shall be four of whom at least two shall be regis
 
 (g) for publishing in the newspapers notice of any direction of the Committee which has taken effect providing that a person's name shall be struck off a register.
 
-3. For the purposes of any proceedings before the Committee, any member of the Committee may administer oaths and any party to the proceedings may sue out of the registry of the High Court writs of subpoena ad testificandum and duces tecum; but no person appearing before the Committee shall be compelled-
+3. For the purposes of any proceedings before the Committee, any member of the Committee may administer oaths and any party to the proceedings may sue out of the registry of the High Court writs of subpoena ad testificandum and duces tecum; but no person appearing before the Committee shall be compelled-
 
 (a) to make any statement before the Committee tending to incriminate himself; or
 
@@ -524,7 +532,7 @@ Miscellaneous
 
 10. Any expenses of the Committee or the Panel shall be defrayed by the Council.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

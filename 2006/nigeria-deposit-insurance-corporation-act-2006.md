@@ -1,14 +1,16 @@
-# _______________________________________________
+# Nigeria Deposit Insurance Corporation Act, 2006
 
-EXPLANATORY MEMORANDUM
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Explanatory Memorandum
 
 This Act, among other things, repeals the Nigeria Deposit Insurance Corporation Act, 1988 and enacts the Nigeria Deposit insurance Corporation Act. 2006 to provide for the Nigeria Deposit Insurance Corporation as the insurer or all deposit liabilities or licensed banks and other financial institutions.
 
 _______________________________________________
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
-### PART I: ESTABLISHMENT AND FUNCTIONS OF THE CORPORATION
+### PART I : ESTABLISHMENT AND FUNCTIONS OF THE CORPORATION
 
 1. Establishment of the Nigeria Deposit Insurance Corporation
 
@@ -18,7 +20,7 @@ ARRANGEMENT OF SECTIONS
 
 4. Head Office
 
-### PART II: ADMINISTRATION
+### PART II : ADMINISTRATION
 
 5. Composition of Board.
 
@@ -30,7 +32,7 @@ ARRANGEMENT OF SECTIONS
 
 9. Appointment of Secretary and other staff
 
-### PART III: CAPITAL AND FUNDS OF THE ORGANIZATION
+### PART III : CAPITAL AND FUNDS OF THE ORGANIZATION
 
 10. Funds of the Corporation
 
@@ -42,7 +44,7 @@ ARRANGEMENT OF SECTIONS
 
 14. Expenditure.
 
-### PART IV: DEPOSIT INSURANCE SCHEME
+### PART IV : DEPOSIT INSURANCE SCHEME
 
 15. Participating Institutions
 
@@ -60,7 +62,7 @@ ARRANGEMENT OF SECTIONS
 
 22. Power to withhold deposits or discharge of the Corporation
 
-### PART V: NOTICE OF TERMINATION OF INSURED STATUS
+### PART V : NOTICE OF TERMINATION OF INSURED STATUS
 
 23. Violation of obligations
 
@@ -70,7 +72,7 @@ ARRANGEMENT OF SECTIONS
 
 26. Conditions for participation after termination
 
-### PART VI: SUPERVISION OF INSURED INSTITUTIONS
+### PART VI : SUPERVISION OF INSURED INSTITUTIONS
 
 27. Power of the Corporation to require information
 
@@ -84,7 +86,7 @@ ARRANGEMENT OF SECTIONS
 
 32. Prompt corrective action
 
-### PART VII: DUTIES OF INSURED INSTITUTIONS
+### PART VII : DUTIES OF INSURED INSTITUTIONS
 
 33. Fidelity insurance.
 
@@ -102,7 +104,7 @@ ARRANGEMENT OF SECTIONS
 
 39. Bridge bank
 
-### PART IX: LIQUIDATION OF FAILED INSURED INSTITUTIONS
+### PART IX : LIQUIDATION OF FAILED INSURED INSTITUTIONS
 
 40. Power of the Corporation to act as liquidator
 
@@ -114,33 +116,33 @@ ARRANGEMENT OF SECTIONS
 
 44. Limitation law not applicable
 
-### PART X: CRIMINAL PROSECUTION AND OFFENCES
+### PART X : CRIMINAL PROSECUTION AND OFFENCES
 
-45. Offencesand penalties
+45. Offences and penalties
 
 46. Power to compound offences
 
 47. Right to appear in court
 
-### PART XI: FINANCIAL ACCOUNTS
+### PART XI : FINANCIAL ACCOUNTS
 
-48. Accountsand audit
+48. Accounts and audit
 
 49. Annual report
 
-### PART XII: GENERAL PROVISIONS
+### PART XII : GENERAL PROVISIONS
 
 50. Advertisement
 
-51. Exemptionfrom Insurance Act
+51. Exemption from Insurance Act
 
 52. Power to borrow.
 
-53. Relationswith the Central Bank of Nigeria
+53. Relations with the Central Bank of Nigeria
 
-54. ExternalAuditors of all insured Institutions and reporting requirements
+54. External Auditors of all insured Institutions and reporting requirements
 
-55. Indemnityof the Corporation
+55. Indemnity of the Corporation
 
 56. Regulations
 
@@ -152,15 +154,15 @@ ARRANGEMENT OF SECTIONS
 
 60. Citation
 
-NIGERIADEPOSIT INSURANCE CORPORATION ACT 2006
+NIGERIA DEPOSIT INSURANCE CORPORATION ACT 2006
 
 An Act to repeal the Nigeria Deposit Insurance Corporation Act 1988 and to enact the Nigeria Deposit Insurance Corporation Act, 2006; And for Related Matters.
 
-[Commencement         22ND Day of December, 2006]
+[Commencement 22ND Day of December, 2006]
 
 ENACTED by the National Assembly of the Federal Republic of Nigeria -
 
-### PART 1 - ESTABLISHMENT AND FUNCTIONS OF THE CORPORATION
+## PART 1 - ESTABLISHMENT AND FUNCTIONS OF THE CORPORATION
 
 1.(1) There is established a body to be known as tile Nigeria Deposit Insurance Corporation (in this Act referred to as "the Corporation")
 
@@ -194,7 +196,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria -
 
 4. The Corporation shall have its Head Office In the capital of tile Federal Head Office Republic of Nigeria and may open offices In any part of Nigeria and appoint agents and correspondents as may be approved by tile Board.
 
-### PART II - ADMINISTRATION
+## PART II - ADMINISTRATION
 
 5. (1) The governing body of the Corporation shall be a Board of Directors In this Act referred to as "the Board").
 
@@ -226,7 +228,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria -
 
 (8) The supplementary provisions contained in the Schedule to this Act shall have effect with respect to the matters therein mentioned.
 
-6.(1) Notwithstanding the provisions of this Act, a person shall cease to hold  office as a member of the Board if -
+6.(1) Notwithstanding the provisions of this Act, a person shall cease to hold office as a member of the Board if -
 
 (a) he becomes bankrupt, suspends payment or compounds with his creditors;
 
@@ -318,7 +320,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria -
 
 (3) The terms and conditions of service (including remuneration, allowances and pension benefits in accordance with the Pension Reforms Act), of the Secretary and other staff of the Corporation shall be as may be determined by the Board.
 
-### PART III - CAPITAL AND FUNDS OF THE CORPORATION
+## PART III - CAPITAL AND FUNDS OF THE CORPORATION
 
 10. (1) The funds of the Corporation shall consist of -
 
@@ -362,7 +364,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria -
 
 (e) payment to depositors when the license of an insured institution is revoked.
 
-### PART IV - DEPOSIT INSURANCE SCHEME
+## PART IV - DEPOSIT INSURANCE SCHEME
 
 15.(1) All licensed banks and such other financial institutions in Nigeria engaged in the business of receiving deposits shall be required to insure their deposit liabilities with the Corporation.
 
@@ -378,7 +380,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria -
 
 (c) such other deposits as may be specified from time to time by the Board.
 
-17.(1) Every insured institution being a licensed bank or deposit taking financial Assessment of institution to which this Act relates, shall be obliged to pay to tile Corporation, a premium which shall not exceed  fifteen-sixteenth (15/16) of one per cent per annum for licensed banks and  eight-sixteenth (8/16) of one per cent per annum for other deposit-taking financial institutions of the total deposit liabilities standing in its books as at 31st December of the preceding year In the following manner -
+17.(1) Every insured institution being a licensed bank or deposit taking financial Assessment of institution to which this Act relates, shall be obliged to pay to tile Corporation, a premium which shall not exceed fifteen-sixteenth (15/16) of one per cent per annum for licensed banks and eight-sixteenth (8/16) of one per cent per annum for other deposit-taking financial institutions of the total deposit liabilities standing in its books as at 31st December of the preceding year In the following manner -
 
 (a) the deposit liabilities shall be as certified by the approved auditor of the licensed bank or such other deposit-taking financial institution;
 
@@ -410,7 +412,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria -
 
 (4) The payment of the insured sum as provided for under this section shall be without prejudice to the liquidation dividends to be paid to the depositor once the assets of the failed insured institution has been realized.
 
-21.(1) Where the license of a failed insured institution is revoked, payment of the  insured deposit in such institution shall be made by the Corporation within 90 deposit days either by-
+21.(1) Where the license of a failed insured institution is revoked, payment of the insured deposit in such institution shall be made by the Corporation within 90 deposit days either by-
 
 (a) cash, negotiable instrument, or
 
@@ -440,9 +442,9 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria -
 
 (6) No Court proceedings shall be commenced against the Corporation in respect of the obligation of the Corporation to make any payment in relation to any deposit held by any person in any failed Insured ban« or financial institution after tire expiry of the period stipulated in subsection (4) of this section or any extension that may be granted under section 7(m) of this Act.
 
-### PART V - NOTICE OF TERMINATION OF INSURED STATUS
+## PART V - NOTICE OF TERMINATION OF INSURED STATUS
 
-23.(1) Whenever it appears to the Corporation that an insured institution or its directors or  officers have committed a grievous violation of its obligation under this Act or have  continued to conduct the business of the insured institution-
+23.(1) Whenever it appears to the Corporation that an insured institution or its directors or officers have committed a grievous violation of its obligation under this Act or have continued to conduct the business of the insured institution-
 
 (a) in an unsound manner;
 
@@ -496,7 +498,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria -
 
 (c) the future earning prospects and general character of its management are satisfactory.
 
-### PART VI - SUPERVISION OF INSURED INSTITUTIONS
+## PART VI - SUPERVISION OF INSURED INSTITUTIONS
 
 27.(1) Every insured Institution shall submit to the Corporation such returns and information as may be required from time to time within the stipulated period.
 
@@ -506,7 +508,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria -
 
 (4) Where any person lawfully required to supply information necessary to achieve the objects and purpose of the Corporation-
 
-(a) supplies any information which he knows to be false or supplies it       recklessly as to its truth or falsity; or
+(a) supplies any information which he knows to be false or supplies it recklessly as to its truth or falsity; or
 
 (b) without reasonable excuse fails to supply any information required by the Corporation, commits an offence, and IS liable on conviction to a fine not exceeding N500,00000 for every such report.
 
@@ -570,7 +572,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria -
 
 (2) If such corrective action is not fully implemented within 30 days from the submission of the report or any other time given, the Corporation shall in consultation with the Central Bank of Nigeria initiate such further corrective actions which it may deem necessary to redress tile situation.
 
-### PART VII - DUTIES OF INSURED INSTITUTITONS
+## PART VII - DUTIES OF INSURED INSTITUTITONS
 
 33. All insured institutions shall have fidelity insurance coverage up to such level as may be prescribed from time to time by the Corporation.
 
@@ -590,7 +592,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria -
 
 (3) Any insured Institution which acts in contravention of any of the provisions of subsections (1) and (2) of this section shall be guilty of an offence under this Act and liable to a fine of not less than N100,000,00.
 
-### PART VIII - RESTRUCTURING OF FAILING INSURED INSTITUTION
+## PART VIII - RESTRUCTURING OF FAILING INSURED INSTITUTION
 
 37.(1) Pursuant to section 2 (1) (b) of this Act, the Corporation shall, at the request of an insured institution and under such conditions as may be specified by the Corporation, assist the insured institution if it-
 
@@ -608,7 +610,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria -
 
 (c) accept an accommodation bill with interest for a period not exceeding 90 days maturity exclusive of days of grace and subject to renewals of not more than seven times;
 
-Providedthat interest rates applicable to facilities extended to the failing institution shall not exceed the Minimum Rediscount Rate of the Central Bank of Nigeria.
+Provided that interest rates applicable to facilities extended to the failing institution shall not exceed the Minimum Rediscount Rate of the Central Bank of Nigeria.
 
 38. (1) The Corporation, in consultation with the Central Bank of Nigeria, may-
 
@@ -654,7 +656,7 @@ Providedthat interest rates applicable to facilities extended to the failing ins
 
 (8) Following the merger or consolidation or sale of the equity or assumption of the deposits or acquisition of the assets of the bridge bank as provided in subsection (6) of this section, the resulting entity shall for all purposes be an insured institution.
 
-### PART IX- LIQUIDATION OF FAILED INSURED INSTITUTIONS
+## PART IX - LIQUIDATION OF FAILED INSURED INSTITUTIONS
 
 40.(1) Whenever the license of an insured institution is revoked by the Central Bank of Nigeria, the Corporation shall act as liquidator of such failed insured institution with powers conferred on a liquidator under the Companies and Allied Matters Act, 1990 and shall be deemed to have been appointed a provisional liquidator by the Federal High Court for the purpose of that Act.
 
@@ -692,7 +694,7 @@ Providedthat interest rates applicable to facilities extended to the failing ins
 
 44. The provisions of the Limitation Law of a State of the Federal Capital Territory shall not apply to any debt owed to a failing or a failed insured institution.
 
-### PART X - CRIMINAL PROSECUTION AND OFFENCES
+## PART X - CRIMINAL PROSECUTION AND OFFENCES
 
 45.(1) Any person who being a director, an officer or staff of an insured institution offences and who –
 
@@ -712,7 +714,7 @@ Providedthat interest rates applicable to facilities extended to the failing ins
 
 (2) Notwithstanding the provisions of any enactment to the contrary, a person appointed under section 47 (1) of this Act who is a legal practitioner shall, while so appointed be entitled to represent the Corporation as legal practitioner for the purpose and in the course of his employment, without prejudice to the power of the Corporation to engage private legal practitioners in any proceeding.
 
-### PART XI - FINANCIAL PROVISIONS
+## PART XI - FINANCIAL PROVISIONS
 
 48.(1) The Managing Director shall submit to the Board for approval not later than 30th September of each year, an estimate of its expenditure and income during the succeeding year.
 
@@ -728,9 +730,9 @@ Providedthat interest rates applicable to facilities extended to the failing ins
 
 (4) The accounts of the Corporation shall be audited by auditors appointed from time to time on such terms as may be determined by the Board, subject to the provision of section 85 of the Constitution of the Federal Republic of Nigeria.
 
-49. The Management of the Corporation shall prepare and submit to the Board,  not later than three months after the end of each financial year, a report which shall be in such form as the Board may direct and shall relate to the activities of the Corporation during the Immediately preceding financial year and thereafter a copy each, shall be submitted to the Governor of the Central Bank of Nigeria, the Auditor-General of the Federation and the Minister of Finance.
+49. The Management of the Corporation shall prepare and submit to the Board, not later than three months after the end of each financial year, a report which shall be in such form as the Board may direct and shall relate to the activities of the Corporation during the Immediately preceding financial year and thereafter a copy each, shall be submitted to the Governor of the Central Bank of Nigeria, the Auditor-General of the Federation and the Minister of Finance.
 
-### PART XII - GENERAL PROVISIONS
+## PART XII - GENERAL PROVISIONS
 
 50. An insured institution may advertise its insured status without prior approval from the Corporation.
 
@@ -800,9 +802,9 @@ Providedthat interest rates applicable to facilities extended to the failing ins
 
 "Bridge bank" means a new bank organized by the Corporation in accordance with section 39 of this Act;
 
-"Closeassociate" means partner, associate, employer, close friend or relation;
+"Close associate" means partner, associate, employer, close friend or relation;
 
-"Competentcourt" means a High Court of the State including the High Court of the Federal Capital Territory, Abuja and the Federal High Court;
+"Competent court" means a High Court of the State including the High Court of the Federal Capital Territory, Abuja and the Federal High Court;
 
 "Corporation"means the Nigeria Deposit Insurance Corporation established under section 1 of this Act.
 
@@ -814,11 +816,11 @@ Providedthat interest rates applicable to facilities extended to the failing ins
 
 "Failing insured institution" means an insured institution whose capital to risk weighed assets ratio or regulatory capital is below the minimum prescribed by the Central Bank of Nigeria.
 
-"Financialinstitution" means any person III Nigeria who transacts banking business but who is not a licensed bank.
+"Financial institution" means any person III Nigeria who transacts banking business but who is not a licensed bank.
 
 "Insured bank" means a licensed bank and other deposit-taking financial institution, the deposits of which are insured in accordance With the provisions of this Act;
 
-"Insuredinstitution" has the same meaning as 'Insured Bank';
+"Insured institution" has the same meaning as 'Insured Bank';
 
 "Liquidator"means the Nigerian Deposit Insurance Corporation or such other persons appointed by the Corporation to act as a liquidator;
 
@@ -828,11 +830,11 @@ Providedthat interest rates applicable to facilities extended to the failing ins
 
 "Partners" in section 54 (3) shall include Directors of a limited liability company carrying out Audit functions in respect of an Insured Institution,
 
-"Significantinterest" means shares of an aggregate value of not less than 5% of the total shareholding, whether held directly by the person or through other person or a company in which he has shareholding;
+"Significant interest" means shares of an aggregate value of not less than 5% of the total shareholding, whether held directly by the person or through other person or a company in which he has shareholding;
 
 "State" means any of the States of the Federation;
 
-"SupervisoryAuthorities" means the Corporation, the Central Bank of Nigeria and any other government body charged with regulation or supervision of banks and other financial institutions.
+"Supervisory Authorities" means the Corporation, the Central Bank of Nigeria and any other government body charged with regulation or supervision of banks and other financial institutions.
 
 60. This Act may be cited as the Nigeria Deposit Insurance Corporation Act, 2006.
 
@@ -862,7 +864,7 @@ Proceedings of the Board
 
 (2) Any contract or instrument which If made or executed by a person not being a body corporate, would not be required to be under seal may be made or executed on behalf of the Board by any person generally or specially authorized to act for that purpose by the Board.
 
-CORRIGENDUMON NIGERIAN DEPOSIT INSURANCE COMPANY ACT, 2006
+CORRIGENDUM ON NIGERIAN DEPOSIT INSURANCE COMPANY ACT, 2006
 
 Reference is made to Official Gazette No. 73 of 29th December, 2006, Volume 93 for Nigerian Deposit Insurance Corporation Act No. 16, 2006-
 

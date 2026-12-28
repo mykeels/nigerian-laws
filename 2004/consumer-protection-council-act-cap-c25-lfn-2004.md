@@ -1,6 +1,10 @@
-# 
+# Consumer Protection Council Act
 
-ARRANGEMENT OF SECTIONS
+CAP. C25 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 ### PART I – Establishment of Consumer Protection Council Etc
 
@@ -18,17 +22,17 @@ Sections 22-24
 
 Sections 25-29
 
-### PART V  Miscellaneous
+### PART V Miscellaneous
 
 Sections 30-33
 
-SCHEDULE
+### Schedule
 
-[COMMENCEMENT                                23rd day of November 1992]
+[COMMENCEMENT 23rd day of November 1992]
 
 The Federal Military Government hereby decrees as follows:
 
-### Part I
+## Part I
 
 Establishment of Consumer Protection Council etc.
 
@@ -40,7 +44,7 @@ Establishment of Consumer Protection Council etc.
 
 (b) a person to represent each of the States of the Federation on the recommendation of the Governor of each State ; and
 
-(c) fourpersons to represent the following related Federal Ministries that is-
+(c) four persons to represent the following related Federal Ministries that is-
 
 (i) Commerce and Tourism;
 
@@ -100,7 +104,7 @@ Forces through the Minister that the member concerned be removed from office.
 
 (f) ban the sale, distribution, advertisement of products which do not comply with safety or health regulations.
 
-### Part II
+## Part II
 
 State Committee, Duty, etc.
 
@@ -198,7 +202,7 @@ is guilty of an offence under this Decree and liable on conviction to N= 50,000 
 
 21. Any person who violates any order of the Council or State Committee is guilty of an offence and liable on conviction to N= 10,000 fine or to imprisonment for three years.
 
-### Part III
+## Part III
 
 Appointment of Director-General and other Staff
 
@@ -228,7 +232,7 @@ and until such regulations are made ,any instrument relating to the conditions o
 
 (2) Staff regulations made under subsection (1) of this section, shall not have effect until approved by the Minister and when so approved the same shall not be published in the Gazette but the Council shall cause them to be brought to the notice of all affected persons in such manner as it may from time to time determine.
 
-### Part IV
+## Part IV
 
 Financial Provisions
 
@@ -264,7 +268,7 @@ Financial Provisions
 
 29. The Council shall prepare and submit to the National Council of Ministers through the Minister, not later than June each year, a report in such form as he may direct on the activities of the Council during the immediately preceding year and shall include in such report, a copy of the audited accounts of the Council for that year and the Auditor-General's report thereon.
 
-### Part V
+## Part V
 
 Miscellaneous
 
@@ -286,7 +290,7 @@ Miscellaneous
 
 33. This Decree may be cited as the Consumer Protection Council Decree 1992
 
-Schedule
+## Schedule
 
 Section 1(7)
 

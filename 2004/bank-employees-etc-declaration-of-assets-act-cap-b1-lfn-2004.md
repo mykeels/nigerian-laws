@@ -1,66 +1,42 @@
-# BANK EMPLOYEES, ETC. (DECLARATION OF ASSETS) ACT 1986
+# Bank Employees, etc. (Declaration of Assets) Act
 
-ARRANGEMENT OF SECTIONS
+CAP. B1 L.F.N. 2004
 
-1
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-Employees to make full disclosure of assets.
+## Arrangement of Sections
 
-2
+1. Employees to make full disclosure of assets.
 
-Execution of Assets Declaration Form
+2. Execution of Assets Declaration Form
 
-3
+3. Submission of assets forms.
 
-Submission of assets forms.
+4. Annual Assets Declaration.
 
-4
+5. List of movements of employees
 
-Annual Assets Declaration.
+6. Verification, etc., of Assets Declaration
 
-5
+7. Offences of unjust enrichment.
 
-List of movements of employees
+8. Offences relating to assets declaration
 
-6
+9. Offences relating to fronting.
 
-Verification, etc., of Assets Declaration
+10. Offences relating to importation and exportation of goods and products
 
-7
+11. Trial of offences under this Act
 
-Offences of unjust enrichment.
+12. Application of the Act to the Nigerian Customs Service and to other persons and institutions
 
-8
+13. Regulations.
 
-Offences relating to assets declaration
-
-9
-
-Offences relating to fronting.
-
-10
-
-Offences relating to importation and exportation of goods and products
-
-11
-
-Trial of offences under this Act
-
-12
-
-Application of the Act to the Nigerian Customs Service and to other persons and institutions
-
-13
-
-Regulations.
-
-14
-
-Interpretation
+14. Interpretation
 
 Short title
 
-SCHEDULE
+### Schedule
 
 ________________________
 
@@ -68,27 +44,27 @@ CITATION
 
 An Act to make provisions for the declaration of assets by employees of banks operating in Nigeria and to empower the President to extend its application to other categories of persons.
 
-[Commencement.]        [26th September, 1986]
+[Commencement.] [26th September, 1986]
 
-1.Employees to make full disclosure of assets
+## 1. Employees to make full disclosure of assets
 
 (1) Every employee of a Bank shall, within fourteen days of the commencement of this Act, make a full disclosure of all his assets.
 
 (2) In the case of a new employee, he shall within fourteen days of assuming duty with the Bank make a full disclosure of all his assets at the time of his assuming duty; and for the purpose of this subsection, a transfer or secondment from one Bank to another shall be treated as a new employment.
 
-2. Execution of Assets Declaration Form
+## 2. Execution of Assets Declaration Form
 
 (1) The full disclosure of assets required under section 1 of this Act shall be made in the manner prescribed in the Declaration of Assets Form contained in Form A of the Schedule to this Act and shall be executed before and attested to by the Registrar of a High Court, the Court of Appeal or the Supreme Court.
 
 (2) The President or the appropriate authority may from time to time prescribe such other forms as may be necessary to achieve the purpose and intendment of this Act.
 
-3. Submissionof assets forms
+## 3. Submission of assets forms
 
 (1) On completion and execution of the Declaration of Assets Form in the manner prescribed in section 2 (1) of this Act, the employee shall submit the form to the Chief Executive of his Bank within the time prescribed in section 1 of this Act.
 
 (2) The Chief Executive of the Bank to whom Declaration of Assets forms have been submitted under subsection (1) of this section shall, within seven days after the expiration of the time stipulated in section 1 of this Act, submit the forms to the appropriate authority together with the list of employees compiled in the manner prescribed in Form B of the Schedule to this Act.
 
-4. AnnualAssets Declaration
+## 4. Annual Assets Declaration
 
 (1) An employee who has made a declaration in accordance with section 1 of this Act shall, within seven days of the anniversary of the initial declaration and every subsequent year thereafter, make a further full disclosure of all assets acquired or disposed of during the immediately preceding year to which the declaration relates.
 
@@ -100,17 +76,17 @@ An Act to make provisions for the declaration of assets by employees of banks op
 
 (5) Notwithstanding the circumstances of the determination of the employment of an employee affected by this Act, the Chief Executive shall, whenever requested by a former employee, promptly deliver to the former employee concerned the stipulated form to enable him to comply with the provisions of this section.
 
-5. Listof movements of employees
+## 5. List of movements of employees
 
 (1) The Chief Executive of every Bank shall twice in every year, but not later than 7 January, or 7 July, as the case may be, submit to the appropriate authority a list of all employees who joined or left the employment of the Bank in the immediately preceding six months expiring respectively on 31 December of the previous year and 30 June of that year respectively.
 
 (2) The list referred to in subsection (1) of this section shall be in the manner prescribed in the Biannual Returns of Employees Movements contained in Form D of the Schedule to this Act.
 
-6. Verification,etc., of Assets Declaration
+## 6. Verification,etc., of Assets Declaration
 
 The appropriate authority shall cause to be verified every Declaration of Assets Form and Annual Assets Declaration Form submitted under this Act and may direct that a thorough investigation should be conducted into the assets and activities of the employee concerned including the assets and activities of his spouse, child, relative, parent, associate or privy.
 
-7. Offencesof unjust enrichment
+## 7. Offences of unjust enrichment
 
 (1) It shall be an offence for an employee of a Bank to own assets in excess of his legitimate, known and provable income and assets.
 
@@ -122,15 +98,15 @@ The appropriate authority shall cause to be verified every Declaration of Assets
 
 (5) For the purposes of this section, the income and assets of an employee shall include salaries, allowances, returns on investment, gifts, donations and bequests received by him.
 
-8. Offencesrelating to assets declaration
+## 8. Offences relating to assets declaration
 
 (1) Any employee affected by this Act who‐
 
 (a) knowingly fails to make full disclosure of the assets and liabilities required to be made under this Act; or
 
-(b) knowinglymakes a declaration that is false, knowing same to be false in part or in whole; or
+(b) knowingly makes a declaration that is false, knowing same to be false in part or in whole; or
 
-(c) failsto answer any question contained in the appropriate form under this Act; or
+(c) fails to answer any question contained in the appropriate form under this Act; or
 
 (d) fails, neglects or refuses to make a declaration or furnish information as required by the provisions of this Act,
 
@@ -138,7 +114,7 @@ commits an offence under this Act and shall be liable on conviction to imprisonm
 
 (2) Any assets found not to have been disclosed shall, in addition to any or both of the penalties prescribed under subsection (1) of this section or that prescribed in section 7 of this Act, be forfeited to the Federal Government.
 
-9. Offencerelating to fronting
+## 9. Offence relating to fronting
 
 (1) Any person who‐
 
@@ -156,27 +132,27 @@ commits an offence under this Act and shall be liable on conviction to imprisonm
 
 (b) he knowingly enters into a fraudulent, fictitious or artificial transaction with the employee.
 
-10. Offencesrelating to importation and exportation of goods and products
+## 10. Offences relating to importation and exportation of goods and products
 
 (1) Any person who forges, falsifies or alters any document relating to importation or exportation of goods, products or any article whatsoever shall be guilty of an offence under this Act and shall be liable to imprisonment for a term of ten years and any asset found to have been illegitimately acquired shall be forfeited to the Federal Government.
 
 (2) In this section, "document" means any banking, customs or shipping documents including but not limited to letters of credit (confirmed or unconfirmed), bill of lading and invoices.
 
-11. Trial of offences under this Act
+## 11. Trial of offences under this Act
 
 An offence under this Act shall be triable by the Federal High Court.
 
-12. Applicationof Act to the Nigerian Customs Service and to other persons and institutions
+## 12. Application of Act to the Nigerian Customs Service and to other persons and institutions
 
 (1) The provisions of this Act shall apply to the Comptroller‐General, Deputy Comptroller‐General, Assistant Comptroller‐General, Chief Collector, Principal Collector, Collector and other officer, staff or employee of the Nigerian Customs Service as they apply to a Chief Executive or an employee of a Bank.
 
 (2) The President may direct by an instrument published in the Federal Gazette that the provisions of this Act be applied to any other person, class of employees, institutions or bodies either in the private or public sector of the Nigerian economy.
 
-13. Regulations
+## 13. Regulations
 
 The President may make regulations for the effective implementation of this Act.
 
-14. Interpretation
+## 14. Interpretation
 
 In this Act, unless the context otherwise requires‐
 
@@ -190,7 +166,7 @@ In this Act, unless the context otherwise requires‐
 
 "employee" or "employee of a bank" includes the Governor, the Chairman and members of the Board, Managing Director, Director, General Manager, Manager, Examiner, Inspector, Controller, Agent, Supervisor, Officer, Clerk, Cashier, Messenger, Cleaner, Driver, and any other category of workers of the Central Bank, a bank or other financial institution of whatever title or designation, whether general or peculiar to the Bank; and for the avoidance of doubt, it includes a person engaged as a part‐time, casual or temporary worker and also any worker deployed to work in any branch or office of the Bank in or outside Nigeria;
 
-"fraudulent, fictitious or artificial transaction" meansa disposal or purchase of assets by an employee of a bank at a price below the market value of such assets and in a manner or circumstance that it can be reasonably inferred that the parties could not have been dealing legitimately or that there might have been some other consideration for the transaction;
+"fraudulent, fictitious or artificial transaction" means a disposal or purchase of assets by an employee of a bank at a price below the market value of such assets and in a manner or circumstance that it can be reasonably inferred that the parties could not have been dealing legitimately or that there might have been some other consideration for the transaction;
 
 "High Court" means a High Court of a State, the Federal High Court or the High Court of the Federal Capital Territory, Abuja.
 
@@ -202,7 +178,7 @@ This Act may be cited as the Bank Employees, etc. (Declaration of Assets) Act.
 
 ______________________
 
-SCHEDULE
+## Schedule
 
 [Section 2 (1).]
 
@@ -228,7 +204,7 @@ B. (i) Each item is to be completed. If it does not apply, the person affected m
 
 (ii) To the Secretary to the Federal Government.
 
-I,..............................................beingan employee of..............................bank required under the Bank Employees, etc. (Declaration of Assets) Act to declare my assets hereby declare as follows‐
+I,..............................................being an employee of..............................bank required under the Bank Employees, etc. (Declaration of Assets) Act to declare my assets hereby declare as follows‐
 
 FORM A
 
@@ -314,9 +290,7 @@ Next of Kin
 
 ASSOCIATED PERSONS
 
-i.
-
-Names in Full
+i. Names in Full
 
 ……………………………………….
 
@@ -464,9 +438,9 @@ I, .... .........................do solemn and sincerely declare that the inform
 
 Signature
 
-DECLAREDat ........ ..... ..... .......... ... .... .....on .... .........this.................Day of.................................20............
+DECLARED at ........ ..... ..... .......... ... .... .....on .... .........this.................Day of.................................20............
 
-Beforeme
+Before me
 
 ............ ...............
 
@@ -568,7 +542,7 @@ I,……………………………………………………………………
 
 Signature of Declarant
 
-SWORNat …………………………………………………….Registry……………………this…………….day of…………………20…………..
+SWORN at …………………………………………………….Registry……………………this…………….day of…………………20…………..
 
 Before me
 
@@ -582,13 +556,13 @@ Bi-annuals returns
 
 ……………………………………..Banks
 
-Forthe period ended………………………………………..…………..
+For the period ended………………………………………..…………..
 
 I,……………………………………………..being the Chief Executive of Bank under Section 4 (3) of the Banks Employees, etc., [Declaration of Assets] Acts to make a bi-annual return of employees movement do hereby submit same as follows:
 
 ### PART A
 
-Listof new Employees
+List of new Employees
 
 S/N
 
@@ -632,7 +606,7 @@ Name of former employee (if any)
 
 ### PART B
 
-Listof employees no longer in service
+List of employees no longer in service
 
 S/N
 
@@ -680,7 +654,7 @@ Chief Executive
 
 ……………………………………………..Bank
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 ________________________________________________________
 

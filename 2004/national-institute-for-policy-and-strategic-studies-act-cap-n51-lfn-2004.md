@@ -1,6 +1,10 @@
-# NATIONAL INSTITUTE FOR POLICY AND STRATEGIC STUDIES ACT
+# National Institute for Policy and Strategic Studies Act
 
-ARRANGEMENT OF SECTIONS
+CAP. N51 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 Establishment of National Institute
 
@@ -46,17 +50,17 @@ NATIONAL INSTITUTE FOR POLICY AND STRATEGIC STUDIES ACT
 
 An Act to establish the National Institute for Policy and Strategic Studies, to serve as a centre where representatives from all walks of the Nigerian national life could come together by way of workshops, seminars and other action-oriented courses, studies and conferences, to analyse and exchange views as to long-term national goals.
 
-[Commencement.]   [1st January, 1979]
+[Commencement.] [1st January, 1979]
 
 Establishment of National Institute
 
-1. Establishment of the National Institute for Policy and Strategic Studies
+## 1. Establishment of the National Institute for Policy and Strategic Studies
 
 (1) There is hereby established a body to be known as the National Institute for Policy and Strategic Studies (in this Act referred to as “the Institute”), which shall have the functions assigned to it by this Act.
 
 (2) The Institute shall be a body corporate with perpetual succession and a common seal and may sue or be sued in its corporate name.
 
-2. Governing Board of the Institute, etc.
+## 2. Governing Board of the Institute, etc.
 
 (1) The government of the Institute and the direction of its affairs shall vest in the Board of Governors of the Institute (in this Act referred to as “the Board”).
 
@@ -82,7 +86,7 @@ Establishment of National Institute
 
 (e) the adviser to the Federal Government on science and technology;
 
-(f) four persons to be appointed by the President, being persons who by reason of their ability, experience or specialised  knowledge of administration or of professional or business attainments, are capable of making useful contributions to the work of the Institute.
+(f) four persons to be appointed by the President, being persons who by reason of their ability, experience or specialised knowledge of administration or of professional or business attainments, are capable of making useful contributions to the work of the Institute.
 
 (4) Subject to subsection (5) of this section, a person appointed as a member of the Board (not being an ex-officio member), shall hold office for three years and shall be eligible for reappointment for one further period of three years.
 
@@ -90,7 +94,7 @@ Establishment of National Institute
 
 (6) The supplementary provisions contained in the Schedule to this Act shall have effect with respect to the proceedings of the Board and the other matters therein mentioned.
 
-3. Objectives and functions of the Institute
+## 3. Objectives and functions of the Institute
 
 (1) The Institute shall serve as a high-level centre of reflection, research, and dialogue, where academics of intellectual excellence, policy initiators and executors and other citizens with high level of practical experience and wisdom, drawn from different sectors of national life in Nigeria would meet, to reflect and exchange ideas on the great issues of society, particularly as they relate to Nigeria and Africa, in the context of the dynamics of a constantly changing world.
 
@@ -100,7 +104,7 @@ Establishment of National Institute
 
 (b) to award certificates of attendance to those who participate in a sufficient and satisfactory manner in any of its courses;
 
-(c) to conduct seminars, workshops and other action-oriented programmes, whether on a continuing or ad hoc basis, for leaders in the public services (including the armed forces and other disciplined forces), the private sector, political organisations, professional and other groups, with  a view to promoting and defining, and enhancing appreciation for, long-range national plans and objectives;
+(c) to conduct seminars, workshops and other action-oriented programmes, whether on a continuing or ad hoc basis, for leaders in the public services (including the armed forces and other disciplined forces), the private sector, political organisations, professional and other groups, with a view to promoting and defining, and enhancing appreciation for, long-range national plans and objectives;
 
 (d) to identify, encourage, stimulate, assemble, organise and help deploy to the best national advantage, the country’s intellectual talents and experienced policy analysts who are likely to make positive contributions to the treatment of complex policy problems;
 
@@ -108,17 +112,17 @@ Establishment of National Institute
 
 (f) to disseminate by way of publication of books, records, reports or otherwise, information about any part of its activities to the extent deemed justified by the Board in the interest of the nation, and generally as a contribution towards knowledge and for better national and international understanding; and
 
-(g) to promote or undertake any other activity that in the opinion of the Board is calculated to help achieve the purposes of      the Institute.
+(g) to promote or undertake any other activity that in the opinion of the Board is calculated to help achieve the purposes of the Institute.
 
 (3) The Institute shall carry out its tasks and responsibilities in an objective, non partisan manner, independently of any group in the body politic.
 
-4. Provision of library facilities
+## 4. Provision of library facilities
 
 The Institute shall establish and maintain a library comprising such books, records, reports and other publications as may be directed by the Board for the advancement of knowledge in the areas of work undertaken by it, for research purposes and for other purposes connected with the functions conferred on the Institute by or pursuant to this Act.
 
 Staff of the Institute
 
-5. The Director-General of the Institute
+## 5. The Director-General of the Institute
 
 (1) There shall be an officer of the Institute to be known as the Director-General.
 
@@ -126,9 +130,9 @@ Staff of the Institute
 
 (3) The Director-General shall be the chief executive officer of the Institute and responsible to the Board for the detailed management of the affairs of the Institute.
 
-(4) The Director-General shall hold office on such terms and conditions as may be specified in his letter of appointment and on such  other terms and conditions as may be determined from time to time by the Board with the concurrence of the Federal Government.
+(4) The Director-General shall hold office on such terms and conditions as may be specified in his letter of appointment and on such other terms and conditions as may be determined from time to time by the Board with the concurrence of the Federal Government.
 
-6. Appointment of Secretary, Directors and other staff of the Institute
+## 6. Appointment of Secretary, Directors and other staff of the Institute
 
 (1) There shall be appointed by the Board the following officers of the Institute, that is—
 
@@ -146,7 +150,7 @@ Staff of the Institute
 
 (5) There may be appointed from time to time by the Board such other staff as may be required for the purposes of the efficient performance of the functions conferred on the Institute under or pursuant to this Act.
 
-7. Service in the Institute of be pensionable
+## 7. Service in the Institute of be pensionable
 
 (1) Notwithstanding the provisions of the Pensions Act, it is hereby declared that service in the Institute shall be approved service for the purposes of that Act and, accordingly, officers and other persons employed in the Institute shall in respect of their service in the Institute be entitled to pensions, gratuities and other retirement benefits, as are enjoyed by persons holding equivalent grades in the public service of the Federation, so however that nothing in this Act shall prevent the appointment of a person to any office on terms which preclude the grant of a pension and gratuity in respect of that office.
 
@@ -154,7 +158,7 @@ Staff of the Institute
 
 Financial provisions
 
-8. Establishment of fund of the Institute
+## 8. Establishment of fund of the Institute
 
 (1) The Institute shall establish and maintain a fund, which shall be applied towards the promotion of the objectives specified in this Act.
 
@@ -166,13 +170,13 @@ Financial provisions
 
 (c) subject to section 9 (2) of this Act, all sums accruing to the Institute by way of gifts, testamentary dispositions and endowments or contributions from philanthropic persons or organisations or otherwise howsoever.
 
-9. Power to accept gifts
+## 9. Power to accept gifts
 
 (1) The Institute may accept gifts of land, money or other property upon such trusts and conditions, if any, as may be specified by the person or organisation making the gift.
 
 (2) The Institute shall not accept any gift if the conditions attached by the persons or organisation making the gift to the acceptance thereof are inconsistent with the functions of the Institute or its position as a non-partisan institution, free from any undue external influence.
 
-10. Borrowing power
+## 10. Borrowing power
 
 (1) The Institute may, with the consent or in accordance with the general authority given by the Federal Government, borrow by way of loan or overdraft, from any source any monies required by the Institute for meeting its obligations and discharging its functions under this Act, so however that where the sum or the aggregate of the sums involved at any one time does not exceed N100,000, no such consent or authority shall be required.
 
@@ -180,7 +184,7 @@ Financial provisions
 
 (3) The Board may invest any surplus funds of the Institute in such securities as may be approved by the Federal Government.
 
-11. Annual estimates, accounts and audit
+## 11. Annual estimates, accounts and audit
 
 (1) The Board shall cause to be prepared, not later than 31 October in each year, an estimate of the expenditure and income of the Institute during the next succeeding financial year and when prepared they shall be submitted to the President.
 
@@ -190,13 +194,13 @@ Financial provisions
 
 Miscellaneous and supplementary
 
-12. Annual reports
+## 12. Annual reports
 
 The Board shall, not later than 30 September in each year, submit to the President a report on the activities of the Institute and its administration during the immediately preceding year and shall include in such report the audited accounts of the Institute.
 
-13. Staff regulations
+## 13. Staff regulations
 
-(1) The Board may, subject to the provisions of this Act, make staff regulations relating generally to the conditions of service of  the employees of the Institute and without prejudice to the generality of the foregoing, such regulations may provide for—
+(1) The Board may, subject to the provisions of this Act, make staff regulations relating generally to the conditions of service of the employees of the Institute and without prejudice to the generality of the foregoing, such regulations may provide for—
 
 (a) the appointment, promotion and disciplinary control (including dismissal) of employees of the Institute; and
 
@@ -204,7 +208,7 @@ The Board shall, not later than 30 September in each year, submit to the Preside
 
 (2) Staff regulations made under subsection (1) of this section shall not have effect until approved by the President. When so approved, they need not be published in the Federal Gazette, but the Board shall cause them to be brought to the notice of all affected persons in such manner as it may, from time to time, determine.
 
-14. Interpretation
+## 14. Interpretation
 
 In this Act, unless the context otherwise requires—
 
@@ -218,11 +222,11 @@ In this Act, unless the context otherwise requires—
 
 “Member” includes the chairman of the Board.
 
-15. Short title
+## 15. Short title
 
 This Act may be cited as the National Institute for Policy and Strategic Studies Act.
 
-SCHEDULES
+## Schedules
 
 PROCEEDINGS OF THE BOARD
 
@@ -248,7 +252,7 @@ Committees
 
 4. (1) The fixing of the seal of the Institute shall be authenticated by the signature of the chairman or of some other member authorised generally or specially to act for that purpose by the Board.
 
-(2) Any contract or instrument which, if made or executed by a person not being a body corporate, would not be required to be under seal, may be made or executed on behalf of the Institute by the Director-General or  any person generally or specially authorised to act for that purpose by the Board.
+(2) Any contract or instrument which, if made or executed by a person not being a body corporate, would not be required to be under seal, may be made or executed on behalf of the Institute by the Director-General or any person generally or specially authorised to act for that purpose by the Board.
 
 (3) Any document purporting to be a document duly executed under the seal of the Institute, shall be received in evidence and shall, unless the contrary is proved, be presumed to be so executed.
 
@@ -262,7 +266,7 @@ Committees
 
 NATIONAL INSTITUTE FOR POLICY AND STRATEGIC STUDIES ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

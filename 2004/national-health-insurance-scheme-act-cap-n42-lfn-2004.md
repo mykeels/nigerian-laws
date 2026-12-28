@@ -1,228 +1,130 @@
-# 
+# National Health Insurance Scheme Act
 
-Arrangement of Sections
+CAP. N42 L.F.N. 2004
 
-### Part I: Establishment Of The National Health Insurance Scheme, Etc.
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-1.
+## Arrangement of Sections
 
-Establishment of the National Health Insurance Scheme.
+### Part I : Establishment Of The National Health Insurance Scheme, Etc.
 
-2.
+1. Establishment of the National Health Insurance Scheme.
 
-Establishment of the Governing Council.
+2. Establishment of the Governing Council.
 
-3.
+3. Tenure of office.
 
-Tenure of office.
+4. Cessation of membership.
 
-4.
+### Part II : Objectives, Functions And Powers Of The Scheme
 
-Cessation of membership.
+5. Objectives of the Scheme.
 
-### Part II: Objectives, Functions And Powers Of The Scheme
+6. Functions of the Scheme.
 
-5.
+7. Functions of the Council.
 
-Objectives of the Scheme.
+### Part III :Staff Of The Scheme
 
-6.
+8. Executive Secretary and other staff of the Scheme.
 
-Functions of the Scheme.
+9. Appointment of an actuary for the Scheme.
 
-7.
+10. Service in the Scheme to be pensionable.
 
-Functions of the Council.
+### Part IV : Financial Provisions
 
-### Part III:Staff Of The Scheme
+11. Fund, etc.
 
-8.
+12. Power to accept gifts.
 
-Executive Secretary and other staff of the Scheme.
+13. Annual estimate, account and audit.
 
-9.
+14. Annual report.
 
-Appointment of an actuary for the Scheme.
+15. Exemption from tax.
 
-10.
+### Part V : Contributions, Etc.
 
-Service in the Scheme to be pensionable.
+16. Duty to pay contributions under the Scheme.
 
-### Part IV: Financial Provisions
+17. Registration: employers and employees.
 
-11.
+18. Registration: health care providers.
 
-Fund, etc.
+19. Registration: health maintenance organisations.
 
-12.
+20. Functions of organisations.
 
-Power to accept gifts.
+### Part VI : Zones and Zonal Health Insurance Offices
 
-13.
+21. Establishment of Zones and Zonal Health Insurance Offices.
 
-Annual estimate, account and audit.
+22. Functions of Zonal Offices.
 
-14.
+23. Fund of Zonal Offices.
 
-Annual report.
+24. Revision of rates of contributions.
 
-15.
+25. Inspection of books of account by auditors.
 
-Exemption from tax.
+### Part VII : Arbitration
 
-### Part V: Contributions, Etc.
+26. Establishment and functions of State and Federal Capital Territory, Abuja Arbitration Board.
 
-16.
+27. Membership of Arbitration Board.
 
-Duty to pay contributions under the Scheme.
+## Part VII : Offences, Penalties And Legal Proceedings
 
-17.
+28. Offences and penalties.
 
-Registration: employers and employees.
+29. Offences by bodies corporate, etc.
 
-18.
+30. Prosecution of offenders.
 
-Registration: health care providers.
+31. Jurisdiction.
 
-19.
+32. Court to order payment of contributions together with interest and penalty.
 
-Registration: health maintenance organisations.
+33. Commencement of proceedings.
 
-20.
+34. Limitation of suits against the Scheme, etc.
 
-Functions of organisations.
+35. Service of documents.
 
-### Part VI: Zones and Zonal Health Insurance Offices
+36. Restriction on execution against property of the Scheme.
 
-21.
+37. Indemnity of officers.
 
-Establishment of Zones and Zonal Health Insurance Offices.
+38. Secrecy.
 
-22.
+39. Contributions to be inalienable.
 
-Functions of Zonal Offices.
+40. Contributions to be deductible.
 
-23.
+41. Transfer of liability to contribute in the case of mergers, acquisitions, etc.
 
-Fund of Zonal Offices.
+## Part IX : Miscellaneous
 
-24.
+42. Exclusion from application of Cap. 449 LFN.
 
-Revision of rates of contributions.
+43. Reciprocal agreement with other countries..
 
-25.
+44. Contributions by members of the armed forces and the police.
 
-Inspection of books of account by auditors.
+45. Insurance indemnity of health care providers.
 
-### Part VII: Arbitration
+46. Establishment of a Standard Committee, etc.
 
-26.
+47. Power of the Minister to give directives.
 
-Establishment and functions of State and Federal Capital Territory, Abuja Arbitration Board.
+48. Guidelines.
 
-27.
+49. Regulations.
 
-Membership of Arbitration Board.
+50. Interpretation.
 
-### Part VII: Offences, Penalties And Legal Proceedings
-
-28.
-
-Offences and penalties.
-
-29.
-
-Offences by bodies corporate, etc.
-
-30.
-
-Prosecution of offenders.
-
-31.
-
-Jurisdiction.
-
-32.
-
-Court to order payment of contributions together with interest and penalty.
-
-33.
-
-Commencement of proceedings.
-
-34.
-
-Limitation of suits against the Scheme, etc.
-
-35.
-
-Service of documents.
-
-36.
-
-Restriction on execution against property of the Scheme.
-
-37.
-
-Indemnity of officers.
-
-38.
-
-Secrecy.
-
-39.
-
-Contributions to be inalienable.
-
-40.
-
-Contributions to be deductible.
-
-41.
-
-Transfer of liability to contribute in the case of mergers, acquisitions, etc.
-
-### Part IX: Miscellaneous
-
-42.
-
-Exclusion from application of Cap. 449 LFN.
-
-43.
-
-Reciprocal agreement with other countries..
-
-44.
-
-Contributions by members of the armed forces and the police.
-
-45.
-
-Insurance indemnity of health care providers.
-
-46.
-
-Establishment of a Standard Committee, etc.
-
-47.
-
-Power of the Minister to give directives.
-
-48.
-
-Guidelines.
-
-49.
-
-Regulations.
-
-50.
-
-Interpretation.
-
-51.
-
-Citation.
+51. Citation.
 
 National Health Insurance Scheme Act
 
@@ -232,45 +134,45 @@ COMMENCEMENT
 
 The [Federal Government] Hereby Enacts As Follows
 
-### Part I: Establishment, etc. of the National Health Insurance Scheme
+## Part I : Establishment, etc. of the National Health Insurance Scheme
 
 1. (1) There is hereby established a scheme to be known as the National Health Insurance Scheme (in this Act referred to as "the Scheme") for the purpose of providing health insurance which shall entitle insured persons and their dependants the benefit of prescribed good quality and cost effective health services as set out in this Act.
 
-(2) TheScheme -
+(2) The Scheme -
 
-(a) shallbe a body corporate with perpetual succession and a common seal; and
+(a) shall be a body corporate with perpetual succession and a common seal; and
 
 (b) may sue and be sued in its corporate name.
 
 2. (1) There is hereby established for the management of the Scheme, a Governing Council (in this Act referred to as "the Council") which shall, subject to this Act, have general control of the Scheme.
 
-(2) TheCouncil shall consist of the following members -
+(2) The Council shall consist of the following members -
 
 (a) the Chairman, who shall be appointed by the Head of State, Commander-in-Chief of the Armed Forces, on the recommendation of the Minister of Health;
 
-(b) oneperson to represent the Federal Ministry of Health;
+(b) one person to represent the Federal Ministry of Health;
 
-(c) oneperson to represent the Federal Ministry of Finance;
+(c) one person to represent the Federal Ministry of Finance;
 
 (d) one person to represent the Office of Establishment and Management Services in the Office of the Secretary to the Government of the Federation;
 
-(e) oneperson to represent the Nigerian Employers Consultative Association;
+(e) one person to represent the Nigerian Employers Consultative Association;
 
 (f) one person to represent the Nigeria Labour Congress;
 
-(g) oneperson to represent the registered health maintenance organisations;
+(g) one person to represent the registered health maintenance organisations;
 
-(g) oneperson to represent the private health care providers;
+(g) one person to represent the private health care providers;
 
-(h) twopersons to represent public interest; and
+(h) two persons to represent public interest; and
 
 (i) the Executive Secretary of the Scheme who shall also be the Secretary to the Council.
 
 (3) The Chairman shall be appointed from the private sector be a person of relevant high education, knowledge and integrity.
 
-(4) Theother members of the Council shall -
+(4) The other members of the Council shall -
 
-(a) bepersons of proven integrity; and
+(a) be persons of proven integrity; and
 
 (b) be appointed by the Head of State, Commander-in-Chief of the Armed Forces, on the recommendation of the Minister.
 
@@ -284,9 +186,9 @@ The [Federal Government] Hereby Enacts As Follows
 
 4. (1) A member of the Council shall cease to hold office
 
-(a) hebecomes of unsound mind; or
+(a) he becomes of unsound mind; or
 
-(b) hebecomes bankrupt or makes a compromise with his creditors; or
+(b) he becomes bankrupt or makes a compromise with his creditors; or
 
 (c) he is convicted of a felony or of any offence involving dishonesty; or
 
@@ -296,23 +198,23 @@ The [Federal Government] Hereby Enacts As Follows
 
 (3) Where a vacancy occurs in the membership of the Council, it shall be filled by the appointment of a successor to hold office for the remainder of the term of office of his predecessor, so however, that the successor shall represent the same interest and shall be appointed by the Head of State, Commander-in-Chief of the Armed Forces.
 
-### Part II: Objectives, Functions and Powers of the Scheme
+## Part II : Objectives, Functions and Powers of the Scheme
 
-5. Theobjectives of the Scheme shall be to -
+5. The objectives of the Scheme shall be to -
 
-(a) ensurethat every Nigerian has access to good health care services;
+(a) ensure that every Nigerian has access to good health care services;
 
-(b) protectfamilies from the financial hardship of huge medical bills;
+(b) protect families from the financial hardship of huge medical bills;
 
 (c) limit the rise in the cost of health care services; (d) ensure equitable distribution of health care costs among different income groups;
 
-(d) maintainhigh standard of health care delivery services within the Scheme;.
+(d) maintain high standard of health care delivery services within the Scheme;.
 
 (f) ensure efficiency in health care services;
 
 (g) improve and harness private sector participation in the provision of health care services;
 
-(h) ensureadequate distribution of health facilities within the Federation;
+(h) ensure adequate distribution of health facilities within the Federation;
 
 (i) ensure equitable patronage of all levels of health care;
 
@@ -320,21 +222,21 @@ The [Federal Government] Hereby Enacts As Follows
 
 6. The Scheme shall be responsible for -
 
-(a) registeringhealth maintenance organisations and health care providers under. the Scheme;
+(a) registering health maintenance organisations and health care providers under. the Scheme;
 
-(b) issuingappropriate guidelines to maintain the viability of the Scheme;
+(b) issuing appropriate guidelines to maintain the viability of the Scheme;
 
-(c) approvingformat of contracts proposed by the health maintenance organisations for all health care providers;
+(c) approving format of contracts proposed by the health maintenance organisations for all health care providers;
 
 (d) determining,after negotiation, capitation and other payments due to health care providers, by the health maintenance organisations;
 
-(e) advisingthe relevant bodies on inter-relationship of the Scheme with other social security services;
+(e) advising the relevant bodies on inter-relationship of the Scheme with other social security services;
 
 (f) the research and statistics of matters relating to the Scheme;
 
-(g) advisingon the continuous improvement of quality of services provided under the Scheme through guidelines issued by the Standard Committee established under section 45 of this Act;
+(g) advising on the continuous improvement of quality of services provided under the Scheme through guidelines issued by the Standard Committee established under section 45 of this Act;
 
-(h) determiningthe remuneration and allowances of all staff of the Scheme;
+(h) determining the remuneration and allowances of all staff of the Scheme;
 
 (i) exchanginginformation and data with the National Health Management Information System, Nigerian Social Insurance Trust Fund, the Federal Office of Statistics, the Central Bank of Nigeria, banks and other financial institutions, the Federal Inland Revenue Service, the State Internal Revenue Services and other relevant bodies;
 
@@ -342,11 +244,11 @@ The [Federal Government] Hereby Enacts As Follows
 
 7. The Council shall have power to -
 
-(a) managethe Scheme in accordance with the provisions of this Act;
+(a) manage the Scheme in accordance with the provisions of this Act;
 
-(b) determinethe overall policies of the Scheme, including the financial and operative procedures of the Scheme;
+(b) determine the overall policies of the Scheme, including the financial and operative procedures of the Scheme;
 
-(c) ensurethe effective implementation of the policies and procedures of the Scheme;
+(c) ensure the effective implementation of the policies and procedures of the Scheme;
 
 (d) assess, from time to time, the research, consultancy and training programmes relative to the Scheme;
 
@@ -354,29 +256,29 @@ The [Federal Government] Hereby Enacts As Follows
 
 (f) set guidelines for effective co-operation with other organisations to promote the objectives of the Scheme;
 
-(g) co-ordinatingquarterly returns from the Zonal Health Insurance Offices;
+(g) co-ordinating quarterly returns from the Zonal Health Insurance Offices;
 
-(h) ensuringpublic awareness about the Scheme;
+(h) ensuring public awareness about the Scheme;
 
 (i) co-ordinating manpower training under the Scheme;
 
 (j) carry out such other activities as are necessary and expedient for the purpose of achieving the objectives of the Scheme as set out in this Act.
 
-### Part III: Staff of the Scheme
+## Part III : Staff of the Scheme
 
 8. (1) There shall be appointed by the Head of State, Commander-in-Chief of the Armed Forces, on the recommendation of the Minister, an Executive Secretary
 
-(2) TheExecutive Secretary shall -
+(2) The Executive Secretary shall -
 
 (a) be a person with relevant qualification and experience;
 
 (b) be the chief executive and accounting officer of the Scheme
 
-(c) holdoffice -
+(c) hold office -
 
 (i) for a period of 5 years in the first instance and may be re-appointed for a further term of 5 years and no more; and
 
-(ii) onsuch terms and conditions as may be specified in his letter of appointment.
+(ii) on such terms and conditions as may be specified in his letter of appointment.
 
 (3) The Executive Secretary shall, subject to the general direction of the Council, be responsible for -
 
@@ -402,33 +304,33 @@ The [Federal Government] Hereby Enacts As Follows
 
 10. (1) Service in the Scheme shall be approved service for purposes of the Pensions Act.
 
-(2) Employeesof the Scheme shall be entitled to pensions, gratuities and other retirement benefits as are enjoyed by persons holding equivalent grades in the civil service of the Federation.
+(2) Employees of the Scheme shall be entitled to pensions, gratuities and other retirement benefits as are enjoyed by persons holding equivalent grades in the civil service of the Federation.
 
 (3) Nothing in subsections (1) and (2) of this section or in this Act shall prevent the appointment of a person to any office on terms which preclude the grant of pension and gratuity in respect of that office.
 
 (4) For the purposes of the application of the provisions of the Pensions Act, any power exercisable thereunder by a minister or other authority of the Government of the Federation, other than the power to make regulations under section 23 of the Act, is hereby vested in and shall be exercisable by the Council and not by any other person or authority
 
-### Part IV: Financial Provisions
+## Part IV : Financial Provisions
 
 11. (1) he Council shall establish and maintain for the Scheme a fund from which shall be defrayed all expenditure incurred for the purposes of the Scheme.
 
 (2) There shall be paid and credited to the fund established in pursuance of subsection (1) of this section -
 
-(a) suchmoney as may be received from the health maintenance organisations;
+(a) such money as may be received from the health maintenance organisations;
 
 (b) such money as may be granted or received from the Federal, State and Local Governments;
 
-(c) suchmoney as may, from time to time, be granted or received from -
+(c) such money as may, from time to time, be granted or received from -
 
 (i) the organised private sector,
 
-(ii) internationalor donor organisations and non-Governmental organisations;
+(ii) international or donor organisations and non-Governmental organisations;
 
 (d) dividends and interests on investments and stocks; and
 
-(e) allother money which may, from time to time, accrue to the Scheme.
+(e) all other money which may, from time to time, accrue to the Scheme.
 
-(3) TheScheme shall, from time to time, apply the funds at its disposal -
+(3) The Scheme shall, from time to time, apply the funds at its disposal -
 
 (a) to the cost of the administration of the Scheme;
 
@@ -440,11 +342,11 @@ The [Federal Government] Hereby Enacts As Follows
 
 (e) for and in connection with the objectives of the Scheme under this Act.
 
-(4) TheScheme shall invest any money not immediately required by it in Federal Government securities or in such other securities as the Council may, with the approval of the Minister, from time to time, determine.
+(4) The Scheme shall invest any money not immediately required by it in Federal Government securities or in such other securities as the Council may, with the approval of the Minister, from time to time, determine.
 
 12. (l) The Scheme may accept gifts of land, money or other property on such terms and conditions, if any, as may be specified by the person or organisation making the gift.
 
-(2) TheScheme shall not accept any gift if the conditions attached by the person or organisation offering the gift are inconsistent with the objectives and functions of the Scheme under this Act.
+(2) The Scheme shall not accept any gift if the conditions attached by the person or organisation offering the gift are inconsistent with the objectives and functions of the Scheme under this Act.
 
 13. (l) The Council shall cause to be prepared, not later than 30th September in each year, an estimate of the expenditure and income of the Scheme during the next succeeding year and when prepared, they shall be submitted to the Minister for approval.
 
@@ -452,7 +354,7 @@ The [Federal Government] Hereby Enacts As Follows
 
 (3) Any member, agent or employee of the Scheme who fails, without reasonable cause, to comply with a requirement an auditor under subsection (2) of this section, commits an offence and is liable on conviction to a fine not exceeding N 10,000 or imprisonment for a term not exceeding three months or to both such fine and imprisonment.
 
-14. TheCouncil shall, not later than 6 month immediately following the end of a year -
+14. The Council shall, not later than 6 month immediately following the end of a year -
 
 (a) submit to the Minister a report on the activities and the administration of the Scheme during the immediately preceding year and shall include in the report the audited accounts of the Scheme and the auditor's report on the accounts; and
 
@@ -460,13 +362,13 @@ The [Federal Government] Hereby Enacts As Follows
 
 15. (l) The Scheme shall be exempted from the payment of tax on any income accruing from investments made by the Council for the Scheme or otherwise howsoever.
 
-(2) Theprovisions of any enactment relating to the taxation of companies or trust funds shall not apply to the Scheme or the Council.
+(2) The provisions of any enactment relating to the taxation of companies or trust funds shall not apply to the Scheme or the Council.
 
-### Part V: Contributions, etc.
+## Part V : Contributions, etc.
 
 16. (1) An employer who has a minimum often employees may, together with every person in his employment, pay contributions under the Scheme, at such rate and in such manner as may be determined, from time to time, by the Council
 
-(2) Anemployer under the Scheme shall cause to be deducted from an employee's wages the negotiated amount of any contribution payable by the employee and shall not, by reason of the employer's liability for any contribution (or penalty thereon) made under this Act, reduce, whether directly or indirectly, the remuneration or allowances of the employee in respect of whom the contribution is payable under this Act.
+(2) An employer under the Scheme shall cause to be deducted from an employee's wages the negotiated amount of any contribution payable by the employee and shall not, by reason of the employer's liability for any contribution (or penalty thereon) made under this Act, reduce, whether directly or indirectly, the remuneration or allowances of the employee in respect of whom the contribution is payable under this Act.
 
 17. (1) For the purposes of the application of the provisions of the Pensions Act, any power exercisable there-under by a minister or other authority of the Government of the Federation, other than the power to make regulations under section 23 of the Act, is hereby vested in and shall be exercisable by the Council and not by any other person or authority
 
@@ -478,17 +380,17 @@ The [Federal Government] Hereby Enacts As Follows
 
 18. (1) A health care provider registered under the Scheme shall, in consideration for a capitation payment in respect of each insured person registered with it, or for payment of approved fees for services rendered and to that extent and in the manner prescribed by this Act, provide -
 
-(a) definedelements of curative care;
+(a) defined elements of curative care;
 
-(b) prescribeddrugs and diagnostic tests;
+(b) prescribed drugs and diagnostic tests;
 
 (c) maternitycare for up to four live births for every insured person;
 
 (d) preventivecare, including immunization, family planning, ante natal and post natal care;
 
-(e) consultationwith defined range of specialists;
+(e) consultation with defined range of specialists;
 
-(f) hospitalcare in a public or private hospital in a standard ward during a stated duration of stay for physical or mental disorders;
+(f) hospital care in a public or private hospital in a standard ward during a stated duration of stay for physical or mental disorders;
 
 (g) eyeexamination and care, excluding test and the ad provision of spectacles; and
 
@@ -502,19 +404,19 @@ The [Federal Government] Hereby Enacts As Follows
 
 (2) The registration of an organisation under the Scheme shall be in such form and manner as may be determined, from time to time, by the Council, using guidelines which shall include provisions requiring the organisation to -
 
-(a) befinancially viable before and after registration;
+(a) be financially viable before and after registration;
 
 (b) make a complete disclosure of the ownership structure and composition of the organisation;
 
-(c) haveaccount with one or more banks approved by the Council;
+(c) have account with one or more banks approved by the Council;
 
-(d) beinsured with an insurance company acceptable to the Council; and
+(d) be insured with an insurance company acceptable to the Council; and
 
 (e) give an undertaking that the organisation shall manage and invest the funds accruing to it from contributions received pursuant to this Act in accordance with guidelines to be issued, from time to time, by the Council
 
-(3) Theregistration of an organisation under the Scheme -
+(3) The registration of an organisation under the Scheme -
 
-(a) shallbe valid for such period as may be determined by the Council; and
+(a) shall be valid for such period as may be determined by the Council; and
 
 (b) may be renewed at the expiry of every registration, so however that, no registration shall be renewed unless the organisation concerned has complied with guidelines issued under this Act.
 
@@ -526,53 +428,53 @@ The [Federal Government] Hereby Enacts As Follows
 
 (c) the payment of capitation fees for services rendered by health care providers registered under the Scheme;
 
-(d) renderingto the Scheme returns on its activities as may be required by the Council;
+(d) rendering to the Scheme returns on its activities as may be required by the Council;
 
 (e) contracting only with the health care providers approved by the Scheme for the purpose of rendering health care services under this Act;
 
-(f) ensuringthat contributions are kept in accordance with guidelines issued by the Council and in banks approved by the Council; and
+(f) ensuring that contributions are kept in accordance with guidelines issued by the Council and in banks approved by the Council; and
 
-(g) establishinga quality assurance system to ensure that qualitative care is given by the health care providers.
+(g) establishing a quality assurance system to ensure that qualitative care is given by the health care providers.
 
-### Part VI: Zones and Zonal Health Insurance Offices
+## Part VI : Zones and Zonal Health Insurance Offices
 
-Establishment, etc. of Zones and Zonal Health Insurance Offices
+### Establishment, etc. of Zones and Zonal Health Insurance Offices
 
-21. TheCouncil shall divide the country into such number of Zones as it may, from time to time, determine, and establish in each  one, a  Zonal Health Insurance Office (in this Act referred to as "Zonal Office").
+21. The Council shall divide the country into such number of Zones as it may, from time to time, determine, and establish in each one, a Zonal Health Insurance Office (in this Act referred to as "Zonal Office").
 
 22. A Zonal Office shall be responsible in the Zone for -
 
-(a) determiningthe areas in which there are sufficient services for the Scheme to operate;
+(a) determining the areas in which there are sufficient services for the Scheme to operate;
 
-(b) strategicplanning for the successful implementation of the Scheme;
+(b) strategic planning for the successful implementation of the Scheme;
 
-(c) undertakingprogrammes for phasing-in the Scheme;
+(c) undertaking programmes for phasing-in the Scheme;
 
-(d) maintaininga register of health care providers;
+(d) maintaining a register of health care providers;
 
-(e) inspectinghealth care providers and their facilities to ensure that they maintain good quality services;
+(e) inspecting health care providers and their facilities to ensure that they maintain good quality services;
 
 (f) developing health care services in areas where those services are not adequate; (g) collecting statistics on consultations and admissions to hospitals, including length of stay;
 
-(h) preparingreports, accounts and statistical returns and forwarding them to the Council;
+(h) preparing reports, accounts and statistical returns and forwarding them to the Council;
 
 (i) the general administration of the Scheme;
 
 (j) promoting the good relations of the Scheme;
 
-(k) doingsuch things which, by this Act or any other enactment, are required or permitted to be done by the scheme as may, from time to time, be directed by the Council.
+(k) doing such things which, by this Act or any other enactment, are required or permitted to be done by the scheme as may, from time to time, be directed by the Council.
 
 Financial Provisions Relating to the Zonal Offices
 
 23. (1) There shall be paid and credited to the account of a Zonal Office -
 
-(a) suchmoney as may be granted as allocation from the Scheme
+(a) such money as may be granted as allocation from the Scheme
 
 (b) such money as may be granted by or received from the States and Local Governments within the Zone;
 
 (c) such money as may, from time to time, be granted or recorded as voluntary contributions by persons and organisations.
 
-(2) TheZonal Office shall apply the sums at its disposal -
+(2) The Zonal Office shall apply the sums at its disposal -
 
 (a) to the cost of administration of the Zonal Office;
 
@@ -582,9 +484,9 @@ Financial Provisions Relating to the Zonal Offices
 
 (d) for and in connection with the objectives of the Scheme under this Act.
 
-(3) Allmoney received by a Zonal Office shall be paid into an account approved by the Council and no money shall be withdrawn from the account except -
+(3) All money received by a Zonal Office shall be paid into an account approved by the Council and no money shall be withdrawn from the account except -
 
-(a) bymeans of cheques signed by such persons as the Council may specially authorise in that behalf; or
+(a) by means of cheques signed by such persons as the Council may specially authorise in that behalf; or
 
 (b) by such other means as the Council may, from time to time, approve.
 
@@ -598,23 +500,23 @@ Financial Provisions Relating to the Zonal Offices
 
 24. (l) A Zonal Office shall prepare an annual report of its activities and operations after the end of each financial year and shall submit to the Council the annual report together with the audited accounts referred to in this Act.
 
-(2) Notwithstandingthe submission of the report referred to in subsection (1) of this section, the Council may require a Zonal Office to obtain from the auditors appointed under this Act, such other reports, statements or explanations in connection with the Scheme and operations of the Zonal Office as the Council may, from time to time, consider expedient.
+(2) Notwithstanding the submission of the report referred to in subsection (1) of this section, the Council may require a Zonal Office to obtain from the auditors appointed under this Act, such other reports, statements or explanations in connection with the Scheme and operations of the Zonal Office as the Council may, from time to time, consider expedient.
 
 25. (1) The auditors appointed under this Act shall be entitled at all reasonable times to require to be produced to them accounts and other records kept by a Zonal Office and to inquire from any member, agent or employee of the. Zonal Office such information and explanations as in the opinion of the auditors are necessary for the purpose of their audit.
 
-(2) Anymember, agent or employee of a Zonal Office who fails, without reasonable cause, to comply with a requirement of an auditor under subsection (1) of this section, commits an offence and is liable on conviction to a fine not exceeding N10,000 or imprisonment for a term not exceeding three months or to both such fine and imprisonment.
+(2) Any member, agent or employee of a Zonal Office who fails, without reasonable cause, to comply with a requirement of an auditor under subsection (1) of this section, commits an offence and is liable on conviction to a fine not exceeding N10,000 or imprisonment for a term not exceeding three months or to both such fine and imprisonment.
 
-### Part VII: Arbitration
+## Part VII : Arbitration
 
 26. (1) There shall be established for each State of the Federation and the Federal Capital Territory, Abuja, as and when necessary, a State Health Insurance Arbitration Board and a Federal Capital Territory Health Insurance Arbitration Board, respectively, (in this Act referred to as "Arbitration Board").
 
 (2) The Arbitration Board shall be charged with the responsibility of considering complaints made by any aggrieved party -
 
-(a) ofviolation of any of the provisions of this Act; or id
+(a) of violation of any of the provisions of this Act; or id
 
-(b) againstany of the agents of the Scheme; or
+(b) against any of the agents of the Scheme; or
 
-(c) againstan organisation or a health care provider.
+(c) against an organisation or a health care provider.
 
 (3) A complaint made under subsection (2) of this section shall be made in writing within 60 days from the date of the action giving rise to the complaint, notwithstanding that credible reasons have been rendered for the action.
 
@@ -624,35 +526,35 @@ Financial Provisions Relating to the Zonal Offices
 
 (a) a chairman who shall be a legal practitioner with not less than 15 year post qualification experience;
 
-(b) oneperson each to represent each of the following -
+(b) one person each to represent each of the following -
 
 (i) the Nigerian Medical Association in the State or the Federal Capital Territory, Abuja,
 
-(ii) theNigerian Employers Consultative Association in the State or the Federal Capital Territory, Abuja,
+(ii) the Nigerian Employers Consultative Association in the State or the Federal Capital Territory, Abuja,
 
-(iii) theNigerian Labour Congress in the State or the Federal Capital Territory, Abuja,
+(iii) the Nigerian Labour Congress in the State or the Federal Capital Territory, Abuja,
 
-(iv) theNational Association Nigerian Nurses and Midwives in the State or the Federal Capital Territory, Abuja, and
+(iv) the National Association Nigerian Nurses and Midwives in the State or the Federal Capital Territory, Abuja, and
 
-(v) thePharmaceutical Society of Nigeria in the State or the Federal Capital Territory, Abuja, as the case may be; and
+(v) the Pharmaceutical Society of Nigeria in the State or the Federal Capital Territory, Abuja, as the case may be; and
 
-(c) twopersons to represent the public interest.
+(c) two persons to represent the public interest.
 
-(2) Themembers of the Arbitration Board shall be -
+(2) The members of the Arbitration Board shall be -
 
-(a) appointedby the Military Administrator of the State or the Minister of the Federal Capital Territory, Abuja, as the case may be, on such terms and conditions as may be specified in their letters of appointment; and
+(a) appointed by the Military Administrator of the State or the Minister of the Federal Capital Territory, Abuja, as the case may be, on such terms and conditions as may be specified in their letters of appointment; and
 
-(b) paidsuch sitting and other allowances as the Council may decide.
+(b) paid such sitting and other allowances as the Council may decide.
 
-(3) Thequorum of any sitting of the Arbitration Board shall be five members.
+(3) The quorum of any sitting of the Arbitration Board shall be five members.
 
 (4) The Chairman of the Arbitration Board shall convene all meetings of the Arbitration Board.
 
-(5) Subjectto subsection (3) of this section, the Arbitration Board may make provisions regulating its own proceedings.
+(5) Subject to subsection (3) of this section, the Arbitration Board may make provisions regulating its own proceedings.
 
-(6) Thereshall be for the Arbitration Board a secretary who shall be appointed by the Council on such terms and conditions as the Council may determine.
+(6) There shall be for the Arbitration Board a secretary who shall be appointed by the Council on such terms and conditions as the Council may determine.
 
-### Part VIII: Offences, Penalties and Legal Proceedings
+## Part VIII : Offences, Penalties and Legal Proceedings
 
 28. (1) Any person who -
 
@@ -670,7 +572,7 @@ Financial Provisions Relating to the Zonal Offices
 
 (a) was an officer of the body corporate, firm or other association; or
 
-(b) waspurporting to act in the capacity of an officer of the body corporate, firm or other association,
+(b) was purporting to act in the capacity of an officer of the body corporate, firm or other association,
 
 is deemed to have committed the offence and liable to be prosecuted and punished for the offence in like manner as if he had himself committed the offence, unless he proves that the act or omission constituting the offence took place without his knowledge, consent or connivance.
 
@@ -688,23 +590,23 @@ is deemed to have committed the offence and liable to be prosecuted and punished
 
 (b) in the case of the Federal Capital Territory, Abuja, by the Attorney-General of the Federation or any legal officer in the Federal Ministry of Justice.
 
-31. TheHigh Court of a State or of the Federal Capital Territory, Abuja, shall have -
+31. The High Court of a State or of the Federal Capital Territory, Abuja, shall have -
 
-(a) jurisdictionto try offenders under this Act; and
+(a) jurisdiction to try offenders under this Act; and
 
 (b) power,notwithstanding any thing to the contrary in any other enactment, to impose the penalties provided for offence in this Act.
 
 32. (1) The High Court before which a person is convicted of an offence under this Act may, without prejudice to any civil remedy, order a person to pay to the fund of the Scheme the amount of any contributions together with interest and penalty thereon, certified by the Council to be due and payable at the date of the conviction and such amount shall be paid into the fund of the Scheme for its credit, where applicable or of the employee concerned.
 
-(2) Anycontribution paid into the fund of the Scheme under subsection (1) of this section shall be refunded to the organisation entitled to receive the contribution.
+(2) Any contribution paid into the fund of the Scheme under subsection (1) of this section shall be refunded to the organisation entitled to receive the contribution.
 
-33. Proceedingsfor an offence under this Act may be commenced at any time after the commission of the offence.
+33. Proceedings for an offence under this Act may be commenced at any time after the commission of the offence.
 
 34. (l) Subject to the provisions of this Act, the provisions of the Public Officers Protection Act shall apply in relation to any suit instituted against any officer or employee of the Scheme.
 
-(2) Notwithstandinganything contained in any other enactment, no suit shall lie against any member of the Council, the Executive Secretary or any other officer or employee of the Scheme for any act done in pursuance or execution of this Act or any other enactment or law, or of any public duty or authority or in respect of any alleged neglect or default in the execution of this Act or such enactment or law, duty or authority, shall lie or be instituted in any court unless it is commenced -
+(2) Notwithstanding anything contained in any other enactment, no suit shall lie against any member of the Council, the Executive Secretary or any other officer or employee of the Scheme for any act done in pursuance or execution of this Act or any other enactment or law, or of any public duty or authority or in respect of any alleged neglect or default in the execution of this Act or such enactment or law, duty or authority, shall lie or be instituted in any court unless it is commenced -
 
-(a) withinthree months next after the act, neglect or default complained of; or
+(a) within three months next after the act, neglect or default complained of; or
 
 (b) in the case of a continuation of damage or injury, within six months next after the ceasing thereof.
 
@@ -716,7 +618,7 @@ is deemed to have committed the offence and liable to be prosecuted and punished
 
 36. (1) In any action or suit against the Scheme, execution or attachment of process in the nature thereof shall issued against the Scheme unless not less than 3 months notice the intention to execute or attach has been given to the Scheme.
 
-(2) Anysums of moneys which may by the judgment of any court be awarded against the Scheme shall, subject to directions given by the court where notice of appeal of the said judgement has been given, be paid from the general reserve fur] of the Scheme.
+(2) Any sums of moneys which may by the judgment of any court be awarded against the Scheme shall, subject to directions given by the court where notice of appeal of the said judgement has been given, be paid from the general reserve fur] of the Scheme.
 
 37. A member of the Council, the Executive Secretary, and any officer or employee of the Scheme shall be indemnified out of the assets of the Scheme against any liability incurred by him defending any proceeding, whether civil or criminal, if any such proceeding is brought against him in his capacity as a member, Executive Secretary, officer or other employee of the Scheme.
 
@@ -730,19 +632,19 @@ is deemed to have committed the offence and liable to be prosecuted and punished
 
 (2) Any person who contravenes the provisions of subsection (1) of this section commits an offence and is liable on conviction to a fine of not less than N20,000 or imprisonment for a term not exceeding two years or to both such fine and imprisonment.
 
-### Part IX: Miscellaneous
+## Part IX : Miscellaneous
 
-39. Contributionspayable under the Scheme shall be inalienable and shall not be assets for the benefit of creditors in the event of the bankruptcy or insolvency of a contributor or an organisation.
+39. Contributions payable under the Scheme shall be inalienable and shall not be assets for the benefit of creditors in the event of the bankruptcy or insolvency of a contributor or an organisation.
 
-40. Notwithstandinganything in any law or enactment, contributions whether by an employer or an employee under this Act shall form part of tax deductible expenses in the computation of tax payable by an employer or, as the case may be, by an employee, under any other relevant law applicable to income tax.
+40. Notwithstanding anything in any law or enactment, contributions whether by an employer or an employee under this Act shall form part of tax deductible expenses in the computation of tax payable by an employer or, as the case may be, by an employee, under any other relevant law applicable to income tax.
 
 41. Where,under section 591 of the Companies and Allied Matters Act 1990, an order is made by a court under subsection (3) of that section which include the transfer to the company of the whole or any part of the undertaking and of the property and liabilities of a transferor company, the order shall include provisions for the taking over, as from such date as may be specified in the order, of any liability for any contribution which has become due and payable under the Scheme (together with any accrued interest thereon) in respect of the employees concerned in the undertaking, property or liability transferred.
 
-42. Theprovisions of the Trustee Investment Act shall not apply to any investment made by the Council under this Act.
+42. The provisions of the Trustee Investment Act shall not apply to any investment made by the Council under this Act.
 
-43. TheFederal Government may enter into a reciprocal agreement with the government of any other country in which to that established by this Act has be the provisions of the agreement shall be read the provisions of this Act.
+43. The Federal Government may enter into a reciprocal agreement with the government of any other country in which to that established by this Act has be the provisions of the agreement shall be read the provisions of this Act.
 
-44. TheFederal Government shall be responsible for payment of the contributions in respect of members of the Arm Forces, the Nigeria Police Force, Nigerian Customs Service, Nigeria Immigration Service, Nigeria Prisons Service and such other Federal uniformed services as .the Minister may by order in the Gazette, specify.
+44. The Federal Government shall be responsible for payment of the contributions in respect of members of the Arm Forces, the Nigeria Police Force, Nigerian Customs Service, Nigeria Immigration Service, Nigeria Prisons Service and such other Federal uniformed services as .the Minister may by order in the Gazette, specify.
 
 45. A health care provider (medical centre, institution professional) shall be required to take a professional indemnity cover from an insurance company approved by the Council.
 
@@ -752,19 +654,19 @@ is deemed to have committed the offence and liable to be prosecuted and punished
 
 (b) the Chairmen of regulatory and registration boards, councils of the health related professional bodies established by law; and
 
-(c) theregistrars of the boards and councils referred to it paragraph (b) of this subsection.
+(c) the registrars of the boards and councils referred to it paragraph (b) of this subsection.
 
-(2) Themembers of the Standard Committee shall be appointed by the Council.
+(2) The members of the Standard Committee shall be appointed by the Council.
 
-(3) TheStandard Committee may make rules regulating its own proceedings.
+(3) The Standard Committee may make rules regulating its own proceedings.
 
-47. TheMinister may, give to the Council directives of a general nature with respect to any of the functions of the Council and it shall be the duty of the Council to comply with such directives or cause them to be complied with.
+47. The Minister may, give to the Council directives of a general nature with respect to any of the functions of the Council and it shall be the duty of the Council to comply with such directives or cause them to be complied with.
 
 48. (1) The Scheme may issue guidelines for .
 
-(a) theregistration of employers and employees liable to contribute under the Scheme;
+(a) the registration of employers and employees liable to contribute under the Scheme;
 
-(b) theregistration of dependants of employees covered by the Scheme;
+(b) the registration of dependants of employees covered by the Scheme;
 
 (c) the compulsory payment of contributions by employers and employees, the rates of those contributions and the deduction by the employer of contributions payable by employees under the Scheme from any salary, wage or other money payable;
 
@@ -776,19 +678,19 @@ is deemed to have committed the offence and liable to be prosecuted and punished
 
 (g) the imposition of surcharges in respect of late payment of contributions by employers or employees;
 
-(h) themanner and circumstances in which contributions may be refunded;
+(h) the manner and circumstances in which contributions may be refunded;
 
-(i) feeswhich may be charged for medical and dental examinations and services provided and other things done for the purpose of the Scheme; of a uncil such
+(i) fees which may be charged for medical and dental examinations and services provided and other things done for the purpose of the Scheme; of a uncil such
 
 (1) the nature and amount of benefits to be provided under the Scheme, the circumstances and the manner in which the benefits shall be provided;
 
 (k) the nature and amount of capitation payment under the Scheme, the circumstances and the manner in which health care providers shall receive the capitation payment made under the Scheme;
 
-(1) thereduction, suspension or withdrawal of any payment under the Scheme;
+(1) the reduction, suspension or withdrawal of any payment under the Scheme;
 
-(m) thesubmission of returns by employers regarding the employers and their employees;
+(m) the submission of returns by employers regarding the employers and their employees;
 
-(n) theprocedure for assessment of contributions made under the Scheme; and
+(n) the procedure for assessment of contributions made under the Scheme; and
 
 (o) any other matter whatsoever for which, in the opinion of the Council, it is necessary or desirable to issue guidelines for giving effect to the Scheme.
 
@@ -832,9 +734,9 @@ is deemed to have committed the offence and liable to be prosecuted and punished
 
 "wage" means remuneration in money paid to an employee under his contract of service or apprenticeship, as the case may be; and whether agreed to be paid at fixed or determined intervals of time
 
-(a) inrespect of normal period of work performed by the employee; or
+(a) in respect of normal period of work performed by the employee; or
 
-(b) wherepayment is calculated in relation to -
+(b) where payment is calculated in relation to -
 
 (i) set tasks, in respect of the number tasks completed by the employee, or
 
@@ -850,7 +752,7 @@ Standing Orders
 
 1. (1) Subject to this Act and section 27 of the Interpretation Act, the Council may make standing orders regulating its proceedings and those of any of its committees.
 
-(2) Thequorum of the Council shall be the Chairman or the member presiding at the meeting and five other members and the quorum of any committee of the Council shall be determined by the Council.
+(2) The quorum of the Council shall be the Chairman or the member presiding at the meeting and five other members and the quorum of any committee of the Council shall be determined by the Council.
 
 2. (1) The Council shall meet not less than three times in each year and subject thereto, the Council shall meet whenever it is summoned by the Chairman and if the Chairman is required to do so by notice given to him by not less than seven other members, he shall summon a meeting of the Council to be held within fourteen days from the date on which the notice is given.
 
@@ -874,7 +776,7 @@ Miscellaneous
 
 (3) Any document purporting to be a document duly executed under the seal of the Council shall be received in evidence and shall, unless and until the contrary is proved, 1 presumed to be so executed.
 
-5. Thevalidity of any proceeding of the Council or of committee thereof shall not be adversely affected by any vacancy in the membership of the Council or committee, or by any defect in the appointment of a member of the Council or of a committee' or by reason that a person not entitled to do so took part in fi proceedings of the Council or committee.
+5. The validity of any proceeding of the Council or of committee thereof shall not be adversely affected by any vacancy in the membership of the Council or committee, or by any defect in the appointment of a member of the Council or of a committee' or by reason that a person not entitled to do so took part in fi proceedings of the Council or committee.
 
 Made at Abuja this 10th day of May 1999
 

@@ -1,12 +1,16 @@
-# 
+# Federal Road Safety Commission Act
 
-EXPLANATORY MEMORANDUM
+CAP. F19 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Explanatory Memorandum
 
 This Act establishes the Federal Road Safety Commission with responsibility for preventing and minimising accidents on the highways and clearing obstructions on any part of the highways and for educating drivers, motorists and other members of the public generally on the proper use of highways, and to provide for other matters connected therewith
 
 ARRRANGEMENT OF SECTIONS
 
-### PART I — ESTABLISHMENT, FUNCTIONS AND POWERS OF THE COMMISSION
+## PART I — ESTABLISHMENT, FUNCTIONS AND POWERS OF THE COMMISSION
 
 1. Establishment and composition of the Federal Road Safety Commission, etc.
 
@@ -26,47 +30,47 @@ ARRRANGEMENT OF SECTIONS
 
 9. Funds and resources of the Commission.
 
-10. Accountsand audit.
+10. Accounts and audit.
 
-### PART II - Establishment, functions and ranks of members of the Road Safety Corps
+## PART II - Establishment, functions and ranks of members of the Road Safety Corps
 
-11. Establishmentand function of the Road Safety Corps.
+11. Establishment and function of the Road Safety Corps.
 
-12. Ranksof members of the Road Safety Corps.
+12. Ranks of members of the Road Safety Corps.
 
 13. Route commander.
 
-14. Declarationof interest by members of the Corps.
+14. Declaration of interest by members of the Corps.
 
-15. Provisionof equipment.
+15. Provision of equipment.
 
-16. Jurisdictionand operational zones.
+16. Jurisdiction and operational zones.
 
-17. Immunityand protection of members.
+17. Immunity and protection of members.
 
 18. Members to be regarded as person in the public service of the Federation, etc.
 
-19. Allocationof service members.
+19. Allocation of service members.
 
-20. Specialpower of the member of the corps.
+20. Special power of the member of the corps.
 
-### PART III - Miscellaneous
+## PART III - Miscellaneous
 
 21. Interpretation.
 
-22. Shorttitle and commencement.
+22. Short title and commencement.
 
-SCHEDULES
+## Schedules
 
 First Schedule Proceedings of the Commission
 
-Second Schedule
+## Second Schedule
 
 FEDERAL ROAD SAFETY COMMISSION ACT
 
 An Act to establish the Federal Road Safety Commission with responsibility for preventing and minimising accidents on the highways and clearing obstructions on any part of the highways and for educating drivers, motorists and other members of the public generally on the proper use of highways, and to provide for other matters connected therewith.
 
-[Commencement.]     (See section 22)
+[Commencement.] (See section 22)
 
 ### PART I
 
@@ -76,11 +80,11 @@ Establishment, functions and power of the Federal Road Safety Commission
 
 (1) There is hereby established for Nigeria a Federal Road Safety Commission (hereinafter in this Act referred to as “the Commission”) which under that name shall be a body corporate with perpetual succession and a common seal, and may sue and be sued in its corporate name and whose members shall exercise the functions specified in this Act.
 
-(2) TheCommission shall consist of—
+(2) The Commission shall consist of—
 
 (a) a Chairman and ten other persons to be appointed by the President; and
 
-(b) theDirector of the Corps.
+(b) the Director of the Corps.
 
 (3) The provisions of the First Schedule to this Act shall apply with respect to the proceedings of the Commission and the other matters provided therein.
 
@@ -94,15 +98,15 @@ Establishment, functions and power of the Federal Road Safety Commission
 
 3. Control of policy by the Commission
 
-(1) TheCommission shall be charged with the responsibility for—
+(1) The Commission shall be charged with the responsibility for—
 
-(a) thepolicy making;
+(a) the policy making;
 
-(b) theorganisation; and
+(b) the organisation; and
 
 (c) the administration, of the Federal Road Safety Corps established by and under section 1 of this Act.
 
-(2) Inparticular, it shall be the duty of the Commission to—
+(2) In particular, it shall be the duty of the Commission to—
 
 (a) draw up (progressive) programmes of training for members of the Federal Road Safety Corps designed for securing their effectiveness and efficiency in the performance of its functions under this Act; and
 
@@ -116,13 +120,13 @@ The Commission may, subject to such conditions as it may think fit, delegate any
 
 (a) ranks,pay and allowances of members of the Corps;
 
-(b) hoursof duty and leave of the members of the Corps;
+(b) hours of duty and leave of the members of the Corps;
 
-(c) theprocedure and terms of appointment of members of the Corps;
+(c) the procedure and terms of appointment of members of the Corps;
 
 (d) subject to the provision of this Act, the qualification for appointment of members of the Corps or any ranks and the procedure for promotion to any such rank;
 
-(e) themaintenance of discipline among members of the Corps;
+(e) the maintenance of discipline among members of the Corps;
 
 (f) the establishment, investigation and certification of driving schools other than those established by the Commission under this Act; and
 
@@ -146,7 +150,7 @@ The Commission may, subject to such conditions as it may think fit, delegate any
 
 (b) direct the activities of members of the Corps and of the officer and servants of the Commission;
 
-(c) managethe Commission’s financial affairs; and
+(c) manage the Commission’s financial affairs; and
 
 (d) deploy the human and material resources of the Commission in such manner as will best ensure the attainment of the aims and objectives of this Act.
 
@@ -154,7 +158,7 @@ The Commission may, subject to such conditions as it may think fit, delegate any
 
 (1) The Commission shall, as soon as may be after the commencement of this Act, establish, in each State or operational zone, a model driving school as a standard for driving schools in each State or operational zone and for the testing and retraining of drivers.
 
-(2) Thedriving schools shall—
+(2) The driving schools shall—
 
 (a) provide training in driving and in road traffic regulations to potential drivers; and
 
@@ -170,7 +174,7 @@ The Commission may, subject to such conditions as it may think fit, delegate any
 
 (b) any other sum or property which may in any way become payable to or vest in the Commission.
 
-10. Accountsand audit
+10. Accounts and audit
 
 The Commission shall keep proper accounts, in a form which conforms with accepted commercial standards, of its receipts, payments, assets and liabilities and shall submit the accounts annually, for auditing by a qualified auditor from the list of auditors supplied by the Auditor-General of the Federation.
 
@@ -178,13 +182,13 @@ The Commission shall keep proper accounts, in a form which conforms with accepte
 
 Establishment, functions and ranks of members of the Road Safety Corps
 
-11. Establishmentand functions of the Road Safety Corps
+11. Establishment and functions of the Road Safety Corps
 
 (1) There is hereby established for the Commission, a body to be known as the Federal Road Safety Corps (in this Act referred to as “the Corps”) which shall consist of such number of uniformed and non-uniformed members as may be determined, from time to time, by the Commission with the approval of the President.
 
-(2) TheCorps shall discharge functions relating generally to—
+(2) The Corps shall discharge functions relating generally to—
 
-(a) makingthe highways safe for motorists and other road users;
+(a) making the highways safe for motorists and other road users;
 
 (b) recommending works and devices designed to eliminate or minimise accidents on the highways and advising the Federal Ministry of Works and Housing on the localities where such works and devices are required;
 
@@ -196,15 +200,15 @@ Establishment, functions and ranks of members of the Road Safety Corps
 
 (f) designing vehicle plate identification numbers and controlling the use of speed limiting devices; and
 
-(g) thestandardisation of highway traffic codes.
+(g) the standardisation of highway traffic codes.
 
 (3) In particular, but without prejudice to the generality of the provision of subsection
 
 (2) of this section, members of the Corps shall, subject to the provisions of this Act, be charged with responsibility for—
 
-(a) preventingor minimising accidents on the highways;
+(a) preventing or minimising accidents on the highways;
 
-(b) clearingobstructions on any part of the highways;
+(b) clearing obstructions on any part of the highways;
 
 (c) educating drivers, motorists and other members of the public generally on the proper use of the highways;
 
@@ -228,9 +232,9 @@ Establishment, functions and ranks of members of the Road Safety Corps
 
 (b) driving or riding any vehicle on the highway in excess of the prescribed speed;
 
-(c) wrongfulovertaking of another vehicle;
+(c) wrongful overtaking of another vehicle;
 
-(d) failingto obey traffic lights, road signs or pavement markings;
+(d) failing to obey traffic lights, road signs or pavement markings;
 
 (e) driving or riding a vehicle without carrying breakdown transparent warning cones or triangles, or in the case of a breakdown, without reporting within reasonable time of the breakdown to members of the Corps so that necessary measures may be taken to effect the removal of the breakdown vehicle from the highway;
 
@@ -240,7 +244,7 @@ Establishment, functions and ranks of members of the Road Safety Corps
 
 (i) the route to be followed by vehicles generally or by vehicles of the class to which the vehicle belongs; or
 
-(ii) theroads which are to be used for traffic by such vehicles;
+(ii) the roads which are to be used for traffic by such vehicles;
 
 (h) being on a road without a valid vehicle licence or identification mark being displayed;
 
@@ -252,19 +256,19 @@ Establishment, functions and ranks of members of the Road Safety Corps
 
 (l) operating a vehicle with forged driving or insurance papers;
 
-(m) unauthorisedremoval of, or tampering with, road warning signs;
+(m) unauthorised removal of, or tampering with, road warning signs;
 
-(n) creatinga road hazard without adequate warning signs;
+(n) creating a road hazard without adequate warning signs;
 
 (o) removing a vehicle on which the sign DO NOT MOVE has been pasted by members of the Corps or other duly authorised body;
 
-(p) failureto observe speed limit erected at road construction areas;
+(p) failure to observe speed limit erected at road construction areas;
 
 (q) in the case of slow vehicles failure to move to the extreme shoulder of the road where up to four vehicles are held up, unable to overtake;
 
 (r) in the case of a vehicle carrying a load of gravel or other unstable material, failure to cover such material with tarpaulin or strong plastic;
 
-(s) failureto display number plates on vehicles;
+(s) failure to display number plates on vehicles;
 
 (t) carrying passengers or loads in excess of the number a particular vehicle is licensed to carry;
 
@@ -272,7 +276,7 @@ Establishment, functions and ranks of members of the Road Safety Corps
 
 (w) driving a vehicle without a spare tyre or with tyres whose threadings are worn out;
 
-(x) drivinga vehicle without a windscreen;
+(x) driving a vehicle without a windscreen;
 
 (y) driving a vehicle with a projecting load and without a red flag warning attached to the end of the projecting load; and
 
@@ -314,13 +318,13 @@ Provided that if the driver or owner of the vehicle fails to reclaim such vehicl
 
 (11) For the purposes of enforcing or prosecuting offences under this Act, the Road Traffic Laws of a State, the Federal Highways Act and any regulations made under these Acts shall apply to this Act.
 
-12. Ranksof members of Road Safety Corps
+12. Ranks of members of Road Safety Corps
 
 (1) Members of the Corps shall bear such ranks and designations as may be assigned to them by the Commission within the following grades, that is—
 
 (a) route commander;
 
-(b) vehicleinspection marshal; and
+(b) vehicle inspection marshal; and
 
 (c) road marshal.
 
@@ -330,31 +334,31 @@ Provided that if the driver or owner of the vehicle fails to reclaim such vehicl
 
 Route commanders shall perform such functions as may, from time to time, be assigned to them by the Commission.
 
-14. Declarationof interest by members of the Corps
+14. Declaration of interest by members of the Corps
 
 (1) A person shall, before he is appointed as a member of the Corps, be required to declare his interest, if any, in any transport or other business organisation undertaking transportation of passengers, of goods or engaged in the manufacturing or sale of any equipment used by the Corps.
 
 (2) A member of the Corps who acquires any financial interest in any organization undertaking transportation of passengers or goods or in the production or sale of any equipment used by the Corps, shall, within one month of such acquisition, give notice thereof in writing to the Commission specifying the interest so acquired and the Commission may, after taking into consideration all the circumstances of the case, decide whether—
 
-(a) toretain him as a member of the Corps; or
+(a) to retain him as a member of the Corps; or
 
-(b) toremove him from such membership; or
+(b) to remove him from such membership; or
 
-(c) attachany condition to his membership.
+(c) attach any condition to his membership.
 
-15. Provisionof equipment
+15. Provision of equipment
 
 The Commission shall provide for the service of members of the Corps such
 
 equipment as the Commission may consider necessary for the effective and efficient discharge of the functions conferred by and under this Act; including the provision of uniforms, identification cards, light reflecting night garments, raincoats, high-powered motor-cycles, motor cars, ambulances, recovery vehicles, two-way mobile radio, telephone sets and powerful torches.
 
-16. Jurisdictionand operational zones
+16. Jurisdiction and operational zones
 
 (1) The operation of the Corps shall cover all public highways, and for the administration of this Act the Commission shall create operational zones, each of which shall be under the control of an officer appointed by the Commission.
 
 (2) The Commission may deploy to each operational zone such numbers of route commanders, vehicle inspection marshals and road marshals as it may deem sufficient for enforcing the provisions of this Act within the operational zone.
 
-17. Immunityand protection of members
+17. Immunity and protection of members
 
 1) A member of the Corps and a non-uniformed regular or special marshal shall not, when on duty, be liable for any act validly done by him in the exercise of his duties and within the limit of the powers conferred on him by this Act or any rules or regulations made thereunder.
 
@@ -366,7 +370,7 @@ equipment as the Commission may consider necessary for the effective and efficie
 
 (2) The Commission may require any person employed as a member of the Corps to undergo such courses of training related to the functions of the Corps under this Act and at such institutions or organisations, as the Commission may, from time to time, decide.
 
-19. Allocationof service numbers
+19. Allocation of service numbers
 
 (1) Every member of the Corps shall have allocated to him a service number, which shall be prefixed against his name in the register of members to be kept by the Commission.
 
@@ -374,7 +378,7 @@ equipment as the Commission may consider necessary for the effective and efficie
 
 (3) A uniformed member of the Corps shall be in his uniform whenever he is on duty in his office or on the highway.
 
-20. Specialpower of the members of the Corps
+20. Special power of the members of the Corps
 
 For the purpose of carrying out or enforcing the provisions of this Act, such members of the Corps, as may be determined by the Commission, exposed to high risk in the enforcement of the provisions of this Act, shall have the same powers, authorities and privileges (including power to bear arms) as are given by law to members of the Nigeria Police.
 
@@ -392,13 +396,13 @@ In this Act, unless the context otherwise requires—
 
 “member” means a member of the Corps or, as the case may require, of the Commission and includes the Chairman of the Commission.
 
-22. Shorttitle and commencement
+22. Short title and commencement
 
 This Act may be cited as the Federal Road Safety Commission Act and shall be deemed, except in respect of those sections creating offence and awarding punishment, to have come into force on 18 February 1988.
 
-SCHEDULES
+## Schedules
 
-First Schedule
+## First Schedule
 
 [Section 1 (3).]
 
@@ -426,633 +430,89 @@ Miscellaneous
 
 6. The fixing of the seal of the Commission shall be authenticated by the signature of the chairman or of some other member authorised generally or specially by the Commission to act for that purpose.
 
-SECOND SCHEDULE
+## Second Schedule
 
 Section 11 (7)
 
-Offences
-
-Penalty
-
-N
-
-K
-
-(a) being on the road without lights, signs or reflectors as required bylaw
-
-100
-
-00
-
-(b) obstructing a road or waiting or parked or being loaded or unloaded otherwise than as required by law.
-
-100
-
-00
-
-(c) contravention of the provisions of any order, bye-laws, regulations or rules relating to –
-
-(i) the route to be followed by vehicles generally or by vehicles of the class to which the vehicle belongs, or
-
-200
-
-00
-
-(ii) the roads which are to be used for traffic by such vehicles
-
-100
-
-00
-
-(d) exceeding the prescribed speed limit
-
-(e) being on a road without a valid vehicle or identification mark being
-
-Displayed
-
-200
-
-00
-
-(f) being on road without the driver thereof being in possession of valid driving licence or permit required by law
-
-200
-
-00
-
-(g) wrongful overtaking of other vehicles
-
-200
-
-00
-
-(h) failure to obey traffic lights or signs
-
-200
-
-00
-
-(i) disregard of road signs, markings and pavement
-
-200
-
-00
-
-(j) failure to carry break-down transparent warning cones or
-
-Triangles
-
-100
-
-00
-
-(k) driving a motor vehicle on the highway recklessly or negligently, or at a speed or in a manner which is dangerous to the public
-
-200
-
-00
-
-(l) driving or attempting to drive a motor vehicle on a highway under the influence of drugs or alcohol
-
-200
-
-00
-
-(m) operating a vehicle with forged driving insurance papers
-
-200
-
-00
-
-(n) unauthorised removal of or tampering with road warning signs
-
-200
-
-00
-
-(o) creating a road hazard without adequate warning signs
-
-200
-
-00
-
-(p) removing a vehicle on which the sign DO NOT MOVE has been pasted by members of the Corps or other duly authorised body
-
-200
-
-00
-
-(q) failure to observe speed limit erected at road construction areas
-
-200
-
-00
-
-(r) in the case of a vehicle, failure to remove to the extreme shoulder of the road where up to four vehicles are held up, unable to overtake
-
-(s) in the case of a vehicle carrying a load of gravel or other unstable material, failure to cover such material with tarpaulin or strong plastic
-
-100
-
-00
-
-(t) failure to display number-plates are required by law
-
-100
-
-00
-
-(u) loading a vehicle above the weight it is licensed to carry
-
-200
-
-00
-
-(v) failure by a road construction company to provide adequate warning signs
-
-200
-
-00
-
-(w) driving a vehicle without a spare tyre or with tyres whose threadings are worn out
-
-100
-
-00
-
-(x) driving a vehicle without a windscreen
-
-100
-
-00
-
-(y) driving a vehicle with a projecting load and without a red flag warning attached to the end of the projecting load
-
-200
-
-00
+| Offences | Penalty: N | Penalty: K |
+| --- | --- | --- |
+| (a) being on the road without lights, signs or reflectors as required bylaw | 100 | 00 |
+| (b) obstructing a road or waiting or parked or being loaded or unloaded otherwise than as required by law. | 100 | 00 |
+| (c) contravention of the provisions of any order, bye-laws, regulations or rules relating to – | | |
+| (i) the route to be followed by vehicles generally or by vehicles of the class to which the vehicle belongs, or | 200 | 00 |
+| (ii) the roads which are to be used for traffic by such vehicles | 100 | 00 |
+| (d) exceeding the prescribed speed limit | | |
+| (e) being on a road without a valid vehicle or identification mark being Displayed | 200 | 00 |
+| (f) being on road without the driver thereof being in possession of valid driving licence or permit required by law | 200 | 00 |
+| (g) wrongful overtaking of other vehicles | 200 | 00 |
+| (h) failure to obey traffic lights or signs | 200 | 00 |
+| (i) disregard of road signs, markings and pavement | 200 | 00 |
+| (j) failure to carry break-down transparent warning cones or Triangles | 100 | 00 |
+| (k) driving a motor vehicle on the highway recklessly or negligently, or at a speed or in a manner which is dangerous to the public | 200 | 00 |
+| (l) driving or attempting to drive a motor vehicle on a highway under the influence of drugs or alcohol | 200 | 00 |
+| (m) operating a vehicle with forged driving insurance papers | 200 | 00 |
+| (n) unauthorised removal of or tampering with road warning signs | 200 | 00 |
+| (o) creating a road hazard without adequate warning signs | 200 | 00 |
+| (p) removing a vehicle on which the sign DO NOT MOVE has been pasted by members of the Corps or other duly authorised body | 200 | 00 |
+| (q) failure to observe speed limit erected at road construction areas | 200 | 00 |
+| (r) in the case of a vehicle, failure to remove to the extreme shoulder of the road where up to four vehicles are held up, unable to overtake | | |
+| (s) in the case of a vehicle carrying a load of gravel or other unstable material, failure to cover such material with tarpaulin or strong plastic | 100 | 00 |
+| (t) failure to display number-plates are required by law | 100 | 00 |
+| (u) loading a vehicle above the weight it is licensed to carry | 200 | 00 |
+| (v) failure by a road construction company to provide adequate warning signs | 200 | 00 |
+| (w) driving a vehicle without a spare tyre or with tyres whose threadings are worn out | 100 | 00 |
+| (x) driving a vehicle without a windscreen | 100 | 00 |
+| (y) driving a vehicle with a projecting load and without a red flag warning attached to the end of the projecting load | 200 | 00 |
 
 FEDERAL ROAD SAFETY COMMISSION ACT
 
 CURRENT SCHEDULE OF OFFENCES AND PENALTIES
 
-S/NO
-
-TICK INFRINGEMENT (S)
-
-CODE
-
-POINTS
-
-PENALTY
-
-CATEGORY
-
-1
-
-LIGHT/SIGN VIOLATION
-
-LSV
-
-2
-
-2,000
-
-2
-
-2
-
-ROAD OBSTRUCTION
-
-ROB
-
-3
-
-3,000
-
-1
-
-3
-
-ROUTE VIOLATION
-
-RTV
-
-5
-
-5,000
-
-1
-
-4
-
-SPEED LIMIT VIOLATION
-
-SLV
-
-3
-
-3,000
-
-1
-
-5
-
-VEHICLE LICENCE VIOLATION
-
-VLV
-
-3
-
-3,000
-
-2
-
-6
-
-VEHICLE NUMBER PLATE VIOLATION
-
-NPV
-
-3
-
-3,000
-
-1
-
-7
-
-DRIVER’S LICENCE VIOLATION
-
-DLV
-
-10
-
-10,000
-
-2
-
-8
-
-WRONGFUL OVERTAKING
-
-WOV
-
-3
-
-3,000
-
-1
-
-9
-
-ROAD MARKING VIOLATION
-
-RMV
-
-5
-
-5,000
-
-1
-
-10
-
-CAUTION SIGN VIOLATION
-
-CSV
-
-3
-
-3,000
-
-3
-
-11
-
-DANGEROUS DRIVING
-
-DGD
-
-10
-
-50,000
-
-1
-
-12
-
-DRIVING UNDER ALCOHOL OR DRUG INFLUENCE
-
-DUI
-
-5
-
-5,000
-
-2
-
-13
-
-OPERATING A VEHICLE WITH FORGED DOCUMENTS
-
-OFD
-
-10
-
-20,000
-
-2
-
-14
-
-UNAUTHORIZED REMOVAL OF OR TAMPERING WITH ROAD SIGNS
-
-UTS
-
-5
-
-5,000
-
-1
-
-15
-
-DO NOT MOVE VIOLATION
-
-DNM
-
-2
-
-2,000
-
-2
-
-16
-
-INADEQUATE CONSTRUCTION WARNING
-
-ICW
-
-–
-
-50,000
-
-1
-
-17
-
-CONSTRUCTION AREA SPEED LIMIT VIOLATION
-
-CAV
-
-3
-
-3,000
-
-1
-
-18
-
-FAILURE TO MOVE OVER
-
-FMO
-
-3
-
-3,000
-
-1
-
-19
-
-FAILURE TO COVER UNSTABLE MATERIALS
-
-FCM
-
-5
-
-5,000
-
-1
-
-20
-
-OVERLOADING
-
-OVL
-
-10
-
-10,000
-
-1
-
-21
-
-DRIVING WITH WORN-OUT TYRE OR WITHOUT SPARE TYRE
-
-TYY
-
-3
-
-3,000
-
-1
-
-22
-
-DRIVING WITHOUT OR WITH SHATTERED WINDSCREEN
-
-VWV
-
-2
-
-2,000
-
-1
-
-23
-
-FAILURE TO FIX RED FLAG ON PROJECTED LOAD
-
-FFF
-
-3
-
-3,000
-
-1
-
-24
-
-FAILURE TO REPORT ROAD ACCIDENT
-
-FRC
-
-10
-
-20,000
-
-1
-
-25
-
-MEDICAL PERSONNEL OR HOSPITAL REJECTION OF ROAD ACCIDENT VICTIM
-
-RAV
-
-–
-
-50,000
-
-1
-
-26
-
-ASSAULTING MARSHAL ON DUTY
-
-AMD
-
-10
-
-10,000
-
-2
-
-27
-
-OBSTRUCTING MARSHAL ON DUTY
-
-OMD
-
-2
-
-2,000
-
-2
-
-28
-
-ATTEMPTING TO CORRUPT MARSHAL
-
-ACS
-
-10
-
-10,000
-
-2
-
-29
-
-CUSTODY FEE
-
-N200 per day after 24 hours
-
-–
-
-30
-
-DRIVING WITHOUT SPECIFIED FIRE EXTINGUISHER
-
-FEV
-
-3
-
-3,000
-
-3
-
-31
-
-DRIVING A COMMERCIAL WITHOUT PASSENGER MANIFEST
-
-PMV
-
-10
-
-10,000
-
-2
-
-32
-
-DRIVING WITHOUT SEAT BELT
-
-SUV
-
-2
-
-2,000
-
-1
-
-33
-
-USE OF PHONE WHILE DRIVING
-
-UPD
-
-4
-
-4,000
-
-1
-
-34
-
-DRIVING A VEHICLE WHILE UNDER 18 YEARS
-
-UDR
-
-–
-
-2,000
-
-1
-
-35
-
-RIDING MOTORCYCLE WITHOUT A CRASH HELMET
-
-RMH
-
-2
-
-2,000
-
-1
-
-36
-
-EXCESSIVE SMOKE EMISSION
-
-ESE
-
-5
-
-5,000
-
-1
-
-37
-
-MECHANICALLY DEFICIENT VEHICLE
-
-MDV
-
-5
-
-5,000
-
-1
-
-NOTE: Custody fee on impounded Motor vehicle and Motorcycle/Tricycle is N200.00 per day payable after initial 24 hours of grace
-
-SUBSIDIARY LEGISLATIONS
-
-List of Subsidiary Legislation
+| S/NO | TICK INFRINGEMENT (S) | CODE | POINTS | PENALTY | CATEGORY |
+| --- | --- | --- | --- | --- | --- |
+| 1 | LIGHT/SIGN VIOLATION | LSV | 2 | 2,000 | 2 |
+| 2 | ROAD OBSTRUCTION | ROB | 3 | 3,000 | 1 |
+| 3 | ROUTE VIOLATION | RTV | 5 | 5,000 | 1 |
+| 4 | SPEED LIMIT VIOLATION | SLV | 3 | 3,000 | 1 |
+| 5 | VEHICLE LICENCE VIOLATION | VLV | 3 | 3,000 | 2 |
+| 6 | VEHICLE NUMBER PLATE VIOLATION | NPV | 3 | 3,000 | 1 |
+| 7 | DRIVER’S LICENCE VIOLATION | DLV | 10 | 10,000 | 2 |
+| 8 | WRONGFUL OVERTAKING | WOV | 3 | 3,000 | 1 |
+| 9 | ROAD MARKING VIOLATION | RMV | 5 | 5,000 | 1 |
+| 10 | CAUTION SIGN VIOLATION | CSV | 3 | 3,000 | 3 |
+| 11 | DANGEROUS DRIVING | DGD | 10 | 50,000 | 1 |
+| 12 | DRIVING UNDER ALCOHOL OR DRUG INFLUENCE | DUI | 5 | 5,000 | 2 |
+| 13 | OPERATING A VEHICLE WITH FORGED DOCUMENTS | OFD | 10 | 20,000 | 2 |
+| 14 | UNAUTHORIZED REMOVAL OF OR TAMPERING WITH ROAD SIGNS | UTS | 5 | 5,000 | 1 |
+| 15 | DO NOT MOVE VIOLATION | DNM | 2 | 2,000 | 2 |
+| 16 | INADEQUATE CONSTRUCTION WARNING | ICW | – | 50,000 | 1 |
+| 17 | CONSTRUCTION AREA SPEED LIMIT VIOLATION | CAV | 3 | 3,000 | 1 |
+| 18 | FAILURE TO MOVE OVER | FMO | 3 | 3,000 | 1 |
+| 19 | FAILURE TO COVER UNSTABLE MATERIALS | FCM | 5 | 5,000 | 1 |
+| 20 | OVERLOADING | OVL | 10 | 10,000 | 1 |
+| 21 | DRIVING WITH WORN-OUT TYRE OR WITHOUT SPARE TYRE | TYY | 3 | 3,000 | 1 |
+| 22 | DRIVING WITHOUT OR WITH SHATTERED WINDSCREEN | VWV | 2 | 2,000 | 1 |
+| 23 | FAILURE TO FIX RED FLAG ON PROJECTED LOAD | FFF | 3 | 3,000 | 1 |
+| 24 | FAILURE TO REPORT ROAD ACCIDENT | FRC | 10 | 20,000 | 1 |
+| 25 | MEDICAL PERSONNEL OR HOSPITAL REJECTION OF ROAD ACCIDENT VICTIM | RAV | – | 50,000 | 1 |
+| 26 | ASSAULTING MARSHAL ON DUTY | AMD | 10 | 10,000 | 2 |
+| 27 | OBSTRUCTING MARSHAL ON DUTY | OMD | 2 | 2,000 | 2 |
+| 28 | ATTEMPTING TO CORRUPT MARSHAL | ACS | 10 | 10,000 | 2 |
+| 29 | CUSTODY FEE | | | N200 per day after 24 hours | – |
+| 30 | DRIVING WITHOUT SPECIFIED FIRE EXTINGUISHER | FEV | 3 | 3,000 | 3 |
+| 31 | DRIVING A COMMERCIAL WITHOUT PASSENGER MANIFEST | PMV | 10 | 10,000 | 2 |
+| 32 | DRIVING WITHOUT SEAT BELT | SUV | 2 | 2,000 | 1 |
+| 33 | USE OF PHONE WHILE DRIVING | UPD | 4 | 4,000 | 1 |
+| 34 | DRIVING A VEHICLE WHILE UNDER 18 YEARS | UDR | – | 2,000 | 1 |
+| 35 | RIDING MOTORCYCLE WITHOUT A CRASH HELMET | RMH | 2 | 2,000 | 1 |
+| 36 | EXCESSIVE SMOKE EMISSION | ESE | 5 | 5,000 | 1 |
+| 37 | MECHANICALLY DEFICIENT VEHICLE | MDV | 5 | 5,000 | 1 |
+
+NOTE: Custody fee on impounded Motor vehicle and Motorcycle/Tricycle is N200.00 per day payable after initial 24 hours of grace
+
+## Subsidiary Legislations
+
+### List of Subsidiary Legislation
 
 National Road Traffic Regulations.
 
@@ -1076,103 +536,103 @@ National Road Traffic Regulations.
 
 10. Supplying particulars.
 
-11. Unauthorisedentry, etc., in registration book.
+11. Unauthorised entry, etc., in registration book.
 
 12. Appeal
 
-13. Issueof licence.
+13. Issue of licence.
 
-14. Powerto refuse licence in certain cases.
+14. Power to refuse licence in certain cases.
 
 15. Appeal
 
 16. Refund of portion of fee paid.
 
-17,    Specialtrade licence.
+17, Special trade licence.
 
-18. Productionof licence.
+18. Production of licence.
 
-19,    Replacementof lost or defaced licence.
+19, Replacement of lost or defaced licence.
 
-20. Changeof licence.
+20. Change of licence.
 
-21. Licenceon change of classification of vehicle.
+21. Licence on change of classification of vehicle.
 
-22. Formof identification mark, etc.
+22. Form of identification mark, etc.
 
-23. Classesof licence.
+23. Classes of licence.
 
-24. Photographof the applicant.
+24. Photograph of the applicant.
 
 25. Driving test.
 
-26. Formof driving licence, etc.
+26. Form of driving licence, etc.
 
-27. Conductof driving test.
+27. Conduct of driving test.
 
 28. Learner's permit.
 
-29. Certificateas to group of licence.
+29. Certificate as to group of licence.
 
 30. Learner's sign.
 
-31. Replacementof defaced or illegible licence.
+31. Replacement of defaced or illegible licence.
 
-32. Replacementof lost or stolen licence.
+32. Replacement of lost or stolen licence.
 
-33. Convictionsto be reported to Central Motor Registry.
+33. Convictions to be reported to Central Motor Registry.
 
 34. Conditions for licensing.
 
-35. Useand construction of taxis.
+35. Use and construction of taxis.
 
-36. Useand construction of multi-purpose vehicle.
+36. Use and construction of multi-purpose vehicle.
 
-37. Useand construction of omnibuses.
+37. Use and construction of omnibuses.
 
-38. Useand construction of multi-purpose vehicle.
+38. Use and construction of multi-purpose vehicle.
 
-39. Privateuse of stage carriage or omnibus.
+39. Private use of stage carriage or omnibus.
 
 40. Route restriction.
 
-41. Powerof State Motor Vehicle Administration to fix fares.
+41. Power of State Motor Vehicle Administration to fix fares.
 
-42. Tableof fares and timetable to be carried and exhibited.
+42. Table of fares and timetable to be carried and exhibited.
 
 43. Badges.
 
 44. Conductor's badges.
 
-45. Wearingof badges. IV 11
+45. Wearing of badges. IV 11
 
 46. Surrenderingof driver's and conductor's badges. (1£1
 
-47. Personin charge of stage carriage of omnibus.
+47. Person in charge of stage carriage of omnibus.
 
-48. Prohibitionof noise, etc.
+48. Prohibition of noise, etc.
 
-49. Nosmoking while driving. '
+49. No smoking while driving. '
 
-50. Firsttwo taxi drivers to stay by.
+50. First two taxi drivers to stay by.
 
-51. Taxidrivers not to stop longer than necessary.
+51. Taxi drivers not to stop longer than necessary.
 
 52. Taxidriver refusing to be hired without reasonable excuS4
 
-53. Procedureregarding property left in vehicle.
+53. Procedure regarding property left in vehicle.
 
-54. Persontravelling in stage carriage or omnibus.
+54. Person travelling in stage carriage or omnibus.
 
-55. Maintenanceof passenger manifest by commercial vehicles
+55. Maintenance of passenger manifest by commercial vehicles
 
-56. Useand construction of motor vehicles and trailers
+56. Use and construction of motor vehicles and trailers
 
 57. Tyres, etc.
 
 58. Brakes.
 
-59. Silencersand exhaust.
+59. Silencers and exhaust.
 
 60. Lighted lamp.
 
@@ -1186,7 +646,7 @@ National Road Traffic Regulations.
 
 65. Springs.
 
-66. Laminatedwindscreen and safety glass.
+66. Laminated windscreen and safety glass.
 
 67. Windscreen wipers.
 
@@ -1200,53 +660,53 @@ National Road Traffic Regulations.
 
 72. Leg guards.
 
-73. Exemptionand issue of permits.
+73. Exemption and issue of permits.
 
-74. Conditionsfor use of trailer.
+74. Conditions for use of trailer.
 
-75. Motorvehicle with right hand driver.
+75. Motor vehicle with right hand driver.
 
-76. Illuminatedindicators, etc.
+76. Illuminated indicators, etc.
 
-77. Examinationof commercial and private vehicle.
+77. Examination of commercial and private vehicle.
 
-78. Vehiclesnot to exceed 32 tonnes.
+78. Vehicles not to exceed 32 tonnes.
 
-79. Motorvehicles to have reflex reflectors.
+79. Motor vehicles to have reflex reflectors.
 
-80. Trailersto be equipped with reflectors.
+80. Trailers to be equipped with reflectors.
 
-81. Assertingof weight.
+81. Asserting of weight.
 
-82. Breachof Regulations.
+82. Breach of Regulations.
 
-83. Drivingspeed limit, etc.
+83. Driving speed limit, etc.
 
-84. Ruleof ti:1e road.
+84. Rule of ti:1e road.
 
-85. Ruleof the road and commercial vehicle, etc.
+85. Rule of the road and commercial vehicle, etc.
 
-86. Provisionrelation to motorcycle driver and passenger.
+86. Provision relation to motorcycle driver and passenger.
 
-87. Molestingor obstruction of the driver.
+87. Molesting or obstruction of the driver.
 
-88. Stoppageof machinery of stationary motor vehicle, etc.
+88. Stoppage of machinery of stationary motor vehicle, etc.
 
-89. Punishmentfor contravening Part VII.
+89. Punishment for contravening Part VII.
 
-90. Removalof vehicles from highways.
+90. Removal of vehicles from highways.
 
-91. Provisionrelating to removed vehicles park, etc.
+91. Provision relating to removed vehicles park, etc.
 
-92. Procedurefor reclaiming removed vehicle.
+92. Procedure for reclaiming removed vehicle.
 
-93. Failureto reclaim vehicle.
+93. Failure to reclaim vehicle.
 
-94. Maximumperiod of driving commercial vehicles.
+94. Maximum period of driving commercial vehicles.
 
-95. Prohibitionof animals on expressway.
+95. Prohibition of animals on expressway.
 
-96. Prohibitionof motorcyclists, etc.
+96. Prohibition of motorcyclists, etc.
 
 97. Agricultural machine.
 
@@ -1254,9 +714,9 @@ National Road Traffic Regulations.
 
 99. Boarding,etc., of vehicles.
 
-100. Provisionsas to weight, etc.
+100. Provisions as to weight, etc.
 
-101. Provisionsas to length.
+101. Provisions as to length.
 
 102. Loads.
 
@@ -1276,23 +736,23 @@ National Road Traffic Regulations.
 
 110. Disposal of fees.
 
-111. Provisionsrelating to exempted bodies.
+111. Provisions relating to exempted bodies.
 
-112. Provisionsrelating to vehicles other than motor vehicles.
+112. Provisions relating to vehicles other than motor vehicles.
 
 113. Bicycle, pedestrians, animals, etc.
 
 114. Competent authority.
 
-115. Examinationof vehicles for international certificate.
+115. Examination of vehicles for international certificate.
 
-116. Applicationfor international certificate.
+116. Application for international certificate.
 
 117. International certificate.
 
-118. Applicationfor fiscal permit.
+118. Application for fiscal permit.
 
-119. Internationalcirculation permit.
+119. International circulation permit.
 
 120. Exemption from local taxation.
 
@@ -1300,23 +760,23 @@ National Road Traffic Regulations.
 
 122. Period which permit is valid.
 
-123. Productionof documents.
+123. Production of documents.
 
-124. Informationgiven on transfer.
+124. Information given on transfer.
 
 125. Surrender of permit on expiration.
 
 126. Duplicate.
 
-127. Visibilityof permit.
+127. Visibility of permit.
 
 128. Record of vehicles.
 
-129. Internationalsign of vehicles.
+129. International sign of vehicles.
 
 130. Lighting provision applicable to international signs.
 
-131. Applicationfor international driving permit.
+131. Application for international driving permit.
 
 132. Issued only to residents in Nigeria.
 
@@ -1342,7 +802,7 @@ National Road Traffic Regulations.
 
 143. Power to issue notice of offence.
 
-144. Delegationof powers to make other regulations.
+144. Delegation of powers to make other regulations.
 
 145. Amendments, etc.
 
@@ -1350,19 +810,19 @@ National Road Traffic Regulations.
 
 147. Citation.
 
-SCHEDULES
+### Schedules
 
-NATIONAL ROAD TRAFFIC REGULATIONS
+### NATIONAL ROAD TRAFFIC REGULATIONS
 
 [S.I. 3 of 1997.]
 
-[7th April, 1997]                                  [Commencement.]
+[7th April, 1997] [Commencement.]
 
 1. Establishment of State Directorates of Motor Vehicle Administration
 
 There is hereby established, for the purposes of these Regulations, in each State of the Federation and the Federal Capital Territory, Abuja, a State Directorate of Motor Vehicle Administration.
 
-### PART I
+#### PART I
 
 Registration of vehicles
 
@@ -1372,7 +832,7 @@ Registration of vehicles
 
 (2) An application to register a vehicle shall be accompanied by a certificate of payment or exemption from payment of import duty issued by or under the authority of the Board of Customs and Excise, where the vehicle is an imported vehicle.
 
-(3) Anapplication to register -
+(3) An application to register -
 
 (a) a trailer; or
 
@@ -1388,7 +848,7 @@ Provided that the identification mark shall be in the series controlled by the l
 
 (3) An application for a special identification mark shall be as prescribed in RS Form NVL 48 specified in Schedule 1 to these Regulations.
 
-(4) TheDirector of the Commission and the State Director of Motor Vehicle
+(4) The Director of the Commission and the State Director of Motor Vehicle
 
 Administration may, by notice in the Federal or State Gazette or, in the case of a particular vehicle, by an instruction given to a licensing authority, prohibit the registration of any vehicle or any category of vehicles which may be considered to be unsuitable for registration.
 
@@ -1402,19 +862,19 @@ Administration may, by notice in the Federal or State Gazette or, in the case of
 
 (ii) commercial;
 
-(b) privatemotor vehicle;
+(b) private motor vehicle;
 
 (c) trailer;
 
 (d) taxi/hackney carriage (carry not more than seven persons including the driver);
 
-(e) privatehire car driven by the hirer or the owner’s driver;
+(e) private hire car driven by the hirer or the owner’s driver;
 
 (f) commercial vehicle liable to carry goods and persons who are servants of the owner whilst in the employment of the other;
 
-(g) stagecarriage for not more than fifteen persons including the driver;
+(g) stage carriage for not more than fifteen persons including the driver;
 
-(h) stagecarriage for over fifteen persons including the driver;
+(h) stage carriage for over fifteen persons including the driver;
 
 (i) omnibus;
 
@@ -1426,11 +886,11 @@ Administration may, by notice in the Federal or State Gazette or, in the case of
 
 (m) vehicle exclusively designed for use, or plant or machinery used for construction;
 
-(n) fireengines or trailer pump.
+(n) fire engines or trailer pump.
 
 (2) A vehicle may be registered in categories (d), (e), (f), (g), (h) and (i) of paragraph
 
-(1) ofthis regulation if -
+(1) of this regulation if -
 
 (a) the vehicle is operated primarily for hire or reward (excluding) category (j); or
 
@@ -1482,7 +942,7 @@ Administration may, by notice in the Federal or State Gazette or, in the case of
 
 Provided that the provisions of this paragraph shall not apply to a person who has -
 
-(a) lostthe registration book and applied for a replacement; or
+(a) lost the registration book and applied for a replacement; or
 
 (b) deposited the registration book with the licensing authority, a police officer, a route commander or a road traffic officer.
 
@@ -1514,7 +974,7 @@ Provided that the provisions of this paragraph shall not apply to a person who h
 
 (2) A new vehicle licence shall be issued after payment of the fees prescribed to reflect the new colour of the vehicle and the old vehicle licence shall be withdrawn from the owner.
 
-(3) Thechange of all the particulars of the vehicle shall be reflected in the
+(3) The change of all the particulars of the vehicle shall be reflected in the
 
 registration book by the Directorate of Motor Vehicle Administration.
 
@@ -1526,7 +986,7 @@ registration book by the Directorate of Motor Vehicle Administration.
 
 (2) The State Director, Motor Vehicle Administration shall file and keep all copies of licences and other documents furnished in pursuance of these Regulations at the Central Motor Registry and shall on request by any Director, Motor Vehicle Administration, Road Traffic Superintendent, road marshal II, police officer not below the rank of sergeant or public officer in his official capacity supply such particulars in relation thereto as may be required of him from time to time.
 
-11. Unauthorisedentry, etc., in registration book Any person who -
+11. Unauthorised entry, etc., in registration book Any person who -
 
 (a) makes an unauthorised entry or alteration in the registration book relating to a vehicle; or
 
@@ -1536,15 +996,15 @@ registration book by the Directorate of Motor Vehicle Administration.
 
 Any person who has been refused registration of a vehicle in accordance with these Regulations may appeal to a magistrate’s court which may give such directions as it may deem fit under the circumstances.
 
-### PART II
+#### PART II
 
 Licences for vehicles
 
-13. Issueof licence
+13. Issue of licence
 
 Subject to the provisions of these Regulations, a State Directorate of Motor Vehicle Administration may on payment of the fees prescribed in Schedule 2 to these Regulations issue a vehicle licence for a period of twelve or six months as in RS Form ML 6 specified in Schedule 1 to these Regulations upon production to it of a registration book and a current certificate of third party insurance and, in the case of commercial vehicle, motorcycle for hire, trailer, taxi, stage carriage or omnibus, a valid certificate of roadworthiness issued under regulation 77 of these Regulations.
 
-14. Powerto refuse licence in certain cases
+14. Power to refuse licence in certain cases
 
 (1) The Director of the Commission may, on the advice of the Technical Committee on Motor Vehicles prohibit by notice published in the Federal Gazette and forwarded to the State Director of Motor Vehicle Administration prohibiting the registration of or further licensing of a class or type of vehicles considered to be unsuitable for any particular mode of usage and the State Director, Motor Vehicle Administration shall thereupon refuse to issue a licence in respect of the class or type of vehicles affected by such prohibition.
 
@@ -1554,7 +1014,7 @@ Subject to the provisions of these Regulations, a State Directorate of Motor Veh
 
 (a) which does not comply in all respects with every condition applicable to its particular type of class under these Regulations; or
 
-(b) thecondition of which, in the opinion of a road traffic officer or a route
+(b) the condition of which, in the opinion of a road traffic officer or a route
 
 commander is such as to render its use on a highway a contravention of these Regulations; or
 
@@ -1562,13 +1022,13 @@ commander is such as to render its use on a highway a contravention of these Reg
 
 (d) in respect of which a valid certificate of road-worthiness issued under regulation 77 of these Regulations is not produced; or
 
-(e) inrespect of which a current certificate of insurance is not produced.
+(e) in respect of which a current certificate of insurance is not produced.
 
 (4) No vehicle shall be licensed for a gross weight other than that registered in respect of such vehicle in accordance with these Regulations.
 
 (5) For the purpose of paragraphs (2) and (3) of this regulation, a licensing authority, road traffic officer or a route commander may, at any time, require any vehicle to be produced by such person and at such time and place as he may appoint.
 
-(6) Inthis regulation, “Technical Committee on Motor Vehicles” means the
+(6) In this regulation, “Technical Committee on Motor Vehicles” means the
 
 Committee consisting of a member each of the Standards Organisation of Nigeria, the Nigerian Society of Engineers, the Council of Registered Engineers of Nigeria, the National Automotive Council, the Commission, road traffic officers and a police officer.
 
@@ -1576,21 +1036,21 @@ Committee consisting of a member each of the Standards Organisation of Nigeria, 
 
 A person to whom a licence has been refused in accordance with this Part of these Regulations may appeal to the magistrate’s court which may give such directions as it thinks fit under the circumstances.
 
-16. Refundof portion of fee paid
+16. Refund of portion of fee paid
 
 (1) If any person to whom a licence has been issued in accordance with regulation 13 of these Regulations satisfies the Directorate of Motor Vehicle Administration in the State within which the original licence was issued that the vehicle in respect of which the licence has been issued shall not be used in Nigeria during the unexpired portion of the period of the licence, the licensing authority may refund to that person a portion of the fee paid for the licence and that portion shall be equivalent to one twelfth of the annual licence fee payable multiplied by the remaining number of complete months for which the licence may be deemed current.
 
 (2) Before a refund is made under this regulation, the licence and the counterfoil thereof shall be surrendered to the Directorate of Motor Vehicle Administration which shall thereafter -
 
-(a) causethe licence to be cancelled;
+(a) cause the licence to be cancelled;
 
 (b) cause the appropriate entry in the registration book of the vehicle to be cancelled; and
 
-(c) informthe Central Motor Registry of the cancellation.
+(c) inform the Central Motor Registry of the cancellation.
 
 (3) When a refund is made under this regulation, the vehicle in respect of which the licence was issued shall for the purpose of these Regulations be deemed to be unlicensed during the period in respect of which the refund is made unless a new licence is taken out in respect thereof.
 
-17. Specialtrade licence
+17. Special trade licence
 
 (1) A special trade licence specified in RS Form ML 6 Schedule 1 to these
 
@@ -1640,7 +1100,7 @@ Regulations, may be issued by a licensing authority to a dealer on payment of th
 
 (b) as a motor mechanic is as specified in the Schedule 12 to these Regulations.
 
-18. Productionof licence
+18. Production of licence
 
 (1) The owner, driver or person in charge of a vehicle shall at all times when the vehicle is being used on a highway keep the current licence for the vehicle displayed in the manner hereinafter provided, and shall, on demand, permit any route commander, police officer, licensing authority or any person authorised in that behalf by the Director, Motor Vehicle Administration to examine the licence.
 
@@ -1658,13 +1118,13 @@ Provided that in the case of a vehicle fitted with a front glass windscreen exte
 
 (4) In the case of vehicle issued with a trade licence, such licence shall be displayed on the front plate bearing the trade identification mark issued in respect of such licence.
 
-19. Replacementof lost or defaced licence
+19. Replacement of lost or defaced licence
 
 (1) Subject to paragraph (2) of this regulation, a licensing authority shall issue a new licence to the holder of a current licence under this Part of these Regulations, if the holder of the licence satisfies the licensing authority that -
 
-(a) thelicence has been defaced or mutilated; or
+(a) the licence has been defaced or mutilated; or
 
-(b) thefigures and particulars thereon have become illegible; or
+(b) the figures and particulars thereon have become illegible; or
 
 (c) the licence has been lost or stolen, and the new licence shall have the same effect as the original licence.
 
@@ -1672,23 +1132,23 @@ Provided that in the case of a vehicle fitted with a front glass windscreen exte
 
 (3) In the case of a lost or stolen licence, the owner shall be required to produce the police extract (report) and a duly sworn affidavit stating clearly the particulars and facts of loss before a new licence may be issued after payment of fees prescribed in Schedule 2 to these Regulations.
 
-20. Changeof licence
+20. Change of licence
 
 (1) When the ownership of a vehicle is transferred in accordance with regulation 8 of these Regulations and the new owner does not intend to use the vehicle for any purpose other than that for which it is classified and registered, the existing licence shall be valid until the date of expiry indicated on it but in all other cases a refund may be made to the former owner of the vehicle for the unexpired portion of the licence and the vehicle shall be re-licensed upon payment of the fee prescribed in these Regulations.
 
 (2) If the new owner fails to comply with this regulation, the existing licence shall cease to be valid.
 
-21. Licenceon change of classification of vehicle
+21. Licence on change of classification of vehicle
 
 (1) When a registration book has been amended in accordance with regulation 7 of these Regulations, the existing licence shall remain valid until the date of expiry indicated on the licence, unless the registration category or character of the vehicle has been so changed as to render payable a licence fee at a higher or lower rate than that paid on the issuance of the existing licence.
 
 (2) Where a higher or lower licence fee becomes payable a refund may be made to the former owner of the vehicle for the unexpired portion of the licence and the vehicle shall be re-licensed upon payment of the fee prescribed in these Regulations.
 
-### PART III
+#### PART III
 
 Identification mark
 
-22. Formof identification mark, etc.
+22. Form of identification mark, etc.
 
 (1) The identification mark to be carried by a motor vehicle or trailer in pursuance of the provisions of these Regulations shall be displayed on two plates for a motor vehicle, and three plates for a trailer, which shall conform, as to lettering, numbering and otherwise with the provisions set out in figures 1-11 of Schedule 3 to these Regulations.
 
@@ -1712,7 +1172,7 @@ Identification mark
 
 (8) The form of identification number plates referred to in paragraph (1) of this regulation shall be rectangular with dimensions of 308 mm by 139.7 mm for private vehicles and 228 mm by 177.8 mm for motorcycles both with white background as shown in figures 1 and 2 in Schedule 3 to these Regulations.
 
-(9) Theidentification for private vehicles’ number plate shall -
+(9) The identification for private vehicles’ number plate shall -
 
 (a) have the name of the State in black, the licensing office code number, the vehicle registration number and the local government code number in blue;
 
@@ -1724,7 +1184,7 @@ Identification mark
 
 (e) for the military and para-military vehicles, have the name and the code of the armed forces, the vehicle group code, issuing office code.
 
-(10) Notwithstandingthe provisions of paragraph (9) of this regulation, the
+(10) Notwithstanding the provisions of paragraph (9) of this regulation, the
 
 identification number plate of vehicles referred to in -
 
@@ -1764,11 +1224,11 @@ identification number plate of vehicles referred to in -
 
 (18) There shall be a requirement of proof of ownership certificate for all registered vehicles the format of which shall be determined by the Director of the Commission from time to time.
 
-### PART IV
+#### PART IV
 
 Driver’s licence
 
-23. Classesof licence
+23. Classes of licence
 
 (1) Licences or learners’ permits to drive a motor vehicle shall be in one of the following groups -
 
@@ -1786,7 +1246,7 @@ Driver’s licence
 
 (g) articulated vehicles;
 
-(h) anearth-moving vehicle;
+(h) an earth-moving vehicle;
 
 (i) special, for physically handicapped persons.
 
@@ -1800,7 +1260,7 @@ Driver’s licence
 
 (6) A State Directorate of Motor Vehicle Administration shall require a person to undergo a driving test in accordance with regulation 27 of these Regulations if two or more years have elapsed since the person last held a valid driver’s licence.
 
-24. Photographof the applicant
+24. Photograph of the applicant
 
 (1) An application for the issue or re-issue of a driver’s licence shall be accompanied by one copy of a recent passport photograph (which shall be printed from the same negative) of the head, full face, and shoulders of the applicant approximately but not longer than 25 mm by 30 mm and where a driving test is required in pursuance of regulation 25 (1) of these Regulations, the copy shall have endorsed on the back thereof a certificate issued by the road traffic officer that it is a true resemblance of the applicant.
 
@@ -1822,7 +1282,7 @@ Provided that a driving test shall not be required if documentary evidence is pr
 
 (6) It shall be the duty and responsibility of a road traffic officer to test an applicant, carry out the vision test on the applicant and sign the column provided on RS Form 18N specified in Schedule 1 to these Regulations and issue a tester’s certificate thereof.
 
-26. Formof driving licence, etc.
+26. Form of driving licence, etc.
 
 (1) A driving license shall be as specified in RS Form F3/90 specified in Schedule 1 to these Regulations and shall be renewable after two years from the date of issue -
 
@@ -1832,19 +1292,19 @@ Provided that a driving test shall not be required if documentary evidence is pr
 
 (2) The holder of a driver’s licence shall append his signature and thumbprint in the space provided in the driver’s licence application Forms RS NDL 15R and Form RS NDL 18N specified in Schedule 1 to these Regulations.
 
-27. Conductof driving test
+27. Conduct of driving test
 
 (1) A driving test shall be conducted by a road traffic officer, driver testing officer or a person appointed for that purpose by the State Director of Motor Vehicle Administration.
 
 (2) The test, which shall be held at such a time and place as the road traffic officer, the driver testing officer or a person so appointed may specify, shall be directed to ascertain the competence of the applicant to -
 
-(a) controlthe motor vehicle in the traffic;
+(a) control the motor vehicle in the traffic;
 
-(b) bringthe motor vehicle to a standstill from normal speed;
+(b) bring the motor vehicle to a standstill from normal speed;
 
 (c) turncorners, cross main roads and turn from side to main roads;
 
-(d) passother vehicles on the roads;
+(d) pass other vehicles on the roads;
 
 (e) drive a motor vehicle except a motorcycle, backwards along a straight road and around corners;
 
@@ -1868,11 +1328,11 @@ Provided that a driving test shall not be required if documentary evidence is pr
 
 (3) Where in pursuance of paragraph (1) of this regulation the holder of a learner’s permit -
 
-(a) failsto take a driving test before the expiration of his third permit; or
+(a) fails to take a driving test before the expiration of his third permit; or
 
 (b) takes a test and fails it, he shall, upon obtaining another learner’s permit in like manner be entitled to be tested, but not before one calendar month has expired since the date of the previous test.
 
-29. Certificateas to group of licence
+29. Certificate as to group of licence
 
 When a person has passed a driving test to the satisfaction of the road traffic officer or such other officer authorised so to do, he shall be issued with a certificate stating the group of licence he is qualified to receive.
 
@@ -1880,17 +1340,17 @@ When a person has passed a driving test to the satisfaction of the road traffic 
 
 Whenever an applicant for a driving licence is -
 
-(a) drivinga vehicle for the purpose of being tested; or
+(a) driving a vehicle for the purpose of being tested; or
 
-(b) theholder of a learner’s permit,
+(b) the holder of a learner’s permit,
 
 there shall be securely affixed to the vehicle so as to be easily visible on two plates, one of which shall be on the front and one on the back displaying the letter L, and which shall conform with the provisions set out in Schedule 3 to these Regulations and the plate shall have a white background and the letter “L” painted in red colour.
 
-31. Replacementof defaced or illegible licence
+31. Replacement of defaced or illegible licence
 
 (1) Subject to these Regulations, where the holder of a driver’s licence issued under this Part of these Regulations satisfies a licensing authority that -
 
-(a) thelicence is dilapidated, mutilated, or illegible; or
+(a) the licence is dilapidated, mutilated, or illegible; or
 
 (b) the photograph on such licence has become defaced so as to impair the identification of the holder thereof, the road traffic officer shall upon the approval of the State Director of Motor Vehicle Administration issue a replacement licence in exchange for the original licence to the applicant and upon the payment of the prescribed fees in these Regulations.
 
@@ -1900,19 +1360,19 @@ there shall be securely affixed to the vehicle so as to be easily visible on two
 
 (4) The procedure for replacing a lost, damaged or defaced licence shall be as follows-
 
-(a) theholder or owner shall -
+(a) the holder or owner shall -
 
 (i) report to the nearest police station and obtain a police extract stating the particulars of loss;
 
 (ii) prove ownership by swearing to an affidavit stating the facts of the loss;
 
-(iii) paythe fees prescribed in these Regulations;
+(iii) pay the fees prescribed in these Regulations;
 
-(b) theState Director of Motor Vehicle Administration on production of the
+(b) the State Director of Motor Vehicle Administration on production of the
 
 documents specified in this regulation by the holder or owner shall process a new licence in accordance with the provisions of regulation 33 of these Regulations.
 
-32. Replacementof lost or stolen licence
+32. Replacement of lost or stolen licence
 
 (1) If the holder of a driver’s licence issued under this Part of these Regulations satisfies a licensing authority in the State in which the original licence was issued that the licence has been lost or stolen he may apply to that licensing authority for a replacement licence in the same manner as specified in regulation 31 (1) of these Regulations.
 
@@ -1924,23 +1384,23 @@ documents specified in this regulation by the holder or owner shall process a ne
 
 (5) The State Directorate of Motor Vehicle Administration shall notify the National Director of Motor Vehicle Administration whenever a replacement licence is issued.
 
-33. Convictionsto be reported to Central Motor Registry
+33. Convictions to be reported to Central Motor Registry
 
 If the holder of a driving licence is convicted by a court of any offence under the Act or these Regulations details of such convictions shall be forwarded to the State Central Motor Registry by the Divisional police officer or Sector Commander of the Commission.
 
-### PART V
+#### PART V
 
 Taxis, stage carriages, omnibuses and motorcycles for hire
 
-34. Conditionsfor licensing
+34. Conditions for licensing
 
 Subject to these Regulations, a licensing authority may licence a motor vehicle as a taxi, stage carriage, omnibus or motorcycle on the payment of the fees specified in these Regulations, if the licensing authority is satisfied that -
 
 (a) the vehicle is registered as a taxi, stage carriage, omnibus or motorcycle for hire in accordance with the provisions of Part 1 of these Regulations; and
 
-(b) thevehicle conforms to the other conditions contained in these Regulations.
+(b) the vehicle conforms to the other conditions contained in these Regulations.
 
-35. Useand construction of taxis
+35. Use and construction of taxis
 
 No person shall cause or permit a taxi to be used on any highway, or shall drive or take charge of a taxi, unless the following conditions are satisfied, that is -
 
@@ -1952,7 +1412,7 @@ No person shall cause or permit a taxi to be used on any highway, or shall drive
 
 (d) each passenger shall be provided with seating accommodation of a width of at least 0.406 metres;
 
-(e) thetaxi shall have two or more entrances on each side;
+(e) the taxi shall have two or more entrances on each side;
 
 (f) the taxi shall not be used for the conveyance of any marketable livestock;
 
@@ -1966,7 +1426,7 @@ No person shall cause or permit a taxi to be used on any highway, or shall drive
 
 (2) In pursuance of this regulation, the Technical Committee set up under regulation 14 of these Regulations shall have power to prescribe colour for taxis.
 
-36. Useand construction of multi-purpose vehicle
+36. Use and construction of multi-purpose vehicle
 
 (1) No person shall cause or permit a stage carriage to be used on any highway, or shall drive or have charge of a stage carriage, unless the following conditions are satisfied, that is -
 
@@ -1992,13 +1452,13 @@ No person shall cause or permit a taxi to be used on any highway, or shall drive
 
 (b) two children under the age of twelve years shall be taken as one person; and in no case shall the number of persons to be carried at any one time exceed the number determined by dividing the registered freight or load which the vehicle is authorized to carry, expressed in kilograms, less the actual weight of any goods being carried in addition to the passenger, by 168.
 
-37. Useand construction of omnibuses
+37. Use and construction of omnibuses
 
 No person shall cause or permit an omnibus to be used on the highway, or take charge of an omnibus, unless the following conditions are satisfied, that is -
 
 (a) the maximum number of persons allowed by the State Director, Motor Vehicle Administration to be carried at any one time is painted on the omnibus in letters and figures and provided that in calculating the number of persons that an omnibus may be allowed to carry by the State Director, Motor Vehicle Administration may take into consideration the standing room available for passengers in addition to the actual available seating accommodation while the omnibus is operating within city limits only;
 
-(b) theoverall length shall not exceed 12 metres;
+(b) the overall length shall not exceed 12 metres;
 
 (c) the overhang shall not exceed one third of the overall length: so however that in the case of an omnibus body constructed in Nigeria, the over-hang shall not exceed seven twenty-fourths of the over-all length;
 
@@ -2034,11 +1494,11 @@ No person shall cause or permit an omnibus to be used on the highway, or take ch
 
 (s) the omnibus shall not carry any load or luggage on its canopy.
 
-38. Useand construction of multi-purpose vehicle
+38. Use and construction of multi-purpose vehicle
 
 (1) No person shall cause or permit a multi-purpose vehicle to be used on any highway, or shall drive or have charge of a multi-purpose vehicle, unless the following conditions are satisfied, that is -
 
-(a) themaximum gross weight of the vehicle shall not exceed 32 tonnes;
+(a) the maximum gross weight of the vehicle shall not exceed 32 tonnes;
 
 (b) the maximum load allowed by the State Director, Motor Vehicle Administration to be carried at any one time shall be painted on the vehicle in letters and figures not less than 25 millimetres in height;
 
@@ -2050,7 +1510,7 @@ No person shall cause or permit an omnibus to be used on the highway, or take ch
 
 (2) The number of persons carried shall for the purpose of this regulation be determined in the same manner as provided for in regulation 37 (2) of these Regulations.
 
-39. Privateuse of stage carriage or omnibus
+39. Private use of stage carriage or omnibus
 
 Where any stage carriage or omnibus in respect of which a licence has been issued to ply for hire is hired by any person to be used exclusively for any particular purpose such stage carriage or omnibus shall carry in a conspicuous place on the front and rear thereof a sign marked “PRIVATE” in large and legible letters.
 
@@ -2058,9 +1518,9 @@ Where any stage carriage or omnibus in respect of which a licence has been issue
 
 No stage carriage or omnibus licensed to operate between specified points shall stand or ply for hire on any route other than that laid down pursuant to subsection (5) of section 1 of the Federal Highways Act or specified in the registration book issued in respect of the vehicle.
 
-41. Powerof State Motor Vehicle Administration to fix fares
+41. Power of State Motor Vehicle Administration to fix fares
 
-(1) TheDirector, State Motor Vehicle Administration may -
+(1) The Director, State Motor Vehicle Administration may -
 
 (a) fix maximum, and where necessary, minimum fares for taxis, stage carriages and omnibuses;
 
@@ -2072,7 +1532,7 @@ No stage carriage or omnibus licensed to operate between specified points shall 
 
 (2) The meters specified in paragraph (1) (b) of this regulation, shall be regulated by public notice and any person aggrieved thereby may appeal to a magistrate’s court.
 
-42. Tableof fares and timetable to be carried and exhibited
+42. Table of fares and timetable to be carried and exhibited
 
 (1) Every taxi, stage carriage or omnibus shall be required to carry and exhibit a copy of the table of fares and the timetable (if any) applicable to it, printed in large and legible type and placed in such a position on the vehicle as the Director, State Motor Vehicle Administration may direct and every meter or other device for indicating authorised fares with which a taxi may be required to be fitted shall be maintained in good working order.
 
@@ -2102,7 +1562,7 @@ No stage carriage or omnibus licensed to operate between specified points shall 
 
 (5) The Director of the Commission may, by notification in writing to all States Directors of Motor Vehicle Administration, exempt certain classes of omnibuses from the provisions of paragraph (1) of this regulation.
 
-45. Wearingof badges
+45. Wearing of badges
 
 A badge issued in accordance with these Regulations shall be worn in a conspicuous manner by the driver or conductor to whom it is issued and whenever, in the case of -
 
@@ -2118,11 +1578,11 @@ accordance with the provisions of these Regulations and the driver or conductor 
 
 Provided that the driver or conductor if aggrieved may, within eight days of the notice from the licensing authority to surrender the badge, appeal against the notice to a magistrate’s court.
 
-47. Personin charge of stage carriage of omnibus
+47. Person in charge of stage carriage of omnibus
 
 For the purposes of this Part of these Regulations, the conductor of a stage carriage or omnibus shall be deemed to be in charge of the vehicle except insofar as the driving thereof is concerned.
 
-48. Prohibitionof noise, etc.
+48. Prohibition of noise, etc.
 
 The owner, driver or conductor or any person acting on behalf of the owner, driver or conductor of a taxi, stage carriage or omnibus standing or plying for hire shall not -
 
@@ -2130,19 +1590,19 @@ The owner, driver or conductor or any person acting on behalf of the owner, driv
 
 (b) act in any way so as to make himself objectionable or a nuisance to any person or so as to cause any annoyance or inconvenience to any person.
 
-49. Nosmoking while driving
+49. No smoking while driving
 
 The driver of a taxi, stage carriage or omnibus shall not smoke while driving the vehicle for hire.
 
-50. Firsttwo taxi drivers to stay by
+50. First two taxi drivers to stay by
 
 (1) The drivers of the first two taxis on a stand shall stay beside their vehicles and shall be ready to be hired at once by any person.
 
 (2) If any person wishes to engage a taxi of a particular seating capacity or type and if such a taxi is not the first one on the stand, the driver of the first taxi of the required seating capacity or type on the stand shall accept the hire.
 
-(3) Alltaxis on the stand shall move up as vacancies occur.
+(3) All taxis on the stand shall move up as vacancies occur.
 
-51. Taxidrivers not to stop longer than necessary
+51. Taxi drivers not to stop longer than necessary
 
 The driver of a taxi when hired shall not, unless requested to do so by the hirer, stop his vehicle for a longer time than is reasonably necessary and, if he is not hired, he shall not stop his vehicle except on a public stand, and he shall not loiter when driving his vehicle on a highway.
 
@@ -2150,13 +1610,13 @@ The driver of a taxi when hired shall not, unless requested to do so by the hire
 
 The driver of taxi shall not without reasonable excuse refuse to -
 
-(a) behired when the vehicle is not on the stand; or
+(a) be hired when the vehicle is not on the stand; or
 
 (b) drive the vehicle to any place indicated by the hirer if the whole journey, including the return journey, does not exceed forty kilometres; or
 
 (c) carry such number of passengers, not exceeding the number specified in the registration book for the vehicle, as he may be required to carry by the hirer.
 
-53. Procedureregarding property left in vehicle
+53. Procedure regarding property left in vehicle
 
 If the driver of a taxi or the conductor or driver of a stage carriage or omnibus finds any property left in the vehicle after the completion of a journey he shall without undue delay take it to the nearest police station or the Drivers Union office in the motor park.
 
@@ -2166,9 +1626,9 @@ No person shall, while travelling in or upon a stage carriage or omnibus -
 
 (a) use any obscene, indecent, offensive or quarrelsome language or gesture, or behave in any manner likely to annoy or insult any other person; or
 
-(b) wilfullyinterfere with the comfort of any other passenger; or
+(b) wilfully interfere with the comfort of any other passenger; or
 
-(c) spitupon or out of, or wilfully soil any part of the vehicle; or
+(c) spit upon or out of, or wilfully soil any part of the vehicle; or
 
 (d) wilfully damage or deface the vehicle or any part thereof or any part of its equipment; or
 
@@ -2184,7 +1644,7 @@ No person shall, while travelling in or upon a stage carriage or omnibus -
 
 (j) throw any article from any part of the vehicle; or
 
-(k) refuseto pay his fare when lawfully demanded; or
+(k) refuse to pay his fare when lawfully demanded; or
 
 (l) cause an obstruction to the entrances or exits thereof or to the passenger way used to obtain access to the seats in the vehicle.
 
@@ -2222,13 +1682,13 @@ No person shall, while travelling in or upon a stage carriage or omnibus -
 
 (j) employ as a conductor of a stage carriage or omnibus as person who is not registered by the Directorate of Motor Vehicle Administration; or
 
-(k) while in charge of a taxi, stage carriage or omnibus contravenes or permit any  contraventionof these Regulations.
+(k) while in charge of a taxi, stage carriage or omnibus contravenes or permit any contravention of these Regulations.
 
 (8) Any person who contravenes regulation 54 or 55 of these Regulations is guilty of an offence and liable on conviction to a fine of N2,000 or to imprisonment for a term of 6 months.
 
-### PART VI
+#### PART VI
 
-Useand construction
+Use and construction
 
 56. No person shall cause or permit a motor vehicle or trailer to be used on any highway or shall drive or take charge of a motor vehicle or trailer, unless all the conditions set out in this Part of these Regulations are complied with, that is—
 
@@ -2238,13 +1698,13 @@ Useand construction
 
 (c) the overhang of any motor vehicle or trailer shall not exceed seven twenty-fourth of the overall length of the chassis:
 
-Providedthat the provisions of this paragraph shall not apply to an omnibus;
+Provided that the provisions of this paragraph shall not apply to an omnibus;
 
 (d) no load may protrude more than 0.914 metres beyond the front elevation of a motor vehicle or trailer or more than 1.829 metres beyond the rear elevation of the vehicle or more than 0.76 metres beyond either side of the vehicle, and where the load projects more than 1.219 metres behind the rear elevation of such vehicle, a red flag shall be fixed by day to the extreme end of the load and a red lamp by night in a similar position and the flag or lamp shall be clearly visible from the rear;
 
 (e) the height from the ground level of any vehicle or trailer with any freight or load placed thereon at any point exceed 3.353 metres:
 
-Providedthat where the freight or load is entirely composed of seed cotton or cotton lint the height of the highest point of such freight or load from the ground level may be increased to 3.810 metres;
+Provided that where the freight or load is entirely composed of seed cotton or cotton lint the height of the highest point of such freight or load from the ground level may be increased to 3.810 metres;
 
 (f) the freight or load on the motor vehicle carried in such manner as to render it possible for such secured freight or load or any part thereof to fall or be jolted off that motor vehicle or trailer when in motion or to come into contact with the road while the motor vehicle or trailer is in motion;
 
@@ -2254,7 +1714,7 @@ Providedthat where the freight or load is entirely composed of seed cotton or co
 
 (i) subject to paragraph (a) of this regulation, no person shall be carried within or upon a trailer other than a guard; and no person shall be carried within or upon a commercial vehicle not being a stage carriage or taxi or hearse or commercial vehicle used as a hearse, other than the owner or hirer of the vehicle or the owner of the goods carried on the vehicle or trailer, or the servants or agents of the owner or hirer:
 
-Sohowever that in the case of a vehicle without sides fitted to the body or the sides of which are less than 0.305 metres in height no person, other than a guard, shall be carried except in the cab;
+So however that in the case of a vehicle without sides fitted to the body or the sides of which are less than 0.305 metres in height no person, other than a guard, shall be carried except in the cab;
 
 (j) no person shall stand in or on a motor vehicle or trailer which is not covered while such vehicle or trailer is in motion.
 
@@ -2286,7 +1746,7 @@ Sohowever that in the case of a vehicle without sides fitted to the body or the 
 
 (f) taxi cab/private cars 1 No. 1 kg,
 
-andconform with specifications set out in Schedule 13 to these Regulations.
+and conform with specifications set out in Schedule 13 to these Regulations.
 
 [Schedule 13.]
 
@@ -2294,7 +1754,7 @@ andconform with specifications set out in Schedule 13 to these Regulations.
 
 (1) A motor vehicle shall be equipped with two entirely independent and efficient braking systems, or with one efficient braking system having two independent means of operation, in either case so designed or constructed or maintained that the failure of any single portion of any braking system shall not, even under the most adverse conditions, prevent the brakes on two wheels or, in the case of a vehicle having less than four wheels, on one wheel, from operating effectively so as either to hold such wheels from revolving or to have the same effect in stopping the motor vehicle as if such wheels were so held:
 
-Providedthat in case of a single braking system the two means of operation shall not be deemed to be otherwise than independent solely by reason of the fact that they are connected either directly or indirectly with the same cross-shaft.
+Provided that in case of a single braking system the two means of operation shall not be deemed to be otherwise than independent solely by reason of the fact that they are connected either directly or indirectly with the same cross-shaft.
 
 (2) In the case of a motor vehicle having more than three wheels and equipped with two independent braking systems each such system shall be so constructed, designed and maintained that if it acts (either directly or indirectly) on two wheels only it shall act on two wheels on the same axle.
 
@@ -2320,7 +1780,7 @@ Providedthat in case of a single braking system the two means of operation shall
 
 (2) All motor vehicles and trailers between sunset and sunrise shall be required to carry lighted lamps which shall be electric or other kind of light approved for the purpose by either the Director of the Commission, or the State Director, Motor Vehicle Administration and no other light of any colour other than those which are laid down in these Regulations shall be exhibited on any vehicle without the express permission in writing of the Director of the Commission:
 
-Providedthat all illuminated mascots, if fitted as a standard fitting, may be retained and illuminated direction indicators may be used.
+Provided that all illuminated mascots, if fitted as a standard fitting, may be retained and illuminated direction indicators may be used.
 
 (3) The lamps referred to in paragraph (2) of this regulation shall be placed as follows-
 
@@ -2342,7 +1802,7 @@ centre of the lamp from the extreme outside point of the vehicle on its appropri
 
 (g) motor vehicles shall carry two yellow stop-lights which shall become illuminated whenever the foot brake of a vehicle is engaged and shall be placed on either side of the back of the vehicle:
 
-Providedthat a motorcycle with or without a sidecar shall carry only one such stoplight;
+Provided that a motorcycle with or without a sidecar shall carry only one such stoplight;
 
 (h) when a trailer is attached to a motor vehicle sub-paragraphs (b), (e) or (g) of this paragraph shall also apply to the trailer;
 
@@ -2454,29 +1914,29 @@ A motorcycle shall be fitted with two leg guards placed in such a position and o
 
 A semi-trailer shall not be used on any highway unless the following special
 
-conditionsare observed -
+conditions are observed -
 
 (a) the coupling provided for attaching the trailer to a prime mover shall be efficient for the purpose;
 
 (b) the three or four wheeled semi-trailer exceeding 0.508 tonnes net weight or two wheeled trailer exceeding 0.254 tonnes net weight shall have a brake in good working order which shall be operated from the cab of the motor vehicle and which when applied shall cause two of the wheels of the trailer on the same axle to be so held that the wheels shall be effectually prevented from revolving, or shall have the same effect in stopping the trailer as if such wheels were so held:
 
-Providedthat this paragraph shall not apply where a trailer is drawn only by a tractor;
+Provided that this paragraph shall not apply where a trailer is drawn only by a tractor;
 
 (c) the gross weight of a two- or three-wheeled trailer shall not exceed four tonnes and the gross weight of a four-wheeled trailer shall not exceed ten tonnes on each single axle;
 
 (d)not more than ten tonnes shall be carried on any single axle or sixteen tonnes on a tandem axle of a trailer:
 
-Providedthat the State Director, Motor Vehicle Administration may by consent in writing, and subject to any condition which he may impose, exempt a particular trailer from these provisions and may authorise the road traffic officer to give such consent in writing on his behalf subject to any such condition;
+Provided that the State Director, Motor Vehicle Administration may by consent in writing, and subject to any condition which he may impose, exempt a particular trailer from these provisions and may authorise the road traffic officer to give such consent in writing on his behalf subject to any such condition;
 
 (e) the wheel base of any trailer having an axle weight of six tonnes or over shall not be less than 3.048 metres between axle centres;
 
 (f) not more than one person may be carried or be permitted to be carried in a trailer:
 
-Providedthat the road traffic officer may by consent in writing, and subject to any conditions which he may impose, exempt a particular trailer from this provision.
+Provided that the road traffic officer may by consent in writing, and subject to any conditions which he may impose, exempt a particular trailer from this provision.
 
 75. Motor vehicle with right hand driver
 
-Nomotor vehicle shall be driven on any public road if the steering apparatus of the motor vehicle is fitted on the right-hand side of the vehicle.
+No motor vehicle shall be driven on any public road if the steering apparatus of the motor vehicle is fitted on the right-hand side of the vehicle.
 
 76. Illuminated indicators, etc.
 
@@ -2522,7 +1982,7 @@ Nomotor vehicle shall be driven on any public road if the steering apparatus of 
 
 (1) No motor vehicle shall be used on a highway if the axle weight of any of its axles exceeds ten tonnes, or if the gross weight of the vehicle exceeds 32 tonnes:
 
-Providedthat the Director, Motor Vehicle Administration may, by consent in writing and subject to such conditions, if any, as he may impose, exempt a motor vehicle exceeding such weights from this regulation and may authorise the road traffic officer to give such consent in writing on his behalf subject to such condition.
+Provided that the Director, Motor Vehicle Administration may, by consent in writing and subject to such conditions, if any, as he may impose, exempt a motor vehicle exceeding such weights from this regulation and may authorise the road traffic officer to give such consent in writing on his behalf subject to such condition.
 
 (2) The Director, Motor Vehicle Administration may, by consent in writing and subject to any conditions he may impose, exempt any vehicle, trailer, or plant used for the construction or maintenance of roads or bridges from complying with the provisions of this regulation.
 
@@ -2552,9 +2012,9 @@ A road traffic officer, route commander or police officer may, at any time and f
 
 82. Breach of Regulations
 
-Noperson shall cause or permit to be used on any highway or shall on any highway drive or take charge of a motor vehicle or a trailer when it does not comply with the provisions of these Regulations, or which is so used or driven as to contravene the provisions of these Regulations.
+No person shall cause or permit to be used on any highway or shall on any highway drive or take charge of a motor vehicle or a trailer when it does not comply with the provisions of these Regulations, or which is so used or driven as to contravene the provisions of these Regulations.
 
-### PART VII
+#### PART VII
 
 Driving
 
@@ -2618,7 +2078,7 @@ A person driving or in charge of a motor vehicle when used on any highway shall 
 
 85. Rule of the road and commercial vehicle, etc.
 
-Thedriver of a commercial vehicle shall, whenever it is necessary or desirable by reason of the width or condition of the highway so to do, stop his vehicle in order to allow lighter motor traffic approaching or overtaking him to pass.
+The driver of a commercial vehicle shall, whenever it is necessary or desirable by reason of the width or condition of the highway so to do, stop his vehicle in order to allow lighter motor traffic approaching or overtaking him to pass.
 
 86. Provision relation to motorcycle driver and passenger
 
@@ -2632,7 +2092,7 @@ Thedriver of a commercial vehicle shall, whenever it is necessary or desirable b
 
 87. Molesting or obstruction of the driver
 
-Anyperson on a motor vehicle who in any way obstructs or molests the driver of such motor vehicle whilst the motor vehicle is in motion is guilty of an offence and liable on conviction to a fine of N1,000.
+Any person on a motor vehicle who in any way obstructs or molests the driver of such motor vehicle whilst the motor vehicle is in motion is guilty of an offence and liable on conviction to a fine of N1,000.
 
 88. Stoppage of machinery of stationary motor vehicle, etc.
 
@@ -2652,9 +2112,9 @@ Anyperson on a motor vehicle who in any way obstructs or molests the driver of s
 
 (3) The driver or person in charge of a vehicle driving negligently or dangerously on approaching a pedestrian or zebra crossing is guilty of an offence and liable on conviction to a fine of N1,000 or to imprisonment for a term not exceeding two years or to both such fine and imprisonment.
 
-### PART VIII
+#### PART VIII
 
-Removalof vehicles
+Removal of vehicles
 
 90. Removal of vehicles from highways
 
@@ -2694,7 +2154,7 @@ Removalof vehicles
 
 (ii) the park in which it is situated; and whether an application in respect of the vehicle has been made to the magistrate’s court in pursuance of paragraph (2) of regulation 93 of these Regulations; and normal office hours for inspection free of charge by members of the public.
 
-(2) A State Director, Motor Vehicle Administration shall not be under any duty toprotect removed vehicles otherwise than as mentioned in paragraph (1) (c) of this regulation, and in particular shall not be under a duty to protect removed vehicles from damage attributed to sun, rain, wind or other physical conditions or any other cause.
+(2) A State Director, Motor Vehicle Administration shall not be under any duty to protect removed vehicles otherwise than as mentioned in paragraph (1) (c) of this regulation, and in particular shall not be under a duty to protect removed vehicles from damage attributed to sun, rain, wind or other physical conditions or any other cause.
 
 92. Procedure for reclaiming removed vehicle
 
@@ -2754,9 +2214,9 @@ the court may order the forfeiture of the vehicle to the Commission, or the Stat
 
 (6) Nothing in this Part of these Regulations shall be construed as affecting the liability of any person to be convicted of or punished for any offence committed under these Regulations.
 
-### PART IX
+#### PART IX
 
-Specialprovisions relating to the driving of commercial vehicles
+Special provisions relating to the driving of commercial vehicles
 
 94.Maximum period of driving commercial vehicles
 
@@ -2770,7 +2230,7 @@ Specialprovisions relating to the driving of commercial vehicles
 
 (2) Where in any such period of 24 hours one period of duty only is worked not exceeding eight hours in length then such period may, subject to the provisions of sub-paragraph (c) of paragraph (1) of this regulation, be worked instead of the period specified in sub-paragraph (a) of paragraph (1) thereof:
 
-Providedthat the driver shall be allowed intervals of rest and time for refreshment of not less than forty minutes in the aggregate and one of such intervals shall be of not less than twenty minutes to be taken earlier than two hours after the beginning nor later than five hours after the beginning of the eight-hours period of duty.
+Provided that the driver shall be allowed intervals of rest and time for refreshment of not less than forty minutes in the aggregate and one of such intervals shall be of not less than twenty minutes to be taken earlier than two hours after the beginning nor later than five hours after the beginning of the eight-hours period of duty.
 
 (3) For the purposes of this regulation -
 
@@ -2780,13 +2240,13 @@ Providedthat the driver shall be allowed intervals of rest and time for refreshm
 
 (4) Any person who acts in contravention of this regulation is guilty of an offence and liable on conviction to a fine of N2,000, but a person shall not be liable to be convicted under this regulation if he proves to the court that the contravention was due to unavoidable delay in the completion of any journey arising out of circumstances which he could not reasonably have foreseen.
 
-### PART X
+#### PART X
 
-Specialprovisions relating to expressway
+Special provisions relating to expressway
 
 95. Prohibition of animals on expressway
 
-Noperson shall on any expressway -
+No person shall on any expressway -
 
 (a) permit the movement of cattle or live stock, other than that being carried in a motor vehicle, on or immediately adjacent to such expressway; or
 
@@ -2796,39 +2256,39 @@ Noperson shall on any expressway -
 
 96. Prohibition of motorcyclists, etc.
 
-Auto-cycles,motorcycles under 50cc, invalid carriages, hand-pushed trucks, pedalcyclists and pedestrians with or without parambulators shall not be permitted on any expressway, except on trucks and paths which have been provided for such use, and may not cross any expressway except at designated locations.
+Auto-cycles,motorcycles under 50cc, invalid carriages, hand-pushed trucks, pedal cyclists and pedestrians with or without parambulators shall not be permitted on any expressway, except on trucks and paths which have been provided for such use, and may not cross any expressway except at designated locations.
 
 97.Agricultural machine
 
-Agriculturalmachines shall not be permitted on any expressway.
+Agricultural machines shall not be permitted on any expressway.
 
 98. Loading
 
-Noperson shall, on any expressway, permit the loading or off-loading of any
+No person shall, on any expressway, permit the loading or off-loading of any
 
-passengeror goods from any motor vehicle except at designated locations.
+passenger or goods from any motor vehicle except at designated locations.
 
 99. Boarding, etc., of vehicles
 
-Noperson shall, on any expressway, board or alight from any motor vehicle except at designated locations.
+No person shall, on any expressway, board or alight from any motor vehicle except at designated locations.
 
 100. Provisions as to weight, etc.
 
-Thefollowing dimensions and weights shall be the maximum permitted for motor vehicles using any expressway - length 18.288 metres;
+The following dimensions and weights shall be the maximum permitted for motor vehicles using any expressway - length 18.288 metres;
 
 width2.591 metres;
 
 height3.115 metres;
 
-singleaxle load 10 tonnes;
+single axle load 10 tonnes;
 
-tandemaxle load 16 tonnes:
+tandem axle load 16 tonnes:
 
-Providedthat the Director of Federal Highways or an officer duly authorised by him, may, when appropriate, grant a permit in writing for the carriage by a motor vehicle or trailer of any specified freight or load which by reason of the nature of the freight or load is incapable of being so placed on the vehicle as to conform to these provisions.
+Provided that the Director of Federal Highways or an officer duly authorised by him, may, when appropriate, grant a permit in writing for the carriage by a motor vehicle or trailer of any specified freight or load which by reason of the nature of the freight or load is incapable of being so placed on the vehicle as to conform to these provisions.
 
 101. Provisions as to length
 
-Motorvehicles exceeding 9.144 metres in length shall be required to carry the following additional lights -
+Motor vehicles exceeding 9.144 metres in length shall be required to carry the following additional lights -
 
 (a) two white lights, not exceeding six watts, which shall be placed on the front, at the extreme off-side and near-side, and at the highest point of the vehicle, so as to indicate to approaching drivers the width and height of the vehicle;
 
@@ -2842,25 +2302,25 @@ Motorvehicles exceeding 9.144 metres in length shall be required to carry the fo
 
 103. Speed
 
-Theminimum speed of any motor vehicle shall be 45 kilometres an hour and the maximum speed 100 kilometres an hour, except where otherwise indicated by a sign as prescribed in Schedule 6 to these Regulations.
+The minimum speed of any motor vehicle shall be 45 kilometres an hour and the maximum speed 100 kilometres an hour, except where otherwise indicated by a sign as prescribed in Schedule 6 to these Regulations.
 
 [Schedule 6.]
 
 104. Stoppage on the expressway
 
-Nomotor vehicle shall stop on any expressway except in the case of an emergency or when signalled to stop by a road marshal, police officer or road traffic officer in uniform and no repairs or servicing of vehicles shall be carried out on the main carriageway of any expressway.
+No motor vehicle shall stop on any expressway except in the case of an emergency or when signalled to stop by a road marshal, police officer or road traffic officer in uniform and no repairs or servicing of vehicles shall be carried out on the main carriageway of any expressway.
 
 105. U-turns, etc.
 
-Nomotor vehicle may enter or leave an expressway, cross the central reserve or perform a U-turn except at locations designated for that purpose.
+No motor vehicle may enter or leave an expressway, cross the central reserve or perform a U-turn except at locations designated for that purpose.
 
 106. Parking
 
-Nomotor vehicle shall be parked on the central reserve of any expressway except in the case of an emergency, a vehicle may be parked on the hard shoulders.
+No motor vehicle shall be parked on the central reserve of any expressway except in the case of an emergency, a vehicle may be parked on the hard shoulders.
 
-### PART XI
+#### PART XI
 
-Miscellaneousmotor traffic regulations
+Miscellaneous motor traffic regulations
 
 107. Marks on vehicles to be renewed as often as necessary
 
@@ -2904,9 +2364,9 @@ Whereunder these Regulations it is required that a motor vehicle or trailer shal
 
 110. Disposal of fees
 
-Feespaid under Parts I to XII of these Regulations shall form part of the Consolidated Revenue Fund of the State in which they are paid:
+Fees paid under Parts I to XII of these Regulations shall form part of the Consolidated Revenue Fund of the State in which they are paid:
 
-Providedthat where a vehicle is removed by a road marshal the revenue shall form part of the Consolidated Fund of the Federation.
+Provided that where a vehicle is removed by a road marshal the revenue shall form part of the Consolidated Fund of the Federation.
 
 111. Provisions relating to exempted bodies
 
@@ -2922,23 +2382,23 @@ Providedthat where a vehicle is removed by a road marshal the revenue shall form
 
 (c) for change of ownership of a vehicle when the new owner is an exempted body and an application for a licence or permit under this regulation shall be accompanied by a certificate signed by a person designated in that behalf by the Director, Motor Vehicle Administration.
 
-(2) Inthis regulation, the expression “exempted body” includes -
+(2) In this regulation, the expression “exempted body” includes -
 
 (a) the Federal Government of Nigeria;
 
-(b) theGovernment of any State of the Federation;
+(b) the Government of any State of the Federation;
 
-(c) anylocal government; and
+(c) any local government; and
 
 (d) any person provided with diplomatic privileges and immunities under the Diplomatic Immunities and Privileges Act and such other persons as may be exempted under the provisions of any other written law.
 
-### PART XII
+#### PART XII
 
-Provisionsrelating to pedestrians and to traffic other than motor traffic
+Provisions relating to pedestrians and to traffic other than motor traffic
 
 112.Provisions relating to vehicles other than motor vehicles
 
-Thedriver, rider or person having control of any vehicle on any highway shall -
+The driver, rider or person having control of any vehicle on any highway shall -
 
 (a) make use of the hand signals prescribed for drivers of motor vehicles specified in Schedule 4 to these Regulations;
 
@@ -2952,7 +2412,7 @@ Thedriver, rider or person having control of any vehicle on any highway shall -
 
 113. Bicycles, pedestrians, animals, etc.
 
-Noperson shall on any highway -
+No person shall on any highway -
 
 (a) ride a bicycle not fitted with two efficient brakes and an efficient bell, horn or other appliance for giving audible warning of approach; or
 
@@ -2984,9 +2444,9 @@ Noperson shall on any highway -
 
 (2) In this Part, “vehicle” includes carriage, wagons, carts, bicycles, handcarts, sledges and trucks, barrows and all other similar machines for the carriage of goods or persons.
 
-### PART XIII
+#### PART XIII
 
-Internationalconvention provisions
+International convention provisions
 
 114. Competent authority
 
@@ -3006,7 +2466,7 @@ A road traffic officer is hereby empowered to carry out in accordance with this 
 
 (1) Any person may apply to the principal licensing officer for an international certificate for a vehicle authorising the use of such vehicle in foreign states or territories which are signatories or have acceded to the International Convention relative to Motor Traffic:
 
-Providedthat no international certificate shall be issued unless the application is accompanied by the certificate referred to in paragraph 1 (a) of regulation 114 of these
+Provided that no international certificate shall be issued unless the application is accompanied by the certificate referred to in paragraph 1 (a) of regulation 114 of these
 
 Regulations.
 
@@ -3034,7 +2494,7 @@ Regulations.
 
 119. International circulation permit
 
-Anyperson making a temporary stay in Nigeria who brings a motor vehicle into Nigeria, may if in possession of -
+Any person making a temporary stay in Nigeria who brings a motor vehicle into Nigeria, may if in possession of -
 
 (a) an international certificate for motor vehicles issued in respect of such motor vehicle in accordance with Articles 3 and 4 of the Convention;
 
@@ -3050,9 +2510,9 @@ Regulations shall be exempted during the period for which the permit is required
 
 121. Issue of international permit
 
-Uponthe receipt by the principal licensing officer of an application duly made in accordance with the provision of regulation 73 of these Regulations for an
+Upon the receipt by the principal licensing officer of an application duly made in accordance with the provision of regulation 73 of these Regulations for an
 
-internationalcirculation permit the principal licensing officer shall, if satisfied that the applicant is making only a temporary stay in Nigeria and that the vehicle in respect of which the application is made has been brought by the applicant into Nigeria -
+international circulation permit the principal licensing officer shall, if satisfied that the applicant is making only a temporary stay in Nigeria and that the vehicle in respect of which the application is made has been brought by the applicant into Nigeria -
 
 (a) issue to the applicant an international circulation permit as in Form International 6;
 
@@ -3066,11 +2526,11 @@ internationalcirculation permit the principal licensing officer shall, if satisf
 
 122. Period which permit is valid
 
-Aninternational circulation permit issued in accordance with these Regulations shall be valid for one year and this period shall be reckoned from the day of issue of the fiscal permit.
+An international circulation permit issued in accordance with these Regulations shall be valid for one year and this period shall be reckoned from the day of issue of the fiscal permit.
 
 123.Production of documents
 
-Whenany person desires to take from Nigeria to a country outside the Federation a vehicle in respect of which an international circulation permit has been issued under these Regulations, he shall produce the fiscal permit to the principal licensing officer or any other officer appointed by him to act in that behalf who shall thereupon stamp the same with an exit visa, and any fiscal permit not so stamped shall have no further validity.
+When any person desires to take from Nigeria to a country outside the Federation a vehicle in respect of which an international circulation permit has been issued under these Regulations, he shall produce the fiscal permit to the principal licensing officer or any other officer appointed by him to act in that behalf who shall thereupon stamp the same with an exit visa, and any fiscal permit not so stamped shall have no further validity.
 
 124. Information given on transfer
 
@@ -3082,21 +2542,21 @@ Whenany person desires to take from Nigeria to a country outside the Federation 
 
 125. Surrender of permit on expiration
 
-Onthe expiration of an international circulation permit the person to whom the permit was issued shall forthwith surrender the same to the principal licensing officer.
+On the expiration of an international circulation permit the person to whom the permit was issued shall forthwith surrender the same to the principal licensing officer.
 
 126. Duplicate
 
-Ifan international circulation permit issued under these Regulations has been lost, destroyed or accidentally defaced, the owner of the vehicle shall apply to the principal licensing officer and upon being satisfied as to such loss, destruction or defacement and upon the surrender of such permit in cases where it has been so defaced he shall cause to be issued a duplicate so marked, and a duplicate so issued shall have the
+If an international circulation permit issued under these Regulations has been lost, destroyed or accidentally defaced, the owner of the vehicle shall apply to the principal licensing officer and upon being satisfied as to such loss, destruction or defacement and upon the surrender of such permit in cases where it has been so defaced he shall cause to be issued a duplicate so marked, and a duplicate so issued shall have the
 
-sameeffect as the original permit.
+same effect as the original permit.
 
 127. Visibility of permit
 
-Theinternational circulation permit shall be required to be carried on the vehicle in like manner as if it were a vehicle licence issued under these Regulations.
+The international circulation permit shall be required to be carried on the vehicle in like manner as if it were a vehicle licence issued under these Regulations.
 
 128.Record of vehicles
 
-Theprincipal licensing officer shall establish and maintain records of all vehicles in respect of which he has issued -
+The principal licensing officer shall establish and maintain records of all vehicles in respect of which he has issued -
 
 (a) an international certificate;
 
@@ -3116,7 +2576,7 @@ Theprincipal licensing officer shall establish and maintain records of all vehic
 
 [Figure12. Schedule 8.]
 
-Providedthat in the case of a motorcycle the sign shall be eighteen centimeters wide and twelve centimeters high and the letters “NGR” shall measure at least eight centimeters high and their strokes a width of at least ten millimetres.
+Provided that in the case of a motorcycle the sign shall be eighteen centimeters wide and twelve centimeters high and the letters “NGR” shall measure at least eight centimeters high and their strokes a width of at least ten millimetres.
 
 (3) If a motor vehicle for which an international certificate or fiscal permit is in force is being driven with a trailer attached, the international sign shall be repeated in a visible position on the back of the trailer or if more than one trailer is attached on the back of the rear trailer.
 
@@ -3126,9 +2586,9 @@ Providedthat in the case of a motorcycle the sign shall be eighteen centimeters 
 
 130. Lighting provision applicable to international signs
 
-Allrequirements of these Regulations in connection with the illumination and
+All requirements of these Regulations in connection with the illumination and
 
-visibilityof the identification marks of motor vehicles and trailers shall apply in all respects to the illumination and visibility of the international signs issued elsewhere than in Nigeria during such time as the motor vehicle is in use in Nigeria.
+visibility of the identification marks of motor vehicles and trailers shall apply in all respects to the illumination and visibility of the international signs issued elsewhere than in Nigeria during such time as the motor vehicle is in use in Nigeria.
 
 131. Application for international driving permit
 
@@ -3138,7 +2598,7 @@ visibilityof the identification marks of motor vehicles and trailers shall apply
 
 132. Issued only to residents in Nigeria
 
-Aninternational driving permit for use outside Nigeria shall only be issued to a person who is ordinarily resident in Nigeria and who holds a valid driving licence issued in Nigeria which shall be required to be produced to the principal licensing officer when an application is being made for the permit.
+An international driving permit for use outside Nigeria shall only be issued to a person who is ordinarily resident in Nigeria and who holds a valid driving licence issued in Nigeria which shall be required to be produced to the principal licensing officer when an application is being made for the permit.
 
 133. Fee and duration
 
@@ -3148,19 +2608,19 @@ Aninternational driving permit for use outside Nigeria shall only be issued to a
 
 134. Permit not transferable
 
-Aninternational driving permit shall not be transferable.
+An international driving permit shall not be transferable.
 
 135.Exemption in Nigeria to holder of permit issued elsewhere
 
 (1) The holder of an international driving permit issued elsewhere other than in Nigeria under the Convention shall, subject to the conditions of the Convention, be exempted from any requirement to hold a valid driving licence under these Regulations during such time as the international driving permit remains in force:
 
-Providedthat the holder of such permit shall only be entitled to drive in Nigeria a motor vehicle of the category or categories in respect of which his international driving permit was issued.
+Provided that the holder of such permit shall only be entitled to drive in Nigeria a motor vehicle of the category or categories in respect of which his international driving permit was issued.
 
 (2) The holder of an international driving permit issued elsewhere other than in Nigeria shall produce such permit on arrival in Nigeria to the nearest licensing authority and on demand permit the road marshal, a police officer, road traffic officer or person authorised by the principal licensing officer to examine the permit.
 
 136. Register of permit
 
-Theprincipal licensing officer shall keep a register of all international driving permits issued by him and of all international driving permits being used in Nigeria which have been issued in a foreign state or territory.
+The principal licensing officer shall keep a register of all international driving permits issued by him and of all international driving permits being used in Nigeria which have been issued in a foreign state or territory.
 
 137. Power of court in relations to permits
 
@@ -3168,7 +2628,7 @@ Theprincipal licensing officer shall keep a register of all international drivin
 
 (2) If a person holding a valid international driving permit issued in a foreign state or territory is convicted before a court for an offence in connection with the driving of a motor vehicle, the court may, in addition to any other penalty to which the person may be liable, make an order depriving the person of his right to drive in any part of Nigeria and shall cause to be endorsed on his permit the particulars of the order.
 
-### PART XIV
+#### PART XIV
 
 General
 
@@ -3202,9 +2662,9 @@ General
 
 141. Offences in relation to licence, etc.
 
-Anyperson who fails to comply with or acts in contravention of any condition
+Any person who fails to comply with or acts in contravention of any condition
 
-attachedto any licence or permit issued under these Regulations is guilty of an offence.
+attached to any licence or permit issued under these Regulations is guilty of an offence.
 
 142. Offences against these Regulations
 
@@ -3242,23 +2702,23 @@ attachedto any licence or permit issued under these Regulations is guilty of an 
 
 145. Amendments, etc.
 
-(1) The Director of the Commission may amend the provisions of these Regulationsby notice in the Gazette.
+(1) The Director of the Commission may amend the provisions of these Regulations by notice in the Gazette.
 
 (2) Where a provision of these Regulations is inconsistent with that of any other road traffic regulations existing in any State of the Federation, the provisions of these Regulations shall, to the extent of its inconsistency, prevail and the provisions of the other regulations shall to the extent, be void.
 
 146. Interpretation
 
-Inthese Regulations, unless the context otherwise requires -
+In these Regulations, unless the context otherwise requires -
 
-“agriculturaland track-laying machines” mean industrial or track propelled vehicles which are used only for the purpose of hauling the produce timber or mineral of agricultural land, timber forest or mine and are registered as such under regulation 3 of these Regulations;
+“agricultural and track-laying machines” mean industrial or track propelled vehicles which are used only for the purpose of hauling the produce timber or mineral of agricultural land, timber forest or mine and are registered as such under regulation 3 of these Regulations;
 
-“articulatedvehicle” means a motor vehicle with a trailer drawn which is so
+“articulated vehicle” means a motor vehicle with a trailer drawn which is so
 
-constructedand by partial super position attached to the motor vehicle that a substantial part of the weight of the trailer is borne by the motor vehicle;
+constructed and by partial super position attached to the motor vehicle that a substantial part of the weight of the trailer is borne by the motor vehicle;
 
-“CentralMotor Registry” means the Motor Registry to be established by the States of the Federation, Federal Capital Territory, Abuja and the Commission for the purpose of these Regulations;
+“Central Motor Registry” means the Motor Registry to be established by the States of the Federation, Federal Capital Territory, Abuja and the Commission for the purpose of these Regulations;
 
-“commercialvehicle” includes a motorcycle for hire, a hackney carriage, stage carriage, a prime mover, recovery vehicle, draw-bar-trailer or articulated vehicle and any motor vehicle primarily designed for the carriage of goods and fare-paying passengers;
+“commercial vehicle” includes a motorcycle for hire, a hackney carriage, stage carriage, a prime mover, recovery vehicle, draw-bar-trailer or articulated vehicle and any motor vehicle primarily designed for the carriage of goods and fare-paying passengers;
 
 “Commission”means the Federal Road Safety Commission;
 
@@ -3266,7 +2726,7 @@ constructedand by partial super position attached to the motor vehicle that a su
 
 “Director,Motor Vehicle Administration” means an officer appointed for the purpose of carrying out the provision of these Regulations;
 
-“Directorof the Commission” means the Chief Executive of the Commission;
+“Director of the Commission” means the Chief Executive of the Commission;
 
 “expressway”means any part of the highway not being a single carriage way declared by order to be an expressway by the Federal Ministry of Works and Housing;
 
@@ -3274,23 +2734,23 @@ constructedand by partial super position attached to the motor vehicle that a su
 
 “highway”includes any roadway to which the public has access;
 
-“licensingauthority” means a motor licensing authority or licensing officer appointed under these Regulations;
+“licensing authority” means a motor licensing authority or licensing officer appointed under these Regulations;
 
-“mechanicalworkshop” includes any workshop which engages in the repairs and maintenance of motor vehicles or motorcycles, auto-electrical, panel-beating/spray, wheel alignment and balancing workshops;
+“mechanical workshop” includes any workshop which engages in the repairs and maintenance of motor vehicles or motorcycles, auto-electrical, panel-beating/spray, wheel alignment and balancing workshops;
 
-“motorvehicle mechanic” includes a person who engages in the repairs and
+“motor vehicle mechanic” includes a person who engages in the repairs and
 
-maintenanceof motor vehicles, auto-electrician, panel-beater, etc.;
+maintenance of motor vehicles, auto-electrician, panel-beater, etc.;
 
-“motorvehicle dealer” means a person who engages in the sale and distribution of vehicles;
+“motor vehicle dealer” means a person who engages in the sale and distribution of vehicles;
 
 “motorcycle”means a motor vehicle designed to travel on not more than two wheels, where any part of the motive power is provided by an internal combustion engine and includes a combination of motorcycle and a sidecar;
 
 “near-side”or right-side means the side nearest to the shoulder of the road;
 
-“overalllength” means the overall length of a vehicle exclusive of the starting handle, if any;
+“overall length” means the overall length of a vehicle exclusive of the starting handle, if any;
 
-“overallwidth” means the width measured between parallelled planes passing through the extreme projecting points of a vehicle exclusive of any driving mirror;
+“overall width” means the width measured between parallelled planes passing through the extreme projecting points of a vehicle exclusive of any driving mirror;
 
 “omnibus”means a vehicle approved and so designated by the Director, Motor Vehicle Administration in any of the States of the Federation and the Federal Capital Territory as capable of carrying a load of not less than 762 kilograms and constructed and designed for the sole purpose of carrying passengers and their hand luggage and registered as such under regulation 3 of these Regulations;
 
@@ -3304,29 +2764,29 @@ maintenanceof motor vehicles, auto-electrician, panel-beater, etc.;
 
 (ii) where the rear axle is the only steering axle, through the centre point of the middle axles;
 
-(c) in the case of a motor vehicle (whether having two or three axles) where all the axles are steering axles, and in the case of a motor vehicle having four or more axles, through a point situated on the longitudinal axis of the vehicle and such that a line drawn from it at right angle to that axis will pass  through the centre of the minimum turning circle of the vehicle;
+(c) in the case of a motor vehicle (whether having two or three axles) where all the axles are steering axles, and in the case of a motor vehicle having four or more axles, through a point situated on the longitudinal axis of the vehicle and such that a line drawn from it at right angle to that axis will pass through the centre of the minimum turning circle of the vehicle;
 
-“pedestriancrossing” means a section of the highway clearly defined by conspicuous marking and declared to be a pedestrian crossing by the Commission, Director, Federal Highways or State Director of Engineering or any local government authority Supervisory Counsellor of Works;
+“pedestrian crossing” means a section of the highway clearly defined by conspicuous marking and declared to be a pedestrian crossing by the Commission, Director, Federal Highways or State Director of Engineering or any local government authority Supervisory Counsellor of Works;
 
-“principallicensing officer” means an officer appointed as such in the State, the Federal Capital Territory, Abuja and the Commission for the purposes of these Regulations;
+“principal licensing officer” means an officer appointed as such in the State, the Federal Capital Territory, Abuja and the Commission for the purposes of these Regulations;
 
-“roadtraffic officer” means an officer appointed as such to assist the Director, Motor
+“road traffic officer” means an officer appointed as such to assist the Director, Motor
 
-VehicleAdministration in the discharge of his functions;
+Vehicle Administration in the discharge of his functions;
 
-“routecommander” includes for the purpose of these Regulations an officer appointed as such to assist the Director of the Commission in the discharge of his functions and also includes all officers of the Corps and road marshals;
+“route commander” includes for the purpose of these Regulations an officer appointed as such to assist the Director of the Commission in the discharge of his functions and also includes all officers of the Corps and road marshals;
 
-“registrationbook” means the registration book issued under regulation 7 of these Regulations;
+“registration book” means the registration book issued under regulation 7 of these Regulations;
 
-“StateDirectorate of Motor Vehicle Administration” means the body in charge of all matters pertaining to motor vehicles’ registration, licensing of vehicles and matters pertaining to road traffic generally;
+“State Directorate of Motor Vehicle Administration” means the body in charge of all matters pertaining to motor vehicles’ registration, licensing of vehicles and matters pertaining to road traffic generally;
 
-“spareparts dealer” means any person who engages in the sale and distribution of motor vehicle spare parts;
+“spare parts dealer” means any person who engages in the sale and distribution of motor vehicle spare parts;
 
 “taxi”means any motor vehicle designed or constructed to carry not more than seven persons, used or intended to be used for carrying passengers for hire or reward under a contract expressed or implied for the use of the vehicle as a whole at or for a fixed or agreed rate or sum;
 
 “tractor”means a vehicle which is constructed and used on a highway solely for haulage and not for the purpose of carrying or having super-imposed upon it any load except such as may be necessary for its propulsion or equipment;
 
-“tradelicence” means a licence issued to a dealer who engages in sales or distribution of vehicles spare parts and also includes licenses issued to mechanical workshops and motor vehicle mechanics;
+“trade licence” means a licence issued to a dealer who engages in sales or distribution of vehicles spare parts and also includes licenses issued to mechanical workshops and motor vehicle mechanics;
 
 “trailer”means a vehicle drawn by any motor vehicle but does not include a sidecar attached to a motorcycle or plant and machinery used for the construction or maintenance of roads and bridges;
 
@@ -3336,13 +2796,13 @@ VehicleAdministration in the discharge of his functions;
 
 147. Citation
 
-TheseRegulations may be cited as the National Road Traffic Regulations 1997.
+These Regulations may be cited as the National Road Traffic Regulations 1997.
 
-NATIONALROAD TRAFFIC REGULATIONS S.I 20 2004
+NATIONAL ROAD TRAFFIC REGULATIONS S.I 20 2004
 
-NATIONALROAD TRAFFIC REGULATIONS, 2001
+### NATIONAL ROAD TRAFFIC REGULATIONS, 2001
 
-ARRANGEMENTOF SECTION
+#### Arrangement of Section
 
 ### Part1: REGISTRATION OF VEHICLES
 
@@ -3366,7 +2826,7 @@ ARRANGEMENTOF SECTION
 
 10. Appeal
 
-### PARTII - LICENCES FOR VEHICLES
+#### PART II - LICENCES FOR VEHICLES
 
 11. Issuance
 
@@ -3384,17 +2844,17 @@ ARRANGEMENTOF SECTION
 
 18. Licence on change of vehicle classification
 
-### PARTIII – SPECIAL TRADE LICENCE
+##### PART III – SPECIAL TRADE LICENCE
 
 19. Special trade licence
 
 20. Establishment and registration of driving schools
 
-### PARTIV – IDENTIFICATION MARK
+##### PART IV – IDENTIFICATION MARK
 
 21. Number plates, etc
 
-### PARTV – DRIVER’S LICENCE
+##### PART V – DRIVER’S LICENCE
 
 22. Classes of licence
 
@@ -3420,7 +2880,7 @@ ARRANGEMENTOF SECTION
 
 33. report of convictions to Central Motor Registry.
 
-### PARTVI – TAXIS, STAGE CARRIAGES, OMNIBUSES AND MOTOR CYCLE
+##### PART VI – TAXIS, STAGE CARRIAGES, OMNIBUSES AND MOTOR CYCLE
 
 FOR HIRE
 
@@ -3460,7 +2920,7 @@ FOR HIRE
 
 51. Passenger manifest.
 
-### PARTVII – USE AND CONSTRUCTION
+##### PART VII – USE AND CONSTRUCTION
 
 52. General conditions for use of motor vehicle
 
@@ -3516,7 +2976,7 @@ FOR HIRE
 
 78. breach of Regulations.
 
-### PARTVIII – DRIVING
+##### PART VIII – DRIVING
 
 79. Driving speed limit, etc
 
@@ -3532,7 +2992,7 @@ FOR HIRE
 
 85. Punishment for contravention
 
-### PARTIX – REMOVAL OF VEHICLE
+##### PART IX – REMOVAL OF VEHICLE
 
 86. Removal of vehicles from highways
 
@@ -3542,13 +3002,13 @@ FOR HIRE
 
 89. Failure to reclaim vehicle
 
-### PARTX - SPECIAL PROVISIONS RELATING TO THE DRIVING OF
+##### PART X - SPECIAL PROVISIONS RELATING TO THE DRIVING OF
 
 VEHICLES
 
 90. Maximum hours of driving
 
-### PARTXI – SPECIAL PROVISIONS RELATING TO EXPRESSWAY
+##### PART XI – SPECIAL PROVISIONS RELATING TO EXPRESSWAY
 
 91. Prohibition of animal on expressway
 
@@ -3584,15 +3044,15 @@ VEHICLES
 
 106.Provisions relating to exempted bodies
 
-### PARTXIII – PROVISIONS RELATING TO PEDESTRIANS AND TRAFFIC
+#### PART XIII – PROVISIONS RELATING TO PEDESTRIANS AND TRAFFIC
 
-OTHERTHAN MOTOR TRAFFIC
+OTHER THAN MOTOR TRAFFIC
 
 107.Provisions relating to traffic other than motor vehicles
 
 108.Bicycles, pedestrians, animals, etc
 
-### PARTXIV – GENERAL
+#### PART XIV – GENERAL
 
 109. Exemption of vehicles and plant used in construction and fire engine, etc
 
@@ -3618,7 +3078,7 @@ OTHERTHAN MOTOR TRAFFIC
 
 120. Citation
 
-SCHEDULES
+#### Schedules
 
 SCHEDULES 1
 
@@ -3734,19 +3194,19 @@ SCHEDULE 14
 
 FEDERAL ROAD
 
-SAFETYCOMMISSION ACT
+SAFETY COMMISSION ACT
 
 (CAP141 LFN)
 
-NationalRoad Traffic Regulations, 2004
+National Road Traffic Regulations, 2004
 
 Commencement: 12th January 2004
 
-Inexercise of the powers conferred on it by section 5 of the Federal Road Safety Commission Act, as amended and of all other powers enabling it in that behalf, the Commission hereby makes the following Regulations:
+In exercise of the powers conferred on it by section 5 of the Federal Road Safety Commission Act, as amended and of all other powers enabling it in that behalf, the Commission hereby makes the following Regulations:
 
-### PART1 – REGISTRATION OF VEHICLE
+##### PART 1 – REGISTRATION OF VEHICLE
 
-1  (1) Any person applying to register a vehicle shall submit to the Authority an application for registration duly completed as in Form MVA 1 specified in Schedule 1 of these Regulations and pay to the Authority the fees as may be prescribed and published by the Joint Tax Board from time to time.
+1 (1) Any person applying to register a vehicle shall submit to the Authority an application for registration duly completed as in Form MVA 1 specified in Schedule 1 of these Regulations and pay to the Authority the fees as may be prescribed and published by the Joint Tax Board from time to time.
 
 (2) An application to register a vehicle shall be accompanied by -
 
@@ -3774,13 +3234,13 @@ identification number provided it was previously registered. Where it was regist
 
 (4) If any person applies for a special identification number/mark in respect of a vehicle used by an exempted body, the Authority may, with the approval of the Principal Licensing Officer and on payment to the Authority of the prescribed fee, assign to the vehicle the special identification number /mark for which the application has been made:
 
-Providedthat the number plates shall be in the series controlled by the Authority or specially permitted by the Authority.
+Provided that the number plates shall be in the series controlled by the Authority or specially permitted by the Authority.
 
 (5) Any person who wishes to register his vehicle in a code that is not in the series of codes being issued at the time but is in the control of the Central Motor Registry, shall apply to the Authority for “Out of Series Registration” The Authority shall approve as it deems fit and the vehicle shall be so registered on the payment of the prescribed fee.
 
 (6) Any person who wishes to register a vehicle with special or fancy number shall apply to the Authority giving details of his fancy”
 
-Providedthe special or fancy number shall not exceed eight digits made up of alphabets, numerals or a combination of both. The Authority shall approve as deemed fit and the vehicle shall be so registered on the payment of the prescribed fee.
+Provided the special or fancy number shall not exceed eight digits made up of alphabets, numerals or a combination of both. The Authority shall approve as deemed fit and the vehicle shall be so registered on the payment of the prescribed fee.
 
 (7) Any person who wishes to transfer the out of series or fancy number plates of any vehicle to another shall obtain a police clearance and attach same to his application to the Authority who may approve as deemed fit upon payment of the prescribed fee provided that the Authority shall be that of the State of last registration
 
@@ -3872,7 +3332,7 @@ Regulations shall be issued by the Authority to the owner of a vehicle upon the 
 
 (3) Any driver who fails to comply with the provisions of paragraph (2) of this regulation commits an offence and shall be liable on conviction to a fine not exceeding N1,000 or to imprisonment for a term of six months or both:
 
-Providedthat the provisions of this paragraph shall not apply to a person who has –
+Provided that the provisions of this paragraph shall not apply to a person who has –
 
 (a) lost the registration book and applied for a replacement ; or
 
@@ -3926,9 +3386,9 @@ furnished in pursuance of these Regulations at the Central Motor Registry and sh
 
 Commits an offence and shall be liable on conviction to a fine of N1,000 or imprisonment for a term of 6 months or to both such fine and imprisonment.
 
-10     Any person who has been refused registration of a vehicle in accordance with these Regulations may appear to a Magistrate Court which may after hearing both parties give such directions as it may deem fit under the circumstances.
+10 Any person who has been refused registration of a vehicle in accordance with these Regulations may appear to a Magistrate Court which may after hearing both parties give such directions as it may deem fit under the circumstances.
 
-### PARTII – LICENCES FOR VEHICLE
+##### PART II – LICENCES FOR VEHICLE
 
 11. Subject to the provisions of these Regulations, the Authority may issue a vehicle licence for a period of twelve or six months a in Form MVA.8 specified in schedule 1 of these Regulations upon the payment of the fees as may be prescribed by the Joint Tax Board and subject to the production of a registration book, current certificate of insurance and certificate of road-worthiness.
 
@@ -3976,7 +3436,7 @@ counterfoil thereof shall be surrendered to the Authority which shall thereafter
 
 (c) All other vehicles (except when placed on or adjacent to the windscreen as hereinafter provided) on the near side of the vehicle facing toward the near side of the road and not less than one metre nor more than two metres from the ground level and placed as near to the front seat as is practicable:
 
-Providedthat in the case of a vehicle fitted with a front glass windscreen extending across the vehicle, to the near lower corner of the glass of such windscreen or in such other manner so as to be clearly visible from the front at all times by daylight whether such vehicle is moving or stationary; and in the event of the licence being carried actually upon a glass portion of the vehicle and otherwise complying with these Regulations the obligation that the licence shall be carried in a weather-proof holder with a transparent cover shall not apply.
+Provided that in the case of a vehicle fitted with a front glass windscreen extending across the vehicle, to the near lower corner of the glass of such windscreen or in such other manner so as to be clearly visible from the front at all times by daylight whether such vehicle is moving or stationary; and in the event of the licence being carried actually upon a glass portion of the vehicle and otherwise complying with these Regulations the obligation that the licence shall be carried in a weather-proof holder with a transparent cover shall not apply.
 
 (3) The licence shall be placed and carried (except when placed on or adjacent to the windscreen as hereinbefore provided) so as to be clearly visible at all times by daylight to a person standing at the near side of the vehicle, whether such vehicle is moving or stationary.
 
@@ -4014,7 +3474,7 @@ made to the former owner of the vehicle for the unexpired duration of the licenc
 
 ### PARTiii – SPECIAL TRADE LICENCE
 
-19.(1)Aspecial trade licence specified in Form MVA 10A Schedule 1 of these Regulations, may be issued by the Authority to a dealer on payment of the prescribed fee and the licence shall be so stamped indicating the type of trade licence.
+19.(1)A special trade licence specified in Form MVA 10A Schedule 1 of these Regulations, may be issued by the Authority to a dealer on payment of the prescribed fee and the licence shall be so stamped indicating the type of trade licence.
 
 (2) Before a special trade licence can be issued the applicant must furnish the Authority with his data a prescribed in Form MVA 10 in Schedule 1.
 
@@ -4082,7 +3542,7 @@ these Regulation
 
 accordance with paragraph (1) of this regulation
 
-### PARTIV – NUMBER PLATES
+#### PART IV – NUMBER PLATES
 
 21 (1) The identification number plates carried by a motor vehicle or articulated vehicle shall be displayed on two plates for a motor vehicle, and three plates for an articulated vehicle and shall conform, as to lettering, numbering and otherwise with the provisions set out in figures 1-11 of Schedule 5 of these Regulations.
 
@@ -4180,7 +3640,7 @@ Joint Tax Board (JTB) from time to time.
 
 (19) There shall be proof of ownership certificate for all registered vehicles the format of which shall be as in Form MVA 9 of Schedule 1 or as may be determined by the Commission from time to time.
 
-### PARTV- DRIVER’S LICENCE
+#### PART V - DRIVER’S LICENCE
 
 22. (1) Licences or learners’ permit to drive motor vehicle shall be in one or more of the following classes -
 
@@ -4202,7 +3662,7 @@ Joint Tax Board (JTB) from time to time.
 
 (j) Class J - special, for physically handicapped persons:
 
-Providedthat a person may be authorized to have a combination of two or more of the Classes, howsoever that none of them shall overlap
+Provided that a person may be authorized to have a combination of two or more of the Classes, howsoever that none of them shall overlap
 
 (2) An applicant for a fresh driver’s licence shall furnish evidence of training at an approved driving school and a learner’s permit and shall be accompanied with a certificate of visual acquity test and general medical fitness test as prescribed in Regulation 24(6)
 
@@ -4228,9 +3688,9 @@ schedule 1 of these Regulations.
 
 24. (1) The Authority shall, before issuing a licence, require the applicant to pass a driving test to show that he is capable of fully controlling a motor vehicle of the type and group(s) for which he has applied:
 
-Providedthat this provision shall not apply to applicant for renewal except as
+Provided that this provision shall not apply to applicant for renewal except as
 
-providedin Regulation 22 (7)
+provided in Regulation 22 (7)
 
 (2) Where the holder of a current driver’s licence wishes to change to another class or group, he shall be tested on the proposed category or categories of vehicles and shall attach the results of such test(s) as well as the previous licence to his application to the Authority and the Authority may issue him the new class or group on the payment of the prescribed fee.
 
@@ -4300,7 +3760,7 @@ learner’s permit –
 
 (a) fails to take a driving test before the expiration of his third permit; or
 
-(c) takes a test and fails, He shall, upon obtaining another learner’s permit be entitled to be tested but not before  the expiration of one calendar month from the date of the previous test
+(c) takes a test and fails, He shall, upon obtaining another learner’s permit be entitled to be tested but not before the expiration of one calendar month from the date of the previous test
 
 28. When a person has passed a driving test, he shall be issued with a certificate stating the group of licence he is qualified to receive
 
@@ -4348,7 +3808,7 @@ such replacement licence
 
 33. Where a licensed driver is convicted of any offece by a court under the Act or these Regulations the court may, depending on the nature and gravity of the offence, suspend or bar the driver from holding a driver’s licence and such conviction shall be reported to the Central Motor Registry by the appropriate authority.
 
-### PARTVI – TAXIS, STAGE CARRIAGES, OMNIBUSES AND MOTOR CYCLE
+#### PART VI – TAXIS, STAGE CARRIAGES, OMNIBUSES AND MOTOR CYCLE
 
 FOR HIRE
 
@@ -4616,7 +4076,7 @@ omnibus --
 
 (8) Any person who contravenes any regulation under this Part commits an offence and shall be liable on conviction to fine of N2,000 or to imprisonment for six months.
 
-### PARTVII – USE AND CONSTRUCTION
+##### PART VII – USE AND CONSTRUCTION
 
 52. No person shall cause, permit or drive a motor vehicle or trailer on any
 
@@ -4628,13 +4088,13 @@ highway unless the conditions set out in this Part are complied with ---
 
 (c) the overhang of any motor vehicle or trailer shall not exceed 0.291 of the overall length of the chassis.
 
-Providedthat the provisions of this paragraph shall not apply to an omnibus
+Provided that the provisions of this paragraph shall not apply to an omnibus
 
 (d) no load may protrude more than 0.914 metres beyond the front elevation of a motor vehicle or trailer or more than 1.829 metres beyond the rear elevation of the vehicle or more than 0.76 metres beyond either side or the vehicle, and where the load projects more than 1.219 metres behind the rear elevation of such vehicle, a red flag shall be fixed by day to the extreme end of the load and a red lamp by night in a similar position and the flag or lamp shall be clearly visible from the rear.
 
 (e) the height from the ground level of any vehicle or trailer with any freight or load placed thereon shall not at any point exceed 3.353 metres:
 
-providedthat where the freight or load is entirely composed of seed cotton, or cotton lint, foams and plastic the height of such freight or load from the ground level may be increased to 3.810 metres;
+provided that where the freight or load is entirely composed of seed cotton, or cotton lint, foams and plastic the height of such freight or load from the ground level may be increased to 3.810 metres;
 
 (f) the freight or load on any motor vehicle shall be carried in such a manner as not to render the freight or load or any part thereof insecure when the motor vehicle or trailer is in motion.
 
@@ -4680,7 +4140,7 @@ and shall conform with the specifications set out in Schedule 13 of these Regula
 
 54 (1)A motor vehicle shall be equipped with two entirely independent and efficient braking systems, or with one efficient braking system having two independent means of operation, in either case designed, constructed or maintained that the failure of any single portion of the braking system shall not, even under the most adverse conditions, prevent the brakes on two wheels or, in the case of a vehicle having less than four wheels, on one wheel, from operating effectively so as either to hold such wheels from revolving or to have the same effect in stopping the motor vehicle as if such wheels were so held:
 
-Providedthat in case of a single braking system two means of operation shall not be deemed not to be independent solely by reason of the fact that they are connected either directly or indirectly with the same cross shaft.
+Provided that in case of a single braking system two means of operation shall not be deemed not to be independent solely by reason of the fact that they are connected either directly or indirectly with the same cross shaft.
 
 (2) In the case of a motor vehicle having more than three wheels and equipped with two independent braking systems each system shall be so constructed, designed and maintained that if it acts (either directly or indirectly) on two wheels it shall act on two wheels on the same axle.
 
@@ -4702,7 +4162,7 @@ Providedthat in case of a single braking system two means of operation shall not
 
 (2) All motor vehicles and trailers between sunset and sunrise shall be required to carry lighted lamps which shall be electric or other kind of light approved for the purpose by either the appropriate authority and no other light of any colour other than those which are laid down in these Regulations shall be exhibited on any vehicle without the express permission in writing of the appropriate authority:
 
-providedthat all illuminated mascots, if fitted as a standard fitting, may be retained and illuminated direction indicators may be used.
+provided that all illuminated mascots, if fitted as a standard fitting, may be retained and illuminated direction indicators may be used.
 
 (3)The lamps referred to in paragraph (2) of this regulation shall be placed as follows –
 
@@ -4722,7 +4182,7 @@ center of the lamp from the extreme outside point of the vehicle on its appropri
 
 (g) motor vehicles shall carry two yellow stop lights which shall be illuminated whenever the foot brake of a vehicle is engaged and shall be placed at the back of the vehicle;
 
-providedthat a motor cycle with or without a side car shall carry only one such stop light.
+provided that a motor cycle with or without a side car shall carry only one such stop light.
 
 (h) when a trailer is attached to a motor vehicle sub-paragraphs (b), (e) and (g) of this paragraph shall also apply to the trailer
 
@@ -4774,7 +4234,7 @@ steering air bag installed to prevent head injury to the driver in case of an ac
 
 these Regulations determine the commencement date for the use of the steering air bag under these Regulations.
 
-61. (1)A motor vehicle, including motor cycle and semi- trailer, shall be equipped with suitable free acting or efficient springs, and these springs, and these springs shall be kept at all times in proper alignment or properly secured to the axle or to the frame of the vehicle so that no undue lateral movement is allowed
+61. (1)A motor vehicle, including motor cycle and semi-trailer, shall be equipped with suitable free acting or efficient springs, and these springs, and these springs shall be kept at all times in proper alignment or properly secured to the axle or to the frame of the vehicle so that no undue lateral movement is allowed
 
 (2) In this regulation, “motor vehicle” includes vehicles with air or hydraulic suspensions.
 
@@ -4814,19 +4274,19 @@ these Regulations determine the commencement date for the use of the steering ai
 
 (b) the three or four wheeled semi-trailer exceeding 0.508 tonnes net weight or two wheeled trailer exceeding 0.254 tonnes net weight shall have a brake in good working condition which shall be operated from the cab of the motor vehicle and which when applied shall cause two of the wheels of the trailer on the same axle to be so held that the wheels shall be effectually prevented form revolving, or shall have the same effect in stopping the trailer as if such wheels were so held;
 
-Providedthat this paragraph shall not apply where a trailer is drawn only by a tractor;
+Provided that this paragraph shall not apply where a trailer is drawn only by a tractor;
 
 (c) the gross weight of a two or three wheeled trailer shall not exceed four tonnes and the gross weight of a four wheeled trailer shall not exceed ten tonnes on each single axle;
 
 (d) not more than ten tonnes shall be carried on any single axle or sixteen tonnes on a tandem axle of a trailer:
 
-Providedthat the appropriate authority may by consent in writing, and subject to any condition which he may impose, exempt a particular trailer from these provisions and may authorize the Vehicle Inspection Officer to given such consent in writing.
+Provided that the appropriate authority may by consent in writing, and subject to any condition which he may impose, exempt a particular trailer from these provisions and may authorize the Vehicle Inspection Officer to given such consent in writing.
 
 (e) the wheel base of any trailer having an axle weight of six tonnes or over shall not be less than 3.048 metres between axle centers;
 
 (f) not more than one passenger may be carried or be permitted to be carried in a trailer:
 
-providedthat the Vehicle Inspection Officer may by consent in writing, and subject to any conditions which he may impose, exempt a particular trailer from this provision.
+provided that the Vehicle Inspection Officer may by consent in writing, and subject to any conditions which he may impose, exempt a particular trailer from this provision.
 
 71. No motor vehicle shall be registered or driven on any public road if the
 
@@ -4902,7 +4362,7 @@ and --
 
 78. No person shall drive, take charge, cause or permit to be driven a motor vehicle or trailer on any highway as to contravene or breach the provisions of these Regulations.
 
-### PARTVIII – DRIVING
+##### PART VIII – DRIVING
 
 79. A person driving or in control of a motor vehicle on any highway
 
@@ -4996,7 +4456,7 @@ vehicle or trailer drawn thereby to remain at rest on a road in such a position 
 
 (2) The driver of a vehicle shall take precaution when approaching a pedestrian or zebra crossing.
 
-### PARTIX – REMOVAL OF VEHICLES
+##### PART IX – REMOVAL OF VEHICLES
 
 86. (1) Where a vehicle is stationary as to constitute obstruction on a highway the appropriate authority may, subject to paragraph (3) of this regulation, cause the vehicle to be removed where ---
 
@@ -5066,9 +4526,9 @@ Commission or any other appropriate authority pursuant to paragraph (1) of this 
 
 Territory,having the requisite jurisdiction.
 
-“Removedvehicle” means a vehicle removed pursuant to regulation 91;
+“Removed vehicle” means a vehicle removed pursuant to regulation 91;
 
-“RemovedVehicle Park” means places where vehicles removed pursuant to
+“Removed Vehicle Park” means places where vehicles removed pursuant to
 
 regulation91 are kept;
 
@@ -5076,7 +4536,7 @@ regulation91 are kept;
 
 contents therein.
 
-### PARTX – SPECIAL PROVISIONS RELATING TO THE DRIVING VEHICLES
+##### PART X – SPECIAL PROVISIONS RELATING TO THE DRIVING VEHICLES
 
 90. (1) No person shall drive, cause or permit any person employed by him to drive any vehicle
 
@@ -5096,7 +4556,7 @@ contents therein.
 
 (4) Any person who acts in contravention of this regulation commits an offence and is liable on conviction to a fine of N2,000
 
-### PARTXI – SPECIAL PROVISIONS RELATING TO EXPRESSWAY
+##### PART XI – SPECIAL PROVISIONS RELATING TO EXPRESSWAY
 
 91. No person shall on any expressway permit --
 
@@ -5122,11 +4582,11 @@ Width.. .. .. 2.591 metres
 
 Height.. .. .. 3.25 metres,
 
-Singleaxle load .. .. .. 10 tonnes,
+Single axle load .. .. .. 10 tonnes,
 
-Tandemaxle load .. .. .. 16 tonnes,
+Tandem axle load .. .. .. 16 tonnes,
 
-Providedthat the appropriate authority may when necessary, permit in writing for the carriage by a motor vehicle or trailer of any specified freight or load which by reason of the nature of the freight or load is incapable of being so placed on the vehicle as to conform to this regulation.
+Provided that the appropriate authority may when necessary, permit in writing for the carriage by a motor vehicle or trailer of any specified freight or load which by reason of the nature of the freight or load is incapable of being so placed on the vehicle as to conform to this regulation.
 
 97. Motor vehicles exceeding 9.144 metres in length shall be required to carry the following additional lights --
 
@@ -5220,7 +4680,7 @@ accident scene and ensure traffic is controlled adequately
 
 (d) Any person provided with diplomatic privileges and immunities under the exempted under the provisions of any other written law.
 
-### PARTXIII – PROVISIONS RELATING TO PEDESTRIANS AND TRAFFIC OGGCER THAN MOTOR TRAFFIC .
+##### PART XIII – PROVISIONS RELATING TO PEDESTRIANS AND TRAFFIC OGGCER THAN MOTOR TRAFFIC .
 
 107. The driver , rider or person having control of any vehicle or\n any highway shall ----
 
@@ -5278,7 +4738,7 @@ animal which may be attached to same; or
 
 (2) In this part “Vehicle “ includes carriages, wagons, carts, bicycles, handcarts, sledges, trucks, barrows and all other machines for the carriage of goods or persons.
 
-### PARTXIV- GENERAL
+##### PART XIV - GENERAL
 
 109 (1) These Regulations in so far as they relate to the licensing of a motor vehicle or trailer shall not apply to motor vehicles exclusively designed for use, or to plants used for the maintenance of roads or bridges, or to fire engines or trailer pumps.
 
@@ -5354,63 +4814,63 @@ State of the Federation and the Federal Capital Territory, is inconsistent with 
 
 “Act”means the Federal Road Safety omission Act as amended;
 
-“agriculturaland track laying machines” means an industrial or track propelled vehicle which is used for the purpose of hauling produce, timber or mineral or agricultural land, timber forest or mine and registered as such under regulation 3 of these Regulations;
+“agricultural and track laying machines” means an industrial or track propelled vehicle which is used for the purpose of hauling produce, timber or mineral or agricultural land, timber forest or mine and registered as such under regulation 3 of these Regulations;
 
-“appropriateauthority” includes the Police, Commission, Licensing
+“appropriate authority” includes the Police, Commission, Licensing
 
 Authorities,Vehicle Inspection Officer, Director, Federal Highways, Director of Engineering of the States, Local Government Supervisory Concilors of works, Security Agencies, etc.
 
-“articulatedvehicle” means a motor vehicle with a trailer drawn which is so
+“articulated vehicle” means a motor vehicle with a trailer drawn which is so
 
-constructedand by partial super imposition attached to the motor vehicle that a substantial part of the weight of the trailer is borne by the motor vehicle;
+constructed and by partial super imposition attached to the motor vehicle that a substantial part of the weight of the trailer is borne by the motor vehicle;
 
 “authority”includes motor licensing authority of the States and the Federal
 
-CapitalTerritory, Abuja;
+Capital Territory, Abuja;
 
-“Centralmotor registry” means the Motor Registry established by the States of the Federation, Federal Capital Territory, and includes the National Data Bank established by the Commission for the purpose of these Regulations;
+“Central motor registry” means the Motor Registry established by the States of the Federation, Federal Capital Territory, and includes the National Data Bank established by the Commission for the purpose of these Regulations;
 
-“Commercialvehicle” includes motor-cycle for hire, a hackney carriage, state
+“Commercial vehicle” includes motor-cycle for hire, a hackney carriage, state
 
 carriage,a prime mover, recovery vehicle, draw-bar trailer or articulated vehicle and any motor vehicle primarily designed for the carriage of goods and fare-paying passengers;
 
 “Commission”includes Federal Road Safety Commission, officers and men of the Federal Road Safety Corps;
 
-“competentauthority” includes appropriate authority and for the purposes of
+“competent authority” includes appropriate authority and for the purposes of
 
 Articles3 and 6 of the International Convention of the Taxation of Foreign Motor Vehicles, the Principal Licensing Officer as defined in Regulation 115 (2);
 
 “expressway”means ay part of the highways not being a single carriage way
 
-declaredby order to be an expressway by the Federal Ministry of Works or State Ministry of Works in the case of a State road;
+declared by order to be an expressway by the Federal Ministry of Works or State Ministry of Works in the case of a State road;
 
 “Far-side”means left side opposite the near side or off-side;
 
 “highway”includes any roadway to which the public has access;
 
-“mechanicalworkshop” includes any workshop which engages in the repairs
+“mechanical workshop” includes any workshop which engages in the repairs
 
-andmaintenance of motor vehicles or moor cycles, auto-electrical, panel
+and maintenance of motor vehicles or moor cycles, auto-electrical, panel
 
 beating/spray,wheel alignment and balancing workshops;
 
-“motorvehicle mechanic” includes a person who engages in the repair s and
+“motor vehicle mechanic” includes a person who engages in the repair s and
 
-maintenanceof motor vehicles, auto electrician, panel beater, etc.;
+maintenance of motor vehicles, auto electrician, panel beater, etc.;
 
-“motorvehicle dealer” means a person who engages in the sale and distribution of vehicles;
+“motor vehicle dealer” means a person who engages in the sale and distribution of vehicles;
 
 “motorcycle” includes a motor vehicle designed to travel on not more than two or three wheels, where any part of the motive power is provided by an internal combination engine and includes a combination of motor cycle and side car;
 
-“multipurposevehicle” means a vehicle capable of carrying goods, persons and livestock;
+“multipurpose vehicle” means a vehicle capable of carrying goods, persons and livestock;
 
 “nearside” or right side” means the side nearest to the shoulder of the road;
 
-‘Overalllength” means the overall length of a vehicle exclusive of the starting handle, if any;
+‘Overall length” means the overall length of a vehicle exclusive of the starting handle, if any;
 
-“overallwidth” means the width measured between parallel planes passing
+“overall width” means the width measured between parallel planes passing
 
-throughthe extreme projecting points of a vehicle exclusive of any driving mirror;
+through the extreme projecting points of a vehicle exclusive of any driving mirror;
 
 “omnibus”means a vehicle capable of careering a load of not less than 762
 
@@ -5434,27 +4894,27 @@ millimetres in the rear of the center of the axle; a straight line joining the c
 
 minimum turning circle of the vehicle.
 
-“pedestriancrossing” means a section of the highway clearly defined by the
+“pedestrian crossing” means a section of the highway clearly defined by the
 
-conspicuousmarking and declared to be a pedestrian crossing by the appropriate authority;
+conspicuous marking and declared to be a pedestrian crossing by the appropriate authority;
 
-“principallicensing officer” means an officer appointed as such in the States,
+“principal licensing officer” means an officer appointed as such in the States,
 
-andthe Federal Capital Territory, Abuja and the Corps Marshall and Chief Executive’
+and the Federal Capital Territory, Abuja and the Corps Marshall and Chief Executive’
 
-“vehicleinspection officer” includes the Director, Road Traffic Services in the
+“vehicle inspection officer” includes the Director, Road Traffic Services in the
 
-Statesand the Federal Capital Territory, Abuja and any officer appointed to assist him in the discharge of his functions;
+States and the Federal Capital Territory, Abuja and any officer appointed to assist him in the discharge of his functions;
 
-“roadmarshal” includes the Chief Executive of the Commission, other officers and men of the Federal Road Safety Corps
+“road marshal” includes the Chief Executive of the Commission, other officers and men of the Federal Road Safety Corps
 
-“registrationbook” means the registration book issued under regulation 5 or
+“registration book” means the registration book issued under regulation 5 or
 
 these Regulation;
 
 “State”means any State of the Federal Republic of Nigeria;
 
-“spareparts dealer” means person who engages in the sale and distribution of motor vehicle spare parts.
+“spare parts dealer” means person who engages in the sale and distribution of motor vehicle spare parts.
 
 “taxi”means any motor vehicle designed or constructed to carry not more than seven person, used or intended to be used for carrying passengers for hire or reward under a contract expressed or implied for the use of the vehicle as a whole at or for a fixed or agreed rate of sum;
 
@@ -5472,17 +4932,17 @@ these Regulation;
 
 120. These Regulations may be cited as the National Road Traffic Regulations, 2004.
 
-Madeat Abujathis 12th Day of January 2004
+Made at Abuja this 12th Day of January 2004
 
-MajorGeneral (Dr) H.A.Hannaniya (Rtd), mni
+Major General (Dr) H.A.Hannaniya (Rtd), mni
 
-CorpsMarshal and Chief Executive
+Corps Marshal and Chief Executive
 
-FederalRoad Safety Commission
+Federal Road Safety Commission
 
 APPLICANT’SPASSPORT PHOTOGRAPH
 
-SCHEDULESRegulation 2 (5), (6) and (9)
+SCHEDULES Regulation 2 (5), (6) and (9)
 
 SCHEDULE 1
 
@@ -5494,7 +4954,7 @@ NATIONAL MOTOR VEHICLE REGISTRATION
 
 APPLICATION FORM
 
-(Formshould be filled in capital letters)
+(Form should be filled in capital letters)
 
 (i) REGISTRATION CENTER………………………………………………………
 
@@ -5520,7 +4980,7 @@ ENGINE
 
 CAPACITY……………………………………………………………..
 
-STATEPURPOSE………………………………………………(PRIVATE/COMMERCIAL/GOVERNMENT/(PARA) MILITARY)
+STATE PURPOSE………………………………………………(PRIVATE/COMMERCIAL/GOVERNMENT/(PARA) MILITARY)
 
 CONDITION OF VEHICLE.
 
@@ -5584,11 +5044,11 @@ SCHEDULES 1
 
 FORM MVA 2
 
-FEDERALREPUBLIC OF NIGERIA
+FEDERAL REPUBLIC OF NIGERIA
 
-NATIONALUNIFORM LICENSING SCHEME
+NATIONAL UNIFORM LICENSING SCHEME
 
-APPLICATIONFOR OUT OF SERIES AND FANCY NUMBER PLATES
+APPLICATION FOR OUT OF SERIES AND FANCY NUMBER PLATES
 
 A.
 
@@ -5626,7 +5086,7 @@ MVA Form 01 and has been completed in respect of this request.
 
 ………………………………. …………………………………
 
-Name of Applicant                                       Signature & Date
+Name of Applicant Signature & Date
 
 FOR OFFICIAL USE ONLY
 
@@ -5742,7 +5202,7 @@ GROSS WEIGHT…………………………………………………………�
 
 …..
 
-Nameof Licensing Officer Signature
+Name of Licensing Officer Signature
 
 INSTRUCTION
 
@@ -5806,7 +5266,7 @@ submitted for initial registration and licensing.
 
 (d) The prescribe fee
 
-TheMotor Licensing Authority to whom this book is submitted will record the details of the new owner in the appropriate part of this book
+The Motor Licensing Authority to whom this book is submitted will record the details of the new owner in the appropriate part of this book
 
 11. When ever there is any change in the construction of a vehicle exceeding 10 tones gross weight or any construction which affects the particular s on page 3 and 4 of this book or the class (e.g. private to hackney, goods, to private etc) or it not already so licensed, the desire to draw a trailer, an- application on the prescribed form must be submitted with this book to any Licensing Authority in Nigeria who will record the details of such a change or changes in this book issue the vehicle with a new permit where applicable. If the alteration are increase the amount of licence fee payable the amount of additional fee must be paid at the time of application
 
@@ -5836,7 +5296,7 @@ WARNING
 
 2. The instructions in the book are issued for the guidance of all concerned.
 
-Failureto comply is an offence under the National Road Traffic Regulations 204
+Failure to comply is an offence under the National Road Traffic Regulations 204
 
 3. The person in whose name a vehicle is registered may or may not be the legal owner of the vehicle. Prospective purchasers are warned, therefore, that this registration Book is not proof of legal ownership.
 
@@ -6374,7 +5834,7 @@ Original – To Vehicle Owner Dec 20…..
 
 Private
 
-LAGOS PRIVATE PlaceNameplaceLAGOS PlaceTypeSTATE
+LAGOS PRIVATE Place Name place LAGOS Place Type STATE
 
 OWNER’S NAME REGISTRATION No
 
@@ -6518,7 +5978,7 @@ NAME…………………………………………………………………�
 
 (Surname)(Other Names)
 
-(Applicableto Firms and organizations list of partners or members of the company to
+(Applicable to Firms and organizations list of partners or members of the company to
 
 be attached)
 
@@ -6526,11 +5986,11 @@ ADDRESS………………………………………………………………�
 
 TEL ………………………………………
 
-LOCATIONOF STORE…………………………………………………………………...
+LOCATION OF STORE…………………………………………………………………...
 
 STAND
 
-BRANDOF SPARE PARTS YOU DEAL ON…………………………………..
+BRAND OF SPARE PARTS YOU DEAL ON…………………………………..
 
 ………………………………………………………….. ……………………………
 
@@ -6544,23 +6004,23 @@ BRANDOF SPARE PARTS YOU DEAL ON…………………………………..
 
 …
 
-NAMEOF COMPANY…………………………………………………………………….
+NAME OF COMPANY…………………………………………………………………….
 
 DATE……………………………………………….
 
 REG. NO…………………………...
 
-(Copyof Certificate Attached)
+(Copy of Certificate Attached)
 
 VAT NO……………………………………………………………………………………
 
-SOURCEOF SPARE PARTS
+SOURCE OF SPARE PARTS
 
 WITHIN NIGERIA………………………………………………………………………...
 
 OUTSIDE NIGERIA……………………………………………………………………….
 
-QUALIFICATIONOR TRADE ACRUIRED
+QUALIFICATION OR TRADE ACRUIRED
 
 …………………………………………………………………………………………
 
@@ -6570,9 +6030,9 @@ QUALIFICATIONOR TRADE ACRUIRED
 
 APPLICANT’SSIGNATURE AND DATE…………………………………
 
-OFFICIALUSE ONLY
+OFFICIAL USE ONLY
 
-FEEPAID (N) ………………………………………………………………………………..
+FEE PAID (N) ………………………………………………………………………………..
 
 AUTHORIZING OFFICER…………………… SIGN…………………………………….
 
@@ -6618,35 +6078,35 @@ REGISTRATION CERTIFICATE NO……………………………………………�
 
 DATE OF INCORPORATION …………………………………………………………..
 
-NAMES OF DIRECTORS/PARTNERS                         SIGNATURES
+NAMES OF DIRECTORS/PARTNERS SIGNATURES
 
-1. …………………………………………                                  …………………………………
+1. ………………………………………… …………………………………
 
-2. …………………………………………                                  …………………………………
+2. ………………………………………… …………………………………
 
-3. …………………………………………                                  …………………………………
+3. ………………………………………… …………………………………
 
-4. …………………………………………                                  …………………………………
+4. ………………………………………… …………………………………
 
-5. …………………………………………                                  …………………………………
+5. ………………………………………… …………………………………
 
-6.…………………………………………                                  …………………………………
+6.………………………………………… …………………………………
 
-NAMESOF TECHNICAL STAFF                                QUALIFICATION
+NAMES OF TECHNICAL STAFF QUALIFICATION
 
-1.…………………………………………                                  …………………………………
+1.………………………………………… …………………………………
 
-2.…………………………………………                                  …………………………………
+2.………………………………………… …………………………………
 
-3.…………………………………………                                  …………………………………
+3.………………………………………… …………………………………
 
-4.…………………………………………                                  …………………………………
+4.………………………………………… …………………………………
 
-5.…………………………………………                                  …………………………………
+5.………………………………………… …………………………………
 
 .
 
-DOYOU ENGAGE IN APPRETICESHIP TRAINING? YES/NO
+DO YOU ENGAGE IN APPRETICESHIP TRAINING? YES/NO
 
 WHAT TYPE OF EQUIPMENTS/TOOLS DO YOU HAVE?
 
@@ -6918,9 +6378,7 @@ SCHOOL………………………………………………………………
 
 ……
 
-(ii)
-
-ADDRESS……………………………………………………………………………...
+(ii) ADDRESS……………………………………………………………………………...
 
 …………………………………………………………………………………………
 
@@ -6940,9 +6398,7 @@ PROPRIETOR:………………………………………………………...
 
 INSTRUCTOR/INSPECTOR…………………………………
 
-(v)
-
-QUALIFICATION(S)………………………………………………………………
+(v) QUALIFICATION(S)………………………………………………………………
 
 …………………………………………………………………………………
 
@@ -7424,7 +6880,7 @@ _____________________________________________________________________
 
 MEDICAL EXAMINATION
 
-AUDITORY- HEARING ABILITY:     GOOD        FAIR          POOR
+AUDITORY- HEARING ABILITY: GOOD FAIR POOR
 
 MUSCULOSKELATAL- PHYSICAL APPEARANCE
 
@@ -7432,25 +6888,25 @@ POSTUREGOOD POOR
 
 DEFORMITY
 
-UPPERLIMBS (NO OF FINGERS)………………………………
+UPPER LIMBS (NO OF FINGERS)………………………………
 
-LOWERLIMBS (NO.OF TOES & SHAPE OF FEET)…………...
+LOWER LIMBS (NO.OF TOES & SHAPE OF FEET)…………...
 
 _____________________________________________________________________
 
 MENTAL STATE
 
-FIT                                    UNFIT
+FIT UNFIT
 
-STABLE                              UNSTABLE
+STABLE UNSTABLE
 
-RATIONAL                          IRRATIONAL
+RATIONAL IRRATIONAL
 
 SUMMARY OF FINDING………………………………………...…………………………………………………………………………………………
 
 …………………………………………………………………………………………………………………………………………..………………………………
 
-Nameof Medical Officer Designatio……………………………………………………………………………….…………….…………………
+Name of Medical Officer Designatio……………………………………………………………………………….…………….…………………
 
 Signature
 
@@ -7464,9 +6920,9 @@ SCHEDULE 1
 
 FORMMVA 14
 
-FEDERALREPUBLIC OF NIGERIA
+FEDERAL REPUBLIC OF NIGERIA
 
-STATEMENTOF RESULT OF A DRIVING TEST
+STATEMENT OF RESULT OF A DRIVING TEST
 
 Name…………………………………………………………………………………………………………………………………..
 
@@ -7482,9 +6938,9 @@ Note1: No further test on a vehicle of the same ground can be undertaken until t
 
 GUIDANCE
 
-Examinationhave regarded to the points listed below in deciding whether a candidate is competent to drive. Before submitting yourself for another driving test you will be well advised to give special attention to the items which the Examiner has marked.
+Examination have regarded to the points listed below in deciding whether a candidate is competent to drive. Before submitting yourself for another driving test you will be well advised to give special attention to the items which the Examiner has marked.
 
-Thefact that an item has been marked does not necessarily mean that the Examiner was completely satisfied the item marked are those regarded as most important in your care.
+The fact that an item has been marked does not necessarily mean that the Examiner was completely satisfied the item marked are those regarded as most important in your care.
 
 1. Knowledge of the contents of the Highway Code
 
@@ -7508,7 +6964,7 @@ Thefact that an item has been marked does not necessarily mean that the Examiner
 
 (iv) Avoidingof cutting left hand corners
 
-(v) Lookingright /left/and right again before crossing or control
+(v) Looking right /left/and right again before crossing or control
 
 8. Stop the vehicle normally/ in a safe position/in emergency under control
 
@@ -7516,25 +6972,25 @@ Thefact that an item has been marked does not necessarily mean that the Examiner
 
 10. Turn the vehicle into a limited opening either to the right or left under control/ and with reasonable accuracy.
 
-11. Givethe highway code signals/in good time/clearly and unmistakably
+11. Give the highway code signals/in good time/clearly and unmistakably
 
 by hand / and by mechanical indicators it fitted to the vehicle
 
-12. Takecorrect and prompt action on all signals by traffic signs /traffic
+12. Take correct and prompt action on all signals by traffic signs /traffic
 
 controllers /and appropriate action on signs given by other road users
 
 13. Actcorrectly at Pedestrians Crossing
 
-14. Regulatespeed to suit varying road traffic conditions
+14. Regulate speed to suit varying road traffic conditions
 
-15     keep well to the right in normal driving
+15 keep well to the right in normal driving
 
-16. makeproper use of the front brake (motor-cyclists)
+16. make proper use of the front brake (motor-cyclists)
 
-17. Takerear observation (motor-cyclist).
+17. Take rear observation (motor-cyclist).
 
-18. Makeproper use of the mirror before signaling /beginning and
+18. Make proper use of the mirror before signaling /beginning and
 
 maneuvering/moving away/altering course to over take/turning right/or stopping
 
@@ -7542,9 +6998,9 @@ maneuvering/moving away/altering course to over take/turning right/or stopping
 
 20. Showanticipation of the actions of pedestrians /drivers /cyclists.
 
-DRIVINGEXAMINERS ARE NOT PERMITTED TO DISCUSS DETAILS OF THE TEST
+DRIVING EXAMINERS ARE NOT PERMITTED TO DISCUSS DETAILS OF THE TEST
 
-Anycomplaints or queries arising out of your failure to pass the prescribed test should be addressed to the Chief Vehicle Inspector Officer of the State or the Federal Capital Territory, Abuja, as applicable.
+Any complaints or queries arising out of your failure to pass the prescribed test should be addressed to the Chief Vehicle Inspector Officer of the State or the Federal Capital Territory, Abuja, as applicable.
 
 SCHEDULE 1
 
@@ -7562,7 +7018,7 @@ Full Name :.....................................................................
 
 Address :.....................................................................................................
 
-is permitted to drivefrom...............................................................................
+is permitted to drive from...............................................................................
 
 to......................................................a motor vehicle in Group Subject to the following conditions :
 
@@ -7624,9 +7080,9 @@ FORMMVA 16
 
 [Regulation 25(1).]
 
-NATIONALDRIVER'S LICENCE
+NATIONAL DRIVER'S LICENCE
 
-CLASSOF LICENCE
+CLASS OF LICENCE
 
 A. Motor cycle;
 
@@ -7654,9 +7110,9 @@ J. Special for physically handicapped persons.
 
 The National Driver’s Licence may in addition to the format shown above be printed on PVC Card with embedded chip containing information to be determined from time to time by the Commission.
 
-CLASSOF LICENCE
+CLASS OF LICENCE
 
-A      Motor-cycle; ..
+A Motor-cycle; ..
 
 B. Motor vehicle of less than 3 tonnes gross weight other than motor-cycle; taxi, stage carriage or omnibus;
 
@@ -7680,7 +7136,7 @@ J. Special for physically handicapped persons.
 
 3. A person may-be authorized to have a combination of two or more of the classes but none of them shall overlap.
 
-TheNational Driver's Licence may in addition to format shown above be printed on PVC Card with embedded chip containing information to be determined from time to lime by the Commission.
+The National Driver's Licence may in addition to format shown above be printed on PVC Card with embedded chip containing information to be determined from time to lime by the Commission.
 
 SCHEDULE 1
 
@@ -7790,15 +7246,15 @@ road worthy and is suitably constructed for use as:
 
 * Delete as appropriate
 
-Make ofvehicle........................................................
+Make of vehicle........................................................
 
 Type of Vehicle........................................................
 
-EngineNo,........................................................
+Engine No,........................................................
 
-ChassisNo,........................................................
+Chassis No,........................................................
 
-Name ofOwner:........................................................
+Name of Owner:........................................................
 
 kg
 
@@ -7810,7 +7266,7 @@ Address........................................................ -
 
 NetWeight:........................................................
 
-Weight authorized tocarry::........................................................
+Weight authorized to carry::........................................................
 
 Gross Weight :_-:........................................................
 
@@ -7862,11 +7318,11 @@ No,........................................................
 
 Type........................................................ Chassis,........................................................
 
-Identificationmark:........................................................
+Identification mark:........................................................
 
 Vehicle Registration Book No........................................................ -
 
-Vehiclecategory:............................. Weight authorized to
+Vehicle category:............................. Weight authorized to
 
 carry::.....................................
 
@@ -7910,7 +7366,7 @@ at .............................................
 
 a.m./p.m. the .............................................day
 
-of.............................................20.............................................andshall continue in
+of.............................................20.............................................and shall continue in
 
 force until the vehicle is re-examined and certified to be road worthy.
 
@@ -7956,7 +7412,7 @@ Vehicle Category/Status (Private, Commercial, Government,
 
 Company),............................................
 
-RegistrationNumber............................................
+Registration Number............................................
 
 Age of Vehicle .............................................
 
@@ -7964,7 +7420,7 @@ Number of passengers in the Vehicle at the time of
 
 Accident............................................
 
-Cause ofAccident............................................
+Cause of Accident............................................
 
 Location of Accident -............................................
 
@@ -7976,9 +7432,9 @@ Road Condition ............................................
 
 Time of Accident............................................
 
-Name of Driver/Rider Age ofDriver/Rider'............................................
+Name of Driver/Rider Age of Driver/Rider'............................................
 
-Driving Licence No Date ofIssue,............................................
+Driving Licence No Date of Issue,............................................
 
 Place of Issue Driving/RidingExperience............................................
 
@@ -7986,7 +7442,7 @@ Any previous Accident Record? ............................................How ma
 
 involved?............................................
 
-Was it fatal, Serious orMinor?............................................
+Was it fatal, Serious or Minor?............................................
 
 Present Accident Details:- -............................................
 
@@ -8076,7 +7532,7 @@ DATE ISSUED ……………………………………… DATE
 
 EXPIRED………………………………………
 
--
+\-
 
 CASUALTY DETAILS
 
@@ -8214,65 +7670,65 @@ Figure 9
 
 SPECIAL NUMBERS
 
-ColourCode: Green, Blue or Black on white
+Colour Code: Green, Blue or Black on white
 
 SCHEDULE 5
 
 [Regulation 19(4)
 
-FEDERALREPUBLIC OF NIGERIA
+FEDERAL REPUBLIC OF NIGERIA
 
-TYPICALSAMPLES OF DEALERS' NUMBERS PLATES
+TYPICAL SAMPLES OF DEALERS' NUMBERS PLATES
 
 Figure 10
 
 DEALERS' NUMBERS
 
-ColourCode: Red on white
+Colour Code: Red on white
 
 SCHEDULE 5
 
 [Regulation 21(11)
 
-FEDERALREPUBLIC OF NIGERIA
+FEDERAL REPUBLIC OF NIGERIA
 
-TYPICALSAMPLES OF NUMBERS PLATES FOR DIPLOMATIC VEHICLES
+TYPICAL SAMPLES OF NUMBERS PLATES FOR DIPLOMATIC VEHICLES
 
 Figure 11
 
-TYPICALSAMPLES OF NUMBERS PLATES FOR DIPLOMATIC VEHICLES
+TYPICAL SAMPLES OF NUMBERS PLATES FOR DIPLOMATIC VEHICLES
 
-ColourCode: White on blue or red Background
+Colour Code: White on blue or red Background
 
 SCHEDULE 6
 
 [Regulation26(2) (h) & 113(a)
 
-FEDERALREPUBLIC OF NIGERIA
+FEDERAL REPUBLIC OF NIGERIA
 
-TrafficControl and Hand Signals
+Traffic Control and Hand Signals
 
-TRAFFICCONTROL SIGNALS
+TRAFFIC CONTROL SIGNALS
 
-BYAUTHORISED PERSONS
+BY AUTHORISED PERSONS
 
 SCHEDULE 7
 
 ARMSIGNALS [Regulation 26(2) (h) & 113(a)
 
-FEDERALREPUBLIC OF NIGERIA
+FEDERAL REPUBLIC OF NIGERIA
 
 ARM SIGNALS
 
-Whenindicators or stop lights are not fitted (or are faulty) Also for use by pedal cyclists and those in charge of horses. The left and right turn signals should be used when indicators are not fitted
+When indicators or stop lights are not fitted (or are faulty) Also for use by pedal cyclists and those in charge of horses. The left and right turn signals should be used when indicators are not fitted
 
 SCHEDULE 8
 
 [Regulation84(a) & (b)
 
-FEDERALREPUBLIC OF NIGERIA
+FEDERAL REPUBLIC OF NIGERIA
 
-MAXIMUMSPEED LIMITS FOR ALL CATEGORIES OF VEHICLES
+MAXIMUM SPEED LIMITS FOR ALL CATEGORIES OF VEHICLES
 
 VEHICLE
 
@@ -8312,27 +7768,27 @@ SCHEDULE 9
 
 [Regulation26(2)(c) - (h)
 
-FEDERALREPUBLIC OF NIGERIA
+FEDERAL REPUBLIC OF NIGERIA
 
-ROADMARKINGS: EDGE AND LANE LINES
+ROAD MARKINGS: EDGE AND LANE LINES
 
 SCHEDULE 9
 
 [Regulation26(2) (h)
 
-FEDERALREPUBLIC OF NIGERIA
+FEDERAL REPUBLIC OF NIGERIA
 
-TRAFFICLIGHT SIGNALS
+TRAFFIC LIGHT SIGNALS
 
 REDmeans stop. Wait behind the stop line on the carriageway.
 
 REDand AMBER also mean stop. Do not pass through or start until GREEN shows.
 
-GREENmeans you may go on if the way is clear. Take special care if you mean to turn left or right and give way to pedestrians who are crossing.
+GREEN means you may go on if the way is clear. Take special care if you mean to turn left or right and give way to pedestrians who are crossing.
 
 AMBERmeans stop at the stop line. You may only go on if the AMBER appears after you have crossed the stop line or are so close to it that to pull up might cause an accident.
 
-GREENLIGHT means pedestrian may go.
+GREEN LIGHT means pedestrian may go.
 
 GREENARROW means that you may go in the direction shown by the arrow. You may do this whatever other lights may be showing.
 
@@ -8340,7 +7796,7 @@ REDLIGHT means pedestrian to wait.
 
 Ambermeans stop at the stop line. you may only go on if the amber appears after you have crossed the stop line or are so close to it that to pull up might cause an accident
 
-GREENmeans you may go on if the way is clear, Take special care if you mean to turn left or right and give way to pedestrians who are crossing
+GREEN means you may go on if the way is clear, Take special care if you mean to turn left or right and give way to pedestrians who are crossing
 
 REDand amber also means stop Do not pass through or start until GREEN SH0WS
 
@@ -8428,7 +7884,7 @@ Reason for removing the vehicle (State concisely reason why vehicle was removed)
 
 ..........................................................................................................................................
 
-Dateremoved............................................................................................................................
+Date removed............................................................................................................................
 
 (Date brought to removed vehicle park)
 
@@ -8464,9 +7920,9 @@ ADDRESS.........................................................................
 
 OFFENDER TO BE DECLARED WANTED?
 
-YOU MAY WISH TO PAY YOUR FINE TO THE SPECIFIED BANK AND PRESENT THE ORIGINAL TELLER TO FRSC OFFICE BE PROSECUTED AFTER 15 DAYS OF ISSUANCE OF THIS NOTICE
+### YOU MAY WISH TO PAY YOUR FINE TO THE SPECIFIED BANK AND PRESENT THE ORIGINAL TELLER TO FRSC OFFICE BE PROSECUTED AFTER 15 DAYS OF ISSUANCE OF THIS NOTICE
 
-OPTION:    Yes                   No
+OPTION: Yes No
 
 (See details overleaf)
 
@@ -8478,7 +7934,7 @@ Signature ______________________ Date __________________
 
 WARNING:
 
-Theacceptance of this Notice of Offence in lieu of seized documents expires after 15 days from date of issue. Thereafter, any defaulter may be publicly declared wanted, or arrested on the spot or have his vehicles impounded or be prosecuted.
+The acceptance of this Notice of Offence in lieu of seized documents expires after 15 days from date of issue. Thereafter, any defaulter may be publicly declared wanted, or arrested on the spot or have his vehicles impounded or be prosecuted.
 
 OFFENCETICK BOX CODE PENALTY PO INT FINES N
 
@@ -8490,9 +7946,7 @@ PENALTY POINT
 
 FINE (N)
 
-1.
-
-LIGHTS/SIGN VIOLATION
+1. LIGHTS/SIGN VIOLATION
 
 LSV
 
@@ -8500,9 +7954,7 @@ LSV
 
 2000
 
-2.
-
-ROAD OBSTRUCTION VIOLATION
+2. ROAD OBSTRUCTION VIOLATION
 
 OBS
 
@@ -8510,9 +7962,7 @@ OBS
 
 3000
 
-3.
-
-ROUTE VIOLATION
+3. ROUTE VIOLATION
 
 RTV
 
@@ -8520,9 +7970,7 @@ RTV
 
 5000
 
-4.
-
-ROAD TRAFFIC VIOLATION
+4. ROAD TRAFFIC VIOLATION
 
 RDV
 
@@ -8530,9 +7978,7 @@ RDV
 
 1000
 
-5.
-
-SPEED VIOLATION
+5. SPEED VIOLATION
 
 SPV
 
@@ -8540,9 +7986,7 @@ SPV
 
 3000
 
-6.
-
-VEHICLE LICENCE VIOLATION
+6. VEHICLE LICENCE VIOLATION
 
 VLV
 
@@ -8550,9 +7994,7 @@ VLV
 
 1000
 
-7.
-
-DRIVERS LICENCE VIOLATION
+7. DRIVERS LICENCE VIOLATION
 
 NDL
 
@@ -8560,9 +8002,7 @@ NDL
 
 3000
 
-8.
-
-DANGEROUS OVERTAKING VIOLATION
+8. DANGEROUS OVERTAKING VIOLATION
 
 DOV
 
@@ -8570,9 +8010,7 @@ DOV
 
 3000
 
-9.
-
-TRAFFIC LIGHT VIOLATION
+9. TRAFFIC LIGHT VIOLATION
 
 TLV
 
@@ -8580,9 +8018,7 @@ TLV
 
 5000
 
-10.
-
-TRAFFIC SIGN/MARKINGS VIOLATION
+10. TRAFFIC SIGN/MARKINGS VIOLATION
 
 TSMV
 
@@ -8590,9 +8026,7 @@ TSMV
 
 3000
 
-11.
-
-CAUTION SIGN VIOLATION
+11. CAUTION SIGN VIOLATION
 
 CSV
 
@@ -8600,9 +8034,7 @@ CSV
 
 3000
 
-12.
-
-DANGEROUS DRIVING VIOLATION
+12. DANGEROUS DRIVING VIOLATION
 
 DDV
 
@@ -8610,9 +8042,7 @@ DDV
 
 3000
 
-13.
-
-DRIVING UNDER ALCOHOL/DRUG INFLUENCE
+13. DRIVING UNDER ALCOHOL/DRUG INFLUENCE
 
 DAD
 
@@ -8620,9 +8050,7 @@ DAD
 
 5000
 
-14.
-
-FORGED PAPERS AND LICENCES
+14. FORGED PAPERS AND LICENCES
 
 FPL
 
@@ -8630,9 +8058,7 @@ FPL
 
 5000
 
-15.
-
-DO NOT MOVE VIOLATION
+15. DO NOT MOVE VIOLATION
 
 DNM
 
@@ -8640,9 +8066,7 @@ DNM
 
 1000
 
-16.
-
-FAILURE TO MOVE
+16. FAILURE TO MOVE
 
 FMO
 
@@ -8650,9 +8074,7 @@ FMO
 
 1000
 
-17.
-
-FLYING PARTICULARS VIOLATION
+17. FLYING PARTICULARS VIOLATION
 
 FPV
 
@@ -8660,9 +8082,7 @@ FPV
 
 5000
 
-18.
-
-NUMBER PLATE VIOLATION
+18. NUMBER PLATE VIOLATION
 
 NPV
 
@@ -8670,9 +8090,7 @@ NPV
 
 3000
 
-19.
-
-OVERLOADING VIOLATION
+19. OVERLOADING VIOLATION
 
 OLV
 
@@ -8680,17 +8098,13 @@ OLV
 
 2000
 
-20.
-
-INADEQUATE CONSTRUCTION WARNING
+20. INADEQUATE CONSTRUCTION WARNING
 
 ICW
 
 50,000
 
-21.
-
-OBSTRUCTING MARSHALS DUTIES
+21. OBSTRUCTING MARSHALS DUTIES
 
 OMD
 
@@ -8698,9 +8112,7 @@ OMD
 
 2000
 
-22.
-
-WINDSCREEN VIOLATION
+22. WINDSCREEN VIOLATION
 
 WSV
 
@@ -8708,9 +8120,7 @@ WSV
 
 1000
 
-23.
-
-TYRE VIOLATION
+23. TYRE VIOLATION
 
 TYV
 
@@ -8718,9 +8128,7 @@ TYV
 
 2000
 
-24.
-
-PROJECTION LOAD VIOLATION
+24. PROJECTION LOAD VIOLATION
 
 PLV
 
@@ -8728,9 +8136,7 @@ PLV
 
 3000
 
-25.
-
-MECHANICALLY DEFICIENT VEHICLE
+25. MECHANICALLY DEFICIENT VEHICLE
 
 MDV
 
@@ -8738,9 +8144,7 @@ MDV
 
 2000
 
-26.
-
-ASSAULTING MARSHAL ON DUTY
+26. ASSAULTING MARSHAL ON DUTY
 
 AMD
 
@@ -8748,9 +8152,7 @@ AMD
 
 10,000
 
-27.
-
-ATTEMPTING TO CORRUPT MARSHAL
+27. ATTEMPTING TO CORRUPT MARSHAL
 
 ATCM
 
@@ -8758,9 +8160,7 @@ ATCM
 
 10,000
 
-28.
-
-OTHER VIOLATION/OFFENCES
+28. OTHER VIOLATION/OFFENCES
 
 OVD
 
@@ -8768,9 +8168,7 @@ OVD
 
 1,000
 
-29.
-
-REPROBATE OFFENDER ALERT SERIES
+29. REPROBATE OFFENDER ALERT SERIES
 
 ROAS
 
@@ -8778,9 +8176,7 @@ ROAS
 
 5000
 
-30.
-
-FIRE EXTINGUISHER
+30. FIRE EXTINGUISHER
 
 FEV
 
@@ -8788,9 +8184,7 @@ FEV
 
 1000
 
-31.
-
-EXCESSIVE SMOKE EMISSION
+31. EXCESSIVE SMOKE EMISSION
 
 ESE
 
@@ -8798,9 +8192,7 @@ ESE
 
 5000
 
-32.
-
-PASSENGER MANIFEST VIOLATION
+32. PASSENGER MANIFEST VIOLATION
 
 PMV
 
@@ -8808,9 +8200,7 @@ PMV
 
 2000
 
-33.
-
-SEAT BELT VIOLATION
+33. SEAT BELT VIOLATION
 
 SBV
 
@@ -8818,9 +8208,7 @@ SBV
 
 1000
 
-34.
-
-USE OF PHONE WHILE DRIVING
+34. USE OF PHONE WHILE DRIVING
 
 UPWD
 
@@ -8828,9 +8216,7 @@ UPWD
 
 4000
 
-35.
-
-UNDERAGED DRIVING/RIDING VIOLATION
+35. UNDERAGED DRIVING/RIDING VIOLATION
 
 UDRV
 
@@ -8838,9 +8224,7 @@ UDRV
 
 5000
 
-36.
-
-HOSPITAL REJECTION OF ACCIDENT VICTIM
+36. HOSPITAL REJECTION OF ACCIDENT VICTIM
 
 HRAV
 
@@ -8850,19 +8234,19 @@ SCHEDULE 12
 
 [Regulation 71(B)
 
-FEDERALREPUBLIC OF NIGERIA
+FEDERAL REPUBLIC OF NIGERIA
 
-WARNINGDANGER LABEL
+WARNING DANGER LABEL
 
 1. PROVISIONS RELATING TO DANGER LABELS
 
-LabelNos 1, 2A, 2B, 2C, 3,4, 4A, 5, 6A, 6B and 6C shall be in the form of a square of l0 cm side standing on a corner; they shall have a block line 5mm in the edge and running parallel to it. Label~ to be affixed to fixed tanks (tank-vehicle and tanktrailers) shall be of not less that 30 cm side.
+LabelNos 1, 2A, 2B, 2C, 3,4, 4A, 5, 6A, 6B and 6C shall be in the form of a square of l0 cm side standing on a corner; they shall have a block line 5mm in the edge and running parallel to it. Label~ to be affixed to fixed tanks (tank-vehicle and tank trailers) shall be of not less that 30 cm side.
 
 LabelsNos 7,8 and 9 shall be rectangular, of standard format AS (146 x 210 nun).
 
-Forpackages. These dimensions may be reduced to a format not less than A 7 (74 x 10Snun).
+For packages. These dimensions may be reduced to a format not less than A 7 (74 x 10Snun).
 
-AnInscription in figures or letters, concerning the nature of the danger may be placed on the lower part of the labels.
+An Inscription in figures or letters, concerning the nature of the danger may be placed on the lower part of the labels.
 
 (i) Danger labels, where they are required under die provisions of this Annex, must be stuck on packages and fixed tanks or affixed in some other suitable manner, Only where the state of the outside of a package does not permit this should labels be stuck on cards or labels securely attached to the package. On outer packaging and on fixed tanks, indelible danger markings corresponding exactly to the prescribed models may be used instead of labels.
 
@@ -8872,7 +8256,7 @@ AnInscription in figures or letters, concerning the nature of the danger may be 
 
 2. EXPLANATION OF SYMBOLS
 
-Thedanger labels prescribed for substances and articles of Classes 1-8 (see annexed plate) have the following meaning.
+The danger labels prescribed for substances and articles of Classes 1-8 (see annexed plate) have the following meaning.
 
 No.I (black bomb on orange ground): liable to explosion:
 
@@ -8884,15 +8268,15 @@ No.20 (black flame on blue ground) danger of emission of inflammable gases on co
 
 No.4(St Andrew's Cross on ear on corn black on white ground) : harmful substance, to be kept apart from foodstuffs in vehicles and at loading unloading or trans loading points,
 
-No.5(liquid dripping from a test - tube on to a plate and from another test- tube on to a hand. Black on white ground lower triangle liable black with a white border) corrosive substance,
+No.5(liquid dripping from a test - tube on to a plate and from another test-tube on to a hand. Black on white ground lower triangle liable black with a white border) corrosive substance,
 
 No.6(stylized trefoil inscription RADIOACTIVE, a vertical stripe the lower half with following text contents Activity Symbol and inscriptions black, on white ground vertical stripe red)
 
-Radioactivesubstance in packages or Category 1. WHITE in the event of damage to the packages danger to health by ingestion or il1habitation of or contact witl1 spilled contents,
+Radioactive substance in packages or Category 1. WHITE in the event of damage to the packages danger to health by ingestion or il1habitation of or contact witl1 spilled contents,
 
-No.68 (like the foregoing but with two vertical stripes in the lower half and the following text Content Activity Transport index Symbol and inscriptions black upper half of ground yellow, lower half of ground white vertical stripes red radio active substance in packages of Category II. YELLOW pack- ages to be kept away from packages containing developed radiographic or photographic plate or films, in the event of damage to packages, danger to health to ingestion or inhalation, or, or contact with spilled content, and risk of external irradiation at a distance.
+No.68 (like the foregoing but with two vertical stripes in the lower half and the following text Content Activity Transport index Symbol and inscriptions black upper half of ground yellow, lower half of ground white vertical stripes red radio active substance in packages of Category II. YELLOW packages to be kept away from packages containing developed radiographic or photographic plate or films, in the event of damage to packages, danger to health to ingestion or inhalation, or, or contact with spilled content, and risk of external irradiation at a distance.
 
-Prescribedin schedule 5 to 12 as appropriate in marginal 3655 (I), (2) and N. 6C (like the foregoing, but with three vertical stripes in the lower half) radioactive substance in package of category III YELLOW: packages to be kept away from packages containing undeveloped radiograpl1ic or photographic plates or films; in the event of damage to packages danger to health, by ingestion, or inl1alation of, or contract with, spilled contents, and risk of external tradition at a distance;
+Prescribed in schedule 5 to 12 as appropriate in marginal 3655 (I), (2) and N. 6C (like the foregoing, but with three vertical stripes in the lower half) radioactive substance in package of category III YELLOW: packages to be kept away from packages containing undeveloped radiograpl1ic or photographic plates or films; in the event of damage to packages danger to health, by ingestion, or inl1alation of, or contract with, spilled contents, and risk of external tradition at a distance;
 
 7 (Open black umbrella on white ground) keep dry
 
@@ -8902,19 +8286,19 @@ SPECIFICATIONS OF FIRE EXTINGUISHER
 
 TOBE CARRIED BY DIFFERENT CATEGORIES OF VEHICLES
 
-Everyfire extinguisher shall have the following specifications—
+Every fire extinguisher shall have the following specifications—
 
 (i) it shall be the ABC Dry-Chemical Powder type and Multipurpose risk
 
 application for classes A, B, and C fires;
 
-(ii) itshall be portable;
+(ii) it shall be portable;
 
-(iii) itshall be simple to operate;
+(iii) it shall be simple to operate;
 
 (iv) it shall be refillable and rechargeable;
 
-(v) itshall be environment friendly (friendly to the Ozone layer of the
+(v) it shall be environment friendly (friendly to the Ozone layer of the
 
 atmosphere and non-toxic);
 
@@ -8930,7 +8314,7 @@ Schedule 14
 
 [Regulation21 (17) (c).]
 
-FEDERALREPUBLIC OF NIGERIA
+FEDERAL REPUBLIC OF NIGERIA
 
 Road Charges
 
@@ -8954,15 +8338,15 @@ Road Charges
 
 (i) Vehicle with capacity of below 1.6 litres
 
-(ii) Vehiclewith capacity of below 1.6 – 2 litres
+(ii) Vehicle with capacity of below 1.6 – 2 litres
 
-(iii) Withcapacity of below 2.1 – 3 litres
+(iii) With capacity of below 2.1 – 3 litres
 
-(iv) Vehiclewith capacity of below 3.1 litres and above
+(iv) Vehicle with capacity of below 3.1 litres and above
 
-(v) Tippersand Lorries
+(v) Tippers and Lorries
 
-(vi) Tankerand Trailers
+(vi) Tanker and Trailers
 
 (vii) 16 tyre trailers
 
@@ -9002,9 +8386,9 @@ every six months)
 
 (i) Loss of number plate
 
-(ii) Lossof vehicle licence
+(ii) Loss of vehicle licence
 
-(iii) Lossof driving licence
+(iii) Loss of driving licence
 
 10. Vehicle Registration Booklet
 
@@ -9012,15 +8396,15 @@ every six months)
 
 (i) Standard motor vehicle
 
-(ii) Standardmotor cycle
+(ii) Standard motor cycle
 
 (iii) Articulated
 
-12. SpecialNumber Plates
+12. Special Number Plates
 
 (i) Out of series
 
-(ii) Outof series with special features
+(ii) Out of series with special features
 
 (iii) Fancy
 
@@ -9028,7 +8412,7 @@ every six months)
 
 (v) Special Number
 
-(vi) Certificateof Proof of Ownership
+(vi) Certificate of Proof of Ownership
 
 13. Hackney carriage
 
@@ -9042,7 +8426,7 @@ every six months)
 
 than 21 persons
 
-(v) Anyvehicle with capacity to carry more than 21 persons but less than
+(v) Any vehicle with capacity to carry more than 21 persons but less than
 
 40 persons
 
@@ -9052,11 +8436,11 @@ than 21 persons
 
 (vii) Any vehicle with capacity to carry 50 persons and above
 
-(viii) Commercialvehicles for goods:
+(viii) Commercial vehicles for goods:
 
 (a) Tippers
 
-(b) Vehiclefor goods other than tipper but more than 3 tons
+(b) Vehicle for goods other than tipper but more than 3 tons
 
 (ix) Articulated Vehicles:
 
@@ -9066,7 +8450,7 @@ than 21 persons
 
 (c) Trailers
 
-(x) Vehicleof inter-state carriage
+(x) Vehicle of inter-state carriage
 
 (xi) Company’sstaff bus 23 seats
 
@@ -9080,11 +8464,11 @@ than 21 persons
 
 (d) Articulated vehicle
 
-Allroad charges are to be determined and published from time to time by the Joint Tax Board (JTB).
+All road charges are to be determined and published from time to time by the Joint Tax Board (JTB).
 
 Federal Road Safety Corps (Ranks and Badges of Ranks) Regulations, 2004
 
-ARRANGEMENTOF REGULATIONS
+#### Arrangement of Regulations
 
 1. Approved ranks and badges of ranks.
 
@@ -9096,35 +8480,35 @@ ARRANGEMENTOF REGULATIONS
 
 5. Citation.
 
-Schedule
+##### Schedule
 
 Federal Road Safety Corps (Ranks and Badges of Ranks) Regulations, 2004
 
 [S.1.19 of 2004.]
 
-[1stJune, 2004]                  [Commencement.]
+[1stJune, 2004] [Commencement.]
 
-1. Approved ranks and badges of ranks
+#### 1. Approved ranks and badges of ranks
 
-Asfrom the commencement of these Regulations, the ranks and badges of ranks set out in the Schedule to these Regulations shall be the approved ranks and badges applic-able to all cadres of staff in the Federal Road Safety Commission.
+As from the commencement of these Regulations, the ranks and badges of ranks set out in the Schedule to these Regulations shall be the approved ranks and badges applic-able to all cadres of staff in the Federal Road Safety Commission.
 
-2. Salary grade levels, etc.
+#### 2. Salary grade levels, etc.
 
-Theranks and badges of ranks shall carry with them the salary grade levels and other incidental benefits attached to them as set out in the Schedule to these Regulations.
+The ranks and badges of ranks shall carry with them the salary grade levels and other incidental benefits attached to them as set out in the Schedule to these Regulations.
 
-3. Harmonised ranks and badges of ranks
+#### 3. Harmonised ranks and badges of ranks
 
-Theranks and badges of ranks mentioned in regulation 1 of these Regulations, shall harmonise the ranks and badges of ranks of Federal Road Safety Commission officers and men to conform with the ranks and badges of ranks of other para-military formations in Nigeria.
+The ranks and badges of ranks mentioned in regulation 1 of these Regulations, shall harmonise the ranks and badges of ranks of Federal Road Safety Commission officers and men to conform with the ranks and badges of ranks of other para-military formations in Nigeria.
 
-4. Repeal of G.N. No. 439 of 1991
+#### 4. Repeal of G.N. No. 439 of 1991
 
 TheFRSC Ranks and Badges of Ranks Notice, 1991 is hereby repealed.
 
-5. Citation
+#### 5. Citation
 
-TheseRegulations may be cited as the Federal Road Safety Corps (Ranks and Badges of Ranks) Regulations, 2004.
+These Regulations may be cited as the Federal Road Safety Corps (Ranks and Badges of Ranks) Regulations, 2004.
 
-Schedule
+#### Schedule
 
 [Regulations1 and 2.]
 

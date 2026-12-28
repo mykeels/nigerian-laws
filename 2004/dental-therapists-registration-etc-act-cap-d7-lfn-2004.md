@@ -1,6 +1,10 @@
-# 
+# Dental Therapists (Registration, etc.) Act
 
-ARRANGEMENT OF SECTIONS
+CAP. D7 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 ### PART I
 
@@ -52,7 +56,7 @@ Establishment of the Dental Therapists Registration Board of Nigeria, etc.
 
 20. Power of the Board to consider matters relating to training.
 
-### PART V -  Professional discipline
+### PART V - Professional discipline
 
 21. Establishment of Disciplinary Committee and Investigating Panel.
 
@@ -74,17 +78,17 @@ Establishment of the Dental Therapists Registration Board of Nigeria, etc.
 
 29. Short title.
 
-SCHEDULES
+### Schedules
 
-FIRST SCHEDULE
+### First Schedule
 
 Supplementary provisions relating to the Board
 
-SECOND SCHEDULE
+### Second Schedule
 
 Supplementary provisions relating to the Disciplinary Committee and the Investigating Panel
 
-THIRD SCHEDULE
+### Third Schedule
 
 Accepted minimum qualification for the purpose of registration on the register established under this Act
 
@@ -92,11 +96,11 @@ DENTAL THERAPISTS (REGISTRATION, ETC.) ACT
 
 An Act to establish the Dental Therapists Registration Board of Nigeria; to make provisions for determining the standard of knowledge and skill to be attained by persons seeking to become registered as dental therapists and for matters connected therewith.
 
-[25th August, 1993]                      [Commencement. ]
+[25th August, 1993] [Commencement. ]
 
-### PART I - Establishment of the Dental Therapists Registration Board of Nigeria, etc.
+## PART I - Establishment of the Dental Therapists Registration Board of Nigeria, etc.
 
-1. Establishment of the Dental Therapists Registration Board of Nigeria
+### 1. Establishment of the Dental Therapists Registration Board of Nigeria
 
 (1) There is hereby established for dental therapists a body to be known as the Dental Therapists Registration Board of Nigeria (in this Act referred to as the "Board").
 
@@ -110,7 +114,7 @@ An Act to establish the Dental Therapists Registration Board of Nigeria; to make
 
 (d) performing the other functions conferred on the Board by this Act.
 
-2. Membership of the Board
+### 2. Membership of the Board
 
 (1) The Board shall comprise the following members, that is-
 
@@ -142,7 +146,7 @@ An Act to establish the Dental Therapists Registration Board of Nigeria; to make
 
 [First Schedule.]
 
-3. Powers of the Board
+### 3. Powers of the Board
 
 (1) Subject to subsection (2) of this section and any direction of the Minister under this Act, the Board shall have power to do anything which in its opinion is calculated to facilitate the carrying on of its functions under this Act.
 
@@ -152,7 +156,7 @@ An Act to establish the Dental Therapists Registration Board of Nigeria; to make
 
 (b) pay remuneration (including pensions), allowances or expenses to any employee of the Board or any other person except in accordance with scales approved by the Minister.
 
-4. Fund of the Board
+### 4. Fund of the Board
 
 (1) The Board shall establish and maintain a fund into which shall be paid-
 
@@ -166,17 +170,17 @@ An Act to establish the Dental Therapists Registration Board of Nigeria; to make
 
 (b) such reasonable travelling and subsistence allowances of members of the Board in respect of the time spent on the business of the Board as the Board may, with the approval of the Minister, determine.
 
-5. Annual estimates, accounts and audit
+### 5. Annual estimates, accounts and audit
 
 (1) The Board shall cause to be prepared and submit to the Minister not later than the 31 st October of the year in which this Act comes into force, (so however that the Minister may, if he considers it necessary, extend the period) and of each subsequent year, an estimate of its income and expenditure for the next succeeding year.
 
 (2) The Board shall keep proper accounts in respect of each year and proper records in relation to those accounts and shall cause the accounts to be audited within six months after the end of each financial year to which the accounts relate by a firm of auditors appointed from the list and in accordance with the guidelines supplied by the Auditor-General for the Federation.
 
-6. Directions by the Minister
+### 6. Directions by the Minister
 
 The Minister may give to the Board directions of a general character or relating generally to particular matters (but not to any individual person or case) with regard to the performance by the Board of its functions and it shall be the duty of the Board to comply with the directions.
 
-7. Registrar and employees of the Board
+### 7. Registrar and employees of the Board
 
 (1) The Board shall appoint a fit and proper registered person, or in the case of the first Registrar, he is eligible for registration to be the Registrar for the purposes of this Act.
 
@@ -188,11 +192,11 @@ The Minister may give to the Board directions of a general character or relating
 
 (5) The Registrar and other employees of the Board shall hold office on such terms and conditions as the Board may, with the approval of the Minister, determine.
 
-### PART II
+## PART II
 
 Registration and related matters
 
-8. Preparation and maintenance of register
+### 8. Preparation and maintenance of register
 
 (1) The Registrar shall prepare and maintain, in accordance with rules made by the Board under this section, a register of the names, addresses, approved qualifications and such other particulars as may be specified, of all persons who are entitled in accordance with the provisions of this Act to be registered as dental therapists and who apply in the specified manner to be so registered.
 
@@ -224,7 +228,7 @@ Registration and related matters
 
 the Registrar may remove the particulars relating to the person from the register, but the Board may direct the Registrar to restore to the register any particulars removed therefrom under this subsection.
 
-9. Publication of the register and lists of corrections
+### 9. Publication of the register and lists of corrections
 
 (1) The Registrar shall-
 
@@ -236,7 +240,7 @@ the Registrar may remove the particulars relating to the person from the registe
 
 (2) A document purporting to be a print of an edition of a register published under this section by authority of the Registrar in the current year, or documents purporting to be prints of an edition of a register so published in the current year, shall (without prejudice to any mode of proof) be admissible in any proceeding as evidence that a person specified in the documents, or the documents read together as being registered, is so registered and that a person not so specified is not so registered.
 
-10. Registration as dental therapist
+### 10. Registration as dental therapist
 
 (1) Subject to section 27 of this Act and to rules made under section 8 (2) of this Act, a person shall be entitled to be registered under this Act and being so registered to receive a registration certificate if-
 
@@ -256,9 +260,9 @@ the Registrar may remove the particulars relating to the person from the registe
 
 (b) that in the country in which the qualification was granted he was under no legal disability in the practice of the profession;
 
-(c) thathe is of good character; and
+(c) that he is of good character; and
 
-(d) hethereafter pays the prescribed fee.
+(d) he thereafter pays the prescribed fee.
 
 (3) The Board shall, from time to time, publish in the Gazette particulars of the qualifications for the time being accepted for the purposes of this section.
 
@@ -268,7 +272,7 @@ the Registrar may remove the particulars relating to the person from the registe
 
 (5) Subject to section 27 of this Act and to rules made under section 8 (2) of this Act, a person shall be entitled to be temporarily registered under this Act in the cases specified in section 11 of this act.
 
-11. Temporary registration
+### 11. Temporary registration
 
 (1) Where a person satisfies the Board-
 
@@ -294,21 +298,21 @@ the Board may, it if thinks fit, give a direction that he shall be temporarily r
 
 (6) The Registrar, as directed from time to time by the Board, shall remove from the register the name of a person ceasing to be entitled to the benefit of this section.
 
-### PART III
+## PART III
 
 Privileges of registered persons and offences by unregistered persons
 
-12. Certificate invalid if given by unregistered person
+### 12. Certificate invalid if given by unregistered person
 
 A certificate required by an enactment from a class of persons for whom a register is maintained under this Act, shall not be valid unless the person signing it is registered in accordance with this Act.
 
-13. Appointment not to be held by unregistered persons
+### 13. Appointment not to be held by unregistered persons
 
 (1) Subject to the provisions of this Act, no person, not being registered on the register, shall be entitled to hold an appointment in the civil service of the Federation or of a State or in a public or private establishment, body or institution, if the holding of the appointment involves the performance by him in Nigeria of an act pertaining to the profession for gain.
 
 (2) Nothing in this section or in any other provision of this Part of this Act shall prevent a person from holding an appointment referred to in subsection (1) of this section while he is undergoing training for the purpose of becoming qualified for registration under this Act and the training is done under the supervision of a person who is registered under this Act.
 
-14. Prohibition of falsely professing to be a registered person
+### 14. Prohibition of falsely professing to be a registered person
 
 A person, not being registered under this Act, who holds himself out to be so registered or uses a name, title, description or symbol calculated to lead a person to infer that he is so registered, is guilty of an offence and liable on conviction-
 
@@ -316,13 +320,13 @@ A person, not being registered under this Act, who holds himself out to be so re
 
 (b) for a second or a subsequent offence, to imprisonment for a term of not less than one year and not more than three years.
 
-15. Recovery of fees
+### 15. Recovery of fees
 
 (1) Subject to the provisions of this Act, a registered member of the profession shall be entitled to recover his fees for professional services by action in a court of competent jurisdiction.
 
 (2) No fee shall be recoverable by legal proceedings in respect of an act pertaining to the profession when performed by a person who is prohibited from performing the act for gain.
 
-16. Offences
+### 16. Offences
 
 (1) If a person, for the purpose of procuring the registration of a name, qualification or any other matter-
 
@@ -338,13 +342,13 @@ he is guilty of an offence.
 
 (4) Where an offence under this Part of this Act which has been committed by a body corporate is proved to have been committed with the connivance of or is attributable to any neglect on the part of a director, manager, secretary or other similar officer of the body corporate or a person purporting to act in any such capacity he, as well as the body corporate, shall be deemed to be guilty of that offence and shall be liable to be proceeded against and punished accordingly.
 
-17. Burden of proof
+### 17. Burden of proof
 
 In a criminal proceeding against a person on a charge of having performed an Act which constitutes an offence if performed by an unregistered person, the person charged shall be deemed to be unregistered unless he proves the contrary.
 
-### PART IV - Training
+## PART IV - Training
 
-18. Approval of courses
+### 18. Approval of courses
 
 (1) Subject to subsection (2) of this section, the Board may approve for the purpose of section 10 of this Act-
 
@@ -372,7 +376,7 @@ In a criminal proceeding against a person on a charge of having performed an Act
 
 (b) not later than seven days before its publication as aforesaid, send a copy of the instrument to the Minister.
 
-19. Supervision of instruction and examination leading to approved qualifications
+### 19. Supervision of instruction and examination leading to approved qualifications
 
 (1) The Board shall keep itself informed of the nature of-
 
@@ -394,15 +398,15 @@ but that person shall not interfere with the giving of any instruction or the ho
 
 (3) On receiving a report made in pursuance of this section, the Board shall, as soon as may be, send a copy of the report to the person appearing to the Board to be in charge of the institution or responsible for the examination to which the report relates, requesting that person to make representations to the Board within such time as may be specified in the request, not being more than twenty eight days beginning with the date of the request.
 
-20. Power of the Board to consider matters relating to training
+### 20. Power of the Board to consider matters relating to training
 
 (1) The Board may consider and, if it thinks fit, report to the Minister on all matters relating to the professional training and other qualifications required for admission to the profession under this Act and the conditions of practice after registration.
 
 (2) The Minister may require the Board to advise him on any matter referred to in subsection (1) of this section.
 
-### PART V - Professional discipline
+## PART V - Professional discipline
 
-21. Establishment of Disciplinary Committee and Investigating Panel
+### 21. Establishment of Disciplinary Committee and Investigating Panel
 
 (1) There shall be established a body to be known as the Dental Therapists Disciplinary Committee (in this Act referred to as the "Disciplinary Committee") which shall be charged with the duty of considering and determining any case referred to it by the Investigating Panel established under this section.
 
@@ -418,7 +422,7 @@ but that person shall not interfere with the giving of any instruction or the ho
 
 (5) The provisions of the Second Schedule to this Act shall in so far as they are applicable to the Disciplinary Committee and the Investigating Panel respectively, have effect with respect to those bodies.
 
-22. Proceedings of the Disciplinary Committee
+### 22. Proceedings of the Disciplinary Committee
 
 (1) The chairman shall preside at every meeting of the Disciplinary Committee but in his absence the members present at the meeting shall appoint one of their number to preside at that meeting.
 
@@ -428,7 +432,7 @@ but that person shall not interfere with the giving of any instruction or the ho
 
 (4) At a meeting of the Disciplinary Committee each member present shall have one vote and, in the event of an equality of votes, the chairman shall have, in addition to a deliberative vote, a casting vote.
 
-23. Penalty for unprofessional conduct
+### 23. Penalty for unprofessional conduct
 
 (1) Where-
 
@@ -436,7 +440,7 @@ but that person shall not interfere with the giving of any instruction or the ho
 
 (b) a registered person is judged by the Disciplinary Committee to be guilty of infamous conduct in a professional respect; or
 
-(c) the Disciplinary Committee is satisfied that the name of a person has been fraudulently registered,  the Disciplinary Committee may give any of directions mentioned in subsection (2) of this section.
+(c) the Disciplinary Committee is satisfied that the name of a person has been fraudulently registered, the Disciplinary Committee may give any of directions mentioned in subsection (2) of this section.
 
 (2) The Disciplinary Committee may give a direction under subsection (1) of this section-
 
@@ -444,7 +448,7 @@ but that person shall not interfere with the giving of any instruction or the ho
 
 (b) suspending that person from practice for such period as may be specified in the direction;
 
-(c) reprimandingthat person;
+(c) reprimanding that person;
 
 (d) ordering that person to pay to the Board any costs of and incidental to the proceedings incurred by the Board;
 
@@ -458,7 +462,7 @@ and a direction may, where appropriate, include provision requiring the refund o
 
 (5) A certificate under the hand of the chairman that costs have been ordered to be paid by a person under this section, shall be conclusive evidence thereof.
 
-24. Restoration of registration
+### 24. Restoration of registration
 
 (1) Where the name of a person has been struck off the register in pursuance of a direction given under section 23 of this Act, the Disciplinary Committee may, if it thinks fit, at any time direct the restoration of the person's name to the register.
 
@@ -466,7 +470,7 @@ and a direction may, where appropriate, include provision requiring the refund o
 
 (3) There shall be payable to the Board by a person on the restoration of his name to a register in pursuance of a direction given under this section the like fees as would be payable by that person on first becoming registered in the register.
 
-25. Striking off entries from the register on ground of fraud or error
+### 25. Striking off entries from the register on ground of fraud or error
 
 (1) If it is proved to the satisfaction of the Disciplinary Committee that an entry made in a register has been fraudulently or incorrectly made, the Disciplinary Committee may direct that the entry shall be struck off from the register.
 
@@ -474,7 +478,7 @@ and a direction may, where appropriate, include provision requiring the refund o
 
 (3) A reference in this Act to the striking off from or the restoration to a register of the name of a person, shall be construed as including a reference to the striking off from or the restoration to the register of any other registerable particulars relating to that person.
 
-26. Appeal to the Court of Appeal
+### 26. Appeal to the Court of Appeal
 
 (1) Where the Disciplinary Committee-
 
@@ -498,11 +502,11 @@ the Registrar shall give the person to whom the proceedings relate notice in wri
 
 (c) make such other order as to costs or otherwise, as may, to it, seem just.
 
-### PART VI
+## PART VI
 
 Miscellaneous
 
-27. Regulations
+### 27. Regulations
 
 A power to make regulations, rules or orders conferred by this Act shall include-
 
@@ -510,7 +514,7 @@ A power to make regulations, rules or orders conferred by this Act shall include
 
 (b) power to make different provisions for different circumstances.
 
-28. Interpretation
+### 28. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -530,15 +534,15 @@ In this Act, unless the context otherwise requires-
 
 "student" means a person receiving basic training in an approved training school for the purpose of the profession covered by this Act.
 
-29. Short Title
+### 29. Short Title
 
 This Act may be cited as the Dental Therapists (Registration, etc.) Act.
 
-SCHEDULES
+## Schedules
 
 [Section 2 (3).]
 
-FIRST SCHEDULE
+## First Schedule
 
 Supplementary provisions relating to the Board
 
@@ -586,7 +590,7 @@ Miscellaneous
 
 ___________________________
 
-SECOND SCHEDULE
+## Second Schedule
 
 [Section 21 (5).]
 
@@ -626,7 +630,7 @@ The Investigation Panel
 
 3. The quorum of the Panel shall be three.
 
-4.(1) TheInvestigating Panel may, at any of its meetings attended by not less than four members of the Investigating Panel, make standing orders with respect to the Investigating Panel.
+4.(1) The Investigating Panel may, at any of its meetings attended by not less than four members of the Investigating Panel, make standing orders with respect to the Investigating Panel.
 
 (2) Subject to the provisions of its standing orders, the Investigating Panel may regulate its own procedure.
 
@@ -642,7 +646,7 @@ General
 
 9. Expenses of the Disciplinary Committee or the Investigating Panel shall be defrayed by the Board.
 
-Third Schedule
+## Third Schedule
 
 [Section 10 (4).]
 
@@ -650,15 +654,15 @@ Accepted minimum qualification for the purpose of registration on
 
 the register established under this Act
 
-1. D.N.I.D.TH  Diploma of the National Institute of Dental Therapists.
+1. D.N.I.D.TH Diploma of the National Institute of Dental Therapists.
 
-2. H.N.D.B.Sc  in Dental Therapy or equivalent qualification plus a proficiency certificate in the case of dental surgery assistants.
+2. H.N.D.B.Sc in Dental Therapy or equivalent qualification plus a proficiency certificate in the case of dental surgery assistants.
 
 ______________________________
 
 DENTAL THERAPISTS (REGISTRATION, ETC.) ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

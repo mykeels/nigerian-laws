@@ -1,78 +1,46 @@
-# 
+# Joint Admissions and Matriculation Board Act
 
-Arrangement of Sections
+CAP. J1 L.F.N. 2004
 
-1
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-Establishment of the Joint Admissions and Matriculation Board.
+## Arrangement of Sections
 
-2
+1. Establishment of the Joint Admissions and Matriculation Board.
 
-Membership of the Board.
+2. Membership of the Board.
 
-3
+3. Tenure of office.
 
-Tenure of office.
+4. Removal from office of member of the Board.
 
-4
+5. Functions of the Board.
 
-Removal from office of member of the Board.
+6. Power of Minister to give directives.
 
-5
+7. Registrar to the Board.
 
-Functions of the Board.
+8. Other staff of the Board.
 
-6
+9. Application of Pensions Act.
 
-Power of Minister to give directives.
+10. Fund of the Board.
 
-7
+11. Expenditure of the Board.
 
-Registrar to the Board.
+12. Annual estimates, accounts and audit.
 
-8
+13. Annual report.
 
-Other staff of the Board.
+14. Power to obtain information.
 
-9
+15. Regulations.
 
-Application of Pensions Act.
+16. Repeal, savings and transfer of liabilities, staff, etc.
 
-10
+17. Interpretation.
 
-Fund of the Board.
-
-11
-
-Expenditure of the Board.
-
-12
-
-Annual estimates, accounts and audit.
-
-13
-
-Annual report.
-
-14
-
-Power to obtain information.
-
-15
-
-Regulations.
-
-16
-
-Repeal, savings and transfer of liabilities, staff, etc.
-
-17
-
-Interpretation.
-
-18
-
-Short title.
+18. Short title.
 
 Joint Admissions and Matriculation Board Act
 
@@ -84,7 +52,7 @@ This is an Act to establish the Joint Admissions and Matriculation Board to admi
 
 2. (1) The Board shall consist of the members following to be appointed by the President, Commander-in-Chief of the Armed Forces, on the recommendation of the Minister, that is -
 
-(a) a Chairman who shall have appropriate qualifica­tions;
+(a) a Chairman who shall have appropriate qualifications;
 
 (b) seven representatives of all the Universities in Nigeria;
 
@@ -120,27 +88,27 @@ This is an Act to establish the Joint Admissions and Matriculation Board to admi
 
 4. (1) The Minister may, with the approval President, Commander-in-Chief of the Armed Forces, at any time remove any member of the Board from office if the Minister is of the opinion that it is not in the interest of the Board for the member to continue in office and shall notify the member in writing to that effect.
 
-(2) Where the Board is satisfied that the continued pre­sence on the Board of any member is not in the national interest or the interest of the Board, the Board may recom­mend to the Minister that the member concerned be re­moved from his office and if the Minister. after making~ such inquiries as he considers necessary, approves of the recommendation he may in writing declare the office of the member vacant.
+(2) Where the Board is satisfied that the continued presence on the Board of any member is not in the national interest or the interest of the Board, the Board may recommend to the Minister that the member concerned be removed from his office and if the Minister. after making~ such inquiries as he considers necessary, approves of the recommendation he may in writing declare the office of the member vacant.
 
 5. (1) Notwithstanding the provisions of any other enactment. the Board shall be responsible for -
 
 (a) the general control of the conduct of matriculation examinations for admissions into all Universities, Polytechnics (by whatever name called) and Colleges of Education (by whatever name called) in Nigeria;
 
-(b) the appointment of examiners, moderators, invigila­tors, members of subject panels and committees and other persons with respect to matriculation examina­tions and any other matter incidental thereto or connected therewith;
+(b) the appointment of examiners, moderators, invigilators, members of subject panels and committees and other persons with respect to matriculation examinations and any other matter incidental thereto or connected therewith;
 
 (c) the placement of suitable qualified candidates in the tertiary institutions having taken into account-
 
-(i) the  vacancies  available  in  each  tertiary institution
+(i) the vacancies available in each tertiary institution
 
 (ii) the guidelines approved for each tertiary institution by its proprietor or other competent authority the preferences expressed or otherwise indicated by candidates for certain tertiary institutions and courses and
 
 (iv) such other matters as the Board may be directed by the Minister to consider, or the Board itself may consider appropriate in the circumstances;
 
-(d) the collection and dissemination of information on all matters relating to admissions into tertiary institu­tions or to any other matter relevant to the discharge of the functions of the Board under this Act; and
+(d) the collection and dissemination of information on all matters relating to admissions into tertiary institutions or to any other matter relevant to the discharge of the functions of the Board under this Act; and
 
-(e) the carrying out of such other activities as are neces­sary or expedient for the full discharge of all or any of the functions conferred on it under or pursuant to this Act.
+(e) the carrying out of such other activities as are necessary or expedient for the full discharge of all or any of the functions conferred on it under or pursuant to this Act.
 
-(2) For the avoidance of doubt, the Board shall be re­sponsible for determining matriculation requirements and conducting examinations leading to undergraduate admis­sions and also for admissions to National Diploma and the Nigerian Certificate in Education courses, but shall not be responsible for examinations or any other selective process for postgraduate courses and any other courses offered by the tertiary institutions.
+(2) For the avoidance of doubt, the Board shall be responsible for determining matriculation requirements and conducting examinations leading to undergraduate admissions and also for admissions to National Diploma and the Nigerian Certificate in Education courses, but shall not be responsible for examinations or any other selective process for postgraduate courses and any other courses offered by the tertiary institutions.
 
 6. Subject to the provisions of this Act, the Minister may give the Board directives of a general character or relating generally to particular matters with regard to the exercise by the Board of its functions under this Act and it shall be the duty of the Board to comply with such directives.
 
@@ -148,9 +116,9 @@ This is an Act to establish the Joint Admissions and Matriculation Board to admi
 
 (2) The Registrar shall be the Chief Executive of the Board and shall be responsible for the execution of the policy of the Board and the day-to-day running of the affairs of the Board.
 
-(3) The Registrar shall hold office in the first instance for a period of five years and shall be eligible for re­appointment for such further periods as the President, Commander-in-Chief of the Armed Forces may, from time to time, determine.
+(3) The Registrar shall hold office in the first instance for a period of five years and shall be eligible for reappointment for such further periods as the President, Commander-in-Chief of the Armed Forces may, from time to time, determine.
 
-(4) Subject to this section, the Registrar shall hold office on such terms as to emoluments and otherwise as may be specified in his letter of appointment, and as may, from time to time, be approved by the President, Commander-in-­Chief of the Armed Forces.
+(4) Subject to this section, the Registrar shall hold office on such terms as to emoluments and otherwise as may be specified in his letter of appointment, and as may, from time to time, be approved by the President, Commander-in-Chief of the Armed Forces.
 
 8. (1) The Board may appoint such other employees of the Board to assist the Registrar in the exercise of his functions under this Act.
 
@@ -160,7 +128,7 @@ This is an Act to establish the Joint Admissions and Matriculation Board to admi
 
 9. (1) It is hereby declared that service in the Board shall be pensionable under the Pensions Act, and accordingly, employees of the Board shall, in respect of their services in the Board, be entitled to pensions, gratuities and other retirement benefits as are prescribed there-under.
 
-(2) Notwithstanding the provisions of subsection (1) of this section, nothing in this Act shall prevent the appoint­ment of a person to any office on terms which preclude the grant of a pension or gratuity in respect of that office.
+(2) Notwithstanding the provisions of subsection (1) of this section, nothing in this Act shall prevent the appointment of a person to any office on terms which preclude the grant of a pension or gratuity in respect of that office.
 
 (3) For the purposes of the Act, any power exercisable thereunder by a Minister or authority of the Federal Government (not being the power to make regulations under section 23 thereof) is hereby vested in and shall be exercisable by the Board and not by any other person or authority
 
@@ -168,29 +136,29 @@ This is an Act to establish the Joint Admissions and Matriculation Board to admi
 
 10. The Board shall establish and maintain a fund which shall consist of-
 
-(a) such sums as may be provided by the Federal Govern­ment for the running expenses of the Board; and
+(a) such sums as may be provided by the Federal Government for the running expenses of the Board; and
 
 (b) such other sums as may be collected or received by the Board from other sources either in the execution of its functions or in respect of any property vested in the Board or otherwise howsoever.
 
-11. The Board may, from time to time, apply the proceeds of the fund established in pursuance of section 10 of this Act-
+11. The Board may, from time to time, apply the proceeds of the fund established in pursuance of section 10 of this Act-
 
 (a) to the cost of administration of the Board;
 
-(b) for reimbursing members of the Board or of any com­mittee set up by the Board for such expenses as may be expressly authorised by the Board in accordance with such rates as may be approved, from time to time, by the National Council of Ministers;
+(b) for reimbursing members of the Board or of any committee set up by the Board for such expenses as may be expressly authorised by the Board in accordance with such rates as may be approved, from time to time, by the National Council of Ministers;
 
-(c) to the payment of salaries, fees or other remuneration or allowances, pensions, superannuation allowances and gratuities payable to the employees of the Board and of fees to agents, so however that no payment of any kind under this paragraph (except such as may be expressly authorised) shall be made to any person who is in receipt of emoluments from the Govern­ment of the Federation or of a State;
+(c) to the payment of salaries, fees or other remuneration or allowances, pensions, superannuation allowances and gratuities payable to the employees of the Board and of fees to agents, so however that no payment of any kind under this paragraph (except such as may be expressly authorised) shall be made to any person who is in receipt of emoluments from the Government of the Federation or of a State;
 
 (d) for the maintenance of any property acquired or vested in the Board; and
 
 (e) for and in connection with all or any of the functions of the Board under or pursuant to this Act.
 
-12. (1) The Board shall submit to the Minister, not later than 30th September in each year an estimate of its expendi­ture and income during the next succeeding year.
+12. (1) The Board shall submit to the Minister, not later than 30th September in each year an estimate of its expenditure and income during the next succeeding year.
 
 (2) The Board shall keep proper accounts and proper records in relation thereto and shall prepare in respect of each year a statement of accounts in such form as it may think appropriate.
 
 (3) The accounts of the Board shall be audited, not later than six months after the end of the year to which such accounts relate, by auditors appointed by the Board from the list and in accordance with the guidelines supplied by the Auditor-General of the Federation.
 
-13. The Board shall prepare and submit to the National Annual Council of Ministers, through the Minister, not later than report. 30th June in each year, a report in such form as the Minister may direct on the activities of the Board during the im­mediately preceding year, and shall include in such report a copy of the audited accounts of the Board for the year and the auditors' report thereon.
+13. The Board shall prepare and submit to the National Annual Council of Ministers, through the Minister, not later than report. 30th June in each year, a report in such form as the Minister may direct on the activities of the Board during the immediately preceding year, and shall include in such report a copy of the audited accounts of the Board for the year and the auditors' report thereon.
 
 14. (1) For the purpose of carrying out the functions conferred on the Board under this Act, the Registrar or any information. other employee of the Board authorised in that behalf-
 
@@ -214,9 +182,9 @@ This is an Act to establish the Joint Admissions and Matriculation Board to admi
 
 (6) The Board shall be subject to all the obligations and liabilities to which the Board established under the repealed Act was subject immediately before this Act and all other persons shall have the same rights, powers and remedies against the Board as they had against that Board immediately before this Act.
 
-(7) Any proceedings or cause of action pending or ex­isting immediately before this Act by or against the Board established by the repealed Act in respect of any right, in­terest, obligation or liability of that Board may be continued or, as the case may be, commenced and any determination of a court of law, tribunal or other authority or person may be enforced by or against the Board to the same extent that such proceedings, cause of action or determination might have been continued, commenced or enforced by or against the Board established by the repealed Act if this Act had not been made.
+(7) Any proceedings or cause of action pending or existing immediately before this Act by or against the Board established by the repealed Act in respect of any right, interest, obligation or liability of that Board may be continued or, as the case may be, commenced and any determination of a court of law, tribunal or other authority or person may be enforced by or against the Board to the same extent that such proceedings, cause of action or determination might have been continued, commenced or enforced by or against the Board established by the repealed Act if this Act had not been made.
 
-(8) Notwithstanding the repeal of the enactment referred to in this section, if the Board established by the Act thinks it expedient that any vacancy in the Board should be filled by a person holding office at the commencement of this Act in the Board dissolved by this section, it may employ such person by way of transfer to the Board established by the Act and the previous service in that Board by such person shall count as service for the purposes of any pension subse­quently payable by the Board established by this Act.
+(8) Notwithstanding the repeal of the enactment referred to in this section, if the Board established by the Act thinks it expedient that any vacancy in the Board should be filled by a person holding office at the commencement of this Act in the Board dissolved by this section, it may employ such person by way of transfer to the Board established by the Act and the previous service in that Board by such person shall count as service for the purposes of any pension subsequently payable by the Board established by this Act.
 
 17. (1) In this Act, unless the context otherwise requires-
 
@@ -226,17 +194,17 @@ This is an Act to establish the Joint Admissions and Matriculation Board to admi
 
 "Member" means any member of the Board including the Chairman;
 
-"Minister" means the Minister charged, from time to time, with responsibility for matters relating to higher educa­tion;
+"Minister" means the Minister charged, from time to time, with responsibility for matters relating to higher education;
 
 "Registrar" means the Registrar of the Board appointed pursuant to section 6 of this Act;
 
 "Tertiary institutions" means any tertiary institutions in Nigeria and includes any other institution in Nigeria providing courses leading to the award of first
 
-(2) It is hereby declared, for the avoidance of doubt, that this Act is without prejudice to the application of any enact­ment or law setting up any tertiary institution, so however that where any of the provisions of any such enactment or law is inconsistent with any provision of this Act, this Act shall prevail.
+(2) It is hereby declared, for the avoidance of doubt, that this Act is without prejudice to the application of any enactment or law setting up any tertiary institution, so however that where any of the provisions of any such enactment or law is inconsistent with any provision of this Act, this Act shall prevail.
 
 18. This Act may be cited as the Joint Admissions and Matriculation Board Act.
 
-Schedule
+## Schedule
 
 Section 2(2)
 
@@ -250,7 +218,7 @@ Proceedings
 
 3. A quorum at a meeting of the Board shall consist of ten members at least three of whom shall be members appointed under paragraph (b) of section 2(1) of this Act.
 
-4      Where standing orders made under paragraph 1 of this Schedule provide for the Board to co-opt persons who are not members of the Board, such persons may advise the Board on any matter referred to them by the Board, but shall not be entitled to vote at a meeting of the Board or count towards a quorum.
+4 Where standing orders made under paragraph 1 of this Schedule provide for the Board to co-opt persons who are not members of the Board, such persons may advise the Board on any matter referred to them by the Board, but shall not be entitled to vote at a meeting of the Board or count towards a quorum.
 
 Committees
 
@@ -260,7 +228,7 @@ Committees
 
 7. The quorum of any committee set up by the Board shall be as may be determined by the Board.
 
-8. Where standing orders made pursuant to paragraph 1 of this Sche­dule provide for a committee of the Board to consist of or to co-opt persons who are not members of the Board, the committee may advise the Board on any matter referred to it by the Board.
+8. Where standing orders made pursuant to paragraph 1 of this Schedule provide for a committee of the Board to consist of or to co-opt persons who are not members of the Board, the committee may advise the Board on any matter referred to it by the Board.
 
 9. A decision of a committee shall be of no effect until it is confirmed by the Board.
 

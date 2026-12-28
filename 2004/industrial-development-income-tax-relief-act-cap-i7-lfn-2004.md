@@ -1,6 +1,10 @@
-# 
+# Industrial Development (Income Tax Relief) Act
 
-ARRANGEMENT OF SECTIONS
+CAP. I7 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 Pioneer conditions
 
@@ -66,11 +70,11 @@ An Act to repeal and re-enact, with major changes, the Industrial Development (I
 
 [1971 No. 22.]
 
-[1st April, 1970]                                                                          [Commencement.]
+[1st April, 1970] [Commencement.]
 
 Pioneer conditions
 
-1. Publication of list of pioneer industries and products and issuing of pioneer certificates
+## 1. Publication of list of pioneer industries and products and issuing of pioneer certificates
 
 (1) Where the President is satisfied that-
 
@@ -96,7 +100,7 @@ Pioneer conditions
 
 (b) as respects any pending application made under subsection (1) of this section, no pioneer certificate shall be issued under this Act, to any company in relation to that industry or product.
 
-2. Mode of application for pioneer certificate, etc., and fee payable
+## 2. Mode of application for pioneer certificate, etc., and fee payable
 
 (1) Subject to the provisions of this Act, every application under section 1 of this Act shall be addressed to the Minister and shall be in such form as he may, from time to time, specify.
 
@@ -130,7 +134,7 @@ Pioneer conditions
 
 (6) As soon as may be after the application is submitted to the Minister or, as the case may be, after any further particular required by the Minister under subsection (5) of this section has been furnished to him by the applicant, the Minister shall submit the application and, subject to the provisions of this Act, the President may approve or disapprove the application.
 
-3. Terms of pioneer certificate
+## 3. Terms of pioneer certificate
 
 (1) Without prejudice to subsection (3) of this section, every pioneer certificate shall be in the terms of the application to which it relates:
 
@@ -160,15 +164,15 @@ Provided that the President may make any variation in any such application.
 
 (1) At any time during its tax relief period, a pioneer company may make an application in writing to the Minister for its pioneer certificate to be amended by the Council by adding any additional product to the pioneer product or products specified in the certificate.
 
-(2) Every such application shall specify the additional pioneer product and the rea- sons for the application and, subject as aforesaid, the provisions of subsections (3), (5) and (6) of section 2 of this Act shall apply in relation to an application made under section 1 of this Act.
+(2) Every such application shall specify the additional pioneer product and the reasons for the application and, subject as aforesaid, the provisions of subsections (3), (5) and (6) of section 2 of this Act shall apply in relation to an application made under section 1 of this Act.
 
 (3) Where an application under this section is approved by the President (with or without variations), it shall amend the pioneer certificate of the pioneer company in such terms and subject to such conditions as the President may think fit.
 
-5. Provisions where pioneer certificate operates retrospectively
+## 5. Provisions where pioneer certificate operates retrospectively
 
 Subject to the provisions of section 6 of this Act, where a pioneer certificate is to be operative from a retrospective date, then any act or thing which has been done or which has happened for the purposes of the principal Act since that date, but which would not have been done or happened if the pioneer certificate had been in force at that date, shall, whenever necessary for the purposes of this Act and the principal Act, be treated as not having been done or not having happened, and if the act consists of the payment of any tax by a company certified to be a pioneer company, that tax shall, as soon as may be after the expiration of three months from the production day of that company, be repaid to the company by the Board.
 
-6. Certifying the date of production day and the amount of qualifying capital expenditure, etc.
+## 6. Certifying the date of production day and the amount of qualifying capital expenditure, etc.
 
 (1) Not later than one month after the material date, a pioneer company shall make an application in writing to the Director to certify the date of its production day and shall propose a date to be so certified and give reason for proposing that date.
 
@@ -190,7 +194,7 @@ Subject to the provisions of section 6 of this Act, where a pioneer certificate 
 
 (10) Where a certificate issued by the Director under subsection (4) of this section certifies that the date of the production day of a pioneer company is more than one year later than the estimate thereof given in the company's application for a pioneer certificate, the Minister shall report that fact to the President and the President shall cancel the pioneer certificate of that company unless he is satisfied that the delay is due to causes outside the control of the company or to other good and sufficient causes.
 
-(11) Where a certificate issued by the Board under subsection (5) of this section certifies that    thepioneer company has on or before production day incurred qualifying capital            expenditure of an amount which-
+(11) Where a certificate issued by the Board under subsection (5) of this section certifies that the pioneer company has on or before production day incurred qualifying capital expenditure of an amount which-
 
 (a) in the case of an indigenous-controlled company, is less than N50,000; or
 
@@ -204,7 +208,7 @@ the Commissioner shall report that fact to the President and the President shall
 
 (b) in relation to a pioneer company engaged in a manufacturing, processing, mining, agricultural or any other pioneer industry, the date on which the company begins to produce a pioneer product in marketable quantities.
 
-7. Cancellation of pioneer certificates
+## 7. Cancellation of pioneer certificates
 
 (1) The Minister shall cancel a pioneer certificate upon the application of the pioneer company concerned.
 
@@ -218,7 +222,7 @@ the Commissioner shall report that fact to the President and the President shall
 
 (4) Where the pioneer certificate of a pioneer company is cancelled or the tax relief period of a company is restricted under subsection (2) of this section, the Minister shall give notice of the cancellation (specifying the effective date thereof) or of the restriction, to the pioneer company concerned.
 
-8. Information
+## 8. Information
 
 When authorised to do so by the Minister, an officer of the Federal Ministry of Industry not below the rank of assistant secretary may require a pioneer company to give information in sufficient detail to his satisfaction-
 
@@ -228,7 +232,7 @@ When authorised to do so by the Minister, an officer of the Federal Ministry of 
 
 (c) as to any other matter which the Minister may, in the case of that company, reasonably require for the purposes of this Act.
 
-9. Publication of pioneer certificate, etc.
+## 9. Publication of pioneer certificate, etc.
 
 (1) The Minister shall cause to be published in the Gazette-
 
@@ -242,7 +246,7 @@ When authorised to do so by the Minister, an officer of the Federal Ministry of 
 
 Income tax relief
 
-10. Tax relief period
+## 10. Tax relief period
 
 (1) The tax relief period of a pioneer company shall commence on the date of the production day of the company, and subject to sections 3 (6) and of 7 (2) of this Act, the tax relief period shall continue for three years.
 
@@ -254,7 +258,7 @@ Income tax relief
 
 (3) The President shall not extend the tax relief period of a pioneer company in exercise of the power conferred under subsection (2) of this section unless the President is satisfied as to---
 
-(a) the rate of expansion, standard of efficiency and the level of development of thecompany;
+(a) the rate of expansion, standard of efficiency and the level of development of the company;
 
 (b) the implementation of any scheme-
 
@@ -272,13 +276,13 @@ Income tax relief
 
 (5) The Board shall, after considering any application made under subsection (4) of this section together with such information as it may call for, issue a certificate to the company certifying the amount of the qualifying capital expenditure incurred by the company by the requisite date; and section 6 (3) of this Act shall apply for the purposes of determining the amount of the qualifying capital expenditure incurred by the requisite date as it applies for the purposes of determining the amount of qualifying capital expenditure incurred prior to a production day as if for the reference in that subsection to the words "prior to its production day" there were substituted a reference to the words "by the requisite date".
 
-(6) Where the Board is satisfied that a pioneer company has incurred a loss in any ac- counting period falling within a tax relief period specified in the provisions of subsections (1) and (2) of this section, it shall issue a certificate to the company accordingly.
+(6) Where the Board is satisfied that a pioneer company has incurred a loss in any accounting period falling within a tax relief period specified in the provisions of subsections (1) and (2) of this section, it shall issue a certificate to the company accordingly.
 
 (7) The provisions of Parts IX and X of the principal Act (which relate to objections and appeals) and of any rule made thereunder shall apply, mutatis mutandis, to any certificate given by the Board under the provisions of this section, or any notice of refusal to give a certificate under this section, as if the certificate or the notice of refusal were a notice of assessment given under the said provisions of the principal Act.
 
 (8) In this section "the requisite date" means the date when a tax relief period expires.
 
-11. Provisions governing old and new trade or business
+## 11. Provisions governing old and new trade or business
 
 Where a trade or business of a pioneer company is carried on by the company before and after the end of its tax relief period, then for the purposes of the principal Act and this Act-
 
@@ -286,7 +290,7 @@ Where a trade or business of a pioneer company is carried on by the company befo
 
 (b) in respect of that trade or business, the pioneer company shall be deemed to have set up and commenced a new trade or business on the day next following the end of its tax relief period;
 
-(c) the pioneer company shall make up accounts of its old trade or business for  the following periods, that is to say-
+(c) the pioneer company shall make up accounts of its old trade or business for the following periods, that is to say-
 
 (i) a period not exceeding one year commencing on its production day;
 
@@ -296,13 +300,13 @@ Where a trade or business of a pioneer company is carried on by the company befo
 
 (d) in making up the first accounts of its new trade or business, the pioneer company shall take as the opening figure for those accounts, the closing figures in respect of its assets and liabilities as shown in its last accounts in respect of its tax relief period; and its next accounts of its new trade or business shall be made up by reference to the closing figures in the said first accounts and any subsequent accounts shall be similarly made up by reference to the closing figures of the preceding accounts of its new trade or business.
 
-12. Restrictions on trading prior to the end of tax relief period, etc.
+## 12. Restrictions on trading prior to the end of tax relief period, etc.
 
 (1) Prior to the expiration of its tax relief period, a pioneer company shall not carry on any trade or business other than a trade or business, the whole of the profits of which are derived from its pioneer enterprise.
 
 (2) Where, prior to the expiration of its tax relief period, any profit is earned by a pioneer company from any operations or activities whatsoever other than its pioneer enterprise, the profit shall be deemed, for the purposes of the principal Act, to be derived from Nigeria and shall be liable to tax under that Act.
 
-13. Power to direct in certain events
+## 13. Power to direct in certain events
 
 (1) For the purposes of the principal Act and this Act, the Board may direct that-
 
@@ -316,13 +320,13 @@ Where a trade or business of a pioneer company is carried on by the company befo
 
 (a) remuneration to directors of the company;
 
-(b) interest, service, agency or other similar charges made by a person who is a shareholder  of the company or by a person controlled by such shareholder.
+(b) interest, service, agency or other similar charges made by a person who is a shareholder of the company or by a person controlled by such shareholder.
 
-14. Capital allowances and losses
+## 14. Capital allowances and losses
 
 (1) The profits of a pioneer company in respect of its old trade or business falling to be ascertained in accordance with the provisions of the principal Act for any accounting period shall be so ascertained, after making any necessary adjustments in consequence of a direction under section 13 of this Act, without any regard to the provisions of sections 20 and 21 of the principal Act.
 
-(2) Whereany asset is used for the purposes of the new trade or business of a pioneer company, any capital expenditure incurred by the pioneer company in respect of that as- set before the end of its tax relief period shall, for the purposes of the Second Schedule to the principal Act, be deemed to have been incurred on the day next following the end of its tax relief period.
+(2) Where any asset is used for the purposes of the new trade or business of a pioneer company, any capital expenditure incurred by the pioneer company in respect of that asset before the end of its tax relief period shall, for the purposes of the Second Schedule to the principal Act, be deemed to have been incurred on the day next following the end of its tax relief period.
 
 (3) Where a pioneer company incurs a net loss during an accounting period in its old trade or business, that loss shall be deemed for the purposes of computing total profits (but not profits) to have been incurred by the company on the day on which its new trade or business commences.
 
@@ -330,23 +334,23 @@ Where a trade or business of a pioneer company is carried on by the company befo
 
 (5) For the purposes of subsection (3) of this section, "net loss" means the aggregate of losses incurred during the tax relief period after deduction of profits, if any, made at any time during that period; and a loss shall be computed in the same manner as profits are computed under the provisions of subsection (1) of this section and without regard to the provisions of section 13 (3) of this Act.
 
-15. Returns of profits
+## 15. Returns of profits
 
-The provisions of Part VIII of the principal Act shall apply in all respects to the prof- its of a pioneer company from its old trade or business as if those profits were chargeable to tax under that Act.
+The provisions of Part VIII of the principal Act shall apply in all respects to the profits of a pioneer company from its old trade or business as if those profits were chargeable to tax under that Act.
 
-16. Profits exempted from income tax
+## 16. Profits exempted from income tax
 
-(1) Subject to the provisions of subsection (2) of this section and section 17 (6) of this Act, where in the application of Parts IX and X of the principal Act, a statement is- sued under section 14 (4) of this Act has become final and conclusive, any profits shown by that statement shall not form part of the assessable profits or total profits of the pioneer company for any year of assessment and shall be exempt from tax under the principal Act.
+(1) Subject to the provisions of subsection (2) of this section and section 17 (6) of this Act, where in the application of Parts IX and X of the principal Act, a statement issued under section 14 (4) of this Act has become final and conclusive, any profits shown by that statement shall not form part of the assessable profits or total profits of the pioneer company for any year of assessment and shall be exempt from tax under the principal Act.
 
 (2) The Board may, in relation to any statement issued under section 14 (4) of this Act, declare that the whole or a specified part of the profits is not in dispute, and any such undisputed profits shall be exempt from tax under the principal Act pending the statement becoming final and conclusive.
 
-17. Exemption of certain dividends from income tax
+## 17. Exemption of certain dividends from income tax
 
 (1) Wherever any amount of profits of a pioneer company is exempt from tax under section 16 of this Act, that amount shall immediately be credited by the pioneer company to an account to be kept by it for the purposes of this section.
 
 (2) Where at the date of payment of any dividends by the pioneer company the said account is in credit, the dividends, or so much of the dividends where (after the end of its tax relief period) the amount thereof exceeds such credit, as equal the amount of such credit, shall be debited to the account.
 
-(3) So much of the amount of any dividends so debited to the account as are received by a shareholder in the pioneer company shall, if the Board is satisfied with the entries in the account, be exempt from tax in the hands of that shareholder and shall for the pur- poses of the principal Act and the Personal Income Tax Act, be deemed to be paid out of profits on which tax is not paid or payable.
+(3) So much of the amount of any dividends so debited to the account as are received by a shareholder in the pioneer company shall, if the Board is satisfied with the entries in the account, be exempt from tax in the hands of that shareholder and shall for the purposes of the principal Act and the Personal Income Tax Act, be deemed to be paid out of profits on which tax is not paid or payable.
 
 [Cap. P8.]
 
@@ -356,7 +360,7 @@ The provisions of Part VIII of the principal Act shall apply in all respects to 
 
 (6) Notwithstanding the provisions of section 16 of this Act and of this section, where it appears to the relevant tax authority that any amount of exempted profits of a pioneer company, or any dividend exempted in the hands of a shareholder, ought not to have been exempted by reason of-
 
-(a) a direction under section 13 of this Act having been made with respect to a  pioneer company, after any profit of that company has been exempted under the provisions of section 16 of this Act; or
+(a) a direction under section 13 of this Act having been made with respect to a pioneer company, after any profit of that company has been exempted under the provisions of section 16 of this Act; or
 
 (b) the cancellation of a pioneer certificate, the relevant tax authority may at any time within six years of the direction or cancellation make such additional assessment upon the pioneer company or shareholder as may appear to the relevant tax authority necessary in order to counteract any benefit obtained from the amount which ought not to have been exempted.
 
@@ -364,25 +368,25 @@ The provisions of Part VIII of the principal Act shall apply in all respects to 
 
 [Cap. P8.]
 
-18. Restrictions on distribution of dividends and on the granting of loans
+## 18. Restrictions on distribution of dividends and on the granting of loans
 
 During its tax relief period, a pioneer company shall not-
 
-(a) make any distribution to its shareholders, by way of dividend or bonus, in ex- cess of the amount by which the account, to be kept by the company under  section 17 of this Act, is in credit at the date of any such distribution; or
+(a) make any distribution to its shareholders, by way of dividend or bonus, in excess of the amount by which the account, to be kept by the company under section 17 of this Act, is in credit at the date of any such distribution; or
 
-(b) grant any loan without first obtaining the consent of the Minister, whose con- sent shall only be given if he is satisfied that the pioneer company is obtaining adequate security and a reasonable rate of interest for any such loan.
+(b) grant any loan without first obtaining the consent of the Minister, whose consent shall only be given if he is satisfied that the pioneer company is obtaining adequate security and a reasonable rate of interest for any such loan.
 
-19. Exclusion of small companies' relief
+## 19. Exclusion of small companies' relief
 
 A pioneer company shall not be entitled to any relief under section 28 of the principal Act.
 
-20. Provisions for plantation industry
+## 20. Provisions for plantation industry
 
 For the purposes of the principal Act and this Act, the trade of a company which operates a plantation and to which a pioneer certificate has been granted shall be deemed to have commenced on the date when planting first reaches maturity, and any expenditure incurred on the maintenance of a planted area up to that date shall be deemed to have brought into existence an asset, and the expenditure shall be qualifying plantation expenditure for the purposes of the Second Schedule to the principal Act.
 
 Miscellaneous and general
 
-21. False information
+## 21. False information
 
 (1) Any person who, for the purpose of obtaining a pioneer certificate or of complying with any provisions of this Act-
 
@@ -394,7 +398,7 @@ shall be guilty of an offence under this section unless he proves that he has ta
 
 (2) Any person who is guilty of an offence under this section shall be liable on conviction to a fine not exceeding N1,000 or to imprisonment for a term of five years or to both such fine and imprisonment.
 
-22. Offences by body corporate, etc.
+## 22. Offences by body corporate, etc.
 
 Where an offence under this Act is committed by a body corporate, or firm or other association of individuals-
 
@@ -406,11 +410,11 @@ Where an offence under this Act is committed by a body corporate, or firm or oth
 
 (d) every person who was purporting to act in any such capacity as aforesaid, shall severally be guilty of that offence and liable to be prosecuted and punished for the offence in like manner as if he had himself committed the offence, unless the act or omission constituting the offence took place without his knowledge, consent or connivance.
 
-23. Liability under undertaking enforceable notwithstanding proceedings
+## 23. Liability under undertaking enforceable notwithstanding proceedings
 
-The institution of proceedings for, or imposition of a fine or term of imprisonment under this Act shall not relieve any person from liability to payment of any sum for which he is or may be liable under any undertaking given by him under any provision of thisAct.
+The institution of proceedings for, or imposition of a fine or term of imprisonment under this Act shall not relieve any person from liability to payment of any sum for which he is or may be liable under any undertaking given by him under any provision of this Act.
 
-24. Repeal, savings and transitional provisions
+## 24. Repeal, savings and transitional provisions
 
 (1) Subject to the provisions of this section, the Industrial Development (Income Tax Relief) Act is hereby repealed.
 
@@ -446,13 +450,13 @@ the initial tax relief period shall be construed as if that period were three ye
 
 (9) In this section "relevant date" means the date of the making of this Act.
 
-25. Interpretation
+## 25. Interpretation
 
 (1) In this Act, unless the context otherwise requires, the following expressions have the meanings hereby assigned to them respectively, that is to say-
 
 "Accounting period" means a period for which accounts have been made up in accordance with paragraph (c) of section 11 of this Act;
 
-"Board" means the Federal Board of Inland Revenue established under section 1 of  the principal Act;
+"Board" means the Federal Board of Inland Revenue established under section 1 of the principal Act;
 
 "Company" means a company (other than a private company) limited by shares and incorporated and registered in Nigeria and resident in Nigeria;
 
@@ -466,7 +470,7 @@ the initial tax relief period shall be construed as if that period were three ye
 
 "New trade or business" means the trade or business of a pioneer company deemed under the provisions of section 11 of this Act to have been set up and commenced on the day following the end of its tax relief period;
 
-"Old trade or business" means the trade or business of a pioneer company carried on by it during its tax relief period in accordance with the provisions of section II of this Act and  which either ceases within that period or is deemed, under those provisions, to cease at the end of that period;
+"Old trade or business" means the trade or business of a pioneer company carried on by it during its tax relief period in accordance with the provisions of section II of this Act and which either ceases within that period or is deemed, under those provisions, to cease at the end of that period;
 
 "Permissible by-product" means any goods or services so described in any certificate given under section 1 of this Act being goods or services necessarily or ordinarily produced in the course of producing a pioneer product;
 
@@ -500,7 +504,7 @@ the initial tax relief period shall be construed as if that period were three ye
 
 (3) Nothing in this Act shall be taken as prejudicing the effect of section 3 of the Industrial Inspectorate Act (which relates to notice of intention to incur capital expenditure) or any other provision of that Act.
 
-26. Short title
+## 26. Short title
 
 This Act may be cited as the Industrial Development (Income Tax Relief) Act and shall be read as one with the principal Act.
 

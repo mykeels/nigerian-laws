@@ -1,6 +1,10 @@
-# 
+# Public Complaints Commission Act
 
-ARRANGEMENT OF SECTIONS
+CAP. P37 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 1. Establishment of Public Complaints Commission.
 
@@ -30,15 +34,15 @@ PUBLIC COMPLAINTS COMMISSION ACT
 
 An Act to establish the Public Complaints Commission with wide powers to inquire into complaints by members of the public concerning the administrative action of any public authority and companies or their officials, and other matters ancillary thereto.
 
-[16th October, 1975]                   [Commencement.]
+[16th October, 1975] [Commencement.]
 
-1. Establishment of Public Complaints Commission
+## 1. Establishment of Public Complaints Commission
 
 (1) There shall be established a commission to be known as the Public Complaints Commission (in this Act referred to as "the Commission") which shall consist of a Chief Commissioner and such number of other Commissioners as the National Assembly may, from time to time, determine.
 
 (2) The Commission may establish such number of branches of the Commission in the States of the Federation as the National Assembly may from time to time determine.
 
-2. Appointment, tenure of office, etc., of Chief Commissioner and Commissioners
+## 2. Appointment, tenure of office, etc., of Chief Commissioner and Commissioners
 
 (1) The Chief Commissioner and other Commissioners shall be appointed by the National Assembly and shall be persons of proven integrity and shall possess such other qualifications as the National Assembly may determine.
 
@@ -54,15 +58,15 @@ An Act to establish the Public Complaints Commission with wide powers to inquire
 
 (7) A Commissioner shall not while holding office hold any other office of emolument whether in the public service or elsewhere.
 
-3. Appointment and tenure of office of other staff
+## 3. Appointment and tenure of office of other staff
 
 (1) The Chief Commissioner shall appoint such additional officers and servants (not being Commissioners) as he may determine to assist him and other Commissioners in the discharge of their functions under this Act.
 
 (2) The remuneration and tenure of office of the other officers and servants of the Commission shall be determined by the Chief Commissioner after consultation with the Federal Civil Service Commission.
 
-4. Application of Pensions Act
+## 4. Application of Pensions Act
 
-(1) The Federal Civil service Commission may by order published in the Federal Gazette declarethe office of any person employed in the Commission to be a pensionable office for the purposes of the Pensions Act; and any order so made may be given retrospective effect but shall not be made to take effect on a date earlier than 16 October 1975.
+(1) The Federal Civil service Commission may by order published in the Federal Gazette declare the office of any person employed in the Commission to be a pensionable office for the purposes of the Pensions Act; and any order so made may be given retrospective effect but shall not be made to take effect on a date earlier than 16 October 1975.
 
 (2) Subject to subsections (3) and (4) of this section, the Pensions Act shall, in its application by virtue of subsection (1) of this section to any office, have effect as if the office were in the public service of the Federation within the meaning of the Constitution of the Federal Republic of Nigeria, 1999.
 
@@ -72,7 +76,7 @@ An Act to establish the Public Complaints Commission with wide powers to inquire
 
 (5) It is hereby declared for the avoidance of doubt, that references in this section to persons employed in the Commission do not include references to Commissioners.
 
-5. Powers and duties of Commissioners
+## 5. Powers and duties of Commissioners
 
 (1) All Commissioners shall be responsible to the National Assembly but the Chief Commissioner shall be responsible for co-ordinating the work of all other Commissioners.
 
@@ -90,7 +94,7 @@ An Act to establish the Public Complaints Commission with wide powers to inquire
 
 (3) For the purposes of this Act-
 
-(a     the Chief Commissioner may determine the manner by which complaints are to be lodged;
+(a the Chief Commissioner may determine the manner by which complaints are to be lodged;
 
 (b) any Commissioner may decide in his absolute discretion whether, and if so, in what manner, he should notify the public of his action or intended action in any particular case;
 
@@ -116,11 +120,11 @@ An Act to establish the Public Complaints Commission with wide powers to inquire
 
 (5) All Commissioners and all the staff of the Commission shall maintain secrecy in respect of matters so designated by reason of source or content, so however that a Commissioner may, in any report made by him, disclose such matters as in his opinion ought to be disclosed in order to establish grounds for his conclusions and recommendations.
 
-(6) In the exercise of the powers conferred upon a Commissioner by this section, the Commissioner shall not be subject to the direction or control of any other person or authority.
+(6) In the exercise of the powers conferred upon a Commissioner by this section, the Commissioner shall not be subject to the direction or control of any other person or authority.
 
-(7) It shall be the duty of any body or person required by a Commissioner to furnish information pursuant to subsection (3) (c) of this section to comply with such requirement not later than thirty days from receipt thereof.
+(7) It shall be the duty of any body or person required by a Commissioner to furnish information pursuant to subsection (3) (c) of this section to comply with such requirement not later than thirty days from receipt thereof.
 
-6. Restrictions
+## 6. Restrictions
 
 (1) A Commissioner shall not investigate any matter-
 
@@ -138,11 +142,11 @@ An Act to establish the Public Complaints Commission with wide powers to inquire
 
 (g) in which the complainant has no personal interest.
 
-(2) For the purposes of paragraph (b) of subsection (1) of this section, a notice signed by the Secretary to the Federal Government and addressed to the Commissioner, certifying that any matter is pending before any of the bodies mentioned in that paragraph, shall be conclusive as to the pendency of the matter.
+(2) For the purposes of paragraph (b) of subsection (1) of this section, a notice signed by the Secretary to the Federal Government and addressed to the Commissioner, certifying that any matter is pending before any of the bodies mentioned in that paragraph, shall be conclusive as to the pendency of the matter.
 
 (3) In every case where a Commissioner decides not to investigate a complaint he shall state the reason there for.
 
-7. Recommendations after investigation
+## 7. Recommendations after investigation
 
 (1) A Commissioner may recommend to the appropriate person or responsible administrative agency, after due investigation of any complaint, any of the following steps, that is-
 
@@ -160,7 +164,7 @@ An Act to establish the Public Complaints Commission with wide powers to inquire
 
 (4) In every case where a Commissioner is of the opinion that the conduct of any person is such that disciplinary action against such a person be taken, he shall make a report in that regard to the appropriate authority which shall take such further action as may be necessary in the circumstances.
 
-8. Offences and penalties therefor
+## 8. Offences and penalties therefor
 
 (1) Any complaint lodged before the Commission shall not be made public by any person except a Commissioner and any person who contravenes the provisions of this subsection shall be guilty of an offence and shall be liable on conviction to a fine of N500 or imprisonment for a term of six months or to both such fine and imprisonment.
 
@@ -170,29 +174,29 @@ An Act to establish the Public Complaints Commission with wide powers to inquire
 
 (4) Any person who in respect of any complaint lodged by him knowingly makes to a Commissioner any statement, whether or not in writing, which is false in any material particular, shall be guilty of an offence and shall on conviction be sentenced to imprisonment for one year without the option of a fine.
 
-9. Power to summon persons
+## 9. Power to summon persons
 
 (1) In the discharge of his functions under this Act, a Commissioner shall have power to summon in writing any person who in the opinion of the Commissioner is in the position to testify on any matter before him, to give evidence in the matter and any person who fails to appear when required to do so shall be guilty of an offence under this Act.
 
 (2) Any person guilty of an offence under this section shall on conviction be liable to a fine of N500 or imprisonment for a term of six months or to both such fine and imprisonment.
 
-10. Immunity from legal process
+## 10. Immunity from legal process
 
 (1) No Commissioner shall be liable to be sued in any court of law for any act done or omitted to be done in the due exercise of his duties under or pursuant to this Act.
 
 (2) Any report, statement or other communication or record of any meeting, investigation or proceedings which a Commissioner, officer or servant of the Commission may make in the due exercise of his functions under this Act, shall be privileged in that its production may not be compelled in any legal proceedings if the Attorney-General of the Federation certifies that such production is not in the public interest.
 
-11. Interpretation
+## 11. Interpretation
 
 In this Act, unless the context otherwise requires-
 
-"Commission" means the Public Complaints Commission established under section 1 of this Act;
+"Commission" means the Public Complaints Commission established under section 1 of this Act;
 
-"Commissioner" means any person appointed as such pursuant to section 2 of this Act and references to Commissioner or Commissioners include, where appropriate, references to the Chief Commissioner;
+"Commissioner" means any person appointed as such pursuant to section 2 of this Act and references to Commissioner or Commissioners include, where appropriate, references to the Chief Commissioner;
 
-"law" means any Act or Law, and includes any subsidiary legislation made under any of them.
+"law" means any Act or Law, and includes any subsidiary legislation made under any of them.
 
-12. Short title, etc.
+## 12. Short title, etc.
 
 (1) This Act may be cited as the Public Complaints Commission Act.
 
@@ -200,7 +204,7 @@ In this Act, unless the context otherwise requires-
 
 (3) For the avoidance of doubt, the powers granted to a Commissioner under this Act may be exercised by him notwithstanding the provisions of other laws which declare the finality of any administrative Act.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

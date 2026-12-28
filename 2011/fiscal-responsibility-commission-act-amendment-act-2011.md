@@ -1,8 +1,12 @@
-# EXPLANATORY MEMORANDUM
+# Fiscal Responsibility Commission Act (Amendment) Act, 2011
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Explanatory Memorandum
 
 This Act seeks to enhance the powers of the Fiscal Responsibility Commission to discharge its function and boost the fiscal profile of the country through ensuring proper remittance of operating surplus of corporations to the Consolidated Revenue Fund of the Federation.
 
-ARRANGEMENTOF SECTIONS
+## Arrangement of Sections
 
 1. Amendment of FRC Act, 2007.
 
@@ -50,7 +54,7 @@ Enacted by the National Assembly of the Federal Republic of Nigeria as follows-
 
 (a) substituting for the existing section 3(1) a new section”3(1)”-
 
-“(1)”  The Commission shall –
+“(1)” The Commission shall –
 
 (a) Monitor and enforce the provisions of this Act and by so doing, promote the economic objectives contained in section 16 of the Constitution;
 
@@ -78,13 +82,13 @@ Enacted by the National Assembly of the Federal Republic of Nigeria as follows-
 
 (m) Perform any other function consistent with the promotions of the objectives of this Act.
 
-“(b)”  Substituting for the existing section 3(2) a new section “3(2)”-
+“(b)” Substituting for the existing section 3(2) a new section “3(2)”-
 
 (2) The Commission shall be an independent and autonomous body and shall not be subject to the direction or control of any other authority or person in the exercise of its powers and functions under this Act.
 
 4. Section 10 of the Principal Act is amended by inserting immediately after the existing section 10, a new section “10A”-
 
-Structureof the Commission
+Structure of the Commission
 
 (1) The Commission shall have the following departments for the purposes of discharging its functions-
 
@@ -126,9 +130,9 @@ Estimated revenue shall be broken down by the corporations into monthly collecti
 
 55A. The Federal High Court shall have exclusive jurisdiction to try offences under this Act.
 
-9. Amendment of the Schedule.
+## 9. Amendment of the Schedule.
 
-TheSchedule to this Act is amended by-
+The Schedule to this Act is amended by-
 
 (a) Deleting the following corporations-
 

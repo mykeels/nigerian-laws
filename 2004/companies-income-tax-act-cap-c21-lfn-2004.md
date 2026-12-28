@@ -1,8 +1,12 @@
-# COMPANIES INCOME TAX ACT
+# Companies Income Tax Act
+
+CAP. C21 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 (As Amended by the Companies Tax Act (Amendment) Act, 2007)
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 ### PART I
 
@@ -256,15 +260,15 @@ COMPANIES INCOME TAX ACT
 
 An Act to consolidate the provisions of the Companies Income Tax Act 1961 and to make other provisions relating thereto.
 
-### PART I
+## PART I
 
 (Repealed by 2007 No. 56, s. 2(1).)
 
-### PART II
+## PART II
 
 Imposition of tax and profits chargeable
 
-9. Charge of tax
+### 9. Charge of tax
 
 (1) Subject to the provisions of this Act, the tax shall, for each year of assessment, be payable at the rate specified in subsection (1) of section 40 of this Act upon the profits of any company accruing in, derived from, brought into, or received in, Nigeria in respect of‐
 
@@ -294,11 +298,11 @@ Imposition of tax and profits chargeable
 
 (b) in relation to a company that is being wound up or liquidated, any profits distributed, whether in money or money's worth or otherwise, other than those of a capital nature earned before or during the winding up or liquidation.
 
-10. Identification of a company
+### 10. Identification of a company
 
 The incorporation number of a company, to which the provisions of section 8 apply, shall serve as the identification number of the company and shall be displayed by the company on all business transactions with other companies and individuals and on every document, statement, returns, audited account and correspondence with revenue authorities, including the Federal Inland Revenue Service, Ministries and all Government agencies.
 
-11. Chargeof tax on interest relating to foreign and agricultural loans, and certain reliefs
+### 11. Charge of tax on interest relating to foreign and agricultural loans, and certain reliefs
 
 (1) Interest payable on any foreign loan granted on or after 1 April, 1978 shall be exempted from tax as prescribed in Table I in the Third Schedule to this Act.
 
@@ -340,9 +344,9 @@ The incorporation number of a company, to which the provisions of section 8 appl
 
 "foreign loan", in relation to any foreign company, means any loan granted by that company with moneys brought into Nigeria from any territory or country outside Nigeria, or any loan granted by that company in any territory or country outside Nigeria, in a currency other than Nigerian currency.
 
-(5) Interest payable on any loan granted by a bank on or after 1 April, 1980 for the purpose of manufacturing goods for export, shall be exempted from tax on the presentation of a certificate issued by the Nigerian Export Promotion Council stating that the level of export specified has been achieved by the company. A company shall be deemed to be engaged in manufacturing for export if the Nigerian Export Promotion Council certifies that no less than one half of its manufactured goods disposed of in its  year of account is sold outside Nigeria and is not re‐exported to Nigeria.
+(5) Interest payable on any loan granted by a bank on or after 1 April, 1980 for the purpose of manufacturing goods for export, shall be exempted from tax on the presentation of a certificate issued by the Nigerian Export Promotion Council stating that the level of export specified has been achieved by the company. A company shall be deemed to be engaged in manufacturing for export if the Nigerian Export Promotion Council certifies that no less than one half of its manufactured goods disposed of in its year of account is sold outside Nigeria and is not re‐exported to Nigeria.
 
-12. Full disclosure or agreement to be made
+### 12. Full disclosure or agreement to be made
 
 Any company entering into any agreement (whether oral or written) in respect of any service under paragraph (f) of section 9 (1) of this Act shall forthwith make a full disclosure to the Board in writing of the terms of such agreement.
 
@@ -364,7 +368,7 @@ a) if that company has a fixed base of business in Nigeria to the extent that th
 
 (b) collection of information.
 
-14. Companies engaged in shipping or air transport
+### 14. Companies engaged in shipping or air transport
 
 (1) Where a company other than a Nigerian company carries on the business of transport by sea or air, and any ship or aircraft owned or chartered by it calls at any port or airport in Nigeria, its profits or loss to be deemed to be derived from Nigeria shall be the full profits or loss arising from the carriage of passengers, mails, livestock or goods shipped, or loaded into an aircraft, in Nigeria:
 
@@ -382,11 +386,11 @@ Provided that where any company has been assessed for any year by reference to s
 
 (4) For the purposes of this section, the tax payable by any company for any year of assessment shall not be less than two per cent of the full sum receivable in respect of the carriage of passengers, mails, livestock or goods shipped or loaded into an aircraft in Nigeria.
 
-15. Cable undertakings
+### 15. Cable undertakings
 
 Where a company other than a Nigerian company carries on the business of transmission of messages by cable or by any form of wireless apparatus, it shall be assessable to tax as though it operates ships or aircraft, and the provisions of the preceding section shall apply mutatis mutandis to the computation of its profits deemed to be derived from Nigeria as though the transmission of messages to places outside Nigeria were equivalent to the shipping or loading of passengers, mails, livestock or goods in Nigeria.
 
-16. Insurance companies
+### 16. Insurance companies
 
 (1) Notwithstanding anything to the contrary contained in this Act, insurance business shall be taxed as‐
 
@@ -424,7 +428,7 @@ Where a company other than a Nigerian company carries on the business of transmi
 
 (a) an amount which makes a general reserve and fund equal to the net liabilities on policies in force at the time of an actuarial valuation;
 
-(b) an amount which is equal to 1 percent of gross premium or 10 percent of profits          (whichever is greater) to a special reserve fund and accommodation until it becomes the amount of the statutory minimum paid‐up capital;
+(b) an amount which is equal to 1 percent of gross premium or 10 percent of profits (whichever is greater) to a special reserve fund and accommodation until it becomes the amount of the statutory minimum paid‐up capital;
 
 (c) all normal allowable business outgoing, except that after allowing for all the outgoing and allowance under the Second Schedule to this Act as may be restricted under the provisions of this Act for any year of assessment, not less than an amount equal to 20 percent of the gross incomes shall be available as 'total profit' of the company for tax purposes.
 
@@ -434,9 +438,9 @@ Where a company other than a Nigerian company carries on the business of transmi
 
 (b) an amount not more than 25 percent of the gross profits of the reinsurer for the year, where the fund is equal to or exceeds the initial statutory minimum authorised share capital.
 
-(11) Aninsurance company that engages the services of an insurance agent, a loss adjuster and an insurance broker shall include in its annual tax returns, a schedule showing the name and address of that agent, loss adjuster and insurance broker, the date their services were employed and terminated, as applicable, and payments made to each such agent, loss adjuster and insurance broker for the period covered by the tax returns.
+(11) An insurance company that engages the services of an insurance agent, a loss adjuster and an insurance broker shall include in its annual tax returns, a schedule showing the name and address of that agent, loss adjuster and insurance broker, the date their services were employed and terminated, as applicable, and payments made to each such agent, loss adjuster and insurance broker for the period covered by the tax returns.
 
-17. Authorised unit trust scheme
+### 17. Authorised unit trust scheme
 
 (1) Where under any of the provisions of the Investments and Securities Act, a unit trust scheme is established for the purpose of providing facilities for the participation of the public, as beneficiaries under a trust, in profits or income arising from acquisition, holding, management or disposal of securities or any other property whatsoever, this Act shall, in respect of the income arising to the trustees of an authorised unit trust, have effect‐
 
@@ -464,7 +468,7 @@ Where a company other than a Nigerian company carries on the business of transmi
 
 "trustee" under a unit trust means the person in whom the property for the time being subject to any trust created in pursuance of the scheme is or may be invested in accordance with the terms of the trust.
 
-18. Profits of a company from certain dividends
+### 18. Profits of a company from certain dividends
 
 The profits of a company from a dividend received from any other company shall be‐
 
@@ -478,9 +482,9 @@ Provided that a dividend distributed‐
 
 (ii) if the company is a Nigerian company, out of any profits exempted from tax by any provision of this Act, or of the Industrial Development (Income Tax Relief) Act; or
 
-(iii) ifthe company is chargeable to tax under the provisions of the Petroleum Profits Tax Act, out of any profits to which section 60 of that Act applies, shall be excluded from the profits of any other company which is a shareholder in such company.
+(iii) if the company is chargeable to tax under the provisions of the Petroleum Profits Tax Act, out of any profits to which section 60 of that Act applies, shall be excluded from the profits of any other company which is a shareholder in such company.
 
-19. Payment of dividend by a Nigerian company
+### 19. Payment of dividend by a Nigerian company
 
 Where a dividend is paid out as profit on which no tax is payable due to‐
 
@@ -488,7 +492,7 @@ Where a dividend is paid out as profit on which no tax is payable due to‐
 
 (b) total profits which are less than the amount of dividend which is paid, whether or not the recipient of the dividend is a Nigerian company, is paid by a Nigerian company, the company paying the dividend shall be charged to tax at the rate prescribed in subsection (1) of section 40 of this Act as if the dividend is the total profits of the company for the year of assessment to which the accounts, out of which the dividend is declared, relates.
 
-20. Nigeriandividends received by companies other than Nigerian companies
+### 20. Nigerian dividends received by companies other than Nigerian companies
 
 In the case of a company which is neither a Nigerian company nor engaged in a trade or business in Nigeria at any time during a year of assessment‐
 
@@ -498,7 +502,7 @@ In the case of a company which is neither a Nigerian company nor engaged in a tr
 
 (c) nothing in this Act shall confer on such company or on the company paying the dividend, a right to repayment of tax paid by reason of the provisions of this section.
 
-21. Certain undistributed profits may be treated as distributed
+### 21. Certain undistributed profits may be treated as distributed
 
 (1) Where it appears to the Board that a Nigerian company controlled by not more than five persons, with a view to reducing the aggregate of the tax chargeable in Nigeria on the profits or income of the company and those persons, has not distributed to its shareholders as dividend, profits made in any period for which accounts have been made up by such company, which profits could have been distributed without detriment to the company's business as it existed at the end of that period, it may direct that any such undistributed profits of such period be treated as distributed.
 
@@ -522,7 +526,7 @@ In the case of a company which is neither a Nigerian company nor engaged in a tr
 
 (6) A company in respect of which any direction is made under this section, shall have a right of appeal in like manner as though for the purposes of Part X of this Act, such direction were an assessment.
 
-22. Artificial transactions, etc.
+### 22. Artificial transactions, etc.
 
 (1) Where the Board is of opinion that any disposition is not in fact given effect to or that any transaction which reduces or would reduce the amount of any tax payable is artificial or fictitious, it may disregard any such disposition or direct that such adjustments shall be made as respects liability to tax as it considers appropriate so as to counteract the reduction of liability to tax affected, or reduction which would otherwise be affected, by the transaction and any company concerned shall be assessable accordingly.
 
@@ -534,7 +538,7 @@ a) "disposition" includes any trust, grant, covenant, agreement or arrangement;
 
 (3) A company in respect of which any direction is made under this section, shall have a right of appeal in like manner as though for the purposes of Part X of this Act such direction were an assessment.
 
-23. Profits exempted
+### 23. Profits exempted
 
 (1) There shall be exempt from the tax‐
 
@@ -566,7 +570,7 @@ a) "disposition" includes any trust, grant, covenant, agreement or arrangement;
 
 Provided that the deposits into the account are transfers wholly of foreign currencies to Nigeria on or after 1 January 1990 through Government approved channels;
 
-(m) theinterest on foreign currency domiciliary account in Nigeria accruing on or after 1 January 1990;
+(m) the interest on foreign currency domiciliary account in Nigeria accruing on or after 1 January 1990;
 
 (n) nothing in this section shall be construed to exempt from deduction at source, the tax which a company making payments is to deduct under sections 78, 79 or 80 of this Act, such that the provisions of sections 78, 79 and 80 of this Act, shall apply to a dividend, interest, rent or royalty which is a part of the profits or income referred to in subsections (1) (a) to (f) and (h) to (1) of this section;
 
@@ -598,11 +602,11 @@ Power to exempt
 
 (c) the Railway Loan (International Bank) (Exemption of Interest) Notice.
 
-### PART III
+## PART III
 
 Ascertainment of profits
 
-24. Deductions allowed
+### 24. Deductions allowed
 
 Save where the provisions of subsection (2) or (3) of section 14 or 16 of this Act apply, for the purpose of ascertaining the profits or loss of any company of any period from any source chargeable with tax under this Act, there shall be deducted all expenses for that period by that company wholly, exclusively, necessarily and reasonably incurred in the production of those profits including, but without otherwise expanding or limiting the generality of the foregoing‐
 
@@ -628,7 +632,7 @@ i) where in any period a deduction under this paragraph is to be made as respect
 
 (ii) all sums recovered during the said period on account of amounts previously written off or allowed either under the Companies Income Tax Act 1961 or this Act in respect of bad or doubtful debts shall for the purposes of this Act be deemed to be profits of the trade or business of that period;
 
-(iii) itis proved to the satisfaction of the Board that the debts in respect of which a deduction is claimed either were included as a receipt of the trade or business in the profits of the year within which they were incurred, or were advances not falling within the provisions of the trade or business in the profits of the year within which they were incurred, or were advances not falling within the provisions of paragraph (e) of section 23 (1) of this Act made in the course of normal trading or business operations;
+(iii) it is proved to the satisfaction of the Board that the debts in respect of which a deduction is claimed either were included as a receipt of the trade or business in the profits of the year within which they were incurred, or were advances not falling within the provisions of the trade or business in the profits of the year within which they were incurred, or were advances not falling within the provisions of paragraph (e) of section 23 (1) of this Act made in the course of normal trading or business operations;
 
 (g) any contribution to a pension, provident or other retirement benefits fund, society or scheme approved by the Joint Tax Board under the powers conferred upon it by paragraph (g) of section 85 of the Personal Income Tax Act, subject to the provisions of the Fourth Schedule to the Act and to any conditions imposed by that Board; and any contribution other than a penalty made under the provisions of any enactment establishing a national provident fund or other retirement benefits scheme for employees throughout Nigeria;
 
@@ -640,11 +644,11 @@ i) where in any period a deduction under this paragraph is to be made as respect
 
 (ii) the liability for which was incurred during any previous period wholly, exclusively, necessarily and reasonably for the purpose of such trade or business and which is specifically referable to the period of which the profits are being ascertained; and
 
-(iii) theexpenses proved to the satisfaction of the Board to have been incurred by the company on research and development for the period including the amount of levy paid by it to the National Science and Technology Fund which is not deductible under any other provision of this section;
+(iii) the expenses proved to the satisfaction of the Board to have been incurred by the company on research and development for the period including the amount of levy paid by it to the National Science and Technology Fund which is not deductible under any other provision of this section;
 
 (j) such other deduction as may be prescribed by the Minister by any rule.
 
-25. Deductible donations
+### 25. Deductible donations
 
 (1) Subject to the provisions of this section and notwithstanding anything contained in section 24 of this Act, for the purpose of ascertaining the profits or loss of any company for any period from any source chargeable with tax under this Act, there shall be deducted the amount of any donation made for that period by that company to any fund, body or institution in Nigeria to which this section applies.
 
@@ -668,21 +672,21 @@ Provided that no fund, body or institution shall be added to that Schedule, in e
 
 (7) In this section references to donations made by a company do not include references to any payments made by the company for valuable consideration.
 
-25A. (1)Notwithstandingthe provisions of section 24 of this Act, for the purposes of ascertaining the profit or loss of any company for the period from any source chargeable with tax under this Act, there shall be deducted the amount of donation to a university and any other tertiary or research institutions for research or any developmental purpose or as an endowment out of the profits of the period by the company.
+25A. (1)Notwithstanding the provisions of section 24 of this Act, for the purposes of ascertaining the profit or loss of any company for the period from any source chargeable with tax under this Act, there shall be deducted the amount of donation to a university and any other tertiary or research institutions for research or any developmental purpose or as an endowment out of the profits of the period by the company.
 
-(2) Without prejudice to section 21 (2) and (3) of this Act, any donation made by a company pursuant to subsection (1) of this section shall be allowed as deductable by the company out of the profits of that period notwithstanding that the donation is of a revenue or capital nature.
+(2) Without prejudice to section 21 (2) and (3) of this Act, any donation made by a company pursuant to subsection (1) of this section shall be allowed as deductable [sic] by the company out of the profits of that period notwithstanding that the donation is of a revenue or capital nature.
 
-(3) Except as the minister with the approval of the Federal Executive Council may, by order in the Federal Gazette otherwise direct, any deduction to be allowed to any company under section (1) of this  section shall not exceed an amount which is equal to 15 percent of the total profits or 25 percent of the tax payable in the year of the donation whichever is higher.
+(3) Except as the minister with the approval of the Federal Executive Council may, by order in the Federal Gazette otherwise direct, any deduction to be allowed to any company under section (1) of this section shall not exceed an amount which is equal to 15 percent of the total profits or 25 percent of the tax payable in the year of the donation whichever is higher.
 
-26. Deduction for research and development
+### 26. Deduction for research and development
 
 (1) Notwithstanding anything contained in section 24 of this Act, for the purpose of ascertaining the profit or loss of any company for any period from any source chargeable with tax under this Act, there shall be deducted the amount of reserve made out of the profits of that period by that company for research and development.
 
 (2) The deduction to be allowed to any company under subsection (1) of this section for any year of assessment shall not exceed an amount which is equal to ten per cent of the total profits of that company for that year as ascertained before any deduction is made under this section and section 25 of this Act.
 
-(3) Companies and other organisations engaged in research and development activities for          commercialisation shall be allowed 20% investment tax credit on their qualifying expenditure for that purpose.
+(3) Companies and other organisations engaged in research and development activities for commercialisation shall be allowed 20% investment tax credit on their qualifying expenditure for that purpose.
 
-27. Deductions not allowed
+### 27. Deductions not allowed
 
 Notwithstanding any other provision of this Act, no deduction shall be allowed for the purpose of ascertaining the profits of any company in respect of‐
 
@@ -704,15 +708,15 @@ Notwithstanding any other provision of this Act, no deduction shall be allowed f
 
 (i) any expense of any description incurred outside Nigeria for and on behalf of any company except of a nature and to the extent as the Board may consider allowable.
 
-28. Waivers or refund of liability or expenses
+### 28. Waivers or refund of liability or expenses
 
 When a deduction has been allowed to a company under the provisions of section 24 or 25 of this Act in respect of any liability of, or any expense incurred by that company and such liability is waived or released or such expense is refunded to the company, in whole or in part, then the amount of that liability or expense which is waived, released or refunded, as the case may be, shall be deemed to be profits of the company on the day on which such waiver, release or refund was made or given.
 
-### PART IV
+## PART IV
 
 Ascertainment of assessable profits
 
-29. Basis for computing assessable profits
+### 29. Basis for computing assessable profits
 
 (1) Save as provided in this section, the profits of any company for each year of assessment from such source of its profits (hereinafter referred to as "the assessable profits") shall be the profits of the year immediately preceding the year of assessment from each such source:
 
@@ -728,7 +732,7 @@ Provided that where the assessable profits of a company have been computed by re
 
 New trade or business
 
-(3) The assessable profits of any company from any trade or business for the year of assessment in which it commenced to carryon such trade or business (or in the case of a company other than a Nigerian company, for the year of assessment in which it commenced to carry on such trade or business in Nigeria) and for the two following years of assessment (which years are in this subsection respectively referred to as "the first year", "the second year", and "the third year") shall be ascertained in accordance with the following provisions‐
+(3) The assessable profits of any company from any trade or business for the year of assessment in which it commenced to carry on such trade or business (or in the case of a company other than a Nigerian company, for the year of assessment in which it commenced to carry on such trade or business in Nigeria) and for the two following years of assessment (which years are in this subsection respectively referred to as "the first year", "the second year", and "the third year") shall be ascertained in accordance with the following provisions‐
 
 (a) for the first year the assessable profits shall be the profits of that year;
 
@@ -750,7 +754,7 @@ Provided that if the company fails to agree with the Board as to the amount of a
 
 Cessation of trade or business
 
-(4) Where a company permanently ceases to carryon a trade or business (or in the case of a company other than a Nigerian company, permanently ceases to carry on a trade or business in Nigeria) its assessable profits therefrom shall be‐
+(4) Where a company permanently ceases to carry on a trade or business (or in the case of a company other than a Nigerian company, permanently ceases to carry on a trade or business in Nigeria) its assessable profits therefrom shall be‐
 
 (a) as regard the year of assessment in which the cessation occurs, the amount of the profits of that year;
 
@@ -818,11 +822,11 @@ and in this subsection "foreign company" means a company incorporated outside Ni
 
 Board may call for returns and information relating to certain assets, etc.
 
-(11) Forthe purposes of subsections (9) and (10) of this section, the Board may by notice require any person (including a company to which any assets have vested in pursuance of Chapter 3 of Part II of the Companies and Allied Matters Act) to prepare and deliver to the Board any returns specified in the notice or any such information as the Board may require about the assets; and it shall be the duty of that person to comply with the requirements of any such notice within the period specified in the notice, not being a period of less than 21 days from the service thereof.
+(11) For the purposes of subsections (9) and (10) of this section, the Board may by notice require any person (including a company to which any assets have vested in pursuance of Chapter 3 of Part II of the Companies and Allied Matters Act) to prepare and deliver to the Board any returns specified in the notice or any such information as the Board may require about the assets; and it shall be the duty of that person to comply with the requirements of any such notice within the period specified in the notice, not being a period of less than 21 days from the service thereof.
 
-(12) Nomerger, take‐over, transfer or restructuring of the trade or business carried on by a company shall take place without having obtained the Board's direction under subsection (9) of this section and clearance with respect to any tax that may be due and payable under the Capital Gains Tax Act.
+(12) No merger, take‐over, transfer or restructuring of the trade or business carried on by a company shall take place without having obtained the Board's direction under subsection (9) of this section and clearance with respect to any tax that may be due and payable under the Capital Gains Tax Act.
 
-30. Board'spower to assess and charge on turn‐over of trade or business
+### 30. Board'spower to assess and charge on turn‐over of trade or business
 
 (1) Notwithstanding section 40 of this Act, where in respect of any trade or business carried on in Nigeria by any company (whether or not part of the operations of the business are carried on outside Nigeria) it appears to the Board that for any year of assessment, the trade or business produces either no assessable profits or assessable profits which in the opinion of the Board are less than might be expected to arise from that trade or business or, as the case may be, the true amount of the assessable profits of the company cannot be ascertained, the Board may, in respect of that trade or business, and notwithstanding any other provisions of this Act if the company is a‐
 
@@ -834,17 +838,17 @@ Board may call for returns and information relating to certain assets, etc.
 
 (ii) that company operates a trade or business through a person in Nigeria authorised to conduct on its behalf or on behalf of some other companies controlled by it or which have a controlling interest in it; or habitually maintains a stock of goods or merchandise in Nigeria from which deliveries are regularly made by a person on behalf of the company, assess and charge to the extent that the profit is attributable to the business or trade carried on through that person;
 
-(iii) thatcompany executes one single contract involving surveys, deliveries, installations or construction, assess and charge the company for that year of assessment on such a fair and reasonable percentage of the turnover of the contract; and
+(iii) that company executes one single contract involving surveys, deliveries, installations or construction, assess and charge the company for that year of assessment on such a fair and reasonable percentage of the turnover of the contract; and
 
-(iv) thetrade or business is between the company and another person controlled by it or which has a controlling interest in it and conditions are made or imposed between the company and such person in their commercial or financial relations which in the opinion of the Board is deemed to be artificial or fictitious, assess and charge on a fair and reasonable percentage of that part of the turnover as may be determined by the Board.
+(iv) the trade or business is between the company and another person controlled by it or which has a controlling interest in it and conditions are made or imposed between the company and such person in their commercial or financial relations which in the opinion of the Board is deemed to be artificial or fictitious, assess and charge on a fair and reasonable percentage of that part of the turnover as may be determined by the Board.
 
 (2) The provisions of this Act as to notice of assessment, additional assessment, appeal and other proceedings, shall apply to an assessment or additional assessment made under this section as they apply to an assessment or additional assessment made under any other section of this Act.
 
-### PART V
+## PART V
 
 Ascertainment of total profits
 
-31. Total profits from all sources
+### 31. Total profits from all sources
 
 (1) The total profits of any company for any year of assessment, shall be the amount of its total assessable profits from all sources for that year together with any additions thereto to be made in accordance with the provisions of the Second Schedule to this Act, less any deductions to be made or allowed in accordance with the provisions of this section, section 32 and of the said Schedule.
 
@@ -858,17 +862,17 @@ Provided that‐
 
 (ii) a deduction under this section for any particular year of assessment shall not exceed the amount, if any, of the assessable profits, included in the total profits for that year of assessment, from the trade or business in which the loss was incurred and shall be made as far as possible from the amount of such assessable profits of the first year of assessment after that in which the loss was incurred and, so far as it cannot be so made, then from such amount of such assessable profits of the next year of assessment, and so on; but such deductions shall not be made against the profit of the company after the fourth year from the year of commencement of such business;
 
-(iii) theperiod for carrying forward any loss in sub‐paragraph (ii) of this paragraph, shall be limited to four years after which period any such loss shall lapse;
+(iii) the period for carrying forward any loss in sub‐paragraph (ii) of this paragraph, shall be limited to four years after which period any such loss shall lapse;
 
 (b) the amount of any loss which, under paragraph (d) of subsection (10) of section 29 is deemed to be a loss incurred by the company during the year of assessment in which its trade or business commenced, so however that any deduction in respect of that loss shall be made as provided under paragraph (f) of that subsection.
 
-(3) The amount of any loss incurred by a company engaged in an agricultural trade or business for the year of assessment in which it commenced to carryon such trade or business, shall be deducted as far as possible from the assessable profits of the first year of assessment after that in which the loss was incurred and so far as it cannot be so made, then from such amount of such assessable profits of the next year of assessment, and so on (without limit as to time) until the loss has been completely set off against the company's subsequent assessable profits.
+(3) The amount of any loss incurred by a company engaged in an agricultural trade or business for the year of assessment in which it commenced to carry on such trade or business, shall be deducted as far as possible from the assessable profits of the first year of assessment after that in which the loss was incurred and so far as it cannot be so made, then from such amount of such assessable profits of the next year of assessment, and so on (without limit as to time) until the loss has been completely set off against the company's subsequent assessable profits.
 
 (4) For the purposes of subsection (2) of this section, the loss incurred during any year of assessment shall be computed, where the Board so decides, by reference to the year ending on a day in such year of assessment which would have been adopted under subsection (2) of section 29 of this Act for the computation of assessable profits for the following year of assessment if such profits had arisen.
 
 (5) Where under the provisions of subsection (6) of section 29 of this Act for the purpose of computing the profits of a period from a source chargeable with tax under this Act, being a period the profits of which are assessable profits from that source for any year, it has been necessary to allocate or apportion to specific periods which fall within that whole period both profits and losses, then no deduction shall be made under the provisions of subsection (2) of this section in respect of the loss or apportioned part thereof referable to any such specific period, except to the extent that such loss or part thereof exceeds the aggregate profits apportioned to the remaining specific period or periods within that whole period.
 
-32. Reconstruction investment allowance
+### 32. Reconstruction investment allowance
 
 (1) Where a company has incurred an expenditure on plant and equipment, there shall be allowed to that company an investment allowance as provided in subsection (2) of this section and shall be in addition to an initial allowance under the Second Schedule of this Act.
 
@@ -888,7 +892,7 @@ Provided that‐
 
 (i) that the purpose of obtaining tax allowances was the sole or main purpose of the company for incurring the expenditure or for so dealing with the asset; or
 
-(ii) that the incurring of the expenditure and the asset being so dealt with were not bonafide business transactions or were artificial or fictitious transactions, and were designed for the purpose of obtaining tax allowances.
+(ii) that the incurring of the expenditure and the asset being so dealt with were not bona fide business transactions or were artificial or fictitious transactions, and were designed for the purpose of obtaining tax allowances.
 
 (6) A company incurring any expenditure in respect of which an investment allowance has been made and has not been withdrawn, shall give notice to the Board if, to the knowledge of the company, any of the events as is mentioned in subsection (5) of this section occurs at any time before the expiration of five years beginning with the date when the expenditure was incurred.
 
@@ -898,7 +902,7 @@ Provided that‐
 
 (9) Any person who, without reasonable excuse, fails to comply with this section, shall be guilty of an offence and liable on conviction to a penalty not exceeding N100 plus the amount of tax lost by the granting of the investment allowance made in respect of the expenditure in question.
 
-(10) Allsuch additional assessments and adjustments of assessments shall be made as may be necessary in consequence of the withdrawal of any investment allowance, and may be so made at any time.
+(10) All such additional assessments and adjustments of assessments shall be made as may be necessary in consequence of the withdrawal of any investment allowance, and may be so made at any time.
 
 (11) For the purposes of this section‐
 
@@ -910,7 +914,7 @@ Provided that‐
 
 "qualifying expenditure" has the same meaning as in the Second Schedule to this Act.
 
-33. Payment of minimum tax
+### 33. Payment of minimum tax
 
 (1) Notwithstanding any other provisions in this Act where in any year of assessment the ascertainment of total assessable profits from all sources of a company results in a loss, or where a company's ascertained total profits results in no tax payable or tax payable which is less than the minimum tax, there shall be levied and paid by the company the minimum tax as prescribed by subsection (2) of this section.
 
@@ -940,7 +944,7 @@ Provided that‐
 
 (b) For the purposes of this section and the Second Schedule to this Act, the capital allowance for any assessment year in which a minimum tax is payable, shall be computed and the amount so computed, together with any unabsorbed allowances brought forward from previous years, shall be deducted as far as possible from the assessable profits of the assessment year and, so far as it cannot be completely deducted, the amount by which the total amount of the capital allowance exceeds the amount of the assessable profit of the assessment year, shall be carried forward to the next assessment year.
 
-34. Rural investment allowance
+### 34. Rural investment allowance
 
 (1) Where a company incurs capital expenditure on the provisions of facilities such as electricity, water, tarred road or telephone for the purpose of a trade or business which is located at least 20 kilometers away from such facilities provided by the government, there shall be allowed to the company in addition to an initial allowance under the Second Schedule to this Act an allowance (in this Act called "rural investment allowance") at the appropriate per cent certain as set out in subsection (2) of this section of the amount of such expenditure:
 
@@ -948,19 +952,19 @@ Provided that where any allowance has been given in pursuance of this section, n
 
 (2) The rate of the rural investment allowance for the purpose of this section shall be as follows‐
 
-(a) no facilities atall...................................................................................................100%
+(a) no facilities at all...................................................................................................100%
 
-(b) noelectricity...........................................................................................................50%
+(b) no electricity...........................................................................................................50%
 
-(c) nowater....................................................................................................................30%
+(c) no water....................................................................................................................30%
 
 (d) no tarred road.......................................................15%
 
-(e) notelephone..........................................................5%
+(e) no telephone..........................................................5%
 
 (3) For the purpose of this section the rural investment allowance shall be made against the profits of the year in which the date of completion of the investment falls and the allowance or any fraction thereof, shall not be available for carry forward to any subsequent year whenever full effect cannot be given to the allowance owing to there being no assessable profits or assessable profits less than the total allowance for the year the investment was made.
 
-35. Export processing zone allowance
+### 35. Export processing zone allowance
 
 (1) A company which has incurred expenditure in its qualifying building and plant equipment in an approved manufacturing activity in an export processing zone shall be granted 100 per cent capital allowance in any year of assessment.
 
@@ -974,7 +978,7 @@ Provided that where any allowance has been given in pursuance of this section, n
 
 (iii) itmanufactures, produces and exports articles during the relevant year and the export proceeds form 75 per cent of its turnover;
 
-(iv) theundertaking is not formed by transfer of machinery or plants previously used for any purpose to the new undertaking or where machinery or plant previously used for any purpose is transferred does not exceed 25 per cent of the total value of the machinery or the undertaking;
+(iv) the undertaking is not formed by transfer of machinery or plants previously used for any purpose to the new undertaking or where machinery or plant previously used for any purpose is transferred does not exceed 25 per cent of the total value of the machinery or the undertaking;
 
 (v) the undertaking repatriates at least 75 per cent of the export earnings to Nigeria and places it in a domiciliary account in any registered and licensed bank in Nigeria.
 
@@ -982,25 +986,25 @@ Provided that where any allowance has been given in pursuance of this section, n
 
 (5) In this section "export processing zone" and "approved activity" have the meanings assigned to them in the Nigerian Export Processing Zone Act.
 
-36. Mining of solid minerals
+### 36. Mining of solid minerals
 
 A new company going into the mining of solid minerals shall be exempt from tax for the first three years of its operation.
 
-37. Incomes in convertible currencies to be exempt
+### 37. Incomes in convertible currencies to be exempt
 
 25 per cent of incomes in convertible currencies derived from tourists by a hotel shall be exempt from tax, provided that such income is put in a reserved fund to be utilised within five years for the building expansion of new hotels, conference centres and new facilities for the purpose of tourism development.
 
-38. Local plants and fabrication of spare parts
+### 38. Local plants and fabrication of spare parts
 
 (1) A company which engages wholly in the fabrication of spare parts, tools and equipment for local consumption and export shall be allowed 25 per cent investment tax credit on its qualifying capital expenditure.
 
 (2) A company which purchases a locally manufactured plant, machinery or equipment for use in its business shall be allowed 15 per cent investment tax credit on such fixed asset bought for use.
 
-### PART VI
+## PART VI
 
 Incentives to the gas industry
 
-39. Gas utilisation (downstream operations)
+### 39. Gas utilisation (downstream operations)
 
 (1) A company engaged in gas utilisation (downstream operations) shall be granted the following incentives, that is‐
 
@@ -1030,11 +1034,11 @@ Incentives to the gas industry
 
 "tax‐free period" means the tax‐free period referred to in subsection (1) (a) of this section.
 
-### PART VII
+## PART VII
 
 Rate of tax, deduction of tax from dividends and relief for double taxation
 
-40. Rates of tax
+### 40. Rates of tax
 
 (1) There shall be levied and paid for each year of assessment in respect of the total profits of every company, tax at the rate of thirty kobo for every naira.
 
@@ -1078,9 +1082,9 @@ Long term loan……………………………………………….20 per cent
 
 (9) The provisions of subsections (7) and (8) of this section shall not apply to a company formed to acquire the whole or any part of the trade or business previously carried on by another company.
 
-(10) Theprovisions of subsection (7) of this section may be extended for additional two years where the company shows evidence of good records and management and remained in the preferred sector of the economy as specified in that subsection.
+(10) The provisions of subsection (7) of this section may be extended for additional two years where the company shows evidence of good records and management and remained in the preferred sector of the economy as specified in that subsection.
 
-(11) Wherea company has incurred an expenditure on electricity, water, tarred road or telephone for the purpose of a trade or business carried on by the company which is located at least 20 kilometers away from electricity, water, tarred road or telephone facilities which are provided by the government, the company shall be allowed a relief called "investment tax relief' for each year expenditure is incurred on each such facility at the following rate of the expenditure‐
+(11) Where a company has incurred an expenditure on electricity, water, tarred road or telephone for the purpose of a trade or business carried on by the company which is located at least 20 kilometers away from electricity, water, tarred road or telephone facilities which are provided by the government, the company shall be allowed a relief called "investment tax relief' for each year expenditure is incurred on each such facility at the following rate of the expenditure‐
 
 (a) no facilities at all.........................................100%
 
@@ -1092,15 +1096,15 @@ Long term loan……………………………………………….20 per cent
 
 (e) no telephone …………………………………………………5%
 
-(12) Forthe purposes of subsection 11 of this section, a company shall not be allowed to claim the investment tax relief for more than three years and the relief shall not be available to a company already granted the pioneer status.
+(12) For the purposes of subsection 11 of this section, a company shall not be allowed to claim the investment tax relief for more than three years and the relief shall not be available to a company already granted the pioneer status.
 
-41. Replacement of obsolete plant and machinery
+### 41. Replacement of obsolete plant and machinery
 
 Where a company has incurred an expenditure for the replacement of an obsolete plant and machinery, there shall be allowed to that company, 15% investment tax credit.
 
 42. ( Deleted by 2007 No. 56, s. 12.)
 
-43. Dividendsand tax on interim dividends paid by Nigerian companies
+### 43. Dividends and tax on interim dividends paid by Nigerian companies
 
 (1) In respect of every dividend paid by a Nigerian company, being a dividend to which the proviso to section 18 applies, the company shall issue to each of its shareholders a certificate setting out the amount thereof to which such shareholder is entitled and describing the profits out of which the dividend is paid, and the company shall not be entitled to deduct tax from any such dividend on payment thereof.
 
@@ -1122,7 +1126,7 @@ Provided that in no case shall the net Nigerian rate of tax applicable to a divi
 
 Provided that the provisional tax paid under section 77 (1) of this Act shall be taken into account in determining the amount of tax due under this subsection.
 
-44. Relief in respect of Commonwealth income tax
+### 44. Relief in respect of Commonwealth income tax
 
 (1) If any Nigerian company which has paid, by deduction or otherwise, or is liable to pay, tax under this Act for any year of assessment on any part of its profits, proves to the satisfaction of the Board that it has paid, by deduction or otherwise, or is liable to pay, Commonwealth income tax for that year in respect of the same part of its profits, it shall be entitled to relief from tax paid or payable by it under this Act on that part of its profits at a rate thereon to be determined as follows‐
 
@@ -1146,7 +1150,7 @@ Provided that the provisional tax paid under section 77 (1) of this Act shall be
 
 Provided that if the company fails to satisfy the Board as to the amount of the tax to be relieved, the Board shall give notice of refusal to admit the claim and the provisions of Part XI shall apply accordingly with any necessary modifications as though such notice were an assessment.
 
-45. Double taxation arrangements
+### 45. Double taxation arrangements
 
 (1) If the Minister by order declares that arrangements specified in the order have been made with the Government of any country outside Nigeria with a view to affording relief from double taxation in relation to tax imposed on profits charged by this Act and any tax of a similar character imposed by the laws of that country, and that it is expedient that those arrangements should have effect, the arrangements shall have effect notwithstanding anything in this Act.
 
@@ -1158,7 +1162,7 @@ Provided that if the company fails to satisfy the Board as to the amount of the 
 
 (5) An order made under the provisions of subsection (1) of this section may include provisions for relief from tax for periods commencing or terminating before the making of the order and provisions as to profits which are not themselves liable to double taxation.
 
-46. Method of calculating relief to be allowed for double taxation
+### 46. Method of calculating relief to be allowed for double taxation
 
 (1) The provisions of this section shall have effect where, under arrangements having effect under section 45 of this Act, foreign tax payable in respect of any profits in the country with the government of which the arrangements are made is to be allowed as a credit against tax payable in respect of those profits under this Act, and in this section, "foreign tax" means any tax payable in that country which under the arrangements is to be so allowed.
 
@@ -1190,13 +1194,13 @@ Provided that no credit shall be allowed to a company for a year of assessment u
 
 (9) Any claim for an allowance by way of credit shall be made not later than two years after the end of assessment, and in the event of any dispute as to the amount allowable the claim shall be subject to objection and appeal in like manner as an assessment.
 
-(10) Wherethe amount of any credit given under the arrangements is rendered excessive or insufficient by reason of any adjustment of the amount of any tax payable in Nigeria or elsewhere, nothing in this Act limiting the time for the making of assessments or claims for relief shall apply to any assessment or claim to which the adjustment gives rise, being an assessment or claim made not later than two years from the time when all such assessments, adjustments and other determinations have been made, whether in Nigeria or elsewhere, as are material in determining whether any, and if so what, credit falls to be given.
+(10) Where the amount of any credit given under the arrangements is rendered excessive or insufficient by reason of any adjustment of the amount of any tax payable in Nigeria or elsewhere, nothing in this Act limiting the time for the making of assessments or claims for relief shall apply to any assessment or claim to which the adjustment gives rise, being an assessment or claim made not later than two years from the time when all such assessments, adjustments and other determinations have been made, whether in Nigeria or elsewhere, as are material in determining whether any, and if so what, credit falls to be given.
 
-### PART VIII
+## PART VIII
 
 Persons chargeable, agents, liquidators, etc.
 
-47. Chargeability to tax
+### 47. Chargeability to tax
 
 A company shall be chargeable to tax‐
 
@@ -1206,11 +1210,11 @@ A company shall be chargeable to tax‐
 
 (c) in the name of a receiver or liquidator, or of any attorney, agent or representative thereof in Nigeria, in like manner and to like amount as such company would have been chargeable if no receiver or liquidator had been appointed.
 
-48. Manager, etc., to be answerable
+### 48. Manager, etc., to be answerable
 
 The principal officer or manager in Nigeria of every company shall be answerable for doing all such acts, matters and things as are required to be done by virtue of this Act for the assessment of the company and payment of the tax.
 
-49. Power to appoint agent
+### 49. Power to appoint agent
 
 (1) The Board may by notice in writing appoint any person to be the agent of any company and the person so declared the agent shall be agent of such company for the purposes of this Act, and may be required to pay any tax which is or will be payable by the company from any moneys which may be held by him for, or due by or to become due by him to, the company whose agent he has been declared to be, and in default of such payment the tax shall be recoverable from him.
 
@@ -1218,21 +1222,21 @@ The principal officer or manager in Nigeria of every company shall be answerable
 
 (3) The provisions of this Act with respect to objections and appeals shall apply to any notice given under this section as though such notice were an assessment.
 
-50. Indemnification of manager, etc., or agent
+### 50. Indemnification of manager, etc., or agent
 
 Every person answerable under this Act for the payment of tax on behalf of a company may retain out of any money coming into his hands on behalf of such company so much thereof as shall be sufficient to pay such tax, and shall be and is hereby indemnified against any person whatsoever for all payments made by him in pursuance and by virtue of this Act.
 
-51. Company wound up
+### 51. Company wound up
 
 Where a company is being wound up, the liquidator of the company shall not distribute any of the assets of the company to the shareholders thereof unless he has made provision for the payment in full of any tax which may be found payable by the company, including any tax deductions made by the company under any laws in force in any part of Nigeria relating to the tax of individuals.
 
-52. Liability to file return
+### 52. Liability to file return
 
 (1) Whether or not a company is liable to pay tax under this Act for a year of assessment and whether or not a return has been filed under section 55 of this Act, a company shall, upon a notice from the Board, file with the Board in the prescribed form, within such reasonable time as may be stipulated in such notice, a return of income for the year of assessment designated therein together with the audited accounts and information stipulated in subsections 1 (a) and (b) of section 55 of this Act.
 
 (2) Every company whose turnover is one million naira and above shall file self‐assessment return within six months of its accounting period provided that a company whose turnover is below one million naira shall file a self‐assessment return as from 1998 year of assessment.
 
-53. Self‐assessment of tax payable
+### 53. Self‐assessment of tax payable
 
 Every company filing a return under section 58 of this Act or requested by notice of the Board to file a return under section 59 of this Act shall‐
 
@@ -1240,15 +1244,15 @@ Every company filing a return under section 58 of this Act or requested by notic
 
 (b) forward with the tax return, evidence of direct payment of the whole or part of tax due into a bank designated for the payment of tax.
 
-54. Currency of assessment
+### 54. Currency of assessment
 
 Notwithstanding anything to the contrary in any law, an income tax assessment under sections 52, 53 or 55 of this Act shall be made in the currency in which the transaction giving rise to the assessment was effected.
 
-### PART IX
+## PART IX
 
 Returns
 
-55. Returns and provisional accounts
+### 55. Returns and provisional accounts
 
 (1) Every company, including a company granted exemption from incorporation shall, whether or not a company is liable to pay tax under this Act for a year of assessment, with or without notice from the Service, file a self‐assessment return with the Service in the prescribed form at least once a year and such return shall contain‐
 
@@ -1282,7 +1286,7 @@ Returns
 
 56. (Deleted by 2007 No. 56, s. 14.)
 
-57. Filing of returns by companies operating in the capital market
+### 57. Filing of returns by companies operating in the capital market
 
 (1) Every company operating in a Nigerian stock exchange shall, not later than seven days after the end of each calendar month, file with the Board or any other relevant tax authority, a return in the prescribed form of its transactions during the preceding calendar month.
 
@@ -1294,7 +1298,7 @@ Returns
 
 (ii) the services rendered;
 
-(iii) theamount of tax deducted at source; and (iv) the amount of value added tax payable;
+(iii) the amount of tax deducted at source; and (iv) the amount of value added tax payable;
 
 (b) operations in the secondary market, state in the return‐
 
@@ -1306,11 +1310,11 @@ Returns
 
 (iv) the amount of value added tax payable.
 
-58. Board may call for further returns
+### 58. Board may call for further returns
 
 The Board may give notice in writing to any company when and as often as it thinks necessary requiring it to deliver within a reasonable time limited by such notice fuller or further returns respecting any matter as to which a return is required or prescribed by this Act.
 
-59. Extension of period of making returns
+### 59. Extension of period of making returns
 
 (1) A company may apply in writing to the Board for an extension of the time within which to comply with the provisions of sections 52, 55 (3) and 60 of this Act, provided the company‐
 
@@ -1346,7 +1350,7 @@ The Board may give notice in writing to any company when and as often as it thin
 
 (6) If the service is satisfied with the cause shown in the application of subsection (5) (b) of this section, it may consider appropriate.
 
-61. Information to be delivered by bankers
+### 61. Information to be delivered by bankers
 
 (1) Without prejudice to section 60 of this Act, every person engaged in banking including any person charged with the administration of the Federal Savings Bank Act, shall prepare a return at the end of each month specifying the names and addresses of new customers of the bank and shall not later than the seventh day of the next following month deliver the return to a tax authority of the area where the bank operates, or where such customer is a company to the Federal Board of Inland Revenue.
 
@@ -1354,11 +1358,11 @@ The Board may give notice in writing to any company when and as often as it thin
 
 Provided that a person engaged in banking business in Nigeria including any person charged with the administration of the Federal Savings Bank Act, shall not be required to disclose any further information under this section unless such disclosure is required by a notice signed by the chairman of the Board.
 
-62. Return deemed to be furnished by due authority
+### 62. Return deemed to be furnished by due authority
 
 A return, statement or form purporting to be furnished under this Act by or on behalf of any person shall for all purposes be deemed to have been furnished by that person or by his authority, as the case may be, unless the contrary is proved, and any person signing any such return, statement or form shall be deemed to be cognisant of all matters therein.
 
-63. Books of account
+### 63. Books of account
 
 (1) If a company chargeable with tax fails or refuses to keep books of accounts which, in the opinion of the Board, are adequate for the purposes of income tax, the Board may by notice in writing require it to keep such records, books and accounts as the Board considers to be adequate in such form and in such language as may be specified in the said notice and, subject to the provisions of the next succeeding subsection, the company shall keep records, books and accounts as directed.
 
@@ -1366,7 +1370,7 @@ A return, statement or form purporting to be furnished under this Act by or on b
 
 (3) On hearing such appeal the Appeal Commissioners may confirm or modify such direction.
 
-64. Power to enter and search premises
+### 64. Power to enter and search premises
 
 (1) Where in respect of any trade or business carried on in Nigeria by any company (whether or not part of the operations is carried on outside Nigeria), the Board‐
 
@@ -1398,11 +1402,11 @@ A return, statement or form purporting to be furnished under this Act by or on b
 
 (8) Either prior to or during or after a warrant of search is being or has been served or executed on a principal officer, agent, factor or representative of the company, such principal officer, factor or agent may also be called upon to an interview before an officer of the Board to answer any query or question in connection with the activities of the company as would enable the Board to arrive at a fair and correct tax liability of the company.
 
-### PART X
+## PART X
 
 Assessments
 
-65. Board to make assessments
+### 65. Board to make assessments
 
 (1) The Board shall proceed to assess every company chargeable with tax as soon as may be after the expiration of the time allowed to such company for the delivery of the audited accounts and return provided for in section 55 of this Act or otherwise as it appears to the Board practicable so to do.
 
@@ -1418,7 +1422,7 @@ Assessments
 
 (5) In this section, the reference to a return shall be construed as a reference to the accounts and return submitted pursuant to section 55 of this Act.
 
-66. Additional assessments
+### 66. Additional assessments
 
 (1) If the Board discovers or is of the opinion at any time that any company liable to tax has not been assessed or has been assessed at a less amount than that which ought to have been charged, the Board may, within the year of assessment or within six years after the expiration thereof and as often as may be necessary, assess such company at such amount or additional amount, as ought to have been charged, and the provisions of this Act as to notice of assessment, appeal and other proceedings shall apply to such assessment or additional assessment and to the tax charged thereunder:
 
@@ -1426,7 +1430,7 @@ Provided that where any form of fraud, wilful default or neglect has been commit
 
 (2) For the purpose of computing under subsection (1) of this section the amount or the additional amount which ought to have been charged, all relevant facts consistent with the proviso to section 76 of this Act shall be taken into account even though not known when any previous assessment or additional assessment on the same company for the same year was being made or could have been made.
 
-67. Lists of companies assessed
+### 67. Lists of companies assessed
 
 (1) The Board shall, as soon as possible, prepare lists of companies assessed to tax.
 
@@ -1434,11 +1438,11 @@ Provided that where any form of fraud, wilful default or neglect has been commit
 
 (3) Where complete copies of all notices of assessment and all notices amending assessments are filed in the offices of the Board they shall constitute the assessment lists for the purposes of this Act.
 
-68. Service of notice of assessment
+### 68. Service of notice of assessment
 
 The Board shall cause to be served on or sent by registered post to each company, or person in whose name a company is chargeable, whose name appears on the assessment lists, a notice stating the amount of the total profits, the tax payable, the place at which such payment should be made, and setting out the rights of the company under the next following section.
 
-69. Revision of assessment in case of objection
+### 69. Revision of assessment in case of objection
 
 (1) If any company disputes the assessment it may apply to the Board, by notice of objection in writing, to review and to revise the assessment made upon it.
 
@@ -1460,7 +1464,7 @@ i) the amount of assessable and total profits of the company for the relevant ye
 
 Provided that if an applicant for revision under the provisions of subsection (1) of this section fails to agree with the Board the amount at which the company is liable to be assessed, the Board shall give notice of refusal to amend the assessment as desired by such company and may revise the assessment to such amount as the Board may, according to the best of its judgment, determine and give notice of the revised assessment and of the tax payable together with notice of refusal to amend the revised assessment and, wherever requisite, any reference in this Act to an assessment or to an additional assessment shall be treated as a reference to an assessment or to an additional assessment as revised under the provisions of this proviso.
 
-70. Errors and defects in assessment and notice
+### 70. Errors and defects in assessment and notice
 
 (1) No assessment, warrant or other proceeding purporting to be made in accordance with the provisions of this Act shall be quashed or deemed to be void or voidable, for want of form, or be affected by reason of a mistake, defect or omission therein, if the same is in substance and effect in conformity with or according to the intent and meaning of this Act or any enactment amending the same, and if the company assessed or intended to be assessed or affected thereby is designated therein according to common intent and understanding.
 
@@ -1478,7 +1482,7 @@ a) by reason of a mistake therein as to‐
 
 Provided that in cases of assessment the notice thereof shall be duly served on the company intended to be charged or the person in whose name such company is chargeable and such notice shall contain, in substance and effect, the particulars on which the assessment is made.
 
-### PART XI
+## PART XI
 
 Appeals
 
@@ -1486,7 +1490,7 @@ Appeals
 
 71 to 75 inclusive. (Deleted by 2007 No. 56, s. 18 (1).)
 
-76. Assessments to be final and conclusive
+### 76. Assessments to be final and conclusive
 
 Where no valid objection or appeal has been lodged within the time limited by section 69, 72 or 75 of this Act as the case may be, against an assessment as regards the amount of the total profits assessed thereby, or where the amount of the total profits has been agreed to under subsection (5) of section 69 of this Act, or where the amount of such total profits has been determined on objection, revision under the proviso to subsection (5) of section 69 of this Act, or on appeal, the assessment as made, agreed to, revised or determined on appeal, as the case may be, shall be final and conclusive for all purposes of the Act as regards the amount of such total profits; and if the full amount of the tax in respect of any such final and conclusive assessment is not paid within the appropriate period or periods prescribed in this Act, the provisions thereof relating to the recovery of tax, and to any penalty under section 85 of this Act, shall apply to the collection and recovery thereof subject only to the set‐off of the amount of any tax repayable under any claim, made under any provision of this Act, which has been agreed to by the Board or determined on any appeal against a refusal to admit any such claim:
 
@@ -1496,11 +1500,11 @@ Provided that‐
 
 (b) nothing in section 69 or in Part XI of this Act shall prevent the Board from making any assessment or additional assessment for any year which does not involve re‐opening any issue, on the same facts, which has been determined for that year of assessment under subsection (5) of section 69 of this Act by agreement or otherwise on appeal.
 
-### PART XII
+## PART XII
 
 Collection, recovery and repayment of tax
 
-77. Time within which tax (including provisional tax) is to be paid
+### 77. Time within which tax (including provisional tax) is to be paid
 
 (1) Notwithstanding any other provision of this section, every company shall, not later than three months from the commencement of each year of assessment, pay provisional tax of an amount equal to the tax paid by such company in the immediately preceding year of assessment in one lump sum.
 
@@ -1534,7 +1538,7 @@ Provided that where‐
 
 (8) Notwithstanding anything to the contrary in any law, income tax payable under sections 52, 53 and 55 of this Act shall be paid to the Board in the currency in which the income giving rise to the tax was derived and paid to the company making the return.
 
-78. Deduction of tax from interest, etc.
+### 78. Deduction of tax from interest, etc.
 
 (1) Where any interest other than interest on inter‐bank deposits or royalty becomes due from one company to another company or to any person to whom the provisions of the Personal Income Tax Act apply, the company making such payment shall, at the date when payment is made or credited, whichever first occurs, deduct therefrom tax at the rate prescribed in subsection (2) of this section and shall forthwith pay over to the Board the amount so deducted.
 
@@ -1552,7 +1556,7 @@ Provided that where‐
 
 (c) the amount of tax being accounted for.
 
-79. Deduction of tax on rent
+### 79. Deduction of tax on rent
 
 (1) Where any rent becomes due from or payable by one company to another company or to any person to whom the provisions of the Personal Income Tax Act apply, the company paying such rent shall, at the date when the rent is paid or credited, whichever first occurs, deduct therefrom tax at the rate prescribed under subsection (2) of this section and shall forthwith pay over to the Board the amount so deducted.
 
@@ -1574,7 +1578,7 @@ Provided that where‐
 
 (6) Any reference to rent in this section shall be construed whenever necessary as including payments for the use or hire of any equipment, payments for charter vessels, ship or aircraft and all such other payments for the use of or hire of movable and immovable property.
 
-80. Deduction of tax from dividend
+### 80. Deduction of tax from dividend
 
 (1) Where any dividend or such other distribution becomes due from or payable by a Nigerian company to any other company or to any person to whom the provisions of the Personal Income Tax Act apply, the company paying such dividend or making such distribution shall, at the date when the amount is paid or credited, whichever first occurs, deduct therefrom tax at the rate prescribed under subsection (2) of this section and shall forthwith pay over to the Board the amount so deducted.
 
@@ -1594,7 +1598,7 @@ Provided that where‐
 
 (d) the amount of tax so deducted.
 
-81. Deduction of tax at source
+### 81. Deduction of tax at source
 
 (1) Income tax assessable on any company, whether or not an assessment has been made, shall, if the Board so directs, be recoverable from any payments made by any person to such company.
 
@@ -1618,19 +1622,19 @@ Provided that where‐
 
 [Subsection (8), previously subsection (7), renumbered by 2007 No. 56, s. 19 (c).]
 
-82. Penalty for failure to deduct tax
+### 82. Penalty for failure to deduct tax
 
 Any person who being obliged to deduct any tax under section 78, 79, 80 or 81 of this Act fails to deduct or having deducted fails to pay to the Board within thirty days from the date the amount was deducted or the time the duty to deduct arose, shall be guilty of an offence and shall be liable on conviction to a fine of 200 per cent of the tax withheld or not remitted, as the case may be.
 
-83. Accountant‐General of the Federation to deduct tax
+### 83. Accountant‐General of the Federation to deduct tax
 
 Where the person referred to under section 82 is a Ministry, Department, parastatal, institution or an agency of the Federal or a State Government or is a local government, the Board may authorise the Accountant‐General of the Federation in writing to deduct from the allocation of such Federal Ministry, Department, parastatal, institution or agency of the State Government or local government such amount of tax deductible plus interest at the prevailing commercial rate.
 
-84. Payment of tax deducted
+### 84. Payment of tax deducted
 
 Income tax deducted under sections 78, 79, 80 and 81 of this Act shall be paid to the Board in the currency in which the deduction was made.
 
-85. Addition for non‐payment of tax and enforcement of payment
+### 85. Addition for non‐payment of tax and enforcement of payment
 
 (1) Subject to the provisions of subsection (3) of this section, if any tax is not paid within the periods prescribed in section 77 of this Act‐
 
@@ -1646,7 +1650,7 @@ Income tax deducted under sections 78, 79, 80 and 81 of this Act shall be paid t
 
 (3) The Board may, for any good cause shown, remit the whole or any part of the addition due under subsection (1) of this section.
 
-86. Power to distrain for non‐payment of tax
+### 86. Power to distrain for non‐payment of tax
 
 (1) Without prejudice to any other power conferred on the Board for the enforcement of payment of tax due from a company, where an assessment has become final and conclusive and a demand note has, in accordance with the provisions of this Part of this Act, been served upon the company or upon the person in whose name the company is chargeable, then, if payment of the tax is not made within the time limited by the demand note, the Board may in the prescribed form, for the purpose of enforcing payment of the tax due‐
 
@@ -1664,7 +1668,7 @@ Income tax deducted under sections 78, 79, 80 and 81 of this Act shall be paid t
 
 (6) Nothing in this section shall be construed so as to authorise the sale of any immovable property without an order of a High Court, made on application in such form as may be prescribed by rules of court.
 
-87. Actionfor tax by Board and refusal of clearance where tax is in default
+### 87. Action for tax by Board and refusal of clearance where tax is in default
 
 (1) Tax may be sued for and recovered in a court of competent jurisdiction at the place stated in the notice of assessment as being the place at which payment should be made, by the Board in its official name with full cost of action from the company charged therewith as a debt due to the Government of the Federation.
 
@@ -1676,17 +1680,17 @@ Income tax deducted under sections 78, 79, 80 and 81 of this Act shall be paid t
 
 (5) No civil or criminal proceedings shall be instituted or maintained against the said Nigerian Customs Service or other authority in respect of a refusal of clearance under this section, nor shall the fact that a ship is detained under this section affect the liability of the owner, charterer, or agent to pay harbour dues and charges for the period of detention.
 
-88. Attendance of director, etc., at proceedings, etc.
+### 88. Attendance of director, etc., at proceedings, etc.
 
 (1) The court, before which the Board has sued a company for non‐payment of tax, may issue a bench warrant on a director or other officer of the company to compel the director or officer to appear at every proceeding on the case until the final disposal of the case.
 
 (2) Where the Board has obtained judgment against a company for non‐payment of tax and the judgment debt remains unpaid six months after the judgment, the court may, on the application of the Board, issue a bench warrant on a director or other officer of the company to compel the director or officer to appear in court and show cause why the judgment debt has not been paid.
 
-89. Remission of tax
+### 89. Remission of tax
 
 The President may remit, wholly or in part, the tax payable by any company if he is satisfied that it will be just and equitable to do so.
 
-90. Relief in respect of error or mistake
+### 90. Relief in respect of error or mistake
 
 (1) If any company which has paid tax for any year of assessment alleges that any assessment made upon it for that year was excessive by reason of some error or mistake in the return, statement or account made by or on behalf of the company for the purposes of the assessment, it may, at any time not later that six years after the end of the year of assessment within which the assessment was made, make an application in writing to the Board for relief.
 
@@ -1698,17 +1702,17 @@ Provided that no relief shall be given under this section in respect of an error
 
 (4) A determination by the Board under this section shall be final and conclusive.
 
-91. Repayment of tax
+### 91. Repayment of tax
 
 (1) Save as is otherwise in this Act expressly provided, no claim for repayment of tax shall be allowed unless it is made in writing within six years after the end of the year of assessment to which it relates.
 
 (2) The Board shall give a certificate of the amount of any tax to be repaid under any of the provisions of this Act or under any order of a court of competent jurisdiction and upon the receipt of the certificate, the Accountant‐General of the Federation shall cause repayment to be made in conformity therewith.
 
-### PART XIII
+## PART XIII
 
 Offences and penalties
 
-92. Penalty for offences
+### 92. Penalty for offences
 
 (1) Any person guilty of an offence against this Act or any person who contravenes or fails to comply with any of the provisions of this Act or of any rule made thereunder for which no other penalty is specifically provided, shall be liable on conviction to a fine of N20,000.00, and without prejudice to section 55 (4) or (5), where such offence is the failure to furnish a statement or information or to keep records required, a further sum of N 2,000.00 for each and every day during which such failure continues, and in default of payment to imprisonment for six months, the liability for such further sum to commence from the day following the conviction, or from such day thereafter as the court may order.
 
@@ -1746,7 +1750,7 @@ Provided that‐
 
 (ii) to keep or prepare any false accounts or particulars concerning any profits on which tax is payable under this Act; or
 
-(iii) unlawfullyto refuse or neglect to pay tax, shall be guilty of an offence and shall be liable on conviction to a fine of N l,000 or to imprisonment for five years, or to both such fine and imprisonment.
+(iii) unlawfully to refuse or neglect to pay tax, shall be guilty of an offence and shall be liable on conviction to a fine of N l,000 or to imprisonment for five years, or to both such fine and imprisonment.
 
 (2) The Board may compound any offence under this section and with the leave of the court may before judgment stay or compound any proceedings thereunder.
 
@@ -1760,13 +1764,13 @@ Any person who‐
 
 (ii) withholds for his own use or otherwise any portion of the amount of the tax collected; or
 
-(iii) rendersa false return, whether orally or in writing, of the amount of tax collected or received by him; or
+(iii) renders a false return, whether orally or in writing, of the amount of tax collected or received by him; or
 
-(iv) defraudsany person, embezzles any money, or otherwise uses his position as to deal wrongfully with the Board; or
+(iv) defrauds any person, embezzles any money, or otherwise uses his position as to deal wrongfully with the Board; or
 
 (b) not being authorised under this Act to do so, collects or attempts to collect the tax under this Act,
 
-shall be guilty of an offence and be liable on conviction to a fine of N600 or to imprisonment for threeyears or to both such fine and imprisonment.
+shall be guilty of an offence and be liable on conviction to a fine of N600 or to imprisonment for three years or to both such fine and imprisonment.
 
 96. Tax to be payable notwithstanding proceedings for penalties
 
@@ -1782,9 +1786,9 @@ The provisions of this Act shall not affect any criminal proceedings under any o
 
 99. Place of an offence
 
-An offence under this Act shall be deemed to occur in the town where the registered office of the ncompany is situated or at such other place as the Board may decide.
+An offence under this Act shall be deemed to occur in the town where the registered office of the company is situated or at such other place as the Board may decide.
 
-### PART XIV
+## PART XIV
 
 Miscellaneous
 
@@ -1908,9 +1912,9 @@ The Board may with the approval of the Commissioner pay rewards to any person, n
 
 (2) This Act shall, except where other provision is made in that behalf in this Act, apply in respect of tax charged for the year of assessment commencing on 1 April 1977 and each succeeding year of assessment.
 
-SCHEDULES
+## Schedules
 
-FIRST SCHEDULE
+## First Schedule
 
 [Section 3 (4).]
 
@@ -1930,11 +1934,11 @@ Powers or duties which the Board may not delegate except to the Joint Tax Board 
 
 (e) the power of the Board to authorise under subsections (3) and (4) of section 3 of this Act, shall be delegated to any other person.
 
-SECOND SCHEDULE
+## Second Schedule
 
 Capital allowances
 
-ARRANGEMENT OF PARAGRAPHS
+## Arrangement of Paragraphs
 
 PARAGRAPH
 
@@ -1994,7 +1998,7 @@ TABLE 11
 
 Annual allowances
 
-1. Interpretation
+## 1. Interpretation
 
 (1) For the purposes of this Schedule‐
 
@@ -2010,9 +2014,9 @@ Provided that, in the case of any such trade or business‐
 
 (ii) where two basis periods coincide, they shall be treated as overlapping, and the basis period for the earlier year of assessment shall be treated as ending before the end of the basis period for the later year of assessment;
 
-(iii) wherethere is an interval between the end of the basis period for one year of assessment and the basis period for the next year of assessment, then unless the second‐mentioned year of assessment is the year in which, for the purposes of subsection (4) of section 29, such company permanently ceases to carry on the trade or business, the interval shall be deemed to be part of the second basis period; and
+(iii) where there is an interval between the end of the basis period for one year of assessment and the basis period for the next year of assessment, then unless the second‐mentioned year of assessment is the year in which, for the purposes of subsection (4) of section 29, such company permanently ceases to carry on the trade or business, the interval shall be deemed to be part of the second basis period; and
 
-(iv) wherethere is an interval between the end of the basis period for the year of assessment preceding that in which the trade or business permanently ceases, for the purposes of subsection (4) of section 29, to be carried on by such company and the basis period for the year in which it so ceases, the interval shall be deemed to form part of the first basis period;
+(iv) where there is an interval between the end of the basis period for the year of assessment preceding that in which the trade or business permanently ceases, for the purposes of subsection (4) of section 29, to be carried on by such company and the basis period for the year in which it so ceases, the interval shall be deemed to form part of the first basis period;
 
 "concession" includes a mining right and a mining lease;
 
@@ -2036,9 +2040,9 @@ Provided that, in the case of any such trade or business‐
 
 (ii) on planting (other than replanting);
 
-(iii) onthe construction of any works or buildings which are likely to be of little or no value when the source is no longer worked or, where the source is worked under a concession, which are likely to become valueless when the concession comes to an end to the company working the source immediately before the concession comes to an end;
+(iii) on the construction of any works or buildings which are likely to be of little or no value when the source is no longer worked or, where the source is worked under a concession, which are likely to become valueless when the concession comes to an end to the company working the source immediately before the concession comes to an end;
 
-(iv) onthe acquisition of, or of rights in or over, the deposits or on the purchase of information relating to the existing and extent of the deposits;
+(iv) on the acquisition of, or of rights in or over, the deposits or on the purchase of information relating to the existing and extent of the deposits;
 
 (v) on searching for or on discovering and testing deposits, or winning access thereto;
 
@@ -2060,13 +2064,13 @@ Provided that, in the case of any such trade or business‐
 
 Application of' capital allowances to assets acquired under hire‐purchase agreement, etc.
 
-(2) This Schedule shall apply in relation to any asset acquired by any hirer under a hirepurchase agreement, the terms of which provide for the use and ultimate acquisition of the asset by the hirer, as it applied to an asset acquired by any owner of an asset for the purposes of his trade or business, but shall so apply subject to the following modifications, that is to say‐
+(2) This Schedule shall apply in relation to any asset acquired by any hirer under a hire purchase agreement, the terms of which provide for the use and ultimate acquisition of the asset by the hirer, as it applied to an asset acquired by any owner of an asset for the purposes of his trade or business, but shall so apply subject to the following modifications, that is to say‐
 
 (a) the qualifying expenditure within the meaning of sub‐paragraph (1) (i) of paragraph 1 of this Schedule shall, in relation to any asset so acquired under that agreement, be limited to the amount of the instalment paid by the hirer during his basis period (within the meaning of those provisions) excluding in the computation of such qualifying expenditure any interest paid under the agreement;
 
 (b) any reference in the provisions as aforesaid to any owner of any asset shall be construed as including a reference to a hirer under the hire‐purchase agreement and as excluding a reference to the person letting the goods to the hirer under the agreement.
 
-2. Provisions relating to mining expenditure
+## 2. Provisions relating to mining expenditure
 
 (1) For the purposes of this Schedule, where‐
 
@@ -2082,7 +2086,7 @@ Application of' capital allowances to assets acquired under hire‐purchase agre
 
 Provided that where such costs were originally incurred by a company which carried on a trade or business consisting, as to the whole or part thereof, in the acquisition of such rights or information with a view to the assignment or sale thereof, the price paid on such assignment or sale shall be substituted for the aforementioned costs.
 
-3. Owner and meaning of "relevant interest"
+## 3. Owner and meaning of "relevant interest"
 
 (1) For the purposes of this Schedule, where an asset consists of a building, structure or works, the owner thereof shall be taken to be the owner of the relevant interest in such building, structure or works.
 
@@ -2090,7 +2094,7 @@ Provided that where such costs were originally incurred by a company which carri
 
 (3) Where, when he incurs qualifying building expenditure or qualifying mining expenditure on the construction of a building, structure or works, a person is entitled to two or more interests therein, and one of those interests is an interest which is reversionary on all the others, that interest shall be the relevant interest for the purposes of this Schedule.
 
-4. Sale of buildings
+## 4. Sale of buildings
 
 Where capital expenditure has been incurred on the construction of a building, structure or works and thereafter the relevant interest therein is sold, any company which buys that interest shall be deemed, for all the purposes of this Schedule except the granting of initial allowances, to have incurred, on the date when the purchase price became payable, capital expenditure on the construction thereof equal to the price paid by it for such interest or to the original cost of construction whichever is the less:
 
@@ -2098,7 +2102,7 @@ Provided that where such relevant interest is sold before the building, structur
 
 Provided also that where any such relevant interest is sold more than once before the building, structure or works is used, the provisions of the foregoing proviso shall have effect only in relation to the last of those sales.
 
-5. Qualifying industrial building expenditure
+## 5. Qualifying industrial building expenditure
 
 For the purpose of this Schedule‐
 
@@ -2112,11 +2116,11 @@ structure used in connection with any such buildings;
 
 (ii) as a dock, port, wharf, pier, jetty or other similar building structure;
 
-(iii) forthe operation of a railway for public use or for a water or electricity undertaking for the supply of water or electricity for public consumption; and
+(iii) for the operation of a railway for public use or for a water or electricity undertaking for the supply of water or electricity for public consumption; and
 
-(iv) forthe running of a plantation or for the working of a mine or other source of mineral deposits of a wasting nature.
+(iv) for the running of a plantation or for the working of a mine or other source of mineral deposits of a wasting nature.
 
-6. Initial allowances
+## 6. Initial allowances
 
 (1) Subject to the provisions of this Schedule, where in its basis period for a year of assessment a company owning any asset has incurred in respect thereof qualifying expenditure wholly, exclusively, necessarily and reasonably for the purposes of a trade or business carried on by it, there shall be made to that company for the year of assessment in its basis period for which that asset was first used for the purposes of that trade or business an allowance (in this Schedule called "an initial allowance") at the appropriate rate per centum, set forth in Table T to this Schedule, of such expenditure.
 
@@ -2128,7 +2132,7 @@ Provided that any such amount shall not exceed the amount of the initial allowan
 
 Provided that the aggregate capital allowances granted in respect of any asset under this Schedule and under section 42 shall not exceed 95 per cent of the total cost of the asset.
 
-7. Annual allowances
+## 7. Annual allowances
 
 (1) Subject to the provisions of this Schedule, where in its basis period tor a year of assessment, a company owning any asset has incurred in respect thereof qualifying expenditure wholly, exclusively, necessarily and reasonably for the purpose of a trade or business carried on by it, whether or not an initial allowance was made in respect of that qualifying expenditure, there shall be made to that company for each year of assessment, in its basis period for which that asset was used for the purpose of that trade or business, an allowance (hereinafter called "an annual allowance" at the rate specified in respect thereof in Table n of this Schedule of such expenditure after the deduction of initial allowance where applicable:
 
@@ -2140,17 +2144,17 @@ Provided further that where the basis period for any year of assessment is a per
 
 Provided that if an allowance has been made for a number of years which is equal to or more than the number of years specified under sub‐paragraph (1) of this paragraph, a single allowance shall be made for an amount which is N10 less than the residue of the qualifying expenditure for the year of assessment in which this sub‐paragraph takes effect.
 
-8. Asset to be in use at the end of basis period
+## 8. Asset to be in use at the end of basis period
 
 An initial or an annual allowance in respect of qualifying expenditure incurred in respect of any asset shall only be made to a company For a year of assessment if at the end of its basis period for that year it was the owner of that asset and that asset was in use for the purposes of a trade or businesses carried on by that company.
 
-9. Balancing allowances
+## 9. Balancing allowances
 
 Subject to the provisions of this Schedule, where in its basis period for a year of assessment a company owning an asset, which has incurred in respect thereof qualifying expenditure wholly, exclusively, necessarily and reasonably for the purposes of a trade or business carried on by it, disposes of that asset an allowance (hereinafter called "a balancing allowance") shall be made to that company for that year of the excess of the residue of that expenditure, at the date such asset is disposed of, over the value of that asset at that date:
 
 Provided that a balancing allowance shall only be made in respect of such asset if immediately prior to its disposal it was in use by such owner in the trade or business for the purpose of which such qualifying expenditure was incurred.
 
-10. Balancing charges
+## 10. Balancing charges
 
 Subject to the provisions of this Schedule, where in its basis period for a year of assessment a company owning an asset, which has incurred in respect thereof qualifying expenditure wholly, exclusively, necessarily and reasonably for the purposes of a trade or business carried on by it, disposes of that asset, a charge (hereinafter called "a balancing charge") shall be made on that company for that year of the excess of the value of that asset, at the date of its disposal, over the residue of that expenditure at that date:
 
@@ -2158,13 +2162,13 @@ Provided that a balancing charge shall only be made in respect of such asset if 
 
 [Fourth Schedule. Cap. PS.]
 
-11. Residue
+## 11. Residue
 
 (1) The residue of qualifying expenditure, in respect of any asset, at any date, shall be taken to be the total qualifying expenditure incurred on or before that date, by the owner thereof at that date, in respect of that asset, less the total of any initial or annual allowances made to such owner, in respect of that asset, before that date.
 
 (2) For the purpose of this paragraph, an initial allowance or annual allowance shall be deemed to be made at the end of the basis period for the year of assessment for which any such allowance is made.
 
-12. Meaning of "disposed or”
+## 12. Meaning of "disposed or”
 
 Subject to any express provision to the contrary, for the purposes of this Schedule‐
 
@@ -2174,15 +2178,15 @@ i) the relevant interest therein is sold; or
 
 (ii) that interest, being an interest depending on the duration of a concession, comes to an end on the coming to an end of that concession; or
 
-(iii) thatinterest, being a leasehold interest, comes to an end otherwise than on the person entitled thereto acquiring the interest which is reversionary thereon; or
+(iii) that interest, being a leasehold interest, comes to an end otherwise than on the person entitled thereto acquiring the interest which is reversionary thereon; or
 
-(iv) thebuilding, structure or works of a permanent nature are demolished or destroyed or, without being demolished or destroyed, cease altogether to be used for the purposes of a trade or business carried on by the owner thereof;
+(iv) the building, structure or works of a permanent nature are demolished or destroyed or, without being demolished or destroyed, cease altogether to be used for the purposes of a trade or business carried on by the owner thereof;
 
 (b) plant, machinery or fixtures are disposed of if they are sold, discarded or cease altogether to be used for the purposes of a trade or business carried on by the owner thereof;
 
 (c) assets in respect of which qualifying mining expenditure is incurred are disposed of if they are sold or if they cease to be used for the purposes of the trade or business of the company incurring the expenditure either on such company ceasing to carry on such trade or business or on such company receiving insurance or compensation monies therefor.
 
-13. Value of an asset
+## 13. Value of an asset
 
 (1) The value of an asset at the date of its disposal shall be the net proceeds of the sale thereof or of the relevant interest therein, or if it was disposed of without being sold, the amount which, in the opinion of the Board, such asset or the relevant interest therein, as the case may be, would have fetched if sold in the open market at that date, less the amount of any expenses which the owner might reasonably be expected to incur if the asset were so sold.
 
@@ -2194,19 +2198,19 @@ i) the relevant interest therein is sold; or
 
 (b) where the sale is between persons who are related to each other or between persons both of whom are controlled by some other person or one of whom has control over the other.
 
-14. Apportionment
+## 14. Apportionment
 
 (1) Any reference in this Schedule to the disposal, sale or purchase of any asset includes a reference to the disposal, sale or purchase of that asset, as the case may be, together with any other asset, whether or not qualifying expenditure has been incurred on such last‐mentioned asset; and where an asset is disposed of, sold, or purchased together with another asset, so much of the value of the assets as, on a just apportionment, is properly attributable to the first mentioned asset shall, for the purposes of this Schedule, be deemed to be the value of or the price paid for that asset, as the case may be
 
 For the purposes of this sub‐paragraph, all the assets which are purchased or disposed of in pursuance of one bargain shall be deemed to be purchased or disposed of together, notwithstanding that separate prices are or purport to be agreed for each of those assets or that there are or purport to be separate purchases or disposals of those assets.
 
-(2) The provisions of sub‐paragraph (1) of this paragraph shall apply, with         any necessary modifications, to the sale or purchase of the relevant interest in any asset together with any other asset or relevant interest in any other asset.
+(2) The provisions of sub‐paragraph (1) of this paragraph shall apply, with any necessary modifications, to the sale or purchase of the relevant interest in any asset together with any other asset or relevant interest in any other asset.
 
-15. Part of an asset
+## 15. Part of an asset
 
 Any reference in this Schedule to any asset shall be construed whenever necessary as including a reference to a part of any asset (including an undivided part of that asset in the case of joint interests therein) and when so construed any necessary apportionment shall be made as may, in the opinion of the Board, be just and reasonable.
 
-16. Extension of meaning of "in use"
+## 16. Extension of meaning of "in use"
 
 (1) For the purposes of this Schedule, an asset shall be deemed to be in use during a period of temporary disuse.
 
@@ -2218,11 +2222,11 @@ Any reference in this Schedule to any asset shall be construed whenever necessar
 
 Provided that where any allowances have been given in consequence of this subparagraph and the first use to which such asset is put is not for the purposes of such trade or business, all such additional assessments shall be made as may be necessary to counteract the benefit obtained from the giving of any such allowances.
 
-17. Exclusion of certain expenditure
+## 17. Exclusion of certain expenditure
 
 Where any company has incurred expenditure which is allowed to be deducted, in computing the profits of its trade or business under section 24 of this Act, such expenditure shall not be treated as qualifying expenditure.
 
-18. Application of lessors
+## 18. Application of lessors
 
 (1) Where a company owning an asset‐
 
@@ -2246,7 +2250,7 @@ Where any company has incurred expenditure which is allowed to be deducted, in c
 
 (7) Subject to the provisions of this Schedule where a company has incurred expenditure wholly, exclusively, necessarily and reasonably for the purposes of agricultural plant and equipment, there shall be due to that company an investment allowance of ten per cent of such expenditure.
 
-19. Assetused or expenditure incurred partly for the purposes of a trade or business
+## 19. Asset used or expenditure incurred partly for the purposes of a trade or business
 
 (1) The following provisions of this paragraph shall apply where either or both of the following conditions apply with respect to any asset:
 
@@ -2258,7 +2262,7 @@ a) the owner of the asset has incurred in respect thereof qualifying expenditure
 
 (3) So much of the allowances and charges computed in accordance with the provisions of sub‐paragraph (2) of this paragraph shall be made as in the opinion of the Board is just and reasonable having regard to all the circumstances and to the provisions of this Schedule.
 
-20. Disposal without change of ownership
+## 20. Disposal without change of ownership
 
 Where an asset in respect of which qualifying expenditure has been incurred by the owner thereof has been disposed of in such circumstances that such owner remains the owner thereof, then, for the purposes of determining whether and, if so, in what amount, any annual or balancing allowance or balancing charge shall be made to or on such owner in respect of his use of the asset after the date of such disposal‐
 
@@ -2266,21 +2270,21 @@ Where an asset in respect of which qualifying expenditure has been incurred by t
 
 (b) such owner shall be deemed to have bought such asset immediately after such disposal for a price equal to the residue of such qualifying expenditure at the date of such disposal, increased by the amount of any balancing charge or decreased by the amount of any balancing allowance made as a result of such disposal.
 
-21. Meaning of "allowances made"
+## 21. Meaning of "allowances made"
 
 Any reference in this Schedule to an allowance made includes a reference to an allowance which would be made but for an insufficiency of assessable profits against which to make it.
 
-22. Claims for allowances
+## 22. Claims for allowances
 
 No allowance shall be made to any company for any year of assessment under the provisions of this Schedule unless claimed by it for that year or where the Board is of the opinion that it would be reasonable and just so to do.
 
-23. Election in double taxation cases
+## 23. Election in double taxation cases
 
 (1) Where a company makes a claim to an initial or annual allowance under this Schedule in connection with any trade or business, if the taxes in respect of the profits of the trade or business are the subject of an arrangement, having effect by virtue of section 45 of this Act, between Nigeria and any other territory, for relief from double taxation, it may elect, at the time of making such claim or within such reasonable time thereafter as the Board may allow, that that allowance shall be calculated at a lesser rate than that provided for in paragraph 6 or 7 of this Schedule and in making such election it shall specify the amount of such lesser rate.
 
 (2) Where an election has been made under this paragraph, the amount of such lesser rate shall be taken to be the appropriate rate in relation to that allowance for all the purposes of this Schedule.
 
-24. Manner of making allowances and charges
+## 24. Manner of making allowances and charges
 
 (1) The amount of any charge to be made on a company under the provisions of this Schedule shall be made by making an addition to its assessable profits for the year of assessment for which such charge falls to be made under the provisions of this Schedule:
 
@@ -2308,7 +2312,7 @@ TABLE 1
 
 Initial allowances
 
-Qualifying Expenditure in respect of:                                        Rate per cent
+Qualifying Expenditure in respect of: Rate per cent
 
 Building Expenditure...................................................................15
 
@@ -2318,21 +2322,21 @@ Mining Expenditure .............................................................
 
 Plant Expenditure (excluding Furniture and Fillings............................50
 
-Manufacturing Industrial Plant Expenditur.. .....................................50
+Manufacturing Industrial Plant Expenditure.. .....................................50
 
 Construction Plant Expenditure (excluding Furniture and Fittings) .......95
 
-Public Transportation MotorVehicle................................................30
+Public Transportation Motor Vehicle................................................30
 
 Ranching and Plantation Expenditure ...........................................95
 
 Plantation Equipment Expenditure...............................................95
 
-Research and DevelopmentExpenditure........................................50
+Research and Development Expenditure........................................50
 
 Motor Vehicle Expenditure ..... ...................................................95
 
-Agricultural PlantExpenditure......................................................95
+Agricultural Plant Expenditure......................................................95
 
 Housing Estate Expenditure ....................................................... 50
 
@@ -2342,7 +2346,7 @@ TABLE 11
 
 Annual allowances
 
-Qualifying Expenditure in respect of:                                        Rate per cent
+Qualifying Expenditure in respect of: Rate per cent
 
 Qualifying Agricultural Production....................................................nil
 
@@ -2350,7 +2354,7 @@ Qualifying Building Expenditure ................................................
 
 Qualifying Furniture and Fittings......................................................20
 
-Qualifying Industrial BuildingExpenditure...........................................10
+Qualifying Industrial Building Expenditure...........................................10
 
 Qualifying Mining Expenditure..........................................................nil
 
@@ -2368,9 +2372,9 @@ Expenditure................................................ ....................
 
 Qualifying Motor Vehicles ‐ Other........................................................25
 
-`        Qualifying Research and Development.................................................nil
+` Qualifying Research and Development.................................................nil
 
-THIRD SCHEDULE
+## Third Schedule
 
 [Section 11 (6).]
 
@@ -2380,19 +2384,19 @@ TABLE
 
 Table of tax exemption all interest all foreign loans
 
-Repayment period                     Grace period                  Tax exemption
+Repayment period Grace period Tax exemption
 
 including Moratorium
 
-Above 7 years .......................Not less than 2 years         100%
+Above 7 years .......................Not less than 2 years 100%
 
-5‐7 years ............................Not less than 18 months      70%
+5‐7 years ............................Not less than 18 months 70%
 
-2‐4 years ............................Not less than 12 months      40%
+2‐4 years ............................Not less than 12 months 40%
 
-Below 2 years                           Nil
+Below 2 years Nil
 
-FOURTH SCHEDULE
+## Fourth Schedule
 
 warrant and authority to levy by distress under the Companies Income Tax Act
 
@@ -2408,9 +2412,9 @@ And for the purpose of levying such distress you are hereby authorised if necess
 
 2. The particulars of the said arrears of tax are as follows
 
-Year of assessment         No. of Notice of               Amount of tax due
+Year of assessment No. of Notice of Amount of tax due
 
-assessment                              N: k
+assessment N: k
 
 (i) ........................... .......................... .....................
 
@@ -2440,7 +2444,7 @@ NOTES
 
 (f) To be signed by the Chairman, Federal Board of Inland Revenue.
 
-FIFTH SCHEDULE
+## Fifth Schedule
 
 [Section 25 (5).]
 
@@ -2550,9 +2554,9 @@ NOTE
 
 (e) To be signed by the Chairman, Federal Board of In/and Revenue.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
-List of Subsidiary Legislation
+### List of Subsidiary Legislation
 
 1. Double Taxation Relief (Between the Federal Republic of Nigeria and the Government of the Kingdom of Belgium) Order.
 
@@ -2570,7 +2574,7 @@ DOUBLE TAXATION RELIEF (BETWEEN THE FEDERAL REPUBLIC
 
 OF NIGERIA AND THE GOVERNMENT OF THE KINGDOM
 
-OF BELGIUM) ORDER
+### OF BELGIUM) ORDER
 
 [Commencement.]
 
@@ -2594,7 +2598,7 @@ It is hereby declared‐
 
 This Order may be cited as the Double Taxation Relief (Between the Federal Republic of Nigeria and the Kingdom of Belgium) Order 1997 and shall be deemed to have come into force on 1 January, 1990.
 
-SCHEDULE
+#### Schedule
 
 [Section 1]
 
@@ -2628,9 +2632,9 @@ Taxes covered
 
 (ii) the corporate income tax (impot des societes v ennootschupsbelasting ");
 
-(iii) theincome tax on legal entities (impot des personnes "morales" rechtsi personenbelasting;
+(iii) the income tax on legal entities (impot des personnes "morales" rechtsi personenbelasting;
 
-(iv) thespecial levy assimilated to the individual income tax (cotisation special assimilee a I "impot des personnes physiques" met de personenbelasting gelijkgestelde bijzondere heffing), including the prepayments, the surchages on these taxes and prepayments and the supplements to the individual income tax; (hereinafter referred to as "Belgian tax").
+(iv) the special levy assimilated to the individual income tax (cotisation special assimilee a I "impot des personnes physiques" met de personenbelasting gelijkgestelde bijzondere heffing), including the prepayments, the surchages on these taxes and prepayments and the supplements to the individual income tax; (hereinafter referred to as "Belgian tax").
 
 2. This Agreement shall also apply to any identical or substantially similar taxes, which are imposed by either Contracting State after the date of signature of this Agreement in addition to, or in place of, the existing taxes, referred to above. The competent authorities of the Contracting Stales shall notify each other of any substantial changes, which have been made in their respective taxation laws.
 
@@ -2926,7 +2930,7 @@ ARTICLE 20
 
 Student and trainees
 
-1. A student or business apprentice who, immediately before visiting a Contracting State, is or was a resident of the other Contracting State and who is temporarily present on the firstmentioned Contracting State primarily for the purpose of his education or training shall be exempt from tax in that first‐mentioned Contracting State on‐
+1. A student or business apprentice who, immediately before visiting a Contracting State, is or was a resident of the other Contracting State and who is temporarily present on the first mentioned Contracting State primarily for the purpose of his education or training shall be exempt from tax in that first‐mentioned Contracting State on‐
 
 (a) payments made to him by persons residing outside that first‐mentioned Contracting State for the purpose of his maintenance, education or training; and
 
@@ -2954,7 +2958,7 @@ ARTICLE 23
 
 Elimination of double taxation
 
-1. Subjected to the provisions of the law of Nigeria regarding the allowance as a credit against Nigerian tax of tax  payable in a territory outside Nigeria (which shall not affect the general principle thereof)‐
+1. Subjected to the provisions of the law of Nigeria regarding the allowance as a credit against Nigerian tax of tax payable in a territory outside Nigeria (which shall not affect the general principle thereof)‐
 
 (a) Belgian tax payable under the laws of Belgium and in accordance with this Agreement, whether directly or by deduction, on profits, income or chargeable gains from sources within Belgium (excluding in the case of a dividend, tax payable in respect of the profits out of which the dividend is paid) shall be allowed as a credit against any Nigerian tax computed by reference to the same profits, income or chargeable gains by reference to which Belgian tax is computed;
 
@@ -3080,7 +3084,7 @@ Joshua Irhoa
 
 For the Government of the Federal Republic of Nigeria.
 
-DOUBLE TAXATION RELIEF (BETWEEN THE FEDERAL REPUBLIC OF NIGERIA AND THE GOVERNMENT OF THE FRENCH REPUBLIC) ORDER
+### DOUBLE TAXATION RELIEF (BETWEEN THE FEDERAL REPUBLIC OF NIGERIA AND THE GOVERNMENT OF THE FRENCH REPUBLIC) ORDER
 
 [Commencement.]
 
@@ -3104,7 +3108,7 @@ It is hereby declared‐
 
 This Order may be cited as the Double Taxation Relief (Between the Federal Republic of Nigeria and the French Republic) Order.
 
-SCHEDULE
+#### Schedule
 
 Agreement between the Federal Republic of Nigeria and the Government of the French Republic for the avoidance of double taxation and the prevention of fiscal evasion with respect to taxes on income and capital gains
 
@@ -3136,7 +3140,7 @@ Taxes covered
 
 (iii) the petroleum profits tax; and
 
-(iv) thecapital gains tax; including any withholding lax with respect to the aforesaid taxes; (hereinafter referred to as "Nigerian tax").
+(iv) the capital gains tax; including any withholding lax with respect to the aforesaid taxes; (hereinafter referred to as "Nigerian tax").
 
 Companies Income Tax Act
 
@@ -3170,7 +3174,7 @@ General definitions
 
 (i) the term "competent authority" means, in the case of Nigeria, the Finance and Economic Development or his authorised the case of" France, the Minister in charge of the budget or his representative
 
-2. As regards the application of this Agreement by a Contracting State any term not otherwise definedtherein shall, unless the context otherwise requires, have the meaning which it Companies Income Tax Act has under the laws of that Contracting State relating to the taxes which are the subject of this Agreement.
+2. As regards the application of this Agreement by a Contracting State any term not otherwise defined therein shall, unless the context otherwise requires, have the meaning which it Companies Income Tax Act has under the laws of that Contracting State relating to the taxes which are the subject of this Agreement.
 
 ARTICLE 4
 
@@ -3226,7 +3230,7 @@ Permanent establishment
 
 (e) the maintenance of a fixed place of business solely for the purpose of carrying on for the enterprise, any other activities of a preparatory or auxiliary character.
 
-4. The term "permanent establishment" shall include a fixed place of business used as a   sales outlet notwithstanding the fact that such fixed place of business is otherwise maintained for any of the activities mentioned in paragraph 3 of this Article.
+4. The term "permanent establishment" shall include a fixed place of business used as a sales outlet notwithstanding the fact that such fixed place of business is otherwise maintained for any of the activities mentioned in paragraph 3 of this Article.
 
 5. An enterprise of a Contracting State shall not be deemed to have a permanent establishment in one of the Contracting States merely because it carries on business in that Contracting State through a broker; general commission agent or any other agent of an independent status, provided that such persons are acting in the ordinary course of their business.
 
@@ -3504,7 +3508,7 @@ Exchange of information
 
 (a) to carry out administrative measures at variance with the laws and administrative practice of that or of the other State;
 
-(b) to supply information which is not obtainable under the laws or in the normal course of the administration of  that or of the other Contracting State;
+(b) to supply information which is not obtainable under the laws or in the normal course of the administration of that or of the other Contracting State;
 
 (c) to supply information which would disclose any trade, business, industrial, commercial, or professional secret or trade process, or information, the disclosure of which would be contrary to public policy (order public).
 
@@ -3574,7 +3578,7 @@ Chief Olu Falae
 
 For the Government of the Federal Republic of Nigeria.
 
-DOUBLE TAXATION RELIEF (BETWEEN THE FEDERAL REPUBLIC OF NIGERIA AND THE GOVERNMENT OF CANADA) ORDER
+### DOUBLE TAXATION RELIEF (BETWEEN THE FEDERAL REPUBLIC OF NIGERIA AND THE GOVERNMENT OF CANADA) ORDER
 
 [S.I 170 of 1997.]
 
@@ -3586,7 +3590,7 @@ under section 45 (1) Cap. C21. section 38 (1) Cap. PS. section 61 (1) Cap. P 13.
 
 WHEREAS it is provided by section 34 (1) of the Companies Income Tax Act, section
 
-30      (1) or the Personal Income Tax Act and section 56 (1) of the Petroleum Profits Tax Act that if the Minister of Finance by Order declares that arrangements specified in the Order have been made with the government of any country outside Nigeria with a view to affording relief from double taxation in relation to taxes imposed under the provisions of the Companies Income Tax Act, the Personal Income Tax Act and the Petroleum Profits Tax Act, and any tax of a similar character imposed by the laws of that country and that it is expedient that those arrangements shall have effect notwithstanding anything in those enactrnents:
+30 (1) or the Personal Income Tax Act and section 56 (1) of the Petroleum Profits Tax Act that if the Minister of Finance by Order declares that arrangements specified in the Order have been made with the government of any country outside Nigeria with a view to affording relief from double taxation in relation to taxes imposed under the provisions of the Companies Income Tax Act, the Personal Income Tax Act and the Petroleum Profits Tax Act, and any tax of a similar character imposed by the laws of that country and that it is expedient that those arrangements shall have effect notwithstanding anything in those enactrnents:
 
 [Cap. C21. Cap. P8. Cap. P13]
 
@@ -3608,7 +3612,7 @@ It is hereby declared‐
 
 This Order may be cited as the Double Taxation Relief (Between the Federal Republic of Nigeria and Canada) Order 1997 and shall be deemed to have come into force on 1 January, 1993.
 
-SCHEDULE
+#### Schedule
 
 [Section 1.]
 
@@ -3616,7 +3620,7 @@ Agreement between the Government of the Federal Republic of Nigeria and the Gove
 
 The Government of the Federal Republic of Nigeria and The Government of Canada, Desiring to conclude an Agreement for the avoidance of double taxation and the prevention of fiscal evasion with respect to taxes on income and capital gains, Have agreed as follows:
 
-CHAPTER 1
+##### CHAPTER 1
 
 Scope of the agreement
 
@@ -3640,13 +3644,13 @@ Taxes covered
 
 (ii) the companies income tax;
 
-(iii) thepetroleum profits tax; and
+(iii) the petroleum profits tax; and
 
-(iv) thecapital gains tax, (hereinafter referred to as "Nigerian tax").
+(iv) the capital gains tax, (hereinafter referred to as "Nigerian tax").
 
 2. This Agreement shall apply also to any identical or substantially similar taxes which are imposed by either Contacting State after the date of signature of the Agreement in addition to, or in place of, the existing taxes. The Contracting States shall notify each other of any substantial changes which have been made in their respective taxation laws.
 
-CHAPTER 11
+##### CHAPTER 11
 
 Definitions
 
@@ -3742,11 +3746,11 @@ Permanent establishment
 
 (a) he has, and habitually exercises in the State an authority to conclude contracts for or on behalf of the enterprise, unless his activities are limited to the purchase of goods or merchandise for the enterprise; or
 
-(b) he habitually secures orders for the sale of goods or merchandise in the firstmentioned State exclusively or almost exclusively on behalf of the enterprise or other enterprises controlled by it or which have a controlling interest in it.
+(b) he habitually secures orders for the sale of goods or merchandise in the first mentioned State exclusively or almost exclusively on behalf of the enterprise or other enterprises controlled by it or which have a controlling interest in it.
 
 7. Subject to the preceding provisions of this Article, the fact that a company which is a resident of a Contracting State controls or is controlled by a company which is a resident of the other State, or which carries on business in that other State (whether through a permanent establishment or otherwise), shall not of itself constitute either company a permanent establishment of the other.
 
-CHAPTER 111
+##### CHAPTER 111
 
 Taxation of income
 
@@ -3774,7 +3778,7 @@ Business profits
 
 (c) other business activities carried on in that other State of the same kind as those effected through that permanent establishment.
 
-2. Subject to the provisions of paragraph 3 of this Article, where an enterprise of a Contracting State carries on business in the other Contracting State through a permanent establishment  situated therein, there shall in each Contracting State be attributed to that permanent establishment the profits which it might be expected to make if it were a distinct and separate enterprise engaged in the same or similar activities under the same or similar conditions and dealing wholly independently with the enterprise of which it is a permanent establishment.
+2. Subject to the provisions of paragraph 3 of this Article, where an enterprise of a Contracting State carries on business in the other Contracting State through a permanent establishment situated therein, there shall in each Contracting State be attributed to that permanent establishment the profits which it might be expected to make if it were a distinct and separate enterprise engaged in the same or similar activities under the same or similar conditions and dealing wholly independently with the enterprise of which it is a permanent establishment.
 
 3. In the determination of the profits of a permanent establishment, there shall be allowed as deductions those deductible expenses shown to have been incurred for the purposes of the business of the permanent establishment, including executive and general administrative expenses so incurred, whether in the Contracting State in which the permanent establishment is situated or elsewhere. However, no such deduction shall be allowed in respect of amounts, if any, paid (otherwise than towards reimbursement of actual expenses) by the permanent establishment to the head office of the enterprise or any of its other offices, by way of royalties, fees or other similar payments in return for the use of patents or other rights, or by way commission, for specific services performed or for management, or except in the case of a banking enterprise, by way of interest on moneys lent to the permanent establishment. Likewise, no account shall be taken, in the determination of the profits of a permanent establishment, for amounts charged (otherwise than towards reimbursement of actual expenses) by the permanent establishment to the office of the enterprise or any of its other offices, by way of royalties, fees or other similar payments in return for the use of patents or other rights, or by way of commission for specific services performed or for management, or, except in the case of a banking enterprise, by way of interest on moneys lent to the head office of the enterprise or any of its other offices.
 
@@ -3996,7 +4000,7 @@ Provided that relief from Canadian tax shall not be given by virtue of this para
 
 4. For the purposes of this Article, profits, income or gains of a resident of a Contracting State which are taxed in the other Contracting State in accordance with this Agreement shall be deemed to arise from sources in that other State.
 
-CHAPTER V
+##### CHAPTER V
 
 Special provisions
 
@@ -4058,7 +4062,7 @@ Entry into force
 
 (a) in Canada‐
 
-(i) in respect of tax withheld at the source on amounts paid or credited to non-residents on or after 1anuary in the calendar year immediately following that in which the Agreement enters into force; and
+(i) in respect of tax withheld at the source on amounts paid or credited to non-residents on or after 1 January in the calendar year immediately following that in which the Agreement enters into force; and
 
 (ii) in respect of other Canadian tax for taxation years beginning on or after 1 January in the calendar year immediately following that in which the Agreement enters into force;
 
@@ -4134,11 +4138,11 @@ For the Government of the Federal Republic of Nigeria:
 
 Alhaji Abubakar Ahmad
 
-DOUBLE TAXATION RELIEF (BETWEEN THE FEDERAL REPUBLIC OF NIGERIA AND THE GOVERNMENT OF ROMANIA) ORDER
+### DOUBLE TAXATION RELIEF (BETWEEN THE FEDERAL REPUBLIC OF NIGERIA AND THE GOVERNMENT OF ROMANIA) ORDER
 
 under section 45 (1) Cap. C21; section 38 (1) Cap. P8; section 61 (1) Cap. P 13.
 
-[1st January, 1993]                            [ Commencement.]
+[1st January, 1993] [ Commencement.]
 
 WHEREAS it is provided by section 45 (1) of the Companies Income tax Act, section 38 (1) of the Personal Income Tax Act and section 61 (1) of the Petroleum Profits Tax Act that if the Minister of Finance by Order declares that arrangements specified in the Order have been made with the Government of any country outside Nigeria with a view to affording relief from double taxation in relation to taxes imposed under the provisions of the Companies Income Tax Act, the Personal Income Tax Act and the Petroleum Profits Tax Act, and any tax of a similar character imposed by the laws of that country and that it is expedient that those arrangements shall have effect notwithstanding anything in those enactments:
 
@@ -4160,7 +4164,7 @@ It is hereby declared‐
 
 This Order may be cited as the Double Taxation Relief (Between the Federal Republic of Nigeria and Romania) Order.
 
-SCHEDULE
+#### Schedule
 
 [Section 1.]
 
@@ -4200,9 +4204,9 @@ ARTICLE 2 Taxes covered
 
 (ii) the companies income tax;
 
-(iii) thepetroleum profits tax; and
+(iii) the petroleum profits tax; and
 
-(iv) thecapital gains tax, (hereinafter referred to as "Nigerian tax").
+(iv) the capital gains tax, (hereinafter referred to as "Nigerian tax").
 
 2. This Agreement shall also apply to any identical or substantially similar taxes which are imposed by either Contracting State after the date of signature of this Agreement in addition to, or in place of the existing taxes. The competent authorities of the Contracting States shall notify each other of any substantial changes which have been made in their respective taxation laws.
 
@@ -4304,7 +4308,7 @@ Permanent establishment
 
 (a) he has, and habitually exercises in that State, an authority to conclude contracts or carry on business activities on behalf of the enterprise, unless his activities are limited to those mentioned in paragraph 3; or
 
-(b) he habitually secures orders for the sale of goods or merchandise in the firstmentioned State exclusively or almost exclusively on behalf of the enterprise itself and other enterprises controlled by it or which have a controlling interest in it.
+(b) he habitually secures orders for the sale of goods or merchandise in the first mentioned State exclusively or almost exclusively on behalf of the enterprise itself and other enterprises controlled by it or which have a controlling interest in it.
 
 7. The fact that a company which is a resident of a Contracting State controls or is controlled by a company which is a resident of the other Contracting State, or which carries on business in that other State (whether through a permanent establishment or otherwise), shall not of itself constitute either company a permanent establishment of the other.
 
@@ -4624,7 +4628,7 @@ To Article 7
 
 It is hereby understood that Romania shall reserve its rights to tax commission arising in Romania and payable to a resident of Nigeria in accordance with its domestic law.
 
-IN WITNESS whereof, the undersigned, duly authorised thereto, by their respective  Governments have signed this Protocol.
+IN WITNESS whereof, the undersigned, duly authorised thereto, by their respective Governments have signed this Protocol.
 
 DONE at Abuja, this 21st day of July, 1997.
 
@@ -4640,11 +4644,11 @@ For the Government of Romania:
 
 Dr. Engr. Gheorghe Coil.
 
-DOUBLE TAXATION RELIEF (BETWEEN THE FEDERAL REPUBLIC OF NIGERIA AND THE GOVERNMENT OF THE KINGDOM OF THE NETHERLANDS) ORDER
+### DOUBLE TAXATION RELIEF (BETWEEN THE FEDERAL REPUBLIC OF NIGERIA AND THE GOVERNMENT OF THE KINGDOM OF THE NETHERLANDS) ORDER
 
 [under section 45 (1) Cap. C21, section 38 (1) Cap. P8, section 61 (1) Cap. P 13]
 
-[1st January, 1994]                 [Commencement.)
+[1st January, 1994] [Commencement.)
 
 WHEREAS it is provided by section 45 (1) of the Companies Income tax Act, section 38 (1) of the Personal Income Tax Act and section 61 (1) of the Petroleum Profits Tax Act that if the Minister of Finance by Order declares that arrangements specified in the Order have been made with the Government of any country outside Nigeria with a view to affording relief from double taxation in relation to taxes imposed under the provisions of the Companies Income Tax Act, the Personal Income Tax Act and the Petroleum Profits Tax Act, and any tax of a similar character imposed by the laws of that country and that it is expedient that those arrangements shall have effect notwithstanding anything in those enactments:
 
@@ -4666,7 +4670,7 @@ It is hereby declared‐
 
 This Order may be cited as the Double Taxation Relief (Between the Federal Republic of Nigeria and the Kingdom of the Netherlands) Order.
 
-SCHEDULE
+#### Schedule
 
 [Section 1.]
 
@@ -4682,7 +4686,7 @@ Desiring to conclude an Agreement for the avoidance of double taxation and the p
 
 Have agreed as follows:
 
-CHAPTER 1
+##### CHAPTER 1
 
 Scope of the agreement
 
@@ -4704,9 +4708,9 @@ Taxes covered
 
 (ii) the wages tax (loonbelasting);
 
-(iii) thecompany tax (vennootschapsbelasting), including the Government share in the net profits of the exploitation of natural resources levied pursuant to the Mining Act of 1810 (Mijnwet 1810) with respect to concessions issued from 1967, or pursuant to the Netherlands Continental Shelf Mining Act of 1965 ("Mijnwet Continental Plat, 1965"),
+(iii) the company tax (vennootschapsbelasting), including the Government share in the net profits of the exploitation of natural resources levied pursuant to the Mining Act of 1810 (Mijnwet 1810) with respect to concessions issued from 1967, or pursuant to the Netherlands Continental Shelf Mining Act of 1965 ("Mijnwet Continental Plat, 1965"),
 
-(iv) thedividend tax (dividend belasting), (hereinafter referred to as "Netherlands tax");
+(iv) the dividend tax (dividend belasting), (hereinafter referred to as "Netherlands tax");
 
 (b) in Nigeria‐
 
@@ -4714,13 +4718,13 @@ Taxes covered
 
 (ii) the companies income tax;
 
-(iii) thepetroleum profits tax;
+(iii) the petroleum profits tax;
 
-(iv) thecapital gains tax, (hereinafter referred to as "Nigerian tax").
+(iv) the capital gains tax, (hereinafter referred to as "Nigerian tax").
 
 2. This Agreement shall apply also to any identical or substantially similar taxes which are imposed after the date of signature of the Agreement in addition to, or in place of, the existing taxes. The competent authorities of the States shall notify each other of any substantial changes which have been made in their respective taxation laws.
 
-CHAPTER 11
+##### CHAPTER 11
 
 Definitions
 
@@ -4796,7 +4800,7 @@ Permanent establishment
 
 (f) a mine, an oil or gas well, a quarry or any other place of extraction of natural resources.
 
-3. (a) Notwithstanding the provisions of paragraphs 1 and 2, the term "permanent establishment" shall include a building site, a construction, assembly or installation project, as well as supervisory activities in connection therewith, the furnishing of services including consultancy services by an enterprisse through employees or other personnel engaged by the enterprise for such purpose, but only if these activities continue for a period of more than three months.
+3. (a) Notwithstanding the provisions of paragraphs 1 and 2, the term "permanent establishment" shall include a building site, a construction, assembly or installation project, as well as supervisory activities in connection therewith, the furnishing of services including consultancy services by an enterprisse [sic] through employees or other personnel engaged by the enterprise for such purpose, but only if these activities continue for a period of more than three months.
 
 (b) However, in the case of installation activities which are incidental to the sale of machinery by an enterprise in the other State, and the installation activities are necessary to complete the sale of that machinery or equipment, then in such a case, such installation shall not constitute a permanent establishment unless it lasts for more than six months.
 
@@ -4804,7 +4808,7 @@ Permanent establishment
 
 (a) the use of facilities solely for the purpose of storage, display or delivery of goods or merchandise belonging to the enterprise;
 
-(b) the maintenance of stock of goods or merchandise belonging to the enterprise solely for the purpose of  storage, display or delivery;
+(b) the maintenance of stock of goods or merchandise belonging to the enterprise solely for the purpose of storage, display or delivery;
 
 (c) the maintenance of stock of goods or merchandise belonging to the enterprise solely for the purpose of processing by another enterprise;
 
@@ -4824,7 +4828,7 @@ Permanent establishment
 
 8. Subject to the preceding provisions of this Article, the fact that a company which is a resident of one of the States controls or is controlled by a company which is a resident of the other State, or which carries on business in that other State (whether through a permanent establishment or otherwise), shall not of itself constitute either company a permanent establishment of the other.
 
-CHAPTER 111
+##### CHAPTER 111
 
 Taxation of income
 
@@ -5050,7 +5054,7 @@ Other income
 
 2. Notwithstanding the provisions of paragraph 1 of this Article, items of income of a resident of one of the States not dealt with in the foregoing Articles of this Agreement and arising in the other State may also be taxed in that other State.
 
-CHAPTER IV
+##### CHAPTER IV
 
 Elimination of double taxation
 
@@ -5076,7 +5080,7 @@ However, if the general tax rates under Nigerian laws applicable to the aforemen
 
 For the purposes of this Article in determining the taxes on income paid to the Netherlands, the investment premiums and bonuses and disinvestments payments as meant in the Netherlands Investment Account Law ("Wet investeringsrekening") shall not be taken into account as they do not form part of the taxes referred to in paragraphs I (a) and 2 of Article 2.
 
-CHAPTER V
+##### CHAPTER V
 
 Special provisions
 
@@ -5224,9 +5228,9 @@ For the Government of the Kingdom of the Netherlands:
 
 ERIC T.J. KWINT.
 
-COMPANIES INCOME TAX (RATES, ETC., OF TAX DEDUCTED AT SOURCE (WITHHOLDING TAX)) REGULATIONS
+### COMPANIES INCOME TAX (RATES, ETC., OF TAX DEDUCTED AT SOURCE (WITHHOLDING TAX)) REGULATIONS
 
-ARRANGEMENT OF REGULATIONS
+#### Arrangement of Regulations
 
 REGULATION
 
@@ -5244,13 +5248,13 @@ I. Rate of tax to be deducted at source.
 
 7. Citation and commencement.
 
-SCHEDULE
+##### Schedule
 
 COMPANIES INCOME TAX (RATES, ETC., OF TAX DEDUCTED AT SOURCE (WITHHOLDING TAX)) REGULATIONS
 
 [under section 63]
 
-[1st January, 1995]        [Commencement.)
+[1st January, 1995] [Commencement.)
 
 1. Rate of tax to be deducted at source
 
@@ -5258,11 +5262,11 @@ COMPANIES INCOME TAX (RATES, ETC., OF TAX DEDUCTED AT SOURCE (WITHHOLDING TAX)) 
 
 (2) For the purposes of paragraph (1) of this regulation‐ "person" includes a body corporate and unincorporate, a Government Ministry, Department and agency, a local government, a statutory body, a public authority and any other institution, organisation, establishment and enterprise which operates as Pay‐As‐You‐Earn scheme.
 
-2. Deduction not to be regarded as extra cost
+#### 2. Deduction not to be regarded as extra cost
 
 A deduction made from a payment shall not be regarded as an additional cost of the contract to be included in the contract price but as tax due on the payment.
 
-3. Deduction to be receipted
+#### 3. Deduction to be receipted
 
 (1) A person who deducts tax from a payment shall issue a receipt for the tax so deducted and a statement containing the following information, that is‐
 
@@ -5278,7 +5282,7 @@ A deduction made from a payment shall not be regarded as an additional cost of t
 
 (2) Where a company from whom tax is deducted claims tax credit for the tax so deducted it shall submit the receipt issued to him under paragraph (1) of this regulation to the relevant tax authority as evidence of the tax deducted.
 
-4. Remittance of tax
+#### 4. Remittance of tax
 
 (1) A person who deducts tax from a payment shall, when the payment is credited or paid, whichever is earlier, submit, to the relevant office of the Federal Inland Revenue Service, the evidence of remittance made to the designated branch of the bank zoned to that office, of the tax deducted
 
@@ -5294,11 +5298,11 @@ A deduction made from a payment shall not be regarded as an additional cost of t
 
 (e) period to which the payment relates.
 
-5. Offences
+#### 5. Offences
 
 A person required to deduct tax at source under the Act and under these Regulations who fails to do so or having deducted tax fails to pay the tax to the Federal Inland Revenue Service within thirty days from the date the tax was deducted or the time the duty to deduct the tax arose is guilty of an offence and liable on conviction to the penalty set out in section 64 of the Act.
 
-6. Interpretation
+#### 6. Interpretation
 
 In these Regulations, unless the context otherwise requires‐
 
@@ -5306,11 +5310,11 @@ In these Regulations, unless the context otherwise requires‐
 
 (b) a word or an expression used in these Regulations has the meaning assigned to it in the Act.
 
-7. Citation and commencement
+#### 7. Citation and commencement
 
 These Regulations may be cited as the Companies Income Tax (Rate, etc., of Tax Deducted at Source (Withholding Tax» Regulations 1997 and shall be deemed to have come into force on 1 January 1995.
 
-SCHEDULE
+#### Schedule
 
 [Regulation 1.]
 

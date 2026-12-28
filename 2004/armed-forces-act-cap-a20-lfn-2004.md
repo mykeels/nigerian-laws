@@ -1,6 +1,10 @@
-# 
+# Armed Forces Act
 
-ARRANGEMENT OF SECTIONS
+CAP. A20 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 ### PART I - Establishment and Composition of the Armed Forces
 
@@ -112,7 +116,7 @@ ARRANGEMENT OF SECTIONS
 
 44. Interpretation of, and power to make certain regulations for this Part.
 
-### PART XII - Offences
+### PART XII - Offences
 
 Misconduct in Action
 
@@ -428,35 +432,35 @@ Trial of Persons ceasing to be subject to Service Law and Time Limited for Trial
 
 168. Trial, etc., of offences although offender no longer subject to service law.
 
-169. Limitationof time for trial of offences under this Act.
+169. Limitation of time for trial of offences under this Act.
 
 Relations between Armed Forces and Civil Courts and Finality of Trials
 
 170. Powers of civil courts.
 
-171. Offencesalready disposed of not to be retried.
+171. Offences already disposed of not to be retried.
 
 Inquiries and Related Subjects
 
 172. Boards of inquiry.
 
-173. Inquiriesinto absence without leave.
+173. Inquiries into absence without leave.
 
 Miscellaneous Provisions
 
-174. Restitutionor compensation for theft, etc.
+174. Restitution or compensation for theft, etc.
 
-175. Promulgationof findings, etc.
+175. Promulgation of findings, etc.
 
 176. Custody of proceedings of courts-martial and right to copies.
 
-177. Indemnityfor prison officers, etc.
+177. Indemnity for prison officers, etc.
 
 Redress of Complaints
 
-178. Complaintsby officers.
+178. Complaints by officers.
 
-179. Complaintsby soldiers, ratings and aircraftmen.
+179. Complaints by soldiers, ratings and aircraftmen.
 
 Rules of Procedure, etc.
 
@@ -464,25 +468,25 @@ Rules of Procedure, etc.
 
 181. Savings and repeal: rules of procedure.
 
-182. Interpretationof this Part of this Act.
+182. Interpretation of this Part of this Act.
 
-### PART XVI
+## PART XVI
 
 Appeals from Courts-Martial
 
 183. Right of appeal.
 
-184. Procedurefor applying for leave to appeal or lodging appeal.
+184. Procedure for applying for leave to appeal or lodging appeal.
 
-185. Determinationof appeal in ordinary cases.
+185. Determination of appeal in ordinary cases.
 
 186. Powers of the Court of Appeal.
 
 187. Appeals not to be final.
 
-188. Supplementarypowers of the Court of Appeal.
+188. Supplementary powers of the Court of Appeal.
 
-189. Proceedingsmay be heard in absence of appellants.
+189. Proceedings may be heard in absence of appellants.
 
 190. Defence of appeals.
 
@@ -510,13 +514,13 @@ Appeals from Courts-Martial
 
 202. Right of further appeal to the Supreme Court.
 
-### PART XVII
+## PART XVII
 
 Forfeitures and Deductions
 
-203. Regulationsas to pay.
+203. Regulations as to pay.
 
-204. Forfeituresand deductions: general provisions.
+204. Forfeitures and deductions: general provisions.
 
 205. Forfeiture of pay for absence from duty.
 
@@ -528,7 +532,7 @@ Forfeitures and Deductions
 
 209. Remission of forfeitures and deductions.
 
-### PART XVIII
+## PART XVIII
 
 Enforcement of Maintenance and Affiliation Orders by Deduction from pay
 
@@ -542,7 +546,7 @@ Enforcement of Maintenance and Affiliation Orders by Deduction from pay
 
 214. Service of process in maintenance proceedings.
 
-### PART XIX - Billeting and Requisitioning of Vehicles
+## PART XIX - Billeting and Requisitioning of Vehicles
 
 Billeting
 
@@ -588,9 +592,9 @@ Requisitioning of Vehicles
 
 General
 
-234. Bringinginto operation of sections 215 and sections 225 of this Act.
+234. Bringing into operation of sections 215 and sections 225 of this Act.
 
-### PART XX - General Provisions
+## PART XX - General Provisions
 
 Privileges and Exemptions for Members of the Forces
 
@@ -658,7 +662,7 @@ Miscellaneous Provisions
 
 261. Powers of certain officers to take statutory declarations.
 
-### PART XXI
+## PART XXI
 
 Reservists and Pensioners
 
@@ -678,7 +682,7 @@ Reservists and Pensioners
 
 269. Regulations as to reservists and pensioners.
 
-### PART XXII
+## PART XXII
 
 Supplementary and Miscellaneous Provisions
 
@@ -734,21 +738,21 @@ Miscellaneous
 
 292. Short title.
 
-SCHEDULES
+## Schedules
 
-FIRST SCHEDULE
+## First Schedule
 
 Alternative Offences of which Accused may be convicted by Court-Martial
 
-SECOND SCHEDULE
+## Second Schedule
 
 Supplementary Provisions as to Payment for Requisitioned Vehicles
 
-THIRD SCHEDULE
+## Third Schedule
 
 Armed Forces Services' Corresponding Rank Structure (officer)
 
-FOURTH SCHEDULE
+## Fourth Schedule
 
 Armed Forces Services' Corresponding Rank Structure (Soldiers, Ratings and Aircraftmen)
 
@@ -758,7 +762,7 @@ CITATION
 
 An Act to provide for the command, maintenance and administration of the Armed Forces of the Federation.
 
-[Commencement. ]                       [6th July, 1994]
+[Commencement. ] [6th July, 1994]
 
 ### PART I
 
@@ -768,11 +772,11 @@ Establishment and Composition of the Armed Forces
 
 (1) There is hereby established for the Federation an Armed Forces which shall be maintained and administered as set out in this Act and comprise the Nigerian Army, the Nigerian Navy and the Nigerian Air Force (in this Act referred to as the "Army", "Navy" and "Air Force") respectively.
 
-(2) TheArmed Forces shall consist of such-
+(2) The Armed Forces shall consist of such-
 
-(a) establishmentsand number of equipment;
+(a) establishments and number of equipment;
 
-(b) officersand non-commissioned officers; and
+(b) officers and non-commissioned officers; and
 
 (c) soldiers,ratings and aircraftmen, as the case may be,
 
@@ -782,7 +786,7 @@ as the President may, in consultation with the National Assembly, determine.
 
 (4) Notwithstanding the generality of the provisions of subsection (3) of this section-
 
-(a) theNavy shall, in particular, be further charged with-
+(a) the Navy shall, in particular, be further charged with-
 
 (i) enforcing and assisting in co-ordinating the enforcement of all customs, laws, including anti-bunkering, fishery and immigration laws of Nigeria at sea;
 
@@ -818,19 +822,19 @@ Establishment of Armed Forces Council
 
 (1) There shall be established for the Armed Forces a Council to be known as the Armed Forces Council (in this Act referred to as "the Forces Council").
 
-(2) TheForces Council shall consist of-
+(2) The Forces Council shall consist of-
 
-(a) thePresident who shall be the Chairman;
+(a) the President who shall be the Chairman;
 
-(b) theMinister of Defence;
+(b) the Minister of Defence;
 
-(c) theChief of Defence Staff;
+(c) the Chief of Defence Staff;
 
-(d) theChief of Army Staff;
+(d) the Chief of Army Staff;
 
 (e) the Chief of Naval Staff; and
 
-(f) theChief of Air Staff.
+(f) the Chief of Air Staff.
 
 (3) The Permanent Secretary of the Ministry of Defence shall be the Secretary to the Forces Council.
 
@@ -854,7 +858,7 @@ The Forces Council shall have power-
 
 (b) to delegate to any member of the Forces Council, by notification, any function and power of the Forces Council;
 
-(c) toconsult with persons who are not members of the Forces Council;
+(c) to consult with persons who are not members of the Forces Council;
 
 (d) to determine the procedure to be followed by the Forces Council in conducting its business, including its quorum; and
 
@@ -900,11 +904,11 @@ Nigerian Army Council
 
 (1) There shall be established for the Army a council to be known as the Nigerian Army Council (in this Act referred to as "the Army Council").
 
-(2) TheArmy Council shall consist of-
+(2) The Army Council shall consist of-
 
-(a) theMinister of Defence who shall be the Chairman;
+(a) the Minister of Defence who shall be the Chairman;
 
-(b) theChief of Defence Staff who shall be the Vice-Chairman; and
+(b) the Chief of Defence Staff who shall be the Vice-Chairman; and
 
 (c) the Chief of Army Staff.
 
@@ -932,7 +936,7 @@ The Army Council shall have power-
 
 (c) to authorise the Service Chief to delegate his powers in accordance with section 258 of this Act;
 
-(d) toconsult with persons who are not members of the Army Council;
+(d) to consult with persons who are not members of the Army Council;
 
 (e) to determine the procedure to be followed by the Army Council in conducting its business, including its quorum; and
 
@@ -950,13 +954,13 @@ Nigerian Navy Board
 
 13. Membership of the Board
 
-(1) TheBoard shall consist of-
+(1) The Board shall consist of-
 
-(a) theMinister of Defence who shall be the Chairman;
+(a) the Minister of Defence who shall be the Chairman;
 
-(b) theChief of Defence Staff who shall be the Vice-Chairman; and
+(b) the Chief of Defence Staff who shall be the Vice-Chairman; and
 
-(c) theChief of Naval Staff.
+(c) the Chief of Naval Staff.
 
 (2) The Permanent Secretary of the Ministry of Defence shall be the Secretary of the Board.
 
@@ -976,7 +980,7 @@ The Board shall have power-
 
 (c) to authorise the Service Chief to delegate his powers in accordance with section 258 of this Act;
 
-(d) toconsult with persons who are not members of the Board;
+(d) to consult with persons who are not members of the Board;
 
 (e) to determine the procedure to be followed by the Board in conducting its business, including its quorum; and
 
@@ -996,11 +1000,11 @@ Nigerian Air Council
 
 (1) The Air Council shall consist of-
 
-(a) theMinister of Defence who shall be the Chairman;
+(a) the Minister of Defence who shall be the Chairman;
 
-(b) theChief of Defence Staff who shall be the Vice-Chairman; and
+(b) the Chief of Defence Staff who shall be the Vice-Chairman; and
 
-(c) theChief of Air Staff.
+(c) the Chief of Air Staff.
 
 (2) The Permanent Secretary of the Ministry of Defence shall be the Secretary of the Air Council.
 
@@ -1020,7 +1024,7 @@ The Air Council shall have power-
 
 (c) to authorise the Service Chief to delegate his powers in accordance with section 258 of this Act;
 
-(d) toconsult with persons who are not members of the Air Council;
+(d) to consult with persons who are not members of the Air Council;
 
 (e) to determine the procedure to be followed by the Air Council in conducting its business; and
 
@@ -1036,7 +1040,7 @@ Command
 
 (1) The President, may, after consultation with the Chief of Defence Staff and subject to confirmation by the National Assembly, appoint such officers (in this Act referred to as "the Service Chiefs") as he thinks fit, in whom the command of the Army, Navy and Air Force, as the case may be, and their Reserves shall be vested.
 
-(2) TheService Chief shall be known-
+(2) The Service Chief shall be known-
 
 (a) in the case of the Nigerian Army, as the Chief of Army Staff;
 
@@ -1216,9 +1220,9 @@ Miscellaneous and Supplementary Provisions relating to Discharge, etc.
 
 (ii) desertion;
 
-(iii) absencewithout leave exceeding twenty-eight days; and
+(iii) absence without leave exceeding twenty-eight days; and
 
-(b) anyperiod ordered by a court-martial to be forfeited.
+(b) any period ordered by a court-martial to be forfeited.
 
 (2) Regulations under this Part of this Act may make provision for restoring service excluded by the provisions of subsection (1) of this section, in consideration of good service or on other grounds justifying the restoration of service so excluded.
 
@@ -1276,7 +1280,7 @@ Notwithstanding anything to the contrary in this Act-
 
 (2) The Forces Council may, with the approval of the President, make such regulations as appear to the Forces Council to be necessary or expedient for the purpose of, or in connection with the enlistment of recruits for the Army, Navy, Air Force and generally for carrying this Part of this Act into effect, and without prejudice to the generality of the foregoing provisions of this subsection, such regulations may make provisions for-
 
-(a) prescribingthe form of attestation paper to be used; and
+(a) prescribing the form of attestation paper to be used; and
 
 (b) an oath or affirmation to be administered on enlistment.
 
@@ -1330,13 +1334,13 @@ is guilty of an offence under this section and liable, on conviction by a court-
 
 (b) any operation or projected operation of the Armed Forces or any force co-operating with the Armed Forces or a ship or aircraft of the co-operating force;
 
-(c) anycode, cipher, call sign, password or countersign;
+(c) any code, cipher, call sign, password or countersign;
 
 (d) any measure for the defence or fortification of any place on behalf of the Federal Government;
 
-(e) thenumber, description or location of any prisoner of war;
+(e) the number, description or location of any prisoner of war;
 
-(f) munitionsof war.
+(f) munitions of war.
 
 47. Cowardly behaviour
 
@@ -1380,9 +1384,9 @@ is guilty of an offence under this section and liable, on conviction by a court-
 
 (b) when not on duty at a post or watch is asleep at a time when he is not allowed to be asleep; or
 
-(c) isdrunk; or
+(c) is drunk; or
 
-(d) leaveshis post or watch without having been regularly relieved; or
+(d) leaves his post or watch without having been regularly relieved; or
 
 (e) otherwise absents himself from any place, post or watch where it is his duty to be,
 
@@ -1394,7 +1398,7 @@ is guilty of an offence under this section.
 
 (4) A person guilty of an offence under this section is liable on conviction by a court-martial, to imprisonment for-
 
-(a) fiveyears, if the offence was committed on active service; and
+(a) five years, if the offence was committed on active service; and
 
 (b) a term not exceeding two years if the offence was not committed on active service.
 
@@ -1404,7 +1408,7 @@ is guilty of an offence under this section.
 
 (b) is a member of a guard or other party mounted or ordered to patrol for the purpose of protecting any person, premises or place.
 
-(6) Theforegoing provisions of this section shall apply in relation-
+(6) The foregoing provisions of this section shall apply in relation-
 
 (a) to a person posted or ordered to patrol or keep watch or who has adopted the position of sentry at a post or has undertaken the patrol; and
 
@@ -1450,7 +1454,7 @@ is guilty of an offence under this subsection and liable, on conviction by a cou
 
 (1) A person subject to service law under this Act who, knowing that a mutiny is taking place or is intended-
 
-(a) failsto use his utmost endeavour to suppress or prevent it; or
+(a) fails to use his utmost endeavour to suppress or prevent it; or
 
 (b) fails to report without delay that the mutiny is taking place or is intended,
 
@@ -1470,7 +1474,7 @@ Insubordination
 
 (a) strikes or otherwise uses violence to, or offers violence to, his superior officer; or
 
-(b) usesthreatening or insubordinate language to his superior officer,
+(b) uses threatening or insubordinate language to his superior officer,
 
 is guilty of an offence under this section and liable, on conviction by a court-martial, to imprisonment for a term not exceeding two years or any less punishment provided by this Act.
 
@@ -1506,7 +1510,7 @@ A person subject to service law under this Act who-
 
 (a) obstructs; or
 
-(b) whencalled on, refuses to assist,
+(b) when called on, refuses to assist,
 
 a person known to him to be a provost officer, or to be a person (whether subject to service law under this Act or not) lawfully exercising authority under or on behalf of a provost officer, is guilty of an offence under this section and liable, on conviction by a court-martial, to imprisonment for a term not exceeding two years or any less punishment provided by this Act.
 
@@ -1516,7 +1520,7 @@ Absence from Duty, etc.
 
 A person subject to service law under this Act who-
 
-(a) absentshimself without leave; or
+(a) absents himself without leave; or
 
 (b) persuades or procures any other person subject to service law under this Act to absent himself without leave,
 
@@ -1576,7 +1580,7 @@ Malingering and Drunkenness
 
 (1) A person subject to service law under this Act who-
 
-(a) falselypretends to be suffering from sickness or disability; or
+(a) falsely pretends to be suffering from sickness or disability; or
 
 (b) injures himself with intent thereby to render himself unfit for duty, or causes himself to be injured by any other person with that intent; or
 
@@ -1730,7 +1734,7 @@ Sexual Offences
 
 A person subject to service law under this Act who has unlawful carnal knowledge of a woman or girl without her consent or with her consent if obtained-
 
-(a) byforce or by means of threat or intimidation of any kind; or
+(a) by force or by means of threat or intimidation of any kind; or
 
 (b) by fear of harm; or
 
@@ -1756,9 +1760,9 @@ An officer subject to service law under this Act, who fraternises with a soldier
 
 (1) A person subject to service law under this Act who-
 
-(a) hascarnal knowledge of a person against the order of nature; or
+(a) has carnal knowledge of a person against the order of nature; or
 
-(b) hascarnal knowledge of an animal; or
+(b) has carnal knowledge of an animal; or
 
 (c) permits a person to have carnal knowledge of him against the order of nature,
 
@@ -1870,13 +1874,13 @@ Miscellaneous Offences
 
 (b) any operation or projected operation of the Armed Forces or of any forces co-operating with the Armed Forces or of any ship, aircraft or thing belonging to the Armed Forces or to any of those forces; or
 
-(c) anycode, cipher, call sign, password or countersign; or
+(c) any code, cipher, call sign, password or countersign; or
 
 (d) any measure for the defence or fortification of any place on behalf of Nigeria; or
 
-(e) thenumber, description or location of a prisoner of war; or
+(e) the number, description or location of a prisoner of war; or
 
-(f) munitionsof war.
+(f) munitions of war.
 
 89. Making of false statement on enlistment
 
@@ -2054,7 +2058,7 @@ is guilty of murder and liable, on conviction by a court-martial, to suffer deat
 
 (1) A person subject to service law under this Act who steals anything and, at or immediately before or immediately after the time of stealing it, uses or threatens to use actual violence to any person or property in order-
 
-(a) toobtain or retain the thing stolen; or
+(a) to obtain or retain the thing stolen; or
 
 (b) to prevent or overcome resistance to the thing being stolen or retained,
 
@@ -2120,11 +2124,11 @@ is guilty of an offence under this section and liable, on conviction by a court-
 
 A person subject to service law under this Act who by means of a fraudulent trick or device-
 
-(a) obtainsfrom another person anything capable of being stolen; or
+(a) obtains from another person anything capable of being stolen; or
 
 (b) induces another person-
 
-(i) todeliver to any person a thing capable of being stolen; or
+(i) to deliver to any person a thing capable of being stolen; or
 
 (ii) to pay or deliver to any person any money or goods or any greater sum of money or greater quantity of goods than he would have paid or delivered but for the trick or device,
 
@@ -2162,9 +2166,9 @@ Company commander or equivalent
 
 (a) where the accused is of or below the rank of an Army Captain or corresponding rank, the commanding officer of the company or establishment or his equivalent may summarily deal with the charge by either dismissing the case or awarding any of the following punishments, that is-
 
-(i) confinementnot exceeding seven days;
+(i) confinement not exceeding seven days;
 
-(ii) awardof extra duties not exceeding seven days;
+(ii) award of extra duties not exceeding seven days;
 
 (iii) admonition;
 
@@ -2172,7 +2176,7 @@ Battalion commander or equivalent
 
 (b) where the accused is of or below the rank of Major or corresponding rank, the battalion commander or his equivalent may summarily deal with the charge by either dismissing the case or awarding any of the following punishments, that is-
 
-(i) finenot exceeding N500;
+(i) fine not exceeding N500;
 
 (ii) where the offence has occasioned any expenses, loss or damage, make good the loss by stoppages not exceeding N 2,500;
 
@@ -2180,9 +2184,9 @@ Brigade commander or equivalent
 
 (c) where the accused is of or below the rank of Lieutenant Colonel or corresponding rank, the brigade commander or his equivalent may summarily deal with the charge by either dismissing the case or awarding any of the following punishments, that is-
 
-(i) finenot exceeding N 1,000;
+(i) fine not exceeding N 1,000;
 
-(ii) forfeitureof pay not exceeding thirty days;
+(ii) forfeiture of pay not exceeding thirty days;
 
 (iii) where the offence has occasioned any expenses, loss or damages, make good the loss by stoppages not exceeding N 3,000;
 
@@ -2190,13 +2194,13 @@ General officer commanding or equivalent
 
 (d) where the accused is of the rank of or above Colonel or corresponding rank, the general officer commanding or his equivalent may summarily deal with the charge by either dismissing the case or awarding any of the following punishments, that is-
 
-(i) finenot exceeding N 2,000;
+(i) fine not exceeding N 2,000;
 
-(ii) forfeitureof pay not exceeding sixty days;
+(ii) forfeiture of pay not exceeding sixty days;
 
 (iii) where the offence has occasioned any expenses, loss or damages, make good the loss by stoppages not exceeding N 5,000;
 
-(iv) reprimandor severe reprimand;
+(iv) reprimand or severe reprimand;
 
 (v) admonition.
 
@@ -2218,9 +2222,9 @@ Company commander or equivalent
 
 (i) imprisonment with hard labour not exceeding seven days in the unit guardroom;
 
-(ii) extraduties not exceeding seven days;
+(ii) extra duties not exceeding seven days;
 
-(iii) confinementnot exceeding seven days;
+(iii) confinement not exceeding seven days;
 
 (iv) where the offence has occasioned any expenses, loss or damage, make good the loss by stoppages not exceeding N 200;
 
@@ -2232,21 +2236,21 @@ Battalion commander or equivalent
 
 (b) where the accused is below the rank of warrant officer class one or chief petty officer, the battalion commander or his equivalent may summarily deal with the charge by either dismissing the case or awarding any of the following punishments, that is-
 
-(i) dismissedregiment to the rank of corporal, able rate or below;
+(i) dismissed regiment to the rank of corporal, able rate or below;
 
 (ii) imprisonment with hard labour up to twenty-eight working days in the unit guardroom, provided that the person so charged is of the rank of corporal, able rate or below;
 
 (iii) reduction in rank not below one step for sergeants, leading hands and below;
 
-(iv) forfeitureof pay not exceeding seven days;
+(iv) forfeiture of pay not exceeding seven days;
 
 (v) where the offence has occasioned any expenses, loss or damage, make good the loss by stoppages not exceeding N500;
 
-(vi) confinementto barracks not exceeding 28 days;
+(vi) confinement to barracks not exceeding 28 days;
 
 (vii) extra duties not exceeding seven days;
 
-(viii) reprimandor severe reprimand;
+(viii) reprimand or severe reprimand;
 
 (ix) admonition;
 
@@ -2254,7 +2258,7 @@ Brigade commander or equivalent
 
 (c) where the accused is below the rank of warrant officer class one or chief petty officer, the brigade commander, or his equivalent, may summarily deal with the charge by either dismissing the case or awarding any of the following punishments, that is-
 
-(i) dismissedregiment to rank of staff sergeant or below;
+(i) dismissed regiment to rank of staff sergeant or below;
 
 (ii) imprisonment with hard labour up to 28 days in the unit guardroom;
 
@@ -2264,9 +2268,9 @@ Brigade commander or equivalent
 
 (v) where the offence has occasioned any expenses, loss or damages, make good the loss by stoppages not exceeding N 2,500;
 
-(vi) forfeitureof pay not exceeding thirty days;
+(vi) forfeiture of pay not exceeding thirty days;
 
-(vii) reprimandor severe reprimand;
+(vii) reprimand or severe reprimand;
 
 (viii) admonition;
 
@@ -2284,9 +2288,9 @@ General officer commanding or equivalent
 
 (v) where the offence has occasioned any expenses, loss or damages, make good the loss by stoppages not exceeding N 3,500;
 
-(vi) forfeitureof pay not exceeding 28 days;
+(vi) forfeiture of pay not exceeding 28 days;
 
-(vii) reprimandor severe reprimand;
+(vii) reprimand or severe reprimand;
 
 (viii) admonition.
 
@@ -2314,17 +2318,17 @@ Courts-Martial
 
 (b) imprisonment;
 
-(c) dismissalwith disgrace and dishonour;
+(c) dismissal with disgrace and dishonour;
 
-(d) dismissalfrom the Armed Forces;
+(d) dismissal from the Armed Forces;
 
-(e) reductionin rank;
+(e) reduction in rank;
 
-(f) forfeitureof seniority in the rank;
+(f) forfeiture of seniority in the rank;
 
 (g) a fine of a sum not exceeding the equivalent of 3 months' pay;
 
-(h) severereprimand or reprimand;
+(h) severe reprimand or reprimand;
 
 (i) admonition;
 
@@ -2352,7 +2356,7 @@ Courts-Martial
 
 (b) imprisonment;
 
-(c) dismissalwith ignominy from the Armed Forces;
+(c) dismissal with ignominy from the Armed Forces;
 
 (d) in the case of a warrant or petty officer, dismissal from the Armed Forces;
 
@@ -2432,7 +2436,7 @@ so however that in the case of a person on active service or in the Navy at sea,
 
 (a) the seriousness of the allegation or accusation, for example, murder or treason;
 
-(b) theneed to establish the identity of the person under arrest;
+(b) the need to establish the identity of the person under arrest;
 
 (c) the need to secure or preserve evidence of or relating to the allegation or accusation;
 
@@ -2442,7 +2446,7 @@ so however that in the case of a person on active service or in the Navy at sea,
 
 (f) the need to forestall the actual or likelihood of interference with investigation, for example, threatening, intimidating, eliminating or subornation of witnesses;
 
-(g) theneed to prevent escape of the accused; and
+(g) the need to prevent escape of the accused; and
 
 (h) the fact that the accused has not surrendered but has been apprehended as an illegal absentee or has habitually absented himself.
 
@@ -2476,9 +2480,9 @@ Before an allegation against a person subject to service law under this Act (in 
 
 (5) References in this Act to dealing summarily with a charge are references to the taking by the appropriate superior authority or the commanding officer of the accused, as the case may require, of the following action, this is-
 
-(a) dismissingthe charge; or
+(a) dismissing the charge; or
 
-(b) determiningwhether the accused is guilty; or
+(b) determining whether the accused is guilty; or
 
 (c) where the accused is guilty, recording a finding of guilty and awarding punishment; or
 
@@ -2536,7 +2540,7 @@ that authority may, subject to the provisions of this section, refer the charge 
 
 (1) The following persons may act as appropriate superior authority in relation to a person charged with an offence, that is-
 
-(a) thecommanding officer; and
+(a) the commanding officer; and
 
 (b) any officer of the rank of brigadier or above or officer of corresponding rank or those directed to so act under whose command the person is for the time being.
 
@@ -2564,23 +2568,23 @@ There shall be, for the purposes of carrying out the provisions of this Act, two
 
 (1) Subject to the following provisions of this section, a court-martial may be convened by-
 
-(a) thePresident; or
+(a) the President; or
 
-(b) theChief of Defence Staff; or
+(b) the Chief of Defence Staff; or
 
-(c) theService Chiefs; or
+(c) the Service Chiefs; or
 
 (d) a general officer commanding, a brigadier, colonel or lieutenant colonel or their corresponding ranks having command of a body of troops or establishments; or
 
-(e) anofficer for the time being acting in place of those officers.
+(e) an officer for the time being acting in place of those officers.
 
 (2) A general court-martial may be convened by-
 
-(a) thePresident; or
+(a) the President; or
 
-(b) theChief of Defence Staff; or
+(b) the Chief of Defence Staff; or
 
-(c) theService Chiefs; or
+(c) the Service Chiefs; or
 
 (d) a general officer commanding or corresponding command; or
 
@@ -2598,7 +2602,7 @@ There shall be, for the purposes of carrying out the provisions of this Act, two
 
 (1) Subject to the provisions of section 128 of this Act, where two or more persons subject to service law under this Act under different commands or service jointly commit an offence, the following provisions shall apply as if they were under the same command for the purpose of their trial, that is-
 
-(a) theaccused persons shall be tried by one court-martial;
+(a) the accused persons shall be tried by one court-martial;
 
 (b) the convening officer for the court-martial shall, subject to subsection (2) of this section, be the officer in whose area of responsibility the offence was committed where one of the accused persons is under his command.
 
@@ -2848,7 +2852,7 @@ Provided that-
 
 (2) The matters which may be submitted under this subsection (1) of this section include-
 
-(a) allegationsof errors affecting the legality of the trial;
+(a) allegations of errors affecting the legality of the trial;
 
 (b) portions or summaries of the record or copies of documentary evidence offered or introduced at the trial; and
 
@@ -2862,7 +2866,7 @@ Provided that-
 
 (1) A confirming authority may direct that a court-martial shall revise its finding of guilty in any case where it appears to him that-
 
-(a) thefinding was against the weight of evidence; or
+(a) the finding was against the weight of evidence; or
 
 (b) some question of law determined at the trial and relevant to the finding was wrongly determined.
 
@@ -2872,7 +2876,7 @@ Provided that-
 
 (a) consider the finding and unless the court-martial adheres thereto, may substitute therefore either a finding of not guilty or any other finding to which the court-martial could originally have reached at the trial in lieu of the finding under revision;
 
-(b) nothave power to receive further evidence.
+(b) not have power to receive further evidence.
 
 (4) Where on a revision, the court either adheres to the original findings or substitutes therefore a finding of guilty of another offence, or of the same offence in different circumstances, the court-martial may substitute a different sentence for the original sentence.
 
@@ -2890,7 +2894,7 @@ Provided that-
 
 (a) by withholding confirmation, if of the opinion that the finding of the court-martial is unreasonable or cannot be supported, having regard to the evidence or to the fact that it involves a wrong decision on a question of law or that on any other grounds there was a miscarriage of justice; or
 
-(b) byconfirming the finding or sentence; or
+(b) by confirming the finding or sentence; or
 
 (c) by referring the finding or sentence or both for confirmation to a higher confirming authority.
 
@@ -2926,7 +2930,7 @@ Provided that-
 
 (2) The following shall not confirm the finding or sentence of a court-martial, that is-
 
-(a) anofficer who was a member of the court-martial; or
+(a) an officer who was a member of the court-martial; or
 
 (b) a person who, as commanding officer of the accused, investigated the allegations against him or who is for the time being the commanding officer of the accused; or
 
@@ -3062,7 +3066,7 @@ On the grant of an application for release under this Act, the authority for the
 
 (a) remain under military authority unless other grounds exist to the contrary;
 
-(b) surrenderhimself into custody when directed to do so; and
+(b) surrender himself into custody when directed to do so; and
 
 (c) comply with such other reasonable conditions as are stipulated by the confirming authority or appropriate superior authority.
 
@@ -3076,7 +3080,7 @@ On the grant of an application for release under this Act, the authority for the
 
 (b) to vary the conditions; or
 
-(c) tosubstitute such other conditions as it sees fit.
+(c) to substitute such other conditions as it sees fit.
 
 (3) Where the conditions of an undertaking are varied or substituted pursuant to the provisions of subsection (2) of this section, the accused shall forthwith without further delay be placed in custody unless he gives an undertaking to comply with the varied or substituted conditions.
 
@@ -3220,15 +3224,15 @@ Miscellaneous Provisions
 
 (7) An order under this section may be made by the court-martial by which the offender is convicted or by the confirming authority or any reviewing authority, but an order under this section made by a court-martial shall not have effect until it is confirmed by the confirming authority and the provisions of this Part of this Act as to the confirmation and review of the proceedings of a court-martial shall apply to an order under this section as they apply to a sentence.
 
-(8) Theoperation of an order under this section shall be suspended-
+(8) The operation of an order under this section shall be suspended-
 
 (a) on any case, until the expiration of the period prescribed under Part XVI of this Act as the period within which an application for leave to appeal to the Court of Appeal against the conviction must be lodged; and
 
 (b) if an application is duly lodged, until either the application is finally refused or is withdrawn or the appeal is determined or abandoned.
 
-(9) Wherethe operation of an order is suspended under this section-
+(9) Where the operation of an order is suspended under this section-
 
-(a) itshall not take effect if the conviction is quashed on appeal;
+(a) it shall not take effect if the conviction is quashed on appeal;
 
 (b) the Court of Appeal may by order annul or vary the order although the conviction is not quashed;
 
@@ -3318,7 +3322,7 @@ The President may make rules of procedure generally for the purposes of this Act
 
 (d) for the convening, constitution and procedure of boards of inquiry, the rules of evidence to be observed and the taking of evidence by those boards, including the administration of oaths and affirmations to witnesses and the making of reports by the boards;
 
-(e) withrespect to field punishment;
+(e) with respect to field punishment;
 
 (f) in respect of matters for which rules may be made under the foregoing provisions of this Part of this Act;
 
@@ -3520,11 +3524,11 @@ Upon the hearing of any appeal from a court-martial, the Court of Appeal shall c
 
 Notwithstanding the provisions of section 199 of this Act, any Justice of the Court of Appeal may-
 
-(a) giveleave to appeal; or
+(a) give leave to appeal; or
 
 (b) extend the period within which an application for leave to appeal is required by subsection (1) of section 184 of this Act to be lodged; or
 
-(c) allowan appellant to be present at any proceedings under this Part,
+(c) allow an appellant to be present at any proceedings under this Part,
 
 but if the Justice of the Court of Appeal refuses an application on the part of an appellant to exercise in his favour any of the powers hereinbefore mentioned, the appellant, upon making a requisition in that behalf within the prescribed period and in the prescribed form and manner, shall be entitled to have the application determined in accordance with the provisions of section 198 of this Act.
 
@@ -3560,7 +3564,7 @@ The President shall make regulations governing the pay, allowances and other emo
 
 (a) the imposition of a forfeiture authorised by this Act or the making of a deduction so authorised, or for the time at which and the manner in which the amounts may be deducted from pay to give effect to the authorised deduction or the manner in which amounts may be so deducted in order to recover a fine imposed in pursuance of this Act, or as to the appropriation of the sum or amount when deducted; or
 
-(b) thedetermination of questions relating to forfeitures or deductions.
+(b) the determination of questions relating to forfeitures or deductions.
 
 (4) Notwithstanding a deduction from the pay of a person subject to service law under this Act, he shall (subject to any forfeiture) remain in receipt of pay at not less than such minimum rate as may be prescribed in Pay Regulations.
 
@@ -3582,7 +3586,7 @@ The President shall make regulations governing the pay, allowances and other emo
 
 (a) he was made a prisoner of war through disobedience of orders or wilful neglect of his duty; or
 
-(b) havingbeen made a prisoner of war-
+(b) having been made a prisoner of war-
 
 (i) he failed to take any reasonable steps available to him to rejoin the service of the Armed Forces; and
 
@@ -3634,9 +3638,9 @@ Enforcement of Maintenance and Affiliation Orders by Deduction from Pay
 
 (1) Where a court in Nigeria has made an order against a person subject to service law under this Act (in this section referred to as "the defendant") for the payment for any period or of any other sum specified in the order for or in respect of-
 
-(a) themaintenance of his wife or child; or
+(a) the maintenance of his wife or child; or
 
-(b) anycost incurred in obtaining the order; or
+(b) any cost incurred in obtaining the order; or
 
 (c) any cost incurred in proceedings on appeal against, or for the variation, revocation or revival of the order,
 
@@ -3800,7 +3804,7 @@ A person who-
 
 (b) gives or agrees to give to any person billeted upon him in pursuance of a billeting requisition any money or reward in lieu of receiving any person or vehicles or of furnishing accommodation properly required for him; or
 
-(c) obstructsthe billeting in his building or on his land of any vehicles,
+(c) obstructs the billeting in his building or on his land of any vehicles,
 
 is guilty of an offence and liable on summary conviction to a fine not exceeding five hundred naira or imprisonment for a term not exceeding three months or to both such fine and imprisonment.
 
@@ -3970,13 +3974,13 @@ Privileges and Exemptions for Members of the Forces
 
 (1) Duties or tolls for embarking from or disembarking on any pier, wharf, quay or landing place in Nigeria, or for passing over any road, ferry or bridge in Nigeria, shall not be payable in respect of-
 
-(a) membersof the Armed Forces on duty; or
+(a) members of the Armed Forces on duty; or
 
 (b) vehicles in the service of the Armed Forces, being vehicles belonging to the Federal Government or other vehicles driven by persons (whether a member of the Forces or not) in the public service of the Federation; or
 
 (c) goods carried in those vehicles or in aircraft belonging to the Federal Government; or
 
-(d) horsesor other animals in the service of Armed Forces.
+(d) horses or other animals in the service of Armed Forces.
 
 (2) Harbour dues or other charges for entering, leaving and anchoring, or mooring in a harbour or port in Nigeria, shall not be payable in respect of an aircraft, a naval ship or vessel belonging to the Federal Government.
 
@@ -4018,7 +4022,7 @@ Provisions relating to Deserters and Absentees without Leave
 
 (2) If the person admits that he is illegally absent from the Armed Forces and the court is satisfied of the truth of the admission, then-
 
-(a) unlesshe is in custody for some other cause, the Court shall; and
+(a) unless he is in custody for some other cause, the Court shall; and
 
 (b) notwithstanding that he is in custody for some other cause, the Court may,
 
@@ -4028,7 +4032,7 @@ forthwith either cause him to be delivered into service custody in such manner a
 
 (4) If the accused does not admit that he is illegally absent or the Court is not satisfied of the truth of the admission, the Court shall consider the evidence and any statement of the accused and if-
 
-(a) satisfiedthat he is subject to service law under this Act; and
+(a) satisfied that he is subject to service law under this Act; and
 
 (b) of the opinion that his being so tried for an offence of desertion or absence without leave is justified by the evidence which is available,
 
@@ -4224,9 +4228,9 @@ shall, in proceedings against that person, be evidence of the matters stated in 
 
 (a) that the person has been tried before the Court for an offence specified in the certificate; or
 
-(b) theresult of the trial; or
+(b) the result of the trial; or
 
-(c) whatjudgment or order was given or made by the Court; or
+(c) what judgment or order was given or made by the Court; or
 
 (d) that other offences specified in the certificate were taken into consideration at the trial,
 
@@ -4252,7 +4256,7 @@ Reduction in Rank
 
 (2) A non-commissioned officer shall not be reduced in rank or disrated except-
 
-(a) bysentence of a court-martial; or
+(a) by sentence of a court-martial; or
 
 (b) in the case of a petty or non-commissioned officer, other than a lance-corporal or able rate, by an award or order of the commanding officer or of an officer by whom the commanding officer's powers of reduction or disrating are exercisable by virtue of this Act; or
 
@@ -4368,11 +4372,11 @@ Application of this Act
 
 270. Application of this Act
 
-(1) Thefollowing persons shall be subject to this Act-
+(1) The following persons shall be subject to this Act-
 
 (a) officers,soldiers, ratings and aircraftmen of the Armed Forces;
 
-(b) reservistsand pensioners when called out on service;
+(b) reservists and pensioners when called out on service;
 
 (c) reservists called out for training, to aid the civil power or on permanent service; and
 
@@ -4434,7 +4438,7 @@ The provisions of Part XII of this Act shall, to such extent and subject to such
 
 (e) stoppages, where the offence has occasioned any expense, loss or damage.
 
-(3) Nothingin this Act shall be construed to invalidate any rule or regulations made by the President for the purposes of administration of cadets, recruits and boys.
+(3) Nothing in this Act shall be construed to invalidate any rule or regulations made by the President for the purposes of administration of cadets, recruits and boys.
 
 Wills and Distribution of Property
 
@@ -4468,7 +4472,7 @@ Wills and Distribution of Property
 
 (a) dies without having complied with the requirements of this Part of this Act as to the disclosure of next of kin; or
 
-(b) has not made a will valid under this or any other enactment relating to wills and for the time being in  force,
+(b) has not made a will valid under this or any other enactment relating to wills and for the time being in force,
 
 an officer of the Armed Forces or the Accountant-General or any public department having in his or its charge or control any pay, accumulation of pay, gratuity or other allowance or fund or personal property or money of the deceased may, with the concurrence of the commanding officer or an officer acting on behalf of the commanding officer, pay or deliver same to a claimant who proves to the satisfaction of the commanding officer or such officer, relationship as the widow of the deceased or the child or other near relative of the deceased, as the case may be, according to the rules of succession of the tribe to which the deceased belonged.
 
@@ -4740,9 +4744,9 @@ This Act may be cited as the Armed Forces Act and shall come into force on 6 Jul
 
 ________________________
 
-SCHEDULES
+## Schedules
 
-FIRST SCHEDULE
+## First Schedule
 
 [Section 142 (6).]
 
@@ -4752,103 +4756,73 @@ Offences charged
 
 Alternative Offences Charged
 
-1.
-
-An offence under subsection (1) of section 45
+1. An offence under subsection (1) of section 45
 
 An offence under subsection (2) of section 45
 
-2.
-
-An offence under subsection (1) of section 46
+2. An offence under subsection (1) of section 46
 
 An offence under subsection (2) of section 46
 
-3.
-
-Communicating with or giving intelligence to the enemy either with intent to assist the enemy or without authority
+3. Communicating with or giving intelligence to the enemy either with intent to assist the enemy or without authority
 
 Disclosing information without authority.
 
-4.
-
-An offence under subsection (1) of section 52.
+4. An offence under subsection (1) of section 52.
 
 An offence under subsection (2) of section 52.
 
-5.
+5. Striking his superior officer.
 
-Striking his superior officer.
-
-5. (a) Using violence to his superior officer other than by striking       him.
+5. (a) Using violence to his superior officer other than by striking him.
 
 (b) Offering violence to his superior officer.
 
-6.
-
-Using violence to his superior officer otherwise than by strikinghim.
+6. Using violence to his superior officer otherwise than by striking him.
 
 Offering violence to his superior officer.
 
-7.
-
-Using threatening language to his superior officer
+7. Using threatening language to his superior officer
 
 Using insubordinate language to his superior officer.
 
-8.
-
-Disobeying in such a manner as to show wilful defiance of authority, a lawful command given or sent to him personally.
+8. Disobeying in such a manner as to show wilful defiance of authority, a lawful command given or sent to him personally.
 
 Disobeying a lawful command.
 
-9.
-
-Desertion.
+9. Desertion.
 
 Absence without leave.
 
-10.
-
-Attempting to desert.
+10. Attempting to desert.
 
 Absence without leave.
 
-11.
-
-Stealing any property.
+11. Stealing any property.
 
 Fraudulently misapplying the property.
 
-12.
-
-An offence under section 66 involving wilfulness.
+12. An offence under section 66 involving wilfulness.
 
 The corresponding offence involving negligence.
 
-13.
-
-An offence under subsection (1) of section 85.
+13. An offence under subsection (1) of section 85.
 
 An offence under subsection (2) of section 85.
 
-14.
+14. An offence under section 86 involving striking.
 
-An offence under section 86 involving striking.
-
-(a) The corresponding offence involving the use of violence other   than striking.
+(a) The corresponding offence involving the use of violence other than striking.
 
 (b) The corresponding offence involving the offering of violence.
 
-15.
-
-An offence under section 86 involving the use of violence other than striking.
+15. An offence under section 86 involving the use of violence other than striking.
 
 The corresponding offence involving the offering of violence.
 
 _________________________
 
-SECOND SCHEDULE
+## Second Schedule
 
 [Sections 228 (1), (6) and 232.]
 
@@ -4892,7 +4866,7 @@ Supplementary Provisions as to Payment for Requisitioned Vehicles
 
 _____________________
 
-THIRD SCHEDULE
+## Third Schedule
 
 [Section 289.]
 
@@ -4904,97 +4878,73 @@ Navy
 
 Air Force
 
-1.
-
-Field Marshal
+1. Field Marshal
 
 Admiral of the Fleet
 
 Marshal of the Nigerian Air Force
 
-2.
-
-General
+2. General
 
 Admiral
 
 Air Chief Marshal
 
-3.
-
-Lieutenant General
+3. Lieutenant General
 
 Vice-Admiral
 
 Air Marshal
 
-4.
-
-Major General
+4. Major General
 
 Rear Admiral
 
 Air Vice-Marshal
 
-5.
-
-Brigadier
+5. Brigadier
 
 Commodore
 
 Air Commodore
 
-6.
-
-Colonel
+6. Colonel
 
 Captain
 
 Group Captain
 
-7.
-
-Lieutenant Colonel
+7. Lieutenant Colonel
 
 Commander
 
 Wing Commander
 
-8.
-
-Major
+8. Major
 
 Lieutenant Commander
 
 Squadron Leader
 
-9.
-
-Captain
+9. Captain
 
 Lieutenant
 
 Flight Lieutenant
 
-10.
-
-Lieutenant
+10. Lieutenant
 
 Sub- Lieutenant
 
 Flying Officer
 
-11.
-
-Second Lieutenant
+11. Second Lieutenant
 
 Acting Sub-Lieutenant
 
 Pilot Officer
 
-12.
-
-No equivalent
+12. No equivalent
 
 Mid-Shipman
 
@@ -5002,7 +4952,7 @@ No equivalent
 
 _______________________
 
-FOURTH SCHEDULE
+## Fourth Schedule
 
 [Section 289.]
 
@@ -5014,73 +4964,55 @@ Navy
 
 Air Force
 
-1.
-
-No equivalent
+1. No equivalent
 
 Warrant Chief Petty Officer
 
 Air Warrant officer
 
-2.
-
-Warrant officer Class I
+2. Warrant officer Class I
 
 Chief Petty Officer
 
 Master Warrant officer
 
-3.
-
-Warrant officer Class II
+3. Warrant officer Class II
 
 Petty Officer
 
 Warrant officer
 
-4.
-
-Staff Sergeant
+4. Staff Sergeant
 
 Leading Rating
 
 Flight Sergeant
 
-5.
-
-Sergeant
+5. Sergeant
 
 As above
 
 Sergeant
 
-6.
-
-Corporal
+6. Corporal
 
 No Equivalent
 
 Corporal
 
-7.
-
-Lance-corporal
+7. Lance-corporal
 
 Able Rating
 
 Lance-corporal
 
-8.
-
-Private
+8. Private
 
 Ordinary Rating
 
 Aircraftman
 
-9.
-
-Recruit
+9. Recruit
 
 Trainee
 
@@ -5088,7 +5020,7 @@ Recruit
 
 _____________________________
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

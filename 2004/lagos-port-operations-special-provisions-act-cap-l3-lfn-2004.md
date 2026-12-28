@@ -1,4 +1,10 @@
-# ARRANGEMENT OF SECTIONS
+# Lagos Port Operations (Special Provisions) Act
+
+CAP. L3 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 1. Lagos Port Operations Committee.
 
@@ -26,13 +32,13 @@ An Act to provide for the establishment of the Lagos Port Operations Committee t
 
 [1971 No. 15]
 
-[23rd January, 1971]                                                                [ Commencement.]
+[23rd January, 1971] [ Commencement.]
 
-1. Lagos Port Operations Committee
+## 1. Lagos Port Operations Committee
 
 There is hereby established for the purposes of this Act, a body to be known as the Lagos Port Operations Committee (in this Act referred to as "the Committee") which shall be constituted in accordance with and shall have such functions as are conferred by, or by virtue of, the following provisions of this Act.
 
-2. Composition of the Committee
+## 2. Composition of the Committee
 
 (1) The Committee shall consist of the following members-
 
@@ -62,7 +68,7 @@ There is hereby established for the purposes of this Act, a body to be known as 
 
 (2) The members of the Committee shall be appointed by the Minister.
 
-3. Functions of the Committee
+## 3. Functions of the Committee
 
 Subject to this Act, the Committee shall have the functions of-
 
@@ -72,13 +78,13 @@ Subject to this Act, the Committee shall have the functions of-
 
 (c) performing the other functions conferred on the Committee by this Act.
 
-4. Proceedings of the Committee
+## 4. Proceedings of the Committee
 
 (1) Subject to this Act, the Committee shall have power to regulate its own proceedings.
 
 (2) The proceedings of the Committee shall not be affected by any vacancy in the membership of the Committee, or by any defect in the appointment of a member of the Committee, or by reason that a person not entitled to do so took part in the proceedings.
 
-5. Power of the Port Manager
+## 5. Power of the Port Manager
 
 (1) The Port Manager shall be responsible for the discharge of the functions of the Committee and the transaction of its day-to-day business.
 
@@ -92,7 +98,7 @@ Subject to this Act, the Committee shall have the functions of-
 
 (3) It shall be the duty of persons carrying on operations at Lagos Port to whom any directives are given under this section to comply with the directives within the time specified therein or, if no time is so specified, within a reasonable time after the directives are given.
 
-6. Disciplinary control
+## 6. Disciplinary control
 
 (1) The Port Manager shall have power to suspend from duty, with or without pay, any person to whom this section applies.
 
@@ -104,15 +110,15 @@ Subject to this Act, the Committee shall have the functions of-
 
 (b) persons holding or acting in any offices in any statutory corporation or company.
 
-7. Supply of equipment, etc., to the Committee
+## 7. Supply of equipment, etc., to the Committee
 
 The Nigerian Ports Authority shall, whenever required to do so by notice in writing given to it by the Port Manager, make available to the Committee expeditiously such plant, equipment, vehicle or other thing as the Committee may require for the efficient discharge of its functions under this Act.
 
-8. Offences
+## 8. Offences
 
 Any person who at Lagos Port obstructs or interferes with the Committee or any of its members in the discharge of its functions or fails to comply with the requirements of any directive given under section 5 of this Act shall be guilty of an offence under this Act and on conviction shall be liable to a fine not exceeding one thousand naira or to imprisonment for a term not exceeding five years or to both.
 
-9. Interpretation
+## 9. Interpretation
 
 (1) In this Act, except where the context otherwise requires-
 
@@ -132,13 +138,13 @@ Any person who at Lagos Port obstructs or interferes with the Committee or any o
 
 (2) References in this Act to a person carrying on operations at Lagos Port include references to any officer, servant or agent of that person.
 
-10. Short title
+## 10. Short title
 
 This Act may be cited as the Lagos Port Operations (Special Provisions) Act.
 
 LAGOS PORT OPERATIONS (SPECIAL PROVISIONS) ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

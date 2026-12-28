@@ -1,12 +1,14 @@
-# _____________________________
+# National Institute for Legislative Studies Act, 2011
 
-EXPLANATORY MEMORANDUM
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Explanatory Memorandum
 
 This Act repeals the Institute for Democratic and Legislative Studies Act, 2007 and enacts the National Institute for Legislative Studies Act, 2011.
 
 _______________________________________________
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 I. Establishment of the Institute
 
@@ -74,7 +76,7 @@ Establishment of the Institute
 
 (3) The Institute shall be located in the Federal Capital Territory (FCT).
 
-Functions and objectives of the Institute
+## Functions and objectives of the Institute
 
 2. (1) Subject to the provisions of this Act, the Institute shall be charged with the responsibility of conducting quality academic and professional research, training and advocacy on democratic governance and legislative practice and procedures.
 
@@ -136,7 +138,7 @@ Functions and objectives of the Institute
 
 (4) The Institute shall not through its program or policies endorse any candidate or any political party for elective office or campaign on behalf of any religious, ethnic or cultural organization.
 
-Establishment of Governing Council for the Institute
+## Establishment of Governing Council for the Institute
 
 3. (1) There is established for the Institute the Governing Council (in this Act referred to as "the Council").
 
@@ -160,7 +162,7 @@ Establishment of Governing Council for the Institute
 
 (4) The supplementary provisions contained in the Schedule to this Schedule Act shall have effect with respect to the proceedings of the Council and the other matters.
 
-Tenure of office
+## Tenure of office
 
 4. (1) The Chairman and members other than the ex-office members shall hold office for a period of 4 years and may be eligible for re-appointment for another term of 4 years.
 
@@ -172,11 +174,11 @@ Tenure of office
 
 (c) He is incapable of performing the functions of his office by reason of disease or infirmity and has been so declared by a medical practitioner.
 
-Allowances of members of the Council
+## Allowances of members of the Council
 
 5. Members of the Council may receive allowances as are applicable to government agencies and institutes or as may be stipulated by the Council in accordance with applicable Federal Government regulations.
 
-Powers of the Council
+## Powers of the Council
 
 6. The Council shall have power to:
 
@@ -188,7 +190,7 @@ Powers of the Council
 
 (d) Constitute relevant committees to assist in executing specific assignments for the Institute.
 
-Director-General of the Institute
+## Director-General of the Institute
 
 7. (1) There shall be for the Institute, a Director-General who shall possess appropriate qualifications and cognate experience.
 
@@ -200,7 +202,7 @@ Director-General of the Institute
 
 (5) The Director-General shall be responsible to the Council.
 
-The structure of the Institute
+## The structure of the Institute
 
 8. (1) There shall be established for the Institute, such Departments as the Institute may deem necessary.
 
@@ -208,7 +210,7 @@ The structure of the Institute
 
 (3) Subject to the approval of the Council, the Management Committee may create additional departments, divisions and units as it may deem necessary to achieve the objectives of the Institute.
 
-Establishment of the Management Committee
+## Establishment of the Management Committee
 
 9. (1) There is established for the Institute, a Management Committee comprising the Directors of the various Departments.
 
@@ -216,7 +218,7 @@ Establishment of the Management Committee
 
 (3) The Management Committee shall be responsible for the general administration of the Institute particularly recruitment, discipline and promotion of staff.
 
-Staff of the Institute
+## Staff of the Institute
 
 10. (1) The staff of the Institute other than those mentioned in the Act shall be employed according to procedure of employment as stipulated by Council.
 
@@ -224,7 +226,7 @@ Staff of the Institute
 
 (3) Nothing in subsections (1) and (2) of this section shall prevent the employment of a person to any office on temporary or permanent basis on terms which preclude the grant of pension.
 
-Staff regulations
+## Staff regulations
 
 11. (1) The Council may, subject to the provision of this Act, make Staff Regulations relating generally to the conditions of service of the employees of the Institute and without prejudice to the generality of the foregoing such regulations may provide for:
 
@@ -234,7 +236,7 @@ Staff regulations
 
 (2) The staff regulations made under subsection (1) of this section, shall not have effect until they are approved by the Council of the Institute and when so approved, shall be officially gazette, but the Council shall cause them to be brought to the notice of all affected persons in such manner as it may, from time to time determine.
 
-Establishment of fund for the Institute
+## Establishment of fund for the Institute
 
 12. (1) The Institute shall establish and maintain a fund which shall be applied towards the promotion of the objectives specified in this Act.
 
@@ -256,7 +258,7 @@ Funds of the Institute
 
 (b) The keeping of proper accounts and records for the purpose of the fund in such manner as may be safe and effective.
 
-Application of funds of the Institute
+## Application of funds of the Institute
 
 14. The Institute shall apply its fund to the cost of administration of the Institute, including but not limited to, payment of salaries, gratuities, allowances, fees and the payment of other contract, consultancies and purchases made for the benefit of the Institute.
 
@@ -264,31 +266,31 @@ Estimate of income and expenditure of the Institute
 
 15. The Institute shall, not later than 31st of August each year, present to the Council for approval an estimate of the expenditure and incomes of the Institute for the next fiscal year.
 
-Annual budget of the Institute
+## Annual budget of the Institute
 
 16. The Institute shall not later than 30th September each year or other date stipulated by law or administrative policy, submit to the National Assembly an estimate of the expenditure and incomes of the Institute approved by the Council for the next fiscal year for incorporation in the budget of the Federation.
 
-Quarterly reports
+## Quarterly reports
 
 17. The Institute shall submit to the National Assembly quarterly reports Quarterly report of the finances of the Institute and the annual report of its activities.
 
-Power to accept gifts
+## Power to accept gifts
 
 18. The Institute may accept gifts and bequests upon such terms that do not compromise its capability to fulfill its objectives and sustain its non-partisan policy.
 
-Power to borrow
+## Power to borrow
 
 19. The Institute may, with approval in writing of the Council and subject to other guidelines and policies of the Federal Government, borrow such money needed for the exercise of its functions as the Management Committee may determine under this Act, provided that such borrowing shall be made on terms that do not compromise the independence and competence of the Institute.
 
-Procedure for suit against the Institute
+## Procedure for suit against the Institute
 
 20. No suit shall commence against the Institute before the expiration of a period of one month after written notice of intention to commence the suit shall have been served upon the Institute by the party intending to sue the Institute.
 
-Service of summons
+## Service of summons
 
 21. Any summons, notices, process or other document required or authorized to be served on the Institute under the provisions of this Power to accept gifts Power to borrow Procedure for suit against the Institute Service of summons Act, or any law, shall be served by delivering the same to the Director-General of the Institute, or by sending it by registered mail to the Director-General at the principal office of the Institute.
 
-Indemnity for members etc
+## Indemnity for members etc
 
 22. (1) Every member of the Council, Management Committee, agent or employee of the Institute, shall be indemnified from the Fund of the Institute against any liability incurred by him or her in defending any proceeding, if such proceeding is brought against him or her in his or her capacity as such member, agent or employee.
 
@@ -298,9 +300,9 @@ Indemnity for members etc
 
 Acquisition of property by the Institute Cap L10 LFN 2004
 
-23     The Institute may, subject to the provision of the Land Use Act and any other applicable law, lease, rent or acquire an interest in land and other properties, build and maintain offices and premises for its activities.
+23 The Institute may, subject to the provision of the Land Use Act and any other applicable law, lease, rent or acquire an interest in land and other properties, build and maintain offices and premises for its activities.
 
-Interpretation
+## Interpretation
 
 24. in this Act:
 
@@ -310,7 +312,7 @@ Interpretation
 
 "Institute" means the National Institute for Legislative Studies.
 
-Citation
+## Citation
 
 25. The Act may be cited as the National Institute for Legislative Studies Act, 2011.
 

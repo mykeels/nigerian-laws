@@ -1,4 +1,12 @@
-# [Schedule.]
+# Prevention of Crimes Act
+
+CAP. P27 L.F.N. 2004
+
+> **Incomplete.** Only part of this law is here.
+>
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+[Schedule.]
 
 FORM CR 1
 
@@ -176,31 +184,31 @@ LEFT HAND
 
 Fold………………………………………………………………………………………………………………………………………………(Fold)
 
-LEFT HAND                                                                                          RIGHT HAND
+LEFT HAND RIGHT HAND
 
 Plain impressions of the four fingers taken simultaneously
 
 Plain impressions of the four fingers taken simultaneously
 
-Impressions takenby……………………………………………………………….Remark……………………………………………………
+Impressions taken by……………………………………………………………….Remark……………………………………………………
 
 Station…………………………………………………………………………………………………………..Date…………………………………..
 
 Superintendent’sSignature……………………………………………………Date…………………………………….20………………..
 
-Classifiedby……………………………………………………………………………Date……………………………………..20………………
+Classified by……………………………………………………………………………Date……………………………………..20………………
 
-Testedby……………………………………………………………………………….Date……………………………………….20……………..
+Tested by……………………………………………………………………………….Date……………………………………….20……………..
 
 Name
 
 REMARKS
 
-Age                                                                    Tribe
+Age Tribe
 
 Marks other than tribal
 
-Height                                                 Ft. in.
+Height Ft. in.
 
 Sentenced at
 
@@ -218,7 +226,7 @@ This form is not to be pinned
 
 CR. No……………………………………………………………………….
 
-MALE                                                                                                                                    B
+MALE B
 
 Name………………………………………………………………………
 
@@ -246,7 +254,7 @@ LEFT HAND
 
 Fold………………………………………………………………………………………………………………………………………………(Fold)
 
-LEFT HAND                                                                                          RIGHT HAND
+LEFT HAND RIGHT HAND
 
 Plain impressions of the four fingers taken simultaneously
 
@@ -256,7 +264,7 @@ Impression Taken……………………………………………………Rank
 
 Classified at HC Registry by………………………………………………………………Date…………………………….20……………
 
-Tested at HC Registryby…………………………………………………………………..Date…………………………….20…………….
+Tested at HC Registry by…………………………………………………………………..Date…………………………….20…………….
 
 Prisoner’s Signature……………………………..
 
@@ -264,11 +272,11 @@ Name
 
 REMARKS
 
-Age                                                                    Tribe
+Age Tribe
 
 Marks other than tribal
 
-Height                                                 Ft. in.
+Height Ft. in.
 
 Remanded at
 
@@ -300,7 +308,7 @@ Build
 
 CR No.
 
-Marks andPeculiarities……………………………………………………………………………………………………………………………
+Marks and Peculiarities……………………………………………………………………………………………………………………………
 
 FingerClassification…………………………………………………………………………………………………………………………………..
 
@@ -408,9 +416,9 @@ Convictions proved by………………………………………............wi
 
 Names of officers present at conviction……………………………………………………………………………………………………
 
-Also knownto…………………………………………………………………………………………………………………………………………..
+Also known to…………………………………………………………………………………………………………………………………………..
 
-Address givenby………………………………………………………………………………………………………………………………………
+Address given by………………………………………………………………………………………………………………………………………
 
 Remarks……………………………………………………………………………………………………………………………………………………
 
@@ -442,7 +450,7 @@ From…………………………………………………………………�
 
 ………………………………………………………………………………. The…….……………………………………………….…Registrar
 
-Re…………………………………………………………………………     Office No………………………………………………………………..
+Re………………………………………………………………………… Office No………………………………………………………………..
 
 I beg to report that with reference to the above named, I am informed that he is leaving this district and
 
@@ -458,13 +466,13 @@ FORM CR. 9
 
 Regulation 7 of 2 of 1937 Cap. P27
 
-NIGERIAPOLICE FORE
+NIGERIA POLICE FORE
 
 Station…………………………………………………………………………Division…………………………………………………………….
 
 ………………………………………….day of ………………………………20………………….Register No……………………………….
 
-OfficeNo……………………………………………………………………………Name…………………………………………………………..
+Office No……………………………………………………………………………Name…………………………………………………………..
 
 I beg to report that the above named was sentenced at……………………………………………………………………………
 
@@ -480,9 +488,9 @@ Convictions proved by………………………………………............wi
 
 Names of officers present at conviction……………………………………………………………………………………………………
 
-Also knownto…………………………………………………………………………………………………………………………………………..
+Also known to…………………………………………………………………………………………………………………………………………..
 
-Address givenby………………………………………………………………………………………………………………………………………
+Address given by………………………………………………………………………………………………………………………………………
 
 Remarks……………………………………………………………………………………………………………………………………………………
 
@@ -600,11 +608,11 @@ This notice is served by me on…………………………………………�
 
 ………………………………………………………………….
 
-Officer delegated  to serve this notice
+Officer delegated to serve this notice
 
 Date ……………………………………………………….20………………………
 
-NOTE  - This Form to be counterfoiled.
+NOTE - This Form to be counterfoiled.
 
 _________________________________
 
@@ -618,7 +626,7 @@ MEMORANDUM
 
 From……………………………………………………………………….. To…………………………………………………………………………
 
-………………………………………………………………     The Provincial Registrar …….……………………………………………….…
+……………………………………………………………… The Provincial Registrar …….……………………………………………….…
 
 I beg to inform you that prisoner …………………………………………………………………………………………………………..
 
@@ -628,13 +636,13 @@ Court on the ………………..day of………………………………..20�
 
 ………………………………………months imprisonment and………………………………………months police supervision
 
-for* ……………………………………………………………………..is due for release  from this prison on…………………………
+for* ……………………………………………………………………..is due for release from this prison on…………………………
 
 day of ………………………………………20………………………..
 
 The prisoner has informed me that he proposes on release to proceed to ……………………………………………….
 
-In the ……………………………………………………District  and to reside at …………………………………………………………….
+In the ……………………………………………………District and to reside at …………………………………………………………….
 
 He will in due course be served with Form……………………………………………..and directed to report to the
 
@@ -660,7 +668,7 @@ MEMORANDUM
 
 From……………………………………………………………………….. To…………………………………………………………………………
 
-………………………………………………………………………………     The …….…………………………………………….… Registrar
+……………………………………………………………………………… The …….…………………………………………….… Registrar
 
 1. I beg to forward herewith the fingerprints of prisoner………………………………………………………………….
 
@@ -692,7 +700,7 @@ MEMORANDUM
 
 From……………………………………………………………………….. To…………………………………………………………………………
 
-………………………………………………………………………………     The …….…………………………………………….… Registrar
+……………………………………………………………………………… The …….…………………………………………….… Registrar
 
 1. The fingerprints of the prisoner charged at the ……………………………………………………………………………court
 
@@ -714,11 +722,11 @@ MEMORANDUM
 
 From……………………………………………………………………….. To…………………………………………………………………………
 
-………………………………………………………………………………     The …….…………………………………………….… Registrar
+……………………………………………………………………………… The …….…………………………………………….… Registrar
 
 The case against the Prisoner……………………………………………….……………………………………………….your office
 
-No…………………………………....dated………………………………….day  of………………………………20…………………..was disposed of as under
+No…………………………………....dated………………………………….day of………………………………20…………………..was disposed of as under
 
 Date
 
@@ -746,7 +754,7 @@ MEMORANDUM
 
 From……………………………………………………………………….. To…………………………………………………………………………
 
-………………………………………………………………………………     The …….…………………………………………….… Registrar
+……………………………………………………………………………… The …….…………………………………………….… Registrar
 
 1. The fingerprints of the prisoner ……………………………………………………………………………….………charged at
 
@@ -764,7 +772,7 @@ MEMORANDUM
 
 From……………………………………………………………………….. To…………………………………………………………………………
 
-………………………………………………………………………………     The …….…………………………………………….… Registrar
+……………………………………………………………………………… The …….…………………………………………….… Registrar
 
 The case against the Prisoner………………………………………………………………………………………..………….your office
 

@@ -1,34 +1,24 @@
-# 
+# Public Holidays Act
 
-Arrangement of Sections
+CAP. P40 L.F.N. 2004
 
-1.
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-Public Holidays
+## Arrangement of Sections
 
-2.
+1. Public Holidays
 
-Power to appoint special days to be public holidays
+2. Power to appoint special days to be public holidays
 
-3.
+3. Power to alter day appointed to be a public holiday
 
-Power to alter day appointed to be a public holiday
+4. Provisions as to acts on public holidays
 
-4.
+5. Days to be kept as public holidays when public holidays fall on Fridays to Mondays
 
-Provisions as to acts on public holidays
+6. Provisions as to Government Departments working on Saturdays, Sundays and public holidays
 
-5.
-
-Days to be kept as public holidays when public holidays fall on Fridays to Mondays
-
-6.
-
-Provisions as to Government Departments working on Saturdays, Sundays and public holidays
-
-7.
-
-Short title, etc
+7. Short title, etc
 
 Public Holidays Act
 
@@ -40,7 +30,7 @@ An Act to repeal all the State Laws on public holidays and to make provisions fo
 
 2. (1) In addition to days mentioned in the Schedule to this Act, the President may by public notice appoint a special day to be kept as a public holiday either throughout Nigeria or in any part thereof, and any day so appointed shall be kept as a public holiday.
 
-(2) Subjectto section 1 of this Act and subsection (1) of this section, the Governor of a State may by public notice appoint a special day to be kept as a public holiday in the State concerned or in any part thereof, and any day so appointed shall be kept as a public holiday.
+(2) Subject to section 1 of this Act and subsection (1) of this section, the Governor of a State may by public notice appoint a special day to be kept as a public holiday in the State concerned or in any part thereof, and any day so appointed shall be kept as a public holiday.
 
 (3) In this section 'public holiday' includes part of a day and any day declared as a work-free day.
 
@@ -64,7 +54,7 @@ Provided that where a day declared to be kept as a public holiday for the celebr
 
 (2) In this section, the "appropriate authority" means
 
-(a) withrespect to any Ministry or Department of the Government of the Federation, the Minister of the Internal Affairs, and
+(a) with respect to any Ministry or Department of the Government of the Federation, the Minister of the Internal Affairs, and
 
 (b) with respect to any Ministry or Department of the Government of a State, the State Commissioner charged with responsibility for matters relating to public holidays.
 
@@ -74,7 +64,7 @@ Provided that where a day declared to be kept as a public holiday for the celebr
 
 (2) It is hereby declared that notwithstanding the provisions of any other enactment or law, any day appointed as a public holiday by or on the direction of the Minister, during the period commencing from 1st September, 1976 and ending immediately before the coming into operation of this Act shall be deemed to have been validly so appointed.
 
-Schedule
+## Schedule
 
 1. New Year's Day
 
@@ -90,9 +80,9 @@ Schedule
 
 7. Such day as the Minister may declare to be a public holiday in celebration of the Muslim festival of Idel Fitr.
 
-8. Suchday as the Minister may declare to be a public holiday in celebration of the Muslim festival of Idel Kabir.
+8. Such day as the Minister may declare to be a public holiday in celebration of the Muslim festival of Idel Kabir.
 
-9. Suchday as the Minister may declare to be a public holiday in celebration of the birthday of the Prophet Muhammed (Idel Maulud).
+9. Such day as the Minister may declare to be a public holiday in celebration of the birthday of the Prophet Muhammed (Idel Maulud).
 
 ## Reference
 

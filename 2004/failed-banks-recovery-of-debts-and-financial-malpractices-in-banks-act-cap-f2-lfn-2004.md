@@ -1,6 +1,10 @@
-# 
+# Failed Banks (Recovery of Debts) and Financial Malpractices in Banks Act
 
-ARRANGEMENT OF SECTIONS
+CAP. F2 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 ### PART I
 
@@ -28,15 +32,15 @@ Recovery of debts owed to failed banks
 
 9. Hearing and judgment.
 
-10. Withdrawalof application.
+10. Withdrawal of application.
 
-11. Saleof property.
+11. Sale of property.
 
-12. Inadequatesecurities, etc.
+12. Inadequate securities, etc.
 
-13. Exclusionof statutes of limitation.
+13. Exclusion of statutes of limitation.
 
-14. Rulesof procedure, etc.
+14. Rules of procedure, etc.
 
 ### PART III
 
@@ -46,15 +50,15 @@ Offences and penalties
 
 16. Penalties.
 
-17. Attemptto commit offence, etc.
+17. Attempt to commit offence, etc.
 
-18. Offenceby bodies corporate.
+18. Offence by bodies corporate.
 
-19. Evidenceof accomplices, etc.
+19. Evidence of accomplices, etc.
 
 20. Prosecutions,rules of procedure, etc.
 
-21. Powersof arrest.
+21. Powers of arrest.
 
 22. Bail.
 
@@ -66,9 +70,9 @@ Miscellaneous
 
 24. Interpretation.
 
-25. Shorttitle.
+25. Short title.
 
-SCHEDULE
+### Schedule
 
 ______________________________
 
@@ -76,13 +80,13 @@ FAILED BANKS (RECOVERY OF DEBTS) AND FINANCIAL MALPRACTICES IN BANKS ACT
 
 An Act to provide for the recovery of debts owed to failed banks and for the Trial of Offences relating to Financial Malpractices in Banks and other Financial Institutions.
 
-[9thNovember, 1994]                          [Commencement. ]
+[9thNovember, 1994] [Commencement. ]
 
-### PART I
+## PART I
 
 Powers of the Federal High Court under this Act
 
-1. Powers of the Court
+### 1. Powers of the Court
 
 (1) The Federal High Court (in this Act referred to as "the Court") shall have power to‐
 
@@ -96,21 +100,21 @@ Powers of the Federal High Court under this Act
 
 (2) The Court shall exercise exclusive jurisdiction over all ancillary matters, including remand, bail and any other preliminary issues connected with an offence or hearing over which the Court has jurisdiction.
 
-(3) TheCourt shall, in the exercise of its powers under this Act‐
+(3) The Court shall, in the exercise of its powers under this Act‐
 
-(a) conductits proceedings in such manner as to avoid undue delay;
+(a) conduct its proceedings in such manner as to avoid undue delay;
 
 (b) lift the corporate veil of a body corporate, where it is necessary for the purpose of revealing its members who may be‐
 
 (i) guilty of an offence under this Act; or
 
-(ii) liable, jointly or severally, for the debts owed by the corporate body  to a failed bank;
+(ii) liable, jointly or severally, for the debts owed by the corporate body to a failed bank;
 
 (c) subject to this Act, adopt its own procedure, where expedient, to ensure speedy determination of cases before it.
 
 (4) The Court shall have power to admit and act on any evidence which it considers relevant in any civil or criminal proceedings notwithstanding that the evidence is inadmissible under any other law or enactment.
 
-2. Power of search, etc.
+### 2. Power of search, etc.
 
 Notwithstanding the provisions of any other enactment conferring power to search, if the Court is satisfied that there is a reasonable ground to suspect that there may be found in any building or other place whatsoever, any money or other property or any book, record, account, statement or information in any other form whatsoever which, in its opinion, is or may be material to the subject‐matter of any trial under this Act, it may issue a warrant authorising any police officer or any member of the armed forces or of any of the security agencies to‐
 
@@ -118,7 +122,7 @@ Notwithstanding the provisions of any other enactment conferring power to search
 
 (b) search for, seize and remove any money, other property, book, record accounts, statement or information found therein.
 
-3. Power to control property of debtor or accused
+### 3. Power to control property of debtor or accused
 
 (1) Where at any stage of a hearing or trial, the Court is satisfied that a prima facie case has been made out against a person, the Court may by order and for such time as it may direct or require‐
 
@@ -142,27 +146,27 @@ Notwithstanding the provisions of any other enactment conferring power to search
 
 (c) in the case of a body corporate by a fine of an amount equal to two times the estimated value of the property affected by the non‐compliance or N100,000 whichever is higher.
 
-4. Jurisdiction unaffected by separation from service
+### 4. Jurisdiction unaffected by separation from service
 
 The jurisdiction or authority of the Court shall not be affected by the fact that a person charged or
 
 brought before the Court for trial or hearing‐
 
-(a) hasresigned or retired from the bank; or
+(a) has resigned or retired from the bank; or
 
-(b) hashad his appointment terminated in the bank; or
+(b) has had his appointment terminated in the bank; or
 
-(c) hasotherwise left the employment of the bank; or
+(c) has otherwise left the employment of the bank; or
 
 (d) withdrew his participation from a merger, take‐over or the closing of a bank, if the loan, advance, guarantee or any other credit facility, which is the subject matter of the proceeding before the Court is outstanding on the commencement of the merger, take‐over or closing of the bank. PART II
 
-Recovery of debts owed to failed banks
+### Recovery of debts owed to failed banks
 
-5. Recovery of debt owed to failed banks
+### 5. Recovery of debt owed to failed banks
 
 Notwithstanding anything to the contrary in any law, deed, agreement or memorandum of understanding, the Court shall have exclusive jurisdiction to hear and determine all matters brought before it concerning the recovery from any person of any debt owed to a failed bank, which remains outstanding as at the date of closure of the business of the failed bank.
 
-6. Proof of debt
+### 6. Proof of debt
 
 In addition to any other primary source of evidence‐
 
@@ -172,29 +176,29 @@ In addition to any other primary source of evidence‐
 
 (c) the report of a person appointed by the Central Bank of Nigeria or the Nigerian Deposit Insurance Corporation, on the financial condition of a failed bank shall be sufficient proof that a loan or advance is owed to a failed bank and is due for recovery under this Act.
 
-7. Application for recovery of debt
+### 7. Application for recovery of debt
 
 (1) An application for the recovery of a debt owed to a failed bank shall be brought before the Court by the Receiver or Liquidator of the failed bank and where there is no Receiver or Liquidator, by a person appointed by the Central Bank of Nigeria or the Nigeria Deposit Insurance Corporation. [Form A.]
 
 (2) The application referred to in subsection (1) of this section shall contain the following, that is‐
 
-(a) thename and address of the borrower;
+(a) the name and address of the borrower;
 
-(b) ifthe borrower is a body corporate, a partnership or a sole trade‐
+(b) if the borrower is a body corporate, a partnership or a sole trade‐
 
 (i) the address of its principal place of business;
 
 (ii) the names and addresses of its shareholders, directors, proprietors or partners, as the case may be;
 
-(c) theamount of loan and advance outstanding;
+(c) the amount of loan and advance outstanding;
 
-(d) detailsof securities pledged, if any; and
+(d) details of securities pledged, if any; and
 
-(e) suchother information as may be useful to the Court.
+(e) such other information as may be useful to the Court.
 
 (3) An application may be brought against a debtor under this section and the Court shall proceed to hear the application in accordance with the provisions of this Act, notwithstanding that a criminal proceeding is pending against the debtor in respect of the same matter.
 
-8. Debtor to appear before Court to show cause
+### 8. Debtor to appear before Court to show cause
 
 (1) The Court shall on the return date and on receipt of a reply to the notice of an application made under section 11 (1) of this Act, if the debtor admits the debt, enter judgment and ask the debtor or appear before it to show cause why the Court should not invoke its powers under this Act to recover the outstanding debt.
 
@@ -202,31 +206,31 @@ In addition to any other primary source of evidence‐
 
 (3) If a debtor pays the outstanding loan and interest within the period specified under subsection (2) of this section, the Court shall‐
 
-(a) issueto the debtor a certificate of clearance; and
+(a) issue to the debtor a certificate of clearance; and
 
 (b) order that all the documents and properties pledged as security for the loan be released to the debtor.
 
-9. Hearing and judgment
+### 9. Hearing and judgment
 
-(1) Ifthe debtor‐
+(1) If the debtor‐
 
 (a) at the expiration of the period specified under section 7 (1) of this Act, fails to repay all the outstanding loan and interest; or
 
-(b) disputesthe loan or interest,
+(b) disputes the loan or interest,
 
 the Court shall proceed to hear the case and enter judgment and make such order as it deems appropriate for the purposes of this part of this Act.
 
 (2) Where the Court makes an order for the payment of the loan and interest and the debtor fails to comply within the time specified in the order, the Court shall make an order to levy execution on all the properties of the debtor pledged as security for the loan.
 
-10. Withdrawalof application
+### 10. Withdrawal of application
 
 A Receiver or Liquidator may, with leave of the Court at any time before judgment is entered, withdraw an application made under section 11 (1) of this Act.
 
-11. Saleof property
+### 11. Sale of property
 
 (1) A property against which an order is made under section 8 (2) of this Act shall, with the concurrence of the Receiver or Liquidator, be sold by auction or by private contract and the money obtained from the sale shall be applied in accordance with the provisions of this section.
 
-(2) Where a property is sold under subsection (1) of this section, the Court shall execute an instrument to transfer, conveyor assign the property to the purchaser or in any other way vest the property in the purchaser.
+(2) Where a property is sold under subsection (1) of this section, the Court shall execute an instrument to transfer, convey or assign the property to the purchaser or in any other way vest the property in the purchaser.
 
 (3) An instrument executed under subsection (2) of this section shall be conclusive proof of title of the purchaser and shall, where necessary, be a registrable instrument under the various registration laws, without the consent required under sections 21, 22 and 26 of the Land Use Act.
 
@@ -234,7 +238,7 @@ A Receiver or Liquidator may, with leave of the Court at any time before judgmen
 
 (5) If the money obtained from the sale under subsection (1) of this section is not sufficient to offset the outstanding loan and interest thereon, the Court may, where the debtor‐
 
-(a) isan individual, levy execution on the other properties of the debtor;
+(a) is an individual, levy execution on the other properties of the debtor;
 
 (b) is a body corporate, partnership or other association of individuals, notwithstanding anything to the contrary in the Companies and Allied Matters Act or any other law for the time being in force, levy execution on the other properties of the body corporate, partnership or association of individuals.
 
@@ -242,15 +246,15 @@ A Receiver or Liquidator may, with leave of the Court at any time before judgmen
 
 (7) If the money obtained from the sale of properties under subsection (6) of this section is still not sufficient to offset the outstanding loan and interest thereon, the Court may, subject to section 290 of the Companies and Allied Matters Act, levy execution on the personal properties of the directors of the body corporate, partners of the partnership or individuals of the association, as the case may be, which shall be sold and applied in satisfaction of the outstanding debts, in accordance with the provisions of his section.
 
-12. Inadequatesecurities, etc.
+### 12. Inadequate securities, etc.
 
 (1) Where‐
 
 (a) the information and details on the security pledged for the loan and filed before the Court is impossible to locate; or
 
-(b) nosecurity is pledged at all; or
+(b) no security is pledged at all; or
 
-(c) theidentify of the debtor is difficult to locate; or
+(c) the identify of the debtor is difficult to locate; or
 
 (d) the debtor is found to be non‐existent, fake or fictitious or in any way unidentifiable,
 
@@ -258,21 +262,21 @@ the Court shall hold liable, for the outstanding loan and interest thereon, the 
 
 (2) The Court shall proceed to recover from the person referred to in subsection (1) of this section, jointly and severally the outstanding loan and interest thereon in accordance with the provisions of this Act, unless the Court is satisfied that the debt was incurred with the consent of the director, partner, shareholder, manager, officer or employee and that he exercised all such diligence as he ought to have exercised having regard to the nature of his functions and all the circumstances of the case.
 
-13. Exclusionof statutes of limitation
+### 13. Exclusion of statutes of limitation
 
 The provisions of the Limitation Law of a State or Limitation Act of the Federal Capital Territory, Abuja shall not apply to matters brought before the Court under this Part of this Act.
 
-14. Rulesof procedure, etc.
+### 14. Rules of procedure, etc.
 
 The rules of procedure to be adopted in civil matters before the Court under this Act shall be as set out in the Schedule to this Act.
 
-### PART III
+## PART III
 
 Offences and penalties
 
-15. Offences
+### 15. Offences
 
-(1) Anydirector, manager, officer or employee of a bank who‐
+(1) Any director, manager, officer or employee of a bank who‐
 
 (a) knowingly, recklessly, negligently, wilfully or otherwise grants, approves the grant, or is otherwise connected with the grant or approval of a loan, an advance, a guarantee or any other credit facility or financial accommodation to any person‐
 
@@ -306,7 +310,7 @@ knowing it to be false, fake, non‐existent or fictitious, with intention of co
 
 (4) A person who fails to comply with an order of the Court under section 9 (2) of this Act for the payment of the loan and interest within the time specified in an order under that section is guilty of an offence.
 
-16. Penalties
+### 16. Penalties
 
 (1) A person who commits an offence under section 15 of this Act is liable on conviction, subject to subsection (4) of this section, in the case of an offence‐
 
@@ -324,7 +328,7 @@ knowing it to be false, fake, non‐existent or fictitious, with intention of co
 
 (4) A property confiscated or surrendered under this section shall be forfeited‐
 
-(a) tothe bank that suffered the loss; or
+(a) to the bank that suffered the loss; or
 
 (b) in the case of a failed bank, to the Receiver or Liquidator for the benefit of that bank; or
 
@@ -332,7 +336,7 @@ knowing it to be false, fake, non‐existent or fictitious, with intention of co
 
 (5) Where, by reason of the confiscation or voluntary surrender of property, under this section, there is full or substantial recovery of the amount involved in the offence, the Court may, if it deems it equitable, reduce or decline to impose the penalty specified in subsection (1) of this section or in any other enactment.
 
-17. Attemptto commit offence, etc.
+### 17. Attempt to commit offence, etc.
 
 (1) A person who attempts to commit any of the offences specified in section 15 of this Act is guilty of an offence and liable on conviction to the same punishment as is prescribed for the full offence under section 16 of this Act.
 
@@ -342,17 +346,17 @@ knowing it to be false, fake, non‐existent or fictitious, with intention of co
 
 (4) Where, in respect of an act which is an offence under this Act, the Court is satisfied that a person, not being a person charged with an offence under this Act‐
 
-(a) actedin concert or conspired with any person; or
+(a) acted in concert or conspired with any person; or
 
 (b) knowingly took part to any extent whatsoever in the commission of an act constituting an offence specified in this Act, the Court shall have power to treat the person in like manner as a person charged with an offence under this Act and shall proceed against him accordingly notwithstanding anything to the contrary in any other enactment.
 
-18. Offenceby bodies corporate
+### 18. Offence by bodies corporate
 
 (1) Where an offence under this Act which has been committed by a body corporate is proved to have been committed with the connivance of or to be attributable to any neglect on the part of a director, manager, registrar or other similar officer of the body corporate, or any person purporting to act in any such capacity, he, as well as the body corporate, where practicable, shall be deemed to be guilty of that offence and shall be liable to be proceeded against and punished accordingly.
 
 (2) Where a body corporate, other than a bank, is convicted of an offence under this Act, the Court may order that the body corporate be wound up and the body corporate shall thereupon and without any further assurance but for that order, be wound up and all its assets, after satisfying all the claims of the Receiver or Liquidator, shall be forfeited to the Federal Government.
 
-19. Evidenceof accomplice, etc.
+### 19. Evidence of accomplice, etc.
 
 (1) Notwithstanding anything to the contrary in any law (including any rule of law), no witness shall, in any trial under this Act, be presumed to be unworthy of credit by reason only that he took part in the commission of the offence.
 
@@ -362,7 +366,7 @@ knowing it to be false, fake, non‐existent or fictitious, with intention of co
 
 (4) Where a person aids, abets, counsels, procures or conspires with any other person to commit any of the offences under this Act, he is guilty of the offence and liable on conviction to the same punishment as prescribed for that offence under this Act. [1999 No. 62.]
 
-20. Powersof arrest
+20. Powers of arrest
 
 A person who commits an offence under this Act may be arrested without warrant by a police officer.
 
@@ -378,7 +382,7 @@ A person who commits an offence under this Act may be arrested without warrant b
 
 (2) Notwithstanding the provisions of subsection (1) of this section, the police shall, before any person is charged before the Court for an offence under this Act, have power to grant bail to any person who is arrested or detained upon such terms and conditions as are reasonably necessary to ensure compliance with the provisions of subsection (1) (a )‐( c) of this section.
 
-### PART IV
+## PART IV
 
 Miscellaneous
 
@@ -422,7 +426,7 @@ This Act may be cited as the Failed Banks (Recovery of Debts) and Financial Malp
 
 ____________________________
 
-SCHEDULE
+## Schedule
 
 [Section 14.]
 
@@ -488,7 +492,7 @@ For the purpose of service of the application on the respondent, the Receiver or
 
 7. Entry of appearance
 
-(1) Thedebtor shall‐
+(1) The debtor shall‐
 
 (a) within such time after being served or deemed to be served with the notice of the application as may be stated in the notice; or
 
@@ -510,25 +514,25 @@ If the debtor does not enter an appearance as aforesaid, any document intended f
 
 The registrar shall cause a duplicate of the memorandum of appearance to be served upon, or notice thereof to be given to, the other parties to the application.
 
-10. Filingof reply
+10. Filing of reply
 
 (1) The debtor shall, within six days of entering an appearance, file in the registry his reply specifying therein which of the facts and grounds alleged in the application he admits or denies and setting out any facts and grounds on which he relies in opposition.
 
-(2) Thereply may be signed and filed by the debtor's solicitor, if any.
+(2) The reply may be signed and filed by the debtor's solicitor, if any.
 
 (3) At the time of filing the reply, the debtor or his solicitor shall leave a duplicate thereof for each party to the complaint and three other duplicates thereof and pay the fees for service; and in default of such duplicates being left and such fees being paid at that time, the reply shall not be filed, unless the Court otherwise orders.
 
 (4) The registrar shall cause a duplicate of the reply to be served on each other party to the complaint.
 
-11. Admissionof debt
+11. Admission of debt
 
 Where the debtor admits the debt, the Court shall, on receipt of his reply, summon him to appear before the Court as specified in section 12 of this Act.
 
-12. Amendmentof application
+12. Amendment of application
 
-Therelevant provisions of the Civil Procedure Rules relating to amendment of pleading shall apply to the amendment of an application as if for the words "any proceeding" in those provisions there were substituted the words "the application or the reply, if any".
+The relevant provisions of the Civil Procedure Rules relating to amendment of pleading shall apply to the amendment of an application as if for the words "any proceeding" in those provisions there were substituted the words "the application or the reply, if any".
 
-13. Furtherparticulars or direction
+13. Further particulars or direction
 
 (1) If any party to the application wishes to have further particulars or other directions of the Court, he may, at any time after the entry of appearance, but not later than seven days after the filing of the reply, apply to the Court specifying in his notice of motion the direction for which he prays and the motion shall, unless the Court otherwise orders, be set down for hearing on the first available day.
 
@@ -536,15 +540,15 @@ Therelevant provisions of the Civil Procedure Rules relating to amendment of ple
 
 (3) If a party does not so apply, he shall be taken to require no further particulars or other directions and such party shall de debarred from so applying after the lapse of the period laid down in sub‐paragraph (1) of this paragraph except with the leave of the Court, which may be given in a proper case on such terms as to costs and otherwise as the Court may be deem fit.
 
-14. OpenCourt
+14. Open Court
 
 Every application shall be heard in open Court.
 
-15. Timeand place of hearing
+15. Time and place of hearing
 
 (1) Subject to the provisions of sub‐paragraph (2) of this paragraph, the time and place of the hearing of an application shall be fixed by the Court and notice of the time and place of the hearing (which may be in Form E in the Appendix to this Schedule) shall be given by the registrar at least 3 days before the day fixed for the hearing‐
 
-(a) by posting or causing to be posted, the notice on the court notice       board;
+(a) by posting or causing to be posted, the notice on the court notice board;
 
 (b) by sending a copy of the notice by registered post or messenger to the Receiver's or Liquidator's address for service;
 
@@ -556,7 +560,7 @@ Every application shall be heard in open Court.
 
 The posting of the notice of hearing on the court notice board shall be deemed and taken to be good notice and such notice shall not be vitiated by any miscarriage of or relating to the copy or copies of the notice sent pursuant to paragraph 15 of this Schedule.
 
-17. Continuanceday to day
+17. Continuance day to day
 
 No formal adjournment of the Court for the hearing of an application shall be necessary, but the hearing is to be deemed adjourned and may be continued from day to day until the case is concluded; and in the event of the judge of the Court who begins the hearing being disabled by illness or otherwise, it may be recommenced and concluded by another judge to be appointed by the Chief Judge of the Federal High Court.
 
@@ -564,7 +568,7 @@ No formal adjournment of the Court for the hearing of an application shall be ne
 
 After the hearing has begun, if the case cannot be continued on the ensuing day or, if that day is a Sunday or a public holiday, on the day following the same, the hearing shall not be adjourned sine die, but to a definite day to be announced before the rising of the Court and notice of the day to which the hearing is adjourned shall forthwith be posted by the registrar on the court notice board.
 
-19. Powersof Federal High Court over proceedings
+19. Powers of Federal High Court over proceedings
 
 All interlocutory questions and matters shall be heard and disposed of before the Court which shall have control over the proceedings as a judge in the ordinary proceedings of the Court.
 
@@ -576,7 +580,7 @@ At the conclusion of the hearing, the Court shall deliver its judgement and make
 
 A judgment of the Court is subject to appeal as specified in section 5 of this Act.
 
-22. Enlargementand abridgement of time
+22. Enlargement and abridgement of time
 
 (1) The Court shall have power to enlarge or abridge the time appointed by this Act or the Rules of Court mentioned in paragraph 27 of this Schedule or fixed by any order enlarging time, for doing any act or taking any proceeding upon such terms (if any) as the justice of the case may require.
 
@@ -610,7 +614,7 @@ A judgment of the Court is subject to appeal as specified in section 5 of this A
 
 (4) Where service in one of the foregoing modes has proved impracticable, the Court, on being satisfied, upon an application supported by an affidavit showing what has been done, that all reasonable effort has been made to effect service, may order that service be effected in any of the ways mentioned in the provisions of the Civil Procedure Rules relating to substituted service shall be sufficient, or may dispense with service or notice, as the Court may think fit.
 
-24. Duplicateof documents
+24. Duplicate of documents
 
 In the absence of express provision for the furnishing of copies of duplicates of documents filed or used in connection with any step taken in the proceedings, the party taking such steps shall, unless the registrar otherwise directs, leave with the registrar a duplicate of every such document for each other party and three other duplicates.
 
@@ -632,7 +636,7 @@ In the absence of express provision for the furnishing of copies of duplicates o
 
 (2) Where no form has been prescribed in this Schedule for a particular matter, the forms as contained in the Civil Procedure Rules of the Court may, with such modifications as the circumstances may require, be used for the matter.
 
-27. Applicationof Rules of Court
+27. Application of Rules of Court
 
 Where these Rules contain no provision in respect of any matter relating to or connected with the hearing of a case under this Act, the provisions of the Civil Procedure Rules of the Court shall, with such modifications as may be necessary to render them conveniently applicable, apply as if the applicant and the respondent were respectively the plaintiff and the defendant in a civil action.
 
@@ -672,19 +676,19 @@ The application of A.B. of………………………………………………
 
 State here contents of your application as set out in section 7 (1) of the Failed Banks (Recovery of Debts) and Financial Malpractices in Banks Act‐
 
-(a) thename and address of the borrower;
+(a) the name and address of the borrower;
 
-(b) ifthe borrower is a body corporate, a partnership or sole trader‐
+(b) if the borrower is a body corporate, a partnership or sole trader‐
 
 (i) the address of its principal place of business;
 
 (ii) the names and addresses of its shareholders, directors, proprietors or partners as the case maybe;
 
-(c) theamount of loan and advance outstanding;
+(c) the amount of loan and advance outstanding;
 
-(d) detailsof securities pledged, if any; and
+(d) details of securities pledged, if any; and
 
-(e) suchother information as may be useful to the Court.
+(e) such other information as may be useful to the Court.
 
 Address for service…………………………………………………………………………………………….
 
@@ -692,7 +696,7 @@ Occupier ……………………………………………………………�
 
 The name of my (or our) solicitor is……………………………………………………………..or I (or we) am (or are) acting for myself (or ourselves.)
 
-Signed                                       ………………………………………………………….A.B .
+Signed ………………………………………………………….A.B .
 
 ..................................................C.D.
 
@@ -822,7 +826,7 @@ FORM E
 
 [Paragraphs15 and 26.]
 
-INTHE FEDERAL HIGH COURT
+IN THE FEDERAL HIGH COURT
 
 Notice of hearing
 
@@ -830,7 +834,7 @@ Between
 
 A.B……………………………………………………………………………………………………………Applicant
 
-(Receiver/Liquidatorof ………………………………………………………………………..………...)
+(Receiver/Liquidator of ………………………………………………………………………..………...)
 
 C.D………………………………………………………………………………………………………………………
 
@@ -866,9 +870,9 @@ FORM F
 
 [Paragraphs12 and 26.]
 
-INTHE FEDERAL HIGH COURT
+IN THE FEDERAL HIGH COURT
 
-Certificateof clearance
+Certificate of clearance
 
 I certify that the debtor…………………………………………………………………………………..
 
@@ -888,9 +892,9 @@ FORM G
 
 [Paragraphs18 and 26.]
 
-INTHE FEDERAL HIGH COURT
+IN THE FEDERAL HIGH COURT
 
-Orderfor the release of security
+Order for the release of security
 
 It is ordered that all documents and properties namely
 
@@ -920,9 +924,9 @@ FORM H
 
 [Paragraphs14 and 26.]
 
-INTHE FEDERAL HIGH COURT
+IN THE FEDERAL HIGH COURT
 
-Noticeof motion to withdraw application
+Notice of motion to withdraw application
 
 Between
 
@@ -956,7 +960,7 @@ The applicant proposes to apply to withdraw his application on the following gro
 
 …………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………..………………………………………………………………………….
 
-(Herestate the grounds)
+(Here state the grounds)
 
 Signed
 
@@ -980,7 +984,7 @@ FAILED BANKS (RECOVERY OF DEBTS) AND FINANCIAL
 
 MALPRACTICES IN BANKS ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 _______________________________
 

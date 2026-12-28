@@ -1,16 +1,18 @@
-# [AMENDED BY HYDROELECTRIC POWER PRODUCING AREAS DEVELOPMENT COMMISSION (ESTABLISHMENT, ETC.) (AMENDMENT) ACT, 2013]
+# Hydroelectric Power Producing Areas Development Commission (Establishment, etc.) Act, 2010
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 _____________________________________
 
-EXPLANATORY MEMORANDUM
+## Explanatory Memorandum
 
 This Act establishes the Hydroelectric Power Producing Areas Development Commission charged with the responsibility for, among other things, managing the ecological menace due to operation of dams and other hydro-electric power activities in the power producing areas. This Act also establishes for the Commission the Governing Council, Management, Advisory and Monitoring Committees for efficient discharge of the functions of the Commission.
 
 _____________________________________________
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
-### Part I: Establishment of the Hydroelectric Power Producing Area Development Commission and the Governing Council:
+### Part I : Establishment of the Hydroelectric Power Producing Area Development Commission and the Governing Council:
 
 1. Establishment of the Commission.
 
@@ -26,11 +28,11 @@ ARRANGEMENT OF SECTIONS
 
 7. Cessation of office, etc.
 
-### Part II: Functions and Powers of the Commission:
+### Part II : Functions and Powers of the Commission:
 
 8. Functions of the Commission.
 
-### Part III: Structure of the Commission
+### Part III : Structure of the Commission
 
 9. Establishment of the Directorates of the Commission.
 
@@ -38,13 +40,13 @@ i. Management Committee.
 
 ii. Advisory Committee.
 
-### PART IV: Staff of the Commission
+### PART IV : Staff of the Commission
 
 12. Appointment of the Managing Director.
 
 13. Pension.
 
-### PART V: Financial Provisions
+### PART V : Financial Provisions
 
 14. Funds of the Commission
 
@@ -60,7 +62,7 @@ ii. Advisory Committee.
 
 20. Annual report.
 
-### PART VI: Miscellaneous
+### PART VI : Miscellaneous
 
 21. Establishment of the Monitoring Committee.
 
@@ -84,7 +86,7 @@ An Act to Establish the Hydroelectric Power Producing Areas Development Commissi
 
 Enacted by the National Assembly of the Federal Republic of Nigeria:
 
-### Part I: Establishment of the Hydroelectric Power Producing Areas Development Commission and its Governing Council, Etc.
+## Part I : Establishment of the Hydroelectric Power Producing Areas Development Commission and its Governing Council, Etc.
 
 1. There is established the Hydroelectric Power Producing Areas Commission. Development Commission (in this Act referred to as tithe Commission") which
 
@@ -92,7 +94,7 @@ Enacted by the National Assembly of the Federal Republic of Nigeria:
 
 (b) May sue and be sued in its corporate name.
 
-Headquarters of the Commission
+### Headquarters of the Commission
 
 2. The Headquarters of the Commission shall be in Minna, Niger State. Headquarters of the Commission
 
@@ -146,11 +148,11 @@ Establishment, Membership and Powers of the Governing Council
 
 (vi) Any other State where hydroelectric power is generated.
 
-Supplementary provisions:
+### Supplementary provisions:
 
 4. The Supplementary provisions set out in the Schedule to this Act shall have effect with respect to the proceedings of the Council and other matters.
 
-Powers of the Council
+### Powers of the Council
 
 5. The Council shall have the power to-
 
@@ -168,13 +170,13 @@ Powers of the Council
 
 (g) Do such other things as are necessary and expedient for the efficient performance of the function of the Commission.
 
-Tenure of office of members of the Council
+### Tenure of office of members of the Council
 
-6. (1) The Chairman and members of the Council other than ex- officio members shall hold office for 4 years, renewable for one further period of 4 years only.
+6. (1) The Chairman and members of the Council other than ex-officio members shall hold office for 4 years, renewable for one further period of 4 years only.
 
 (2) Members of the Council shall be paid such remuneration and allowances as the Federal Government may determine.
 
-Cessation of office, etc.
+### Cessation of office, etc.
 
 7. (1) a person ceases to hold office as a member of the Council if -
 
@@ -198,9 +200,9 @@ Cessation of office, etc.
 
 (b) Be appointed by the President as provided in this Act.
 
-### Part II  - Functions and Powers of the Commission
+## Part II - Functions and Powers of the Commission
 
-Functions of the Commission:
+### Functions of the Commission:
 
 8. (1) The Commission shall:
 
@@ -226,9 +228,9 @@ Functions of the Commission:
 
 (2) In exercising its functions under this section, the Commission shall have regard to the varied and specific contributions of each Member State of the Commission.
 
-### Part III: Structure of the Commission
+## Part III : Structure of the Commission
 
-Establishment of the Directorates of the Commission.
+### Establishment of the Directorates of the Commission.
 
 9. There shall be established in the Commission the following Directorates Establishment of Directorates of the Commission:
 
@@ -260,15 +262,15 @@ Advisory Committee
 
 (a) All Governors of member States of the Commission; and
 
-(b) One person from each of the member States and five other persons from the remaining five geo- political zones of the Federation excluding the North Central Zone.
+(b) One person from each of the member States and five other persons from the remaining five geo-political zones of the Federation excluding the North Central Zone.
 
 (2) The advisory Committee shall appraise and advise the President on the general activities and functions of the Commission at least once every year.
 
 (3) The Advisory Committee shall regulate its own proceedings.
 
-### Part IV: Staff of the Commission
+## Part IV : Staff of the Commission
 
-Appointment of the Managing Director
+### Appointment of the Managing Director
 
 12. (1) there shall be a Managing Director for the Commission who shall be -
 
@@ -298,13 +300,13 @@ Pension Act No.2 of 2004
 
 13. (1) Service in the Commission shall be permanent and pensionable for the purpose of the Pension Reform Act and persons employed in the Commission shall be entitled to such pensions, gratuities and other retirement benefits as are prescribed in the Act.
 
-(2) Nothingin this Act shall prevent the appointment of a person to any office on terms which preclude the grant of pension and gratuity as in respect of that office.
+(2) Nothing in this Act shall prevent the appointment of a person to any office on terms which preclude the grant of pension and gratuity as in respect of that office.
 
 (3) For the purpose for the application of the provision for the Pensions Reform Act No.2 of 2004 Act, any power exercised by the Minister or other authority of the Government of the Federation other than the power to make regulations is hereby vested in and shall be exercisable by the Commission and not by any other person or authority.
 
-### Part V - Financial Provisions
+## Part V - Financial Provisions
 
-Funds of the Commission
+### Funds of the Commission
 
 14. (1)The Commission shall establish and maintain a Fund from which shall be defrayed all expenditure incurred by the Commission.
 
@@ -326,7 +328,7 @@ a) Specifying the manner in which the assets of the Funds of the Commission are 
 
 (b) Requiring the keeping of proper accounts and records for the purpose of the Funds in such form as may be specified in the rules.
 
-Application of Fund of the Commission
+### Application of Fund of the Commission
 
 15. The Commission shall apply the proceeds of the Fund established pursuant to section 11 of this Act to-
 
@@ -340,33 +342,33 @@ Application of Fund of the Commission
 
 (e) Undertake such other activities as are connected with all or any of the functions of the Commission under this Act.
 
-Power to accept gifts
+### Power to accept gifts
 
 16. The Commission may accept gifts of land, money or other property on such terms and conditions, if any, as may be specified by the person or organization making the gift provided that such condition is in accordance with the laws of Nigeria.
 
-Borrowing powers.
+### Borrowing powers.
 
 17. The Commission may, with the consent of the President, borrow, on such terms and conditions as the Commission may determine, such sum of money as the Commission may require in the exercise of its functions under this Act.
 
-Annual estimate and expenditure
+### Annual estimate and expenditure
 
 18.(1) The Council shall, not later than 31st October in each year, submit to the President an estimate of the expenditure and income of the Commission during the next succeeding year.
 
 (2) The Council shall cause to be kept proper accounts of the Commission in respect of each year and proper records in relation to the Fund and shall cause the accounts to be audited not later than 6 months after the end of each year by Auditors appointed from the list and in accordance with the guidelines supplied by the Auditor General for the Federation.
 
-Quarterly report
+### Quarterly report
 
 19. The Commission shall, at the end of every quarter in each year, submit to the President a report on the activities and administration of the Commission.
 
-Annual Report
+### Annual Report
 
 20. (1) The Council shall prepare and submit to the President, not later than 30th June in each year, a report in such form as the President may direct on the activities of the Commission during the immediately preceding year, and shall be included in the report a copy of the audited accounts of the Commission for that year and the Auditors report.
 
 (2) The President shall, upon receipt of the report referred to in subsection (1) of this section, cause a copy of the report and the audited accounts of the Commission and the Auditors report to be submitted to each House of the National Assembly.
 
-### Part VI: Miscellaneous
+## Part VI : Miscellaneous
 
-Establishment of the Monitoring Committee
+### Establishment of the Monitoring Committee
 
 21. (1) There is established for the Commission a Monitoring Committee which shall consist of such number of persons as the President may deem fit to appoint from the Public or Civil Service of the Federation.
 
@@ -386,13 +388,13 @@ Office and premises of the Commission (Cap L5 LFN, 2004)
 
 (2) The Commission may, subject to the Land Use Act, sell or lease out any office or premises which is no longer required for the performance of its functions under this Act subject to the approval by the President.
 
-Directives by the President
+### Directives by the President
 
 23.(1) Subject to the provisions of this Act, the President may give to the Commission directives of a general nature or relating generally to matters of policy with regards to the performance of its functions and the Commission shall comply with the directives.
 
 (2) The Commission shall, with the approval of the President make regulations generally for the purpose of giving effect to this Act.
 
-Limitation of suits against the Commission
+### Limitation of suits against the Commission
 
 24. (1) Subject to the provisions of this Act, the provisions of Public Officers Protection Act shall apply in relation to any suit instituted against any officer or employee of the Commission.
 
@@ -418,15 +420,15 @@ Limitation of suits against the Commission
 
 (d) The relief which he claims.
 
-Service of documents.
+### Service of documents.
 
 25. A notice, summons or other documents required or authorized to be served upon the Commission under the provisions of this act or any other law or enactment may be served by delivering it to the Managing Director or by sending it by registered post and addressed to the Managing Director at the principal officer of the Commission.
 
-Indemnity of officers
+### Indemnity of officers
 
 26. A member of the Council, the Managing Director, any officer or employee the Commission shall be indemnified out of the assets of the Commission against any proceeding, whether civil or criminal in which judgment is given in his favor or in which he is acquitted, if any such proceeding is brought against him in his capacity as a member of the Council, the Managing Director, officer or employee of the Commission
 
-Interpretation
+### Interpretation
 
 27. in this Act -
 
@@ -444,7 +446,7 @@ Interpretation
 
 "President" means the President and Commander-in- Chief of the Armed Forces of the Federal Republic of Nigeria.
 
-Citation
+### Citation
 
 28. This Act may be cited as Hydroelectric Power Producing Areas Citation. Development Commission (Establishment Etc.) Act, 2010
 

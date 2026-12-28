@@ -1,6 +1,10 @@
-# INTERPRETATION ACT
+# Interpretation Act
 
-ARRANGEMENT OF SECTIONS
+CAP. I23 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 Preliminary
 
@@ -90,7 +94,7 @@ Miscellaneous
 
 39. Short title.
 
-SCHEDULE
+### Schedule
 
 Enactments repealed
 
@@ -98,29 +102,29 @@ INTERPRETATION ACT
 
 An Act to provide for the construction and interpretation of Acts of the National Assembly and certain other instruments; and for purposes connected therewith. [1964 No. 1.]
 
-[20th January, 1964]                                                                 [Commencement.]
+[20th January, 1964] [Commencement.]
 
 Preliminary
 
-1. Application of this Act
+## 1. Application of this Act
 
 This Act shall apply to the provisions of any enactment except in so far as the contrary intention appears in this Act or the enactment in question.
 
 Operation of enactments
 
-2. Passing and commencement
+## 2. Passing and commencement
 
 (1) An Act is passed when the President assents to the Bill for the Act whether or not the Act then comes into force.
 
 (2) Where no other provision is made as to the time when a particular enactment is to come into force, it shall, subject to the following subsection, come into force-
 
-(a) in the case of an enactment contained in an Act of the National Assembly, on  the day when the Act is passed;
+(a) in the case of an enactment contained in an Act of the National Assembly, on the day when the Act is passed;
 
 (b) in any other case, on the day when the enactment is made.
 
 (3) Where an enactment is expressed to come into force on a particular day, it shall be construed as coming into force immediately on the expiration of the previous day.
 
-3. Punctuation, headings and descriptive words
+## 3. Punctuation, headings and descriptive words
 
 (1) Punctuation forms part of an enactment, and regard shall be had to it accordingly in construing the enactment.
 
@@ -128,7 +132,7 @@ Operation of enactments
 
 (3) Words in an enactment descriptive of another enactment shall not be used as an aid to the construction of the other enactment and are intended for convenience of reference only.
 
-4. Amended and substituted enactment
+## 4. Amended and substituted enactment
 
 (1) A reference in an enactment to another enactment shall, if the other enactment has been amended, be construed as a reference to the other enactment as amended.
 
@@ -140,13 +144,13 @@ Operation of enactments
 
 (c) any subsidiary instrument in force by virtue of the repealed enactment shall, so far as the instrument is not inconsistent with the substituted enactment, continue in force as if made in pursuance of the substituted enactment.
 
-5. Construction of references to portions of enactments
+## 5. Construction of references to portions of enactments
 
 (1) Where an enactment describes a portion of another enactment in terms of a word occurring in the other enactment, that word is included in the portion described.
 
 (2) Where an enactment describes a consecutive series of provisions of another enactment by reference to the first or last provision of the series, that provision is included in the series described.
 
-6. Effect of repeals, expiration, etc.
+## 6. Effect of repeals, expiration, etc.
 
 (1) The repeal of an enactment shall not-
 
@@ -158,21 +162,21 @@ Operation of enactments
 
 (d) affect any penalty, forfeiture or punishment incurred in respect of any offence committed under the enactment;
 
-(e) affect any investigation, legal proceeding or remedy in respect of any such right, privilege, obligation, liability, penalty, forfeiture or punishment, and any such investigation, legal proceeding or remedy may be instituted, continued or enforced, and any such penalty, forfeiture or punishment may be imposed, as if the enactment had not been repealed.
+(e) affect any investigation, legal proceeding or remedy in respect of any such right, privilege, obligation, liability, penalty, forfeiture or punishment, and any such investigation, legal proceeding or remedy may be instituted, continued or enforced, and any such penalty, forfeiture or punishment may be imposed, as if the enactment had not been repealed.
 
 (2) When an enactment expires, lapses or otherwise ceases to have effect, the provisions of subsection (1) of this section shall apply as if the enactment had then been repealed.
 
-7. Forfeiture
+## 7. Forfeiture
 
 Where an enactment provides that any property shall be forfeited, the enactment shall be construed as providing that the property, or where the property is duly sold, the proceeds of sale shall vest in the Minister of the Government of the Federation responsible for finance and be held by him for the purposes of the Government of the Federation.
 
-8. Continuation of ex-officio proceedings on death and effect of sanctions on civil remedy
+## 8. Continuation of ex-officio proceedings on death and effect of sanctions on civil remedy
 
 (1) Any civil or criminal proceedings taken by or against any person by virtue of his office shall not be discontinued or abated by his death, resignation, or absence or removal from office, but may be carried on by or against, as the case may be, the person appointed to perform the duties of the office.
 
 (2) An enactment shall not be construed as preventing the recovery of damages in respect of injury attributable to any act by reason only of the fact that the enactment provides for a penalty, forfeiture or punishment in respect of the act.
 
-9. Enactments binding the State
+## 9. Enactments binding the State
 
 (1) An enactment shall not prejudicially affect-
 
@@ -188,7 +192,7 @@ Where an enactment provides that any property shall be forfeited, the enactment 
 
 Construction of statutory powers and duties
 
-10. Statutory powers and duties - general
+## 10. Statutory powers and duties - general
 
 (1) Where an enactment confers a power or imposes a duty, the power may be exercised and the duty shall be performed from time to time as occasion requires.
 
@@ -212,7 +216,7 @@ Construction of statutory powers and duties
 
 (2) A reference in an enactment to the holder of an office shall be construed as including a reference to a person for the time being appointed to act in his place, either as respects the functions of the office generally or the functions in regard to which he is appointed, as the case may be.
 
-12. Additional provisions as to powers to make subsidiary instruments, etc.
+## 12. Additional provisions as to powers to make subsidiary instruments, etc.
 
 (1) Where an Act confers a power to make a subsidiary instrument, proclamation or notification, the power shall include−
 
@@ -238,7 +242,7 @@ Construction of statutory powers and duties
 
 Interpretation of enactments
 
-14. Gender and number
+## 14. Gender and number
 
 In an enactment-
 
@@ -246,7 +250,7 @@ In an enactment-
 
 (b) words in the singular include the plural and words in the plural include the singular.
 
-15. Time
+## 15. Time
 
 (1) A reference in an enactment to the time of day is a reference to the time which is one hour in advance of Greenwich Mean Time.
 
@@ -262,11 +266,11 @@ In an enactment-
 
 (5) In this section "holiday" means a day which is a Sunday or a public holiday.
 
-16. Distance
+## 16. Distance
 
 In determining a distance for the purposes of an enactment, the distance shall be measured in a straight line on a horizontal plane.
 
-17. Penalties
+## 17. Penalties
 
 (1) Where a punishment in respect of an offence is provided by an enactment, the enactment shall be construed as providing that an offender shall be liable in pursuance of the enactment to a punishment not exceeding the punishment so provided.
 
@@ -278,7 +282,7 @@ In determining a distance for the purposes of an enactment, the distance shall b
 
 (3) Where a punishment is set out at the foot of an enactment, the enactment shall be construed as providing that a contravention of the enactment shall be an offence for which an offender shall be liable, subject to subsection (1) of this section, to the punishment so set out.
 
-18. Interpretation of particular expressions, etc.
+## 18. Interpretation of particular expressions, etc.
 
 (1) In an enactment the following expressions have the meanings hereby assigned to them respectively, that is to say−
 
@@ -296,7 +300,7 @@ In determining a distance for the purposes of an enactment, the distance shall b
 
 "Crown Agents" means the body established in the United Kingdom and commonly known as the Crown Agents for Overseas Governments and Administrations;
 
-"Daily penalty", "weekly penalty" and "monthly penalty", in relation to an of- fence, means a penalty for each day, week or month, as the case may be, during which the offence is continued after conviction for the offence;
+"Daily penalty", "weekly penalty" and "monthly penalty", in relation to an offence, means a penalty for each day, week or month, as the case may be, during which the offence is continued after conviction for the offence;
 
 "Financial year" means the period of twelve months beginning on 1st January and ending on 31st December, so however that with respect to the year 1980 it shall be the period of nine months beginning on 1st April and ending on 31st December;
 
@@ -372,7 +376,7 @@ In determining a distance for the purposes of an enactment, the distance shall b
 
 "Year" means a period of twelve months.
 
-(2) Where by subsection (1) of this section or any other enactment a meaning is as- signed to a word, parts of speech related to the word have corresponding meanings.
+(2) Where by subsection (1) of this section or any other enactment a meaning is assigned to a word, parts of speech related to the word have corresponding meanings.
 
 (3) The word "or" and the word "other" shall, in any enactment, be construed disjunctively and not as implying similarity.
 
@@ -390,7 +394,7 @@ In determining a distance for the purposes of an enactment, the distance shall b
 
 (b) by reason of any change in the organisation of any ministry or department or other unit as aforesaid (including the abolition or the amalgamation of any of them or the creation of new ones), is no longer appropriate, shall be construed in relation to that matter as a reference to the ministry or department or, as the case may require, to any other unit of any government in Nigeria for the time being charged with responsibility for the matter.
 
-19. Additional provisions as to interpretation of subsidiary instruments
+## 19. Additional provisions as to interpretation of subsidiary instruments
 
 (1) An expression used in a subsidiary instrument has the same meaning as in the Act conferring power to make the instrument.
 
@@ -398,11 +402,11 @@ In determining a distance for the purposes of an enactment, the distance shall b
 
 Miscellaneous
 
-20. Imperial Acts to be read with necessary modifications
+## 20. Imperial Acts to be read with necessary modifications
 
 Whenever by any Act of the National Assembly, any Act of the National Assembly is extended or applied to Nigeria or to a State, such Act shall be read with such formal alterations as to names, localities, courts, officers, person, moneys, penalties and otherwise as may be necessary to make the same applicable to the circumstances.
 
-21. Citation of Acts
+## 21. Citation of Acts
 
 An Act may be cited−
 
@@ -410,25 +414,25 @@ An Act may be cited−
 
 (b) in the case of any other Act, by the number of the year in which it was passed and its number among the Acts passed in that year, and the mode of citation authorised by this section shall be in addition to any other mode of citation authorised by any other enactment.
 
-22. Printing of enactments with textual amendments
+## 22. Printing of enactments with textual amendments
 
 (1) Where an enactment is amended by the insertion or omission of words or by the substitution of words for other words, then on printing the enactment at any time after the amendment takes effect the person authorised to print the enactment shall, if so directed by the Attorney-General of the Federation, print the enactment as so amended.
 
 (2) A direction under subsection (1) of this section in respect of any amendment shall include provision requiring the printer to indicate, in such a manner as may be specified by the direction, the extent of the amendment and the enactment of which it was made.
 
-23. Deviations in forms
+## 23. Deviations in forms
 
 Where a form is prescribed by an enactment, a form which differs from the prescribed form shall not be invalid for the purposes of the enactment by reason only of the difference if the difference is not in a material particular and is not calculated to mislead.
 
-24. Execution of instruments made by the President
+## 24. Execution of instruments made by the President
 
 Where a power to make an instrument which is conferred on the President by an enactment is exercisable in accordance with the advice of the President or a minister of the Government of the Federation, then without prejudice to the exercise of the power by the President in person, any instrument made in exercise of that power may be executed under the hand of the Secretary to the Government of the Federation (or the Deputy Secretary to the Council of Ministers).
 
-25. Offences under more than one law
+## 25. Offences under more than one law
 
 Where an act constitutes an offence under two or more enactments or under an enactment and at common law, the alleged offender shall be liable to be prosecuted and on conviction punished under anyone of the enactments or, as the case may be, either under the enactment or at common law, but shall not be liable to be punished twice for the same offence.
 
-26. Service by post
+## 26. Service by post
 
 Where an enactment authorised or requires a document to be served by post, whether the word "serve" or some other word is used, then-
 
@@ -442,7 +446,7 @@ Where an enactment authorised or requires a document to be served by post, wheth
 
 (b) where the provisions of paragraph (a) of this section have been satisfied as respects the document, it shall be deemed to have been served at the time at which the envelope would have been delivered in the ordinary course of post unless it is proved that the envelope was not delivered at that time.
 
-27. Special provisions as to certain statutory bodies
+## 27. Special provisions as to certain statutory bodies
 
 (1) Where a body established by an enactment comprises three or more persons, then−
 
@@ -454,7 +458,7 @@ Where an enactment authorised or requires a document to be served by post, wheth
 
 (2) Without prejudice to subsection (1) of this section where a body established by an enactment comprises three or more persons and is empowered to make subsidiary instruments, any such instrument may be executed under the hand of any two of the members thereof as may be authorised by such body generally for that purpose or specially on any particular occasion.
 
-28. Quorum
+## 28. Quorum
 
 Notwithstanding anything contained in any Act or any other enactment, the quorum of any tribunal, commission of inquiry (including any appeal tribunal established for the purpose of hearing any appeal arising therefrom) shall not be less than two (including the chairman):
 
@@ -462,7 +466,7 @@ Provided that the chairman and the member shall be present at every sitting of t
 
 [1987 No. 44.]
 
-29. Acts to be read with necessary modification
+## 29. Acts to be read with necessary modification
 
 Whenever by any Act or Law, any Act is extended or applied to the Federation or a State, such Act shall be read with such formal alterations as to names, localities, courts, offices, person, moneys, penalties or otherwise as may be necessary to make the same applicable to the circumstances.
 
@@ -474,7 +478,7 @@ Where in any Act or Law reference is made to any provision of an Act and that pr
 
 Provisions relating to courts
 
-31. Jurisdiction over offences against Federal laws
+## 31. Jurisdiction over offences against Federal laws
 
 Where jurisdiction is conferred by any Law upon a High Court or a magistrate's court established for a State with respect to−
 
@@ -488,7 +492,7 @@ Where jurisdiction is conferred by any Law upon a High Court or a magistrate's c
 
 [L.N. 47 of 1955.]
 
-32. Law in force with respect to Federal matters
+## 32. Law in force with respect to Federal matters
 
 (1) Subject to the provisions of this section and except in so far as other provision is made by any Federal law, the common law of England and the doctrines of equity, together with the statutes of general application that were in force in England on the 1st day of January, 1900, shall, in so far as they relate to any matter within the legislative competence of the Federal legislature, be in force in Nigeria.
 
@@ -502,21 +506,21 @@ Where jurisdiction is conferred by any Law upon a High Court or a magistrate's c
 
 [L.N. 47 of 1955.)
 
-33. Evidence of signature of fiat or consent of President or public officer
+## 33. Evidence of signature of fiat or consent of President or public officer
 
 Whenever the fiat or consent of the President or of any public officer is necessary before any prosecution of action is commenced, any document purporting to bear the fiat or consent of the President or of the public officer concerned shall be received as prima facie evidence in any proceeding without proof being given that the signature to such fiat or consent is that of the President or the public officer concerned.
 
-34. Ex-officio proceedings not to abate on death
+## 34. Ex-officio proceedings not to abate on death
 
 Any civil or criminal proceedings taken by or against any person by virtue of his office shall not be discontinued or abated by his death, resignation, or absence or removal from office, but may be carried on by or against, as the case may be, the person appointed to perform the duties of the office.
 
-35. Carrying out of certain orders
+## 35. Carrying out of certain orders
 
 Where in any Act or Law power is given to any authority to impose any fine or make any order or give any directions whatever and it is stated that such fine, order or direction shall be imposed, be recoverable or in any manner have effect as if the same were a fine, order or direction, imposed, made or given by a court or by a judicial or other officer, any such court or judicial or other officer having jurisdiction in the place where such fine, order or direction was imposed, made or given, or where the person who was ordered to pay the tine or who is required to obey the order or direction resides or may happen to be, may take the necessary steps to enforce the payment of the fine or the carrying out of the order or direction, as the case may be, in all respects as if the fine, order or direction had in fact been imposed, made or given by such court or judicial or other officer.
 
 [Order 47 of 1951.)
 
-36. Application of fees, fines and forfeitures
+## 36. Application of fees, fines and forfeitures
 
 (1) Where under any Act or Law any person is required to pay any charge or fee for any act or thing done, or document issued, or signature or seal affixed to any document, by any public officer or department, or where any person is adjudged by any court, or other authority duly authorised by law, to pay or forfeit any sum of money, such charge or fee and such sum of money shall be paid into the appropriate Treasury, unless the contrary is otherwise provided; and if any such charge or fee, or if any commission on money received or taken possession of, realised, or otherwise dealt with, is required to be paid to any public office or department, such officer or department receiving the same shall pay it into or account for the same in due course to the appropriate Treasury.
 
@@ -532,7 +536,7 @@ Provided that nothing contained in this section shall affect the rights inter se
 
 [L.N. 131 of 1954.]
 
-37. Interpretation of this Act, etc.
+## 37. Interpretation of this Act, etc.
 
 (1) Without prejudice to the provisions of section 18 of this Act, in this Act the following expressions have the meanings hereby assigned to them respectively, that is to say−
 
@@ -540,19 +544,19 @@ Provided that nothing contained in this section shall affect the rights inter se
 
 "Enactment" means any provision of an Act or subsidiary instrument;
 
-"Subsidiary instrument" means any order, rules, regulations, rules of court or bye- laws made either before or after the commencement of this Act in exercise of powers conferred by an Act.
+"Subsidiary instrument" means any order, rules, regulations, rules of court or bye-laws made either before or after the commencement of this Act in exercise of powers conferred by an Act.
 
 (2) Nothing in this Act shall be construed as purporting to prejudice the provisions of the Constitution of the Federal Republic of Nigeria 1999.
 
 (3) This Act binds the State.
 
-38. Repeals and savings, etc.
+## 38. Repeals and savings, etc.
 
 The enactment specified in the first and second columns of the Schedule to this Act is hereby repealed to the extent shown in the third column of that Schedule.
 
 [Schedule.]
 
-39. Short title
+## 39. Short title
 
 This Act may be cited as the Interpretation Act.
 

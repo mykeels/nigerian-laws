@@ -1,38 +1,28 @@
-# AHMADU BELLO UNIVERSITY (TRANSITIONAL PROVISIONS) ACT
+# Ahmadu Bello University (Transitional Provisions) Act
 
-ARRANGEMENT OF SECTIONS
+CAP. A14 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 Sections
 
 Sections
 
-1
+1. Dissolution of Council
 
-Dissolution of Council
+2. Establishment of Provisional Council
 
-2
+3. Powers of the Provisional Council
 
-Establishment of Provisional Council
+4. Power to Amend Principal Law
 
-3
+5. Modification of Principal Law
 
-Powers of the Provisional Council
+6. Interpretation
 
-4
-
-Power to Amend Principal Law
-
-5
-
-Modification of Principal Law
-
-6
-
-Interpretation
-
-7
-
-Short Title
+7. Short Title
 
 CITATION
 
@@ -46,7 +36,7 @@ COMMENCEMENT: 27th August, 1975
 
 3. Powers of the Provisional Council: (Omitted; see 1993 No.11).
 
-Power to amend the principal Law
+## Power to amend the principal Law
 
 4. The President may by order amend any provision of the principal Law.
 
@@ -60,7 +50,7 @@ Modification of provisions of the principal Law, etc.
 
 (2) All the provisions of the principal Law shall be construed subject to this Act.
 
-Interpretation
+## Interpretation
 
 6. (1) In this Act, unless the context otherwise requires-
 
@@ -74,7 +64,7 @@ Interpretation
 
 "University" means the Ahmadu Bello University.
 
-Short title
+## Short title
 
 7. This Act may be cited as the Ahmadu Bello University (Transitional Provisions) Act.
 
