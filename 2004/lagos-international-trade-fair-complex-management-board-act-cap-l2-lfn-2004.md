@@ -294,65 +294,37 @@ All the two parcels of land known as the Lagos International Trade Fair Complex 
 
 Parcel A – Starting from a concrete pillar marked ––PBG– 560, the co-ordinates of which are 896246.85 feet North and 305125 feet East. The boundaries run in straight lines, the bearing and lengths of which are as follows—
 
-From Bearings Lengths To
-
-PBG 560 174 56’ 543.3’ PBG561
-
-PBG 561 174 56’ 548.0’ PBG562
-
-PBG 562 174 56’ 359.4’ PBG563
-
-PBG 563 174 56’ 1176.1’ PBG564
-
-PBG 564 174 36’ 397.3’ PBG565
-
-PBG 565 174 12’ 518.7’ PBG566
-
-PBG 566 174 56’ 502.2’ PBG567
-
-PBG 567 174 55’ 1047.5’ PBG568
-
-PBG 568 96 53’ 954.1’ PBG984
-
-PBG 984 98 10’ 829.9’ PBG983
-
-PBG 983 98 26’ 829.2’ PBG982
-
-PBG 982 98 20’ 829.7’ PBG981
-
-PBG 981 98 50’ 1102.0’ PBG914
-
-PBG 914 98 50’ 560.5’ PBG913
-
-PBG 913 97 41’ 828.4’ PBG912
-
-PBG 912 00 40’ 223.9’ PBG904
-
-PBG 904 358 55’ 526.8’ PBG905
-
-PBG 905 359 47’ 655.9’ PBG906
-
-PBG 906 359 29’ 1453.9’ PBG907
-
-PBG 907 359 39’ 712.0’ PBG908
-
-PBG 908 359 24’ 1092.4’ PBG96A
-
-PBG 96A 359 31’ 327.9’ PBG96
-
-PBG 96 287 09’ 1201.7’ PBG95
-
-PBG 95 298 09’ 1050.0’ PBG94
-
-PBG 94 285 38’ 640.5 PBG93
-
-PBG 93 278 26’ 1078.7’ PBG92
-
-PBG 92 269 22’ 1075.2 PBG41
-
-PBG 41 263 42’ 1032.7 PBG42
-
-PBG 42 263 10’ 155.9’ PBG560
+| From | Bearings | Lengths | To |
+| --- | --- | --- | --- |
+| PBG 560 | 174 56’ | 543.3’ | PBG561 |
+| PBG 561 | 174 56’ | 548.0’ | PBG562 |
+| PBG 562 | 174 56’ | 359.4’ | PBG563 |
+| PBG 563 | 174 56’ | 1176.1’ | PBG564 |
+| PBG 564 | 174 36’ | 397.3’ | PBG565 |
+| PBG 565 | 174 12’ | 518.7’ | PBG566 |
+| PBG 566 | 174 56’ | 502.2’ | PBG567 |
+| PBG 567 | 174 55’ | 1047.5’ | PBG568 |
+| PBG 568 | 96 53’ | 954.1’ | PBG984 |
+| PBG 984 | 98 10’ | 829.9’ | PBG983 |
+| PBG 983 | 98 26’ | 829.2’ | PBG982 |
+| PBG 982 | 98 20’ | 829.7’ | PBG981 |
+| PBG 981 | 98 50’ | 1102.0’ | PBG914 |
+| PBG 914 | 98 50’ | 560.5’ | PBG913 |
+| PBG 913 | 97 41’ | 828.4’ | PBG912 |
+| PBG 912 | 00 40’ | 223.9’ | PBG904 |
+| PBG 904 | 358 55’ | 526.8’ | PBG905 |
+| PBG 905 | 359 47’ | 655.9’ | PBG906 |
+| PBG 906 | 359 29’ | 1453.9’ | PBG907 |
+| PBG 907 | 359 39’ | 712.0’ | PBG908 |
+| PBG 908 | 359 24’ | 1092.4’ | PBG96A |
+| PBG 96A | 359 31’ | 327.9’ | PBG96 |
+| PBG 96 | 287 09’ | 1201.7’ | PBG95 |
+| PBG 95 | 298 09’ | 1050.0’ | PBG94 |
+| PBG 94 | 285 38’ | 640.5 | PBG93 |
+| PBG 93 | 278 26’ | 1078.7’ | PBG92 |
+| PBG 92 | 269 22’ | 1075.2 | PBG41 |
+| PBG 41 | 263 42’ | 1032.7 | PBG42 |
+| PBG 42 | 263 10’ | 155.9’ | PBG560 |
 
 (the starting point)
 
@@ -360,33 +332,21 @@ All property beacons are concrete pillars, all bearings and lengths are approxim
 
 Parcel B – Starting from a concrete pillar marked PBG 39, the coordinates of which are 896246.85 feet North and 30125 East. The boundaries run in straight lines, the bearings and lengths of which are as follows—
 
-From Bearings Lengths To
-
-PBG 39 89 41’1034.4’ PBG 40
-
-PBG 40 89 21’1120.1’ PBG 77
-
-PBG 77 89 26’1119.6’ PBG 78
-
-PBG 78 105 37’ 659.7’PBG 80
-
-PBG 80 107 45’ 1126.4’ PBG 988
-
-PBG 988 359 30’ 49.5’PBG 980
-
-PBG 980 289 16’ 1089.9’ PBG 979
-
-PBG 979 337 35’ 1380.6’ PBG 986
-
-PBG 986 262 30’ 1200.2PBG 977
-
-PBG 977 262 30’ 1200.2’ PBG 985
-
-PBG 985 262 30’ 1200.2’ PBG 976
-
-PBG 976 174 57’ 149.8’PBG 987
-
-PBG 987 83 16’149.8’PBG 39
+| From | Bearings | Lengths | To |
+| --- | --- | --- | --- |
+| PBG 39 | 89 41’ | 1034.4’ | PBG 40 |
+| PBG 40 | 89 21’ | 1120.1’ | PBG 77 |
+| PBG 77 | 89 26’ | 1119.6’ | PBG 78 |
+| PBG 78 | 105 37’ | 659.7’ | PBG 80 |
+| PBG 80 | 107 45’ | 1126.4’ | PBG 988 |
+| PBG 988 | 359 30’ | 49.5’ | PBG 980 |
+| PBG 980 | 289 16’ | 1089.9’ | PBG 979 |
+| PBG 979 | 337 35’ | 1380.6’ | PBG 986 |
+| PBG 986 | 262 30’ | 1200.2 | PBG 977 |
+| PBG 977 | 262 30’ | 1200.2’ | PBG 985 |
+| PBG 985 | 262 30’ | 1200.2’ | PBG 976 |
+| PBG 976 | 174 57’ | 149.8’ | PBG 987 |
+| PBG 987 | 83 16’ | 149.8’ | PBG 39 |
 
 (the starting point)
 

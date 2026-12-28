@@ -508,275 +508,41 @@ State Level
 
 (b) the local governments shall be equitably represented. Thus, the formula for sharing and distribution of posts among the local government areas shall be as specified below or on the basis of Senatorial districts as appropriate with a percentage range of between 30 and 35. State
 
-No. of LGA
-
-Average per LGA
-
-% range for
-
-Abia
-
-17
-
-5.88
-
-417
-
-Adamawa
-
-21
-
-4.76
-
-417
-
-Akwa Ibom
-
-31
-
-3.23
-
-2/4
-
-Anambra
-
-21
-
-4.76
-
-417
-
-Bauchi
-
-20
-
-5.00
-
-4/6
-
-Baye1sa
-
-8
-
-12.50
-
-10114
-
-Benue
-
-23
-
-4.34
-
-3/5
-
-Borno
-
-27
-
-3.70
-
-2/4
-
-Cross River
-
-18
-
-5.55
-
-417
-
-Delta
-
-25
-
-4.00
-
-3/5
-
-Ebonyi
-
-13
-
-7.69
-
-6/9
-
-Edo
-
-18
-
-5.55
-
-417
-
-Ekiti
-
-16
-
-6.25
-
-517
-
-Enugu
-
-17
-
-5.88
-
-417
-
-Gombe
-
-11
-
-9.10
-
-8110
-
-Imo
-
-27
-
-3.70
-
-2/4
-
-.Jigawa
-
-27
-
-3.70
-
-2/4
-
-Kaduna
-
-23
-
-4.34
-
-3/5
-
-Kano
-
-44
-
-2.27
-
-1/3
-
-Katsina
-
-34
-
-2.29
-
-2/5
-
-Kebbi
-
-21
-
-4.76
-
-417
-
-Kogi
-
-21
-
-4.76
-
-417
-
-Kwara
-
-16
-
-6.25
-
-5/7
-
-Lagos
-
-20
-
-5.00
-
-4/6
-
-Nassarawa
-
-13
-
-7.69
-
-6/9
-
-Niger
-
-25
-
-4.00
-
-3/5
-
-Ogun
-
-20
-
-5.00
-
-4/6
-
-Ondo
-
-18
-
-5.55
-
-4/7
-
-Osun
-
-30
-
-3.33
-
-2/4
-
-Oyo
-
-33
-
-3.03
-
-2/4
-
-Plateau
-
-17
-
-5.88
-
-4/7
-
-Rivers
-
-23
-
-4.34
-
-3/5
-
-Sokoto
-
-23
-
-4.16
-
-3/5
+| | No. of LGA | Average per LGA | % range for |
+| --- | --- | --- | --- |
+| Abia | 17 | 5.88 | 417 |
+| Adamawa | 21 | 4.76 | 417 |
+| Akwa Ibom | 31 | 3.23 | 2/4 |
+| Anambra | 21 | 4.76 | 417 |
+| Bauchi | 20 | 5.00 | 4/6 |
+| Baye1sa | 8 | 12.50 | 10114 |
+| Benue | 23 | 4.34 | 3/5 |
+| Borno | 27 | 3.70 | 2/4 |
+| Cross River | 18 | 5.55 | 417 |
+| Delta | 25 | 4.00 | 3/5 |
+| Ebonyi | 13 | 7.69 | 6/9 |
+| Edo | 18 | 5.55 | 417 |
+| Ekiti | 16 | 6.25 | 517 |
+| Enugu | 17 | 5.88 | 417 |
+| Gombe | 11 | 9.10 | 8110 |
+| Imo | 27 | 3.70 | 2/4 |
+| .Jigawa | 27 | 3.70 | 2/4 |
+| Kaduna | 23 | 4.34 | 3/5 |
+| Kano | 44 | 2.27 | 1/3 |
+| Katsina | 34 | 2.29 | 2/5 |
+| Kebbi | 21 | 4.76 | 417 |
+| Kogi | 21 | 4.76 | 417 |
+| Kwara | 16 | 6.25 | 5/7 |
+| Lagos | 20 | 5.00 | 4/6 |
+| Nassarawa | 13 | 7.69 | 6/9 |
+| Niger | 25 | 4.00 | 3/5 |
+| Ogun | 20 | 5.00 | 4/6 |
+| Ondo | 18 | 5.55 | 4/7 |
+| Osun | 30 | 3.33 | 2/4 |
+| Oyo | 33 | 3.03 | 2/4 |
+| Plateau | 17 | 5.88 | 4/7 |
+| Rivers | 23 | 4.34 | 3/5 |
+| Sokoto | 23 | 4.16 | 3/5 |
 
 ## Reference
 

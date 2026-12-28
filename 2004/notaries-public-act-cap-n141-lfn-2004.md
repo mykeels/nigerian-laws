@@ -202,87 +202,22 @@ So help me God.
 
 Notaries fees of office
 
-N
-
-K
-
-Noting protest on bill or note
-
-5.
-
-25
-
-Extending protest on bills of exchange or promissory notes
-
-7.
-
-50
-
-Should the acceptor or drawer of a bill or note reside out of town, and the notary have to present the bill or note, a further charge for the first mile of
-
-1.
-
-50
-
-And for every additional mile
-
-30
-
-Minuting or noting ship's protest
-
-15.
-
-00
-
-Extending ship's protest
-
-40.
-
-00
-
-Furnishing copy of extended protest
-
-15.
-
-00
-
-Attestation to any document
-
-5.
-
-00
-
-Declaration thereto for each additional declarant
-
-1.
-
-25
-
-Attendance, each
-
-2.
-
-25
-
-Translations
-
-For every folio of 72 words
-
-3.
-
-00
-
-Attestation to translation
-
-5.
-
-00
-
-Translation of common attestation to power for stocks
-
-5.
-
-00
+| | N | K |
+| --- | --- | --- |
+| Noting protest on bill or note | 5. | 25 |
+| Extending protest on bills of exchange or promissory notes | 7. | 50 |
+| Should the acceptor or drawer of a bill or note reside out of town, and the notary have to present the bill or note, a further charge for the first mile of | 1. | 50 |
+| And for every additional mile | | 30 |
+| Minuting or noting ship's protest | 15. | 00 |
+| Extending ship's protest | 40. | 00 |
+| Furnishing copy of extended protest | 15. | 00 |
+| Attestation to any document | 5. | 00 |
+| Declaration thereto for each additional declarant | 1. | 25 |
+| Attendance, each | 2. | 25 |
+| Translations | | |
+| For every folio of 72 words | 3. | 00 |
+| Attestation to translation | 5. | 00 |
+| Translation of common attestation to power for stocks | 5. | 00 |
 
 ## Subsidiary Legislation
 

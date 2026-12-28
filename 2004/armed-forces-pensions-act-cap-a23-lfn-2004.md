@@ -406,257 +406,34 @@ Application of certain existing Regulations
 
 TABLE
 
-Gratuity
-
-Pension
-
-Years of Service
-
-Officers
-
-Other Ranks
-
-Officers
-
-Other Ranks
-
-10
-
-(a) 100%*
-
-100%
-
-11
-
-110%
-
-110%
-
-12
-
-(b) 120%**
-
-120%
-
-13
-
-130%
-
-130%
-
-14
-
-140%
-
-140%
-
-15
-
-100%
-
-100%
-
-40%
-
-16
-
-110%
-
-110%
-
-42%
-
-42%
-
-17
-
-120%
-
-120%
-
-44%
-
-44%
-
-18
-
-130%
-
-130%
-
-46%
-
-46%
-
-19
-
-140%
-
-140%
-
-48%
-
-48%
-
-20
-
-150%
-
-150%
-
-50%
-
-50%
-
-21
-
-160%
-
-160%
-
-52%
-
-52%
-
-22
-
-170%
-
-170%
-
-54%
-
-54%
-
-23
-
-180%
-
-180%
-
-56%
-
-57%
-
-24
-
-190%
-
-190%
-
-58%
-
-58%
-
-25
-
-200%
-
-200%
-
-60%
-
-60%
-
-26
-
-210%
-
-210%
-
-62%
-
-62%
-
-27
-
-220%
-
-220%
-
-64%
-
-64%
-
-28
-
-230%
-
-230%
-
-66%
-
-66%
-
-29
-
-240%
-
-240%
-
-68%
-
-68%
-
-30
-
-250%
-
-250%
-
-70%
-
-70%
-
-31
-
-260%
-
-260%
-
-72%
-
-72%
-
-32
-
-270%
-
-270%
-
-74%
-
-74%
-
-33
-
-280%
-
-280%
-
-76%
-
-76%
-
-34
-
-290%
-
-290%
-
-78%
-
-78%
-
-35
-
-300%
-
-300%
-
-80%
-
-80%
+| Years of Service | Gratuity: Officers | Gratuity: Other Ranks | Pension: Officers | Pension: Other Ranks |
+| --- | --- | --- | --- | --- |
+| 10 | (a) 100%* | 100% | | |
+| 11 | 110% | 110% | | |
+| 12 | (b) 120%** | 120% | | |
+| 13 | 130% | 130% | | |
+| 14 | 140% | 140% | | |
+| 15 | 100% | 100% | 40% | |
+| 16 | 110% | 110% | 42% | 42% |
+| 17 | 120% | 120% | 44% | 44% |
+| 18 | 130% | 130% | 46% | 46% |
+| 19 | 140% | 140% | 48% | 48% |
+| 20 | 150% | 150% | 50% | 50% |
+| 21 | 160% | 160% | 52% | 52% |
+| 22 | 170% | 170% | 54% | 54% |
+| 23 | 180% | 180% | 56% | 57% |
+| 24 | 190% | 190% | 58% | 58% |
+| 25 | 200% | 200% | 60% | 60% |
+| 26 | 210% | 210% | 62% | 62% |
+| 27 | 220% | 220% | 64% | 64% |
+| 28 | 230% | 230% | 66% | 66% |
+| 29 | 240% | 240% | 68% | 68% |
+| 30 | 250% | 250% | 70% | 70% |
+| 31 | 260% | 260% | 72% | 72% |
+| 32 | 270% | 270% | 74% | 74% |
+| 33 | 280% | 280% | 76% | 76% |
+| 34 | 290% | 290% | 78% | 78% |
+| 35 | 300% | 300% | 80% | 80% |
 
 * For ex-servicemen affected by Act No. 13 of 1975
 
@@ -712,229 +489,71 @@ TABLE A
 
 Disability Pensions Payable
 
-Category
-
-Degree of Disablement
-
-Disability Pension Payable
-
-A
-
-Not less than 66 2/3 percent
-
-100 percent of last pay
-
-B
-
-Less than 66 2/3 per cent but not less than 20 per cent
-
-60 per cent of last pay
-
-C
-
-Less than 20 per cent
-
-20 per of last pay subject to a minimum of N30 per month
+| Category | Degree of Disablement | Disability Pension Payable |
+| --- | --- | --- |
+| A | Not less than 66 2/3 percent | 100 percent of last pay |
+| B | Less than 66 2/3 per cent but not less than 20 per cent | 60 per cent of last pay |
+| C | Less than 20 per cent | 20 per of last pay subject to a minimum of N30 per month |
 
 TABLE B Assessment of disablement due to specified injuries and certain other disablements
 
-Description of Injury
-
-AMPUTATION CASES-UPPER LIMBS
-
-Assessment per cent
-
-Loss of both hands or amputation at higher sites
-
-100
-
-Right arm per cent
-
-Left arm per cent
-
-Amputation at shoulder or below shoulder with stump less than 8 inches from tip of acromion
-
-80
-
-70
-
-Amputation from 8 inches from tip of acromion to less than 4 ½ inches below tip of olecranon
-
-70
-
-60
-
-From 4 ½ inches below tip of olecranon
-
-60
-
-50
-
-Loss of thumb
-
-40
-
-30
-
-Loss of three fingers
-
-30
-
-20
-
-Loss of two fingers
-
-20
-
-20
-
-Loss of terminal phalanges right thumb
-
-20
-
-\-
+| Description of Injury: Amputation Cases, Upper Limbs | Assessment per cent | |
+| --- | --- | --- |
+| Loss of both hands or amputation at higher sites | 100 | |
+| | Right arm per cent | Left arm per cent |
+| Amputation at shoulder or below shoulder with stump less than 8 inches from tip of acromion | 80 | 70 |
+| Amputation from 8 inches from tip of acromion to less than 4 ½ inches below tip of olecranon | 70 | 60 |
+| From 4 ½ inches below tip of olecranon | 60 | 50 |
+| Loss of thumb | 40 | 30 |
+| Loss of three fingers | 30 | 20 |
+| Loss of two fingers | 20 | 20 |
+| Loss of terminal phalanges right thumb | 20 | \- |
 
 In the case of a left-handed person certified to be such, the degree of disablement appropriate to an injury specified above affecting the left arm, hand, etc., shall be that indicated above as appropriate to an injury affecting the right arm, etc., and vice versa.
 
 The loss of thumb and four fingers of a hand has the same assessment as the loss of that hand.
 
-AMPUTATION CASES — LOWER LIMBS
+| Amputation Cases: Lower Limbs | Assessment per cent |
+| --- | --- |
+| Double amputation, through thigh or through thigh on one side and loss of other foot, or double amputation below thigh to 4 inches below knees | 100 |
+| Double amputation through leg lower than 4 inches below knee | 100 |
+| Amputation of one leg lower than 4 inches below knees and loss of other foot | 100 |
+| Modified Syme amputation, both feet | 100 |
+| Amputation at hip or below hip with stump not exceeding 5 inches in length measured from tip of great trochanter | 80 |
+| Amputation of leg below hip with stump exceeding 5 inches in length measured from tip of great trochanter but not beyond middle thigh | 70 |
+| Below middle thigh 4 inches below knee | 70 |
+| Below knee with stump exceeding 4 inches | 40 |
+| Modified Syme amputation, one foot | 30 |
+| Loss of toes of both feet proximal to the proximal interphalangeal joint | 30 |
+| Loss of all toes of one foot proximal to the interphalangeal joint | 20 |
+| Loss of all toes of both feet distal to the proximal interphalangeal joint | 20 |
 
-Double amputation, through thigh or through thigh on one side and loss of other foot, or double amputation below thigh to 4 inches below knees……………………………………………………………………………………
+| Other Specific Injuries | Assessment per cent |
+| --- | --- |
+| Loss of one eye, the other being normal | 40 |
+| Loss of vision of one eye, the other being normal | 30 |
+| Loss of Sight | 100 |
+| Loss of hand and a foot | 100 |
 
-Double amputation through leg lower than 4 inches below knee……….
-
-Amputation of one leg lower than 4 inches below knees and loss of other foot
-
-Modified Syme amputation, both feet………………………………………………….
-
-Amputation at hip or below hip with stump not exceeding 5 inches in length measured from tip of great trochanter………………………………….
-
-Amputation of leg below hip with stump exceeding 5 inches in length measured from tip of great trochanter but not beyond middle thigh
-
-Below middle thigh 4 inches below knee………………………………………….….
-
-.
-
-Below knee with stump exceeding 4 inches…………………………………………
-
-Modified Syme amputation, one foot……………………………………………………
-
-Loss of toes of both feet proximal to the proximal interphalangeal joint
-
-Loss of all toes of one foot proximal to the interphalangeal joint
-
-Loss of all toes of both feet distal to the proximal interphalangeal joint…………………………………………………………………………………………………..
-
-100
-
-100
-
-100
-
-100
-
-80
-
-70
-
-70
-
-40
-
-30
-
-30
-
-20
-
-20
-
-OTHER SPECIFIC INJURIES
-
-Assessment per cent
-
-Loss of one eye, the other being normal……………………………………………..
-
-Loss of vision of one eye, the other being normal………………………………
-
-Loss of Sight………………………………………………………………………………………..
-
-Loss of hand and a foot……………………………………………………………………..
-
-40
-
-30
-
-100
-
-100
-
-OTHER DISABLEMENTS
-
-Very severe facial disfigurement
-
-100
-
-Absolute deafness
-
-100
+| Other Disablements | Assessment per cent |
+| --- | --- |
+| Very severe facial disfigurement | 100 |
+| Absolute deafness | 100 |
 
 THIRD SCHEDULE: [Section 17 (2).]
 
 Enactments Repealed
 
-Enactment
-
-Chapter or No.
-
-1
-
-Military Pensions Act
-
-Cap 119
-
-2
-
-War Pensions Act
-
-Cap 212
-
-3
-
-Military Pensions (Amendment) Act1958
-
-No. 47 of 1958
-
-4
-
-Military Pensions (Amendment) Act1960
-
-No. 38 of 1960
-
-5
-
-Pensions and Gratuities (War Service) Act 1969
-
-No. 49 of 1969
-
-6
-
-Military Pensions (Amendment) Act 1972
-
-No. 18 of 1972
-
-7
-
-Military Pensions (Amendment) Act 1975
-
-No.13 of 1975
-
-8
-
-Military Pensions (Disability Provisions) Act 1976
-
-No. 2 of 1976
+| | Enactment | Chapter or No. |
+| --- | --- | --- |
+| 1 | Military Pensions Act | Cap 119 |
+| 2 | War Pensions Act | Cap 212 |
+| 3 | Military Pensions (Amendment) Act1958 | No. 47 of 1958 |
+| 4 | Military Pensions (Amendment) Act1960 | No. 38 of 1960 |
+| 5 | Pensions and Gratuities (War Service) Act 1969 | No. 49 of 1969 |
+| 6 | Military Pensions (Amendment) Act 1972 | No. 18 of 1972 |
+| 7 | Military Pensions (Amendment) Act 1975 | No.13 of 1975 |
+| 8 | Military Pensions (Disability Provisions) Act 1976 | No. 2 of 1976 |
 
 ## Subsidiary Legislation
 

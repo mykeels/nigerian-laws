@@ -898,13 +898,12 @@ Linear measures
 
 Measures of—
 
-20 metres 1 metre
-
-10 metres 1 decimetre
-
-metres 1 centimetre
-
-metres
+| | |
+| --- | --- |
+| 20 metres | 1 metre |
+| 10 metres | 1 decimetre |
+| metres 1 centimetre | |
+| metres | |
 
 ### PART II
 
@@ -926,21 +925,16 @@ Measures of—
 
 any multiple of 10 litres
 
-10 litres 100 millilitres
-
-5 litres 50 millilitres
-
-2½ litres 25 millilitres
-
-2 litres 20 millilitres
-
-1 litre10 millilitres
-
-500 millilitres5 millilitres
-
-250 millilitres2 millilitres
-
-200 millilitres1 millilitre
+| | |
+| --- | --- |
+| 10 litres | 100 millilitres |
+| 5 litres | 50 millilitres |
+| 2½ litres | 25 millilitres |
+| 2 litres | 20 millilitres |
+| 1 litre | 10 millilitres |
+| 500 millilitres | 5 millilitres |
+| 250 millilitres | 2 millilitres |
+| 200 millilitres | 1 millilitre |
 
 ### PART V
 
@@ -948,33 +942,22 @@ Weights
 
 Weights of—
 
-20 kilogrammes 2 grammes
-
-10 kilogrammes 1 gramme
-
-5 kilogrammes 500 milligrammes
-
-2 kilogrammes 400 milligrammes
-
-1 kilogramme 300 milligrammes
-
-500 grammes 200 milligrammes
-
-200 grammes 100 milligrammes
-
-100 grammes 50 milligrammes
-
-50 grammes 20 milligrammes
-
-20 grammes 10 milligrammes
-
-10 grammes 5 milligrammes
-
-5 grammes 2 milligrammes
-
-4 grammes 1 milligramme
-
-3 grammes
+| | |
+| --- | --- |
+| 20 kilogrammes | 2 grammes |
+| 10 kilogrammes | 1 gramme |
+| 5 kilogrammes | 500 milligrammes |
+| 2 kilogrammes | 400 milligrammes |
+| 1 kilogramme | 300 milligrammes |
+| 500 grammes | 200 milligrammes |
+| 200 grammes | 100 milligrammes |
+| 100 grammes | 50 milligrammes |
+| 50 grammes | 20 milligrammes |
+| 20 grammes | 10 milligrammes |
+| 10 grammes | 5 milligrammes |
+| 5 grammes | 2 milligrammes |
+| 4 grammes | 1 milligramme |
+| 3 grammes | |
 
 ## Fourth Schedule
 
@@ -1002,171 +985,89 @@ TABLE OF FEES (In Naira and Kobo)
 
 [21st July, 1992] [Commencement.]
 
-N: k
-
-A. Measures of length
-
-(i) Not exceeding 3 metres, each measure -10.00
-
-(ii) Above 3 metres, but not exceeding 25 metres, each measure - 25.00
-
-(iii) Above 25 metres - 100.00
-
-B. Measures of capacity
-
-(i) Not exceeding 5 litres, each measure - 10.00
-
-(ii) Above 5 litres for the first 5 litres - 10.00
-
-For each additional 5 litres - 5.00
-
-(iii) Storage tanks not exceeding 1,000 hectolitres - 1,000.00
-
-(iv) Above 1,000 hectolitres, for the first 1,000 hectolitres - 1,000.00
-
-For each additional 1,000 hectolitres - 250.00
-
-C. Weights
-
-(i) Not exceeding 2 kg, each weight 10.00
-
-(ii) Above 2 kg, each weight 20.00
-
-(iii) Carat metric and rider weights, each weight 20.00
-
-D. Weighing machines/instruments
-
-(i) All types except instruments specified in D (ii) and (iii) below—
-
-(a) Not exceeding 10 kg - 100.00
-
-(b) Above 10 kg but not exceeding 100 kg - 15.00
-
-(c) Above 100 kg but not exceeding 250 kg - 200.00
-
-(d) Above 250 kg but not exceeding 500 kg - 500.00
-
-(e) Above 500 kg but not exceeding 1 tonne - 750.00
-
-(f) Above 1 tonne first 1 tonne - 750.00
-
-Every additional house 250.00
-
-(ii) Automatic weighing machines and totalising machines
-
-(a) Not exceeding 10 kg - 100.00
-
-(b) Exceeding 10 kg - 250.00
-
-(iii) (a) Egg grading machines, each unit - 100.00
-
-(b) Each egg poise 20.00
-
-(iv) Balance of precision and analytical balance, each balance 250.00
-
-E. Measuring instruments used for the measurement of liquid fuel and lubricating oil, liquor and soft drinks
-
-(i) Piston type each instrument 50.00
-
-(ii) Container type (including batteries or can or barrel fillers:—
-
-(a) Each container of capacity not exceeding 20 litres - 50.00
-
-(b) Each container of capacity above 20 litres 100.00
-
-(iii) Flow meter type:—
-
-Each instrument - 100.00
-
-(iv) Dispensers other than E (i) – (iii) above - 50.00
-
-(v) Volumetric fillers - 75.00
-
-(vi) Calibrated tanks and tank wagons with or without meter:—
-
-(a) Each unit or compartment, of capacity not exceeding - 1,500 litres
-
-500.00
-
-(b) Each calibrated unit or compartment above 1,500 litres
-
-First 1,500 litres - - 500.00
-
-For every additional 500 litres - 250.00
-
-(c) Bulk metre, each unit - 500.00
-
-F. Approval of Pattern
-
-(i) Flow metre pumps:
-
-(a) Each instrument - 5000.00
-
-(b) Each component - 1000.00
-
-(ii) Weighing instruments:
-
-(a) Each instrument not exceeding 250 kg - 1000.00
-
-(b) Each instrument above 250 kg - 5000.00
-
-(iii) Measuring instruments other than F (i)and (ii) above - 2500.00
-
-(iv) Modification of approved pattern - Half the prescribed fee for each instrument.
-
-(v) Renewal of approved pattern - Half the prescribed fee for such instrument
-
-(vi) Calibration for other special measure/measuring instruments
-
-Half the prescribed fee for each instrument
-
-G.
-
-(i) Vehicles or measure used for the carriage for sale of sand, gravel, shingle, clinker of any description, granite and other chippings and other materials commonly used in building, civil engineering industries as a hardcore or aggregate - 500.00
-
-(ii) Vending machines - 250.00
-
-(iii) Taximeters - 250.00
-
-(iv) Water meters - 100.00
-
-(v) Electricity meters - 100.00
-
-(vi) Standards and equipment under section 5 of the Weights and Measures Act (Cap. W3) - 250.00
-
-H. Adjusting Fees
-
-(i) Weights:
-
-(a) Weights of 5 kg and above, each weight - 10.00
-
-(b) Weights below 5 kg, each weight - 5.00
-
-(ii) Measures of capacity:
-
-(a) Not exceeding one litre, each measure - 5.50
-
-(b) Above 5 litres - 10.00
-
-(iii) Weighing instruments:
-
-(a) Balancing each instrument - 20.50
-
-(b) Adjustment of sliding poise weights, each poise weight - 50.00
-
-(c) Adjusting poise weights, each poise weight - 25.00
-
-(d) Fitting of stamping plug or seal - 20.00
-
-(iv) Measuring instruments used for the measurement of liquid fuel, lubricating, oil, liquor and other liquids:
-
-Adjustment of measure delivered,
-
-each instrument - 25.00
-
-Clocking machine - 500.00
-
-Gaming machine - 500.00
+| | N: k |
+| --- | --- |
+| A. Measures of length | |
+| (i) Not exceeding 3 metres, each measure | 10.00 |
+| (ii) Above 3 metres, but not exceeding 25 metres, each measure | 25.00 |
+| (iii) Above 25 metres | 100.00 |
+| B. Measures of capacity | |
+| (i) Not exceeding 5 litres, each measure | 10.00 |
+| (ii) Above 5 litres for the first 5 litres | 10.00 |
+| For each additional 5 litres | 5.00 |
+| (iii) Storage tanks not exceeding 1,000 hectolitres | 1,000.00 |
+| (iv) Above 1,000 hectolitres, for the first 1,000 hectolitres | 1,000.00 |
+| For each additional 1,000 hectolitres | 250.00 |
+| C. Weights | |
+| (i) Not exceeding 2 kg, each weight | 10.00 |
+| (ii) Above 2 kg, each weight | 20.00 |
+| (iii) Carat metric and rider weights, each weight | 20.00 |
+| D. Weighing machines/instruments | |
+| (i) All types except instruments specified in D (ii) and (iii) below— | |
+| (a) Not exceeding 10 kg | 100.00 |
+| (b) Above 10 kg but not exceeding 100 kg | 15.00 |
+| (c) Above 100 kg but not exceeding 250 kg | 200.00 |
+| (d) Above 250 kg but not exceeding 500 kg | 500.00 |
+| (e) Above 500 kg but not exceeding 1 tonne | 750.00 |
+| (f) Above 1 tonne first 1 tonne | 750.00 |
+| Every additional house | 250.00 |
+| (ii) Automatic weighing machines and totalising machines | |
+| (a) Not exceeding 10 kg | 100.00 |
+| (b) Exceeding 10 kg | 250.00 |
+| (iii) (a) Egg grading machines, each unit | 100.00 |
+| (b) Each egg poise | 20.00 |
+| (iv) Balance of precision and analytical balance, each balance | 250.00 |
+| E. Measuring instruments used for the measurement of liquid fuel and lubricating oil, liquor and soft drinks | |
+| (i) Piston type each instrument | 50.00 |
+| (ii) Container type (including batteries or can or barrel fillers:— | |
+| (a) Each container of capacity not exceeding 20 litres | 50.00 |
+| (b) Each container of capacity above 20 litres | 100.00 |
+| (iii) Flow meter type:— | |
+| Each instrument | 100.00 |
+| (iv) Dispensers other than E (i) – (iii) above | 50.00 |
+| (v) Volumetric fillers | 75.00 |
+| (vi) Calibrated tanks and tank wagons with or without meter:— | |
+| (a) Each unit or compartment, of capacity not exceeding - 1,500 litres | 500.00 |
+| (b) Each calibrated unit or compartment above 1,500 litres | |
+| First 1,500 litres | 500.00 |
+| For every additional 500 litres | 250.00 |
+| (c) Bulk metre, each unit | 500.00 |
+| F. Approval of Pattern | |
+| (i) Flow metre pumps: | |
+| (a) Each instrument | 5000.00 |
+| (b) Each component | 1000.00 |
+| (ii) Weighing instruments: | |
+| (a) Each instrument not exceeding 250 kg | 1000.00 |
+| (b) Each instrument above 250 kg | 5000.00 |
+| (iii) Measuring instruments other than F (i)and (ii) above | 2500.00 |
+| (iv) Modification of approved pattern - Half the prescribed fee for each instrument. | |
+| (v) Renewal of approved pattern - Half the prescribed fee for such instrument | |
+| (vi) Calibration for other special measure/measuring instruments | |
+| Half the prescribed fee for each instrument | |
+| G. | |
+| (i) Vehicles or measure used for the carriage for sale of sand, gravel, shingle, clinker of any description, granite and other chippings and other materials commonly used in building, civil engineering industries as a hardcore or aggregate | 500.00 |
+| (ii) Vending machines | 250.00 |
+| (iii) Taximeters | 250.00 |
+| (iv) Water meters | 100.00 |
+| (v) Electricity meters | 100.00 |
+| (vi) Standards and equipment under section 5 of the Weights and Measures Act (Cap. W3) | 250.00 |
+| H. Adjusting Fees | |
+| (i) Weights: | |
+| (a) Weights of 5 kg and above, each weight | 10.00 |
+| (b) Weights below 5 kg, each weight | 5.00 |
+| (ii) Measures of capacity: | |
+| (a) Not exceeding one litre, each measure | 5.50 |
+| (b) Above 5 litres | 10.00 |
+| (iii) Weighing instruments: | |
+| (a) Balancing each instrument | 20.50 |
+| (b) Adjustment of sliding poise weights, each poise weight | 50.00 |
+| (c) Adjusting poise weights, each poise weight | 25.00 |
+| (d) Fitting of stamping plug or seal | 20.00 |
+| (iv) Measuring instruments used for the measurement of liquid fuel, lubricating, oil, liquor and other liquids: | |
+| Adjustment of measure delivered, | |
+| each instrument | 25.00 |
+| Clocking machine | 500.00 |
+| Gaming machine | 500.00 |
 
 ## Sixth Schedule
 
@@ -1178,97 +1079,74 @@ DEFINITIONS OF UNITS OF MEASUREMENT OF IMPERIAL UNITS
 
 Measurement of length
 
-Mile - 1,760 yards
-
-Furlong - 220 yards
-
-Chain - 22 yards
-
-Yard - 0.9144 metre
-
-Foot - 1/3 yard
-
-Inch - 1/36 yard
+| Unit | |
+| --- | --- |
+| Mile | 1,760 yards |
+| Furlong | 220 yards |
+| Chain | 22 yards |
+| Yard | 0.9144 metre |
+| Foot | 1/3 yard |
+| Inch | 1/36 yard |
 
 ### PART II
 
 Measurement of area
 
-Square mile - 640 acres
-
-Acre - 4,840 square yards
-
-Rood - 1,210 square yards
-
-Square Yard - a superficial area equal to that of a square each side of which measures one yard
-
-Square foot - 1/9 square yard
-
-Square inch - 1/144 square foot
+| Unit | |
+| --- | --- |
+| Square mile | 640 acres |
+| Acre | 4,840 square yards |
+| Rood | 1,210 square yards |
+| Square Yard | a superficial area equal to that of a square each side of which measures one yard |
+| Square foot | 1/9 square yard |
+| Square inch | 1/144 square foot |
 
 ### PART III
 
 Measurement of volume
 
-Cubic yard a volume equal to that of a cube, each edge of which measures one yard
-
-Cubic foot 1/27 cubic yard
-
-Cubic inch 1/1,728 cubic foot
+| Unit | |
+| --- | --- |
+| Cubic yard | a volume equal to that of a cube, each edge of which measures one yard |
+| Cubic foot | 1/27 cubic yard |
+| Cubic inch | 1/1,728 cubic foot |
 
 ### PART IV
 
 Measurement of capacity
 
-Bushel 8 gallons
-
-Peck 2 gallons
-
-Gallon the space occupied by 10 pounds weight of distilled water of density 0.998859 gramme per milliliter weighed in air of density 0.001217 gramme per millilitre against weights of density 8.136 grammes per milliliter
-
-Quart ¼ gallon
-
-Pint ½ quart
-
-Gill ¼ pint
-
-Fluid ounce 1/20 pint
-
-Fluid drachm 1/8 fluid ounce
-
-Minim 1/60 fluid ounce
+| Unit | |
+| --- | --- |
+| Bushel | 8 gallons |
+| Peck | 2 gallons |
+| Gallon | the space occupied by 10 pounds weight of distilled water of density 0.998859 gramme per milliliter weighed in air of density 0.001217 gramme per millilitre against weights of density 8.136 grammes per milliliter |
+| Quart | ¼ gallon |
+| Pint | ½ quart |
+| Gill | ¼ pint |
+| Fluid ounce | 1/20 pint |
+| Fluid drachm | 1/8 fluid ounce |
+| Minim | 1/60 fluid ounce |
 
 ### PART V
 
 Measurement of mass or weight
 
-Ton 2,240 pounds
-
-Hundred weight 112 pounds
-
-Central 100 pounds
-
-Quarter 28 pounds
-
-Stone 14 pounds
-
-Pound 0.4539237 kilogramme
-
-Ounce 1/16 pound
-
-Dram 1/16 ounce
-
-Grain 1/7,000 pound
-
-Ounce troy 480 grains
-
-Pennyweight 24 grains
-
-Ounce apothecaries 480 grains
-
-Drachm 1/8 ounce apothecaries
-
-Scruple 1/3 drachm
+| Unit | |
+| --- | --- |
+| Ton | 2,240 pounds |
+| Hundred weight | 112 pounds |
+| Central | 100 pounds |
+| Quarter | 28 pounds |
+| Stone | 14 pounds |
+| Pound | 0.4539237 kilogramme |
+| Ounce | 1/16 pound |
+| Dram | 1/16 ounce |
+| Grain | 1/7,000 pound |
+| Ounce troy | 480 grains |
+| Pennyweight | 24 grains |
+| Ounce apothecaries | 480 grains |
+| Drachm | 1/8 ounce apothecaries |
+| Scruple | 1/3 drachm |
 
 ## Seventh Schedule
 
@@ -1282,21 +1160,16 @@ Linear measures
 
 Measures of—
 
-100 feet 5 feet
-
-66 feet 4 feet
-
-50 feet 1 yard
-
-33 feet 2 feet
-
-20 feet 1 foot
-
-10 feet 6 inches
-
-8 feet 1 inch
-
-6 feet
+| | |
+| --- | --- |
+| 100 feet | 5 feet |
+| 66 feet | 4 feet |
+| 50 feet | 1 yard |
+| 33 feet | 2 feet |
+| 20 feet | 1 foot |
+| 10 feet | 6 inches |
+| 8 feet | 1 inch |
+| 6 feet | |
 
 ### PART II
 
@@ -1318,21 +1191,16 @@ Capacity measures
 
 any multiple of 1 gallon
 
-1 gallon 1 gill
-
-½ gallon 4 fluid ounces
-
-1 quart ½ gill
-
-1 pint 2/5 gill
-
-½ pint 1/3 gill
-
-8 fluid ounces ¼ gill
-
-1/3 pint 1/5 gill
-
-6 fluid ounces 1/6 gill
+| | |
+| --- | --- |
+| 1 gallon | 1 gill |
+| ½ gallon | 4 fluid ounces |
+| 1 quart | ½ gill |
+| 1 pint | 2/5 gill |
+| ½ pint | 1/3 gill |
+| 8 fluid ounces | ¼ gill |
+| 1/3 pint | 1/5 gill |
+| 6 fluid ounces | 1/6 gill |
 
 2. Measures of—
 
@@ -1344,11 +1212,11 @@ any multiple of 1 gallon
 
 3. Measures of—
 
-4 fluid drachms 30 minims
-
-2 fluid drachms 10 minims
-
-1 fluid drachm
+| | |
+| --- | --- |
+| 4 fluid drachms | 30 minims |
+| 2 fluid drachms | 10 minims |
+| 1 fluid drachm | |
 
 ## Eighth Schedule
 
@@ -1356,105 +1224,57 @@ STANDARD METRIC QUANTITIES FOR PRE-PACKED GOODS
 
 [Sections 2 (4) and 52 (1).]
 
-Description of goods Quantity, when packed in rigid primary containers of glass, plastic, or metal Quantity, when packed in containers other than those specified in the second column (1) (2) (3)
-
-1. Bacon and sausages 100g., 200g., 300g., 400g., 500g., 1kg., thereafter by steps of 500g. 100g., 200g., 250g., 300g., 350g., 400g. 500g., 1kg., thereafter by steps of 500g.
-
-2. Barley — 100g., 250g., 500g., 1kg., thereafter by steps of 1kg. to 50kg., 80 kg.
-
-3. Beans and peas — 250g., 500g., 1kg., thereafter by steps of 1kg. To 10kg., 90kg.
-
-4. Beer 20cl, 50cl, 60cl —
-
-5. Biscuits 100g., 150g., 200g., 300g., 400g., 500g., 1kg., thereafter by steps of 500g. 100g., 200g., 300g., 400g., 500g., 1kg., thereafter by steps of 500g.
-
-6. Bread — 225g. and multiples thereof.
-
-7. Butter 100g., 200g., 227g., 300g., 500g, 1kg., thereafter by steps of 1kg. 250g., 500g., 1kg.
-
-8. Cassava and Yam Flour — 500g., 1kg., 2kg., 3kg., 4kg., 5kg., 60kg.
-
-9. Cement 50kg.
-
-10. Cocapowder 100g., thereafter in steps of 100g. up to 1kg., thereafter by steps of 1kg. 100g., 250g., 500g., 1kg., thereafter by steps of 1kg.
-
-11. Coffee,tea (other than tea in chests), chicory mixture 100g., 200g., 250g., 500g., 1kg., thereafter by steps of 250g. 100g., 250g., 500g., 1kg., thereafter by steps of 1kg.
-
-12. Custard Powder 100g., 250g., 300g., 500g., thereafter by steps of 250g. up to 2kg., thereafter by steps of 1kg. 100g., 250g., 500g., 1kg., thereafter by steps of 1kg., 30kg.
-
-13. Cream(Edible) 100ml., thereafter by steps of 100ml., to 1 litre, 2kg., 4kg., 8kg., 18kg. 100ml., thereafter by steps of 100ml., to 1 litre.
-
-14. Cream (Cosmetics) 100g., thereafter in steps of 25g. —
-
-15. Edible Oil 100ml., thereafter by steps of 100ml. to 1 litre, thereafter in steps of 1 litre to 5 litres. 2kg., 4kg., 8kg., 18kg., 40kg. 100ml. thereafter by steps of 100ml. to 1 litre.
-
-16. Flourof oats, rice, beans, soya beans, rye self-raising flour 100g., 250g., 500g., 1kg., thereafter by steps of 1g. 100g., 250g., 1kg.
-
-17. Food drinks (e.g. Ovaltine, Bournvita) 100g., 225g., 450g., 900g., 2,250g. —
-
-18. Liquid fuel 250ml., 500ml., 1 litre to 20 litres in steps of 1 litre, then by steps of 5 litres to 100 litres, thereafter by steps of 10 litres. —
-
-19. Liquidfungicides and insecticides 250ml., 500ml., 1 litre, thereafter by steps of 1 litre. 250ml., 500 ml., 1 litre, thereafter by steps of 1 litre.
-
-20. Liquidpolish 100ml., then by steps of 100ml., to 500ml., 1 litre, thereafter by steps of 1 litre. 100ml., then by steps of 100ml., to 500ml., 1 litre, thereafter by steps of 1 litre.
-
-21. Liquid soap, liquid detergent (not exceeding 5 litres) 100ml., then by steps of 100ml., to 1 litre, thereafter by steps of 1 litre. 100ml., then by steps of 100ml., to 500ml., 1 litre, thereafter by steps of 1 liter.
-
-22. Livestock Feeds — 50kg.
-
-23. Lubricating oil excluding greases (exceeding 200 ml. not exceeding 20 litres) 250ml., 500ml., 1 litre, thereafter by steps of 1 litre to 20 litres. 250ml., 500ml.
-
-24. Maize flour — 1kg., thereafter by steps of 1kg., to 10kg., 20kg., 50kg., 90kg.
-
-25. Maize grain — 1kg. thereafter by steps of 1kg., to 10kg. 20kg., 50kg., 90kg.
-
-26. Maize bran — 50kg. thereafter by steps of 5kg.
-
-27. Margarine,mixture of butter and margarine and tomato products 100g. By steps of 25g. to 1kg. thereafter by steps of 250g. up to 5kg. 100g., 250g., 1kg.
-
-28. Milk(not exceeding 5 litres) excluding evaporated or condensed milk 200ml., 250ml., 500ml., 1 litre, thereafter by steps of litre, except tinned milk in 100ml., 200ml., 300ml., 400ml, 500ml.
-
-29. Milk powder including milk food and milk food substitutes for feeding infants 200g., 250g., 450g., 500g., 1kg., thereafter by steps of 1kg. 100g., 250g., 500g., 1kg., thereafter by steps of 1kg.
-
-30. Millet — 80kg.
-
-31. Paint and distemper 125ml., 250ml., 500ml., 1 litre, 2 litres, 4 litres, 20 litres, 500g., 1kg., 3kg., 6kg., 10kg., 25kg., 50kg. 500g., 1kg.
-
-32. Rice — 250g., 500g., 1kg., 3kg., 4kg., 5kg., 10kg., 20kg., 50kg., 100kg.
-
-33. Rice bran — 50kg., thereafter by steps of 5kg.
-
-34. Rice paddy — 75kg.
-
-35. Salt 100g., 250g., 500g., 1kg., 2kg. 100g., 250g., 500., 1kg., 2kg., 20kg., 25kg., 40kg., 50kg., 100kg.
-
-36. Soaps(including detergent powder and scourer) — 100g., 150g., 200g., 250g., 300g., 400g., 500g., 800g., 1kg., 1.25kg., 1.5kg., 2kg., 2.25kg.
-
-37. Soft drinks and mineral water 10cl., thereafter by steps of 1cl., to 1 litre. —
-
-38. Shoe polish 15ml., 30ml., 40ml., 100ml. —
-
-39. Solid polish (other than shoe polish) 100g., then by steps of 100g., to 1kg., thereafter by steps of 1kg. —
-
-40. Spices100g., 200g., 300g., 400g., 500g., 1kg., thereafter by steps of 1kg. 100g., 200g., 300g., 400g., 500g., 1kg., thereafter by steps of 1kg.
-
-41. Squashes and fruit juices 10cl. thereafter by steps of 1cl. to 1 litre.
-
-42. Stout 30cl., 60cl. —
-
-43. Sweets(Sugar confectionery ., 250g., 500g., 1kg., thereafter by steps of 1kg. 100g., 250g., 500g., 1kg., thereafter by steps of 1kg.
-
-44. Sugar — 100g., 250g., 500g., 1kg., thereafter by steps of 1kg., to 10kg., 50kg., 100kg.
-
-45. Sunflower seed — 40g.
-
-46. Toilet paper — 200, 300 sheets per roll, 140 to 100 sq. cm per sheet.
-
-47. Tomato Products – see item 27
-
-48. Wheat flour and wheat grain — 250g., 500g., 1kg., thereafter by steps of 1kg., to 10kg., 20kg., 50kg., 90kg.
-
-49. Yeast 100g., 500g., 1kg., 2.5kg., 25kg. —
+| Description of goods (1) | Quantity, when packed in rigid primary containers of glass, plastic, or metal (2) | Quantity, when packed in containers other than those specified in the second column (3) |
+| --- | --- | --- |
+| 1. Bacon and sausages | 100g., 200g., 300g., 400g., 500g., 1kg., thereafter by steps of 500g. | 100g., 200g., 250g., 300g., 350g., 400g. 500g., 1kg., thereafter by steps of 500g. |
+| 2. Barley | — | 100g., 250g., 500g., 1kg., thereafter by steps of 1kg. to 50kg., 80 kg. |
+| 3. Beans and peas | — | 250g., 500g., 1kg., thereafter by steps of 1kg. To 10kg., 90kg. |
+| 4. Beer | 20cl, 50cl, 60cl | — |
+| 5. Biscuits | 100g., 150g., 200g., 300g., 400g., 500g., 1kg., thereafter by steps of 500g. | 100g., 200g., 300g., 400g., 500g., 1kg., thereafter by steps of 500g. |
+| 6. Bread | — | 225g. and multiples thereof. |
+| 7. Butter | 100g., 200g., 227g., 300g., 500g, 1kg., thereafter by steps of 1kg. | 250g., 500g., 1kg. |
+| 8. Cassava and Yam Flour | — | 500g., 1kg., 2kg., 3kg., 4kg., 5kg., 60kg. |
+| 9. Cement 50kg. | | |
+| 10. Cocapowder | 100g., thereafter in steps of 100g. up to 1kg., thereafter by steps of 1kg. | 100g., 250g., 500g., 1kg., thereafter by steps of 1kg. |
+| 11. Coffee,tea (other than tea in chests), chicory mixture | 100g., 200g., 250g., 500g., 1kg., thereafter by steps of 250g. | 100g., 250g., 500g., 1kg., thereafter by steps of 1kg. |
+| 12. Custard Powder | 100g., 250g., 300g., 500g., thereafter by steps of 250g. up to 2kg., thereafter by steps of 1kg. | 100g., 250g., 500g., 1kg., thereafter by steps of 1kg., 30kg. |
+| 13. Cream(Edible) | 100ml., thereafter by steps of 100ml., to 1 litre, 2kg., 4kg., 8kg., 18kg. | 100ml., thereafter by steps of 100ml., to 1 litre. |
+| 14. Cream (Cosmetics) | 100g., thereafter in steps of 25g. | — |
+| 15. Edible Oil | 100ml., thereafter by steps of 100ml. to 1 litre, thereafter in steps of 1 litre to 5 litres. 2kg., 4kg., 8kg., 18kg., 40kg. | 100ml. thereafter by steps of 100ml. to 1 litre. |
+| 16. Flourof oats, rice, beans, soya beans, rye self-raising flour | 100g., 250g., 500g., 1kg., thereafter by steps of 1g. | 100g., 250g., 1kg. |
+| 17. Food drinks (e.g. Ovaltine, Bournvita) | 100g., 225g., 450g., 900g., 2,250g. | — |
+| 18. Liquid fuel | 250ml., 500ml., 1 litre to 20 litres in steps of 1 litre, then by steps of 5 litres to 100 litres, thereafter by steps of 10 litres. | — |
+| 19. Liquidfungicides and insecticides | 250ml., 500ml., 1 litre, thereafter by steps of 1 litre. | 250ml., 500 ml., 1 litre, thereafter by steps of 1 litre. |
+| 20. Liquidpolish | 100ml., then by steps of 100ml., to 500ml., 1 litre, thereafter by steps of 1 litre. | 100ml., then by steps of 100ml., to 500ml., 1 litre, thereafter by steps of 1 litre. |
+| 21. Liquid soap, liquid detergent (not exceeding 5 litres) | 100ml., then by steps of 100ml., to 1 litre, thereafter by steps of 1 litre. | 100ml., then by steps of 100ml., to 500ml., 1 litre, thereafter by steps of 1 liter. |
+| 22. Livestock Feeds | — | 50kg. |
+| 23. Lubricating oil excluding greases (exceeding 200 ml. not exceeding 20 litres) | 250ml., 500ml., 1 litre, thereafter by steps of 1 litre to 20 litres. | 250ml., 500ml. |
+| 24. Maize flour | — | 1kg., thereafter by steps of 1kg., to 10kg., 20kg., 50kg., 90kg. |
+| 25. Maize grain | — | 1kg. thereafter by steps of 1kg., to 10kg. 20kg., 50kg., 90kg. |
+| 26. Maize bran | — | 50kg. thereafter by steps of 5kg. |
+| 27. Margarine,mixture of butter and margarine and tomato products | 100g. By steps of 25g. to 1kg. thereafter by steps of 250g. up to 5kg. | 100g., 250g., 1kg. |
+| 28. Milk(not exceeding 5 litres) excluding evaporated or condensed milk 200ml., 250ml., 500ml., 1 litre, thereafter by steps of litre, except tinned milk in 100ml., 200ml., 300ml., 400ml, 500ml. | | |
+| 29. Milk powder including milk food and milk food substitutes for feeding infants | 200g., 250g., 450g., 500g., 1kg., thereafter by steps of 1kg. | 100g., 250g., 500g., 1kg., thereafter by steps of 1kg. |
+| 30. Millet | — | 80kg. |
+| 31. Paint and distemper | 125ml., 250ml., 500ml., 1 litre, 2 litres, 4 litres, 20 litres, 500g., 1kg., 3kg., 6kg., 10kg., 25kg., 50kg. | 500g., 1kg. |
+| 32. Rice | — | 250g., 500g., 1kg., 3kg., 4kg., 5kg., 10kg., 20kg., 50kg., 100kg. |
+| 33. Rice bran | — | 50kg., thereafter by steps of 5kg. |
+| 34. Rice paddy | — | 75kg. |
+| 35. Salt | 100g., 250g., 500g., 1kg., 2kg. | 100g., 250g., 500., 1kg., 2kg., 20kg., 25kg., 40kg., 50kg., 100kg. |
+| 36. Soaps(including detergent powder and scourer) | — | 100g., 150g., 200g., 250g., 300g., 400g., 500g., 800g., 1kg., 1.25kg., 1.5kg., 2kg., 2.25kg. |
+| 37. Soft drinks and mineral water | 10cl., thereafter by steps of 1cl., to 1 litre. | — |
+| 38. Shoe polish | 15ml., 30ml., 40ml., 100ml. | — |
+| 39. Solid polish (other than shoe polish) | 100g., then by steps of 100g., to 1kg., thereafter by steps of 1kg. | — |
+| 40. Spices | 100g., 200g., 300g., 400g., 500g., 1kg., thereafter by steps of 1kg. | 100g., 200g., 300g., 400g., 500g., 1kg., thereafter by steps of 1kg. |
+| 41. Squashes and fruit juices 10cl. thereafter by steps of 1cl. to 1 litre. | | |
+| 42. Stout | 30cl., 60cl. | — |
+| 43. Sweets(Sugar confectionery ., | 250g., 500g., 1kg., thereafter by steps of 1kg. | 100g., 250g., 500g., 1kg., thereafter by steps of 1kg. |
+| 44. Sugar | — | 100g., 250g., 500g., 1kg., thereafter by steps of 1kg., to 10kg., 50kg., 100kg. |
+| 45. Sunflower seed | — | 40g. |
+| 46. Toilet paper | — | 200, 300 sheets per roll, 140 to 100 sq. cm per sheet. |
+| 47. Tomato Products – see item 27 | | |
+| 48. Wheat flour and wheat grain | — | 250g., 500g., 1kg., thereafter by steps of 1kg., to 10kg., 20kg., 50kg., 90kg. |
+| 49. Yeast | 100g., 500g., 1kg., 2.5kg., 25kg. | — |
 
 Note.—packaged goods under 50 grammes shall be prepacked only if the quantity is in whole number of grammes. Packaged products between 50 grammes and 100 grammes shall be lawful only if in quantities which are multiples of 5 grammes.
 
@@ -2630,129 +2450,40 @@ TABLE I
 
 Permissible abbreviations of denominations of weights and measures
 
-Hundred weight
-
-cwt.
-
-Yard
-
-Yd.
-
-Pound
-
-lb.
-
-Foot
-
-ft.
-
-Ounce (avoirdupois)
-
-oz.
-
-Inch .
-
-in.
-
-Ounce (troy)
-
-oz. tr.
-
-Metre
-
-m. Ounce (Apothecaries)
-
-oz. Apoth.
-
-Gramme
-
-grm.
-
-Dram
-
-dr.
-
-Decimetre
-
-dm.
-
-Capacity Grain
-
-gr.
-
-Centimetre
-
-cm.
-
-Gallon gal.
-
-Decigramme
-
-dg.
-
-Pennyweight
-
-dwt.
-
-Millimetre
-
-mm.
-
-Quart
-
-qt.
-
-Cubic centimetre
-
-c.c.
-
-Pint
-
-pt.
-
-Cubic millimetre
-
-c.mm.
-
-Fluid ounce
-
-fl. Oz
-
-Litre
-
-lit.
-
-Fluid drachm
-
-fl. dr.
-
-Decilitre
-
-dl.
-
-Minim
-
-min.
-
-Centilitre
-
-cl
-
-Kilogramme
-
-kilog. or kg.
-
-Millilitre
-
-ml.
-
-Centigramme .
-
-cg.
-
-Milligramme
-
-mg.
+| Denomination | Abbreviation |
+| --- | --- |
+| Hundred weight | cwt. |
+| Yard | Yd. |
+| Pound | lb. |
+| Foot | ft. |
+| Ounce (avoirdupois) | oz. |
+| Inch . | in. |
+| Ounce (troy) | oz. tr. |
+| Metre | m. |
+| Ounce (Apothecaries) | oz. Apoth. |
+| Gramme | grm. |
+| Dram | dr. |
+| Decimetre | dm. |
+| Capacity Grain | gr. |
+| Centimetre | cm. |
+| Gallon | gal. |
+| Decigramme | dg. |
+| Pennyweight | dwt. |
+| Millimetre | mm. |
+| Quart | qt. |
+| Cubic centimetre | c.c. |
+| Pint | pt. |
+| Cubic millimetre | c.mm. |
+| Fluid ounce | fl. Oz |
+| Litre | lit. |
+| Fluid drachm | fl. dr. |
+| Decilitre | dl. |
+| Minim | min. |
+| Centilitre | cl |
+| Kilogramme | kilog. or kg. |
+| Millilitre | ml. |
+| Centigramme . | cg. |
+| Milligramme | mg. |
 
 Metric carat
 
@@ -2762,227 +2493,72 @@ TABLE II
 
 Avoirdupois weights allowances
 
-Denomination
-
-Error in excess or deficiency
-
-Iron Weights
-
-Non-Iron Weights
-
-From ½ dr. to 8 dr.
-
-0.5 grains
-
-1 oz. and 2 ozs.
-
-1 grain
-
-From 4 ozs. to 1 lb.
-
-4 grains
-
-2 grains
-
-2 lbs
-
-6 grains
-
-3 grains
-
-From 4 lbs. to 7 lbs.
-
-10 grains
-
-5 grains
-
-10 lbs
-
-16 grains
-
-8 grains
-
-14 lbs. and 20 lbs.
-
-20 grains
-
-10 grains
-
-28 lbs.
-
-30 grains
-
-15 grains
-
-50 lbs.
-
-40 grains
-
-20 grains
-
-56 lbs.
-
-50 grains
-
-25 grains
-
-100 lbs.
-
-60 grains
-
-30 grains
+| Denomination | Error in excess or deficiency: Iron Weights | Non-Iron Weights |
+| --- | --- | --- |
+| From ½ dr. to 8 dr.: 0.5 grains | | |
+| 1 oz. and 2 ozs.: 1 grain | | |
+| From 4 ozs. to 1 lb. | 4 grains | 2 grains |
+| 2 lbs | 6 grains | 3 grains |
+| From 4 lbs. to 7 lbs. | 10 grains | 5 grains |
+| 10 lbs | 16 grains | 8 grains |
+| 14 lbs. and 20 lbs. | 20 grains | 10 grains |
+| 28 lbs. | 30 grains | 15 grains |
+| 50 lbs. | 40 grains | 20 grains |
+| 56 lbs. | 50 grains | 25 grains |
+| 100 lbs. | 60 grains | 30 grains |
 
 TABLE III
 
 Grain weights allowances
 
-Denomination
-
-Error in excess or deficiency
-
-0.01, 0.02, 0.03, 0.05 grains
-
-0.001 grains
-
-0.1, 0.2, 0.3 grains
-
-0.005 grains
-
-0.5, 1.0, 2.0 grains
-
-0.01 grains
-
-3, 5, 10 grains
-
-0.02 grains
-
-20, 30, 50, 100 grains
-
-0.05 grains
-
-200, 300 grains
-
-0.1 grains
-
-500, 1000 grains
-
-0.2 grains
-
-2000 grains
-
-0.3 grains
-
-4000 grains
-
-0.5 grains
-
-10, 5 pennyweights
-
-0.1 grains
-
-3, 2, 1 pennyweights
-
-0.05 grains
+| Denomination | Error in excess or deficiency |
+| --- | --- |
+| 0.01, 0.02, 0.03, 0.05 grains | 0.001 grains |
+| 0.1, 0.2, 0.3 grains | 0.005 grains |
+| 0.5, 1.0, 2.0 grains | 0.01 grains |
+| 3, 5, 10 grains | 0.02 grains |
+| 20, 30, 50, 100 grains | 0.05 grains |
+| 200, 300 grains | 0.1 grains |
+| 500, 1000 grains | 0.2 grains |
+| 2000 grains | 0.3 grains |
+| 4000 grains | 0.5 grains |
+| 10, 5 pennyweights | 0.1 grains |
+| 3, 2, 1 pennyweights | 0.05 grains |
 
 TABLE IV
 
 Apothecaries’ weights allowances
 
-Denomination
-
-Error in excess or deficiency
-
-½, 1, 2 grains
-
-.01 grains
-
-3, 4, 5, 6, 10 grains
-
-.02 grains
-
-1, 1½, 2 scruples
-
-.05 grains
-
-1 drachm
-
-.05 grains
-
-2, 4 drachms
-
-0.1 grain
-
-1, 2 ozs. apoth.
-
-0.2 grains
-
-4, 6 ozs. apoth.
-
-0.3 grains
-
-8, 10 ozs. apoth
-
-0.5 grains
+| Denomination | Error in excess or deficiency |
+| --- | --- |
+| ½, 1, 2 grains | .01 grains |
+| 3, 4, 5, 6, 10 grains | .02 grains |
+| 1, 1½, 2 scruples | .05 grains |
+| 1 drachm | .05 grains |
+| 2, 4 drachms | 0.1 grain |
+| 1, 2 ozs. apoth. | 0.2 grains |
+| 4, 6 ozs. apoth. | 0.3 grains |
+| 8, 10 ozs. apoth | 0.5 grains |
 
 TABLE V
 
 Troy bullion weights allowances
 
-Denomination (ounces troy)
-
-Error in excess only grains
-
-500, 400, 300
-
-5
-
-200, 100
-
-4
-
-50, 40
-
-2
-
-30, 20
-
-1
-
-10
-
-0.7
-
-5
-
-0.5
-
-4, 3
-
-0.4
-
-2
-
-0.3
-
-1
-
-0.2
-
-.5, .4, .3, .2, .1
-
-0.1
-
-.05, .04, .03, .02
-
-0.05
-
-.01
-
-0.02
-
-.005 to .001
-
-0.01
+| Denomination (ounces troy) | Error in excess only grains |
+| --- | --- |
+| 500, 400, 300 | 5 |
+| 200, 100 | 4 |
+| 50, 40 | 2 |
+| 30, 20 | 1 |
+| 10 | 0.7 |
+| 5 | 0.5 |
+| 4, 3 | 0.4 |
+| 2 | 0.3 |
+| 1 | 0.2 |
+| .5, .4, .3, .2, .1 | 0.1 |
+| .05, .04, .03, .02 | 0.05 |
+| .01 | 0.02 |
+| .005 to .001 | 0.01 |
 
 Troy bullion weights will be adjusted to agree with the Nigerian Trade Standards upon special request.
 
@@ -2990,155 +2566,42 @@ TABLE VI
 
 Metric weights allowances
 
-Denomination
-
-Error in excess or deficiency
-
-Iron Weights (Milligrammes)
-
-Non-Iron Weights (Milligrammes)
-
-1 milligramme
-
-–
-
-0.1
-
-2 mg. and 5 mg.
-
-–
-
-0.2
-
-1 centigramme
-
-–
-
-0.5
-
-2 centigrammes
-
-–
-
-1.0
-
-5 cgs. to 1 gramme
-
-–
-
-2
-
-2 grammes to 10 grammes
-
-–
-
-5
-
-Grammes
-
-20
-
-–
-
-10
-
-50
-
-–
-
-15
-
-100
-
-40
-
-20
-
-200
-
-100
-
-50
-
-500
-
-200
-
-100
-
-Kilogrammes
-
-1
-
-400
-
-200
-
-2
-
-600
-
-300
-
-5
-
-1,000
-
-500
-
-10
-
-2,000
-
-750
-
-20
-
-3,000
-
-1,000
+| Denomination | Error in excess or deficiency: Iron Weights (Milligrammes) | Non-Iron Weights (Milligrammes) |
+| --- | --- | --- |
+| 1 milligramme | – | 0.1 |
+| 2 mg. and 5 mg. | – | 0.2 |
+| 1 centigramme | – | 0.5 |
+| 2 centigrammes | – | 1.0 |
+| 5 cgs. to 1 gramme | – | 2 |
+| 2 grammes to 10 grammes | – | 5 |
+| Grammes | | |
+| 20 | – | 10 |
+| 50 | – | 15 |
+| 100 | 40 | 20 |
+| 200 | 100 | 50 |
+| 500 | 200 | 100 |
+| Kilogrammes | | |
+| 1 | 400 | 200 |
+| 2 | 600 | 300 |
+| 5 | 1,000 | 500 |
+| 10 | 2,000 | 750 |
+| 20 | 3,000 | 1,000 |
 
 TABLE VII
 
 Metric carat weights allowances
 
-Denomination Error in excess or deficiency (milligramme)
-
-.005C.M., .01C.M., .02C.M.
-
-0.02
-
-.05C.M.
-
-0.05
-
-.1C.M.
-
-0.1
-
-.2C.M.
-
-0.2
-
-.5C.M.
-
-0.5
-
-1C.M., 2C.M., 5C.M.
-
-0.5
-
-10C.M., 20C.M.
-
-1.0
-
-50C.M., 100C.M.
-
-2.0
-
-200 C.M., 500C.M
-
-. 3.0
+| Denomination | Error in excess or deficiency (milligramme) |
+| --- | --- |
+| .005C.M., .01C.M., .02C.M. | 0.02 |
+| .05C.M. | 0.05 |
+| .1C.M. | 0.1 |
+| .2C.M. | 0.2 |
+| .5C.M. | 0.5 |
+| 1C.M., 2C.M., 5C.M. | 0.5 |
+| 10C.M., 20C.M. | 1.0 |
+| 50C.M., 100C.M. | 2.0 |
+| 200 C.M., 500C.M | . 3.0 |
 
 Metric carat weights will be adjusted to agree with the Nigerian Trade Standards upon special request.
 
@@ -3148,73 +2611,28 @@ Measures of length allowances
 
 END MEASURES
 
-Denomination
-
-Error in excess or deficiency (inch)
-
-Up to 1 foot
-
-.02
-
-Over 1 ft. and under 3 ft.
-
-.05
-
-3 ft.
-
-.1
-
-Over 3 ft. and under 10 ft.
-
-.2
-
-10 ft. to under 50 ft.
-
-.5
-
-50 ft. to 100 ft.
-
-1
-
-Millimetre
-
-Under 1 metre
-
-1
-
-1 metre
-
-2
-
-10 metre
-
-15
-
-20 metre
-
-25
+| Denomination | Error in excess or deficiency (inch) |
+| --- | --- |
+| Up to 1 foot | .02 |
+| Over 1 ft. and under 3 ft. | .05 |
+| 3 ft. | .1 |
+| Over 3 ft. and under 10 ft. | .2 |
+| 10 ft. to under 50 ft. | .5 |
+| 50 ft. to 100 ft. | 1 |
+| Millimetre | |
+| Under 1 metre | 1 |
+| 1 metre | 2 |
+| 10 metre | 15 |
+| 20 metre | 25 |
 
 LINE MEASURES
 
-Denomination
-
-Error in excess or deficiency (inch)
-
-Up to 1 foot
-
-.005
-
-Over 1 ft. and not exceeding 3 ft.
-
-.02
-
-Over 3 ft. and not exceeding 10 ft.
-
-.1
-
-10 ft. and over
-
-As for end measures
+| Denomination | Error in excess or deficiency (inch) |
+| --- | --- |
+| Up to 1 foot | .005 |
+| Over 1 ft. and not exceeding 3 ft. | .02 |
+| Over 3 ft. and not exceeding 10 ft. | .1 |
+| 10 ft. and over | As for end measures |
 
 The superintendent may fix allowances more precise than the above for line measures of high accuracy intended for any special purpose and submitted for verification under the Act. Such measures will be verified only at the Headquarters of the Weights and Measures Section under such conditions as the superintendent shall direct.
 
@@ -3222,115 +2640,35 @@ TABLE IX
 
 Liquid measures of capacity allowances
 
-Denomination
-
-Error in excess or deficiency (minims.)
-
-¼ gill
-
-7½
-
-½ gill
-
-15
-
-1 gill
-
-30
-
-½ pint
-
-45
-
-fl. dr.
-
-Pint
-
-1
-
-quart
-
-2
-
-½ gallon
-
-3
-
-gallon
-
-4
-
-2, 3 gallons
-
-5
-
-4, 5 gallons
-
-6
-
-Above 5 gallons
-
-1 fl. dr. per gallon
-
-cc.
-
-Litre
-
-0.001 litre or millilitre
-
-0.025 or 0.000025
-
-0.002 1itre
-
-0.05 or 0.00005
-
-0.005 1itre
-
-0.125 or 0.000125
-
-0.01 litre or centilitre
-
-0.25 or 0.00025
-
-0.02 1itre
-
-0.5 or 0.0005
-
-0.05 1itre
-
-1 or 0.001
-
-0.1 litre or decilitre
-
-1 or 0.001
-
-0.2 1itre
-
-2.5 or 0.0025
-
-0.5 litre
-
-5 or 0.005
-
-1 litre
-
-7.5 or 0.0075
-
-2 litres
-
-10 or 0.01
-
-5 litres
-
-15 or 0.015
-
-10 litres or dekalitre
-
-20 or 0.02
-
-20 litres
-
-25 or 0.025
+| Denomination | Error in excess or deficiency (minims.) |
+| --- | --- |
+| ¼ gill | 7½ |
+| ½ gill | 15 |
+| 1 gill | 30 |
+| ½ pint | 45 |
+| | fl. dr. |
+| Pint | 1 |
+| quart | 2 |
+| ½ gallon | 3 |
+| gallon | 4 |
+| 2, 3 gallons | 5 |
+| 4, 5 gallons | 6 |
+| Above 5 gallons | 1 fl. dr. per gallon |
+| | cc. Litre |
+| 0.001 litre or millilitre | 0.025 or 0.000025 |
+| 0.002 1itre | 0.05 or 0.00005 |
+| 0.005 1itre | 0.125 or 0.000125 |
+| 0.01 litre or centilitre | 0.25 or 0.00025 |
+| 0.02 1itre | 0.5 or 0.0005 |
+| 0.05 1itre | 1 or 0.001 |
+| 0.1 litre or decilitre | 1 or 0.001 |
+| 0.2 1itre | 2.5 or 0.0025 |
+| 0.5 litre | 5 or 0.005 |
+| 1 litre | 7.5 or 0.0075 |
+| 2 litres | 10 or 0.01 |
+| 5 litres | 15 or 0.015 |
+| 10 litres or dekalitre | 20 or 0.02 |
+| 20 litres | 25 or 0.025 |
 
 The superintendent may fix allowances more precise than the above for glass graduated measures intended for special purposes (e.g. laboratory work) and submitted for verification under the Act. Such measures shall be verified at the Headquarters of the Weights and Measures Section under such conditions as the superintendent shall direct.
 
@@ -3338,187 +2676,46 @@ TABLE X
 
 Dry measures of capacity allowances
 
-Denomination
-
-Errors in excess or deficiency
-
-½ pint
-
-1½ fl.dr.
-
-pint
-
-2 fl.dr.
-
-quart
-
-4 fl.dr.
-
-½ gallon
-
-6 fl.dr.
-
-gallon
-
-8 fl.dr.
-
-peck
-
-10 fl.dr.
-
-½ bushel
-
-12 fl.dr.
-
-bushel
-
-20 fl.dr.
-
-Litre
-
-ccs.
-
-Litre
-
-0.2
-
-5 or
-
-0.005
-
-0.5
-
-10 or
-
-0.01
-
-1
-
-15 or
-
-0.015
-
-2
-
-20 or
-
-0.02
-
-5
-
-30 or
-
-0.03
-
-10
-
-40 or
-
-0.04
-
-20
-
-50 or
-
-0.05
+| Denomination | Errors in excess or deficiency |
+| --- | --- |
+| ½ pint | 1½ fl.dr. |
+| pint | 2 fl.dr. |
+| quart | 4 fl.dr. |
+| ½ gallon | 6 fl.dr. |
+| gallon | 8 fl.dr. |
+| peck | 10 fl.dr. |
+| ½ bushel | 12 fl.dr. |
+| bushel | 20 fl.dr. |
+| Litre | ccs. Litre |
+| 0.2 | 5 or 0.005 |
+| 0.5 | 10 or 0.01 |
+| 1 | 15 or 0.015 |
+| 2 | 20 or 0.02 |
+| 5 | 30 or 0.03 |
+| 10 | 40 or 0.04 |
+| 20 | 50 or 0.05 |
 
 TABLE XI
 
 Beam scales Class A. allowances
 
-Capacity
-
-Sensitiveness when fully loaded (grains)
-
-Error at full load (grains)
-
-1 oz.
-
-0.05
-
-0.1
-
-2 oz.
-
-0.1
-
-0.2
-
-8 oz.
-
-0.2
-
-0.4
-
-1 lb.
-
-0.25
-
-0.5
-
-7 lb.
-
-1
-
-2
-
-56 lb.
-
-5
-
-10
-
-milligrammes
-
-milligrammes
-
-25 grammes
-
-3
-
-6
-
-50 grammes
-
-6
-
-12
-
-100 grammes
-
-10
-
-20
-
-500 grammes
-
-15
-
-30
-
-1 kilog
-
-25
-
-50
-
-5 kilog
-
-50
-
-100
-
-10 kilog
-
-100
-
-200
-
-25 kilog
-
-250
-
-500
+| Capacity | Sensitiveness when fully loaded (grains) | Error at full load (grains) |
+| --- | --- | --- |
+| 1 oz. | 0.05 | 0.1 |
+| 2 oz. | 0.1 | 0.2 |
+| 8 oz. | 0.2 | 0.4 |
+| 1 lb. | 0.25 | 0.5 |
+| 7 lb. | 1 | 2 |
+| 56 lb. | 5 | 10 |
+| | milligrammes | milligrammes |
+| 25 grammes | 3 | 6 |
+| 50 grammes | 6 | 12 |
+| 100 grammes | 10 | 20 |
+| 500 grammes | 15 | 30 |
+| 1 kilog | 25 | 50 |
+| 5 kilog | 50 | 100 |
+| 10 kilog | 100 | 200 |
+| 25 kilog | 250 | 500 |
 
 Allowances on beam scales of capacities not specified above shall be in proportion.
 
@@ -3526,187 +2723,38 @@ TABLE XII
 
 Beam scales Class B allowances
 
-Capacity
-
-Sensitiveness when fully loaded (grains)
-
-Error at full load (grains)
-
-1 oz.
-
-0.2
-
-0.2
-
-2 oz.
-
-0.4
-
-0.4
-
-8 oz.
-
-1
-
-1
-
-1 lb.
-
-2
-
-2
-
-2 lb.
-
-4
-
-4
-
-4 lb.
-
-8
-
-8
-
-7 lb.
-
-12
-
-12
-
-10 lb.
-
-20
-
-20
-
-drams
-
-Drams
-
-14 lb.
-
-1
-
-1
-
-20 lb.
-
-1½
-
-1½
-
-28 lb.
-
-2
-
-2
-
-56 lb.
-
-3
-
-3
-
-1 cwt.
-
-6
-
-6
-
-2 cwt.
-
-8
-
-8
-
-5 cwt.
-
-1 oz.
-
-1 oz.
-
-10 cwt.
-
-2 oz.
-
-2 oz.
-
-100 grammes
-
-30
-
-30
-
-200 grammes
-
-60
-
-60
-
-500 grammes
-
-125
-
-125
-
-1 kilog
-
-250
-
-250
-
-2 kilog
-
-500
-
-500
-
-grammes
-
-grammes
-
-5 kilog
-
-1
-
-1
-
-10 kilog
-
-2
-
-2
-
-25 kilog
-
-5
-
-5
-
-50 kilog
-
-10
-
-10
-
-100 kilog
-
-15
-
-15
-
-200 kilog
-
-25
-
-25
-
-500 kilog
-
-50
-
-50
+| Capacity | Sensitiveness when fully loaded (grains) | Error at full load (grains) |
+| --- | --- | --- |
+| 1 oz. | 0.2 | 0.2 |
+| 2 oz. | 0.4 | 0.4 |
+| 8 oz. | 1 | 1 |
+| 1 lb. | 2 | 2 |
+| 2 lb. | 4 | 4 |
+| 4 lb. | 8 | 8 |
+| 7 lb. | 12 | 12 |
+| 10 lb. | 20 | 20 |
+| | drams | Drams |
+| 14 lb. | 1 | 1 |
+| 20 lb. | 1½ | 1½ |
+| 28 lb. | 2 | 2 |
+| 56 lb. | 3 | 3 |
+| 1 cwt. | 6 | 6 |
+| 2 cwt. | 8 | 8 |
+| 5 cwt. | 1 oz. | 1 oz. |
+| 10 cwt. | 2 oz. | 2 oz. |
+| 100 grammes | 30 | 30 |
+| 200 grammes | 60 | 60 |
+| 500 grammes | 125 | 125 |
+| 1 kilog | 250 | 250 |
+| 2 kilog | 500 | 500 |
+| | grammes | grammes |
+| 5 kilog | 1 | 1 |
+| 10 kilog | 2 | 2 |
+| 25 kilog | 5 | 5 |
+| 50 kilog | 10 | 10 |
+| 100 kilog | 15 | 15 |
+| 200 kilog | 25 | 25 |
+| 500 kilog | 50 | 50 |
 
 Allowances on beam scales of capacities not indicated above shall be in proportion.
 
@@ -3714,201 +2762,40 @@ TABLE XIII
 
 Beam scale Class C allowances
 
-Capacity (oz.)
-
-Sensitiveness when fully loaded
-
-(grains)
-
-Error at full load
-
-(grains)
-
-1
-
-1
-
-1
-
-2
-
-2
-
-2
-
-8
-
-4
-
-4
-
-Lb
-
-1
-
-8
-
-8
-
-2
-
-16
-
-16
-
-drams
-
-drams
-
-4
-
-1
-
-1
-
-7
-
-2
-
-2
-
-10
-
-3
-
-3
-
-14
-
-4
-
-4
-
-20
-
-6
-
-6
-
-28
-
-8
-
-8
-
-56
-
-12
-
-12
-
-cwt.
-
-oz.
-
-oz.
-
-1
-
-1½
-
-1½
-
-2
-
-2
-
-2
-
-5
-
-4
-
-4
-
-10
-
-8
-
-8
-
-grammes
-
-Milligrammes
-
-milligrammes
-
-100
-
-100
-
-100
-
-200
-
-250
-
-250
-
-500
-
-500
-
-500
-
-kilog.
-
-grammes
-
-grammes
-
-1
-
-1
-
-1
-
-2
-
-2
-
-2
-
-5
-
-4
-
-4
-
-10
-
-8
-
-8
-
-25
-
-20
-
-20
-
-50
-
-40
-
-40
-
-100
-
-60
-
-60
-
-500
-
-200
-
-200
+| Capacity (oz.) | Sensitiveness when fully loaded (grains) | Error at full load (grains) |
+| --- | --- | --- |
+| 1 | 1 | 1 |
+| 2 | 2 | 2 |
+| 8 | 4 | 4 |
+| Lb | | |
+| 1 | 8 | 8 |
+| 2 | 16 | 16 |
+| | drams | drams |
+| 4 | 1 | 1 |
+| 7 | 2 | 2 |
+| 10 | 3 | 3 |
+| 14 | 4 | 4 |
+| 20 | 6 | 6 |
+| 28 | 8 | 8 |
+| 56 | 12 | 12 |
+| cwt. | oz. | oz. |
+| 1 | 1½ | 1½ |
+| 2 | 2 | 2 |
+| 5 | 4 | 4 |
+| 10 | 8 | 8 |
+| grammes | Milligrammes | milligrammes |
+| 100 | 100 | 100 |
+| 200 | 250 | 250 |
+| 500 | 500 | 500 |
+| kilog. | grammes | grammes |
+| 1 | 1 | 1 |
+| 2 | 2 | 2 |
+| 5 | 4 | 4 |
+| 10 | 8 | 8 |
+| 25 | 20 | 20 |
+| 50 | 40 | 40 |
+| 100 | 60 | 60 |
+| 500 | 200 | 200 |
 
 Allowances on beam scales of capacities not specified above shall be in proportion.
 
@@ -3918,197 +2805,45 @@ Hand beam scales Class C allowances
 
 (for use of itinerant and street traders)
 
-Capacity
-
-Sensitiveness when fully loaded
-
-Error at full load
-
-1 lb.
-
-16 grains
-
-16 grains
-
-2 lbs.
-
-1 dram
-
-1 dram
-
-4 lbs.
-
-2 drams
-
-2 drams
-
-500 gramme
-
-1 gramme
-
-1 gramme
-
-1 kg.
-
-2 gramme
-
-2 gramme
-
-2 kg.
-
-4 gramme
-
-4 gramme
+| Capacity | Sensitiveness when fully loaded | Error at full load |
+| --- | --- | --- |
+| 1 lb. | 16 grains | 16 grains |
+| 2 lbs. | 1 dram | 1 dram |
+| 4 lbs. | 2 drams | 2 drams |
+| 500 gramme | 1 gramme | 1 gramme |
+| 1 kg. | 2 gramme | 2 gramme |
+| 2 kg. | 4 gramme | 4 gramme |
 
 TABLE XV
 
 Simple counter machine allowances
 
-Capacity (lb.)
-
-Sensitiveness when fully loaded (drams)
-
-Error at full load (drams)
-
-1
-
-2
-
-2
-
-2
-
-3
-
-2
-
-4
-
-4
-
-4
-
-7
-
-6
-
-6
-
-10
-
-7
-
-7
-
-14
-
-8
-
-8
-
-20
-
-12
-
-12
-
-28
-
-1 oz.
-
-1 oz.
-
-40
-
-1 oz. 4 drams
-
-1 oz. 4 drams
-
-56
-
-1 oz. 8 drams
-
-1 oz. 8 drams
-
-84
-
-1 oz. 12 drams
-
-1 oz. 12 drams
-
-112
-
-2 oz.
-
-2 oz.
-
-grammes
-
-grammes
-
-grammes
-
-500
-
-3
-
-3
-
-kilog.
-
-1
-
-5
-
-5
-
-2
-
-7
-
-7
-
-5
-
-10
-
-10
-
-7
-
-15
-
-15
-
-10
-
-20
-
-20
-
-15
-
-25
-
-25
-
-20
-
-35
-
-35
-
-25
-
-40
-
-40
-
-50
-
-50
-
-50
+| Capacity (lb.) | Sensitiveness when fully loaded (drams) | Error at full load (drams) |
+| --- | --- | --- |
+| 1 | 2 | 2 |
+| 2 | 3 | 2 |
+| 4 | 4 | 4 |
+| 7 | 6 | 6 |
+| 10 | 7 | 7 |
+| 14 | 8 | 8 |
+| 20 | 12 | 12 |
+| 28 | 1 oz. | 1 oz. |
+| 40 | 1 oz. 4 drams | 1 oz. 4 drams |
+| 56 | 1 oz. 8 drams | 1 oz. 8 drams |
+| 84 | 1 oz. 12 drams | 1 oz. 12 drams |
+| 112 | 2 oz. | 2 oz. |
+| grammes | grammes | grammes |
+| 500 | 3 | 3 |
+| kilog. | | |
+| 1 | 5 | 5 |
+| 2 | 7 | 7 |
+| 5 | 10 | 10 |
+| 7 | 15 | 15 |
+| 10 | 20 | 20 |
+| 15 | 25 | 25 |
+| 20 | 35 | 35 |
+| 25 | 40 | 40 |
+| 50 | 50 | 50 |
 
 Allowances on counter machines of capacities not specified above shall be in proportion.
 
@@ -4116,137 +2851,40 @@ TABLE XVI
 
 Spring balance machine allowances
 
-Capacity (lb.)
-
-Error at full load* (drams)
-
-1
-
-4
-
-2
-
-6
-
-4
-
-8
-
-7
-
-12 oz.
-
-10
-
-14
-
-15
-
-1 oz.
-
-20
-
-1 oz. 8 drams
-
-40
-
-2 oz. 8 drams
-
-100
-
-8 oz.
-
-150
-
-12 oz.
-
-200
-
-l lb.
-
-300
-
-1 lb. 8 oz.
-
-400
-
-2 lb.
-
-500
-
-2 lb. 8 oz.
-
-1,000
-
-5 lb.
-
-grammes
-
-grammes
-
-500
-
-5
-
-kilog.
-
-` kilog.
-
-1
-
-10
-
-2
-
-15
-
-5
-
-20
-
-10
-
-40
-
-15
-
-60
-
-20
-
-80
-
-25
-
-100
-
-20
-
-250
-
-75
-
-375
-
-100
-
-500
-
-125
-
-625
-
-200
-
-1,000
-
-250
-
-1,250
-
-500
-
-2,500
+| Capacity (lb.) | Error at full load* (drams) |
+| --- | --- |
+| 1 | 4 |
+| 2 | 6 |
+| 4 | 8 |
+| 7 | 12 oz. |
+| 10 | 14 |
+| 15 | 1 oz. |
+| 20 | 1 oz. 8 drams |
+| 40 | 2 oz. 8 drams |
+| 100 | 8 oz. |
+| 150 | 12 oz. |
+| 200 | l lb. |
+| 300 | 1 lb. 8 oz. |
+| 400 | 2 lb. |
+| 500 | 2 lb. 8 oz. |
+| 1,000 | 5 lb. |
+| grammes | grammes |
+| 500 | 5 |
+| kilog. | ` kilog. |
+| 1 | 10 |
+| 2 | 15 |
+| 5 | 20 |
+| 10 | 40 |
+| 15 | 60 |
+| 20 | 80 |
+| 25 | 100 |
+| 20 | 250 |
+| 75 | 375 |
+| 100 | 500 |
+| 125 | 625 |
+| 200 | 1,000 |
+| 250 | 1,250 |
+| 500 | 2,500 |
 
 * The errors permissible at intermediate loads shall be in proportion to the load applied provided that from zero to half load, half the errors prescribed at full load may be allowed at any point (see regulation 36 (2)).
 
@@ -4254,119 +2892,26 @@ TABLE XVII
 
 Steelyard allowances
 
-Capacity (lb.)
-
-Sensitiveness when fully loaded (oz.)
-
-Error at full load* (oz.)
-
-56
-
-2
-
-2
-
-84
-
-3
-
-3
-
-112
-
-4
-
-4
-
-150
-
-6
-
-6
-
-200
-
-8
-
-8
-
-250
-
-10
-
-10
-
-300
-
-12
-
-12
-
-400
-
-1lb
-
-1 lb
-
-500
-
-1 lb. 4 oz.
-
-1 lb. 4 oz.
-
-kilog.
-
-grammes
-
-Grammes
-
-25
-
-50
-
-50
-
-50
-
-100
-
-100
-
-90
-
-180
-
-180
-
-100
-
-200
-
-200
-
-125
-
-250
-
-250
-
-150
-
-300
-
-300
-
-200
-
-400
-
-400
-
-250
-
-500
-
-500
+| Capacity (lb.) | Sensitiveness when fully loaded (oz.) | Error at full load* (oz.) |
+| --- | --- | --- |
+| 56 | 2 | 2 |
+| 84 | 3 | 3 |
+| 112 | 4 | 4 |
+| 150 | 6 | 6 |
+| 200 | 8 | 8 |
+| 250 | 10 | 10 |
+| 300 | 12 | 12 |
+| 400 | 1lb | 1 lb |
+| 500 | 1 lb. 4 oz. | 1 lb. 4 oz. |
+| kilog. | grammes | Grammes |
+| 25 | 50 | 50 |
+| 50 | 100 | 100 |
+| 90 | 180 | 180 |
+| 100 | 200 | 200 |
+| 125 | 250 | 250 |
+| 150 | 300 | 300 |
+| 200 | 400 | 400 |
+| 250 | 500 | 500 |
 
 Allowances on steelyards of capacities not specified above shall be in proportion.
 
@@ -4376,131 +2921,28 @@ TABLE XVIII
 
 Dead weight machine allowances
 
-Capacity
-
-Sensitiveness when fully loaded
-
-Error at full load
-
-1 cwt.
-
-2 oz.
-
-2 oz.
-
-2 cwt.
-
-3 oz.
-
-3 oz.
-
-3 cwt.
-
-4 oz.
-
-4 oz.
-
-4 cwt.
-
-6 oz.
-
-6 oz.
-
-5 cwt.
-
-8 oz.
-
-8 oz.
-
-7 cwt.
-
-12 oz.
-
-12 oz.
-
-10 cwt.
-
-1 lb.
-
-1 lb.
-
-12 cwt.
-
-1 lb. 4 oz.
-
-1 lb. 4 oz.
-
-15 cwt.
-
-1 lb. 8 oz.
-
-1 lb. 8 oz.
-
-20 cwt.
-
-2 lb.
-
-2 lb.
-
-50 cwt.
-
-5 lb.
-
-5 lb.
-
-kilogrammes
-
-grammes
-
-grammes
-
-50
-
-50
-
-50
-
-100
-
-100
-
-100
-
-150
-
-150
-
-150
-
-200
-
-200
-
-200
-
-250
-
-250
-
-250
-
-500
-
-500
-
-500
-
-1,000
-
-1 kilog.
-
-1 kilog.
-
-2,000
-
-2 kilog.
-
-2 kilog
+| Capacity | Sensitiveness when fully loaded | Error at full load |
+| --- | --- | --- |
+| 1 cwt. | 2 oz. | 2 oz. |
+| 2 cwt. | 3 oz. | 3 oz. |
+| 3 cwt. | 4 oz. | 4 oz. |
+| 4 cwt. | 6 oz. | 6 oz. |
+| 5 cwt. | 8 oz. | 8 oz. |
+| 7 cwt. | 12 oz. | 12 oz. |
+| 10 cwt. | 1 lb. | 1 lb. |
+| 12 cwt. | 1 lb. 4 oz. | 1 lb. 4 oz. |
+| 15 cwt. | 1 lb. 8 oz. | 1 lb. 8 oz. |
+| 20 cwt. | 2 lb. | 2 lb. |
+| 50 cwt. | 5 lb. | 5 lb. |
+| kilogrammes | grammes | grammes |
+| 50 | 50 | 50 |
+| 100 | 100 | 100 |
+| 150 | 150 | 150 |
+| 200 | 200 | 200 |
+| 250 | 250 | 250 |
+| 500 | 500 | 500 |
+| 1,000 | 1 kilog. | 1 kilog. |
+| 2,000 | 2 kilog. | 2 kilog |
 
 Allowances on deadweight machines of capacities not specified above shall be in proportion.
 
@@ -4508,167 +2950,36 @@ TABLE XIX
 
 Platform machine allowances
 
-Capacity (cwt.)
-
-Sensitiveness when fully loaded
-
-Error at full load*
-
-1
-
-2 oz.
-
-2 oz.
-
-2
-
-4 oz
-
-4 oz.
-
-3
-
-8 oz.
-
-8 oz.
-
-4
-
-12 oz.
-
-12 oz.
-
-5
-
-1 lb.
-
-1 lb.
-
-7
-
-1 lb. 8 oz.
-
-1 lb. 8 oz.
-
-10
-
-2 lb.
-
-2 lb.
-
-12
-
-2 lb. 2 oz.
-
-2 lb. 2 oz.
-
-15
-
-2 lb. 4 oz.
-
-2 lb. 4 oz.
-
-20
-
-2 lb. 8 oz.
-
-2 lb. 8 oz.
-
-30
-
-2 lb. 12 oz.
-
-2 lb. 12 oz.
-
-40
-
-3 lb.
-
-3 lb.
-
-50
-
-3 lb. 4 oz.
-
-3 lb. 4 oz.
-
-Capacity (kilog.)
-
-Sensitiveness when fully loaded (grammes)
-
-Error at full load* (grammes)
-
-50
-
-50
-
-50
-
-100
-
-100
-
-100
-
-125
-
-150
-
-150
-
-150
-
-250
-
-250
-
-200
-
-400
-
-400
-
-250
-
-500
-
-500
-
-500
-
-750
-
-750
-
-1,000
-
-1,000
-
-1,000
-
-1,250
-
-1,125
-
-1,125
-
-1,500
-
-1,250
-
-1,250
-
-1,750
-
-1,375
-
-1,375
-
-2,000
-
-1,500
-
-1,500
+| Capacity (cwt.) | Sensitiveness when fully loaded | Error at full load* |
+| --- | --- | --- |
+| 1 | 2 oz. | 2 oz. |
+| 2 | 4 oz | 4 oz. |
+| 3 | 8 oz. | 8 oz. |
+| 4 | 12 oz. | 12 oz. |
+| 5 | 1 lb. | 1 lb. |
+| 7 | 1 lb. 8 oz. | 1 lb. 8 oz. |
+| 10 | 2 lb. | 2 lb. |
+| 12 | 2 lb. 2 oz. | 2 lb. 2 oz. |
+| 15 | 2 lb. 4 oz. | 2 lb. 4 oz. |
+| 20 | 2 lb. 8 oz. | 2 lb. 8 oz. |
+| 30 | 2 lb. 12 oz. | 2 lb. 12 oz. |
+| 40 | 3 lb. | 3 lb. |
+| 50 | 3 lb. 4 oz. | 3 lb. 4 oz. |
+
+| Capacity (kilog.) | Sensitiveness when fully loaded (grammes) | Error at full load* (grammes) |
+| --- | --- | --- |
+| 50 | 50 | 50 |
+| 100 | 100 | 100 |
+| 125 | 150 | 150 |
+| 150 | 250 | 250 |
+| 200 | 400 | 400 |
+| 250 | 500 | 500 |
+| 500 | 750 | 750 |
+| 1,000 | 1,000 | 1,000 |
+| 1,250 | 1,125 | 1,125 |
+| 1,500 | 1,250 | 1,250 |
+| 1,750 | 1,375 | 1,375 |
+| 2,000 | 1,500 | 1,500 |
 
 Allowances on platform machines of capacities not specified above shall be in proportion.
 
@@ -4682,129 +2993,28 @@ TABLE XX
 
 Weighbridge allowances
 
-Capacity Sensitiveness when fully loaded
-
-Error at full load*
-
-Tons
-
-lb.
-
-lb.
-
-1
-
-3
-
-3
-
-2
-
-4
-
-4
-
-5
-
-8
-
-8
-
-10
-
-10
-
-12
-
-20
-
-14
-
-20
-
-25
-
-18
-
-22
-
-30
-
-20
-
-24
-
-50
-
-21
-
-28
-
-100
-
-42
-
-56
-
-200
-
-84
-
-112
-
-kilog.
-
-kilog.
-
-kilog.
-
-2,000
-
-2
-
-2
-
-10,000
-
-3
-
-5
-
-20,000
-
-6
-
-10
-
-30,000
-
-8
-
-12
-
-40,000
-
-9
-
-14
-
-50,000
-
-10
-
-16
-
-60,000
-
-12
-
-18
-
-100,000
-
-15
-
-25
+| Capacity | Sensitiveness when fully loaded | Error at full load* |
+| --- | --- | --- |
+| Tons | lb. | lb. |
+| 1 | 3 | 3 |
+| 2 | 4 | 4 |
+| 5 | 8 | 8 |
+| 10 | 10 | 12 |
+| 20 | 14 | 20 |
+| 25 | 18 | 22 |
+| 30 | 20 | 24 |
+| 50 | 21 | 28 |
+| 100 | 42 | 56 |
+| 200 | 84 | 112 |
+| kilog. | kilog. | kilog. |
+| 2,000 | 2 | 2 |
+| 10,000 | 3 | 5 |
+| 20,000 | 6 | 10 |
+| 30,000 | 8 | 12 |
+| 40,000 | 9 | 14 |
+| 50,000 | 10 | 16 |
+| 60,000 | 12 | 18 |
+| 100,000 | 15 | 25 |
 
 Allowances on weighbridges of capacities not specified above shall be in proportion.
 
@@ -4818,191 +3028,42 @@ TABLE XXI
 
 Crane machine allowances
 
-Capacity
-
-Sensitiveness when fully loaded
-
-Error at full load*
-
-Lever machines
-
-1 cwt.
-
-4 oz.
-
-4 oz.
-
-Lever and spring machines
-
-5 cwt.
-
-8 oz.
-
-8 oz.
-
-Hydraulic machines
-
-10 cwt.
-
-1 lb.
-
-1 lb.
-
-A weight represented by the interval between consecutive graduation marks.
-
-ton
-
-ton
-
-lb.
-
-1
-
-3
-
-3
-
-2
-
-4
-
-4
-
-5
-
-8
-
-8
-
-10
-
-10
-
-12
-
-20
-
-14
-
-20
-
-25
-
-18
-
-22
-
-50
-
-21
-
-28
-
-75
-
-35
-
-42
-
-100
-
-42
-
-56
-
-200
-
-84
-
-112
-
-kilog.
-
-grammes
-
-Grammes
-
-50
-
-100
-
-100
-
-100
-
-200
-
-200
-
-200
-
-300
-
-300
-
-500
-
-500
-
-500
-
-kilog.
-
-A weight represented by the interval between consecutive graduation marks.
-
-1,000
-
-1
-
-1
-
-2,000
-
-2
-
-2
-
-10,000
-
-3
-
-5
-
-20,000
-
-6
-
-10
-
-30,000
-
-8
-
-12
-
-40,000
-
-9
-
-14
-
-50,000
-
-10
-
-16
-
-60,000
-
-12
-
-18
-
-100,000
-
-15
-
-25
+| Capacity | Sensitiveness when fully loaded | Error at full load* |
+| --- | --- | --- |
+| Lever machines | | |
+| 1 cwt. | 4 oz. | 4 oz. |
+| Lever and spring machines | | |
+| 5 cwt. | 8 oz. | 8 oz. |
+| Hydraulic machines | | |
+| 10 cwt. | 1 lb. | 1 lb. |
+| A weight represented by the interval between consecutive graduation marks. | | |
+| ton | ton | lb. |
+| 1 | 3 | 3 |
+| 2 | 4 | 4 |
+| 5 | 8 | 8 |
+| 10 | 10 | 12 |
+| 20 | 14 | 20 |
+| 25 | 18 | 22 |
+| 50 | 21 | 28 |
+| 75 | 35 | 42 |
+| 100 | 42 | 56 |
+| 200 | 84 | 112 |
+| kilog. | grammes | Grammes |
+| 50 | 100 | 100 |
+| 100 | 200 | 200 |
+| 200 | 300 | 300 |
+| 500 | 500 | 500 |
+| kilog. | | |
+| A weight represented by the interval between consecutive graduation marks. | | |
+| 1,000 | 1 | 1 |
+| 2,000 | 2 | 2 |
+| 10,000 | 3 | 5 |
+| 20,000 | 6 | 10 |
+| 30,000 | 8 | 12 |
+| 40,000 | 9 | 14 |
+| 50,000 | 10 | 16 |
+| 60,000 | 12 | 18 |
+| 100,000 | 15 | 25 |
 
 Allowances on crane machines of capacities not specified above shall be in proportion.
 
@@ -5012,41 +3073,16 @@ TABLE XXII
 
 Liquid fuel and lubricating oil instrument allowances
 
-Quantity delivered
-
-Error in excess or deficiency
-
-Up to 1 pint
-
-1 fluid drachm
-
-Above 1 pint to below 1 gallon
-
-2 fluid drachm
-
-1 gallon
-
-½ fluid ounce
-
-Above 1 gallon
-
-½ fluid ounce per gallon
-
-Up to 0.5 litre
-
-5 ccs. or 0.005 litre
-
-Above 0.5 litre to below 5 litres
-
-10 ccs. or 0.01 litre
-
-5 litres
-
-15 ccs. or 0.015 litre
-
-Above 5 litres
-
-3 ccs. per litre or 0.003 litre per litre
+| Quantity delivered | Error in excess or deficiency |
+| --- | --- |
+| Up to 1 pint | 1 fluid drachm |
+| Above 1 pint to below 1 gallon | 2 fluid drachm |
+| 1 gallon | ½ fluid ounce |
+| Above 1 gallon | ½ fluid ounce per gallon |
+| Up to 0.5 litre | 5 ccs. or 0.005 litre |
+| Above 0.5 litre to below 5 litres | 10 ccs. or 0.01 litre |
+| 5 litres | 15 ccs. or 0.015 litre |
+| Above 5 litres | 3 ccs. per litre or 0.003 litre per litre |
 
 Weights and measures (primary standards) order
 
@@ -5184,27 +3220,18 @@ This Order may be cited as the Weights and Measures (Revocation) Order.
 
 ### Schedule
 
-Trades and Sectors of Economy Dates of Revocation
-
-1. Posts and Telecommunications 1st April, 1976
-
-2. Works and Housing 1st April, 1976
-
-3. Power and Fuel 1st April, 1976
-
-4. Educational Institutions 1st April, 1976
-
-5. Building Construction 1st April, 1976
-
-6. (a) Consumer Goods (pre-packed) 31st December, 1977
-
-(b) Other Consumer Goods 1st April, 1976
-
-7. Produce Marketing 1st April, 1976
-
-8. Transport 1st December, 1976
-
-9. Agriculture 1st December, 1977
+| Trades and Sectors of Economy | Dates of Revocation |
+| --- | --- |
+| 1. Posts and Telecommunications | 1st April, 1976 |
+| 2. Works and Housing | 1st April, 1976 |
+| 3. Power and Fuel | 1st April, 1976 |
+| 4. Educational Institutions | 1st April, 1976 |
+| 5. Building Construction | 1st April, 1976 |
+| 6. (a) Consumer Goods (pre-packed) | 31st December, 1977 |
+| (b) Other Consumer Goods | 1st April, 1976 |
+| 7. Produce Marketing | 1st April, 1976 |
+| 8. Transport | 1st December, 1976 |
+| 9. Agriculture | 1st December, 1977 |
 
 10. Any other trade sector not mentioned above 1st December, 1977 Weights and measures (standardisation of indegenous [sic] measures) regulations under sections 8 and 47 (2) (c)
 
@@ -5326,91 +3353,34 @@ Shapes of indigenous measures approved for use for trade
 
 (A) MEASURES MADE OF METAL
 
-Capacity Shape
-
-Capacity
-
-Shape
-
-(i) 250 cc.
-
-Bowl shaped
-
-(ii) 1 litre
-
-Bowl shaped
-
-(iii) 5 litres
-
-Cylindrical shaped
-
-(iv) 10 litres
-
-Rectangular shaped
-
-(v) 20 litres
-
-Cylindrical shaped
+| Capacity | Shape |
+| --- | --- |
+| (i) 250 cc. | Bowl shaped |
+| (ii) 1 litre | Bowl shaped |
+| (iii) 5 litres | Cylindrical shaped |
+| (iv) 10 litres | Rectangular shaped |
+| (v) 20 litres | Cylindrical shaped |
 
 (B) MEASURES MADE OF POLYETHYLENE PLASTIC MATERIALS
 
-Capacity
-
-Shape
-
-(i) 250 cc.
-
-Bottle shaped
-
-(ii) 1 litre
-
-Bottle shaped
-
-(iii) 5 litres
-
-Rectangular shaped
-
-(iv) 10 litres
-
-Rectangular shaped
-
-(v) 20 litres
-
-Rectangular shaped
-
-(vi) multiples of 10 litres
-
-Rectangular shaped
+| Capacity | Shape |
+| --- | --- |
+| (i) 250 cc. | Bottle shaped |
+| (ii) 1 litre | Bottle shaped |
+| (iii) 5 litres | Rectangular shaped |
+| (iv) 10 litres | Rectangular shaped |
+| (v) 20 litres | Rectangular shaped |
+| (vi) multiples of 10 litres | Rectangular shaped |
 
 TABLE 2 (B)
 
 The depth of an indegenous measure of the cylindrical shape if made of metal shall be—
 
-Capacity
-
-Depth
-
-Minimum
-
-Maximum
-
-(i) 250 cc.
-
-8cm
-
-8.5cm.
-
-(ii) 10 litres
-
-30cm.
-
-31.85cm.
-
-(iii) 20 litres
-
-40cm.
-
-40.75cm.
+| Capacity | Depth: Minimum | Depth: Maximum |
+| --- | --- | --- |
+| (i) 250 cc. | 8cm | 8.5cm. |
+| (ii) 10 litres | 30cm. | 31.85cm. |
+| (iii) 20 litres | 40cm. | 40.75cm. |
 
 TABLE 3
 
@@ -5418,57 +3388,23 @@ Error allowances permissible on indegenous measures
 
 (A) Measures intended for use for liquid:
 
-Capacity Error in excess or deficiency
-
-Capacity
-
-Error in excess or deficiency
-
-(i) 250 cc
-
-1%
-
-(ii) 10 litres
-
-0.75%
-
-(iii) 5 litres
-
-0.3%
-
-(iv) 10 litres
-
-0.2%
-
-(v) 20 litres
-
-0.125%
+| Capacity | Error in excess or deficiency |
+| --- | --- |
+| (i) 250 cc | 1% |
+| (ii) 10 litres | 0.75% |
+| (iii) 5 litres | 0.3% |
+| (iv) 10 litres | 0.2% |
+| (v) 20 litres | 0.125% |
 
 (B) Measures intended for use in other foods:
 
-Capacity
-
-Error in excess or deficiency
-
-(i) 250 cc
-
-2%
-
-(ii) 1 litres
-
-1.5%
-
-(iii) 5 litres
-
-0.6%
-
-(iv) 10 litres
-
-0.4%
-
-(v) 20 litres
-
-0.25%
+| Capacity | Error in excess or deficiency |
+| --- | --- |
+| (i) 250 cc | 2% |
+| (ii) 1 litres | 1.5% |
+| (iii) 5 litres | 0.6% |
+| (iv) 10 litres | 0.4% |
+| (v) 20 litres | 0.25% |
 
 TABLE 4
 

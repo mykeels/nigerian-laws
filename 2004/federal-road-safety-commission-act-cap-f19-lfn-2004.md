@@ -434,623 +434,79 @@ Miscellaneous
 
 Section 11 (7)
 
-Offences
-
-Penalty
-
-N
-
-K
-
-(a) being on the road without lights, signs or reflectors as required bylaw
-
-100
-
-00
-
-(b) obstructing a road or waiting or parked or being loaded or unloaded otherwise than as required by law.
-
-100
-
-00
-
-(c) contravention of the provisions of any order, bye-laws, regulations or rules relating to –
-
-(i) the route to be followed by vehicles generally or by vehicles of the class to which the vehicle belongs, or
-
-200
-
-00
-
-(ii) the roads which are to be used for traffic by such vehicles
-
-100
-
-00
-
-(d) exceeding the prescribed speed limit
-
-(e) being on a road without a valid vehicle or identification mark being
-
-Displayed
-
-200
-
-00
-
-(f) being on road without the driver thereof being in possession of valid driving licence or permit required by law
-
-200
-
-00
-
-(g) wrongful overtaking of other vehicles
-
-200
-
-00
-
-(h) failure to obey traffic lights or signs
-
-200
-
-00
-
-(i) disregard of road signs, markings and pavement
-
-200
-
-00
-
-(j) failure to carry break-down transparent warning cones or
-
-Triangles
-
-100
-
-00
-
-(k) driving a motor vehicle on the highway recklessly or negligently, or at a speed or in a manner which is dangerous to the public
-
-200
-
-00
-
-(l) driving or attempting to drive a motor vehicle on a highway under the influence of drugs or alcohol
-
-200
-
-00
-
-(m) operating a vehicle with forged driving insurance papers
-
-200
-
-00
-
-(n) unauthorised removal of or tampering with road warning signs
-
-200
-
-00
-
-(o) creating a road hazard without adequate warning signs
-
-200
-
-00
-
-(p) removing a vehicle on which the sign DO NOT MOVE has been pasted by members of the Corps or other duly authorised body
-
-200
-
-00
-
-(q) failure to observe speed limit erected at road construction areas
-
-200
-
-00
-
-(r) in the case of a vehicle, failure to remove to the extreme shoulder of the road where up to four vehicles are held up, unable to overtake
-
-(s) in the case of a vehicle carrying a load of gravel or other unstable material, failure to cover such material with tarpaulin or strong plastic
-
-100
-
-00
-
-(t) failure to display number-plates are required by law
-
-100
-
-00
-
-(u) loading a vehicle above the weight it is licensed to carry
-
-200
-
-00
-
-(v) failure by a road construction company to provide adequate warning signs
-
-200
-
-00
-
-(w) driving a vehicle without a spare tyre or with tyres whose threadings are worn out
-
-100
-
-00
-
-(x) driving a vehicle without a windscreen
-
-100
-
-00
-
-(y) driving a vehicle with a projecting load and without a red flag warning attached to the end of the projecting load
-
-200
-
-00
+| Offences | Penalty: N | Penalty: K |
+| --- | --- | --- |
+| (a) being on the road without lights, signs or reflectors as required bylaw | 100 | 00 |
+| (b) obstructing a road or waiting or parked or being loaded or unloaded otherwise than as required by law. | 100 | 00 |
+| (c) contravention of the provisions of any order, bye-laws, regulations or rules relating to – | | |
+| (i) the route to be followed by vehicles generally or by vehicles of the class to which the vehicle belongs, or | 200 | 00 |
+| (ii) the roads which are to be used for traffic by such vehicles | 100 | 00 |
+| (d) exceeding the prescribed speed limit | | |
+| (e) being on a road without a valid vehicle or identification mark being Displayed | 200 | 00 |
+| (f) being on road without the driver thereof being in possession of valid driving licence or permit required by law | 200 | 00 |
+| (g) wrongful overtaking of other vehicles | 200 | 00 |
+| (h) failure to obey traffic lights or signs | 200 | 00 |
+| (i) disregard of road signs, markings and pavement | 200 | 00 |
+| (j) failure to carry break-down transparent warning cones or Triangles | 100 | 00 |
+| (k) driving a motor vehicle on the highway recklessly or negligently, or at a speed or in a manner which is dangerous to the public | 200 | 00 |
+| (l) driving or attempting to drive a motor vehicle on a highway under the influence of drugs or alcohol | 200 | 00 |
+| (m) operating a vehicle with forged driving insurance papers | 200 | 00 |
+| (n) unauthorised removal of or tampering with road warning signs | 200 | 00 |
+| (o) creating a road hazard without adequate warning signs | 200 | 00 |
+| (p) removing a vehicle on which the sign DO NOT MOVE has been pasted by members of the Corps or other duly authorised body | 200 | 00 |
+| (q) failure to observe speed limit erected at road construction areas | 200 | 00 |
+| (r) in the case of a vehicle, failure to remove to the extreme shoulder of the road where up to four vehicles are held up, unable to overtake | | |
+| (s) in the case of a vehicle carrying a load of gravel or other unstable material, failure to cover such material with tarpaulin or strong plastic | 100 | 00 |
+| (t) failure to display number-plates are required by law | 100 | 00 |
+| (u) loading a vehicle above the weight it is licensed to carry | 200 | 00 |
+| (v) failure by a road construction company to provide adequate warning signs | 200 | 00 |
+| (w) driving a vehicle without a spare tyre or with tyres whose threadings are worn out | 100 | 00 |
+| (x) driving a vehicle without a windscreen | 100 | 00 |
+| (y) driving a vehicle with a projecting load and without a red flag warning attached to the end of the projecting load | 200 | 00 |
 
 FEDERAL ROAD SAFETY COMMISSION ACT
 
 CURRENT SCHEDULE OF OFFENCES AND PENALTIES
 
-S/NO
-
-TICK INFRINGEMENT (S)
-
-CODE
-
-POINTS
-
-PENALTY
-
-CATEGORY
-
-1
-
-LIGHT/SIGN VIOLATION
-
-LSV
-
-2
-
-2,000
-
-2
-
-2
-
-ROAD OBSTRUCTION
-
-ROB
-
-3
-
-3,000
-
-1
-
-3
-
-ROUTE VIOLATION
-
-RTV
-
-5
-
-5,000
-
-1
-
-4
-
-SPEED LIMIT VIOLATION
-
-SLV
-
-3
-
-3,000
-
-1
-
-5
-
-VEHICLE LICENCE VIOLATION
-
-VLV
-
-3
-
-3,000
-
-2
-
-6
-
-VEHICLE NUMBER PLATE VIOLATION
-
-NPV
-
-3
-
-3,000
-
-1
-
-7
-
-DRIVER’S LICENCE VIOLATION
-
-DLV
-
-10
-
-10,000
-
-2
-
-8
-
-WRONGFUL OVERTAKING
-
-WOV
-
-3
-
-3,000
-
-1
-
-9
-
-ROAD MARKING VIOLATION
-
-RMV
-
-5
-
-5,000
-
-1
-
-10
-
-CAUTION SIGN VIOLATION
-
-CSV
-
-3
-
-3,000
-
-3
-
-11
-
-DANGEROUS DRIVING
-
-DGD
-
-10
-
-50,000
-
-1
-
-12
-
-DRIVING UNDER ALCOHOL OR DRUG INFLUENCE
-
-DUI
-
-5
-
-5,000
-
-2
-
-13
-
-OPERATING A VEHICLE WITH FORGED DOCUMENTS
-
-OFD
-
-10
-
-20,000
-
-2
-
-14
-
-UNAUTHORIZED REMOVAL OF OR TAMPERING WITH ROAD SIGNS
-
-UTS
-
-5
-
-5,000
-
-1
-
-15
-
-DO NOT MOVE VIOLATION
-
-DNM
-
-2
-
-2,000
-
-2
-
-16
-
-INADEQUATE CONSTRUCTION WARNING
-
-ICW
-
-–
-
-50,000
-
-1
-
-17
-
-CONSTRUCTION AREA SPEED LIMIT VIOLATION
-
-CAV
-
-3
-
-3,000
-
-1
-
-18
-
-FAILURE TO MOVE OVER
-
-FMO
-
-3
-
-3,000
-
-1
-
-19
-
-FAILURE TO COVER UNSTABLE MATERIALS
-
-FCM
-
-5
-
-5,000
-
-1
-
-20
-
-OVERLOADING
-
-OVL
-
-10
-
-10,000
-
-1
-
-21
-
-DRIVING WITH WORN-OUT TYRE OR WITHOUT SPARE TYRE
-
-TYY
-
-3
-
-3,000
-
-1
-
-22
-
-DRIVING WITHOUT OR WITH SHATTERED WINDSCREEN
-
-VWV
-
-2
-
-2,000
-
-1
-
-23
-
-FAILURE TO FIX RED FLAG ON PROJECTED LOAD
-
-FFF
-
-3
-
-3,000
-
-1
-
-24
-
-FAILURE TO REPORT ROAD ACCIDENT
-
-FRC
-
-10
-
-20,000
-
-1
-
-25
-
-MEDICAL PERSONNEL OR HOSPITAL REJECTION OF ROAD ACCIDENT VICTIM
-
-RAV
-
-–
-
-50,000
-
-1
-
-26
-
-ASSAULTING MARSHAL ON DUTY
-
-AMD
-
-10
-
-10,000
-
-2
-
-27
-
-OBSTRUCTING MARSHAL ON DUTY
-
-OMD
-
-2
-
-2,000
-
-2
-
-28
-
-ATTEMPTING TO CORRUPT MARSHAL
-
-ACS
-
-10
-
-10,000
-
-2
-
-29
-
-CUSTODY FEE
-
-N200 per day after 24 hours
-
-–
-
-30
-
-DRIVING WITHOUT SPECIFIED FIRE EXTINGUISHER
-
-FEV
-
-3
-
-3,000
-
-3
-
-31
-
-DRIVING A COMMERCIAL WITHOUT PASSENGER MANIFEST
-
-PMV
-
-10
-
-10,000
-
-2
-
-32
-
-DRIVING WITHOUT SEAT BELT
-
-SUV
-
-2
-
-2,000
-
-1
-
-33
-
-USE OF PHONE WHILE DRIVING
-
-UPD
-
-4
-
-4,000
-
-1
-
-34
-
-DRIVING A VEHICLE WHILE UNDER 18 YEARS
-
-UDR
-
-–
-
-2,000
-
-1
-
-35
-
-RIDING MOTORCYCLE WITHOUT A CRASH HELMET
-
-RMH
-
-2
-
-2,000
-
-1
-
-36
-
-EXCESSIVE SMOKE EMISSION
-
-ESE
-
-5
-
-5,000
-
-1
-
-37
-
-MECHANICALLY DEFICIENT VEHICLE
-
-MDV
-
-5
-
-5,000
-
-1
+| S/NO | TICK INFRINGEMENT (S) | CODE | POINTS | PENALTY | CATEGORY |
+| --- | --- | --- | --- | --- | --- |
+| 1 | LIGHT/SIGN VIOLATION | LSV | 2 | 2,000 | 2 |
+| 2 | ROAD OBSTRUCTION | ROB | 3 | 3,000 | 1 |
+| 3 | ROUTE VIOLATION | RTV | 5 | 5,000 | 1 |
+| 4 | SPEED LIMIT VIOLATION | SLV | 3 | 3,000 | 1 |
+| 5 | VEHICLE LICENCE VIOLATION | VLV | 3 | 3,000 | 2 |
+| 6 | VEHICLE NUMBER PLATE VIOLATION | NPV | 3 | 3,000 | 1 |
+| 7 | DRIVER’S LICENCE VIOLATION | DLV | 10 | 10,000 | 2 |
+| 8 | WRONGFUL OVERTAKING | WOV | 3 | 3,000 | 1 |
+| 9 | ROAD MARKING VIOLATION | RMV | 5 | 5,000 | 1 |
+| 10 | CAUTION SIGN VIOLATION | CSV | 3 | 3,000 | 3 |
+| 11 | DANGEROUS DRIVING | DGD | 10 | 50,000 | 1 |
+| 12 | DRIVING UNDER ALCOHOL OR DRUG INFLUENCE | DUI | 5 | 5,000 | 2 |
+| 13 | OPERATING A VEHICLE WITH FORGED DOCUMENTS | OFD | 10 | 20,000 | 2 |
+| 14 | UNAUTHORIZED REMOVAL OF OR TAMPERING WITH ROAD SIGNS | UTS | 5 | 5,000 | 1 |
+| 15 | DO NOT MOVE VIOLATION | DNM | 2 | 2,000 | 2 |
+| 16 | INADEQUATE CONSTRUCTION WARNING | ICW | – | 50,000 | 1 |
+| 17 | CONSTRUCTION AREA SPEED LIMIT VIOLATION | CAV | 3 | 3,000 | 1 |
+| 18 | FAILURE TO MOVE OVER | FMO | 3 | 3,000 | 1 |
+| 19 | FAILURE TO COVER UNSTABLE MATERIALS | FCM | 5 | 5,000 | 1 |
+| 20 | OVERLOADING | OVL | 10 | 10,000 | 1 |
+| 21 | DRIVING WITH WORN-OUT TYRE OR WITHOUT SPARE TYRE | TYY | 3 | 3,000 | 1 |
+| 22 | DRIVING WITHOUT OR WITH SHATTERED WINDSCREEN | VWV | 2 | 2,000 | 1 |
+| 23 | FAILURE TO FIX RED FLAG ON PROJECTED LOAD | FFF | 3 | 3,000 | 1 |
+| 24 | FAILURE TO REPORT ROAD ACCIDENT | FRC | 10 | 20,000 | 1 |
+| 25 | MEDICAL PERSONNEL OR HOSPITAL REJECTION OF ROAD ACCIDENT VICTIM | RAV | – | 50,000 | 1 |
+| 26 | ASSAULTING MARSHAL ON DUTY | AMD | 10 | 10,000 | 2 |
+| 27 | OBSTRUCTING MARSHAL ON DUTY | OMD | 2 | 2,000 | 2 |
+| 28 | ATTEMPTING TO CORRUPT MARSHAL | ACS | 10 | 10,000 | 2 |
+| 29 | CUSTODY FEE | | | N200 per day after 24 hours | – |
+| 30 | DRIVING WITHOUT SPECIFIED FIRE EXTINGUISHER | FEV | 3 | 3,000 | 3 |
+| 31 | DRIVING A COMMERCIAL WITHOUT PASSENGER MANIFEST | PMV | 10 | 10,000 | 2 |
+| 32 | DRIVING WITHOUT SEAT BELT | SUV | 2 | 2,000 | 1 |
+| 33 | USE OF PHONE WHILE DRIVING | UPD | 4 | 4,000 | 1 |
+| 34 | DRIVING A VEHICLE WHILE UNDER 18 YEARS | UDR | – | 2,000 | 1 |
+| 35 | RIDING MOTORCYCLE WITHOUT A CRASH HELMET | RMH | 2 | 2,000 | 1 |
+| 36 | EXCESSIVE SMOKE EMISSION | ESE | 5 | 5,000 | 1 |
+| 37 | MECHANICALLY DEFICIENT VEHICLE | MDV | 5 | 5,000 | 1 |
 
 NOTE: Custody fee on impounded Motor vehicle and Motorcycle/Tricycle is N200.00 per day payable after initial 24 hours of grace
 

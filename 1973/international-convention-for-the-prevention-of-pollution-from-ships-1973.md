@@ -2292,90 +2292,190 @@ LIST OF NOXIOUS LIQUID SUBSTANCES CARRIED IN BULK
  the Baltic
 Sea Area
 
-Acetaldehyde ... ........1089 C Acetic acid ............ 1842 C Acetic anhydride.........1715 C Acetone .................1090 D Acetone cyanohydrin .....1541 A 0.1 0.05 Acetyl chloride .........1717 C Acrolein ................1092 A 0.1 0.05 Acrylic acid*............ - C
+| Substance | UN Number (I) | Pollution Category (II) | III | IV |
+| --- | --- | --- | --- | --- |
+| Acetaldehyde | 1089 | C | | |
+| Acetic acid | 1842 | C | | |
+| Acetic anhydride | 1715 | C | | |
+| Acetone | 1090 | D | | |
+| Acetone cyanohydrin | 1541 | A | 0.1 | 0.05 |
+| Acetyl chloride | 1717 | C | | |
+| Acrolein | 1092 | A | 0.1 | 0.05 |
+| Acrylic acid* | - | C | | |
+| Acrylonitrile | 1093 | B | | |
+| Adiponitrile | - | D | | |
+| Alkylbenzene sulfonate (straight chain) | - | C | | |
+| (branched chain) | - | B | | |
+| Allyl alcohol | 1098 | B | | |
+| Allyl chloride | 1100 | C | | |
+| Alum (15% solution) | - | D | | |
+| Aminoethylethanolamine (Hydroxyethyl-ethylenediamine)* | - | D | | |
+| Ammonia (28% aqueous) | 1005 | B | | |
+| iso-Amyl acetate | 1104 | C | | |
+| n-Amyl acetate | 1104 | C | | |
+| n-Amyl alcohol | - | D | | |
+| Aniline | 1547 | C | | |
+| Benzene | 1114 | C | | |
+| Benzyl alcohol | - | D | | |
+| Benzyl chloride | 1738 | B | | |
+| n-Butyl acetate | 1123 | D | | |
+| sec-Butyl acetate | 1124 | D | | |
+| n-Butyl acrylatc | - | D | | |
+| Butyl butyrate* | - | B | | |
+| Butylene glycol(s) | - | D | | |
+| Butyl methacrylate | - | D | | |
+| n-Butyraldehyde | 1129 | B | | |
+| Butyric acid | - | B | | |
+| Calcium hydroxide (solution) | - | D | | |
+| Camphor oil | 1130 | B | | |
+| Carbon disulphide | 1131 | A | 0.1 | 0.005 |
+| Carbon tetrachloride | 1846 | B | | |
+| Caustic potash (Potassium hydroxide) | 1814 | C | | |
+| Cloroacetic acid | 1750 | C | | |
+| Chloroform | 1888 | B | | |
+| Chlorohydrins (crude)* | - | D | | |
+| Chloroprene* | 1991 | C | | |
+| Chlorosulphonic acid | 1754 | C | | |
+| para-Chlorotoluene | - | B | | |
+| Citric acid (10Ñ25%) | - | D | | |
+| Creosote | 1334 | A | 0.1 | 0.05 |
+| Cresols | 2076 | A | 0.1 | 0.05 |
+| Cresylic acid | 2022 | A | 0.1 | 0.05 |
+| Crotonaldehyde | 1143 | B | | |
+| Cumene | 1918 | C | | |
+| Cyclohexane | 1145 | C | | |
+| Cyclohexanol | - | D | | |
+| Cyclohexanone | 1915 | D | | |
+| Cyclohexylamine* | - | D | | |
+| para-Cymene (Isopro- pyltoluene)* | 2046 | D | | |
+| Decahydronaphthalene | 1147 | D | | |
+| Decane* | - | D | | |
+| Diacetone alcohol* | 1148 | D | | |
+| Dibenzyl ether* | - | C | | |
+| Dichlorobenzenes | 1591 | A | 0.1 | 0.05 |
+| Dichloroethyl ether | 1916 | B | | |
+| Dichloropropene Ñ Dichloro- propane mixture (D D. Soil fumigant) | 2047 | B | | |
+| Diethylamine | 1154 | C | | |
+| Diethylbenzene (mixed isomers) | 2049 | C | | |
+| Diethyl ether | 1155 | D | | |
+| Diethylene triamine* | 2079 | C | | |
+| Diethylene glycol monocthyl ether | - | C | | |
+| Diethylketone (3-Penta- none) | 1156 | D | | |
+| Diisobutylene* | 2050 | D | | |
+| Diisobutyl ketone | 1157 | D | | |
+| Diisopropanolamine | - | C | | |
+| Diisopropylamine | 1158 | C | | |
+| Diisopropyl ether* | 1159 | D | | |
+| Dimethylamine (40% aqueous) | 1160 | C | | |
+| Dimethylethanolamine (2-Dimethylamino- ethanol)* | 2051 | C | | |
+| Dimethylformamide | - | D | | |
+| 1, 4-Dioxane* | 1165 | C | | |
+| Diphenyl/Diphenyloxide mixtures* | - | D | | |
+| Dodecylbenzene | - | D | | |
+| Epichlorohydrin | 2023 | B | | |
+| 2-Ethoxyethyl acetate* | 1172 | D | | |
+| Ethyl acetate | 1173 | D | | |
+| Ethyl acrylate | 1917 | D | | |
+| Ethyl amyl ketone* | - | C | | |
+| Ethylbenzene | 1175 | C | | |
+| Ethyl cyclohexane | - | D | | |
+| Ethylene chlorohydrin (2-Chloro-ethanol) | 1135 | D | | |
+| Ethylene cyanohydrin* | - | D | | |
+| Ethylenediamine | 1604 | C | | |
+| Ethylene dibromide | 1605 | B | | |
+| Ethylene dichloride | 1184 | B | | |
+| Ethylene glycol monethyl ether (Methyl cello- solve) | 1171 | D | | |
+| 2-Ethylhexyl acrylate* | - | D | | |
+| 2-Ethylhexyl alcohol | - | C | | |
+| Ethyl lactate* | 1192 | D | | |
+| 2-Ethyl 3-propylacrolein* | - | B | | |
+| Formaldehyde (37Ñ50% solution) | 1198 | C | | |
+| Formic acid | 1779 | D | | |
+| Furfuryl alcohol | - | C | | |
+| Heptanoic acid* | - | D | | |
+| Hexamethylenediamine* | 1783 | C | | |
+| Hydrochloric acid | 1789 | D | | |
+| Hyrdofluoric acid (40% aqueous) | 1790 | B | | |
+| Hydrogen peroxide (greater than 60%) | 2015 | C | | |
+| Isobutyl acrylate | - | D | | |
+| Isobutyl alcohol | 1212 | D | | |
+| Isobutyl methacrylate | - | D | | |
+| Isobutyraldehyde | 2045 | C | | |
+| Isooctane* | - | D | | |
+| Isopentane | - | D | | |
+| Isophorone | - | D | | |
+| Isoprophylamine | 1221 | C | | |
+| Isopropyl cyclohexane | - | D | | |
+| Isoprene | 1218 | D | | |
+| Lactic acid | - | D | | |
+| Nesityl oxide* | 1229 | C | | |
+| Methyl acetate | 1231 | D | | |
+| Methyl acrylate | 1919 | C | | |
+| Methylamyl alcohol | - | D | | |
+| Methylene Chloride | 1593 | B | | |
+| 2-Methyl-5-Ethylpyridine* | - | B | | |
+| Methyl methacrylate | 1247 | D | | |
+| 2-Methypentene* | - | D | | |
+| alpha-Methylstyrene* | - | D | | |
+| Monochlorobenzene | 1134 | B | | |
+| Monoethanolamine | - | D | | |
+| Monoisopropanolamine | - | C | | |
+| Monomethyl ethanolamine | - | C | | |
+| Mononitrobenzene | - | C | | |
+| Monoisopropylamine | - | C | | |
+| Morpholine* | 2054 | C | | |
+| Naphthalene (molten) | 1334 | A | 0.1 | 0.05 |
+| Naphthenic acids* | - | A | 0.1 | 0.05 |
+| Nitric acid (90%) | 2031/2032 | C | | |
+| 2-Nitropropane | - | D | | |
+| ortho-Nitrotoluene | 1664 | C | | |
+| Nonyl alcohol* | - | C | | |
+| Nonylphenol | - | C | | |
+| n-Octanol | - | C | | |
+| Oleum | 1831 | C | | |
+| Oxalic acid ((10Ñ25%) | - | D | | |
+| Pentachloroethane | 1669 | B | | |
+| n-Pentane | 1265 | C | | |
+| Perchlorocthylene (Tetrachloroethylene) | 1897 | B | | |
+| Phenol | 1671 | B | | |
+| Phosphoric acid | 1805 | D | | |
+| Phosphorus (elemental) | 1338 | A | 0.1 | 0.005 |
+| Phthalic Anhydride (molten) | - | C | | |
+| beta-Propiolactone* | - | B | | |
+| Propionaldehyde | 1275 | D | | |
+| Propionic acid | 1848 | D | | |
+| Propionic anhydride | - | D | | |
+| n-Propyl acetate* | 1276 | C | | |
+| n-Propyl alcohol | 1274 | D | | |
+| n-Propylamine | 1277 | C | | |
+| Pyridine | 1282 | B | | |
+| Silicon tetrachloride | 1818 | D | | |
+| Sodium bichromate (solution) | - | C | | |
+| Sodium hydroxide | 1824 | C | | |
+| Sodium pentachlorophenate (solution) | - | A | 0.1 | 0.05 |
+| Styrene monomer | 2055 | C | | |
+| Sulphuric acid | 1830/1831/1832 | C | | |
+| Tallow | - | D | | |
+| Tetraethyl Lead | 1649 | A | 0.1 | 0.05 |
+| Tetrahydrofuran | 2056 | D | | |
+| Tetrahydronaphthalene | 1540 | C | | |
+| Tetramethylbenzene | - | D | | |
+| Tetramethyl Lead | 1649 | A | 0.1 | 0.05 |
+| Titranium tetrachloride | 1838 | D | | |
+| Toluene | 1294 | C | | |
+| Toluene diisocyanate* | 2078 | B | | |
+| Trichloroethane | - | C | | |
+| Trichloroethylene | 1710 | B | | |
+| Triethanolamine | - | D | | |
+| Triethylamine | 1296 | C | | |
+| Trimethylbenzene* | - | C | | |
+| Tritoly phosphate (Tricresyl phosphate)* | - | B | | |
+| Turpentine (wood) | 1299 | B | | |
+| Vinyl acetate | 1301 | C | | |
+| Vinylidene chloride* | 1303 | B | | |
+| Xylenes (mixed isomers) | 1307 | C | | |
 
-* Asterisk indicates that the substance has been provisionally included in this list and that further data are necessary in order to complete the evaluation of its environmental hazards, particularly in relation to living resources.
-
-Acrylonitrile............1093 B Adiponitrile ............ - D Alkylbenzene sulfonate...
- (straight chain) ....... - C
- (branched chain) ....... - B Allyl alcohol ...........1098 B Allyl chloride...........1100 C Alum (15% solution) ..... - D Aminoethylethanolamine - D
- (Hydroxyethyl-ethylenediamine)*
-
-* Asterisk indicates that the substance has been provisionally included in this list and that further data are necessary in order to complete the evaluation of its environmental hazards, particularly in relation to living resources.
-
-Ammonia (28% aqueous) ...1005 B iso-Amyl acetate ........1104 C n-Amyl acetate...........1104 C n-Amyl alcohol........... - D Aniline..................1547 C Benzene .................1114 C Benzyl alcohol .......... - D Benzyl chloride .........1738 B n-Butyl acetate . .......1123 D
-
- Substance I II III IV
-
-sec-Butyl acetate .......1124 D n-Butyl acrylatc......... - D Butyl butyrate*.......... - B Butylene glycol(s)....... - D Butyl methacrylate....... - D n-Butyraldehyde .........1129 B Butyric acid............. - B Calcium hydroxide
- (solution) ............. - D Camphor oil..............1130 B Carbon disulphide .......1131 A 0.1 0.005 Carbon tetrachloride ....1846 B Caustic potash
-(Potassium hydroxide)....1814 C Cloroacetic acid ........1750 C Chloroform...............1888 B Chlorohydrins (crude)* .. - D Chloroprene*.............1991 C
-
-* Asterisk indicates that the substance has been provisionally included in this list and that further data are necessary in order to complete the evaluation of its environmental hazards, particularly in relation to living resources.
-
-Chlorosulphonic acid.....1754 C para-Chlorotoluene ...... - B Citric acid (10Ñ25%)..... - D Creosote ................1334 A 0.1 0.05 Cresols .................2076 A 0.1 0.05 Cresylic acid ...........2022 A 0.1 0.05 Crotonaldehyde...........1143 B Cumene ..................1918 C Cyclohexane .............1145 C Cyclohexanol ............ - D Cyclohexanone ...........1915 D Cyclohexylamine*........ - D para-Cymene (Isopro-
- pyltoluene)* ...........2046 D Decahydronaphthalene ....1147 D Decane*................. - D Diacetone alcohol*.......1148 D Dibenzyl ether*.......... - C
-
-* Asterisk indicates that the substance has been provisionally included in this list and that further data are necessary in order to complete the evaluation of its environmental hazards, particularly in relation to living resources.
-
-Dichlorobenzenes ........1591 A 0.1 0.05 Dichloroethyl ether .....1916 B Dichloropropene Ñ Dichloro-
- propane mixture (D D.
- Soil fumigant) .........2047 B Diethylamine ............1154 C Diethylbenzene (mixed
- isomers)................2049 C Diethyl ether............1155 D Diethylene triamine*....2079 C Diethylene glycol
- monocthyl ether......... - C Diethylketone (3-Penta-
- none)...................1156 D Diisobutylene* ..........2050 D Diisobutyl ketone .......1157 D Diisopropanolamine ...... - C Diisopropylamine ........1158 C Diisopropyl ether*.......1159 D
-
-* Asterisk indicates that the substance has been provisionally included in this list and that further data are necessary in order to complete the evaluation of its environmental hazards, particularly in relation to living resources.
-
- Substance I II III IV
-
-Dimethylamine (40%
- aqueous) ................1160 C Dimethylethanolamine
- (2-Dimethylamino-
- ethanol)*................2051 C Dimethylformamide ........ - D 1, 4-Dioxane* ............1165 C Diphenyl/Diphenyloxide
- mixtures*................ - D Dodecylbenzene ........... - D Epichlorohydrin ..........2023 B 2-Ethoxyethyl acetate* ...1172 D Ethyl acetate ............1173 D Ethyl acrylate............1917 D Ethyl amyl ketone*........ - C
-
-* Asterisk indicates that the substance has been provisionally included in this list and that further data are necessary in order to complete the evaluation of its environmental hazards, particularly in relation to living resources.
-
-Ethylbenzene .............1175 C Ethyl cyclohexane ........ - D Ethylene chlorohydrin
- (2-Chloro-ethanol) ......1135 D Ethylene cyanohydrin*.... - D Ethylenediamine ..........1604 C Ethylene dibromide .......1605 B Ethylene dichloride ......1184 B Ethylene glycol monethyl
- ether (Methyl cello-
- solve) ..................1171 D 2-Ethylhexyl acrylate* ... - D 2-Ethylhexyl alcohol...... - C Ethyl lactate*...........1192 D 2-Ethyl 3-propylacrolein*. - B Formaldehyde (37Ñ50%
- solution) ...............1198 C Formic acid...............1779 D Furfuryl alcohol.......... - C Heptanoic acid*:......... - D Hexamethylenediamine* ....1783 C
-
-* Asterisk indicates that the substance has been provisionally included in this list and that further data are necessary in order to complete the evaluation of its environmental hazards, particularly in relation to living resources.
-
-Hydrochloric acid.........1789 D Hyrdofluoric acid (40%
- aqueous) ................1790 B Hydrogen peroxide
- (greater than 60%).......2015 C Isobutyl acrylate......... - D Isobutyl alcohol .........1212 D Isobutyl methacrylate .... - D Isobutyraldehyde .........2045 C Isooctane*................ - D Isopentane ............... - D Isophorone................ - D Isoprophylamine ..........1221 C Isopropyl cyclohexane..... - D Isoprene .................1218 D Lactic acid .............. - D Nesityl oxide* ...........1229 C
-
-* Asterisk indicates that the substance has been provisionally included in this list and that further data are necessary in order to complete the evaluation of its environmental hazards, particularly in relation to living resources.
-
-Methyl acetate ...........1231 D Methyl acrylate ..........1919 C Methylamyl alcohol ....... - D
-
- Substance I II III IV
-
-Methylene Chloride ........1593 B 2-Methyl-5-Ethylpyridine*. - B Methyl methacrylate........1247 D 2-Methypentene* ........... - D alpha-Methylstyrene*...... - D Monochlorobenzene .........1134 B Monoethanolamine .......... - D Monoisopropanolamine ...... - C Monomethyl ethanolamine ... - C Mononitrobenzene .......... - C Monoisopropylamine ........ - C Morpholine* ...............2054 C Naphthalene (molten) ......1334 A 0.1 0.05 Naphthenic acids* ......... - A 0.1 0.05
-
-* Asterisk indicates that the substance has been provisionally included in this list and that further data are necessary in order to complete the evaluation of its environmental hazards, particularly in relation to living resources.
-
-Nitric acid (90%) .........2031/2032 C 2-Nitropropane ............ - D ortho-Nitrotoluene ........1664 C Nonyl alcohol*............ - C Nonylphenol ............... - C n-Octanol ................. - C Oleum .....................1831 C Oxalic acid ((10Ñ25%) ..... - D Pentachloroethane .........1669 B n-Pentane .................1265 C Perchlorocthylene
- (Tetrachloroethylene).....1897 B Phenol ....................1671 B Phosphoric acid ...........1805 D Phosphorus (elemental) ....1338 A 0.1 0.005 Phthalic Anhydride
- (molten) ................. - C beta-Propiolactone* ....... - B Propionaldehyde ...........1275 D Propionic acid.............1848 D Propionic anhydride. ...... - D n-Propyl acetate* .........1276 C
-
-* Asterisk indicates that the substance has been provisionally included in this list and that further data are necessary in order to complete the evaluation of its environmental hazards, particularly in relation to living resources.
-
-n-Propyl alcohol...........1274 D n-Propylamine .............1277 C Pyridine ..................1282 B Silicon tetrachloride .....1818 D Sodium bichromate
- (solution) ............... - C Sodium hydroxide ..........1824 C Sodium pentachlorophenate
- (solution) ............... - A 0.1 0.05 Styrene monomer............2055 C Sulphuric acid.............1830/1831/ C
-                           1832 Tallow .................... - D Tetraethyl Lead ...........1649 A 0.1 0.05 Tetrahydrofuran ...........2056 D Tetrahydronaphthalene .....1540 C
-
- Substance I II III IV
-
-Tetramethylbenzene ........ - D Tetramethyl Lead ..........1649 A 0.1 0.05 Titranium tetrachloride ...1838 D Toluene ...................1294 C Toluene diisocyanate*.....2078 B Trichloroethane ........... - C Trichloroethylene .........1710 B Triethanolamine ........... - D Triethylamine .............1296 C Trimethylbenzene* . ....... - C Tritoly phosphate
- (Tricresyl phosphate)*... - B Turpentine (wood) .........1299 B Vinyl acetate .............1301 C Vinylidene chloride* ......1303 B Xylenes (mixed isomers) ...1307 C
-
-* Asterisk indicates that the substance has been provisionally included in this list and that further data are necessary in order to complete the evaluation of its environmental hazards, particularly in relation to living resources.
+\* Asterisk indicates that the substance has been provisionally included in this list and that further data are necessary in order to complete the evaluation of its environmental hazards, particularly in relation to living resources.
 
 APPENDIX III
 

@@ -1456,283 +1456,80 @@ The permissible maximum weight for various categories of heavy vehicles which ma
 
 A. For motor vehicles and trailers in each case not forming part of an articulated vehicle, the following classes of such vehicles are permitted‐
 
-Class of vehicle
-
-Permissible gross weight tonnes
-
-(a) Two‐axled vehicles‐
-
-(i) Where the distance between the axles is less than 2.65 metres
-
-14
-
-(ii) Where the distance between the axles is at least 2.65 metres
-
-16
-
-(b) Three‐axled vehicles‐
-
-Their weight shall not exceed 16 260 kilograms except as specified below:
-
-(i) Where the distance between the foremost and rearmost axle is at least 3 metres
-
-18
-
-(ii) Where the distance between the foremost and rearmost axle is at least 3. metres and the maximum axle weight is not more than 8 130 kilograms
-
-20
-
-(iii) Where the distance between the foremost and rearmost axle is at least 3.9 metres and the maximum axle weight is not more than 8 130 kilograms
-
-20
-
-(iv) Where the distance between the foremost and rearmost axle is at least 3.9 metres and the maximum axle weight is not more than 8 640 kilograms
-
-22
-
-(v) Where the distance between the foremost and rearmost axle is at least 4.6 metres and the maximum axle weight is not more than 8 640 kilograms
-
-22
-
-(vi) Where the distance between the foremost and rearmost axle is at least 4.9 metres and the maximum axle weight is not more than 9 400 kilograms
-
-24
-
-(vii) Where the distance between the foremost and rearmost axle is at least 5.1 metres and the maximum axle weight is not more than 9 400 kilograms
-
-24
-
-(c) Vehicles with four or more axles, their weight shall not exceed 18 290 kilograms except in a case below, where the weight opposite that case shall apply‐
-
-(i) Where the distance between the foremost and rearmost axle is at least 3.7 metres and the maximum axle weight is not more than 8 640 kilograms
-
-20
-
-(ii) Where the distance between the foremost and rearmost axle is at least 4.6 metres and the maximum axle weight is not more than 8 640 kilograms
-
-22
-
-(iii) Where the distance between the foremost and rearmost axle is at least4.7 metres and the maximum axle weight is not more than 8 640 kilograms
-
-24
-
-(iv) Where the distance between the foremost and rearmost axle is a least 5 metres and the maximum axle weight is not more than 9 150 kilograms
-
-24
-
-(v) Where the distance between the foremost and rearmost axle is at least 5.6 metres and the maximum axle weight is not more than 9 150 kilograms
-
-26
-
-(vi) Where the distance between the foremost and rearmost axle is at least 6 metres and the maximum axle weight is not more than 9660 kilograms
-
-26
-
-(vii) Where the distance between the foremost and rearmost axle is at least 5.9 metres and the maximum axle weight is not more than 9 150 kilograms
-
-28
-
-(viii) Where the distance between the foremost and rearmost axle is at least 6.3 metres and the maximum axle weight is not more than 9 660 kilograms
-
-28
-
-(ix) Where the distance between the foremost and rearmost axle is at least 6.3 metres and the maximum axle weight is not more than 9400 kilograms
-
-30
-
-(x) Where the distance between the foremost and rearmost axle is at least 6.4 metres and the maximum axle weight is not more than 9 660 kilograms
-
-30
+| Class of vehicle | Permissible gross weight tonnes |
+| --- | --- |
+| (a) Two‐axled vehicles‐ | |
+| (i) Where the distance between the axles is less than 2.65 metres | 14 |
+| (ii) Where the distance between the axles is at least 2.65 metres | 16 |
+| (b) Three‐axled vehicles‐ | |
+| Their weight shall not exceed 16 260 kilograms except as specified below: | |
+| (i) Where the distance between the foremost and rearmost axle is at least 3 metres | 18 |
+| (ii) Where the distance between the foremost and rearmost axle is at least 3. metres and the maximum axle weight is not more than 8 130 kilograms | 20 |
+| (iii) Where the distance between the foremost and rearmost axle is at least 3.9 metres and the maximum axle weight is not more than 8 130 kilograms | 20 |
+| (iv) Where the distance between the foremost and rearmost axle is at least 3.9 metres and the maximum axle weight is not more than 8 640 kilograms | 22 |
+| (v) Where the distance between the foremost and rearmost axle is at least 4.6 metres and the maximum axle weight is not more than 8 640 kilograms | 22 |
+| (vi) Where the distance between the foremost and rearmost axle is at least 4.9 metres and the maximum axle weight is not more than 9 400 kilograms | 24 |
+| (vii) Where the distance between the foremost and rearmost axle is at least 5.1 metres and the maximum axle weight is not more than 9 400 kilograms | 24 |
+| (c) Vehicles with four or more axles, their weight shall not exceed 18 290 kilograms except in a case below, where the weight opposite that case shall apply‐ | |
+| (i) Where the distance between the foremost and rearmost axle is at least 3.7 metres and the maximum axle weight is not more than 8 640 kilograms | 20 |
+| (ii) Where the distance between the foremost and rearmost axle is at least 4.6 metres and the maximum axle weight is not more than 8 640 kilograms | 22 |
+| (iii) Where the distance between the foremost and rearmost axle is at least4.7 metres and the maximum axle weight is not more than 8 640 kilograms | 24 |
+| (iv) Where the distance between the foremost and rearmost axle is a least 5 metres and the maximum axle weight is not more than 9 150 kilograms | 24 |
+| (v) Where the distance between the foremost and rearmost axle is at least 5.6 metres and the maximum axle weight is not more than 9 150 kilograms | 26 |
+| (vi) Where the distance between the foremost and rearmost axle is at least 6 metres and the maximum axle weight is not more than 9660 kilograms | 26 |
+| (vii) Where the distance between the foremost and rearmost axle is at least 5.9 metres and the maximum axle weight is not more than 9 150 kilograms | 28 |
+| (viii) Where the distance between the foremost and rearmost axle is at least 6.3 metres and the maximum axle weight is not more than 9 660 kilograms | 28 |
+| (ix) Where the distance between the foremost and rearmost axle is at least 6.3 metres and the maximum axle weight is not more than 9400 kilograms | 30 |
+| (x) Where the distance between the foremost and rearmost axle is at least 6.4 metres and the maximum axle weight is not more than 9 660 kilograms | 30 |
 
 B. For articulated vehicles, the following class of vehicles are permitted‐
 
-Class of articulated vehicles
-
-Inner axle spacing in metre
-
-Gross weight tones
-
-(a) Two‐axled motor vehicle with—
-
-(i) 1 axled trailer
-
-less than 2.1
-
-20
-
-(ii) 1 axled trailer
-
-at least 2. 1
-
-22
-
-(iii) 1 axled trailer
-
-at least 3.1
-
-24
-
-(iv) 2 or more axled trailer
-
-less than 2.9
-
-24
-
-(v) 2 or more axled trailer
-
-at least 2.9
-
-26
-
-(vi) 2 or more axled trailer
-
-at least 3.1
-
-28
-
-(vii) 2 or more axled trailer
-
-at least 3.6
-
-30
-
-(viii) 2 or more axled trailer
-
-at least 4.2
-
-32
-
-(b) Three or more axled motor vehicle with—
-
-(i) 1 axled trailer
-
-less than 2
-
-22
-
-(ii) 1 axled trailer
-
-at least 2
-
-24
-
-(iii) 1 axled trailer
-
-at least 2.7
-
-26
-
-(iv) 1 axled trailer
-
-at least 3
-
-28
-
-(v) 1 axled trailer
-
-at least 4
-
-30
-
-(vi) 1 axled trailer
-
-at least 4.4
-
-32
-
-(vii) 2 or more axled trailer
-
-less than 2
-
-24
-
-(viii) 2 or more axled trailer
-
-at least 2
-
-26
-
-(ix) 2 or more axled trailer
-
-at least 2.3
-
-28
-
-(x) 2 or more axled trailer
-
-at least 3.2
-
-30
-
-(xi) 2 or more axled trailer
-
-at least 4
-
-32
+| Class of articulated vehicles | Inner axle spacing in metre | Gross weight tones |
+| --- | --- | --- |
+| (a) Two‐axled motor vehicle with— | | |
+| (i) 1 axled trailer | less than 2.1 | 20 |
+| (ii) 1 axled trailer | at least 2. 1 | 22 |
+| (iii) 1 axled trailer | at least 3.1 | 24 |
+| (iv) 2 or more axled trailer | less than 2.9 | 24 |
+| (v) 2 or more axled trailer | at least 2.9 | 26 |
+| (vi) 2 or more axled trailer | at least 3.1 | 28 |
+| (vii) 2 or more axled trailer | at least 3.6 | 30 |
+| (viii) 2 or more axled trailer | at least 4.2 | 32 |
+| (b) Three or more axled motor vehicle with— | | |
+| (i) 1 axled trailer | less than 2 | 22 |
+| (ii) 1 axled trailer | at least 2 | 24 |
+| (iii) 1 axled trailer | at least 2.7 | 26 |
+| (iv) 1 axled trailer | at least 3 | 28 |
+| (v) 1 axled trailer | at least 4 | 30 |
+| (vi) 1 axled trailer | at least 4.4 | 32 |
+| (vii) 2 or more axled trailer | less than 2 | 24 |
+| (viii) 2 or more axled trailer | at least 2 | 26 |
+| (ix) 2 or more axled trailer | at least 2.3 | 28 |
+| (x) 2 or more axled trailer | at least 3.2 | 30 |
+| (xi) 2 or more axled trailer | at least 4 | 32 |
 
 C. Maximum weight for two closely‐spaced axles‐
 
-Distance between axles metres
-
-Total weight tones
-
-less than 1.02
-
-11
-
-at least 1.02
-
-16
-
-at least 1.05
-
-17
-
-at least 1.2
-
-18
-
-at least 1.35
-
-18.5
-
-at least 1.5
-
-19
-
-at least 1.85
-
-20
+| Distance between axles metres | Total weight tones |
+| --- | --- |
+| less than 1.02 | 11 |
+| at least 1.02 | 16 |
+| at least 1.05 | 17 |
+| at least 1.2 | 18 |
+| at least 1.35 | 18.5 |
+| at least 1.5 | 19 |
+| at least 1.85 | 20 |
 
 D. Maximum weight for three closely‐spaced axles‐
 
-Distance between outer axles
-
-Axle weight metres tonne
-
-less than 1.4
-
-3.66
-
-at least 1.4
-
-4
-
-at least 1.5
-
-6
-
-at least 2
-
-6.51
-
-at least 2.55
-
-7
-
-at least 3.15
-
-7.51
+| Distance between outer axles | Axle weight metres tonne |
+| --- | --- |
+| less than 1.4 | 3.66 |
+| at least 1.4 | 4 |
+| at least 1.5 | 6 |
+| at least 2 | 6.51 |
+| at least 2.55 | 7 |
+| at least 3.15 | 7.51 |
 
 _________________________________
 
@@ -1744,103 +1541,26 @@ Maximum Weights for Closely‐Spaced Axles
 
 Two Closely‐Spaced Axles
 
-Distance between Axles (Metres)
-
-Permissible Combined Weight (tones)
-
-Less than
-
-At least
-
-1.0
-
--
-
-11
-
--
-
-1.02
-
-16
-
--
-
-1.05
-
-17
-
-1.2
-
-18
-
--
-
-1.35
-
-18.5
-
--
-
-1.5
-
-19
-
--
-
-1.85
-
-20
+| Distance between Axles (Metres): Less than | At least | Permissible Combined Weight (tones) |
+| --- | --- | --- |
+| 1.0 | - | 11 |
+| - | 1.02 | 16 |
+| - | 1.05 | 17 |
+| | 1.2 | 18 |
+| - | 1.35 | 18.5 |
+| - | 1.5 | 19 |
+| - | 1.85 | 20 |
 
 Three Closely-Spaced Axles
 
-Distance between Outer Axles
-
-(metres)
-
-Permissible Axle Weight (tones)
-
-Less than
-
-At least
-
-1.4
-
--
-
-3.66
-
--
-
-1.4
-
-4
-
--
-
-1.5
-
-6
-
--
-
-2
-
-6.5
-
--
-
-2.55
-
-7
-
--
-
-3.15
-
-7.5
-
--
+| Distance between Outer Axles (metres): Less than | At least | Permissible Axle Weight (tones) |
+| --- | --- | --- |
+| 1.4 | - | 3.66 |
+| - | 1.4 | 4 |
+| - | 1.5 | 6 |
+| - | 2 | 6.5 |
+| - | 2.55 | 7 |
+| - | 3.15 | 7.5 |
 
 ## Reference
 

@@ -1424,113 +1424,37 @@ Local or environmental cold may potentate risk
 
 PERCENTAGE OF DISABILITY
 
-Injury
-
-Percentage of Disability
-
-Loss of limb
-
-100
-
-Loss of both hands or all finger and thumbs
-
-100
-
-Loss of both feet
-
-100
-
-Total loss of sight
-
-100
-
-Total paralysis
-
-100
-
-Injuries resulting in being permanently bedridden
-
-100
-
-Any other injury resulting in having permanent total disability
-
-100
-
-Loss of arm at shoulder
-
-80
-
-Loss of arm between elbow and shoulder
-
-70
-
-Loss of arm at elbow
-
-70
-
-Loss of arm between wrist and elbow
-
-70
-
-Loss of arm at wrist
-
-70
-
-Loss of 4 fingers
-
-50
-
-Loss of thumb
-
-50
-
-Loss of index finger
-
-Loss of middle finger
-
-Loss of ring finger
-
-Loss of little finger
-
-Loss of metacarpals
-
-Loss of leg – at or above knee
-
-75
-
-Loss of leg – at or below knee
-
-60
-
-Loss of foot
-
-40
-
-Loss of toes –
-
-Loss of sight of one eye
-
-30
-
-Loss of hearing of one ear
-
-10
-
-Total loss of hearing
-
-100
-
-Loss of remaining eye by one-eyed employee
-
-100
-
-Loss of remaining arm by one-armed employee
-
-100
-
-Loss of remaining leg by one-legged employee
-
-100
+| Injury | Percentage of Disability |
+| --- | --- |
+| Loss of limb | 100 |
+| Loss of both hands or all finger and thumbs | 100 |
+| Loss of both feet | 100 |
+| Total loss of sight | 100 |
+| Total paralysis | 100 |
+| Injuries resulting in being permanently bedridden | 100 |
+| Any other injury resulting in having permanent total disability | 100 |
+| Loss of arm at shoulder | 80 |
+| Loss of arm between elbow and shoulder | 70 |
+| Loss of arm at elbow | 70 |
+| Loss of arm between wrist and elbow | 70 |
+| Loss of arm at wrist | 70 |
+| Loss of 4 fingers | 50 |
+| Loss of thumb | 50 |
+| Loss of index finger | |
+| Loss of middle finger | |
+| Loss of ring finger | |
+| Loss of little finger | |
+| Loss of metacarpals | |
+| Loss of leg – at or above knee | 75 |
+| Loss of leg – at or below knee | 60 |
+| Loss of foot | 40 |
+| Loss of toes – | |
+| Loss of sight of one eye | 30 |
+| Loss of hearing of one ear | 10 |
+| Total loss of hearing | 100 |
+| Loss of remaining eye by one-eyed employee | 100 |
+| Loss of remaining arm by one-armed employee | 100 |
+| Loss of remaining leg by one-legged employee | 100 |
 
 (1) Total permanent loss of the use of a member shall be treated as loss of such member
 

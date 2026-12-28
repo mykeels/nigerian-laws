@@ -13,7 +13,7 @@ from difflib import SequenceMatcher
 from laws import law_files, read, write
 
 # Laid out by hand, so the scraped-page rules below do not apply.
-SKIP = re.compile(r"19(?:71|73|90|91|92)/|2011/freedom-of-information")
+SKIP = re.compile(r"19(?:71|73|90|91|92)/|2011/freedom-of-information|2004/customs-excise-tariff")
 
 ORDINAL = ("FIRST|SECOND|THIRD|FOURTH|FIFTH|SIXTH|SEVENTH|EIGHTH|NINTH|TENTH|ELEVENTH|TWELFTH|"
            "THIRTEENTH|FOURTEENTH|FIFTEENTH")

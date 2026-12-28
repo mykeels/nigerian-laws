@@ -112,7 +112,14 @@ Leave out sections that don't apply. Take the title from the Act itself, and che
 
 - [x] Script the headings for Arrangement of Sections, Parts, sections, Schedules and Subsidiary Legislation.
 - [x] Rejoin numbers left alone on a line, starting with the Standards Organisation, Petroleum, Ports Authority and Bankruptcy Acts.
-- [ ] Hand-review tables, starting with the Customs Tariff Act and the MARPOL convention.
+- [x] Rebuild flattened tables, starting with the Customs Tariff Act and the MARPOL convention. Done in 16 laws.
+- [ ] Check these table details against a Gazette or PLAC copy, because the scraped text doesn't settle them:
+  - Customs Tariff: units and rates for 05.01–05.04, 09.01–09.02 and 1108.13–1108.19 were printed apart from their codes and are paired in printed order. The rates for 09.01–09.02 are blank. For 2009.2100.23, 2009.4100.43, 2009.4900.49, 2009.5000.59 and 5407.7400.00 the unit and rate come from the next row. Chapter 36 has no rows, and chapters 36, 37, 50 and 79 have no heading.
+  - Armed Forces Pensions: at 15 years the source has one pension figure (40%), shown under Officers. The lower-limb and other specific injury percentages were stacked below their descriptions and are paired in printed order.
+  - Weights and Measures, Eighth Schedule: rows 9, 28, 41 and 47 don't show which column their quantities belong to, so each is left in one cell.
+  - Federal Highways: the 1.2 metre row for two closely-spaced axles has no "Less than" entry.
+  - MARPOL Annex II, Appendix II: the column headings above the table are still scrambled.
+- [ ] Still flattened: the Schedule to the Tribunals (Certain Consequential Amendments, etc.) Act, whose cells run to several paragraphs, and the form columns in the Hire Purchase Act.
 
 ### Phase 4: words
 

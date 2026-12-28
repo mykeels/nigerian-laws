@@ -40,23 +40,11 @@ An Act to prescribe the basis for distribution of revenue accruing to the Federa
 
 The amount standing to the credit of the Federation Account, less the sum equivalent to 13 per cent of the revenue accruing to the Federation Account directly from any natural resources as a first line charge for distribution to the beneficiaries of the derivation funds in accordance with the Constitution shall, be distributed among the Federal and State Governments and the Local Government Councils in each State of the Federation on the following basis, that is to say-
 
-a
-
-the Federal Government
-
-56.00 per cent
-
-b
-
-the State Governments
-
-24.00 per cent
-
-c
-
-the Local Government Councils
-
-20.00 per cent
+| | | |
+| --- | --- | --- |
+| a | the Federal Government | 56.00 per cent |
+| b | the State Governments | 24.00 per cent |
+| c | the Local Government Councils | 20.00 per cent |
 
 [1992 No.106. S.I.9 of 2002.]
 
@@ -64,29 +52,12 @@ the Local Government Councils
 
 (1) The 56.00 per cent specified in section 1 (a) of this Act shall be allocated to the Federal Government and utilised as follows-
 
-a
-
-Federal Government
-
-48.50 per cent
-
-b
-
-General Ecological Problems
-
-2.00 per cent
-
-c
-
-Federal Capital Territory
-
-1.00 per cent
-
-D
-
-Development of Natural Resources
-
-3.00 per cent
+| | | |
+| --- | --- | --- |
+| a | Federal Government | 48.50 per cent |
+| b | General Ecological Problems | 2.00 per cent |
+| c | Federal Capital Territory | 1.00 per cent |
+| D | Development of Natural Resources | 3.00 per cent |
 
 [1992 No.106. S.I. 9 of 2002.]
 

@@ -4632,31 +4632,18 @@ Port Harcourt
 
 THIRD SCHEDULE - Accommodation Fees
 
-Space Occupied Housing Parking
-
-Fee Fee
-
-N k N k
-
-Not exceeding 300 sq. ft …………………………………………………………………………….. 34 18
-
-Exceeding 300 but not exceeding 500 sq. ft ……………………………………………….. 54 28
-
-Exceeding 500 but not exceeding 700 sq. ft………………………………………………… 74 38
-
-Exceeding 700 but not exceeding 1,000 sq. ft……………………………………………… 1.08 54
-
-Exceeding 1,000 but not exceeding 1,500 sq. ft…………………………………………… 1.60 80
-
-Exceeding 1,500 but not exceeding 2,000 sq. ft…………………………………………. 1.14 1.08
-
-Exceeding 2,000 but not exceeding 3,000 sq. ft…………………………………………. 2.34 1.68
-
-Exceeding 3,000 but not exceeding 4,000 sq. ft…………………………………………. 4.00 2.00
-
-And where the space occupied exceeds 4,000 sq. ft. in respect of each additional
-
-1,000 sq. ft. or part thereof …………………………………………………………… 68 34
+| Space Occupied | Housing Fee: N k | Parking Fee: N k |
+| --- | --- | --- |
+| Not exceeding 300 sq. ft | 34 | 18 |
+| Exceeding 300 but not exceeding 500 sq. ft | 54 | 28 |
+| Exceeding 500 but not exceeding 700 sq. ft | 74 | 38 |
+| Exceeding 700 but not exceeding 1,000 sq. ft | 1.08 | 54 |
+| Exceeding 1,000 but not exceeding 1,500 sq. ft | 1.60 | 80 |
+| Exceeding 1,500 but not exceeding 2,000 sq. ft | 1.14 | 1.08 |
+| Exceeding 2,000 but not exceeding 3,000 sq. ft | 2.34 | 1.68 |
+| Exceeding 3,000 but not exceeding 4,000 sq. ft | 4.00 | 2.00 |
+| And where the space occupied exceeds 4,000 sq. ft. in respect of each additional | | |
+| 1,000 sq. ft. or part thereof | 68 | 34 |
 
 _____________________
 
@@ -5128,17 +5115,12 @@ A person who applies for the grant, renewal or variation of an aerial applicatio
 
 A person who applies for permission for flying exhibition shall pay the fees in the following table, that is‐
 
-Number of Display items Fees payable
-
-N
-
-1‐2 display items…………………………………………………………………. 100
-
-3‐6 display items…………………………………………………………………. 250
-
-7‐10display items……………………………………………………………….. 500
-
-11 or more display items…………………………………………………….. 1,000
+| Number of Display items | Fees payable: N |
+| --- | --- |
+| 1‐2 display items | 100 |
+| 3‐6 display items | 250 |
+| 7‐10display items | 500 |
+| 11 or more display items | 1,000 |
 
 32. Airstrip manning
 
