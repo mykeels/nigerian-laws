@@ -305,7 +305,8 @@ Still to do:
 
 ### Phase 3: major laws in current use
 
-- [ ] CAMA 2020, Evidence Act 2011
+- [x] CAMA 2020: all 870 sections and 15 schedules, from the Gazette copy published by the Corporate Affairs Commission. The copies at ICNL and The Nigerian Lawyer are the 2019 bill, not the Act, so they were not used. The Business Facilitation (Miscellaneous Provisions) Act 2022 amended it and is still to be added.
+- [ ] Evidence Act 2011
 - [ ] The four 2025 tax Acts, Petroleum Industry Act 2021, Electricity Act 2023
 - [ ] Electoral Act 2026, Data Protection Act 2023, Police Act 2020, FCCPA 2018, Cybercrimes Act and its amendment
 

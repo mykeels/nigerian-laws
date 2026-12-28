@@ -139,7 +139,7 @@ Labels used in the index:
 - [Commodity Boards Act - CAP. C17 L.F.N. 2004](./2004/commodity-boards-act-cap-c17-lfn-2004.md)
 - [Community Banks Act - CAP. C18 L.F.N. 2004](./2004/community-banks-act-cap-c18-lfn-2004.md)
 - Community Health Practitioners (Registration, etc.) Act - CAP. C19 L.F.N. 2004 (not yet added)
-- [Companies and Allied Matters Act - CAP. C20 L.F.N. 2004](./2004/companies-and-allied-matters-act-cap-c20-lfn-2004.md)
+- [Companies and Allied Matters Act - CAP. C20 L.F.N. 2004](./2004/companies-and-allied-matters-act-cap-c20-lfn-2004.md) (repealed)
 - [Companies Income Tax Act - CAP. C21 L.F.N. 2004](./2004/companies-income-tax-act-cap-c21-lfn-2004.md)
 - [Compulsory, Free Universal Basic Education Act, 2004](./2004/compulsory-free-universal-basic-education-act-2004.md)
 - [Computer Professionals (Registration Council of Nigeria) Act - CAP. C22 L.F.N. 2004](./2004/computer-professionals-registration-council-of-nigeria-act-cap-c22-lfn-2004.md)
@@ -713,3 +713,7 @@ Labels used in the index:
 - [Pension Rights of Judges (Amendment) Act, 2017](./2017/pension-rights-of-judges-amendment-act-2017.md)
 - [Secured Transactions in Movable Assets Act, 2017](./2017/secured-transactions-in-movable-assets-act-2017-collateral-registry-act.md)
 - [Veterinary Surgeons (Amendment) Act, 2017](./2017/veterinary-surgeons-amendment-act-2017.md)
+
+## 2020
+
+- [Companies and Allied Matters Act, 2020](./2020/companies-and-allied-matters-act-2020.md)

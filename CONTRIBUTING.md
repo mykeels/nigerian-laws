@@ -34,6 +34,7 @@ Add these labels under the title where they apply:
 | Label | Use when |
 | --- | --- |
 | `> **Unofficial copy.** Source: ...` | The text is not from the Official Gazette |
+| `> **Gazette copy.** Source: ...` | The text is from a copy of the Official Gazette |
 | `> **Repealed** by ...` | The law is no longer in force |
 | `> **Text missing.** ...` | The file has no text of the law yet |
 | `> **Incomplete.** ...` | Part of the law is missing |

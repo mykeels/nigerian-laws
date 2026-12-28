@@ -2,6 +2,8 @@
 
 CAP. C20 L.F.N. 2004
 
+> **Repealed** by the Companies and Allied Matters Act, 2020 (section 869).
+>
 > **Unofficial copy.** Source: Policy and Legal Advocacy Centre (PLAC), <https://placng.org/lawsofnigeria/laws/C20.pdf>, retrieved 2026-12-28. Not checked against the Official Gazette, and may contain scanning errors.
 
 ## Arrangement of Sections
