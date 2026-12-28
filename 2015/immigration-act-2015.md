@@ -1,5 +1,7 @@
 # Immigration Act, 2015
 
+> **Incomplete.** Section 117 (Citation) is missing.
+>
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 ## Explanatory Memorandum

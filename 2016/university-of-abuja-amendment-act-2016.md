@@ -1,6 +1,6 @@
 # University of Abuja (Amendment) Act, 2016
 
-> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+> **Unofficial copy.** Source: National Assembly, <https://nass.gov.ng/documents/download/9428>, retrieved 2026-12-28. Typed from a scan of the signed copy. Not checked against the Official Gazette.
 
 ## Explanatory Memorandum
 
@@ -8,28 +8,32 @@ This Act amends the University of Abuja Act, Cap. U2, Laws of the Federation of 
 
 ## Arrangement of Sections
 
-Section:
-
 1. Amendment of Cap. U2 LFN, 2004.
 
 2. Amendment of section 3.
 
 3. Citation.
 
-UNIVERSITY OF ABUJA (AMENDMENT) ACT, 2016
-
 An Act to amend the University of Abuja Act, Cap. U2, Laws of the Federation of Nigeria, 2004 by correcting the marginal note to section 3 to confine the exercise of powers to only the University of Abuja; and for related matters
 
-{} Commencement
+[Commencement.]
 
-ENACTED by the National Assembly of the Federal Republic of Nigeria –
+ENACTED by the National Assembly of the Federal Republic of Nigeria—
 
-Amendment of Cap. U2 LFN. 2004
+### 1. Amendment of Cap. U2 LFN, 2004
 
-Substitution for the marginal note to section 3
+The University of Abuja, Cap. U2, Laws of the Federation of Nigeria, 2004 (in this Act referred to as "the Principal Act") is amended as set out in this Act.
 
-Citation
+### 2. Substitution for the marginal note to section 3
+
+Substitute for the marginal note to section 3 of the Principal Act, a new marginal note -
+
+"Power of the University and its exercise"
+
+### 3. Citation
+
+This Act may be cited as the University of Abuja (Amendment) Act, 2016.
 
 ## Reference
 
-This document was obtained from [this Law Nigeria web page](http://www.lawnigeria.com/LFN/U/University-of-Abuja%28Amendment%29Act.php)
+This document was obtained from [this PDF](https://nass.gov.ng/documents/download/9428) published by the National Assembly.

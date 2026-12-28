@@ -1,5 +1,7 @@
 # Standards Organisation of Nigeria Act, 2015
 
+> **Incomplete.** The text stops partway through section 5 and resumes at section 38. A scan of the full Act is at <https://faolex.fao.org/docs/pdf/nig188381.pdf>.
+>
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 ## Arrangement of Sections

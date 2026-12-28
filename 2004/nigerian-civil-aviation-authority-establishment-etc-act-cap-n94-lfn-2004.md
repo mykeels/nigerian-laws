@@ -2,6 +2,8 @@
 
 CAP. N94 L.F.N. 2004
 
+> **Wrong text.** What follows is the Civil Aviation Act, 2006, which is also in [its own file](../2006/civil-aviation-repeal-and-re-enactment-act-2006-cap-c13-lfn-2004.md). The correct text has not been added yet.
+>
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 ## Arrangement of Sections

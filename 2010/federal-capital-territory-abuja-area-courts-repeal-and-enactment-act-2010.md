@@ -1,5 +1,7 @@
 # Federal Capital Territory Abuja Area Courts (Repeal and Enactment) Act, 2010
 
+> **Incomplete.** Sections 32 to 35, the end of section 31 and the start of section 36 are missing. The text shown after section 31 (2) (a) appears to belong to section 36. The National Assembly's scan has the same gap, because one page was not scanned.
+>
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 ## Explanatory Memorandum

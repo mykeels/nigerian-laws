@@ -397,7 +397,7 @@ Labels used in the index:
 - [Nigerian Atomic Energy Commission Act - CAP. N91 L.F.N. 2004](./2004/nigerian-atomic-energy-commission-act-cap-n91-lfn-2004.md)
 - [Nigerian Bank for Commerce and Industry Act - CAP. N92 L.F.N. 2004](./2004/nigerian-bank-for-commerce-and-industry-act-cap-n92-lfn-2004.md)
 - [Nigerian Children’s Trust Fund Act - CAP. N93 L.F.N. 2004](./2004/nigerian-childrens-trust-fund-act-cap-n93-lfn-2004.md)
-- [Nigerian Civil Aviation Authority (Establishment, etc.) Act - CAP. N94 L.F.N. 2004](./2004/nigerian-civil-aviation-authority-establishment-etc-act-cap-n94-lfn-2004.md)
+- [Nigerian Civil Aviation Authority (Establishment, etc.) Act - CAP. N94 L.F.N. 2004](./2004/nigerian-civil-aviation-authority-establishment-etc-act-cap-n94-lfn-2004.md) (wrong text)
 - [Nigerian Coal Corporation Act - CAP. N95 L.F.N. 2004](./2004/nigerian-coal-corporation-act-cap-n95-lfn-2004.md)
 - [Nigerian College of Aviation Technology Act - CAP. N96 L.F.N. 2004](./2004/nigerian-college-of-aviation-technology-act-formerly-nigerian-civil-aviation-training-centre-act-cap-n96-lfn-2004.md)
 - [Nigerian Co-Operative Societies Act - CAP. N98 L.F.N. 2004](./2004/nigerian-co-operative-societies-act-cap-n98-lfn-2004.md)
@@ -517,7 +517,7 @@ Labels used in the index:
 - [Sheda Science and Technology Complex Act - CAP. S5 L.F.N. 2004](./2004/sheda-science-and-technology-complex-act-cap-s5-lfn-2004.md)
 - [Sheriffs and Civil Process Act - CAP. S6 L.F.N. 2004](./2004/sheriff-and-civil-process-act-cap-s6-lfn-2004.md)
 - [Social Development Act - CAP. S7 L.F.N. 2004](./2004/social-development-act-cap-s7-lfn-2004.md)
-- [Stamp Duties Act - CAP. S8 L.F.N. 2004](./2004/stamp-duties-act-cap-s8-lfn-2004.md)
+- [Stamp Duties Act - CAP. S8 L.F.N. 2004](./2004/stamp-duties-act-cap-s8-lfn-2004.md) (incomplete)
 - [Standards Organisation of Nigeria Act - CAP. S9 L.F.N. 2004](./2004/standards-organisation-of-nigeria-act-cap-s9-lfn-2004.md)
 - Statistics Act - CAP. S10 L.F.N. 2004 (not yet added)
 - [Statutory Corporations, etc.(Special Provisions) Act - CAP. S11 L.F.N. 2004](./2004/statutory-corporations-etcspecial-provisions-act-cap-s11-lfn-2004.md)
@@ -651,7 +651,7 @@ Labels used in the index:
 - [Constitution of the Federal Republic of Nigeria (Third Alteration) Act, 2010](https://github.com/mykeels/nigerian-constitution/blob/master/amendments/03-third-alteration-2010.md) (in the nigerian-constitution repository)
 - [Electoral Act, 2010](./2010/electoral-act-2010.md)
 - [Employee's Compensation Act, 2010](./2010/employees-compensation-act-2010.md)
-- [Federal Capital Territory Abuja Area Courts (Repeal and Enactment) Act, 2010](./2010/federal-capital-territory-abuja-area-courts-repeal-and-enactment-act-2010.md)
+- [Federal Capital Territory Abuja Area Courts (Repeal and Enactment) Act, 2010](./2010/federal-capital-territory-abuja-area-courts-repeal-and-enactment-act-2010.md) (incomplete)
 - [Hydroelectric Power Producing Areas Development Commission (Establishment, etc.) Act, 2010](./2010/hydroelectric-power-producing-areas-development-commission-establishment-etc-act-2010.md)
 - [National Human Rights Commission (Amendment) Act, 2010](./2010/national-human-rights-commission-amendment-act-2010.md)
 - [National Space Research and Development Agency Act, 2010](./2010/national-space-research-and-development-agency-act-2010.md)
@@ -680,8 +680,8 @@ Labels used in the index:
 ## 2015
 
 - [Administration of Criminal Justice Act, 2015](./2015/administration-of-criminal-justice-act-2015.md)
-- [Immigration Act, 2015](./2015/immigration-act-2015.md)
-- [Standards Organisation of Nigeria Act, 2015](./2015/standards-organisation-of-nigeria-act-2015.md)
+- [Immigration Act, 2015](./2015/immigration-act-2015.md) (incomplete)
+- [Standards Organisation of Nigeria Act, 2015](./2015/standards-organisation-of-nigeria-act-2015.md) (incomplete)
 
 ## 2016
 

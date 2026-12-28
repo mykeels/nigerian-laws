@@ -296,6 +296,10 @@ Still to do:
 
 - **M11** (the earlier Merchant Shipping Act, repealed in 2007): no text found. PLAC's M11 PDF and FAO's `nig92406.pdf` both hold the 2007 Act. The 1962 Act is in Gazette supplement No. 89 of 12 November 1962, but the gazettes.africa copy refuses access (401).
 - **Merchant Shipping Act 2007, regulations:** pages 212 to 731 of PLAC's M11 PDF hold the subsidiary legislation, with many tables and some picture pages. Not imported.
+- **Completeness check of the 534 unlabelled laws, 2026-12-28.** Each law's list of sections was compared with its text.
+  - Replaced with full text: Companies and Allied Matters Act (C20), Stamp Duties Act (S8), African Charter Act (A9), Tobacco Smoking (Control) Act (T6), University of Abuja (Amendment) Act 2016.
+  - Labelled, still to fix: Standards Organisation of Nigeria Act 2015 (sections 5 to 37; full Gazette scan at FAO, `nig188381.pdf`), FCT Abuja Area Courts Act 2010 (sections 31 to 36), Immigration Act 2015 (section 117), Nigerian Civil Aviation Authority Act (N94, wrong text).
+  - The check finds missing sections, not missing words inside a section.
 - Read the 24 against their PDFs. The PDFs have scanning errors of their own, such as "feel" for "feet" and "subsection (I)" for "subsection (1)". These were left as they are.
 
 ### Phase 3: major laws in current use
