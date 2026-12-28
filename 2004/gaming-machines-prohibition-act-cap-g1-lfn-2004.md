@@ -1,4 +1,8 @@
-# GAMING MACHINES (PROHIBITION) ACT
+# Gaming Machines (Prohibition) Act
+
+CAP. G1 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 ARRANGEMENT OF SECTIONS
 

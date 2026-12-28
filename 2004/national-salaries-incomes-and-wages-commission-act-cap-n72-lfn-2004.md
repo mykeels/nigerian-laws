@@ -1,4 +1,8 @@
-# NATIONAL SALARIES, INCOMES AND WAGES COMMISSION ACT
+# National Salaries, Incomes and Wages Commission Act
+
+CAP. N72 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 ARRANGEMENT OF SECTIONS
 

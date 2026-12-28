@@ -1,4 +1,6 @@
-# International Convention On The Establishment of An International Fund For Compensation For Oil Pollution Damage 1971 As Amended Ratification Act 2006
+# International Convention on the Establishment of an International Fund for Compensation for Oil Pollution Damage, 1971, as Amended (Ratification) Act, 2006
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 PREAMBLE
 

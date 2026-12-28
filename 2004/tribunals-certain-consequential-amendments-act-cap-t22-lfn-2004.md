@@ -1,4 +1,8 @@
-# TRIBUNALS (CERTAIN CONSEQUENTIAL AMENDMENTS ETC.) ACT
+# Tribunals (Certain Consequential Amendments) Act
+
+CAP. T22 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 ARRANGMENT OF SECTIONS
 

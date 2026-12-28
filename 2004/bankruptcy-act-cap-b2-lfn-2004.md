@@ -1,4 +1,8 @@
-#
+# Bankruptcy Act
+
+CAP. B2 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 [This Act incorporates the Bankruptcy (Amendment) Act No 109 of 1992]
 

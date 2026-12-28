@@ -1,4 +1,8 @@
-# BANKS (MOTOR VEHICLE LOANS) (MISCELLANEOUS PROVISIONS) ACT
+# Banks (Motor Vehicle Loans) (Miscellaneous Provisions) Act
+
+CAP. B4 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 ARRANGEMENT OF SECTIONS
 

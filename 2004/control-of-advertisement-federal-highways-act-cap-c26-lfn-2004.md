@@ -1,4 +1,8 @@
-# CONTROL OF ADVERTISEMENT (FEDERAL HIGHWAYS) ACT
+# Control of Advertisement (Federal Highways) Act
+
+CAP. C26 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 ARRANGEMENT OF SECTIONS
 

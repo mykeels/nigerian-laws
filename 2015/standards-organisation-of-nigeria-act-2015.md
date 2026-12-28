@@ -1,4 +1,8 @@
-# ARRANGEMENT OF SECTIONS
+# Standards Organisation of Nigeria Act, 2015
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+ARRANGEMENT OF SECTIONS
 
 SECTIONS
 

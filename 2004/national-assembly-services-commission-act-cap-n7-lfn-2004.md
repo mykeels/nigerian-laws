@@ -1,4 +1,8 @@
-#
+# National Assembly Services Commission Act
+
+CAP. N7 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 [REPEALED BY THE NATIONAL ASSEMBLY SERVICE COMMISSION, 2014]
 

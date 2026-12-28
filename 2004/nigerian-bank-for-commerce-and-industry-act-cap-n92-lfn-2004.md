@@ -1,4 +1,8 @@
-#
+# Nigerian Bank for Commerce and Industry Act
+
+CAP. N92 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 ARRANGEMENT OF SECTIONS
 

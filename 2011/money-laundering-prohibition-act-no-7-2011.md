@@ -1,4 +1,8 @@
-#
+# Money Laundering (Prohibition) Act, 2011
+
+Act No. 7 of 2011
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 ARRANGEMENTOF SECTIONS
 

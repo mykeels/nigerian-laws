@@ -1,4 +1,10 @@
-#
+# Nigerian Deposit Insurance Corporation Act
+
+CAP. N102 L.F.N. 2004
+
+> **Wrong text.** What follows is the Nigeria Deposit Insurance Corporation Act, 2006. The correct text has not been added yet.
+>
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 EXPLANATORY MEMORANDUM
 

@@ -1,4 +1,8 @@
-#
+# National Broadcasting Commission Act
+
+CAP. N11 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 [NOTE: This Act has been amended by National Broadcasting Commission (Amendment) Act No. 55 of 1999]
 

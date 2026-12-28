@@ -1,4 +1,8 @@
-#
+# Nigerian Maritime Administration and Safety Agency Act, 2007
+
+Act No. 17 of 2007
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 EXPLANATORY MEMORANDUM
 

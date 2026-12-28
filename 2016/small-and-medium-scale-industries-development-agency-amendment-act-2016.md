@@ -1,4 +1,8 @@
-# EXPLANATORY MEMORANDUM
+# Small and Medium Scale Industries Development Agency (Amendment) Act, 2016
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+EXPLANATORY MEMORANDUM
 
 ThisAct amends the provisions of the Small and Medium Scale Industries Development Agency Act No. 16, 2003 to increase the prescribed penalties.
 

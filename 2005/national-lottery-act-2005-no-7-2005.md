@@ -1,4 +1,8 @@
-# ___________________________________________
+# National Lottery Act, 2005
+
+Act No. 7 of 2005
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 EXPLANATORY MEMORANDUM
 

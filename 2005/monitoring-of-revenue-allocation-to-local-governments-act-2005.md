@@ -1,4 +1,6 @@
-#
+# Monitoring of Revenue Allocation to Local Governments Act, 2005
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 EXPLANATORY MEMORANDUM
 

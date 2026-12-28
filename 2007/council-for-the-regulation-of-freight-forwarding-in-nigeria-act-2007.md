@@ -1,4 +1,6 @@
-# COUNCIL FOR THE REGULATION OF FREIGHT FORWARDING IN NIGERIA ACT
+# Council for the Regulation of Freight Forwarding in Nigeria Act, 2007
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 EXPLANATORY MEMORANDUM
 

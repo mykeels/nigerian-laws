@@ -1,4 +1,8 @@
-#
+# Constitution of the Federal Republic of Nigeria (First Alteration) Act, 2010
+
+> **Text missing.** The text of this law has not been added yet.
+>
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 ## Reference
 

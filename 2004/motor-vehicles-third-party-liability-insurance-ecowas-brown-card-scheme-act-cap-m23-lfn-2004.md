@@ -1,4 +1,8 @@
-#
+# Motor Vehicles (Third Party Liability Insurance) (ECOWAS Brown Card Scheme) Act
+
+CAP. M23 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 ARRANGEMENT OF SECTIONS
 

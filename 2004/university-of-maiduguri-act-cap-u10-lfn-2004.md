@@ -1,4 +1,10 @@
-# ARRANGEMENT OF SECTIONS
+# University of Maiduguri Act
+
+CAP. U10 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+ARRANGEMENT OF SECTIONS
 
 Constitution and Functions of the University and its constituent bodies, etc.
 

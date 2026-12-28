@@ -1,5 +1,9 @@
 # Abubakar Tafawa Balewa University, Bauchi Act
 
+CAP. A1 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
 ## ARRANGEMENT OF SECTIONS
 
 1. Incorporationand objects of the Abubakar Tafawa BalewaUniversity, Bauchi.

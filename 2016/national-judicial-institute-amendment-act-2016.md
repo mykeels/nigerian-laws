@@ -1,4 +1,8 @@
-# EXPLANATORY MEMORANDUM
+# National Judicial Institute (Amendment) Act, 2016
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+EXPLANATORY MEMORANDUM
 
 This Act amends the National Judicial Institute Act, Cap. N55, Laws of the Federation of Nigeria, 2004 to specify the tenure of the office of the Administrator.
 

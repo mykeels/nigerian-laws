@@ -1,4 +1,8 @@
-#
+# Extradition Act
+
+CAP. E25 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 ARRANGEMENTOF SECTIONS
 

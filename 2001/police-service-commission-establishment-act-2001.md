@@ -1,4 +1,8 @@
-# THE POLICE SERVICE COMMISSION (ESTABLISHMENT) ACT
+# Police Service Commission (Establishment) Act, 2001
+
+Act No. 1 of 2001
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 EXPLANATORY MEMORANDUM
 

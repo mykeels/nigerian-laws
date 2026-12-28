@@ -1,4 +1,8 @@
-#
+# Fiscal Responsibility Act, 2007
+
+Act No. 31 of 2007
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 EXPLANATORY MEMORANDUM
 

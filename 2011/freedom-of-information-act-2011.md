@@ -1,4 +1,6 @@
-# Freedom of Information Act - 2011
+# Freedom of Information Act, 2011
+
+> **Unofficial copy.** Source not recorded. Not checked against the Official Gazette.
 
 Laws of the Federation of Nigeria
 

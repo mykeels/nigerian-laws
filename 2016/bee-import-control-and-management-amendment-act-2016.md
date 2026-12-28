@@ -1,4 +1,8 @@
-#
+# Bees (Import Control and Management) (Amendment) Act, 2016
+
+> **Wrong text.** What follows is the Bees (Import Control and Management) Act, the principal Act and not the amendment. The correct text has not been added yet.
+>
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 ARRANGEMENT OF SECTIONS
 

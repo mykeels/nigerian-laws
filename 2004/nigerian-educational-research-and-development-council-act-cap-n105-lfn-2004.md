@@ -1,4 +1,8 @@
-#
+# Nigerian Educational Research and Development Council Act
+
+CAP. N105 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 An Act to establish the Nigerian Educational Research and Development Council to, amongst other things, encourage, promote and co-ordinate educational research programmes in Nigeria, identify educational problems and determine the priority to be given to them, and to undertake book, language and curriculum development and other ancillary matters.
 

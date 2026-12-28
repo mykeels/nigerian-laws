@@ -1,4 +1,8 @@
-#
+# Venture Capital (Incentives) Act
+
+CAP. V2 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 1. Qualification and participation in the National Risk Fund.
 

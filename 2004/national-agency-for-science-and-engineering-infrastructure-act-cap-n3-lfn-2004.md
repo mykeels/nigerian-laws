@@ -1,4 +1,8 @@
-#
+# National Agency for Science and Engineering Infrastructure Act
+
+CAP. N3 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 ARRANGEMENT OF SECTIONS
 

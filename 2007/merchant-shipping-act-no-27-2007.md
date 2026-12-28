@@ -1,4 +1,10 @@
-# Discharge of Seamen 110.Procedure on discharge of seamen, etc.
+# Merchant Shipping Act, 2007
+
+Act No. 27 of 2007
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+Discharge of Seamen 110.Procedure on discharge of seamen, etc.
 
 235. Certificate to be posted on board
 

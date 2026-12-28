@@ -1,4 +1,8 @@
-#
+# Education (National Minimum Standards and Establishment of Institutions) Act
+
+CAP. E2 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 ARRANGEMENT OF SECTION
 

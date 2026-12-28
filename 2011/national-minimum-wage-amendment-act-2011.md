@@ -1,4 +1,6 @@
-#
+# National Minimum Wage (Amendment) Act, 2011
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 EXPLANATORY MEMORANDUM
 

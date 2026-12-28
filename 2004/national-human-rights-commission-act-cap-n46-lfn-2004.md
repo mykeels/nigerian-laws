@@ -1,4 +1,10 @@
-# [CONSOLIDATE WITH THE 2011 AMENDMENT]
+# National Human Rights Commission Act
+
+CAP. N46 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+[CONSOLIDATE WITH THE 2011 AMENDMENT]
 
 ARRANGEMENT OF SECTIONS
 

@@ -1,4 +1,8 @@
-# EXPLANATORY MEMORANDUM
+# Fiscal Responsibility Commission Act (Amendment) Act, 2011
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+EXPLANATORY MEMORANDUM
 
 This Act seeks to enhance the powers of the Fiscal Responsibility Commission to discharge its function and boost the fiscal profile of the country through ensuring proper remittance of operating surplus of corporations to the Consolidated Revenue Fund of the Federation.
 

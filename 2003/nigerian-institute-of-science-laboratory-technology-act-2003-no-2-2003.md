@@ -1,4 +1,8 @@
-#
+# Nigerian Institute of Science Laboratory Technology Act, 2003
+
+Act No. 2 of 2003
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 ARRANGEMENT OF SECTIONS
 

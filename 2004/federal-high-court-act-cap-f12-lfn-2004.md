@@ -1,4 +1,10 @@
-# EXPLANATORY MEMORANDUM
+# Federal High Court Act
+
+CAP. F12 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+EXPLANATORY MEMORANDUM
 
 An Act to establish the Federal High Court as a High Court with certain special powers and to provide for all other matters connected therewith.
 

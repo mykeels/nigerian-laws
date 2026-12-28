@@ -1,4 +1,10 @@
-# CAP. C45 L.F.N. 2004
+# Customs and Excise Management Act
+
+CAP. C45 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+CAP. C45 L.F.N. 2004
 
 EXPLANATORY MEMORANDUM
 

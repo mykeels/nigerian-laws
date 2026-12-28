@@ -1,4 +1,8 @@
-#
+# Births, Deaths, etc. (Compulsory Registration) Act
+
+CAP. B9 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 ARRANGEMENT OF SECTIONS
 

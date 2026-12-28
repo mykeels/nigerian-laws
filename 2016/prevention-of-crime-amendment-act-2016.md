@@ -1,4 +1,8 @@
-# EXPLANATORY MEMORANDUM
+# Prevention of Crimes (Amendment) Act, 2016
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+EXPLANATORY MEMORANDUM
 
 This Act amends the Prevention of Crimes Act, Cap, P27, Laws of the Federation of Nigeria 2004 by increasing the prescribed penalties.
 

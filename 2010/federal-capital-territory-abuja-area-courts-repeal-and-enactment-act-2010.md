@@ -1,4 +1,6 @@
-#
+# Federal Capital Territory Abuja Area Courts (Repeal and Enactment) Act, 2010
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 EXPLANATORY MEMORANDUM
 

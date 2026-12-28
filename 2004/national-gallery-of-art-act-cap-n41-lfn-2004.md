@@ -1,4 +1,8 @@
-#
+# National Gallery of Art Act
+
+CAP. N41 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 __________________________________________
 

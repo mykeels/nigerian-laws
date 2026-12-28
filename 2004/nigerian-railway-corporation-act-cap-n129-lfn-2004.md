@@ -1,4 +1,12 @@
-# 92. Loitering
+# Nigerian Railway Corporation Act
+
+CAP. N129 L.F.N. 2004
+
+> **Incomplete.** Only part of this law is here.
+>
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+92. Loitering
 
 A person shall not loiter upon or about railway premises so as to create an obstruction or to be an annoyance or hindrance to railway servants or any person. Penalty: N40.
 

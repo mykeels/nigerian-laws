@@ -1,4 +1,8 @@
-#
+# National Orientation Agency Act
+
+CAP. N64 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 ARRANGEMENT OF SECTIONS
 

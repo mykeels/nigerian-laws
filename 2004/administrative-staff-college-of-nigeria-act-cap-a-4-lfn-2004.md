@@ -1,4 +1,8 @@
-# ADMINISTRATIVE STAFF COLLEGE OF NIGERIA ACT
+# Administrative Staff College of Nigeria Act
+
+CAP. A4 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 ## ARRANGEMENT OF SECTIONS
 

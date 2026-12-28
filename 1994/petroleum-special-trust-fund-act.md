@@ -1,4 +1,6 @@
-# Petroleum (Special) Trust Fund Act
+# Petroleum (Special) Trust Fund Act, 1994
+
+> **Unofficial copy.** Source not recorded. Not checked against the Official Gazette.
 
 ## Arrangement of Sections
 

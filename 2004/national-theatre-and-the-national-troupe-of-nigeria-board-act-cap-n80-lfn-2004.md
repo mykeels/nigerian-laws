@@ -1,4 +1,8 @@
-#
+# National Theatre and the National Troupe of Nigeria Board Act
+
+CAP. N80 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 ARRANGEMENT OF SECTIONS
 

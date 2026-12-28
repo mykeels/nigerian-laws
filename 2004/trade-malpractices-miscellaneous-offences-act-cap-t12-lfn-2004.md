@@ -1,4 +1,8 @@
-#
+# Trade Malpractices (Miscellaneous Offences) Act
+
+CAP. T12 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 ARRANGEMENT OF SECTIONS
 

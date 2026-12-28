@@ -1,4 +1,8 @@
-# ENDANGERED SPECIES (CONTROL OF INTERNATIONAL TRADE AND TRAFFIC) ACT
+# Endangered Species (Control of International Trade and Traffic) Act
+
+CAP. E9 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 ARRANGEMENT OF SECTIONS
 

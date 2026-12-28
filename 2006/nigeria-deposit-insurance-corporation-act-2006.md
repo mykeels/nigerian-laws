@@ -1,4 +1,6 @@
-# _______________________________________________
+# Nigeria Deposit Insurance Corporation Act, 2006
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 EXPLANATORY MEMORANDUM
 

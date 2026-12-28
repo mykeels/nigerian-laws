@@ -19,7 +19,7 @@ HEADING = re.compile(r"^(?:[-*+]\s+)?#{1,6}(?=\s|$)\s*")
 LIST_NUMBER = re.compile(r"^(\d{1,3})\.?(?=\s|$)\s*")   # "1", "1." and "1. Title" all count as 1
 RULE = re.compile(r"-{3,}|_{3,}")
 HEADER = re.compile(
-    r"\A# [^\n]*\n(?:\s*\n|CAP\. [A-Z]\d+ L\.F\.N\. 2004\n|> [^\n]*\n)*")
+    r"\A# [^\n]*\n(?:\s*\n|CAP\. [A-Z]\d+ L\.F\.N\. 2004\n|Act No\. \d+ of \d{4}\n|>[^\n]*\n)*")
 
 
 def git(*args):

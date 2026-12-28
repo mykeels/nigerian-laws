@@ -1,4 +1,8 @@
-# INDIAN HEMP ACT
+# Indian Hemp Act
+
+CAP. I6 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 ARRANGEMENTS OF SECTIONS
 

@@ -1,4 +1,8 @@
-# BORSTAL INSTITUTIONS AND REMAND CENTRES ACT 1962
+# Borstal Institutions and Remand Centres Act
+
+CAP. B11 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 ARRANGEMENT OF SECTIONS
 

@@ -1,4 +1,8 @@
-# AGRICULTURALAND RURAL MANAGEMENT TRAINING INSTITUTE ACT, 1980
+# Agricultural and Rural Management Training Institute Act
+
+CAP. A10 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 ARRANGEMENT OF SECTIONS
 

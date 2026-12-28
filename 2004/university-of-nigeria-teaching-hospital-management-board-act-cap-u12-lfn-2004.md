@@ -1,4 +1,10 @@
-# ARRANGEMENT OF SECTIONS
+# University of Nigeria Teaching Hospital Management Board Act
+
+CAP. U12 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+ARRANGEMENT OF SECTIONS
 
 1. Establishment of the Teaching Hospital and Management Board.
 

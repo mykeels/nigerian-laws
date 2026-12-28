@@ -1,4 +1,8 @@
-# EXPLANATORY MEMORNDUM
+# Administration of Criminal Justice Act, 2015
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+EXPLANATORY MEMORNDUM
 
 This Act provides for theadministration of criminal justice system whichpromotes efficient management of criminal justiceinstitutions. speedy dispensation of justice,protection of the society from crimes and protection ofthe rights and interest of the suspect, thedefendant and victims in Nigeria.
 

@@ -1,4 +1,8 @@
-#
+# Pensions (Transfer of Responsibility) (United Kingdom Agreement) Act
+
+CAP. P6 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 ARRANGEMENT OF SECTIONS
 

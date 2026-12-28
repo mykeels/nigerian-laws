@@ -1,4 +1,10 @@
-#
+# Wireless Telegraphy Act
+
+CAP. W5 L.F.N. 2004
+
+> **Incomplete.** Only part of this law is here.
+>
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 Office and date of Issue of Licence
 

@@ -1,4 +1,10 @@
-# EXPLANATORY MEMORANDUM
+# Admiralty Jurisdiction Act
+
+CAP. A5 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+EXPLANATORY MEMORANDUM
 
 This Act provides among others forthe extent of the jurisdiction of the Federal HighCourt in admiralty matters and other mattersconnected therewith.
 

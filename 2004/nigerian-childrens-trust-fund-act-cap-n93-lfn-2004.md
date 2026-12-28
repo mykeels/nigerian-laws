@@ -1,4 +1,8 @@
-#
+# Nigerian Children’s Trust Fund Act
+
+CAP. N93 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 ARRANGEMENT OF SECTIONS
 

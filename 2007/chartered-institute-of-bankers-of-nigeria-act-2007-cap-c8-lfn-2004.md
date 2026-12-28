@@ -1,4 +1,8 @@
-#
+# Chartered Institute of Bankers of Nigeria Act, 2007
+
+CAP. C8 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 ARRANGEMENT OF SECTIONS
 

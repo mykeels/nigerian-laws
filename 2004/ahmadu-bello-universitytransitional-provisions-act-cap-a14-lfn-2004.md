@@ -1,4 +1,8 @@
-# AHMADU BELLO UNIVERSITY (TRANSITIONAL PROVISIONS) ACT
+# Ahmadu Bello University (Transitional Provisions) Act
+
+CAP. A14 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 ARRANGEMENT OF SECTIONS
 

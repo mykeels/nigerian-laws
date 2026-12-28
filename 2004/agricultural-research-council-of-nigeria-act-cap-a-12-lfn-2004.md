@@ -1,4 +1,8 @@
-#
+# Agricultural Research Council of Nigeria Act
+
+CAP. A12 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 ARRANGEMENT OF PARTS AND SECTIONS
 

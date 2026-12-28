@@ -1,4 +1,8 @@
-# EXPLANATORY MEMORANDUM
+# Telecommunications and Postal Offences (Amendment) Act, 2016
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+EXPLANATORY MEMORANDUM
 
 ThisAct amends the Telecommunications and postal offences Act Cap. T4. Laws of the Federation of Nigeria, 2004 by reviewing the penalty provisions under the Act.
 

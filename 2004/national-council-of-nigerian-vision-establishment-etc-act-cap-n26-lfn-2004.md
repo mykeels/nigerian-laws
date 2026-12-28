@@ -1,4 +1,8 @@
-#
+# National Council of Nigerian Vision (Establishment, etc.) Act
+
+CAP. N26 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 ### PART I
 

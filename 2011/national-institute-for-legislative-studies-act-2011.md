@@ -1,4 +1,6 @@
-# _____________________________
+# National Institute for Legislative Studies Act, 2011
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 EXPLANATORY MEMORANDUM
 

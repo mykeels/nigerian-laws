@@ -1,4 +1,8 @@
-# BANK EMPLOYEES, ETC. (DECLARATION OF ASSETS) ACT 1986
+# Bank Employees, etc. (Declaration of Assets) Act
+
+CAP. B1 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 ARRANGEMENT OF SECTIONS
 

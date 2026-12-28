@@ -1,4 +1,10 @@
-# ARRANGEMENT OF SECTIONS
+# National Secondary Education Commission, etc. Act
+
+CAP. N73 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+ARRANGEMENT OF SECTIONS
 
 ### PART I
 

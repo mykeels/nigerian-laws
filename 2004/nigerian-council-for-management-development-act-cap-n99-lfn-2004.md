@@ -1,4 +1,8 @@
-#
+# Nigerian Council for Management Development Act
+
+CAP. N99 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 ARRANGEMENT OF SECTIONS
 

@@ -1,4 +1,8 @@
-#
+# Criminal Code Act
+
+CAP. C38 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 (Editor’s Note: What is known as the Criminal Code is contained in the Schedule to this law establishing the Criminal Code of criminal law in Nigeria)
 

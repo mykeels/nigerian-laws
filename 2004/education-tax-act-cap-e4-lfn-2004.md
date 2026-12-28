@@ -1,4 +1,12 @@
-# [REPEALED BY TERTIARY EDUCATION TRUST FUND [ESTABLISHMENT, ETC.,] ACT
+# Education Tax Act
+
+CAP. E4 L.F.N. 2004
+
+> **Repealed** by the Tertiary Education Trust Fund (Establishment, etc.) Act, 2011.
+>
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+[REPEALED BY TERTIARY EDUCATION TRUST FUND [ESTABLISHMENT, ETC.,] ACT
 
 EXPLANATORY MEMORANDUM
 

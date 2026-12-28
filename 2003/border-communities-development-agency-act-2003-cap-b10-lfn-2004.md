@@ -1,4 +1,8 @@
-# BORDER COMMUNITIES DEVELOPMENT AGENCY (ESTABLISHMENT, ETC.) ACT, 2003
+# Border Communities Development Agency Act, 2003
+
+CAP. B10 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 [Consolidated with the Border Communities Development Agency (Establishment, Etc.,) (Amendment) Act, 2006]
 

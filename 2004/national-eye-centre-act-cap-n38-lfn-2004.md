@@ -1,4 +1,8 @@
-#
+# National Eye Centre Act
+
+CAP. N38 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 ARRANGEMENT OF SECTIONS
 

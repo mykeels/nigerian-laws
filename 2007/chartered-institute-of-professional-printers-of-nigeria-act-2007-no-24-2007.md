@@ -1,4 +1,8 @@
-#
+# Chartered Institute of Professional Printers of Nigeria Act, 2007
+
+Act No. 24 of 2007
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 EXPLANATORY MEMORANDUM
 

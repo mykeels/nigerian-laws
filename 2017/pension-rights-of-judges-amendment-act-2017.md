@@ -1,4 +1,8 @@
-# EXPLANATORY MEMORANDUM
+# Pension Rights of Judges (Amendment) Act, 2017
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+EXPLANATORY MEMORANDUM
 
 This Act amends the Pension Rights of Judges Act, Cap. P5, Laws of the Federation of Nigeria, 2004 by expanding the meaning of a judicial official to cover the offices of the Chief Judge or Judge of the Federal High Court, President or Judges of the National Industrial Court and Chief Judge or Judges of the High Court of the Federal Capital Territory.
 

@@ -1,4 +1,10 @@
-# CAP C20 LAWS OF THE FEDERATION OF NIGERIA
+# Companies and Allied Matters Act
+
+CAP. C20 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+CAP C20 LAWS OF THE FEDERATION OF NIGERIA
 
 ARRANGEMENT BY PARTS
 

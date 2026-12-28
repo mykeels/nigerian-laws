@@ -1,4 +1,8 @@
-# NATIONAL CROP VARIETIES AND LIVESTOCK BREEDS (REGISTRATION, ETC.) ACT
+# National Crop Varieties and Livestock Breeds (Registration, etc.) Act
+
+CAP. N27 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 ARRANGEMENT OF SECTIONS
 

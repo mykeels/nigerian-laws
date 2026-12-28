@@ -1,4 +1,6 @@
-# NATIONAL CROP VARIETIES AND LIVESTOCK BREED (REGISTRATION, ETC.) (AMENDMENT) ACT, 2016
+# National Crop Varieties and Livestock Breeds (Registration, etc.) (Amendment) Act, 2016
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 EXPLANATORY MEMORANDUM
 

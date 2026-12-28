@@ -1,4 +1,8 @@
-#
+# Voice of Nigeria Corporation Act
+
+CAP. V5 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 1. Establishment of the Voice of Nigeria Corporation.
 

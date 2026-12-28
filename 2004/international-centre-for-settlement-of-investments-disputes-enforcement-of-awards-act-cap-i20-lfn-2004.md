@@ -1,4 +1,8 @@
-#
+# International Centre for Settlement of Investments Disputes (Enforcement of Awards) Act
+
+CAP. I20 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 ARRANGEMENT OF SECTIONS
 

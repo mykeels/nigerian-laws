@@ -1,4 +1,8 @@
-# Central Bank of Nigeria Decree Decree No 24 of 1991 Laws of the Federation of Nigeria
+# Central Bank of Nigeria Decree, 1991
+
+> **Unofficial copy.** Source not recorded. Not checked against the Official Gazette.
+
+Central Bank of Nigeria Decree Decree No 24 of 1991 Laws of the Federation of Nigeria
 
 - [Central Bank of Nigeria Decree Decree No 24 of 1991 Laws of the Federation of Nigeria](#central-bank-of-nigeria-decree-decree-no-24-of-1991-laws-of-the-federation-of-nigeria)
   - [Part 1](#part-1)

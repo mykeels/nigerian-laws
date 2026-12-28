@@ -1,4 +1,8 @@
-#
+# National Identity Management Commission Act, 2007
+
+Act No. 23 of 2007
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 EXPLANATORY MEMORANDUM
 

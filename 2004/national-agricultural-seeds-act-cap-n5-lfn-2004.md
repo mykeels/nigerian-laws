@@ -1,4 +1,10 @@
-# ARRANGEMENT OF SECTIONS
+# National Agricultural Seeds Act
+
+CAP. N5 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+ARRANGEMENT OF SECTIONS
 
 ### PART I
 

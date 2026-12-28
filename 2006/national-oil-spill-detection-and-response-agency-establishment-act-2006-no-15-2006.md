@@ -1,4 +1,8 @@
-#
+# National Oil Spill Detection and Response Agency (Establishment) Act, 2006
+
+Act No. 15 of 2006
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 EXPLANATORY MEMORANDUM
 

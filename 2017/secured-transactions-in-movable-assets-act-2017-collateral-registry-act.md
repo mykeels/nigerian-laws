@@ -1,4 +1,8 @@
-# EXPLANATORY MEMORADUM
+# Secured Transactions in Movable Assets Act, 2017
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+EXPLANATORY MEMORADUM
 
 This Act provides for secured transaction, regulation of security interests in movable assets.
 

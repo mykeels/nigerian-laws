@@ -1,4 +1,8 @@
-# DEFENCE INDUSTRIES CORPORATION OF NIGERIA (EXCLUSION OF ARMED FORCES ARMAMENT DEPOT) ACT
+# Defence Industries Corporation of Nigeria (Exclusion of Armed Forces Armament Depot) Act
+
+CAP. D5 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 ARRANGEMENTOF SECTIONS
 

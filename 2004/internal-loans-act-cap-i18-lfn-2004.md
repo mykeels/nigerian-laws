@@ -1,4 +1,8 @@
-#
+# Internal Loans Act
+
+CAP. I18 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 ARRANGEMENT OF SECTIONS
 

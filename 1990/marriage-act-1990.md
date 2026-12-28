@@ -1,4 +1,6 @@
-# Marriage Act
+# Marriage Act, 1990
+
+> **Unofficial copy.** Source not recorded. Not checked against the Official Gazette.
 
 Chapter 218
 

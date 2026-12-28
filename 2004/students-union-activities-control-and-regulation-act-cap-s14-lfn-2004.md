@@ -1,4 +1,10 @@
-# ARRANGEMENT OF SECTIONS
+# Students Union Activities (Control and Regulation) Act
+
+CAP. S14 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+ARRANGEMENT OF SECTIONS
 
 1. Students' participation in union activities to be voluntary.
 

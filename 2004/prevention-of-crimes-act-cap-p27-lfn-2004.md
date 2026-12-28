@@ -1,4 +1,12 @@
-# [Schedule.]
+# Prevention of Crimes Act
+
+CAP. P27 L.F.N. 2004
+
+> **Incomplete.** Only part of this law is here.
+>
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+[Schedule.]
 
 FORM CR 1
 

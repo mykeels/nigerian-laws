@@ -1,4 +1,8 @@
-#
+# Public Procurement Act, 2007
+
+Act No. 14 of 2007
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 EXPLANATORY MEMORANDUM
 

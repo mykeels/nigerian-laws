@@ -1,4 +1,8 @@
-#
+# Niger-Delta Development Commission (Establishment etc.) Act
+
+CAP. N86 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 EXPLANATORY MEMORANDUM
 

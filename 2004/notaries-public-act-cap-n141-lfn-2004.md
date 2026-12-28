@@ -1,4 +1,8 @@
-# NOTARIES PUBLIC ACT
+# Notaries Public Act
+
+CAP. N141 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 ARRANGEMENT OF SECTIONS
 

@@ -1,4 +1,8 @@
-#
+# Industrial Training Fund Act
+
+CAP. I9 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 [Amended by the Industrial Training Fund (Amendment) Act, 2011]
 

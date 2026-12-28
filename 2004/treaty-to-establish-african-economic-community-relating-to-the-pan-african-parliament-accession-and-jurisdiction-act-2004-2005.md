@@ -1,4 +1,8 @@
-# EXPLANATORY MEMORANDUM
+# Treaty to Establish African Economic Community Relating to the Pan-African Parliament (Accession and Jurisdiction) Act, 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+EXPLANATORY MEMORANDUM
 
 ThisAct amends the Treaty to Establish African Economic Community Relating to the Pan-African Parliament (Accession and Jurisdiction) Act, 2004 (2005) by giving it additional powers to propose, submit or recommend Draft Model Laws to the Assembly.
 

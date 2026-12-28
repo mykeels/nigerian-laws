@@ -1,4 +1,6 @@
-# [AMENDED BY HYDROELECTRIC POWER PRODUCING AREAS DEVELOPMENT COMMISSION (ESTABLISHMENT, ETC.) (AMENDMENT) ACT, 2013]
+# Hydroelectric Power Producing Areas Development Commission (Establishment, etc.) Act, 2010
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 _____________________________________
 

@@ -1,4 +1,8 @@
-# STATUTORY CORPORATIONS, ETC. (SPECIAL PROVISIONS) ACT
+# Statutory Corporations, etc.(Special Provisions) Act
+
+CAP. S11 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 ARRANGEMENT OF SECTIONS
 

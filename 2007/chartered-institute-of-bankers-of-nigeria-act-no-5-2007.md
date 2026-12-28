@@ -1,4 +1,10 @@
-#
+# Chartered Institute of Bankers of Nigeria Act, 2007
+
+Act No. 5 of 2007
+
+> **Text missing.** The text of this law has not been added yet.
+>
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 ## Reference
 

@@ -1,4 +1,12 @@
-# Discharge of Seamen 110.Procedure on discharge of seamen, etc.
+# Merchant Shipping Act
+
+CAP. M11 L.F.N. 2004
+
+> **Wrong text.** What follows is the Merchant Shipping Act, 2007. The correct text has not been added yet.
+>
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+Discharge of Seamen 110.Procedure on discharge of seamen, etc.
 
 235. Certificate to be posted on board
 

@@ -1,4 +1,8 @@
-# Coastal and Inland Shipping Cabotage Act
+# Coastal and Inland Shipping (Cabotage) Act, 2003
+
+Act No. 5 of 2003
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 An Act to restrict the use of Foreign vessels in Domestic Coastal trade to promote the Development of Indigenous Tonnage and to establish a Cabotage Vessel Financing Fund; and for related matters]
 

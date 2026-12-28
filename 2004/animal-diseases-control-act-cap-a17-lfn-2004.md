@@ -1,4 +1,8 @@
-# ANIMAL DISEASES (CONTROL) ACT
+# Animal Diseases (Control) Act
+
+CAP. A17 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 ARRANGEMENT OF SECTIONS
 

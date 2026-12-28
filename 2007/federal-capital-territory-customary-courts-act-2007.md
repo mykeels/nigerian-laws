@@ -1,4 +1,6 @@
-#
+# Federal Capital Territory Customary Courts Act, 2007
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 EXPLANATORY MEMORANDUM
 

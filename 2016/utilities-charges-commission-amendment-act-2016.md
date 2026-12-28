@@ -1,4 +1,8 @@
-# EXPLANATORY MEMORANDUM
+# Utilities Charges Commission (Amendment) Act, 2016
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+EXPLANATORY MEMORANDUM
 
 This Act amends the Utilities Charges Commission Act, Cap. U17 Laws of the Federation of Nigeria, 2004 to review the fines stipulated for offences under the Act.
 

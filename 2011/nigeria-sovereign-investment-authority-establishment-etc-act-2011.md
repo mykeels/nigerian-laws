@@ -1,4 +1,6 @@
-#
+# Nigeria Sovereign Investment Authority (Establishment, etc.) Act, 2011
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 ARRANGEMENT OF SECTIONS
 

@@ -1,4 +1,8 @@
-#
+# Nigerian Christian Pilgrim Commission (Establishment) Act, 2007
+
+Act No. 32 of 2007
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 ______________________________________________
 

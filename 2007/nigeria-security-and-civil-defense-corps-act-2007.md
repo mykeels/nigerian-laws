@@ -1,4 +1,6 @@
-#
+# Nigeria Security and Civil Defence Corps Act, 2007
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 __________________
 

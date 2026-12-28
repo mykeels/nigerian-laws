@@ -1,4 +1,8 @@
-#
+# Remuneration of Former Presidents and Heads of State (and other Ancillary Matters) Act
+
+CAP. R6 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 ARRANGEMENT OF SECTIONS
 

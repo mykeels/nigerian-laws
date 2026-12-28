@@ -1,4 +1,6 @@
-# NATIONALENVIRONMENTAL STANDARDS AND REGULATIONS ENFORCEMENT AGENCY (ESTABLISHMENT) ACT, 2007
+# National Environmental Standards and Regulations Enforcement Agency (Establishment) Act, 2007
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 EXPLANATORY MEMORANDUM
 

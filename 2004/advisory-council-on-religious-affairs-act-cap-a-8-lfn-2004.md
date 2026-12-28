@@ -1,4 +1,10 @@
-# ARRANGEMENT OF SECTIONS
+# Advisory Council on Religious Affairs Act
+
+CAP. A8 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+ARRANGEMENT OF SECTIONS
 
 1
 

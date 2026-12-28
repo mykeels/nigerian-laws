@@ -1,4 +1,8 @@
-#
+# Association of National Accountants of Nigeria Act
+
+CAP. A26 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 ARRANGEMENT OF PARTS AND SECTIONS
 

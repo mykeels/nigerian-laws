@@ -1,4 +1,6 @@
-# NIGERIAN SHIPPERS' COUNCIL ACT
+# Nigerian Shippers' Council Act, 1990
+
+> **Unofficial copy.** Source not recorded. Not checked against the Official Gazette.
 
 - [NIGERIAN SHIPPERS' COUNCIL ACT](#NIGERIAN-SHIPPERS'-COUNCIL-ACT)
   - [Part 1](#part-1)

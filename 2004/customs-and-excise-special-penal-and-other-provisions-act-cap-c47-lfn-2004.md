@@ -1,4 +1,8 @@
-# CUSTOMSAND EXCISE (SPECIAL PENAL AND OTHER PROVISIONS) ACT
+# Customs and Excise (Special Penal and Other Provisions) Act
+
+CAP. C47 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 ARRANGEMENT OF SECTIONS
 

@@ -1,4 +1,8 @@
-#
+# Bees (Import Control and Management) Act
+
+CAP. B6 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 ARRANGEMENT OF SECTIONS
 

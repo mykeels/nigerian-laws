@@ -1,4 +1,8 @@
-#
+# Estate Surveyors and Valuers (Registration, etc.) Act
+
+CAP. E13 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 ARRANGEMENTOF SECTIONS
 

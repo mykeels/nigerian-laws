@@ -1,4 +1,8 @@
-# COURT OF APPEAL ACT
+# Court of Appeal Act
+
+CAP. C36 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 ARRANGEMENT OF SECTIONS
 

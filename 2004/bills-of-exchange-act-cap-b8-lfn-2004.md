@@ -1,4 +1,8 @@
-#
+# Bills of Exchange Act
+
+CAP. B8 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 Arrangement of Sections
 

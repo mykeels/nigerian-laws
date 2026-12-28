@@ -1,4 +1,8 @@
-# CORRUPT PRACTICES AND OTHER RELATED OFFENCES ACT, 2003
+# Corrupt Practices and Other Related Offences Act
+
+CAP. C31 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 EXPLANATORY MEMORANDUM
 

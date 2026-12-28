@@ -1,4 +1,8 @@
-# BOY SCOUTS ACT
+# Boy Scouts Act
+
+CAP. B12 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 ARRANGEMENT OF SECTIONS
 

@@ -1,4 +1,8 @@
-#
+# Medical Laboratory Science Council of Nigeria Act
+
+CAP. I14 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 EXPLANATORY MEMORANDUM
 

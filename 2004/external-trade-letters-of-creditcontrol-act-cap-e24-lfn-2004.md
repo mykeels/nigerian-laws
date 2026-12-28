@@ -1,4 +1,8 @@
-#
+# External Trade Letters of Credit (Control) Act
+
+CAP. E24 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 ARRANGEMENTOF SECTIONS
 

@@ -1,4 +1,8 @@
-# MUTUAL ASSISTANCE IN CRIMINAL MATTERS WITHIN THE COMMONWEALTH
+# Mutual Assistance in Criminal Matters Within the Commonwealth (Enactment and Enforcement) Act
+
+CAP. M24 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 ARRANGEMENT OF SECTIONS
 

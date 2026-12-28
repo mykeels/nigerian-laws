@@ -1,4 +1,12 @@
-# AGRICULTURAL AND RURAL MANAGEMENT TRAINING INSTITUTE ACT, 1980
+# Agricultural (Control of Importation) Act
+
+CAP. A13 L.F.N. 2004
+
+> **Wrong text.** What follows is the Agricultural and Rural Management Training Institute Act. The correct text has not been added yet.
+>
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+AGRICULTURAL AND RURAL MANAGEMENT TRAINING INSTITUTE ACT, 1980
 
 ARRANGEMENT OF SECTIONS
 

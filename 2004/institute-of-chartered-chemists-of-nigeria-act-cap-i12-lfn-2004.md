@@ -1,4 +1,8 @@
-#
+# Institute of Chartered Chemists of Nigeria Act
+
+CAP. I12 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 ARRANGEMENT OF SECTIONS
 

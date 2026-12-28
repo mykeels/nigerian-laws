@@ -1,4 +1,8 @@
-# INSTITUTE OF CHARTERED ACCOUNTANTS OF NIGERIA ACT
+# Institute of Chartered Accountants of Nigeria Act
+
+CAP. I11 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 ARRANGEMENT OF SECTIONS
 

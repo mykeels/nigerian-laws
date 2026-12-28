@@ -1,4 +1,12 @@
-# FORM E
+# Nursing and Midwifery (Registration, etc.) Act
+
+CAP. N143 L.F.N. 2004
+
+> **Incomplete.** Only part of this law is here.
+>
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+FORM E
 
 [Regulation11 (3) (c)]
 

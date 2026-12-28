@@ -1,4 +1,8 @@
-# NATIONAL INSTITUTE FOR POLICY AND STRATEGIC STUDIES ACT
+# National Institute for Policy and Strategic Studies Act
+
+CAP. N51 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 ARRANGEMENT OF SECTIONS
 

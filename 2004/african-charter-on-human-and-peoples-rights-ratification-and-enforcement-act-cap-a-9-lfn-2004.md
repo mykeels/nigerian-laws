@@ -1,4 +1,8 @@
-# AFRICAN CHARTER ON HUMAN AND PEOPLES’ RIGHTS [RATIFICATION AND ENFORCEMENT] ACT
+# African Charter on Human and Peoples’ Rights (Ratification and Enforcement) Act
+
+CAP. A9 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 ARRANGEMENT OF SECTIONS
 

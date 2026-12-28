@@ -1,4 +1,8 @@
-#
+# Failed Banks (Recovery of Debts) and Financial Malpractices in Banks Act
+
+CAP. F2 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 ARRANGEMENT OF SECTIONS
 

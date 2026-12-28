@@ -1,4 +1,8 @@
-# NIGERIAN INDUSTRIAL DEVELOPMENT BANK (GUARANTEE) ACT
+# Nigerian Industrial Development Bank (Guarantee) Act
+
+CAP. N111 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 ARRANGEMENT OF SECTIONS
 

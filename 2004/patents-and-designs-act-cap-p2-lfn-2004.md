@@ -1,4 +1,8 @@
-#
+# Patents and Designs Act
+
+CAP. P2 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 Arrangement of Sections
 

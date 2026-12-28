@@ -1,4 +1,8 @@
-# CURRENCY CONVERSION (FREEZING ORDERS) ACT LAWS
+# Currency Conversion (Freezing Orders) Act
+
+CAP. C41 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 ARRANGEMENT OF SECTIONS
 

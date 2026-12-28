@@ -1,4 +1,8 @@
-#
+# National Civic Registration Act
+
+CAP. N16 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 ARRANGEMENT OF SECTIONS
 

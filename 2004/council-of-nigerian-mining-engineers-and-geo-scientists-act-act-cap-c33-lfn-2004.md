@@ -1,4 +1,8 @@
-# COUNCIL OF NIGERIAN MINING ENGINEERS AND GEO-SCIENTISTS ACT
+# Council of Nigerian Mining Engineers and Geo-scientists Act
+
+CAP. C33 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 ARRANGEMENT OF SECTIONS
 

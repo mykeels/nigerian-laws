@@ -1,4 +1,6 @@
-# PENSION RIGHTS OF JUDGES ACT
+# Pension Rights of Judges Act
+
+> **Unofficial copy.** Source not recorded. Not checked against the Official Gazette.
 
 ## ARRANGEMENT OF SECTIONS
 

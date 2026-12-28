@@ -1,4 +1,8 @@
-#
+# Decimal Currency Act
+
+CAP. D2 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 ARRANGEMENTOF SECTIONS
 

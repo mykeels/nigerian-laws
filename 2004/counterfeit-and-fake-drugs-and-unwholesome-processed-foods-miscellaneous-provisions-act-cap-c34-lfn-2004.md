@@ -1,4 +1,8 @@
-# COUNTERFEIT AND FAKE DRUGS AND UNWHOLESOME PROCESSED FOODS (MISCELLANEOUS PROVISIONS) ACT
+# Counterfeit and Fake Drugs and Unwholesome Processed Foods (Miscellaneous Provisions) Act
+
+CAP. C34 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 ARRANGEMENTOF SECTIONS
 

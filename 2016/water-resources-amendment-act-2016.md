@@ -1,4 +1,8 @@
-# EXPLANATORY MEMORANDUM
+# Water Resources (Amendment) Act, 2016
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+EXPLANATORY MEMORANDUM
 
 This Act amends the Water Resources Act Cap. WS, Laws of the Federation of Nigeria. 2004 to review upward the stipulated fines and penalties for offences under the Act.
 

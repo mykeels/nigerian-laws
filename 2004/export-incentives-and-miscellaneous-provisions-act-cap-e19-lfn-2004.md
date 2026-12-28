@@ -1,4 +1,8 @@
-#
+# Export (Incentives and Miscellaneous Provisions) Act
+
+CAP. E19 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 ARRANGEMENTOF SECTIONS
 

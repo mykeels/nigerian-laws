@@ -1,4 +1,8 @@
-#
+# Copyright Act
+
+CAP. C28 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 ___________________________________
 

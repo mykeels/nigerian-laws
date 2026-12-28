@@ -1,4 +1,8 @@
-# COMPANIES INCOME TAX ACT
+# Companies Income Tax Act
+
+CAP. C21 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 (As Amended by the Companies Tax Act (Amendment) Act, 2007)
 

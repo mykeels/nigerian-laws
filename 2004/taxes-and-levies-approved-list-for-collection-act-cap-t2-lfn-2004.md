@@ -1,4 +1,8 @@
-#
+# Taxes and Levies (Approved List for Collection) Act
+
+CAP. T2 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 Arrangement of Sections
 

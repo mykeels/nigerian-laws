@@ -1,4 +1,6 @@
-#
+# National Human Rights Commission (Amendment) Act, 2010
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 ___________________________________________________________
 

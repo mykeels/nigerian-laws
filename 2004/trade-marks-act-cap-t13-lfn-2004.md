@@ -1,4 +1,10 @@
-# Arrangement of sections
+# Trade Marks Act
+
+CAP. T13 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+Arrangement of sections
 
 The Registrar and the register
 

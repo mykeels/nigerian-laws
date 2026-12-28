@@ -1,4 +1,12 @@
-# (b) each bedroom shall be properly ventilated and lighted with at least one or more windows with glass panes measuring at least one-fourth of the floor space and provided with curtains of high quality;
+# Nigerian Tourism Development Corporation Act
+
+CAP. N137 L.F.N. 2004
+
+> **Incomplete.** Only part of this law is here.
+>
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+(b) each bedroom shall be properly ventilated and lighted with at least one or more windows with glass panes measuring at least one-fourth of the floor space and provided with curtains of high quality;
 
 (c) each bedroom shall have comfortable beds with spring or foam mattresses not less than 61/2 x 3 (single) and 61/2 x 4 (double), there must be provision of blankets ,quilts, bed sheets, pillows, and pillow covers;
 

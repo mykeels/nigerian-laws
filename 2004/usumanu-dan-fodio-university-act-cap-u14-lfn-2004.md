@@ -1,4 +1,10 @@
-# ARRANGEMENT OF SECTIONS
+# Usmanu Dan Fodio University, Sokoto Act
+
+CAP. U14 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+ARRANGEMENT OF SECTIONS
 
 Constitution and Functions of the University and its constituent bodies, etc.
 

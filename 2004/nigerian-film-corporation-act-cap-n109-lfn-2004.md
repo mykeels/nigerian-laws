@@ -1,4 +1,10 @@
-#
+# Nigerian Film Corporation Act
+
+CAP. N109 L.F.N. 2004
+
+> **Wrong text.** What follows is the Nigerian Football Association Act. The correct text has not been added yet.
+>
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 ARRANGEMENT OF SECTIONS
 

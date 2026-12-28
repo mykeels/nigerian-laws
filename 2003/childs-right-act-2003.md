@@ -1,4 +1,8 @@
-# EXPLANATORY MEMORANDUM
+# Child's Right Act, 2003
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+EXPLANATORY MEMORANDUM
 
 An Act to provide and protect the rights of a Nigerian child; and other related matters.
 

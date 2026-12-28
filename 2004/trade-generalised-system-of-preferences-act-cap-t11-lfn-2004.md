@@ -1,4 +1,12 @@
-# 9. Russia
+# Trade (Generalised System of Preferences) Act
+
+CAP. T11 L.F.N. 2004
+
+> **Incomplete.** Only part of this law is here.
+>
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+9. Russia
 
 10. Bulgaria
 

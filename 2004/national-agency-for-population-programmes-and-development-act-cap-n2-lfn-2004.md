@@ -1,4 +1,8 @@
-# NATIONAL AGENCY FOR POPULATION PROGRAMMES AND DEVELOPMENT ACT
+# National Agency for Population Programmes and Development Act
+
+CAP. N2 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 ### PART I
 

@@ -1,4 +1,8 @@
-# This Act amends the National Agricultural Land Development Authority Act. Cap. N4, Laws of the Federation of Nigeria 2004 to expand the membership of the Board and that of State Advisory Committees.
+# National Agricultural Land Development Authority (Amendment) Act, 2016
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+This Act amends the National Agricultural Land Development Authority Act. Cap. N4, Laws of the Federation of Nigeria 2004 to expand the membership of the Board and that of State Advisory Committees.
 
 NATIONAL AGRICULTURAL LAND DEVELOPMENT AUTHORITY (AMENDMENT) ACT, 2016
 

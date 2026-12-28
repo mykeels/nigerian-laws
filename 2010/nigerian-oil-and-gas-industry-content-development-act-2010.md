@@ -1,4 +1,6 @@
-#
+# Nigerian Oil and Gas Industry Content Development Act, 2010
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 __________________________________________
 

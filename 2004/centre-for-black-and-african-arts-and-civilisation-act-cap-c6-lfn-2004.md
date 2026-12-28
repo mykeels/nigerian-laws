@@ -1,4 +1,8 @@
-# CENTRE FOR BLACK AND AFRICAN ARTS AND CIVILISATION ACT
+# Centre for Black and African Arts and Civilisation Act
+
+CAP. C6 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 ARRANGEMENT OF SECTIONS
 

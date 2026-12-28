@@ -1,4 +1,8 @@
-#
+# Acts Authentication Act
+
+CAP. A2 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 ARRANGMENT OF SECTIONS
 

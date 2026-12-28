@@ -1,4 +1,6 @@
-#
+# National Institute of Marketing of Nigeria Act, 2003
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 EXPLANATORY MEMORANDUM
 

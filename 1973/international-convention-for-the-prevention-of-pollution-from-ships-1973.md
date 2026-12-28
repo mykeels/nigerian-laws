@@ -1,4 +1,6 @@
-# INTERNATIONAL CONVENTION FOR THE PREVENTION OF POLLUTION FROM SHIPS, 1973
+# International Convention for the Prevention of Pollution from Ships, 1973
+
+> **Unofficial copy.** Source not recorded. Not checked against the Official Gazette.
 
 London, 2 November 1973
 

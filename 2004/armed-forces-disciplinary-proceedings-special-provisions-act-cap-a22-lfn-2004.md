@@ -1,4 +1,8 @@
-# ARMED FORCES (DISCIPLINARY PROCEEDINGS) (SPECIAL PROVISIONS) ACT
+# Armed Forces (Disciplinary Proceedings) (Special Provisions) Act
+
+CAP. A22 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 ARRANGEMENT OF SECTIONS
 

@@ -1,4 +1,8 @@
-# EXPLANATORY MEMORANDUM
+# Quantity Surveyors (Registration, etc.) (Amendment) Act, 2016
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+EXPLANATORY MEMORANDUM
 
 This Act amends the Quantity Surveyors (Registration, etc.) Act, Cap. Q1, Laws of the Federation of Nigeria 2004 to ensure that crime is committed based on knowledge not belief and to ensure compliance through enhance penalty.
 

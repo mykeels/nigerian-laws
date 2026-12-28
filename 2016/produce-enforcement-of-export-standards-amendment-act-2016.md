@@ -1,4 +1,6 @@
-# PRODUCE (ENFORCEMENT OF EXPORT STANDARDS) (AMENDMENT) ACT, 2016
+# Produce (Enforcement of Export Standards) (Amendment) Act, 2016
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 EXPLANATORY MEMORANDUM
 

@@ -1,4 +1,8 @@
-#
+# West African Gas Pipeline Project Act, 2005
+
+Act No. 11 of 2005
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 EXPLANATORY MEMORANDUM
 

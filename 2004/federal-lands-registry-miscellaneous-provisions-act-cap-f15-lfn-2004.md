@@ -1,4 +1,10 @@
-# ARRANGEMENT OF SECTIONS
+# Federal Lands Registry (Miscellaneous Provisions) Act
+
+CAP. F15 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+ARRANGEMENT OF SECTIONS
 
 1. Establishment of a Federal Lands Registry, etc.
 

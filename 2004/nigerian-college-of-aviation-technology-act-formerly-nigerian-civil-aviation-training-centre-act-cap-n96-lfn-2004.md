@@ -1,4 +1,10 @@
-# ARRANGEMENT OF SECTIONS
+# Nigerian College of Aviation Technology Act
+
+CAP. N96 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+ARRANGEMENT OF SECTIONS
 
 1. Establishment of the Nigerian College of Aviation Technology.
 
