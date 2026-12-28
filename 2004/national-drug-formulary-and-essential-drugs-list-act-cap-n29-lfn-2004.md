@@ -1,6 +1,10 @@
-# 
+# National Drug Formulary and Essential Drugs List Act
 
-ARRANGEMENT OF SECTIONS
+CAP. N29 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 1. National Drug Formulary and Essential Drugs List.
 
@@ -38,17 +42,17 @@ An Act to prescribe a National Drug Formulary and Essential Drugs List and to pr
 
 [1989 No. 43.]
 
-[13th December, 1989]                                                [Commencement.]
+[13th December, 1989] [Commencement.]
 
-1. National Drug Formulary and Essential Drugs List
+## 1. National Drug Formulary and Essential Drugs List
 
 There is hereby prescribed for the Federal Republic of Nigeria a National Drug Formulary and Essential Drugs List as specified in the First Schedule to this Act (hereinafter referred to as “the List”).
 
-2. Prohibition on importation, etc., of drugs not in the List
+## 2. Prohibition on importation, etc., of drugs not in the List
 
 No person shall import into, advertise, display for sale, sell or manufacture in Nigeria any drug which is not contained in the List.
 
-3. Importation, etc., of drugs not in the List
+## 3. Importation, etc., of drugs not in the List
 
 (1) Notwithstanding the provisions of section 1 of this Act, where the Minister is satisfied that it is necessary to import or manufacture any drug not in the List on the following grounds that—
 
@@ -60,9 +64,9 @@ No person shall import into, advertise, display for sale, sell or manufacture in
 
 (b) there is intolerance or lack of response to the common drugs listed;
 
-(c) a drug of greater activity than the one in the  List was not included in the List due to insufficient experience with it under local conditions, he may, on the recommendation of the appropriate body, permit the importation or manufacture of such drug and the inclusion of such drug in the List.
+(c) a drug of greater activity than the one in the List was not included in the List due to insufficient experience with it under local conditions, he may, on the recommendation of the appropriate body, permit the importation or manufacture of such drug and the inclusion of such drug in the List.
 
-4. Establishment of Review Committee and membership
+## 4. Establishment of Review Committee and membership
 
 (1) For the purposes of the implementation of the List, there is hereby established the National Drug Formulary and Essential Drug List Review Committee (hereinafter referred to as “the Review Committee”).
 
@@ -86,39 +90,39 @@ No person shall import into, advertise, display for sale, sell or manufacture in
 
 (i) two medical practitioners appointed by the Minister.
 
-5. Functions of the Review Committee
+## 5. Functions of the Review Committee
 
 The Review Committee shall, from time to time, review the List and advise the Minister on any addition to or deletion from the List, as may be necessary.
 
-6. Tenure of office of members of the Review Committee
+## 6. Tenure of office of members of the Review Committee
 
 (1) The tenure of office of members of the Review Committee, other than those appointed from the Federal Ministry of Health, shall be three years.
 
 (2) A member of the Review Committee shall be eligible for reappointment for a further period of three years.
 
-7. Pharmaceutical companies, etc.
+## 7. Pharmaceutical companies, etc.
 
 A pharmaceutical company or firm or any other body (corporate or un-incorporate) may make representation to the Review Committee on any drug or formulation not in the List which it considers to be necessary for essential health care and it shall be expedient for the Review Committee to consider such representation.
 
-8. Offences and penalties
+## 8. Offences and penalties
 
 (1) Any person who contravenes the provisions of section 2 of this Act shall be guilty of an offence and liable, on conviction, to a fine of N100,000 or to imprisonment for a term not exceeding five years.
 
 (2) Where an offence under this Act is committed by a body corporate, every director or person in authority in that body corporate shall be held liable.
 
-9. Monitoring of the List
+## 9. Monitoring of the List
 
 There shall be established in the Department of Food and Drugs Administration and Control in the Ministry, a Secretariat, which shall be responsible for the monitoring and implementation of the List.
 
-10. Removal of drug from the List
+## 10. Removal of drug from the List
 
 Notwithstanding the provisions of section 5 of this Act, the Minister may remove any drug from the List where it has been established to his satisfaction that the drug in question is no longer safe for use.
 
-11. Informationfor guidance of medical practitioners, etc.
+## 11. Information for guidance of medical practitioners, etc.
 
 The Drug Formulary contained in the Second Schedule to this Act shall serve as information guidance to medical practitioners, pharmacists and other users of the information specified therein.
 
-12. Interpretation
+## 12. Interpretation
 
 In this Act, unless the context otherwise requires—
 
@@ -130,7 +134,7 @@ In this Act, unless the context otherwise requires—
 
 “Ministry” shall be construed accordingly.
 
-13. Short title
+## 13. Short title
 
 This Act may be cited as the National Drug Formulary and Essential Drugs List Act.
 

@@ -1,10 +1,14 @@
-# 
+# Nigeria Social Insurance Trust Fund Act
 
-ARRANGEMENT OF SECTIONS
+CAP. N88 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 ### PART I
 
-Establishment and composition, etc., of the Nigeria Social Insurance Trust Fund and Management Board
+Establishment and composition, etc., of the Nigeria Social Insurance Trust Fund and Management Board
 
 1. Establishment of the Nigerian Social Insurance Trust Fund.
 
@@ -68,7 +72,7 @@ SECTION
 
 ### PART VII
 
-Penalties and legal proceedings
+Penalties and legal proceedings
 
 20. Penalties
 
@@ -88,9 +92,9 @@ Financial provisions
 
 ### PART IX
 
-Miscellaneous provisions
+Miscellaneous provisions
 
-SCHEDULE
+### Schedule
 
 NIGERIAN SOCIAL INSURANCE TRUST FUND ACT
 
@@ -98,17 +102,17 @@ An Act to establish the Nigerian Social Insurance Trust Fund and a Management Bo
 
 [1993 No. 73.]
 
-[1st January, 1992]      [Commencement.]
+[1st January, 1992] [Commencement.]
 
-### PART I
+## PART I
 
-Establishment and composition,etc., of the Nigeria Social Insurance  Trust Fund and Management Board
+Establishment and composition,etc., of the Nigeria Social Insurance Trust Fund and Management Board
 
-1. Establishment of the Nigerian Social Insurance Trust Fund
+### 1. Establishment of the Nigerian Social Insurance Trust Fund
 
 There is hereby established a fund to be known as the Nigeria Social Insurance Trust Fund (in this Act referred to as "the Fund") into which shall be paid all contributions and other monies as may be required to be paid or contributed under this Act and which Fund shall be operated and managed as provided in this Act.
 
-2. Establishment of the Nigerian Social Insurance Trust Fund Management Board
+### 2. Establishment of the Nigerian Social Insurance Trust Fund Management Board
 
 (1) There is hereby established for the management of the Fund, a body to be known as the Nigerian Social Insurance Trust Fund Management Board (in this Act referred to as "the Board") which shall, subject to this Act have general control of the Fund and investments of sums forming part of the Fund.
 
@@ -120,7 +124,7 @@ There is hereby established a fund to be known as the Nigeria Social Insurance T
 
 (b) to enter into any contract or other transactions.
 
-3. Functions of the Board
+### 3. Functions of the Board
 
 (1) The Board shall be responsible for-
 
@@ -132,7 +136,7 @@ There is hereby established a fund to be known as the Nigeria Social Insurance T
 
 (2) The Board shall have power to carry out such activities as may appear to the Board to be incidental or conductive to the attainment of its objects under this Act.
 
-4. Membership of the Board
+### 4. Membership of the Board
 
 (1) The Board shall consist of the following members, that is-
 
@@ -156,17 +160,17 @@ There is hereby established a fund to be known as the Nigeria Social Insurance T
 
 (2) The supplementary provisions set out in the Schedule to this Act shall have effect with respect to the proceedings of the Board and the other matters contained therein.
 
-5. Tenure of office
+### 5. Tenure of office
 
 (1) The members of the Board shall hold office for a term of three years and shall be eligible for re-appointment for one further term of three years and no more.
 
-(2) Subject to the provisions of this Act, a member of the Board appointed under section 4 (1) (b) and (e) of this Act, other than an ex-officio member, shall hold office for a term of three years from the date of his appointment and shall be eligible for reappointment for a further period of three years.
+(2) Subject to the provisions of this Act, a member of the Board appointed under section 4 (1) (b) and (e) of this Act, other than an ex-officio member, shall hold office for a term of three years from the date of his appointment and shall be eligible for reappointment for a further period of three years.
 
 (3) The members of the Board shall be paid such remuneration and allowances as the Minister of Labour may, from time to time, determine.
 
 (4) A member of the Board may resign his appointment by a notice in writing under his hand, addressed to the Minister.
 
-6. Cessation of membership
+### 6. Cessation of membership
 
 A member of the Board shall cease to hold office if-
 
@@ -178,11 +182,11 @@ A member of the Board shall cease to hold office if-
 
 (d) he is guilty of serious misconduct in relation to his duties.
 
-### PART II
+## PART II
 
-Management of the Fund and staff of the Board
+Management of the Fund and staff of the Board
 
-7. Appointment of the Managing Director and Executive Directors
+### 7. Appointment of the Managing Director and Executive Directors
 
 (1) There shall be appointed for the Board, a Managing Director and three Executive Directors who shall be appointed by the President, on the recommendation of the Minister.
 
@@ -192,11 +196,11 @@ Management of the Fund and staff of the Board
 
 (4) The Minister shall, after consultation with the Nigeria Labour Congress and the Nigeria Employers Consultative Association make recommendations to the President on the appointment of the Managing Director or an Executive Director.
 
-8. Removal from office of the Managing Director and Executive Director
+### 8. Removal from office of the Managing Director and Executive Director
 
 Notwithstanding the provision of section 7 (3) of this Act, the Managing Director or an Executive Director of the Board may be removed from office by the President if any circumstances arise which would require the Managing Director or Executive Director to cease to hold office as a member of the Board under section 6 of this Act.
 
-9. Appointment of secretary and other staff
+### 9. Appointment of secretary and other staff
 
 (1) The Board shall cause to be appointed a person with relevant academic and professional qualification as secretary to the Board.
 
@@ -208,11 +212,11 @@ Notwithstanding the provision of section 7 (3) of this Act, the Managing Directo
 
 (5) The control of the employees (including their promotion and discipline) shall vest in the Board but may be delegated by the Board to the Managing Director or any of the Executive Directors subject to such conditions as the Board may specify.
 
-### PART III
+## PART III
 
 Coverage and Exemptions
 
-10. Coverage
+### 10. Coverage
 
 (1) This Act shall apply in respect of every person who-
 
@@ -226,7 +230,7 @@ Coverage and Exemptions
 
 (3) The existence of a private pension scheme in respect of workers to whom this Act applies, shall not exempt an employer or employees referred to in subsection (1) of this section from the provisions of this Act.
 
-11. Exemptions
+### 11. Exemptions
 
 The following persons are exempted from the provisions of this Act, that is-
 
@@ -238,11 +242,11 @@ The following persons are exempted from the provisions of this Act, that is-
 
 (d) a minister of religion who is engaged in the propagation of his faith.
 
-### PART IV
+## PART IV
 
 Contributions
 
-12. Categories of contributions
+### 12. Categories of contributions
 
 Subject to the provisions of this Act, an employee referred to in section 10 of this Act shall be required to make the following contributions to the Fund established by section I of this Act, that is-
 
@@ -250,27 +254,27 @@ Subject to the provisions of this Act, an employee referred to in section 10 of 
 
 (b) contributions of the second category, being contributions payable on behalf of the employee by the employer against the contingency of employment injury.
 
-13. Contribution to be paid monthly: amount thereof
+### 13. Contribution to be paid monthly: amount thereof
 
 (1) Contributions of the various categories shall be paid on a monthly basis at the rate prescribed by regulations made under section 40 of this Act which shall be computed by reference to the wages of the employee concerned.
 
 (2) The contributions payable in respect of each month shall fall due on the last day of the month concerned.
 
-14. Penalty
+### 14. Penalty
 
-(1) If any contribution is not paid within the time prescribed in section 13 of this Act, a sum equal to 5 per centum of the amount unpaid, shall be added for each month or part of the month after the date when payment should have been made and any amount added shall be recoverable as a debt owing to the Board by the employer.
+(1) If any contribution is not paid within the time prescribed in section 13 of this Act, a sum equal to 5 per centum of the amount unpaid, shall be added for each month or part of the month after the date when payment should have been made and any amount added shall be recoverable as a debt owing to the Board by the employer.
 
 (2) The Board may remit, wholly or partly, the penalty imposed under subsection (1) of this section.
 
-15. Employer not to reduce remuneration on account of contributions
+### 15. Employer not to reduce remuneration on account of contributions
 
 No employer shall, by reason of its liability for any contribution (or penalty thereon made under this Act or regulations made thereunder, reduce whether directly, or indirectly, the remuneration or allowances of any employee on behalf of whom the contribution is payable under this Act.
 
-### PART V
+## PART V
 
 Benefits
 
-16. Categories of benefits
+### 16. Categories of benefits
 
 Subject to this Act, the following benefits shall be payable to or in respect of a contributor who has satisfied the applicable conditions prescribed by regulations made under this Act, that is-
 
@@ -288,7 +292,7 @@ Subject to this Act, the following benefits shall be payable to or in respect of
 
 (g) such other benefit as may be approved from time to time by the Board.
 
-17. Conversion of benefits into credits against stated purposes
+### 17. Conversion of benefits into credits against stated purposes
 
 Subject to regulations made in that behalf, a contributor may-
 
@@ -296,23 +300,23 @@ Subject to regulations made in that behalf, a contributor may-
 
 (b) apply to have his contributions converted into credits towards the purchase of or acquisition of equity holding in the company which employs the contributor.
 
-(2) The Board shall not approve the conversion of any contribution into credits for the purchase of or acquisition of equity holding in a company pursuant to paragraph (b) of subsection (I) of this section, unless at least two thirds of the employees in the company concerned have collectively elected to exercise the right to purchase or acquire the equity holding in the event of the equity being available for sale.
+(2) The Board shall not approve the conversion of any contribution into credits for the purchase of or acquisition of equity holding in a company pursuant to paragraph (b) of subsection (I) of this section, unless at least two thirds of the employees in the company concerned have collectively elected to exercise the right to purchase or acquire the equity holding in the event of the equity being available for sale.
 
-### PART VI
+## PART VI
 
-Inspectors and powers of entry, etc.
+Inspectors and powers of entry, etc.
 
-18. Power of Board to designate its employees as inspectors
+### 18. Power of Board to designate its employees as inspectors
 
 The Board may, from time to time, designate as inspectors, such of its employees as it may determine and may assign the inspectors to such areas of Nigeria as the Board may determine.
 
-19. Power of inspectors to enter premises, etc.
+### 19. Power of inspectors to enter premises, etc.
 
 (1) Subject to the production of a letter of authority granted in that behalf, an inspector within the area for which he is designated an inspector may-
 
 (a) at any reasonable time enter any premises or place where he has reasonable cause to believe persons are being employed in respect of whom or by whom contributions are payable under this Act to make any inquiry or examination which the inspector considers necessary to satisfy himself that the provisions of this Act are being complied with;
 
-(b) at any reasonable time enter any such premises as are referred to in paragraph (a) of this subsection and on such occasion may-
+(b) at any reasonable time enter any such premises as are referred to in paragraph (a) of this subsection and on such occasion may-
 
 (i) search the premises or any receptacle therein for books, records, documents, papers or things which may afford evidence as to the violation of the provisions of this Act or regulations made thereunder;
 
@@ -322,11 +326,11 @@ The Board may, from time to time, designate as inspectors, such of its employees
 
 (2) If, during any examination, it appears to the inspector that there has been a violation of the provisions of this Act or the regulations made thereunder, the inspector shall have the power to seize and take away any of the books, records or other documents relating to the employed person or unpaid contributions and may retain them until they are produced in any proceedings.
 
-### PART VII
+## PART VII
 
 Penalties and legal proceedings
 
-20. Penalties
+### 20. Penalties
 
 (1) A person who-
 
@@ -350,11 +354,11 @@ commits an offence and shall on conviction be liable to a fine of N1O,OOO or to 
 
 (b) deducts from the employee's wages and withholds the deduction or refuses or neglects to remit the deduction to the Board, commits an offence and is liable on conviction-
 
-(i) in the case of a first offence to a fine of N1O,OOO or 500 per centum of the amount of the contribution involved together with accrued interest thereon, whichever is higher; or
+(i) in the case of a first offence to a fine of N1O,OOO or 500 per centum of the amount of the contribution involved together with accrued interest thereon, whichever is higher; or
 
-(ii) in the case of a second or subsequent offence to a fine of N1O,OOO or 500 per centum ofthe amount of the contribution involved together with accrued interest thereon, whichever is higher.
+(ii) in the case of a second or subsequent offence to a fine of N1O,OOO or 500 per centum of the amount of the contribution involved together with accrued interest thereon, whichever is higher.
 
-21. Offences by body of persons
+### 21. Offences by body of persons
 
 (1) Where an offence under this Act is committed by a body of persons-
 
@@ -364,25 +368,25 @@ commits an offence and shall on conviction be liable to a fine of N1O,OOO or to 
 
 (2) No person shall, however, be deemed to be guilty of an offence under subsection (1) of this section, if he proves to the satisfaction of the court that the offence was committed without his consent and connivance and that he exercised all due diligence to prevent the commission of the offence, having regard to all the circumstances.
 
-22. Conduct of proceedings in certain cases
+### 22. Conduct of proceedings in certain cases
 
 Subject to section 174 of the Constitution of the Federal Republic of Nigeria 1999 (which relates to the power of the Attorney-General of the Federation to institute, continue or discontinue criminal proceedings), any employee of the Board authorised in that behalf by the Board and who is a legal practitioner may before any court of competent jurisdiction conduct or defend any complaint or other proceedings arising under this Act.
 
-23. Court to order payment of contribution together with interest and penalty
+### 23. Court to order payment of contribution together with interest and penalty
 
 The court before whom any person is convicted of an offence under this Act may, without prejudice to any civil remedy, order that person to pay to the Fund the amount of any contributions together with any interest or penalty on the contribution, certified by the Board to be due from that person to the Fund at the date of the conviction and the amount shall be paid into the Fund for the credit where applicable, of the employees concerned.
 
-24. Proceedings for offences may be commenced at any time
+### 24. Proceedings for offences may be commenced at any time
 
 Proceedings in respect of an offence under this Act may be commenced at any time after the commission of the offence.
 
-25. Time for commencement of proceedings for recovery of contributions
+### 25. Time for commencement of proceedings for recovery of contributions
 
 (1) Notwithstanding anything contained in any limitation law, contributions under this Act together with any interest or penalty payable or imposed for late payment may be recovered by an action for a debt owing to the Board at any time within twelve months from the date when the contribution or penalty becomes due.
 
 (2) An action for the recovery of contribution or other penalty under this section may be instituted in the name of the Board by an employee of the Board authorised to do so.
 
-### PART VIII
+## PART VIII
 
 Financial provisions
 
@@ -412,7 +416,7 @@ Money standing to the credit of the Fund and not immediately required to be expe
 
 The Board shall cause to be prepared and submitted to the President, not later than 30 July in each year a report on the activities of the Board during the immediately preceding year and shall include in the report the audited accounts of the Board and the Auditor-General's report thereon.
 
-### PART IX
+## PART IX
 
 Miscellaneous provisions
 
@@ -484,7 +488,7 @@ The Minister may enter into a reciprocal agreement with the government of any ot
 
 (h) the prescription of the procedure for assessment of contribution by or on behalf of the Board.
 
-(2) Regulations make under this section shall not come into operation until they are published in the Federal Gazette.
+(2) Regulations make under this section shall not come into operation until they are published in the Federal Gazette.
 
 41. Trustee Investments Act not to apply
 
@@ -552,7 +556,9 @@ In this Act, unless the context otherwise requires-
 
 This Act may be cited as the Nigeria Social Insurance Trust Fund Act.
 
-SCHEDULE [Section 4 (2).]
+## Schedule
+
+[Section 4 (2).]
 
 Supplementary provisions relating to the Board
 
@@ -562,7 +568,7 @@ Proceedings
 
 2. The Board shall meet at least four times in a year and at such other times as the chairman may, from time to time, determine and in any case, shall not meet more than six times in a year.
 
-3      Every meeting of the Board shall be presided over by the chairman of the Board and if the chairman is unable to attend any particular meeting, a member may be appointed by the members present to act as chairman for that particular meeting.
+3 Every meeting of the Board shall be presided over by the chairman of the Board and if the chairman is unable to attend any particular meeting, a member may be appointed by the members present to act as chairman for that particular meeting.
 
 4. The quorum at any meeting of the Board shall be five members.
 
@@ -570,7 +576,7 @@ Proceedings
 
 Committees
 
-6. Subject to its standing orders, the Board may appoint such number of standing and ad hoc committees as it thinks fit to consider and report on any matter with which the Board is concerned.
+6. Subject to its standing orders, the Board may appoint such number of standing and ad hoc committees as it thinks fit to consider and report on any matter with which the Board is concerned.
 
 7. Every committee appointed under paragraph 6 of this Schedule shall be presided over by a member of the Board and shall be made up of such number of persons, not necessarily members of the Board, as the Board may determine in each case.
 

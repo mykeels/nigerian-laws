@@ -1,76 +1,78 @@
-# 
+# National Space Research and Development Agency Act, 2010
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 _____________________________________
 
-EXPLANATORY MEMORANDUM
+## Explanatory Memorandum
 
 This Act establishes the National Space Research and Development Agency for, among other things, to encourage capacity building in space science technology development and management, develop satellite technology for various applications and enhance the development and entrenchment of research.
 
 _____________________________________
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
-### PART 1- ESTABLISHMENT OF THE NATIONAL SPACE RESEARCH AND DEVELOPMENT AGENCY.
+### PART 1 - ESTABLISHMENT OF THE NATIONAL SPACE RESEARCH AND DEVELOPMENT AGENCY.
 
 1. Establishment of the National Space Research and Development Agency.
 
-2. Establishmentand composition of the Council of the Agency.
+2. Establishment and composition of the Council of the Agency.
 
-3. Tenureof office.
+3. Tenure of office.
 
-4. Cessationof membership.
+4. Cessation of membership.
 
-5. Remunerationof non ex-officio members of the Council.
+5. Remuneration of non ex-officio members of the Council.
 
-### PART 11- FUNCTIONS OF THE AGENCY AND POWERS OF THE COUNCIL.
+### PART 11 - FUNCTIONS OF THE AGENCY AND POWERS OF THE COUNCIL.
 
-6. Functionsof the Agency.
+6. Functions of the Agency.
 
-7. Powersof the Council.
+7. Powers of the Council.
 
 P ART III - STRUCTURE OF THE AGENCY, ETC.
 
 8. Headquarters,offices and departments of the Agency.
 
-9. Licensingof activities.
+9. Licensing of activities.
 
-10. Maintenanceof register of space objects.
+10. Maintenance of register of space objects.
 
-11. DevelopmentCentres of the Agency.
+11. Development Centres of the Agency.
 
 ### PART IV - STAFF OF THE AGENCY.
 
-12. Secretaryto the Council.
+12. Secretary to the Council.
 
-13. Appointmentof principal officers of the Agency.
+13. Appointment of principal officers of the Agency.
 
-14. Appointmentand functions of the Director -General.
+14. Appointment and functions of the Director -General.
 
-15. Appointmentof Directors and other members of staff of the Agency.
+15. Appointment of Directors and other members of staff of the Agency.
 
-16. Appointmentof Director for Finance and Administration.
+16. Appointment of Director for Finance and Administration.
 
 17. Directors in the Technical Departments,
 
-18. Appointmentof Director of a Centre.
+18. Appointment of Director of a Centre.
 
-19. Remunerationof employees of the Agency.
+19. Remuneration of employees of the Agency.
 
 20. Staff regulation.
 
-21. Removaland discipline of staff.
+21. Removal and discipline of staff.
 
 22. Pensions.
 
 ### PART V - FINANCIAL PROVISIONS.
 
-23. Fundof the Agency.
+23. Fund of the Agency.
 
-24. Expenditureof the Agency.
+24. Expenditure of the Agency.
 
-25. Exemptionfrom payment of income tax.
+25. Exemption from payment of income tax.
 
-26. Investmentof income.
+26. Investment of income.
 
 27. Submission of programme, income and expenditure estimates to the Council.
 
@@ -80,23 +82,23 @@ P ART III - STRUCTURE OF THE AGENCY, ETC.
 
 ### PART VI - MISCELLANEOUS.
 
-30. Powerto purchase, build or lease property.
+30. Power to purchase, build or lease property.
 
-31. Powerto sell or lease out property.
+31. Power to sell or lease out property.
 
-32. Powerto borrow.
+32. Power to borrow.
 
-33. Powerto accept gift.
+33. Power to accept gift.
 
-34. Commencementof suit or action and service of notice.
+34. Commencement of suit or action and service of notice.
 
-35. Powerto make regulations.
+35. Power to make regulations.
 
 36. Interpretation.
 
 37. Citation.
 
-Schedule
+### Schedule
 
 NATIONAL SPACE RESEARCH AND DEVELOPMENT AGENCY ACT, 2010
 
@@ -104,41 +106,41 @@ An Act to establish the National Space Research and Development Agency; and for 
 
 ENACTED by the National Assembly of the Federal Republic of Nigeria-
 
-### PART I - ESTABLISHMENT OF THE NATIONAL SPACE RESEARCH AND DEVELOPMENT AGENCY.
+## PART I - ESTABLISHMENT OF THE NATIONAL SPACE RESEARCH AND DEVELOPMENT AGENCY.
 
-Establishment of the National Space Research and Development Agency.
+### Establishment of the National Space Research and Development Agency.
 
 1. (1) There is established the National Space Research and Development Agency (in this Act referred to as "the Agency"),
 
 (2) The Agency –
 
-(a) shallbe a body corporate with perpetual succession and a common seal; and
+(a) shall be a body corporate with perpetual succession and a common seal; and
 
 (b) maysue or be sued in its corporate name.
 
-Establishment and composition of the Council of the Agency.
+### Establishment and composition of the Council of the Agency.
 
 2. (1) There is established for the Agency the National Space Council (in this Act referred to as "the Council").
 
 (2) The Council shall consist of-
 
-(a) thePresident of the Federal Republic of Nigeria as Chairman;
+(a) the President of the Federal Republic of Nigeria as Chairman;
 
-(b) theVice-President as Vice-Chairman;
+(b) the Vice-President as Vice-Chairman;
 
-(c) theMinister of Science and Technology;
+(c) the Minister of Science and Technology;
 
-(d) theMinister of Defence;
+(d) the Minister of Defence;
 
-(e) theMinister of Interior;
+(e) the Minister of Interior;
 
-(f) theChairman of National Planning Commission;
+(f) the Chairman of National Planning Commission;
 
 (g) the Minister of Information and Communication;
 
-(h) theMinister of Education;
+(h) the Minister of Education;
 
-(i) theAttorney-General of the Federation and Minister of Justice;
+(i) the Attorney-General of the Federation and Minister of Justice;
 
 (j) the Director-General of the Agency;
 
@@ -146,21 +148,21 @@ Establishment and composition of the Council of the Agency.
 
 (3) The supplementary provisions set out in the Schedule to this Act shall have effect with respect to the proceedings of the Council and other matters contained therein.
 
-Tenure of office.
+### Tenure of office.
 
 3. A member of the Council, other than an ex-officio member or the Director-General, shall hold office for a term of 4 years and may be eligible for another term of 4 years and no more.
 
-Cessation of membership.
+### Cessation of membership.
 
 4. (1) Notwithstanding the provisions of section 3 of this Act, a member of the Council shall cease to hold office if he-
 
-(a) resignshis appointment by notice under his hand addressed to the President;
+(a) resigns his appointment by notice under his hand addressed to the President;
 
-(b) becomesof unsound mind;
+(b) becomes of unsound mind;
 
-(c) isconvicted of a felony or any other offence involving dishonesty or corruption;
+(c) is convicted of a felony or any other offence involving dishonesty or corruption;
 
-(d) becomesbankrupt or makes a compromise with his creditors; or
+(d) becomes bankrupt or makes a compromise with his creditors; or
 
 (e) becomes incapable of carrying out the functions of his office either arising from an infirmity of mind or body.
 
@@ -170,13 +172,13 @@ Cessation of membership.
 
 (b) if he is satisfied that it is not in the interest of the Agency or of the public for the member to continue in office.
 
-Remuneration of non ex-officio members of the Council.
+### Remuneration of non ex-officio members of the Council.
 
 5. The allowances payable to non ex-officio members of the Council shall be in accordance with such rates as may be determined by the Revenue Mobilization, Allocation and Fiscal Commission.
 
-### PART 11- FUNCTIONS OF THE AGENCY AND POWERS OF THE COUNCIL.
+## PART 11 - FUNCTIONS OF THE AGENCY AND POWERS OF THE COUNCIL.
 
-Functions of the Agency.
+### Functions of the Agency.
 
 6. The Agency shall -
 
@@ -184,7 +186,7 @@ Functions of the Agency.
 
 (b) develop satellite technology for various applications and operationalizeindigenous space systems for providing space services and shall be the government agency charged with the responsibility for building and launching satellites;
 
-(c) enhancethe development and entrenchment of research, development and production tradition in the Agency, so as to achieve a high output and make the desired impact on national economic and social development;
+(c) enhance the development and entrenchment of research, development and production tradition in the Agency, so as to achieve a high output and make the desired impact on national economic and social development;
 
 (d) promote the co-ordination of space application programmes, for the purpose of optimizing resources and develop space technologies of direct relevance to national objectives;
 
@@ -192,7 +194,7 @@ Functions of the Agency.
 
 (f) establish and supervise relevant centres and units for the purpose of executing the national space programme;
 
-(g) establishinformation network to promote exchange of information in order to facilitate communication and transmission of data concerning the activities of the Agency;
+(g) establish information network to promote exchange of information in order to facilitate communication and transmission of data concerning the activities of the Agency;
 
 (h) collaborate with international research centres, governmental organisations, universities, industries and national and international space agencies and authorities.
 
@@ -204,9 +206,9 @@ Functions of the Agency.
 
 (l) review the national policy on space including long range goals and develop a strategy for national space issues; and
 
-(m) undertakesuch other activities as are necessary or expedient for the carrying out of the functions of the Agency and promotion of space science and technology in Nigeria.
+(m) undertake such other activities as are necessary or expedient for the carrying out of the functions of the Agency and promotion of space science and technology in Nigeria.
 
-Powers of the Council.
+### Powers of the Council.
 
 7. The Council shall have power to –
 
@@ -216,19 +218,19 @@ Powers of the Council.
 
 (c) appoint technical consultants to advise it from time to time as the need and situation may arise; and
 
-(d) dosuch other things as are necessary for the successful performance of the function of the Agency.
+(d) do such other things as are necessary for the successful performance of the function of the Agency.
 
-### PART III - STRUCTURE OF THE AGENCY, ETC.
+## PART III - STRUCTURE OF THE AGENCY, ETC.
 
-Headquarters, offices and departments of the Agency.
+### Headquarters, offices and departments of the Agency.
 
 8. (1) The Headquarters of the Agency shall be situated in the Federal Capital Territory, Abuja,
 
-(2) Thereshall be at the headquarters the following offices and Departments -
+(2) There shall be at the headquarters the following offices and Departments -
 
-(a) officeof the Director-General and Chief Executive;
+(a) office of the Director-General and Chief Executive;
 
-(b) Departmentof Engineering and Space Systems;
+(b) Department of Engineering and Space Systems;
 
 (c) Department of Administration and Finance;
 
@@ -238,17 +240,17 @@ Headquarters, offices and departments of the Agency.
 
 (f) Department of Policy, Planning and Research;
 
-(g) Departmentof Mission Planning and Satellite Data Management; and
+(g) Department of Mission Planning and Satellite Data Management; and
 
-(h) Departmentof Procurement.
+(h) Department of Procurement.
 
-(3) TheAgency shall have the power to establish other departments and divisions as the need arises.
+(3) The Agency shall have the power to establish other departments and divisions as the need arises.
 
 (4) Each Department shall be headed by a Director and each Division shall be headed by a Deputy Director.
 
-(5) TheUnits shall be headed by officers not bellow the rank of an Assistant Director.
+(5) The Units shall be headed by officers not bellow the rank of an Assistant Director.
 
-Licensing of activities.
+### Licensing of activities.
 
 9. (1) The Council, on the recommendation of the Agency, shall have power to grant licence to any person or body corporate for activities stated in section 6 (k)of this Act.
 
@@ -256,9 +258,9 @@ Licensing of activities.
 
 (a) will not jeopardize public health, the safety of persons or property;
 
-(b) shallbe consistent with the international obligations of the Federal Republic of Nigeria ; and
+(b) shall be consistent with the international obligations of the Federal Republic of Nigeria ; and
 
-(c) shallnot impair the national security of the Federal Republic of Nigeria.
+(c) shall not impair the national security of the Federal Republic of Nigeria.
 
 (3) A licence shall describe the activities authorized by it and shall be granted for such period and subject to such conditions as the Council may deems fit.
 
@@ -266,11 +268,11 @@ Licensing of activities.
 
 (a) permitting inspection and testing of the licensee's facilities and equipment by the Council;
 
-(b) requiringthe licensee to provide the Council as soon as possible with information as to-
+(b) requiring the licensee to provide the Council as soon as possible with information as to-
 
-(i) thespace object,
+(i) the space object,
 
-(ii) thedate and territory or location of launch, and
+(ii) the date and territory or location of launch, and
 
 (iii) the basic orbital parameters, including modal period, inclination, apogee and Perigee and such other information as the Council may require concerning the nature, conduct, location and result of the licensee's activities;
 
@@ -278,23 +280,23 @@ Licensing of activities.
 
 (d) requiring the licensee to obtain advance approval from the Council for any intended deviation from the orbital parameters, and to inform the council immediately of any unintended deviation;
 
-(e) requiringthe licensee to conduct operations in such a way as to-
+(e) requiring the licensee to conduct operations in such a way as to-
 
 (i) prevent the contamination of outer space or cause adverse changes in the environment of the earth,
 
 (ii) avoid interference with the activities of others involved in the peaceful exploration and use of outer space,
 
-(iii) avoidbreach of any international obligations of the Federal Republic of Nigeria, and
+(iii) avoid breach of any international obligations of the Federal Republic of Nigeria, and
 
-(iv) preservethe national security of the Federal Republic of Nigeria;
+(iv) preserve the national security of the Federal Republic of Nigeria;
 
 (f) requiring the licensee to insure himself against liability incurred in respect of damage or loss suffered by third parties in the Federal Republic of Nigeria Of elsewhere as a result of the activities authorized by the licence;
 
 (g) governing the disposal of the payload in outer space on the termination of operations under the licence and requiring the licensee to inform the Council as soon as practicable of its final disposal; and
 
-(h) providingfor the termination of the licence on a specified time and event.
+(h) providing for the termination of the licence on a specified time and event.
 
-Maintenance of register of space objects.
+### Maintenance of register of space objects.
 
 10. (1) The Agency shall maintain a register of Space Objects.
 
@@ -302,15 +304,15 @@ Maintenance of register of space objects.
 
 (3) Any person may inspect a copy of the register on payment of such fees as the Agency may prescribe.
 
-Development Centres of the Agency.
+### Development Centres of the Agency.
 
 11. (1) To achieve the objectives of the space policy, the Agency shall operate through the following Development Centres-
 
-(a) NationalCentre for Remote Sensing, Jos;
+(a) National Centre for Remote Sensing, Jos;
 
 (b) Centre for Space Science and Technology Education, Ile Ife;
 
-(c) Centrefor Satellite Technology Development, Abuja;
+(c) Centre for Satellite Technology Development, Abuja;
 
 (d) Centre for Space Transportation and Propulsion, Epe;
 
@@ -318,15 +320,15 @@ Development Centres of the Agency.
 
 (j) Centre for Basic Space Science and Astronomy, Nsukka.
 
-(2) TheNational Centre for Remote Sensing, Jos, Plateau State shall -
+(2) The National Centre for Remote Sensing, Jos, Plateau State shall -
 
 (a) be responsible for harmonizing research and development in space science and technology, application for sustainable socio-economic development of Nigeria;
 
 (b) gointo satellite data acquisition, archiving and distribution; and
 
-(c) developapplication solutions and establish a multi-source satellite receiving station.
+(c) develop application solutions and establish a multi-source satellite receiving station.
 
-(3) TheCentre for Space Science and Technology Education, Ile-Ife, Osun State shall -
+(3) The Centre for Space Science and Technology Education, Ile-Ife, Osun State shall -
 
 (a) develop curriculum, skills and knowledge of university educators, research scientists and other professionals in the application of remote sensing; and
 
@@ -336,23 +338,23 @@ Development Centres of the Agency.
 
 (5) The Centre for Space Transportation and Propulsion, Epe, Lagos State shall ensure and sustain rapid advances in the propulsion systems science ami technology and rocketry.
 
-(6) TheCentre for Geodesy and Geodynamics, Toro, Bauchi State shall-
+(6) The Centre for Geodesy and Geodynamics, Toro, Bauchi State shall-
 
-(a) facilitateand sustain the growth in capacity for geodesy surveying and mapping;
+(a) facilitate and sustain the growth in capacity for geodesy surveying and mapping;
 
 (b) monitor crustal detonation and subsidence, due to excessive oil and gas exploitation, global mean sea level rise and other related seismic and geodynamic phenomena;
 
-(e) implementinternational agreements with regard to-
+(e) implement international agreements with regard to-
 
 (i) SatelliteLaser Ranging (SLR),
 
 (ii) veryLong Baseline Interferometry (VLB), and
 
-(iii) Co-operativeInternational Geo-Physical Survey Network.
+(iii) Co-operative International Geo-Physical Survey Network.
 
-(7) TheCentre for Basic Space Science and Astronomy, Nsukka, Enugu State shall-
+(7) The Centre for Basic Space Science and Astronomy, Nsukka, Enugu State shall-
 
-(a) providesound education, research and knowledge in-
+(a) provide sound education, research and knowledge in-
 
 (i) basic space science,
 
@@ -372,7 +374,7 @@ Development Centres of the Agency.
 
 (8) The Centers shall carry other activities that are necessary for the successful implementation of their mandates.
 
-(9) EachCentre of the Agency shall have-
+(9) Each Centre of the Agency shall have-
 
 (a) Administration and Finance; and
 
@@ -380,11 +382,11 @@ Development Centres of the Agency.
 
 (10) The Agency may, with the approval of the Council, establish other centres which shall be located in such places in Nigeria as may be selected by the Agency.
 
-### PART IV - STAFF OF THE AGENCY.
+## PART IV - STAFF OF THE AGENCY.
 
-Secretary to the Council.
+### Secretary to the Council.
 
-12. (1) TheDirector-General shall be the Secretary to the Council and shall be in charge of the Secretariat of the Council.
+12. (1) The Director-General shall be the Secretary to the Council and shall be in charge of the Secretariat of the Council.
 
 (2) The Secretary of the Council shall carry out such functions and duties as the Council may assign including functions specified in subsection 3(a) - (d) of this section.
 
@@ -398,17 +400,17 @@ Secretary to the Council.
 
 (d) ensure proper dissemination of the decisions of the Council to the appropriate persons, institutions or authorities.
 
-Appointment of principal officers of the Agency.
+### Appointment of principal officers of the Agency.
 
 13. The Agency shall establish the office of the Director-General and such other directorates as may be established from time to time.
 
-Appointment and functions of the Director -General.
+### Appointment and functions of the Director -General.
 
-14. (1) Thereshall be a Director-General for the Agency appointed by the President on the recommendation of the Council subject to confirmation by the Senate.
+14. (1) There shall be a Director-General for the Agency appointed by the President on the recommendation of the Council subject to confirmation by the Senate.
 
 (2) The Director-General shall be a person with a minimum of 15 years demonstrable research experience in science and technology and knowledgeable in space science.
 
-(3) TheDirector-General shall -
+(3) The Director-General shall -
 
 (a) be the Chief Executive of the Agency;
 
@@ -424,21 +426,21 @@ Appointment and functions of the Director -General.
 
 (4) The Director-General shall hold office for a term of 5 years in the first instance and may be eligible for another term of 5 years and no more.
 
-Appointment of Directors and other members of staff of the Agency.
+### Appointment of Directors and other members of staff of the Agency.
 
-15. (1) TheMinister shall on the recommendation of the Director-General appoint well qualified and experienced persons to hold the office of and be in charge of:
+15. (1) The Minister shall on the recommendation of the Director-General appoint well qualified and experienced persons to hold the office of and be in charge of:
 
-(a) Financeand Administration as Director; and
+(a) Finance and Administration as Director; and
 
-(b) TechnicalDepartments and Centers as Directors.
+(b) Technical Departments and Centers as Directors.
 
 (2) The Minister shall, on the recommendation of the Director-General, appoint for the Agency other staff as he may consider necessary for the performance of the functions set out in this Act.
 
-Appointment of Director for Finance and Administration.
+### Appointment of Director for Finance and Administration.
 
-16. (1) TheDirector of Finance and Administration shall hold a university degree or its equivalent, with an adequate experience in administration.
+16. (1) The Director of Finance and Administration shall hold a university degree or its equivalent, with an adequate experience in administration.
 
-(2) TheDirector of Finance and Administration shall-
+(2) The Director of Finance and Administration shall-
 
 (a) be the head of the Finance and Administration Department of the Agency;
 
@@ -446,9 +448,9 @@ Appointment of Director for Finance and Administration.
 
 (e) perform such other functions as may be determined by the Director-General or the Council.
 
-Directors in the Technical Departments,
+### Directors in the Technical Departments,
 
-17. (1) TheDirectors in the Technical Departments shall assist the Director- General in the management of the Agency.
+17. (1) The Directors in the Technical Departments shall assist the Director- General in the management of the Agency.
 
 (2) A Director in a Technical Department shall be a professional with adequate practical experience in the subject area which he is in charge of.
 
@@ -458,13 +460,13 @@ Directors in the Technical Departments,
 
 (b) supervise work of the technical officers and Assistant Directors in his Department;
 
-(c) Supervisethe work of the Research Scientists and Assistant Research Fellows in the Department;
+(c) Supervise the work of the Research Scientists and Assistant Research Fellows in the Department;
 
 (d) prepare draft expenditure estimates and development plans of his Department; and
 
-(e) performsuch other functions as may be determined by the Director-General or the Council.
+(e) perform such other functions as may be determined by the Director-General or the Council.
 
-Appointment of Director of a Centre.
+### Appointment of Director of a Centre.
 
 18. (1)The Director of a center shall be appointed by the Council on the recommendation of the Director-General.
 
@@ -472,11 +474,11 @@ Appointment of Director of a Centre.
 
 (3) the Director shall coordinate the activities of the centre and has the same responsibility as a Director of a Technical Department in the Agency.
 
-Remuneration of employees of the Agency.
+### Remuneration of employees of the Agency.
 
 19. The salaries and benefits of all the members of staff of the Agency shall be in accordance with the conditions of service of the Agency as may be approved by the Council on the recommendation of the Salaries and Wages Commission.
 
-Staff regulation.
+### Staff regulation.
 
 20. The Council may make staff regulations and adopt staff conditions of service, which are independent of the Civil Service of the Federation and which may provide for-
 
@@ -484,25 +486,25 @@ Staff regulation.
 
 (b) appointment, promotion, fringe benefits and productivity incentive of members of staff or the Agency.
 
-Removal and discipline of staff.
+### Removal and discipline of staff.
 
-21. (1). TheDirectors of the Agency may be removed from office by the Council on the recommendation of the Minister after due process has been followed.
+21. (1). The Directors of the Agency may be removed from office by the Council on the recommendation of the Minister after due process has been followed.
 
 (2) Any other senior member of staff of the Agency may be removed from office by the Minister on the recommendation of the Director-General after due process has been followed.
 
 (3) The removal from office of a junior staff shall be by the Director-General on the recommendation of the Director of Finance and Administration after due process has been followed.
 
-Pensions.
+### Pensions.
 
-22. Service in the Agency shall be approved service under the Pension Reform Act, accordingly, officers and employees ofthe Agency shall, in respect of their services be entitled to pension and other retirement benefits as are prescribed thereunder.
+22. Service in the Agency shall be approved service under the Pension Reform Act, accordingly, officers and employees of the Agency shall, in respect of their services be entitled to pension and other retirement benefits as are prescribed thereunder.
 
-### PART V - FINANCIAL PROVISIONS.
+## PART V - FINANCIAL PROVISIONS.
 
-Fund of the Agency.
+### Fund of the Agency.
 
-23. (1) TheAgency shall establish a fund from which shall be defrayed all expenditure incurred by the Agency for the purpose of this Act.
+23. (1) The Agency shall establish a fund from which shall be defrayed all expenditure incurred by the Agency for the purpose of this Act.
 
-(2) Thereshall be paid and credited to the Fund--
+(2) There shall be paid and credited to the Fund--
 
 (a) allocations from the Federal Government budget;
 
@@ -512,13 +514,13 @@ Fund of the Agency.
 
 (d) all sums accruing to the Agency by way of gifts, endowments, bequest or other voluntary contributions by persons and organizations.
 
-Expenditure of the Agency.
+### Expenditure of the Agency.
 
-24. TheAgency shall apply the funds at its disposal to-
+24. The Agency shall apply the funds at its disposal to-
 
 (a) the cost of establishing and maintaining the Headquarters of the Agency;
 
-(b) pay the emoluments and entitlements of the Director-General and non ex-officio membersof the Council and the committees of the Agency;
+(b) pay the emoluments and entitlements of the Director-General and non ex-officio members of the Council and the committees of the Agency;
 
 (c) pay the personnel, overhead allowances, benefits and other administrative costs of the Agency;
 
@@ -532,35 +534,35 @@ Expenditure of the Agency.
 
 (h) support the National Council for Science and Technology and the Annual Science and Technology Week Celebration;
 
-(i) supportscientific bodies whose activities are related to the functions of the Agency; and
+(i) support scientific bodies whose activities are related to the functions of the Agency; and
 
 (j) undertake any other activity in connection with all or any of the functions of the Agency.
 
-Exemption from payment of income tax.
+### Exemption from payment of income tax.
 
 25. All income derived by the Agency from the sources specified in section 24(2) of this Act shall be exempt from income tax and all contributions to the Fund of the Agency shall be tax deductible.
 
-Investment of income.
+### Investment of income.
 
 26. Subject to the approval of the Council, the Agency may invest its income in profitable production of goods by joint-venture, partnerships or shareholding, as the case may be, and the net income so generated shall be paid into the Fund of the Agency.
 
-Submission of programme, income and expenditure estimates to the Council.
+### Submission of programme, income and expenditure estimates to the Council.
 
 27. The Agency shall submit to the Council, not later than 31" July in each year, its programme of work and estimates of its income and expenditure for the following year.
 
-Audit and accounts.
+### Audit and accounts.
 
 28. the Accounts of the Agency shall be audited not later than 6 months after the end of the year to which they relate by auditors appointed by the Agency from the list of auditors supplied and in accordance with the guidelines issued by the Auditor-General for the Federation.
 
-Annual report.
+### Annual report.
 
-29. (1) TheAgency shall prepare and submit to the Council not later than so" June in each year, a report on the activities of the Agency, the audited accounts of the Agency and the auditors' report for each year preceding the report.
+29. (1) The Agency shall prepare and submit to the Council not later than so" June in each year, a report on the activities of the Agency, the audited accounts of the Agency and the auditors' report for each year preceding the report.
 
 (2) The Agency shall, not later than 30lh September in each year, submit to the Council the annual report of each of its centers for the preceding year.
 
-### PART VI - MISCELLANEOUS.
+## PART VI - MISCELLANEOUS.
 
-Power to purchase, build or lease property.
+### Power to purchase, build or lease property.
 
 30. For the purpose of providing offices and premises necessary for the performance of its functions, the Agency may, subject to the Land Use Act-
 
@@ -568,19 +570,19 @@ Power to purchase, build or lease property.
 
 (b) build, equip and maintain offices and premises.
 
-Power to sell or lease out property.
+### Power to sell or lease out property.
 
 31. The Agency may, subject to the Land Use Act, sell or lease out any land, office or premises held by it, which is no longer required for the performance of its functions under this Act.
 
-Power to borrow.
+### Power to borrow.
 
-32. TheCouncil may, with the consent of or in accordance with the general authority given to it by Government, borrow by way of loan or overdraft from any source or money required by the Agency for meeting its obligations in the discharge of its functions under this Act.
+32. The Council may, with the consent of or in accordance with the general authority given to it by Government, borrow by way of loan or overdraft from any source or money required by the Agency for meeting its obligations in the discharge of its functions under this Act.
 
-Power to accept gift.
+### Power to accept gift.
 
 33. The Agency may accept gift of land, money, property or loan, upon such terms and conditions if any, as may be specified by the person or organization making the gift provided that the conditions attached by the person making the gifts are not inconsistent with the objectives of the Agency and the Federal Government policy.
 
-Commencement of suit or action and service of notice.
+### Commencement of suit or action and service of notice.
 
 34. (1) A suit shall not be commenced against the Agency, before the expiration of a period of one month, after written notice of intention to commence the suit shall have been served upon the Agency by the intending plaintiff or his agent, and the notice shall clearly and explicitly state the-
 
@@ -600,13 +602,13 @@ Commencement of suit or action and service of notice.
 
 (3) In any action or suit against the Agency, no execution or process in the nature thereof shall be issued against the Agency, but if the judgment of the court be awarded against the Agency, it shall be paid from the general reserve of the Agency.
 
-Power to make regulations.
+### Power to make regulations.
 
 35. The Council may make regulations generally for the purpose of giving effect to the provisions of this Act, facilitating the discharge of the Agency's functions or pursuing the Agency's objectives.
 
-Interpretation.
+### Interpretation.
 
-36. Inthis Act-
+36. In this Act-
 
 "Agency" means the National Space Research and Development Agency established under section I(I) of this Act;
 
@@ -622,19 +624,19 @@ Interpretation.
 
 "Minister"means the Minister responsible for science and technology;
 
-"Principalofficer" means the Director-General and any of the Directors appointed under this Act;
+"Principal officer" means the Director-General and any of the Directors appointed under this Act;
 
 "Public Service" has the meaning assigned to it in the Constitution of the Federal Republic of Nigeria;
 
 "Secretary"means the Secretary of the Council appointed under section 12(1) of this Act; and
 
-"Technicalofficer" includes scientists, engineers and lawyers working in the Agency.
+"Technical officer" includes scientists, engineers and lawyers working in the Agency.
 
-Citation.
+### Citation.
 
-37. ThisAct may be cited as the National Space Research and Development Agency Act, 2010.
+37. This Act may be cited as the National Space Research and Development Agency Act, 2010.
 
-SCHEDULE
+## Schedule
 
 Section 2(3)
 
@@ -648,31 +650,31 @@ Proceedings of the Council
 
 3. The Council shall meet, not less than 4 times in each year, and the Council shall meet whenever it is summoned by the Chairman.
 
-4. Thequorum for the meetings of the Council shall be 5,
+4. The quorum for the meetings of the Council shall be 5,
 
 5. The Council shall meet for the conduct of business at such places and on such days as the Chairman may appoint
 
 6. The question put before the Council at a meeting shall be decided by consensus and, where this is not possible, by a majority of the votes of the members present and voting,
 
-7. The Chairman shall, in the case of an equality ofvotes, have a casting vote in addition to his deliberative vote.
+7. The Chairman shall, in the case of an equality of votes, have a casting vote in addition to his deliberative vote.
 
 8. Where the Council desires to seek the advice of any person on a particular matter, the council may co-opt the person as a member for such period as it deems fit, but a person who is a member by virtue of this paragraph shall not be entitled to vote at any meeting of the Council and shall not count towards the quorum,
 
 9. Subject to the provisions of the Act, the Council shall have power to regulate its proceedings and may, make standing orders with respect to the-
 
-(a) holdingof its meeting and those of its committees;
+(a) holding of its meeting and those of its committees;
 
-(b) noticeto be given;
+(b) notice to be given;
 
-(c) proceedingsof the council;
+(c) proceedings of the council;
 
-(d) keepingof minutes of such proceedings; and
+(d) keeping of minutes of such proceedings; and
 
-(e) custodyand production for inspection of such minutes.
+(e) custody and production for inspection of such minutes.
 
 Committees
 
-10. TheCouncil may set up one or more committees to carry out on its behalf such functions as it may determine.
+10. The Council may set up one or more committees to carry out on its behalf such functions as it may determine.
 
 11. A committee set up under this Schedule shall consist of such number of persons (not necessarily all members of the Council), as may be determined by the Council, and a person other than members of the Council shall hold office on the committee in accordance with the terms of his appointment
 
@@ -684,7 +686,7 @@ Miscellaneous
 
 14. A contract Of instrument which, if made or executed by any person not being a body corporate would not be required to be under seal, may be made or executed on behalf of the Agency by any person generally or specially authorized by the Council to act for that purpose.
 
-15. Thevalidity of any proceeding of the Councilor its committees, shall not be affected by—
+15. The validity of any proceeding of the Councilor its committees, shall not be affected by—
 
 (a) any vacancy in the membership of the Councilor of any committee;
 
@@ -696,7 +698,7 @@ Miscellaneous
 
 (a) disclose his interest to the Councilor committee, as the case may be; and
 
-(b) notvote on any question relating to the contract or arrangement.
+(b) not vote on any question relating to the contract or arrangement.
 
 ## Reference
 

@@ -1,6 +1,10 @@
-# 
+# Public Accounts Committee Act
 
-ARRANGEMENT OF SECTIONS
+CAP. P35 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 1. Establishment of the Public Accounts Committee.
 
@@ -22,13 +26,13 @@ ARRANGEMENT OF SECTIONS
 
 An Act to establish the Public Accounts Committee to examine the audited accounts of all offices and courts of the Federation and the Auditor-General's report thereon and other detailed matters.
 
-[3rd April, 1987) [Commencement.]
+[3rd April, 1987) [Commencement.]
 
-1. Establishment of the Public Accounts Committee
+## 1. Establishment of the Public Accounts Committee
 
 (1) There is hereby established a committee to be known as the Public Accounts Committee (in this Act referred to as "the Committee").
 
-2. Membership of the Committee
+## 2. Membership of the Committee
 
 (1) The Committee shall comprise the following members, that is to say-
 
@@ -38,19 +42,19 @@ An Act to establish the Public Accounts Committee to examine the audited account
 
 (2) The chairman and members of the Committee shall be appointed by the President.
 
-(3) The members of the Committee, other than ex-officio members, shall be paid such remuneration and allowances as may be determined from time to time by the President.
+(3) The members of the Committee, other than ex-officio members, shall be paid such remuneration and allowances as may be determined from time to time by the President.
 
-3. Tenure of office
+## 3. Tenure of office
 
 (1) A member of the Committee shall hold office for two years and shall be eligible for re-appointment for another term of two years.
 
-(2) The office of a member of the Committee, other than an ex-officio member, shall become vacant if—
+(2) The office of a member of the Committee, other than an ex-officio member, shall become vacant if—
 
 (a) the member resigns his office by notice in writing under his hand addressed to the President; or
 
 (b) the President is satisfied that it is not in the public interest for the member to continue in office and notifies the member in writing to that effect.
 
-4. Functions of the Committee
+## 4. Functions of the Committee
 
 The Committee shall-
 
@@ -66,7 +70,7 @@ The Committee shall-
 
 (d) perform such other functions as may be assigned to it from time to time by the National Assembly or the President, as the case may be.
 
-5. Powers of the Committee
+## 5. Powers of the Committee
 
 The Committee shall have power to-
 
@@ -76,7 +80,7 @@ The Committee shall have power to-
 
 (c) do such other things as are necessary and expedient for the full discharge of its functions under this Act.
 
-6. Proceedings of the Committee
+## 6. Proceedings of the Committee
 
 (1) The quorum of the Committee shall be the chairman and three other members.
 
@@ -84,7 +88,7 @@ The Committee shall have power to-
 
 (3) The validity of any proceedings of the Committee shall not be affected by any vacancy in the membership of the Committee, by the absence of any member or by any defect in the appointment of a member.
 
-7. Reports of the Committee
+## 7. Reports of the Committee
 
 The Committee shall-
 
@@ -92,19 +96,19 @@ The Committee shall-
 
 (b) within six months after the end of each year, prepare and submit to the President a report on the activities of the Committee during the last preceding year.
 
-8. Interpretation
+## 8. Interpretation
 
 In this Act, unless the context otherwise requires-
 
-"Committee" means the Public Accounts Committee established under section 1 or this Act;
+"Committee" means the Public Accounts Committee established under section 1 or this Act;
 
-"member" means a member of the Committee and includes the chairman.
+"member" means a member of the Committee and includes the chairman.
 
-9. Short title
+## 9. Short title
 
 This Act may be cited as the Public Accounts Committee Act.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

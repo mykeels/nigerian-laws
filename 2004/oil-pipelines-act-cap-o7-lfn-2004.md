@@ -1,152 +1,90 @@
-# 
+# Oil Pipelines Act
 
-Arrangement of Sections
+CAP. O7 L.F.N. 2004
 
-### Part I: Preliminary Section
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-1.
+## Arrangement of Sections
 
-Short title and extent.
+### Part I : Preliminary Section
 
-2.
+1. Short title and extent.
 
-Interpretation.
+2. Interpretation.
 
-3.
+3. Power to grant permit to survey and oil pipeline licence.
 
-Power to grant permit to survey and oil pipeline licence.
+### Part II : Permit to Survey
 
-### Part II: Permit to Survey
+4. Entitlement of discoverer of commercial quantities of oil to a permit to survey.
 
-4.
+5. Effect of permit to survey.
 
-Entitlement of discoverer of commercial quantities of oil to a permit to survey.
+6. Notice before entry, damage, compensation, etc.
 
-5.
+### Part III : Oil Pipeline Licence
 
-Effect of permit to survey.
+7. Holder of permit entitled to oil pipeline licence.
 
-6.
+8. Application for licence and notice thereof.
 
-Notice before entry, damage, compensation, etc.
+9. Notice of objection.
 
-### Part III: Oil Pipeline Licence
+10. Inquiry and report thereafter.
 
-7.
+11. Rights and obligations of the holder of a licence.
 
-Holder of permit entitled to oil pipeline licence.
+12. Power to impose restrictions on use of adjoining lands.
 
-8.
+13. Deviations.
 
-Application for licence and notice thereof.
+14. Restrictions in respect of certain public facilities.
 
-9.
+15. Restrictions upon entry in respect of venerated land.
 
-Notice of objection.
+16. Obligations in respect of accommodation works.
 
-10.
+17. Terms and conditions of licences.
 
-Inquiry and report thereafter.
+18. Use of oil pipeline by a person other than the owner.
 
-11.
+### Part IV : Compensation
 
-Rights and obligations of the holder of a licence.
+19. Court having jurisdiction as to compensation.
 
-12.
+20. Basis of assessment of compensation.
 
-Power to impose restrictions on use of adjoining lands.
-
-13.
-
-Deviations.
-
-14.
-
-Restrictions in respect of certain public facilities.
-
-15.
-
-Restrictions upon entry in respect of venerated land.
-
-16.
-
-Obligations in respect of accommodation works.
-
-17.
-
-Terms and conditions of licences.
-
-18.
-
-Use of oil pipeline by a person other than the owner.
-
-### Part IV: Compensation
-
-19.
-
-Court having jurisdiction as to compensation.
-
-20.
-
-Basis of assessment of compensation.
-
-21.
-
-Compensation where native community interested.
+21. Compensation where native community interested.
 
 22.
 
 ### Parties in possession as owners to be deemed entitled to lands.
 
-23.
+23. Exoneration upon payment.
 
-Exoneration upon payment.
+### Part V : Miscellaneous
 
-### Part V: Miscellaneous
+24. Proceedings where possession of land withheld.
 
-24.
+25. Penalty for hindering the taking possession of lands, etc.
 
-Proceedings where possession of land withheld.
+26. Deviation when land required for public purpose.
 
-25.
+27. Effect of breach of terms or conditions.
 
-Penalty for hindering the taking possession of lands, etc.
+28. Disposal of pipeline and installations on termination of licence
 
-26.
+29. Sale of licence by court to be approved by Minister.
 
-Deviation when land required for public purpose.
+30. Effect of this Act upon other enactments.
 
-27.
+31. Fees.
 
-Effect of breach of terms or conditions.
+32. Offences by bodies corporate.
 
-28.
+33. Regulations.
 
-Disposal of pipeline and installations on termination of licence
-
-29.
-
-Sale of licence by court to be approved by Minister.
-
-30.
-
-Effect of this Act upon other enactments.
-
-31.
-
-Fees.
-
-32.
-
-Offences by bodies corporate.
-
-33.
-
-Regulations.
-
-34.
-
-Delegation of powers of Minister.
+34. Delegation of powers of Minister.
 
 Oil Pipelines Act
 
@@ -158,7 +96,7 @@ COMMENCEMENT
 
 4th day of October 1956
 
-### Part I
+## Part I
 
 Preliminary
 
@@ -170,35 +108,35 @@ Preliminary
 
 "Minister"means the Minister for the time being charged with responsibility for matters incidental to oilfields and oil mining;
 
-"Oilpipeline" has the meaning given to it in section 11 (2) of this Act.
+"Oil pipeline" has the meaning given to it in section 11 (2) of this Act.
 
 3. The Minister may, subject to the provisions of this Act grant-
 
-(a) permitsto survey routes for oil pipelines; and
+(a) permits to survey routes for oil pipelines; and
 
-(b) licencesto construct, maintain and operate oil pipelines.
+(b) licences to construct, maintain and operate oil pipelines.
 
 Provided that each licence shall be issued in respect of and authorise this construction, maintenance and operation of one pipeline only.
 
-### Part II.
+## Part II .
 
 Permit to Survey
 
 4. (1) Any person may make an application to the Minister in accordance with the provisions of this Act and of any regulations made thereunder for the grant of a permit to survey the route for an oil pipeline for the transport of mineral oil, natural gas, or any product of such oil or such gas to any point of destination to which such person requires such oil, gas or product to be transported for any purpose connected with petroleum trade or operations.
 
-(2) Everyapplication for a permit to survey shall specify the approximate route or alternative routes proposed.
+(2) Every application for a permit to survey shall specify the approximate route or alternative routes proposed.
 
-(3) TheMinister may -
+(3) The Minister may -
 
-(a) grantthe permit to survey on payment of the fees require of this Act to be paid by the applicant on the submission of the application and on grant of the permit to survey respectively; or
+(a) grant the permit to survey on payment of the fees require of this Act to be paid by the applicant on the submission of the application and on grant of the permit to survey respectively; or
 
 (b) for reasons which to him appear sufficient, refuse to grant the permit to survey.
 
 (4) If the Minister refuses to grant the permit to survey he shall notify the applicant in writing of such refusal and the reasons therefore.
 
-5. (1  A permit to survey shall entitle the holder, subject to the section 6 of this Act, to enter together with his officers, agents, workmen and other servants and with any necessary equipment or vehicles, on any land upon the route specified in the permit or reasonably close to such route for the following purposes -
+5. (1 A permit to survey shall entitle the holder, subject to the section 6 of this Act, to enter together with his officers, agents, workmen and other servants and with any necessary equipment or vehicles, on any land upon the route specified in the permit or reasonably close to such route for the following purposes -
 
-(a) tosurvey and take levels of the land;
+(a) to survey and take levels of the land;
 
 (b) to dig and bore into the soil and subsoil;
 
@@ -212,33 +150,33 @@ and shall entitle the holder, with such persons, equipment or vehicles as afores
 
 6. (1) Except with the previous consent of the owner or occupier no person shall under the authority of section 5 of this Act enter any building or upon any enclosed court or garden attached to any building, without having given the owner or occupier at least fourteen days' notice of his intention to do so, nor enter upon any cultivated land without having given such notice to the owners or occupiers thereof or having affixed some prominent position upon such land.
 
-(2) Noperson shall under the authority of section 5 of this Act enter any of the lands described in section 15 of this Act except with the prior assent of the owners or occupiers or persons in charge of such lands.
+(2) No person shall under the authority of section 5 of this Act enter any of the lands described in section 15 of this Act except with the prior assent of the owners or occupiers or persons in charge of such lands.
 
-(3) Theholder of a permit to survey acting under the authority of section 5 of this Act shall take all reasonable steps to avoid unnecessary damage to any land entered upon and any buildings, crops or profitable trees thereon, shall make compensation to the owners or occupiers for any damage done under such authority and not made good.
+(3) The holder of a permit to survey acting under the authority of section 5 of this Act shall take all reasonable steps to avoid unnecessary damage to any land entered upon and any buildings, crops or profitable trees thereon, shall make compensation to the owners or occupiers for any damage done under such authority and not made good.
 
 (4) In the event of dispute as to the amount of compensation to be paid as to whether or to whom any compensation shall be paid the provision of Part IV of this Act shall apply.
 
-### Part III
+## Part III
 
 Oil Pipeline Licence
 
 7. (1) The holder of a permit to survey may make an application to the Minister in accordance with the Provisions of this Act and of any regulations made thereunder for the grant of an oil pipeline licence in respect of any oil pipeline the survey of the route for which has been completed by the applicant.
 
-(2) TheMinister may-
+(2) The Minister may-
 
-(a) grantthe licence on payment of the fees required by section 31 of this Act to be paid by the applicant on the submission of the application and the grant of the licence respectively; or
+(a) grant the licence on payment of the fees required by section 31 of this Act to be paid by the applicant on the submission of the application and the grant of the licence respectively; or
 
-(b) forreasons which the Minister considers sufficient, refuse to grant the licence.
+(b) for reasons which the Minister considers sufficient, refuse to grant the licence.
 
 (3) If the Minister refuses to grant the licence, he shall notify the application in writing of such refusal and the reasons therefore.
 
-(4) Noperson other than the holder of a licence shall construction, maintain or operate an oil pipeline.
+(4) No person other than the holder of a licence shall construction, maintain or operate an oil pipeline.
 
-(5) Everyperson who acts in contravention of subsection (4) shall be guilty of an offence and shall be liable on conviction to a term of imprisonment not exceeding two years or to a fine not exceeding one thousand naira or to both such imprisonment and such fine.
+(5) Every person who acts in contravention of subsection (4) shall be guilty of an offence and shall be liable on conviction to a term of imprisonment not exceeding two years or to a fine not exceeding one thousand naira or to both such imprisonment and such fine.
 
-(6) TheMinister may require any person who is convicted of an offence under this section to have the pipeline in respect of which the offence was committed and any ancillary installation removed to the extent that Minister does not elect to purchase such pipeline or any such installation or any part thereof. In the event of failure to agree on the purchase same shall be determined by arbitration.
+(6) The Minister may require any person who is convicted of an offence under this section to have the pipeline in respect of which the offence was committed and any ancillary installation removed to the extent that Minister does not elect to purchase such pipeline or any such installation or any part thereof. In the event of failure to agree on the purchase same shall be determined by arbitration.
 
-(7) Anoffender who is required by the Minister under subsection (6) of this section to have a pipeline or any ancillary installation removed shall make good any damage done to any land by such removal.
+(7) An offender who is required by the Minister under subsection (6) of this section to have a pipeline or any ancillary installation removed shall make good any damage done to any land by such removal.
 
 8. (1) An applicant for a licence shall deliver to the Minister an application for the same stating the terminal points and giving a description and accompanied by a plan of the proposed route of the pipeline sufficient to identify the land affected thereby and the position of any pumping stations, tanks or other ancillary installations. The Minister shall upon application appoint a date not less than six weeks ahead for the hearing of objections, if any, and shall nominate the person or persons by whom and the place or places at which any such objections shall be heard, and shall thereupon cause a notification of such date and other particulars and of the places at which objections shall be lodged to be made in the Federal Gazette and of each State concerned.
 
@@ -250,7 +188,7 @@ Oil Pipeline Licence
 
 (c) by posting or delivering the same to the following persons entitled to be carrying on operations in the area which would be affected by the grant of the licence
 
-(i) holdersof exclusive prospecting licences, mining rights, oil exploration licences, and oil prospecting licenses,
+(i) holders of exclusive prospecting licences, mining rights, oil exploration licences, and oil prospecting licenses,
 
 (ii) lessees of mining leases, temporary mining leases or oil mining leases,
 
@@ -262,13 +200,13 @@ and by delivering to administrative officers having responsibilities in such are
 
 9. (1) An person whose land or interest in land may be injuriously affected by the grant of a licence may within the period specified for objections lodge verbally or in writing at one of the specified addresses notice of objection stating the interest of the objector and the grounds of objection.
 
-(2) Mattersrelating to quantum of compensation shall not be material grounds to include a notice of objection under this section.
+(2) Matters relating to quantum of compensation shall not be material grounds to include a notice of objection under this section.
 
-(3) Itshall be the duty of any public officer who receives a verbal objection in the course of his duties to record the name and address, interest and grounds of objection of any person lodging such a verbal objection in accordance with this section.
+(3) It shall be the duty of any public officer who receives a verbal objection in the course of his duties to record the name and address, interest and grounds of objection of any person lodging such a verbal objection in accordance with this section.
 
 10. (1)Upon the date fixed for the hearing of objections, the persons appointed by the Minister shall inquire report into any such objection, giving all parties concerned an opportunity to be heard, and a report thereof shall be made without delay to the Minister.
 
-(2) Mattersrelating to quantum of compensation shall not be material grounds for objection under this section.
+(2) Matters relating to quantum of compensation shall not be material grounds for objection under this section.
 
 (3) If,after consideration of the report, the Minister considers that the licence should be granted he shall inform the President accordingly, but if the Minister considers that a licence should not be granted in respect of the proposed route or any part of it, he shall so inform the applicant or the objector or objectors concerned, and thereupon the applicant shall be entitled to receive a permit to survey such other route or routes as he may propose or to submit an application for a licence in respect of another route and the provisions of Parts II and III of this Act will apply in respect thereof
 
@@ -276,11 +214,11 @@ and by delivering to administrative officers having responsibilities in such are
 
 (2) For the purpose of this Act, an oil pipeline means a pipeline for the conveyance of mineral oils, natural gas and any of their derivatives or components, and also any substance (including steam and water) used or intended to be used in the production or refining or conveying of mineral oils, natural gas, and any of their derivatives or components.
 
-(3) Thepower to construct, maintain and operate an oil pipeline shall include a power to construct, maintain and operate on the route of such pipeline all other installations (referred to in this Act as "ancillary installation") that are ancillary to the construction, maintenance and operation of such pipeline, including roadways, telephone and telegraph lines (subject to the section 4 of the Telegraphs Act), electric power. cables (subject to the provision of the Electricity Act), pumping stations, storage tanks and loading terminal.
+(3) The power to construct, maintain and operate an oil pipeline shall include a power to construct, maintain and operate on the route of such pipeline all other installations (referred to in this Act as "ancillary installation") that are ancillary to the construction, maintenance and operation of such pipeline, including roadways, telephone and telegraph lines (subject to the section 4 of the Telegraphs Act), electric power. cables (subject to the provision of the Electricity Act), pumping stations, storage tanks and loading terminal.
 
-(4) Theholder of a licence shall have power to dig and get free of charge any gravel, sand, clay, stone or other similar substance (not being a mineral within the meaning assigned thereto in the Minerals Act) within any land included within the area covered by the licence to the extent that such gravel, sand, clay, stone or other substance, will facilitate the construction or maintenance of a pipeline or any ancillary installation.
+(4) The holder of a licence shall have power to dig and get free of charge any gravel, sand, clay, stone or other similar substance (not being a mineral within the meaning assigned thereto in the Minerals Act) within any land included within the area covered by the licence to the extent that such gravel, sand, clay, stone or other substance, will facilitate the construction or maintenance of a pipeline or any ancillary installation.
 
-(5) Theholder of a licence shall pay compensation -
+(5) The holder of a licence shall pay compensation -
 
 (a) to any person whose land or interest in land (whether or not it is land respect of which the licence has been granted) is injuriously affected by the exercise of the rights conferred by the licence, for any such injurious affection not otherwise made good; and
 
@@ -294,7 +232,7 @@ If the amount of such compensation is not agreed between any such person and the
 
 12. (1)It shall be lawful for the President upon application by the holder of a licence at the time of the grant of such licence or at any time thereafter, to make an order ancillary on use of to such licence prohibiting or restricting the construction of Coloring any building or type of building, or the carrying of any cultivation or industrial or mining or oil mining activity within a specified type of cultivation or industrial or mining or oil mining within a specified distance, not exceeding one hundred feet, from the boundaries of the land or of any part of the land in respect of which such licence is granted.
 
-(2) Anorder made in accordance with the provisions of this shall be deemed to be part of the licence to which it is ancillary and the provision of this Act shall apply accordingly, and in the event of an application for such an order being made after the grant of the licence to which it is ancillary the provisions of sections 8, 9 and 10 of this Act shall apply as though the application were for a new licence.
+(2) An order made in accordance with the provisions of this shall be deemed to be part of the licence to which it is ancillary and the provision of this Act shall apply accordingly, and in the event of an application for such an order being made after the grant of the licence to which it is ancillary the provisions of sections 8, 9 and 10 of this Act shall apply as though the application were for a new licence.
 
 13. (1)The right to make a deviation from the route specified in the licence may be granted at any time by the President either by amendment of the licence or by a new licence.
 
@@ -312,11 +250,11 @@ Provided that where the Minister thinks fit, the Minister may approve in respect
 
 (c) construct such works in, under or over, or deposit such material in or make such alteration in the flow of water required for domestic, industrial or irrigational use as would diminish or restrict the quantity of water available for such purpose, or construct such works or make such deposit in any waterway as would cause flooding or erosion,
 
-withoutthe prior permission in writing of the Minister or of such officers as may be nominated by the Minister.
+without the prior permission in writing of the Minister or of such officers as may be nominated by the Minister.
 
 15. (1) A licence shall not authorise any person to enter upon, take possession of or use any of the following lands unless the owners or occupiers or the persons in charge thereof have given their prior assent -
 
-(a) anyland occupied by any burial ground or cemetery;
+(a) any land occupied by any burial ground or cemetery;
 
 (b) any land containing any grave, grotto, area, tree or thing held to be sacred or the object of veneration.
 
@@ -324,13 +262,13 @@ withoutthe prior permission in writing of the Minister or of such officers as ma
 
 16. (1) The holder of a licence shall make and maintain for the accommodation of the owners or occupiers of any land in respect of which the license been granted or of the Owners or occupiers of adjoining land or for the accommodation of the users of any customary track or path such crossing, bridges, culverts, drains or passages as may be necessary for the purpose of making good any interruption to the use of such land or the amenities thereof or to the use of such customary track or path caused by the exercise of the powers granted in accordance with this Act:
 
-Providedthat it shall not be necessary to make good any interruption in respect of any of which compensation under this Act has been paid:
+Provided that it shall not be necessary to make good any interruption in respect of any of which compensation under this Act has been paid:
 
-Providedfurther that upon accommodation works being provided in accordance with the provisions of this section no further accommodation works shall be necessary in respect of any change of use of any land deviation of any track or path or any other act or omission of any person not being the holder of the licence or his agent, workman or servant.
+Provided further that upon accommodation works being provided in accordance with the provisions of this section no further accommodation works shall be necessary in respect of any change of use of any land deviation of any track or path or any other act or omission of any person not being the holder of the licence or his agent, workman or servant.
 
-(2) Theholder of a licence may for the purpose of exercising the powers conferred upon him alter the level or position of any pipe, conduit, watercourse, drain, or electric, telephone or telegraph wire or post, but shall give reasonable notice of his intention so to do to the person in control thereof and shall execute the work to the reasonable satisfaction of the person.
+(2) The holder of a licence may for the purpose of exercising the powers conferred upon him alter the level or position of any pipe, conduit, watercourse, drain, or electric, telephone or telegraph wire or post, but shall give reasonable notice of his intention so to do to the person in control thereof and shall execute the work to the reasonable satisfaction of the person.
 
-(3) Wherethere is a danger that a tree standing near an oil pipeline may fall and damage such pipeline or an ancillary installation the holder of the may after giving notice to an administrative officer having responsibility in the area fell the tree or otherwise deal with it, and in such event shall upon application by any person interested in the tree pay such compensation as such officer shall consider necessary.
+(3) Where there is a danger that a tree standing near an oil pipeline may fall and damage such pipeline or an ancillary installation the holder of the may after giving notice to an administrative officer having responsibility in the area fell the tree or otherwise deal with it, and in such event shall upon application by any person interested in the tree pay such compensation as such officer shall consider necessary.
 
 17. (1) A licence may be granted for such period not exceeding twenty years as the Minister may direct; and
 
@@ -364,11 +302,11 @@ Providedfurther that upon accommodation works being provided in accordance with 
 
 (6) Where the Minister makes under subsection (4) of this section a declaration with regard to a pipeline, he may by notice served on the owner impose such requirements as he thinks it necessary or expedient to impose for all or any of the following purposes, namely -
 
-(a) securingto the person whose application resulted in the making of the declaration the right to have conveyed by the pipeline the thing to which the application related;
+(a) securing to the person whose application resulted in the making of the declaration the right to have conveyed by the pipeline the thing to which the application related;
 
-(b) regulatingthe charges to be made for the conveyance of such thing by the pipeline on behalf of that person;
+(b) regulating the charges to be made for the conveyance of such thing by the pipeline on behalf of that person;
 
-(c) securingthat the exercise of a right secured by virtue of paragraph (a) of this subsection is not prevented or impeded,
+(c) securing that the exercise of a right secured by virtue of paragraph (a) of this subsection is not prevented or impeded,
 
 but requirements imposed for the purpose specified in paragraph (a) of this subsection shall be so framed as, in the Minister's opinion, to secure that compliance therewith will not prejudice the proper and efficient operation the pipeline for the purpose of the conveyance on behalf of the owner thereof, in the quantity required by him, of the thing which it is designed to convey.
 
@@ -376,25 +314,25 @@ but requirements imposed for the purpose specified in paragraph (a) of this subs
 
 (8) If the owner of a pipeline fails to comply with a requirement imposed by a notice served on him under subsection (6) of this section with reference to the pipeline, he shall be guilty of an offence and liable on summary conviction to a fine not exceeding one thousand naira; and, if the failure continues after his conviction he shall be guilty of a further offence and liable, in respect thereof, to a fine not exceeding fifty naira for each day on which the failure.
 
-(9) TheMinister may by notice to the owner of a pipeline whose failure to comply with any such requirement as aforesaid continues after his conviction of a first offence under subsection (8) of this section revoke the licence of such owner.
+(9) The Minister may by notice to the owner of a pipeline whose failure to comply with any such requirement as aforesaid continues after his conviction of a first offence under subsection (8) of this section revoke the licence of such owner.
 
-### Part IV
+## Part IV
 
 Compensation
 
 19. If there be any dispute as to whether any compensation is payable under any provision of this Act or if so as to the amount thereof, or as to the persons to whom such compensation should be paid, such dispute shall be determined by a station magistrate exercising civil jurisdiction in the area concerned if such magistrate has in respect of any other civil matter monetary jurisdiction of at least as much as the amount of compensation claimed and if there be no such magistrate by the High Court exercising jurisdiction in the area concerned and, notwithstanding the provisions of any other Act or law in respect of the decision of a magistrate in accordance with this section there shall be an appeal to the High Court of the State and in respect of a decision of the High Court of the State under this section, whether original or appellate, there shall be an appeal to the Court of Appeal:
 
-Providedthat nothing in this Act shall be deemed to confer power upon a magistrate to exercise jurisdiction in a matter raising any issue as to the title to land or as to the title to any interest in land.
+Provided that nothing in this Act shall be deemed to confer power upon a magistrate to exercise jurisdiction in a matter raising any issue as to the title to land or as to the title to any interest in land.
 
 20. (1) If a claim is made under subsection (3) of section of 6 of this Act, the court shall award such compensation as it considers just in respect of any damage done to any buildings, lion crops or profitable trees by the holder of the permit in the exercise of his rights there-under and in addition may award such sum in respect of disturbance (if any) as it may consider Just.
 
 (2) If a claim is made under subsection (5) of section 11 the court shall award such compensation as it considers just having regard to -
 
-(a) anydamage done to any buildings, crops or profitable trees by the holder of the licence in the exercise of the rights conferred by the licence; and
+(a) any damage done to any buildings, crops or profitable trees by the holder of the licence in the exercise of the rights conferred by the licence; and
 
-(b) anydisturbance caused by the holder in the exercise of such rights; and
+(b) any disturbance caused by the holder in the exercise of such rights; and
 
-(c) anydamage suffered by any person by reason of any neglect on the part of the holder or his agents, servants or workmen to protect, maintain or repair any work, structure or thing executed under the licence; and
+(c) any damage suffered by any person by reason of any neglect on the part of the holder or his agents, servants or workmen to protect, maintain or repair any work, structure or thing executed under the licence; and
 
 (d) any damage suffered by any person (other than as stated in such subsection (5) of this section) as a consequence of any breakage of or leakage from the pipeline or an ancillary installation; and
 
@@ -404,15 +342,15 @@ and also having regard to any compensation already awarded in accordance with su
 
 (3) In determining the loss in value of the land or interests inland of a claimant the court shall assess the value of the land or the interests injuriously affected at the date immediately before the grant of the licence and shall assess the residual value to the claimant of the same land or interests consequent upon and at the date of the grant of the licence and shall determine the loss suffered by the claimant as the difference between the values so found, if such residual value is a lesser sum.
 
-(4) Nocompensation shall be awarded in respect of unoccupied land as defined in the Land Use Act, except to the extent and in the circumstances specified in that Act.
+(4) No compensation shall be awarded in respect of unoccupied land as defined in the Land Use Act, except to the extent and in the circumstances specified in that Act.
 
-(5) Indetermining compensation in accordance with the provisions of this section the court shall apply the provisions of the Land Use Act so far as they are applicable and not in conflict with anything in this Act as if the land or interests concerned were land or interests acquired by the President for a public purpose.
+(5) In determining compensation in accordance with the provisions of this section the court shall apply the provisions of the Land Use Act so far as they are applicable and not in conflict with anything in this Act as if the land or interests concerned were land or interests acquired by the President for a public purpose.
 
 (6) If the total sum awarded by the court in accordance with this section exceeds an amount already offered to the claimant by the holder of the licence the court may order such holder to pay the costs of the proceedings; and if the sum so awarded does not exceed the amount offered by such holder the court shall either order the claimant to pay the cost of the proceedings or order each side to bear its own costs.
 
 (7) Compensation(if any) awarded by the court in accordance with this section shall be a sum of money payable forthwith or shall consist of periodical instalments or partly one and partly the other:
 
-Providedthat nothing contained in this subsection shall preclude the court awarding additional compensation upon subsequent application if loss or damage from the operation of the oil pipeline be proved and the court is of opinion that such loss or damage is loss or damage not contemplated at the date of the original award.
+Provided that nothing contained in this subsection shall preclude the court awarding additional compensation upon subsequent application if loss or damage from the operation of the oil pipeline be proved and the court is of opinion that such loss or damage is loss or damage not contemplated at the date of the original award.
 
 21. Where the interests injuriously affected are those of a local community, the court may order the compensation to be paid to any chief, headman or member of that community on behalf of such community or that it be paid in accordance with a scheme of distribution approved by the court or that it be paid into a fund to be administered by a person approved by the court on trust for application to the general, social or educational benefit and advancement of that community or any section thereof.
 
@@ -420,9 +358,9 @@ Providedthat nothing contained in this subsection shall preclude the court award
 
 23. The payment to any person to whom any compensation shall be paid or the payment into court of any compensation upon a decision of the court shall effectually discharge the person making such payment from seeing to the application or being answerable for the misapplication thereof:
 
-Providedthat where any person is in possession of any land affected by the provisions of this Act by virtue of any estate less than an estate of inheritance, or where any person is in possession thereof in any fiduciary or representative character, the compensation may be paid to such persons and in such proportions and instalments and after such notices as the court may direct.
+Provided that where any person is in possession of any land affected by the provisions of this Act by virtue of any estate less than an estate of inheritance, or where any person is in possession thereof in any fiduciary or representative character, the compensation may be paid to such persons and in such proportions and instalments and after such notices as the court may direct.
 
-### Part V
+## Part V
 
 Miscellaneous
 
@@ -444,9 +382,9 @@ Miscellaneous
 
 30. (1) A copy of any permit to survey and of any licence granted under this Act, certified by the Director-General having supervision over the department of the Federal Government carrying out the provisions of this Act to be a true copy, together with any plans or documents that may be prescribed by regulations made under this Act, shall be delivered by the holder of such permit or licence to the registry established under the Land Use Act for each State to which such permit or licence relates.
 
-(2) Theprovisions of the Land Use Act shall not apply to any such permit or licence, but any such permit or licence shall in so far as it affects any land take effect as against other instruments affecting the same land as though d had been registered under that Act upon the date of the grant of such permit or licence.
+(2) The provisions of the Land Use Act shall not apply to any such permit or licence, but any such permit or licence shall in so far as it affects any land take effect as against other instruments affecting the same land as though d had been registered under that Act upon the date of the grant of such permit or licence.
 
-(3) Thegrant of a permit or licence under this Act shall not be invalid by reason of any provision of the Land Use Act nor shall a permit or licence be subject to any provision of either of such Act.
+(3) The grant of a permit or licence under this Act shall not be invalid by reason of any provision of the Land Use Act nor shall a permit or licence be subject to any provision of either of such Act.
 
 31. (1) The applicant for a permit to survey shall pay a fee of twenty naira upon submitting his application, and a fee of fifty naira upon the grant of such permit.
 
@@ -468,11 +406,11 @@ Miscellaneous
 
 (b) the manner in which the holders of exclusive prospecting licences, mining rights and mining leases granted under the Minerals Act or a licence granted under the Nigerian Coal Corporation Act or licences or leases granted under the Mineral Act may operate over an area subject to an oil pipeline licence and the manner in which the area covered by an oil pipeline licence may infringe on the area subject to an exclusive prospecting licence, mining right or mining lease or other licence or lease so granted;
 
-(c) measuresin respect of public safety, the avoidance of interference wit} works of public utility in, over and under any land and the prevention of pollution of any land or water;
+(c) measures in respect of public safety, the avoidance of interference wit} works of public utility in, over and under any land and the prevention of pollution of any land or water;
 
 (d) such matters relating to the construction maintenance and operation of oil pipelines as the Minister considers it necessary or appropriate to prescribe;
 
-(e) generallyfor carrying into effect the purposes and provisions of this Act.
+(e) generally for carrying into effect the purposes and provisions of this Act.
 
 34. The powers conferred on the Minister by this Act, or any of them, may be exercised by any officer of the Ministry of Petroleum Resources designated in that behalf by the Minister.
 

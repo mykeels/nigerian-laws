@@ -1,10 +1,14 @@
-# 
+# Diplomatic Immunities and Privileges Act
 
-ARRANGEMENTOF SECTIONS
+CAP. D9 L.F.N. 2004
 
-### PART I - Diplomatic immunities and privileges
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-Immunities of foreign envoys and consular officers
+## Arrangement of Sections
+
+### PART I - Diplomatic immunities and privileges
+
+Immunities of foreign envoys and consular officers
 
 1. Immunities of foreign envoys, etc.
 
@@ -28,7 +32,7 @@ Immunities of foreign envoys and consular officers
 
 ### PART II
 
-Immunities and privileges of international organisations and persons connected therewith
+Immunities and privileges of international organisations and persons connected therewith
 
 11. Immunities, etc., of certain international organisations, etc.
 
@@ -44,7 +48,7 @@ Immunities and privileges of international organisations and persons con
 
 ### PART III
 
-Miscellaneous an supplemental
+Miscellaneous an supplemental
 
 17. Provisions as to exemption from taxation.
 
@@ -60,45 +64,45 @@ Miscellaneous an supplemental
 
 23. Short title, application, repeals and savings.
 
-SCHEDULES
+### Schedules
 
-FIRST SCHEDULE
+### First Schedule
 
-Immunities and privileges of international organisations
+Immunities and privileges of international organisations
 
-SECOND SCHEDULE
+### Second Schedule
 
-Immunities and privileges of representatives, members of committees, senior officers, and persons on missions
+Immunities and privileges of representatives, members of committees, senior officers, and persons on missions
 
-THIRD SCHEDULE
+### Third Schedule
 
-Immunities and privileges of other officers and servants
+Immunities and privileges of other officers and servants
 
-FOURTH SCHEDULE
+### Fourth Schedule
 
-Immunities and privileges of official staff and of senior officers' families
+Immunities and privileges of official staff and of senior officers' families
 
-FIFTH SCHEDULE
+### Fifth Schedule
 
-Notice and orders in council continued in operation
+Notice and orders in council continued in operation
 
-SIXTH SCHEDULE
+### Sixth Schedule
 
 Enactments repealed
 
-DIPLOMATICIMMUNITIES AND PRIVILEGES ACT
+DIPLOMATIC IMMUNITIES AND PRIVILEGES ACT
 
 An Act to consolidate and amend certain enactments relating to diplomatic immunities and privileges.
 
-[27th December,1962]   [Commencement.]
+[27th December,1962] [Commencement.]
 
-### PART I
+## PART I
 
-Diplomatic immunities and privileges
+Diplomatic immunities and privileges
 
-Immunities of foreign envoys and consular officers
+Immunities of foreign envoys and consular officers
 
-1. Immunities of foreign envoys, etc.
+### 1. Immunities of foreign envoys, etc.
 
 (1) Subject to the provisions of this Act, every foreign envoy and every foreign consular officer, the members of the families of those persons, the members of their official or domestic staff, and the members of the families of their official staff, shall be accorded immunity from suit and legal process and inviolability of residence and official archives to the extent to which they were respectively so entitled under the law in force in Nigeria immediately before the coming into operation of this Act.
 
@@ -110,15 +114,15 @@ Immunities of foreign envoys and consular officers
 
 (b) confer the benefits of this section on any merchant or other trader within the meaning of any Act relating to bankruptcy or insolvency, who is in the service of a foreign envoy or foreign consular officer.
 
-2. Waiver of immunity of foreign envoys, etc.
+### 2. Waiver of immunity of foreign envoys, etc.
 
 A foreign envoy or foreign consular officer, with the consent of his Government, may waive any immunity or inviolability conferred by or under this Act on himself and without the necessity for such consent may waive immunity or inviolability so conferred on a member of his official or domestic staff, or on a member of his family or of the family of a member of his official staff.
 
-3. Immunities of chief representative of a Commonwealth country
+### 3. Immunities of chief representative of a Commonwealth country
 
 Subject to the provisions of this Act, a chief representative of a Commonwealth country shall be entitled to the like immunity from suit and legal process, and the like inviolability of residence and official archives as are accorded to a foreign envoy.
 
-4. Immunities of members of staff and families
+### 4. Immunities of members of staff and families
 
 Subject to the provisions of this Act, a person who is-
 
@@ -128,9 +132,9 @@ Subject to the provisions of this Act, a person who is-
 
 (c) a member of the family of a member of the official staff of a chief representative of a Commonwealth country, shall be entitled to the like immunity from suit and legal process as would be accorded to him if the chief representative were a foreign envoy.
 
-5. Consular immunity may be conferred by regulations
+### 5. Consular immunity may be conferred by regulations
 
-(1) Without limiting the power to make regulations conferred by section 20 of this Act,            regulations may from time to time be made under that section conferring on-
+(1) Without limiting the power to make regulations conferred by section 20 of this Act, regulations may from time to time be made under that section conferring on-
 
 (a) persons in the service of the government of any other Commonwealth country; or
 
@@ -138,7 +142,7 @@ Subject to the provisions of this Act, a person who is-
 
 (2) Any person may waive any immunity or inviolability conferred on him under regulations made for the purposes of subsection (1) of this section.
 
-6. Immunities of Commonwealth representatives attending conferences
+### 6. Immunities of Commonwealth representatives attending conferences
 
 (1) Where a conference is held in Nigeria and is attended by representatives of the government or governments of one or more Commonwealth countries, the Minister may compile a list of representatives of the Commonwealth government or governments attending the conference and members of their official staff, and cause that list to be published in the Federal Gazette; and every representative of a government of a Commonwealth country who is for the time being included in the list shall, for the purposes of this Act, be treated as if he were a foreign envoy and, subject to the provisions of this section, such of the members of his official staff as are for the time being included in the list shall be treated for the purpose aforesaid as if they were his retinue.
 
@@ -148,17 +152,17 @@ Subject to the provisions of this Act, a person who is-
 
 (4) A person who is a member of the official staff of the representative of the government of a Commonwealth country and is a citizen of Nigeria and is not a citizen of another Commonwealth country shall not be entitled under the foregoing provisions of this section to any immunity, except in respect of things done or omitted to be done in the course of the performance of his duties, and the name of the person whose immunity is limited by this subsection shall be entered in a separate part of any list compiled by the Minister under subsection (1) of this section.
 
-7. Waiver of immunity of Commonwealth representatives
+### 7. Waiver of immunity of Commonwealth representatives
 
 (1) A chief representative of a Commonwealth country with the consent of his government may waive any immunity or inviolability conferred by or under this Act on himself and without the necessity for such consent may waive immunity or inviolability so conferred on a member of his official or domestic staff, or on a member of his family or of the family of a member of his official staff.
 
 (2) Any person may waive immunity of inviolability conferred on him for the purpose of attending a Commonwealth conference in Nigeria by section 6 of this Act.
 
-8. Reciprocal withdrawal of personal immunities
+### 8. Reciprocal withdrawal of personal immunities
 
 Where it appears to the minister that any personal immunities conferred by law on a foreign envoy or foreign consular officer or a chief representative of a Commonwealth country, the members of the families of those persons, members of their official or when the staff, and the members of the families of their official staff, or on persons coming under section 5 or section 6 of this Act, exceed in any respect those accorded in the territory of the foreign sovereign power concerned to an envoy or consular officer of the government or, as the case may be, in the Commonwealth country concerned to a chief representative of Nigeria or to Nigerian representatives attending a conference and to persons similarly connected with that envoy or that chief representative of Nigeria or those Nigerian representatives attending a conference the Minister may, by order withdraw those personal immunities in the case of that power or that Commonwealth country to such extent and in respect of such classes of persons as appear to the Minister to be proper.
 
-9. Power to grant exemption from taxation to other governments, etc.
+### 9. Power to grant exemption from taxation to other governments, etc.
 
 (1) Notwithstanding anything to the contrary in any Act, the Minister of Finance may from time to time, wholly or partly exempt from any public tax, duty, rate, levy, or fee applicable to the Federation or the Federal territory as the case may be, any of the following governments or persons-
 
@@ -200,7 +204,7 @@ Where it appears to the minister that any personal immunities conferred by law o
 
 (5) If any question arises as to the persons entitled to exemption or as to the extent of any exemption, it shall be determined by the Minister in consultation, if necessary, with the Minister of Finance or the Commissioner of Finance of the State; and the decision of the Minister, if taken in accordance with this subsection, shall be final.
 
-10. Personal immunities, etc., of Nigerian citizens and residents
+### 10. Personal immunities, etc., of Nigerian citizens and residents
 
 (1) Where a person who is a member of the official or domestic staff of-
 
@@ -218,9 +222,9 @@ Where it appears to the minister that any personal immunities conferred by law o
 
 (2) For the removal of doubt, privileges accorded to honorary consuls or trade Commissioners before the coming into operation of this Act shall not be deemed to be restricted or abrogated by this section; and with the approval in writing of the Minister the privileges may, after the commencement of this Act, continue to be enjoyed by any honorary consul or trade commissioner.
 
-### PART II -Immunities and privileges of international organisations and persons connected therewith
+## PART II -Immunities and privileges of international organisations and persons connected therewith
 
-11. Immunities, etc., of certain international organisations, etc.
+### 11. Immunities, etc., of certain international organisations, etc.
 
 (1) This section shall apply to any organisation declared by the Minister by Order to be an organisation the members of which are sovereign powers (whether foreign sovereign powers or Commonwealth countries) or the government or governments thereof.
 
@@ -252,11 +256,11 @@ and the Fourth Schedule to this Act shall have effect for the purpose of extendi
 
 (5) For the avoidance of doubt, the Notices and Orders in Council in the Fifth Schedule to this Act made or issued under the authority of any Act repealed by this Act shall, with all necessary modifications, be deemed to have been made by the Minister as Orders under this section; and such Notices and Orders in Council shall have effect accordingly but may at any time be amended, revoked or replaced by the Minister.
 
-12. Power to confer immunity on certain persons
+### 12. Power to confer immunity on certain persons
 
 The Minister may from time to time, by Order in the Federal Gazette confer on the judges and registrars of the International Court of Justice established by the Charter of the United Nations, and on suitors to that court and their agents, counsel, and advocates, such immunities, privileges, and facilities as may be required to give effect to any resolution of, or convention approved by, the General Assembly of the United Nations.
 
-13. Extent of privileges
+### 13. Extent of privileges
 
 The powers conferred on the minister by sections 11 and 12 of this Act to grant certain immunities shall be deemed to include the power to exempt-
 
@@ -264,25 +268,25 @@ The powers conferred on the minister by sections 11 and 12 of this Act to grant 
 
 (b) from any duty chargeable under the law relating to customs or excise any goods belonging to or acquired by any such organisation or person.
 
-14. Immunities and privileges of representative attending international conferences
+### 14. Immunities and privileges of representative attending international conferences
 
 Where-
 
 (a) a conference is held in Nigeria and is attended by representatives of the government or governments of one or more foreign sovereign powers; and
 
-(b) it appears to the Minister that doubts may arise as to the extent to which the representatives of those governments (other than the Federal or any State Government of Nigeria) and members of their official staffs are entitled to immunities and privileges,  the Minister may, by notice in the Federal Gazette, direct that every representative of any such government (other than the Federal or any State Government of Nigeria) shall, for the purpose of any enactment or rule of law or custom relating to the immunities and privileges of a foreign envoy, be treated as if he were a foreign envoy, and that such of the members of his official staff as the Minister may from time to time direct shall be treated for the purpose aforesaid as if they were members of the official staff of a foreign envoy.
+(b) it appears to the Minister that doubts may arise as to the extent to which the representatives of those governments (other than the Federal or any State Government of Nigeria) and members of their official staffs are entitled to immunities and privileges, the Minister may, by notice in the Federal Gazette, direct that every representative of any such government (other than the Federal or any State Government of Nigeria) shall, for the purpose of any enactment or rule of law or custom relating to the immunities and privileges of a foreign envoy, be treated as if he were a foreign envoy, and that such of the members of his official staff as the Minister may from time to time direct shall be treated for the purpose aforesaid as if they were members of the official staff of a foreign envoy.
 
-15. Organisations and persons may waive immunity
+### 15. Organisations and persons may waive immunity
 
 Any organisation or person may waive any immunity, inviolability or privileges conferred on it or him under this Part of this Act.
 
-16. Reciprocal treatment
+### 16. Reciprocal treatment
 
 Nothing in this Part of this Act shall be construed to preclude the Minister from declining to accord immunities or privileges to, or from withdrawing immunities or privileges from nationals or representatives of any government or sovereign power on the ground that, that government or power is failing to accord corresponding immunities or privileges to Nigerian nationals or representatives.
 
-### PART III - Miscellaneous and supplemental
+## PART III - Miscellaneous and supplemental
 
-17. Provisions as to exemption from taxation
+### 17. Provisions as to exemption from taxation
 
 (1) The Minister charged with responsibility for finance (in this section referred to as "the said Minister") may direct any refund or payment from the Consolidated Revenue Fund or any other fund of the Government or other public body, whose finances are subject to control by the said Minister, necessary in the opinion of the said Minister to give effect to any exemption granted under the Act.
 
@@ -292,15 +296,15 @@ Nothing in this Part of this Act shall be construed to preclude the Minister fro
 
 (4) All refunds or payments directed under this section to be made from the Consolidated Revenue Fund or any other Fund of the Federal Government or other public body shall be made without further appropriation than this section.
 
-18. Certificate of Minister
+### 18. Certificate of Minister
 
 If in any proceedings any question arises whether or not any organisation or any person is entitled to immunity from suit and legal process under any provision of this Act or of any regulations made under this Act, a certificate issued by the Minister stating any fact relevant to that question shall be conclusive evidence of that fact.
 
-19. Power of Minister to add to or vary list of Commonwealth countries
+### 19. Power of Minister to add to or vary list of Commonwealth countries
 
 The Minister may by order in the Federal Gazette add to or vary the list of Commonwealth countries for the purposes of this Act.
 
-20. Regulations
+### 20. Regulations
 
 The President may from time to time make regulations for any purpose for which regulations are contemplated or required by this Act, and may make all such other Regulations as he thinks necessary or expedient for the purpose of giving effect to the provisions of this Act and for the due administration thereof.
 
@@ -308,29 +312,29 @@ The President may from time to time make regulations for any purpose for which r
 
 All Orders and regulations made under this Act shall be laid before the National Assembly within fourteen days after the date of the making thereof if the National Assembly is then in session, and, if not, shall be laid before the National Assembly within three sitting days after the date of the commencement of the next ensuing session. If any Order or regulation is not so laid, or either House of the National Assembly passes a resolution disallowing the Order or regulation within seven sitting days after the laying, the Order or regulations shall thenceforth be void without prejudice to the validity of anything previously done there under.
 
-22. Interpretation
+### 22. Interpretation
 
 (1) In this Act, unless the context otherwise requires-
 
 "Chief Representative of a Commonwealth country" means a person, whether he is known by the title of High Commissioner or by another title, which is recognised by the Government as the chief representative in Nigeria of any other Commonwealth country;
 
-"Foreignconsular officer" means a consular officer of a foreign sovereign power who is recognised by the Government of Nigeria;
+"Foreign consular officer" means a consular officer of a foreign sovereign power who is recognised by the Government of Nigeria;
 
-"Foreignenvoy" means an envoy of a foreign sovereign power who is accredited to the Government of Nigeria;
+"Foreign envoy" means an envoy of a foreign sovereign power who is accredited to the Government of Nigeria;
 
 "Government"or "the Government of Nigeria" means the Federal Government of Nigeria;
 
-"Memberof the family" in relation to any person to whom this Act applies, means the spouse or any child of that person;
+"Member of the family" in relation to any person to whom this Act applies, means the spouse or any child of that person;
 
 "Minister"means the minister charged with responsibility for foreign affairs and Commonwealth relations;
 
-"Personalimmunities" means immunity from suit or legal process (except in respect of things done or omitted to be done in the course of the performance of official duties) and includes inviolability of residence and appearance before any court or other tribunal as a witness;
+"Personal immunities" means immunity from suit or legal process (except in respect of things done or omitted to be done in the course of the performance of official duties) and includes inviolability of residence and appearance before any court or other tribunal as a witness;
 
 "Residence"in relation to the property of the government to which a person accorded personal immunities under Part I of this Act owes allegiance or to any property owned or rented by that person, means any house or other premises whatsoever used or occupied for diplomatic purposes by the head of a mission or by a member of the diplomatic staff thereof; and in relation to any person accorded personal immunities under Part II of this Act, means any house or other premises for the time being occupied by that person, and however acquired.
 
 (2) Reference in this Act to "Commonwealth country" or to "Commonwealth countries" shall be read as references to all or any of the following countries, that is to say, the United Kingdom and Colonies, Canada, Australia, New Zealand, India, Pakistan, Zimbabwe, Malawi, Sri Lanka, Ghana, Malaysia, the State of Singapore, Cyprus, Sierra Leone, Tanzania, Uganda, Jamaica and such other countries as the Minister may by order in the Federal Gazette declare for the purposes of this Act, and includes the Republic of Ireland.
 
-23. Short title, application, repeals and savings
+### 23. Short title, application, repeals and savings
 
 (1) This Act may be cited as the Diplomatic Immunities and Privileges Act, and shall apply throughout the Federation.
 
@@ -340,13 +344,13 @@ All Orders and regulations made under this Act shall be laid before the National
 
 (4) For the avoidance of doubt, sections 4, 5 and 6 of the Consular Conventions Act shall, to the extend to which they are inconsistent with this Act, be read and construed subject to the provisions of this Act.
 
-SCHEDULES
+## Schedules
 
-FIRST SCHEDULE
+## First Schedule
 
 [section 11 (2) (a).]
 
-Immunities and privileges of international organisations
+Immunities and privileges of international organisations
 
 1. Immunity from suit and legal process.
 
@@ -360,11 +364,11 @@ Immunities and privileges of international organisations
 
 6. The right to avail itself, for telegraphic communications sent by it and containing only matter intended for publication by the press or for broadcasting (including communications addressed to or dispatched from places outside Nigeria), of any reduced rates applicable for the corresponding service in the case of press telegrams.
 
-SECOND SCHEDULE
+## Second Schedule
 
 [Section 11 (2) (b).]
 
-Immunities and privileges of representatives, members of committees, senior officers, and persons on missions
+Immunities and privileges of representatives, members of committees, senior officers, and persons on missions
 
 1. The like immunity from suit and legal process as is accorded to a foreign envoy.
 
@@ -372,11 +376,11 @@ Immunities and privileges of representatives, members of committees, sen
 
 3. The like exemption from taxes and rates as is accorded to a foreign envoy.
 
-THIRD SCHEDULE
+## Third Schedule
 
 [Section 11 (2) (c).]
 
-Immunities and privileges of other officers and servants
+Immunities and privileges of other officers and servants
 
 1. Immunity from suit and legal process in respect of things done or omitted to be done in the course of the performance of official duties.
 
@@ -386,21 +390,21 @@ Immunities and privileges of other officers and servants
 
 Minister of Finance may prescribe for the protection of the Revenue.
 
-FOURTH SCHEDULE
+## Fourth Schedule
 
 [Section 11 (2) (c).]
 
-Immunities and privileges of official staff and of senior officers' families
+Immunities and privileges of official staff and of senior officers' families
 
 1. Where any person is entitled to any such immunities and privileges as are mentioned in the Second Schedule to this Act as the representative on any organ of the organisation or a member of any committee of the organisation of an organ thereof, his official staff accompanying him as such a representative or member shall also be entitled to those immunities and privileges to the same extent as the members of the official staff of a foreign envoy are entitled to the immunities and privileges accorded to that envoy.
 
 2. Where any person is entitled to any such immunities and privileges as are mentioned in the Second Schedule to this Act as an officer of the organisation, the members of the family of that person shall also be entitled to those immunities and privileges to the same extent as the members of the family of a foreign envoy are entitled to the immunities and privileges accorded to that envoy.
 
-FIFTH SCHEDULE
+## Fifth Schedule
 
 [Section 11 (4).]
 
-Notice and orders in council continued in operation
+Notice and orders in council continued in operation
 
 (a) the Diplomatic Privileges (United Nations) Declaration of Application Notice published as Public Notice 122 of 1948;
 
@@ -426,21 +430,21 @@ Notice and orders in council continued in operation
 
 (l) the Diplomatic Privileges (Universal Postal Union) Order published as L.N. 69 of 1956;
 
-(m) theDiplomatic Privileges (International Telecommunications Union) published as L.N. 70 of 1956.
+(m) the Diplomatic Privileges (International Telecommunications Union) published as L.N. 70 of 1956.
 
-SIXTH SCHEDULE
+## Sixth Schedule
 
 [Section 23 (2).]
 
 Enactments repealed
 
-Short Title
+Short Title
 
-52       The Diplomatic Immunities and Privileges (Commonwealth Countries Republic of Ireland) Act.
+52 The Diplomatic Immunities and Privileges (Commonwealth Countries Republic of Ireland) Act.
 
-53       The Diplomatic Privileges (Extension) Act.
+53 The Diplomatic Privileges (Extension) Act.
 
-DIPLOMATICIMMUNITIES AND PRIVILEGES ACT
+DIPLOMATIC IMMUNITIES AND PRIVILEGES ACT
 
 ## Reference
 

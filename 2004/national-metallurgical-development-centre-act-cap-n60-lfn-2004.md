@@ -1,6 +1,10 @@
-# 
+# National Metallurgical Development Centre Act
 
-ARRANGEMENT OF SECTIONS
+CAP. N60 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 ### PART I
 
@@ -14,7 +18,7 @@ Establishment of the National Metallurgical Development Centre
 
 ### PART II
 
-Functions of the Centre
+Functions of the Centre
 
 4. Functions of the Centre.
 
@@ -60,9 +64,9 @@ Funds of the Centre and other financial provisions
 
 Miscellaneous
 
-SCHEDULE
+### Schedule
 
-Supplementary provisions relating to the Board
+Supplementary provisions relating to the Board
 
 NA TIONAL METALLURGICAL DEVELOPMENT CENTRE ACT
 
@@ -70,13 +74,13 @@ An Act to establish the National Metallurgical Development Centre with responsib
 
 [1992 No. 50.]
 
-[27th September, 1992]               [Commencement.]
+[27th September, 1992] [Commencement.]
 
-### PART I
+## PART I
 
-Establishment of the National Metallurgical Development Centre
+### Establishment of the National Metallurgical Development Centre
 
-1. Establishment of the National Metallurgical Development Centre
+### 1. Establishment of the National Metallurgical Development Centre
 
 (1) There is hereby established a body to be known as the National Metallurgical Development Centre (in this Act referred to as "the Centre").
 
@@ -108,7 +112,7 @@ Establishment of the National Metallurgical Development Centre
 
 (2) The supplementary provisions contained in the Schedule to this Act shall have effect with respect to the tenure of office of members, the proceedings of the Board and the other matters therein contained.
 
-3. Functions of the Board
+### 3. Functions of the Board
 
 The Board shall be responsible for-
 
@@ -116,23 +120,23 @@ The Board shall be responsible for-
 
 (b) ensuring full compliance with the provisions of this Act.
 
-### PART II
+## PART II
 
-Functions of the Centre
+### Functions of the Centre
 
-4. Functions of the Centre
+### 4. Functions of the Centre
 
 The functions of the Centre shall be to-
 
 (a) undertake, through laboratory research and tests, mineralogical appraisal, examination and evaluation of mineral ore samples for the purpose of ascertaining the mineral species contained therein;
 
-(b     carry out liberation studies, characterisation and identification of ores and other material microstructural components, designed to disengage mineral species, so as to release their valuable grain constituents for industrial use;
+(b carry out liberation studies, characterisation and identification of ores and other material microstructural components, designed to disengage mineral species, so as to release their valuable grain constituents for industrial use;
 
 (c) up-grade the qualities of Nigerian low-grade ores and minerals through beneficiation techniques and processes with a view to achieving an efficient and economic extraction of the materials contained therein with the purpose of ensuring self-sufficiency and rendering unnecessary the importation of such ores or metals as are produced therefrom
 
 (d) carry out applied research on and develop both conventional and new refractory products using indigenous mineral raw materials;
 
-(e) conduct applied research into the quality of coals available in Nigeria and develop metallurgical coke from indigenous coal samples;
+(e) conduct applied research into the quality of coals available in Nigeria and develop metallurgical coke from indigenous coal samples;
 
 (f) develop substitutes for strategic ferrous and non-ferrous alloys by increasing the adaptation and use of locally produced mineral raw materials as alloying elements to be used in the nation's metallurgical and allied industries;
 
@@ -162,15 +166,15 @@ The functions of the Centre shall be to-
 
 (s) commercialise any of its scientific break-throughs for the benefit of Nigerian industries as may be approved by the Board and in accordance with relevant Nigerian laws.
 
-5. Power of Minister to give directions
+### 5. Power of Minister to give directions
 
 Subject to this Act, the Minister may give to the Centre directions of a general character or relating generally to particular matters (but not to any individual person or on any particular case) with regard to the carrying out of the functions of the Centre under this Act and it shall be the duty of the Centre to comply with such directions.
 
-### PART III
+## PART III
 
 Staff of the Centre
 
-6. Appointment of the Director and principal officers of the Centre
+### 6. Appointment of the Director and principal officers of the Centre
 
 (1) There shall be appointed for the Centre an officer to be designated as the Director of the Centre who shall be the chief executive of the Centre and shall be responsible for the day-to-day running and management of the affairs of the Centre.
 
@@ -192,7 +196,7 @@ Staff of the Centre
 
 (l0) The qualification and experience required for eligibility for appointment as an Assistant Director shall be as may be determined by the Board.
 
-7. Other staff of the Centre
+### 7. Other staff of the Centre
 
 (1) The Board may appoint such other persons as employees of the Centre as it may consider necessary.
 
@@ -214,11 +218,11 @@ Staff of the Centre
 
 (2) For the purposes of the application of the provisions of the Pensions Act, any power exercisable thereunder by a Minister or other authority of the Government of the Federation, other than the power to make regulations under section 23 thereof, is hereby vested in and shall be exercisable by the Centre and not by any other person or authority.
 
-9. Conditions of service of officers and staff
+### 9. Conditions of service of officers and staff
 
 Without prejudice to the provisions of section 6 of this Act, the terms and conditions of service, including terms and conditions as to remuneration, allowances, retiring and other benefits of the officers and servants of the Centre, shall be such as may be determined by the Board with the approval of the Minister.
 
-10. Power to enter land and payment of compensation
+### 10. Power to enter land and payment of compensation
 
 (1) Subject to subsections (2) and (3) of this section, the Centre shall have power by its officers, employees, workmen or agents, from time to time, to enter upon land for the purposes of discharge of the Centre's functions under this Act and in particular may enter upon the land for the purpose of-
 
@@ -242,7 +246,7 @@ Without prejudice to the provisions of section 6 of this Act, the terms and cond
 
 (6) Where there is a dispute as to the amount of compensation payable, the procedure for the computation of such compensation shall be as prescribed in section 29 of the Land Use Act or in accordance with any regulations or instrument made in that behalf by the Government of the State in which the land is situated.
 
-11. Power to acquire land
+### 11. Power to acquire land
 
 (1) The Centre may, subject to the Land Use Act, acquire any land for the purpose of discharging its functions under this Act.
 
@@ -264,17 +268,17 @@ Without prejudice to the provisions of section 6 of this Act, the terms and cond
 
 (a) containing measurements of the boundaries of the land;
 
-(b) showing the relationship of the land to any sufficient identifying mark;  and
+(b) showing the relationship of the land to any sufficient identifying mark; and
 
 (c) signed by the Director,shall be a sufficient description of the land for the purposes of an application under that subsection.
 
 (8) The Centre shall not, without the approval in writing of the Governor of the State in which the land is situated, alienate, mortgage, charge or otherwise demise any immovable property which has been vested in the Centre under this section or in respect of which a right of occupancy has been so granted to the Centre.
 
-### PART IV
+## PART IV
 
-Funds of the Centre and other financial provisions
+Funds of the Centre and other financial provisions
 
-12. Funds of the Centre
+### 12. Funds of the Centre
 
 (1) The Centre shall establish a fund which shall consist of-
 
@@ -298,7 +302,7 @@ Funds of the Centre and other financial provisions
 
 (d) in connection with all or any of its functions under this Act or under any other written law.
 
-13. General reserve
+### 13. General reserve
 
 (1) Without prejudice to the power of the Centre to set aside from revenue appropriate amounts for replacement, contingencies or other purposes, the Centre may establish and maintain a general reserve.
 
@@ -306,7 +310,7 @@ Funds of the Centre and other financial provisions
 
 (3) No part of the money comprised in the general reserve shall be applied otherwise than for the purpose of the Centre.
 
-14. Power to borrow and invest
+### 14. Power to borrow and invest
 
 (1) The Centre may, with the consent of or in accordance with any general authority given by the Minister, borrow by way of loan from the Federal Government or by way of temporary overdraft approved by the Minister, sums required by the Centre for meeting its functions under this Act.
 
@@ -314,13 +318,13 @@ Funds of the Centre and other financial provisions
 
 (3) Subject to section 5 of this Act, the Minister may, with the approval of the President, issue to the Centre directions as to the disposal of surplus funds.
 
-15. Annual estimates, accounts and audit
+### 15. Annual estimates, accounts and audit
 
 (1) The Board shall prepare and submit to the Minister not later than 30 September of the year in which this subsection comes into force (so however that the Minister may, if he considers it necessary, extend the period) and of each subsequent year, an estimate of its income and expenditure during the next succeeding year.
 
 (2) The Board shall keep proper accounts in respect of each year and proper records in relation to those accounts and shall cause its accounts to be audited within six months after the end of each year to which the accounts relate by auditors appointed from the list and in accordance with the guidelines supplied by the Auditor-General for the Federation.
 
-16. Annual report
+### 16. Annual report
 
 (1) The Centre shall prepare and submit to the Minister not later than eighteen clear months after its establishment and once every year thereafter a report in such form as the Minister may direct on the activities of the Centre during the last preceding year and shall include in the report a copy of the audited accounts of the Centre for that year and of the auditors' report on the accounts.
 
@@ -328,11 +332,11 @@ Funds of the Centre and other financial provisions
 
 (3) For the purposes of the first report of the Centre under this section, the last preceding year shall be deemed to include so much of any period before the beginning of that year as begins with the date of the first meeting of the Board.
 
-### PART V
+## PART V
 
 Miscellaneous
 
-17. Limitation of suits against the Centre
+### 17. Limitation of suits against the Centre
 
 (1) Subject to the provisions of this Act, the Public Officers Protection Act shall apply in relation to any suit instituted against any officer or employee of the Centre.
 
@@ -348,11 +352,11 @@ Miscellaneous
 
 (4) The notice referred to in subsection (3) of this section shall clearly and explicitly state the cause of action, the particulars of the claim, the name and place of abode of the intending plaintiff and the relief which he claims.
 
-18. Service of documents
+### 18. Service of documents
 
 A notice, summons or other document required or authorised to be served upon the Centre under the provisions of this Act or any other enactment or law, may be served by delivering it to the chairman or the Director or by sending it by registered post and addressed to the Director at the principal office of the Centre.
 
-19. Restriction on execution against the property of the Centre
+### 19. Restriction on execution against the property of the Centre
 
 (1) In any action or suit against the Centre, no execution or attachment or process in the nature thereof shall be issued against the Centre.
 
@@ -398,11 +402,13 @@ In this Act, unless the context otherwise requires-
 
 This Act may be cited as the National Metallurgical Development Centre Act.
 
-SCHEDULE [Section 2 (2).]
+## Schedule
 
-Supplementary provisions relating to the Board
+[Section 2 (2).]
 
-Tenure of officer of members
+Supplementary provisions relating to the Board
+
+Tenure of officer of members
 
 1. Subject to paragraph 3 of this Schedule, a member who is not a public officer shall hold office on first appointment for a period of four years beginning with the date of his appointment and at the expiration of that period for a further period of four years.
 
@@ -412,11 +418,11 @@ Tenure of officer of members
 
 4. A member of the Board shall be paid reasonable allowance as may be determined by the Board with the approval of the Minister.
 
-Proceedings of the Board
+Proceedings of the Board
 
 5. Subject to the provisions of this Schedule and section 27 of the Interpretation Act, the Board may make standing orders for regulating its proceedings or the proceedings of any of its committees.
 
-6. The quorum at any meeting of the Board shall be the chairman or an ex officio member and three other members and the quorum of any committee set up by the Board shall be as determined by the Board.
+6. The quorum at any meeting of the Board shall be the chairman or an ex officio member and three other members and the quorum of any committee set up by the Board shall be as determined by the Board.
 
 7. The chairman shall preside at all meetings at which he is present and in his absence, the members may elect one of their number to preside at the meeting.
 
@@ -430,7 +436,7 @@ Proceedings of the Board
 
 Committees
 
-11. (1) The Board may appoint such number of committees, whether standing or ad hoc, to perform such of its functions as the Board may direct.
+11. (1) The Board may appoint such number of committees, whether standing or ad hoc, to perform such of its functions as the Board may direct.
 
 (2) No decision of any committee of the Board shall take effect until it is confirmed by the Board.
 
@@ -446,7 +452,7 @@ Miscellaneous
 
 15. Any member of the Board who has a personal interest in any contract or arrangement entered into or proposed to be considered by the Board shall forthwith disclose his interest to the Board and shall not vote on any question relating to the contract or arrangement.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

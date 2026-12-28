@@ -1,10 +1,14 @@
-# 
+# Civil Aviation (Repeal and Re-Enactment) Act, 2006
 
-EXPLANATORY MEMORANDUM
+CAP. C13 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Explanatory Memorandum
 
 An Act to repeal the Civil Aviation Act Cap. 51 Laws of the Federation of Nigeria, 1990 as amended and to re‐enact the Civil Aviation Act to provide for the regulation of Civil Aviation, establishment of the Nigerian Civil Aviation Authority; and for related matters
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 ### PART I - Control of Air Navigation
 
@@ -194,7 +198,7 @@ ARRANGEMENT OF SECTIONS
 
 79. Short Title.
 
-SCHEDULES
+### Schedules
 
 FIRST SCHEDULE - Convention for the Suppression of Unlawful Seizure of Aircraft
 
@@ -204,7 +208,7 @@ THIRD SCHEDULE - Modification to the Convention for the Unification of certain R
 
 FOURTH SCHEDULE - Convention on International Recognition of Rights in Aircraft, 1948
 
-FIFTH SCHEDULE
+### Fifth Schedule
 
 SIXTH SCHEDULE - Supplementary Provisions with respect to the Proceedings of the Board and other matters
 
@@ -216,15 +220,15 @@ An Act to repeal the Civil Aviation Act Cap. 51 Laws of the Federation of Nigeri
 
 ENACTED by the National Assembly of the Federal Republic of Nigeria
 
-### PART I - Control of Air Navigation
+## PART I - Control of Air Navigation
 
-1. Control and supervision of civil aviation
+### 1. Control and supervision of civil aviation
 
 The Minister shall be responsible for the formulation of policies and strategies for the promotion and encouragement of Civil Aviation in Nigeria and the fostering of sound economic policies that assure the provision of efficient and safe services by air carriers and other aviation and allied service providers as well as greater access to air transport in a sustainable manner and to assist with ensuring that Nigeria’s obligations under international agreements are implemented and adhered to.
 
-### PART II - The Nigerian Civil Aviation Authority
+## PART II - The Nigerian Civil Aviation Authority
 
-2. Establishment of the Nigerian Civil Aviation Authority
+### 2. Establishment of the Nigerian Civil Aviation Authority
 
 (1) There is established a body to be known as the Nigerian Civil Aviation Authority (in this Act referred to as “the Authority”).
 
@@ -236,9 +240,9 @@ The Minister shall be responsible for the formulation of policies and strategies
 
 (c) may acquire, hold or dispose of property whether moveable or immovable.
 
-### PART III - The Governing Board of the Authority
+## PART III - The Governing Board of the Authority
 
-3. Membership of the Governing Board
+### 3. Membership of the Governing Board
 
 (1) The Authority shall have a Governing Board (in this Act referred to as “the Board”) which shall consist of:
 
@@ -274,7 +278,7 @@ The Minister shall be responsible for the formulation of policies and strategies
 
 (4) The supplementary provisions set out in the Sixth Schedule to this Act shall have effect with respect to the proceedings of the Board and the other matters contained therein.
 
-4. Tenure of Office
+### 4. Tenure of Office
 
 A member of the Board, other than the Director‐General, shall hold office:
 
@@ -282,7 +286,7 @@ A member of the Board, other than the Director‐General, shall hold office:
 
 (b) on such terms and conditions as may be specified in the letter of appointment.
 
-5. Cessation of Office
+### 5. Cessation of Office
 
 (1) Notwithstanding the provisions of Section 4 of this Act, a person shall cease to hold office as a member of the Board if
 
@@ -302,11 +306,11 @@ A member of the Board, other than the Director‐General, shall hold office:
 
 (3) If a member of the Board ceases to hold office for any reason whatsoever before the expiration of the term for which he is appointed, another person representing the same interest as that member shall be appointed to the Board for the unexpired term.
 
-6. Allowances, expenses, etc., of Chairman and members
+### 6. Allowances, expenses, etc., of Chairman and members
 
 The Chairman and members of the Board shall be paid such allowances, expenses and benefits in accordance with extant Federal Government Financial Guidelines.
 
-7. Functions of the Board
+### 7. Functions of the Board
 
 The Board shall‐
 
@@ -316,25 +320,25 @@ The Board shall‐
 
 (c) submit not later than 30th September in each year to the Minister an estimate of the expenditure and income of the Authority for the next succeeding year; and
 
-(d) cause to be kept, proper accounts of the Authority in respect of each year and proper records in relation thereto and shall cause the accounts to be audited not later than 6 months after the end of each year by authority appointed from the list and in accordance with the guidelines supplied by the Auditor‐Generalof the Federation.
+(d) cause to be kept, proper accounts of the Authority in respect of each year and proper records in relation thereto and shall cause the accounts to be audited not later than 6 months after the end of each year by authority appointed from the list and in accordance with the guidelines supplied by the Auditor‐General of the Federation.
 
-### PART IV - Staff of the Authority.
+## PART IV - Staff of the Authority.
 
-8. Director‐General of the Authority
+### 8. Director‐General of the Authority
 
 (1) There shall be for the Authority a Director‐General who shall be appointed by the President, on such terms and conditions as stipulated in the Act, subject to the confirmation by the Senate.
 
-(2) The Director‐Generalshall be primarily responsible for the fostering of the safety of Civil Aviation in Nigeria and shall be
+(2) The Director‐General shall be primarily responsible for the fostering of the safety of Civil Aviation in Nigeria and shall be
 
 (a) the chief executive and accounting officer of the Authority
 
-(b) responsible for the day‐to‐dayadministration of the Authority
+(b) responsible for the day‐to‐day administration of the Authority
 
 (c) appointed for a term of 5 years in the first instance and may be reappointed for a further term of 5 years and no more : and
 
 (d) a person who possesses relevant and adequate professional qualification and shall have been so qualified for a period of not less than 15 years.
 
-(3) The Director‐Generalmay be suspended or removed from office by the president if he
+(3) The Director‐General may be suspended or removed from office by the president if he
 
 (a) has demonstrated inability to effectively perform the duties of his office :
 
@@ -346,7 +350,7 @@ The Board shall‐
 
 (e) is guilty of a conflict of interest as stipulated in Section 10 of this Act.
 
-(4) The Director‐Generalshall not be removed from office except in accordance with the provisions of this Act.
+(4) The Director‐General shall not be removed from office except in accordance with the provisions of this Act.
 
 9. Appointment of secretary and other staff by the Authority
 
@@ -364,7 +368,7 @@ The Board shall‐
 
 (4) Nothing in subsection (3) of this section shall preclude the Authority from appointing persons from outside the public service of the Federation of a State.
 
-10. Conflict of interest
+### 10. Conflict of interest
 
 (1) The Minister of Aviation, Members of the Governing Board, Director‐General and employees of the Ministry of Aviation and the Authority shall not control, manage or operate any aviation enterprise while in office.
 
@@ -372,7 +376,7 @@ The Board shall‐
 
 (3) Any of the persons mentioned in subsection (1) above is prohibited from participating in any action or decision that may, whether directly or indirectly, affect their financial interest(s) in any aviation enterprise.
 
-11. Pensions Act No. 2, 2004
+### 11. Pensions Act No. 2, 2004
 
 (1) Service in the Authority shall be approved service for the purpose of the Pension Reform Act or any other Act for the time being in force.
 
@@ -382,9 +386,9 @@ The Board shall‐
 
 (4) For the purposes of the application of the provisions of the Pensions Act, any power exercisable there under by a Minister or other authority (other than the power to make regulations the Pensions Act) is hereby vested in and shall be exercisable solely by the Board.
 
-### PART V - Financial Provisions
+## PART V - Financial Provisions
 
-12. Air ticket and cargo sales charge
+### 12. Air ticket and cargo sales charge
 
 (1) There shall continue to be a 5% air ticket contract, charter and cargo sales charge to be collected by the airlines and paid over to the Authority.
 
@@ -404,7 +408,7 @@ The Board shall‐
 
 Provided that if any of the above listed agencies is privatized it shall immediately cease to share in the funds as aforesaid and the Minister may by regulation specify how the share of such privatized agency shall be applied or disbursed.
 
-13. Fund of the Authority
+### 13. Fund of the Authority
 
 There shall be established and maintained for the Authority a fund into which shall be paid and credited‐
 
@@ -460,7 +464,7 @@ There shall be established and maintained for the Authority a fund into which sh
 
 (g) all other sums which may, from time to time, accrue to the Authority.
 
-14. Expenditure by the Authority
+### 14. Expenditure by the Authority
 
 The Director‐General of the Authority shall, from time to time, apply the funds of the Authority to‐
 
@@ -476,13 +480,13 @@ The Director‐General of the Authority shall, from time to time, apply the fund
 
 (f) undertake such other activities as are connected with all or any of the functions of the Authority under this Act.
 
-15. Power to accept gifts
+### 15. Power to accept gifts
 
 (1) The Authority may accept gifts of land, money or other property on such terms and conditions, if any, as may be specified by the person or organization making the gift.
 
 (2) The Authority shall not accept any gift if the conditions attached by the person or organizations making the gift are inconsistent with the functions of the Authority under this Act.
 
-16. Power to borrow and invest
+### 16. Power to borrow and invest
 
 (1) Subject to all applicable laws, the Board may, from time to time, borrow by overdraft or otherwise, such money as the Authority, may require for the performance of its functions under this Act.
 
@@ -494,21 +498,21 @@ The Director‐General of the Authority shall, from time to time, apply the fund
 
 (5) The Board may invest funds in such securities as it deems fit and proper.
 
-17. Exemption from tax
+### 17. Exemption from tax
 
 (1) The Authority shall be exempted from the payment of tenement rates and income tax.
 
 (2) The provision of any enactment relating to the taxation of companies or trust funds shall not apply to the Authority.
 
-18. Duty to be financially prudent
+### 18. Duty to be financially prudent
 
-(1) The Director‐Generalshall conduct the Authority’s affairs with prudence and due diligence to ensure that the Authority does not become insolvent.
+(1) The Director‐General shall conduct the Authority’s affairs with prudence and due diligence to ensure that the Authority does not become insolvent.
 
 (2) The Authority shall strive to recover the whole of its costs and to achieve reasonable returns on capital and investment.
 
-### PART VI - Information, Notices, etc.
+## PART VI - Information, Notices, etc.
 
-19. Power to Request for Information
+### 19. Power to Request for Information
 
 (1) For the purpose of obtaining required information for the proper discharge of the functions conferred upon it by this Act, any authorized officer of the Authority may by notice, in writing‐
 
@@ -518,9 +522,9 @@ The Director‐General of the Authority shall, from time to time, apply the fund
 
 (2) In carrying out the functions conferred on the Authority, an authorized officer of the Authority shall have unrestricted access to the business premises, aircraft, structures and other apparatus used by any operator for the purpose of air transport or related operations.
 
-(3) In this section, “authorised officer” means the Director‐Generalor any other officer of the Authority specifically or generally authorised by the Director‐General to carry out the functions of the Authority under this Act.
+(3) In this section, “authorised officer” means the Director‐General or any other officer of the Authority specifically or generally authorised by the Director‐General to carry out the functions of the Authority under this Act.
 
-20. Restriction on Disclosure of Information
+### 20. Restriction on Disclosure of Information
 
 (1) No estimates, returns or information relating to an air transport undertaking obtained under the foregoing provisions of this Act, shall, without the prior consent in writing of the person carrying on the undertaking which is the subject of the estimates, returns, or information, be disclosed except ‐
 
@@ -530,7 +534,7 @@ The Director‐General of the Authority shall, from time to time, apply the fund
 
 (2) Any person who discloses any estimates, returns or any information in contravention of subsection 1 of this section, commits an offence and is liable on conviction to imprisonment for a term not less than 1 month or a fine not less than N25, 000.00 or both.
 
-21. Service of Notices
+### 21. Service of Notices
 
 (1) Any notice required or authorised under this Act to be served on any person may be served either by
 
@@ -548,13 +552,13 @@ The Director‐General of the Authority shall, from time to time, apply the fund
 
 (b) in any other case, be the last known address of the person.
 
-22. Service of Documents
+### 22. Service of Documents
 
 A notice, summons or other document required or authorised to be served upon the Authority under the provisions of this Act shall be served by delivering same to the office of the Director‐General of the Authority situate at the Headquarters of the Authority.
 
-### PART VII - Miscellaneous Provisions
+## PART VII - Miscellaneous Provisions
 
-23. Power to Acquire Land
+### 23. Power to Acquire Land
 
 (1) The Authority, may subject to the Land Use Act, acquire any land for the purpose of discharging its functions under this Act.
 
@@ -580,25 +584,25 @@ A notice, summons or other document required or authorised to be served upon the
 
 (c) signed by a licensed surveyor and the Director‐General, shall be sufficient description of the land for the purpose of an application under that subsection.
 
-24. Limitation of suits against the Authority
+### 24. Limitation of suits against the Authority
 
 (1) Notwithstanding anything contained in any other law or enactment, no suit shall lie against the Authority, a member of its Board, its Director‐General, or any other employee of the Authority for any act done in pursuance or execution of any public duty under this Act or any law or enactment, or in respect of any alleged neglect or default in the execution of any public duty under this Act or such law or enactment, unless it is commenced within one (1) year next after the act, neglect or default complained of, or in the case of a continuance of damage or injury, within one (1) year after the ceasing thereof.
 
-(2) No suit shall be commenced against the Authority, a member of its Board, its Director‐Generalor any employee of the Authority, before the expiration of a period of one (1) month after written notice of intention to commence the suit shall have been served upon the Authority by the intending plaintiff or his agent; and the notice shall clearly and explicitly state the cause of action, the particulars of the claim, the name and place of abode of the plaintiff and the relief sought.
+(2) No suit shall be commenced against the Authority, a member of its Board, its Director‐General or any employee of the Authority, before the expiration of a period of one (1) month after written notice of intention to commence the suit shall have been served upon the Authority by the intending plaintiff or his agent; and the notice shall clearly and explicitly state the cause of action, the particulars of the claim, the name and place of abode of the plaintiff and the relief sought.
 
-25. Restriction on Execution against Property of the Authority
+### 25. Restriction on Execution against Property of the Authority
 
 (1) In any action or suit against the Authority, no execution or attachment or process in the nature thereof save a garnishee process shall be issued against the Authority.
 
 (2) Any sum of money, which may by the Judgment of any court be awarded against the Authority, shall, subject to any direction given by a competent court where notice of appeal of the said judgment has been given, be paid from the fund of the Authority.
 
-26. Indemnification of Officers
+### 26. Indemnification of Officers
 
 A member of the Board, the Director‐General or employee of the Authority shall be indemnified by the Authority against any civil proceeding brought against him arising from the lawful discharge of any of the functions or the exercise of any of the powers conferred on the Authority under this Act or any other enactment.
 
-### PART VIII - Investigation and Enforcement
+## PART VIII - Investigation and Enforcement
 
-27. Power to investigate, impose fines and enforce
+### 27. Power to investigate, impose fines and enforce
 
 (1) The Authority shall have power to carry out investigations into complaints and occurrences, save for accidents and serious incidents, after due notice to the person concerned.
 
@@ -606,7 +610,7 @@ A member of the Board, the Director‐General or employee of the Authority shall
 
 (3) The Authority shall have power to take all steps reasonably necessary, including the power to ground any aircraft and to seal the premises of any air transport service provider or provider of allied aviation service, in order to ensure compliance with the provisions of this Act and the regulations, rules and orders made pursuant to it.
 
-28. Directions by the Minister
+### 28. Directions by the Minister
 
 (1) The Minister may after consultation with the Authority give such directions, not inconsistent with the provisions of this Act, to the Authority on matters of policy‐
 
@@ -624,13 +628,13 @@ A member of the Board, the Director‐General or employee of the Authority shall
 
 (3) The Authority shall furnish the Board with such information or facilities for obtaining information with respect to its activities as the Minister may from time to time require.
 
-29. Investigation of Accidents/ Accident Investigation Bureau
+### 29. Investigation of Accidents/ Accident Investigation Bureau
 
 (1) There is established an Accident Investigation Bureau hereinafter in this Act referred to as “the Bureau” which shall be a body corporate with power to sue and be sued in its corporate name except for matters associated with accident reports and to acquire, hold and dispose of property whether movable or immovable.
 
 (2) The Bureau shall be an autonomous agency reporting to the President through the Minister.
 
-(3)(a)TheBureau shall be headed by a Commissioner of Accident investigation who shall be appointed by the President on the recommendation of the Minister.
+(3)(a)The Bureau shall be headed by a Commissioner of Accident investigation who shall be appointed by the President on the recommendation of the Minister.
 
 (b) The Commissioner of Accident Investigation, who shall be the Chief Executive Officer of the Bureau, shall be appointed for a period of four (4) years renewable once for another period of four (4) years.
 
@@ -680,9 +684,9 @@ A member of the Board, the Director‐General or employee of the Authority shall
 
 [Cap. E14]
 
-### PART IX - The Authority’s Power to regulate Civil Aviation.
+## PART IX - The Authority’s Power to regulate Civil Aviation.
 
-30. Power to regulate air navigation
+### 30. Power to regulate air navigation
 
 (1) The Authority may by regulation make such provision as expedient
 
@@ -844,9 +848,9 @@ Provided that the rates, fares and charges shown in any tariff shall in the firs
 
 or other staff of the Authority.
 
-(8) The Director‐Generalshall establish the credentials of the Safety Inspectors of the Authority.
+(8) The Director‐General shall establish the credentials of the Safety Inspectors of the Authority.
 
-(9) The Director‐Generalmay delegate any assigned powers and duties to any properly qualified private person, subject to such regulation, supervision and review as may be prescribed by the Authority although the Director‐General shall ensure that such functions are not delegated in such a way that aircraft operators, airport Civil Aviation Act operators, aerial work service providers, general aviation operators and maintenance facility operators, in effect, regulate themselves.
+(9) The Director‐General may delegate any assigned powers and duties to any properly qualified private person, subject to such regulation, supervision and review as may be prescribed by the Authority although the Director‐General shall ensure that such functions are not delegated in such a way that aircraft operators, airport Civil Aviation Act operators, aerial work service providers, general aviation operators and maintenance facility operators, in effect, regulate themselves.
 
 (10) Regulations made under this section shall provide for the imposition of Penalties for offences against the regulations, including the suspension or revocation of certificates, licenses and authorisations, and in the case of any particular offence such fine as may from time to time be prescribed by regulation 9 made by the Authority and or imprisonment for a term not less than six months, and, subject to Chapter IV of the Constitution of the Federal Republic of Nigeria (which relates to fundamental rights), for the taking of such steps (including the interception of aircraft) as may be prescribed as respects aircraft flying over areas of Nigeria over which flying is prohibited by the regulations.
 
@@ -854,9 +858,9 @@ or other staff of the Authority.
 
 (12) In the exercise of its power to make regulations under this section, the Authority shall consult with stakeholders including airlines, aerodrome operators, air traffic control service providers, consumers and other relevant bodies and organizations in the aviation industry.
 
-### PART X - Functions of the Authority
+## PART X - Functions of the Authority
 
-31. Functions of the Authority
+### 31. Functions of the Authority
 
 The Authority shall be responsible for‐
 
@@ -880,9 +884,9 @@ The Authority shall be responsible for‐
 
 (j) the collation and maintenance of a data bank of aviation and aircraft accidents, incidents, and occurrences and promote accident prevention programmes.
 
-### PART XI - Control of Air Transport Undertaking
+## PART XI - Control of Air Transport Undertaking
 
-32. Licensing of air transport undertakings
+### 32. Licensing of air transport undertakings
 
 (1) Subject to the provisions of section 34 of this Act‐
 
@@ -904,7 +908,7 @@ The Authority shall be responsible for‐
 
 (6) Upon receipt of the notice aforesaid, the Authority may approve or disapprove the grant of such license, permit, certificate or other authorisation and the Authority shall proceed to grant the said license, permit, certificate or other authorisation; Provided that, the Authority shall not approve any applicant for the grant of a licence, permit, certificate or other authorisation in respect of whom the Authority has given notice that such an applicant has met and complied with all the requirements for the grant of such license, permit, certificate or other authorisation.
 
-33. Eligibility for licenses, permits, etc.
+### 33. Eligibility for licenses, permits, etc.
 
 (1) Notwithstanding the provisions of section 17 of the Nigeria Investment Promotion Commission Act, the Authority shall refuse to grant a license permit, certificate or other authorisation in pursuance of an application if it is not satisfied that‐
 
@@ -924,7 +928,7 @@ The Authority shall be responsible for‐
 
 (2) The provisions of subsection (1) of this section shall not apply to any license, permit, certificate or other authorisation needed by a person for the purpose of operating an aircraft for private use only.
 
-34. Air Operator Certificate (A.O.C.) and other safety certificates
+### 34. Air Operator Certificate (A.O.C.) and other safety certificates
 
 (1) The Authority shall issue Air Operators Certificates and all other certificates relating to the safety of air transport undertakings.
 
@@ -934,7 +938,7 @@ The Authority shall be responsible for‐
 
 (4) The Authority shall by regulation prescribe conditions for the revocation, suspension or other limitation of Air Operator Certificates.
 
-35. Variation, suspension and revocation of licenses, permits, etc.
+### 35. Variation, suspension and revocation of licenses, permits, etc.
 
 (1) An application for the variation, suspension or revocation of a licence, permit, certificate or other authorisation may be made to the Authority at any time in such manner and by such person(s) as may be prescribed in writing by the Authority.
 
@@ -958,7 +962,7 @@ The Authority shall be responsible for‐
 
 (6) The Authority may, while a license, permit, certificate or other authorisation is ineffective by virtue of such a notice, by a further notice in writing served in the prescribed manner on the holder, provide that the license, permit, certificate or other authorisation shall be effective on and after a date specified in the further notice but the further notice shall not prejudice the Authority’s powers to suspend the license, permit, certificate or other authorisation again or to revoke or vary it.
 
-36. Supplementary provisions relating to licensing, permits, etc.
+### 36. Supplementary provisions relating to licensing, permits, etc.
 
 (1) Where the Authority takes a decision refusing to grant, vary, suspend or revoke a license, permit, certificate or other authorisation, the Authority shall subject to subsection (2) below, furnish a statement of the reasons for the decision to the applicant for the license, permit, certificate or other authorization, or as the case may be, to the holder and to any other person who in accordance with rules made pursuant to this Act has filed an objection in the case or requested such a statement, provided that, no statement of reasons need be furnished in pursuance of this subsection in a case in which the decision is taken in pursuance of a request by the holder of a license, permit, certificate or other authorisation for the variation, suspension or revocation of it.
 
@@ -968,7 +972,7 @@ The Authority shall be responsible for‐
 
 (4) A person who, for the purpose of obtaining for himself or another person a license, permit, certificate or other authorisation or with regard to a variation or the cancellation or suspension of a license, permit, certificate or other authorisation knowingly or recklessly furnishes to the Authority any information which is false, commits an offence and liable on conviction to imprisonment for a term of not less than 6 months or a fine of not less than N500,000.00 (Five Hundred Thousand Naira) or both.
 
-37. General duties in relation to licensing function of the authority
+### 37. General duties in relation to licensing function of the authority
 
 (1) The Authority shall perform its air transport licensing functions in the manner which it considers best to ensure that Nigerian registered airlines compete as effectively as possible with other airlines in providing air transport services on international routes: and in performing those functions the Authority shall also have regard to‐
 
@@ -980,15 +984,15 @@ The Authority shall be responsible for‐
 
 (3) Where two or more applicants have applied for the same license, permit, certificate or other authorisation under which each proposes to provide similar services, the Authority shall have regard in particular to any benefits which may arise from enabling two or more airlines to provide the services in question.
 
-### PART XII - Provision of Aerodromes, Control of Land for Aviation Purposes etc.
+## PART XII - Provision of Aerodromes, Control of Land for Aviation Purposes etc.
 
-38. Power of minister to approve the establishment aerodromes
+### 38. Power of minister to approve the establishment aerodromes
 
 (1) The Minister may approve the establishment and development of aerodromes anywhere in Nigeria.
 
 (2) Roads, approaches, apparatus, equipment, buildings and other accommodations in connection to such aerodromes shall be maintained by the owners in conformity with rules and regulations made under this Act.
 
-39. Eligibility for an aerodrome license
+### 39. Eligibility for an aerodrome license
 
 A license for an aerodrome shall not be granted to any person other than‐
 
@@ -998,11 +1002,11 @@ A license for an aerodrome shall not be granted to any person other than‐
 
 (c) a company or a corporation registered in Nigeria and having its principal place of business in Nigeria.
 
-40. Duty of the authority to consider environmental factors when licensing aerodromes
+### 40. Duty of the authority to consider environmental factors when licensing aerodromes
 
 The Authority in exercising its functions in relation to the licensing of aerodromes shall have regard to the need to minimize so far as practicable any adverse effect the presence of such aerodromes may have on the environment.
 
-41. Fixing by reference to noise factors, the charges for using licensed aerodromes
+### 41. Fixing by reference to noise factors, the charges for using licensed aerodromes
 
 Without prejudice to any power of an aerodrome operator to enter into an agreement on such terms as he or it thinks fit, an aerodrome operator may for the purpose of encouraging the use of quieter aircraft and of diminishing inconvenience from aircraft noise, fix his or its charges by reference, among other things, to any fact or matter relating to ‐
 
@@ -1010,7 +1014,7 @@ Without prejudice to any power of an aerodrome operator to enter into an agreeme
 
 (b) the extent or nature of any inconvenience resulting from such noise, vibration or emission.
 
-42. Requirements for approval of aerodrome security programme
+### 42. Requirements for approval of aerodrome security programme
 
 (1) No aerodrome operator shall permit his or its aerodrome to be used for operation of air transport service unless he or it has the airport security programme approved by the Authority.
 
@@ -1018,7 +1022,7 @@ Without prejudice to any power of an aerodrome operator to enter into an agreeme
 
 (3) Every breach of the provisions of the approved airport security programme shall attract a fine of not less than N200,000.00 (two hundred thousand naira),
 
-43. Requirements for approval of airline security programme
+### 43. Requirements for approval of airline security programme
 
 (1) No airline operator shall operate air transport service to, from and within Nigeria unless he has a security programme approved by the Authority.
 
@@ -1028,7 +1032,7 @@ Without prejudice to any power of an aerodrome operator to enter into an agreeme
 
 (4) Every breach of the provisions of the approved airline security programme shall attract a fine of not less than N200,000.00 (two hundred thousand naira).
 
-44. Security surveys, audits, test and inspections
+### 44. Security surveys, audits, test and inspections
 
 The Authority or any other person authorised by it by general or special order in writing in this behalf may ‐
 
@@ -1036,7 +1040,7 @@ The Authority or any other person authorised by it by general or special order i
 
 (b) conduct an exercise to check the professional efficiency of those personnel responsible for implementing the aviation security procedures and also to test the adequacy of security measures at any aerodrome in Nigeria.
 
-45. Security checks of persons and baggage
+### 45. Security checks of persons and baggage
 
 (1) Every person entering an aerodrome and every person before proceeding for boarding an aircraft and his hand baggage, if any, shall be liable to be searched and shall permit to be searched by an aviation security officer or any other person authorized in that behalf in writing by the Minister.
 
@@ -1046,7 +1050,7 @@ The Authority or any other person authorised by it by general or special order i
 
 (4) Every breach of the provisions of this Section shall attract a fine of not less than N50,000.00 (fifty thousand naira).
 
-46. Obstructions near aerodromes
+### 46. Obstructions near aerodromes
 
 (1) If the Authority is satisfied, with respect to any building or structure in the vicinity of an aerodrome to which this section applies, that in order to avoid danger to aircraft flying in that vicinity in darkness or conditions of poor visibility, provision ought to be made (whether by lighting or otherwise) for giving to such aircraft warning of the presence of that building or structure, it may by order direct (subject to any conditions specified in the order) the operator of the aerodrome and any person acting under the operator’s instructions
 
@@ -1094,9 +1098,9 @@ The Authority or any other person authorised by it by general or special order i
 
 (2) No person shall be liable under this section. unless it is proved that at the material time, notices warning trespassers of their liability under this section were posted, so as to be readily seen and read by members of the public, in such position on or near the boundary of the aerodrome or land upon which any navigational aid or ancillary facility is situated as appear to the court to be proper.
 
-### PART XIII - Special Provisions as to Trespass, Nuisance, Salvage and Patents, etc.
+## PART XIII - Special Provisions as to Trespass, Nuisance, Salvage and Patents, etc.
 
-48. Carriers’ Liability
+### 48. Carriers’ Liability
 
 (1) The provisions contained in the Convention for the Unification of certain rules relating to International Carriage by Air signed at Montreal on 28th May, 1999 set out in the Second Schedule of this Act and as Amended from time to tune, shall from the commencement of this Act have force of law and apply to international carriage by air to and from Nigeria, in relation to any carriage by air to which those rules apply irrespective of the nationality of the aircraft performing the carriage, and shall, subject to the provisions of this Act, govern the rights and liabilities of carriers, passengers, consignors, consignees and other persons.
 
@@ -1104,7 +1108,7 @@ The Authority or any other person authorised by it by general or special order i
 
 (3) In any case of aircraft accident resulting in death or injury of passengers the carrier shall make advance payments of at least US $30,000.00 (thirty thousand United States Dollars) within 30 (thirty) days from the date of such accident to the natural person or such natural persons who are entitled to claim compensation in order to meet the immediate economic needs of such persons and such advance payments shall not constitute recognition of liability and may be offset against any amounts subsequently paid as damages by the carrier.
 
-49. Action in trespass, nuisance and damage from Aircraft
+### 49. Action in trespass, nuisance and damage from Aircraft
 
 (1) No action shall lie in respect of trespass or nuisance by reason only of the flight of an aircraft over any property at a height above the ground which, having regard to wind, weather and all the circumstances of the case as reasonable, or the ordinary incidents of such flight, so long as the flight over such property duly complies with any regulations in force made in respect thereto.
 
@@ -1118,7 +1122,7 @@ Provided that where the injury, loss or damage is caused in circumstances in whi
 
 (3) Where any aircraft has been bona fide demised, let or hired not to any person by the owner thereof and no pilot, commander, navigator or operative member of the crew of the aircraft is in the employment of the owner, this section shall have effect as though references to the owner here were substituted for references to the person to whom the aircraft has been so demised, let or hired out.
 
-50. Application to Aircraft of law of wreck and salvage
+### 50. Application to Aircraft of law of wreck and salvage
 
 (1) Any services rendered in assisting, or in saving life from, or in saving the cargo or apparel of, an aircraft in, on or over the sea or any tidal water, or on or over the shores of the sea or any tidal water, shall be deemed to be salvage services in all cases in which they would have been salvage service if they had been rendered in relation to a vessel.
 
@@ -1130,7 +1134,7 @@ Provided that where the injury, loss or damage is caused in circumstances in whi
 
 (5) For the purposes of this section, any provisions of any law in force in Nigeria, which relate to vessels laid by, or neglected as unfit for sea service shall be deemed to be provisions relating to wreck.
 
-51. Patent claims
+### 51. Patent claims
 
 (1) Any lawful entry into Nigeria or any lawful transit across Nigeria, with or without landings, of an aircraft to which this sub‐section applies, shall not, entail any seizure or detention of the aircraft or any proceedings against the owner or operator of the aircraft or any other interference with the aircraft by or on behalf of any person in Nigeria on the ground that the construction, mechanism, parts, accessories, or operation of the aircraft is an infringement of any patent, design or model.
 
@@ -1144,7 +1148,7 @@ Provided that, this subsection shall not apply in relation to any spare parts or
 
 (b) such other aircraft as the Minister may by order specify.
 
-52. Infringement of patent
+### 52. Infringement of patent
 
 (1) Where it is alleged by any interested person that a foreign aircraft which is not an aircraft to which section 51 (1) of this Act applies and which is making a passage through or over Nigeria, infringes in itself or part of it any invention, design or model which is entitled to protection in Nigeria, subject to and in accordance with any order made by the Minister, it shall be detained until the owner of it deposits or secures in respect of the alleged infringement a sum (hereafter in this section referred to as “the deposited sum”); and thereupon the aircraft shall not, during the continuance of the passage, be subject to any lien, arrest, detention or prohibition, whether by order of a court or otherwise, on account of the alleged infringement.
 
@@ -1154,13 +1158,13 @@ Provided that, this subsection shall not apply in relation to any spare parts or
 
 (4) For the purposes of subsection (1) of this section, the expression “owner” shall include the actual owner of an aircraft and any person claiming through or under him, and the expression “passage” shall include all reasonable landings and stoppages in the course of the passage.
 
-53. Detention of aircraft
+### 53. Detention of aircraft
 
 Any regulation, rule or order made under or in pursuance of this Act in relation to aircraft may, provide for the detention of aircraft to secure compliance with the regulation, rule or order and may make such further provisions as appear necessary or expedient for securing the detention.
 
-### PART XIV - Offences
+## PART XIV - Offences
 
-54. Offences
+### 54. Offences
 
 (1) Any act done by any person on a Nigerian aircraft outside Nigeria which, if it had been done by him in any part of Nigeria would have constituted an offence under the law in force in that part shall, for the purposes of any criminal proceedings in that part of Nigeria against that person in respect of that act, be deemed to have been done by him in that part of Nigeria.
 
@@ -1168,7 +1172,7 @@ Any regulation, rule or order made under or in pursuance of this Act in relation
 
 (3) Where it is alleged that an offence under this Act or regulations made by virtue of this Act has been committed, proceedings in respect of the offence may be brought in any court in Nigeria, which would have had jurisdiction in the matter if that offence had been committed in the part of Nigeria for which the Court acts.
 
-55. Dangerous flying
+### 55. Dangerous flying
 
 (1) Where an aircraft is flown in such a manner as to cause danger to any person or property in the aircraft, on land or water, the pilot or any other person in charge of the aircraft and the owner or any person having responsibility for safe navigation of the aircraft commits an offence and is liable on conviction to imprisonment for a term of not less than 2 years or a fine of not less than N1,000,000.00 (one million naira) or both.
 
@@ -1176,7 +1180,7 @@ Any regulation, rule or order made under or in pursuance of this Act in relation
 
 (3) In this section, “owner”, is in relation to an aircraft and an alleged offence, includes any person by whom the aircraft is hired at the time of the alleged offence.
 
-56. Hijacking and Interference
+### 56. Hijacking and Interference
 
 (1) The provisions contained in the Convention for the Suppression of the Unlawful Seizure of Aircrafts signed at the Hague on the 16th day of December 1970 set out in the First Schedule to this Act and as amended from time to time shall from the commencement of this Act have force of law in Nigeria.
 
@@ -1200,7 +1204,7 @@ Any regulation, rule or order made under or in pursuance of this Act in relation
 
 (d) the offence is committed on board a non‐Nigerian registered Aircraft whilst such an aircraft is within the territory of the Federal Republic of Nigeria.
 
-57. Offences of endangering safety, destroying or damaging of an Aircraft in flight, etc.
+### 57. Offences of endangering safety, destroying or damaging of an Aircraft in flight, etc.
 
 (1) Any person who unlawfully and intentionally-
 
@@ -1216,11 +1220,11 @@ Any regulation, rule or order made under or in pursuance of this Act in relation
 
 (3) Whoever attempts to commit or abets the commission of any offence under subsection (1) or (2) of this section shall also be deemed to have committed such offence and be liable on conviction to the punishment for such offence.
 
-58. Prohibition of unruly and indecent conduct
+### 58. Prohibition of unruly and indecent conduct
 
 The Authority may by regulations prohibit certain acts which constitute unruly or indecent behaviour on board aircraft in or over Nigeria and such regulations may include appropriate criminal sanctions.
 
-59. Offences at aerodromes
+### 59. Offences at aerodromes
 
 (1) Any person who, at any aerodrome, unlawfully and intentionally, uses any device, substance or weapon to‐
 
@@ -1230,7 +1234,7 @@ The Authority may by regulations prohibit certain acts which constitute unruly o
 
 (2) Any person who attempts to commit, or abets the commission of any offence under subsection (1) of this section is also deemed to have committed such offence and is liable on conviction to the punishment provided for such offence.
 
-60. Destruction of, or damage to, air navigation and other facilities
+### 60. Destruction of, or damage to, air navigation and other facilities
 
 (1) Any person who unlawfully and intentionally destroys or damages air navigation and meteorological facilities or interferes with their operation in such a manner as is likely to endanger the safety of aircraft in flight commits an offence and is liable on conviction to imprisonment for a term of not less than 1 (one) year or to a fine of not less than N500,000 (five hundred thousand naira) or both.
 
@@ -1238,7 +1242,7 @@ The Authority may by regulations prohibit certain acts which constitute unruly o
 
 that offense.
 
-61.Duties of operator and personnel, etc.
+### 61. Duties of operator and personnel, etc.
 
 (1) Each operator shall make or cause to be made, such inspection, maintenance, overhaul, and/or repair of all equipment used in civil aviation and to ensure that the operations conducted are in accordance with this Act and the regulations, by‐laws,directives and orders of the Director‐General issued by this Act.
 
@@ -1246,29 +1250,29 @@ that offense.
 
 (3) Each holder of an airman certificate shall observe and comply with the authority and limitations of that certificate, the requirement of this Act and the regulations, by‐laws,directives and orders issued under this Act.
 
-(4) Every person performing duties in civil aviation shall observe and comply with the requirements of this Act and the orders, rules, regulations and by‐lawsissued under this Act relating to their tasks.
+(4) Every person performing duties in civil aviation shall observe and comply with the requirements of this Act and the orders, rules, regulations and by‐laws issued under this Act relating to their tasks.
 
 (5) Every person who offers, or accepts shipment of cargo, or baggage for civil air transport, whether originating or arriving in international flights to or from Nigeria, or for flights within Nigeria, shall offer or accept such shipment of cargo, or baggage in accordance with the provisions of Annex 18 to the Chicago Convention and the ICAO Technical Instructions for the Safe Transport of Dangerous Goods by Air or any regulations on Dangerous Goods made pursuant to this Act.
 
-62. Transportation of dangerous goods by air
+### 62. Transportation of dangerous goods by air
 
 The Authority shall monitor and enforce compliance with the provisions of Annex 18 to the Chicago Convention and the ICAO Technical Instructions for the Safe Transport of Dangerous Goods by Air, and is authorised to submit variations to the Technical Instructions on behalf of Nigeria where necessary.
 
-63. Federal High Court to try offences
+### 63. Federal High Court to try offences
 
 (1) The Federal High Court shall have jurisdiction to try offences committed under this Act, and to hear all other matters involving the Authority and its obligations under any law.
 
 (2) Without prejudice to the power of the Attorney‐General of the Federation in section 174 of the Constitution of the Federal Republic of Nigeria, 1999, the Authority shall with the consent of the Attorney‐General of the Federation have power to initiate and undertake the prosecution, in its name, of any person in respect of any offence created under the provisions of this Act, or any regulation, rule or order made pursuant to this Act.
 
-### PART XV - General
+## PART XV - General
 
-64. Power of the Authority to make rules for protecting public health
+### 64. Power of the Authority to make rules for protecting public health
 
 (1) The Authority in consultation with either relevant government agencies may make regulations for the prevention of danger arising to public health by the introduction or spread of any infectious or contagious disease from aircraft arriving at or being at any aerodrome and for the prevention of the conveyance of infection or contagion by means of any aircraft leaving an aerodrome.
 
 (2) The Authority may, by regulation provide that a breach of any regulation made pursuant to subsection (1) of this section shall be punishable with imprisonment for a period not less than 1 month or a fine of not less N100,000.00 or both.
 
-65. Emergency power for protecting public health
+### 65. Emergency power for protecting public health
 
 (1) If the Minister is satisfied that Nigeria or any part thereof is visited by or threatened with an outbreak of any dangerous epidemic disease, and that the ordinary provisions of the law for the time being in force are insufficient for the prevention of danger arising to public health through the introduction or spread of the disease by the agency of the aircraft, the Minister may take such measures as deemed necessary to prevent such danger.
 
@@ -1278,7 +1282,7 @@ The Authority shall monitor and enforce compliance with the provisions of Annex 
 
 (4) In making any order under this section, the Minister may direct that a breach of it shall be punishable with imprisonment for a period not less than one year, or a fine not less than N500,000.00 or both.
 
-66. Power of Minister to make orders in emergency
+### 66. Power of Minister to make orders in emergency
 
 (1) In time of war, whether actual or imminent or when a proclamation of emergency under the Constitution is in force in the Federal Republic of Nigeria or any part thereof, if the Minister is of the opinion that in the interest of public safety or tranquility, the issue of all or any of the following orders is expedient, he may by notification in the Official Gazette‐
 
@@ -1300,7 +1304,7 @@ The Authority shall monitor and enforce compliance with the provisions of Annex 
 
 (5) Any person who knowingly disobeys, or fails to comply with, or does any act in contravention of an order made under subsection (1) of this section, commits an offence and is liable on conviction to imprisonment for a term not less than 6 months, or a fine not less than N100,000.00 (one hundred thousand naira), or both, and the court by which he is convicted may direct that the aircraft or thing, if any, in respect of which the offence has been committed, or any part of such aircraft or thing, shall be forfeited to the Federal Government.
 
-67. Designation of essential Service
+### 67. Designation of essential Service
 
 (1) All services which facilitate and maintain the smooth, orderly and safe take off, flight and handling of aircrafts and handling of aircrafts and the disembarkation and evacuation of passengers and cargo respectively in all aerodromes in Nigeria are hereby designated as essential services pursuant to the provisions of section 11 (1) of the Constitution of the Federal Republic of Nigeria.
 
@@ -1308,11 +1312,11 @@ The Authority shall monitor and enforce compliance with the provisions of Annex 
 
 (3) In this section, “strike” means the cessation of work by a body of persons employed, acting in combination or a concerted refusal or a refusal under a common understanding of persons employed to continue to work for an employer in consequence of a dispute, done as a means of compelling their employer, or the Government of the Federation of Nigeria or any part thereof, or to aid other workers in compelling their employer or any persons or body of persons employed, to accept or not to accept terms of employment and physical conditions of work or any Government economic policy or pricing of any essential product, and in this definition ‐
 
-(a) “cessationof work” includes working at less than usual speed or with less than usual efficiency without reasonable operational justification; and
+(a) “cessation of work” includes working at less than usual speed or with less than usual efficiency without reasonable operational justification; and
 
-(b) “refusalto continue to work” includes a refusal to work at usual speed or with usual efficiency.
+(b) “refusal to continue to work” includes a refusal to work at usual speed or with usual efficiency.
 
-68. Bilateral Exchanges of Safety oversight responsibilities
+### 68. Bilateral Exchanges of Safety oversight responsibilities
 
 (1) The Authority may pursuant to Article 83bis of the Convention on International Civil Aviation and by a Bilateral Agreement with the Aeronautical Authorities of another country exchange with that country all or part of their respective functions and duties with respect to registered aircrafts under the following articles of the conventions: Article 12 (Rules of the air), Article 31 (Certificates of airworthiness), or Article 32 (a) (Licenses of Personnel).
 
@@ -1330,7 +1334,7 @@ The Authority shall monitor and enforce compliance with the provisions of Annex 
 
 (b) aircraft registered in a foreign country and operated under an agreement for the lease, charter, or interchange of the aircraft or any similar arrangement by an operator that has its principal place of business or, if it has no such place of business, its permanent residence in Nigeria.
 
-69. Regional co‐operative aviation safety agreements
+### 69. Regional co‐operative aviation safety agreements
 
 (1) The Authority shall encourage regional co‐operation in the regulation and administration of aviation safety.
 
@@ -1338,7 +1342,7 @@ The Authority shall monitor and enforce compliance with the provisions of Annex 
 
 (3) The Authority may in the interest of public safety and the safety of civil aviation, delegate certain aviation safety tasks under the co‐operative agreement to citizens of Nigeria and citizens of the other state party in the agreement.
 
-70. Aviation safeguards
+### 70. Aviation safeguards
 
 (1) The Authority, subject to the approval of the Minister may, by regulation, make such provisions as it deems necessary, to prohibit and/or discourage anti‐competitive practices.
 
@@ -1354,19 +1358,19 @@ The Authority shall monitor and enforce compliance with the provisions of Annex 
 
 (e) any behaviour indicating an abuse of dominant position on a route or routes or in respect of any allied service.
 
-71. Compensation schemes for passengers and other allied aviation services consumers
+### 71. Compensation schemes for passengers and other allied aviation services consumers
 
 (1) The Authority shall formulate schemes for suitable compensation of passengers and other aviation and allied service consumers arising from different forms of grievances.
 
 (2) The regulations under subsection (1) of this section shall be formulated after holding consultations with air carriers and other stake holders.
 
-72. Regulation of sale, distribution and provision of allied services
+### 72. Regulation of sale, distribution and provision of allied services
 
 (1) All persons engaged in the sale, distribution and provision of allied services shall obtain such license, permit or authorization from the Authority as may be specified.
 
 (2) The Authority may make rules in this behalf, which may, inter alia, include;
 
-(a) the categories including (but not limited) to aircraft equipment sale or leasing operations, in‐flightcatering services, ground handling, amongst others in which the license may be granted;
+(a) the categories including (but not limited) to aircraft equipment sale or leasing operations, in‐flight catering services, ground handling, amongst others in which the license may be granted;
 
 (b) the information to be furnished by an applicant for the license;
 
@@ -1374,7 +1378,7 @@ The Authority shall monitor and enforce compliance with the provisions of Annex 
 
 (d) the circumstances under which the license may be suspended or revoked
 
-73. Application of certain conventions
+### 73. Application of certain conventions
 
 (1) The provisions of the Convention on the International Recognition of Rights in Aircraft (Geneva Convention), 1948 set out in the Fourth Schedule to this Act, and as amended from time to time, shall from the commencement of this Act have the force of law in Nigeria subject to subsection (2) of this section.
 
@@ -1386,7 +1390,7 @@ The Authority shall monitor and enforce compliance with the provisions of Annex 
 
 Provided however, that the Minister of Aviation shall have power to from time to time make declarations required or permitted to be made under the Convention and Protocol.
 
-74. Insurance
+### 74. Insurance
 
 (1) Any carrier operating air transport services to, from or within Nigeria, or aerodrome operator, aviation fuel supplier, or any provider of ground handling services, meteorological services, air traffic control services, aircraft maintenance services, or provider of such other class of allied service as the Authority may from time to time determine in writing shall maintain adequate insurance covering its liability under this Act and also its liability towards compensation for damages that may be sustained by third parties for an amount to be specified in regulations made by the Authority.
 
@@ -1396,11 +1400,11 @@ Provided however, that the Minister of Aviation shall have power to from time to
 
 (4) Any carrier operating air transport services to, from or within Nigeria, or aerodrome operator, aviation fuel supplier, or any provider of ground services, air traffic control services, aircraft maintenance services, who contravenes the provisions of subsections (1) and (3) of this section, commits an offence and is liable on conviction to a fine of not less than Ten million Naira and its Principal Officers shall he liable to imprisonment for a term of not less than two years.
 
-75. Air services agreement
+### 75. Air services agreement
 
 All funds accruing from or as a result of air services agreements entered into by Nigeria whether multilateral or bilateral shall be paid to the Authority and maintained in a separate account to be used solely for the, development of Civil Aviation in Nigeria in accordance with regulations made by the Minister and appropriation by the National Assembly.
 
-76. Periodic Publication of aviation policy
+### 76. Periodic Publication of aviation policy
 
 (1) The Minister may publish from time to time a statement of the policies of the Government of the Federal Republic of Nigeria on civil aviation.
 
@@ -1414,7 +1418,7 @@ All funds accruing from or as a result of air services agreements entered into b
 
 (4) The manner of publication of any statement under this section shall be as the Authority may determine.
 
-77. Repeals and saving provisions
+### 77. Repeals and saving provisions
 
 (1) Subject to the provisions of subsection (2) of this section, the following enactments are hereby repealed;
 
@@ -1428,7 +1432,7 @@ All funds accruing from or as a result of air services agreements entered into b
 
 (2) All regulations, by‐laws, orders and subsidiary legislation made under the Civil Aviation Act, 1964 Cap. 511. FN 1990) shall continue to be in force until new regulations, by‐laws, orders and subsidiary legislation are made pursuant to this Act.
 
-78. Definitions
+### 78. Definitions
 
 (1) In this Act‐
 
@@ -1436,23 +1440,23 @@ All funds accruing from or as a result of air services agreements entered into b
 
 “aircraft” means any machine that can derive support in the atmosphere from reactions of the air other than reactions of the air against the earth’s surface;
 
-“airnavigation services” includesinformation, direction and other facilities furnished, issued or provided in connection with the navigation or movement of aircraft and the control of movement of vehicles in any part of an aerodrome used for the movement of aircraft;
+“airnavigation services” includes information, direction and other facilities furnished, issued or provided in connection with the navigation or movement of aircraft and the control of movement of vehicles in any part of an aerodrome used for the movement of aircraft;
 
-“alliedaviation business” includesaircraft equipment sale or leasing operations, in‐flightcatering services, ground handling operations and other businesses connected with or ancillary to civil aviation;
+“allied aviation business” includes aircraft equipment sale or leasing operations, in‐flight catering services, ground handling operations and other businesses connected with or ancillary to civil aviation;
 
 “Authority” means the Nigerian Civil Aviation Authority established by Section 2 (1) of this Act;
 
 “cargo” means any property carried on an aircraft other than mail stores and accompanied or mishandled baggage;
 
-“ChicagoConvention” means the Convention on International Civil Aviation concluded at Chicago on the 7th December, 1944, any Annex which relates to international standards and recommended practices and is adopted in accordance with the Convention and any amendment of the Convention or of such Annex which is made in accordance with the Convention;
+“Chicago Convention” means the Convention on International Civil Aviation concluded at Chicago on the 7th December, 1944, any Annex which relates to international standards and recommended practices and is adopted in accordance with the Convention and any amendment of the Convention or of such Annex which is made in accordance with the Convention;
 
-“civilaviation operations” includesGround Handling operations, air operations, aerodrome operations, Meteorological Services, Air traffic control and provision of Navigational Aids, Catering and allied services;
+“civil aviation operations” includes Ground Handling operations, air operations, aerodrome operations, Meteorological Services, Air traffic control and provision of Navigational Aids, Catering and allied services;
 
 “Director‐General” means the Director‐General of the Authority;
 
 “flight” means a journey by air beginning from the moment when all the external doors of an aircraft are closed following embarkation until the moment when any such doors are opened for disembarkation. In the case of a forced landing, the flight shall be deemed to continue until the competent authorities take over the responsibility for the aircraft and for persons and property on board;
 
-“foreignaircraft” means an aircraft other than a Nigerian registered aircraft;
+“foreign aircraft” means an aircraft other than a Nigerian registered aircraft;
 
 “ICAO” means International Civil Aviation Organization established under the Convention on International Civil Aviation 1944;
 
@@ -1464,7 +1468,7 @@ All funds accruing from or as a result of air services agreements entered into b
 
 “Minister” means the Minister of the Government of the Federation responsible for Civil Aviation;
 
-“Nigerianaircraft” means an aircraft registered in Nigeria in pursuance of regulations made under this Act;
+“Nigerian aircraft” means an aircraft registered in Nigeria in pursuance of regulations made under this Act;
 
 “premises” includes lands, plants, and ancillary works;
 
@@ -1476,15 +1480,17 @@ All funds accruing from or as a result of air services agreements entered into b
 
 (2) Every other term shall have the same meaning as contained in the Chicago Convention.
 
-79. Short Title.
+### 79. Short Title.
 
 This Act may be cited as the Civil Aviation Act, 2006.
 
-SCHEDULE
+## Schedule
 
-FIRST SCHEDULE [Section 56 (1)]
+## First Schedule
 
-Conventionfor the Suppression of Unlawful Seizure of Aircraft,1993
+[Section 56 (1)]
+
+Convention for the Suppression of Unlawful Seizure of Aircraft,1993
 
 PREAMBLE
 
@@ -1502,7 +1508,7 @@ ARTICLE 1
 
 Any person who on board an aircraft in flight unlawfully, by force or threat thereof, or by any other form of intimidation, seizes, or exercises control
 
-of, that aircraft, or attempts to perform any such act; or is an accomplice of a person who performs or attempts to perform any such act commits an offence (here‐in‐afterreferred to as “the offence”).
+of, that aircraft, or attempts to perform any such act; or is an accomplice of a person who performs or attempts to perform any such act commits an offence (here‐in‐after referred to as “the offence”).
 
 ARTICLE 2
 
@@ -1510,19 +1516,19 @@ Each Contracting State undertakes to make the offence punishable by severe penal
 
 ARTICLE 3
 
-1. Forthe purposes of this Convention, an aircraft is considered to be in flight at any time from the moment when all its external doors are closed following embarkation until the moment when any such door is opened for disembarkation. In the case of a forced landing, the flight shall be deemed to continue until the competent authorities take over the responsibility for the aircraft and for persons and property on board.
+1. For the purposes of this Convention, an aircraft is considered to be in flight at any time from the moment when all its external doors are closed following embarkation until the moment when any such door is opened for disembarkation. In the case of a forced landing, the flight shall be deemed to continue until the competent authorities take over the responsibility for the aircraft and for persons and property on board.
 
-2. ThisConvention shall not apply to aircraft used in military, customs or police services.
+2. This Convention shall not apply to aircraft used in military, customs or police services.
 
-3. ThisConvention shall apply only if the place of take‐offor the place of actual landing, if the aircraft on board which the offence is committed is situated outside the territory of the State of registration of that aircraft; it shall be immaterial whether the aircraft is engaged in an international or domestic flight.
+3. This Convention shall apply only if the place of take‐of for the place of actual landing, if the aircraft on board which the offence is committed is situated outside the territory of the State of registration of that aircraft; it shall be immaterial whether the aircraft is engaged in an international or domestic flight.
 
-4. Inthe cases mentioned in Article 5, this Convention shall not apply if the place of take‐off and the place of actual landing of the aircraft on board which the offence is committed are situated within the territory of the same State where that State is one of those referred to in that Article.
+4. In the cases mentioned in Article 5, this Convention shall not apply if the place of take‐off and the place of actual landing of the aircraft on board which the offence is committed are situated within the territory of the same State where that State is one of those referred to in that Article.
 
-5. Notwithstandingparagraphs 3 and 4 of this Article, Articles 6, 7, 9 and 10 shall apply whatever the place of take‐off or the place of actual landing of the aircraft, if the offender or the alleged offender is found in the territory of a State other than the State of registration of the aircraft.
+5. Notwithstanding paragraphs 3 and 4 of this Article, Articles 6, 7, 9 and 10 shall apply whatever the place of take‐off or the place of actual landing of the aircraft, if the offender or the alleged offender is found in the territory of a State other than the State of registration of the aircraft.
 
 ARTICLE 4
 
-1. EachContracting State shall take such measures as may be necessary to establish its jurisdiction over the offence and any other act of violence against passengers or crew committed by the alleged offender in connection with the offence, in the following cases:
+1. Each Contracting State shall take such measures as may be necessary to establish its jurisdiction over the offence and any other act of violence against passengers or crew committed by the alleged offender in connection with the offence, in the following cases:
 
 (a) when the offence is committed on board an aircraft registered in that State;
 
@@ -1530,9 +1536,9 @@ ARTICLE 4
 
 (c) when the offence is committed on board an aircraft leased without crew to a lessee who has his principal place of business or if the lessee has no such place of business, his permanent residence, in that State.
 
-2. EachContracting State shall likewise take such measures as may be necessary to establish its jurisdiction over the offence in the case where the alleged offender is present in its territory and it does not extradite him pursuant to Article 8 to any of the States mentioned in paragraph 1 of this Article.
+2. Each Contracting State shall likewise take such measures as may be necessary to establish its jurisdiction over the offence in the case where the alleged offender is present in its territory and it does not extradite him pursuant to Article 8 to any of the States mentioned in paragraph 1 of this Article.
 
-3. ThisConvention does not exclude any criminal jurisdiction exercised in accordance with national law.
+3. This Convention does not exclude any criminal jurisdiction exercised in accordance with national law.
 
 ARTICLE 5
 
@@ -1540,13 +1546,13 @@ The Contracting States which establish joint air transport operating organizatio
 
 ARTICLE 6
 
-1. Uponbeing satisfied that the circumstances so warrant any Contracting State in the territory of which the offender or the alleged offender is present shall take him into custody or take other measures to ensure his presence. The custody and other measures shall be as provided in the law of that State but may only be continued for such time as is necessary to enable any criminal or extradition proceedings to be instituted.
+1. Upon being satisfied that the circumstances so warrant any Contracting State in the territory of which the offender or the alleged offender is present shall take him into custody or take other measures to ensure his presence. The custody and other measures shall be as provided in the law of that State but may only be continued for such time as is necessary to enable any criminal or extradition proceedings to be instituted.
 
-2. SuchState shall immediately make a preliminary enquiry into the fact.
+2. Such State shall immediately make a preliminary enquiry into the fact.
 
-3. Anyperson in custody pursuant to paragraph 1 of this Article shall be assisted in communicating immediately with the nearest appropriate representative of the State of which he is a national.
+3. Any person in custody pursuant to paragraph 1 of this Article shall be assisted in communicating immediately with the nearest appropriate representative of the State of which he is a national.
 
-4. Whena State, pursuant to this Article, has taken a person into custody it shall immediately notify the State of registration of the aircraft, the State mentioned in Article 4, Paragraph 1 (c), the State of nationality of detained person and, if it considers it advisable, any other interested State of the fact that such person is in custody and of the preliminary enquiry contemplated in paragraph 2 of this Article shall promptly report its findings to the said State and shall indicate whether it intends to exercise jurisdiction.
+4. When a State, pursuant to this Article, has taken a person into custody it shall immediately notify the State of registration of the aircraft, the State mentioned in Article 4, Paragraph 1 (c), the State of nationality of detained person and, if it considers it advisable, any other interested State of the fact that such person is in custody and of the preliminary enquiry contemplated in paragraph 2 of this Article shall promptly report its findings to the said State and shall indicate whether it intends to exercise jurisdiction.
 
 ARTICLE 7
 
@@ -1556,25 +1562,25 @@ authorities shall take their decision in the same manner as in the case of any o
 
 ARTICLE 8
 
-1. Theoffence shall be deemed to be included as an extraditable offence in any extradition treaty existing between Contracting States. Contracting States undertake to include the offence as an extraditable offence in every extradition treaty to be concluded between them.
+1. The offence shall be deemed to be included as an extraditable offence in any extradition treaty existing between Contracting States. Contracting States undertake to include the offence as an extraditable offence in every extradition treaty to be concluded between them.
 
 2. Ifa Contracting State which makes extradition conditional on the existence of a treaty services a request for extradition from another Contracting State with which it has no extradition treaty, it may at its option consider this Convention as the legal basis for extradition in respect of the offence. Extradition shall be subject to the other conditions provided by the law of the requested State.
 
-3. ContractingStates which do not make extradition conditional on the existence of a treaty shall recognize the offence as an extraditable offence between themselves subject to the conditions provided by the law of the requested State.
+3. Contracting States which do not make extradition conditional on the existence of a treaty shall recognize the offence as an extraditable offence between themselves subject to the conditions provided by the law of the requested State.
 
-4. Theoffence shall be treated, for the purpose of extradition between Contracting States, as if it had been committed not only in the place in which it occurred but also in the territories of the States required to establish their jurisdiction in accordance with Article 4, paragraph 1.
+4. The offence shall be treated, for the purpose of extradition between Contracting States, as if it had been committed not only in the place in which it occurred but also in the territories of the States required to establish their jurisdiction in accordance with Article 4, paragraph 1.
 
 ARTICLE 9
 
-1. Whenany of the acts mentioned in Article 1 (a) has occurred or is about to occur, Contracting States shall take all appropriate measures to restore control of the aircraft to its lawful commander or to preserve his control of the aircraft.
+1. When any of the acts mentioned in Article 1 (a) has occurred or is about to occur, Contracting States shall take all appropriate measures to restore control of the aircraft to its lawful commander or to preserve his control of the aircraft.
 
-2. Inthe cases contemplated by the preceding paragraph, any Contracting State in which the aircraft or its passengers or crew are present shall facilitate the continuation of the journey of the passengers and crew as soon as practicable, and shall without delay return the aircraft and its cargo to the persons lawfully entitled to possession.
+2. In the cases contemplated by the preceding paragraph, any Contracting State in which the aircraft or its passengers or crew are present shall facilitate the continuation of the journey of the passengers and crew as soon as practicable, and shall without delay return the aircraft and its cargo to the persons lawfully entitled to possession.
 
 ARTICLE 10
 
-1. ContractingStates shall afford one another the greatest measure of assistance in connection with criminal proceedings brought in respect of the offence and other acts mentioned in Article 4. The law of the State requested shall apply in all cases.
+1. Contracting States shall afford one another the greatest measure of assistance in connection with criminal proceedings brought in respect of the offence and other acts mentioned in Article 4. The law of the State requested shall apply in all cases.
 
-2. Theprovisions of paragraph I of this Article shall not affect obligations under any other treaty bilateral or multilateral, which governs or will govern, in whole or in part, mutual assistance in criminal matters.
+2. The provisions of paragraph I of this Article shall not affect obligations under any other treaty bilateral or multilateral, which governs or will govern, in whole or in part, mutual assistance in criminal matters.
 
 ARTICLE 11
 
@@ -1582,39 +1588,41 @@ Each Contracting State shall in accordance with its national law report to the C
 
 ARTICLE 12
 
-1. Anydispute between two or more Contracting States concerning the interpretation or application of this Convention which cannot be settled through negotiation, shall at the request of one of them, be submitted to the Parties and if the parties are unable to agree on the organization or the arbitration, any one of those Parties may refer the dispute to the International Court of Justice by request in conformity with the Statute of the Court.
+1. Any dispute between two or more Contracting States concerning the interpretation or application of this Convention which cannot be settled through negotiation, shall at the request of one of them, be submitted to the Parties and if the parties are unable to agree on the organization or the arbitration, any one of those Parties may refer the dispute to the International Court of Justice by request in conformity with the Statute of the Court.
 
-2. Eachstate may at the time of signature or ratification of this convention or accession thereto, declare that it does not consider itself bound by the preceding paragraph. The other Contracting States shall not be bound by the preceding paragraph with respect to any Contracting State having made such a reservation.
+2. Each state may at the time of signature or ratification of this convention or accession thereto, declare that it does not consider itself bound by the preceding paragraph. The other Contracting States shall not be bound by the preceding paragraph with respect to any Contracting State having made such a reservation.
 
-3. AnyContracting State having made a reservation in accordance with the preceding paragraph may at any time withdraw this reservation by notification to the Depository Governments.
+3. Any Contracting State having made a reservation in accordance with the preceding paragraph may at any time withdraw this reservation by notification to the Depository Governments.
 
 ARTICLE 13
 
-1. ThisConvention shall be open for signature at The Hague on 16th December, 1970, by the States participating in the International Conference on Air Law held at The Hague from 1st to 16th December 1970 (hereinafter referred to as the Hague Conference). After 31st December, 1970, the Convention shall be open to all States for signature in Moscow, London and Washington. Any State which does not sign this Convention before its entry into force in accordance with paragraph 3 of this Article may accede to it at any time.
+1. This Convention shall be open for signature at The Hague on 16th December, 1970, by the States participating in the International Conference on Air Law held at The Hague from 1st to 16th December 1970 (hereinafter referred to as the Hague Conference). After 31st December, 1970, the Convention shall be open to all States for signature in Moscow, London and Washington. Any State which does not sign this Convention before its entry into force in accordance with paragraph 3 of this Article may accede to it at any time.
 
-2. ThisConvention shall be subject to ratification by the signatory States. Instruments of ratification and instruments of accession shall be deposited with Governments of the Union of Soviet Socialist Republics, the United Kingdom of Great Britain and Northern Ireland, and the United States of America which are hereby designated the Depository Governments.
+2. This Convention shall be subject to ratification by the signatory States. Instruments of ratification and instruments of accession shall be deposited with Governments of the Union of Soviet Socialist Republics, the United Kingdom of Great Britain and Northern Ireland, and the United States of America which are hereby designated the Depository Governments.
 
-3. ThisConvention shall enter into force thirty days following the date of the deposit of instruments of ratification by ten States signatory to this Convention which participated in The Hague Conference.
+3. This Convention shall enter into force thirty days following the date of the deposit of instruments of ratification by ten States signatory to this Convention which participated in The Hague Conference.
 
-4. Forother States, this Convention shall enter into force on the date of entry into force of this Convention in accordance with paragraph 3 of this Article, or thirty days following the date of deposit of       their instruments of ratification or accession, whichever is later.
+4. For other States, this Convention shall enter into force on the date of entry into force of this Convention in accordance with paragraph 3 of this Article, or thirty days following the date of deposit of their instruments of ratification or accession, whichever is later.
 
-5. TheDepository Governments shall promptly inform all signatory and acceding States of the date of each signature, the date of deposit of each instrument of ratification or accession, the date of entry into force of this Convention, and other notices.
+5. The Depository Governments shall promptly inform all signatory and acceding States of the date of each signature, the date of deposit of each instrument of ratification or accession, the date of entry into force of this Convention, and other notices.
 
-6. Assoon as this Convention comes into force, it shall be registered by the Depository Governments pursuant to Article 102 of the Charter of the United Nations and pursuant to Article 83 of the Convention on International Civil Aviation (Chicago, 1994)
+6. As soon as this Convention comes into force, it shall be registered by the Depository Governments pursuant to Article 102 of the Charter of the United Nations and pursuant to Article 83 of the Convention on International Civil Aviation (Chicago, 1994)
 
 ARTICLE 14
 
-1. AnyContracting State may denounce this Convention by written notification to the Depository Governments.
+1. Any Contracting State may denounce this Convention by written notification to the Depository Governments.
 
-2. Denunciationshall take effect six months following the date on which notification is received by the Depository Governments.
+2. Denunciation shall take effect six months following the date on which notification is received by the Depository Governments.
 
 IN WITNESS WHEREOF the undersigned Plenipotentiaries, being duly authorized thereto by their Governments, have signed this Convention.
 
 DONE at The Hague, this sixteenth day of December, one thousand, nine hundred and seventy, in three originals, each being drawn up in four authentic texts in the English, French, Russian and Spanish languages.
 
-SECOND SCHEDULE [Section 48 (1).]
+## Second Schedule
 
-Conventionfor the Unification of certain Rules relating to International Carriage by Air
+[Section 48 (1).]
+
+Convention for the Unification of certain Rules relating to International Carriage by Air
 
 (Montreal, 1999)
 
@@ -1632,49 +1640,49 @@ CONVINCED that collective State action for further harmonization and codificatio
 
 HAVE AGREED AS FOLLOWS:
 
-CHAPTER 1 - General Provisions
+### CHAPTER 1 - General Provisions
 
 ARTICLE 1 - Scope of Application
 
-1. ThisConvention applies to all international carriage of persons, baggage or cargo performed by aircraft for reward. It applies equally to gratuitous carriage by aircraft performed by an air transport undertaking.
+1. This Convention applies to all international carriage of persons, baggage or cargo performed by aircraft for reward. It applies equally to gratuitous carriage by aircraft performed by an air transport undertaking.
 
-2. Forthe purposes of this Convention, the expression “international carriage” means any carriage in which, according to agreement between the parties, the place of departure and the place of destination, whether or not there be a break in the carriage or a transhipment, are situated either within the territories of two States Parties, or within the territory of a single State Party if there is an agreed stopping place within the territory of another State, even if that State is not a State party. Carriage between two points within the territory of a single State Party without an agreed stopping place within the territory of another State is not international carriage for the purposes of this Convention.
+2. For the purposes of this Convention, the expression “international carriage” means any carriage in which, according to agreement between the parties, the place of departure and the place of destination, whether or not there be a break in the carriage or a transhipment, are situated either within the territories of two States Parties, or within the territory of a single State Party if there is an agreed stopping place within the territory of another State, even if that State is not a State party. Carriage between two points within the territory of a single State Party without an agreed stopping place within the territory of another State is not international carriage for the purposes of this Convention.
 
-3. Carriageto be performed by several successive carriers is deemed, for the purposes of this Convention, to be one undivided carriage if it has been regarded by the parties as a single operation, whether it had been agreed upon under the form of a single contract or of a series of contracts and it does not lose its international character merely because one contract or a series of contracts is to be performed entirely within the territory of the same State.
+3. Carriage to be performed by several successive carriers is deemed, for the purposes of this Convention, to be one undivided carriage if it has been regarded by the parties as a single operation, whether it had been agreed upon under the form of a single contract or of a series of contracts and it does not lose its international character merely because one contract or a series of contracts is to be performed entirely within the territory of the same State.
 
-4. ThisConvention applies also to carriage as set out in Chapter V, subject to the terms contained therein.
+4. This Convention applies also to carriage as set out in Chapter V, subject to the terms contained therein.
 
 ARTICLE 2 - Carriage Performed by State and Carriage of Postal Items
 
-1. ThisConvention applies to carriage performed by the State or by legally constituted public bodies provided it falls within the conditions laid down in Article 1.
+1. This Convention applies to carriage performed by the State or by legally constituted public bodies provided it falls within the conditions laid down in Article 1.
 
-2. Inthe carriage of postal items, the carrier shall be liable only to the relevant postal administration in accordance with the rules applicable to the relationship between the carriers and the postal administrations.
+2. In the carriage of postal items, the carrier shall be liable only to the relevant postal administration in accordance with the rules applicable to the relationship between the carriers and the postal administrations.
 
-3. Exceptas provided in paragraph 2 of this Article, the provisions of this Convention shall not apply to the carriage of postal items.
+3. Except as provided in paragraph 2 of this Article, the provisions of this Convention shall not apply to the carriage of postal items.
 
-CHAPTER II - Documentation and Duties if the Parties relating to the Carriage of Passengers, Baggage and Cargo
+### CHAPTER II - Documentation and Duties if the Parties relating to the Carriage of Passengers, Baggage and Cargo
 
 ARTICLE 3 - Passenger and Baggage
 
-1. Inrespect of carriage of passengers, individual or collective document of carriage shall be delivered containing‐
+1. In respect of carriage of passengers, individual or collective document of carriage shall be delivered containing‐
 
 (a) an indication of the places of departure and destination;
 
 (b) if the places of departure and destination are within the territory of a single State Party, one or more agreed stopping places being within the territory of another State, an indication of at least one such stopping place.
 
-2. Anyother means which preserves the information indicated in paragraph 1 may be substituted for the delivery of the document referred to in that paragraph. If any such other means is used, the carrier shall offer to deliver to the passenger a written statement of the information so preserved.
+2. Any other means which preserves the information indicated in paragraph 1 may be substituted for the delivery of the document referred to in that paragraph. If any such other means is used, the carrier shall offer to deliver to the passenger a written statement of the information so preserved.
 
-3. Thecarrier shall deliver to the passenger a baggage identification tag for each piece of checked baggage.
+3. The carrier shall deliver to the passenger a baggage identification tag for each piece of checked baggage.
 
-4. Thepassenger shall be given written notice to the effect that where this Convention is applicable it governs and may limit the liability of carriers in respect of death or injury and for destruction or loss of, or damage to, baggage, and for delay.
+4. The passenger shall be given written notice to the effect that where this Convention is applicable it governs and may limit the liability of carriers in respect of death or injury and for destruction or loss of, or damage to, baggage, and for delay.
 
 5. Non‐compliance with the provisions of the foregoing paragraphs shall not affect the existence or the validity of the contract of carriage, which shall nonetheless, be subject to the rules of this Convention including those relating to limitation of liability.
 
 ARTICLE 4 - Cargo
 
-1. Inrespect of the carriage of cargo, an air waybill shall be delivered.
+1. In respect of the carriage of cargo, an air waybill shall be delivered.
 
-2. Anyother means which preserves a record of the carriage to be performed may be substituted for the delivery of an air waybill. If such other means are used, the carriage shall, if so requested by the consignor, deliver to the consignor a cargo receipt permitting identification of the consignment and access to the information contained in the record preserved by such other means.
+2. Any other means which preserves a record of the carriage to be performed may be substituted for the delivery of an air waybill. If such other means are used, the carriage shall, if so requested by the consignor, deliver to the consignor a cargo receipt permitting identification of the consignment and access to the information contained in the record preserved by such other means.
 
 ARTICLE 5 - Contents of air Waybill or Cargo Receipt
 
@@ -1694,9 +1702,9 @@ ARTICLE 7 - Description of Air Waybill
 
 1. Theair waybill shall be made out by the consignor in three original parts.
 
-2. Thefirst part shall be marked “for the carrier”; it shall be signed by the consignor. The second part shall be marked “for the consignee”; it shall be signed by the consignor and by the carrier. The third part shall be signed by the carrier who shall hand it to the consignor after the cargo has been accepted.
+2. The first part shall be marked “for the carrier”; it shall be signed by the consignor. The second part shall be marked “for the consignee”; it shall be signed by the consignor and by the carrier. The third part shall be signed by the carrier who shall hand it to the consignor after the cargo has been accepted.
 
-3. Thesignature of the carrier and that of the consignor may be printed or stamped.
+3. The signature of the carrier and that of the consignor may be printed or stamped.
 
 4. If,at the request of the consignor, the carrier makes out the air waybill, the carrier shall be deemed, subject to proof to the contrary, to have done so on behalf of the consignor.
 
@@ -1714,35 +1722,35 @@ Non‐compliance with the provisions of Articles 4 to 8 shall not affect the exi
 
 ARTICLE 10 - Responsibility for Particulars of Documentation
 
-1. Theconsignor is responsible for the correctness of the particulars and statements relating to the cargo inserted by it or on its behalf in the air waybill or furnished by it or on its behalf to the carrier for insertion in the cargo receipt or for insertion in the record preserved by the other means referred to in paragraph 2 of Article 4. The foregoing shall also apply, where the person acting on behalf of the consignor is also the agent of the carrier.
+1. The consignor is responsible for the correctness of the particulars and statements relating to the cargo inserted by it or on its behalf in the air waybill or furnished by it or on its behalf to the carrier for insertion in the cargo receipt or for insertion in the record preserved by the other means referred to in paragraph 2 of Article 4. The foregoing shall also apply, where the person acting on behalf of the consignor is also the agent of the carrier.
 
-2. Theconsignor shall indemnify the carrier against all damage suffered by it, or by any other person to whom the carrier is liable, by reason of the irregularity, incorrectness or incompleteness of the particulars and statements furnished by the consignor or on its behalf.
+2. The consignor shall indemnify the carrier against all damage suffered by it, or by any other person to whom the carrier is liable, by reason of the irregularity, incorrectness or incompleteness of the particulars and statements furnished by the consignor or on its behalf.
 
-3. Subjectto the provisions of paragraphs 1 and 2 of this Article, the carrier shall indemnify the consignor against all damages suffered by it, or by any other person to whom the consignor is liable, by reason of the irregularity, incorrectness or incompleteness of the particulars and statement inserted by the carrier or on its behalf in the cargo receipt or in the record preserved by the other means referred to in paragraph 2 of Article 4.
+3. Subject to the provisions of paragraphs 1 and 2 of this Article, the carrier shall indemnify the consignor against all damages suffered by it, or by any other person to whom the consignor is liable, by reason of the irregularity, incorrectness or incompleteness of the particulars and statement inserted by the carrier or on its behalf in the cargo receipt or in the record preserved by the other means referred to in paragraph 2 of Article 4.
 
 ARTICLE 11 - Evidentiary Value of Documentation
 
 1. Theair waybill or the cargo receipt is prima facie evidence of the conclusion of the contract, of the acceptance of the cargo and of the conditions of carriage mentioned therein.
 
-2. Anystatements in the air waybill or the cargo receipt relating to the weight, dimensions and packaging of the cargo, as well as those relating to the number of packages, are prima facie evidence of the facts slated; those relating to the quantity, volume and condition of the cargo do not constitute evidence against the carrier except so far as they both have been, and are stated in the air waybill or the cargo receipt to have been, checked by it in the presence of the consignor, or relate to the apparent condition of the cargo.
+2. Any statements in the air waybill or the cargo receipt relating to the weight, dimensions and packaging of the cargo, as well as those relating to the number of packages, are prima facie evidence of the facts slated; those relating to the quantity, volume and condition of the cargo do not constitute evidence against the carrier except so far as they both have been, and are stated in the air waybill or the cargo receipt to have been, checked by it in the presence of the consignor, or relate to the apparent condition of the cargo.
 
 ARTICLE 12 - Right of Disposition of Cargo
 
-1. Subjectto its liability to carry out all its obligations under the contract of carriage, the consignor has the right to dispose of the cargo by withdrawing it at the airport of departure or destination, or by stopping it in the course of the journey on any landing, or by calling for it to be delivered at the place of destination or in the course of the journey to a person other than the consignee originally designated, or by requiring it to be returned to the airport of departure. The consignor must not exercise this right of disposition in such a way as to prejudice the carrier or other consignors and must reimburse any expenses occasioned by the exercise of this right.
+1. Subject to its liability to carry out all its obligations under the contract of carriage, the consignor has the right to dispose of the cargo by withdrawing it at the airport of departure or destination, or by stopping it in the course of the journey on any landing, or by calling for it to be delivered at the place of destination or in the course of the journey to a person other than the consignee originally designated, or by requiring it to be returned to the airport of departure. The consignor must not exercise this right of disposition in such a way as to prejudice the carrier or other consignors and must reimburse any expenses occasioned by the exercise of this right.
 
-2. Ifit is impossible to carry out the instructions of the consignor, the carrier must so inform the consignor forthwith.
+2. If it is impossible to carry out the instructions of the consignor, the carrier must so inform the consignor forthwith.
 
-3. Ifthe carrier carries out the instructions of the consignor for the disposition of the cargo without requiring the production of the part of the air waybill or the cargo receipt delivered to the latter, the carrier will be liable, without prejudice to its right of recovery from the consignor, for any damage which may be caused thereby to any person who is lawfully in possession of that part of the air waybill or the cargo receipt.
+3. If the carrier carries out the instructions of the consignor for the disposition of the cargo without requiring the production of the part of the air waybill or the cargo receipt delivered to the latter, the carrier will be liable, without prejudice to its right of recovery from the consignor, for any damage which may be caused thereby to any person who is lawfully in possession of that part of the air waybill or the cargo receipt.
 
-4. Theright conferred on the consignor ceases at the moment when that of the consignee begins in accordance with Article13. Nevertheless, if the consignee declines to accept the cargo, or cannot be communicated with, the consignor resumes its right of disposition.
+4. The right conferred on the consignor ceases at the moment when that of the consignee begins in accordance with Article13. Nevertheless, if the consignee declines to accept the cargo, or cannot be communicated with, the consignor resumes its right of disposition.
 
 ARTICLE 13 - Delivery of the Cargo
 
-1. Exceptwhen the consignor has exercised its right under Article 12, the consignee is entitled, on arrival of the cargo at the place of destination, to require the carrier to deliver the cargo to it, on payment of the charges due and on complying with the conditions of carriage.
+1. Except when the consignor has exercised its right under Article 12, the consignee is entitled, on arrival of the cargo at the place of destination, to require the carrier to deliver the cargo to it, on payment of the charges due and on complying with the conditions of carriage.
 
-2. Unlessit is otherwise agreed, it is the duty of the carrier to give notice to the consignee as soon as the cargo arrives.
+2. Unless it is otherwise agreed, it is the duty of the carrier to give notice to the consignee as soon as the cargo arrives.
 
-3. Ifthe carrier admits the loss of the cargo, or if the cargo has not arrived at the expiration of seven days after the date on which it ought to have arrived, the consignee is entitled to enforce against the carrier the rights which flow from the contract of carriage.
+3. If the carrier admits the loss of the cargo, or if the cargo has not arrived at the expiration of seven days after the date on which it ought to have arrived, the consignee is entitled to enforce against the carrier the rights which flow from the contract of carriage.
 
 ARTICLE 14 - Enforcement of the Rights of Consignor and Consignee
 
@@ -1752,25 +1760,25 @@ ARTICLE 15 - Relations of Consignor and Consignee or Mutual Relations of third P
 
 1. Articles12, 13 and 14 do not affect either the relations of the consignor and the consignee with each other or the mutual relations of third parties whose rights are derived either from the consignor or from the consignee.
 
-2. Theprovisions of Articles 12, 13 and 14 can only be varied by express provisions in the air waybill or the cargo receipt.
+2. The provisions of Articles 12, 13 and 14 can only be varied by express provisions in the air waybill or the cargo receipt.
 
 ARTICLE 16 - Formalities of Customs, Police or Other Public Authorities
 
-1. Theconsignor must furnish such information and such documents as are necessary to meet the formalities of customs, police and any other public authorities before the cargo can be delivered to the consignee. The consignor is liable to the carrier for any damage occasioned by the absence, insufficiency or irregularity of any such information or documents, unless the damage is due to the fault of the carrier, its servants or agents.
+1. The consignor must furnish such information and such documents as are necessary to meet the formalities of customs, police and any other public authorities before the cargo can be delivered to the consignee. The consignor is liable to the carrier for any damage occasioned by the absence, insufficiency or irregularity of any such information or documents, unless the damage is due to the fault of the carrier, its servants or agents.
 
-2. Thecarrier is under no obligation to enquire into the correctness or sufficiency of such information or documents.
+2. The carrier is under no obligation to enquire into the correctness or sufficiency of such information or documents.
 
-CHAPTER III - Liability of the Carrier and Extent of, Compensation for Damage
+### CHAPTER III - Liability of the Carrier and Extent of, Compensation for Damage
 
 ARTICLE 17 - Death and Injury of Passengers‐Damage of Baggage
 
-1. Thecarrier is liable for damage sustained in case of death or bodily injury of a passenger upon condition only that the accident which caused the death or injury took place on board the aircraft or in the course of any of the operations of embarking or disembarking.
+1. The carrier is liable for damage sustained in case of death or bodily injury of a passenger upon condition only that the accident which caused the death or injury took place on board the aircraft or in the course of any of the operations of embarking or disembarking.
 
-2. Thecarrier is liable for damage sustained in case of destruction or loss of, or of damage to, checked baggage upon condition only that the event which caused the destruction, loss or damage took place on board the aircraft or during any period within which the checked baggage was in the charge of the carrier. However, the carrier is not liable if and to the extent that the damage resulted from the inherent defect, quality or vice of the baggage. In the case of unchecked baggage, including personal items, the carrier is liable if the damage resulted from its fault or that of its servants or agents.
+2. The carrier is liable for damage sustained in case of destruction or loss of, or of damage to, checked baggage upon condition only that the event which caused the destruction, loss or damage took place on board the aircraft or during any period within which the checked baggage was in the charge of the carrier. However, the carrier is not liable if and to the extent that the damage resulted from the inherent defect, quality or vice of the baggage. In the case of unchecked baggage, including personal items, the carrier is liable if the damage resulted from its fault or that of its servants or agents.
 
-3. Ifthe carrier admits the loss of the checked baggage, or if the checked baggage has not arrived at the expiration of the twenty‐onedays after the date on which it ought to have arrived, the passenger is entitled to enforce against the carrier the rights which flow from the contract of carriage.
+3. If the carrier admits the loss of the checked baggage, or if the checked baggage has not arrived at the expiration of the twenty‐one days after the date on which it ought to have arrived, the passenger is entitled to enforce against the carrier the rights which flow from the contract of carriage.
 
-4. Unlessotherwise specified, in this Convention the term “baggage” means both checked baggage and unchecked baggage.
+4. Unless otherwise specified, in this Convention the term “baggage” means both checked baggage and unchecked baggage.
 
 ARTICLE 18 - Damage to Cargo
 
@@ -1784,9 +1792,9 @@ The carrier is liable for damage sustained in the event of the destruction or lo
 
 (d) an act of public authority carried out in connection with the entry, exit or transit of the cargo.
 
-3. Thecarriage by air within the meaning of paragraph 1 of this Article comprises the period during which the cargo is in the charge of the carrier.
+3. The carriage by air within the meaning of paragraph 1 of this Article comprises the period during which the cargo is in the charge of the carrier.
 
-4. Theperiod of the carriage by air does not extend to any carriage by land, by sea or by inland waterway performed outside an Airport. If, however, such carriage takes place in the performance of a contract for carriage by air, for the purpose of loading, delivery or transshipment, any damage is presumed, subject to proof to the contrary, to have been the result of an event which took place during the carriage by air. If a carrier, without the consent of the consignor, substitutes carriage by another mode of transport for the whole or part of a carriage intended by the agreement between the parties to be carriage by air, such carriage by another mode of transport is deemed to be within the period of carriage by air.
+4. The period of the carriage by air does not extend to any carriage by land, by sea or by inland waterway performed outside an Airport. If, however, such carriage takes place in the performance of a contract for carriage by air, for the purpose of loading, delivery or transshipment, any damage is presumed, subject to proof to the contrary, to have been the result of an event which took place during the carriage by air. If a carrier, without the consent of the consignor, substitutes carriage by another mode of transport for the whole or part of a carriage intended by the agreement between the parties to be carriage by air, such carriage by another mode of transport is deemed to be within the period of carriage by air.
 
 ARTICLE 19 - Delay
 
@@ -1798,9 +1806,9 @@ If the carrier proves that the damage was caused or contributed to by the neglig
 
 ARTICLE 21 - Compensation in case of Death or Injury of Passengers
 
-1. Fordamage arising under paragraph 1 of Article 17 not exceeding 100,000.00 United States dollars for each passenger, the carrier shall not be able to exclude or limit its liability.
+1. For damage arising under paragraph 1 of Article 17 not exceeding 100,000.00 United States dollars for each passenger, the carrier shall not be able to exclude or limit its liability.
 
-2. Thecarrier shall not be liable for damages arising under paragraph 1 of Article 17 to the extent that they exceed for each passenger 100,000 United States dollars if the carrier proves that‐
+2. The carrier shall not be liable for damages arising under paragraph 1 of Article 17 to the extent that they exceed for each passenger 100,000 United States dollars if the carrier proves that‐
 
 (a) such damage was not due to the negligence or other wrongful act or omission of the carrier or its servants or agents; or
 
@@ -1808,25 +1816,25 @@ ARTICLE 21 - Compensation in case of Death or Injury of Passengers
 
 ARTICLE 22 - Limits of Liability in relation to Delay, Baggage and Cargo
 
-1. Inthe case of damage caused by delay as specified in Article 19 in the carriage of persons, the liability of the carrier for each passenger is limited to 4,150 United States Dollars.
+1. In the case of damage caused by delay as specified in Article 19 in the carriage of persons, the liability of the carrier for each passenger is limited to 4,150 United States Dollars.
 
-2. Inthe carriage of baggage, the liability of the carrier in the case of destruction, loss, damage or delay is limited to 1,000 United States Dollars for each passenger unless the passenger has made, at the time when the checked baggage was handed over to the carrier, a special declaration of interest in delivery at destination and has paid a supplementary sum if the case so requires. In that case, the carrier will be liable to pay a sum not exceeding the declared sum, unless it proves that the sum is greater than the passenger’s actual interest in delivery at destination.
+2. In the carriage of baggage, the liability of the carrier in the case of destruction, loss, damage or delay is limited to 1,000 United States Dollars for each passenger unless the passenger has made, at the time when the checked baggage was handed over to the carrier, a special declaration of interest in delivery at destination and has paid a supplementary sum if the case so requires. In that case, the carrier will be liable to pay a sum not exceeding the declared sum, unless it proves that the sum is greater than the passenger’s actual interest in delivery at destination.
 
-3. Inthe carriage of Cargo, the liability of the carrier in the case of destruction, loss, damage or delay is limited to a sum of 20 United States Dollars per kilogram, unless the consignor has made, at the time when the package was handed over to the carrier, a special declaration of interest in delivery at destination and has paid a supplementary sum if the case so requires. In that case the carrier will be liable to pay a sum not excluding the declared sum, unless it proves that the sum is greater than the consignors actual interest in delivery at destination.
+3. In the carriage of Cargo, the liability of the carrier in the case of destruction, loss, damage or delay is limited to a sum of 20 United States Dollars per kilogram, unless the consignor has made, at the time when the package was handed over to the carrier, a special declaration of interest in delivery at destination and has paid a supplementary sum if the case so requires. In that case the carrier will be liable to pay a sum not excluding the declared sum, unless it proves that the sum is greater than the consignors actual interest in delivery at destination.
 
-4. Inthe case of destruction, loss, damage or delay of part of the cargo, or of any object contained therein, the weight to be taken into consideration in determining the amount to which the carrier’s liability is limited shall be only the total weight of the package or packages concerned. Nevertheless, when the destruction, loss, damage or delay of a part of the cargo, or of an object contained therein, affects the value of other packages covered by the same air waybill or the same receipt or, if they were not issued, by the same record preserved by the other means referred to in paragraph 2 of Article 4, the total weight of such package or packages shall also be taken into consideration in determining the limit of liability.
+4. In the case of destruction, loss, damage or delay of part of the cargo, or of any object contained therein, the weight to be taken into consideration in determining the amount to which the carrier’s liability is limited shall be only the total weight of the package or packages concerned. Nevertheless, when the destruction, loss, damage or delay of a part of the cargo, or of an object contained therein, affects the value of other packages covered by the same air waybill or the same receipt or, if they were not issued, by the same record preserved by the other means referred to in paragraph 2 of Article 4, the total weight of such package or packages shall also be taken into consideration in determining the limit of liability.
 
-5. Theforegoing provisions of paragraphs 1 and 2 of this Article shall not apply if it is proved that the damage resulted from an act or omission of the carrier, its servants or agents, done with intent to cause damage or recklessly and with knowledge that damage would probably result; provided that, in the case of such act or omission of a servant or agent, it is also proved that such servants or agent was acting within the scope of its employment.
+5. The foregoing provisions of paragraphs 1 and 2 of this Article shall not apply if it is proved that the damage resulted from an act or omission of the carrier, its servants or agents, done with intent to cause damage or recklessly and with knowledge that damage would probably result; provided that, in the case of such act or omission of a servant or agent, it is also proved that such servants or agent was acting within the scope of its employment.
 
-6. Thelimits prescribed in Article 21 and in this Article shall not prevent the Court from awarding, in accordance with its own law, in addition, the whole or part of the court costs and of the other expenses of the litigation incurred by the Plaintiff, including interest. The foregoing provision shall not apply if the amount of the damages awarded, excluding Court costs and other expenses of the litigation, does not exceed the sum which the carrier has offered in writing to the Plaintiff within a period of six months from the date of the occurrence causing the damage, or before the commencement of the action, if that is later.
+6. The limits prescribed in Article 21 and in this Article shall not prevent the Court from awarding, in accordance with its own law, in addition, the whole or part of the court costs and of the other expenses of the litigation incurred by the Plaintiff, including interest. The foregoing provision shall not apply if the amount of the damages awarded, excluding Court costs and other expenses of the litigation, does not exceed the sum which the carrier has offered in writing to the Plaintiff within a period of six months from the date of the occurrence causing the damage, or before the commencement of the action, if that is later.
 
 ARTICLE 23 - Conversion of Monetary Units
 
-1. Thesums mentioned in Articles 21 and 22 shall be converted to naira at the existing official exchange rate.
+1. The sums mentioned in Articles 21 and 22 shall be converted to naira at the existing official exchange rate.
 
 ARTICLE 24 - Review of Limits
 
-1. Withoutprejudice to the provisions of Article 25 of this Convention, the limits of liability prescribed in Articles 21, 22 and 23 shall be reviewed by the Minister of Aviation upon advice by the Nigerian Civil Aviation Authority at seven‐year intervals, the first such review to take place at the end of the seventh year following the date of entry into force of this Act.
+1. Without prejudice to the provisions of Article 25 of this Convention, the limits of liability prescribed in Articles 21, 22 and 23 shall be reviewed by the Minister of Aviation upon advice by the Nigerian Civil Aviation Authority at seven‐year intervals, the first such review to take place at the end of the seventh year following the date of entry into force of this Act.
 
 ARTICLE 25 - Stipulation on Limits
 
@@ -1848,23 +1856,23 @@ ARTICLE 29 - Basis of Claims
 
 In the carriage of passengers, baggage and cargo, any action for damages, however founded, whether under this convention or in contract or in tort or otherwise, can only be brought subject to the conditions and such limits of liability as are set out in this Convention without prejudice to the question
 
-as to who are persons who have the right to bring suit and what are their respective rights. In any such action, punitive, exemplary or any other non‐compensatorydamages shall not be recoverable.
+as to who are persons who have the right to bring suit and what are their respective rights. In any such action, punitive, exemplary or any other non‐compensatory damages shall not be recoverable.
 
 ARTICLE 30 - Servants, Agents ‐ Aggregation of Claims
 
-1. Ifan action is brought against a servant or agent of the carrier arising out of damage to which the Convention relates, such servant or agent, if they prove that they acted within the scope of their employment, shall be entitled to avail themselves of the conditions and limits of liability which the carrier itself is entitled to invoke under this Convention.
+1. If an action is brought against a servant or agent of the carrier arising out of damage to which the Convention relates, such servant or agent, if they prove that they acted within the scope of their employment, shall be entitled to avail themselves of the conditions and limits of liability which the carrier itself is entitled to invoke under this Convention.
 
-2. Theaggregate of the amounts recoverable from the carrier, its servants and agents, in that case, shall not exceed the said limits.
+2. The aggregate of the amounts recoverable from the carrier, its servants and agents, in that case, shall not exceed the said limits.
 
-3. Savein respect of the carriage of cargo, the provisions of paragraph I and 2 of this Article shall not apply if it is proved that the damage resulted from an act or omission of the servant or agent done with intent to cause damage recklessly and with knowledge that damage would probably result.
+3. Save in respect of the carriage of cargo, the provisions of paragraph I and 2 of this Article shall not apply if it is proved that the damage resulted from an act or omission of the servant or agent done with intent to cause damage recklessly and with knowledge that damage would probably result.
 
 ARTICLE 31 - Timely Notice of Complaint
 
-1. Receiptby the person entitled to delivery of checked baggage or cargo without complaint is Prima Facie evidence that the same has been delivered in good condition and in accordance with the document of carriage or with the record preserved by the other means referred to in paragraph 2 of Article3 and paragraph 2 of Article 4.
+1. Receipt by the person entitled to delivery of checked baggage or cargo without complaint is Prima Facie evidence that the same has been delivered in good condition and in accordance with the document of carriage or with the record preserved by the other means referred to in paragraph 2 of Article3 and paragraph 2 of Article 4.
 
-2. Inthe case of damage, the person entitled to delivery must complain to the carrier forthwith after the discovery of the damage, and, at the latest, within seven days from the date of receipt in case of cargo. mIn the case of delay, the complaint must be made at latest within fourteen days from the date on which the baggage or cargo have been placed at his or her disposal.
+2. In the case of damage, the person entitled to delivery must complain to the carrier forthwith after the discovery of the damage, and, at the latest, within seven days from the date of receipt in case of cargo. mIn the case of delay, the complaint must be made at latest within fourteen days from the date on which the baggage or cargo have been placed at his or her disposal.
 
-3. Everycomplaint must be made in writing and given or dispatched within times aforesaid.
+3. Every complaint must be made in writing and given or dispatched within times aforesaid.
 
 4. If no complaint is made within the times aforesaid, no action shall lie against the carrier, save in the case of fraud on its part.
 
@@ -1874,11 +1882,11 @@ In the case of the death of the person liable, an action for damages lies in acc
 
 ARTICLE 34 - Arbitration
 
-1. Subjectto the provisions of this Article, the parties to the contract of carriage for cargo may stipulate that any dispute relating to the liability of the carrier under this Convention shall be settled by arbitration. Such agreement shall be in writing.
+1. Subject to the provisions of this Article, the parties to the contract of carriage for cargo may stipulate that any dispute relating to the liability of the carrier under this Convention shall be settled by arbitration. Such agreement shall be in writing.
 
-2. Thearbitrator or arbitral tribunal shall apply the provisions of this Convention.
+2. The arbitrator or arbitral tribunal shall apply the provisions of this Convention.
 
-4. Theprovisions of paragraphs 2 and 3 of this Article shall be deemed to be part of every arbitration clause or agreement, and any term of such clause or agreement which is inconsistent therewith shall be null and void.
+4. The provisions of paragraphs 2 and 3 of this Article shall be deemed to be part of every arbitration clause or agreement, and any term of such clause or agreement which is inconsistent therewith shall be null and void.
 
 ARTICLE 35 - Limitation of Actions
 
@@ -1886,25 +1894,25 @@ The right to damages shall be extinguished if an action is not brought within a 
 
 ARTICLE 36 - Successive Carriage
 
-1. Inthe case of carriage to be performed by various successive carriers and falling within the definition set out in paragraph 3 of Article 1, each carrier which accepts passengers, baggage or cargo is subject to the rules set out in this Convention and is deemed to be one of the parties to the contract of carriage in so far as the contract deals with that part of the carriage which is performed under its supervision.
+1. In the case of carriage to be performed by various successive carriers and falling within the definition set out in paragraph 3 of Article 1, each carrier which accepts passengers, baggage or cargo is subject to the rules set out in this Convention and is deemed to be one of the parties to the contract of carriage in so far as the contract deals with that part of the carriage which is performed under its supervision.
 
-2. Inthe case of carriage of this nature, the passenger or any person entitled to compensation in respect of him or her can take action only against the carrier which performed the carriage during which the accident or the delay occurred, save in the case where, by express agreement, the first carrier has assumed liability for the whole journey.
+2. In the case of carriage of this nature, the passenger or any person entitled to compensation in respect of him or her can take action only against the carrier which performed the carriage during which the accident or the delay occurred, save in the case where, by express agreement, the first carrier has assumed liability for the whole journey.
 
-3. Asregards baggage or cargo, the passenger or consignor will have a right of action against the first carrier, and the passenger or consignee who is entitled to delivery will have a right of action against the last carrier, and further, each may take action against the carrier which performed the carriage during which the destruction, loss, damage or delay took place. These carriers will be jointly and severally liable to the passenger or to the consignor or consignee.
+3. As regards baggage or cargo, the passenger or consignor will have a right of action against the first carrier, and the passenger or consignee who is entitled to delivery will have a right of action against the last carrier, and further, each may take action against the carrier which performed the carriage during which the destruction, loss, damage or delay took place. These carriers will be jointly and severally liable to the passenger or to the consignor or consignee.
 
 ARTICLE 37 - Right of Resources against Third Parties
 
 Nothing in this Convention shall prejudice the question whether a person liable for damage in accordance with its provisions has a right of recourse against any other person.
 
-CHAPTER IV - Combined Carriage
+### CHAPTER IV - Combined Carriage
 
 ARTICLE 38 - Combined Carriage
 
-1. Inthe case of combined carriage performed partly by air and partly by any other mode of carriage, the provisions of this Convention shall, subject to paragraph of Article 18, apply only to the carriage by air, provided that the carriage by air falls within the terms of Article 1.
+1. In the case of combined carriage performed partly by air and partly by any other mode of carriage, the provisions of this Convention shall, subject to paragraph of Article 18, apply only to the carriage by air, provided that the carriage by air falls within the terms of Article 1.
 
-2. Nothingin this Convention shall prevent the parties in the case of combine carriage from inserting in the document of air carriage conditions relating to other modes of carriage, provided that the provisions of this Convention are observed as regards the carriage by air.
+2. Nothing in this Convention shall prevent the parties in the case of combine carriage from inserting in the document of air carriage conditions relating to other modes of carriage, provided that the provisions of this Convention are observed as regards the carriage by air.
 
-CHAPTER V - Carriage by Air Performed by a Person other than the Contracting Carrier
+### CHAPTER V - Carriage by Air Performed by a Person other than the Contracting Carrier
 
 ARTICLE 39 - Contracting Carrier ‐ Actual Carrier
 
@@ -1916,9 +1924,9 @@ If an actual carrier performs the whole or part of carriage which, according to 
 
 ARTICLE 41 - Mutual Liability
 
-1. Theacts and omissions of the actual carrier and of its servants and agents acting within the scope of their employment shall, in relation to the carriage performed by the actual carrier, be deemed to be also those of the contracting carrier.
+1. The acts and omissions of the actual carrier and of its servants and agents acting within the scope of their employment shall, in relation to the carriage performed by the actual carrier, be deemed to be also those of the contracting carrier.
 
-2. Theacts and omissions of the contracting carrier and of its servants and agents acting within the scope of their employment shall in relation to the carriage performed by the actual carrier, be deemed to be also those of the actual carrier. Nevertheless, no such act or omission shall subject the actual carrier to liability exceeding the amounts referred to in Articles 21, 22, 23 and 24. Any special agreement under which the contracting carrier assumes obligations not imposed by this Convention or any waiver of rights or defences conferred by this Convention or any special declaration of interest in delivery at destination contemplated in Article 22 shall not affect the actual carrier unless agreed to by it.
+2. The acts and omissions of the contracting carrier and of its servants and agents acting within the scope of their employment shall in relation to the carriage performed by the actual carrier, be deemed to be also those of the actual carrier. Nevertheless, no such act or omission shall subject the actual carrier to liability exceeding the amounts referred to in Articles 21, 22, 23 and 24. Any special agreement under which the contracting carrier assumes obligations not imposed by this Convention or any waiver of rights or defences conferred by this Convention or any special declaration of interest in delivery at destination contemplated in Article 22 shall not affect the actual carrier unless agreed to by it.
 
 ARTICLE 42 - Addressee of Complaints and Instructions
 
@@ -1948,7 +1956,7 @@ ARTICLE 48 - Mutual Relations of Contracting and Actual Carriers
 
 Except as provided in Article 45, nothing in this Chapter shall affect the rights and obligations of the carriers between themselves, including any right of recourse or indemnification.
 
-CHAPTER VI - Other Provisions
+### CHAPTER VI - Other Provisions
 
 ARTICLE 49 - Mandatory Application
 
@@ -1966,25 +1974,25 @@ ARTICLE 52 - Definition of Days
 
 The term “days” when used in this Convention means calendar days, not working days.
 
-CHAPTER VII - Final Clauses
+### CHAPTER VII - Final Clauses
 
 ARTICLE 53 - Signature, Ratification and Entry into Force
 
-1. ThisConvention shall be open for signature in Montreal on 28 May, 1999 by States participating in the International Conference on Air Law held at Montreal from 10 to 28 May 1999. After 28 May 1999, the Convention shall be open to all States for signature at the Headquarters of the International Civil Aviation Organization in Montreal until it enters into force in accordance with paragraph 6 of this Article.
+1. This Convention shall be open for signature in Montreal on 28 May, 1999 by States participating in the International Conference on Air Law held at Montreal from 10 to 28 May 1999. After 28 May 1999, the Convention shall be open to all States for signature at the Headquarters of the International Civil Aviation Organization in Montreal until it enters into force in accordance with paragraph 6 of this Article.
 
-2. Thisconvention shall be open for signature by Regional Economic Integration Organizations. For the purpose of this Convention, a “Regional Economic Integration Organization” means any organization which is constituted by sovereign State of a given region which has competence in respect of certain matters governed by this convention and has been duly authorised to sign and to ratify, accept, approve or accede to this Convention. A reference to a “State Party” or “States Parties” in this Convention, otherwise than in paragraph 2 of Article 1, paragraph 1 (b) of Article 3, paragraph (b) of Article 5, Article 23, 33, 46, and paragraph (b) of Article 57, applies equally to a Regional Economic Integration Organization. For the purpose of Article 24, the references to “a majority of the States Parties” and “one‐third of the States Parties” shall not apply to a Regional Economic Integration Organization.
+2. This convention shall be open for signature by Regional Economic Integration Organizations. For the purpose of this Convention, a “Regional Economic Integration Organization” means any organization which is constituted by sovereign State of a given region which has competence in respect of certain matters governed by this convention and has been duly authorised to sign and to ratify, accept, approve or accede to this Convention. A reference to a “State Party” or “States Parties” in this Convention, otherwise than in paragraph 2 of Article 1, paragraph 1 (b) of Article 3, paragraph (b) of Article 5, Article 23, 33, 46, and paragraph (b) of Article 57, applies equally to a Regional Economic Integration Organization. For the purpose of Article 24, the references to “a majority of the States Parties” and “one‐third of the States Parties” shall not apply to a Regional Economic Integration Organization.
 
-3. ThisConvention shall be subject to ratification by States and by Regional Economic Integration Organizations which have signed it.
+3. This Convention shall be subject to ratification by States and by Regional Economic Integration Organizations which have signed it.
 
-4. AnyState or Regional Economic Integration Organization which does not sign this Convention may accept, approve or accede to it at any time.
+4. Any State or Regional Economic Integration Organization which does not sign this Convention may accept, approve or accede to it at any time.
 
-5. Instrumentsof ratification, acceptance, approval or accession shall be deposited with the International Civil Aviation Organization which is hereby designated the Depositary.
+5. Instruments of ratification, acceptance, approval or accession shall be deposited with the International Civil Aviation Organization which is hereby designated the Depositary.
 
-6. Thisconvention shall enter into force on the sixtieth day following the date of deposit of the thirtieth instrument of ratification, acceptance approval or accession with the Depositary between the States which have deposited such instrument. An instrument deposited by a Regional Economic International Organization shall not be counted for the purpose of this paragraph.
+6. This convention shall enter into force on the sixtieth day following the date of deposit of the thirtieth instrument of ratification, acceptance approval or accession with the Depositary between the States which have deposited such instrument. An instrument deposited by a Regional Economic International Organization shall not be counted for the purpose of this paragraph.
 
-7. Forother States and for other Regional Economic Integrations, this Convention shall take effect sixty days following the date of deposit of the instrument of ratification acceptance, approval or accession.
+7. For other States and for other Regional Economic Integrations, this Convention shall take effect sixty days following the date of deposit of the instrument of ratification acceptance, approval or accession.
 
-8. TheDepositary shall promptly notify all signatories and States Parties of‐
+8. The Depositary shall promptly notify all signatories and States Parties of‐
 
 (a) each signature of this Convention and date thereof;
 
@@ -1998,9 +2006,9 @@ ARTICLE 53 - Signature, Ratification and Entry into Force
 
 ARTICLE 54 - Denunciation
 
-1. AnyState Party may denounce this Convention by written notification to the Depositary.
+1. Any State Party may denounce this Convention by written notification to the Depositary.
 
-2. Denunciationshall take effect one hundred and eighty days following the date on which notification is received by the Depositary.
+2. Denunciation shall take effect one hundred and eighty days following the date on which notification is received by the Depositary.
 
 ARTICLE 55 - Relationship with State Parties over Warsaw Convention Instruments
 
@@ -2008,17 +2016,17 @@ This Convention shall prevail over any rules which apply to international carria
 
 (1) Between States Parties to this Convention by virtue of those States commonly being Party to‐
 
-(a) the Conventionfor the Unification of Certain Rules Relating to International Carriage by Air Signed in Warsaw on 12th October, 1929 (hereinafter called “the Warsaw Convention”);
+(a) the Convention for the Unification of Certain Rules Relating to International Carriage by Air Signed in Warsaw on 12th October, 1929 (hereinafter called “the Warsaw Convention”);
 
-(b) the Protocolto Amend the Convention for the Unification of Certain Rules relating to International Carriage by Air signedat Warsaw on 12th October. 1929, done at The Hague on 28 September, 1955
+(b) the Protocol to Amend the Convention for the Unification of Certain Rules relating to International Carriage by Air signed at Warsaw on 12th October. 1929, done at The Hague on 28 September, 1955
 
-(hereinaftercalled The Hague Protocol”);
+(hereinafter called The Hague Protocol”);
 
 (c) the Convention,supplementary to the Warsaw Convention, for the Unification of Certain Rules relating to International Carriage by Air performed by a person other than the Contracting Carrier, signed at Guadalajara on 18th September, 1961 (hereinafter called “the Guadalajara Convention”);
 
-(d) the Protocolto Amend the Convention lot the Unification of Certain Rules Relating to International Carriage by Air signedat Warsaw on 12th October. 1929 as Amended by the Protocol, (done at the Hagueon 28th September, 1955) signed at Guatemala City on 8th March, 1971 (hereinafter called “the Guatemala City Protocol”);
+(d) the Protocol to Amend the Convention lot the Unification of Certain Rules Relating to International Carriage by Air signed at Warsaw on 12th October. 1929 as Amended by the Protocol, (done at the Hagueon 28th September, 1955) signed at Guatemala City on 8th March, 1971 (hereinafter called “the Guatemala City Protocol”);
 
-(e) Additional Protocol Nos. 1 to 3 and Montreal Protocol No. 4 to amend the Warsaw Convention as amended by The Hague Protocol or the Warsaw Convention as amended by both The Hague Protocol and the Guatemala City Protocol signed at Montreal on 25th September, 1975 (hereinaftercalled “the Montreal Protocols”); or
+(e) Additional Protocol Nos. 1 to 3 and Montreal Protocol No. 4 to amend the Warsaw Convention as amended by The Hague Protocol or the Warsaw Convention as amended by both The Hague Protocol and the Guatemala City Protocol signed at Montreal on 25th September, 1975 (hereinafter called “the Montreal Protocols”); or
 
 (2) Within the territory of any single State Party to this Convention by virtue of that State being Party to one or more of the instruments referred to in sub‐paragraphs (a) to (e) above.
 
@@ -2026,9 +2034,9 @@ ARTICLE 56 - States with more than one System of Law
 
 1. Ifa State has two or more territorial units in which different systems of law are applicable in relation to matters dealt with in this Convention, it may at the time of signature, ratification, acceptance, approval or accession declare that this Convention shall extend to all its territorial units or only to one or more of them and may notify this declaration by submitting another declaration at any time.
 
-2. Anysuch declaration shall be notified to the Depositary and shall state expressly the territorial units to which the Convention applies.
+2. Any such declaration shall be notified to the Depositary and shall state expressly the territorial units to which the Convention applies.
 
-3. Inrelation to a State Party which has made such a declaration‐
+3. In relation to a State Party which has made such a declaration‐
 
 (a) reference in Article 23 to “national currency” shall be construed as referring to the currency of the relevant territorial unit of that State; and
 
@@ -2044,53 +2052,55 @@ No reservation may be made to this convention except that a State Party may at a
 
 IN WITNESS WHEREOF the undersigned plenipotentiaries having been duly authorized, have signed this Convention.
 
-DONE at Montreal on the 28th day of May of the year one thousand nine hundred and ninety‐ninein the English, Arabic, Chinese, French, Russian and Spanish languages, all texts being equally authentic.
+DONE at Montreal on the 28th day of May of the year one thousand nine hundred and ninety‐nine in the English, Arabic, Chinese, French, Russian and Spanish languages, all texts being equally authentic.
 
 This Convention shall remain deposited in the archives of the international Civil Aviation Organization and certified topics thereof shall be transmitted by the Depository to all States Parties to this Convention, as well as to all States Parties to the Warsaw Convention, the Hague Protocol, the Guadalajara Convention. The Guatemala City protocol, and the Montreal Protocols.
 
 _____________________________
 
-THIRD SCHEDULE [Section 48 (2).]
+## Third Schedule
 
-Modificationsto the Convention for the Unification of Certain rules relating to International Carriage by Air
+[Section 48 (2).]
 
-CHAPTER 1 - General Provisions
+Modifications to the Convention for the Unification of Certain rules relating to International Carriage by Air
+
+### CHAPTER 1 - General Provisions
 
 ARTICLE 1 - Scope of Application
 
-1. ThisConvention applies to all carriage of persons, baggage or cargo performed by aircraft for reward within Nigeria. It applies equally to gratuitous carriage by aircraft performed by an air transport undertaking.
+1. This Convention applies to all carriage of persons, baggage or cargo performed by aircraft for reward within Nigeria. It applies equally to gratuitous carriage by aircraft performed by an air transport undertaking.
 
-2. Carriageto be performed by several successive carriers is deemed for the purposes of this Convention, to be one undivided carriage if it has been regarded by the panes as a single operation, whether it had been agreed upon under the form of a single contract or of a series of contracts.
+2. Carriage to be performed by several successive carriers is deemed for the purposes of this Convention, to be one undivided carriage if it has been regarded by the panes as a single operation, whether it had been agreed upon under the form of a single contract or of a series of contracts.
 
-3. ThisConvention applies also to carriage asset out in Chapter V, subject to the terms contained therein.
+3. This Convention applies also to carriage asset out in Chapter V, subject to the terms contained therein.
 
 ARTICLE 2 - Carriage Performed by State and Carriage of Postal Items
 
-1. ThisConvention applies to carriage performed by the State or by legally constituted public bodies provided it falls within the conditions laid down in Article 1.
+1. This Convention applies to carriage performed by the State or by legally constituted public bodies provided it falls within the conditions laid down in Article 1.
 
-2. Inthe carriage of postal items, the carriage shall be liable only to the relevant postal administration in accordance with the rules applicable to the relationship between the carriers and the postal administrations.
+2. In the carriage of postal items, the carriage shall be liable only to the relevant postal administration in accordance with the rules applicable to the relationship between the carriers and the postal administrations.
 
-3. Exceptas provided in paragraph 2 of this Article, the provisions of this of Convention shall not apply to the carriage of postal items.
+3. Except as provided in paragraph 2 of this Article, the provisions of this of Convention shall not apply to the carriage of postal items.
 
-CHAPTER II - Documentation and Duties of the Parties relating to the Carriage of Passengers Baggage and Cargo
+### CHAPTER II - Documentation and Duties of the Parties relating to the Carriage of Passengers Baggage and Cargo
 
 ARTICLE 3 - Passengers and Baggage
 
-1. Inrespect of carriage of passengers, an individual or collective document carriage shall be delivered containing an indication of the places of departure and destination.
+1. In respect of carriage of passengers, an individual or collective document carriage shall be delivered containing an indication of the places of departure and destination.
 
-2. Anyother means which preserves the information indicated in paragraph 1 may be substituted for the delivery of the document referred to in that paragraph. If any such other means is used, the carrier shall offer to deliver to the passenger written statement of the information so preserved.
+2. Any other means which preserves the information indicated in paragraph 1 may be substituted for the delivery of the document referred to in that paragraph. If any such other means is used, the carrier shall offer to deliver to the passenger written statement of the information so preserved.
 
-3. Thecarrier shall deliver to the passenger a baggage identification tag for each piece of checked baggage.
+3. The carrier shall deliver to the passenger a baggage identification tag for each piece of checked baggage.
 
-4. Thepassenger shall be given written notice to the effect that where this Convention is applicable it governs and may limit the liability of carriers in respect of death or injury and for destruction or loss of, or damage to, baggage and for delay.
+4. The passenger shall be given written notice to the effect that where this Convention is applicable it governs and may limit the liability of carriers in respect of death or injury and for destruction or loss of, or damage to, baggage and for delay.
 
-5. Non‐compliancewith the provisions of the foregoing paragraphs shall not affect the existence or the validity of the contract of carriage, which shall nonetheless be subject to the rules of this Convention includingthose relating to limitation of liability.
+5. Non‐compliance with the provisions of the foregoing paragraphs shall not affect the existence or the validity of the contract of carriage, which shall nonetheless be subject to the rules of this Convention including those relating to limitation of liability.
 
 ARTICLE 4 - Cargo
 
-1. Inrespect of the carriage of cargo, an air waybill shall be delivered.
+1. In respect of the carriage of cargo, an air waybill shall be delivered.
 
-2. Anyother means which preserves a record of the carriage to be performed may be substituted for the delivery of an air waybill. If such other means are used, the carrier shall, if so requested by the consignor, deliver to the consignor a cargo receipt permitting identification of the consignment and access to the information contained in the record preserved by such other means.
+2. Any other means which preserves a record of the carriage to be performed may be substituted for the delivery of an air waybill. If such other means are used, the carrier shall, if so requested by the consignor, deliver to the consignor a cargo receipt permitting identification of the consignment and access to the information contained in the record preserved by such other means.
 
 ARTICLE 5 - Contents of Air Waybill of Cargo Receipt
 
@@ -2108,9 +2118,9 @@ ARTICLE 7 - Description of Air Waybill
 
 1. Theair waybill shall be made out by the consignor in three original parts.
 
-2. Thefirst part shall be marked “for the carrier”; it shall be signed by the consignor. The second part shall be mark “for the consignee,” it shall be signed by the consignor and by the carrier. The third part shall be signed by the carrier who shall hand it to the consignor after the cargo has been accepted.
+2. The first part shall be marked “for the carrier”; it shall be signed by the consignor. The second part shall be mark “for the consignee,” it shall be signed by the consignor and by the carrier. The third part shall be signed by the carrier who shall hand it to the consignor after the cargo has been accepted.
 
-3. Thesignature of the carrier and that of the consignor may be printed or stamped.
+3. The signature of the carrier and that of the consignor may be printed or stamped.
 
 4. If,at the request of the consignor, the carrier makes out the air waybill, the carrier shall be deemed, subject to proof to the contrary, to have done so on behalf of the consignor.
 
@@ -2122,41 +2132,41 @@ When there is more than one package‐
 
 (b) the consignor has the right to require the carrier to deliver separate cargo receipt when the other means referred to in paragraph 2 of Article 4 are used.
 
-ARTICLE 9 - Non‐compliancewith Documentary Requirements
+ARTICLE 9 - Non‐compliance with Documentary Requirements
 
-Non‐compliancewith the provisions of Articles 4 to 8 shall not affect the existence or the validity of the contract of carriage, which shall nonetheless, be subject to the rules of this Convention including those relating to limitation of liability.
+Non‐compliance with the provisions of Articles 4 to 8 shall not affect the existence or the validity of the contract of carriage, which shall nonetheless, be subject to the rules of this Convention including those relating to limitation of liability.
 
 ARTICLE 10 - Responsibility for Particulars of Documentation
 
-1. Theconsignor is responsible for the correctness of the particulars and statements relating to the cargo inserted by it or on its behalf in the air waybill or furnished by it or on its behalf to the carrier for insertion in the cargo receipt or for insertion in the record preserved by the other means referred to in paragraph 2 of Article 4. The foregoing shall also apply where the person acting on behalf of the consignor is also the agent of the carrier.
+1. The consignor is responsible for the correctness of the particulars and statements relating to the cargo inserted by it or on its behalf in the air waybill or furnished by it or on its behalf to the carrier for insertion in the cargo receipt or for insertion in the record preserved by the other means referred to in paragraph 2 of Article 4. The foregoing shall also apply where the person acting on behalf of the consignor is also the agent of the carrier.
 
-2. Theconsignor shall indemnify the carrier against all damage suffered by it, or by any other person to whom the carrier is liable, by reason of the irregularity, incorrectness or incompleteness of the particulars and statements furnished by the consignor or on its behalf.
+2. The consignor shall indemnify the carrier against all damage suffered by it, or by any other person to whom the carrier is liable, by reason of the irregularity, incorrectness or incompleteness of the particulars and statements furnished by the consignor or on its behalf.
 
-3. Subjectto the provisions of paragraphs 1 and 2 of this Article, the carrier shall indemnify the consignor against all damages suffered by it, or by any other person to whom the consignor is liable by reason of irregularity, incorrectness or incompleteness of the particulars and statements inserted by the carrier on its behalf in the cargo receipt or in the record preserved by the other means referred to in paragraph 2 of Article 4.
+3. Subject to the provisions of paragraphs 1 and 2 of this Article, the carrier shall indemnify the consignor against all damages suffered by it, or by any other person to whom the consignor is liable by reason of irregularity, incorrectness or incompleteness of the particulars and statements inserted by the carrier on its behalf in the cargo receipt or in the record preserved by the other means referred to in paragraph 2 of Article 4.
 
 ARTICLE 11 - Evidentiary Value of Documentation
 
 1. Theair waybill or the cargo receipt is prima facie evidence of the conclusion of the contract, of the acceptance of the cargo and of the conditions of carriage mentioned therein.
 
-2. Anystatements in the air waybill or the cargo receipt relating to the weighs, dimensions and packaging of the cargo, as well as those relating to the number of packages, are primafacie evidence of the facts stated; those relating to the quantity, volume and condition of the cargo do not constitute evidence against the carrier except so far as they both have been, and are stated in the air waybill or the cargo receipt to have been, checked by it in the presence of the consignor, or relate to the apparent condition of the cargo.
+2. Any statements in the air waybill or the cargo receipt relating to the weighs, dimensions and packaging of the cargo, as well as those relating to the number of packages, are prima facie evidence of the facts stated; those relating to the quantity, volume and condition of the cargo do not constitute evidence against the carrier except so far as they both have been, and are stated in the air waybill or the cargo receipt to have been, checked by it in the presence of the consignor, or relate to the apparent condition of the cargo.
 
 ARTICLE 12 - Right of Disposition of Cargo
 
-1. Subjectto its liability to carry out all its obligations under the contract of carriage, the consignor has the right to dispose of the cargo by withdrawing it at the airport of departure or destination, or by stopping it in the course of the journey on any landing, or by calling for it to be delivered at the place of destination or in the course of the journey to a person other than the consignee originally designated, or by requiring it to be returned to the airport of departure. The consignor must not exercise this right of disposition in such a way as to prejudice the carrier or other consignors and must reimburse any expenses occasioned by the exercise of this right.
+1. Subject to its liability to carry out all its obligations under the contract of carriage, the consignor has the right to dispose of the cargo by withdrawing it at the airport of departure or destination, or by stopping it in the course of the journey on any landing, or by calling for it to be delivered at the place of destination or in the course of the journey to a person other than the consignee originally designated, or by requiring it to be returned to the airport of departure. The consignor must not exercise this right of disposition in such a way as to prejudice the carrier or other consignors and must reimburse any expenses occasioned by the exercise of this right.
 
-2. Ifit is impossible to carry out the instructions of the consignor, the carrier must so inform the consignor forthwith.
+2. If it is impossible to carry out the instructions of the consignor, the carrier must so inform the consignor forthwith.
 
-3. Ifthe carrier carries out the instructions of the consignor for the disposition of the cargo without requiring the production of the part of air waybill or the cargo receipt delivered to the latter, the carrier will be liable without prejudice to its right of recovery from the consignor, for any damage which may be caused thereby to any person who is lawfully in possession of that part of air waybill or the cargo receipt.
+3. If the carrier carries out the instructions of the consignor for the disposition of the cargo without requiring the production of the part of air waybill or the cargo receipt delivered to the latter, the carrier will be liable without prejudice to its right of recovery from the consignor, for any damage which may be caused thereby to any person who is lawfully in possession of that part of air waybill or the cargo receipt.
 
-4. Theright conferred on the consignor ceases at the moment when that of the consignee begins in accordance with Article 13. Nevertheless, if the consignee declines to accept the cargo, or cannot be communicated with the consignor resumes its right to disposition.
+4. The right conferred on the consignor ceases at the moment when that of the consignee begins in accordance with Article 13. Nevertheless, if the consignee declines to accept the cargo, or cannot be communicated with the consignor resumes its right to disposition.
 
 ARTICLE 13 - Delivery of the Cargo
 
-1. Exceptwhen the consignor has exercised its right under Article 12, the consignee is entitled, on arrival of the cargo at the place of destination, to require the carrier to deliver the cargo to it, on payment of the charges due on complying with the conditions of carriage.
+1. Except when the consignor has exercised its right under Article 12, the consignee is entitled, on arrival of the cargo at the place of destination, to require the carrier to deliver the cargo to it, on payment of the charges due on complying with the conditions of carriage.
 
-2. Unlessit is otherwise agreed, it is the duty of the carrier to give notice to the consignee as soon as the cargo arrives.
+2. Unless it is otherwise agreed, it is the duty of the carrier to give notice to the consignee as soon as the cargo arrives.
 
-3. Ifthe carrier admits the loss of the cargo, or if the cargo has not arrived at the expiration of two days after the date on which it ought to have arrived, the consignee is entitled to enforce against the carrier the rights which flow from the contract of carriage.
+3. If the carrier admits the loss of the cargo, or if the cargo has not arrived at the expiration of two days after the date on which it ought to have arrived, the consignee is entitled to enforce against the carrier the rights which flow from the contract of carriage.
 
 ARTICLE 14 - Enforcement of the Rights of Consignor and Consignee
 
@@ -2166,23 +2176,23 @@ ARTICLE 15 - Relations of Consignor and Consignee or Mutual Relations of Third P
 
 1. Articles12, 13 and 14 do not affect either the relations of the consignor and the consignee with each other or the mutual relations of third parties whose rights are derived either from the consignor or from the consignee.
 
-2. Theprovisions of Articles 12, 13, and 14 can only be varied by express provisions in the air waybill or the cargo receipt.
+2. The provisions of Articles 12, 13, and 14 can only be varied by express provisions in the air waybill or the cargo receipt.
 
 ARTICLE 16 - Formalities of Customs, Police or Other Public Authorities
 
-1. TheConsignor must furnish such information and such documents as are necessary to meet the formalities of customs, police, and any other public authorities before the cargo can be delivered to the consignee. The consignor is liable to the carrier for any damage occasioned by the absence, insufficiency or irregularity of any such information or documents, unless the damage is due to the fault of the carrier, its servants or agents.
+1. The Consignor must furnish such information and such documents as are necessary to meet the formalities of customs, police, and any other public authorities before the cargo can be delivered to the consignee. The consignor is liable to the carrier for any damage occasioned by the absence, insufficiency or irregularity of any such information or documents, unless the damage is due to the fault of the carrier, its servants or agents.
 
-2. Thecarrier is under no obligation to enquire into the correctness or sufficiency of such information or documents.
+2. The carrier is under no obligation to enquire into the correctness or sufficiency of such information or documents.
 
-CHAPTER III - Liability of the Carrier and Extension Compensation for Damage
+### CHAPTER III - Liability of the Carrier and Extension Compensation for Damage
 
 ARTICLE 17 - Death and Injury of Passengers
 
-Damageto Baggage
+Damage to Baggage
 
-1. Thecarrier is liable for damage sustained in case of death or bodily injury of a passenger upon condition only that the accident which caused the death or injury took place on board the aircraft or in the course of any of the operations of embarking, disembarking. The carrier is liable for damage sustained in case of destruction or loss of, (damage to checked baggage upon condition only that the event which caused the destruction, or loss or damage took place on board the aircraft or during any period within which the checked baggage was in the charge of the carrier. However, the carrier is not liable if and to the extent that the damage resulted from the inherent defect quality or vice of the baggage. In the case of unchecked baggage, including personal items, the carrier is liable if the damage resulted from its fault or that of its servants or agents. If the carrier admits the loss of the checked baggage, or if the checked baggage has not arrived at the expiration of seven day (after the date on which it ought to have arrived, the passenger is entitled to enforce against the carrier the rights which flow from the contract of carriage. Unless otherwise specified, in this Convention the term “baggage” means both checked baggage and unchecked baggage.
+1. The carrier is liable for damage sustained in case of death or bodily injury of a passenger upon condition only that the accident which caused the death or injury took place on board the aircraft or in the course of any of the operations of embarking, disembarking. The carrier is liable for damage sustained in case of destruction or loss of, (damage to checked baggage upon condition only that the event which caused the destruction, or loss or damage took place on board the aircraft or during any period within which the checked baggage was in the charge of the carrier. However, the carrier is not liable if and to the extent that the damage resulted from the inherent defect quality or vice of the baggage. In the case of unchecked baggage, including personal items, the carrier is liable if the damage resulted from its fault or that of its servants or agents. If the carrier admits the loss of the checked baggage, or if the checked baggage has not arrived at the expiration of seven day (after the date on which it ought to have arrived, the passenger is entitled to enforce against the carrier the rights which flow from the contract of carriage. Unless otherwise specified, in this Convention the term “baggage” means both checked baggage and unchecked baggage.
 
-ARTICLE 18 -  Damage of Cargo
+ARTICLE 18 - Damage of Cargo
 
 The carrier is liable for damage sustained in the event of the destruction or loss of, or damage to, cargo upon condition only that the event which caused the damage so sustained took place during the carriage by air.
 
@@ -2208,17 +2218,17 @@ The carrier shall not be liable for damages arising under paragraph 1 of Article
 
 ARTICLE 22 - Limits of Liability in relation to Delay, Baggage and Cargo
 
-1. Inthe case of damage caused by delay as specified in Article 19 in the carriage of persons, the liability of the carrier for each passenger is limited to 4150 United States Dollars.
+1. In the case of damage caused by delay as specified in Article 19 in the carriage of persons, the liability of the carrier for each passenger is limited to 4150 United States Dollars.
 
-2. Inthe carriage of baggage, the liability of the carrier in the case of destruction, loss, damage, or delay is limited to 1000 United Slates Dollars for each passenger unless the passenger has made, at the time when the checked baggage was handed over to the carrier, a special declaration of interest in delivery at destination and has paid a supplementary sum if the case so requires. In that case the carrier will be liable to pay a sum not exceeding the declared sum, unless it proves that the sum is greater than the passenger’s actual interest in delivery at destination.
+2. In the carriage of baggage, the liability of the carrier in the case of destruction, loss, damage, or delay is limited to 1000 United Slates Dollars for each passenger unless the passenger has made, at the time when the checked baggage was handed over to the carrier, a special declaration of interest in delivery at destination and has paid a supplementary sum if the case so requires. In that case the carrier will be liable to pay a sum not exceeding the declared sum, unless it proves that the sum is greater than the passenger’s actual interest in delivery at destination.
 
-3. Inthe carriage of cargo, the liability of the carrier in the case of destruction damage or delay is limited to a sum of 20 United States Dollars per kilogram, unless the consignor has made, at the time when the package was handed over to the car special declaration of interest in delivery at a destination and has paid a supplementary sum if the case so requires. In that case the carrier will be liable to pay a sum exceeding the declared sum, unless it proves that the sum is greater than the consignor’s actual interest in delivery at destination.
+3. In the carriage of cargo, the liability of the carrier in the case of destruction damage or delay is limited to a sum of 20 United States Dollars per kilogram, unless the consignor has made, at the time when the package was handed over to the car special declaration of interest in delivery at a destination and has paid a supplementary sum if the case so requires. In that case the carrier will be liable to pay a sum exceeding the declared sum, unless it proves that the sum is greater than the consignor’s actual interest in delivery at destination.
 
-4. Inthe case of destruction, loss, damage or delay of part of the cargo, or any object contained therein, the weight to be taken into consideration in determining amount to which the carrier’s liability is limited shall be only the total weight o package or packages concerned, Nevertheless, when the destruction. Loss, damage part of the cargo, or of an object contained therein, affects the value of other pack covered by the same air waybill, or the same receipt or, if they were not issued, by same record preserved by the other means referred twin paragraph 2 of Article 4 total weight of such package or packages shall also be taken into consideration determining the limit of liability.
+4. In the case of destruction, loss, damage or delay of part of the cargo, or any object contained therein, the weight to be taken into consideration in determining amount to which the carrier’s liability is limited shall be only the total weight o package or packages concerned, Nevertheless, when the destruction. Loss, damage part of the cargo, or of an object contained therein, affects the value of other pack covered by the same air waybill, or the same receipt or, if they were not issued, by same record preserved by the other means referred twin paragraph 2 of Article 4 total weight of such package or packages shall also be taken into consideration determining the limit of liability.
 
-5. Theforegoing provisions of paragraph 1 and 2 of this Article shall not apply it is proved that the damage resulted from an act or omission of the carrier, its servants or agents, done with intent to cause damage or recklessly and with knowledge damage would probably result; provided that, in the case of such act or omission servant or agent, it is also proved that such servant or agent was acting within scope of its employment.
+5. The foregoing provisions of paragraph 1 and 2 of this Article shall not apply it is proved that the damage resulted from an act or omission of the carrier, its servants or agents, done with intent to cause damage or recklessly and with knowledge damage would probably result; provided that, in the case of such act or omission servant or agent, it is also proved that such servant or agent was acting within scope of its employment.
 
-6. Thelimits prescribed in Article 21 and in this Article shall not prevent the court from awarding, in accordance with its own rules of procedure in addition, the whole part of the court costs and of the other expenses of the litigation incurred by Plaintiff, including interest The foregoing provision shall not apply if the amount of damages awarded, including court costs and other expenses of the litigation, does not exceed the sum which the carrier has offered in writing to the plaintiff within a period of six months from the date of the occurrence causing the damage, or before the commencement of the action if that is later.
+6. The limits prescribed in Article 21 and in this Article shall not prevent the court from awarding, in accordance with its own rules of procedure in addition, the whole part of the court costs and of the other expenses of the litigation incurred by Plaintiff, including interest The foregoing provision shall not apply if the amount of damages awarded, including court costs and other expenses of the litigation, does not exceed the sum which the carrier has offered in writing to the plaintiff within a period of six months from the date of the occurrence causing the damage, or before the commencement of the action if that is later.
 
 ARTICLE 23 - Conversion of Monetary Units
 
@@ -2250,17 +2260,17 @@ In the carriage of passengers, baggage and cargo, any action for damages, howeve
 
 ARTICLE 30 - Servants, Agents ‐ Aggregation of Claims
 
-1. Ifan action is brought against a servant or agent of the carrier arising out of damage to which the Convention relates, such servant or agent, if they prove that they acted within the scope of their employment shall be entitled to avail themselves of the conditions and limits of liability which the carrier itself is entitled to invoke under this Convention.
+1. If an action is brought against a servant or agent of the carrier arising out of damage to which the Convention relates, such servant or agent, if they prove that they acted within the scope of their employment shall be entitled to avail themselves of the conditions and limits of liability which the carrier itself is entitled to invoke under this Convention.
 
-2. Theaggregate of the amounts recoverable from the carrier, its servants and agents, in that case, shall not exceed the said limits.
+2. The aggregate of the amounts recoverable from the carrier, its servants and agents, in that case, shall not exceed the said limits.
 
-3. Savein respect of the carriage of cargo the provisions of paragraphs 1 and 2 of this Article shall not apply if it is proved that the damage resulted from an act or omission of the servant or agent done with intent to cause damage or recklessly and with knowledge that damage would probably result.
+3. Save in respect of the carriage of cargo the provisions of paragraphs 1 and 2 of this Article shall not apply if it is proved that the damage resulted from an act or omission of the servant or agent done with intent to cause damage or recklessly and with knowledge that damage would probably result.
 
 ARTICLE 31 - Timely Notice of Complaints
 
-1. Receiptby the person entitled to delivery of checked baggage or cargo without complaint is prima facie evidence that the same has been delivered in good condition and in accordance with the document of carriage or with the record preserved by the other means referred to in paragraph 2 of Article 3 and paragraph 2 of Article 4.
+1. Receipt by the person entitled to delivery of checked baggage or cargo without complaint is prima facie evidence that the same has been delivered in good condition and in accordance with the document of carriage or with the record preserved by the other means referred to in paragraph 2 of Article 3 and paragraph 2 of Article 4.
 
-2. Inthe case of damage, the person entitled to delivery must complain to the carrier forthwith after the discovery of the damage, and, at the latest, within two days from the date of receipt in the case of checked baggage and seven days from the date of receipt in the case of cargo. In the case of delay, the complaint must be made at the latest within fourteen days from the date on which the baggage or cargo have been placed at his or her disposal.
+2. In the case of damage, the person entitled to delivery must complain to the carrier forthwith after the discovery of the damage, and, at the latest, within two days from the date of receipt in the case of checked baggage and seven days from the date of receipt in the case of cargo. In the case of delay, the complaint must be made at the latest within fourteen days from the date on which the baggage or cargo have been placed at his or her disposal.
 
 Every complaint must be made in writing and given or dispatched within times aforesaid. If no complaint is made within the times aforesaid, no action shall lie against the carrier, save in the case of fraud on its part.
 
@@ -2270,25 +2280,25 @@ In the case of the death of the person liable, an action for damages lies in acc
 
 ARTICLE 33 - Jurisdiction
 
-1. Anaction for damages must be brought, at the option of the Plaintiff, in the territory of one of the States Parties, either before the court of the domicile of the carrier or of its principal place of business or where it has a place of business through whit the contract has been made or before the court at the place of destination.
+1. An action for damages must be brought, at the option of the Plaintiff, in the territory of one of the States Parties, either before the court of the domicile of the carrier or of its principal place of business or where it has a place of business through whit the contract has been made or before the court at the place of destination.
 
-2. Inrespect of damage resulting from the death or injury of a passenger, an action may be brought before one of the courts mentioned in paragraph I of this Article, Air in the territory of a State Party in which of the time of the accident the passenger is his or her principal and permanent residence and to or from which the carrier operates services forth Carriage of passengers by air, either on its own aircraft, or on another carrier’s aircraft pursuant to a commercial agreement, and in which that carrier conducts its business of carriage of passengers by air from premises leased or owned by the carrier itself or by another carrier with which it has a commercial agreement.
+2. In respect of damage resulting from the death or injury of a passenger, an action may be brought before one of the courts mentioned in paragraph I of this Article, Air in the territory of a State Party in which of the time of the accident the passenger is his or her principal and permanent residence and to or from which the carrier operates services forth Carriage of passengers by air, either on its own aircraft, or on another carrier’s aircraft pursuant to a commercial agreement, and in which that carrier conducts its business of carriage of passengers by air from premises leased or owned by the carrier itself or by another carrier with which it has a commercial agreement.
 
-3. Forthe purpose of paragraph 2‐
+3. For the purpose of paragraph 2‐
 
-(a) “commercialagreement” means an agreement, other than an agency agreement, made between carriers and relating to the provision of their joint services for carriage of passengers by air;
+(a) “commercial agreement” means an agreement, other than an agency agreement, made between carriers and relating to the provision of their joint services for carriage of passengers by air;
 
 (b) “principal and permanent residence” means the one fixed and permanent abode of the passenger at the time of the accident. The nationality of the passenger shall not be the determining factor in this regard.
 
-4. Questionsof procedure shall be governed by the law of the court seized of the case.
+4. Questions of procedure shall be governed by the law of the court seized of the case.
 
 ARTICLE 34 - Arbitration
 
-1. Subjectto the provisions of this Article the parties to the contract of carriage for cargo may stipulate that any dispute relating to the liability of the carrier under the Convention shall be settled by arbitration. Such agreement shall be in writing.
+1. Subject to the provisions of this Article the parties to the contract of carriage for cargo may stipulate that any dispute relating to the liability of the carrier under the Convention shall be settled by arbitration. Such agreement shall be in writing.
 
-2. Thearbitrator or arbitration tribunal shall apply the provisions of this Convention.
+2. The arbitrator or arbitration tribunal shall apply the provisions of this Convention.
 
-3. Theprovisions of paragraph 2 of this Article shall be deemed to be part of every arbitration clause or agreement, and any term of such clause or agreement which is inconsistent therewith shall be null and void.
+3. The provisions of paragraph 2 of this Article shall be deemed to be part of every arbitration clause or agreement, and any term of such clause or agreement which is inconsistent therewith shall be null and void.
 
 ARTICLE 35 - Limitation of Actions
 
@@ -2296,25 +2306,25 @@ The right to damages shall be extinguished if an action is not brought within pe
 
 ARTICLE 36 - Successive Carriage
 
-1. Inthe case of carriage to be performed by various successive carriers and falling within the definition set out in paragraph 3 of Article 1, each carrier which accepts passengers, baggage or cargo is subject to the rules set out in this Convention and is deemed to be one of the parties to the contract of carriage in so far as the contract deals with that part of the carriage which is performed under its supervision.
+1. In the case of carriage to be performed by various successive carriers and falling within the definition set out in paragraph 3 of Article 1, each carrier which accepts passengers, baggage or cargo is subject to the rules set out in this Convention and is deemed to be one of the parties to the contract of carriage in so far as the contract deals with that part of the carriage which is performed under its supervision.
 
-2. Inthe case of carriage of this nature, the passenger or any person entitled to compensation in respect of him or her can take action only against the carrier which performed the carriage during which the accident or the delay occurred, save in the case where, by express agreement, the first carrier has assumed liability for the whole journey.
+2. In the case of carriage of this nature, the passenger or any person entitled to compensation in respect of him or her can take action only against the carrier which performed the carriage during which the accident or the delay occurred, save in the case where, by express agreement, the first carrier has assumed liability for the whole journey.
 
-3. Asregards baggage or cargo, the passenger or consignor will have a right of action against the first carrier, and the passenger or consignee who is entitled to delivery will have a right of action against the last carrier, and further, each may take action against the carrier which performed the carriage during which the destruction, loss, damage or delay took place. These carriers will be jointly and severally liable to the passengers or to the consignor or consignee.
+3. As regards baggage or cargo, the passenger or consignor will have a right of action against the first carrier, and the passenger or consignee who is entitled to delivery will have a right of action against the last carrier, and further, each may take action against the carrier which performed the carriage during which the destruction, loss, damage or delay took place. These carriers will be jointly and severally liable to the passengers or to the consignor or consignee.
 
 ARTICLE 37 - Right to Resources against Third Parties
 
 Nothing in this Convention shall prejudice the question whether a person liable for damage in accordance with its provisions has a right of resources against any other person.
 
-CHAPTER IV
+### CHAPTER IV
 
 ARTICLE 38 - Combined Carriage
 
-1. Inthe case of combined carriage performed partly by air and partly by other mode of carriage, the provisions of this Convention shall subject to paragraph 4 of Article 18, apply only to the carriage by air provided that the carriage by air within the terms of Article 1.
+1. In the case of combined carriage performed partly by air and partly by other mode of carriage, the provisions of this Convention shall subject to paragraph 4 of Article 18, apply only to the carriage by air provided that the carriage by air within the terms of Article 1.
 
-2. Nothingin this convention shall prevent the parties in the case of combined carriage from inserting in the documents of air carriage conditions relating to other modes of carriage, provided that the provisions of this convention are observed as regards the carriage by air.
+2. Nothing in this convention shall prevent the parties in the case of combined carriage from inserting in the documents of air carriage conditions relating to other modes of carriage, provided that the provisions of this convention are observed as regards the carriage by air.
 
-CHAPTER V - Carriage by Air Performed by a Person other than the Contracting Carrier
+### CHAPTER V - Carriage by Air Performed by a Person other than the Contracting Carrier
 
 ARTICLE 39 - Contracting Carrier ‐ Actual Carrier
 
@@ -2328,11 +2338,11 @@ If an actual carrier performs the whole or part of carriage which, according to 
 
 ARTICLE 41 - Mutual Liability
 
-1. Theacts and omissions of the actual carrier and of its servants and agents acting within the scope of their employment shall, in relation to the carriage performed by the actual carrier, be deemed to be also
+1. The acts and omissions of the actual carrier and of its servants and agents acting within the scope of their employment shall, in relation to the carriage performed by the actual carrier, be deemed to be also
 
 those of the contracting carrier.
 
-2. Theacts and omissions of the contracting carrier and of its servants and agents acting within the scope of their employment shall in relation the carriage performed by the actual carrier, be deemed to be also those of the actual carrier. Nevertheless, no such act or omission shall subject the actual carrier to liability exceeding the amounts referred to in Articles 21, 22, 23 and 24. Any special agreement under which the contracting carrier assumes obligations not imposed by this convention or any waiver of rights or defences conferred by this Convention or any special declaration of interest in delivery at destination contemplated in Article 22 shall not affect the actual carrier unless agreed to by it.
+2. The acts and omissions of the contracting carrier and of its servants and agents acting within the scope of their employment shall in relation the carriage performed by the actual carrier, be deemed to be also those of the actual carrier. Nevertheless, no such act or omission shall subject the actual carrier to liability exceeding the amounts referred to in Articles 21, 22, 23 and 24. Any special agreement under which the contracting carrier assumes obligations not imposed by this convention or any waiver of rights or defences conferred by this Convention or any special declaration of interest in delivery at destination contemplated in Article 22 shall not affect the actual carrier unless agreed to by it.
 
 ARTICLE 42 - Addressee of Complaints and Instruments
 
@@ -2358,7 +2368,7 @@ ARTICLE 47 - Mutual Relations of Contracting and Actual Carrier
 
 Except as provided in Article 45, nothing in this Chapter shall affect the rights and obligations of the carriers between themselves, including any right of recourse or indemnification.
 
-CHAPTER VI - Other Provisions
+### CHAPTER VI - Other Provisions
 
 ARTICLE 48 - Mandatory Application
 
@@ -2374,7 +2384,7 @@ The expression “days” when used in this Convention means working days, not c
 
 FOURTH SCHEDULE - [Section 73(1).]
 
-GenevaConvention on International Recognition of Rights in Aircraft, 1948
+Geneva Convention on International Recognition of Rights in Aircraft, 1948
 
 Signed at Geneva, on 19 June, 1948
 
@@ -2386,7 +2396,7 @@ THE UNDERSIGNED, duly authorised, have agreed, on behalf of their respective Gov
 
 ARTICLE 1
 
-1. TheContracting States undertake to recognise‐
+1. The Contracting States undertake to recognise‐
 
 (a) rights of property in aircraft;
 
@@ -2402,41 +2412,41 @@ Provided that such rights‐
 
 (ii) are regularly recorded in a public record of the Contracting State in which the aircraft is registered as to nationality. The regularity of successive recordings in different Contracting States shall be determined in accordance with the law of the state where the aircraft was registered as to nationality at the time of each recording.
 
-2. Nothingin this Convention shall prevent the recognition of any rights in aircraft under the law of any Contracting State; but Contracting States shall not admit or recognise any right as taking priority over the rights mentioned in paragraph 1 of this Article.
+2. Nothing in this Convention shall prevent the recognition of any rights in aircraft under the law of any Contracting State; but Contracting States shall not admit or recognise any right as taking priority over the rights mentioned in paragraph 1 of this Article.
 
 ARTICLE II
 
-1. Allrecordings relating to a given aircraft must appear in the same record.
+1. All recordings relating to a given aircraft must appear in the same record.
 
-2. Exceptas otherwise provided in this Convention, the effects of the recording of any right mentioned in Article 1, paragraph 1, with regard to third parties shall be determined according to the law of the Contracting State where it is recorded.
+2. Except as otherwise provided in this Convention, the effects of the recording of any right mentioned in Article 1, paragraph 1, with regard to third parties shall be determined according to the law of the Contracting State where it is recorded.
 
 3. A Contracting State may prohibit the recording of any right which cannot validly be constituted according to its national law.
 
 ARTICLE III
 
-1. Theaddress of the authority responsible for maintaining the record must be shown on every aircraft’s certificate of registration as to nationality.
+1. The address of the authority responsible for maintaining the record must be shown on every aircraft’s certificate of registration as to nationality.
 
-2. Anyperson shall be entitled to receive from the authority duly certified copies or extracts of the particulars recorded. Such copies or extracts shall constitute prime facie evidence of the contents of the record.
+2. Any person shall be entitled to receive from the authority duly certified copies or extracts of the particulars recorded. Such copies or extracts shall constitute prime facie evidence of the contents of the record.
 
-3. Ifthe law of a Contracting State provides that the filing of a document for recording shall have the same effect as the recording, it shall have the same effect for the purposes of this Convention. In that case, adequate provision shall be made to ensure that such document is open to the public.
+3. If the law of a Contracting State provides that the filing of a document for recording shall have the same effect as the recording, it shall have the same effect for the purposes of this Convention. In that case, adequate provision shall be made to ensure that such document is open to the public.
 
-4. Reasonablecharges may be made for services performed by the authority maintaining the record.
+4. Reasonable charges may be made for services performed by the authority maintaining the record.
 
 ARTICLE IV
 
-1. Inthe event that any claims in respect of compensation due for salvage of the aircraft, or extraordinary expenses indispensable for the preservation of the aircraft, give rise, under the law of the Contracting State where the operations of salvage or preservation were terminated, to a right conferring a charge against the aircraft, such right shall be recognised by Contracting States and shall take priority over all other rights in the aircraft.
+1. In the event that any claims in respect of compensation due for salvage of the aircraft, or extraordinary expenses indispensable for the preservation of the aircraft, give rise, under the law of the Contracting State where the operations of salvage or preservation were terminated, to a right conferring a charge against the aircraft, such right shall be recognised by Contracting States and shall take priority over all other rights in the aircraft.
 
-2. Therights enumerated in paragraph 1 shall be satisfied in the inverse order of the dates of the incidents in connection with which they have arisen.
+2. The rights enumerated in paragraph 1 shall be satisfied in the inverse order of the dates of the incidents in connection with which they have arisen.
 
-3. Anyof the said rights may, within three months from the date of the termination of the salvage or preservation operations, be noted on the record.
+3. Any of the said rights may, within three months from the date of the termination of the salvage or preservation operations, be noted on the record.
 
-4. Thesaid rights shall not be recognised in other Contracting States after expiration of the three months mentioned in paragraph 3 unless, within this period,
+4. The said rights shall not be recognised in other Contracting States after expiration of the three months mentioned in paragraph 3 unless, within this period,
 
 (a) the right has been noted on the record in conformity with paragraph 3, and
 
 (b) the amount has been agreed upon or judicial action on the right has been commenced. As far as judicial action is concerned, the law of the forum shall determine the contingencies upon which the three months period may be interrupted or suspended.
 
-5. ThisArticle shall apply notwithstanding the provisions of Article 1, paragraph 2.
+5. This Article shall apply notwithstanding the provisions of Article 1, paragraph 2.
 
 ARTICLE V
 
@@ -2448,25 +2458,25 @@ In case of attachment or sale of an aircraft in execution, or of any right there
 
 ARTICLE VII
 
-1. Theproceedings of a sale of an aircraft in execution shall be determined by the law of the Contracting State where the sale takes place.
+1. The proceedings of a sale of an aircraft in execution shall be determined by the law of the Contracting State where the sale takes place.
 
-2. Thefollowing provisions shall however be observed‐
+2. The following provisions shall however be observed‐
 
 (a) The date and place of the sale shall be fixed at least six weeks in advance
 
 (b) The executing creditor shall supply to the Court or other competent authority a certified extract of the recordings concerning the aircraft. He shall give public notice of sale at the place where the aircraft is registered as to nationality in accordance with the law there applicable, at least one month before the day fixed and shall concurrently notify by registered letter, if possible by air mail, the recorded owner and the holders of recorded rights in the aircraft and of rights noted on record under Article IV, paragraph 3, according to their addresses as shown an record.
 
-3. Theconsequences of failure to observe the requirements of paragraph 2 shall be as provided by the law of the Contracting State where the sale takes place. However any sale taking place in contravention of the requirements of that paragraph may be annulled upon demand made within six months from the date of the sale by any person suffering damage as the result of such contravention.
+3. The consequences of failure to observe the requirements of paragraph 2 shall be as provided by the law of the Contracting State where the sale takes place. However any sale taking place in contravention of the requirements of that paragraph may be annulled upon demand made within six months from the date of the sale by any person suffering damage as the result of such contravention.
 
-4. Nosale in execution can be effected unless all rights having priority over to claim of the executing creditor in accordance with this Convention which are established before the competent authority are covered by the proceeds of sale or assumed by the purchaser.
+4. No sale in execution can be effected unless all rights having priority over to claim of the executing creditor in accordance with this Convention which are established before the competent authority are covered by the proceeds of sale or assumed by the purchaser.
 
-5. Wheninjury or damage is caused to persons or property on the surface of the Contracting State where the execution sale takes place, by any aircraft subject to any right referred to in Article 1, held as security for an indebtedness, unless adequate and effective insurance by a State or an insurance undertaking in any State has been provided by or on behalf of the operator to cover such injury or damage, the national law of such Contracting State may provide in case of the seizure of such aircraft or any other aircraft owned by the same person and encumbered with any similar right held by the same creditor
+5. When injury or damage is caused to persons or property on the surface of the Contracting State where the execution sale takes place, by any aircraft subject to any right referred to in Article 1, held as security for an indebtedness, unless adequate and effective insurance by a State or an insurance undertaking in any State has been provided by or on behalf of the operator to cover such injury or damage, the national law of such Contracting State may provide in case of the seizure of such aircraft or any other aircraft owned by the same person and encumbered with any similar right held by the same creditor
 
 (a) that the provisions of paragraph 4 above shall have no effect with regard to the person suffering such injury or damage or his representative if he is an executing creditor;
 
 (b) that any right referred to in Article 1 held as security for an indebtedness encumbering the aircraft may not be set up against any person suffering such injury or damage or his representatives in excess of an amount equal to 80% of the sale price. In the absence of other limit established by the law of the Contracting State where the execution sale takes place, the insurance shall be considered adequate within the meaning of present paragraph if the amount of the insurance corresponds to the value when new of the aircraft seized in execution.
 
-6. Costslegally chargeable under the law of the Contracting State where the sale takes place, which are incurred in the common interest of creditors in the course of execution proceedings leading to sale, shall be paid out of the proceeds of sale before any claims, including those given preference by Article IV.
+6. Costs legally chargeable under the law of the Contracting State where the sale takes place, which are incurred in the common interest of creditors in the course of execution proceedings leading to sale, shall be paid out of the proceeds of sale before any claims, including those given preference by Article IV.
 
 ARTICLE VIII
 
@@ -2482,15 +2492,15 @@ ARTICLE X
 
 2. A statement indicating the character and the approximate number of such spare parts shall be annexed to or included in the recorded document. Such parts may be replaced by similar parts without affecting the right of the creditor.
 
-3. Theprovisions of Article VII, paragraphs 1 and 4, and of Article VIII shall apply to the sale of spare parts in execution. However, where the executing creditor is an unsecured creditor, paragraph 4 of Article VII in its application to such a sale shall be construed so as to permit the sale to take place if a bid is received in an amount not less than two‐thirds of the value of the spare parts as determined by experts appointed by the authority responsible for the sale. Further in the distribution of the proceeds of sale, the competent authority may, in order to provide for the claim of the executing creditor, limit the amount payable to holders of prior rights to two thirds of such proceeds of sale after payment of the costs referred to in Article VII, paragraph 6.
+3. The provisions of Article VII, paragraphs 1 and 4, and of Article VIII shall apply to the sale of spare parts in execution. However, where the executing creditor is an unsecured creditor, paragraph 4 of Article VII in its application to such a sale shall be construed so as to permit the sale to take place if a bid is received in an amount not less than two‐thirds of the value of the spare parts as determined by experts appointed by the authority responsible for the sale. Further in the distribution of the proceeds of sale, the competent authority may, in order to provide for the claim of the executing creditor, limit the amount payable to holders of prior rights to two thirds of such proceeds of sale after payment of the costs referred to in Article VII, paragraph 6.
 
-4. Forthe purpose of this Article, the term “spareparts” means part of aircraft, engines, propellers, radio apparatus, instruments, appliances, furnishings, parts of any of the foregoing, and generally any other articles of whatever description maintained for installation in aircraft in substitution for parts or articles removed.
+4. For the purpose of this Article, the term “spare parts” means part of aircraft, engines, propellers, radio apparatus, instruments, appliances, furnishings, parts of any of the foregoing, and generally any other articles of whatever description maintained for installation in aircraft in substitution for parts or articles removed.
 
 ARTICLE XI
 
-1. Theprovisions of this Convention shall in each Contracting State apply to all aircraft registered as to nationality in another Contracting State.
+1. The provisions of this Convention shall in each Contracting State apply to all aircraft registered as to nationality in another Contracting State.
 
-2. Eachcontracting State shall also apply to aircraft registered as to nationality ‐
+2. Each contracting State shall also apply to aircraft registered as to nationality ‐
 
 (a) the provisions of Articles II, III, IX and;
 
@@ -2532,15 +2542,15 @@ The instruments of ratification shall be deposited in the archives of the Intern
 
 ARTICLE XX
 
-1. Assoon as two of the signatory States have deposited their instruments of ratification of this Convention, it shall come into force between them on the ninetieth day after the date of the deposit of the second instrument of ratification. It shall come into force, for each State which deposits its instrument of ratification after that date, on the ninetieth day after the deposit of its instrument of ratification.
+1. As soon as two of the signatory States have deposited their instruments of ratification of this Convention, it shall come into force between them on the ninetieth day after the date of the deposit of the second instrument of ratification. It shall come into force, for each State which deposits its instrument of ratification after that date, on the ninetieth day after the deposit of its instrument of ratification.
 
-2. TheInternational Civil Aviation Organization shall give notice to each signatory State of the date on which this Convention comes into force.
+2. The International Civil Aviation Organization shall give notice to each signatory State of the date on which this Convention comes into force.
 
-3. Assoon as this Convention comes into force, it shall be registered with the United Nations by the Secretary General of the International Civil Aviation Organization.
+3. As soon as this Convention comes into force, it shall be registered with the United Nations by the Secretary General of the International Civil Aviation Organization.
 
 ARTICLE XXI
 
-1. ThisConvention shall, after it has come into force, be open for adherence by non‐signatory States.
+1. This Convention shall, after it has come into force, be open for adherence by non‐signatory States.
 
 2. Adherenceshall be effected by the deposit of an instrument of adherence in the archives of the International Civil Aviation Organization, which shall give notice of the date of the deposit to each signatory and adhering State.
 
@@ -2548,31 +2558,31 @@ ARTICLE XXI
 
 ARTICLE XXII
 
-1. AnyContracting State may denounce this Convention by notification of denunciation to the International Civil Aviation Organization, which shall give notice of the receipt of such notification to each signatory and adhering State.
+1. Any Contracting State may denounce this Convention by notification of denunciation to the International Civil Aviation Organization, which shall give notice of the receipt of such notification to each signatory and adhering State.
 
-2. Denunciationshall take effect six months after the date of receipt by the International Civil Aviation Organization of the notification of denunciation.
+2. Denunciation shall take effect six months after the date of receipt by the International Civil Aviation Organization of the notification of denunciation.
 
 ARTICLE XXIII
 
-1. AnyState may at the time of deposit of its instrument of ratification or adherence, declare that its acceptance of this Convention does not apply to any one or more of the territories for the foreign relations of which such State is responsible.
+1. Any State may at the time of deposit of its instrument of ratification or adherence, declare that its acceptance of this Convention does not apply to any one or more of the territories for the foreign relations of which such State is responsible.
 
-2. TheInternational Civil Aviation Organization shall give notice of any such declaration to each signatory and adhering State.
+2. The International Civil Aviation Organization shall give notice of any such declaration to each signatory and adhering State.
 
-3. Withthe exception of territories in respect of which a declaration has been made in accordance with paragraph I of this Article, this Convention shall apply to all territories for the foreign relations of which a Contracting State is responsible.
+3. With the exception of territories in respect of which a declaration has been made in accordance with paragraph I of this Article, this Convention shall apply to all territories for the foreign relations of which a Contracting State is responsible.
 
-4. AnyState may adhere to this Convention separately on behalf of all or any of the territories regarding which it has made a declaration in accordance with paragraph 1 of this Article and the provisions of paragraphs 2 and 3 of Article XXI shall apply to such adherence.
+4. Any State may adhere to this Convention separately on behalf of all or any of the territories regarding which it has made a declaration in accordance with paragraph 1 of this Article and the provisions of paragraphs 2 and 3 of Article XXI shall apply to such adherence.
 
-5. AnyContracting State may denounce this Convention, in accordance with the provisions of Article XXII, separately for all or any of the territories for the foreign relations of which such State is responsible.
+5. Any Contracting State may denounce this Convention, in accordance with the provisions of Article XXII, separately for all or any of the territories for the foreign relations of which such State is responsible.
 
 IN WITNESS WHEREOF the undersigned plenipotentiaries having been duly authorized, have signed this Convention.
 
-DONE at Geneva, on the nineteenth day of the month of June of the year one thousand nine hundred and forty‐eightin the English, French and Spanish languages, each text being of equal authenticity.
+DONE at Geneva, on the nineteenth day of the month of June of the year one thousand nine hundred and forty‐eight in the English, French and Spanish languages, each text being of equal authenticity.
 
 This Convention shall be deposited in the archives of the International Civil Aviation Organization where, in accordance with Article XVIII, it shall remain open for signature.
 
 ________________________
 
-FIFTH SCHEDULE -  [Section 73 (2)]
+FIFTH SCHEDULE - [Section 73 (2)]
 
 A ‐ Convention on International Interests in Mobile Equipment
 
@@ -2580,7 +2590,7 @@ THE STATES PARTIES TO THIS CONVENTION.
 
 AWARE of the need to acquire and use mobile equipment of high value or particular economic significance and to facilitate the financing of the acquisition and use of such equipment in an efficient manner;
 
-RECOGNISING the advantage of asset‐ based financing and leasing for this purpose and desiring to facilitate these types of transaction by establishing clear rules to govern them;
+RECOGNISING the advantage of asset-based financing and leasing for this purpose and desiring to facilitate these types of transaction by establishing clear rules to govern them;
 
 MINDFUL of the need to ensure that interest in such equipment are recognised and protected universally;
 
@@ -2594,7 +2604,7 @@ TAKING INTO CONSIDERATION the objective and Principles enunciated in existing Co
 
 HAVE AGREED upon the following provisions:
 
-CHAPTER 1 - Sphere of Application and General Provisions
+### CHAPTER 1 - Sphere of Application and General Provisions
 
 ARTICLE 1 - Definitions
 
@@ -2604,15 +2614,15 @@ In this Convention, except where the context otherwise requires, the following i
 
 (b) “assignment” means a contract which, whether by way of security or otherwise, confers on the assignee associated rights with or without a transfer of the related international interest;
 
-(c) “associatedrights” means all rights to payment or other performance by a debtor under an agreement which are secured by or associated with the object;
+(c) “associated rights” means all rights to payment or other performance by a debtor under an agreement which are secured by or associated with the object;
 
-(d) “commencementof the insolvency proceedings” meansthe time at which the insolvency proceedings are deemed to continence under the applicable insolvency law;
+(d) “commencement of the insolvency proceedings” means the time at which the insolvency proceedings are deemed to continence under the applicable insolvency law;
 
-(e) “conditionalbuyer” mans a buyer under a title reservation agreement;
+(e) “conditional buyer” mans a buyer under a title reservation agreement;
 
-(f) “conditionalseller” means a seller under a title reservation agreement;
+(f) “conditional seller” means a seller under a title reservation agreement;
 
-(g) “contractof sale” means a contract for the sale of an object by a seller to a buyer which is not an agreement as defined in (a) above;
+(g) “contract of sale” means a contract for the sale of an object by a seller to a buyer which is not an agreement as defined in (a) above;
 
 (h) “court” means a court of law or an administrative or arbitral tribunal established by a Contracting State;
 
@@ -2620,11 +2630,11 @@ In this Convention, except where the context otherwise requires, the following i
 
 (j) “debtor” means a charger under a security agreement a conditional buyer under a title reservation agreement, a lessee under a leasing agreement or a person whose interest in an object is burdened by a
 
-registrable non‐consensualright or interest;
+registrable non‐consensual right or interest;
 
-(k) “insolvencyadministrator” means a person authorized to administer the reorganization or liquidation, including one authorized on an interim basis and includes a debtor in possession if permitted by the applicable insolvency law;
+(k) “insolvency administrator” means a person authorized to administer the reorganization or liquidation, including one authorized on an interim basis and includes a debtor in possession if permitted by the applicable insolvency law;
 
-(l) “insolvencyproceedings” meansbankruptcy, liquidation or other collective judicial or administrative proceedings including interim proceedings, in which the assets and affairs of the debtor are subject to control or supervision by a court for the purposes of re‐organizationor liquidation;
+(l) “insolvency proceedings” means bankruptcy, liquidation or other collective judicial or administrative proceedings including interim proceedings, in which the assets and affairs of the debtor are subject to control or supervision by a court for the purposes of re‐organization or liquidation;
 
 (m) “interested persons” means ‐
 
@@ -2634,19 +2644,19 @@ registrable non‐consensualright or interest;
 
 (iii) any other person having rights in or over the object.
 
-(n) “internaltransaction” means a transaction of a type listed in Article 2 (2) (a) to (c) where the centre of the main interests of all parties to such transaction is situated, and the relevant object located (as specified in the Protocol), in the same Contracting State at the time of the conclusion of the contract and where the interest created by the transaction has been registered in a national registry in that Contracting State which has made a declaration under Article 50 (1);
+(n) “internal transaction” means a transaction of a type listed in Article 2 (2) (a) to (c) where the centre of the main interests of all parties to such transaction is situated, and the relevant object located (as specified in the Protocol), in the same Contracting State at the time of the conclusion of the contract and where the interest created by the transaction has been registered in a national registry in that Contracting State which has made a declaration under Article 50 (1);
 
-(o) “internationalinterest” means an interest held by the creditor to which Article 2 applies;
+(o) “international interest” means an interest held by the creditor to which Article 2 applies;
 
-(p) “internationalregistry” means the international registration facilities established for the purpose of this Convention or the Protocol;
+(p) “international registry” means the international registration facilities established for the purpose of this Convention or the Protocol;
 
-(q) “leasingagreement” means an agreement by which one person (the lessor) grants a right to possession or control or an object (with or without an option of purchase) to another person (the lessee) in return the a rental or other payment;
+(q) “leasing agreement” means an agreement by which one person (the lessor) grants a right to possession or control or an object (with or without an option of purchase) to another person (the lessee) in return the a rental or other payment;
 
-(r) “nationalinterest” means an interest held by a creditor in an object and created by an internal transaction covered by a declaration under Article 50 (1);
+(r) “national interest” means an interest held by a creditor in an object and created by an internal transaction covered by a declaration under Article 50 (1);
 
-(s) “non‐consensual right or interest” means a right or interest conferred under the law of a Contracting State which has made a declaration under Article 39 to secure the performance of an obligation including an obligation to a State, State entity or an inter‐governmentalor private organization;
+(s) “non‐consensual right or interest” means a right or interest conferred under the law of a Contracting State which has made a declaration under Article 39 to secure the performance of an obligation including an obligation to a State, State entity or an inter‐governmental or private organization;
 
-(t) “noticeof a national interest” meansnotice registered or to be registered in the international Registry that a national interest has been created;
+(t) “notice of a national interest” means notice registered or to be registered in the international Registry that a national interest has been created;
 
 (u) “object” means an object of category to which Article 2 applies;
 
@@ -2654,17 +2664,17 @@ registrable non‐consensualright or interest;
 
 (w) "proceeds" means money or non‐money proceeds of an object arising from the total or partial loss or physical destruction of the object or its total or partial confiscating, condemnation or re‐acquisition
 
-(x) "prospectiveassignment" means an assignment that is intended to be made in the future upon the occurrence of a stated event, whether or not the occurrence of the event is certain;
+(x) "prospective assignment" means an assignment that is intended to be made in the future upon the occurrence of a stated event, whether or not the occurrence of the event is certain;
 
-(y) "prospectiveinternational interest” means an interest that is intended to be created or provided for in an object as an international interest in the future, upon the occurrence of a stated event (which may include the debtor's acquisition of an interest in the object), whether or not the occurrence of the event is certain;
+(y) "prospective international interest” means an interest that is intended to be created or provided for in an object as an international interest in the future, upon the occurrence of a stated event (which may include the debtor's acquisition of an interest in the object), whether or not the occurrence of the event is certain;
 
-(aa) "prospectivesale" means a sale which is intended to be made in the future, upon the occurrence of a stated event, whether or not the occurrence of the event is certain;
+(aa) "prospective sale" means a sale which is intended to be made in the future, upon the occurrence of a stated event, whether or not the occurrence of the event is certain;
 
 (bb) "protocol" means in respect of any category of object and associated rights to which this Convention applies the protocol in respect of that category of object and associated rights;
 
 (cc) “registered” means registered in the International Registry pursuant to Chapter V;
 
-(dd) “registeredinterest” means an international interest, a registrable non‐consensual right or interest or a national interest specified in a notice of a national interest registered pursuant to Chapter V;
+(dd) “registered interest” means an international interest, a registrable non‐consensual right or interest or a national interest specified in a notice of a national interest registered pursuant to Chapter V;
 
 (ee) “registrable non‐consensual right or interest” means a non‐consensual right or interest registrable pursuant to a declaration deposited under Article 40;
 
@@ -2674,25 +2684,25 @@ registrable non‐consensualright or interest;
 
 (hh) “sale” means a transfer of ownership of an object pursuant to a contract of sale;
 
-(ii) “securedobligation” means an obligation secured by a security interest;
+(ii) “secured obligation” means an obligation secured by a security interest;
 
-(jj) “securityagreement” means an agreement by which a chargor grants or agrees to grant to a charge an interest (including an ownership interest) in or over an object to secure the performance of any existing or further obligation of the chargor or a third person;
+(jj) “security agreement” means an agreement by which a chargor grants or agrees to grant to a charge an interest (including an ownership interest) in or over an object to secure the performance of any existing or further obligation of the chargor or a third person;
 
-(kk) “securityinterest” means an interest created by a security agreement;
+(kk) “security interest” means an interest created by a security agreement;
 
-(ll) “supervisoryauthority” means, in respect of the Protocol the supervisory authority referred to in Article 17 ( I );
+(ll) “supervisory authority” means, in respect of the Protocol the supervisory authority referred to in Article 17 ( I );
 
-(mm) “titlereservation agreement” means an agreement for the sale of an object on terms that ownership does not pass until fulfillment of the condition or conditions stated in the agreement;
+(mm) “title reservation agreement” means an agreement for the sale of an object on terms that ownership does not pass until fulfillment of the condition or conditions stated in the agreement;
 
-(nn) “unregistered interest” means a consensual interest or non‐consensual interest (other than an interest to which Article 39 applies) which has not been registered, whether or not it is registrable under thisConvention; and
+(nn) “unregistered interest” means a consensual interest or non‐consensual interest (other than an interest to which Article 39 applies) which has not been registered, whether or not it is registrable under this Convention; and
 
 (oo) “writing” means a record of information (including information communicated by teletransmission) which is in tangible or other form and is capable of being reproduced in tangible form on of subsequent occasion and which indicates by reasonable means a person’s approval of the record.
 
 ARTICLE 2 - The International Interest
 
-1. ThisConvention provides for the constitution and effects of an international interest in certain categories of mobile equipment and associated rights.
+1. This Convention provides for the constitution and effects of an international interest in certain categories of mobile equipment and associated rights.
 
-2. Forthe purposed of this Convention, an international interest in mobile equipment is an interest, constituted under Article 7, in a uniquely identifiable object of a category of such objects listed in paragraph 3 and designated in the protocol ‐
+2. For the purposed of this Convention, an international interest in mobile equipment is an interest, constituted under Article 7, in a uniquely identifiable object of a category of such objects listed in paragraph 3 and designated in the protocol ‐
 
 (a) granted by the chargor under a security agreement;
 
@@ -2702,7 +2712,7 @@ ARTICLE 2 - The International Interest
 
 An interest falling within subparagraph (a) does not also fall within the sub paragraph (b) or (c).
 
-3. Thecategories referred to in the preceding paragraphs are ‐
+3. The categories referred to in the preceding paragraphs are ‐
 
 (a) airframes, aircraft engines and helicopters;
 
@@ -2710,19 +2720,19 @@ An interest falling within subparagraph (a) does not also fall within the sub pa
 
 (c) space assets.
 
-4. Theapplicable law determines whether an interest to which paragraph 2 applies falls within subparagraphs (a), (b) or (c) of that paragraph.
+4. The applicable law determines whether an interest to which paragraph 2 applies falls within subparagraphs (a), (b) or (c) of that paragraph.
 
-5. Aninternational interest in an object extends to proceeds of that object.
+5. An international interest in an object extends to proceeds of that object.
 
 ARTICLE 3 - Sphere of Application
 
-1. ThisConvention applies when, at the time of the conclusion of the agreement creating or providing for the international interest, the debtor is situated in a Contracting State.
+1. This Convention applies when, at the time of the conclusion of the agreement creating or providing for the international interest, the debtor is situated in a Contracting State.
 
-2. Thefact that the creditor is situated in a non‐Contracting State does not affect the applicability of this Convention.
+2. The fact that the creditor is situated in a non‐Contracting State does not affect the applicability of this Convention.
 
 ARTICLE 4 - Where Debtor is Situated
 
-1. Forthe purpose of Article 3 (1), the debtor is situated in any Contracting State‐
+1. For the purpose of Article 3 (1), the debtor is situated in any Contracting State‐
 
 (a) under the law of which it is incorporated or formed;
 
@@ -2738,31 +2748,31 @@ business, its habitual residence.
 
 ARTICLE 5 - Interpretation and Applicable Law
 
-1. Inthe interpretation of this Convention, regard is to be had to its purposes as set forth in the preamble, to its international character and to the need to promote uniformity and predictability in its application.
+1. In the interpretation of this Convention, regard is to be had to its purposes as set forth in the preamble, to its international character and to the need to promote uniformity and predictability in its application.
 
-2. Questionsconcerning matters governed by this Convention which are not expressly settled in it are to be settled in conformity with the general principles on which it is based, or, in the absence of such principles, in conformity with the applicable law.
+2. Questions concerning matters governed by this Convention which are not expressly settled in it are to be settled in conformity with the general principles on which it is based, or, in the absence of such principles, in conformity with the applicable law.
 
-3. Referencesto the applicable law are to the domestic rules of the law applicable by virtue of the rules of private international law of the forum State.
+3. References to the applicable law are to the domestic rules of the law applicable by virtue of the rules of private international law of the forum State.
 
-4. WhereState comprises several territorial units, each of which has its own rules of law in respect of the matter to be decided, and where there is no indication of the relevant territorial unit, the law of that State decides which is the territorial unit whose rules shall govern in the absence of any such rule, the law of the territorial unit with which the case is most closely connected shall apply.
+4. Where State comprises several territorial units, each of which has its own rules of law in respect of the matter to be decided, and where there is no indication of the relevant territorial unit, the law of that State decides which is the territorial unit whose rules shall govern in the absence of any such rule, the law of the territorial unit with which the case is most closely connected shall apply.
 
 ARTICLE 6 - Relationship between the Convention and the Protocol
 
-1. ThisConvention and the Protocol shall be read and interpreted together as a single instrument.
+1. This Convention and the Protocol shall be read and interpreted together as a single instrument.
 
-2. Tothe extent of any inconsistency between this Convention and the Protocol, the Protocol shall prevail.
+2. To the extent of any inconsistency between this Convention and the Protocol, the Protocol shall prevail.
 
-CHAPTER II - Constitution of an International Interest
+### CHAPTER II - Constitution of an International Interest
 
 ARTICLE 7 - Formal Requirements
 
-An interest is constituted as an international interest under this Convention where the agreement creating or providing for the interestis in writing; relates to an object of which the chargor, conditional seller or lessor has power to dispose; enables the object to be identified in conformity with the Protocol; and in the case of a security agreement, enables the secured obligations to be determined, but without the need to state a sum or maximum sum secured.
+An interest is constituted as an international interest under this Convention where the agreement creating or providing for the interest is in writing; relates to an object of which the chargor, conditional seller or lessor has power to dispose; enables the object to be identified in conformity with the Protocol; and in the case of a security agreement, enables the secured obligations to be determined, but without the need to state a sum or maximum sum secured.
 
-CHAPTER III - Default Remedies
+### CHAPTER III - Default Remedies
 
 ARTICLE 8 - Remedies of Chargee
 
-1. Inthe event of default as provided in Article 11, the chargee may, to the extent that the chargee or has at any time so agreed and subject to any declaration that may be made by a Contracting State under Article 54, exercise any one or more of the following remedies ‐
+1. In the event of default as provided in Article 11, the chargee may, to the extent that the chargee or has at any time so agreed and subject to any declaration that may be made by a Contracting State under Article 54, exercise any one or more of the following remedies ‐
 
 (a) take possession or control of any object charged to it;
 
@@ -2770,27 +2780,27 @@ ARTICLE 8 - Remedies of Chargee
 
 (c) collect or receive any income or profits arising from the management or use of any such object.
 
-2. Thechargee may alternatively apply for a court order authorizing or directing any of the acts referred to in the preceding paragraph.
+2. The chargee may alternatively apply for a court order authorizing or directing any of the acts referred to in the preceding paragraph.
 
-3. Anyremedy set out in subparagraphs (a), (b) or (c) of paragraph 1 or by Article 13 shall be exercised in a commercially reasonable manner. A remedy shall be deemed to be exercised in a commercially reasonable manner where it is exercised in conformity with a provision of the security agreement except where such a provision is manifestly unreasonable.
+3. Any remedy set out in subparagraphs (a), (b) or (c) of paragraph 1 or by Article 13 shall be exercised in a commercially reasonable manner. A remedy shall be deemed to be exercised in a commercially reasonable manner where it is exercised in conformity with a provision of the security agreement except where such a provision is manifestly unreasonable.
 
 4. A chargee proposing to sell or grant a lease of an object under paragraph 1 shall give reasonable prior notice in writing of the proposed sale or lease to interested persons specified in Article 1 (m) (i) and (ii); and interested persons specified in article 1 (m) (iii) who have given notice of their rights to the charge within a reasonable time prior to the sale or lease.
 
-5. Anysum collected or received by the chargee as a result of exercise of any of the remedies set out in paragraph 1 or 2 shall be applied towards discharge of the amount of the secured obligations.
+5. Any sum collected or received by the chargee as a result of exercise of any of the remedies set out in paragraph 1 or 2 shall be applied towards discharge of the amount of the secured obligations.
 
-6. Wherethe sums collected or received by the chargee as a result of the exercise of any remedy set out in paragraph 1 or 2 exceed the amount secured by the security interest and any reasonable costs incurred in the exercise of any such remedy, then unless otherwise ordered by the court the charge shall distribute the surplus among holders of subsequently ranking interests which have been registered or of which the chargee has been given notice, in order of priority, and pay any remaining balance to the chargor.
+6. Where the sums collected or received by the chargee as a result of the exercise of any remedy set out in paragraph 1 or 2 exceed the amount secured by the security interest and any reasonable costs incurred in the exercise of any such remedy, then unless otherwise ordered by the court the charge shall distribute the surplus among holders of subsequently ranking interests which have been registered or of which the chargee has been given notice, in order of priority, and pay any remaining balance to the chargor.
 
 ARTICLE 9 - Vesting of Object in Satisfaction Redemption
 
-1. Atany time after default as provided in Article 11, the chargee and all the interested persons may agree that ownership of (or any other interest of the chargor in) any object covered by the security interest shall vest in the chargee in or towards satisfaction of the secured obligations.
+1. At any time after default as provided in Article 11, the chargee and all the interested persons may agree that ownership of (or any other interest of the chargor in) any object covered by the security interest shall vest in the chargee in or towards satisfaction of the secured obligations.
 
-2. Thecourt may on the application of the chargee order that ownership of (or any other interest of the chargor in) any object covered by the security interest shall vest in the chargee in or towards satisfaction of the secured obligations.
+2. The court may on the application of the chargee order that ownership of (or any other interest of the chargor in) any object covered by the security interest shall vest in the chargee in or towards satisfaction of the secured obligations.
 
-3. Thecourt shall grant any application under the preceding paragraph only if the amount of the secured obligations to be satisfied by such vesting is commensurate with the value of the object after taking account of any payment to be made by the chargee to any of the interested persons.
+3. The court shall grant any application under the preceding paragraph only if the amount of the secured obligations to be satisfied by such vesting is commensurate with the value of the object after taking account of any payment to be made by the chargee to any of the interested persons.
 
-4. Atany time after default as provided in Article II and before sale of the charged object or the making of an order under paragraph 2. the charger or any interested person may discharge the security interest by paying in full the amount secured, subject to any lease granted by the chargee under Article 8 (1) (b) or ordered under Article 8 (2). Where after such default, the payment of the amount secured is made in full by an interested person other than the debtor, that person is subrogated to the rights of chargee.
+4. At any time after default as provided in Article II and before sale of the charged object or the making of an order under paragraph 2. the charger or any interested person may discharge the security interest by paying in full the amount secured, subject to any lease granted by the chargee under Article 8 (1) (b) or ordered under Article 8 (2). Where after such default, the payment of the amount secured is made in full by an interested person other than the debtor, that person is subrogated to the rights of chargee.
 
-5. Ownershipor any other interest of the chargor passing on a sale under Article 8 (1) (b) or passing under paragraph 1 or 2 of this Article is free from any other interest over which the charge’s security interest has priority under the provisions of Article 29.
+5. Ownership or any other interest of the chargor passing on a sale under Article 8 (1) (b) or passing under paragraph 1 or 2 of this Article is free from any other interest over which the charge’s security interest has priority under the provisions of Article 29.
 
 ARTICLE 10 - Remedies of Conditional Seller or Lessor
 
@@ -2802,9 +2812,9 @@ In the event of default under a title reservation agreement or under a leasing a
 
 ARTICLE 11 - Meaning of Default
 
-1. Thedebtor and the creditor may at any time agree in writing as to the events that constitute a default or otherwise give rise to the rights and remedies specified in Articles 8 to 10 and 13.
+1. The debtor and the creditor may at any time agree in writing as to the events that constitute a default or otherwise give rise to the rights and remedies specified in Articles 8 to 10 and 13.
 
-2. Wherethe debtor and the creditor have not so agreed, “default” for the purpose of Articles 8 to 10 and 13 means a default which substantially deprives the creditor of what it is entitled to expect under the agreement.
+2. Where the debtor and the creditor have not so agreed, “default” for the purpose of Articles 8 to 10 and 13 means a default which substantially deprives the creditor of what it is entitled to expect under the agreement.
 
 ARTICLE 12 - Additional Remedies
 
@@ -2812,7 +2822,7 @@ Any additional remedies permitted by the applicable law, including any remedies 
 
 ARTICLE 13 - Relief Pending Final Determination
 
-1. Subjectto any declaration that it may make under Article 55, a Contracting State shall ensure that a creditor who adduces evidence of default by the debtor may, pending final determination of its claim and to the extent that the debtor has at any time so agreed, obtain from a court speedy relief in the form of such one or more of the following orders as the creditor requests:
+1. Subject to any declaration that it may make under Article 55, a Contracting State shall ensure that a creditor who adduces evidence of default by the debtor may, pending final determination of its claim and to the extent that the debtor has at any time so agreed, obtain from a court speedy relief in the form of such one or more of the following orders as the creditor requests:
 
 (a) preservation of the object and its value;
 
@@ -2822,15 +2832,15 @@ ARTICLE 13 - Relief Pending Final Determination
 
 (d) lease, or except where covered by sub‐paragraphs(a) to (c), management of the object and the income therefrom.
 
-2. Inmaking any order under the preceding paragraph, the court may impose such terms as it considers necessary to protect the interested persons in the event that the creditor ‐
+2. In making any order under the preceding paragraph, the court may impose such terms as it considers necessary to protect the interested persons in the event that the creditor ‐
 
 (a) in implementing any order granting such relief, fails to perform any of its obligation to the debtor under this Convention or the protocol; or
 
 (b) fails to establish its claim, wholly or in part, on the final determination of that claim.
 
-3. Beforemaking any order under paragraph 1, the court may require notice of the request to be given to any of the interested persons.
+3. Before making any order under paragraph 1, the court may require notice of the request to be given to any of the interested persons.
 
-4. Nothingin this Article affects the application of Article 8 (3) or limits the availability of forms of interim relief other than those set out in paragraph 1.
+4. Nothing in this Article affects the application of Article 8 (3) or limits the availability of forms of interim relief other than those set out in paragraph 1.
 
 ARTICLE 14 - Procedural Requirement
 
@@ -2840,11 +2850,11 @@ ARTICLE 15 - Derogation
 
 In their relations with each other, any two or more of the parties referred to in this Chapter may at any time, by agreement in writing, derogate from or vary the effect of any of the preceding provisions of this Chapter except Articles 8 (3) to (6), 9 (3) and (4), 13 (2) and 14.
 
-CHAPTER IV - The International Registration System
+### CHAPTER IV - The International Registration System
 
 ARTICLE 16 - The International Registry
 
-1. AnInternational Registry shall be established for registration of
+1. An International Registry shall be established for registration of
 
 (a) international interest, prospective international interests and registrable non‐consensual right and interests;
 
@@ -2856,15 +2866,15 @@ ARTICLE 16 - The International Registry
 
 (e) subordinations of interests referred to in any of the proceeding sub‐paragraphs.
 
-2. Differentinternational registries may be established for different categories of object and associated rights.
+2. Different international registries may be established for different categories of object and associated rights.
 
-3. Forthe purpose of this Chapter and Chapter V, the term “registration” includes where appropriate, an amendment, extension or discharge of a registration
+3. For the purpose of this Chapter and Chapter V, the term “registration” includes where appropriate, an amendment, extension or discharge of a registration
 
 ARTICLE 17 - The Supervisory Authority and the Registrar
 
-1. Thereshall be a Supervisory Authority as provided by the Protocol.
+1. There shall be a Supervisory Authority as provided by the Protocol.
 
-2. TheSupervisory Authority shall‐
+2. The Supervisory Authority shall‐
 
 (a) establish or provide for the establishment of the International Registry;
 
@@ -2886,17 +2896,17 @@ ARTICLE 17 - The Supervisory Authority and the Registrar
 
 (j) report periodically to Contracting States concerning the discharge of its obligations under this Convention and the Protocol.
 
-3. TheSupervisory Authority may enter into any agreement requisite for the performance of its functions, including any agreement referred to in Article 27 (3).
+3. The Supervisory Authority may enter into any agreement requisite for the performance of its functions, including any agreement referred to in Article 27 (3).
 
-4. TheSupervisory Authority shall own all proprietary rights in the databases and archives of the International Registry.
+4. The Supervisory Authority shall own all proprietary rights in the databases and archives of the International Registry.
 
-5. TheRegistrar shall ensure the efficient operation of the International Registry and perform the functions assigned to it by this Convention, the protocol and the regulations.
+5. The Registrar shall ensure the efficient operation of the International Registry and perform the functions assigned to it by this Convention, the protocol and the regulations.
 
-CHAPTER V - Other Matters Relating To Registration
+### CHAPTER V - Other Matters Relating To Registration
 
 ARTICLE 18 - Registration Requirements
 
-1. TheProtocol and regulations shall specify the requirements, including the criteria for the identification of the object‐
+1. The Protocol and regulations shall specify the requirements, including the criteria for the identification of the object‐
 
 (a) for effecting a registration (which shall include provision for prior electronic transmission of any consent from any person whose consent is required under Article 20);
 
@@ -2904,13 +2914,13 @@ ARTICLE 18 - Registration Requirements
 
 (c) for ensuring the confidentiality of information and documents of the International Registry other than information and documents relating to a registration.
 
-2. TheRegistrar shall not be under a duty to enquire whether a consent to registration under Article 20 has in fact been given or is valid.
+2. The Registrar shall not be under a duty to enquire whether a consent to registration under Article 20 has in fact been given or is valid.
 
-3. Wherean interest registered as a prospective international interest becomes an international interest, no further registration shall be required provided that the registration information is sufficient for registration of an international interest.
+3. Where an interest registered as a prospective international interest becomes an international interest, no further registration shall be required provided that the registration information is sufficient for registration of an international interest.
 
-4. TheRegistrar shall arrange for registrations to be entered into the International Registry data base and made searchable in chronological order of receipt, and the file shall record the date and time of receipt.
+4. The Registrar shall arrange for registrations to be entered into the International Registry data base and made searchable in chronological order of receipt, and the file shall record the date and time of receipt.
 
-5. TheProtocol may provide that a Contracting State may designate an entity or entities in its territory as the entry point or entry points through which the information required for registration shall or may be transmitted to the International Registry. A Contracting State making such a designation may specify requirements, if any, to be satisfied before such information is transmitted to the International Registry.
+5. The Protocol may provide that a Contracting State may designate an entity or entities in its territory as the entry point or entry points through which the information required for registration shall or may be transmitted to the International Registry. A Contracting State making such a designation may specify requirements, if any, to be satisfied before such information is transmitted to the International Registry.
 
 ARTICLE 19 - Validity and Time of Registration
 
@@ -2920,21 +2930,21 @@ ARTICLE 19 - Validity and Time of Registration
 
 3. A registration shall be searchable for the purpose of the preceding paragraph at the time when the International Registry has assigned to it a sequentially ordered the number; and the registration information, including the number, is stored in durable form and may be accessed at the International Registry.
 
-4. Ifan interest first registered as a prospective international interest becomes an international interest, that international interest shall be treated as registered from the time of registration of the prospective international interest provided that the registration was still current immediately before the international interest was constituted as provided by Article 7.
+4. If an interest first registered as a prospective international interest becomes an international interest, that international interest shall be treated as registered from the time of registration of the prospective international interest provided that the registration was still current immediately before the international interest was constituted as provided by Article 7.
 
-5. Thepreceding paragraph applies with necessary modifications to the registration of a prospective assignment of an international interest.
+5. The preceding paragraph applies with necessary modifications to the registration of a prospective assignment of an international interest.
 
 6. A registration shall be searchable in the International Registry data base according to the criteria prescribed by the Protocol.
 
 ARTICLE 20 - Consent to Registration
 
-1. Aninternational interest, a prospective international interest or an assignment or prospective assignment of an international interest maybe registered, and any such registration amended or extended prior to its expiry, by either party with the consent in writing of the other.
+1. An international interest, a prospective international interest or an assignment or prospective assignment of an international interest maybe registered, and any such registration amended or extended prior to its expiry, by either party with the consent in writing of the other.
 
 2. Thesubordination of an international interest to another international interest may be registered by or with the consent in writing at any time of the person whose interest has been subordinated.
 
 3. A registration may be discharged by or with the consent in writing of the party in whose favour it was made.
 
-4. Theacquisition of an international interest by legal or contractual subrogation may be registered by the subrogee.
+4. The acquisition of an international interest by legal or contractual subrogation may be registered by the subrogee.
 
 5. A registrable non‐consensual right or interest may be registered by the holder thereof.
 
@@ -2946,9 +2956,9 @@ Registration of an international interest remains effective until discharged or 
 
 ARTICLE 22 - Searches
 
-1. Anyperson may, in the manner prescribed by the Protocol and regulations, make or request a search of the International Registry by electronic means concerning interests or prospective international interests registered therein.
+1. Any person may, in the manner prescribed by the Protocol and regulations, make or request a search of the International Registry by electronic means concerning interests or prospective international interests registered therein.
 
-2. Uponreceipt of a request therefore, the Registrar, in the manner prescribed by the Protocol and regulations, shall issue a registry search certificate by electronic means with respect to any object ‐
+2. Upon receipt of a request therefore, the Registrar, in the manner prescribed by the Protocol and regulations, shall issue a registry search certificate by electronic means with respect to any object ‐
 
 (a) stating all registered information relating thereto, together with a statement indicating the date and time of registration of such information; or
 
@@ -2964,81 +2974,81 @@ declaration or withdrawal of declaration. Such list shall be recorded and search
 
 ARTICLE 24 - Evidentiary Value or Certificates
 
-A document in the form prescribed by the regulations which purports to be a certificate issued by the International Registry is primafacie proof that
+A document in the form prescribed by the regulations which purports to be a certificate issued by the International Registry is prima facie proof that
 
 it has been so issued; and of the facts recited in it, including the date and time of registration.
 
 ARTICLE 25 - Discharge of Registration
 
-1. Wherethe obligations secured by a registered security interest or the obligations giving rise to a registered non‐consensual right or interest have been discharged, or where the conditions of transfer of title under a registered title reservation agreement have been fulfilled, the holder of such interest shall, without undue delay, procure the discharge of the registration after written demand by the debtor delivered to or received at its address stated in the registration.
+1. Where the obligations secured by a registered security interest or the obligations giving rise to a registered non‐consensual right or interest have been discharged, or where the conditions of transfer of title under a registered title reservation agreement have been fulfilled, the holder of such interest shall, without undue delay, procure the discharge of the registration after written demand by the debtor delivered to or received at its address stated in the registration.
 
-2. Wherea prospective international interest or a prospective assignment of an international interest has been registered, the intending assignee shall, without undue delay, procure the discharge of the registration after written demand by the intending debtor or assignor which is delivered to or received at its address stated in the registration before the intending creditor or assignee has given value or incurred a commitment to give value.
+2. Where a prospective international interest or a prospective assignment of an international interest has been registered, the intending assignee shall, without undue delay, procure the discharge of the registration after written demand by the intending debtor or assignor which is delivered to or received at its address stated in the registration before the intending creditor or assignee has given value or incurred a commitment to give value.
 
-3. Wherethe obligations secured by a national interest specified in a registered notice of a national interest have been discharged, the holder of such interest shall, without undue delay, procure the discharge of the registration after written demand by the debtor delivered to or received at its address stated in the registration.
+3. Where the obligations secured by a national interest specified in a registered notice of a national interest have been discharged, the holder of such interest shall, without undue delay, procure the discharge of the registration after written demand by the debtor delivered to or received at its address stated in the registration.
 
-4. Wherea registration ought not to have been made or is incorrect, the person in whose favour the registration was made shall, without undue delay, procure its discharge or amendment after written demand by the debtor delivered to or received at its address stated in the registration.
+4. Where a registration ought not to have been made or is incorrect, the person in whose favour the registration was made shall, without undue delay, procure its discharge or amendment after written demand by the debtor delivered to or received at its address stated in the registration.
 
-ARTICLE 26 -  Accessto the International Registration Facilities
+ARTICLE 26 - Access to the International Registration Facilities
 
 No person shall be denied access to the registration and search facilities of the International Registry on any ground other than its failure to comply with the procedures prescribed by this Chapter.
 
-CHAPTER VI - Privileges and Immunities of the Supervisory Authority and the Registrar
+### CHAPTER VI - Privileges and Immunities of the Supervisory Authority and the Registrar
 
 ARTICLE 27 - Legal Personality; Immunity
 
-1. TheSupervisory Authority shall have international legal personality where not already possessing such personality.
+1. The Supervisory Authority shall have international legal personality where not already possessing such personality.
 
-2. TheSupervisory Authority and its officers and employees shall enjoy such immunity from legal or administrative process as is specified in the Protocol.
+2. The Supervisory Authority and its officers and employees shall enjoy such immunity from legal or administrative process as is specified in the Protocol.
 
 3. (a) The supervisory Authority shall enjoy exemption from taxes and such other privileges as may be provided by agreements with the host State.
 
 (b) For the purpose of this paragraph, “host state” means the State in which the Supervisory Authority is situated.
 
-4. Theassets, documents, databases and archives of the International Registry shall be inviolable and immune from seizure or other legal or administrative process.
+4. The assets, documents, databases and archives of the International Registry shall be inviolable and immune from seizure or other legal or administrative process.
 
-5. Forthe purposes of any claim against the Registrar under Article 28 (1) or Article 44, the claimant shall be entitled to access to such information and documents as are necessary to enable the claimant to pursue its claim.
+5. For the purposes of any claim against the Registrar under Article 28 (1) or Article 44, the claimant shall be entitled to access to such information and documents as are necessary to enable the claimant to pursue its claim.
 
-6. TheSupervisory Authority may waive the inviolability and immunity conferred by paragraph 4.
+6. The Supervisory Authority may waive the inviolability and immunity conferred by paragraph 4.
 
-CHAPTER VII - Liability of the Registrar
+### CHAPTER VII - Liability of the Registrar
 
 ARTICLE 28 - Liability and Financial Assurance
 
-1. TheRegistrar shall be liable for compensatory damages for loss suffered by a person directly resulting from an error or omission of the Registrar and its officers and employees or from a malfunction of the international registration system except where the malfunction is caused by an event of an inevitable and irresistible nature, which could not be prevented by using the best practices in current use in the field of electronic registry design and operation, including those related to back‐up and systems security and networking.
+1. The Registrar shall be liable for compensatory damages for loss suffered by a person directly resulting from an error or omission of the Registrar and its officers and employees or from a malfunction of the international registration system except where the malfunction is caused by an event of an inevitable and irresistible nature, which could not be prevented by using the best practices in current use in the field of electronic registry design and operation, including those related to back‐up and systems security and networking.
 
-2. TheRegistrar shall not be liable under the preceding paragraph for factual in accuracy of registration information received by the Registrar or transmitted by the Registrar in the form in which it received that information nor for acts or circumstances for which the registrar and its officers and employees are not responsible and arising prior to receipt of registration information at the International Registry.
+2. The Registrar shall not be liable under the preceding paragraph for factual in accuracy of registration information received by the Registrar or transmitted by the Registrar in the form in which it received that information nor for acts or circumstances for which the registrar and its officers and employees are not responsible and arising prior to receipt of registration information at the International Registry.
 
-3. Compensationunder paragraph 1 may be reduced to the extent that the person who suffered the damage caused or contributed to that damage.
+3. Compensation under paragraph 1 may be reduced to the extent that the person who suffered the damage caused or contributed to that damage.
 
-4. TheRegistrar shall procure insurance or a financial guarantee covering the liability referred to in this Article to the extent determined by the Supervisory Authority, in accordance with the Protocol.
+4. The Registrar shall procure insurance or a financial guarantee covering the liability referred to in this Article to the extent determined by the Supervisory Authority, in accordance with the Protocol.
 
-CHAPTER VIII - Effects of an International Interest as Against Third Parties
+### CHAPTER VIII - Effects of an International Interest as Against Third Parties
 
 ARTICLE 29 - Priority of Competing Interests
 
 1. A registered interest has priority over interest subsequently registered and over; an unregistered interest.
 
-2. Thepriority of the first‐mentioned interest under the preceding paragraph applies
+2. The priority of the first‐mentioned interest under the preceding paragraph applies
 
-(a) even if the first‐mentionedinterest was acquired or registered with actual knowledge of the other interest; and
+(a) even if the first‐mentioned interest was acquired or registered with actual knowledge of the other interest; and
 
 (b) even as regards value given by the holder of the first‐mentioned interest with such knowledge.
 
-3. Thebuyer of an object acquires its interest in it
+3. The buyer of an object acquires its interest in it
 
 (a) subject to an interest registered at the time of its acquisition of that interest; and
 
 (b) free from an unregistered interest even if it has actual knowledge of such an interest.
 
-4. Theconditional buyer or lessee acquires its interest in or right over that object
+4. The conditional buyer or lessee acquires its interest in or right over that object
 
 (a) subject to an interest registered prior to the registration of the international interest held by its conditional seller or lessor; and
 
 (b) free from an interest not so registered at that time even if it has actual knowledge of that interest.
 
-5. Thepriority of competing interests or rights under this Article may be varied by agreement between the holders of those interests, but an assignee of a subordinated interest is not bound by an agreement to subordinate that interest unless at the time of the assignment a subordination had been registered relating to that agreement.
+5. The priority of competing interests or rights under this Article may be varied by agreement between the holders of those interests, but an assignee of a subordinated interest is not bound by an agreement to subordinate that interest unless at the time of the assignment a subordination had been registered relating to that agreement.
 
-6. Anypriority given by this Article to an interest in an object extends to proceeds.
+6. Any priority given by this Article to an interest in an object extends to proceeds.
 
 7. This Convention‐
 
@@ -3048,33 +3058,33 @@ ARTICLE 29 - Priority of Competing Interests
 
 ARTICLE 30 - Effects of Insolvency
 
-1. Ininsolvency proceedings against the debtor an international interest is effective if prior to the commencement of the insolvency proceedings that interest was registered in conformity with this Convention.
+1. In insolvency proceedings against the debtor an international interest is effective if prior to the commencement of the insolvency proceedings that interest was registered in conformity with this Convention.
 
-2. Nothingin this Article impairs the effectiveness of an international interest in the insolvency proceedings where that interest is effective under the applicable law.
+2. Nothing in this Article impairs the effectiveness of an international interest in the insolvency proceedings where that interest is effective under the applicable law.
 
-3. Nothingin this Article affects‐
+3. Nothing in this Article affects‐
 
 (a) any rules of law applicable in insolvency proceedings relating to the avoidance of a transaction as a preference or a transfer in fraud of creditors; or
 
 (b) any rules of procedure relating to the enforcement of rights to property which is under the control or supervision of the insolvency administrator.
 
-CHAPTER IX - Assignments of Associated Rights and International Interests; Rights of Subrogation
+### CHAPTER IX - Assignments of Associated Rights and International Interests; Rights of Subrogation
 
 ARTICLE 31 - Effects of Assignment
 
-1. Exceptas otherwise agreed by the parties, an assignment of associated rights made in conformity with Article 32 also transfers to the assignee the related international interest; and all the interests and priorities of the assignor under this Convention.
+1. Except as otherwise agreed by the parties, an assignment of associated rights made in conformity with Article 32 also transfers to the assignee the related international interest; and all the interests and priorities of the assignor under this Convention.
 
-2. Nothingin this Convention prevents a partial assignment of the assignor’s associated rights. In the case of such a partial assignment the assignor and assignee may agree as to their respective rights concerning the related international interest assigned under the preceding paragraph but not so as adversely to affect the debtor without its consent.
+2. Nothing in this Convention prevents a partial assignment of the assignor’s associated rights. In the case of such a partial assignment the assignor and assignee may agree as to their respective rights concerning the related international interest assigned under the preceding paragraph but not so as adversely to affect the debtor without its consent.
 
-3. Subjectto paragraph 4, the applicable law shall determine the defences and rights of set‐offavailable to the debtor against the assignee.
+3. Subject to paragraph 4, the applicable law shall determine the defences and rights of set‐offavailable to the debtor against the assignee.
 
-4. Thedebtor may at any time by agreement in writing waive all or any of the defences and rights of setoff referred to in the preceding paragraph other than defences arising from fraudulent acts on the part of the assignee.
+4. The debtor may at any time by agreement in writing waive all or any of the defences and rights of setoff referred to in the preceding paragraph other than defences arising from fraudulent acts on the part of the assignee.
 
-5. Inthe case of an assignment by way of security, the assigned associated rights revest in the assignor, to the extent that they are still subsisting, when the obligations secured by the assignment have been discharged.
+5. In the case of an assignment by way of security, the assigned associated rights revest in the assignor, to the extent that they are still subsisting, when the obligations secured by the assignment have been discharged.
 
 ARTICLE 32 - Formal Requirements for Assignment
 
-1. Anassignment of associated rights transfers the related international interest only if it
+1. An assignment of associated rights transfers the related international interest only if it
 
 (a) is in writing;
 
@@ -3082,21 +3092,21 @@ ARTICLE 32 - Formal Requirements for Assignment
 
 (c) in the case of an assignment by way of security, enables the obligations secured by the assignment to be determined in accordance with the Protocol but without the need to state a sum or maximum sum secured.
 
-2. Anassignment of an international interest created or provided for by a security agreement is not valid unless some or all related associated rights also are assigned.
+2. An assignment of an international interest created or provided for by a security agreement is not valid unless some or all related associated rights also are assigned.
 
-3. ThisConvention does not apply to an assignment of associated rights which is not effective to transfer the related international interest.
+3. This Convention does not apply to an assignment of associated rights which is not effective to transfer the related international interest.
 
 ARTICLE 33 - Debtor’s Duty to Assignee
 
-1. Tothe extent that associated rights and the related international interest have been transferred in accordance with Articles 31 and 32, the debtor in relation to those rights and that interest is bound by the assignment and has a duty to make payment or give other performance to the assignee, if but only if‐
+1. To the extent that associated rights and the related international interest have been transferred in accordance with Articles 31 and 32, the debtor in relation to those rights and that interest is bound by the assignment and has a duty to make payment or give other performance to the assignee, if but only if‐
 
 (a) the debtor has been given notice of the assignment in writing by or with the authority of the assignor; and
 
 (b) the notice identifies the associated rights.
 
-2. Irrespectiveof any other ground on which payment or performance by the debtor discharges the latter from liability, payment or performance shall be effective for this purpose if made in accordance with the preceding paragraph.
+2. Irrespective of any other ground on which payment or performance by the debtor discharges the latter from liability, payment or performance shall be effective for this purpose if made in accordance with the preceding paragraph.
 
-3. Nothingin this Article shall affect the priority of competing assignments.
+3. Nothing in this Article shall affect the priority of competing assignments.
 
 ARTICLE 34 - Default Remedies in respect of Assignment by Way of Security
 
@@ -3112,19 +3122,19 @@ In the event of default by the assignor under the assignment of associated right
 
 ARTICLE 35 - Priority of Competing Assignments
 
-1. Wherethere are competing assignments of associated rights and at least one of the assignment includes the related international interest and is registered, the provisions of Article 29 apply as if the references to a registered interest were references to an assignment of the associated rights and the related registered interest and as if references to a registered or unregistered interest were references to a registered or unregistered assignment.
+1. Where there are competing assignments of associated rights and at least one of the assignment includes the related international interest and is registered, the provisions of Article 29 apply as if the references to a registered interest were references to an assignment of the associated rights and the related registered interest and as if references to a registered or unregistered interest were references to a registered or unregistered assignment.
 
 2. Article30 applies to an assignment of associated rights as if the references to an international interest were references to an assignment of the associated rights and the related international interest.
 
 ARTICLE 36 - Assignee’s Priority with respect to Associated Rights
 
-1. Theassignee of associated rights and the related international interest whose assignment has been registered only has priority under Article 35 (1) over another assignee of the associated rights‐
+1. The assignee of associated rights and the related international interest whose assignment has been registered only has priority under Article 35 (1) over another assignee of the associated rights‐
 
 (a) if the contract under which the associated rights arise states that they are secured by or associated with the object; and
 
 (b) to the extent that the associated rights are related to an object.
 
-2. Forthe purpose of subparagraph (b) of the preceding paragraph, associated rights are related to an object only to the extent that they consist of rights to payment or performance that relate to:
+2. For the purpose of subparagraph (b) of the preceding paragraph, associated rights are related to an object only to the extent that they consist of rights to payment or performance that relate to:
 
 (a) a sum advanced and utilised for the purchase of the object;
 
@@ -3134,7 +3144,7 @@ ARTICLE 36 - Assignee’s Priority with respect to Associated Rights
 
 (d) the rentals payable in respect of the object; or other obligations arising from a transaction referred to in any of the preceding paragraphs.
 
-3. Inall other cases, the priority of the competing assignments of the associated rights shall be determined by the applicable law.
+3. In all other cases, the priority of the competing assignments of the associated rights shall be determined by the applicable law.
 
 ARTICLE 37 - Effects of Assignors Insolvency
 
@@ -3142,87 +3152,87 @@ The provisions of Article 30 apply to insolvency proceedings against the assigno
 
 ARTICLE 38 - Subrogation
 
-1. Subjectto paragraph 2, nothing in this Convention affects the acquisition of associated rights and the related international interest by legal or contractual subrogation under the applicable law.
+1. Subject to paragraph 2, nothing in this Convention affects the acquisition of associated rights and the related international interest by legal or contractual subrogation under the applicable law.
 
-2. Thepriority between any interest within the preceding paragraph and a competing interest may be varied by agreement in writing between the holders of the respective interests but an assignee of a subordinated interest is not bound by an agreement to subordinate that interest unless at the time of the assignment a subordination had been registered relating to that agreement.
+2. The priority between any interest within the preceding paragraph and a competing interest may be varied by agreement in writing between the holders of the respective interests but an assignee of a subordinated interest is not bound by an agreement to subordinate that interest unless at the time of the assignment a subordination had been registered relating to that agreement.
 
-CHAPTER X - Rights or Interests Subject to Declarations by Contracting States
+### CHAPTER X - Rights or Interests Subject to Declarations by Contracting States
 
 ARTICLE 39 - Rights having Priority without Registration
 
 1. A Contracting State may at any time, in a declaration deposited with the Depository of the Protocol declare, generally or specifically‐
 
-(a) those categories of non‐consensualrights or interest (other than a right or interest to which Article 40 applies) which under that State’s law have priority over an interest in an object equivalent to that of theholder of a registered international interest and which shall have priority over a registered international interest, whether in or outside insolvency proceedings; and
+(a) those categories of non‐consensual rights or interest (other than a right or interest to which Article 40 applies) which under that State’s law have priority over an interest in an object equivalent to that of the holder of a registered international interest and which shall have priority over a registered international interest, whether in or outside insolvency proceedings; and
 
 (b) that nothing in this Convention shall affect the right of a State entity, intergovernmental organization or other private provider of public services to arrest or detain an object under the law of that State for payment of amounts owed to such entity, organization or provider directly relating to those services in respect of that object or another object.
 
 2. A declaration made under the preceding paragraph may be expressed to cover categories that are created after the deposit of that declaration.
 
-3. A non‐consensualright or interest has priority over an international interest if and only if the former is of a category covered by a declaration deposited prior to the registration of the international interest.
+3. A non‐consensual right or interest has priority over an international interest if and only if the former is of a category covered by a declaration deposited prior to the registration of the international interest.
 
-4. Notwithstandingthe preceding paragraph, a contracting State may, at the time of ratification, acceptance, approval of, or accession to the Protocol, declare that a right or interest of a category covered by a declaration made under subparagraph (a) of paragraph 1 shall have priority over an international interest registered prior to the date of such ratification, acceptance, approval or accession.
+4. Notwithstanding the preceding paragraph, a contracting State may, at the time of ratification, acceptance, approval of, or accession to the Protocol, declare that a right or interest of a category covered by a declaration made under subparagraph (a) of paragraph 1 shall have priority over an international interest registered prior to the date of such ratification, acceptance, approval or accession.
 
 ARTICLE 40 - Registrable Non‐consensual Rights or Interests
 
-A Contractual State may at any time in a declaration deposit with the Depository of the Protocol list the categories of non‐consensualright or interest which shall be registrable under this Convention as regards any category of object as if the right or interest were an international interest and shall be registered accordingly. Such a declaration may be modified from time to time.
+A Contractual State may at any time in a declaration deposit with the Depository of the Protocol list the categories of non‐consensual right or interest which shall be registrable under this Convention as regards any category of object as if the right or interest were an international interest and shall be registered accordingly. Such a declaration may be modified from time to time.
 
-CHAPTER XI
+### CHAPTER XI
 
-Applicationof the Convention to Sales
+Application of the Convention to Sales
 
 ARTICLE 41 - Sale and Prospective Sale
 
 This Convention shall apply to the sale or prospective sale of an object as provided for in the Protocol with any modifications therein.
 
-CHAPTER XII - Jurisdiction
+### CHAPTER XII - Jurisdiction
 
 ARTICLE 42 - Choice of Forum
 
-1. Subjectto Articles 43 and 44, the courts of a Contracting State chosen by the parties to a transaction have jurisdiction in respect of any claim brought under this Convention, whether or not the chosen forum has connection with the parties or the transaction. Such jurisdiction shall be exclusive unless otherwise agreed between the parties.
+1. Subject to Articles 43 and 44, the courts of a Contracting State chosen by the parties to a transaction have jurisdiction in respect of any claim brought under this Convention, whether or not the chosen forum has connection with the parties or the transaction. Such jurisdiction shall be exclusive unless otherwise agreed between the parties.
 
-2. Anysuch agreement shall be in writing or otherwise concluded in accordance with the formal requirements of the law of the chosen forum.
+2. Any such agreement shall be in writing or otherwise concluded in accordance with the formal requirements of the law of the chosen forum.
 
 ARTICLE 43 - Jurisdiction under Article 13
 
-1. Thecourts of a Contracting State chosen by the parties and the courts of the Contracting State on the territory of which the object is situated have jurisdiction to grant relief under Article 13 (1) (a), (b), (c) and Article 13 (4) in respect of that object.
+1. The courts of a Contracting State chosen by the parties and the courts of the Contracting State on the territory of which the object is situated have jurisdiction to grant relief under Article 13 (1) (a), (b), (c) and Article 13 (4) in respect of that object.
 
-2. Jurisdictionto grant relief under Article 13(1)(d) or other interim relief by virtue of Article 13 (4) may be exercised either by the courts chosen by the parties; or bby the courts of a Contracting State on the territory of which the debtor is situated, being relief which, by the terms of the order granting it, is enforceable only in the territory of that Contracting State.
+2. Jurisdiction to grant relief under Article 13(1)(d) or other interim relief by virtue of Article 13 (4) may be exercised either by the courts chosen by the parties; or bby the courts of a Contracting State on the territory of which the debtor is situated, being relief which, by the terms of the order granting it, is enforceable only in the territory of that Contracting State.
 
 3. A court has jurisdiction under the preceding paragraphs even if the final determination of the claim referred to in Article 13 (1) will or may take place in a court of another Contracting State or by arbitration.
 
 ARTICLE 44 - Jurisdiction to make Orders against the Registrar
 
-1. Thecourts of the place in which the Registrar has its centre of administration shall have exclusive jurisdiction to award damages or make orders against the Registrar.
+1. The courts of the place in which the Registrar has its centre of administration shall have exclusive jurisdiction to award damages or make orders against the Registrar.
 
-2. Wherea person fails to respond to a demand made under Article 25 and that person has ceased to exist or cannot be found for the purpose of enabling an order to be made against it requiring it to procure discharge of the registration, the courts referred to in the preceding paragraph shall have exclusive jurisdiction, on the application of the debtor or intending debtor, to make an order directed to the Registrar requiring the Registrar to discharge the registration.
+2. Where a person fails to respond to a demand made under Article 25 and that person has ceased to exist or cannot be found for the purpose of enabling an order to be made against it requiring it to procure discharge of the registration, the courts referred to in the preceding paragraph shall have exclusive jurisdiction, on the application of the debtor or intending debtor, to make an order directed to the Registrar requiring the Registrar to discharge the registration.
 
-3. Wherea person fails to comply with an order of a court having jurisdiction under this Convention or, in the case of a national interest, an order of a court of competent jurisdiction requiring that person to procure the amendment or discharge of a registration, the courts referred to in paragraph I may direct the Registrar to take such steps as will give effect to that order.
+3. Where a person fails to comply with an order of a court having jurisdiction under this Convention or, in the case of a national interest, an order of a court of competent jurisdiction requiring that person to procure the amendment or discharge of a registration, the courts referred to in paragraph I may direct the Registrar to take such steps as will give effect to that order.
 
-4. Exceptas otherwise provided by the preceding paragraphs, no court may make orders or give judgments or ruling against or purporting to bind the Registrar.
+4. Except as otherwise provided by the preceding paragraphs, no court may make orders or give judgments or ruling against or purporting to bind the Registrar.
 
 ARTICLE 45 - Jurisdiction in respect of Insolvency Proceedings
 
 The provisions of this Chapter are not applicable to insolvency proceedings.
 
-CHAPTER XIII - Relationship with other Conventions
+### CHAPTER XIII - Relationship with other Conventions
 
 ARTICLE 45 - Relationship with the United Nations Convention on the Assignment of Receivables in International Trade
 
-This Convention shall prevail over the UnitedNations Convention on the Assignment of Receivables in International Trade, opened for signature in New York on 12 December 2001, as it relates to the assignment of receivables which are associated rights related to international interests in aircraft object, railwayrolling stock and space assets.
+This Convention shall prevail over the United Nations Convention on the Assignment of Receivables in International Trade, opened for signature in New York on 12 December 2001, as it relates to the assignment of receivables which are associated rights related to international interests in aircraft object, railway rolling stock and space assets.
 
 ARTICLE 46 - Relationship with the UNIDROIT Convention on International Finance Leasing
 
 The Protocol may determine the relationship between this Convention and the UNIDROIT Convention on International Finance Leasing, signed at Ottawa on 28 May 1988.
 
-CHAPTER XIV - Final Provisions
+### CHAPTER XIV - Final Provisions
 
 ARTICLE 47 - Signature, Ratification, Acceptance, Approval or Accession
 
-1. ThisConvention shall be open for signature in Cape Town on 16 November 2001 by States participating in the Diplomatic Conference to Adopt a Mobile Equipment Convention and an Aircraft Protocol held at Cape Town from 29 October to 16 November 2001. After 16 November 2001, the Convention shall be open to all States for signal the Headquarters of International Institute for the Unification of Private Law (UNIDROIT) in Rome until it enters into force in accordance with Article 49.
+1. This Convention shall be open for signature in Cape Town on 16 November 2001 by States participating in the Diplomatic Conference to Adopt a Mobile Equipment Convention and an Aircraft Protocol held at Cape Town from 29 October to 16 November 2001. After 16 November 2001, the Convention shall be open to all States for signal the Headquarters of International Institute for the Unification of Private Law (UNIDROIT) in Rome until it enters into force in accordance with Article 49.
 
-2. ThisConvention shall be subject to ratification, acceptance or approval by States which have signed it.
+2. This Convention shall be subject to ratification, acceptance or approval by States which have signed it.
 
-3. AnyState which does not sign this Convention may accede to it at any time.
+3. Any State which does not sign this Convention may accede to it at any time.
 
 4. Ratification,acceptance, approval or accession is effected by the deposit of a formal instrument to that effect with the Depository.
 
@@ -3230,13 +3240,13 @@ ARTICLE 48 - A Regional Economic Integration Organizations
 
 1. A Regional Economic Integration Organization which is constituted by soviet States and has competence over certain matters governed by this Convention similarly sign, accept, approve or accede to this Convention. The Regional Economic Integration Organization shall in that case have the rights and obligations of a Contracting State, to the extent that the Organization has competence over matters governed by this Convention. Where the number of Contracting States is relevant in this Convent the Regional Economic Integration Organization shall not count as a Contracting State in addition to its Member States which are Contracting States.
 
-2. TheRegional Economic Integration Organization shall, at the time of signature, acceptance, approval or accession, make a declaration to the Depository specifying matters governed by this Convention in respect of which competence has been transferred to that Organization by its Member States. The Regional Economic Integral Organization shall promptly notify the Depository of any changes to the distribution of competence, including new transfers of competence, specified in the declaration under this paragraph.
+2. The Regional Economic Integration Organization shall, at the time of signature, acceptance, approval or accession, make a declaration to the Depository specifying matters governed by this Convention in respect of which competence has been transferred to that Organization by its Member States. The Regional Economic Integral Organization shall promptly notify the Depository of any changes to the distribution of competence, including new transfers of competence, specified in the declaration under this paragraph.
 
-3. Anyreference to a “Contracting State” or “Contracting States” or “State Party or “States Parties” in this Convention applies equally to a Regional Economic Integrate Organization where the context so requires.
+3. Any reference to a “Contracting State” or “Contracting States” or “State Party or “States Parties” in this Convention applies equally to a Regional Economic Integrate Organization where the context so requires.
 
 ARTICLE 49 - Entry into Force
 
-1. ThisConvention enters into force on the first day of the month following the expiration of three months after the date of the deposit of the third instrument ratification, acceptance, approval or accession but only as regards a category of object to which a Protocol applies‐
+1. This Convention enters into force on the first day of the month following the expiration of three months after the date of the deposit of the third instrument ratification, acceptance, approval or accession but only as regards a category of object to which a Protocol applies‐
 
 (a) as from the time of entry into force to that Protocol;
 
@@ -3244,27 +3254,27 @@ ARTICLE 49 - Entry into Force
 
 (c) as between States Parties to this Convention and that Protocol.
 
-2. Forother States this Convention enters into force on the first day of the month following the expiration of three months after the date of the deposit of their instrument of ratification, acceptance, approval or accession but only as regards a category of objects to which a Protocol applies and subject, in relation to such Protocol, to the requirements of sub‐paragraphs(a), (b) and (c) or the preceding paragraph.
+2. For other States this Convention enters into force on the first day of the month following the expiration of three months after the date of the deposit of their instrument of ratification, acceptance, approval or accession but only as regards a category of objects to which a Protocol applies and subject, in relation to such Protocol, to the requirements of sub‐paragraphs(a), (b) and (c) or the preceding paragraph.
 
 ARTICLE 50 - Internal Transactions
 
 1. A Contracting State may, at the time of ratification, acceptance, approval of, or accession to the Protocol, declare that this Convention shall not apply to a transaction which is an internal transaction in relation to that State with regard to all types of objects or some of them.
 
-2. Notwithstandingthe preceding paragraph, the provisions of Articles 8 (4), 9 (1), 16, Chapter V, Article 29, and any provisions of this Convention relating to registered interest shall apply to an internal transaction.
+2. Notwithstanding the preceding paragraph, the provisions of Articles 8 (4), 9 (1), 16, Chapter V, Article 29, and any provisions of this Convention relating to registered interest shall apply to an internal transaction.
 
-3. Wherenotice of a national interest has been registered in the International Registry, the priority of the holder of that interest under Article 29 shall not be affected by the fact that such interest has become vested in another person by assignment or subrogation under the applicable law.
+3. Where notice of a national interest has been registered in the International Registry, the priority of the holder of that interest under Article 29 shall not be affected by the fact that such interest has become vested in another person by assignment or subrogation under the applicable law.
 
 ARTICLE 51 - Future Protocols
 
-1. TheDepository may create working groups, in cooperation with such relevant “non‐governmental organizations as the Depository considers appropriate, to assess the feasibility of extending the applicationof this Convention, through one or more Protocols, to objects of any category of high‐value mobile equipments, other than a category referred to in Article 2(3), each member of which is uniquely identifiable, and associated rights relating to such objects.
+1. The Depository may create working groups, in cooperation with such relevant “non‐governmental organizations as the Depository considers appropriate, to assess the feasibility of extending the application of this Convention, through one or more Protocols, to objects of any category of high‐value mobile equipments, other than a category referred to in Article 2(3), each member of which is uniquely identifiable, and associated rights relating to such objects.
 
-2. TheDepository shall communicate the text of any preliminary draft Protocol relating to a category of objects prepared by such a working group to all States Parties to this Convention, all member States of the Depository, member States of the United Nations which are not members of the Depository and the relevant intergovernmental organizations, and shall invite such States and organizations to participate in intergovernmental negotiations for the completion of a draft Protocol on the basis of such a preliminary draft Protocol.
+2. The Depository shall communicate the text of any preliminary draft Protocol relating to a category of objects prepared by such a working group to all States Parties to this Convention, all member States of the Depository, member States of the United Nations which are not members of the Depository and the relevant intergovernmental organizations, and shall invite such States and organizations to participate in intergovernmental negotiations for the completion of a draft Protocol on the basis of such a preliminary draft Protocol.
 
-3. TheDepository shall also communicate the text of any preliminary draft Protocol prepared by such a working group to such relevant non‐governmentalorganizations as the Depository considers appropriate. Such non‐governmental organizations shall be invited promptly to submit comments on the text of the preliminary draft Protocol to the Depository and to participate as observers in the preparation of a draft Protocol.
+3. The Depository shall also communicate the text of any preliminary draft Protocol prepared by such a working group to such relevant non‐governmental organizations as the Depository considers appropriate. Such non‐governmental organizations shall be invited promptly to submit comments on the text of the preliminary draft Protocol to the Depository and to participate as observers in the preparation of a draft Protocol.
 
-4. Wherethe competent bodies of the Depository adjudge such a draft Protocol ripe for adoption, the Depository shall convene a diplomatic conference for its adoption.
+4. Where the competent bodies of the Depository adjudge such a draft Protocol ripe for adoption, the Depository shall convene a diplomatic conference for its adoption.
 
-5. Oncesuch a Protocol has been adopted, subject to paragraph 6, this Convention shall apply to the category of objects covered thereby.
+5. Once such a Protocol has been adopted, subject to paragraph 6, this Convention shall apply to the category of objects covered thereby.
 
 6. Article45 bis of this convention applies to such a Protocol only if specifically provided for in that Protocol.
 
@@ -3272,13 +3282,13 @@ ARTICLE 52 - Territorial Units
 
 1. Ifa Contracting State has territorial units in which different systems of law are applicable in relation to the matters dealt within this Convention, it may, at the time of ratification, acceptance, approval, or accession, declare that this Convention is to extend Wall its territorial units or only to one or more of them and may modify its declaration by submitting another declaration at any time.
 
-2. Anysuch declaration shall state expressly the territorial units to which this Convention applies.
+2. Any such declaration shall state expressly the territorial units to which this Convention applies.
 
 3. Ifa Contracting State has not made any declaration under paragraph 1, this Convention shall apply to all territorial units of that State.
 
-4. Wherea Contracting State extends this Convention to one of its territorial units, declarations permitted under this Convention may be made in respect of each such territorial unit, and the declarations made in respect of one territorial unit may be different from those made in respect of another territorial unit.
+4. Where a Contracting State extends this Convention to one of its territorial units, declarations permitted under this Convention may be made in respect of each such territorial unit, and the declarations made in respect of one territorial unit may be different from those made in respect of another territorial unit.
 
-5. Ifby virtue of a declaration under paragraph 1, this Convention extends to one or more territorial units of a Contracting State‐
+5. If by virtue of a declaration under paragraph 1, this Convention extends to one or more territorial units of a Contracting State‐
 
 (a) the debtor is considered to be situated in a Contracting State only if it is incorporated or formed under a law in force in a territorial unit to which this Convention applies or if it has its registered office or statutory seat, centre of administration, place of business or habitual residence in a territorial unit to which this Convention applies;
 
@@ -3304,47 +3314,47 @@ ARTICLE 56 - Reservations and Declaration
 
 1. No reservations may be made to this Convention but declarations authorized by Articles 39, 40, 50, 52, 53, 54, 55, 57, 58 and 60 may be in accordance with these provisions.
 
-2. Anydeclaration or subsequent declaration or any withdrawal of a declaration made under this Convention shall be notified in writing to the Depository.
+2. Any declaration or subsequent declaration or any withdrawal of a declaration made under this Convention shall be notified in writing to the Depository.
 
 ARTICLE 57 - Subsequent Declarations
 
 1. A State Party may make a subsequent declaration, other than a declaration authorized under Article 60, at any time after the date on which this convention has entered into force for it, by notifying the Depository to that effect.
 
-2. Anysuch subsequent declaration shall take effect on the first day of the month following the expiration of six months after the date of receipt of the notification by the Depository. Where a longer period for that declaration to take effect is specified in the notification, it shall take effect upon the expiration of such longer period after receipt of the notification by the Depository.
+2. Any such subsequent declaration shall take effect on the first day of the month following the expiration of six months after the date of receipt of the notification by the Depository. Where a longer period for that declaration to take effect is specified in the notification, it shall take effect upon the expiration of such longer period after receipt of the notification by the Depository.
 
-3. Notwithstandingthe previous paragraphs, this Convention shall continue to apply, as if no such subsequent declarations had been made, in respect of all rights and interests arising prior to the effective date of any such subsequent declaration.
+3. Notwithstanding the previous paragraphs, this Convention shall continue to apply, as if no such subsequent declarations had been made, in respect of all rights and interests arising prior to the effective date of any such subsequent declaration.
 
 ARTICLE 58 - Withdrawal of Declarations
 
-1. AnyState Party having made a declaration under this Convention, other than a declaration authorized under Article 60, may withdraw it at anytime by notifying the Depository. Such withdrawal is to take effect on the first day of the month following the expiration of six months after the date of receipt of the notification by the Depository.
+1. Any State Party having made a declaration under this Convention, other than a declaration authorized under Article 60, may withdraw it at anytime by notifying the Depository. Such withdrawal is to take effect on the first day of the month following the expiration of six months after the date of receipt of the notification by the Depository.
 
-2. Notwithstandingthe previous paragraph, this Convention shall continue to apply, as if no such withdrawal of declaration had been made, in respect of all rights and interests arising prior to the effective date of any such withdrawal.
+2. Notwithstanding the previous paragraph, this Convention shall continue to apply, as if no such withdrawal of declaration had been made, in respect of all rights and interests arising prior to the effective date of any such withdrawal.
 
 ARTICLE 59 - Denunciations
 
-1. AnyState Party may denounce this Convention by notification in writing to the Depository.
+1. Any State Party may denounce this Convention by notification in writing to the Depository.
 
-2. Anysuch denunciation shall take effect on the first day of the month following the expiration of twelve months after the date on which notification is received by the Depository.
+2. Any such denunciation shall take effect on the first day of the month following the expiration of twelve months after the date on which notification is received by the Depository.
 
-3. Notwithstandingthe previous paragraphs, this convention shall continue to apply, as if no such denunciation had been made, in respect of all rights and interests arising prior to the effective date of any such denunciation.
+3. Notwithstanding the previous paragraphs, this convention shall continue to apply, as if no such denunciation had been made, in respect of all rights and interests arising prior to the effective date of any such denunciation.
 
 ARTICLE 60 - Transitional Provisions
 
-1. Unlessotherwise declared by a Contracting State at anytime, the Convention does not apply to a preexisting right or interest, which retains the priority it enjoyed under the applicable law before the effective date of this Convention.
+1. Unless otherwise declared by a Contracting State at anytime, the Convention does not apply to a preexisting right or interest, which retains the priority it enjoyed under the applicable law before the effective date of this Convention.
 
-2. Forthe Purpose of Article 1(v) and of determining priority under this Convention‐
+2. For the Purpose of Article 1(v) and of determining priority under this Convention‐
 
-(a) “effectivedate of this Convention” means in relation to a debtor the time when this Convention enters into force or the time when the State in which the doctor is situated becomes a Contracting State whichever is the later; and
+(a) “effective date of this Convention” means in relation to a debtor the time when this Convention enters into force or the time when the State in which the doctor is situated becomes a Contracting State whichever is the later; and
 
 (b) the debtor is situated in a State where it has its centre of administration or, if it has no centre of administration, its place of business or, if it has more than one place of business, its principal place of business or if it has no place of business, its habitual residence.
 
-3. A Contracting State may in its declaration under paragraph I specify a date, not earlier than three years after the date on which the declaration becomes effective, when this Convention and the Protocol will become applicable, for the purpose of determining priority, including the protection or any existing priority, to pre‐existingrights or interests arising under an agreement made at a time when the debtor was situated in a State referred to in sub‐paragraph(b) of the preceding paragraph but only to the extent and in the manner specified in its declaration.
+3. A Contracting State may in its declaration under paragraph I specify a date, not earlier than three years after the date on which the declaration becomes effective, when this Convention and the Protocol will become applicable, for the purpose of determining priority, including the protection or any existing priority, to pre‐existing rights or interests arising under an agreement made at a time when the debtor was situated in a State referred to in sub‐paragraph(b) of the preceding paragraph but only to the extent and in the manner specified in its declaration.
 
 ARTICLE 61 - Review Conferences, Amendments and Related Matters
 
-1. TheDepository shall prepare reports yearly or at such other time as the circumstances may require for the States Parties as to the manner in which the international regimen established in this Convention has operated in practice. In preparing such reports, the Depository shall take into account the reports of the Supervisory Authority concerning the functioning of the international registration system.
+1. The Depository shall prepare reports yearly or at such other time as the circumstances may require for the States Parties as to the manner in which the international regimen established in this Convention has operated in practice. In preparing such reports, the Depository shall take into account the reports of the Supervisory Authority concerning the functioning of the international registration system.
 
-2. Atthe request of not less than twenty‐five per cent of the States Parties, Review Conferences of State Parties shall be convened from time to time by the Depository, in consultation with the supervisory Authority, to consider
+2. At the request of not less than twenty‐five per cent of the States Parties, Review Conferences of State Parties shall be convened from time to time by the Depository, in consultation with the supervisory Authority, to consider
 
 (a) the practical operation of this Convention and its effectiveness in facilitating the asset‐base financing and leasing of objects covered by its terms;
 
@@ -3354,17 +3364,17 @@ ARTICLE 61 - Review Conferences, Amendments and Related Matters
 
 (d) whether any modifications to this Convention or the arrangements relating to the International Registry are desirable.
 
-3. Subjectto paragraph 4, any amendment to this Convention shall be approved by at least a two‐thirds majority of States Parties participating in the Conference referred to in the preceding paragraph and shallthen enter into force in respect or States which have ratified, accepted or approved such amendment when ratified, accepted or approved by three States in accordance with the provisions of Article 49 relating to its entry into force.
+3. Subject to paragraph 4, any amendment to this Convention shall be approved by at least a two‐thirds majority of States Parties participating in the Conference referred to in the preceding paragraph and shall then enter into force in respect or States which have ratified, accepted or approved such amendment when ratified, accepted or approved by three States in accordance with the provisions of Article 49 relating to its entry into force.
 
-4. Wherethe proposed amendment to this Convention is intended to apply to more than one category of equipments, such amendment shall also be approved by at least a two‐thirdsmajority of States Parties to each Protocol that are participating in the Conference referred to in paragraph 2.
+4. Where the proposed amendment to this Convention is intended to apply to more than one category of equipments, such amendment shall also be approved by at least a two‐thirds majority of States Parties to each Protocol that are participating in the Conference referred to in paragraph 2.
 
 ARTICLE 62
 
-Depositoryand its Functions
+Depository and its Functions
 
-1. Instrumentsof ratification, acceptance, approval or accession shall be deposited with the International Institute for the Unification of Private Law (UNIDROIT), which is hereby designated the Depository.
+1. Instruments of ratification, acceptance, approval or accession shall be deposited with the International Institute for the Unification of Private Law (UNIDROIT), which is hereby designated the Depository.
 
-2. TheDepository shall‐
+2. The Depository shall‐
 
 (a) inform all Contracting States of‐
 
@@ -3400,27 +3410,27 @@ MINDFUL of the principles and objectives of the Convention on International Civi
 
 HAVE AGREED upon the following provisions relating to aircraft equipments:
 
-CHAPTER 1 - Sphere of Application and General Provisions
+### CHAPTER 1 - Sphere of Application and General Provisions
 
 ARTICLE 1 - Defined Terms
 
-1. Inthis Protocol, except where the context otherwise requires, terms used in it have the meanings set out in the Convention.
+1. In this Protocol, except where the context otherwise requires, terms used in it have the meanings set out in the Convention.
 
-2. Inthis Protocol the following terms are employed with the meanings set out below‐
+2. In this Protocol the following terms are employed with the meanings set out below‐
 
 (a) “aircraft” means aircraft as defined for the purpose of the Chicago Convention which are either airframes with aircraft engines installed thereon or helicopters;
 
-(b) “aircraftengines” means aircraft engines (other than those used in military, customs or police services) powered by jet propulsion or turbine or piston technology and
+(b) “aircraft engines” means aircraft engines (other than those used in military, customs or police services) powered by jet propulsion or turbine or piston technology and
 
 (i) in the case of jet propulsion aircraft engines, have at least 1750 1b of thrust or its equivalent; and
 
-(ii) in the case of turbine‐poweredor piston‐powered aircraft engines, have at least 550 rated take‐off shaft horse power or its equivalent,
+(ii) in the case of turbine‐powered or piston‐powered aircraft engines, have at least 550 rated take‐off shaft horse power or its equivalent,
 
 together with all modules and other installed, incorporated or attached accessories, parts and equipment and all data, manuals and records relating thereto;
 
-(c) “aircraftobjects” means airframes, aircraft engines and helicopters;
+(c) “aircraft objects” means airframes, aircraft engines and helicopters;
 
-(d) “aircraftregister” means a register maintained by a State or a common mark registering authority for the purposes of the Chicago Convention;
+(d) “aircraft register” means a register maintained by a State or a common mark registering authority for the purposes of the Chicago Convention;
 
 (e) “airframes” means airframes (other than those used in military, custom or police services that, when appropriate aircraft engines are installed thereon, are type certified by the competent aviation authority to transport;
 
@@ -3430,19 +3440,19 @@ together with all modules and other installed, incorporated or attached accessor
 
 (iii) together with all installed, incorporated or attached accessories, parts and equipment (other than aircraft engines), and all data, manuals and records relating thereto;
 
-(f) “authorizedparty” means the party referred to in Article XIII (3);
+(f) “authorized party” means the party referred to in Article XIII (3);
 
-(g) “ChicagoConvention” means the Convention on International Civil Aviation, signed at Chicago on 7 December 1944, as amended, and its Annexes;
+(g) “Chicago Convention” means the Convention on International Civil Aviation, signed at Chicago on 7 December 1944, as amended, and its Annexes;
 
-(h) “commonmark registering authority” meansthe authority maintaining a register in accordance with Article 77 of the Chicago Convention as implemented by the Resolution adopted on 14 December, 1967 by the Council of the International Civil Aviation Organization on nationality and registration of aircraft operated by international operating agencies;
+(h) “common mark registering authority” means the authority maintaining a register in accordance with Article 77 of the Chicago Convention as implemented by the Resolution adopted on 14 December, 1967 by the Council of the International Civil Aviation Organization on nationality and registration of aircraft operated by international operating agencies;
 
 (i) “de‐registration of the aircraft” means deletion or removal of the registration of the aircraft from its aircraft register in accordance with the Chicago Convention;
 
-(j) “guaranteecontract” means a contract entered into by a person as guarantor;
+(j) “guarantee contract” means a contract entered into by a person as guarantor;
 
 (k) “guarantor” means a person who, for the purpose of assuring performance of any obligations in favour of a creditor secured by a security agreement or under an agreement, gives or issues a suretyship or demand guarantee or a standby letter of credit or any other form of credit insurance;
 
-(l) “helicopters” means heavier‐than‐air machines (other than those used in military, customs, or police services) supported in flight chiefly by the reactions of the air on one or more power‐drivenrotors on substantially vertical axis and which are type certified by the competent aviation authority to transport
+(l) “helicopters” means heavier‐than‐air machines (other than those used in military, customs, or police services) supported in flight chiefly by the reactions of the air on one or more power‐driven rotors on substantially vertical axis and which are type certified by the competent aviation authority to transport
 
 (i) at least the (5) persons including crew; or
 
@@ -3454,17 +3464,17 @@ together with all modules and other installed, incorporated or attached accessor
 
 (ii) the declared intention to suspend or actual suspension of payments by the debtor where the creditor’s right to institute insolvency proceedings against debtor or to exercise remedies under the Convention is prevented or suspended by law or State action;
 
-(n) “primaryinsolvency jurisdiction” means the Contracting State in which the centre of the debtor’s main interest is situated, which for this purpose shall be deemed to be the place of the debtor’s statutory seat or, if there is none, the place where the debtor is incorporated or formed, unless proved otherwise :
+(n) “primary insolvency jurisdiction” means the Contracting State in which the centre of the debtor’s main interest is situated, which for this purpose shall be deemed to be the place of the debtor’s statutory seat or, if there is none, the place where the debtor is incorporated or formed, unless proved otherwise :
 
-(o) “registryauthority” means the national authority or the common mark registering authority, maintaining an aircraft register in a Contracting State and responsible for the registration and deregistration of an aircraft in accordance with the Chicago Convention; and
+(o) “registry authority” means the national authority or the common mark registering authority, maintaining an aircraft register in a Contracting State and responsible for the registration and deregistration of an aircraft in accordance with the Chicago Convention; and
 
-(p) “stateof registry” means in respect of an aircraft, the State on the national register of which an aircraft is entered or the State of location of the common mark registering authority maintaining the aircraft register.
+(p) “state of registry” means in respect of an aircraft, the State on the national register of which an aircraft is entered or the State of location of the common mark registering authority maintaining the aircraft register.
 
 ARTICLE II - Application of Convention as regards Aircraft Objects
 
-1. TheConvention shall apply in relation to aircraft objects as provided by the terms of this Protocol.
+1. The Convention shall apply in relation to aircraft objects as provided by the terms of this Protocol.
 
-2. TheConvention and this Protocol shall be known as the Convention on International Interests in Mobile Equipment as applied in aircraft objects.
+2. The Convention and this Protocol shall be known as the Convention on International Interests in Mobile Equipment as applied in aircraft objects.
 
 ARTICLE III - Application of Convention to sales
 
@@ -3486,9 +3496,9 @@ In addition, the general provisions of Article l, Article 5, Chapter IV to VII, 
 
 ARTICLE IV - Sphere of Application
 
-1. Withoutprejudice to Article 3 (i) of the Convention, the Convention shall also apply in relation to a helicopter, or to an airframe pertaining to an aircraft, registered in an aircraft register of a Contracting State which is the State of registry, and where such registration is made pursuant to an agreement for registration of the aircraft it is deemed to have been effected at the time of the agreement.
+1. Without prejudice to Article 3 (i) of the Convention, the Convention shall also apply in relation to a helicopter, or to an airframe pertaining to an aircraft, registered in an aircraft register of a Contracting State which is the State of registry, and where such registration is made pursuant to an agreement for registration of the aircraft it is deemed to have been effected at the time of the agreement.
 
-2. Forthe purposes of the definition of “internal transaction’ in Article I of the Convention
+2. For the purposes of the definition of “internal transaction’ in Article I of the Convention
 
 (a) an airframe is located in the State of registry of the aircraft of which it is a part;
 
@@ -3496,15 +3506,15 @@ ARTICLE IV - Sphere of Application
 
 (c) a helicopter is located in its State of registry, at the time of the conclusion of the agreement creating or providing for the interest.
 
-3. Theparties may, by agreement in writing, exclude the application of Article XI and, in their relations with each other, derogate from or vary the effect of any of the provisions of this Protocol except Article IX (2)‐(4).
+3. The parties may, by agreement in writing, exclude the application of Article XI and, in their relations with each other, derogate from or vary the effect of any of the provisions of this Protocol except Article IX (2)‐(4).
 
 ARTICLE V - Formalities, Effects and Registration of Contracts of Sale
 
-1. Forthe purposes of this Protocol, a contract of sale is one which is in writing; relates to an aircraft object of which the seller has power to dispose; and enables the aircraft object to be identified in conformity with this Protocol.
+1. For the purposes of this Protocol, a contract of sale is one which is in writing; relates to an aircraft object of which the seller has power to dispose; and enables the aircraft object to be identified in conformity with this Protocol.
 
 2. A contract of sale transfers the interest of the seller in the aircraft object to the buyer according to its terms.
 
-3. Registrationof contract of sale remains effective indefinitely. Registration of a prospective sale remains effective unless discharged or until expiry of the period, if any, specified in the registration.
+3. Registration of contract of sale remains effective indefinitely. Registration of a prospective sale remains effective unless discharged or until expiry of the period, if any, specified in the registration.
 
 ARTICLE VI - Representative Capacities
 
@@ -3516,55 +3526,55 @@ A description of an aircraft object that contains its manufacturer’s serial nu
 
 ARTICLE VIII - Choice of Law
 
-1. ThisArticle applies only where a Contracting State has made a declaration pursuant to Article XXX (1).
+1. This Article applies only where a Contracting State has made a declaration pursuant to Article XXX (1).
 
-2. Theparties to an agreement, or a contract of sale, or a related guarantee contract or subordination agreement may agree on the law which is to govern their contractual rights and obligation, wholly or in
+2. The parties to an agreement, or a contract of sale, or a related guarantee contract or subordination agreement may agree on the law which is to govern their contractual rights and obligation, wholly or in
 
 ### part.
 
-3. Unlessotherwise agreed, the reference in the preceding paragraph to the law chosen by the parties is to the domestic rules of law of the designated State or, where that State comprises several territorial units, to the domestic law of the designated territorial unit.
+3. Unless otherwise agreed, the reference in the preceding paragraph to the law chosen by the parties is to the domestic rules of law of the designated State or, where that State comprises several territorial units, to the domestic law of the designated territorial unit.
 
-CHAPTER II - Default Remedies, Priorities and Assignments
+### CHAPTER II - Default Remedies, Priorities and Assignments
 
 ARTICLE IX - Modification of Default Remedies Provisions
 
-1. Inaddition to the remedies specified in Chapter III of the Convention, the creditor may, to the extent that the debtor has at any time so agreed find in the circumstances specified in that Chapter‐
+1. In addition to the remedies specified in Chapter III of the Convention, the creditor may, to the extent that the debtor has at any time so agreed find in the circumstances specified in that Chapter‐
 
 (a) procure the de‐registration of the aircraft; and
 
 (b) procure the export and physical transfer of the aircraft object from the territory in which it is situated.
 
-2. Thecreditor shall not exercise the remedies specified in the preceding paragraph without the prior consent in writing of the holder of any registered interest ranking in priority to that of the creditor.
+2. The creditor shall not exercise the remedies specified in the preceding paragraph without the prior consent in writing of the holder of any registered interest ranking in priority to that of the creditor.
 
 3. Article8 (3) of the Convention shall not apply to aircraft objects. Any remedy given by the Convention in relation to an aircraft object shall be exercised in a commercially reasonable manner. A remedy shall be deemed to be exercised in a commercially reasonable manner where it is exercised in conformity with a provision of the agreement except where such a provision is manifestly unreasonable.
 
 4. A chargee giving ten or more working days’ prior written notice of a proposed sale or lease to interested persons shall be deemed to satisfy the requirement of providing “reasonable prior notice” specified in Article 8 (4) of the Convention. The foregoing shall not prevent a chargee and a chargor or a guarantor from agreeing to a longer period of prior notice.
 
-5. Theregistry in a contracting state shall, subject to any applicable safety laws and regulations, honour a request for de‐registration and export if‐
+5. The registry in a contracting state shall, subject to any applicable safety laws and regulations, honour a request for de‐registration and export if‐
 
 (a) the request is properly submitted by the authorized party under a recorded irrevocable deregistration and export request authorization; and
 
 (b) the authorized party certifies to the registry authority, if required by that authority, that all registered interests ranking in priority to that of the creditor in whose favour the authorization has been issued have been discharged or that the holders of such interests have consented to the de‐registration and export.
 
-6. A chargee proposing to procure the de‐registration and export of an aircraft under paragraph 1 otherwise than pursuant to a court order shall give reasonable prior notice in writing of the proposed de‐registrationand export to
+6. A chargee proposing to procure the de‐registration and export of an aircraft under paragraph 1 otherwise than pursuant to a court order shall give reasonable prior notice in writing of the proposed de‐registration and export to
 
-(a) interestedpersons specified in Article 1(m) (i) and (ii) of the Convention; and
+(a) interested persons specified in Article 1(m) (i) and (ii) of the Convention; and
 
 (b) interested persons specified in Article 1(m) (iii) of the Convention who have given notice of their rights to the chargee within a reasonable time prior to the de‐registration and export.
 
 ARTICLE X - Modification of Provisions regarding Relief pending Final Determination
 
-1. ThisArticle applies only where a Contracting State has made a declaration under Article XXX (2) and to the extent stated in such declaration.
+1. This Article applies only where a Contracting State has made a declaration under Article XXX (2) and to the extent stated in such declaration.
 
-2. Forthe purposes of Article 13 (1) of the Convention, “speedy” in the context of obtaining relief means within such number of working days from the date of filing of the application for relief as is specified in a declaration made by the Contracting State in which the application is made.
+2. For the purposes of Article 13 (1) of the Convention, “speedy” in the context of obtaining relief means within such number of working days from the date of filing of the application for relief as is specified in a declaration made by the Contracting State in which the application is made.
 
 3. Article13 (1) of the Convention applies with the following being added immediately after subparagraph (d)‐ “(e) if at any time the debtor and the creditor specifically agree, sale and application of proceeds therefrom”, and Article 43 (2) applies with the insertion after the words “Article 13 (i) (d)” of it word “and (e)”.
 
-4. Ownershipor any other interest of the debtor passing on a sale under the preceding paragraph is free from any other interest over which the creditor’s international interest has priority under the provisions of Article 29 of the Convention.
+4. Ownership or any other interest of the debtor passing on a sale under the preceding paragraph is free from any other interest over which the creditor’s international interest has priority under the provisions of Article 29 of the Convention.
 
-5. Thecreditor and the debtor or any other interested person may agree in writing to exclude the application of Article 13 (2) of the Convention.
+5. The creditor and the debtor or any other interested person may agree in writing to exclude the application of Article 13 (2) of the Convention.
 
-6. Withregard to the remedies in Article IX (1)‐
+6. With regard to the remedies in Article IX (1)‐
 
 (a) they shall be made available by the registry authority and other administrative authorities, as applicable, in a Contracting State not later than five working days after the creditor notifies such authorities that the relief specified in Article (X )(I ) is granted or, in the case of relief granted by a foreign court, recognised by a court of that Contracting State, and that the creditor is entitled to procure those remedies in accordance with the Convention; and
 
@@ -3574,15 +3584,15 @@ ARTICLE X - Modification of Provisions regarding Relief pending Final Determinat
 
 ARTICLE XI - Remedies on Insolvency
 
-1. ThisArticle applies only where a Contracting State that is the primary insolvency jurisdiction has made a declaration pursuant to Article XXX (3). Alternative A
+1. This Article applies only where a Contracting State that is the primary insolvency jurisdiction has made a declaration pursuant to Article XXX (3). Alternative A
 
-2. Uponthe occurrence of an insolvency‐related event, the insolvency administrator of the debtor, as applicable,shall, subject to paragraph 7, give possession of the aircraft object to the creditor no later than the earlier of the end of the waiting period; and the date on which the creditor would be entitled to possession of the aircraft object if this Article did not apply.
+2. Upon the occurrence of an insolvency‐related event, the insolvency administrator of the debtor, as applicable,shall, subject to paragraph 7, give possession of the aircraft object to the creditor no later than the earlier of the end of the waiting period; and the date on which the creditor would be entitled to possession of the aircraft object if this Article did not apply.
 
-3. Forthe purposes of this Article, the “waiting period” shall be the period specified in a declaration of the Contracting State which is the primary insolvency Jurisdiction.
+3. For the purposes of this Article, the “waiting period” shall be the period specified in a declaration of the Contracting State which is the primary insolvency Jurisdiction.
 
-4. Referencesin this Article to the “insolvency administrator” shall be to that person in its official, not in its personal, capacity.
+4. References in this Article to the “insolvency administrator” shall be to that person in its official, not in its personal, capacity.
 
-5. Unlessand until the creditor is given the opportunity to take possession finder paragraph 2‐
+5. Unless and until the creditor is given the opportunity to take possession finder paragraph 2‐
 
 (a) the insolvency administrator or the debtor, as applicable, shall preserve the aircraft object and maintain it and its value in accordance with the agreement; and
 
@@ -3590,27 +3600,27 @@ ARTICLE XI - Remedies on Insolvency
 
 6. Sub‐paragraph(a) of the preceding paragraph shall not preclude the use of the aircraft object under arrangements designed to preserve the aircraft object and maintain it and its value.
 
-7. Theinsolvency administrator or the debtor, as applicable, may retain possession of the aircraft object where, by the time specified in paragraph 2, it has cured all defaults other than a default constituted by the opening of insolvency proceedings and has agreed to perform all future obligations under the agreement. A second waiting period shall not apply in respect of a default in the performance of such future obligations.
+7. The insolvency administrator or the debtor, as applicable, may retain possession of the aircraft object where, by the time specified in paragraph 2, it has cured all defaults other than a default constituted by the opening of insolvency proceedings and has agreed to perform all future obligations under the agreement. A second waiting period shall not apply in respect of a default in the performance of such future obligations.
 
-8. Withregards to the remedies in Article IX (1)‐
+8. With regards to the remedies in Article IX (1)‐
 
 (a) they shall be made available by the registry authority and the administrative authorities in a Contracting State, as applicable, not later than five working days after the date on which the creditor notifies such authorities that it is entitled to procure those remedies in accordance with the Convention; and
 
 (b) the applicable authorities shall expeditiously cooperate with and assist the creditor in the exercise of such remedies in conformity with applicable aviation safety laws and regulations.
 
-9. Noexercise of remedies permitted by the Convention or this Protocol may be prevented or delayed after the date specified in paragraph 2.
+9. No exercise of remedies permitted by the Convention or this Protocol may be prevented or delayed after the date specified in paragraph 2.
 
-10. Noobligations of the debtor under the agreement may be modified without consent of the creditor.
+10. No obligations of the debtor under the agreement may be modified without consent of the creditor.
 
-11. Nothingin the preceding paragraph shall be construed to affect the authority, if any, of the insolvency administrator under the applicable: law to terminate the cement.
+11. Nothing in the preceding paragraph shall be construed to affect the authority, if any, of the insolvency administrator under the applicable: law to terminate the cement.
 
-12. Norights or interests except for non‐consensual rights or interests of a category covered by a declaration pursuant to Article 39 (1), shall have priority in insolvency proceedings over registered interests.
+12. No rights or interests except for non‐consensual rights or interests of a category covered by a declaration pursuant to Article 39 (1), shall have priority in insolvency proceedings over registered interests.
 
-13. TheConvention as modified by Article IX of this Protocol shall apply to the exercise of any remedies under this Article.
+13. The Convention as modified by Article IX of this Protocol shall apply to the exercise of any remedies under this Article.
 
 Alternative B
 
-2. Uponthe occurrence of an insolvency‐related event, the insolvency administrator or the debtor, as applicable,upon the request of the creditor, shall give notice to the creditor within the time specified in
+2. Upon the occurrence of an insolvency‐related event, the insolvency administrator or the debtor, as applicable,upon the request of the creditor, shall give notice to the creditor within the time specified in
 
 a declaration of a Contracting State pursuant to Article XXX (3) whether it will‐
 
@@ -3618,29 +3628,29 @@ a declaration of a Contracting State pursuant to Article XXX (3) whether it will
 
 (b) give the creditor the opportunity to take possession of the aircraft in accordance with the applicable law.
 
-3. Theapplicable law referred to in sub‐paragraph (b) of the preceding paragraph may permit the court to require the taking of any additional step or the provision of any additional guarantee.
+3. The applicable law referred to in sub‐paragraph (b) of the preceding paragraph may permit the court to require the taking of any additional step or the provision of any additional guarantee.
 
-4. Thecreditor shall provide evidence of its claims and proof that its international interest has been registered.
+4. The creditor shall provide evidence of its claims and proof that its international interest has been registered.
 
-5. Ifthe insolvency administrator or the debtor, as applicable, does not give notice in conformity with paragraph 2, or when the insolvency administrator or the debtor has declared that it will give the creditor the opportunity to take possession of the aircraft object but fails to do so, the court may permit the creditor to take possession of the aircraft object upon such terms as the court may order and may require the taking of any additional step or the provision of any additional guarantee.
+5. If the insolvency administrator or the debtor, as applicable, does not give notice in conformity with paragraph 2, or when the insolvency administrator or the debtor has declared that it will give the creditor the opportunity to take possession of the aircraft object but fails to do so, the court may permit the creditor to take possession of the aircraft object upon such terms as the court may order and may require the taking of any additional step or the provision of any additional guarantee.
 
-6. Theaircraft object shall not be sold pending a decision by a court regarding the claim and the international interest.
+6. The aircraft object shall not be sold pending a decision by a court regarding the claim and the international interest.
 
 ARTICLE XII - Insolvency Assistance
 
-1. Thisarticle applies only where a Contracting State has made a declaration pursuant to Article XXX (1).
+1. This article applies only where a Contracting State has made a declaration pursuant to Article XXX (1).
 
-2. Thecourts of a Contracting State in which an aircraft object is situated shall in accordance with the law of the Contracting State, co‐operateto the maximum extent possible with foreign courts and foreign insolvency administrators in carrying out provisions of Article XI.
+2. The courts of a Contracting State in which an aircraft object is situated shall in accordance with the law of the Contracting State, co‐operate to the maximum extent possible with foreign courts and foreign insolvency administrators in carrying out provisions of Article XI.
 
-ARTICLE XIII - De‐Registrationand Export Request Authorization
+ARTICLE XIII - De‐Registration and Export Request Authorization
 
-1. ThisArticle applies only where a Contracting State has made a declaration pursuant to Article XXX (1).
+1. This Article applies only where a Contracting State has made a declaration pursuant to Article XXX (1).
 
-2. Wherethe debtor has issued an irrevocable de‐registration and export request authorization substantially in the form annexed to this Protocol and has submitted such authorization for recordation to the registry authority, that authorization shall be so recorded.
+2. Where the debtor has issued an irrevocable de‐registration and export request authorization substantially in the form annexed to this Protocol and has submitted such authorization for recordation to the registry authority, that authorization shall be so recorded.
 
-3. Theperson in whose favour the authorization has been issued (the “authorized party”) or its certified designee shall be the sole person entitled to exercise the remedies specified in Article IX (1) and may do so only in accordance with the authorization and applicable aviation safety laws and regulations. Such authorization may not be revoked by the debtor without the consent in writing of the authorized party. The registry authority shall remove an authorization from the registry at the request of the authorized party.
+3. The person in whose favour the authorization has been issued (the “authorized party”) or its certified designee shall be the sole person entitled to exercise the remedies specified in Article IX (1) and may do so only in accordance with the authorization and applicable aviation safety laws and regulations. Such authorization may not be revoked by the debtor without the consent in writing of the authorized party. The registry authority shall remove an authorization from the registry at the request of the authorized party.
 
-4. Theregistry authority and other administrative authorities in Contracting States shall expeditiously cooperate with and assist the authorized party in the exercise of the remedies specified in Article IX.
+4. The registry authority and other administrative authorities in Contracting States shall expeditiously cooperate with and assist the authorized party in the exercise of the remedies specified in Article IX.
 
 ARTICLE XIV - Modification of Priority Provisions
 
@@ -3648,7 +3658,7 @@ ARTICLE XIV - Modification of Priority Provisions
 
 2. A buyer of an aircraft object acquires its interest in that object subject to an interest registered at the time of its acquisition.
 
-3. Ownershipof or another right or interest in an aircraft engine shall not be affected by its installation on or removal from an aircraft.
+3. Ownership of or another right or interest in an aircraft engine shall not be affected by its installation on or removal from an aircraft.
 
 4. Article29 (7) of the Convention applies to an item, other than an object, installed on an airframe, aircraft engine or helicopter.
 
@@ -3658,27 +3668,27 @@ Article 33 (1) of the Convention applies as if the following were added immediat
 
 ARTICLE XVI - Debtor Provisions
 
-1. Inthe absence of a default within the meaning of Article 11 of the Convention, the debtor shall be entitled to the quiet possession and use of the object in accordance with the agreement as against‐
+1. In the absence of a default within the meaning of Article 11 of the Convention, the debtor shall be entitled to the quiet possession and use of the object in accordance with the agreement as against‐
 
 (a) its creditor and the holder of any interest from which the debtor takes free pursuant to Article 29 (4) of the Convention or, in the capacity of buyer, Article XIV (1) of this Protocol, unless and to the extent that the debtor has otherwise agreed; and
 
 (b) the holder of any interest to which the debtor’s right or interest is subject pursuant to Article 29 (4) of the Convention, or in the capacity of buyer, Article XIV (2) of this Protocol, but only to the extent, if any, that such holder has agreed.
 
-2. Nothingin the Convention or this Protocol affects the liability of a creditor for any breach of the agreement under the applicable law in so far as that agreement relates to an aircraft object.
+2. Nothing in the Convention or this Protocol affects the liability of a creditor for any breach of the agreement under the applicable law in so far as that agreement relates to an aircraft object.
 
-CHAPTER III - Registry Provisions relating to International Interests in Aircraft Objects
+### CHAPTER III - Registry Provisions relating to International Interests in Aircraft Objects
 
 ARTICLE XVII - The Supervisory Authority and the Registrar
 
-1. TheSupervisory Authority shall be the international entity designated by a Resolution adopted by the Diplomatic Conference to Adopt a Mobile Equipment Convention and an Aircraft Protocol.
+1. The Supervisory Authority shall be the international entity designated by a Resolution adopted by the Diplomatic Conference to Adopt a Mobile Equipment Convention and an Aircraft Protocol.
 
-2. Wherethe international entity referred to in the preceding paragraph is not able and willing to act as Supervisory Authority, a Conference of Signatory and Contracting States shall be convened to designate another Supervisory Authority.
+2. Where the international entity referred to in the preceding paragraph is not able and willing to act as Supervisory Authority, a Conference of Signatory and Contracting States shall be convened to designate another Supervisory Authority.
 
-3. TheSupervisory Authority and its officers and employees shall enjoy such immunity from legal and administrative process as is provided under the rules applicable to them as an international entity or otherwise.
+3. The Supervisory Authority and its officers and employees shall enjoy such immunity from legal and administrative process as is provided under the rules applicable to them as an international entity or otherwise.
 
-4. TheSupervisory Authority may establish a commission of experts, from among persons nominated by Signatory and Contracting States and having the necessary, qualifications and experience, and entrust it with the task of assisting the Supervisory Authority in the discharge of its functions.
+4. The Supervisory Authority may establish a commission of experts, from among persons nominated by Signatory and Contracting States and having the necessary, qualifications and experience, and entrust it with the task of assisting the Supervisory Authority in the discharge of its functions.
 
-5. Thefirst Registrar shall operate the International Registry for a period of five years from the date of entry into force of this Protocol. Thereafter, the Registrar shall be appointed or reappointed at regular five‐yearlyintervals by the Supervisory Authority.
+5. The first Registrar shall operate the International Registry for a period of five years from the date of entry into force of this Protocol. Thereafter, the Registrar shall be appointed or reappointed at regular five‐yearly intervals by the Supervisory Authority.
 
 ARTICLE XVIII - First Regulations
 
@@ -3686,27 +3696,27 @@ The first regulations shall be made by the Supervisory Authority so as to take e
 
 ARTICLE XIX - Designated Entry Points
 
-1. Subjectto paragraph 2, a Contracting State may at any time designate an entity or entities in its territory as the entry point or entry points through which there shall or may be transmitted to the International Registry information required for registration other than registration of a notice of a national interest or a right or interest under Article 40 in either case arising under the laws of another State.
+1. Subject to paragraph 2, a Contracting State may at any time designate an entity or entities in its territory as the entry point or entry points through which there shall or may be transmitted to the International Registry information required for registration other than registration of a notice of a national interest or a right or interest under Article 40 in either case arising under the laws of another State.
 
 2. A designation made under the preceding paragraph may permit, but not compel, use of a designated entry point or entry points for information required for registrations in respect of aircraft engines.
 
 ARTICLE XX - Additional Modifications to Registry Provisions
 
-1. Forthe purposes of Article 19 (6) of the Convention, the search criteria for an aircraft object shall be the name of its manufacturer, its manufacturer’s serial number and its model designation, supplemented as necessary to ensure uniqueness. Such supplementary information shall be specified in the regulations.
+1. For the purposes of Article 19 (6) of the Convention, the search criteria for an aircraft object shall be the name of its manufacturer, its manufacturer’s serial number and its model designation, supplemented as necessary to ensure uniqueness. Such supplementary information shall be specified in the regulations.
 
-2. Forthe purposes of Article 25 (2) of the Convention and in the circumstances there described, the holder of a registered prospective international interest or a registered prospective assignment of an
+2. For the purposes of Article 25 (2) of the Convention and in the circumstances there described, the holder of a registered prospective international interest or a registered prospective assignment of an
 
 international interest or the person in whose favour a prospective sale has been registered shall take such steps as are within its power to procure the discharge of the registration no later than five working days after receipt of the demand described in such paragraph.
 
-3. Thefees referred to in Article 17 (2) (h) of the Convention shall be determined so as to recover the reasonable costs of establishing, operating and regulating the International Registry and the reasonable costs of the Supervisory Authority associated with the performance of the functions, exercise of the powers, and discharge of the duties contemplated by Article 17 (2) of the Convention.
+3. The fees referred to in Article 17 (2) (h) of the Convention shall be determined so as to recover the reasonable costs of establishing, operating and regulating the International Registry and the reasonable costs of the Supervisory Authority associated with the performance of the functions, exercise of the powers, and discharge of the duties contemplated by Article 17 (2) of the Convention.
 
-4. The centralised functions of the International Registry shall be operated and administered by the Registrar on a twenty‐fourhours basis. The various entry points shall be operated at least during working hours in their respective territories.
+4. The centralised functions of the International Registry shall be operated and administered by the Registrar on a twenty‐four hours basis. The various entry points shall be operated at least during working hours in their respective territories.
 
-5. Theamount of the insurance or financial guarantee referred to in Article 28(4) of the Convention shall, in respect of each event, not be less than the maximum value of an aircraft object as determined by the Supervisory Authority.
+5. The amount of the insurance or financial guarantee referred to in Article 28(4) of the Convention shall, in respect of each event, not be less than the maximum value of an aircraft object as determined by the Supervisory Authority.
 
-6. Nothingin the Convention shall preclude the Registrar from procuring insurance or a financial guarantee covering events for which the Registrar is not liable under Article 28 of the Convention.
+6. Nothing in the Convention shall preclude the Registrar from procuring insurance or a financial guarantee covering events for which the Registrar is not liable under Article 28 of the Convention.
 
-CHAPTER IV - Jurisdiction
+### CHAPTER IV - Jurisdiction
 
 ARTICLE XXI - Modification of Jurisdiction Provisions
 
@@ -3714,11 +3724,11 @@ For the purposes of Article 43 of the Convention and subject to Article 42 of th
 
 ARTICLE XXII - Waver of Sovereign Immunity
 
-1. Subjectto paragraph 2, a waiver of sovereign immunity from jurisdiction of courts specified in Article 42 or Article 43 of the Convention or relating to enforcement of rights and interests relating to an aircraft object under the Convention shall be binding and, if the conditions to such jurisdiction or enforcement have been satisfied shall be effective to confer jurisdiction and permit enforcement, as the case may be.
+1. Subject to paragraph 2, a waiver of sovereign immunity from jurisdiction of courts specified in Article 42 or Article 43 of the Convention or relating to enforcement of rights and interests relating to an aircraft object under the Convention shall be binding and, if the conditions to such jurisdiction or enforcement have been satisfied shall be effective to confer jurisdiction and permit enforcement, as the case may be.
 
 2. A waiver under the preceding paragraph must be in writing and contain a description of the aircraft object.
 
-CHAPTER V - Relationship with other Conventions
+### CHAPTER V - Relationship with other Conventions
 
 ARTICLE XXIII - Relationship with the Convention on the International Recognition of Rights in Aircraft
 
@@ -3726,9 +3736,9 @@ The Convention shall, for a Contracting State that is a party to the Convention 
 
 ARTICLE XXIV - Relationship with the Convention for the Unification of Certain Rules relating to the Precautionary
 
-Attachmentof Aircraft
+Attachment of Aircraft
 
-1. TheConvention shall, for a contracting State that is a Party to the Convention for the Unification of Certain Rules Relating to the Precautionary Attachment of Aircraft, signed at Rome on 29 May, 1933 supersedethat Convention as it relates to aircraft, as defined in this Protocol.
+1. The Convention shall, for a contracting State that is a Party to the Convention for the Unification of Certain Rules Relating to the Precautionary Attachment of Aircraft, signed at Rome on 29 May, 1933 supersede that Convention as it relates to aircraft, as defined in this Protocol.
 
 2. A Contracting State Party to the above Convention may declare, at the time of ratification, acceptance, approval of, or accession to this Protocol, that it will not apply to this Article.
 
@@ -3736,15 +3746,15 @@ ARTICLE XXV - Relationship with the UNIDROIT Convention on International Financi
 
 The Convention shall supersede the UNIDROIT Convention on International Financial Leasing, signed at Ottawa on 28 May, 1988 as it relates to aircraft objects.
 
-CHAPTER VI - Final Provisions
+### CHAPTER VI - Final Provisions
 
 ARTICLE XXVI - Signature, Ratification, Acceptance, Approval or Accession
 
-1. ThisProtocol shall be open for signature in Cape Town on 16 November 2001 by States participating in the Diplomatic Conference to Adopt a Mobile Equipment and an Aircraft Protocol held at Cape Town from 29 October to 16 November, 2001. After 16 November, 2001, this Protocol shall be open to all States for signature at the Headquarters of the International Institute for the Unification of the Private Law (UNIDROIT) in Rome until it enters into force in accordance with Article XXVIII.
+1. This Protocol shall be open for signature in Cape Town on 16 November 2001 by States participating in the Diplomatic Conference to Adopt a Mobile Equipment and an Aircraft Protocol held at Cape Town from 29 October to 16 November, 2001. After 16 November, 2001, this Protocol shall be open to all States for signature at the Headquarters of the International Institute for the Unification of the Private Law (UNIDROIT) in Rome until it enters into force in accordance with Article XXVIII.
 
-2. ThisProtocol shall be subject to ratification, acceptance or approval by States which have signed it.
+2. This Protocol shall be subject to ratification, acceptance or approval by States which have signed it.
 
-3. AnyState which does not sign this Protocol may accede to it at anytime.
+3. Any State which does not sign this Protocol may accede to it at anytime.
 
 4. Ratification,acceptance, approval or accession is effected by the deposit of a formal instrument to that effect with the Depository.
 
@@ -3754,27 +3764,27 @@ ARTICLE XXVII - Regional Economic Integration Organizations
 
 1. A Regional Economic Integration Organization which is constituted by sovereign States and has competence over certain matters governed by this Protocol may similarly sign, accept, approve, or accede to this Protocol. The Regional Economic Integration Organization shall in that case have the rights and obligations of Contracting State, to the extent that Organization has competence over matters governed by this Protocol. Where the number of Contracting States is relevant in the Protocol, the Regional Economic Integration Organization shall not count as Contracting State in addition to its Member States which are Contracting States.
 
-2. TheRegional Economic Integration Organization shall, at the time of signature, acceptance, approval or accession, make a declaration to the Depository specifying the matters governed by this Protocol in respect of which competence has been transferred to that Organization by its Member States. The Regional Economic Integration Organization shall promptly notify the Depository of any changes to the distribution of competence, including new transfers of competence, specified in the declaration under this paragraph.
+2. The Regional Economic Integration Organization shall, at the time of signature, acceptance, approval or accession, make a declaration to the Depository specifying the matters governed by this Protocol in respect of which competence has been transferred to that Organization by its Member States. The Regional Economic Integration Organization shall promptly notify the Depository of any changes to the distribution of competence, including new transfers of competence, specified in the declaration under this paragraph.
 
-3. Anyreference to a “Contracting State” or “Contracting States” or “State Party” or “States Parties” in this Protocol applies equally to Regional Economic Integration Organization where the context so requires.
+3. Any reference to a “Contracting State” or “Contracting States” or “State Party” or “States Parties” in this Protocol applies equally to Regional Economic Integration Organization where the context so requires.
 
 ARTICLE XXVIII - Entry into Force
 
-1. ThisProtocol enters into force on the first day of the month following the expiration of three months after the date of the deposit of the eight instruments of ratification, acceptance, approval or accession, between the States which have deposited such instruments.
+1. This Protocol enters into force on the first day of the month following the expiration of three months after the date of the deposit of the eight instruments of ratification, acceptance, approval or accession, between the States which have deposited such instruments.
 
-2. Forother States this Protocol enters into force on the first day of the month following the expiration of three months after the date of the deposit of its instrument of ratification, acceptance, approval or accession.
+2. For other States this Protocol enters into force on the first day of the month following the expiration of three months after the date of the deposit of its instrument of ratification, acceptance, approval or accession.
 
 ARTICLE XXIX - Territorial Units
 
 1. Ifa Contracting State has units in which different systems of law are applicable in relation to the matters dealt with in this Protocol, it may, at the time of ratification, acceptance, approval or accession, declare that this Protocol is to extend to all its territorial units or only to one or more of them and may modify its declaration by submitting another declaration at any time.
 
-2. Anysuch declaration shall state expressly the territorial units to which this Protocol applies.
+2. Any such declaration shall state expressly the territorial units to which this Protocol applies.
 
 3. Ifa Contracting State has not made any declaration under paragraph 1, this Protocol shall apply to all territorial units of that State.
 
-4. Wherea Contracting State extends this Protocol to one or more of its territorial units, declarations permitted under this Protocol may be made in respect of each such territorial unit, and the declarations made in respect of one territorial unit may be different from those made in respect of another territorial unit.
+4. Where a Contracting State extends this Protocol to one or more of its territorial units, declarations permitted under this Protocol may be made in respect of each such territorial unit, and the declarations made in respect of one territorial unit may be different from those made in respect of another territorial unit.
 
-5. Ifby virtue of a declaration under paragraph l, this protocol extends to one or more territorial units of a Contracting State‐
+5. If by virtue of a declaration under paragraph l, this protocol extends to one or more territorial units of a Contracting State‐
 
 (a) the debtor is considered to be situated in a Contracting State only if it is incorporated or formed under a law in force in a territorial unit to which the Convention and this Protocol apply or if it has its registered office or statutory seat, centre of administration, place of business or habitual residence in a territorial unit to which the Convention and this Protocol apply;
 
@@ -3790,7 +3800,7 @@ ARTICLE XXX - Declaration relating to Certain Provisions
 
 3. A Contracting State may, at the time of ratification, acceptance, approval of, or accession to this Protocol, declare that it will apply the entirety of Alternative A, or the entirety of Alternative B of Article XI and, if so, shall specify the types of insolvency proceedings, if any, to which it will apply Alternative A and the types of insolvency proceedings, if any, to which it will apply Alternative B. A Contracting State making a declaration pursuant to this paragraph shall specify the time‐period required by Article XI.
 
-4. Thecourts of Contracting States shall apply Article XI in conformity with the declaration made by the Contracting State which is the primary insolvency jurisdiction.
+4. The courts of Contracting States shall apply Article XI in conformity with the declaration made by the Contracting State which is the primary insolvency jurisdiction.
 
 5. A Contracting State may, at the time of ratification, acceptance, approval of, or accession to this Protocol, declare that it will not apply the provisions of Article XXI wholly or in part. The declaration shall specify under which conditions the relevant Article will be applied, in case it will be applied partly, or otherwise which other forms e interim relief will be applied.
 
@@ -3800,37 +3810,37 @@ Declarations made under the Convention, including those made under Article 39,40
 
 ARTICLE XXXII - Reservations and Declarations
 
-1. Noreservations may be made to this Protocol but declarations authorized by Articles XXIV, XXIX, XXX, XXXI, XXXIII, and XXXIV may be made in accordance with these provisions.
+1. No reservations may be made to this Protocol but declarations authorized by Articles XXIV, XXIX, XXX, XXXI, XXXIII, and XXXIV may be made in accordance with these provisions.
 
-2. Anydeclaration or subsequent declaration or any withdrawal of a declaration made under this Protocol shall be notified in writing to the Depository.
+2. Any declaration or subsequent declaration or any withdrawal of a declaration made under this Protocol shall be notified in writing to the Depository.
 
 ARTICLE XXXIII - Subsequent Declarations
 
 1. A State Party may make a subsequent declaration, other than a declaration made in accordance with Article XXXI under Article 60 of the Convention, at any time after the date on which this Protocol has entered into force for it, by notifying the Depository to that effect.
 
-2. Anysuch subsequent declaration shall take effect on the first day of the month following the expiration of six months after the date of receipt of the notification by the Depository. Where a longer period for that declaration to take effect is specified on the notification, it shall take effect upon the expiration of such longer period after receipt of the notification by the Depository.
+2. Any such subsequent declaration shall take effect on the first day of the month following the expiration of six months after the date of receipt of the notification by the Depository. Where a longer period for that declaration to take effect is specified on the notification, it shall take effect upon the expiration of such longer period after receipt of the notification by the Depository.
 
-3. Notwithstandingthe previous paragraphs, the Protocol shall continue to apply, as if no such subsequent declarations have been made in respect of all rights and interests arising prior to the effective date of any such subsequent declaration.
+3. Notwithstanding the previous paragraphs, the Protocol shall continue to apply, as if no such subsequent declarations have been made in respect of all rights and interests arising prior to the effective date of any such subsequent declaration.
 
 ARTICLE XXXIV - Withdrawal of Declarations
 
-1. AnyState Party having made a declaration under this Protocol, other than a declaration made in accordance with Article XXXI under Article 60 of the Convention, may withdraw it at any time by notifying the Depository. Such withdrawal is to take effect on the first day of the month following the expiration of six months after the date of receipt of the notification by the Depository.
+1. Any State Party having made a declaration under this Protocol, other than a declaration made in accordance with Article XXXI under Article 60 of the Convention, may withdraw it at any time by notifying the Depository. Such withdrawal is to take effect on the first day of the month following the expiration of six months after the date of receipt of the notification by the Depository.
 
-2. Notwithstandingthe previous paragraph, this Protocol shall continue to apply, as if no such withdrawal of declaration had been made, in respect of all rights and interest arising prior to the effective date of any such withdrawal.
+2. Notwithstanding the previous paragraph, this Protocol shall continue to apply, as if no such withdrawal of declaration had been made, in respect of all rights and interest arising prior to the effective date of any such withdrawal.
 
 ARTICLE XXXV - Denunciations
 
-1. AnyState Party may denounce this Protocol by notification in writing to the Depository.
+1. Any State Party may denounce this Protocol by notification in writing to the Depository.
 
-2. Anysuch denunciation shall take effect on the first day of the month following the expiration of twelve months after the date of receipt of the notification by the Depository.
+2. Any such denunciation shall take effect on the first day of the month following the expiration of twelve months after the date of receipt of the notification by the Depository.
 
-3. Notwithstandingthe previous paragraphs, this Protocol shall continue to apply, as if no such denunciation had been made, in respect of all rights and interests arising prior to the effective date of any such denunciation.
+3. Notwithstanding the previous paragraphs, this Protocol shall continue to apply, as if no such denunciation had been made, in respect of all rights and interests arising prior to the effective date of any such denunciation.
 
 ARTICLE XXXVI - Review Conferences, Amendments and Related Matters
 
-1. TheDepository, in consultation with the Supervisory Authority, shall prepare reports yearly, or at such time as the circumstances may require, for the States Parties as to the manner in which the international regime established in the Convention as amended by this Protocol has operated in practice. In preparing such reports, the Depository shall take into account the reports of the Supervisory Authority concerning the functioning of the international registration system.
+1. The Depository, in consultation with the Supervisory Authority, shall prepare reports yearly, or at such time as the circumstances may require, for the States Parties as to the manner in which the international regime established in the Convention as amended by this Protocol has operated in practice. In preparing such reports, the Depository shall take into account the reports of the Supervisory Authority concerning the functioning of the international registration system.
 
-2. Atthe request of not less than twenty‐five percent of the States Parties, Review Conferences of the States Parties shall be convened from time to time by the Depository, in consultation with the SupervisoryAuthority, to consider‐
+2. At the request of not less than twenty‐five percent of the States Parties, Review Conferences of the States Parties shall be convened from time to time by the Depository, in consultation with the Supervisory Authority, to consider‐
 
 (a) the practical operation of the Convention as amended by this Protocol and its effectiveness in facilitating the asset‐based financing and leasing of the objects covered by its terms;
 
@@ -3840,13 +3850,13 @@ ARTICLE XXXVI - Review Conferences, Amendments and Related Matters
 
 (d) whether any modifications to this Protocol or the arrangements relating to the International Registry are desirable.
 
-3. Anyamendment to this Protocol shall be approved by at least a two‐thirdmajority of States Parties participatingin the Conference referred to in the preceding paragraph and shall then enter into force in respect of States which have ratified, accepted or approved such amendment when it has been ratified, acceptedor approved by eight States in accordance with the Provisions of Article XXVIII relating to its entry into force.
+3. Any amendment to this Protocol shall be approved by at least a two‐third majority of States Parties participating in the Conference referred to in the preceding paragraph and shall then enter into force in respect of States which have ratified, accepted or approved such amendment when it has been ratified, accepted or approved by eight States in accordance with the Provisions of Article XXVIII relating to its entry into force.
 
 ARTICLE XXXVII - Depository and its Functions
 
-1. Instrumentsof ratification, acceptance, approval or accession shall be deposited with the International Institute for the Unification of Private Law (UNIDROIT), which is hereby designated the Depository.
+1. Instruments of ratification, acceptance, approval or accession shall be deposited with the International Institute for the Unification of Private Law (UNIDROIT), which is hereby designated the Depository.
 
-2. TheDepository shall‐
+2. The Depository shall‐
 
 (a) inform all Contracting States of‐
 
@@ -3872,7 +3882,7 @@ DONE at Cape Town, this sixteenth day of November, two thousand and one, in a si
 
 ANNEX
 
-FORM OF IRREVOCABLE DE‐REGISTRATIONAND EXPORT REQUEST AUTHORISATION
+FORM OF IRREVOCABLE DE‐REGISTRATION AND EXPORT REQUEST AUTHORISATION
 
 Annex Referred to in Article XIII
 
@@ -3880,7 +3890,7 @@ Annex Referred to in Article XIII
 
 To: (Insert Name of Registry Authority)
 
-Re: Irrevocable De‐Registrationand Export Request Authorization
+Re: Irrevocable De‐Registration and Export Request Authorization
 
 The undersigned is the registered [operator] (owner)* of the [insert the airframe/ helicopter manufacturer’s name and model number] bearing manufacturer’s -
 
@@ -3900,7 +3910,7 @@ In accordance with that Article, the undersigned hereby requests‐
 
 (b) procure the export and physical transfer of the aircraft from (insert name of country); and
 
-(ii) confirmation that the authorized party or the person it certifies as designee may take the action specified in clause (i) above on written demand without the consent of the undersigned and that, upon such demand, the authorities in [insert name of country] shall co‐operatewith the authorized party with a view to the speedy completion of such action. The rights in favour of the authorized party established by this instrument may not be revoked by the undersignedwithout the written consent of the authorized party.
+(ii) confirmation that the authorized party or the person it certifies as designee may take the action specified in clause (i) above on written demand without the consent of the undersigned and that, upon such demand, the authorities in [insert name of country] shall co‐operate with the authorized party with a view to the speedy completion of such action. The rights in favour of the authorized party established by this instrument may not be revoked by the undersigned without the written consent of the authorized party.
 
 Please acknowledge your agreement to this request and its terms by appropriate notation in the space provided below and lodging this instrument in (insert name of registry authority).
 
@@ -3918,21 +3928,21 @@ ________________________________________
 
 ________________________
 
-SIXTH SCHEDULE
+## Sixth Schedule
 
 [Section 3 (4).]
 
-SupplementaryProvisions relating to the Board, etc
+Supplementary Provisions relating to the Board, etc
 
-1. Subjectto this Act and section 27 of the Interpretation Act, Cap 192 LFN 1990, the Board may make standing orders regulating its proceedings or those of any of its committees.
+1. Subject to this Act and section 27 of the Interpretation Act, Cap 192 LFN 1990, the Board may make standing orders regulating its proceedings or those of any of its committees.
 
-2. Atevery meeting of the Board, the Chairman shall preside and in his absence the members present at the meeting shall appoint one of their members to preside at the meeting.
+2. At every meeting of the Board, the Chairman shall preside and in his absence the members present at the meeting shall appoint one of their members to preside at the meeting.
 
-3. Thequorum at a meeting of the Board shall consist of the Chairman or, in an appropriate case, the person presiding at the meeting pursuant to paragraph 2 of this Schedule, and three other members of the Board, two of whom shall be ex officio members.
+3. The quorum at a meeting of the Board shall consist of the Chairman or, in an appropriate case, the person presiding at the meeting pursuant to paragraph 2 of this Schedule, and three other members of the Board, two of whom shall be ex officio members.
 
-4. TheBoard shall, for the purposes of this Act, meet not less than three times in each year and, subject thereto, the Board shall meet whenever it is summoned by the Chairman, and if required to do so, by notice given to him by not less than four other members, he shall summon a meeting of the Council to be held within 14 days from the date on which the notice is given.
+4. The Board shall, for the purposes of this Act, meet not less than three times in each year and, subject thereto, the Board shall meet whenever it is summoned by the Chairman, and if required to do so, by notice given to him by not less than four other members, he shall summon a meeting of the Council to be held within 14 days from the date on which the notice is given.
 
-5. Wherethe Board desires to obtain the advice of any person on a particular matter, the Board may co-opt him to the Board for such period as it deems fit, but a person who is a member by virtue of this subparagraph shall not be entitled to vote at any meeting of the Board and shall not count towards a quorum.
+5. Where the Board desires to obtain the advice of any person on a particular matter, the Board may co-opt him to the Board for such period as it deems fit, but a person who is a member by virtue of this subparagraph shall not be entitled to vote at any meeting of the Board and shall not count towards a quorum.
 
 Committees
 
@@ -3950,13 +3960,13 @@ Committees
 
 Miscellaneous
 
-7. TheFixing of the seal of the Authority shall be authenticated by the signature of the Chairman, the Director‐General or any other person generally or specifically authorized by the Board to act for that purpose.
+7. The Fixing of the seal of the Authority shall be authenticated by the signature of the Chairman, the Director‐General or any other person generally or specifically authorized by the Board to act for that purpose.
 
-8. Anycontract or instrument which, if made by a person not being a body corporate, would not be required to be under seal may be made or executed on behalf of the Authority by the Director‐General or by any other person generally or specially authorized by the Board to act for that purpose.
+8. Any contract or instrument which, if made by a person not being a body corporate, would not be required to be under seal may be made or executed on behalf of the Authority by the Director‐General or by any other person generally or specially authorized by the Board to act for that purpose.
 
-9. Anydocument purporting to be a contract, instrument, or other document duly signed or sealed on behalf of the Authority shall be received in evidence an shall, unless the contrary is proved, be presumed without further proof to have been s signed or sealed.
+9. Any document purporting to be a contract, instrument, or other document duly signed or sealed on behalf of the Authority shall be received in evidence an shall, unless the contrary is proved, be presumed without further proof to have been s signed or sealed.
 
-10. Thevalidity of any proceedings of the Board or of any of its committee shall not be affected by;
+10. The validity of any proceedings of the Board or of any of its committee shall not be affected by;
 
 (a) any vacancy in the membership of the Board, or Committee; or
 
@@ -3966,15 +3976,15 @@ Miscellaneous
 
 11. A member of the Board or a Committee who has a personal interest in ant contract or arrangement entered into or proposed to be considered by the Board a such Committee shall forthwith disclose his interest to the Board and shall not vote or any question relating to the contract or arrangement.
 
-12. Nomember of the Board shall be personally liable for any act or omission done or made in good faith while engaged in the business of the Authority.
+12. No member of the Board shall be personally liable for any act or omission done or made in good faith while engaged in the business of the Authority.
 
-CHAPTER C13
+### CHAPTER C 13
 
 CIVIL AVIATION ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
-List of Subsidiary Legislation
+### List of Subsidiary Legislation
 
 1. Civil Aviation (Air Transport) (Licensing) Regulations.
 
@@ -3990,17 +4000,17 @@ List of Subsidiary Legislation
 
 7. Civil Aviation (Air Navigation) Regulations.
 
-CIVILAVIATION (AIR TRANSPORT) (LICENSING) REGULATIONS
+### CIVIL AVIATION (AIR TRANSPORT) (LICENSING) REGULATIONS
 
-ARRANGEMENT OF REGULATIONS
+#### Arrangement of Regulations
 
-### PART I - General
+##### PART I - General
 
 1. Short title.
 
 2. Interpretation.
 
-### PART II - Licences for scheduled journeys
+##### PART II - Licences for scheduled journeys
 
 3. Application of Part II.
 
@@ -4020,7 +4030,7 @@ ARRANGEMENT OF REGULATIONS
 
 11. Surrender of licence.
 
-### PART III - Permits for flights other than scheduled journeys
+##### PART III - Permits for flights other than scheduled journeys
 
 12. Application of Part III.
 
@@ -4032,7 +4042,7 @@ ARRANGEMENT OF REGULATIONS
 
 16. Revocation or suspension of permits.
 
-### PART IV - General provisions
+##### PART IV - General provisions
 
 17. Conditions of licences or permits.
 
@@ -4056,7 +4066,7 @@ ARRANGEMENT OF REGULATIONS
 
 27. Offences by officers of the body corporate.
 
-SCHEDULES
+##### Schedules
 
 FIRST SCHEDULE - Applications for licences
 
@@ -4064,19 +4074,19 @@ SECOND SCHEDULE - Publication of decisions
 
 THIRD SCHEDULE - ` Applications for permits
 
-CIVILAVIATION (AIR TRANSPORT) (LICENSING) REGULATIONS
+CIVIL AVIATION (AIR TRANSPORT) (LICENSING) REGULATIONS
 
 under section 24
 
 [Commencement.] [1st December, 1965]
 
-### PART I - General
+#### PART I - General
 
-1. Short title
+##### 1. Short title
 
 These Regulations may be cited as the Civil Aviation (Air Transport) (Licensing) Regulations.
 
-2. Interpretation
+##### 2. Interpretation
 
 (1) In these Regulations, unless the context otherwise requires‐
 
@@ -4090,25 +4100,25 @@ Provided that a member of a club carried in an aircraft belonging to the club fo
 
 "permit" means a permit granted under regulation 14 (1) of these Regulations;
 
-"provisionallicence" means a licence granted under regulation 8 of these Regulations;
+"provisional licence" means a licence granted under regulation 8 of these Regulations;
 
-"provisionalpermit" means a permit granted under regulation 14 (2) of these Regulations;
+"provisional permit" means a permit granted under regulation 14 (2) of these Regulations;
 
 "Federal Gazette" means the Official Gazette of the Federal Republic of Nigeria;
 
-"scheduledjourney" means one of a series of journeys which are undertaken between the same two places and which together amount to a systematic service operated in such a manner that the benefits thereof are available to members of the public from time to time seeking to take advantage of it.
+"scheduled journey" means one of a series of journeys which are undertaken between the same two places and which together amount to a systematic service operated in such a manner that the benefits thereof are available to members of the public from time to time seeking to take advantage of it.
 
 (2) The Interpretation Act shall apply for the purpose of the interpretation of these Regulations as it applies for the purpose of the interpretation of an Act of the National Assembly.
 
 [Cap. 123.]
 
-### PART II - Licences for scheduled journeys
+#### PART II - Licences for scheduled journeys
 
-3. Application of Part II
+##### 3. Application of Part II
 
 This Part shall not apply to the carriage of passengers, mail or cargo by air for hire or reward upon journeys other than scheduled journeys.
 
-4. Restriction of operation of aircraft without a licence
+##### 4. Restriction of operation of aircraft without a licence
 
 (1) Subject to the provisions of these Regulations, it shall not be lawful for any person to use any aircraft in Nigeria for the carriage of passengers, mail or cargo for hire or reward upon any scheduled journey between two places of which at least one is in Nigeria, except under and in accordance with the provisions of a licence or a provisional licence.
 
@@ -4120,7 +4130,7 @@ This Part shall not apply to the carriage of passengers, mail or cargo by air fo
 
 (b) in accordance with the terms of any permission granted by the Minister pending the completion of negotiations for such an agreement as aforesaid.
 
-5. Power of the Minister to grant a licence
+##### 5. Power of the Minister to grant a licence
 
 (1) The Minister may grant to any person applying therefore a licence to use in Nigeria, for the carriage of passengers, mail or cargo for hire or reward, such aircraft, on such scheduled journeys, subject to such conditions as may be specified respectively in the licence.
 
@@ -4136,17 +4146,17 @@ This Part shall not apply to the carriage of passengers, mail or cargo by air fo
 
 (3) Any licence may if the Minister thinks fit be limited to the carriage of passengers or to the carriage of cargo.
 
-6. Application of First Schedule
+##### 6. Application of First Schedule
 
 The provisions set out in the First Schedule to these Regulations shall have effect in relation to applications for licences.
 
-7. Period of licence
+##### 7. Period of licence
 
 The Minister may grant licences to remain in force for such period as he may in each case determine, commencing on the date on which the licence is expressed to take effect:
 
 Provided that if, on the date of the expiration of a licence (herein referred to as the expiring licence), an application to the Minister by the holder of the expiring licence is pending for the grant of a new licence in substitution for or in continuance of the expiring licence, the expiring licence shall continue in force until such application is granted or refused.
 
-8. Power of the Minister to grant a provisional licence
+##### 8. Power of the Minister to grant a provisional licence
 
 (1) The Minister may if he thinks fit, pending the determination of an application for a licence, or a negotiation for a bilateral agreement, grant to the applicant a provisional licence to use in Nigeria for the carriage of passengers, mail or cargo for hire or reward such aircraft, on such scheduled journeys (being journeys of a kind to which the application relates), subject to such conditions as may be specified respectively in such provisional licence.
 
@@ -4154,11 +4164,11 @@ Provided that if, on the date of the expiration of a licence (herein referred to
 
 (3) Any provisional licence may, if the Minister thinks fit, be limited to the carriage of passengers or to carriage of cargo.
 
-9. Publication of decision of the Minister
+##### 9. Publication of decision of the Minister
 
 The Minister shall cause to be published in the manner prescribed in the Second Schedule to these Regulations such particulars of his decisions on applications for licences and of his decisions to revoke or suspend a licence as are prescribed in the said Second Schedule.
 
-10. Revocation or suspension of licence
+##### 10. Revocation or suspension of licence
 
 (1) Subject to the provisions of this regulation, the Minister may revoke or suspend a licence if‐
 
@@ -4174,21 +4184,21 @@ The Minister shall cause to be published in the manner prescribed in the Second 
 
 (b) not proceed to revoke or suspend the licence until after the expiration of 28 days from the date of such notice;
 
-(c) not in any event revoke or suspend the licence unless he is satisfied, after holding an enquiry if the holder of the licence within seven days after the date of the aforesaid notice by written notice requires the Minister to hold such enquiry, that, by reason of the number of occasions on which such conditions or any of them, have not been complied with or the circumstances that any non‐compliancewith any such condition was wilful, the licence ought to be revoked or suspended.
+(c) not in any event revoke or suspend the licence unless he is satisfied, after holding an enquiry if the holder of the licence within seven days after the date of the aforesaid notice by written notice requires the Minister to hold such enquiry, that, by reason of the number of occasions on which such conditions or any of them, have not been complied with or the circumstances that any non‐compliance with any such condition was wilful, the licence ought to be revoked or suspended.
 
 (3) The expression "officer" in this regulation means a director, general manager, secretary or other similar officer, and includes any person who purports to act in any such capacity.
 
-11. Surrender of licence
+##### 11. Surrender of licence
 
 A licence may at any time be surrendered by the holder to the Minister for cancellation; and if, during the currency of a licence, the holder applies to the Minister for a new licence in substitution for the current licence, he shall, if a new licence is granted, surrender the current licence for cancellation on the date from which the new licence is expressed to take effect.
 
-### PART III - Permits for flights other than scheduled journeys
+#### PART III - Permits for flights other than scheduled journeys
 
-12. Application of Part III
+##### 12. Application of Part III
 
 This Part shall not apply to the carriage of passengers, mail or cargo by air for hire or reward on scheduled journeys.
 
-13. Restriction of the operation of air‐craft without permit
+##### 13. Restriction of the operation of air‐craft without permit
 
 (1) Subject to the provisions of these Regulations, it shall not be lawful for any person to use in Nigeria any aircraft for the provision of any air service except under, and in accordance with the conditions of, a permit or a provisional permit.
 
@@ -4196,17 +4206,17 @@ This Part shall not apply to the carriage of passengers, mail or cargo by air fo
 
 (3) Nothing in this regulation shall affect the right of any person to use in Nigeria an aircraft registered in a State (other than Nigeria) which is for the time being a party to the Convention on Civil Aviation signed at Chicago on 7 December, 1944, for the sole purpose of the carriage of passengers, none of whom are taken on or discharged from the aircraft in Nigeria or the carriage of cargo or mail, none of which is taken on or discharged from the aircraft in Nigeria.
 
-14. Power of the Minister to grant a permit
+##### 14. Power of the Minister to grant a permit
 
 (1) The Minister may grant to any person applying therefore, a permit to use in Nigeria such aircraft for the provision of such air services (other than services such as are referred to in paragraph (1) of regulation 4 of these Regulations), for such period and on such conditions as may be specified respectively in the permit.
 
 (2) The Minister may if he thinks fit, pending the determination of an application for a permit, grant to the applicant a provisional permit to use in Nigeria such aircraft, for the provision of such air services (being services of a kind to which the application relates and in respect of which a permit can be granted under paragraph (1) of this regulation), subject to such conditions as may be specified respectively in the provisional permit; and any provisional permit so granted shall remain in force until the application is determined but, on such determination, shall come to an end.
 
-15. Application of the Third Schedule
+##### 15. Application of the Third Schedule
 
 The provisions set out in the Third Schedule to these Regulations shall have effect in relation to an application for permits.
 
-16. Revocation or suspension of permits
+##### 16. Revocation or suspension of permits
 
 (1) The Minister may revoke or suspend any permit if‐
 
@@ -4218,31 +4228,31 @@ The provisions set out in the Third Schedule to these Regulations shall have eff
 
 (2) The expression "officer" in this regulation means a director, general manager, secretary or other similar officer and includes any person who purports to act in any such capacity.
 
-### PART IV - General provisions
+#### PART IV - General provisions
 
-17.Condition of licences or permits
+##### 17. Condition of licences or permits
 
 It shall be a condition of every licence or permit that the requirements of any law or instrument having the force of law, for the time being in force in Nigeria, relating to air navigation or air transport shall be complied with at all times during the currency of the licence or permit in connection with all journeys made under the licence or permit.
 
-18. Licence or permit not to be transferred
+##### 18. Licence or permit not to be transferred
 
 A licence or permit shall not be capable of being transferred or assigned:
 
 Provided that in the event of the death, incapacity, bankruptcy, sequestration or liquidation of the holder of a licence or permit, or of the appointment of a receiver or manager or trustee in relation to the business of the holder of a licence or permit, the person for the time being carrying on that business shall, if within fourteen days of his commencing so to do he makes application to the Minister for a new licence or permit in respect of the services authorised by the existing licence or permit, be entitled to provide the air services authorised by the existing licence or permit subject to the conditions thereof, until the application is determined.
 
-19. Publication of applications
+##### 19. Publication of applications
 
 (1) Subject to the provisions of this regulation, the Minister shall cause to be published in the Gazette a notice giving such particulars of any application for a licence or permit received by him as he may consider necessary, and specifying a date, not less than 28 days after the publication of the notice, by which any representations or objections may be made to the Minister, in the manner provided by regulation 20 of these Regulations, with respect to the application by any interested person and the Minister shall not proceed to determine any application until after the date so specified in relation thereto.
 
 (2) If an application is made to the Minister for a licence or permit to remain in force for a period not exceeding thirty days and it appears to the Minister that it is in the public interest that such application should be determined with expedition the Minister may proceed to determine the application notwithstanding that paragraph (1) of this regulation has not been complied with; and in any such case the provisions of the said paragraph (1) shall not apply in relation to such application.
 
-20. Objections
+##### 20. Objections
 
 (1) Every representation or objection with regard to an application for a licence or a permit shall be in writing and must be signed by the objector, or, if the representation or objection is made by any corporate body it shall be signed by any person duly authorised in that behalf by such body.
 
 (2) Every representation or objection shall state the specific grounds on which it is based and shall specify any conditions which it is desired should be attached to the licence or permit if granted.
 
-21. Matters to be considered before the granting of licence or permit
+##### 21. Matters to be considered before the granting of licence or permit
 
 The Minister shall, in determining any application for a licence or a permit, have regard generally to the desirability of co‐ordinating and developing air services with the object of ensuring the most effective service to the public while avoiding uneconomic overlapping of services and to the interests of the public, including those of persons requiring or likely to require air services as well as those of persons providing such services, and shall in particular have regard to such of the following matters as may be appropriate having regard to the nature of the application‐
 
@@ -4264,11 +4274,11 @@ The Minister shall, in determining any application for a licence or a permit, ha
 
 (i) and there shall be taken into consideration objections or representations duly made in accordance with the provisions of these Regulations, provided that the Minister shall not be required to consider any objection or representation which in his view is frivolous or vexatious.
 
-22. Attachment of conditions
+##### 22. Attachment of conditions
 
 The Minister may attach such conditions to any licence or permit as he thinks fit having regard to the nature and circumstances of the applications in respect of which the permit is granted and may vary, suspend or add to any such conditions so attached from time to time by notice in writing to the holder of such licence or permit.
 
-23. Holder of licence to make return
+##### 23. Holder of licence to make return
 
 Without prejudice to the generality of regulation 22 of these Regulations, the conditions which may be attached to any licence or permit shall include‐
 
@@ -4276,13 +4286,13 @@ Without prejudice to the generality of regulation 22 of these Regulations, the c
 
 (b) conditions as to the fares, freight or other charges to be charged by the holder of the licence or permit in respect of any air service provided thereunder.
 
-24. No right to continuance of benefits of licence or permit
+##### 24. No right to continuance of benefits of licence or permit
 
 Nothing in these Regulations shall confer upon the holder of a licence or permit or upon any other person any right to the continuance of any benefits arising from the provisions of these Regulations or from any licence or permit granted thereunder or from any conditions attached to any such licence or
 
 permit.
 
-25. Fees payable for a licence or permit
+##### 25. Fees payable for a licence or permit
 
 (1) Upon the grant of any licence or permit the person to whom the same is granted shall pay to the Minister, on the day on which the licence or permit is expressed to take effect, a fee of twenty naira in respect of each year or part of a year of the period for which the licence or permit is expressed to remain in force.
 
@@ -4290,29 +4300,29 @@ permit.
 
 (3) No refund of any fee paid in respect of the grant of a licence or permit or a provisional licence or permit shall be made on the surrender of the licence or permit or otherwise, save where a licence or permit is surrendered before its normal date of expiry upon the grant of a new licence or permit, in substitution for the surrendered licence or permit, authorising a service over the same route, in which case there shall be refunded the sum of twenty naira for each full year of the unexpired period of the licence or permit but the holder shall in addition to the normal fee for the new licence or permit pay an additional fee of four naira.
 
-26. Reference to include provisional licence
+##### 26. Reference to include provisional licence
 
 Any reference in regulations 17, 22, 23 or 24 of these Regulations to a licence or a permit shall unless the context otherwise requires be construed as including a reference to a provisional licence or a provisional permit, as the case may be.
 
-27. Offences by officers of the body corporate
+##### 27. Offences by officers of the body corporate
 
 Where an offence against these Regulations has been committed by a body corporate, every person who, at the time of the commission of the offence was a director, general manager, secretary or other similar officer of the body corporate, or was purporting to act in any such capacity, shall be deemed to be guilty of that offence, unless he proves that the offence was committed without his consent or connivance and that he exercised all such diligence to prevent the commission of the offence as he ought to have exercised having regard to the nature of his functions in that capacity and to all the
 
 circumstances.
 
-SCHEDULES
+#### Schedules
 
-FIRST SCHEDULE
+#### First Schedule
 
-1. Applicationsfor licences shall be made in writing to the Minister and shall be addressed to‐ The Minister, Ministry of Aviation, Abuja.
+1. Applications for licences shall be made in writing to the Minister and shall be addressed to‐ The Minister, Ministry of Aviation, Abuja.
 
-2. Everyapplication for a licence shall be signed by the person applying for the licence and if made by any corporate body shall be signed by a person duly authorised in that behalf by such body.
+2. Every application for a licence shall be signed by the person applying for the licence and if made by any corporate body shall be signed by a person duly authorised in that behalf by such body.
 
-3. Everyapplication for a licence shall be sent to the Minister, Ministry of Aviation, so as to reach him on a date not less than eight weeks before the date on which it is desired that the licence shall take effect:
+3. Every application for a licence shall be sent to the Minister, Ministry of Aviation, so as to reach him on a date not less than eight weeks before the date on which it is desired that the licence shall take effect:
 
 Provided that an application for a licence may, in the discretion of the Minister, be accepted and dealt with notwithstanding that this paragraph has not been complied with.
 
-4. Applicationfor licences shall contain the following initial particulars‐
+4. Application for licences shall contain the following initial particulars‐
 
 (a) the name and address of the applicant;
 
@@ -4340,19 +4350,19 @@ Provided that an application for a licence may, in the discretion of the Ministe
 
 (m) the particulars of the applicant's business and an audited copy of the last published accounts.
 
-5. Onreceipt of the application, the Minister shall be entitled to request the applicant to supply such further information as he may reasonably require; and the applicant shall supply the Minister with any further information so requested by him.
+5. On receipt of the application, the Minister shall be entitled to request the applicant to supply such further information as he may reasonably require; and the applicant shall supply the Minister with any further information so requested by him.
 
-SECOND SCHEDULE
+#### Second Schedule
 
-Publicationof decisions
+Publication of decisions
 
-1. Particularsof the decisions of the Minister‐
+1. Particulars of the decisions of the Minister‐
 
 (a) on applications for licences; or
 
 (b) to revoke or suspend a licence, shall be published by notice in the Gazette and such notices shall contain the particulars set out in paragraph 2 of this Schedule.
 
-2. Theparticulars shall be‐
+2. The particulars shall be‐
 
 (a) in the case of an application‐
 
@@ -4376,13 +4386,13 @@ Publicationof decisions
 
 (v) the grounds on which the licence is revoked or suspended.
 
-THIRD SCHEDULE
+#### Third Schedule
 
-Applicationsfor permits
+Applications for permits
 
-1. Applicationsfor permits under Part III shall be made in writing or by telegram to the Minister and shall be addressed to‐ The Minister, Ministry of Aviation, Abuja.
+1. Applications for permits under Part III shall be made in writing or by telegram to the Minister and shall be addressed to‐ The Minister, Ministry of Aviation, Abuja.
 
-2. Applicationsfor permits shall contain the following initial particulars‐
+2. Applications for permits shall contain the following initial particulars‐
 
 (a) the name of the operator;
 
@@ -4396,11 +4406,11 @@ Applicationsfor permits
 
 (f) the name, address and business of the charterer, if any.
 
-3. Onreceipt of the application, the Minister shall be entitled to request the applicant to supply such further information as he may reasonably require, and the applicant shall supply the Minister with any further information so requested by him.
+3. On receipt of the application, the Minister shall be entitled to request the applicant to supply such further information as he may reasonably require, and the applicant shall supply the Minister with any further information so requested by him.
 
-CIVILAVIATION (FEES) REGULATIONS
+### CIVIL AVIATION (FEES) REGULATIONS
 
-ARRANGEMENT OF REGULATIONS
+#### Arrangement of Regulations
 
 1. Short title.
 
@@ -4430,7 +4440,7 @@ ARRANGEMENT OF REGULATIONS
 
 14. Power to amend fees.
 
-SCHEDULES
+##### Schedules
 
 FIRST SCHEDULE - Landing fees
 
@@ -4440,27 +4450,27 @@ THIRD SCHEDULE - Accommodation fees
 
 FOURTH SCHEDULE - Fees for certificates, licences, etc.
 
-CIVILAVIATION (FEES) REGULATIONS
+CIVIL AVIATION (FEES) REGULATIONS
 
 under Regulation 78 of the Civil Aviation (Air Navigation) Regulations
 
 [Commencement.] [1st December, 1965]
 
-1. Short title
+#### 1. Short title
 
 These Regulations may be cited as the Civil Aviation (Fees) Regulations.
 
-2. Interpretation
+#### 2. Interpretation
 
 (1) In these Regulations‐
 
-" the Air Navigation Regulations" meansthe Civil Aviation (Air Navigation) Regulations, and expressions used in these Regulations shall, unless the context otherwise requires, have the same respective meanings as in the Air Navigation Regulations;
+" the Air Navigation Regulations" means the Civil Aviation (Air Navigation) Regulations, and expressions used in these Regulations shall, unless the context otherwise requires, have the same respective meanings as in the Air Navigation Regulations;
 
 [L.N. 15 of 1966.]
 
 "aircraft" includes military aircraft;
 
-"allup weight" means the maximum total weight in force in respect of the aircraft, or if no such certificate is in force in the certificate of airworthiness last in force in respect of that aircraft, or in any other case, the maximum total weight authorised of the proto‐typeor modification thereof to which the
+"all up weight" means the maximum total weight in force in respect of the aircraft, or if no such certificate is in force in the certificate of airworthiness last in force in respect of that aircraft, or in any other case, the maximum total weight authorised of the proto‐type or modification thereof to which the
 
 aircraft in the opinion of the Minister conforms;
 
@@ -4468,31 +4478,31 @@ aircraft in the opinion of the Minister conforms;
 
 "landing" means a landing at a Government airport in Nigeria;
 
-"nightlanding" means any landing made between sunset and sunrise or any landing made at any other time when operational considerations require the provision of airport lighting;
+"night landing" means any landing made between sunset and sunrise or any landing made at any other time when operational considerations require the provision of airport lighting;
 
-"privateaircraft" means an aircraft with a certificate of airworthiness which has been issued subject to the condition that the aircraft shall be flown only for purposes other than public transport or aerial work;
+"private aircraft" means an aircraft with a certificate of airworthiness which has been issued subject to the condition that the aircraft shall be flown only for purposes other than public transport or aerial work;
 
-"standardlanding fee" means the landing fee calculated by reference to the all up weight of the aircraft in accordance with the First Schedule to these Regulations.
+"standard landing fee" means the landing fee calculated by reference to the all up weight of the aircraft in accordance with the First Schedule to these Regulations.
 
 (2) The Interpretation Act shall apply for the purpose of the interpretation of these Regulations.
 
 [Cap. I23.]
 
-3. Aircraft landing fee
+#### 3. Aircraft landing fee
 
 Subject to the provisions of these Regulations, the fee payable in respect of any landing by an aircraft shall be the standard landing fee.
 
-4. Helicopter landing fee
+#### 4. Helicopter landing fee
 
 The fee payable in respect of a landing by a helicopter shall be one half of the standard landing fee
 
 applicable to it.
 
-5. Passengers' fees for services
+#### 5. Passengers' fees for services
 
 Any passenger leaving a Government airport on an international flight shall pay a charge of five naira in respect of services provided at such airport.
 
-6. Powers of Minister
+#### 6. Powers of Minister
 
 (1) The Minister may‐
 
@@ -4512,7 +4522,7 @@ Any passenger leaving a Government airport on an international flight shall pay 
 
 other than public transport or aerial work.
 
-7. Exemption from landing fee
+#### 7. Exemption from landing fee
 
 (1) Subject to the provisions of this regulation, no landing fee shall be payable in respect of a landing by an aircraft at an airport (in this paragraph referred to as "the Government airport") at the end of a flight in respect of which all the following conditions were satisfied‐
 
@@ -4530,7 +4540,7 @@ other than public transport or aerial work.
 
 (b) the aircraft has not during the aforesaid period of one hour landed at any place other than the Government airport.
 
-8. Fees for night landing
+#### 8. Fees for night landing
 
 There shall be payable in respect of a night landing, in addition to any other fee payable under these Regulations in respect of the landing, the following fee‐
 
@@ -4538,7 +4548,7 @@ There shall be payable in respect of a night landing, in addition to any other f
 
 (b) in any other case, a fee equal to one half of the standard landing fee applicable to the aircraft.
 
-9. Minister's power of exemption
+#### 9. Minister's power of exemption
 
 The Minister may in his discretion and subject to such conditions or limitations as he thinks fit, exempt from payment of any or all landing fees any of the following classes of aircraft or any aircraft of any such class‐
 
@@ -4552,15 +4562,15 @@ The Minister may in his discretion and subject to such conditions or limitations
 
 (e) aircraft belonging to or employed in the service of any other state or of any person or body entitled to diplomatic privileges.
 
-10. Fees for services rendered on landing
+#### 10. Fees for services rendered on landing
 
 The landing fees provided for in these Regulations shall in the case of an airport for the time being designated as a customs airport, pursuant regulations 66 of the Air Navigation Regulations, include the use of facilities for the inward and outward clearance by customs, aircraft, passengers and passengers' baggage, and for immigration and health facilities.
 
-11. No reduction of fees
+#### 11. No reduction of fees
 
 Notwithstanding anything to the contrary contained in these Regulations, no reduction of landing fees shall be made by reason of the unavailability of any airport, air route facility, airway facility, or other facility whatsoever.
 
-12. Housing and parking fees
+#### 12. Housing and parking fees
 
 (1) There shall be payable in respect of the accommodation of an aircraft at a Government airport, a fee determined in accordance with the Third Schedule to these Regulations by reference to the space occupied by the aircraft, such fee being, for each hour or part of an hour that the aircraft is accommodated in a hangar, the fee specified in the said Schedule as the housing fee, and, for each hour or part of an hour that the aircraft is accommodated otherwise than in a hangar, the fees specified therein as the parking fee:
 
@@ -4572,13 +4582,13 @@ Provided that, if the period between the arrival of an aircraft at a Government 
 
 (3) The person in charge of a Government airport, or any person authorised by him for the purpose may, for reasons of safety or for any other reason which, in his absolute discretion, he may consider good and sufficient for the proper conduct and use of the airport, at any time order any aircraft on the airport to be housed in a hangar, and thereupon the fee payable in respect of the accommodation of the aircraft in a hangar shall become payable.
 
-13. Licensing fees
+#### 13. Licensing fees
 
 The provisions of the Fourth Schedule to these Regulations shall have effect with respect to the fees to be paid in connection with the certificates, licences, and other documents, and with examinations, tests, inspections, investigations, permissions and approvals, required by or for the purposes of the Air Navigation Regulations or any regulations made thereunder.
 
 [Fourth Schedule.]
 
-14. Power to amend fees
+#### 14. Power to amend fees
 
 The Minister may at any time by notice in the Federal Gazette, amend any of the fees specified in the
 
@@ -4586,11 +4596,11 @@ First, Third and Fourth Schedules hereto.
 
 [First, Third and Fourth Schedules.]
 
-SCHEDULES
+#### Schedules
 
-FIRST SCHEDULE
+#### First Schedule
 
-Tableof Landing Fees
+Table of Landing Fees
 
 All up weight
 
@@ -4612,7 +4622,7 @@ Exceeding 88,000 lbs. (40,000 kgs)
 
 N1.40 kobo for each 2,200 lbs(1,000 kgs) or part thereof
 
-SECOND SCHEDULE
+#### Second Schedule
 
 Lagos
 
@@ -4622,31 +4632,18 @@ Port Harcourt
 
 THIRD SCHEDULE - Accommodation Fees
 
-Space Occupied Housing Parking
-
-Fee Fee
-
-N k N k
-
-Not exceeding 300 sq. ft …………………………………………………………………………….. 34 18
-
-Exceeding 300 but not exceeding 500 sq. ft ……………………………………………….. 54 28
-
-Exceeding 500 but not exceeding 700 sq. ft………………………………………………… 74 38
-
-Exceeding 700 but not exceeding 1,000 sq. ft……………………………………………… 1.08 54
-
-Exceeding 1,000 but not exceeding 1,500 sq. ft…………………………………………… 1.60 80
-
-Exceeding 1,500 but not exceeding 2,000 sq. ft…………………………………………. 1.14 1.08
-
-Exceeding 2,000 but not exceeding 3,000 sq. ft…………………………………………. 2.34 1.68
-
-Exceeding 3,000 but not exceeding 4,000 sq. ft…………………………………………. 4.00 2.00
-
-And where the space occupied exceeds 4,000 sq. ft. in respect of each additional
-
-1,000 sq. ft. or part thereof …………………………………………………………… 68 34
+| Space Occupied | Housing Fee: N k | Parking Fee: N k |
+| --- | --- | --- |
+| Not exceeding 300 sq. ft | 34 | 18 |
+| Exceeding 300 but not exceeding 500 sq. ft | 54 | 28 |
+| Exceeding 500 but not exceeding 700 sq. ft | 74 | 38 |
+| Exceeding 700 but not exceeding 1,000 sq. ft | 1.08 | 54 |
+| Exceeding 1,000 but not exceeding 1,500 sq. ft | 1.60 | 80 |
+| Exceeding 1,500 but not exceeding 2,000 sq. ft | 1.14 | 1.08 |
+| Exceeding 2,000 but not exceeding 3,000 sq. ft | 2.34 | 1.68 |
+| Exceeding 3,000 but not exceeding 4,000 sq. ft | 4.00 | 2.00 |
+| And where the space occupied exceeds 4,000 sq. ft. in respect of each additional | | |
+| 1,000 sq. ft. or part thereof | 68 | 34 |
 
 _____________________
 
@@ -4762,7 +4759,7 @@ A person who applies for a permit to fly an aircraft within Nigeria in pursuance
 
 (a) the cost of any investigation required in connection with the application taking into account the additional charge specified in paragraph 33 of this Schedule, where applicable; and
 
-(b) the fees specified in sub‐paragraph(1) (b) of this paragraph, so howeverthat in the case of a series of aircraft only the fees specified in sub‐paragraph(1) (b) of this paragraph shall be payable.
+(b) the fees specified in sub‐paragraph(1) (b) of this paragraph, so however that in the case of a series of aircraft only the fees specified in sub‐paragraph(1) (b) of this paragraph shall be payable.
 
 8. Renewal of a certificate of airworthiness
 
@@ -4800,7 +4797,7 @@ The fees to be paid for the renewal of a certificate of airworthiness shall be�
 
 9. Re‐issue of a certificate of airworthiness
 
-The fees to be paid for the re‐issueof a certificate of airworthiness following its revocation shall be‐
+The fees to be paid for the re‐issue of a certificate of airworthiness following its revocation shall be‐
 
 (a) if the certificate revoked was an initial issue, the same as for an initial issue of such certificate;
 
@@ -4896,13 +4893,13 @@ Any person who applies for the grant, renewal, variation or validation of a lice
 
 (c) for the renewal of an air transport licence, the variable charges set out in the following table, that is‐
 
-Descriptionof licence per 1000 passenger per 1000 tonne kilometres flown kilometres flown pursuant to the licence pursuant to the licence (1) (2) (3) Air Transport Licence 50k N2
+Description of licence per 1000 passenger per 1000 tonne kilometres flown kilometres flown pursuant to the licence pursuant to the licence (1) (2) (3) Air Transport Licence 50k N2
 
 (2) The holder of a licence shall, in respect of each period of one month during which a licence is in force, pay the variable charges specified in sub‐paragraph (1) (c) of this paragraph but no variable charge shall be paid in respect of any passenger or cargo on an aircraft where the maximum weight does not exceed 5,700 kilograms.
 
 (3) In this paragraph‐
 
-"passengerkilometres" means the number of passengers multiplied by the distance flown in kilometres;
+"passenger kilometres" means the number of passengers multiplied by the distance flown in kilometres;
 
 "tonnekilometres" means the number of tonnes multiplied by the distance flown in kilometres.
 
@@ -5118,17 +5115,12 @@ A person who applies for the grant, renewal or variation of an aerial applicatio
 
 A person who applies for permission for flying exhibition shall pay the fees in the following table, that is‐
 
-Numberof Display items Fees payable
-
-N
-
-1‐2 display items…………………………………………………………………. 100
-
-3‐6 display items…………………………………………………………………. 250
-
-7‐10display items……………………………………………………………….. 500
-
-11 or more display items…………………………………………………….. 1,000
+| Number of Display items | Fees payable: N |
+| --- | --- |
+| 1‐2 display items | 100 |
+| 3‐6 display items | 250 |
+| 7‐10display items | 500 |
+| 11 or more display items | 1,000 |
 
 32. Airstrip manning
 
@@ -5160,9 +5152,9 @@ The fees to be paid for an application for the approval of‐
 
 The fee to be paid for an official medical examination for the purposes of the Air Navigation Regulations 1965 or any regulations made thereunder shall, unless otherwise provided, be N200.
 
-CIVILAVIATION (AIRCRAFT PERFORMANCE) REGULATIONS [L.N. 10 of 1966.]
+CIVIL AVIATION (AIRCRAFT PERFORMANCE) REGULATIONS [L.N. 10 of 1966.]
 
-ARRANGEMENT OF REGULATIONS
+#### Arrangement of Regulations
 
 1. Short title.
 
@@ -5184,25 +5176,25 @@ ARRANGEMENT OF REGULATIONS
 
 10. Conditions as to weight of aircraft of performance group X.
 
-CIVILAVIATION (AIRCRAFT PERFORMANCE) REGULATIONS
+CIVIL AVIATION (AIRCRAFT PERFORMANCE) REGULATIONS
 
 under regulation 24 (1) of the Civil Aviation
 
 [Commencement.] [1st December, 1965]
 
-1. Short title
+#### 1. Short title
 
 These Regulations may be cited as the Civil Aviation (Aircraft Performance) Regulations.
 
-2. Interpretation
+#### 2. Interpretation
 
 (1) In these Regulations, unless the context otherwise requires‐
 
 ‘’AirNavigation Regulations’’ means the Civil Aviation (Air Navigation) Regulations;
 
-"instrumentmeteorological conditions" meansweather precluding flight in compliance with the Visual Flight Rules;
+"instrument meteorological conditions" means weather precluding flight in compliance with the Visual Flight Rules;
 
-"visualmeteorological conditions" meansweather permitting flight in accordance with the Visual Flight Rules;
+"visual meteorological conditions" means weather permitting flight in accordance with the Visual Flight Rules;
 
 "specified" in relation to an aircraft means specified in, or ascertainable by reference to
 
@@ -5210,17 +5202,17 @@ These Regulations may be cited as the Civil Aviation (Aircraft Performance) Regu
 
 (b) the flight manual or performance schedule included in that certificate;
 
-"emergencydistance available" means the distance from the point on the surface of the aerodrome at which the aeroplane can commence its take‐off run to the nearest point in the direction of take‐off at which the aeroplane cannot roll over the surface of the aerodrome and be brought to rest in an emergency without risk of accident;
+"emergency distance available" means the distance from the point on the surface of the aerodrome at which the aeroplane can commence its take‐off run to the nearest point in the direction of take‐off at which the aeroplane cannot roll over the surface of the aerodrome and be brought to rest in an emergency without risk of accident;
 
-"landingdistance available" means the distance from the point on the surface of the aerodrome above which the aeroplane can commence its landing, having regard to the obstructions in its approach path, to the nearest point in the direction of landing at which the surface of the aerodrome is incapable of bearing the weight of the aeroplane under normal operating conditions or at which there is an obstacle capable of affecting the safety of the aeroplane;
+"landing distance available" means the distance from the point on the surface of the aerodrome above which the aeroplane can commence its landing, having regard to the obstructions in its approach path, to the nearest point in the direction of landing at which the surface of the aerodrome is incapable of bearing the weight of the aeroplane under normal operating conditions or at which there is an obstacle capable of affecting the safety of the aeroplane;
 
-"take‐off distance available" means either the distance from the point of the surface of the aerodrome at which the aeroplane can commence its take‐offrun to the nearest obstacle in the direction of take‐off projecting above the surface of the aerodrome and capable of affecting the safety of the aeroplane or one and one‐halftimesthe take‐offrun available, whichever is the less;
+"take‐off distance available" means either the distance from the point of the surface of the aerodrome at which the aeroplane can commence its take‐offrun to the nearest obstacle in the direction of take‐off projecting above the surface of the aerodrome and capable of affecting the safety of the aeroplane or one and one‐half times the take‐offrun available, whichever is the less;
 
-"take‐off run available" meansthe distance from the point of the surface of the aerodrome at which the aeroplane can commence its take‐off run to the nearest point in the direction of take‐offat which the surface of the aerodrome is incapable of bearing the weight of the aeroplane under normal operating conditions;
+"take‐off run available" means the distance from the point of the surface of the aerodrome at which the aeroplane can commence its take‐off run to the nearest point in the direction of take‐offat which the surface of the aerodrome is incapable of bearing the weight of the aeroplane under normal operating conditions;
 
 "vso" denotes the stalling speed or minimum steady flight speed with wing flaps in the landing position;
 
-"ContractingState" means a State which is a party to the Convention on International Civil Aviation concluded at Chicago on 7 December 1944.
+"Contracting State" means a State which is a party to the Convention on International Civil Aviation concluded at Chicago on 7 December 1944.
 
 (2) Expressions used in these Regulations shall, unless the context otherwise requires, have the same respective meanings as in the Air Navigation Regulations.
 
@@ -5238,9 +5230,9 @@ Provided that, if, in the case of an aeroplane in respect of which there is in f
 
 (c) where any distance referred to in paragraph (1) of this regulation has been declared in respect of any aerodrome by the authority responsible for regulating air navigation over the territory of the contracting State in which the aerodrome is situated, and in the case of an aerodrome in Nigeria, notified, that distance shall be deemed to be the relevant distance.
 
-(6) Nothing in these Regulations shall apply to any aircraft flying solely for the purpose of training persons to perform duties in aircraft. Weightand performance of public transport aeroplanes having no performance group classification in their certificates of airworthiness
+(6) Nothing in these Regulations shall apply to any aircraft flying solely for the purpose of training persons to perform duties in aircraft. Weight and performance of public transport aeroplanes having no performance group classification in their certificates of airworthiness
 
-3. Aircraft with no performance group classification
+#### 3. Aircraft with no performance group classification
 
 (1) With reference to regulation 24 of the Air Navigation Regulations, an aeroplane registered in Nigeria in respect of which there is in force under these Regulations a certificate of airworthiness which does not include a performance group classification shall not fly for the purpose of public transport unless the weight of the aeroplane at the commencement of the take‐off run is such that such of the following conditions as apply to that aircraft are satisfied; that is‐
 
@@ -5254,7 +5246,7 @@ Provided that, if, in the case of an aeroplane in respect of which there is in f
 
 (c) conditions 10 to 17 apply to all aeroplanes to which this regulation applies, of which the specified maximum total weight authorised does not exceed 12,500 lbs., and which comply with condition 1 (a) or condition 1 (b) or with both these conditions.
 
-4. Condition as to weight of aircraft with no performance group classification
+#### 4. Condition as to weight of aircraft with no performance group classification
 
 The conditions referred to in regulation 3 of these Regulations are as follows‐
 
@@ -5268,11 +5260,11 @@ All aeroplanes
 
 (c) the aeroplane with anyone of its power units inoperative and the remaining power unit or units operating within the maximum continuous power conditions specified, is capable of a gradient of climb of at least 1 in 200 at an altitude of 5,000 feet in the specified international standard atmosphere.
 
-2. Theweight of the aeroplane at the commencement of the take‐offdoes not exceed whichever is the higherof the following weights namely‐
+2. The weight of the aeroplane at the commencement of the take‐offdoes not exceed whichever is the higher of the following weights namely‐
 
 (a) the maximum take‐offweight, if any, specified for the altitude and the air temperature at the aerodrome at which the take‐offis to be made;
 
-(b) the maximum take‐offweight, if any, approved in writing by the Minister (after the carrying out of flight tests undertaken on the authority of the Minister) for the take‐off of the aeroplane from that aerodrome in the air temperature at the aerodrome. Aeroplanes of a specified maximum total weight authorised exceeding 12,500 lbs. and aeroplanes of a specifiedmaximum total weight authorised not exceeding 12,500 lbs. which comply with neithercondition 1 (a) nor condition 1 (b) of this regulation
+(b) the maximum take‐offweight, if any, approved in writing by the Minister (after the carrying out of flight tests undertaken on the authority of the Minister) for the take‐off of the aeroplane from that aerodrome in the air temperature at the aerodrome. Aeroplanes of a specified maximum total weight authorised exceeding 12,500 lbs. and aeroplanes of a specified maximum total weight authorised not exceeding 12,500 lbs. which comply with neither condition 1 (a) nor condition 1 (b) of this regulation
 
 3. (1) The distance required by the aeroplane to attain a height of fifty feet, with all power units operating within the maximum take‐off power conditions specified, does not exceed the take‐off run available at the aerodrome at which the take‐offrun is to be made.
 
@@ -5290,7 +5282,7 @@ All aeroplanes
 
 (e) not more than fifty per cent of the reported wind component opposite to the direction of takeoff or not less than 150 per cent of the reported wind component in the direction of take‐off.
 
-4. (1) The take‐off flight path with one power unit inoperative and the remaining power unit or units operatingwithin the maximum take‐off power conditions specified, appropriate to‐
+4. (1) The take‐off flight path with one power unit inoperative and the remaining power unit or units operating within the maximum take‐off power conditions specified, appropriate to‐
 
 (a) the weight of the aeroplane at the commencement of the take‐off run;
 
@@ -5314,7 +5306,7 @@ All aeroplanes
 
 (ii) in assessing the ability of the aeroplane to satisfy this condition, it shall not be assumed to make a change of direction of a radius less than a radius of steady turn corresponding to an angle of bank of 15.
 
-5. Theaeroplane will, in the meteorological conditions expected for the flight, in the event of any one power unit becoming inoperative at any point on its route or on any planned diversion therefrom and with the other power units or unit operating within the maximum continuous power conditions specified, be capable of continuing the flight so as to reach, at a suitable height for landing, an aerodrome at which it can comply with condition 9 of this regulation and to maintain, on each part of its route to such aerodrome, either‐
+5. The aeroplane will, in the meteorological conditions expected for the flight, in the event of any one power unit becoming inoperative at any point on its route or on any planned diversion therefrom and with the other power units or unit operating within the maximum continuous power conditions specified, be capable of continuing the flight so as to reach, at a suitable height for landing, an aerodrome at which it can comply with condition 9 of this regulation and to maintain, on each part of its route to such aerodrome, either‐
 
 (a) such height as has been notified as the minimum flight level for that part of the route; or
 
@@ -5324,7 +5316,7 @@ All aeroplanes
 
 (ii) 2,000 feet when the gradient of the flight path is less than zero.
 
-6. Theaeroplane will, in the meteorological conditions expected for the flight, at any point on its route or on any planned diversion therefrom be capable of climbing at a gradient of at least 1 in 50, with all power units operating within the maximum continuous power conditions specified at the following altitudes‐
+6. The aeroplane will, in the meteorological conditions expected for the flight, at any point on its route or on any planned diversion therefrom be capable of climbing at a gradient of at least 1 in 50, with all power units operating within the maximum continuous power conditions specified at the following altitudes‐
 
 (a) the minimum altitudes for safe flight on each stage of the route to be flown or any planned diversion therefrom specified in, or calculated from the information contained in the operations manual relating to the aeroplane; and
 
@@ -5332,7 +5324,7 @@ All aeroplanes
 
 7. If,on the route to be flown or any planned diversion therefrom, the aeroplane will be engaged in a flight over water during which at any point it may be more than ninety minutes' flying time in still air from the nearest shore, it will in the event of two power units becoming inoperative during such time and with the other power units or unit operating within the maximum continuous power conditions specified be capable of continuing the flight having regard to the meterological conditions expected for the flight clearing all obstacles within ten nautical miles either side of the intended track by a vertical interval of at least 1,000 feet, to an aerodrome at which a safe landing can be made.
 
-8. Thelanding weight of the aeroplane shall not exceed the maximum landing weight, if any, specified for the altitude and the expected air temperature for the estimated time of landing at the aerodrome at which it is intended to land and at any alternate aerodrome.
+8. The landing weight of the aeroplane shall not exceed the maximum landing weight, if any, specified for the altitude and the expected air temperature for the estimated time of landing at the aerodrome at which it is intended to land and at any alternate aerodrome.
 
 9. (1) The distance required by the aeroplane to land from a height of fifty feet does not, at the aerodrome at which it is intended to land and at any alternate aerodrome, exceed seventy per cent of the landing distance available on‐
 
@@ -5356,9 +5348,9 @@ All aeroplanes
 
 (g) not more than fifty per cent of the forecast wind component opposite to the direction of landing or not less than 150 per cent of the forecast wind component in the direction of landing in the case of the runway that may be required for landing because of the forecast wind conditions.
 
-Aeroplanesof a specified maximum total weight authorised not exceeding 12,500lbs. and which comply with either condition 1 (a) or condition 1 (b) ofthis regulation or with both these conditions
+Aeroplanes of a specified maximum total weight authorised not exceeding 12,500lbs. and which comply with either condition 1 (a) or condition 1 (b) of this regulation or with both these conditions
 
-10. Ifthe aeroplane is engaged in a flight at night or when the cloud ceiling or visibility prevailing at the aerodrome of departure and forecast for the estimated time of landing at the aerodrome of destination or at any alternate aerodrome, are less than 500 feet and three miles respectively, it will, with anyone of its power units inoperative and the remaining power unit or units operating within the maximum continuous power conditions specified, be capable of achieving and maintaining an altitude of 1,000 feet above all obstacles within ten nautical miles of the relevant aerodrome.
+10. If the aeroplane is engaged in a flight at night or when the cloud ceiling or visibility prevailing at the aerodrome of departure and forecast for the estimated time of landing at the aerodrome of destination or at any alternate aerodrome, are less than 500 feet and three miles respectively, it will, with anyone of its power units inoperative and the remaining power unit or units operating within the maximum continuous power conditions specified, be capable of achieving and maintaining an altitude of 1,000 feet above all obstacles within ten nautical miles of the relevant aerodrome.
 
 11. (1) The distance required by the aeroplane to attain a height of fifty feet with all power units operating within the maximum take‐offpower conditions specified, does not exceed the take‐off run available at the aerodrome at which the take‐offis to be made.
 
@@ -5388,19 +5380,19 @@ Aeroplanesof a specified maximum total weight authorised not exceeding 12,500lbs
 
 or, in any case where the Minister has not approved any such requirements in relation to that aerodrome, will clear any obstacle lying within 200 feet plus half the wing span of the aeroplane on either side of its path by a vertical interval of at least 35 feet. In assessing the ability of the aeroplane to satisfy this condition it shall not be assumed to make a change of direction of a radius less than a radius of steady turn corresponding to an angle of bank of 15⁰.
 
-13. Theaeroplane shall, in the meteorological conditions expected for the flight, in the event of any one power unit becoming inoperative at any point on its route or on any planned diversion therefrom and with the other power unit or units, if any, operating within the maximum continuous power conditions specified, be capable of continuing the flight so as to reach a point above a place at which a safe landing can be made at a suitable height for such landing.
+13. The aeroplane shall, in the meteorological conditions expected for the flight, in the event of any one power unit becoming inoperative at any point on its route or on any planned diversion therefrom and with the other power unit or units, if any, operating within the maximum continuous power conditions specified, be capable of continuing the flight so as to reach a point above a place at which a safe landing can be made at a suitable height for such landing.
 
-14. Theaeroplane shall, in the meteorological conditions expected for the flight, at any point on its route or any planned diversion therefrom, be capable of climbing at a gradient of at least 1 in 50, with all power units operating within the maximum continuous power conditions specified, at the following altitudes‐
+14. The aeroplane shall, in the meteorological conditions expected for the flight, at any point on its route or any planned diversion therefrom, be capable of climbing at a gradient of at least 1 in 50, with all power units operating within the maximum continuous power conditions specified, at the following altitudes‐
 
 (a) the minimum altitude for safe flight on each stage of the route to be flown or on any planned diversion therefrom specified in, or calculated from, the information contained in the operations manual relating to the aeroplane; and
 
 (b) the minimum altitudes necessary for compliance with condition 13 of this regulation.
 
-15. Ifon the route to be flown or any planned diversion therefrom the aeroplane will be engaged in a flight over water during which at any point it may be more than thirty minutes' flying time in still air from the nearest shore, it shall, in the event of one power unit becoming inoperative during such time and with the other power unit or units operating within the maximum continuous power conditions specified, be capable of climbing at a gradient of at least 1 in 200 at an altitude of 5,000 feet in the specified international standard atmosphere.
+15. If on the route to be flown or any planned diversion therefrom the aeroplane will be engaged in a flight over water during which at any point it may be more than thirty minutes' flying time in still air from the nearest shore, it shall, in the event of one power unit becoming inoperative during such time and with the other power unit or units operating within the maximum continuous power conditions specified, be capable of climbing at a gradient of at least 1 in 200 at an altitude of 5,000 feet in the specified international standard atmosphere.
 
-16. Thelanding weight of the aeroplane shall not exceed the maximum landing weight, if any, specified for the altitude and the expected air temperature for the estimated time of landing at the aerodrome at which it is intended to land and at any alternate aerodrome.
+16. The landing weight of the aeroplane shall not exceed the maximum landing weight, if any, specified for the altitude and the expected air temperature for the estimated time of landing at the aerodrome at which it is intended to land and at any alternate aerodrome.
 
-17. Thedistance required by the aeroplane to land from a height of fifty feet does not, at the aerodrome at which it is intended to land and at any alternate aerodrome, exceed seventy per cent, or if a visual approach and landing will be possible in the meteorological conditions forecast for the estimated time of landing, eighty per cent of the landing distance available on‐
+17. The distance required by the aeroplane to land from a height of fifty feet does not, at the aerodrome at which it is intended to land and at any alternate aerodrome, exceed seventy per cent, or if a visual approach and landing will be possible in the meteorological conditions forecast for the estimated time of landing, eighty per cent of the landing distance available on‐
 
 (i) the most suitable runway for a landing in still air conditions; and
 
@@ -5422,19 +5414,19 @@ or, in any case where the Minister has not approved any such requirements in rel
 
 WEIGHT AND PERFORMANCE OF PUBLIC TRANSPORT
 
-Aeroplanesclassified as aeroplanes of performance group A in their certificates of airworthiness
+Aeroplanes classified as aeroplanes of performance group A in their certificates of airworthiness
 
-5. Aircraft of performance group A
+#### 5. Aircraft of performance group A
 
 With reference to regulation 24 of the Air Navigation Regulations, an aeroplane registered in Nigeria in respect of which there is in force under those Regulations a certificate of airworthiness in which the aeroplane is designated as being of performance group A, shall not fly for the purpose of public transport unless the weight of the aeroplane at the commencement of the take‐offrun is such that the conditions set out in regulation 6 of these Regulations are satisfied.
 
-6. Condition as to weight of aircraft with performance group A
+#### 6. Condition as to weight of aircraft with performance group A
 
 The conditions referred to in regulation 5 are as follows‐
 
-1. Thatweight does not exceed the maximum take‐off weight for altitude and temperature specified for the altitude and the air temperature at the aerodrome at which the take‐offis to be made.
+1. That weight does not exceed the maximum take‐off weight for altitude and temperature specified for the altitude and the air temperature at the aerodrome at which the take‐offis to be made.
 
-2. The take‐offrun, take‐off distance and the emergency distance respectively required for take‐off, specifiedas being appropriate to‐
+2. The take‐offrun, take‐off distance and the emergency distance respectively required for take‐off, specified as being appropriate to‐
 
 (a) the weight of the aeroplane at the commencement of the take‐off run;
 
@@ -5464,11 +5456,11 @@ The conditions referred to in regulation 5 are as follows‐
 
 (3) In assessing the ability of the aeroplane to satisfy this condition, it shall not be assumed to make a change of direction of a radius less than the radius of steady turn specified.
 
-4. Theaeroplane shall, in the meteorological conditions expected for the flight, in the event of any one power unit becoming inoperative at any point on its route or on any planned diversion therefrom and with the other power units or unit operating within the maximum continuous power conditions specified, be capable of continuing the flight, clearing by a vertical interval of a least 2,000 feet obstacles within five nautical miles either side of the intended track, to an aerodrome at which it can comply with condition 7 in this regulation relating to an alternate aerodrome, and on arrival over such aerodrome the gradient of the specified net flight path with one power unit inoperative shall not be less than zero at 1,500 feet above the aerodrome; and in assessing the ability of the aeroplane to satisfy this condition, it shall not be assumed to be capable of flying at an altitude exceeding the specified maximum permissible altitude for power unit restarting.
+4. The aeroplane shall, in the meteorological conditions expected for the flight, in the event of any one power unit becoming inoperative at any point on its route or on any planned diversion therefrom and with the other power units or unit operating within the maximum continuous power conditions specified, be capable of continuing the flight, clearing by a vertical interval of a least 2,000 feet obstacles within five nautical miles either side of the intended track, to an aerodrome at which it can comply with condition 7 in this regulation relating to an alternate aerodrome, and on arrival over such aerodrome the gradient of the specified net flight path with one power unit inoperative shall not be less than zero at 1,500 feet above the aerodrome; and in assessing the ability of the aeroplane to satisfy this condition, it shall not be assumed to be capable of flying at an altitude exceeding the specified maximum permissible altitude for power unit restarting.
 
-5. Theaeroplane shall, in the meteorological conditions expected for the flight, in the event of any two power units becoming inoperative at any point along the route or on any planned diversion there form more than ninety minutes' flying time in still air at the power units operating economical cruising speed from the nearest aerodrome at which it can comply with condition 7 in this regulation, relating to an alternate aerodrome, be cap‐ableof continuing the flight with all other power units operating within the specified maximum continuous power conditions, clearing by a vertical interval of at least 2,000 feet obstacles within five nautical miles either side of the intended track to such an aerodrome, and on arrival over such aerodrome the gradient of the specified net flight path with two power units inoperative shall not be less than zero at 1,500 feet above the aerodrome; and in assessing the ability of the aeroplane to satisfy this condition it shall not be assumed to be capable of flying at an altitude exceeding the specified maximum permissible altitude for power unit restarting.
+5. The aeroplane shall, in the meteorological conditions expected for the flight, in the event of any two power units becoming inoperative at any point along the route or on any planned diversion there form more than ninety minutes' flying time in still air at the power units operating economical cruising speed from the nearest aerodrome at which it can comply with condition 7 in this regulation, relating to an alternate aerodrome, be cap‐able of continuing the flight with all other power units operating within the specified maximum continuous power conditions, clearing by a vertical interval of at least 2,000 feet obstacles within five nautical miles either side of the intended track to such an aerodrome, and on arrival over such aerodrome the gradient of the specified net flight path with two power units inoperative shall not be less than zero at 1,500 feet above the aerodrome; and in assessing the ability of the aeroplane to satisfy this condition it shall not be assumed to be capable of flying at an altitude exceeding the specified maximum permissible altitude for power unit restarting.
 
-6. Thelanding weight of the aeroplane will not exceed the maximum landing weight specified for the altitude and the expected air temperature for the estimated time of landing at the aerodrome at which it is intended to land and at any alternate aerodrome.
+6. The landing weight of the aeroplane will not exceed the maximum landing weight specified for the altitude and the expected air temperature for the estimated time of landing at the aerodrome at which it is intended to land and at any alternate aerodrome.
 
 7. (1) The landing distances required, respectively specified as being appropriate to aerodromes of destination and alternate aerodromes, do not exceed at the aerodrome at which it is intended to land or at any alternate aerodrome, as the case may be, the landing distance available on‐
 
@@ -5490,13 +5482,13 @@ Provided that if an alternate aerodrome is designated in the flight plan, the sp
 
 (e) not more than fifty per cent of the forecast wind component opposite to the direction of landing or not less than 150 per cent of the forecast wind component in the direction of landing in the case of the runway that may be required for landing because of the forecast wind conditions.
 
-Weightand performance of public transport aeroplanes classified as aeroplanes of performance group C or of performance group D in their certificates of airworthiness
+Weight and performance of public transport aeroplanes classified as aeroplanes of performance group C or of performance group D in their certificates of airworthiness
 
-7. Aircraft of performance groups C and D
+#### 7. Aircraft of performance groups C and D
 
 With reference to regulation 24 of the Air Navigation Regulations, an aeroplane registered in Nigeria in respect of which there is in force under those Regulations a certificate of airworthiness in which the aeroplane is designated as being of performance group C or performance group D, shall not fly for the purpose of public transport unless the weight of the aeroplane at the commencement of the take‐off run is such that the conditions set out in regulation 8 of these Regulations are satisfied.
 
-8. Conditions as to weight of aircraft of performance groups C and D
+#### 8. Conditions as to weight of aircraft of performance groups C and D
 
 The conditions referred to in regulation 7 of these Regulations are as follows‐
 
@@ -5510,11 +5502,11 @@ The conditions referred to in regulation 7 of these Regulations are as follows�
 
 (c) the air temperature at the aerodrome;
 
-(d) the average slope of the surface of the aerodrome in the direction of take‐off over the emergencydistance available;
+(d) the average slope of the surface of the aerodrome in the direction of take‐off over the emergency distance available;
 
 (e) not more than fifty per cent of the reported wind component opposite to the direction of takeoff or not less than 150 per cent of the reported wind component in the direction of take‐off, do not exceed the take‐offrun available and the emergency distance available, respectively, at the aerodrome at which the take‐offis to be made.
 
-(3) The net take‐off flight path with all power units operatingspecified as being appropriate to‐
+(3) The net take‐off flight path with all power units operating specified as being appropriate to‐
 
 (a) the weight of the aeroplane at the commencement of the take‐off run;
 
@@ -5522,7 +5514,7 @@ The conditions referred to in regulation 7 of these Regulations are as follows�
 
 (c) the air temperature at the aerodrome;
 
-(d) not more than fifty per cent of the reported wind component opposite to the direction of take‐off or not less than 150 per cent of the reported wind component in the direction of take‐off, andplotted from a point fifty feet above the end of the take‐offdistance required at the aerodrome at whichthe take‐offis to be made to the point at which the aeroplane reaches the minimum altitude for safe flight on the first stage of the route to be flown in or calculated from the information contained in theoperations manual relating to the aircraft, shows that the aeroplane will clear by a safe margin any obstacle the distance from which to the nearest point on the ground below the intended line of flight of theaeroplane does not exceed 200 feet plus half the wing span of the aeroplane. In assessing the ability of the aeroplane to satisfy this condition it shall not be assumed to make a change of direction to a radiusless than the specified radius of steady turn.
+(d) not more than fifty per cent of the reported wind component opposite to the direction of take‐off or not less than 150 per cent of the reported wind component in the direction of take‐off, and plotted from a point fifty feet above the end of the take‐offdistance required at the aerodrome at which the take‐offis to be made to the point at which the aeroplane reaches the minimum altitude for safe flight on the first stage of the route to be flown in or calculated from the information contained in the operations manual relating to the aircraft, shows that the aeroplane will clear by a safe margin any obstacle the distance from which to the nearest point on the ground below the intended line of flight of the aeroplane does not exceed 200 feet plus half the wing span of the aeroplane. In assessing the ability of the aeroplane to satisfy this condition it shall not be assumed to make a change of direction to a radius less than the specified radius of steady turn.
 
 (4) The aeroplane shall, if it is designated in its certificate of airworthiness as an aeroplane of performance group C and if it is necessary for it to be flown solely by reference to instruments for any period before reaching the minimum altitude for safe flight on the first stage of the route to‐be flown, stated in, or calculated from the information contained in, the operations manual, during such period also, satisfy condition 3 in regulation 5 of these Regulations.
 
@@ -5552,21 +5544,21 @@ Provided that in assessing the ability of the aeroplane to satisfy this conditio
 
 (g) not more than fifty per cent of the forecast wind component opposite to the direction of landing or not less than 150 per cent of the forecast wind component in the direction of landing in the case of a runway that may be required for landing because of the forecast wind conditions.
 
-2. Anaeroplane designated as aforesaid as an aeroplane of performance group D shall not fly for the purpose of public transport (except for the sole purpose of training persons to perform duties in aircraft) at night or when the cloud ceiling or visibility prevailing at the aerodrome of departure and forecast for the estimated time of landing at the aerodrome at which it is intended to land and at any alternate aerodrome are less than 1,000 feet and one mile respectively.
+2. An aeroplane designated as aforesaid as an aeroplane of performance group D shall not fly for the purpose of public transport (except for the sole purpose of training persons to perform duties in aircraft) at night or when the cloud ceiling or visibility prevailing at the aerodrome of departure and forecast for the estimated time of landing at the aerodrome at which it is intended to land and at any alternate aerodrome are less than 1,000 feet and one mile respectively.
 
 WEIGHT AND PERFORMANCE OF PUBLIC TRANSPORT
 
-Aeroplanesclassified as aeroplanes of performance group X in their certificates of airworthiness
+Aeroplanes classified as aeroplanes of performance group X in their certificates of airworthiness
 
-9. Aircraft of performance group X
+#### 9. Aircraft of performance group X
 
 With reference to regulation 24 of the Air Navigation Regulations, an aeroplane in respect of which there is in force under those Regulations a certificate of airworthiness in which the aeroplane is designated as being of performance group X, shall not fly for the purpose of public transport unless the weight of the aeroplane at the commencement of take‐off is such that the conditions set out in regulation 10 are satisfied.
 
-10. Condition as to weight of aircraft of performance group X
+#### 10. Condition as to weight of aircraft of performance group X
 
 The conditions referred to in regulation 9 of these Regulations are as follows‐
 
-1. (1) That weight does not exceed the maximum take‐offweight specified for the altitude at the aerodromeat which the take‐off is to be made, or for the altitude and the air temperature at such aerodrome as the case may be.
+1. (1) That weight does not exceed the maximum take‐offweight specified for the altitude at the aerodrome at which the take‐off is to be made, or for the altitude and the air temperature at such aerodrome as the case may be.
 
 (2) The minimum effective take‐offrunway length required, specified as being appropriate to‐
 
@@ -5578,7 +5570,7 @@ The conditions referred to in regulation 9 of these Regulations are as follows�
 
 (d) the overall slope of the take‐off run available; and
 
-(e) not more than fifty per cent of the reported wind component opposite to the direction of take‐off or not less than 150 per cent of the reported wind component in the direction of take‐off, doesnot exceed the take‐off run available at the aerodrome at which the take‐off is to be made.
+(e) not more than fifty per cent of the reported wind component opposite to the direction of take‐off or not less than 150 per cent of the reported wind component in the direction of take‐off, does not exceed the take‐off run available at the aerodrome at which the take‐off is to be made.
 
 (3) The take‐off flight path with one power unit inoperative, specified as being appropriate to‐
 
@@ -5586,7 +5578,7 @@ The conditions referred to in regulation 9 of these Regulations are as follows�
 
 (b) the altitude at the aerodrome; and
 
-(c) not more than fifty per cent of the reported wind component opposite to the direction to take‐off or not less than 150 per cent of the reported wind component in the direction of take‐off, andplotted from a point fifty feet above the end of the minimum effective take‐offrunway length required at the aerodrome at which the take‐off is to be made, shows that the aeroplane will thereafter clear any obstacle in its path by a vertical interval of not less than the greater of fifty feet or 35 feet plus one hundredth of the distance from the point on the ground below the intended line of flight of the aeroplanenearest to the obstacle to the end of the take‐off distance available, measured along the intendedline of flight of the aeroplane.
+(c) not more than fifty per cent of the reported wind component opposite to the direction to take‐off or not less than 150 per cent of the reported wind component in the direction of take‐off, and plotted from a point fifty feet above the end of the minimum effective take‐offrunway length required at the aerodrome at which the take‐off is to be made, shows that the aeroplane will thereafter clear any obstacle in its path by a vertical interval of not less than the greater of fifty feet or 35 feet plus one hundredth of the distance from the point on the ground below the intended line of flight of the aeroplane nearest to the obstacle to the end of the take‐off distance available, measured along the intended line of flight of the aeroplane.
 
 (4) For the purpose of condition 1 (3) of this regulation, an obstacle shall be deemed to be in the path of the aeroplane if the distance from the obstacle to the nearest point on the ground below the intended line of flight does not exceed‐
 
@@ -5624,9 +5616,9 @@ The conditions referred to in regulation 9 of these Regulations are as follows�
 
 (iv) not more than fifty per cent of the forecast wind component opposite to the direction of landing or not less than 150 per cent of the forecast wind component in the direction of landing in the case of the runway that may be required for landing because of the forecast wind conditions.
 
-CIVILAVIATION (BIRTHS, DEATHS AND MISSING PERSONS) REGULATIONS
+### CIVIL AVIATION (BIRTHS, DEATHS AND MISSING PERSONS) REGULATIONS
 
-ARRANGEMENT OF REGULATIONS
+#### Arrangement of Regulations
 
 REGULATION
 
@@ -5646,7 +5638,7 @@ REGULATION
 
 8. Rectification of errors.
 
-SCHEDULES
+##### Schedules
 
 FIRST SCHEDULE - Form of notification of a birth
 
@@ -5658,17 +5650,17 @@ FOURTH SCHEDULE - Record of deaths
 
 FIFTH SCHEDULE - Record of missing persons
 
-CIVILAVIATION (BIRTHS, DEATHS AND MISSING PERSONS)
+CIVIL AVIATION (BIRTHS, DEATHS AND MISSING PERSONS)
 
 REGULATIONS
 
 [Commencement.] [1st December, 1965]
 
-1. Short title
+#### 1. Short title
 
 These Regulations may be cited as the Civil Aviation (Births, Deaths and Missing Persons) Regulations.
 
-2. Interpretation
+#### 2. Interpretation
 
 (1) In these Regulations unless the content otherwise requires‐
 
@@ -5678,7 +5670,7 @@ These Regulations may be cited as the Civil Aviation (Births, Deaths and Missing
 
 "Minister" means the Minister responsible for matters relating to civil aviation;
 
-"missingpersons" means persons with respect to whom there are reasonable grounds for believing that they have died in consequence of an accident occurring in or over Nigeria to an aircraft registered in Nigeria;
+"missing persons" means persons with respect to whom there are reasonable grounds for believing that they have died in consequence of an accident occurring in or over Nigeria to an aircraft registered in Nigeria;
 
 "traveller", in relation to an aircraft, includes a member of the crew.
 
@@ -5686,7 +5678,7 @@ These Regulations may be cited as the Civil Aviation (Births, Deaths and Missing
 
 [Cap. 123.]
 
-3. Returns relating to births and deaths by owners of aircraft
+#### 3. Returns relating to births and deaths by owners of aircraft
 
 (1) The owner of an aircraft registered in Nigeria shall, as soon as is practicable but not later than six months after the occurrence in any part of the world of a birth or death in the aircraft, or a traveller in the aircraft who is killed on the journey in consequence of an accident, transmit to the Minister a return of such birth or death in the form, in accordance with the instructions, and containing the particulars prescribed in the First Schedule to these Regulations (in the case of a birth) or the Second Schedule to these Regulations (in the case of a death):
 
@@ -5700,7 +5692,7 @@ Provided that if all such particulars are not known to the person in command of 
 
 (3) Where an aircraft has been bona fide demised, let or hired out for a period exceeding fourteen days to any other person by the owner thereof, and no pilot, commander, navigator or operative member of the crew of the aircraft is in the employment of the owner, the provisions of this regulation shall have effect as though for references to the owner there were substituted references to the person to whom the aircraft has been so demised, let, or hired out.
 
-4. Records to be kept by Minister
+#### 4. Records to be kept by Minister
 
 The Minister shall keep‐
 
@@ -5710,11 +5702,11 @@ The Minister shall keep‐
 
 (c) a separate record in the form in the Fifth Schedule to these Regulations of persons reported to him as missing persons.
 
-5. Transmission of copies of entries to appropriate registrar
+#### 5. Transmission of copies of entries to appropriate registrar
 
 The Minister shall within seven days of the completion of an entry in any record kept in his Ministry pursuant to the provisions of these Regulations cause a certified copy of such entry to be transmitted to the appropriate registrar.
 
-6. Determination of appropriate registrar
+#### 6. Determination of appropriate registrar
 
 For the purpose of these Regulations, the appropriate registrar shall be ascertained as follows‐
 
@@ -5724,19 +5716,19 @@ For the purpose of these Regulations, the appropriate registrar shall be ascerta
 
 (c) in every other case, a certified copy of an entry in the record of births, deaths, or missing persons shall be sent to whichever registrar may be thought appropriate.
 
-7. Saving for father of illegitimate child
+#### 7. Saving for father of illegitimate child
 
 In the case of the birth of an illegitimate child, the name of any person as father of such child shall not be entered in any return or record of particulars of the birth of such child unless the mother of the child and the person acknowledging himself to be the father of the child shall have signed a completed form of return as informants.
 
-8. Rectification of error
+#### 8. Rectification of error
 
 (1) If the Minister is satisfied that there is an error or omission in any entry made in the record of births, deaths or missing persons kept by him pursuant to regulation 4 of these Regulations, he may, in accordance with evidence of the true facts relating to the entry, rectify it in such manner as may appear to him appropriate.
 
 (2) Within seven days after the correction of any entry in his records in accordance with this regulation, the Minister shall cause a certified copy of such corrected entry to be transmitted to the appropriate registrar.
 
-FIRST SCHEDULE
+#### First Schedule
 
-(Formof notification of a birth)
+(Form of notification of a birth)
 
 [Regulation 3 (1).]
 
@@ -5800,21 +5792,21 @@ SECOND SCHEDULE - (Form of notification of a death)
 
 7. Rank or occupation (f) …………………………………………………………………………………………………………………………
 
-8. Nationality orcountry……………………………………………………….…………………………………………………………………
+8. Nationality or country……………………………………………………….…………………………………………………………………
 
 9. Address or abode (g)……………………………………………………………………………………………………………………………..
 
-10. Cause ofdeath………………………………………………………………….……………………………………………………………….
+10. Cause of death………………………………………………………………….……………………………………………………………….
 
 11. Name of certifying medical practitioner (if any) …………………….……………………………………………………………
 
 12. Duration of illness ………………………………………………………………………………………………………………………………
 
-13. Place ofburial………………………………………………………………………………………………………………………………………
+13. Place of burial………………………………………………………………………………………………………………………………………
 
 14. Signature, description and address of informant (h)…………………………………………………………………………….
 
-15. Date ofregistration……………………………………………………………………………………………………………………………
+15. Date of registration……………………………………………………………………………………………………………………………
 
 16. Signature and rank of person completing the form…………………………………………………………………………….
 
@@ -5846,9 +5838,9 @@ In the case of children under the age of sixteen years, the words "son of' or "d
 
 (h) The informant's full names, relationship (if any) to deceased, and full postal address should be stated.
 
-THIRD SCHEDULE
+#### Third Schedule
 
-Recordof births in aircraft registered in Nigeria
+Record of births in aircraft registered in Nigeria
 
 [Regulation 4 (a).]
 
@@ -5878,7 +5870,7 @@ Recordof births in aircraft registered in Nigeria
 
 ________________________
 
-FOURTH SCHEDULE
+#### Fourth Schedule
 
 Record of death in aircraft registered in Nigeria
 
@@ -5902,7 +5894,7 @@ Record of death in aircraft registered in Nigeria
 
 (9) Abode……………………………………………………………………………………………………………
 
-(10) Cause ofdeath…………………………………………………………….........................
+(10) Cause of death…………………………………………………………….........................
 
 (11) Name of certifying medical practitioner (if any)………………………………………
 
@@ -5910,9 +5902,9 @@ Record of death in aircraft registered in Nigeria
 
 ________________________
 
-FIFTH SCHEDULE
+#### Fifth Schedule
 
-Personsmissing and believed to have died in consequence of accident to aircraft registered in Nigeria
+Persons missing and believed to have died in consequence of accident to aircraft registered in Nigeria
 
 [Regulation 4 (c).]
 
@@ -5940,19 +5932,19 @@ Personsmissing and believed to have died in consequence of accident to aircraft 
 
 ____________________
 
-CIVILAVIATION RULES OF THE AIR AND AIR TRAFFIC CONTROL
+CIVIL AVIATION RULES OF THE AIR AND AIR TRAFFIC CONTROL
 
-ARRANGEMENT OF RULES
+#### Arrangement of Rules
 
 RULE
 
 1. Short title.
 
-### PART I - Interpretation
+##### PART I - Interpretation
 
 2. Interpretation.
 
-### PART II - General
+##### PART II - General
 
 3. Application of Rules to aircraft.
 
@@ -5966,7 +5958,7 @@ RULE
 
 8. Practice instrument approaches.
 
-### PART III - Lights and other signals to be shown by aircraft
+##### PART III - Lights and other signals to be shown by aircraft
 
 9. Lights and other signals to be shown by aircraft.
 
@@ -5984,7 +5976,7 @@ RULE
 
 16. Airships.
 
-### PART IV - General flight rules
+##### PART IV - General flight rules
 
 17. Weather reports and forecasts.
 
@@ -6000,11 +5992,11 @@ RULE
 
 23. Choice of VRF or IFR.
 
-### PART V - Visual Flight Rules
+##### PART V - Visual Flight Rules
 
 24. Visual Flight Rules.
 
-### PART VI - Instrument Flight Rules
+##### PART VI - Instrument Flight Rules
 
 25. Instrument Flight Rules.
 
@@ -6018,7 +6010,7 @@ RULE
 
 30. Communication failure.
 
-### PART VII - Aerodrome traffic rules
+##### PART VII - Aerodrome traffic rules
 
 31. Application of aerodrome traffic rules.
 
@@ -6036,7 +6028,7 @@ RULE
 
 38. Commander's duty at Unit.
 
-### PART VIII - Aerodrome signals and markings visual and aural signals
+##### PART VIII - Aerodrome signals and markings visual and aural signals
 
 39. Aerodrome signals and markings: visual and aural signals: general.
 
@@ -6056,7 +6048,7 @@ RULE
 
 47. Warning signals to aircraft in flight.
 
-### PART IX - Ground lighting
+##### PART IX - Ground lighting
 
 48. Minimum ground lighting.
 
@@ -6072,7 +6064,7 @@ RULE
 
 54. Obstruction lights.
 
-### PART X - Air traffic control
+##### PART X - Air traffic control
 
 55. Provisions of air traffic control services.
 
@@ -6080,45 +6072,45 @@ RULE
 
 57. Prohibition of unlicenced air traffic controllers and student air traffic controllers.
 
-### PART XI - Flight over an area in which search and visual operations would be difficult
+##### PART XI - Flight over an area in which search and visual operations would be difficult
 
 58. Flight over an area in which search and rescue operations would be difficult.
 
-CIVILAVIATION RULES OF THE AIR AND AIR TRAFFIC CONTROL
+CIVIL AVIATION RULES OF THE AIR AND AIR TRAFFIC CONTROL
 
 under regulation 56 (1) of the Civil Aviation (Air Navigation) Regulations
 
 [Commencement.] [1st December, 1965]
 
-1. Short title
+#### 1. Short title
 
 These Rules may be cited as the Civil Aviation Rules of the Air and Air Traffic Control.
 
-### PART I - Interpretation
+#### PART I - Interpretation
 
-2. Interpretation
+##### 2. Interpretation
 
 (1) In these Rules, unless the context otherwise requires‐
 
-"aerodrometraffic zone", in relation to any aerodrome, means the airspace extending from the aerodrome to a height of 2,000 feet above the level of the aerodrome and within a distance of 3,000 yards of its boundaries, except any part of that airspace which is within the aerodrome traffic zone of another aerodrome which is notified for the purposes of these Rules as being the controlling aerodrome;
+"aerodrome traffic zone", in relation to any aerodrome, means the airspace extending from the aerodrome to a height of 2,000 feet above the level of the aerodrome and within a distance of 3,000 yards of its boundaries, except any part of that airspace which is within the aerodrome traffic zone of another aerodrome which is notified for the purposes of these Rules as being the controlling aerodrome;
 
-"AirNavigation Regulations" meansthe Civil Aviation (Air Navigation) Regulations;
+"AirNavigation Regulations" means the Civil Aviation (Air Navigation) Regulations;
 
-"airtraffic control clearance" meansauthorisation by an air traffic control unit for an aircraft to proceed under conditions specified by that unit;
+"airtraffic control clearance" means authorisation by an air traffic control unit for an aircraft to proceed under conditions specified by that unit;
 
-"anti‐collision light" meansa flashing red light showing in all directions for the purpose of enabling the aircraft to be more readily detected by the pilots of distant aircraft;
+"anti‐collision light" means a flashing red light showing in all directions for the purpose of enabling the aircraft to be more readily detected by the pilots of distant aircraft;
 
-"cloudceiling", in relation to an aerodrome, means the distance measured vertically from the notified elevation of that aerodrome to the lowest part of any cloud visible from the aerodrome which is sufficient to obscure more than one half of the sky so visible;
+"cloud ceiling", in relation to an aerodrome, means the distance measured vertically from the notified elevation of that aerodrome to the lowest part of any cloud visible from the aerodrome which is sufficient to obscure more than one half of the sky so visible;
 
-"flightvisibility" means the visibility forward from the flight deck of an aircraft in flight;
+"flight visibility" means the visibility forward from the flight deck of an aircraft in flight;
 
-"groundvisibility" means the horizontal visibility at ground level;
+"ground visibility" means the horizontal visibility at ground level;
 
 "IFRflight" means a flight conducted in accordance with the Instrument Flight Rules of Part VI of these Rules;
 
-"instrumentmeteorological conditions" meansweather precluding flight in compliance with the visual flight rules;
+"instrument meteorological conditions" means weather precluding flight in compliance with the visual flight rules;
 
-"manoeuvringarea" means the part of an aerodrome provided for the take‐off and landing of aircraft and for the movement of aircraft on the surface, excluding any parts of the aerodrome set aside for the embarkationand disembarkation of passengers, the loading and unloading of cargo, or the maintenance or parking of aircraft;
+"manoeuvringarea" means the part of an aerodrome provided for the take‐off and landing of aircraft and for the movement of aircraft on the surface, excluding any parts of the aerodrome set aside for the embarkation and disembarkation of passengers, the loading and unloading of cargo, or the maintenance or parking of aircraft;
 
 "night" means the time between sunset and sunrise, sunset and sunrise being determined at surface level;
 
@@ -6126,7 +6118,7 @@ These Rules may be cited as the Civil Aviation Rules of the Air and Air Traffic 
 
 "VFRflight" means a flight conducted in accordance with the Visual Flight Rules of Part V of these Rules;
 
-"visualmeteorological conditions" meansweather permitting flight in accordance with the Visual Flight Rules.
+"visual meteorological conditions" means weather permitting flight in accordance with the Visual Flight Rules.
 
 (2) Subject to the provisions of paragraph (1) of this rule, expressions used in these Rules shall, unless the context otherwise requires, have the same respective meanings as in the Air Navigation Regulations.
 
@@ -6136,9 +6128,9 @@ These Rules may be cited as the Civil Aviation Rules of the Air and Air Traffic 
 
 [Cap. I23.]
 
-### PART II - General
+#### PART II - General
 
-3. Application of Rules to aircraft
+##### 3. Application of Rules to aircraft
 
 These Rules, in so far as they are applicable in relation to aircraft, shall, subject to the provisions of rule 31 of these Rules, apply in relation to
 
@@ -6146,17 +6138,17 @@ These Rules, in so far as they are applicable in relation to aircraft, shall, su
 
 (b) all aircraft registered in Nigeria, wherever they may be.
 
-4. Misuse of signals and markings
+##### 4. Misuse of signals and markings
 
 (1) A signal or marking to which a meaning is given by these Rules or which is required by these Rules to be used in circumstances or for a purpose therein specified, shall not be used except with that meaning, or for that purpose.
 
 (2) A person in an aircraft or on an aerodrome or at any place at which an aircraft is taking off or landing shall not make any signal which may be confused with a signal specified in these Rules, and, except with lawful authority, shall not make any signal which he knows or ought reasonably to know to be a signal in use for signalling to or from any naval, military or air force aircraft.
 
-5. Reporting hazardous conditions
+##### 5. Reporting hazardous conditions
 
 The commander of an aircraft shall, on meeting with hazardous conditions in the course of a flight, or as soon as possible thereafter, send to the appropriate air traffic control unit by the quickest means available information containing such particulars of the hazardous conditions as may be pertinent to the safety of other aircraft.
 
-6. Low flying
+##### 6. Low flying
 
 (1) Subject to the provisions of paragraphs (6) and (7) of this rule, an aircraft other than a helicopter shall not fly over any congested area of a city, town or settlement below‐
 
@@ -6208,7 +6200,7 @@ Provided that in the case of practising approaches to landing as aforesaid such 
 
 (8) Nothing in this rule shall apply to any captive balloon or kite.
 
-7. Simulated instrument flight
+##### 7. Simulated instrument flight
 
 (1) An aircraft shall not be flown in simulated instrument flight conditions unless‐
 
@@ -6220,9 +6212,9 @@ Provided that in the case of practising approaches to landing as aforesaid such 
 
 (2) For the purposes of paragraph (1) of this rule, the expression
 
-"simulatedinstrument flight" means a flight during which mechanical or optical devices are used in order to reduce the field of vision or the range of visibility from the cockpit of the aircraft.
+"simulated instrument flight" means a flight during which mechanical or optical devices are used in order to reduce the field of vision or the range of visibility from the cockpit of the aircraft.
 
-8. Practice instrument approaches
+##### 8. Practice instrument approaches
 
 Within Nigeria an aircraft shall not carry out instrument approach practise when flying in visual meteorological conditions unless‐
 
@@ -6230,9 +6222,9 @@ Within Nigeria an aircraft shall not carry out instrument approach practise when
 
 (b) if the flight is not being carried out in simulated instrument flight conditions, a competent observer is carried in such a position in the aircraft that he has an adequate field of vision and can readily communicate with the pilot flying the aircraft.
 
-### PART III - Lights and other signals to be shown by aircraft
+#### PART III - Lights and other signals to be shown by aircraft
 
-9. Lights and other signals to be shown by aircraft
+##### 9. Lights and other signals to be shown by aircraft
 
 (1) For the purposes of this Part of these Rules, the horizontal plane of a light shown by an aircraft means the plane which would be the horizontal plane passing through the source of that light, if the aircraft were in level flight.
 
@@ -6242,7 +6234,7 @@ Within Nigeria an aircraft shall not carry out instrument approach practise when
 
 (4) Where in these Rules a light is required to show in all directions, the lamps giving such light shall be so constructed and fitted that, so far as is reasonably practicable, the light is visible from any point in the horizontal plane and on any vertical plane passing through the source of that light.
 
-10. Display of lights of aircraft
+##### 10. Display of lights of aircraft
 
 (1) By night an aircraft shall display such of the lights specified in these Rules as may be appropriate to the circumstances of the case, and shall not display any other lights which might obscure or otherwise impair the visibility of, or be mistaken for, such lights:
 
@@ -6250,11 +6242,11 @@ Provided that nothing in this paragraph shall prevent the display of an anti‐c
 
 (2) A flying machine on a land aerodrome in Nigeria at which aircraft normally land or take off at night shall, unless it is stationary on a part of the aerodrome set aside for the embarkation or disembarkation of passengers, the loading or unloading of cargo or the maintenance or parking of aircraft, display by night the lights which it would be required to display if it were flying, or the lights specified in rule 12 (2) (a) or 12 (2) (c) of these Rules.
 
-11. Failure of navigation lights
+##### 11. Failure of navigation lights
 
 If in Nigeria, in the event of the failure of any light which is required by these Rules to be displayed in flight, the light cannot be immediately repaired or replaced, the aircraft shall land as soon as in the opinion of the commander of the aircraft it can safely do so, unless authorised by the appropriate air traffic control unit to continue its flight.
 
-12. Flying machines
+##### 12. Flying machines
 
 (1) A flying machine when flying at night shall display lights as follows‐
 
@@ -6296,15 +6288,15 @@ If in Nigeria, in the event of the failure of any light which is required by the
 
 (3) If the lamp showing either the red or the green light specified in paragraph (2) (a) of this rule is fitted more than six feet from the wing tip, a lamp may, notwithstanding the provisions of rule 9 (1) of these Rules, be fitted at the wing tip to indicate its position, showing a steady light of the same colour through the same angle.
 
-13. Gliders
+##### 13. Gliders
 
 A glider, while flying at night, shall display either a steady red light of at least five candles, showing in all directions, or lights in accordance with paragraphs (2) and (3) of rule 12 of these Rules.
 
-14. Free balloons
+##### 14. Free balloons
 
 A free balloon, while flying at night, shall display a steady red light of at least five candles, showing in all directions, suspended not less than fifteen feet and not more than thirty feet below the basket, or if there is no basket, below the lowest part of the balloon.
 
-15. Captive balloons and kites
+##### 15. Captive balloons and kites
 
 (1) A captive balloon or kite, while flying at night at a height exceeding 200 feet above the surface, shall display lights as follows‐
 
@@ -6326,7 +6318,7 @@ A free balloon, while flying at night, shall display a steady red light of at le
 
 (b) intervals of not more than 300 feet measured from the lowest part of the kite, streamers of not less than 32 inches long and one foot wide at their widest part and marked with alternate bands of red and white four inches wide.
 
-16. Airships
+##### 16. Airships
 
 (1) Except as provided in paragraph (2) of this rule, an airship, while flying at night, shall display the following steady lights‐
 
@@ -6366,15 +6358,15 @@ Provided that an airship, while picking up its moorings, notwithstanding that it
 
 (b) an airship shall be deemed to be making ways when it is not moored and is in motion relative to the air.
 
-### PART IV - General flight rules
+#### PART IV - General flight rules
 
-17. Weather reports and forecasts
+##### 17. Weather reports and forecasts
 
 (1) Immediately before an aircraft flies, the commander of the aircraft shall examine the current reports and forecasts of the weather conditions on the proposed flight path, being reports and forecasts which it is reasonably practicable for him to obtain, in order to determine whether instrument meteorological conditions prevail or are likely to prevail during any part of the flight.
 
 (2) An aircraft which is unable to communicate by radio with an air traffic control unit at the aerodrome of destination shall not begin a flight to an aerodrome within a control zone if the information which it is reasonably practicable for the commander of the aircraft to obtain indicates that it will arrive at that aerodrome when the ground visibility is less than five nautical miles or the cloud ceiling is less than 1,500 feet, unless the commander of the aircraft has obtained from an air traffic control unit at that aerodrome permission to enter the aerodrome traffic zone.
 
-18. Rules for avoiding aerial collisions
+##### 18. Rules for avoiding aerial collisions
 
 (1) General‐
 
@@ -6410,7 +6402,7 @@ Provided that a glider overtaking another glider in Nigeria may alter its course
 
 (5) Landing. An aircraft while landing or on final approach to land shall have the right of way over other aircraft in flight or on the ground or water.
 
-(6) Twoor more aircraft landing. In the case of two or more flying machines or gliders approaching any place for the purpose of landing, the aircraft at the lower altitude shall have the right of way, but it shall not cut in front of another aircraft which is on final approach to land or overtake that aircraft:
+(6) Two or more aircraft landing. In the case of two or more flying machines or gliders approaching any place for the purpose of landing, the aircraft at the lower altitude shall have the right of way, but it shall not cut in front of another aircraft which is on final approach to land or overtake that aircraft:
 
 Provided that‐
 
@@ -6418,7 +6410,7 @@ Provided that‐
 
 (b) when the commander of an aircraft is aware that another aircraft is making an emergency landing, he shall give way to that aircraft, and at night, notwithstanding that he may have received permission to land, shall not attempt to land until he has received further permission to do so.
 
-19.Aerobatic manoeuvres
+##### 19. Aerobatic manoeuvres
 
 An aircraft shall not carry out any aerobatic manoeuvre‐
 
@@ -6426,17 +6418,17 @@ An aircraft shall not carry out any aerobatic manoeuvre‐
 
 (b) within controlled airspace without the consent of the appropriate air traffic control unit.
 
-20. Right‐handtraffic rule
+##### 20. Right‐hand traffic rule
 
 An aircraft which is flying within Nigeria in sight of the ground and following a road, railway, canal or coastline, or any other line of landmarks, shall keep such line of landmarks on its left.
 
-21. Notification of arrival
+##### 21. Notification of arrival
 
 (1) The commander of an aircraft entering or leaving Nigeria on any flight for which a flight plan has been submitted shall take all reasonable steps to ensure upon landing that notice of the arrival of the aircraft is given to the aerodrome of departure.
 
 (2) The commander of an aircraft who has caused notice of its intended arrival at any aerodrome to be given to the air traffic control unit or other authority at that aerodrome shall be informed as quickly as possible of any change of intended destination and any estimated delay in arrival of 45 minutes or more.
 
-22. Flight in notified airspace
+##### 22. Flight in notified airspace
 
 In relation to flight in visual meteorological conditions in controlled airspace notified for the purposes of this rule, the commander of an aircraft shall comply with rules 28, 29, and 30 of these Rules as if the
 
@@ -6444,7 +6436,7 @@ flights were IFR flights:
 
 Provided that the commander of the aircraft shall not elect to continue the flight in compliance with the Visual Flight Rules for the purposes of paragraph (3) of rule 28 of these Rules.
 
-23. Choice of VRF or IFR
+##### 23. Choice of VRF or IFR
 
 Subject to the provisions of rule 21 of these Rules, an aircraft shall always be flown in accordance with the Visual Flight Rules or the Instrument Flight Rules:
 
@@ -6452,37 +6444,37 @@ Provided that in Nigeria an aircraft flying at night shall be flown in accordanc
 
 proviso to paragraph (b) of rule 24 of these Rules.
 
-### PART V - Visual Flight Rules
+#### PART V - Visual Flight Rules
 
-24. Visual Flight Rules
+##### 24. Visual Flight Rules
 
 (1) The Visual Flight Rules shall be as follows‐
 
-(a) Outsidecontrolled airspace. An aircraft flying outside controlled airspace shall remain at least one nautical mile horizontally and 1,000 feet vertically away from cloud and in a flight visibility of at least three nautical miles:
+(a) Outside controlled airspace. An aircraft flying outside controlled airspace shall remain at least one nautical mile horizontally and 1,000 feet vertically away from cloud and in a flight visibility of at least three nautical miles:
 
 Provided that at or below 3,000 feet above mean sea level this paragraph shall be deemed to be complied with if the aircraft is flown clear of cloud and in sight of the surface;
 
-(b) Withincontrolled airspace. An aircraft flying within controlled airspace shall remain at least one nautical mile horizontally and 1,000 feet vertically away from cloud and in a flight visibility of at least three nautical miles:
+(b) Within controlled airspace. An aircraft flying within controlled airspace shall remain at least one nautical mile horizontally and 1,000 feet vertically away from cloud and in a flight visibility of at least three nautical miles:
 
 Provided that in a control zone, in the case of a special VFR flight, the aircraft shall be flown in accordance with any instructions given by the appropriate air traffic control unit.
 
 (2) For the purpose of this rule, "special VFR flight" means a flight made in instrument meteorological conditions or at night or in controlled air space notified for the purposes of rule 21 of these Rules, in respect of which the appropriate air traffic control unit has given permission for the flight to be made in accordance with special instructions given by that unit instead of in accordance with the Instrument Flight Rules.
 
-### PART VI - Instrument Flight Rules
+#### PART VI - Instrument Flight Rules
 
-25. Instrument Flight Rules
+##### 25. Instrument Flight Rules
 
 The Instrument Flight Rules shall be as follows‐
 
-(a) Outsidecontrolled airspace. In relation to flights outside controlled airspace rules 26 and 27 of these Rules shall apply.
+(a) Outside controlled airspace. In relation to flights outside controlled airspace rules 26 and 27 of these Rules shall apply.
 
-(b) Withincontrolled airspace. In relation to flights within controlled airspace, rules 26, 28, 29 and 30 of these Rules shall apply.
+(b) Within controlled airspace. In relation to flights within controlled airspace, rules 26, 28, 29 and 30 of these Rules shall apply.
 
-26. Minimum height
+##### 26. Minimum height
 
 Without prejudice to the provisions of rule 6 of these Rules, in order to comply with the Instrument Flight Rules an aircraft shall not fly at a height of less than 1,000 feet above the highest obstacle within a distance of five nautical miles of the aircraft unless flying on a route notified for the purposes of this rule or otherwise authorised by the competent authority or unless it is necessary to do so in order to take off or land.
 
-27. Quadrant rule
+##### 27. Quadrant rule
 
 In order to comply with the Instrument Flight Rules an aircraft, when in level flight above 3,000 feet above mean sea level outside controlled airspace, shall be flown at a level appropriate to its magnetic track, in accordance with the appropriate table set forth in this rule; and the level of flight shall be measured by an altimeter set according to the system notified, or in the case of flight over a country other than Nigeria, otherwise published by the competent authority, in relation to the area over which the aircraft is flying:
 
@@ -6490,9 +6482,9 @@ Provided that no aircraft may be flown at a level other than the level required 
 
 TABLE I
 
-Lightsat levels below 29, 000 feet
+Lights at levels below 29, 000 feet
 
-Magnetictrack Cruising Level
+Magnetic track Cruising Level
 
 Less than 90°…………………………………………………………………. Odd thousands of feet
 
@@ -6504,9 +6496,9 @@ Less than 90°…………………………………………………………
 
 TABLE II
 
-Flightsat levels of 29, 000 feet and above
+Flights at levels of 29, 000 feet and above
 
-Magnetictrack Cruising Level
+Magnetic track Cruising Level
 
 Less than 90° ………………………………….. 29,000 feet or higher levels at intervals of 4,000 feet
 
@@ -6516,7 +6508,7 @@ Less than 90° ………………………………….. 29,000 feet or higher l
 
 270° but less than 360°……………………. 32,000 feet or higher levels at intervals of 4,000 feet
 
-28. Flight plan and air traffic control clearance
+##### 28. Flight plan and air traffic control clearance
 
 (1) In order to comply with the Instrument Flight Rules, before an aircraft either takes off from a point within any controlled airspace or enters any controlled airspace, the commander of the aircraft shall cause a flight plan to be communicated to the appropriate air traffic control unit and shall obtain an air traffic control clearance based on such flight plan.
 
@@ -6532,11 +6524,11 @@ Provided that if an emergency arises which requires an immediate deviation from 
 
 (4) The commander of the aircraft after it has flown in controlled airspace shall, unless he has requested the appropriate air traffic control unit to cancel his flight plan, forthwith inform that unit when the aircraft lands within or leaves the controlled airspace.
 
-29. Position reports
+##### 29. Position reports
 
 In order to comply with the Instrument Flight Rules, the commander of an aircraft in IFR flight who flies in or is intending to enter controlled airspace, shall report to the appropriate air traffic control unit, the time, and the position and altitude of the aircraft at such reporting points or at such intervals of time as may be notified for this purpose or as may be directed by the air traffic control unit.
 
-30. Communication failure
+##### 30. Communication failure
 
 In order to comply with the Instrument Flight Rules, the commander of an aircraft flying in controlled airspace who is unable to establish or maintain two‐way communication with the appropriate air traffic control unit, shall‐
 
@@ -6558,19 +6550,19 @@ In order to comply with the Instrument Flight Rules, the commander of an aircraf
 
 (ii) select a suitable area in which to descend through cloud, and land at an aerodrome there.
 
-### PART VII - Aerodrome traffic rules
+#### PART VII - Aerodrome traffic rules
 
-31. Application of aerodrome traffic rules
+##### 31. Application of aerodrome traffic rules
 
 The Rules in this Part of these Rules which are expressed to apply to flying machines shall also be observed, so far as is practicable, in relation to all other aircraft.
 
-32. Visual signals
+##### 32. Visual signals
 
 The commander of a flying machine on, or in the traffic zone of an aerodrome, shall observe such visual signals as may be displayed at, or directed to him from, the aerodrome by the authority of the person in charge of the aerodrome and shall obey any instructions which may be given to him by means of such signals:
 
 Provided that he shall not be required to obey the signals referred to in rule 45 of these Rules (marshalling signals) if in his opinion it is inadvisable to do so in the interests of safety.
 
-33. Access to and movement on the manoeuvring area and other parts of the aerodrome used by aircraft
+##### 33. Access to and movement on the manoeuvring area and other parts of the aerodrome used by aircraft
 
 (1) A person or vehicle shall not go on to any part of an aerodrome provided for the use of aircraft and under the control of the person in charge of the aerodrome without the permission of the person in charge of the aerodrome, and except in accordance with any conditions subject to which that permission may have been granted.
 
@@ -6578,7 +6570,7 @@ Provided that he shall not be required to obey the signals referred to in rule 4
 
 (3) Any permission granted for the purposes of this rule, may be granted either in respect of persons or vehicles generally, or in respect of any particular person or vehicle or any class of person or vehicle.
 
-34. Right of way on the ground
+##### 34. Right of way on the ground
 
 (1) This rule shall apply to‐
 
@@ -6596,7 +6588,7 @@ Provided that he shall not be required to obey the signals referred to in rule 4
 
 (4) Subject to the provisions of paragraph (3) of this rule and of paragraph (3) (b) of rule 36 of these Rules, in case of danger of collision between two flying machines‐
 
-(a) when the two flying machines are approaching head‐onor approximately so, each shall alter its courseto the right;
+(a) when the two flying machines are approaching head‐on or approximately so, each shall alter its course to the right;
 
 (b) when the two flying machines are on converging courses, the one which has the other on its right shall give way to the other and shall avoid crossing ahead of the other unless passing well clear of it;
 
@@ -6608,7 +6600,7 @@ Provided that he shall not be required to obey the signals referred to in rule 4
 
 (b) keep to the left when passing another vehicle which is approaching head‐on or approximately so.
 
-35. Dropping of tow ropes, etc.
+##### 35. Dropping of tow ropes, etc.
 
 Tow ropes, banners or similar articles towed by aircraft shall not be dropped from aircraft except at an aerodrome and‐
 
@@ -6616,7 +6608,7 @@ Tow ropes, banners or similar articles towed by aircraft shall not be dropped fr
 
 (b) in the area designated by the marking described in paragraph (7) of rule 42 of these Rules, and the ropes, banners, or similar articles shall be dropped when the aircraft is flying in the direction appropriate for landing.
 
-36. Aerodromes not having air traffic control units
+##### 36. Aerodromes not having air traffic control units
 
 (1) (a) An aircraft shall not fly within a zone which the commander of the aircraft knows or ought reasonably to know to be the aerodrome traffic zone of an aerodrome where no air traffic control unit is for the time being notified as being on watch, except for the purpose of taking off or landing at that aerodrome or observing the signals in the signals area with a view to landing there, unless he has the permission of the person in charge of the aerodrome.
 
@@ -6640,7 +6632,7 @@ Tow ropes, banners or similar articles towed by aircraft shall not be dropped fr
 
 (4) A flying machine, after landing, shall move clear of the landing area in use as soon as it is possible to do so.
 
-37. Aerodromes having air traffic control units
+##### 37. Aerodromes having air traffic control units
 
 (1) An aircraft shall not fly within a zone which the commander of the aircraft knows or ought reasonably to know to be the aerodrome traffic zone of an aerodrome where an air traffic control unit is for the time being notified as being on watch, except for the purpose of taking off or landing at that aerodrome, or observing the signals in the signals area with a view to landing there, unless he has the permission of the appropriate air traffic control unit.
 
@@ -6652,19 +6644,19 @@ Tow ropes, banners or similar articles towed by aircraft shall not be dropped fr
 
 (c) comply with the provisions of paragraphs 1 (b), (2), (3) and (4) of rule 3 of these Rules as if the aerodrome did not have an air traffic control unit, unless he has permission of the air traffic control unit at the aerodrome, or has been instructed by that unit, to do otherwise.
 
-38. Commander's duty at unit
+##### 38. Commander's duty at unit
 
 Without prejudice to the provisions of rules 21 and 28 of these Rules, the commander of an aircraft shall, immediately upon arrival at, or prior to departure from, an aerodrome within Nigeria having an air traffic control unit, ensure that such unit is informed of the flight which he has just made or which he is about to undertake.
 
-### PART VIII - Aerodrome signals and markings visual and aural signals
+#### PART VIII - Aerodrome signals and markings visual and aural signals
 
-39. Aerodrome signals and markings: visual and aural signals: general
+##### 39. Aerodrome signals and markings: visual and aural signals: general
 
 (1) Whenever any signal specified in this Part of these Rules is given or displayed, or whenever any marking so specified is displayed by any person in an aircraft, or at an aerodrome, or at any other place which is being used by aircraft for landing or take‐off,it shall, when given or displayed in Nigeria, have the meaning assigned to it in this Part of these Rules.
 
 (2) All dimensions specified in this Part of these Rules shall be subject to a tolerance of ten per cent, plus or minus.
 
-40. Signals in the signals area
+##### 40. Signals in the signals area
 
 (1) When any signal specified and illustrated in the following paragraphs of this rule is displayed, it shall be placed in a signals area, which shall be a square visible in all directions bordered by a white strip one foot wide the internal sides measuring forty feet.
 
@@ -6674,7 +6666,7 @@ Without prejudice to the provisions of rules 21 and 28 of these Rules, the comma
 
 (4) A white dumb‐bell, as illustrated by Fig. 3 in this paragraph, signifies that movements of aeroplanes and gliders on the ground shall be confined to paved, metalled or similar hard surfaces.
 
-(5) A white dumb‐bell as described in paragraph (4) of this rule but with a black strip two feet wide across each disc at right angles to the shaft of the dumb‐bell,as illustrated by Fig. 4 in this paragraph, signifiesthat aeroplanes and gliders taking off or landing shall do so on a runway but that movement on the ground is not confined t o paved, metalled or similar hard surfaces.
+(5) A white dumb‐bell as described in paragraph (4) of this rule but with a black strip two feet wide across each disc at right angles to the shaft of the dumb‐bell,as illustrated by Fig. 4 in this paragraph, signifies that aeroplanes and gliders taking off or landing shall do so on a runway but that movement on the ground is not confined t o paved, metalled or similar hard surfaces.
 
 (6) A red and yellow striped arrow, as illustrated by Fig. 5 in this paragraph, the shaft of which is at least three feet wide, placed along the whole or not less than a total of 36 feet of two adjacent sides of the signals area and pointing in a clockwise direction, signifies that a right‐hand circuit is in force.
 
@@ -6684,11 +6676,11 @@ Without prejudice to the provisions of rules 21 and 28 of these Rules, the comma
 
 (9) A white letter H, as illustrated by Fig. 8 in this paragraph, signifies that helicopters shall take off and land only within the area designated by the marking specified in paragraph (5) of rule 42 of these Rules.
 
-(10) A red letter L displayed on the dumb‐bellspecified in paragraphs (4) and (5) of this rule, as illustrated by Fig. 9 in this paragraph, signifies that light aircraft are permitted to take off and land either on a runway or on the area designated by the marking specified in paragraph (6) of rule 42 of these Rules.
+(10) A red letter L displayed on the dumb‐bell specified in paragraphs (4) and (5) of this rule, as illustrated by Fig. 9 in this paragraph, signifies that light aircraft are permitted to take off and land either on a runway or on the area designated by the marking specified in paragraph (6) of rule 42 of these Rules.
 
 (11) A white double cross as illustrated by Fig. 10 in this paragraph, signifies that glider flying is in progress.
 
-41. Markings for paved runways and taxiways
+##### 41. Markings for paved runways and taxiways
 
 (1) Two or more white crosses, as illustrated by Fig. 11 in this paragraph, displayed on a runway or taxiway, with the arms of the crosses at an angle of 45° to the centre line of the runway, at intervals of not more than 1,000 feet, signify that the section of runway or taxiway marked by them is unfit for the movement of aircraft.
 
@@ -6696,7 +6688,7 @@ Without prejudice to the provisions of rules 21 and 28 of these Rules, the comma
 
 (3) Orange and white markers, as illustrated by Fig. 13, spaced not more than 150 feet apart, signify the boundary of that part of a paved runway, taxiway or apron which is unfit for the movement of aircraft.
 
-42. Markings on unpaved manoeuvring areas
+##### 42. Markings on unpaved manoeuvring areas
 
 (1) Markers with orange and white stripes of an equal width of not less than one and a half feet, with an orange stripe at each end, as illustrated by Fig. 14 in this paragraph, alternating with flags not less than two feet square showing equal orange and white triangular areas, indicate the boundary of an area unfit for the movement of aircraft and one or more white crosses as specified in paragraph (1) of rule 41 of
 
@@ -6716,9 +6708,9 @@ these Rules indicate the said area, but the distance between any two successive 
 
 (8) A white double cross as illustrated by Fig. 18 in this paragraph, indicates an area which shall be used only for the taking off and landing of gliders.
 
-(9) A white landing T as specified in paragraph (2) of rule 40 of these Rules placed at the left‐hand side of the runway when viewed from the direction of landing, indicates the runway to be used, and at an aerodromewith no runway it indicates the direction for take‐offand landing.
+(9) A white landing T as specified in paragraph (2) of rule 40 of these Rules placed at the left‐hand side of the runway when viewed from the direction of landing, indicates the runway to be used, and at an aerodrome with no runway it indicates the direction for take‐offand landing.
 
-43. Signals visible from the ground
+##### 43. Signals visible from the ground
 
 (1) A black ball, two feet in diameter, suspended from a mast, signifies that the directions of take‐offand landing are not necessarily the same.
 
@@ -6726,21 +6718,21 @@ these Rules indicate the said area, but the distance between any two successive 
 
 (3) Two red balls, two feet in diameter, disposed vertically one above the other, two feet apart and suspended from a mast, signify that glider flying is in progress at the aerodrome.
 
-(4) Black arabic numerals in two‐figuregroups and, where parallel runways are provided, the letter or letters L (left), LC (left centre), C (centre), RC (right centre) and R (right), placed against a yellow background,indicate the direction for take‐off or the runway in use.
+(4) Black arabic numerals in two‐figure groups and, where parallel runways are provided, the letter or letters L (left), LC (left centre), C (centre), RC (right centre) and R (right), placed against a yellow background,indicate the direction for take‐off or the runway in use.
 
 (5) A black letter C against a yellow background, as illustrated by Fig. 19 in this paragraph, indicates the position at which a pilot can report to the air traffic control unit or to the person in charge of the aerodrome.
 
 (6) A rectangular green flag of not less than two feet square flown from a mast indicates that right‐hand circuit is in force.
 
-44. Lights and pyrotechnic signals for control of aerodrome traffic
+##### 44. Lights and pyrotechnic signals for control of aerodrome traffic
 
 Each signal described in the first column of Table A, when directed from an aerodrome to an aircraft or to a vehicle, or from an aircraft, shall have the meanings respectively appearing in the second, third and fourth columns of that Table opposite the description of the signal.
 
-45. Marshalling signals
+##### 45. Marshalling signals
 
 Each of the signals for the guidance of aircraft manoeuvring on the ground, described in the first column of Table B, shall, in Nigeria have the meaning set forth in the second column of that Table opposite the description of the signal; and by day any such signals shall be given by hand or by circular bats and by night by torches or illuminated wands.
 
-46. Distress, urgency and safety signals
+##### 46. Distress, urgency and safety signals
 
 (1) The following signals, given either together or separately before the sending of a message, signify that an aircraft is threatened by grave and imminent danger and requests immediate assistance‐
 
@@ -6792,21 +6784,21 @@ in such a manner as to be clearly distinguished from the flashing navigation lig
 
 (b) by visual or sound signalling other than radiotelephony ‐ the signal TTT (‐‐‐).
 
-47. Warning signals to aircraft in flight
+##### 47. Warning signals to aircraft in flight
 
 In Nigeria the following signals shall respectively have the following meanings
 
-(a) (i) by day ‐ a series of projectiles discharged atintervals of ten seconds, each showing on bursting black or white smoke; or
+(a) (i) by day ‐ a series of projectiles discharged at intervals of ten seconds, each showing on bursting black or white smoke; or
 
-(ii) by night ‐ a series of projectiles discharged at intervals often seconds, each showing on burstingwhite lights or stars, or an intermittent white luminous beam directed at the aircraft, indicates that the aircraft to which the signal is directed is in the vicinity of such an area as is referred to inparagraph (1) (c) of Regulations 57 of the Air Navigation Regulations and is required to change its course;
+(ii) by night ‐ a series of projectiles discharged at intervals often seconds, each showing on bursting white lights or stars, or an intermittent white luminous beam directed at the aircraft, indicates that the aircraft to which the signal is directed is in the vicinity of such an area as is referred to in paragraph (1) (c) of Regulations 57 of the Air Navigation Regulations and is required to change its course;
 
 (b) by day or night, a series of projectiles discharged at intervals of ten seconds, each showing on bursting green lights or stars, indicates that the aircraft is required to land at the nearest aerodrome in accordance with the provisions of regulation 63 of the Air Navigation Regulations.
 
-### PART IX - Ground lighting
+#### PART IX - Ground lighting
 
-48. Minimum ground lighting
+##### 48. Minimum ground lighting
 
-(1) The person in charge of an area to which this rule applies shall cause the lighting specified in rules 49 to 54 inclusive, of these Rules to be in operation whenever a flying machine or glider, flying for the purpose of the public transport of passengers, is taking off or landing at that area by night and during such period before or after the take‐offor landing as may be necessary to ensure the safety of the aircraft:
+(1) The person in charge of an area to which this rule applies shall cause the lighting specified in rules 49 to 54 inclusive, of these Rules to be in operation whenever a flying machine or glider, flying for the purpose of the public transport of passengers, is taking off or landing at that area by night and during such period before or after the take‐of for landing as may be necessary to ensure the safety of the aircraft:
 
 Provided that, if the area is intended for use only by helicopters, there may be in operation in lieu of the lighting specified in rules 49, 50, 53 and 54 of these Rules, such other lighting as will enable the pilot of a helicopter in flight to‐
 
@@ -6820,7 +6812,7 @@ Provided that, if the area is intended for use only by helicopters, there may be
 
 (3) This rule shall apply to any place, whether or not an aerodrome, intended to be used for the taking off, landing of aircraft or the manoeuvring of aircraft on the ground, but shall not apply to any Government aerodrome or to any aerodrome licensed for use by night.
 
-49. Approach lighting
+##### 49. Approach lighting
 
 The lighting required by rule 48 of these Rules shall include lighting to give approach guidance to the runway or landing area intended to be used, which lighting shall consist of either‐
 
@@ -6830,11 +6822,11 @@ The lighting required by rule 48 of these Rules shall include lighting to give a
 
 Provided that if the lights specified in paragraph (1) (b) of rule 50 of these Rules are in operation, the lights specified in sub‐paragraph (b) of this paragraph shall also be in operation, and not the lights specified in sub‐paragraph(a) of this paragraph.
 
-50. Landing area lights
+##### 50. Landing area lights
 
 (1) Where a runway is not provided, the lighting required by rule 48 of these Rules shall include either‐
 
-(a) two lines of white lights parallel to the direction of take‐off or landing visible from all directions above the horizontal delineating the landing area intended for use by night, the lights in each line being equallyspaced at intervals not exceeding 300 feet; and the lines of lights shall not be less than 100 feet nor more than 200 feet apart, and shall be so placed that a line drawn between a light and the opposite light in the parallel line of lights would be at right angles to the direction of use of the landing area; or
+(a) two lines of white lights parallel to the direction of take‐off or landing visible from all directions above the horizontal delineating the landing area intended for use by night, the lights in each line being equally spaced at intervals not exceeding 300 feet; and the lines of lights shall not be less than 100 feet nor more than 200 feet apart, and shall be so placed that a line drawn between a light and the opposite light in the parallel line of lights would be at right angles to the direction of use of the landing area; or
 
 (b) white lights visible as aforesaid and arranged in the form of a T with the shaft of the T parallel to the direction of use and on the left edge of the area intended for landing when seen from the direction of approach and extending for the whole length of that edge, the lights in the shaft being equally spaced at intervals not exceeding 300 feet, and the cross arm of the T consisting of single lights placed 300 feet on either side of the light in the shaft of the T further from the approach end.
 
@@ -6842,7 +6834,7 @@ Provided that if the lights specified in paragraph (1) (b) of rule 50 of these R
 
 (3) The lights required by this rule shall have an intensity of not less than 50 candles.
 
-51. Guidance lights on the manoeuvring area and other parts of the aerodrome used by aircraft
+##### 51. Guidance lights on the manoeuvring area and other parts of the aerodrome used by aircraft
 
 The lighting required by rule 48 of these Rules shall include either‐
 
@@ -6850,11 +6842,11 @@ The lighting required by rule 48 of these Rules shall include either‐
 
 (b) when aircraft manoeuvring on the ground are not confined to taxiways, white lights visible from all directions above the horizontal and of an intensity of not less than 10 candles at 5° above the horizontal, spaced at intervals not exceeding 300 feet along the boundary of that part of the aerodrome provided for the use of aircraft and under the control of the person in charge of the aerodrome and intended for use by night.
 
-52. Areas unfit for use
+##### 52. Areas unfit for use
 
 The lighting required by rule 48 of these Rules shall include red lights visible from all directions above the horizontal, sufficient to mark adequately any area unfit for the movement of aircraft at night.
 
-53. Landing direction indicator
+##### 53. Landing direction indicator
 
 Where neither the lighting specified in paragraph (1) (a) of rule 49 of these Rules nor that specified in paragraph (1) (b) of rule 50 of these Rules is provided, the lighting required by rule 47 of these Rules shall include‐
 
@@ -6862,7 +6854,7 @@ Where neither the lighting specified in paragraph (1) (a) of rule 49 of these Ru
 
 (b) a landing T of the dimensions so specified, consisting of white lights, visible from all directions above the horizontal, of an intensity of not less than five nor more than twenty candles placed either in the signals area or between fifty and 100 feet to the left as seen from the direction of approach of the runway at the approach end thereof.
 
-54. Obstruction lights
+##### 54. Obstruction lights
 
 (1) The lighting required by rule 48 of these Rules shall include the lighting of all obstructions within the area in accordance with the provisions of this Rule.
 
@@ -6898,15 +6890,15 @@ Provided that a frangible object not more than three feet in height above the gr
 
 (c) any obstruction or part of an obstruction which, by reason of the lighting of other obstructions, is not likely to endanger aircraft in flight.
 
-### PART X - Air traffic control
+#### PART X - Air traffic control
 
-55. Provisions of air traffic control services
+##### 55. Provisions of air traffic control services
 
 (1) At every aerodrome (other than a Government aerodrome) which is provided with means of twoway radio communication with aircraft and is either situated in a control zone or is an aerodrome in respect of which the Minister has given a direction to the proprietor or person in charge of the aerodrome requiring air traffic control service to be provided there, the person in charge of the aerodrome shall cause air traffic control service to be provided at all times when the aerodrome is open for the take‐offand landing of aircraft.
 
 (2) At every aerodrome (other than a Government aerodrome) which is provided with means of twoway radio communication with aircraft and with equipment for providing holding aid, let‐downaid, or approach aid by radio or radar, the person in charge of the aerodrome shall inform the Minister in advance of any period during which any of the said equipment will be in operation for the purpose of providing holding aid, let‐down aid or approach aid and, without prejudice to paragraph (1) of this rule, cause air traffic control service to be provided at all times when the said equipment is notified as being in operation for any of those purposes.
 
-56. Licensing of air traffic controllers and student air traffic controllers
+##### 56. Licensing of air traffic controllers and student air traffic controllers
 
 (1) The Minister may grant a licence to any person to act as an air traffic controller, or as a student air traffic controller, upon his being satisfied that the applicant is a fit and proper person to hold the licence and is qualified by reason of his knowledge, experience, competence, skill and physical fitness so to act, and for that purpose the applicant shall furnish such evidence and undergo such examinations and tests (including in particular medical examinations) as the Minister may require of him:
 
@@ -6920,47 +6912,47 @@ Provided that the Minister shall not grant a licence to act as an air traffic co
 
 (5) Subject to the provisions of regulation 54 of the Air Navigation Regulations, a licence as an air traffic controller or as a student air traffic controller shall remain in force for a period of twelve months and may be renewed by the Minister, from time to time, upon his being satisfied that the applicant is a fit and proper person and is qualified as aforesaid.
 
-57. Prohibition of unlicenced air traffic controllers and student air traffic controllers
+##### 57. Prohibition of unlicenced air traffic controllers and student air traffic controllers
 
 A person shall not provide any type of air traffic control service at any aerodrome at which air traffic control service is required to be provided by or under rule 55 of these Rules unless he does so under the direction of the Minister or is the holder of a valid air traffic controller's licence granted under rule 56 of these Rules authorising him to provide that type of service at that aerodrome, or is the holder of a student air traffic controller's licence and is supervised in accordance with paragraph (3) of that rule.
 
-### PART XI - Flight over an area in which search and rescue operations would be difficult
+#### PART XI - Flight over an area in which search and rescue operations would be difficult
 
-58. Flight over an area in which search and rescue operations would be difficult
+##### 58. Flight over an area in which search and rescue operations would be difficult
 
 (1) The following provisions of this paragraph shall have effect in relation to public transport aircraft‐
 
 (a) before commencing a flight over an area notified for the purpose of this Rule as an area in which search and rescue operations would be difficult, the person in command of an aircraft shall submit or cause to be submitted to the appropriate air traffic control unit a flight notification containing such particulars as may be required by that air traffic control unit;
 
-(b) when a flight notification has been submitted in accordance with sub‐paragraph (a) of this paragraph, the person in command of an aircraft which is able to communicate by radio with an appropriate radio station shall, if he finds it necessary to deviate in respect of any particular from the saidflight notification, report by radio the nature of the proposed deviation to the appropriate air traffic control unit as soon as practicable.
+(b) when a flight notification has been submitted in accordance with sub‐paragraph (a) of this paragraph, the person in command of an aircraft which is able to communicate by radio with an appropriate radio station shall, if he finds it necessary to deviate in respect of any particular from the said flight notification, report by radio the nature of the proposed deviation to the appropriate air traffic control unit as soon as practicable.
 
 (2) Before commencing a flight over an area notified for the purpose of this rule as an area in which search and rescue operations would be difficult, a person in command of an aircraft, other than a public transport aircraft, may submit or cause to be submitted to the appropriate air traffic control unit a flight notification containing such particulars as may be required by that air traffic control unit; and if a flight notification is so submitted, the person in command of such aircraft shall comply with the requirements specified in paragraph (1) (b) of this rule as if the aircraft were a public transport aircraft.
 
-CIVILAVIATION (INVESTIGATION OF ACCIDENTS) REGULATIONS
+### CIVIL AVIATION (INVESTIGATION OF ACCIDENTS) REGULATIONS
 
-ARRANGEMENT OF REGULATIONS
+#### Arrangement of Regulations
 
 REGULATION
 
 1. Short title.
 
-Interpretationand application of Regulations
+Interpretation and application of Regulations
 
 2. Interpretation.
 
 3. Application of these Regulations.
 
-Notificationof accidents
+Notification of accidents
 
 4. Notification of accidents.
 
 5. Particulars of accident to be notified.
 
-Accessto and removal of damaged aircraft
+Access to and removal of damaged aircraft
 
 6. Access to and removal of damaged aircraft.
 
-Appointmentand functions of Inspectors of Accidents
+Appointment and functions of Inspectors of Accidents
 
 7. Appointment and functions of Inspectors of Accidents.
 
@@ -6972,7 +6964,7 @@ Public inquiry
 
 10. Public inquiry.
 
-Rehearingof public inquiries
+Rehearing of public inquiries
 
 11. Rehearing of public inquiry.
 
@@ -6984,19 +6976,19 @@ General
 
 14. Savings.
 
-CIVILAVIATION (INVESTIGATION OF ACCIDENTS) REGULATIONS
+CIVIL AVIATION (INVESTIGATION OF ACCIDENTS) REGULATIONS
 
 [L.N. 14 of 1966.] under section 2
 
 [Commencement.] [1st December, 1965]
 
-1. Short title
+#### 1. Short title
 
 These Regulations may be cited as the Civil Aviation (Investigation of Accidents) Regulations.
 
-Interpretationand application of Regulations
+Interpretation and application of Regulations
 
-2. Interpretation
+#### 2. Interpretation
 
 (1) In these Regulations, unless the context otherwise requires‐
 
@@ -7010,23 +7002,23 @@ Interpretationand application of Regulations
 
 (d) "Minister" means the Minister charged with responsibility for matters relating to civil aviation;
 
-(e) "referencesto Nigeria" includereferences to the territorial waters adjacent thereto;
+(e) "references to Nigeria" include references to the territorial waters adjacent thereto;
 
 (f) "owner" means, where an aircraft is registered, the registered owner;
 
-(g) "substantialdamage" includes any damage which necessitates the replacement or extensive repair of any major component.
+(g) "substantial damage" includes any damage which necessitates the replacement or extensive repair of any major component.
 
 (2) The Interpretation Act shall apply for the purpose of the interpretation of these Regulations.
 
 [Cap.123.]
 
-3. Application of these Regulations
+#### 3. Application of these Regulations
 
 These Regulations relate to civil aviation only and shall apply to accidents arising out of or in the course of air navigation which occur to any civil aircraft in or over Nigeria, or elsewhere to civil aircraft registered in Nigeria.
 
-Notificationof accidents
+#### Notification of accidents
 
-4. Notification of accidents
+#### 4. Notification of accidents
 
 An accident shall be notified in accordance with the provisions of regulation 5 of these Regulations if, between the time when any person boards an aircraft with the intention of flight and such time as all persons have disembarked therefrom
 
@@ -7034,7 +7026,7 @@ An accident shall be notified in accordance with the provisions of regulation 5 
 
 (b) the aircraft receives substantial damage.
 
-5. Particulars of accident to be notified
+#### 5. Particulars of accident to be notified
 
 (1) Where an accident occurs of which notification is required to be given under regulation 4 of these Regulations, the person in command of the aircraft involved at the time of the accident, or if he be killed or incapacitated, then the owner, operator, hirer or other person on whose behalf he was in command of the aircraft, as the case may be, shall forthwith send notice thereof to the Minister by the quickest means of communications available and in the case of an accident occurring in or over Nigeria shall also notify forthwith the nearest police authorities of the accident and of the place where it occurred.
 
@@ -7064,9 +7056,9 @@ An accident shall be notified in accordance with the provisions of regulation 5 
 
 (3) Where an accident to which these Regulations apply occurs, whether in or over Nigeria or elsewhere, the owner, operator or hirer of the aircraft shall, if so required by notice in writing from the Minister, send to the Minister within such time as may be specified in the notice, such information with respect thereto in such form as the Minister may require.
 
-Accessto and removal of damaged aircraft
+#### Access to and removal of damaged aircraft
 
-6. Access to and removal of damaged aircraft
+#### 6. Access to and removal of damaged aircraft
 
 (1) Where an accident occurs in or over Nigeria of which notification is required to be given under regulation 4 of these Regulations, no person other than an authorised person shall have access to the aircraft involved in the accident and the aircraft shall not, except under the authority of the Minister, be removed or otherwise interfered with:
 
@@ -7080,9 +7072,9 @@ Provided that‐
 
 (2) In this regulation, the expression "authorised person" means any person authorised by the Minister either generally or specially to have access to any aircraft involved in an accident and includes any police officer or any officer of the Nigeria Customs Service.
 
-Appointmentand functions of Inspectors of Accidents
+#### Appointment and functions of Inspectors of Accidents
 
-7. Appointment and functions of Inspectors of Accidents
+#### 7. Appointment and functions of Inspectors of Accidents
 
 (1) For the purpose of carrying out investigation into the causes and circumstances of accidents to which these Regulations apply, the Minister shall appoint persons as Inspectors of Accidents, one of whom shall be appointed by him as the Chief Inspector of Accidents.
 
@@ -7090,7 +7082,7 @@ Appointmentand functions of Inspectors of Accidents
 
 (3) Public notice that such investigation is taking place shall be given in such manner as the Minister may think fit and shall state that any person who may desire to make representation concerning the circumstances or causes of the accident may do so in writing within a time to be specified in the notice.
 
-8. Provisions relating to investigation by Inspector of Accidents
+#### 8. Provisions relating to investigation by Inspector of Accidents
 
 (1) With respect to any Inspector's investigation, the following provisions of this regulation shall have effect.
 
@@ -7120,7 +7112,7 @@ Appointmentand functions of Inspectors of Accidents
 
 (8) Every person summoned by the Inspector as a witness in accordance with this regulation shall be allowed such expenses as the Minister may from time to time determine.
 
-9. Report of investigation by Inspectors
+#### 9. Report of investigation by Inspectors
 
 (1) Upon the completion of an investigation, the Chief Inspector of Accidents, or such other Inspector as may be authorised by the Minister, shall make a report to the Minister.
 
@@ -7128,9 +7120,9 @@ Appointmentand functions of Inspectors of Accidents
 
 (3) The Minister may cause the whole or any part of such report to be made public in such manner as he thinks fit.
 
-Public inquiry
+#### Public inquiry
 
-10. Public inquiry
+#### 10. Public inquiry
 
 (1) Where it appears to the Minister that it is expedient to hold a public inquiry into the causes and circumstances of an accident to which these Regulations apply, he may direct that a public inquiry be held by a Commissioner appointed by the Chief Justice of Nigeria; and in any such case any Inspector's investigation relating to the accident shall be discontinued.
 
@@ -7138,11 +7130,11 @@ Public inquiry
 
 The assessors shall be appointed by the Chief Justice of Nigeria.
 
-(3) Where the Minister has directed a public inquiry to be held, he shall remit the case to the Attorney‐ General of the Federation; and thereafter the preparation and presentation of the case shall be conducted by the Solicitor‐Generalof the Federation under the direction of the Attorney‐Generalof the Federation; the Chief Inspector of Accidents shall render such assistance to the court and to the Attorney‐Generalof the Federation as is in his power and for that purpose shall have the powers conferred by paragraph (2) of regulation 8 on an Inspector of Accidents with respect to an Inspector's investigation.
+(3) Where the Minister has directed a public inquiry to be held, he shall remit the case to the Attorney‐ General of the Federation; and thereafter the preparation and presentation of the case shall be conducted by the Solicitor‐General of the Federation under the direction of the Attorney‐General of the Federation; the Chief Inspector of Accidents shall render such assistance to the court and to the Attorney‐General of the Federation as is in his power and for that purpose shall have the powers conferred by paragraph (2) of regulation 8 on an Inspector of Accidents with respect to an Inspector's investigation.
 
 (4) Every public inquiry held under these Regulations shall be conducted in such manner that, if a charge is made against any person, that person shall have an opportunity of making a defence.
 
-(5) When a public inquiry has been ordered, the Attorney‐Generalof the Federation may cause a notice, tobe called a notice of inquiry, to be served upon the owner, operator, hirer and person in command of any aircraft involved in the accident, as well as upon any person who in his opinion ought to be served with such notice and the notice shall contain a statement of the questions which on the information then in the possession of the Attorney‐Generalof the Federation he intends to raise on the hearing of the inquiry, and the Attorney‐Generalof the Federation may, at any time before the hearing of the inquiry, by a subsequent notice amend, add to, or omit any of the questions specified in the notice of inquiry.
+(5) When a public inquiry has been ordered, the Attorney‐General of the Federation may cause a notice, tobe called a notice of inquiry, to be served upon the owner, operator, hirer and person in command of any aircraft involved in the accident, as well as upon any person who in his opinion ought to be served with such notice and the notice shall contain a statement of the questions which on the information then in the possession of the Attorney‐General of the Federation he intends to raise on the hearing of the inquiry, and the Attorney‐General of the Federation may, at any time before the hearing of the inquiry, by a subsequent notice amend, add to, or omit any of the questions specified in the notice of inquiry.
 
 (6) The Attorney‐General of the Federation, the owner, the operator, the hirer, the person in command and any other person upon whom a notice of inquiry has been served, shall be deemed to be parties to the proceedings.
 
@@ -7164,15 +7156,15 @@ The assessors shall be appointed by the Chief Justice of Nigeria.
 
 (12) The court shall hold the inquiry in open court save to the extent to which the court is of opinion that in the interest of justice or in the public interest any part of the evidence, or any argument relating thereto, should be heard in camera.
 
-(13) The proceedings on the inquiry shall commence with the production and examination of witnesses on behalf of the Attorney‐Generalof the Federation. These witnesses, after being examined on behalf of the Attorney‐General of the Federation, may be cross‐examinedby the parties in such order as the court may direct, and may then be re‐examined on behalf of the Attorney‐General of the Federation.
+(13) The proceedings on the inquiry shall commence with the production and examination of witnesses on behalf of the Attorney‐General of the Federation. These witnesses, after being examined on behalf of the Attorney‐General of the Federation, may be cross‐examined by the parties in such order as the court may direct, and may then be re‐examined on behalf of the Attorney‐General of the Federation.
 
 Questions asked and documents tendered as evidence in the course of the examination of these witnesses shall not be open to objection merely on the ground that they do or may raise questions which are not contained in or which vary from the question specified in the notice of inquiry or subsequent notices referred to in paragraph (5) of this regulation.
 
-(14) When the examination of the witnesses produced on behalf of the Attorney‐General of the Federation has been concluded, the Attorney‐General of the Federation shall state the questions in reference to the accident and the conduct of persons connected with the accident upon which the opinion of the court is desired. In framing the questions for the opinion of the court, the Attorney‐ General of the Federation shall make such modifications in, additions to or omissions from the questions in the notice of inquiry or subsequent notices referred to in paragraph (5) of this regulation, as, having regard to the evidence which has been given, the Attorney‐Generalof the Federation or the court may think fit.
+(14) When the examination of the witnesses produced on behalf of the Attorney‐General of the Federation has been concluded, the Attorney‐General of the Federation shall state the questions in reference to the accident and the conduct of persons connected with the accident upon which the opinion of the court is desired. In framing the questions for the opinion of the court, the Attorney‐ General of the Federation shall make such modifications in, additions to or omissions from the questions in the notice of inquiry or subsequent notices referred to in paragraph (5) of this regulation, as, having regard to the evidence which has been given, the Attorney‐General of the Federation or the court may think fit.
 
-(15) After the questions for the opinion of the court have been stated, the court shall proceed to hear the parties to the proceedings upon and determine the questions so stated. Each party to the proceedings shall be entitled to address the court and produce witnesses or recall any of the witnesses who have already been examined for further examination and generally adduce evidence and the parties shall be heard and their witnesses examined, cross‐examinedand re‐examinedin such order as the court shall direct. Further witnesses may also be produced and examined on behalf of the Attorney‐ General and may be cross‐examinedby the parties and re‐examinedon behalf of the Attorney‐General of the Federation.
+(15) After the questions for the opinion of the court have been stated, the court shall proceed to hear the parties to the proceedings upon and determine the questions so stated. Each party to the proceedings shall be entitled to address the court and produce witnesses or recall any of the witnesses who have already been examined for further examination and generally adduce evidence and the parties shall be heard and their witnesses examined, cross‐examined and re‐examined in such order as the court shall direct. Further witnesses may also be produced and examined on behalf of the Attorney‐ General and may be cross‐examined by the parties and re‐examined on behalf of the Attorney‐General of the Federation.
 
-(16) When the whole of the evidence in relation to the questions for the opinion of the court has been concluded, any of the parties who desires so to do may address the court upon the evidence and the court may be addressed in reply upon the whole case on behalf of the Attorney‐Generalof the Federation.
+(16) When the whole of the evidence in relation to the questions for the opinion of the court has been concluded, any of the parties who desires so to do may address the court upon the evidence and the court may be addressed in reply upon the whole case on behalf of the Attorney‐General of the Federation.
 
 (17) The court may adjourn the inquiry, from time to time, and from place to place; and where an adjournment is asked for by any party to the inquiry, the court may impose such terms as to payment of costs or otherwise as it may think just as a condition of granting the adjournment.
 
@@ -7190,9 +7182,9 @@ Provided that, in the case of any party to the proceeding or of any person in th
 
 (23) The service of any notice, summons or other document may be proved by the oath or affidavit of the person by whom it was served.
 
-Rehearingof public inquiries
+#### Rehearing of public inquiries
 
-11. Rehearing of public inquiries
+#### 11. Rehearing of public inquiries
 
 (1) The Minister may, in any case where a public inquiry has been held, direct a rehearing of the inquiry, either generally or as to any part thereof, and shall do so if‐
 
@@ -7206,11 +7198,11 @@ Rehearingof public inquiries
 
 General
 
-12. Accredited representatives of other states may investigate
+#### 12. Accredited representatives of other states may investigate
 
 Where an Inspector's investigation or a public inquiry relates to an accident which has occurred in or over Nigeria to an aircraft registered in any country other than Nigeria, an accredited representative of the country in which the aircraft is registered, or of any country which has, on request, furnished information in connection with the accident, may take part in the investigation or in the inquiry as the case may be; he may be accompanied by such technical and other advisers as may be considered necessary by the authorities of the country by which he is appointed.
 
-13. Penalties
+#### 13. Penalties
 
 Any person who‐
 
@@ -7220,7 +7212,7 @@ Any person who‐
 
 (c) without reasonable excuse (proof whereof shall lie on him) fails to comply with any of the provisions of regulations 4, 5 and 6 of these Regulations, shall be guilty of an offence and liable on conviction to a fine not exceeding one hundred naira or to imprisonment for a term not exceeding three months: Provided that every witness shall, in respect of any evidence written by him for or given by him before an Inspector of Accidents, be entitled to the same privileges to which he would have been entitled if giving evidence before a court of justice.
 
-14. Savings
+#### 14. Savings
 
 (1) Nothing in these Regulations shall limit the powers of any authority under the Merchant Shipping Act.
 
@@ -7228,11 +7220,11 @@ Any person who‐
 
 (2) Nothing in these Regulations shall limit the power of the Minister under the Act of cancelling, suspending or endorsing any licence, certificate or other document.
 
-CIVILAVIATION (AIR NAVIGATION) REGULATIONS
+### CIVIL AVIATION (AIR NAVIGATION) REGULATIONS
 
-ARRANGEMENT OF REGULATIONS
+#### Arrangement of Regulations
 
-### PART I - Registration and marking of aircraft
+##### PART I - Registration and marking of aircraft
 
 REGULATION
 
@@ -7242,7 +7234,7 @@ REGULATION
 
 3. Nationality and registration marks.
 
-### PART II - Airworthiness and equipment of aircraft
+##### PART II - Airworthiness and equipment of aircraft
 
 4. Certificate of airworthiness to be in force.
 
@@ -7264,7 +7256,7 @@ REGULATION
 
 13. Access and inspection for airworthiness purposes.
 
-### PART III - Aircraft crew and licensing
+##### PART III - Aircraft crew and licensing
 
 14. Composition of crew of aircraft.
 
@@ -7280,7 +7272,7 @@ REGULATION
 
 20. Minimum age of a glider pilot.
 
-### PART IV - Operation of aircraft
+##### PART IV - Operation of aircraft
 
 21. Operations manual.
 
@@ -7326,7 +7318,7 @@ REGULATION
 
 42. Stowaways.
 
-### PART V - Fatigue of flight crew
+##### PART V - Fatigue of flight crew
 
 43. Application, interpretation and modification of Part V.
 
@@ -7344,7 +7336,7 @@ REGULATION
 
 50. Provision for particular cases.
 
-### PART VI - Documents
+##### PART VI - Documents
 
 51. Documents to be carried.
 
@@ -7356,7 +7348,7 @@ REGULATION
 
 55. Offences in relation to documents.
 
-### PART VII - Control of air traffic
+##### PART VII - Control of air traffic
 
 56. Rules of the Air and Air Traffic Control.
 
@@ -7364,7 +7356,7 @@ REGULATION
 
 58. Balloons, kites and airships.
 
-### PART VIII - Air routes and airways, aerodromes, lights and other facilities
+##### PART VIII - Air routes and airways, aerodromes, lights and other facilities
 
 59. Designation of air routes and airways.
 
@@ -7394,7 +7386,7 @@ REGULATION
 
 72. Dangerous lights.
 
-### PART IX - General
+##### PART IX - General
 
 73. Prohibited areas.
 
@@ -7426,13 +7418,13 @@ REGULATION
 
 87. Short title.
 
-SCHEDULES
+##### Schedules
 
-FIRST SCHEDULE
+##### First Schedule
 
-### PART A - Table of general classification of air craft
+##### PART A - Table of general classification of air craft
 
-### PART B - Nationality and registration marks of aircraft registered in Nigeria
+##### PART B - Nationality and registration marks of aircraft registered in Nigeria
 
 SECOND SCHEDULE - A and B Conditions
 
@@ -7462,15 +7454,15 @@ FOURTEENTH SCHEDULE - Aerodrome permit
 
 FIFTEENTH SCHEDULE - Penalties
 
-CIVILAVIATION (AIR NAVIGATION) REGULATIONS [L.N.15 of 1966.]
+CIVIL AVIATION (AIR NAVIGATION) REGULATIONS [L.N.15 of 1966.]
 
 under section 1
 
 [Commencement.] [1st December, 1965]
 
-### PART I - Registration and marking of aircraft
+#### PART I - Registration and marking of aircraft
 
-1. Aircraft to be registered
+##### 1. Aircraft to be registered
 
 (1) Subject to the provisions of paragraph (2) of this regulation, an aircraft shall not fly over Nigeria unless it is registered in‐
 
@@ -7502,9 +7494,9 @@ under section 1
 
 (4) If an aircraft flies over Nigeria in contravention of paragraph (1) of this regulation in such manner or circumstances that if the aircraft had been registered in Nigeria an offence against these Regulations would have been committed, the like offence shall be deemed to have been committed in respect of that aircraft.
 
-Registrationof aircraft in Nigeria
+##### Registration of aircraft in Nigeria
 
-2. Registration of aircraft in Nigeria
+##### 2. Registration of aircraft in Nigeria
 
 (1) The Minister shall be the authority for the registration of aircraft in Nigeria.
 
@@ -7566,9 +7558,9 @@ Registrationof aircraft in Nigeria
 
 (15) Nothing in this regulation shall require the Minister to cancel the registration of an aircraft if in his opinion it would be inexpedient in the public interest to do so.
 
-Nationalityand registration marks
+##### Nationality and registration marks
 
-3. Nationality and registration marks
+##### 3. Nationality and registration marks
 
 (1) An aircraft (other than an aircraft permitted by or under these Regulations to fly without being registered) shall not fly unless it bears painted thereon or affixed thereto, in the manner required by the law of the country in which it is registered, the nationality and registration marks required by that law.
 
@@ -7582,9 +7574,9 @@ Nationalityand registration marks
 
 (b) that the aircraft is a state aircraft of a particular country if it is not in fact such an aircraft, unless the appropriate authority of that country has sanctioned the bearing of such marks.
 
-### PART II - Airworthiness and equipment of aircraft
+#### PART II - Airworthiness and equipment of aircraft
 
-4. Certificate of airworthiness to be in force
+##### 4. Certificate of airworthiness to be in force
 
 (1) An aircraft shall not fly unless there is in force in respect thereof, a certificate of airworthiness duly issued or rendered valid under the law of the country in which the aircraft is registered, and any conditions subject to which the certificate was issued or rendered valid are complied with:
 
@@ -7602,7 +7594,7 @@ Provided that the foregoing prohibition shall not apply to flights, beginning an
 
 (2) In the case of an aircraft registered in Nigeria, the certificate of airworthiness referred to in paragraph (1) of this regulation shall be a certificate issued or rendered valid in accordance with the provisions of regulation 5 of these Regulations.
 
-5. Issue, renewal and validation of certificates of airworthiness
+##### 5. Issue, renewal and validation of certificates of airworthiness
 
 (1) The Minister may issue, in respect of any aircraft, a certificate of airworthiness if he is satisfied that the aircraft is fit to fly having regard to‐
 
@@ -7638,7 +7630,7 @@ Provided that if the Minister has issued a certificate of airworthiness in respe
 
 (11) The Minister shall cause such record to be produced for examination upon request being made therefore at any reasonable time by any person having, in the opinion of the Minister, reasonable grounds for requiring to examine it.
 
-6. Certificate of maintenance
+##### 6. Certificate of maintenance
 
 (1) An aircraft registered in Nigeria shall not fly for the purpose of public transport or dropping or projecting any material for agricultural, public health or similar purposes unless‐
 
@@ -7646,7 +7638,7 @@ Provided that if the Minister has issued a certificate of airworthiness in respe
 
 (b) there are in force in respect of that aircraft certificates (in these Regulations referred to as "certificates of maintenance") issued in accordance with the provisions of this regulation and certifying that maintenance has been carried out in accordance with such maintenance schedules:
 
-Provided that an aircraft may, notwithstanding that sub‐paragraphs (a) and (b) of this regulation have not been complied with in relation to the radio station therein, fly for the sole purpose of enabling personsto be trained to perform duties in aircraft.
+Provided that an aircraft may, notwithstanding that sub‐paragraphs (a) and (b) of this regulation have not been complied with in relation to the radio station therein, fly for the sole purpose of enabling persons to be trained to perform duties in aircraft.
 
 (2) Every certificate of maintenance shall come into force upon being issued and shall cease to be in force upon the expiration of the period of its validity in elapsed time or flying time, whichever may be the earlier, as specified in the relevant maintenance schedule and the period of validity of the certificate shall be recorded in the certificate at the time when it is issued.
 
@@ -7682,7 +7674,7 @@ Provided that in the case of a number of consecutive flights beginning and endin
 
 (8) Subject to the provisions of regulation 53 of these Regulations, every certificate of maintenance shall be preserved by the operator of the aircraft for a period of two years following the expiry of the period of validity of the certificate and for such further period as the Minister may require in any particular case.
 
-7. Inspection, overhaul, repair, replacement and modification
+##### 7. Inspection, overhaul, repair, replacement and modification
 
 (1) An aircraft registered in Nigeria, being an aircraft in respect of which a certificate of airworthiness issued or rendered valid under these Regulations is in force, shall not fly if any part of the aircraft or of such of its equipment as is necessary for the airworthiness of the aircraft has been overhauled, repaired, replaced or modified or has been inspected as provided in paragraph (7) (b) of regulation 5 of these Regulations, unless there is in force a certificate of compliance issued in accordance with this regulation and relating to the overhaul, repair, replacement, modification or inspection, as the case may be:
 
@@ -7720,7 +7712,7 @@ Provided that if a repair or replacement of a part of an aircraft or its equipme
 
 (5) Subject to the provisions of regulation 53 of these Regulations, if the aircraft to which a certificate of compliance relates is a public transport aircraft or any aerial work aircraft, the certificate of compliance shall be preserved by the operator of the aircraft for the period of time for which he is required to preserve the log book relating to the same part of the aircraft or to the same equipment or apparatus, as the case may be. In the case of any other aircraft, the certificate shall be preserved by the operator of the aircraft for a period of two years.
 
-8. Licensing of aircraft maintenance engineers
+##### 8. Licensing of aircraft maintenance engineers
 
 (1) The Minister may grant to any person a licence to act for the purposes of these Regulations as an aircraft maintenance engineer, or an aircraft radio maintenance engineer, of one of the categories specified in the Fourth Schedule to these Regulations, upon his being satisfied that the applicant is a fit and proper person to hold the licence and is qualified by his knowledge and experience to do so, and for that purpose the applicant shall furnish such evidence and undergo such examinations and tests as the Minister may require of him. The Minister may include a rating in the licence limiting the licence to particular types of aircraft or equipment.
 
@@ -7736,7 +7728,7 @@ Provided that if a repair or replacement of a part of an aircraft or its equipme
 
 (5) Upon receiving a licence granted under this regulation, the holder shall forthwith sign his name thereon in ink with his ordinary signature.
 
-9. Equipment of aircraft
+##### 9. Equipment of aircraft
 
 (1) An aircraft shall not fly unless it is so equipped as to comply with the law of the country in which it is registered, and to enable lights and markings to be displayed, and signals to be made, in accordance
 
@@ -7758,7 +7750,7 @@ with these Regulations and any regulations made thereunder.
 
 [Fifth Schedule.]
 
-10. Radio equipment of aircraft
+##### 10. Radio equipment of aircraft
 
 (1) An aircraft shall not fly unless it is so equipped with radio apparatus as to comply with the law of the country in which the aircraft is registered and to enable communications to be made, and the aircraft to be navigated, in accordance with the provisions of these Regulations and any other regulations made thereunder.
 
@@ -7772,7 +7764,7 @@ with these Regulations and any regulations made thereunder.
 
 (5) All radio apparatus installed in an aircraft registered in Nigeria (whether or not in compliance with these Regulations or any regulations made thereunder) shall be of a type approved by the Minister in relation to the purpose for which it is to be used, and shall, except in the case of a glider which is permitted by paragraph (1) of regulation 1 of these Regulations to fly unregistered, be installed in a manner approved by the Minister. Neither the apparatus nor the manner in which it is installed shall be modified except with the approval of the Minister.
 
-11. Aircraft, engine and propeller log books to be kept
+##### 11. Aircraft, engine and propeller log books to be kept
 
 (1) In addition to any other log books required by or of under these Regulations, the following log books shall be kept be in respect of every public transport aircraft and aerial work aircraft registered in Nigeria‐
 
@@ -7794,7 +7786,7 @@ The log books shall include the particulars respectively specified in the Sevent
 
 (5) Subject to the provisions of regulation 53 of these Regulations, every log book shall be preserved by the operator of the aircraft until a date two years after the aircraft, the engine or the variable pitch propeller, as the case may be, has been destroyed or has been permanently withdrawn from use.
 
-12. Aircraft weight schedule
+##### 12. Aircraft weight schedule
 
 (1) Every flying machine and glider in respect of which a certificate of airworthiness issued or rendered valid under these Regulations is in force shall be weighed, and the position of its centre of gravity determined, at such time and in such manner as the Minister may require in the case of that aircraft.
 
@@ -7802,13 +7794,13 @@ The log books shall include the particulars respectively specified in the Sevent
 
 (3) Subject to the provisions of regulation 53 of these Regulations, the weight schedule shall be preserved by the operator of the aircraft until the expiry of a period of six months following the next occasion on which the aircraft is weighted for the purposes of this regulation.
 
-13. Access and inspection for airworthiness purposes
+##### 13. Access and inspection for airworthiness purposes
 
 The Minister may cause such inspections, investigations, tests, experiments and flight trials to be made as he deems necessary for the purposes of this Part of these Regulations, and any person authorised to do so in writing by the Minister may at any reasonable time inspect any part of, or material intended to be incorporated in or used in the manufacture of any part of an aircraft or its equipment or any documents relating thereto and may for that purpose go upon any aerodrome or aircraft factory.
 
-### PART III - Aircraft crew and licensing
+#### PART III - Aircraft crew and licensing
 
-14. Composition of crew of aircraft
+##### 14. Composition of crew of aircraft
 
 (1) An aircraft shall not fly unless it carries a flight crew of the number and description required by the law of the country in which it is registered.
 
@@ -7826,7 +7818,7 @@ under these Regulations, in respect of that aircraft.
 
 (6) If it appears to him to be expedient to do so in the interests of safety, the Minister may direct any particular operator that the aircraft operated by him or any such aircraft shall not fly in such circumstances as the Minister may specify unless they carry in addition to the flight crew required to be carried therein by the paragraphs (1) to (5) of this regulation such additional persons as members of the flight crew as he may specify in the direction.
 
-(7) (a) When an aircraft registered in Nigeria carries twenty or more passengers on a flight for the purpose of public transport, the crew of the aircraft shall include persons carried for the purpose of performing, in the interest of the safety of passengers, duties to be assigned by the operator or the person in command of the aircraft, but who shall not act as members of the flight crew. The number of such persons carried when the aircraft is carrying the number of passengers specified in column 1 of the table set out at the end of this sub‐paragraphshall be not less than the number set opposite that
+(7) (a) When an aircraft registered in Nigeria carries twenty or more passengers on a flight for the purpose of public transport, the crew of the aircraft shall include persons carried for the purpose of performing, in the interest of the safety of passengers, duties to be assigned by the operator or the person in command of the aircraft, but who shall not act as members of the flight crew. The number of such persons carried when the aircraft is carrying the number of passengers specified in column 1 of the table set out at the end of this sub‐paragraph shall be not less than the number set opposite that
 
 number in column 2 of that table‐
 
@@ -7844,7 +7836,7 @@ Over 150 passengers 4 persons
 
 (b) The Minister may give a direction to the operator of any aircraft registered in Nigeria requiring him to include among the crew thereof whenever the aircraft is flying for the purpose of public transport at least one such person as aforesaid, notwithstanding that the aircraft may be carrying fewer than twenty passengers.
 
-15. Members of flight crew shall hold licences
+##### 15. Members of flight crew shall hold licences
 
 (1) Subject to the provisions of this regulation, a person shall not act as a member of the flight crew of an aircraft registered in Nigeria unless he is the holder of an appropriate licence granted or rendered valid under these Regulations:
 
@@ -7852,13 +7844,13 @@ Provided that a person may, within Nigeria, act as a flight radiotelephony opera
 
 (a) he does so as the pilot of a glider not flying for the purpose of public transport or aerial work, or as a person being trained in an aircraft registered in Nigeria to perform duties as a member of the flight crew of an aircraft; and
 
-(b) he is authorised to operate the radio‐telephonestation by the holder of the licence granted in respect of that station by the Minister or other appropriate authority under any enactment; and
+(b) he is authorised to operate the radio‐telephone station by the holder of the licence granted in respect of that station by the Minister or other appropriate authority under any enactment; and
 
 (c) messages are transmitted only for the purpose of instruction, or of the safety or navigation of the aircraft; and
 
 (d) messages are transmitted only on a frequency exceeding sixty megacycles per second assigned by the Minister for use on flights on which a flight radio‐telephony operator acts in one of the capacities specified in paragraph (a) of this proviso; and
 
-(e) the transmitter is pre‐setto one or more of the frequencies so assigned and cannot be adjusted in flight to any other frequency; and
+(e) the transmitter is pre‐set to one or more of the frequencies so assigned and cannot be adjusted in flight to any other frequency; and
 
 (f) the operation of the transmitter requires the use only of external switches; and
 
@@ -7888,7 +7880,7 @@ Provided that a person may, within Nigeria, act as a flight radiotelephony opera
 
 (7) This regulation shall not apply to a person (other than a flight radio operator) by reason of his acting as a member of the flight crew of a glider which is not flying for the purpose of public transport or aerial work.
 
-16. Grant and renewal of licences to members of flight crew
+##### 16. Grant and renewal of licences to members of flight crew
 
 (1) The Minister may grant licences subject to such conditions as he thinks fit of any of the following classes‐
 
@@ -7964,11 +7956,11 @@ Provided that, on any application being made for such renewal, the applicant may
 
 (10) Nothing in these Regulations shall be taken to prohibit the holder of a commercial pilot's, senior commercial pilot's or airline transport pilot's licence (flying machines) from acting as pilot in command of a flying machine carrying passenger by night by reason of the lack of a night rating in his licence.
 
-17. Validation of licences granted outside Nigeria
+##### 17. Validation of licences granted outside Nigeria
 
 The Minister may issue a certificate of validation rendering valid for the purpose of these Regulations any licence of a member of the flight crew of an aircraft granted under the law of any country other than Nigeria. A certificate of validation may be issued subject to such conditions and for such period as the Minister thinks fit.
 
-18. Personal flying log book
+##### 18. Personal flying log book
 
 Every member of a flight crew of an aircraft registered in Nigeria and every person who engages in flying for the purpose of qualifying for the grant or renewal of a licence under these Regulations or undergoing tests or receiving instruction in flying for admission into any of the naval, military or air forces, shall keep a personal flying log book in which the following particulars shall be recorded‐
 
@@ -7990,7 +7982,7 @@ Every member of a flight crew of an aircraft registered in Nigeria and every per
 
 (v) particulars of any test or examination undertaken whilst in flight.
 
-19. Instruction in flying
+##### 19. Instruction in flying
 
 (1) A person shall not give any instruction in flying to any person flying or about to fly a flying machine for the purpose of becoming qualified for
 
@@ -8000,7 +7992,7 @@ Every member of a flight crew of an aircraft registered in Nigeria and every per
 
 (i) a multi‐engined aircraft; or
 
-(ii) an aircraft of any class appearing in column 4 of the Table in Part A of the First Schedule to these Regulations if he has not been previously entitled under the Act or qualified in any of the naval, military or air forces, to act as pilot of a multi‐enginedaircraft, or of an aircraft of that class, as the case may be; or
+(ii) an aircraft of any class appearing in column 4 of the Table in Part A of the First Schedule to these Regulations if he has not been previously entitled under the Act or qualified in any of the naval, military or air forces, to act as pilot of a multi‐engined aircraft, or of an aircraft of that class, as the case may be; or
 
 [Part A.]
 
@@ -8018,13 +8010,13 @@ Provided that sub‐paragraph(iii) of this paragraph shall not apply if the airc
 
 (2) For the purpose of this regulation, payment shall be deemed to be made for instruction if any reward is given or promised by any person to any other person in consideration of the flight being made or of the instruction being given or if the instruction is given by a person employed for reward, primarily for the purpose of giving such instruction.
 
-20. Minimum age of a glider pilot
+##### 20. Minimum age of a glider pilot
 
 A person under the age of sixteen years shall not act as the pilot in command of a glider.
 
-### PART IV - Operation of aircraft
+#### PART IV - Operation of aircraft
 
-21. Operations manual
+##### 21. Operations manual
 
 (1) This regulation shall apply to public transport aircraft registered in Nigeria except aircraft used for the time being solely for flights not intended to exceed sixty minutes in duration, which are either‐
 
@@ -8048,7 +8040,7 @@ required.
 
 (3) The operator of the aircraft shall, if the Minister shall so require, furnish the Minister with a copy of the whole of the operation manual for the time being in effect, or of such parts thereof as the Minister may specify. The operator shall make such amendments of or additions to the operations manual as the Minister may require for the purpose of ensuring the safety of the aircraft or of persons or property carried therein or the safety, efficiency or regularity of air navigation.
 
-(4) For the purposes of this regulation and the Tenth Schedule to these Regulations, "operatingstaff" means the servants and agents employed by the operator, whether or not as members of the crew of the aircraft, to ensure that the flights of the aircraft are conducted in a safe manner, and includes an operatorwho himself performs those functions.
+(4) For the purposes of this regulation and the Tenth Schedule to these Regulations, "operating staff" means the servants and agents employed by the operator, whether or not as members of the crew of the aircraft, to ensure that the flights of the aircraft are conducted in a safe manner, and includes an operator who himself performs those functions.
 
 [Tenth Schedule.]
 
@@ -8056,7 +8048,7 @@ required.
 
 [Fifth Schedule.]
 
-22. Responsibilities of a public transport operator
+##### 22. Responsibilities of a public transport operator
 
 (1) The operator of an aircraft registered in Nigeria shall not permit the aircraft to fly for the purpose of public transport without first‐
 
@@ -8064,7 +8056,7 @@ required.
 
 (b) satisfying himself by every reasonable means that the aero‐nautical radio stations and navigational aids serving the intended route or any planned diversion therefrom are adequate for the safe navigation of the aircraft; and
 
-(c) satisfying himself by every reasonable means that the aerodromes at which it is intended to take‐off or land and any alternate aerodrome at which a landing may be made, are suitable for the purpose and inparticular are adequately manned and equipped to ensure the safety of the aircraft and its passengers:
+(c) satisfying himself by every reasonable means that the aerodromes at which it is intended to take‐off or land and any alternate aerodrome at which a landing may be made, are suitable for the purpose and in particular are adequately manned and equipped to ensure the safety of the aircraft and its passengers:
 
 Provided that the operator of the aircraft shall not be required to satisfy himself as to the adequacy of fire‐fighting,search, rescue or other services which are required only after the occurrence of an accident.
 
@@ -8072,7 +8064,7 @@ Provided that the operator of the aircraft shall not be required to satisfy hims
 
 [Part B.]
 
-23. Loading of public transport aircraft
+##### 23. Loading of public transport aircraft
 
 (1) The operator of an aircraft registered in Nigeria shall not cause or permit it to be loaded for a flight for the purpose of public transport or any load to be suspended therefrom except under the supervision of a person whom he has caused to be furnished with written instructions as to the distribution and securing of the load so as to ensure that‐
 
@@ -8134,7 +8126,7 @@ Infants under 2 years of age ……………………………………………
 
 (c) The commander of the aircraft shall, if in his opinion it is necessary to do so in the interests of safety of the aircraft, require any or all of the passengers or crew to be actually weighed for the purpose of the entry to be made in the load sheet.
 
-24. Operating conditions for public transport aircraft
+##### 24. Operating conditions for public transport aircraft
 
 (1) An aircraft registered in Nigeria shall not fly for the purpose of public transport, except for the sole purpose of training persons to perform duties in aircraft, unless such requirements as may be prescribed in respect of its weight and related performance are complied with.
 
@@ -8152,13 +8144,13 @@ Infants under 2 years of age ……………………………………………
 
 (5) Without prejudice to the provisions of paragraph (4) of this regulation, an aeroplane in respect of which there is in force under these Regulations a certificate of airworthiness designating the aeroplane as being of performance group X, shall not fly over water for the purpose of public transport so as to be more than sixty minutes' flying time from the nearest shore, unless the aeroplane has more than two power units. For the purposes of this paragraph, flying time shall be calculated at normal cruising speed with one power unit inoperative.
 
-25. Weather condition for aircraft not registered in Nigeria
+##### 25. Weather condition for aircraft not registered in Nigeria
 
 (1) An aircraft registered in a country other than Nigeria shall not fly for the purpose of public transport unless the operator thereof shall have furnished to the Minister such particulars as he may, from time to time, have required relating to the weather conditions specified by the operator in relation to aerodromes in Nigeria for the purpose of limiting their use by the aircraft for take‐off or landing, including any instructions given by the operator in relation to such weather conditions.
 
 (2) The aircraft shall not begin or end a flight at an aerodrome in Nigeria in weather conditions less favourable than those so specified in relation to that aerodrome, or in contravention of the instructions referred to in paragraph (1) of this regulation.
 
-26. Pre‐flight action by commander of aircraft
+##### 26. Pre‐flight action by commander of aircraft
 
 The commander of an aircraft registered in Nigeria shall satisfy himself before the aircraft takes off−
 
@@ -8178,7 +8170,7 @@ The commander of an aircraft registered in Nigeria shall satisfy himself before 
 
 (h) that any pre‐flight check system established by the operator and set forth in the operations manual or elsewhere, has been complied with by each member of the crew of the aircraft.
 
-27. Pilots to remain at controls
+##### 27. Pilots to remain at controls
 
 (1) The commander of an aircraft registered in Nigeria, being a flying machine or glider, shall cause one pilot to remain at the controls at all times while the aircraft is in flight.
 
@@ -8186,7 +8178,7 @@ The commander of an aircraft registered in Nigeria shall satisfy himself before 
 
 (3) Each pilot at the controls shall be secured in his seat by either a safety belt or a safety harness except that during take‐offand landing a safety harness shall be used if it is required by regulation 9 of these Regulations to be provided.
 
-28. Duties of commander of aircraft for transporting passengers
+##### 28. Duties of commander of aircraft for transporting passengers
 
 (1) This regulation applies to flights for the purpose of the public transports of passengers by aircraft registered in Nigeria.
 
@@ -8214,7 +8206,7 @@ Provided that in relation to lifejackets, this requirement may, except in the ca
 
 (iii) during any time exceeding thirty minutes when the aircraft is flying at an altitude exceeding 10,000 feet, but not exceeding 13,000 feet above mean sea level, and at all times when the aircraft is flying at any altitude exceeding 13,000 feet above mean sea level, oxygen is used by all the crew of the aircraft.
 
-29. Operation of radio in aircraft
+##### 29. Operation of radio in aircraft
 
 (1) The radio station in an aircraft shall not be operated, whether or not the aircraft is in flight, except in accordance with the conditions of the licence issued in respect of that station under the law of the country in which the aircraft is registered, and by a person duly licensed or otherwise permitted to operate the radio station under that law.
 
@@ -8260,7 +8252,7 @@ Provided that a telecommunication log book shall not be required to be kept in r
 
 (7) In any flying machine registered in Nigeria which is engaged on a flight for the purpose of public transport, the pilot and the flight engineer (if any) shall not make use of a hand‐held microphone (whether for the purpose of radio communication or of intercommunication within the aircraft) whilst the aircraft is flying in controlled airspace at an altitude less than 15,000 feet above mean sea level or is taking off or landing.
 
-30. Towing of gliders
+##### 30. Towing of gliders
 
 (1) An aircraft in flight shall not tow a glider unless the certificate of airworthiness issued or rendered valid in respect of the towing aircraft under the law of the country in which that aircraft is registered includes an express provision that it may be used for that purpose.
 
@@ -8276,7 +8268,7 @@ Provided that a telecommunication log book shall not be required to be kept in r
 
 (4) The glider shall be attached to the towing aircraft by means of the tow rope before the aircraft takes off.
 
-31. Towing picking up and raising of persons and articles
+##### 31. Towing picking up and raising of persons and articles
 
 (1) Subject to the provisions of this regulation, an aircraft in flight shall not, by means external to the aircraft, tow any articles, other than a glider, or pick up or raise any person, animal or article, unless the certificate of airworthiness issued or rendered valid in respect of that aircraft under the law of the country in which the aircraft is registered includes an express provision that it may be used for that purpose.
 
@@ -8298,7 +8290,7 @@ Provided that a telecommunication log book shall not be required to be kept in r
 
 (d) be taken to permit the towing or picking up of a glider or otherwise than in accordance with regulation 30 of these Regulations.
 
-32. Dropping of persons and articles
+##### 32. Dropping of persons and articles
 
 (1) Articles and animals (whether or not attached to a parachute) shall not be dropped, or permitted to drop, from an aircraft in flight so as to endanger persons or property.
 
@@ -8320,7 +8312,7 @@ Provided that this paragraph shall not apply to the descent of persons by parach
 
 (4) Nothing in this regulation shall prohibit the lowering of any person, animal or article from the helicopter to the surface, if the certificate of airworthiness issued or rendered valid in respect of the helicopter under the law of the country in which it is registered includes an express provision that it may be used for that purpose.
 
-33. Carriage of munitions of war prohibited
+##### 33. Carriage of munitions of war prohibited
 
 (1) An aircraft shall not carry any munitions of war.
 
@@ -8328,7 +8320,7 @@ Provided that this paragraph shall not apply to the descent of persons by parach
 
 (3) For the purpose of this regulation, "munitions of war" means such weapons and ammunition as are designed for use in warfare.
 
-34. Carriage of dangerous goods
+##### 34. Carriage of dangerous goods
 
 (1) Dangerous goods shall not be carried in an aircraft except as follows‐
 
@@ -8352,9 +8344,9 @@ The operator of the aircraft shall, before the flight begins, inform the command
 
 (4) The provisions of this regulation shall be additional to and not in derogation from the provisions of regulation 33 of these Regulations.
 
-35. Method of carriage of persons
+##### 35. Method of carriage of persons
 
-A person shall not be in or on any part of an aircraft which is not a part designed for the accommodation of persons, and in particular a person shall not be on the wings or under‐carriageof an aircraft. A person shall not be in or on any object, other than a glider or flying machine, towed by or attached to an aircraft in flight:
+A person shall not be in or on any part of an aircraft which is not a part designed for the accommodation of persons, and in particular a person shall not be on the wings or under‐carriage of an aircraft. A person shall not be in or on any object, other than a glider or flying machine, towed by or attached to an aircraft in flight:
 
 Provided that a person may have temporary access to‐
 
@@ -8362,7 +8354,7 @@ Provided that a person may have temporary access to‐
 
 (b) any part of an aircraft in which cargo or stores are carried, being a part which is designated to enable a person to have access thereto while the aircraft is in flight.
 
-36. Exits and break‐in markings
+##### 36. Exits and break‐in markings
 
 (1) This regulation shall apply to every public transport aircraft registered in Nigeria.
 
@@ -8390,39 +8382,39 @@ Provided that an exit may be obstructed by cargo if it is an exit which, in acco
 
 (c) be kept at all times clean and unobscured.
 
-Imperillingsafety of aircraft
+##### Imperilling safety of aircraft
 
-37. Imperilling safety of aircraft
+##### 37. Imperilling safety of aircraft
 
 A person shall not wilfully or negligently act in a manner likely to endanger an aircraft or any person therein.
 
-38. Imperilling safety of any person or property
+##### 38. Imperilling safety of any person or property
 
 A person shall not wilfully or negligently cause or permit an aircraft to endanger any person or property.
 
-39. Drunkenness in aircraft
+##### 39. Drunkenness in aircraft
 
 (1) A person shall not enter any aircraft when drunk or be drunk in any aircraft.
 
 (2) A person shall not, when acting as a member of the crew of any aircraft or being carried in any aircraft for the purpose of so acting, be under the influence of drink or a drug to such an extent as to impair his capacity so to act.
 
-40. Smoking in aircraft
+##### 40. Smoking in aircraft
 
 (1) Notices indicating when smoking is prohibited shall be exhibited in every aircraft registered in Nigeria so as to be visible from each passenger seat therein.
 
 (2) A person shall not smoke in any compartment of an aircraft registered in Nigeria at a time when smoking is prohibited in that compartment by a notice to that effect exhibited by or on behalf of the commander of the aircraft.
 
-41. Authority of commander of aircraft
+##### 41. Authority of commander of aircraft
 
 Every person in an aircraft registered in Nigeria shall obey all lawful commands which the commander of that aircraft may give for the purpose of securing the safety of the aircraft and of persons or property carried therein, or the safety, efficiency or regularity of air navigation.
 
-42. Stowaways
+##### 42. Stowaways
 
 A person shall not secrete himself for the purpose of being carried in an aircraft without the consent of either the operator or the commander thereof or of any other person entitled to give consent to his being carried in the aircraft.
 
-### PART V - Fatigue of flight crew
+#### PART V - Fatigue of flight crew
 
-43. Application, interpretation and modification of Part V
+##### 43. Application, interpretation and modification of Part V
 
 (1) Regulations 44 to 48, inclusive, of these Regulations shall apply in relation to an aircraft if, but only if, it is an aircraft registered in Nigeria which is either‐
 
@@ -8440,7 +8432,7 @@ Provided that the said Regulations shall not apply in relation to a flight made 
 
 Provided that where two or more periods which would, but for this proviso, be separate duty periods, are separated by an interval of less than ten hours, the period starting when the first of those duty periods began and finishing when the last of them ended shall be treated as constituting a single continuous duty period;
 
-(c) "restperiod", in relation to any person, means any continuous period, no part of which forms part of a duty period of that person.
+(c) "rest period", in relation to any person, means any continuous period, no part of which forms part of a duty period of that person.
 
 (3) For the purposes of this Part of these Regulations, a person who is employed under a contract of service to fly in an aircraft as a member of the flight crew thereof shall be treated as being on duty at any time when in the course of that employment he flies in any aircraft (whether as a member of its crew or as a passenger and whether or not the aircraft is such an aircraft as is referred to in paragraph (1) of this regulation) or he is otherwise acting in the course of that employment:
 
@@ -8466,7 +8458,7 @@ Provided that when he is not flying in an aircraft‐
 
 It shall be the duty of every operator of an aircraft to which this regulation applies to ensure, as respects each person flying as a member of the flight crew of that aircraft, that the periods during which that person is required or permitted by that operator to carry out any work or other duties are so limited in length and frequency, and that that person is afforded such periods for rest, that his said work and duties are not likely to cause him such fatigue while he is flying in the aircraft as may endanger the safety thereof.
 
-45. Limits on flying time, duty periods and rest periods
+##### 45. Limits on flying time, duty periods and rest periods
 
 (1) Without prejudice to the provisions of regulation 44 of these Regulations, and for the purposes of securing that the requirements of those provisions are complied with, every operator of an aircraft to which this regulation applies, shall establish for every person flying in that aircraft as a member of the flight crew thereof‐
 
@@ -8504,7 +8496,7 @@ do so by a person authorised in that behalf by the Minister, furnish that person
 
 (8) In this regulation, the expression "flying duty period" in relation to any person, means the time, reckoned from the beginning of each duty period of that person, in the course of which he is permitted to make any flight to which this regulation applies and after expiration of which he is not in the course of the same duty period, to make any such flight.
 
-46. Maximum flying duty periods for pilots and flight engineers
+##### 46. Maximum flying duty periods for pilots and flight engineers
 
 (1) Without prejudice to the provisions of regulation 44 of these Regulations, a person shall not fly in an aircraft to which this regulation applies as a pilot or flight engineer thereof in the course of any duty period of that person after more than the specified time has elapsed since the beginning of that duty period.
 
@@ -8516,7 +8508,7 @@ Provided that if before the commencement of that flight and during the duty peri
 
 (b) in relation to a person who flies as a pilot of an aircraft in which two or more persons are carried as pilots thereof, sixteen hours:
 
-Provided that the foregoing provisions of this sub‐paragraph shallhave effect in relation to that flight as if 24 hours were substituted therein for sixteen hours if three or more persons are carried in the aircraft as pilots thereof and the following conditions are fulfilled‐
+Provided that the foregoing provisions of this sub‐paragraph shall have effect in relation to that flight as if 24 hours were substituted therein for sixteen hours if three or more persons are carried in the aircraft as pilots thereof and the following conditions are fulfilled‐
 
 (i) at least two of the pilots are duly qualified by their respective licences to act as a commander of the aircraft for the purposes of that flight;
 
@@ -8536,7 +8528,7 @@ Provided that the foregoing provisions of this sub‐paragraph shall have effect
 
 (iii) each of the flight engineers has, during the duty period in the course of which that flight is made and before the end of that flight, been afforded opportunities of resting for a reasonable time.
 
-47. Minimum rest periods for flight crew
+##### 47. Minimum rest periods for flight crew
 
 Without prejudice to the provisions of regulation 44 of these Regulations, a person shall not fly in an aircraft to which this regulation applies as a member of the flight crew thereof, unless immediately before the duty period in the course of which he makes that flight he had a sufficient rest period that is to say, a rest period of a length not less than the minimum length specified in the first column of the Table set out at the end of this regulation and therein set opposite to the length specified in the second
 
@@ -8544,7 +8536,7 @@ column of that Table which corresponds to the length of the duty period of that 
 
 Table A
 
-Minimumlength of sufficient rest period Length of immediately preceding duty period
+Minimum length of sufficient rest period Length of immediately preceding duty period
 
 10 hours ………………………………………………………..Not exceeding 10 hours
 
@@ -8580,7 +8572,7 @@ Provided that where a rest period taken by a person at a place which is outside 
 
 Table B
 
-Minimumlength of sufficient rest period Length of immediately preceding duty period
+Minimum length of sufficient rest period Length of immediately preceding duty period
 
 10 hours …………………………………………………… Not exceeding 10 hours
 
@@ -8602,7 +8594,7 @@ Minimumlength of sufficient rest period Length of immediately preceding duty per
 
 48. Records of flight times duty period etc.
 
-(1) The operator of an aircraft to which this regulation applies shall not cause or permit any person to fly therein unless the operator has in his possession an accurate and up‐to‐daterecord maintained by him or by another operator of aircraft in respect of that person and in respect of the 28 days immediately preceding the flight showing‐
+(1) The operator of an aircraft to which this regulation applies shall not cause or permit any person to fly therein unless the operator has in his possession an accurate and up‐to‐date record maintained by him or by another operator of aircraft in respect of that person and in respect of the 28 days immediately preceding the flight showing‐
 
 (a) the times of the beginning and end of each flight in any aircraft made by that person as a member of its flight crew in the course of any of his duty periods; and
 
@@ -8614,7 +8606,7 @@ Minimumlength of sufficient rest period Length of immediately preceding duty per
 
 (3) Subject to the provisions of regulation 53 of these Regulations, the operator of the aircraft shall preserve the records referred to in paragraph (1) of this regulation for a period of at least twelve months after the end of the flight, duty period or rest period to which they relate.
 
-49. Maximum flight times for flight crew
+##### 49. Maximum flight times for flight crew
 
 (1) A person shall not fly in any aircraft registered in Nigeria as a member of the flight crew thereof at any time on any day after the aggregate of all his flight times (whether arising from flight in an aircraft to which this regulation applies or in any other aircraft) during the period of 28 consecutive days expiring at the end of that day, amounts to 110 hours.
 
@@ -8624,13 +8616,13 @@ Minimumlength of sufficient rest period Length of immediately preceding duty per
 
 (4) A person shall not fly any helicopter registered in Nigeria as a member of the flight crew thereof at any time on any day after the aggregate of all his flight times during the period of 28 consecutive days expiring at the end of that day amounts to 100 hours, so however that this paragraph shall not apply to a flight made in an aircraft which is not such an aircraft as is described in paragraph (1) of regulation 43.
 
-50. Provision for particular cases
+##### 50. Provision for particular cases
 
-(1) Notwithstanding anything contained in regulations 46, 47 and 49 of these Regulations (in these Regulations referred to as "the relevant Regulations"), a person shall be deemed not to have contravened any of the provisions of those Regulations by reason of a flight made at any time by that person or by another person if the first‐mentionedperson proves‐
+(1) Notwithstanding anything contained in regulations 46, 47 and 49 of these Regulations (in these Regulations referred to as "the relevant Regulations"), a person shall be deemed not to have contravened any of the provisions of those Regulations by reason of a flight made at any time by that person or by another person if the first‐mentioned person proves‐
 
 (a) that it was due to an unavoidable delay in the completion of the flight that the person so flying was flying at that time; and
 
-(b) that the said first‐mentionedperson could not reasonably be expected to have foreseen before the flight began that the delay was likely to occur.
+(b) that the said first‐mentioned person could not reasonably be expected to have foreseen before the flight began that the delay was likely to occur.
 
 (2) Without prejudice to the provisions of paragraph (2) of regulation 79 of these Regulations and notwithstanding anything contained in the relevant Regulations, the commander of an aircraft may make, or authorise any other person to make, and that other person if so authorised may make, a flight in that aircraft which he would, but for this paragraph, be prohibited from making by virtue of any provision contained in the relevant Regulations if it appears to the commander‐
 
@@ -8642,9 +8634,9 @@ Minimumlength of sufficient rest period Length of immediately preceding duty per
 
 (3) Where the commander or any other person makes a flight in an aircraft which he or that other person is permitted to make under paragraph (2) of this regulation, a report in writing that he or that other person has made that flight, giving full particulars of the circumstances in which it was made and the reasons why the commander made that flight, or, as the case may be, authorised that other person to do so, shall be made as soon as is reasonably practicable by the commander to the operator of the aircraft and in any event by the operator to the Minister; and the operator and the commander shall furnish any authorised person with such further information in his possession relating to the flight and to the circumstances in which it was made as that person may require.
 
-### PART VI - Documents
+#### PART VI - Documents
 
-51. Documents to be carried
+##### 51. Documents to be carried
 
 (1) An aircraft shall not fly unless it carries the documents which it is required to carry under the law of the country in which it is registered.
 
@@ -8654,7 +8646,7 @@ Minimumlength of sufficient rest period Length of immediately preceding duty per
 
 Provided that, if the flight is intended to begin and end at the same aerodrome and does not include passage over the territory of any country other than Nigeria, the documents may be kept at that aerodrome instead of being carried in the aircraft.
 
-52. Production of documents
+##### 52. Production of documents
 
 (1) The commander of an aircraft shall, within a reasonable time after being requested to do so by an authorised person, cause to be produced to that person‐
 
@@ -8682,7 +8674,7 @@ Provided that, if the flight is intended to begin and end at the same aerodrome 
 
 (4) Every person required by regulation 18 of these Regulations to keep a personal flying log book shall cause it to be produced within a reasonable time to an authorised person after being requested to do so by him within two years after the date of the last entry therein.
 
-53. Preservation of documents, etc.
+##### 53. Preservation of documents, etc.
 
 A person required by these Regulations to preserve any document by reason of his being the operator of the aircraft shall, if he ceases to be the operator of the aircraft, continue to preserve the documents as if he had not ceased to be the operator, and in the event of his death the duty to preserve the document shall fall upon his personal representative:
 
@@ -8694,7 +8686,7 @@ Provided that if‐
 
 (c) any person in respect of whom a record has been kept by him in accordance with regulation 48 of these Regulations, becomes a member of the flight crew of a public transport aircraft registered in Nigeria and operated by another person, he or his personal representative shall deliver those records to that other person upon demand, and it shall be the duty of that other person to deal with the document delivered to him as if he were the first‐mentioned operator.
 
-54. Revocation, suspension and variation of certificates, etc.
+##### 54. Revocation, suspension and variation of certificates, etc.
 
 (1) The Minister may, if he thinks fit, provisionally suspend any certificate, licence, approval, permission, exemption or other document issued or granted under these Regulations, pending investigation of the case and the Minister may, on sufficient ground being shown to his satisfaction after due enquiry, revoke, suspend or vary any such certificate, licence, approval, permission, exemption or other document.
 
@@ -8702,7 +8694,7 @@ Provided that if‐
 
 (3) The breach of any condition subject to which any certificate, licence, approval, permission, exemption or other document, other than a licence issued in respect of an aerodrome, has been granted or issued under these Regulations, shall render the document invalid during the continuance of the breach.
 
-55. Offences in relation to documents
+##### 55. Offences in relation to documents
 
 (1) A person shall not with intent to deceive‐
 
@@ -8724,9 +8716,9 @@ Provided that if‐
 
 (6) A person shall not issue any such certificate as aforesaid unless he has satisfied himself that all statements in the certificate are correct.
 
-### PART VII - Control of air traffic
+#### PART VII - Control of air traffic
 
-56. Rules of the Air and Air Traffic Control
+##### 56. Rules of the Air and Air Traffic Control
 
 (1) The Minister may make rules (in these Regulations referred to as "the Rules of the Air and Air Traffic Control") prescribing‐
 
@@ -8754,7 +8746,7 @@ Provided that if‐
 
 (6) The Minister may, for the purpose of promoting the safety of aircraft, make regulations as to special signals and other communications to be made by or on an aircraft, as to the course on which and the height at which an aircraft shall fly and as to any other precautions to be observed in relation to the navigation and control of aircraft which the Minister may consider expedient for the purpose aforesaid, and no aircraft shall fly in contravention of any such regulations.
 
-57. Power to prohibit or restrict flying
+##### 57. Power to prohibit or restrict flying
 
 (1) Where the Minister deems it necessary in the public interest to restrict or prohibit flying over any area of Nigeria or along any route therein by reason of‐
 
@@ -8768,11 +8760,11 @@ Provided that if‐
 
 (2) If the commander of an aircraft becomes aware that the aircraft is flying in contravention of any such regulations which have been made for any of the reasons referred to in paragraph (1) (c) of this regulation, he shall forthwith cause a signal of distress to be made by radio or by one of the prescribed visual signals, and shall (unless otherwise instructed by the appropriate air traffic control unit or by a commissioned officer of the naval, military or air forces), cause the aircraft to land at the aerodrome, being an aerodrome suitable for that purpose, which it can reach by flying to the least possible extent over the area to which the regulations relate. The aircraft shall not begin to descend while over such area.
 
-58. Balloons, kites and airships
+##### 58. Balloons, kites and airships
 
 (1) Within Nigeria‐
 
-(a) a captive balloon or kite shall not be flown at a height of more than 200 feet above the groundlevel or within 200 feet of any vessel, vehicle or structure;
+(a) a captive balloon or kite shall not be flown at a height of more than 200 feet above the ground level or within 200 feet of any vessel, vehicle or structure;
 
 (b) a captive balloon shall not be flown within three miles of an aerodrome;
 
@@ -8784,13 +8776,13 @@ Provided that if‐
 
 (2) A captive balloon, when in flight, shall be securely moored, and shall not be left unattended unless it is fitted with a device which ensures its automatic deflation if it breaks free of its moorings.
 
-### PART VIII - Air routes and airways, aerodromes, lights and other facilities
+#### PART VIII - Air routes and airways, aerodromes, lights and other facilities
 
-59. Designation of air routes and airways
+##### 59. Designation of air routes and airways
 
 (1) The Minister may designate as an air route a defined airspace identified, to the extent necessary, for the application of flight rules and forming a route between two points.
 
-(2) The Minister may designate as an airway a defined airspace which consists of or is within a control area, forms a path identified by an area of specified width on the surface of the earth and is equipped  with radio navigational aids.
+(2) The Minister may designate as an airway a defined airspace which consists of or is within a control area, forms a path identified by an area of specified width on the surface of the earth and is equipped with radio navigational aids.
 
 (3) The Minister may determine the conditions of use of any air route or airway so designated by him.
 
@@ -8812,13 +8804,13 @@ Provided that the Minister may waive the foregoing requirements in the case of a
 
 (4) The Minister may give written notice to the licensee of an aerodrome licensed under this regulation specifying the charges, or the maximum charges, which may be made for the use of the aerodrome (including the making of landings thereat) and for any services or facilities performed or provided at the aerodrome to or for or in connection with aircraft and such notice may also specify the conditions to be observed in relation to those charges and the performance or provision of those services or facilities; and the licensee shall not cause or permit any charges to be made in contravention of any notice so given to him and shall cause particulars of any notice so given to him to be kept exhibited at the aerodrome in such a place and manner as to be readily available for the information of any person affected thereby.
 
-62. Places authorised as aerodromes
+##### 62. Places authorised as aerodromes
 
 Subject to the provisions of these Regulations, the Minister may, by specific or general description, authorise the use of any place as an aerodrome for the purposes of the landing and taking off of such classes or types of aircraft engaged in such classes of operations and subject to such conditions as the
 
 Minister specifies in the instrument of authorisation.
 
-63. Use of aerodromes
+##### 63. Use of aerodromes
 
 (1) Subject to the provisions of these Regulations, an aircraft shall not land at or take off from any place in Nigeria other than‐
 
@@ -8832,15 +8824,15 @@ Minister specifies in the instrument of authorisation.
 
 (3) The prohibitions contained in paragraphs (1) and (2) of this regulation shall not apply in relation to a landing due to accident, stress of weather or other unavoidable cause, but the next subsequent departure from the place at which the landing due to any such cause has been made, shall not be made without the consent of the Minister.
 
-64. Power to give directions
+##### 64. Power to give directions
 
 The Minister may, in relation to any aerodrome or air route or airway or air route facility or airway facility, issue such directions as he considers necessary to ensure the safety of aircraft or compliance with any standards or recommended practices or procedures adopted from time to time in pursuance of the Chicago Convention.
 
-65. Rights of Government aircraft
+##### 65. Rights of Government aircraft
 
 Notwithstanding anything contained in these Regulations, all aircraft belonging to or employed in the service of the Government of the Federation of Nigeria shall have access at all times to any Government or licensed aerodome.
 
-66. Customs airports
+##### 66. Customs airports
 
 (1) The aerodromes at the places named in the first column of the Thirteenth Schedule to these Regulations are aerodromes where facilities for the purposes of enactments relating to customs, health and immigration are available at all times. The aerodromes at the places named in the second column of the said Schedule are aerodromes where such facilities as are mentioned above are available during the hours of 0730 to 1530 every Monday to Friday, but any aircraft wishing to land at or depart from any of the said aerodromes outside those hours shall give at least 48 hours' prior notice of such landing or departure to the customs, health and immigration authorities at the place where the aerodrome is situated. The aerodrome mentioned in the third column of the said Schedule is one where such facilities as are aforementioned would not normally be available but any aircraft wishing to land at or depart from that aerodrome for the purpose of such enactments shall give at least 48 hours' prior notice of such landing or departure to the customs, health and immigration authorities at the place where the aerodrome is situated.
 
@@ -8860,7 +8852,7 @@ Notwithstanding anything contained in these Regulations, all aircraft belonging 
 
 The person in charge of any aerodrome in Nigeria which is open to public use by aircraft registered in Nigeria (whether or not the aerodrome is a licensed airport) shall cause the aerodrome, and all air navigation facilities provided thereat or in connection therewith, to be available for use by aircraft registered in other Contracting States on the same terms and conditions as for use by aircraft registered in Nigeria.
 
-68. Noise and vibration on aerodromes
+##### 68. Noise and vibration on aerodromes
 
 (1) With reference to subsection (1) of section 10 of the Act, the conditions under which noise and vibration may be caused by aircraft (including military aircraft) on Government airports, licensed aerodromes or on aerodromes at which the manufacture, repair or maintenance of aircraft is carried out by persons carrying on business as manufacturers or repairers of aircraft, shall be as follows, that is to say, that whether in the course of the manufacture of the aircraft or otherwise‐
 
@@ -8878,7 +8870,7 @@ The person in charge of any aerodrome in Nigeria which is open to public use by 
 
 (2) Subsection (2) of section 10 of the Act shall apply to any aerodrome to which paragraph (1) of this regulation applies.
 
-69. Trading within Government aerodromes
+##### 69. Trading within Government aerodromes
 
 (1) Subject to the provisions of this regulation, a person shall not, within a Government aerodrome, either personally or by his servant or agent, or as the servant or agent of another person‐
 
@@ -8898,7 +8890,7 @@ The person in charge of any aerodrome in Nigeria which is open to public use by 
 
 (d) the doing of any act or thing in such parts of any Government aerodrome (not being an aerodrome which is under the control of the Minister) as are not made available for civil aviation purposes.
 
-70. Authority to trade
+##### 70. Authority to trade
 
 (1) The Minister may, by writing under his hand, grant to a person an authority to do, either personally or by his servants or agents or both, any act or thing which apart from such authority would be prohibited by regulation 69 of these Regulations.
 
@@ -8918,7 +8910,7 @@ The person in charge of any aerodrome in Nigeria which is open to public use by 
 
 (4) An authority under this regulation to sell or supply intoxicating liquor shall not absolve the holder of the authority from complying with any laws relating to the sale of intoxicating liquor which are applicable at the place where the aerodrome is situated.
 
-71. Aeronautical lights and other facilities
+##### 71. Aeronautical lights and other facilities
 
 (1) A person shall not establish or maintain within Nigeria any aeronautical light or air route or airway facility except with the permission of the Minister and in accordance with any conditions subject to which the permission may be granted.
 
@@ -8928,7 +8920,7 @@ The person in charge of any aerodrome in Nigeria which is open to public use by 
 
 (4) A person shall not wilfully or negligently injure or interfere with any aeronautical light or air route or airway facility established and maintained by, or with the permission of, the Minister.
 
-72. Dangerous lights
+##### 72. Dangerous lights
 
 (1) A person shall not in Nigeria exhibit at or in the neighbourhood of an aerodrome or in the neighbourhood of an air route or airway facility any light which is liable to endanger the safety of aircraft, whether by reason of glare or by causing confusion with or preventing clear reception of any aeronautical light or air route or airway facility established and maintained by or with the permission of the Minister.
 
@@ -8940,9 +8932,9 @@ The person in charge of any aerodrome in Nigeria which is open to public use by 
 
 (5) In the case of a light which is or may be visible from any waters within the area of a lighthouse authority, the powers of the Minister under this regulation shall not be exercised except with the consent of that authority.
 
-### PART IX - General
+#### PART IX - General
 
-73. Prohibited areas
+##### 73. Prohibited areas
 
 (1) The Minister may by proclamation declare any specifically defined area in Nigeria to be a prohibited area.
 
@@ -8950,7 +8942,7 @@ The person in charge of any aerodrome in Nigeria which is open to public use by 
 
 area.
 
-74. Power to prevent aircraft flying
+##### 74. Power to prevent aircraft flying
 
 (1) If it appears to the Minister or an authorised person that any aircraft is intended or likely to be flown‐
 
@@ -8962,7 +8954,7 @@ area.
 
 (2) For the purposes of paragraph (1) of this regulation, the Minister or any authorised person may enter upon and inspect any aircraft.
 
-75. Right of access to aerodromes and other places
+##### 75. Right of access to aerodromes and other places
 
 (1) The Minister and any authorised person shall have the right of access at all reasonable times‐
 
@@ -8980,21 +8972,21 @@ Provided that, subject to paragraph (2) of this regulation, access to a Governme
 
 Provided that an aerodrome permit issued under this paragraph shall not entitle the holder thereof to enter any customs bonded warehouse.
 
-76. Obstruction of persons
+##### 76. Obstruction of persons
 
 A person shall not wilfully obstruct or impede any person acting in the exercise of his powers or the performance of his duties under these Regulations.
 
-77. Enforcement of directions
+##### 77. Enforcement of directions
 
 Any person who fails to comply with any direction given to him by the Minister or by any authorized person under any provision of these Regulations or any regulations made thereunder, shall be deemed for the purposes of these Regulations to have contravened that provision.
 
-78. Fees
+##### 78. Fees
 
 (1) The Minister may prescribe the fees to be paid in respect of the issue, validation, renewal, extension or variation of any certificate, licence or other document (including the issue of a copy thereof) or the undergoing of any examination, test, inspection or investigation or the grant of any permission or approval required by, or for the purpose of these Regulations or any regulations made thereunder, and may also prescribe the conditions of use, including the charges to be made for the use of any Government aero dome by aircraft (including military aircraft).
 
 (2) The Minister may also prescribe charges to be paid in respect of services provided at any Government aerodrome.
 
-79. Penalties
+##### 79. Penalties
 
 (1) If any provision of these Regulations or any other regulation made thereunder is contravened in relation to an aircraft, the operator of that aircraft and the commander thereof, if the operator or, as the case may be, the commander, is not the person who contravened that provision shall (without prejudice to the liability of any other person under these Regulations for that contravention) be deemed for the purposes of the following provisions of this regulation to have contravened that provision unless he proves that the contravention occurred without his consent or connivance and that he exercised all due diligence to prevent the contravention.
 
@@ -9012,7 +9004,7 @@ Any person who fails to comply with any direction given to him by the Minister o
 
 [Part B. Fifteenth Schedule.]
 
-80. Extra‐territorialeffect of the Regulations
+##### 80. Extra‐territorial effect of the Regulations
 
 Except where the context otherwise requires, the provisions of these Regulations‐
 
@@ -9024,11 +9016,11 @@ Except where the context otherwise requires, the provisions of these Regulations
 
 (d) in so far as they prohibit, require or regulate as aforesaid the doing of anything in relation to any aircraft registered in Nigeria by other persons, shall, where such persons are Nigerian citizens, apply to them wherever they may be.
 
-81. Power to make Regulations
+##### 81. Power to make Regulations
 
 The Minister may make regulations for prescribing anything which, under the provisions of these Regulations is to be prescribed.
 
-82. Application of Regulations
+##### 82. Application of Regulations
 
 (1) Subject to the following provisions of this regulation, the provision of these Regulations shall apply to or in relation to aircraft belonging to or exclusively employed in the service of the Federal or State Governments, not being military aircraft, as they apply to or in relation to other aircraft which are registered in Nigeria or are capable of being so registered and for the purposes of such application, the authority for the time being responsible on behalf of such Government for the management of the aircraft, shall be deemed to be the operator of the aircraft:
 
@@ -9038,11 +9030,11 @@ Provided that nothing in this regulation shall render liable to any penalty, any
 
 (3) Where a military aircraft is flown by a civilian pilot and is not commanded by a person who is acting in the course of his duty as a member of any of the naval, military or air forces, the following provisions of these Regulations shall apply on the occasion of that flight, that is to say regulations 37, 38, 39, 57 and 73 and in addition, regulation 56 (so far as applicable) shall apply.
 
-83. Exemption
+##### 83. Exemption
 
 The Minister may exempt from any of the provisions of these Regulations or any other regulation made thereunder any aircraft or persons or classes or types of aircraft or persons, either absolutely or subject to such conditions as he thinks fit.
 
-84. Interpretation
+##### 84. Interpretation
 
 (1) In these Regulations, unless the context otherwise requires‐
 
@@ -9050,87 +9042,87 @@ The Minister may exempt from any of the provisions of these Regulations or any o
 
 [Cap. C13.]
 
-"aerialwork" means any purpose (other than public transport) for which an aircraft is flown if hire or reward is given or promised in respect of the flight or the purpose of the flight;
+"aerial work" means any purpose (other than public transport) for which an aircraft is flown if hire or reward is given or promised in respect of the flight or the purpose of the flight;
 
-"aerialwork aircraft" means an aircraft (other than a public transport aircraft) flying, or intended by the operator to fly, for the purpose of aerial work;
+"aerial work aircraft" means an aircraft (other than a public transport aircraft) flying, or intended by the operator to fly, for the purpose of aerial work;
 
-"aerialwork undertaking" means an undertaking whose business includes the performance of aerial work;
+"aerial work undertaking" means an undertaking whose business includes the performance of aerial work;
 
-"aerobaticmanoeuvres" includesloops, spins, rolls, bunts, stall turns, inverted flying and any other similar manoeuvre;
+"aerobaticmanoeuvres" includes loops, spins, rolls, bunts, stall turns, inverted flying and any other similar manoeuvre;
 
 "aerodrome" means any area of land or water designed, equipped, set apart or commonly used for affording facilities for the take‐offand landing of aircraft (not being an area the use of which for those purposes has been abandoned);
 
 "airroute" means a defined airspace designated by the Minister and notified as an air route;
 
-"airroute facilities" meansfacilities (including visual and non‐visual navigation aids, visual and nonvisual aids to approach and landing at aerodromes, communications services, meteorological services and air traffic control services) provided to promote safe navigation of aircraft within the air space of an air route;
+"airroute facilities" means facilities (including visual and non‐visual navigation aids, visual and nonvisual aids to approach and landing at aerodromes, communications services, meteorological services and air traffic control services) provided to promote safe navigation of aircraft within the air space of an air route;
 
 "airway" means a defined airspace designated by the Minister, and notified as an airway;
 
-"airwayfacilities" meansfacilities (including visual and non‐visual navigation aids, visual and non‐visual aids to approach and landing at aerodromes, communications services, meteorological services and air trafficcontrol services) provided to promote safe navigation of aircraft within the airspace of an airway;
+"airway facilities" means facilities (including visual and non‐visual navigation aids, visual and non‐visual aids to approach and landing at aerodromes, communications services, meteorological services and air traffic control services) provided to promote safe navigation of aircraft within the airspace of an airway;
 
-"aeronauticallight" means any light established for the purpose of aiding air navigation;
+"aeronautical light" means any light established for the purpose of aiding air navigation;
 
-"aeronauticalradio station" means a radio station on the surface, which transmits or receives signals for the purpose of assisting aircraft;
+"aeronautical radio station" means a radio station on the surface, which transmits or receives signals for the purpose of assisting aircraft;
 
 "airtraffic control unit" means a person appointed by the Minister or by any other person maintaining an aerodrome to give instructions or advice or both by means of radio signals to aircraft in the interests of safety and "air traffic control service" shall be construed accordingly;
 
-"airtransport undertaking" meansan undertaking whose business includes the carriage by air of passengers or cargo for hire or reward;
+"airtransport undertaking" means an undertaking whose business includes the carriage by air of passengers or cargo for hire or reward;
 
-"appropriateaeronautical radio station" means,in relation to an aircraft, an aeronautical radio station serving the area in which the aircraft is for the time being;
+"appropriate aeronautical radio station" means,in relation to an aircraft, an aeronautical radio station serving the area in which the aircraft is for the time being;
 
 "appropriateair traffic control unit" means,in relation to an aircraft, the air traffic control unit serving the area in which the aircraft is for the time being;
 
-"authorisedperson", for the purposes of any provision of these Regulations, means any person authorised by the Minister, either generally or in relation to a particular case or class of cases, and references to an authorised person include references to the holder for the time being of any office designated by the Minister;
+"authorised person", for the purposes of any provision of these Regulations, means any person authorised by the Minister, either generally or in relation to a particular case or class of cases, and references to an authorised person include references to the holder for the time being of any office designated by the Minister;
 
 "cargo" includes mail and animals;
 
-"certificateof airworthiness" includesany validation thereof and any flight manual or performance schedule relating to the certificate of airworthiness;
+"certificate of airworthiness" includes any validation thereof and any flight manual or performance schedule relating to the certificate of airworthiness;
 
-"certificateof maintenance" and "certificate of compliance" have the meanings respectively assigned to them by paragraph (1) of regulation 6 and paragraph (3) of regulation 7 of these Regulations;
+"certificate of maintenance" and "certificate of compliance" have the meanings respectively assigned to them by paragraph (1) of regulation 6 and paragraph (3) of regulation 7 of these Regulations;
 
-"ChicagoConvention" means the Convention on International Civil Aviation concluded at Chicago on 7 December 1944, as amended, from time to time;
+"Chicago Convention" means the Convention on International Civil Aviation concluded at Chicago on 7 December 1944, as amended, from time to time;
 
 "class", in relation to aircraft, means class in accordance with the table of general classification of aircraft contained in the First Schedule to these Regulations;
 
 "commander", in relation to an aircraft, means the member of the flight crew designated as commander of that aircraft by the operator thereof, or failing such a person, the person who is for the time being the pilot in command of the aircraft;
 
-"competentauthority" means, in relation to Nigeria, the Minister and in relation to any other country, the authority responsible under the law of that country for promoting the safety of civil aviation;
+"competent authority" means, in relation to Nigeria, the Minister and in relation to any other country, the authority responsible under the law of that country for promoting the safety of civil aviation;
 
-"congestedarea" in relation to a city, town or settlement, means any area which is substantially used for residential, industrial, commercial or recreational purposes;
+"congested area" in relation to a city, town or settlement, means any area which is substantially used for residential, industrial, commercial or recreational purposes;
 
-"ContractingState" means any state (including Nigeria) which is a party to the Chicago Convention;
+"Contracting State" means any state (including Nigeria) which is a party to the Chicago Convention;
 
-"controlledairspace" means control areas and control zones;
+"controlled airspace" means control areas and control zones;
 
-"controlarea" means airspace which has been notified as such, and which extends upwards from a notified altitude;
+"control area" means airspace which has been notified as such, and which extends upwards from a notified altitude;
 
-"controlzone" means airspace which has been notified as such and which extends upwards from the surface;
+"control zone" means airspace which has been notified as such and which extends upwards from the surface;
 
-"co‐pilot", inrelation to an aircraft, means a pilot who in performing his duties as such is subject to the direction of another pilot carried in the aircraft;
+"co‐pilot", in relation to an aircraft, means a pilot who in performing his duties as such is subject to the direction of another pilot carried in the aircraft;
 
 "crew" has the meaning assigned to it by paragraph (3) of this regulation;
 
 "flight" and "tofly" have the meanings respectively assigned to them by paragraph (2) of this regulation;
 
-"flightcrew", in relation to an aircraft, means those members of the crew of the aircraft who respectively undertake to act as pilot, flight navigator, flight engineer and flight radio operator of the aircraft;
+"flight crew", in relation to an aircraft, means those members of the crew of the aircraft who respectively undertake to act as pilot, flight navigator, flight engineer and flight radio operator of the aircraft;
 
-"Governmentaerodrome" means any aerodrome in Nigeria which is under the control of the Minister or is in the occupation of any Government Department;
+"Government aerodrome" means any aerodrome in Nigeria which is under the control of the Minister or is in the occupation of any Government Department;
 
-"InstrumentFlight Rules" meansInstrument Flight Rules prescribed under regulation 56 of these Regulations;
+"Instrument Flight Rules" means Instrument Flight Rules prescribed under regulation 56 of these Regulations;
 
 "toland", in relation to aircraft, includes alighting on the water;
 
 "licence" includes any certificate of competency or certificate of validity issued with the licence or required to be held in connection with the licence by the law of the country in which the licence is granted;
 
-"licensedaerodrome" means an aerodrome licensed under these Regulations;
+"licensed aerodrome" means an aerodrome licensed under these Regulations;
 
 "lifejacket" includes any device designed to support a person individually in or on the water;
 
-"lighthouseauthority" means any authority in Nigeria in which the care and management of lighthouses is by law vested;
+"lighthouse authority" means any authority in Nigeria in which the care and management of lighthouses is by law vested;
 
-"maximumtotal weight authorised" inrelation to an aircraft means the maximum total weight of the aircraft and its contents at which the aircraft may take off in accordance with the certificate of airworthiness in force in respect of the aircraft;
+"maximum total weight authorised" in relation to an aircraft means the maximum total weight of the aircraft and its contents at which the aircraft may take off in accordance with the certificate of airworthiness in force in respect of the aircraft;
 
-"militaryaircraft" includes the naval, military or air force aircraft of any country and‐
+"military aircraft" includes the naval, military or air force aircraft of any country and‐
 
 (a) any aircraft being constructed for the naval, military or air forces of any country under a contract entered into by the Minister;
 
@@ -9138,7 +9130,7 @@ The Minister may exempt from any of the provisions of these Regulations or any o
 
 "Minister" means the Minister responsible for matters relating to civil aviation;
 
-"nauticalmile" means a distance of 6,080 feet;
+"nautical mile" means a distance of 6,080 feet;
 
 "night" means the time between sunset and sunrise, sunset and sunrise being determined at surface level;
 
@@ -9146,31 +9138,31 @@ The Minister may exempt from any of the provisions of these Regulations or any o
 
 "operator" has the meaning assigned to it by paragraph (4) of this regulation;
 
-"pilotin command", in relation to an aircraft, means a person who, for the time being, is in charge of the piloting of the aircraft without being under the direction of any other pilot in the aircraft;
+"pilot in command", in relation to an aircraft, means a person who, for the time being, is in charge of the piloting of the aircraft without being under the direction of any other pilot in the aircraft;
 
 "prescribed" means prescribed by regulations made by the Minister under these Regulations, and the expression "prescribe" shall be construed accordingly;
 
-"prototypeaircraft" means an aircraft in respect of which an application has been made for a certificate of airworthiness and the design of which has not previously been investigated in connection with any such application;
+"prototype aircraft" means an aircraft in respect of which an application has been made for a certificate of airworthiness and the design of which has not previously been investigated in connection with any such application;
 
 "prototype(modified) aircraft" means an aircraft in respect of which an application has been made for a certificate of airworthiness and the design of which, in part, has not previously been investigated in connection with any such application;
 
-"publictransport" has the meaning assigned to it by paragraph (5) of this regulation;
+"public transport" has the meaning assigned to it by paragraph (5) of this regulation;
 
-"publictransport aircraft" means an aircraft flying, or intended by the operator of the aircraft to fly, for the purpose of public transport;
+"public transport aircraft" means an aircraft flying, or intended by the operator of the aircraft to fly, for the purpose of public transport;
 
 "replacement", in relation to any part of an aircraft, or its equipment, includes the removal and replacement of that part whether or not by the same part, and whether or not any work is done on it, but does not include the removal and replacement of a part which is designed to be removable solely for the purpose of enabling another part to be inspected, repaired, removed or replaced or cargo to be loaded;
 
-"Rulesof the Air and Air Traffic Control" has the meaning assigned to it by paragraph (1) of regulation 56 of these Regulations;
+"Rules of the Air and Air Traffic Control" has the meaning assigned to it by paragraph (1) of regulation 56 of these Regulations;
 
-"scheduledjourney" means one of a series of journeys which are undertaken between the same two places and which together amount to a systematic service;
+"scheduled journey" means one of a series of journeys which are undertaken between the same two places and which together amount to a systematic service;
 
 "seaplane" shall be construed as including a flying boat and any other aircraft designed to manoeuvre on the water;
 
-"Stateaircraft" means military aircraft and aircraft used in customs and police services;
+"State aircraft" means military aircraft and aircraft used in customs and police services;
 
 "type", in relation to aircraft or engines, means any design which in the opinion of the Minister constitutes a type;
 
-"VisualFlight Rules" means Visual Flight Rules prescribed under regulation 56 of these Regulations.
+"Visual Flight Rules" means Visual Flight Rules prescribed under regulation 56 of these Regulations.
 
 (2) An aircraft shall be deemed to be in flight‐
 
@@ -9192,7 +9184,7 @@ Provided that for the purposes of the application of any provision in Part II of
 
 (ii) if any passengers or cargo are carried gratuitously in the aircraft on that flight by an air transport undertaking, not being persons in the employment of the undertaking (including in the case of a body corporate, its directors), person authorised by the Minister to witness the training or tests referred to in paragraph (4) of regulation 15 of these Regulations, or the training practice or tests referred to in paragraph (2) of regulation 22 of these Regulations, or cargo intended to be used by any such passengers as aforesaid or by the undertaking; or
 
-(iii) for the purpose of Part II of these Regulations, if hire or reward is given or promised for the right to fly the aircraft on that flight otherwise than under a hire‐purchaseagreement and the expression “public transport of passengers” shall be construed accordingly:
+(iii) for the purpose of Part II of these Regulations, if hire or reward is given or promised for the right to fly the aircraft on that flight otherwise than under a hire‐purchase agreement and the expression “public transport of passengers” shall be construed accordingly:
 
 Provided that notwithstanding that an aircraft may be flying for the purpose of public transport by reason of sub‐paragraph (a) (iii) of this paragraph, it shall not be deemed to be flying for the purpose of public transport of passengers unless hire or reward is given for the carriage of those passengers.
 
@@ -9212,11 +9204,11 @@ Provided that notwithstanding that an aircraft may be flying for the purpose of 
 
 [Cap. 123.]
 
-85. Saving
+##### 85. Saving
 
 Subject to the provisions of regulations 65 and 67 of these Regulations, nothing in these Regulations or any regulations made thereunder shall confer any right to land in any place as against the owner of the land or other persons interested therein.
 
-86. Small aircraft
+##### 86. Small aircraft
 
 The provisions of these Regulations, other than regulations 38 and 58 thereof, shall not apply to‐
 
@@ -9226,23 +9218,23 @@ The provisions of these Regulations, other than regulations 38 and 58 thereof, s
 
 (c) any other aircraft weighing not more than 11 lb. without its fuel.
 
-87. Short title
+##### 87. Short title
 
 These Regulations may be cited as the Civil Aviation (Air Navigation) Regulations.
 
-FIRST SCHEDULE
+#### First Schedule
 
-### PART A -[Regulation 2 (6), 19 (1) and 84 (8).]
+##### PART A -[Regulation 2 (6), 19 (1) and 84 (8).]
 
-Tableof general classification of aircraft
+Table of general classification of aircraft
 
-### PART B - [Regulation 3 (2).]
+##### PART B - [Regulation 3 (2).]
 
-Nationalityand registration marks of aircraft registered in Nigeria
+Nationality and registration marks of aircraft registered in Nigeria
 
-1. Thenationality mark of the aircraft shall be the figure 5 and the capital letter N in Roman character, and the registration mark of the aircraft shall be a group of three capital letters in Roman characters assigned by the Minister on the registration of the aircraft. The letters shall be without ornamentation and a hyphen shall be placed between the nationality mark and the registration mark.
+1. The nationality mark of the aircraft shall be the figure 5 and the capital letter N in Roman character, and the registration mark of the aircraft shall be a group of three capital letters in Roman characters assigned by the Minister on the registration of the aircraft. The letters shall be without ornamentation and a hyphen shall be placed between the nationality mark and the registration mark.
 
-2. Thenationality and registration marks shall be painted on the aircraft or shall be affixed thereto by any other means ensuring a similar degree of permanence in the following manner‐
+2. The nationality and registration marks shall be painted on the aircraft or shall be affixed thereto by any other means ensuring a similar degree of permanence in the following manner‐
 
 I. Position of marks.
 
@@ -9258,7 +9250,7 @@ I. Position of marks.
 
 (ii) Spherical balloons: The marks shall be in two places diametrically opposite. They shall be placed near the maximum horizontal circumference of the balloon.
 
-(iii) Non‐spherical balloons: The marks shall be on each side. They shall be placed near the maximum cross‐sectionof the balloon immediately above either the rigging band or the points of attachment of the basket suspension cables.
+(iii) Non‐spherical balloons: The marks shall be on each side. They shall be placed near the maximum cross‐section of the balloon immediately above either the rigging band or the points of attachment of the basket suspension cables.
 
 (iv) In the case of all airships and balloons, the side marks shall be so placed as to be visible both from the sides and from the ground.
 
@@ -9274,7 +9266,7 @@ II. Size of marks.
 
 The letters constituting each group of marks shall be of equal height. The height of the letters shall be at least 30 inches.
 
-III     Width and spacing of marks.
+III Width and spacing of marks.
 
 (a) The width of each letter (except the letter I) and the length of the hyphen between the nationality mark and registration mark shall be two thirds of the height of a letter.
 
@@ -9282,13 +9274,13 @@ III     Width and spacing of marks.
 
 (c) Each letter shall be separated from the letter which immediate precedes or follows by a space equal to half the width of a letter. A hyphen shall be regarded as a letter for this purpose.
 
-3. Thenationality and registration marks shall be displayed to the best advantage, taking into consideration the constructional features of the aircraft, and shall always be kept clean and visible.
+3. The nationality and registration marks shall be displayed to the best advantage, taking into consideration the constructional features of the aircraft, and shall always be kept clean and visible.
 
-4. Inaddition to the foregoing requirements of this Schedule, the nationality and registration marks shall also be inscribed, together with the name and address of the registered owner of the aircraft, on a
+4. In addition to the foregoing requirements of this Schedule, the nationality and registration marks shall also be inscribed, together with the name and address of the registered owner of the aircraft, on a
 
 fireproof metal plate affixed in a prominent position to the fuselage or car or basket as the case may be, and near the main entrance to the aircraft.
 
-SECOND SCHEDULE
+#### Second Schedule
 
 [Regulations 1 (1), (2) (b) (ii), 4 (1) (d), 31 (5) (c) and 55 (5).]
 
@@ -9336,9 +9328,9 @@ B CONDITIONS‐
 
 (6) The aircraft shall not fly over any congested area of a city, town, or settlement except to the extent that it is necessary to do so in order to take off from or land at a Government aerodrome, a licensed aerodrome or in accordance with normal aviation practice, or at a place approved by the Minister under condition (1).
 
-THIRD SCHEDULE
+#### Third Schedule
 
-1. Categoriesof Aircraft‐
+1. Categories of Aircraft‐
 
 Transport Category (Passenger).
 
@@ -9350,7 +9342,7 @@ Private Category.
 
 Special Category.
 
-2. Thepurposes for which the aircraft may fly are as follows‐
+2. The purposes for which the aircraft may fly are as follows‐
 
 Transport Category (Passenger), any purpose.
 
@@ -9362,9 +9354,9 @@ Private Category: Any purpose other than public transport or aerial work.
 
 Special Category: Any other purpose specified in the certificate of airworthiness but not including the carriage of passengers unless expressly permitted.
 
-FOURTH SCHEDULE
+#### Fourth Schedule
 
-MaintenanceEngineers: privileges of licences
+Maintenance Engineers: privileges of licences
 
 An aircraft maintenance engineer may, subject to the conditions of his licence, issue certificates as follows‐
 
@@ -9416,17 +9408,17 @@ Aircraft radio maintenance engineers ‐ Category A (Radio) In relation to aircr
 
 Aircraft radio maintenance engineers ‐ Category B (Radio) Certificates of compliance in respect of inspections, overhauls, repairs, replacements and modifications of any aircraft radio apparatus approved under these Regulations.
 
-FIFTH SCHEDULE
+#### Fifth Schedule
 
 Aircraft equipment
 
-1. Everyaircraft registered in Nigeria shall be provided, when flying in the circumstances specified in the first column of the Table set forth in paragraph (4) of this Schedule, with adequate equipment and for the purpose of this paragraph, the expression, "adequateequipment" shall mean the scales of equipment, respectively, indicated in that Table:
+1. Every aircraft registered in Nigeria shall be provided, when flying in the circumstances specified in the first column of the Table set forth in paragraph (4) of this Schedule, with adequate equipment and for the purpose of this paragraph, the expression, "adequate equipment" shall mean the scales of equipment, respectively, indicated in that Table:
 
 Provided that, if the aircraft is flying in a combination of such circumstances the scales of equipment shall not on that account be required to be duplicated.
 
-2. Theequipment carried in an aircraft as being necessary for the airworthiness of the aircraft shall be taken into account in determining whether this Schedule is complied with in respect of that aircraft.
+2. The equipment carried in an aircraft as being necessary for the airworthiness of the aircraft shall be taken into account in determining whether this Schedule is complied with in respect of that aircraft.
 
-3. Thefollowing items of equipment shall not be required to be of a type approved by the Minister:
+3. The following items of equipment shall not be required to be of a type approved by the Minister:
 
 (i) The equipment referred to in Scale A (ii);
 
@@ -9462,7 +9454,7 @@ Scale A
 
 Scale B
 
-(i) First‐aid equipment of good quality, sufficient in quantity, having regard to the number of personson board the aircraft, and including the following‐ Rollerbandages, triangular bandages, absorbent gauze, adhesive plaster, white absorbent lint, cotton wool (or wound dressings in place of the lint and cotton wool), bum dressings safety pins; Haemostatic bandages or tourniquet, scissors; Antiseptic, analgesic and stimulant drugs;
+(i) First‐aid equipment of good quality, sufficient in quantity, having regard to the number of persons on board the aircraft, and including the following‐ Roller bandages, triangular bandages, absorbent gauze, adhesive plaster, white absorbent lint, cotton wool (or wound dressings in place of the lint and cotton wool), bum dressings safety pins; Haemostatic bandages or tourniquet, scissors; Antiseptic, analgesic and stimulant drugs;
 
 Aircraft and Circumstances of Flight Scale of Equipment Required
 
@@ -9480,7 +9472,7 @@ G F (i)
 
 (c) when carrying out aerobatic manoeuvres ................ A B D only
 
-M  F (i)
+M F (i)
 
 (d) on all other flights ................................................... A B D only
 
@@ -9544,7 +9536,7 @@ Scale G
 
 (ii) An electrical light system to provide illumination in every passenger compartment.
 
-(iii) (a) If the aircraft, in accordance with its certificate of airworthiness, may carry more than nineteen persons over three years of age ‐ two electric torches and an emergency lightingsystem to provide illumination in the passenger compartments sufficient to facilitate the evacuation of the aircraft notwithstanding the failure of the lighting systems specified in sub‐paragraph (ii) (b) In the case of any other aircraft, one electric torch for each member of the crew of the aircraft.
+(iii) (a) If the aircraft, in accordance with its certificate of airworthiness, may carry more than nineteen persons over three years of age ‐ two electric torches and an emergency lighting system to provide illumination in the passenger compartments sufficient to facilitate the evacuation of the aircraft notwithstanding the failure of the lighting systems specified in sub‐paragraph (ii) (b) In the case of any other aircraft, one electric torch for each member of the crew of the aircraft.
 
 (iv) In the case of an aircraft of which the maximum total weight authorised exceeds 12,500 lb., means of observing the existence and build up of ice on the aircraft.
 
@@ -9594,9 +9586,9 @@ fresh water capable of being produced by means of the equipment specified in ite
 
 (j) first‐aid equipment. Items (f) to (j) inclusive, shall be contained in a pack stowed with the dinghy.
 
-(v) For every four, or proportion of four, dinghies ‐ one dinghyradio transmitter.
+(v) For every four, or proportion of four, dinghies ‐ one dinghy radio transmitter.
 
-### PART I
+##### PART I
 
 Scale K
 
@@ -9610,11 +9602,9 @@ Scale K
 
 (b) a supply of oxygen sufficient for continuous use by all persons on board for the whole time during which the flying machine flies at an altitude exceeding 13,000 feet above mean sea level, together with suitable and sufficient apparatus to enable such persons to use the oxygen.
 
-### Part II
+##### Part II
 
-i.
-
-Column 1
+i. Column 1
 
 Column 2
 
@@ -9658,7 +9648,7 @@ Flying machine is flying at an altitude exceeding 15,000 feet and is not so capa
 
 Flying machine is flying at an altitude exceeding 15,000 feet but not exceeding 35,000 feet
 
-Flying machine is capable of descending and continuing to destination as specified  at Y hereunder.
+Flying machine is capable of descending and continuing to destination as specified at Y hereunder.
 
 30 minutes or the period specified at A hereunder whichever is the greater
 
@@ -9710,17 +9700,17 @@ A radar set capable of giving warning to the pilot in command of the aircraft of
 
 _____________________________
 
-SIXTH SCHEDULE
+#### Sixth Schedule
 
-Radioapparatus to be carried in aircraft
+Radio apparatus to be carried in aircraft
 
-1. Everyaircraft registered in Nigeria shall be provided, when flying in the circumstances specified in the first column of the Table set forth in paragraph (2) of this Schedule, with the scales of equipment respectively indicated in that Table:
+1. Every aircraft registered in Nigeria shall be provided, when flying in the circumstances specified in the first column of the Table set forth in paragraph (2) of this Schedule, with the scales of equipment respectively indicated in that Table:
 
 Provided that, if the aircraft is flying in a combination of such circumstances, the scales of equipment shall not on that account be required to be duplicated.
 
 2. TABLE
 
-Aircraftand circumstances of flight
+Aircraft and circumstances of flight
 
 Scale of equipment required
 
@@ -9788,7 +9778,7 @@ B
 
 Unless the appropriate Air Traffic Control Unit otherwise permits in relation to the particular flight.
 
-3. Thescales of radio apparatus indicated in the foregoing Table shall be as follows‐
+3. The scales of radio apparatus indicated in the foregoing Table shall be as follows‐
 
 Scale A
 
@@ -9806,7 +9796,7 @@ Scale D
 
 Radio apparatus capable of receiving signals from one or more aeronautical radio stations on the surface to enable the aircraft to be guided to a point from which a visual landing can be made at the aerodrome at which the aircraft is to land.
 
-4. Allaircraft when flying to, from or over Berlin, Germany shall be equipped with radio navigation apparatus appropriate to the route, including automatic direction finding apparatus and anyone of the following‐
+4. All aircraft when flying to, from or over Berlin, Germany shall be equipped with radio navigation apparatus appropriate to the route, including automatic direction finding apparatus and anyone of the following‐
 
 (i) apparatus which will enable the aircraft to be navigated by means of signals received from radio navigation land stations forming part of the Decca radio navigation system; or
 
@@ -9818,11 +9808,11 @@ In this sub‐paragraph,
 
 "automatic‐direction finding apparatus" means radio navigation apparatus which automatically indicates the bearing of any radio station transmitting the signals received by such apparatus, and
 
-"visual/auralradio range" means a radio navigation land station the signals from which provide track guidance for aircraft along four paths, two of which are identifiable by visual, and two by aural indications at the receiving station in the aircraft.
+"visual/aural radio range" means a radio navigation land station the signals from which provide track guidance for aircraft along four paths, two of which are identifiable by visual, and two by aural indications at the receiving station in the aircraft.
 
 ______________________________________
 
-SEVENTH SCHEDULE
+#### Seventh Schedule
 
 Aircraft,engine and propeller log books
 
@@ -9884,9 +9874,9 @@ The following entries shall be included in the variable pitch propeller log book
 
 _________________________________
 
-EIGHTH SCHEDULE
+#### Eighth Schedule
 
-Areasspecified in connection with the carriage of flight navigators as members of the flight crew of public transport aircraft
+Are as specified in connection with the carriage of flight navigators as members of the flight crew of public transport aircraft
 
 The following areas are hereby specified for the purposes of paragraph (4) of regulation 14 of these Regulations.
 
@@ -10084,7 +10074,7 @@ ________________________________
 
 NINTH SCHEDULE - Flight crew of aircraft: licence and ratings
 
-### PART A‐LICENCES
+##### PART A ‐LICENCES
 
 Minimumage, period of validity, privileges
 
@@ -10122,7 +10112,7 @@ Minimum age ‐ seventeen years. Maximum period of validity‐
 
 Privileges of the licence‐
 
-(i) shall entitle the holder to fly as pilot in command or co‐pilot of a flying machine of any of the types specified in the aircraft rating included in the licence, when the aircraft is flying for any purposeother than public transport or aerial work;
+(i) shall entitle the holder to fly as pilot in command or co‐pilot of a flying machine of any of the types specified in the aircraft rating included in the licence, when the aircraft is flying for any purpose other than public transport or aerial work;
 
 (ii) shall not entitle the holder to act as pilot in command by night while carrying any passenger in the aircraft unless a night rating is included in the licence, and unless an instrument rating is included therein or he has within the preceding six months carried out as pilot in command not less than five take‐offs and five landings at a time when the depression of the centre of the sun is not less than twelve degrees below the horizon.
 
@@ -10144,7 +10134,7 @@ Provided that‐
 
 (b) he shall not fly such an aircraft on a flight carrying passengers at night unless an instrument rating is included in his licence or he has within the immediately preceding ninety days carried out as pilot in command not less than five take‐offs and five landings at a time when the depression of the centre of the sun is not less than twelve degrees below the horizon.
 
-(ii) co‐pilot of any flying machine of a type specified in Part 1 or of such aircraftrating when the flying machine is engaged in a flight for the purpose of public transport or aerial work:
+(ii) co‐pilot of any flying machine of a type specified in Part 1 or of such aircraft rating when the flying machine is engaged in a flight for the purpose of public transport or aerial work:
 
 Senior Commercial Pilot's Licence (flying machine),
 
@@ -10164,7 +10154,7 @@ Provided that‐
 
 (b) he shall not fly such an aircraft on a flight carrying passengers at night unless an instrument rating is included in his licence or he has within the immediately preceding ninety days carried out as pilot in command not less the five take‐offs and five landings at a time when the depression of the centre of the sun is not less than twelve degrees below the horizon;
 
-(ii) co‐pilot of any flying machine to a type specified in Part 1 or of such aircraft ratingwhen the flying machine is engaged in a flight for the purpose of public transport or aerial work.
+(ii) co‐pilot of any flying machine to a type specified in Part 1 or of such aircraft rating when the flying machine is engaged in a flight for the purpose of public transport or aerial work.
 
 Airline Transport Pilot's Licence (flying machines)
 
@@ -10184,7 +10174,7 @@ Provided that‐
 
 (ii) co‐pilot of any flying machine of a type specified in Part 1 or of such aircraft rating when the flying machine is engaged in a flight for the purpose of public transport or aerial work.
 
-In respect of the privileges of a Private Pilot's Licence the maximum period of validity shall be as given  for that licence.
+In respect of the privileges of a Private Pilot's Licence the maximum period of validity shall be as given for that licence.
 
 3. Balloon and airships pilots
 
@@ -10214,7 +10204,7 @@ Maximum period of validity ‐ six months.
 
 Privileges:
 
-In addition to the privileges given above for the Private Pilot's Licence in respect of balloons, the holder of the licence shall be entitled to fly as pilot in command or co‐pilotof any type of balloon specified in the aircraft rating included in the licence.
+In addition to the privileges given above for the Private Pilot's Licence in respect of balloons, the holder of the licence shall be entitled to fly as pilot in command or co‐pilot of any type of balloon specified in the aircraft rating included in the licence.
 
 In respect of the privileges given above for the Private Pilot's Licence the maximum period of validity shall be as given for that licence.
 
@@ -10290,7 +10280,7 @@ Minimum age ‐ seventeen years.
 
 Maximum period of validity ‐ 24 months.
 
-Privileges: The holder of the licence shall be entitled to operate radio‐telephonyapparatus in any aircraft if the stability of the frequency radiated by the transmitter is maintained automatically but shall not be entitled to operate the transmitter, or to adjust its frequency, except by the use of external switching devices.
+Privileges: The holder of the licence shall be entitled to operate radio‐telephony apparatus in any aircraft if the stability of the frequency radiated by the transmitter is maintained automatically but shall not be entitled to operate the transmitter, or to adjust its frequency, except by the use of external switching devices.
 
 Flight Radio‐telegraphy Operator's Licence
 
@@ -10314,9 +10304,9 @@ The holder of the licence shall be entitled to operate radio‐telegraphy and ra
 
 Operator's licence.
 
-### PART B ‐ RATINGS
+##### PART B ‐ RATINGS
 
-1. Thefollowing ratings may be included in a pilot's licence (other than a student pilot's licence) granted
+1. The following ratings may be included in a pilot's licence (other than a student pilot's licence) granted
 
 under Part III of these Regulations, and, subject to the provisions of these Regulations and of the licence, the inclusion of a rating in a licence shall have the consequence respectively specified as follows:
 
@@ -10344,29 +10334,29 @@ Provided that‐
 
 (ii) his first solo flight by night; or
 
-(iii) his first solo cross‐countryflight otherwise than by night; or
+(iii) his first solo cross‐country flight otherwise than by night; or
 
-(iv) his first solo cross‐countryflight by night.
+(iv) his first solo cross‐country flight by night.
 
 The maximum period of validity of an assistant flying instructor's rating shall be twelve months.
 
-2. Anaircraft rating may be included in every flight engineer's licence.
+2. An aircraft rating may be included in every flight engineer's licence.
 
 The licence shall entitle the holder to act as flight engineer only of aircraft of a type specified in the aircraft rating.
 
-3. Forthe purposes of this Schedule"
+3. For the purposes of this Schedule"
 
-soloflight" means a flight on which the pilot of the aircraft is not accompanied by a person holding a pilot's licence granted or rendered valid under these Regulations;
+solo flight" means a flight on which the pilot of the aircraft is not accompanied by a person holding a pilot's licence granted or rendered valid under these Regulations;
 
-"cross‐country flight" meansany flight during the course of which the aircraft is more than three miles from the aerodrome of departure.
+"cross‐country flight" means any flight during the course of which the aircraft is more than three miles from the aerodrome of departure.
 
 __________________________________
 
-TENTH SCHEDULE
+#### Tenth Schedule
 
-Publictransport ‐ operational requirements
+Public transport ‐ operational requirements
 
-### PART A ‐ OPERATIONS MANUAL
+##### PART A ‐ OPERATIONS MANUAL
 
 Information and instructions relating to the following matters shall be included in the operations manual referred to in paragraph (2) of regulation 21 of these Regulations‐
 
@@ -10382,7 +10372,7 @@ Information and instructions relating to the following matters shall be included
 
 (vi) the manner in which the quantity, if any, of oxygen and oxygen equipment to be carried in the aircraft for the purpose of complying with scale K in the Fifth Schedule to these Regulations, is to be computed;
 
-(vii) the check system to be followed by the crew of the aircraft prior to and on take‐off, on landingand in an emergency, so as to ensure that the operating procedures contained in the operations manual and in the flight manual or performance schedule forming part of the relevant certificate of airworthiness are complied with;
+(vii) the check system to be followed by the crew of the aircraft prior to and on take‐off, on landing and in an emergency, so as to ensure that the operating procedures contained in the operations manual and in the flight manual or performance schedule forming part of the relevant certificate of airworthiness are complied with;
 
 (viii) the circumstances in which a radio watch is to be maintained;
 
@@ -10400,15 +10390,15 @@ Information and instructions relating to the following matters shall be included
 
 Provided that in relation to any flight which is not one of a series of flights between the same two places it shall be sufficient if, to the extent that it is not practicable to comply with paragraphs (x), (xii) and (xiii) of this Schedule the manual contains such information and instructions as will enable the equivalent data to be ascertained before take‐off.
 
-### PART B‐CREWTRAINING AND TESTS
+##### PART B ‐CREW TRAINING AND TESTS
 
-1. Thetraining, experience, practice and periodical tests required under paragraph (2) of regulation 22 of these Regulations in the case of members of the crew of an aircraft engaged on a flight for the purpose of public transport shall be as follows‐
+1. The training, experience, practice and periodical tests required under paragraph (2) of regulation 22 of these Regulations in the case of members of the crew of an aircraft engaged on a flight for the purpose of public transport shall be as follows‐
 
 (1) The crew
 
 Every member of the crew shall‐
 
-(a) have been tested within the relevant period by or on behalf of the operator as to his knowledge of the use of the emergency and life‐savingequipment required to be carried in the aircraft on the flight; and
+(a) have been tested within the relevant period by or on behalf of the operator as to his knowledge of the use of the emergency and life‐saving equipment required to be carried in the aircraft on the flight; and
 
 (b) have practised within the relevant period under the supervision of the operator or of a person appointed by him for the purpose of carrying out of the duties required of him in case of an emergency occurring to the aircraft, either in an aircraft of the type to be used on the flight or in apparatus approved by the Minister for the purpose and controlled by persons so approved.
 
@@ -10444,13 +10434,13 @@ Every flight navigator and flight radio operator whose inclusion in the flight c
 
 (i) have demonstrated to the satisfaction of the operator that he has adequate knowledge of the route to be taken, the aerodromes of take‐off and landing, and any alternate aerodromes, including in particular his knowledge of the terrain, the seasonal meteorological conditions, the meteorological, communications, and air traffic facilities, services and procedures, the search and rescue procedures, and the navigational facilities relevant to the route;
 
-(ii) have been tested as to his proficiency in using instrument approach‐to‐land systems ofthe type in use at the aerodrome of intended landing and any alternate aerodromes, such test being carried out either in flight in IMC or IMC simulated by means approved by the Minister, or under the supervision of a person approved by the Minister for the purpose by means of apparatus so approved in which flight conditions are simulated on the ground;
+(ii) have been tested as to his proficiency in using instrument approach‐to‐land systems of the type in use at the aerodrome of intended landing and any alternate aerodromes, such test being carried out either in flight in IMC or IMC simulated by means approved by the Minister, or under the supervision of a person approved by the Minister for the purpose by means of apparatus so approved in which flight conditions are simulated on the ground;
 
 (iii) have carried out as pilot in command not less than three take‐offs and three landings in aircraft of the type to be used on the flight.
 
 (b) In determining whether a pilot's knowledge of the matters referred to in sub‐paragraphs (a) (i) is sufficient to render him competent to perform the duties of aircraft commander on the flight the operator shall take into account the pilot's flying experience in conjunction with the following‐
 
-(i) theexperience of other members of the intended flight crew;
+(i) the experience of other members of the intended flight crew;
 
 (ii) the influence of terrain and obstructions on departure and approach procedures at the aerodromes of take‐offand intended landing and at alternate aerodromes;
 
@@ -10462,11 +10452,11 @@ Every flight navigator and flight radio operator whose inclusion in the flight c
 
 (vi) the nature of air traffic control procedures and familiarity of the pilot with such procedures;
 
-(vii) the influence of terrain on route conditions and the extent of the assistance obtainable on route from navigational aids and air‐to‐groundcommunication facilities;
+(vii) the influence of terrain on route conditions and the extent of the assistance obtainable on route from navigational aids and air‐to‐ground communication facilities;
 
 (viii) the extent to which it is possible for the pilot to become familiar with unusual aerodrome procedures and features of the route by means of ground instruction and training devices.
 
-(6) For the purposes of this Schedule, the expression "relevantperiod" means a period which immediately precedes the commencements of the flight, being a period‐
+(6) For the purposes of this Schedule, the expression "relevant period" means a period which immediately precedes the commencements of the flight, being a period‐
 
 (a) in the case of sub‐paragraph (5) (a) (iii) of this paragraph, of three months;
 
@@ -10492,7 +10482,7 @@ Provided that‐
 
 (2) The operator shall whenever called upon to do so by any authorised person produce for the
 
-inspection of any person so authorised all records referred to in the preceding sub‐paragraphand furnish to any such person all such information as he may require in connection with any such records and produce for his inspection all log books, certificates, papers and other documents whatsoever which he may reasonably require to see for the purpose of determining whether such records are complete or of verifying the accuracy of their contents.
+inspection of any person so authorised all records referred to in the preceding sub‐paragraph and furnish to any such person all such information as he may require in connection with any such records and produce for his inspection all log books, certificates, papers and other documents whatsoever which he may reasonably require to see for the purpose of determining whether such records are complete or of verifying the accuracy of their contents.
 
 (3) The operator shall at the request of any person in respect of whom he is required to keep records as aforesaid furnish to that person, or to any operator of aircraft for the purpose of public transport by whom that person may subsequently be employed, particulars of any qualifications in accordance with this Schedule obtained by such person whilst in his service.
 
@@ -10536,17 +10526,17 @@ TWELFTH SCHEDULE - Minimum weather conditions for take‐off, approach to landin
 
 (1) In this Schedule‐
 
-"approachto landing" means that portion of the flight of the aircraft in which it is descending below a height of 1,000 feet above the critical height of the relevant minimum for landing;
+"approach to landing" means that portion of the flight of the aircraft in which it is descending below a height of 1,000 feet above the critical height of the relevant minimum for landing;
 
-"cloudceiling", in relation to an aerodrome, means the vertical distance from the elevation of the aerodrome to the lowest part of any cloud visible from the aerodrome which is sufficient to obscure more than one half of the sky so visible;
+"cloud ceiling", in relation to an aerodrome, means the vertical distance from the elevation of the aerodrome to the lowest part of any cloud visible from the aerodrome which is sufficient to obscure more than one half of the sky so visible;
 
-"criticalheight" means the minimum height above the elevation of the aerodrome to which an approach to landing can safely be continued without visual reference to the ground;
+"critical height" means the minimum height above the elevation of the aerodrome to which an approach to landing can safely be continued without visual reference to the ground;
 
-"minimumweather conditions", inrelation to an aerodrome, means the cloud ceiling and runway visual range for take‐offand the critical height and runway visual range for landing below which the aircraft cannot safely take off or land (as the case may be) at that aerodrome, and the expression
+"minimum weather conditions", in relation to an aerodrome, means the cloud ceiling and runway visual range for take‐offand the critical height and runway visual range for landing below which the aircraft cannot safely take off or land (as the case may be) at that aerodrome, and the expression
 
 "relevant minimum" shall be construed accordingly;
 
-"runwayvisual range", in relation to a runway or landing strip, means the maximum distance in the direction of take‐offor landing, as the case may be, at which the runway or landing strip or the markers or lights delineating it can be seen from a point fifteen feet above its centre line; and in the case of an aerodrome in Nigeria the distance, if any, communicated to the commander of the aircraft by or on behalf of the person in charge of the aerodrome as being the runway visual range, shall be taken to be the runway visual range for the time being;
+"runway visual range", in relation to a runway or landing strip, means the maximum distance in the direction of take‐of for landing, as the case may be, at which the runway or landing strip or the markers or lights delineating it can be seen from a point fifteen feet above its centre line; and in the case of an aerodrome in Nigeria the distance, if any, communicated to the commander of the aircraft by or on behalf of the person in charge of the aerodrome as being the runway visual range, shall be taken to be the runway visual range for the time being;
 
 "specified", in relation to an aircraft, means specified in or ascertainable by reference to the operations manual relating to that aircraft.
 
@@ -10562,7 +10552,7 @@ Provided that, in respect of aerodromes to be used only on a flight which is not
 
 (b) the composition of its crew;
 
-(c) the physical characteristics of the relevant aerodrome and its  surroundings;
+(c) the physical characteristics of the relevant aerodrome and its surroundings;
 
 (d) the dimensions of the runways which may be selected for use;
 
@@ -10584,7 +10574,7 @@ Provided that, in respect of aerodromes to be used only on a flight which is not
 
 ____________________________________
 
-THIRTEENTH SCHEDULE
+#### Thirteenth Schedule
 
 Lagos Sokoto Maiduguri
 
@@ -10592,7 +10582,7 @@ Kano Calabar
 
 ___________________________________________
 
-FOURTEENTH SCHEDULE
+#### Fourteenth Schedule
 
 Aerodrome permit
 
@@ -10608,7 +10598,7 @@ The holder of this Aerodrome Permit is a person authorised to have free access t
 
 Government or licensed aerodrome in Nigeria, including all parts of any building on such aerodrome.
 
-DATEDat………………………this………………………….day of………………………..20……………………
+DATED at………………………this………………………….day of………………………..20……………………
 
 Photograph
 
@@ -10630,7 +10620,7 @@ __________________________________
 
 FIFTEENTH SCHEDULE - Penalties
 
-### PART A ‐ PROVISIONSREFERRED TO IN PARAGRAPH (5) OF REGULATION 79
+##### PART A ‐ PROVISIONS REFERRED TO IN PARAGRAPH (5) OF REGULATION 79
 
 Regulation 1 Regulation 29 (except paragraph (2))
 
@@ -10650,7 +10640,7 @@ Regulation 21 Regulation 67
 
 Paragraph (5) of regulation 23 Paragraph (1) of regulation 72
 
-### PART B‐PROVISIONSR EFERREDTO IN PARAGRAPH (6) OF REGULATION 79
+##### PART B ‐PROVISIONSR EFERREDTO IN PARAGRAPH (6) OF REGULATION 79
 
 Regulation 4 Paragraph (2) of regulation 40
 

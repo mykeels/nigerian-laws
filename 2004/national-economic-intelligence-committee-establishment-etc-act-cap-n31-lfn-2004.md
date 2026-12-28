@@ -1,6 +1,10 @@
-# 
+# National Economic Intelligence Committee (Establishment, etc.) Act
 
-ARRANGEMENT OF SECTIONS
+CAP. N31 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 1. Establishment of the National Economic Intelligence Committee, etc.
 
@@ -38,9 +42,9 @@ An Act to establish the National Economic Intelligence Committee with responsibi
 
 [1994 No. 17.]
 
-[15th February, 1994]                                                              [Commencement.]
+[15th February, 1994] [Commencement.]
 
-1. Establishment of the National Economic Intelligence Committee, etc.
+## 1. Establishment of the National Economic Intelligence Committee, etc.
 
 (1) There is hereby established a body to be known as the National Economic Intelligence Committee (in this Act referred to as “the Committee”).
 
@@ -50,7 +54,7 @@ An Act to establish the National Economic Intelligence Committee with responsibi
 
 (b) may sue and be sued in its corporate name.
 
-2. Membership of the Committee
+## 2. Membership of the Committee
 
 (1) The Committee shall consist of¾
 
@@ -62,7 +66,7 @@ An Act to establish the National Economic Intelligence Committee with responsibi
 
 (2) The chairman and members of the Committee shall be appointed by the President.
 
-3. Tenure of office
+## 3. Tenure of office
 
 (1) The chairman and members of the Committee shall hold office for such period as may be specified in their letters of appointment.
 
@@ -72,7 +76,7 @@ An Act to establish the National Economic Intelligence Committee with responsibi
 
 (4) There shall be paid to every member of the Committee such honoraria and allowances as the Federal Government may, from time to time, direct.
 
-4. Functions of the Committee
+## 4. Functions of the Committee
 
 Notwithstanding the provisions of subsection (2) of section 1 of this Act, the Committee shall -
 
@@ -80,7 +84,7 @@ Notwithstanding the provisions of subsection (2) of section 1 of this Act, the C
 
 (b) work out details on the method of enforcing implementation of the annual budget;
 
-(c) analyse the monetary guidelines issued by the  Central Bank of Nigeria (in this Act referred to as “the Bank”) and monitor the implementation of all the measures enumerated therein;
+(c) analyse the monetary guidelines issued by the Central Bank of Nigeria (in this Act referred to as “the Bank”) and monitor the implementation of all the measures enumerated therein;
 
 (d) monitor and identify factors inhibiting the realisation of set revenue targets such as tax evasion by individuals or association of individuals, and bodies corporate in the private and public sectors of the economy;
 
@@ -88,7 +92,7 @@ Notwithstanding the provisions of subsection (2) of section 1 of this Act, the C
 
 (f) assess the report on any project being carried out by the Federal Government and confirm that funds released for Federal Government projects are judiciously utilised;
 
-(g) monitor and report to the Federal Government,  on quarterly basis, the inflationary rate, the consumer price index and such other growth indices on output, liquidity and cost of funds, transportation costs, fuel prices and other related tariffs;
+(g) monitor and report to the Federal Government, on quarterly basis, the inflationary rate, the consumer price index and such other growth indices on output, liquidity and cost of funds, transportation costs, fuel prices and other related tariffs;
 
 (h) recommend any increase or decrease of price on manufactured goods;
 
@@ -96,13 +100,13 @@ Notwithstanding the provisions of subsection (2) of section 1 of this Act, the C
 
 (j) consider any issue appropriate and relevant to the subject of revenue collection;
 
-(k) give a situation report of all its activities  on quarterly basis to the Federal Government;
+(k) give a situation report of all its activities on quarterly basis to the Federal Government;
 
 (l) ensure that any defaulter of any of the issues mentioned above or any other matter related thereto is brought before the Federal High Court; and
 
 (m) consider such other matters as may be referred to it from time to time by the President.
 
-5. Powers of the Committee
+## 5. Powers of the Committee
 
 The Committee shall have power to-
 
@@ -116,23 +120,23 @@ The Committee shall have power to-
 
 (e) enforce foreign exchange regulations and cause offenders to be prosecuted; and
 
-(f) enter and inspect premises, project sites and  such other places as may be necessary for the purposes of carrying out its functions under this Act.
+(f) enter and inspect premises, project sites and such other places as may be necessary for the purposes of carrying out its functions under this Act.
 
-6. Directives by the President
+## 6. Directives by the President
 
 (1) The President may give to the Committee such directives as appear to him to be just and proper for the effective discharge of the functions of the Committee under this Act.
 
 (2) It shall be the duty of the Committee to comply with any directives given pursuant to subsection (1) of this section.
 
-(3) Any decision reached by the President in accordance with this Act, shall be final and binding and notwithstanding the provisions of the Constitution of the Federal Republic of Nigeria 1979, as amended, no suit or legal action in any court of law or tribunal shall be filed against any person for any  act done or intended to be done in pursuance of any decision of the President.
+(3) Any decision reached by the President in accordance with this Act, shall be final and binding and notwithstanding the provisions of the Constitution of the Federal Republic of Nigeria 1979, as amended, no suit or legal action in any court of law or tribunal shall be filed against any person for any act done or intended to be done in pursuance of any decision of the President.
 
-7. Proceedings, etc., of the Committee
+## 7. Proceedings, etc., of the Committee
 
 (1) The Committee shall meet for the conduct of its business at such times, places and on such days as the Committee may appoint.
 
 (2) The chairman shall preside at all meetings of the Committee but if he is absent from any meeting of the Committee the members present shall elect one of their members to preside at that meeting.
 
-(3) During the chairman’s absence or if the chairman is otherwise not available or is unable to perform his functions, the President may  appoint any member of the Committee to act as chairman for any specified period.
+(3) During the chairman’s absence or if the chairman is otherwise not available or is unable to perform his functions, the President may appoint any member of the Committee to act as chairman for any specified period.
 
 (4) The quorum for meetings of the Committee shall be seven.
 
@@ -140,17 +144,17 @@ The Committee shall have power to-
 
 (6) The chairman shall in the case of an equality of votes have a casting vote in addition to his deliberative vote.
 
-(7) Subject to this section, the Committee shall have power to regulate its proceedings and may make standing orders with respect to the holding of meetings, the notice to be given, the procedure thereat, the  keeping of minutes of such proceedings and the custody and production for inspection of such minutes.
+(7) Subject to this section, the Committee shall have power to regulate its proceedings and may make standing orders with respect to the holding of meetings, the notice to be given, the procedure thereat, the keeping of minutes of such proceedings and the custody and production for inspection of such minutes.
 
 (8) The validity of any proceedings of the Committee shall not be affected by any vacancy in its membership or any defect in the appointment of a member or by reason that a person not entitled to do so took part in the proceedings.
 
-8. Sub-committees of the Committee
+## 8. Sub-committees of the Committee
 
 (1) The Committee may appoint one or more sub-committees to carry out on behalf of the Committee any of the Committee’s functions under this Act.
 
 (2) The sub-committee appointed by the Committee under this section shall consist of such number of persons as may be determined by the Committee.
 
-9. Secretary to the Committee
+## 9. Secretary to the Committee
 
 (1) There shall be for the Committee a secretary who shall¾
 
@@ -164,19 +168,19 @@ The Committee shall have power to-
 
 (b) be the head of the Committee’s secretariat and be responsible for the administration thereof and the direction and control of all other employees of the Committee with the approval of the Committee.
 
-10. Other staff of the Committee
+## 10. Other staff of the Committee
 
 The Committee shall have power to appoint either directly or on secondment from any public service in the Federation, such number of employees as may, in the opinion of the Committee, be required to assist the Committee in the discharge of any of its functions under this Act and shall have power to pay persons so employed such remuneration (including allowances) as the Committee may determine.
 
-11. Offences and penalties
+## 11. Offences and penalties
 
 (1) It shall be an offence for any person, association of individuals or body corporate (whether public or private) to-
 
-(a) engage in foreign exchange transactions other  than through the official foreign exchange market; or
+(a) engage in foreign exchange transactions other than through the official foreign exchange market; or
 
 (b) engage in foreign exchange transactions at a rate higher than that approved by the Bank; or
 
-(c) publish or cause to be published exchange and  interest rates other than the rates determined by the Bank from time to time ;or
+(c) publish or cause to be published exchange and interest rates other than the rates determined by the Bank from time to time ;or
 
 (d) charge or pay interest rates higher than those approved from time to time by the Bank; or
 
@@ -190,17 +194,17 @@ The Committee shall have power to appoint either directly or on secondment from 
 
 (b) in the case of an association of individuals or a body corporate, to a fine of N500,000 and the suspension or revocation of its certificate of registration or certificate of incorporation.
 
-12. Jurisdiction
+## 12. Jurisdiction
 
 (1) The Federal High Court shall have jurisdiction to try offenders under this Act.
 
 (2) The Federal High Court shall have power, notwithstanding anything to the contrary in any other enactment, to impose the penalties provided for in this Act.
 
-13. Inconsistencies
+## 13. Inconsistencies
 
-Subject to the provisions of section 37 (1) of the  Foreign Exchange (Monitoring and Miscellaneous Provisions) Act where the provisions of this Act are inconsistent with the provisions of any other law or enactment, the provisions of this Act shall to the extent of that inconsistency prevail and apply.
+Subject to the provisions of section 37 (1) of the Foreign Exchange (Monitoring and Miscellaneous Provisions) Act where the provisions of this Act are inconsistent with the provisions of any other law or enactment, the provisions of this Act shall to the extent of that inconsistency prevail and apply.
 
-14. Interpretation
+## 14. Interpretation
 
 In this Act, unless the context otherwise requires¾
 
@@ -218,13 +222,13 @@ In this Act, unless the context otherwise requires¾
 
 “Secretary” means the secretary of the Committee appointed pursuant to section 9 of this Act.
 
-15. Short title
+## 15. Short title
 
 This Act may be cited as the National Economic Intelligence Committee (Establishment, etc.) Act.
 
 NATIONAL ECONOMIC INTELLIGENCE COMMITTEE (ESTABLISHMENT, ETC.) ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

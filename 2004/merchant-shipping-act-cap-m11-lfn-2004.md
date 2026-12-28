@@ -1,4 +1,12 @@
-# Discharge of Seamen 110.Procedure on discharge of seamen, etc.
+# Merchant Shipping Act
+
+CAP. M11 L.F.N. 2004
+
+> **Wrong text.** What follows is the Merchant Shipping Act, 2007. The correct text has not been added yet.
+>
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+Discharge of Seamen 110.Procedure on discharge of seamen, etc.
 
 235. Certificate to be posted on board
 
@@ -26,7 +34,7 @@
 
 (1) Whenever a ship is owned wholly by persons qualified to own a registered Nigerian ship, the ship shall be registered in Nigeria in the manner provided in this Part of this Act or in any other country in accordance with the laws of that country, unless the ship- is, pursuant to subsection (2) of this section, exempted from registration under this Act.
 
-(12) An owner, charterer or operator of a vessel who fails to pay the fee shall be li- able to a fine not less than one hundred thousand naira.
+(12) An owner, charterer or operator of a vessel who fails to pay the fee shall be liable to a fine not less than one hundred thousand naira.
 
 (1) A person shall not be registered as the owner of a ship, or of a share of the ship, until the person or in the case of a corporation, the person authorised by this Part of this Act to make declarations on behalf of the corporation makes and signs a declaration of ownership referring to the ship as described in the surveyor's tonnage certificate and containing the following particulars:
 
@@ -58,7 +66,7 @@
 
 (1) A ship registered in Nigeria, or a share in the ship may be made a security for a loan or other valuable consideration, and there shall be a proper written instrument creating the security (in this Part of this Act referred to as "a mortgage").
 
-(2) Where a mortgage on a ship is produced to the Registrar at the ship's port of reg- istry, the Registrar shall record the mortgage in the register.
+(2) Where a mortgage on a ship is produced to the Registrar at the ship's port of registry, the Registrar shall record the mortgage in the register.
 
 (1) A registered mortgage of a ship registered in Nigeria or a share in the ship may be transferred to any person.
 
@@ -68,11 +76,11 @@
 
 (2) The power conferred by a certificate issued under this Act shall be exercised in conformity with the directions contained in the certificate.
 
-(c) theRegistrar at the ship's port of registry, upon receipt of the certificates of sale and registration each being endorsed in accordance with paragraphs (a) and (b) of this subsection, shall make an entry of the sale in his register and the registration of the ship shall be considered as closed, except as far as it relates to any unsatisfied mortgages or existing certificate of mortgage entered in the register; and
+(c) the Registrar at the ship's port of registry, upon receipt of the certificates of sale and registration each being endorsed in accordance with paragraphs (a) and (b) of this subsection, shall make an entry of the sale in his register and the registration of the ship shall be considered as closed, except as far as it relates to any unsatisfied mortgages or existing certificate of mortgage entered in the register; and
 
 (2) Claims for contribution on general average shall be deemed to have accrued on the date on which the general average act was performed and claims for salvage shall be deemed to have accrued on the date on which the salvage operation was terminated.
 
-(2) The bill of sale shall contain such description of the ship as is contained in the surveyor's tonnage certificate or other description sufficient to identify the ship to the satisfaction of the Registrar, and shall be in such form as may be approved by the Minis- ter and executed by the transferor in the presence of one witness at least and the witness shall add his occupation and address after his signature.
+(2) The bill of sale shall contain such description of the ship as is contained in the surveyor's tonnage certificate or other description sufficient to identify the ship to the satisfaction of the Registrar, and shall be in such form as may be approved by the Minister and executed by the transferor in the presence of one witness at least and the witness shall add his occupation and address after his signature.
 
 (b) where there is more than one person entitled, enter the names of all those persons, but those persons however numerous shall, for the purpose of ownership in the register be considered as one person.
 
@@ -124,7 +132,7 @@ Where a seaman agrees with the master of a Nigerian ship for payment of his wage
 
 (4) Allotment notes shall be in the prescribed form.
 
-(2) The spouse of a seaman who deserts the children or misconducts himself or her- self in such a way as to be undeserving of support from his or her spouse, shall forfeit all rights to further payments under any allotment made in his or her favour.
+(2) The spouse of a seaman who deserts the children or misconducts himself or herself in such a way as to be undeserving of support from his or her spouse, shall forfeit all rights to further payments under any allotment made in his or her favour.
 
 (d) such other evidence as the court, in its absolute discretion, may consider sufficient to show satisfactorily that the seaman has ceased to be entitled to the wages out of which the allotment is to be paid. salvage service with respect to the remuneration to be paid to him for salvage services to be rendered by that ship to any other ship.
 
@@ -142,7 +150,7 @@ Where a seaman agrees with the master of a Nigerian ship for payment of his wage
 
 (b) for indicating on the ship by such mark as is specified, that such a lower tonnage has been assigned to it and, where it has been assigned to it as an alternative, the depth to which the ship can be loaded for the lower tonnage to be applicable; and
 
-(2) Before acting under subsection (1) of this section, the surveyor shall satisfy him- self that there have been no changes of measurement since the making of the register or certificate that he proposes to use; and where any such changes have been made he shall re-measure the ship to the extent made necessary by the changes.
+(2) Before acting under subsection (1) of this section, the surveyor shall satisfy himself that there have been no changes of measurement since the making of the register or certificate that he proposes to use; and where any such changes have been made he shall re-measure the ship to the extent made necessary by the changes.
 
 (2) In making regulations pursuant to subsection (1) of this section, the Minister shall have due regard to the Athens Convention relating to the Carriage of Passengers and their Luggage by Sea, 1974, and its Protocol of 1990.
 
@@ -154,9 +162,9 @@ Where a seaman agrees with the master of a Nigerian ship for payment of his wage
 
 In this Part of this Act-
 
-"total loss" meansan actual total loss of the vessel or such damage to the vessel that the cost of saving and repairing her would be unreasonable;
+"total loss" means an actual total loss of the vessel or such damage to the vessel that the cost of saving and repairing her would be unreasonable;
 
-"vessel" meansany ship, craft, machine, rig or platform whether capable of navigation or not which is involved in a collision.
+"vessel" means any ship, craft, machine, rig or platform whether capable of navigation or not which is involved in a collision.
 
 (1) This Part of this Act shall apply to any person as if the expression "owner" included the person responsible for the fault of any ship; but without prejudice thereto, where by virtue of any charter or demise or for any other reason, the owner is not responsible for the navigation and management of the ship, the expression shall be read and construed as though there were substituted therefore references to the charterer or other person so responsible.
 
@@ -168,7 +176,7 @@ The burden of proving the loss or damage sustained in accordance with the provis
 
 (c) reimbursement of sums, for which the claimant has become legally liable and has paid to third parties in respect of such liability, arising out of the collision by reason of contractual, statutory or other legal obligations;
 
-(iii) where reference to two prior and two subsequent voyages is not pos- sible, the basis of the computation will be the net earnings on other relevant voyages and if there are no other relevant voyages the compensation will be assessed by reference to the net earnings of a similar vessel operating in a similar trade;
+(iii) where reference to two prior and two subsequent voyages is not possible, the basis of the computation will be the net earnings on other relevant voyages and if there are no other relevant voyages the compensation will be assessed by reference to the net earnings of a similar vessel operating in a similar trade;
 
 (4) The rate of interest shall be ten percent per annum.
 
@@ -176,11 +184,11 @@ The burden of proving the loss or damage sustained in accordance with the provis
 
 A person liable shall not be entitled to limit his liability if it is proved that the loss or damage resulted from his personal act or omission or the act or omission of his servants or agents acting within the scope of their employment committed with the intent to cause such loss or damage or recklessly and with knowledge that such loss would probably result.
 
-(1) In respect of claims arising on any distinct occasion for loss of life or personal in- jury to passengers of a ship, the limit of liability of the ship owner thereof shall be an amount of 175,000 Units of Account
+(1) In respect of claims arising on any distinct occasion for loss of life or personal injury to passengers of a ship, the limit of liability of the ship owner thereof shall be an amount of 175,000 Units of Account
 
 (b) substantial physical damage to the marine environment, or damage to the coastline
 
-This Part of this Act shall not apply to any ship that was, or at the time of the inci- dence or occurrence that caused it to become a wreck, a warship, naval auxiliary or to a Nigerian Government ship used for the time being, only on Government non-commercial service.
+This Part of this Act shall not apply to any ship that was, or at the time of the incidence or occurrence that caused it to become a wreck, a warship, naval auxiliary or to a Nigerian Government ship used for the time being, only on Government non-commercial service.
 
 (2) In marking the wreck referred to in subsection (1) of this section, all practicable steps shall be taken to ensure that the markings conform with internationally accepted systems of buoyage.
 
@@ -214,13 +222,13 @@ Where any court or tribunal is empowered by any provision of this Act to impose 
 
 (2) The Minister shall not make an Order under subsection (1) of this section unless the Minister is satisfied that the Government of the other country has provided or undertaken to provide for the exemption of Nigerian ships while the Nigerian ships are at any port in that country, from the corresponding provisions of the law of that country.
 
-(5) A master of a Nigerian ship, who when required by an appropriate officer to receive and afford a passage and subsistence to any alleged offender or to any witness, refuses to do so or does not deliver any alleged offender committed into his charge into the custody of a police officer or constable as provided in subsection (4) of this section, commits an offence and on conviction is liable to a fine not less than one hundred thou- sand naira.
+(5) A master of a Nigerian ship, who when required by an appropriate officer to receive and afford a passage and subsistence to any alleged offender or to any witness, refuses to do so or does not deliver any alleged offender committed into his charge into the custody of a police officer or constable as provided in subsection (4) of this section, commits an offence and on conviction is liable to a fine not less than one hundred thousand naira.
 
 (1) Where, under this Act, a ship is to be, or may be detained, any commissioned officer on full pay in any of the armed forces of Nigeria, or any person in any of the armed forces in Nigeria generally or specifically authorised by this Act or by the Minister, may detain the ship.
 
 Where any court is empowered to make an order under this Act directing payment of any seaman's wages, fines or other sums of money to be made and, if the party so directed to pay is the owner or master of a ship, and the payment is not made at the time or in the manner prescribed in the order, the court which made the order may, in addition to any other powers it may have for the purpose of compelling payment, direct the amount remaining unpaid to be levied by distress and sale of the ship, its tackle, furniture and equipment, and shall remit the case to the court for the levying of the said distress or sale.
 
-(2) Any person who obstructs the service on the master of a ship of any document under the provisions of this Act relating to the detention of ships as unseaworthy, com- mits an offence and on conviction is liable to a fine not less than fifty thousand naira; and, ifthe owner or master of the ship is party or privy to the obstruction, he commits anoffence and on conviction is liable to a fine not less than one hundred thousand naira or to imprisonment for a term not exceeding one year, or both.
+(2) Any person who obstructs the service on the master of a ship of any document under the provisions of this Act relating to the detention of ships as unseaworthy, commits an offence and on conviction is liable to a fine not less than fifty thousand naira; and, if the owner or master of the ship is party or privy to the obstruction, he commits an offence and on conviction is liable to a fine not less than one hundred thousand naira or to imprisonment for a term not exceeding one year, or both.
 
 (7) A person who applies for and obtains a formal investigation, shall superintend the management of the case and give such assistance to the Marine Board as the Board may require
 
@@ -234,15 +242,15 @@ make investigation respecting the casualty and may hear and inquire into any suc
 
 Without prejudice to any other powers conferred on the Minister by the provisions of this Act or by any regulations made under this Act, the Minister may, subject to such conditions, if any as he thinks fit to impose, by order exempt any ship or class or description of ships from any specific requirement contained in or prescribed under this Act, if he is satisfied that the requirement has been substantially complied with or that compliance is unnecessary in the circumstances of the case.
 
-(2) Unless the context otherwise requires, references in any other Act or written law to a ship registered in Nigeria shall be deemed to include references to a Nigerian li- censed ship.
+(2) Unless the context otherwise requires, references in any other Act or written law to a ship registered in Nigeria shall be deemed to include references to a Nigerian licensed ship.
 
-"agreement" or "agreement with the crew" in relation to any ship or to any sea- man, means the agreement made between the master and the crew of the ship or as the case may be, of the ship to which the seaman belongs; and a ship is a ship for which an agreement with the crew is required, if the master is, by this Act or by the law of the country in which the ship is registered or to which it belongs, required to enter into an agreement with the members of the crew;
+"agreement" or "agreement with the crew" in relation to any ship or to any seaman, means the agreement made between the master and the crew of the ship or as the case may be, of the ship to which the seaman belongs; and a ship is a ship for which an agreement with the crew is required, if the master is, by this Act or by the law of the country in which the ship is registered or to which it belongs, required to enter into an agreement with the members of the crew;
 
 (b) a territory to which the Safety Convention has been declared to extend and to which it has not been declared that the Convention has ceased to extend;
 
 "inland waters ship" means a ship which is authorised only to ply within inland waters;
 
-"nationalcolours" means the national colours of Nigeria;
+"national colours" means the national colours of Nigeria;
 
 "person in command", in relation to any aircraft, means, in any case where a person other than the pilot in charge is in command, that person and in any other case, the pilot in charge;
 
@@ -264,7 +272,7 @@ DATED this .................... day of .........................................
 
 of....................................................(the sum of………………………..naira on
 
-account oj) theexpenses of this investigation.
+account oj) the expenses of this investigation.
 
 (Here state fully the circumstances of the case, the opinion of the court touching the causes of the casualty, and the conduct of the persons implicated therein, and whether the certificate of any officer is either suspended or cancelled, and if so, for what reasons).
 
@@ -272,7 +280,7 @@ MERCHANT SHIPPING (RESTRICTED COMMENCEMENT) NOTICE
 
 [L.N. 98 of 1964.]
 
-### Parts II, III, IV (excluding section 145 thereof), V, VI, VII, VIII, X, XI (excluding subsection (6) (a) of section 383 of the Merchant Shipping Act) XII and XIII shall by virtue of this Notice come into force on 1 April 1962.
+## Parts II, III, IV (excluding section 145 thereof), V, VI, VII, VIII, X, XI (excluding subsection (6) (a) of section 383 of the Merchant Shipping Act) XII and XIII shall by virtue of this Notice come into force on 1 April 1962.
 
 These Regulations may be cited as the Merchant Shipping (Crew Accommodation) Regulations, and shall apply to all Nigerian sea-going ships except fishing boats and pleasure yachts.
 
@@ -328,7 +336,7 @@ any ship of under 500 tons from any of the requirements of paragraph (9) of this
 
 (d) a settee at least 6 feet in length or as near thereto as is practicable in the circumstances:
 
-(5) Any of the equipment referred to in sub-paragraphs (b), (c), (d), (m) and (n) of paragraph (4) of this regulation may be provided in a day room available for the sole use of the officers concerned, instead of their sleeping room, and any of the equipment re- ferred to in sub-paragraphs (e) to (i) inclusive of the said paragraph may be provided in washing accommodation approved for the exclusive use of one officer instead of in the sleeping room of that officer.
+(5) Any of the equipment referred to in sub-paragraphs (b), (c), (d), (m) and (n) of paragraph (4) of this regulation may be provided in a day room available for the sole use of the officers concerned, instead of their sleeping room, and any of the equipment referred to in sub-paragraphs (e) to (i) inclusive of the said paragraph may be provided in washing accommodation approved for the exclusive use of one officer instead of in the sleeping room of that officer.
 
 (8) Subject as aforesaid, the Government Inspector of Shipping may further permit the provision in any ship of a single mess room for all petty officers and other ratings of all departments, if he is satisfied that such an arrangement is preferred either by the owner of the ship or by an organisation which appears to the Government Inspector of Shipping to be representative of owners of Nigerian ships, and by an organisation which appears to him to be representative of the seamen concerned.
 
@@ -338,13 +346,13 @@ Provided that settees may be substituted for chairs adjacent to a bulkhead or th
 
 (d) a bath, shower or wash-basin shall be deemed to be private if it is appropriated for the exclusive use of not more than four persons.
 
-(17) Every shower space shall be fitted with a handrail, a kerb and individual drain- age; and every bath and shower space shall be provided with a grating or mat.
+(17) Every shower space shall be fitted with a handrail, a kerb and individual drainage; and every bath and shower space shall be provided with a grating or mat.
 
-(7) The hot fresh water shall be at a constant temperature of at least 1500F and shall be supplied by thermostatically controlled calorifiers or by other equally safe and effi- cient means.
+(7) The hot fresh water shall be at a constant temperature of at least 1500F and shall be supplied by thermostatically controlled calorifiers or by other equally safe and efficient means.
 
 (3) The Government Inspector of Shipping may exempt any whale catcher from the requirements of paragraph (2) of this regulation if he is satisfied that the wash-basins
 
-(i) in determining the number of water closets required by this sub- paragraph, no account shall be taken of any private water closet, or the persons for whose use a private water closet is appropriated;
+(i) in determining the number of water closets required by this sub-paragraph, no account shall be taken of any private water closet, or the persons for whose use a private water closet is appropriated;
 
 (ii) if the number of persons in any class exceeds 100, the number of water closets provided for that class shall be the greater of the following- thirteen, or ten, together with four per cent of the number of persons in excess of 100, calculated to the next following whole number, and for the purpose of this sub-paragraph, a water closet shall be deemed to be private if it is appropriated for the sole use of not more than four persons; and the Government Inspector of Shipping may exempt from the requirements of this sub-paragraph any passenger ship engaged solely in voyages, the normal duration of which does not exceed four hours;
 

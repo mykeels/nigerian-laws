@@ -1,4 +1,8 @@
-# NATIONAL DRUG LAW ENFORCEMENT AGENCY
+# National Drug Law Enforcement Agency (Amendment) Decree, 1992
+
+> **Unofficial copy.** Source not recorded. Not checked against the Official Gazette.
+
+NATIONAL DRUG LAW ENFORCEMENT AGENCY
 
 (AMENDMENT) DECREE 1992
 

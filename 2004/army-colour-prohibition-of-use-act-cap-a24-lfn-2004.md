@@ -1,32 +1,26 @@
-# 
+# Army Colour (Prohibition of use) Act
 
-ARRANGEMENT OF SECTIONS
+CAP. A24 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 Section
 
 Section
 
-1
+1. Prohibition of use of vehicles painted in army green
 
-Prohibition of use of vehicles painted in army green
+2. Penalties, etc
 
-2
+3. Reclaiming of impounded vehicles
 
-Penalties, etc
+4. Interpretation
 
-3
+5. Short Title
 
-Reclaiming of impounded vehicles
-
-4
-
-Interpretation
-
-5
-
-Short Title
-
-Schedule
+### Schedule
 
 Specifications of colour referred to in section
 
@@ -34,13 +28,13 @@ CITATION
 
 An Act to prohibit the use of army green color (as specified in the Schedule) by vehicles other than Nigerian Army vehicles.
 
-COMMENCEMENT:                       [4th April, 1977]
+COMMENCEMENT: [4th April, 1977]
 
-Prohibition of use of vehicles painted in army green
+## Prohibition of use of vehicles painted in army green
 
 1. As from the commencement of this Act, it shall be unlawful for any person to drive or be in charge of any motor vehicle (not being a motor vehicle belonging to the Nigerian Army) painted in the color specified in the Schedule to this Act.
 
-Penalties, etc.
+## Penalties, etc.
 
 2. (1) Any person who contravenes the provisions of section 1 of this Act is guilty of an offence and liable on conviction to a fine of N200 or imprisonment not exceeding six months or to both such fine and imprisonment.
 
@@ -52,11 +46,11 @@ Penalties, etc.
 
 (b) any Government or agency thereof shall not be liable for any damage attributable to sun, rain, wind or other physical conditions or for loss attributable to the foregoing or to the acts of third parties.
 
-Reclaiming of impounded vehicles
+## Reclaiming of impounded vehicles
 
 3. Any motor vehicle impounded pursuant to this Act shall be released to the rightful owner thereof or to any other person who tenders to the official in charge of the premises referred to in section 2 (3) of this Act sufficient evidence of his entitlement to the custody of the vehicle if such claimant produces a letter under the hand of a superior police officer certifying that arrangements satisfactory to that superior police officer have been made to have the vehicle re-painted forthwith in a colour other than the colour specified in the Schedule to this Act.
 
-Interpretation
+## Interpretation
 
 4. (1) In this Act unless the context otherwise requires-
 
@@ -66,11 +60,11 @@ Interpretation
 
 (2) In this Act, references to a vehicle include references to any trailer or other thing attached to the vehicle but do not include references to the contents of the vehicle.
 
-Short title
+## Short title
 
 5. This Act may be cited as the Army Colour (Prohibition of Use) Act.
 
-SCHEDULE
+## Schedule
 
 [Sections 1 and 3.]
 
@@ -98,7 +92,7 @@ All shades of green within-
 
 (iv) Munsellref2.5GY2/2-10GY ¾.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

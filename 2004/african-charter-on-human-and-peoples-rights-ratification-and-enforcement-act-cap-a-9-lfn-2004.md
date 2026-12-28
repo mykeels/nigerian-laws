@@ -1,22 +1,26 @@
-# AFRICAN CHARTER ON HUMAN AND PEOPLES’ RIGHTS [RATIFICATION AND ENFORCEMENT] ACT
+# African Charter on Human and Peoples’ Rights (Ratification and Enforcement) Act
 
-ARRANGEMENT OF SECTIONS
+CAP. A9 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 SECTION
 
-1.`       Enforcement of provisions of African Charter on Human and Peoples' rights.
+1.` Enforcement of provisions of African Charter on Human and Peoples' rights.
 
 2. Short title.
 
-SCHEDULE
+### Schedule
 
 Text of African Charter on Human and Peoples' Rights
 
 An Act to enable effect to be given in the Federal Republic of Nigeria to the African Charter on Human and Peoples' Rights made in Banjul on the 19th day of January, 1981 and for purposes connected therewith.
 
-[Commencement.]                             [17th March, 1983]
+[Commencement.] [17th March, 1983]
 
-### Part I
+## Part I
 
 Rights and duties
 
@@ -172,7 +176,7 @@ Article 23
 
 2. For the purpose of strengthening peace, solidarity and friendly relations, States Parties to the present Charter shall ensure that:
 
-(a) Any individual enjoying the right of asylum under Article 12 of the present Charter   shallnot engage in subversive activities against his country of origin or any other State Party to the present Charter;
+(a) Any individual enjoying the right of asylum under Article 12 of the present Charter shall not engage in subversive activities against his country of origin or any other State Party to the present Charter;
 
 (b) Their territories shall not be used as bases for subversive or terrorist activities against the people of any other State Party to the present Charter.
 
@@ -218,7 +222,7 @@ The individual shall also have the duty:
 
 8. To contribute to the best of his abilities, at all times and at all levels, to the promotion and achievement of African Unity.
 
-### Part II
+## Part II
 
 Measures of Safeguard
 
@@ -440,7 +444,7 @@ Article 63
 
 3. The present Charter shall come into force three months after the reception by the Secretary-General of the instruments of ratification or adherence of a simple majority of the member states of the Organisation of African Unity.
 
-### Part III
+## Part III
 
 General Provisions
 

@@ -1,6 +1,10 @@
-# MUTUAL ASSISTANCE IN CRIMINAL MATTERS WITHIN THE COMMONWEALTH
+# Mutual Assistance in Criminal Matters Within the Commonwealth (Enactment and Enforcement) Act
 
-ARRANGEMENT OF SECTIONS
+CAP. M24 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 1. Enactment and enforcement of the provisions of the Scheme for Mutual Assistance in Criminal Matters.
 
@@ -72,7 +76,7 @@ SECTION
 
 30. Short title and commencement.
 
-SCHEDULE
+### Schedule
 
 Countries to which this Act applies
 
@@ -80,9 +84,9 @@ MUTUAL ASSISTANCE IN CRIMINAL MATTERS WITHIN THE COMMONWEALTH (ENACTMENT AND ENF
 
 An Act to make legislative provisions to give the force of law to the Scheme for Mutual Assistance in Criminal Matters within the Commonwealth.
 
-[Commencement]                                                 . [1998 No. 13.]
+[Commencement] . [1998 No. 13.]
 
-1. Enactment and enforcement of the provisions of the Scheme on Mutual Assistance in Criminal Matters
+## 1. Enactment and enforcement of the provisions of the Scheme on Mutual Assistance in Criminal Matters
 
 (1) As from the commencement of this Act, the provisions of the Scheme for Mutual Assistance in Criminal Matters within the Commonwealth as are set out in this Act shall have the force of law in Nigeria and shall be given full recognition and effect and be applied by all authorities and persons exercising legislative, executive or judicial powers in Nigeria.
 
@@ -100,7 +104,7 @@ An Act to make legislative provisions to give the force of law to the Scheme for
 
 (6) Every order made under subsection (5) of this section applying this Act to a country shall include a provision inserting in the Schedule to this Act an entry consisting of the name of that country and the year and number of the statutory instrument containing the order and where any such order is varied or revoked, the varying or revoking order shall include a provision deleting the relevant entry in that Schedule, as the case may require.
 
-2. Objectsof the Act
+## 2. Objects of the Act
 
 (1) The purpose of this Act is-
 
@@ -124,7 +128,7 @@ An Act to make legislative provisions to give the force of law to the Scheme for
 
 (e) obtaining evidence;
 
-(f) facilitating the personal appearance of witnesses before an administrative panel, a court, a tribunal or such similar proceedings;
+(f) facilitating the personal appearance of witnesses before an administrative panel, a court, a tribunal or such similar proceedings;
 
 (g) effecting a temporary transfer of a person in custody to enable him appear as a witness;
 
@@ -132,7 +136,7 @@ An Act to make legislative provisions to give the force of law to the Scheme for
 
 (i) tracing, seizing and forfeiting the proceeds of criminal activities.
 
-3. Designating a Central Authority, etc.
+## 3. Designating a Central Authority, etc.
 
 (1) For the purposes of this Act, the President may by an order published in the Federal Gazette designate any person as the Central Authority or competent authority for Nigeria for the purposes of this Act.
 
@@ -142,7 +146,7 @@ An Act to make legislative provisions to give the force of law to the Scheme for
 
 (b) all requests to Nigeria from any other Commonwealth country, concerning any assistance to which section 2 (3) of this Act relates, shall be channelled through the person or authority designated for the purposes of this Act.
 
-4. Actionin the requesting country
+## 4. Action in the requesting country
 
 (1) A request for any assistance specified under section 2 (3) of this Act may be commenced by any law enforcement agency, public prosecution or judicial authority competent to do so under the law of the requesting country.
 
@@ -150,7 +154,7 @@ An Act to make legislative provisions to give the force of law to the Scheme for
 
 (3) The designated Central Authority of the requesting country shall as far as practicable, provide such additional information as the Central Authority of the requested country may seek.
 
-5. Actionin the requested country
+## 5. Action in the requested country
 
 (1) Subject to this section, where Nigeria is the requested country, the Central Authority shall, in an appropriate case, grant the assistance requested as expeditiously as practicable; and for that purpose, the Central Authority of Nigeria shall ensure that all competent authorities in Nigeria comply with the request.
 
@@ -162,9 +166,9 @@ An Act to make legislative provisions to give the force of law to the Scheme for
 
 (c) there are circumstances which are likely to cause a significant delay in complying with the request, then the Central Authority of Nigeria shall promptly so inform the Central Authority of the requesting country, adducing reasons.
 
-6. Refusalof assistance
+## 6. Refusal of assistance
 
-(1) The Central Authority for Nigeria after consultation with the President, may ref- use to comply in part or in whole with a request for assistance under this Act if the criminal matter in respect of which assistance is sought appears to the Central Authority in Nigeria to concern-
+(1) The Central Authority for Nigeria after consultation with the President, may refuse to comply in part or in whole with a request for assistance under this Act if the criminal matter in respect of which assistance is sought appears to the Central Authority in Nigeria to concern-
 
 (a) conduct which does not constitute an offence under any law in force in Nigeria;
 
@@ -180,31 +184,31 @@ An Act to make legislative provisions to give the force of law to the Scheme for
 
 (b) where there are substantial grounds leading the Central Authority to believe that compliance would facilitate the prosecution or punishment of any person on account of his race, religion, nationality or political opinions or would cause prejudice on account of any of the reasons aforesaid, to the person affected by the request.
 
-(3) The Central Authority for Nigeria may after consultation with the President, ref- use to comply in whole or, in part with a request for assistance to the extent that the steps required to be taken in order to comply with the request cannot lawfully be taken under any law in force in Nigeria in respect of criminal matters arising in Nigeria.
+(3) The Central Authority for Nigeria may after consultation with the President, refuse to comply in whole or, in part with a request for assistance to the extent that the steps required to be taken in order to comply with the request cannot lawfully be taken under any law in force in Nigeria in respect of criminal matters arising in Nigeria.
 
 (4) An offence shall not be regarded as an offence of a political character for the purpose of subsection (1) (b) of this section, if it is an offence within the scope of any international convention to which both Nigeria and the requesting or requested country, as the case may be, are parties and which imposes on the parties thereto an obligation either to extradite or prosecute a person accused of the commission of the offence.
 
 (5) The provisions of sections 4, 5 and 6 of this Act shall apply mutatis mutandis to any case in which Nigeria is either the requesting or requested country, as the case may require.
 
-7. Measuresof compulsion
+## 7. Measures of compulsion
 
 (1) All competent authorities in Nigeria shall, in complying with a request for assistance under this Act, use only such measures of compulsion as are permissible in matters arising under the laws of Nigeria in respect of criminal matters.
 
 (2) Where under the laws of Nigeria measures of compulsion cannot be applied to any person in order to secure compliance with a request under this Act but the person concerned is willing to act voluntarily in total or partial compliance with the terms of the request, the competent authority in Nigeria shall make available the necessary facilities.
 
-8. Act not applicable to arrest or extradition
+## 8. Act not applicable to arrest or extradition
 
 Nothing in this Act shall be construed as authorising the extradition or the arrest with a view to extradition of any person in respect of whom a request for assistance has not been received.
 
-9. Confidentiality
+## 9. Confidentiality
 
 The Central Authority and all competent authorities in Nigeria and the requesting or requested countries respectively, as the case may be, shall use their best endeavours to keep confidential any request and its contents and the information and materials supplied in compliance with a request, unless such disclosure occurs in the course of criminal proceedings or where the disclosure is otherwise authorised by the Central Authority for Nigeria or that other country.
 
-10. Limitation on use of information or evidence
+## 10. Limitation on use of information or evidence
 
 A requesting country under this Act shall not use any information or evidence obtained in response to a request for assistance under this Act in connection with any matter other than the criminal matter specified in the request without the prior consent of the requested country.
 
-11. Expenses of compliance
+## 11. Expenses of compliance
 
 (1) Except as provided in the following provisions of this section, a requesting country shall not incur any claim for expenses arising out of compliance by the Central Authority or other competent authorities of the requested country.
 
@@ -212,7 +216,7 @@ A requesting country under this Act shall not use any information or evidence ob
 
 (3) If in the opinion of the requested country the expenses to be incurred in order to comply with the request are of an extraordinary nature, the Central Authority of the requested country shall consult with the Central Authority of the requesting country as to the terms and conditions under which compliance with the request may continue and in the absence of such agreement, the requested country may refuse to comply with the request.
 
-12. Contents of request for assistance
+## 12. Contents of request for assistance
 
 (1) A request for assistance under this Act shall contain all appropriate information as specified in this section, that is to say-
 
@@ -238,17 +242,17 @@ A requesting country under this Act shall not use any information or evidence ob
 
 (v) any date fixed for further stages in the proceedings;
 
-(g) where criminal proceedings have not been instituted, the request shall disclose the offence which the Central Authority of the requesting country has reason- able cause to believe to have been committed, with a summary of the known facts.
+(g) where criminal proceedings have not been instituted, the request shall disclose the offence which the Central Authority of the requesting country has reasonable cause to believe to have been committed, with a summary of the known facts.
 
 (2) A request shall normally be in writing but if having regard to the urgency of the matter it is expedient to make a request orally, such request shall be confirmed in writing forthwith.
 
-13. Identifying and locating persons
+## 13. Identifying and locating persons
 
 (1) Without prejudice to the generality of this Act, a request may seek assistance in identifying or locating persons believed to be within the requested country.
 
 (2) A request under this section shall indicate the purpose for which the information is requested and shall contain such information as is available to the Central Authority of the requesting country as to the whereabouts of the person concerned and such other information as it possesses which would facilitate the identification of the person concerned.
 
-14. Service of documents
+## 14. Service of documents
 
 (1) A request under this Act may seek assistance in the service of documents relevant to a criminal matter arising in the requesting country.
 
@@ -262,7 +266,7 @@ A requesting country under this Act shall not use any information or evidence ob
 
 (4) The requested country shall transmit to the Central Authority of the requesting country a certificate as to the service of documents or, if the documents have not been served, as to the reasons which have prevented service.
 
-15. Examination of witness
+## 15. Examination of witness
 
 (1) A request under this Act may seek assistance in the examination of witnesses in the requested country.
 
@@ -282,7 +286,7 @@ A requesting country under this Act shall not use any information or evidence ob
 
 (3) A request under this section may ask that, so far as the law of the requested country permits, the accused person or his legal representative may attend the examination of the witness and may ask questions of the witness.
 
-16. Production of judicial or official records
+## 16. Production of judicial or official records
 
 (1) A request under this Act may seek the production of judicial or official record relevant to a criminal matter arising in the requesting country.
 
@@ -290,7 +294,7 @@ A requesting country under this Act shall not use any information or evidence ob
 
 (3) The requested country shall provide copies of judicial or official records not publicly available, to the same extent and under the same circumstances as apply to the provision of such records to its own law enforcement agencies or prosecution or judicial authorities.
 
-17. Personal appearance of witnesses in the requesting country
+## 17. Personal appearance of witnesses in the requesting country
 
 (l) A request under this Act may seek assistance in facilitating the personal appearance of witnesses before a court exercising jurisdiction in the requesting country.
 
@@ -300,7 +304,7 @@ A requesting country under this Act shall not use any information or evidence ob
 
 (b) the reasons for which the personal appearance of the witness is required; and
 
-(c) details of the travelling, subsistence and other expenses payable by the requesting country in respect of the personal appearance of the witness.
+(c) details of the travelling, subsistence and other expenses payable by the requesting country in respect of the personal appearance of the witness.
 
 (3) The competent authorities of the requested country shall invite persons whose appearance as witness in the requesting country is desired; and-
 
@@ -308,9 +312,9 @@ A requesting country under this Act shall not use any information or evidence ob
 
 (b) inform the Central Authority of the requesting country of the answer of the witnesses;
 
-(c) if they are willing to appear, make appropriate arrangements to facilitate the personal appearance of the witnesses.
+(c) if they are willing to appear, make appropriate arrangements to facilitate the personal appearance of the witnesses.
 
-18. Personal appearance of persons in custody
+## 18. Personal appearance of persons in custody
 
 (1) A request under this Act may seek the temporary transfer of persons in custody in the requested country to appear as witnesses before a country exercising jurisdiction in the requesting country.
 
@@ -336,17 +340,17 @@ A requesting country under this Act shall not use any information or evidence ob
 
 (8) The period during which the person transferred is in custody in the requesting country shall for all purposes be deemed to be service in the requested country of an equivalent period in custody in that country.
 
-(9) Nothing in this section shall preclude the release in the requesting country with- out return to the requested country of any person transferred under this section if both the requested and the requesting countries agree to such release.
+(9) Nothing in this section shall preclude the release in the requesting country without return to the requested country of any person transferred under this section if both the requested and the requesting countries agree to such release.
 
-19. Other assistance
+## 19. Other assistance
 
 After consultation between the requesting and the requested countries, either party may seek and receive other areas of assistance in criminal matters not specified in this Act on such terms and conditions as may be agreed between the two countries.
 
-### PART II
+## PART II
 
 Provisions as to the proceeds of criminal activities
 
-20. Tracing the proceeds of criminal activities: search and seizure
+### 20. Tracing the proceeds of criminal activities: search and seizure
 
 (1) A request for assistance under this Part of this Act may seek assistance in-
 
@@ -362,7 +366,7 @@ Provisions as to the proceeds of criminal activities
 
 (5) The law of the requested country shall apply to determine the disposal of any proceeds of criminal activities forfeited as a result of a request under this section.
 
-21. Other assistance in obtaining evidence
+### 21. Other assistance in obtaining evidence
 
 (l) A request under this Part of this Act may seek other assistance in obtaining evidence.
 
@@ -374,7 +378,7 @@ Provisions as to the proceeds of criminal activities
 
 (c) the site to be viewed or photographed.
 
-22. Confirmation and enforcement of orders for forfeiture of the proceeds of criminal activity
+### 22. Confirmation and enforcement of orders for forfeiture of the proceeds of criminal activity
 
 (1) A request under this Part of this Act may seek assistance in invoking procedures in the requested country leading to the recognition or review and confirmation and the enforcement of an order for the forfeiture of the proceeds of criminal activities made by a court or other authority in the requesting country.
 
@@ -382,7 +386,7 @@ Provisions as to the proceeds of criminal activities
 
 (3) The law of the requested country shall apply to determine the circumstances and manner in which an order may be recognised, confirmed or enforced.
 
-23. Meaning of proceeds of criminal activities
+### 23. Meaning of proceeds of criminal activities
 
 In this part of this Act, the expression "proceeds of criminal activities" means any property derived or realised, directly or indirectly, by a person convicted of an offence in the requesting country or against whom criminal proceedings have been instituted in that country as a result-
 
@@ -390,11 +394,11 @@ In this part of this Act, the expression "proceeds of criminal activities" means
 
 (b) where the commission of the offence is shown to be part of a course of conduct by the person convicted or charged alone or in association with other persons, having as its purpose the carrying out or furtherance of criminal activities, of any part of that course of conduct.
 
-### PART III
+## PART III
 
 Miscellaneous provisions
 
-24. Privilege
+### 24. Privilege
 
 (1) No person shall be compelled in response to a request under this Act to give any evidence in the requested country, which he would not be compelled to give-
 
@@ -404,7 +408,7 @@ Miscellaneous provisions
 
 (2) For the purposes of this section, any reference to giving evidence includes a reference to answering any question and to producing any document.
 
-25. Indemnity of persons appearing
+### 25. Indemnity of persons appearing
 
 (1) Subject to the provisions of section 20 of this Act, any witness appearing in the requested country in response to a request under section 18 of this Act or persons transferred to that country in response to a request under section 18 of this Act shall be immune in the requesting country from prosecution, detention or any other restriction of personal liberty in respect of criminal acts, omissions or convictions before the time of the departure of the witness from the requested country.
 
@@ -414,23 +418,23 @@ Miscellaneous provisions
 
 (b) in the case of a person in custody transferred in response to a request under section 19 of this Act and remaining in custody, when he has been returned to the requested country.
 
-26. Transmission and return of material
+### 26. Transmission and return of material
 
 (1) Where compliance with a request under this Act involves the transmission to the requesting country of any document, record or property, the requested country-
 
 (a) may postpone the transmission of such material if it is required in connection with proceedings in that country, and in such a case shall provide certified copies of a document or record pending transmission of the original; or
 
-(b) may require the requesting country to agree to such terms and conditions as may protect third party interests in the material to be transmitted and may ref- use to effect such transmission pending such agreement.
+(b) may require the requesting country to agree to such terms and conditions as may protect third party interests in the material to be transmitted and may refuse to effect such transmission pending such agreement.
 
 (2) Where any document, record or property is transmitted to the requesting country in compliance with a request under this Act, it shall be returned to the requested country when it is no longer required in connection with the criminal matter specified in the request unless that country has indicated that its return is not desired.
 
-27. Authentication
+### 27. Authentication
 
 (1) The requested country shall authenticate all material that is to be transmitted by that country.
 
 (2) Authentication shall be by a stamp or seal of a Minister, Ministry, government department or Central Authority of the requested country.
 
-28. Notification of designation
+### 28. Notification of designation
 
 Designation of-
 
@@ -438,7 +442,7 @@ Designation of-
 
 (b) the Central Authority in Nigeria for the purposes of section 3 of this Act, shall be notified to the Commonwealth Secretary-General in London, United Kingdom.
 
-29. Interpretation
+### 29. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -452,13 +456,13 @@ In this Act, unless the context otherwise requires-
 
 "Requesting country" means a country making a request for assistance under this Act.
 
-30. Shorttitle and commencement
+### 30. Short title and commencement
 
 (1) This Act may be cited as the Mutual Assistance in Criminal Matters within the Commonwealth (Enactment and Enforcement) Act.
 
 (2) This Act shall come into force on such date as the President may by order published in the Federal Gazette, direct.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

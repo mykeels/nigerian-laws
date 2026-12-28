@@ -1,4 +1,10 @@
-# Deep Offshore and Inland Basin Production Sharing Contracts (Amendment) Act, 1999
+# Deep Offshore and Inland Basin Production Sharing Contracts Act
+
+CAP. D3 L.F.N. 2004
+
+> **Incomplete.** Only part of this law is here.
+>
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 1. The Deep Offshore and Inland Basin Production Sharing Contracts Decree 1999, (in this Decree referred to as "the principal Decree") is hereby amended as set out in this Decree.
 

@@ -1,6 +1,10 @@
-# 
+# Chartered Institute of Taxation of Nigeria Act
 
-ARRANGEMENTOF SECTIONS
+CAP. C10 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 ### PART I - Establishment, etc., of the Chartered Institute of Taxation of Nigeria
 
@@ -14,19 +18,19 @@ ARRANGEMENTOF SECTIONS
 
 5. Power of the Council.
 
-### PART II: Financial provisions
+### PART II : Financial provisions
 
 6. Fund of the Institute.
 
 7. Accounts, etc.
 
-### PART III: The Registrar and the register
+### PART III : The Registrar and the register
 
 8. Appointment of Registrar, etc., and preparation of the register.
 
 9. Publication of register and list of corrections.
 
-### PART IV:  Registration
+### PART IV : Registration
 
 10. Registration of members.
 
@@ -34,13 +38,13 @@ ARRANGEMENTOF SECTIONS
 
 12 . Supervision of instruction and examinations leading to approved qualifications.
 
-### PART V: Professional discipline
+### PART V : Professional discipline
 
 13. Establishment of Disciplinary Tribunal and Investigating Panel.
 
 14. Penalties for unprofessional conduct.
 
-### PART VI: Miscellaneous
+### PART VI : Miscellaneous
 
 15. Application of this Act to unregistered persons.
 
@@ -60,7 +64,7 @@ ARRANGEMENTOF SECTIONS
 
 23. Short title.
 
-SCHEDULES
+### Schedules
 
 FIRST SCHEDULE: Supplementary provisions relating to the Council
 
@@ -72,11 +76,11 @@ CITATION
 
 An Act to establish the Chartered Institute of Taxation of Nigeria, to regulate members of the profession and provide for matters connected therewith.
 
-COMMENCEMENT                                     [30th November, 1992]
+COMMENCEMENT [30th November, 1992]
 
-### PART I: Establishment, etc., of the Chartered Institute of Taxation of Nigeria
+## PART I : Establishment, etc., of the Chartered Institute of Taxation of Nigeria
 
-1. Establishment of Chartered Institute of Taxation of Nigeria
+### 1. Establishment of Chartered Institute of Taxation of Nigeria
 
 (1) There is hereby established a body to be known as the Chartered Institute of Taxation of Nigeria (in this Act referred to as "the Institute") which shall be a body corporate under that name and be charged with the general duty of-
 
@@ -92,7 +96,7 @@ COMMENCEMENT                                  
 
 (2) The Institute shall have perpetual succession and a common seal which shall be kept in such custody as the Council may, from time to time, authorise.
 
-2. Membership of the Institute
+### 2. Membership of the Institute
 
 (1) Subject to the provisions of this Act, persons admitted to membership of the Institute shall be registered as members in the category of-
 
@@ -110,7 +114,7 @@ COMMENCEMENT                                  
 
 (c) as graduate members, if they satisfy the Council that they have passed the Institute's examinations and are otherwise fit and proper persons to be enrolled.
 
-3. Election of President and Vice-President
+### 3. Election of President and Vice-President
 
 (1) The President and the Vice-President shall be elected by the members of the Council.
 
@@ -120,7 +124,7 @@ COMMENCEMENT                                  
 
 (4) If the President or the Vice-President ceases to be a member of the Institute, he shall cease to hold any of the offices designated under this section.
 
-4. Council of the Institute
+### 4. Council of the Institute
 
 (1) There shall be, as the governing body of the Institute, a Council which shall be charged with the administration and general management of the Institute.
 
@@ -148,13 +152,13 @@ COMMENCEMENT                                  
 
 (3) The provisions of the First Schedule to this Act shall have effect with respect to the qualifications and tenure of office of members of the Council and other matters therein mentioned.
 
-5. Power of the Council
+### 5. Power of the Council
 
 The Council shall have power to do anything which in its opinion is calculated to facilitate the carrying on of the activities of the Institute.
 
-### PART II: Financial provisions
+## PART II : Financial provisions
 
-6. Fund of the Institute
+### 6. Fund of the Institute
 
 (1) There shall be established and maintained for the purpose of this Act a fund.
 
@@ -176,13 +180,13 @@ The Council shall have power to do anything which in its opinion is calculated t
 
 (5) The Council may, from time to time, borrow money for the purposes of the Institute and any interest payable on moneys so borrowed shall be paid out of the fund.
 
-7. Accounts, etc.
+### 7. Accounts, etc.
 
 The Council shall keep proper accounts on behalf of the Institute in respect of each financial year and proper records in relation to those accounts and the Council shall cause the accounts to be audited by a firm of chartered accountants and when audited, the accounts shall be submitted to the members of the Institute for approval by them at the next annual general meeting.
 
-### PART III: The Registrar and the register
+## PART III : The Registrar and the register
 
-8. Appointment of Registrar, etc., and preparation of the register
+### 8. Appointment of Registrar, etc., and preparation of the register
 
 (1) The Council shall appoint a fit and proper person to be the Registrar for the purposes of this Act, and such other persons as the Council may, from time to time, think necessary to assist the Registrar in the performance of his function under this Act.
 
@@ -224,9 +228,9 @@ The Council shall keep proper accounts on behalf of the Institute in respect of 
 
 (b) upon the expiration of that period, sends in the like manner to the person in question a second similar letter, and receives no reply to that letter within three months from the date of posting it, the Registrar may remove the particulars relating to the person in question from the register:
 
-Providedthat the Council may direct the Registrar to restore to the appropriate part of the register any particulars removed there from under this subsection.
+Provided that the Council may direct the Registrar to restore to the appropriate part of the register any particulars removed there from under this subsection.
 
-9. Publication of register and list of corrections
+### 9. Publication of register and list of corrections
 
 (1) It shall be the duty of the Registrar-
 
@@ -242,9 +246,9 @@ Providedthat the Council may direct the Registrar to restore to the appropriate 
 
 (3) Where in accordance with subsection (2) of this section, a person is, in any proceeding shown to have been or not to have been registered or enrolled at a particular date, he shall, unless the contrary is proved, be taken for the purposes of those proceedings as having at all material times thereafter continued to be, or not to be so enrolled or registered.
 
-### PART IV: Registration
+## PART IV : Registration
 
-10. Registration of members.
+### 10. Registration of members.
 
 (1) Subject to section 11 of this Act and to rules made under section 8 of this Act, a person shall be entitled to be registered as a member of the Institute if-
 
@@ -274,7 +278,7 @@ Providedthat the Council may direct the Registrar to restore to the appropriate 
 
 (5) The Council shall, from time to time, publish in the Gazette particulars of qualifications for the time being accepted as aforesaid.
 
-11. Approval of recognized qualifications, etc.
+### 11. Approval of recognized qualifications, etc.
 
 (1) The Council may approve any institution for the purposes of this Act and may for those purposes approve-
 
@@ -318,9 +322,9 @@ Providedthat the Council may direct the Registrar to restore to the appropriate 
 
 (3) On receiving a report made in pursuance of this section, the Council may, if it thinks fit, and shall, if so required by the institutions, send a copy of the report to the person appearing to the Council to be in charge of the institution or responsible for the examinations to which the report relates, requesting that person to make observations on the report to the Council within such period as may be specified in the request, not being less than one month beginning with the date of the request.
 
-### PART V: Professional discipline
+## PART V : Professional discipline
 
-13. Establishment of Disciplinary Tribunal and Investigating Panel
+### 13. Establishment of Disciplinary Tribunal and Investigating Panel
 
 (1) There shall be a Tribunal to be known as the Chartered Institute of Taxation of Nigeria Disciplinary Tribunal (in this Act referred to as "the Tribunal") which shall be charged with the duty of considering and determining any case referred to it by the Investigation Panel established by the following provisions of this section and any other case of which the Tribunal has cognisance under the following provisions of this Act.
 
@@ -338,7 +342,7 @@ Providedthat the Council may direct the Registrar to restore to the appropriate 
 
 (6) The Council may make rules not inconsistent with this Act as to acts which constitute professional misconduct.
 
-14. Penalties for unprofessional conduct
+### 14. Penalties for unprofessional conduct
 
 (1) Where-
 
@@ -370,13 +374,13 @@ Providedthat the Council may direct the Registrar to restore to the appropriate 
 
 (7) A person whose name is struck off the register in pursuance of a direction of the Tribunal under this section, shall not be entitled to be enrolled or registered again except in pursuance of a direction in that behalf; and a direction under this section for the striking off of a person's name from the register, may prohibit an application under this subsection by that person until the expiration of such period from the date of the direction (and where he has duly made such an application, from the date of his last application) as may be specified in the direction.
 
-### PART VI: Miscellaneous
+## PART VI : Miscellaneous
 
-15. Application of this Act to unregistered persons
+### 15. Application of this Act to unregistered persons
 
 Any person who is not a member of the Nigerian Institute of Taxation (in this Act referred to as "the former Institute") who, but for this Act, would have been qualified to apply for and obtain membership of the former Institute may, within the period of three months beginning from the commencement of this Act, apply for membership of the Institute in such manner as may be prescribed by rules made by the Council; and if approved, he shall be enrolled or, as the case may be, registered, according to his qualification.
 
-16. When a person is deemed to practice as a member
+### 16. When a person is deemed to practice as a member
 
 (1) Subject to subsection (2) of this section, a person shall be deemed to practice as a member of the Institute if, in consideration of remuneration received or to be received and whether by himself or in partnership with any other person-
 
@@ -388,7 +392,7 @@ Any person who is not a member of the Nigerian Institute of Taxation (in this Ac
 
 (2) Nothing in this section shall be construed so as to apply to persons who, while in the employment of any Government, are required under the terms or in the course of such employment, to perform the duties or any of the duties of a tax administrator or practitioner.
 
-17. Rules as to practice, etc.
+### 17. Rules as to practice, etc.
 
 (1) The Council may make rules-
 
@@ -406,7 +410,7 @@ Any person who is not a member of the Nigerian Institute of Taxation (in this Ac
 
 (3) Rules when made under this section shall, if the chairman of the Council so directs, be published in the Gazette.
 
-18. Provision of library facilities, etc.
+### 18. Provision of library facilities, etc.
 
 The Institute shall-
 
@@ -414,7 +418,7 @@ The Institute shall-
 
 (b) encourage research into taxation procedure and allied taxation, subject to the extent that the Council may, from time to time, consider necessary.
 
-19. Offences
+### 19. Offences
 
 (1) If any person, for the purpose of procuring the registration of any name, qualification or other matter-
 
@@ -440,13 +444,13 @@ The Institute shall-
 
 (6) In this section, "the relevant date" means the third anniversary of the coming into force of this Act or such earlier date as may be prescribed for the purposes of this section by order of the Minister published in the Gazette.
 
-20. Regulations and rules
+### 20. Regulations and rules
 
 (1) Any regulation made under this Act, shall be published in the Gazette as soon as may be after they are made and a copy of any such regulation shall be sent to the Minister not later than 7 days before they are so published.
 
 (2) Rules made for the purposes of this Act shall be subject to confirmation by the Institute at its next general meeting or at any special meeting of the Institute convened for that purpose, and if then annulled, shall cease to have effect on the day after the date of annulment, but without prejudice to anything done in pursuance or intended pursuance of any such rules.
 
-21. Dissolution of the Nigerian Institute of Taxation and transfer of certain property, etc.
+### 21. Dissolution of the Nigerian Institute of Taxation and transfer of certain property, etc.
 
 (1) The body known as the Nigerian Institute of Taxation (in this Act referred to as "the former Institute") is hereby dissolved.
 
@@ -454,7 +458,7 @@ The Institute shall-
 
 (3) The provisions of the Third Schedule to this Act shall have effect with respect to matters arising from the transfer by this section to the Institute of the property of the former Institute and with respect to the other matters mentioned in that Schedule.
 
-22. Interpretation
+### 22. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -462,19 +466,19 @@ In this Act, unless the context otherwise requires-
 
 "Fees" includes annual subscription;
 
-"FormerInstitute" means the Nigerian Institute of Taxation dissolved by section 2 (1) of this Act;
+"Former Institute" means the Nigerian Institute of Taxation dissolved by section 2 (1) of this Act;
 
 "Institute"means the Chartered Institute of Taxation of Nigeria established under section 1 of this Act;
 
-"Memberof the Institute" means a registered fellow member, associate member, graduate member, or student member of the Institute and membership of the Institute shall be construed accordingly;
+"Member of the Institute" means a registered fellow member, associate member, graduate member, or student member of the Institute and membership of the Institute shall be construed accordingly;
 
-"Memberof the Institute" means a registered fellow member, associate member, graduate member, or student member of the Institute and membership of the Institute shall be construed accordingly;
+"Member of the Institute" means a registered fellow member, associate member, graduate member, or student member of the Institute and membership of the Institute shall be construed accordingly;
 
 "Minister"means the Minister charged with the responsibility for matters relating to taxation;
 
 "Panel"means the Chartered Institute of Taxation of Nigeria Investigating Panel established under section 13 of this Act;
 
-"Presidentand Vice-President" means respectively the office-holders under those names in the Institute;
+"President and Vice-President" means respectively the office-holders under those names in the Institute;
 
 "Profession"means the profession of taxation;
 
@@ -488,15 +492,15 @@ In this Act, unless the context otherwise requires-
 
 "Tribunal"means the Chartered Institute of Taxation Disciplinary Tribunal established under section 13 of this Act.
 
-23. Short title
+### 23. Short title
 
 This Act may be cited as the Chartered Institute of Taxation of Nigeria Act.
 
-SCHEDULES
+## Schedules
 
-FIRST SCHEDULE [Section 4 (3).]:  Supplementaryprovisions relating to the Council
+FIRST SCHEDULE [Section 4 (3).]: Supplementary provisions relating to the Council
 
-Qualificationsand tenure of office of members of the Council
+Qualifications and tenure of office of members of the Council
 
 1. (1) Subject to the provisions of this paragraph, a member of the Council shall hold office for a period of three years beginning with the date of his appointment or election.
 
@@ -516,7 +520,7 @@ Qualificationsand tenure of office of members of the Council
 
 (b) such member was elected, the Council may, if the time between the unexpired portion of the term of office and the next general meeting of the Institute appears to warrant the filling of the vacancy, co-opt a fit person for such time as aforesaid.
 
-Proceedingsof the Council
+Proceedings of the Council
 
 2. (1) Subject to the provisions of this Act, the Council may in the name of the Institute make standing orders regulating its proceedings or proceedings of its committee or of any committee thereof.
 
@@ -568,9 +572,9 @@ Miscellaneous
 
 11. A person shall not by reason only of his membership of the Institute or the Council be treated as holding an office in the public service of the Federation.
 
-SECOND SCHEDULE
+## Second Schedule
 
-Supplementaryprovisions relating to the Disciplinary Tribunal and Investigative Panel of the Tribunal
+Supplementary provisions relating to the Disciplinary Tribunal and Investigative Panel of the Tribunal
 
 [Section 13.]
 
@@ -646,7 +650,7 @@ Transfer of property
 
 (3) Any legal proceedings or application to any authority pending on the day this Act comes into force by or against the former Institute and relating to property transferred to the Institute by this Act, may be continued on or after that day by or against the Institute.
 
-Registrationof transfer
+Registration of transfer
 
 3. If the law in force at the place where any property transferred by this Act is situate provides for the registration of transfer of property of the kind in question (whether by reference to any instrument of transfer or otherwise), the law shall so far as it provides for alteration of a register (but not for avoidance of transfer, the payment of fees or any other matter) apply, with the necessary modifications, to the transfer of the property aforesaid and it shall be the duty of the Council to furnish the necessary particulars of the transfer to the proper officer of the registration authority and of that officer to register the transfer accordingly.
 
@@ -668,15 +672,15 @@ Transfer of functions, etc.
 
 (6) All regulations, rules and similar instruments made for the purposes of the former Institute and in force immediately before the coming into force of this Act shall, except in so far as they are subsequently revoked or amended by any authority having power in that behalf, have effect with any necessary modifications, as if duly made for the corresponding purposes of the Institute.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
-List of Subsidiary Legislation
+### List of Subsidiary Legislation
 
 1. Chartered Institute of Taxation of Nigeria (Disciplinary Tribunal) Rules.
 
-CHARTEREDINSTITUTE OF TAXATION OF NIGERIA (DISCIPLINARY TRIBUNAL) RULES UNDER SCHEDULE 2; PARAGRAPH 2 (I) [S.1. 17 of 1999.]
+CHARTERED INSTITUTE OF TAXATION OF NIGERIA (DISCIPLINARY TRIBUNAL) RULES UNDER SCHEDULE 2; PARAGRAPH 2 (I) [S.1. 17 of 1999.]
 
-COMMENCEMENT                                                  [19th October,1999]
+COMMENCEMENT [19th October,1999]
 
 RULES
 
@@ -720,17 +724,17 @@ RULES
 
 20. Citation.
 
-SCHEDULE
+### Schedule
 
 Notice of hearing by the Tribunal
 
 _________________________
 
-CHARTEREDINSTITUTE OF TAXATION OF NIGERIA (DISCIPLINARY TRIBUNAL) RULES
+### CHARTERED INSTITUTE OF TAXATION OF NIGERIA (DISCIPLINARY TRIBUNAL) RULES
 
 (under Schedule 2; paragraph 2 (i) [S.1. 17 of 1999.]
 
-COMMENCEMENT                                                       [19th October, 1999]
+COMMENCEMENT [19th October, 1999]
 
 1. Reference to the Tribunal
 
@@ -856,7 +860,7 @@ In these Rules, unless the context otherwise requires-
 
 These Rules may be cited as the Chartered Institute of Taxation of Nigeria (Disciplinary Tribunal) Rules.
 
-SCHEDULE
+#### Schedule
 
 [Rule 5]
 
@@ -872,7 +876,7 @@ In the matter of the Chartered Institute of Taxation of Nigeria Decree 1992
 
 TAKE NOTICE, that the report and charges prepared by the Chartered Institute of Taxation of Nigeria
 
-InvestigatingPanel in the above matter are fixed for hearing by the Chartered Institute of Taxation of Nigeria Disciplinary Tribunal at………………………………………………………........................
+Investigating Panel in the above matter are fixed for hearing by the Chartered Institute of Taxation of Nigeria Disciplinary Tribunal at………………………………………………………........................
 
 .........................................day of................................................... of 20 …………………………………..
 

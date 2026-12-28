@@ -1,6 +1,10 @@
-# 
+# National Teachers’ Institute Act
 
-ARRANGEMENT OFSECTIONS
+CAP. N79 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 1. Establishment of the National Teachers' Institute and the Council.
 
@@ -38,25 +42,25 @@ ARRANGEMENT OFSECTIONS
 
 18. Short title.
 
-SCHEDULE
+### Schedule
 
-Supplementary provisions relating to theCouncil, etc.
+Supplementary provisions relating to the Council, etc.
 
 NATIONAL TEACHERS' INSTITUTE ACT
 
-An Act to establish the National Teachers' Institute to be managed by a National  Teachers' Institute Council and to be responsible for the organisation and provision of programmes for the training, development, upgrading and certification  of teachers and to provide for other matters related thereto.
+An Act to establish the National Teachers' Institute to be managed by a National Teachers' Institute Council and to be responsible for the organisation and provision of programmes for the training, development, upgrading and certification of teachers and to provide for other matters related thereto.
 
 [1978 No.7.]
 
-[10th April, 1978]                [Commencement.]
+[10th April, 1978] [Commencement.]
 
-1. Establishment of the National Teachers' Institute and the Council
+## 1. Establishment of the National Teachers' Institute and the Council
 
 (1) There is hereby established an institute to be known as the National Teachers' Institute (in this Act referred to as "the Institute").
 
 (2) There shall be established for the management of the affairs of the Institute a council to be known as the National Teachers' Institute Council (in this Act referred to as "the Council") which shall be a body corporate with perpetual succession and a common seal.
 
-2. Composition of the Council
+## 2. Composition of the Council
 
 (1) The Council shall consist of a chairman and the following other members, that is-
 
@@ -78,11 +82,11 @@ An Act to establish the National Teachers' Institute to be managed by a National
 
 (2) The chairman and members of the Council shall be appointed by the President on the recommendation of the Minister.
 
-(3) The members specified in paragraphs (a) to (d) ofsubsection (I) of this section are hereafter referred to as "ex-officio members".
+(3) The members specified in paragraphs (a) to (d) of subsection (I) of this section are hereafter referred to as "ex-officio members".
 
 (4) The provisions of the Schedule to this Act shall have effect with respect to the constitution of the Council and the other matters therein mentioned.
 
-3. General duties of the Council
+## 3. General duties of the Council
 
 It shall be the duty of the Council to-
 
@@ -102,7 +106,7 @@ It shall be the duty of the Council to-
 
 (h) perform such other functions as are necessary or expedient for the full discharge of any of the functions of the Institute under this Act.
 
-4. Director of the Institute
+## 4. Director of the Institute
 
 (1) There shall be a Director of the Institute (in this Act referred to as "the Director") who shall be appointed by the President on the recommendation of the Minister.
 
@@ -118,9 +122,9 @@ It shall be the duty of the Council to-
 
 (4) The remuneration and tenure of office and conditions of service of the registrar and other employees of the Council shall be determined by the Council in consultation with the Federal Civil Service Commission.
 
-6. Application of the Pensions Act, etc.
+## 6. Application of the Pensions Act, etc.
 
-(1) The Federal Civil Service Commission may by order published in the Federal Gazette declarethe office of the Director or of any person employed by the Council to be a pensionable office for the purposes of the Pensions Act.
+(1) The Federal Civil Service Commission may by order published in the Federal Gazette declare the office of the Director or of any person employed by the Council to be a pensionable office for the purposes of the Pensions Act.
 
 (2) Subject to the provisions of subsections (3) and (4) of this section, the Pensions Act shall, in its application by virtue of subsection (l) of this section to any office, have effect as if the office were in the public service of the Federation within the meaning of the Constitution of the Federal Republic of Nigeria 1999.
 
@@ -132,7 +136,7 @@ It shall be the duty of the Council to-
 
 (4) Nothing in the foregoing provisions of this section shall prevent the appointment of a person to any office on terms which preclude the grant of a pension or gratuity in respect of service in that office.
 
-7. Duties of the Council in relation to the Institute
+## 7. Duties of the Council in relation to the Institute
 
 (1) Subject to the provisions of this Act, the Council shall be the governing body of the Institute and shall have the general management of the affairs of the Institute, and in particular, the general control of the Institute and power to do anything which in its opinion is calculated to facilitate the carrying out of the objects of the Institute and to promote its best interests.
 
@@ -152,13 +156,13 @@ It shall be the duty of the Council to-
 
 (g) encourage and make provision for research in the Institute.
 
-8. Power to accept gifts
+## 8. Power to accept gifts
 
 (1) The Council may accept gifts of land, money or other property upon such trusts and conditions, if any, as may be specified by the person making the gift.
 
 (2) The Council shall not accept any gift if the conditions attached by the person making the gift are inconsistent with the functions of the Council under this Act.
 
-9. Offices and premises
+## 9. Offices and premises
 
 (1) For the purpose of providing offices and premises necessary for the performance of its functions, the Council may-
 
@@ -168,7 +172,7 @@ It shall be the duty of the Council to-
 
 (2) The Council may, with the approval of the Minister, sell or lease any land, offices or premises held by it and no longer required for the performance of its functions.
 
-10. Financial provisions
+## 10. Financial provisions
 
 (1) The Council shall submit to the Minister not later than three months before the end of the financial year an estimate of its revenue and expenditure for the next succeeding financial year.
 
@@ -178,21 +182,21 @@ It shall be the duty of the Council to-
 
 (a) such sums as may, from time to time, be granted to the Council by the Federal Government;
 
-(b) all moneys raised for the purposes of the Council by way of gifts,       grants-in- aid, testamentary dispositions and sales of publications; and
+(b) all moneys raised for the purposes of the Council by way of gifts, grants-in- aid, testamentary dispositions and sales of publications; and
 
 (c) all subscriptions, fees and charges for services rendered by the Council and all other sums that may accrue to the Council from any source.
 
-11. Accounts and audit
+## 11. Accounts and audit
 
 The Council shall keep proper accounts of its receipts, payments, assets and liabilities and shall in respect of each year cause the accounts to be audited by auditors approved, as respects that year, by the Minister of Finance appointed from the list of auditors and in accordance with the guidelines supplied by the Auditor-General for the Federation.
 
-12. Annual report
+## 12. Annual report
 
 (1) The Council shall prepare and submit to the Minister not later than 30 June in each year a report in such form as the Minister may direct on the activities of the Council during the immediately preceding year, and shall include in the report a copy of the audited accounts of the Council for that year and of the auditor's report on the accounts.
 
 (2) The Minister shall cause a copy of the report made to him under this section to be laid before the President so soon after the receipt thereof as may be convenient.
 
-13. Establishment of certain bodies within the Institute
+## 13. Establishment of certain bodies within the Institute
 
 (1) There shall be established as an integral part of the Institute, the following bodies, that is-
 
@@ -234,7 +238,7 @@ The Council shall keep proper accounts of its receipts, payments, assets and lia
 
 (d) performing other duties as the Council may, from time to time, direct.
 
-(5) TheFacilities Department shall be charged with the responsibility for
+(5) The Facilities Department shall be charged with the responsibility for
 
 (a) the procurement, development and distribution of all educational materials to institutions controlled or associated with the Institute;
 
@@ -254,7 +258,7 @@ The Council shall keep proper accounts of its receipts, payments, assets and lia
 
 (d) providing liaison services between the Institute, local government administrative organs and other bodies.
 
-14. Discipline of students
+## 14. Discipline of students
 
 (1) The Council may make rules providing for a proper person to conduct enquiries into alleged breaches of discipline (including lack of diligence) by students; and such rules may make different provisions for different circumstances.
 
@@ -272,11 +276,11 @@ The Council shall keep proper accounts of its receipts, payments, assets and lia
 
 (5) The decision of the Council shall have effect from the date of making of the decision unless reversed by the Minister on an appeal.
 
-15. Power of Minister to give directions to the Council
+## 15. Power of Minister to give directions to the Council
 
 Subject to the provisions of this Act, the Minister may give to the Council directions of a general character or relating generally to matters of policy with regard to the exercise by the Council of its functions under this Act and it shall be the duty of the Council to comply with such directions.
 
-16. Regulations
+## 16. Regulations
 
 (1) The Minister may make regulations generally for the purposes of this Act.
 
@@ -286,7 +290,7 @@ Subject to the provisions of this Act, the Minister may give to the Council dire
 
 (b) prescribe any other thing falling to be prescribed.
 
-17. Interpretation
+## 17. Interpretation
 
 "chairman" means the chairman of the Council;
 
@@ -300,13 +304,15 @@ Subject to the provisions of this Act, the Minister may give to the Council dire
 
 "Minister" means the Minister responsible for matters relating to education.
 
-18. Short title
+## 18. Short title
 
 This Act may be cited as the National Teachers' Institute Act.
 
-SCHEDULE [Section 2 (4).]
+## Schedule
 
-Supplementary provisions relating tothe Council, etc.
+[Section 2 (4).]
+
+Supplementary provisions relating to the Council, etc.
 
 Terms of service
 
@@ -320,7 +326,7 @@ Terms of service
 
 2. There may be paid to the members of the Council or any committee, not being members who are public officers, such remuneration and allowances (if any) as may, from time to time, be determined by the President.
 
-3. Where a vacancy occurs in respect of the membership specified in section 2 (I) (g) ofthis Act, it shall be filled by the appointment of a successor to hold office for the remainder of the term of office of his predecessor in office, so however that the successor shall represent the same interest as his predecessor and shall be appointed by the President on the recommendation of the Minister.
+3. Where a vacancy occurs in respect of the membership specified in section 2 (I) (g) of this Act, it shall be filled by the appointment of a successor to hold office for the remainder of the term of office of his predecessor in office, so however that the successor shall represent the same interest as his predecessor and shall be appointed by the President on the recommendation of the Minister.
 
 4. The Council may act notwithstanding any vacancy in its membership or any defect in the appointment of a member or the absence of a member.
 
@@ -378,7 +384,7 @@ Miscellaneous
 
 (3) Any document purporting to be duly executed under the seal of the Council shall be received in evidence and shall, unless the contrary is proved, be presumed to be so executed.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 NO SUBSIDIARY LEGISLATION
 

@@ -1,66 +1,54 @@
-# 
+# Quarantine Act
 
-ARRANGEMENTOF SECTIONS
+CAP. Q2 L.F.N. 2004
 
-1.
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-Short title.
+## Arrangement of Sections
 
-2.
+1. Short title.
 
-Interpretation.
+2. Interpretation.
 
-3.
+3. Power to declare any place an infected local area.
 
-Power to declare any place an infected local area.
+4. Regulations.
 
-4.
+5. Penalties.
 
-Regulations.
+6. Provision of sanitary stations.
 
-5.
+7. Jurisdiction of magistrates.
 
-Penalties.
-
-6.
-
-Provision of sanitary stations.
-
-7.
-
-Jurisdiction of magistrates.
-
-8.
-
-State quarantine and powers.
+8. State quarantine and powers.
 
 _______________________________
 
 QUARANTINE ACT
 
-AnAct to provide for and regulate the imposition of quarantine and to make other provisions for preventing the introduction into and spread in Nigeria, and the transmission from Nigeria, of dangerous infectious diseases.
+An Act to provide for and regulate the imposition of quarantine and to make other provisions for preventing the introduction into and spread in Nigeria, and the transmission from Nigeria, of dangerous infectious diseases.
 
-[27thMay, 1926]                                        [Commencement.]
+[27thMay, 1926] [Commencement.]
 
-1. Short title
+## 1. Short title
 
-ThisAct may be cited as the Quarantine Act.
+This Act may be cited as the Quarantine Act.
 
-2. Interpretation
+## 2. Interpretation
 
-Inthis Act, unless the context otherwise requires—
+In this Act, unless the context otherwise requires—
 
-“dangerousinfectious disease” means cholera, plague, yellow fever, smallpox and typhus, and includes any disease of an infectious or contagious nature which the President may, by notice, declare to be a dangerous infectious disease within the meaning of this Act;
+“dangerous infectious disease” means cholera, plague, yellow fever, smallpox and typhus, and includes any disease of an infectious or contagious nature which the President may, by notice, declare to be a dangerous infectious disease within the meaning of this Act;
 
-“localarea” means a well-defined area, such as a local government area, a department, a canton, an island, a commune, a town, a quarter of a town, a village, a port, an agglomeration, whatever may be the extent and population of such areas.
+“local area” means a well-defined area, such as a local government area, a department, a canton, an island, a commune, a town, a quarter of a town, a village, a port, an agglomeration, whatever may be the extent and population of such areas.
 
-3. Power to declare any place an infected local area
+## 3. Power to declare any place an infected local area
 
-ThePresident may, by notice, declare any place whether within or without Nigeria to be an infected local area, and thereupon such place shall be an infected local area within the meaning of this Act.
+The President may, by notice, declare any place whether within or without Nigeria to be an infected local area, and thereupon such place shall be an infected local area within the meaning of this Act.
 
-4. Regulations
+## 4. Regulations
 
-ThePresident may make regulations for all or any of the following purposes—
+The President may make regulations for all or any of the following purposes—
 
 (a) prescribing the steps to be taken within Nigeria upon any place, whether within or without Nigeria, being declared to be an infected local area;
 
@@ -76,27 +64,27 @@ ThePresident may make regulations for all or any of the following purposes—
 
 (g) generally for carrying out the purposes and provisions of this Act.
 
-5. Penalties
+## 5. Penalties
 
-Anyperson contravening any of the regulations made under this Act shall be liable to a fine of N200 or to imprisonment for a term of six months or to both.
+Any person contravening any of the regulations made under this Act shall be liable to a fine of N200 or to imprisonment for a term of six months or to both.
 
-6. Provision of sanitary stations
+## 6. Provision of sanitary stations
 
-ThePresident and within each State, the Governor thereof, may provide such sanitary stations, buildings and equipment, and appoint such sanitary anchorages as he may think necessary for the purposes of this Act.
+The President and within each State, the Governor thereof, may provide such sanitary stations, buildings and equipment, and appoint such sanitary anchorages as he may think necessary for the purposes of this Act.
 
-7. Jurisdiction of magistrates
+## 7. Jurisdiction of magistrates
 
-Proceedingsfor imposing any fine or imprisonment under this Act or for recovering any expenses incurred or charged by the Government in carrying out the provisions of this Act may be commenced before and determined by any magistrate.
+Proceedings for imposing any fine or imprisonment under this Act or for recovering any expenses incurred or charged by the Government in carrying out the provisions of this Act may be commenced before and determined by any magistrate.
 
-8. State quarantine and powers
+## 8. State quarantine and powers
 
 If,and to the extent that any declaration under section 2 or 3 of this Act has not been made, and to the extent that regulations under section 4 of this Act have not been made by the President, power to make any such declaration and to make such regulations may be exercised in respect of a State, by the Governor thereof as fully as such power may be exercised by the President, and subject to the same conditions and limitations.
 
 QUARANTINE ACT
 
-SUBSIDIARY LEGISLATIONS
+## Subsidiary Legislations
 
-Listof Subsidiary Legislation
+### List of Subsidiary Legislation
 
 1. Declaration of Dangerous Infectious Disease.
 
@@ -106,171 +94,115 @@ __________________________
 
 Declaration of Dangerous Infectious Disease
 
-[undersection 2]
+[under section 2]
 
-Sleepingsickness is declared to be a dangerous disease within the meaning of the Act.
+Sleeping sickness is declared to be a dangerous disease within the meaning of the Act.
 
 __________________________
 
 Quarantine (Ships) Regulations
 
-ARRANGEMENTOF REGULATIONS
+### Arrangement of Regulations
 
-### PART I: Preliminary
+#### PART I : Preliminary
 
-1.
+1. Short title.
 
-Short title.
+2. Interpretation
 
-2.
+#### PART II : General
 
-Interpretation
+3. Inspection of ships.
 
-### PART II: General
+4. Supply of information, etc., by master.
 
-3.
+5. Enforcement and execution of regulations in a State.
 
-Inspection of ships.
+6. Appointment and duties of authorised officers and provision of services.
 
-4.
+7. List of infected areas.
 
-Supply of information, etc., by master.
+#### PART III : Incoming ships
 
-5.
+8. Declaration of approved and designated ports.
 
-Enforcement and execution of regulations in a State.
+9. Radio pratique.
 
-6.
+10. Notification of infectious diseases, etc., on board.
 
-Appointment and duties of authorised officers and provision of services.
+11. Signals.
 
-7.
+12. Maritime Declaration of Health.
 
-List of infected areas.
+13. Restrictions on boarding or leaving ships.
 
-### PART III: Incoming ships
+14. Deratting Certificates and Deratting Exemption Certificates.
 
-8.
-
-Declaration of approved and designated ports.
-
-9.
-
-Radio pratique.
-
-10.
-
-Notification of infectious diseases, etc., on board.
-
-11.
-
-Signals.
-
-12.
-
-Maritime Declaration of Health.
-
-13.
-
-Restrictions on boarding or leaving ships.
-
-14.
-
-Deratting Certificates and Deratting Exemption Certificates.
-
-15.
-
-Detention and inspection of ships at mooring destinations.
+15. Detention and inspection of ships at mooring destinations.
 
 16.
 
 16. Detention and inspection of ships at other places.
 
-17.
+17. Examination and removal of infected persons from ships.
 
-Examination and removal of infected persons from ships.
+18. Persons arriving in Nigeria to produce certificate of vaccination and inoculation.
 
-18.
+19. Port health officer to require name and intended destination to be given in certain cases.
 
-Persons arriving in Nigeria to produce certificate of vaccination and inoculation.
+20. Additional measures.
 
-19.
+#### PART IV : Outgoing ships
 
-Port health officer to require name and intended destination to be given in certain cases.
+21. Examination, etc., of persons proposing to embark.
 
-20.
+22. Infected local area in Nigeria.
 
-Additional measures.
+#### PART V : Miscellaneous
 
-### PART IV: Outgoing ships
+23. Surveillance.
 
-21.
+24. Charges for services.
 
-Examination, etc., of persons proposing to embark.
+25. Savings for mails.
 
-22.
+26. Savings for ships.
 
-Infected local area in Nigeria.
+27. Sanitation in port areas.
 
-### PART V: Miscellaneous
+28. Offences, penalty and proceedings.
 
-23.
-
-Surveillance.
-
-24.
-
-Charges for services.
-
-25.
-
-Savings for mails.
-
-26.
-
-Savings for ships.
-
-27.
-
-Sanitation in port areas.
-
-28.
-
-Offences, penalty and proceedings.
-
-29.
-
-SCHEDULES
+29. SCHEDULES
 
 First Schedule Radio messages—items of information
 
-Second Schedule         Flags and signal lights
+Second Schedule Flags and signal lights
 
-Third Schedule    Maritime declaration of health
+Third Schedule Maritime declaration of health
 
 Fourth Schedule Deratting and Deratting Exemption Certificates
 
 Fifth Schedule Additional measures—quarantinable diseases
 
-Sixth Schedule    International certificate of vaccination or revaccination against smallpox
+Sixth Schedule International certificate of vaccination or revaccination against smallpox
 
-Seventh Schedule        Forms
+Seventh Schedule Forms
 
-Eighth Schedule   Fees
+Eighth Schedule Fees
 
 QUARANTINE(SHIPS) REGULATIONS
 
-undersection 4
+under section 4
 
-[4thDecember, 1968]                                                  [Commencement.]
+[4thDecember, 1968] [Commencement.]
 
-### PARTI: Preliminary
+### PART I : Preliminary
 
-1. Short title
+#### 1. Short title
 
-TheseRegulations may be cited as the Quarantine (Ships) Regulations.
+These Regulations may be cited as the Quarantine (Ships) Regulations.
 
-2. Interpretation
+#### 2. Interpretation
 
 (1) In these Regulations unless the context otherwise requires—
 
@@ -312,23 +244,23 @@ considered by the port health officer to be infected with such a disease;
 
 (iii) a case of yellow fever or smallpox, and which has not before arrival been subjected in respect of such case to appropriate measures equivalent to those provided for in these Regulations;
 
-“infectiousdisease” means a quarantinable disease or any other infectious or contagious disease other than venereal disease or tuberculosis;
+“infectious disease” means a quarantinable disease or any other infectious or contagious disease other than venereal disease or tuberculosis;
 
-“InternationalSanitary Regulations” means the International Sanitary Regulations (World Health Organisation Regulations No. 2) adopted by the Fourth World Health Assembly on 25 May 1951, and as subsequently amended by any World Health Assembly;
+“International Sanitary Regulations” means the International Sanitary Regulations (World Health Organisation Regulations No. 2) adopted by the Fourth World Health Assembly on 25 May 1951, and as subsequently amended by any World Health Assembly;
 
 “master”means the person for the time being in charge of or in command of a ship;
 
 “Minister”means the Minister for Health;
 
-“mooringstation” means a place, situated within the waters of a port which is specified by the port health officer, with the consent of the Collector of Customs for the area in which the port is situated and the Harbour Master, for the mooring of ships for medical inspection so that they do not come into contact with other ships or the shore;
+“mooring station” means a place, situated within the waters of a port which is specified by the port health officer, with the consent of the Collector of Customs for the area in which the port is situated and the Harbour Master, for the mooring of ships for medical inspection so that they do not come into contact with other ships or the shore;
 
-“portauthority” means the Nigerian Ports Authority established under the provisions of the Nigerian Ports Authority Act;
+“port authority” means the Nigerian Ports Authority established under the provisions of the Nigerian Ports Authority Act;
 
 “port health officer” includes the registered medical practitioner appointed pursuant to regulation 6 of these Regulations;
 
-“quarantinabledisease” means cholera, plague, relapsing fever, smallpox, typhus or yellow fever;
+“quarantinable disease” means cholera, plague, relapsing fever, smallpox, typhus or yellow fever;
 
-“relapsingfever” means louse-borne relapsing fever;
+“relapsing fever” means louse-borne relapsing fever;
 
 “ship”means a sea-going or an inland navigation vessel making an international voyage;
 
@@ -336,7 +268,7 @@ considered by the port health officer to be infected with such a disease;
 
 “suspect”means a person (not being an infected person) who is considered by the port
 
-healthofficer to have been exposed to infection by a quarantinable disease and to be capable of spreading the disease;
+health officer to have been exposed to infection by a quarantinable disease and to be capable of spreading the disease;
 
 “suspectedship” means—
 
@@ -358,9 +290,9 @@ fora ship, means issued not more than six months before the production of the ce
 
 (3) In these Regulations any reference to a regulation not otherwise identified is a reference to that regulation of these Regulations.
 
-### PARTII: General
+### PART II : General
 
-3. Inspection of ships
+#### 3. Inspection of ships
 
 (1) The port health officer may, for the purposes of these Regulations, inspect any ship `already in the port or on arrival.
 
@@ -368,9 +300,9 @@ fora ship, means issued not more than six months before the production of the ce
 
 (3) Any authorised officer may require a ship on arrival or already in the port to be brought to, and if necessary moored or anchored at, some safe and convenient place for the purpose of medical inspection.
 
-4. Supply of information etc., by master
+#### 4. Supply of information etc., by master
 
-Themaster of a ship on arrival or already in port shall—
+The master of a ship on arrival or already in port shall—
 
 (a) answer all questions as to the health conditions on board which may be put to him by an authorised officer visiting the ship, and furnish any such officer with all such information and assistance as he may reasonably require for the purposes of these Regulations;
 
@@ -380,9 +312,9 @@ Themaster of a ship on arrival or already in port shall—
 
 Regulations.
 
-5.Enforcement and execution of regulations in a State
+#### 5. Enforcement and execution of regulations in a State
 
-Thehealth administration of a State shall, when so required by the President, enforce and execute these Regulations and shall exercise their functions through the port health officer and such other officers as they may authorise in that behalf, and shall make such enquiries and take such other steps as seem to them necessary for securing the proper exercise of those functions.
+The health administration of a State shall, when so required by the President, enforce and execute these Regulations and shall exercise their functions through the port health officer and such other officers as they may authorise in that behalf, and shall make such enquiries and take such other steps as seem to them necessary for securing the proper exercise of those functions.
 
 6. Appointment and duties of authorised officers and provision of services For the purposes of these Regulations, the health administration of a State shall, if so required by the President—
 
@@ -404,9 +336,9 @@ Thehealth administration of a State shall, when so required by the President, en
 
 (f) do all such other things as in their opinion or the opinion of the President, as the case may be, are necessary to enable the provisions of these Regulations to be complied with.
 
-7. List of infected areas
+#### 7. List of infected areas
 
-(1) The port health officer for any port shall from time to time prepare and keep upto-date a list of ports and other areas which are infected or believed to be infected with a quarantinable disease, or may serve other places or areas so infected or believed to be so infected.
+(1) The port health officer for any port shall from time to time prepare and keep up to-date a list of ports and other areas which are infected or believed to be infected with a quarantinable disease, or may serve other places or areas so infected or believed to be so infected.
 
 (2) The port health officer shall supply copies of any such list and any amendment thereof to the pilots employed in the district.
 
@@ -414,21 +346,21 @@ Thehealth administration of a State shall, when so required by the President, en
 
 Incoming ships
 
-8. Declaration of approved and designated ports
+#### 8. Declaration of approved and designated ports
 
-TheMinister may, by notice in the Federal Gazette declare any port in Nigeria to be—
+The Minister may, by notice in the Federal Gazette declare any port in Nigeria to be—
 
 (a) an approved port;
 
 (b) a designated approved port,
 
-forthe purpose of Article 17 of the International Sanitary Regulations.
+for the purpose of Article 17 of the International Sanitary Regulations.
 
-9. Radio pratique
+#### 9. Radio pratique
 
-Theport health officer may, when he is satisfied by information received by radio from a ship before arrival, or by any other information, that the arrival of the ship will not result in, nor contribute towards, the spread of infectious disease, transmit to the master by radio permission for the purpose of these Regulations for the ship to proceed direct to its intended place of mooring, discharge or loading.
+The port health officer may, when he is satisfied by information received by radio from a ship before arrival, or by any other information, that the arrival of the ship will not result in, nor contribute towards, the spread of infectious disease, transmit to the master by radio permission for the purpose of these Regulations for the ship to proceed direct to its intended place of mooring, discharge or loading.
 
-10. Notification of infectious disease, etc., on board
+#### 10. Notification of infectious disease, etc., on board
 
 (1) When there is on board a ship before arrival, a person who is suffering from an infectious disease or who has symptoms which may indicate the presence of an infectious disease, or when there are on board a ship before arrival, any other similar circumstances requiring the attention of the port health officer, the master shall—
 
@@ -440,35 +372,35 @@ Theport health officer may, when he is satisfied by information received by radi
 
 (a) embody such of the items of information specified in the First
 
-Scheduleto these Regulations as are applicable;
+Schedule to these Regulations as are applicable;
 
 (b) be sent so as to reach the port health authority not more than twelve hours, and wherever practicable not less than four hours before the expected time of arrival of the ship;
 
 (c) if it is in code, conform with the section relating to standard quarantine messages of the 1931 International Code of Signals.
 
-11. Signals
+#### 11. Signals
 
-Themaster of every ship due to arrive in a port shall, unless he has already been granted radio pratique pursuant to regulation 10 of these Regulations, when the ship comes within the port comply with the provisions as to flags and signals set out in the Second Schedule to these Regulations:
+The master of every ship due to arrive in a port shall, unless he has already been granted radio pratique pursuant to regulation 10 of these Regulations, when the ship comes within the port comply with the provisions as to flags and signals set out in the Second Schedule to these Regulations:
 
-Providedthat this regulation shall not apply to any ship normally operating solely
+Provided that this regulation shall not apply to any ship normally operating solely
 
-withinNigerian waters.
+within Nigerian waters.
 
-12. Maritime Declaration of Health
+#### 12. Maritime Declaration of Health
 
 (1) On the arrival of a ship which during its voyage has been in a foreign port, the master shall complete a Maritime Declaration of Health in the form specified in the Third Schedule to these Regulations and the declaration shall be countersigned by the ship's surgeon if one is carried.
 
 (2) The master shall deliver the declaration to the authorised officer who boards the ship, who shall forward it to the port health authority.
 
-13. Restrictions on boarding or leaving ships
+#### 13. Restrictions on boarding or leaving ships
 
 Untilpratique has been granted by the port health officer in pursuance of these
 
 Regulations,no person other than a pilot, or an authorised officer, shall, without the permission of the port health officer, board or leave the ship and the master shall take
 
-allsteps necessary to secure compliance with this provision.
+all steps necessary to secure compliance with this provision.
 
-14. Deratting Certificates and Deratting Exemption Certificates
+#### 14. Deratting Certificates and Deratting Exemption Certificates
 
 (1) If the master of a ship which during its voyage has been in a foreign port cannot
 
@@ -494,7 +426,7 @@ shall—
 
 (5) A copy of every Deratting Certificate or Deratting Exemption Certificate issued shall be retained in the office of the port health officer.
 
-15.Detention and inspection of ships at mooring destinations
+#### 15. Detention and inspection of ships at mooring destinations
 
 (1) Where the port health officer has reason to believe that a ship on arrival may be an infected ship, or a suspected ship, or any other ship in which there has been during the current voyage and within the past four weeks before arrival a case of quarantinable disease in respect of which pratique has not been granted at another port, he may direct the master to take the ship to a mooring station or such other place as he considers desirable.
 
@@ -508,13 +440,13 @@ shall—
 
 to a mooring station or detained because plague-infected rodents have been discovered or suspected on board to take all practicable measures to prevent escape of rodents from the ship.
 
-16. Detention and inspection of ships at other places
+#### 16. Detention and inspection of ships at other places
 
-Theport health officer may detain any ship for medical inspection at its mooring (not being a mooring station) or its place of discharge or loading and the detention of a ship under these Regulations shall cease as soon as the ship has been inspected by the port health officer or, if such inspection has not commenced within twelve hours after such detention, on the expiration of that period:
+The port health officer may detain any ship for medical inspection at its mooring (not being a mooring station) or its place of discharge or loading and the detention of a ship under these Regulations shall cease as soon as the ship has been inspected by the port health officer or, if such inspection has not commenced within twelve hours after such detention, on the expiration of that period:
 
-Providedthat nothing in this regulation shall affect the power of the port health officer to continue the detention of a ship in accordance with paragraph (4) of regulation 15 of these Regulations.
+Provided that nothing in this regulation shall affect the power of the port health officer to continue the detention of a ship in accordance with paragraph (4) of regulation 15 of these Regulations.
 
-17. Examination and removal of infected persons from ships
+#### 17. Examination and removal of infected persons from ships
 
 (1) The port health officer may, and if so requested by the master shall, examine any person on board a ship on arrival or already in the district, when there are reasonable grounds for suspecting—
 
@@ -536,7 +468,7 @@ Providedthat nothing in this regulation shall affect the power of the port healt
 
 (3) Nothing in this regulation shall be deemed to authorise the use of a ship for the isolation of a person suffering from, or who has been exposed to infection by an infectious disease unless such isolation can be effected without delaying or unduly interfering with the movements of the ship.
 
-18. Persons arriving in Nigeria to produce certificate of vaccination and inoculation
+#### 18. Persons arriving in Nigeria to produce certificate of vaccination and inoculation
 
 (1) Every person arriving by ship from outside Nigeria shall be in possession of a valid international certificate of vaccination against smallpox and of inoculation against yellow fever.
 
@@ -546,15 +478,15 @@ three hours whichever is the shorter period, any person who is unable to produce
 
 (3) The port health officer may vaccinate or inoculate as the case may be, any person who is unable to produce any of the certificates referred to in paragraph (1) of this regulation and may issue to such person, the appropriate certificate on the payment of the fees specified in the Sixth Schedule to these Regulations.
 
-19. Port health officer to require name and intended destination to be given in certain
+#### 19. Port health officer to require name and intended destination to be given in certain
 
 cases
 
-Wherethe Minister is satisfied that a grave danger to public health exists by reason of an outbreak of infectious disease and notifies the port health officer accordingly, the port health officer shall require a person disembarking from a ship in a port situated in an area where the outbreak occurs to state in writing his name and intended destination and address.
+Where the Minister is satisfied that a grave danger to public health exists by reason of an outbreak of infectious disease and notifies the port health officer accordingly, the port health officer shall require a person disembarking from a ship in a port situated in an area where the outbreak occurs to state in writing his name and intended destination and address.
 
-20. Additional measures
+#### 20. Additional measures
 
-Withoutprejudice to any other provision of these Regulations, the additional measures shall be applicable on the arrival of—
+Without prejudice to any other provision of these Regulations, the additional measures shall be applicable on the arrival of—
 
 (a) any infected or suspected ships;
 
@@ -572,17 +504,17 @@ Withoutprejudice to any other provision of these Regulations, the additional mea
 
 Outgoing ships
 
-21. Examination, etc., of persons proposing to embark
+#### 21. Examination, etc., of persons proposing to embark
 
-Wherea ship is due to depart for a foreign port the port health officer may examine
+Where a ship is due to depart for a foreign port the port health officer may examine
 
-anyperson proposing to embark and—
+any person proposing to embark and—
 
 (a) if he has reasonable grounds for believing that any such person is suffering from a quarantinable disease may prohibit such person from embarking:
 
-Providedthat in the case of smallpox a person shall not be prohibited from embarking
+Provided that in the case of smallpox a person shall not be prohibited from embarking
 
-ifhe satisfies the port health officer that he is sufficiently protected by vaccination and carries a valid international certificate of vaccination against smallpox;
+if he satisfies the port health officer that he is sufficiently protected by vaccination and carries a valid international certificate of vaccination against smallpox;
 
 (b) shall notify the master of the ship of any person embarking who in the opinion of the port health officer should be placed under surveillance;
 
@@ -590,9 +522,9 @@ ifhe satisfies the port health officer that he is sufficiently protected by vacc
 
 (d) may vaccinate or inoculate any person who is not in possession of the appropriate certificate of vaccination or inoculation as the case may be on the payment of the fees prescribed in the Sixth Schedule to these Regulations.
 
-Infectedlocal area in Nigeria
+#### Infected local area in Nigeria
 
-22. When the Minister has in the Federal Gazette declared any local area in Nigeria to be infected with a quarantinable disease, the following provisions shall operate in relation to any ship departing from any port specified by the Minister to any other porteither within or outside Nigeria—
+22. When the Minister has in the Federal Gazette declared any local area in Nigeria to be infected with a quarantinable disease, the following provisions shall operate in relation to any ship departing from any port specified by the Minister to any other port either within or outside Nigeria—
 
 (a) the port health officer may and if so requested by the master shall examine any person who proposes to embark or is already on board the ship;
 
@@ -604,9 +536,9 @@ Infectedlocal area in Nigeria
 
 (e) if the port from which the ship is leaving has been declared to be infected with plague, and if there is reason to believe that there are rodents on the ship, the port health officer shall cause the ship to be deratted or direct it to proceed to the nearest designated approved port convenient to the ship for deratting.
 
-### PARTV: Miscellaneous
+### PART V : Miscellaneous
 
-23. Surveillance
+#### 23. Surveillance
 
 (1) Where these Regulations permit a port health officer to place a person under surveillance, the period of such surveillance shall not exceed such of the following periods as may be appropriate—
 
@@ -638,7 +570,7 @@ shall—
 
 (d) if so instructed by the port health officer, report immediately to the medical officer of health for any area in which he may be during the period of surveillance, and thereafter during that period continue to report to that officer at such interval as he may require.
 
-24. Charges for services
+#### 24. Charges for services
 
 (1) Where the master of a ship in a report is required by these Regulations to carry out any measures to reduce the danger or prevent the spread of infection, the port health authority may at the request of the master, and, if they think fit, at his cost, cause any such requirement to be complied with instead of enforcing the requirement against the master.
 
@@ -650,7 +582,7 @@ shall—
 
 (5) The fees set out in the Eighth Schedule to these Regulations shall be paid in cases to which they are applicable.
 
-25. Savings for mails
+#### 25. Savings for mails
 
 (1) Nothing in these Regulations shall permit the application of any sanitary measure to letters, newspapers, books and other printed matter, which are part of any mail.
 
@@ -660,7 +592,7 @@ shall—
 
 (b) linen, wearing apparel or bedding which has been used or soiled and to which the provisions of the Fifth Schedule are applicable.
 
-26. Savings for ships
+#### 26. Savings for ships
 
 (1) The master of a ship in a port, who is unwilling to submit to any sanitary measure required by the port health officer in accordance with these Regulations, shall so notify the port health officer who may then require the master to remove the ship immediately from the port.
 
@@ -668,7 +600,7 @@ shall—
 
 (3) When the port health officer has required removal of a ship from a port in Nigeria, it shall not during its voyage call at any other port in Nigeria.
 
-27. Sanitation in port areas
+#### 27. Sanitation in port areas
 
 (1) It shall be the duty of the port health officer to supervise and ensure that the port areas are kept in a satisfactory sanitary condition, and for this purpose may—
 
@@ -680,7 +612,7 @@ shall—
 
 (2) The port health officer may issue an abatement notice in the form specified in the Seventh Schedule on the port authority to abate any nuisance in its port area which may in the opinion of the port health officer endanger health or give rise to infection, and it shall be the duty of the port authority to comply with the notice.
 
-28. Offences, penalty and proceedings
+#### 28. Offences, penalty and proceedings
 
 (1) Any person who—
 
@@ -692,17 +624,17 @@ shall—
 
 (2) Proceedings for imposing any fine or imprisonment under these Regulations or for recovering any expenses incurred or charged by the Government in carrying out the provisions of these Regulations may be commenced and determined by any magistrate.
 
-SCHEDULES
+### Schedules
 
-First Schedule
+### First Schedule
 
 [Regulation 10.]
 
-Radiomessages—items of information
+Radio messages—items of information
 
 Item I
 
-Thefollowing is an International Quarantine Message
+The following is an International Quarantine Message
 
 from…………………………………………………………………………………………………………………………………
 
@@ -716,9 +648,9 @@ Item II
 
 My port of departure……………………………………………………………………………………………………………………………….……..……
 
-(firstport of loading)
+(first port of loading)
 
-andmy last ports of call were…………………………………………………………………………………………………………..………………
+and my last ports of call were…………………………………………………………………………………………………………..………………
 
 (name ports)
 
@@ -728,7 +660,7 @@ Item III
 
 (number) (name infectious disease(s)
 
-occurredduring the last fifteen days.
+occurred during the last fifteen days.
 
 Item IV
 
@@ -744,7 +676,7 @@ Item V
 
 (number)
 
-duringthe voyage.
+during the voyage.
 
 Item VI
 
@@ -780,13 +712,13 @@ Item X
 
 Myship is healthy and I request free pratique.
 
-Second Schedule
+### Second Schedule
 
 [Regulation 11.]
 
 Flags and signal lights
 
-Thefollowing signals are to be shown on arrival within three miles of land by vessels requiring or required to show their state of health—
+The following signals are to be shown on arrival within three miles of land by vessels requiring or required to show their state of health—
 
 (a) In the daytime, i.e., during the whole of the time between sunrise and sunset—
 
@@ -800,7 +732,7 @@ Thefollowing signals are to be shown on arrival within three miles of land by ve
 
 Redlight over a white light signifying—“I have not received free pratique.”. (Only to be exhibited within the precincts of a port. The lights should not be more than six feet apart.)
 
-Third Schedule
+### Third Schedule
 
 [Regulation 12.]
 
@@ -808,13 +740,13 @@ World Health Organisation Regulation No. 2
 
 Maritime declaration of health
 
-### Part I
+#### Part I
 
 (Tobe rendered by the masters of ships arriving from ports outside the territory)
 
 Port of………………………………………………….Date…………………20
 
-Nameof ship …………………………………………………………………………………..
+Name of ship …………………………………………………………………………………..
 
 From………………………………to……………………………………………………………………………..
 
@@ -824,9 +756,9 @@ Master’s name………………………………………………………�
 
 [Regulations 2 and 20.]
 
-Additionalmeasures—quarantinable diseases
+Additional measures—quarantinable diseases
 
-### PARTI: Cholera
+#### PART I : Cholera
 
 A. Infected ships and suspected ships
 
@@ -850,7 +782,7 @@ C. Infected ships, suspected ships, and ships which have been in infected areas
 
 (5) If any of the said food or beverage forms part of cargo in a hold of the ship and is so contaminated, the port health officer for the port in which such cargo is due to be discharged shall arrange for its safe disposal.
 
-### PARTII: Plague
+#### PART II : Plague
 
 A. Infected ships and suspected ships
 
@@ -876,7 +808,7 @@ B. Ships which have been in infected areas
 
 (b) require the destruction of rodents on the ship,if he considers the circumstances so exceptional as to justify such a requirement, but he shall communicate in writing to the master of the ship his reasons for the requirement.
 
-### PARTIII: Smallpox
+#### PART III : Smallpox
 
 A. Infected ships
 
@@ -894,7 +826,7 @@ B. Suspects on other ships
 
 (4) The port health officer may also apply the provisions of paragraphs (1) and (2) of this Part to any suspect who disembarks from a ship which is not an infected ship.
 
-### PARTIV: Relapsing fever and typhus
+#### PART IV : Relapsing fever and typhus
 
 A. Ships with infected persons on board
 
@@ -910,21 +842,21 @@ B. Persons coming from infected areas
 
 (3) If any person so disinsected is placed under surveillance, the period of surveillance shall be reckoned from the date of disinsecting.
 
-### PARTV: Yellow fever
+#### PART V : Yellow fever
 
 Infectedships, suspected ships, and ships which have been in infected areas
 
-Theport health officer may require the ship to be disinsected for the destruction of vectors of yellow fever which may be on board.
+The port health officer may require the ship to be disinsected for the destruction of vectors of yellow fever which may be on board.
 
-Sixth Schedule
+### Sixth Schedule
 
 [Regulation 18.]
 
-Thevalidity of this certificate shall extend for a period of three years, beginning eight days after the date of a successful primary vaccination or, in the event of a revaccination, on the date of that revaccination.
+The validity of this certificate shall extend for a period of three years, beginning eight days after the date of a successful primary vaccination or, in the event of a revaccination, on the date of that revaccination.
 
-Theapproved stamp mentioned above must be in a form prescribed by the health administration of the territory in which the vaccination is performed.
+The approved stamp mentioned above must be in a form prescribed by the health administration of the territory in which the vaccination is performed.
 
-Anyamendment of this certificate, or erasure, or failure to complete any part of it, may render it invalid.
+Any amendment of this certificate, or erasure, or failure to complete any part of it, may render it invalid.
 
 Lavalidite de ce certificate couvre une periode de trois ans commencant huit jours apres la date de la primovaccination effectuee avec succes (prise) ou, dans le cas d’une revaccination, le jour de cette revaccination.
 
@@ -932,15 +864,15 @@ Lecachet d’authentification doit etre conforme au modle prescrit par l’admin
 
 Toutecorrection ou rature sur le certificat ou l’omission d’une quelconque des mentions qu’il comporte peut affecter sa validité.
 
-INTERNATIONALCERTIFICATE OF VACCINATION OR REVOCATION AGAINST YELLOW FEVER
+INTERNATIONAL CERTIFICATE OF VACCINATION OR REVOCATION AGAINST YELLOW FEVER
 
 CERTIFICATINTERNATIONA DE VACCINATION OU DE REVACCINATION CONTRE LA FIEVRE JAUNE
 
-Thiscertificate is valid only if the vaccine used has been approved by the World Health Organisation and if the vaccinating centre has been designated by the health administration for the territory in which that centre is situated.
+This certificate is valid only if the vaccine used has been approved by the World Health Organisation and if the vaccinating centre has been designated by the health administration for the territory in which that centre is situated.
 
-Thevalidity of this certificate shall extend for a period of ten years, beginning ten days after the date of vaccination or, in the event of revaccination within such period of ten years, from the date of that revaccination.
+The validity of this certificate shall extend for a period of ten years, beginning ten days after the date of vaccination or, in the event of revaccination within such period of ten years, from the date of that revaccination.
 
-Anyamendment of this certificate, or erasure, or failure to complete any part of it, may render it invalid.
+Any amendment of this certificate, or erasure, or failure to complete any part of it, may render it invalid.
 
 Cecertificat n’est valable que si le vaccin employe a ete approuve par l’Organisation mondiale de la Sante et si le centre de vaccination a ete habilite par l’administration sanitaire du territoire dans leque ce centre est situe.
 
@@ -948,17 +880,17 @@ Lavalidite de ce certificat couvre une periode de dix ans commencant dix jours a
 
 Toutecorrection au rature sur le certificat ou l’omission d’une quelconque des mentions qu’il comporte peut affecter sa validite.
 
-INTERNATIONALCERTIFICATE OF VACCINATION OR REVACCINATION AGAINST CHOLERA
+INTERNATIONAL CERTIFICATE OF VACCINATION OR REVACCINATION AGAINST CHOLERA
 
 CERTIFICATINTERNATIONAL DE VACCINATION OU DE REVACCINATION CONTRE LE CHOLERA
 
-Thevalidity of this certificate shall extend for a period of six months, beginning six days after the first injection of the vaccine or, in the event of a revaccination within such period of six months, on the date of that revaccination.
+The validity of this certificate shall extend for a period of six months, beginning six days after the first injection of the vaccine or, in the event of a revaccination within such period of six months, on the date of that revaccination.
 
-Theapproved stamp mentioned above must be in a form prescribed by the health administration of the territory in which the vaccination is performed.
+The approved stamp mentioned above must be in a form prescribed by the health administration of the territory in which the vaccination is performed.
 
-Anyamendment of this certificate, or erasure, or failure to complete any part of it, may render it invalid.
+Any amendment of this certificate, or erasure, or failure to complete any part of it, may render it invalid.
 
-Lavalidite de se certificat couvre une periode de six mois commencant six jours après la premiere injection du vaccin ou, dans le cas d’une revaccination au cours  de cette periode de six mois, le jour de cette revaccination.
+Lavalidite de se certificat couvre une periode de six mois commencant six jours après la premiere injection du vaccin ou, dans le cas d’une revaccination au cours de cette periode de six mois, le jour de cette revaccination.
 
 Lecachet d’authentification doit etre conforme au modele prescrit par
 
@@ -968,9 +900,9 @@ Toutecorrectio ou rature sur le certificat ou l’omission d’une quelconque de
 
 mentionsqu’il comporte peut affecter sa validite.
 
-SEVENTH SCHEDULE
+### Seventh Schedule
 
-EIGHTH SCHEDULE
+### Eighth Schedule
 
 ## Reference
 

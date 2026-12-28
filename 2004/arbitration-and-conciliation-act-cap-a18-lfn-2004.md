@@ -1,6 +1,10 @@
-# 
+# Arbitration and Conciliation Act
 
-Arrangement of Sections
+CAP. A18 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 ### Part I
 
@@ -8,121 +12,67 @@ Arbitration
 
 Arbitration Agreement
 
-1
+1. Form of arbitration agreement.
 
-Form of arbitration agreement.
+2. Arbitration agreement irrevocable except by agreement or leave of court.
 
-2
+3. Death of party.
 
-Arbitration agreement irrevocable except by agreement or leave of court.
+4. Arbitration agreement and substantive claim before Court.
 
-3
-
-Death of party.
-
-4
-
-Arbitration agreement and substantive claim before Court.
-
-5
-
-Power to stay proceedings
+5. Power to stay proceedings
 
 Composition of Arbitral Tribunal
 
-6
+6. Number of arbitrators.
 
-Number of arbitrators.
+7. Appointment of arbitrators.
 
-7
+8. Grounds for challenge.
 
-Appointment of arbitrators.
+9. Challenge procedure.
 
-8
+10. Termination of mandate due to failure or impossibility to act.
 
-Grounds for challenge.
-
-9
-
-Challenge procedure.
-
-10
-
-Termination of mandate due to failure or impossibility to act.
-
-11
-
-Appointment of substitute arbitrator.
+11. Appointment of substitute arbitrator.
 
 Jurisdiction of Arbitral Tribunal
 
-12
+12. Competence of arbitral tribunal to rule on its jurisdiction.
 
-Competence of arbitral tribunal to rule on its jurisdiction.
-
-13
-
-Power of arbitral tribunal to order interim measure of protection
+13. Power of arbitral tribunal to order interim measure of protection
 
 Conduct of Arbitral Proceedings
 
-14
+14. Equal treatment of parties.
 
-Equal treatment of parties.
+15. Arbitral proceedings.
 
-15
+16. Place of arbitration.
 
-Arbitral proceedings.
+17. Commencement of arbitral proceedings.
 
-16
+18. Language to be used in arbitral proceeding.
 
-Place of arbitration.
+19. Points of claim and defence.
 
-17
+20. Hearing and written proceedings.
 
-Commencement of arbitral proceedings.
+21. Default of a party.
 
-18
+22. Power of arbitral tribunal to appoint expert.
 
-Language to be used in arbitral proceeding.
-
-19
-
-Points of claim and defence.
-
-20
-
-Hearing and written proceedings.
-
-21
-
-Default of a party.
-
-22
-
-Power of arbitral tribunal to appoint expert.
-
-23
-
-Power of court to order attendance of witness.
+23. Power of court to order attendance of witness.
 
 Making of Awards and Termination of Proceedings
 
-24
+24. Decision making by arbitral tribunal.
 
-Decision making by arbitral tribunal.
+25. Settlement.
 
-25
+26. Form and contents of award.
 
-Settlement.
-
-26
-
-Form and contents of award.
-
-27.
-
-Termination of proceedings.
+27. Termination of proceedings.
 
 28
 
@@ -130,9 +80,7 @@ Correction and interpretation of award and additional award.
 
 Recourse Against Award
 
-29.
-
-Application for setting aside an arbitral award.
+29. Application for setting aside an arbitral award.
 
 30
 
@@ -140,9 +88,7 @@ Setting aside of award in case of misconduct by arbitrator, etc.
 
 Recognition and Enforcement of Awards
 
-31.
-
-Recognition and enforcement of awards.
+31. Recognition and enforcement of awards.
 
 32
 
@@ -150,139 +96,87 @@ Refusal of recognition or enforcement of awards.
 
 General
 
-33.
+33. Waiver of right to object.
 
-Waiver of right to object.
+34. Extent of court intervention.
 
-34.
+35. Extent of application of this act to arbitration.
 
-Extent of court intervention.
-
-35.
-
-Extent of application of this act to arbitration.
-
-36.
-
-Extension of time.
+36. Extension of time.
 
 ### Part II
 
 Conciliation
 
-37.
+37. Right to settle dispute by reconciliation.
 
-Right to settle dispute by reconciliation.
+38. Request to conciliate.
 
-38.
+39. Commencement of reconciliation proceedings.
 
-Request to conciliate.
+40. Appointment of conciliators.
 
-39.
+41. Action by the conciliation body.
 
-Commencement of reconciliation proceedings.
-
-40.
-
-Appointment of conciliators.
-
-41.
-
-Action by the conciliation body.
-
-42.
-
-Terms of settlement.
+42. Terms of settlement.
 
 ### Part III
 
 Additional Provisions Relating to International Commercial Arbitration and conciliation
 
-43.
+43. Application of this part of this act.
 
-Application of this part of this act.
+44. Appointment of sole arbitrator, etc.
 
-44.
+45. Challenge of arbitrators.
 
-Appointment of sole arbitrator, etc.
+46. Replacement of arbitrators.
 
-45.
+47. Rules applicable to substance of dispute.
 
-Challenge of arbitrators.
+48. Setting aside of arbitral award.
 
-46.
+49. Costs.
 
-Replacement of arbitrators.
+50. Deposit of costs.
 
-47.
+51. Recognition and enforcement of awards.
 
-Rules applicable to substance of dispute.
+52. Grounds of refusing recognition of enforcement.
 
-48.
+53. Application of arbitration rules set out in the First Schedule.
 
-Setting aside of arbitral award.
+54. Application of the Convention on Recognition and Enforcement of Foreign Arbitral Awards, etc.
 
-49.
-
-Costs.
-
-50.
-
-Deposit of costs.
-
-51.
-
-Recognition and enforcement of awards.
-
-52.
-
-Grounds of refusing recognition of enforcement.
-
-53.
-
-Application of arbitration rules set out in the First Schedule.
-
-54.
-
-Application of the Convention on Recognition and Enforcement of Foreign Arbitral Awards, etc.
-
-55.
-
-Conciliation rules.
+55. Conciliation rules.
 
 ### Part IV
 
 Miscellaneous
 
-56.
+56. Receipt of written communication.
 
-Receipt of written communication.
+57. Interpretation.
 
-57.
+58. Short title and application.
 
-Interpretation.
-
-58.
-
-Short title and application.
-
-Schedules
+### Schedules
 
 First schedule
 
 Arbitration Rules
 
-Second Schedule
+### Second Schedule
 
 Convention on Recognition and Enforcement of Foreign Arbitral Awards June 10, 1958
 
-Third Schedule
+### Third Schedule
 
 Conciliation Rules
 
 An Act to provide a unified legal frame work for the fair and efficient settlement of commercial disputes by arbitration and conciliation; and to make applicable the Convention on the Recognition and Enforcement of Arbitral Awards (New York Convention) to any award made in Nigeria or in any contracting State arising out of international commercial arbitration.
 
-### Part I
+## Part I
 
 Arbitration
 
@@ -550,7 +444,7 @@ Recourse Against Award
 
 (2) An arbitrator who has mis-conducted himself may on the application of any party be removed by the court.
 
-Recognition and Enforcement of Awards
+### Recognition and Enforcement of Awards
 
 31. (1) An arbitral award shall be recognised as binding and subject to this section 32 of this Act, shall, upon application in writing to the court, be enforced by the court.
 
@@ -580,7 +474,7 @@ Recognition and Enforcement of Awards
 
 36. Notwithstanding the provisions of this Act the arbitral tribunal may, if it considers it necessary, extend the time specified for the performance of any act under this Act.
 
-### Part II
+## Part II
 
 Conciliation
 
@@ -618,7 +512,7 @@ Conciliation
 
 (4) Nothing done in connection with the conciliation proceedings shall affect the legal rights of the parties in any submission to arbitration or any action taken under subsection (3) of this section.
 
-### Part III
+## Part III
 
 ADDITIONAL PROVISIONS RELATING
 
@@ -756,7 +650,7 @@ Making of Awards and Termination of proceedings
 
 (5) After award has been made, the arbitral tribunal shall render an account to the parties of the deposits received and return any unexpended balance to the parties
 
-Recognition and Enforcement of Awards
+### Recognition and Enforcement of Awards
 
 51. (1) An arbitral award shall, irrespective of the country in which it is made, be recognised as binding and subject to this section 32 of this Act, shall, upon application in writing to the court, be enforced by the court.
 
@@ -798,7 +692,7 @@ Recognition and Enforcement of Awards
 
 (3) Where an application for the recognition of an award has been made to a court referred to in subsection (2)(a)(viii) of this section, the court before which the recognition or enforcement is sought may, if it considers it proper, postpone its decision and may on the application of the party claiming recognition or enforcement of the award, order the other party to provide appropriate security.
 
-Application of Arbitration Rules set out in the First Schedule
+### Application of Arbitration Rules set out in the First Schedule
 
 53. Notwithstanding the provisions of this Act, the parties to an international commercial agreement may agree in writing that disputes in relation to the agreement shall be referred to arbitration in accordance with the Arbitration Rules set out in the First Schedule to this Act, or the UNCITRAL Arbitration Rules or any other international arbitration rule acceptable to the parties.
 
@@ -818,7 +712,7 @@ Conciliation
 
 55. Notwithstanding the provisions of this Act, the parties to an international commercial agreement may agree in writing that disputes in relation to the agreement shall be settled by Conciliation Rules set out in the Third Schedule to this Act.
 
-### PART IV
+## PART IV
 
 MISCELLANEOUS
 
@@ -880,9 +774,9 @@ MISCELLANEOUS
 
 58. This Act may be cited as the Arbitration and Conciliation Act and shall apply throughout the Federation
 
-Schedules
+## Schedules
 
-First Schedule
+## First Schedule
 
 Arbitration Rules
 
@@ -1306,7 +1200,7 @@ Article 41
 
 4. After the award has been made, the arbitral tribunal shall render an account to the parties of the deposits received and return any unexpected balance to the parties.
 
-SECOND SCHEDULE
+## Second Schedule
 
 CONVENTION OF THE RECOGNITION AND ENFORCEMENT OF FOREIGN ARBITRAL AWARDS JUNE 10, 1958
 
@@ -1444,7 +1338,7 @@ Article XVI
 
 2. The Secretary-General of the United Nations shall transmit a certified copy of this Convention to the States contemplated in Article VIII.
 
-THIRD SCHEDULE
+## Third Schedule
 
 CONCILIATION RULES
 
@@ -1594,7 +1488,7 @@ COSTS
 
 Article 17
 
-(1) Upon termination of the conciliation proceedings, the conciliator fixes the cost of the conciliation and gives written notice thereof to the  parties.
+(1) Upon termination of the conciliation proceedings, the conciliator fixes the cost of the conciliation and gives written notice thereof to the parties.
 
 The term "costs" include only
 

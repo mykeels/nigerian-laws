@@ -1,6 +1,8 @@
-# 
+# National Institute of Marketing of Nigeria Act, 2003
 
-EXPLANATORY MEMORANDUM
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Explanatory Memorandum
 
 An Act to establish the National Institute of Marketing of Nigeria to regulate and control the practice of the Marketing Profession; and for matters connected therewith.
 
@@ -18,19 +20,19 @@ Establishment, etc., of the National Institute of Marketing of Nigeria
 
 5. Power of the Council.
 
-### PART II  - Financial Provisions
+## PART II - Financial Provisions
 
 6. Funds of the Institute.
 
 7. Accounts, etc.
 
-### PART III - The Registrar and the Register
+## PART III - The Registrar and the Register
 
 8. Appointment of Registrar, etc., and preparation of the Register.
 
 9. Publication of Register and list of corrections.
 
-### PART IV - Registration
+## PART IV - Registration
 
 10. Registration of marketers.
 
@@ -38,7 +40,7 @@ Establishment, etc., of the National Institute of Marketing of Nigeria
 
 12. Supervision of instructions and examinations leading to approved qualifications.
 
-### PART V
+## PART V
 
 Professional Discipline
 
@@ -46,7 +48,7 @@ Professional Discipline
 
 14. Penalties for unprofessional conducts, etc.
 
-### PART VI - Miscellaneous and General
+## PART VI - Miscellaneous and General
 
 15. Application of the Act to un-enrolled persons.
 
@@ -72,7 +74,7 @@ Professional Discipline
 
 26. Short title.
 
-SCHEDULES
+## Schedules
 
 First Schedule Supplementary Provisions relating to the Council
 
@@ -84,7 +86,7 @@ An Act to establish the National Institute of Marketing of Nigeria to regulate a
 
 [2003 No. 25.]
 
-[22nd July, 2003]                                                                    [Commencement.]
+[22nd July, 2003] [Commencement.]
 
 ### PART I - Establishment, etc., of the National Institute of Marketing of Nigeria
 
@@ -144,7 +146,7 @@ An Act to establish the National Institute of Marketing of Nigeria to regulate a
 
 (3) The Institute may register a member as a Honorary Fellow or Corporate Member.
 
-(4) A Honorary Fellow shall be a person who has been in continuous employment of a reputable commercial organisation as a marketer for a period of not less than 15 years preceding the date of his application to the  Institute for registration as a Honorary Fellow.
+(4) A Honorary Fellow shall be a person who has been in continuous employment of a reputable commercial organisation as a marketer for a period of not less than 15 years preceding the date of his application to the Institute for registration as a Honorary Fellow.
 
 (5) Corporate membership shall consist of companies, which produce or market goods and or services in Nigeria, which at the date of application, employ not less than 25 persons and satisfy the rules and regulations of the Institute.
 
@@ -188,19 +190,19 @@ An Act to establish the National Institute of Marketing of Nigeria to regulate a
 
 (g) two persons to represent Institutions of higher learning in Nigeria offering courses leading to an approved qualification in marketing, to be appointed by the Minister in rotation, so however that the two shall not be from the same Institution.
 
-(3) The provision of the First Schedule to this Act shall have effect with respect to the qualifications and tenure of office of members  of the Council and the other matters therein mentioned.
+(3) The provision of the First Schedule to this Act shall have effect with respect to the qualifications and tenure of office of members of the Council and the other matters therein mentioned.
 
 [First Schedule.]
 
 5. Power of the Council
 
-The Council shall have power to do anything, which  in its opinion is calculated to facilitate the carrying on of the activities of the Institute.
+The Council shall have power to do anything, which in its opinion is calculated to facilitate the carrying on of the activities of the Institute.
 
 ### PART II - Financial Provisions
 
 6. Funds of the Institute
 
-(1) There shall be established for the Institute,  a fund which shall be managed and controlled by the Council.
+(1) There shall be established for the Institute, a fund which shall be managed and controlled by the Council.
 
 (2) There shall be paid into the Fund—
 
@@ -214,7 +216,7 @@ The Council shall have power to do anything, which  in its opinion is calculate
 
 (b) such reasonable travelling and subsistence allowances of members of the Council in respect of the time spent on the business of the Council as the Council may, with the approval of the Minister, determine; and
 
-(c) any other expenses incurred by the Council in  the discharge of its functions under this Act.
+(c) any other expenses incurred by the Council in the discharge of its functions under this Act.
 
 (4) The Council may invest moneys in the Fund in any security created or issued by or on behalf of the Federal Government or in any other securities in Nigeria approved by the Council.
 
@@ -260,7 +262,7 @@ The Council shall keep proper accounts on behalf of the Institute in respect of 
 
 (6) Subject to other provisions of this section, the Council shall make rules with respect to the form and keeping of the registers and the making of entries therein, and in particular—
 
-(a) regulating the making of applications for enrolment or registration, as the case may be, and providing for the evidence to  be produced in support of the applications;
+(a) regulating the making of applications for enrolment or registration, as the case may be, and providing for the evidence to be produced in support of the applications;
 
 (b) providing for the notification to the Registrar, by the person to whom any registered particular relates or any change in those particulars;
 
@@ -268,7 +270,7 @@ The Council shall keep proper accounts on behalf of the Institute in respect of 
 
 (d) specifying the fees including any annual subscription, to be paid to the Institute in respect of the entry of names on the Register and authorising the Registrar to refuse to enter a name on the Register until any fee specified for the entry has been paid; and
 
-(e) specifying anything failing to be specified under the foregoing provisions of this section; but rules made for the  purposes of paragraph (d) of this subsection shall not come into force until they are confirmed at a meeting of the Institute.
+(e) specifying anything failing to be specified under the foregoing provisions of this section; but rules made for the purposes of paragraph (d) of this subsection shall not come into force until they are confirmed at a meeting of the Institute.
 
 (7) The Registrar shall—
 
@@ -292,7 +294,7 @@ The Council shall keep proper accounts on behalf of the Institute in respect of 
 
 (a) cause the Register to be printed, published and put on sale to members of the public not later than two years from the commencement of this Act and thereafter cause to be printed, published and put on sale as aforesaid, either a corrected edition of the Register of list of corrections made to the Register, since it was last printed;
 
-(b) cause a print of each edition of the Register  and each list of the corrections to be deposited at the principal offices of the Institute; and
+(b) cause a print of each edition of the Register and each list of the corrections to be deposited at the principal offices of the Institute; and
 
 (c) keep the Register and lists so deposited and made available at all reasonable times for inspection by members of the public.
 
@@ -308,7 +310,7 @@ The Council shall keep proper accounts on behalf of the Institute in respect of 
 
 (a) he passes the qualifying examinations accepted by the Council under this Act and completes the practical training prescribed; or
 
-(b) he holds a qualification granted outside Nigeria and for the time being accepted by the Institute and is by law entitled to practice for all purposes as a professional marketer in the country in which the qualification was granted and if the Council so requires, he satisfies the Council that  he has sufficient experience as a marketer.
+(b) he holds a qualification granted outside Nigeria and for the time being accepted by the Institute and is by law entitled to practice for all purposes as a professional marketer in the country in which the qualification was granted and if the Council so requires, he satisfies the Council that he has sufficient experience as a marketer.
 
 (2) Subject to section 11 of this Act and to rules and regulations made under section 8 of this Act, a person shall be entitled to be registered as a marketer if he satisfies the Council that immediately before the appointed day he had not less than 15 years experience as a marketer.
 
@@ -336,7 +338,7 @@ The Council shall keep proper accounts on behalf of the Institute in respect of 
 
 (2) The Council may, if it thinks fit, withdraw any approval given under this section in respect of any course, qualifications or institutions, but before withdrawing such an approval, the Council shall—
 
-(a) give notice that it proposes to do so to each  person in Nigeria appearing to the Council to be the person by whom the course is conducted or the qualification is granted or the Institution is controlled, as the case may be; and
+(a) give notice that it proposes to do so to each person in Nigeria appearing to the Council to be the person by whom the course is conducted or the qualification is granted or the Institution is controlled, as the case may be; and
 
 (b) afford each such person an opportunity of making to the Council representations with regard to the proposal in pursuance of paragraph (b) of this subsection.
 
@@ -344,7 +346,7 @@ The Council shall keep proper accounts on behalf of the Institute in respect of 
 
 (4) Notwithstanding the provisions of subsection (3) of this section, the withdrawal of approval under subsection (2) of this section shall not prejudice the registration or eligibility for registration (either unconditionally or subject to his obtaining a certificate of experience) immediately before the approval was withdrawn.
 
-(5) The giving or withdrawal of an approval under this section shall have effect from such date, either before or after the execution of  the instrument signifying the giving or withdrawal of the approval, as the Council may specify in the instrument, and the Council shall—
+(5) The giving or withdrawal of an approval under this section shall have effect from such date, either before or after the execution of the instrument signifying the giving or withdrawal of the approval, as the Council may specify in the instrument, and the Council shall—
 
 (a) as soon as may be practicable, publish a copy of every such instrument in the official newsletter and magazine of the Institute; and
 
@@ -364,9 +366,9 @@ The Council shall keep proper accounts on behalf of the Institute in respect of 
 
 (b) the adequacy of the examinations attended by them; and
 
-(c) any other matters relating to the institutions or examinations on which the Council may, either generally or in particular  cases request them to report, but no such person shall interfere with the giving of any  instruction or the holding of any examination.
+(c) any other matters relating to the institutions or examinations on which the Council may, either generally or in particular cases request them to report, but no such person shall interfere with the giving of any instruction or the holding of any examination.
 
-(3) On receiving a report made pursuant to this section, the Council may, if it thinks fit, and shall, if so required by the institution,  send a copy of the report to the person appearing to the Council to be in charge of the Institution or responsible for the examinations to which the report relates, requesting that person to make observations on the report to the Council within such period as may be specified in the request, not being less than one month beginning with the date of that request.
+(3) On receiving a report made pursuant to this section, the Council may, if it thinks fit, and shall, if so required by the institution, send a copy of the report to the person appearing to the Council to be in charge of the Institution or responsible for the examinations to which the report relates, requesting that person to make observations on the report to the Council within such period as may be specified in the request, not being less than one month beginning with the date of that request.
 
 ### PART V - Professional Discipline
 
@@ -414,7 +416,7 @@ The Council shall keep proper accounts on behalf of the Institute in respect of 
 
 (6) A direction of the Disciplinary Tribunal under section (1) of this section shall take effect—
 
-(a) where no appeal under this section is brought  against the direction within the time limited for such an appeal, on the expiration of that time;
+(a) where no appeal under this section is brought against the direction within the time limited for such an appeal, on the expiration of that time;
 
 (b) where such an appeal is brought and is withdrawn or struck out for want of prosecution, on the withdrawal or striking out of the appeal; and
 
@@ -446,7 +448,7 @@ Any person not being a member of the Nigerian Marketing Association and the Cert
 
 (a) training of suitable persons in marketing methods and practice; and
 
-(b) supervising and regulation of the engagement,  training and transfer of such persons.
+(b) supervising and regulation of the engagement, training and transfer of such persons.
 
 (2) The Council may also make rules—
 
@@ -468,7 +470,7 @@ The Institute shall—
 
 (a) provide and maintain a library comprising of books and publications for the advancement of the knowledge of marketing and such other books and publications as the Council may think necessary for the purpose; and
 
-(b) encourage research into marketing methods and  allied subjects, to the extent that the Council may, from time to time, consider necessary.
+(b) encourage research into marketing methods and allied subjects, to the extent that the Council may, from time to time, consider necessary.
 
 20. Offences and penalties
 
@@ -482,7 +484,7 @@ The Institute shall—
 
 (3) In the case of a person falling within section16 of this Act—
 
-(a) the provision of subsection (2) of this section shall not apply in respect of anything done by him during the period of three  months mentioned in the section; and
+(a) the provision of subsection (2) of this section shall not apply in respect of anything done by him during the period of three months mentioned in the section; and
 
 (b) if within that period he duly applies for membership of the Institute then unless within that period he is notified that his application has not been approved, the provision of subsection (2) of this section shall not apply in respect of anything done by him between the end of that period and the date on which he is enrolled, or registered or notified as aforesaid.
 
@@ -498,19 +500,19 @@ The Institute shall—
 
 21. The Body of Fellows of the Institute
 
-(1) There shall be established by the Institute a  body to be known as “the Body of Fellows” which role shall be advisory and which membership shall be drawn from among marketers who have been conferred with the Institute’s fellowship and have been appointed to the Body of Fellows by the Council:
+(1) There shall be established by the Institute a body to be known as “the Body of Fellows” which role shall be advisory and which membership shall be drawn from among marketers who have been conferred with the Institute’s fellowship and have been appointed to the Body of Fellows by the Council:
 
 Provided that all marketers who have been conferred with the Association’s Fellowship before the commencement of this Act, shall form the initial membership of the Body of Fellows, and not more than five appointments shall be made annually by the Council into that body.
 
 (2) The Body of Fellows shall appoint one of their members as the Chairman and shall hold regular quarterly meetings provided that it shall not hold less than two meeting in any particular year.
 
-(3) The persons appointed in accordance with the provisions of subsection (2) of this section shall each hold office for a term of two years from the date of appointment so however that in the event of the death, incapacity  or inability for any reasons of the Chairman, another member of the Body of Fellows shall act as the Chairman, for the unexpired term of his appointment.
+(3) The persons appointed in accordance with the provisions of subsection (2) of this section shall each hold office for a term of two years from the date of appointment so however that in the event of the death, incapacity or inability for any reasons of the Chairman, another member of the Body of Fellows shall act as the Chairman, for the unexpired term of his appointment.
 
 (4) The Registrar shall also be the Secretary to the Body of Fellows.
 
 22. Powers of the Minister to give directives to the Council
 
-The Minister may give to the Council directives of  a general character or relating generally to particular matters (but not to any individual person or case) with regard to the exercise by the Council of its functions and it shall be the duty of the Council to comply with the directives.
+The Minister may give to the Council directives of a general character or relating generally to particular matters (but not to any individual person or case) with regard to the exercise by the Council of its functions and it shall be the duty of the Council to comply with the directives.
 
 23. Regulations
 
@@ -558,9 +560,9 @@ In this Act—
 
 This Act may be cited as the National Institute of Marketing of Nigeria Act, 2003.
 
-SCHEDULES
+## Schedules
 
-First Schedule
+## First Schedule
 
 [Section 4 (3).]
 
@@ -610,7 +612,7 @@ Supplementary Provisions relating to the Council
 
 (1) The Council may appoint one or more Committees to carry out on behalf of the Institute or the Council, such functions as the Council may determine.
 
-(2) A Committee appointed under this paragraph shall consist of the number of persons determined by the Council of whom not more  than one-third may be persons who are not members of the Council and a person other than a member of the Council shall hold office on the Committee in accordance with the terms of his letter of appointment.
+(2) A Committee appointed under this paragraph shall consist of the number of persons determined by the Council of whom not more than one-third may be persons who are not members of the Council and a person other than a member of the Council shall hold office on the Committee in accordance with the terms of his letter of appointment.
 
 (3) A decision of a Committee of the Council shall be of no effect until it is confirmed by the Council.
 
@@ -666,7 +668,7 @@ The President, 2nd Vice-President, Deputy-Registrar and four Council members sha
 
 (4) Major decisions of the Council such as qualification of membership of the Institute shall require (two-thirds) majority votes to come into effect.
 
-Second Schedule
+## Second Schedule
 
 Supplementary Provisions relating to the Disciplinary Tribunal and Investigating
 
@@ -690,7 +692,7 @@ The Quorum of the Disciplinary Tribunal shall be four members.
 
 (d) for securing that any party to the proceedings may be represented by a legal practitioner;
 
-(e) subject to the provision of section 14 (5) of  this Act, for the costs of proceedings before the Disciplinary Tribunal;
+(e) subject to the provision of section 14 (5) of this Act, for the costs of proceedings before the Disciplinary Tribunal;
 
 (f) for requiring, in a case where it is alleged that the person who is the subject of the proceedings is guilty of misconduct in any professional respect, that where the Disciplinary Tribunal adjudges that the allegation has been proved, it shall record a finding that the person is guilty of such misconduct in respect of the matters to which the allegation relates; and
 
@@ -700,7 +702,7 @@ The Quorum of the Disciplinary Tribunal shall be four members.
 
 For the purposes of any proceedings before the Disciplinary Tribunal, any member of the Disciplinary Tribunal may administer oaths, and any party to the proceedings may sue out of the registry of the Federal High Court by writs of subpoena ad testificandum and dues tecum but no person appearing before the Disciplinary Tribunal shall be compelled—
 
-(a) to make any statement before the Disciplinary  Tribunal tending to incriminate himself; or
+(a) to make any statement before the Disciplinary Tribunal tending to incriminate himself; or
 
 (b) to produce any document under which a writ which he could not be compelled to produce at the trial of an action.
 
@@ -712,7 +714,7 @@ For the purposes of any proceedings before the Disciplinary Tribunal, any member
 
 (a) that where an assessor advises the Disciplinary Tribunal on any question of law as to evidence, procedure, or any other matter specified by the rules, he shall do so in the presence, of every party or a person representing a party to the proceedings, who appear thereat or, if the advice is tendered while the Disciplinary Tribunal is deliberating in private, that every such party or person as aforesaid shall be informed of what advice the assessor has tendered; and
 
-(b) that every such party or person as aforesaid shall be informed if in any case the Disciplinary Tribunal does not accept the  advice of the assessor on such a question as aforesaid.
+(b) that every such party or person as aforesaid shall be informed if in any case the Disciplinary Tribunal does not accept the advice of the assessor on such a question as aforesaid.
 
 (3) An assessor may be appointed under this paragraph either generally or for any particular proceedings or class of proceedings, and shall hold and vacate office in accordance with the terms of the letter by which he is appointed.
 
@@ -734,7 +736,7 @@ The quorum of the Investigating Panel shall be three.
 
 8. Non-invalidation on the basis of vacancy
 
-The Disciplinary Tribunal or the Investigating Panel may act notwithstanding any vacancy in its membership and the proceedings of either body shall not be invalidated by any irregularity in the appointment of a member of that body or subject to paragraph 7 (2) of this Schedule, by reason of the  fact that any person who was not entitled to do so took part in the proceedings of that body.
+The Disciplinary Tribunal or the Investigating Panel may act notwithstanding any vacancy in its membership and the proceedings of either body shall not be invalidated by any irregularity in the appointment of a member of that body or subject to paragraph 7 (2) of this Schedule, by reason of the fact that any person who was not entitled to do so took part in the proceedings of that body.
 
 9. Services of a document
 
@@ -746,7 +748,7 @@ Any expenses of the Disciplinary Tribunal or the Investigating Panel shall be de
 
 NATIONAL INSTITUTE OF MARKETING OF NIGERIA ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

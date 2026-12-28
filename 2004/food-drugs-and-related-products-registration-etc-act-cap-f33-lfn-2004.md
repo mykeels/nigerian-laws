@@ -1,6 +1,10 @@
-# 
+# Food Drugs and Related Products (Registration, etc.) Act
 
-ARRANGEMENT OF SECTIONS
+CAP. F33 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 1. Prohibition of the manufacture, etc., of unregistered processed foods drugs, etc.
 
@@ -20,9 +24,9 @@ ARRANGEMENT OF SECTIONS
 
 9. Jurisdiction.
 
-10. Forfeiteddrugs, etc.
+10. Forfeited drugs, etc.
 
-11. Establishmentof Food and Drug Registration Committee.
+11. Establishment of Food and Drug Registration Committee.
 
 12. Regulations.
 
@@ -34,15 +38,15 @@ FOOD, DRUGS AND RELATED PRODUCTS (REGISTRATION, ETC.) ACT
 
 An Act to regulate the manufacture, importation, exportation, advertisement, sale or distribution of processed food, drugs and related products and registration thereof.
 
-[27th January, 1993]   [Commencement.]
+[27th January, 1993] [Commencement.]
 
-1. Prohibition of the manufacture, etc., of unregistered processed food, drugs, etc.
+## 1. Prohibition of the manufacture, etc., of unregistered processed food, drugs, etc.
 
 ( 1) No processed food, drug, drug product, cosmetic, medical device or water shall be manufactured, imported, exported, advertised, sold or distributed in Nigeria unless it has been registered in accordance with the provisions of this Act or regulations made under it.
 
 (2) Notwithstanding the provisions of subsection (1) of this section, the National Agency for Food and Drug Administration and Control (in this Act referred to as "the Agency") may grant a permit for the importation or manufacture of a sample of drug, drug product, cosmetic or medical device for the purpose of registration or clinical trial, and the importation or manufacture shall be in accordance with the conditions specified in the permit.
 
-2. Application for registration
+## 2. Application for registration
 
 (1) Application for the registration of a processed food, drug, drug product, cosmetic or medical device shall be made in writing to the Agency in such form as the Agency may, from time to time, prescribe and shall-
 
@@ -62,7 +66,7 @@ An Act to regulate the manufacture, importation, exportation, advertisement, sal
 
 (5) The Agency shall, from time to time, publish a notice in the Gazette notifying the registration of a processed food, drug, drug product, cosmetic or medical device under this Act.
 
-3. Disclosure of information supplied by applicant
+## 3. Disclosure of information supplied by applicant
 
 No person shall disclose an information supplied to the Agency in pursuance of section 2 of this Act except-
 
@@ -72,7 +76,7 @@ No person shall disclose an information supplied to the Agency in pursuance of s
 
 (c) for the purpose of a proceeding under this Act.
 
-4. Suspension or cancellation of certificate of registration
+## 4. Suspension or cancellation of certificate of registration
 
 (1) The Agency may suspend or cancel the registration of a processed food, drug, drug product, cosmetic or medical device if-
 
@@ -88,9 +92,9 @@ No person shall disclose an information supplied to the Agency in pursuance of s
 
 (2) Where the registration of a processed food, drug, drug product, cosmetic or medical device is suspended or cancelled, the Agency shall order the withdrawal from circulation of that processed food, drug, drug product, cosmetic or medical device and shall accordingly cause the suspension, cancellation or withdrawal to be published in the Gazette.
 
-5. Clinical trials
+## 5. Clinical trials
 
-(1) Noperson shall, in the course of his business-
+(1) No person shall, in the course of his business-
 
 (a) import or supply a drug, drug product, cosmetic or medical device; or
 
@@ -102,7 +106,7 @@ for the purpose of a clinical test, unless he is a holder of a valid clinical tr
 
 (2) Application for a clinical trial, certificate shall be made to the Agency in such from and manner as the Agency may prescribe by regulations.
 
-6. Offences
+## 6. Offences
 
 (1) A person who contravenes a provision of this Act or a regulation made under it is guilty of an offence and liable on conviction-
 
@@ -110,7 +114,7 @@ for the purpose of a clinical test, unless he is a holder of a valid clinical tr
 
 (b) in the case of a body corporate, to a fine not exceeding N100,000.
 
-7. Offences by bodies corporate, etc.
+## 7. Offences by bodies corporate, etc.
 
 Where an offence under this Act is committed by a body corporate or firm or other association of individuals
 
@@ -126,7 +130,7 @@ Where an offence under this Act is committed by a body corporate or firm or othe
 
 is severally guilty of that offence and liable to be proceeded against and punished for that offence in the same manner as if he had himself committed the offence unless he proves that the act or omission constituting the offence took place without his knowledge, consent or connivance.
 
-8. Forfeiture after conviction
+## 8. Forfeiture after conviction
 
 (1) A person convicted of an offence under this Act or regulations made under it shall forfeit to the Federal Government-
 
@@ -136,7 +140,7 @@ is severally guilty of that offence and liable to be proceeded against and punis
 
 (2) In this section, "proceeds" means any property derived or obtained, directly or indirectly, through the commission of the offence.
 
-9. Jurisdiction
+## 9. Jurisdiction
 
 (1) The Tribunal established under the Special Tribunal (Miscellaneous Offences) Decree 1984, as amended, (in this Act referred to as "the Tribunal") shall have jurisdiction to try offenders under this Act.
 
@@ -148,11 +152,11 @@ is severally guilty of that offence and liable to be proceeded against and punis
 
 (5) A person who has been tried and convicted or acquitted for an offence charged under any other enactment shall not be tried a second time for the same offence, notwithstanding that he could be proceeded against in accordance with the provisions of this Act.
 
-10. Forfeiteddrugs, etc.
+## 10. Forfeited drugs, etc.
 
 Any processed food, drug, drug product, cosmetic, medical device or water seized by the Agency shall be forfeited to the Federal Government and shall be dealt with in such manner as the Minister may, from time to time, determine.
 
-11. Establishment of Food and Drug Registration Committee
+## 11. Establishment of Food and Drug Registration Committee
 
 (1) There is hereby established a committee to be known as the Food and Drug Registration Committee (in this Act referred to as "the Committee") which shall consist of a chairman and such number of other persons as the Agency may deem necessary, who possess the knowledge and experience relevant to this Act.
 
@@ -166,11 +170,11 @@ Any processed food, drug, drug product, cosmetic, medical device or water seized
 
 (4) Subject to this section, the Committee shall determine its quorum and otherwise regulate its own procedure.
 
-12. Regulations
+## 12. Regulations
 
 The Governing Council of the Agency may, with the approval of the Minister, make regulations for the purpose of giving effect to the provisions of this Act.
 
-13. Interpretation
+## 13. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -206,13 +210,13 @@ In this Act, unless the context otherwise requires-
 
 "Minister" means the Minister charged with the responsibility for matters relating to health.
 
-14. Short title
+## 14. Short title
 
 This Act may be cited as the Food, Drugs and Related Products (Registration, etc.) Act.
 
 FOOD, DRUGS AND RELATED PRODUCTS (REGISTRATION, ETC.) ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

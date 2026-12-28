@@ -1,6 +1,10 @@
-# 
+# National Commission for Nomadic Education Act
 
-ARRANGEMENT OF SECTIONS
+CAP. N20 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 ### PART I
 
@@ -46,7 +50,7 @@ Funds and other financial provisions of the Commission
 
 Miscellaneous
 
-SCHEDULE
+### Schedule
 
 Supplementary provisions relating to the Board
 
@@ -54,19 +58,19 @@ An Act to establish the National Commission for Nomadic Education which will, am
 
 [1989 No. 41.]
 
-[12th December, 1989]        [Commencement.]
+[12th December, 1989] [Commencement.]
 
-### PART I
+## PART I
 
-Establishment of the National Commission for Nomadic Education, etc.
+### Establishment of the National Commission for Nomadic Education, etc.
 
-1. Establishment of the National Commission for Nomadic Education
+### 1. Establishment of the National Commission for Nomadic Education
 
 (1) There is hereby established a body to be known as the National Commission for Nomadic Education (in this Act referred to as "the Commission") which shall have the functions assigned to it by this Act.
 
 (2) The Commission shall be a body corporate with perpetual succession and a common seal and may sue or be sued in its corporate name.
 
-2. Governing Board of the Commission
+### 2. Governing Board of the Commission
 
 (1) There is hereby established for the Commission, a Governing Board (in this Act referred to as "the Board"), which shall administer and direct the affairs of the Commission.
 
@@ -94,17 +98,17 @@ Establishment of the National Commission for Nomadic Education, etc.
 
 (4) The chairman and members of the Board who are not representing Ministries and other statutory bodies, shall be appointed by the President, on the recommendation of the Minister.
 
-(5) A member of the Board, other than an ex-officio member, shall hold office for a term of four years, renewable for another term of four years only.
+(5) A member of the Board, other than an ex-officio member, shall hold office for a term of four years, renewable for another term of four years only.
 
 (6) The Minister may, with the approval of the President, and in writing, remove any member of the Board if he is satisfied that it is not in the interest of the Commission that the person concerned should continue in office.
 
 (7) The supplementary provisions set out in the Schedule to this Act shall have effect with respect to the proceedings of the Board and the other matters mentioned therein.
 
-### PART II
+## PART II
 
-Objectives andfunctions of the Commission, etc.
+Objectives and functions of the Commission, etc.
 
-3. Objectives of the Commission
+### 3. Objectives of the Commission
 
 The objectives of the Commission are to-
 
@@ -122,11 +126,11 @@ The objectives of the Commission are to-
 
 (d) establish, manage and maintain primary schools for nomadic children.
 
-4. Functions of the Commission
+### 4. Functions of the Commission
 
 In addition to the objectives set out in section 3 of this Act, the Commission shall-
 
-(a     implement guidelines and ensure geographical spread of nomadic education activities and targets for the nomadic people who cross State boundaries;
+(a implement guidelines and ensure geographical spread of nomadic education activities and targets for the nomadic people who cross State boundaries;
 
 (b) liaise with the Livestock Department of the Ministry of Agriculture and with the State Governments to form an effective inter-Ministerial Committee that will carve out reserves, settlements, grazing areas and dams for the nomadic people;
 
@@ -170,23 +174,23 @@ In addition to the objectives set out in section 3 of this Act, the Commission s
 
 (iv) contribution towards the acquisition of sites for the establishment of schools and supporting grazing reserves;
 
-(v) all other payment relating to the performance of its functions under this Act; and
+(v) all other payment relating to the performance of its functions under this Act; and
 
-(m) undertake any other action desirable for the promotion of its responsibilities for nomadic education, including soliciting for funds and other support activities, organising  activities to promote peaceful co-existence between the nomadic people and settled farmers and formation of inter-disciplinary and sectoral committees with Ministries, agencies and communities.
+(m) undertake any other action desirable for the promotion of its responsibilities for nomadic education, including soliciting for funds and other support activities, organising activities to promote peaceful co-existence between the nomadic people and settled farmers and formation of inter-disciplinary and sectoral committees with Ministries, agencies and communities.
 
-5. Powers of the Commission
+### 5. Powers of the Commission
 
 The Commission shall, subject to any direction of the Minister, have power to do anything which in its opinion, is calculated to facilitate the carrying on of its objectives and functions under this Act.
 
-6. Power of Minister to give directives to the Commission
+### 6. Power of Minister to give directives to the Commission
 
 Subject to the provisions of this Act, the minister may give to the Commission, directives of a general character or relating generally to matters of policy, with regard to the exercise by the Commission of its functions under this Act and it shall be the duty of the Commission to comply with such directives.
 
-### PART III
+## PART III
 
 Staff of the Commission
 
-7. Executive secretary of the Commission
+### 7. Executive secretary of the Commission
 
 (1) There shall be appointed by the President on the recommendation of the minister, an executive secretary for the Commission, who shall have appropriate qualification and experience in education and teaching.
 
@@ -194,7 +198,7 @@ Staff of the Commission
 
 (3) The executive secretary shall hold office in the first instance for a period of five years and shall be eligible for re-appointment for such further terms of five years as the President may, from time to time, determine.
 
-8. Other staff of the Commission
+### 8. Other staff of the Commission
 
 (1) The Commission may appoint such other employees of the Commission as it may require, to assist the executive secretary, in the exercise of the functions of the Commission under this Act.
 
@@ -202,7 +206,7 @@ Staff of the Commission
 
 (3) Notwithstanding the provisions of subsection (1) of this section, employees of the Commission may be appointed by the Commission by way of transfer or secondment from any of the public services in the Federation.
 
-9. Pensions
+### 9. Pensions
 
 (1) Service in the Commission shall be pensionable under the Pensions Act, and accordingly, employees of the Commission shall, in respect of their services in the Commission, be entitled to pensions, gratuities and other retirement benefits as are prescribed thereunder.
 
@@ -212,11 +216,11 @@ Staff of the Commission
 
 (4) Subject to subsection (2) of this section, the Pensions Act shall in its application by virtue of the provisions of subsection (1) 01" this section to any office, have effect as if the office were in the civil service of the Federation within the meaning of the Constitution of the Federal Republic of Nigeria, as amended.
 
-### PART IV
+## PART IV
 
 Nomadic Education Centres
 
-10. Establishment of Nomadic Education Centres
+### 10. Establishment of Nomadic Education Centres
 
 (1) The Commission shall establish four Nomadic Education Centres, that is-
 
@@ -248,9 +252,9 @@ Nomadic Education Centres
 
 (a) develop and maintain nomadic education teacher training programmes; and
 
-(b) develop and maintain nomadic education outreach programmes, including electronically mediated ones, and to do this in collaboration with other Centres as well as other institutions, such as the National Teachers Institute and the National Educational Technology Centre.
+(b) develop and maintain nomadic education outreach programmes, including electronically mediated ones, and to do this in collaboration with other Centres as well as other institutions, such as the National Teachers Institute and the National Educational Technology Centre.
 
-### PART V
+## PART V
 
 Funds and other financial provisions of the Commission
 
@@ -272,7 +276,7 @@ The Commission shall, from time to time, apply the proceeds of a fund establishe
 
 (a) to the cost of administration of the Commission;
 
-(b) to the payment of the salaries, fees or other remuneration or allowances and  pensions, superannuation, allowances and gratuities payable to members of the Board and employees of the Commission, so however that no payment of any kind under this paragraph shall be made to any person who is in receipt of emoluments from the Government of the Federation or of a State;
+(b) to the payment of the salaries, fees or other remuneration or allowances and pensions, superannuation, allowances and gratuities payable to members of the Board and employees of the Commission, so however that no payment of any kind under this paragraph shall be made to any person who is in receipt of emoluments from the Government of the Federation or of a State;
 
 (c) for the maintenance of any property vested in the Commission; and
 
@@ -288,7 +292,7 @@ The Commission shall, from time to time, apply the proceeds of a fund establishe
 
 The Board shall prepare and submit to the President, through the Minister, not later than 30 June in each year a report, in such form as he may direct, on the activities of the Commission during the immediately preceding year, and shall include in such report, a copy of the audited accounts of the Commission for that year and the Auditor-General's report thereon.
 
-### PART VI
+## PART VI
 
 Miscellaneous
 
@@ -308,21 +312,23 @@ Miscellaneous
 
 In this Act, unless the context otherwise requires-
 
-"chairman" means the chairman of the Commission;
+"chairman" means the chairman of the Commission;
 
-"Commission" means the National Commission for Nomadic Education, established by section I of this Act;
+"Commission" means the National Commission for Nomadic Education, established by section I of this Act;
 
-"member" means a member of the Board and includes the chairman;
+"member" means a member of the Board and includes the chairman;
 
-"executive secretary" means the person appointed as the executive secretary of the Commission in pursuance of section 7 (1) of this Act;
+"executive secretary" means the person appointed as the executive secretary of the Commission in pursuance of section 7 (1) of this Act;
 
-"Minister" means the Minister charged with responsibility for matters relating to education.
+"Minister" means the Minister charged with responsibility for matters relating to education.
 
 18. Short title
 
 This Act may be cited as the National Commission for Nomadic Education Act.
 
-SCHEDULE [Section 2 (5).]
+## Schedule
+
+[Section 2 (5).]
 
 Supplementary provisions relating to the Board
 
@@ -336,7 +342,7 @@ Supplementary provisions relating to the Board
 
 Committees
 
-5. (1) Subject to its standing orders, the Board may appoint such number of standing ad hoc  committees as it thinks fit to consider and report on any matter with which the Board is concerned.
+5. (1) Subject to its standing orders, the Board may appoint such number of standing ad hoc committees as it thinks fit to consider and report on any matter with which the Board is concerned.
 
 (2) Every committee appointed under the provisions of sub-paragraph (1) of this paragraph, shall be presided over by a member of the Board and shall be made up of such number of persons, not necessarily members of the Board, as the Board may determine in each case.
 
@@ -360,7 +366,9 @@ Miscellaneous
 
 11. Any member of the Board or a committee thereof, who has a personal interest in any contract or arrangement entered into or proposed to be considered by the Board or committee, shall forthwith disclose his interest to the Board or committee and shall not vote on any question relating to the contract or arrangement.
 
-SUBSIDIARY LEGISLATION No Subsidiary Legislation
+## Subsidiary Legislation
+
+No Subsidiary Legislation
 
 ## Reference
 

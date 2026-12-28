@@ -1,16 +1,18 @@
-# 
+# Nigerian Oil and Gas Industry Content Development Act, 2010
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 __________________________________________
 
-EXPLANATORY MEMORANDUM
+## Explanatory Memorandum
 
 This Act provides for the development of Nigerian content in the Nigerian oil and gas industry, Nigeria content plan, supervision, coordination, monitoring and implementation of Nigerian content.
 
 __________________________________________
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
-### PARTI - NIGERIAN CONTENT DEVELOPMENT IN OIL AND GAS INDUSTRY
+### PART I - NIGERIAN CONTENT DEVELOPMENT IN OIL AND GAS INDUSTRY
 
 1. Application
 
@@ -148,7 +150,7 @@ ARRANGEMENT OF SECTIONS
 
 68. Offences and penalties
 
-### PARTII - ESTABLISHMENT OF THE NIGERIAN CONTENT MONITORING BOARD
+### PART II - ESTABLISHMENT OF THE NIGERIAN CONTENT MONITORING BOARD
 
 69. Establishment of the Nigerian Content Monitoring Board
 
@@ -192,7 +194,7 @@ ARRANGEMENT OF SECTIONS
 
 89. Service in the Board
 
-### PARTIII- FINANCIAL PROVISIONS
+### PART III - FINANCIAL PROVISIONS
 
 90. Funds of the Board
 
@@ -230,15 +232,15 @@ ARRANGEMENT OF SECTIONS
 
 107. Citation
 
-Schedule
+### Schedule
 
-NIGERIANOIL AND GAS INDUSTRY CONTENT DEVELOPMENT ACT
+NIGERIAN OIL AND GAS INDUSTRY CONTENT DEVELOPMENT ACT
 
 An Act to provide for the development of Nigerian content in the Nigerian oil and gas industry, Nigerian content plan, supervision, coordination, monitoring and implementation of Nigerian content; and for related matters.
 
 ENACTED by the National Assembly of the Federal Republic of Nigeria-
 
-### PART I - NIGERIAN CONTENT DEVELOPMENT IN OIL AND GAS INDUSTRY
+## PART I - NIGERIAN CONTENT DEVELOPMENT IN OIL AND GAS INDUSTRY
 
 1. Notwithstanding anything to the contrary contained in the Petroleum Act or in any other enactment or law, the provisions of this Act shall apply to all matters pertaining to Nigerian content in respect of all operations or transactions carried out in or connected with the Nigerian oil and gas industry.
 
@@ -302,7 +304,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria-
 
 (c) the Invitation To Tender (ITT) issuance date, ITT closure date and award date; and
 
-(d) any other information requested by the Board for the purposes of implementing the provisions  of this Act.
+(d) any other information requested by the Board for the purposes of implementing the provisions of this Act.
 
 19. Subject to section 17 of this Act, the Board shall advise the operator, by the first day of each quarter, which contracts and sub-contracts have been designated by the Board for review and shall advise the operator of the outcome of such contract review.
 
@@ -352,7 +354,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria-
 
 (iii) estimates of Nigerian content associated with the bid of each bidder calculated in accordance with the definition of Nigerian content to be provided by the Board, and
 
-(iv) other information relevant to the evaluation of bidders including where applicable, a summary  of the technical, commercial and Nigerian content aspects of the bid evaluations.
+(iv) other information relevant to the evaluation of bidders including where applicable, a summary of the technical, commercial and Nigerian content aspects of the bid evaluations.
 
 23. Upon assessment of the documentation received in compliance with section 19 of this Designation and Act, the Board shall advise the operator, within 10 days, which contracts, subcontracts and review of purchase orders have been designated by the Board for review, and the designated contracts, contracts, subcontracts and purchase orders shall be reviewed to the satisfaction of the Board.
 
@@ -532,7 +534,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria-
 
 (c) the annual legal services budget for the past one year in Naira and foreign currencies.
 
-52.(1) All operators, contractors and any other entity engaged in any operation, business  or transaction in the Nigerian oil and gas industry requiring financial services shall retain only the services of Nigerian financial institutions or organizations, except where, to the satisfaction of the Board, this is impracticable.
+52.(1) All operators, contractors and any other entity engaged in any operation, business or transaction in the Nigerian oil and gas industry requiring financial services shall retain only the services of Nigerian financial institutions or organizations, except where, to the satisfaction of the Board, this is impracticable.
 
 (2) All operators shall submit to the Board every six months it's Financial Services Plan (FSP).
 
@@ -640,7 +642,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria-
 
 68. An operator, contractor or subcontractor who carries out any project contrary to the provisions of this Act, commits an offence and is liable upon conviction to a fine of five per cent of the project sum for each project in which the offence is committed or cancellation of the project.
 
-### PART II--ESTABLISHMENT OF THE NIGERIAN CONTENT MONITORING BOARD
+## PART II --ESTABLISHMENT OF THE NIGERIAN CONTENT MONITORING BOARD
 
 69.(1) There is established the Nigerian Content Monitoring Board (in this Act referred to as "the Board") which shall have the functions and powers conferred on it by this Act.
 
@@ -670,7 +672,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria-
 
 (i) make procedures to guide the implementation of this Act and ensure compliance with all the provisions of this Act;
 
-(j) monitor and coordinate the Nigerian content performance of all operators in accordance with  the provisions of this Act;
+(j) monitor and coordinate the Nigerian content performance of all operators in accordance with the provisions of this Act;
 
 (k) make auditing procedures and conduct regular audits for the purposes of monitoring and implementing compliances with the provisions of this Act;
 
@@ -808,7 +810,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria-
 
 (a) all subventions and budgetary allocations provided by the Federal Government;
 
-(b) sums accruing to the Board by way of donations, gifts, grants, endowment, bequest or  otherwise;
+(b) sums accruing to the Board by way of donations, gifts, grants, endowment, bequest or otherwise;
 
 (c) interest and revenue accruing from savings and investments made by the Board;
 
@@ -874,13 +876,13 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria-
 
 "Minister" means the Minister of Petroleum Resources;
 
-"Nigeriancompany" means a company formed and registered in Nigeria in accordance with the provision of Companies and Allied Matters Act with not less than 51% equity shares by Nigerians;
+"Nigerian company" means a company formed and registered in Nigeria in accordance with the provision of Companies and Allied Matters Act with not less than 51% equity shares by Nigerians;
 
 "NNPC" means Nigeria National Petroleum Corporation;
 
 "NNPC Joint Ventures Partners" means oil companies that executed various petroleum agreements with NNPC;
 
-"Nigeriancontent" means the quantum of composite value added to or created in the Nigerian economy by a systematic development of capacity and capabilities through the deliberate utilization of Nigerian human, material resources and services in the Nigerian oil and gas industry;
+"Nigerian content" means the quantum of composite value added to or created in the Nigerian economy by a systematic development of capacity and capabilities through the deliberate utilization of Nigerian human, material resources and services in the Nigerian oil and gas industry;
 
 "Nigerian content indicator" means a percentage rating of a company based on specific criteria defined on the basis of values ascribed to each criterion;
 

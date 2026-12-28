@@ -1,42 +1,46 @@
-# 
+# Chartered Institute of Bankers of Nigeria Act, 2007
 
-ARRANGEMENT OF SECTIONS
+CAP. C8 L.F.N. 2004
 
-### PART I: Establishment, etc. of the Chartered Institute of Bankers of Nigeria
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
+
+### PART I : Establishment, etc. of the Chartered Institute of Bankers of Nigeria
 
 1. Establishment, etc. of Chartered Institute of Bankers of Nigeria.
 
 2. Membership of the Institute.
 
-### PART II: Responsibilities of the Institute
+### PART II : Responsibilities of the Institute
 
 3. Responsibilities of the Institute.
 
-### PART III: Election of President and the Vice-Presidents of the Institute
+### PART III : Election of President and the Vice-Presidents of the Institute
 
 4. Election of President and the Vice-President of the Institute.
 
-### PART IV: Membership of Governing Council of the Institute, etc.
+### PART IV : Membership of Governing Council of the Institute, etc.
 
 5. Membership of Governing Council of the Institute, etc.
 
-### PART V: Power of the Governing Council
+### PART V : Power of the Governing Council
 
 6. Power of the Governing Council.
 
-### PART VI: Financial provisions
+### PART VI : Financial provisions
 
 7. Fund of the Institute.
 
-### PART VII: Appointment of Registrar, etc
+### PART VII : Appointment of Registrar, etc
 
 8. Appointment of Registrar, etc .
 
 9. Publication of register and lists of correction, etc.
 
-### PART VIII: Registration of Members
+### PART VIII : Registration of Members
 
-10. Registration ofmembers.
+10. Registration of members.
 
 11. Approval of qualifications, etc.
 
@@ -60,7 +64,7 @@ ARRANGEMENT OF SECTIONS
 
 18. Provision of library facilities, etc.
 
-### PART XI - Offences, etc.
+## PART XI - Offences, etc.
 
 19. Offences and penalties.
 
@@ -72,25 +76,25 @@ ARRANGEMENT OF SECTIONS
 
 23. Short title.
 
-SCHEDULES
+## Schedules
 
-FIRST SCHEDULE
+## First Schedule
 
 Supplementary Provisions relating to the Council
 
-SECOND SCHEDULE
+## Second Schedule
 
 Supplementary Provisions relating to the Disciplinary Tribunal and Investigative Panel
 
 CITATION
 
-CHARTEREDINSTITUTE OF BANKERS OF NIGERIA ACT
+CHARTERED INSTITUTE OF BANKERS OF NIGERIA ACT
 
 An Act to repeal the Chartered Institute of Bankers of Nigeria Act 1990 and to re-enact the Institute to provide for the control of membership and practice of the banking profession in Nigeria; and for related matters.
 
 [2007 No. 55.]
 
-[Commencement. ]                                                    [11th April, 2007]
+[Commencement. ] [11th April, 2007]
 
 ENACTED by the National Assembly of the Federal Republic of Nigeria.
 
@@ -164,7 +168,7 @@ Provided they meet the criteria set by the Council for regeneration in the respe
 
 (ii) has obtained such academic, professional or other qualification(s) as may be prescribed by the Council from time to time;
 
-(iii) has held any senior management position in a bank or other  financial institutions; and
+(iii) has held any senior management position in a bank or other financial institutions; and
 
 (iv) is neither a Fellow nor an Associate;
 
@@ -172,9 +176,9 @@ Provided they meet the criteria set by the Council for regeneration in the respe
 
 (g) as a Fellow if he-
 
-(i) is satisfies the Council that he is eligible to be so registered and has for a number of years (to be specified by the Council) been  an  associate member or the holder of approved  academic qualifications; and
+(i) is satisfies the Council that he is eligible to be so registered and has for a number of years (to be specified by the Council) been an associate member or the holder of approved academic qualifications; and
 
-(ii) satisfies all other criteria as may be specified by the Council from  time to time;
+(ii) satisfies all other criteria as may be specified by the Council from time to time;
 
 (h) as a Corporate Member if he-
 
@@ -190,7 +194,7 @@ Provided they meet the criteria set by the Council for regeneration in the respe
 
 (ii) a member registered into the category of membership of Honorary Senior Member shall be entitled to use the initials “HCIB”; and
 
-(iii) a member registered into the category of membership of  Associate shall be entitled to use the initials “ACIB”.
+(iii) a member registered into the category of membership of Associate shall be entitled to use the initials “ACIB”.
 
 (7) No person shall be entitled to be employed or appointed or engaged to head any of the Technical Departments of a bank unless he is duly registered as a member of the Institute.
 
@@ -328,13 +332,13 @@ The Council shall have responsibility for policy and general administration of t
 
 (c) authorise a registered person to have any qualification which is in relation to the relevant division of the profession, either an approved qualification or an accepted qualification for the purposes of this Act, entered in relation to his name in addition to or, as he may elect, in substitution for any other qualifications so registered; and
 
-(d) specify the fees, including any annual subscription, to be paid to the Institute in respect of the entry of names on the register, and authorise the Registrar to refuse to enter a name on the register until any fee specified for the entry has been paid; provided that the rules made for the purposes of of this subsection shall not come into force until they are confirmed at a meeting of the Institute.
+(d) specify the fees, including any annual subscription, to be paid to the Institute in respect of the entry of names on the register, and authorise the Registrar to refuse to enter a name on the register until any fee specified for the entry has been paid; provided that the rules made for the purposes of of this subsection shall not come into force until they are confirmed at a meeting of the Institute.
 
 (6) The Registrar shall have power-
 
 (a) to correct any entry in the register in accordance with the Council’s direction;
 
-(b) to make, from time to time, any necessary alteration in respect of the particulars of  registered members as may be directed by the Council;
+(b) to make, from time to time, any necessary alteration in respect of the particulars of registered members as may be directed by the Council;
 
 (c) to remove from the register the name of a deceased member; and
 
@@ -342,7 +346,7 @@ The Council shall have responsibility for policy and general administration of t
 
 (7) If the Registrar-
 
-(a) sends by post to any registered or enrolled person a registered letter addressed  to him at his address on the register enquiring whether the registered particulars relating to him are correct and receives no reply to the letter within a period of six months from the date of posting it; and
+(a) sends by post to any registered or enrolled person a registered letter addressed to him at his address on the register enquiring whether the registered particulars relating to him are correct and receives no reply to the letter within a period of six months from the date of posting it; and
 
 (b) upon the expiration of that period, sends in like manner to the person in question a second similar letter and receives no reply to that letter within three months from the date of posting it, the Registrar may include the name of the person in the list of special cases under subsection for the Council’s consideration and may if directed by the Council remove the particulars relating to the person in question from the register:
 
@@ -386,7 +390,7 @@ Provided that, the Council may direct the Registrar to restore to the appropriat
 
 (ii) not being a member of the Institute at the time of application for membership, has passed the qualifying examinations of an Institute of Bankers in any other country acceptable to the Council; or
 
-(iii) has not been elected a Fellow or an Associate by recognised  foreign Institute of Bankers
+(iii) has not been elected a Fellow or an Associate by recognised foreign Institute of Bankers
 
 (d) Associate Member where the person-
 
@@ -402,7 +406,7 @@ Provided that, the Council may direct the Registrar to restore to the appropriat
 
 (i) does not satisfy the condition for registration as an Associate or Fellow specified in paragraphs (d) and (g) of this subsection, but has obtained the academic qualifications prescribed by the Council for honorary senior membership; and
 
-(ii) occupies a senior management position in a bank, any other financial institution   or tertiary educational institution;
+(ii) occupies a senior management position in a bank, any other financial institution or tertiary educational institution;
 
 (f) Honorary Fellow, where the person-
 
@@ -412,7 +416,7 @@ Provided that, the Council may direct the Registrar to restore to the appropriat
 
 (g) Fellow, where the person-
 
-(i) satisfies the Council that he is a fit and proper person to be so registered and has     for a number of years (to be specified by the Council) been an Associate Member, and
+(i) satisfies the Council that he is a fit and proper person to be so registered and has for a number of years (to be specified by the Council) been an Associate Member, and
 
 (ii) satisfies all other criteria as may be specified by the Council from time to time .
 
@@ -540,7 +544,7 @@ but no such person shall interfere with the giving of any instruction or the hol
 
 (8) A person whose name is struck off the register in pursuance of a direction of the Disciplinary Tribunal under this section, shall not be entitled to be registered again, except, in pursuance of a direction in that behalf; and a direction under this section for the striking off of a person's name from the register prohibits him from making an application for membership or restoration of his membership until after the period specified by the direction that his name should remain struck off, and if he makes an application during the currency of the prohibition such an application shall be invalid.
 
-### PARTX - Application of this Act to Unregistered Persons
+### PART X - Application of this Act to Unregistered Persons
 
 15. Application of this Act to unregistered persons
 
@@ -590,7 +594,7 @@ The Institute shall-
 
 (b) recklessly makes a statement which is false in a material particular,
 
-isguilty of an offence.
+is guilty of an offence.
 
 (2) If, on or after the relevant date, any person who is not a member of the Institute practices or holds himself out to practice as a banker for or in expectation of reward or takes or uses any name, title, addition or description implying that he is in practice as a banker, he shall be guilty of an offence: Provided that, in the case of a person falling within section 15 of this Act-
 
@@ -652,9 +656,9 @@ This Act may be cited as the Chartered Institute of Bankers of Nigeria Act, 2007
 
 __________________________
 
-SCHEDULES
+## Schedules
 
-FIRST SCHEDULE
+## First Schedule
 
 [Section5 (3).]
 
@@ -736,7 +740,7 @@ The Council shall have power to do anything which in its opinion is calculated t
 
 _____________________
 
-SECOND SCHEDULE
+## Second Schedule
 
 [Section 13(9)]
 
@@ -800,7 +804,7 @@ The quorum of the Investigating Panel shall be three.
 
 10. Any expenses of the Disciplinary Tribunal or the Investigating Panel shall be defrayed by the Institute.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

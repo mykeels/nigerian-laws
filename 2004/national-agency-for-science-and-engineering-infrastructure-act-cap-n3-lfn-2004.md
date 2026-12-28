@@ -1,6 +1,10 @@
-# 
+# National Agency for Science and Engineering Infrastructure Act
 
-ARRANGEMENT OF SECTIONS
+CAP. N3 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 ### PART I
 
@@ -70,13 +74,13 @@ SECTION
 
 Miscellaneous
 
-SCHEDULES
+### Schedules
 
-FIRST SCHEDULE
+### First Schedule
 
 Supplementary provisions relating to the Board, etc.
 
-SECOND SCHEDULE
+### Second Schedule
 
 Provisions to be applied to institutions established under this Act
 
@@ -84,19 +88,19 @@ NATIONAL AGENCY FOR SCIENCE AND ENGINEERING INFRASTRUCTURE ACT
 
 An Act to provide for the establishment of the National Agency for Science and Engineering Infrastructure and for matters connected therewith.
 
-[1st January, 1992]              [Commencement.)
+[1st January, 1992] [Commencement.)
 
-### PART I
+## PART I
 
 Establishment of the Agency, etc.
 
-1. Establishment of the National Agency for Science and Engineering Infrastructure
+### 1. Establishment of the National Agency for Science and Engineering Infrastructure
 
 (1) There is hereby established an agency to be known as the National Agency for Science and Engineering Infrastructure (in this Act referred to as "the Agency").
 
 (2) The Agency shall be a body corporate with perpetual succession and a common seal and may sue or be sued in its corporate name.
 
-2. Establishment of the Board of the Agency
+### 2. Establishment of the Board of the Agency
 
 (1) There is hereby established for the Agency, a governing board (in this Act referred to as "the Board") which shall conduct the affairs of the Agency.
 
@@ -140,33 +144,33 @@ Establishment of the Agency, etc.
 
 (4) The supplementary provisions set out in the First Schedule to this Act shall have effect with respect to the proceedings of the Board and the other matters contained therein.
 
-3. Tenure of office of members of the Board
+### 3. Tenure of office of members of the Board
 
 (1) The vice-chairman shall hold office for a period of five years and may be reappointed by the President, for one further period of five years.
 
-(2) A member of the Board, who is not an ex-officio member, shall hold office for three years, and shall be eligible for re-appointment for one further period of three years.
+(2) A member of the Board, who is not an ex-officio member, shall hold office for three years, and shall be eligible for re-appointment for one further period of three years.
 
 (3) No member of the Board shall be entitled to appoint another person to represent him at a meeting.
 
-4. Remuneration of members of the Board
+### 4. Remuneration of members of the Board
 
 (1) The vice-chairman shall be paid such emolument as may be specified in his letter of appointment.
 
 (2) The allowances payable to members of the Board shall be in accordance with such rates as may be approved by the Federal Government, from time to time.
 
-5. Removal from office of members of the Board
+### 5. Removal from office of members of the Board
 
-(1) If it appears to the Board that the vice-chairman or any other member of the Board, other than an ex-officio member, should be removed from office on the grounds of misconduct or inability to perform the functions of his office, the Board shall make a recommendation to the President.
+(1) If it appears to the Board that the vice-chairman or any other member of the Board, other than an ex-officio member, should be removed from office on the grounds of misconduct or inability to perform the functions of his office, the Board shall make a recommendation to the President.
 
 (2) If the President, after making such inquiries as he considers necessary, approves the recommendation, the secretary to the Government of the Federation shall, in writing, declare the office of the vice-chairman or of such a member vacant.
 
 (3) Notwithstanding subsection (1) of this section, the President may remove any member of the Board if he is satisfied that it is in the public interest so to do.
 
-### PART II
+## PART II
 
 Functions
 
-6. Functions of the Agency
+### 6. Functions of the Agency
 
 (1) The Agency shall gear its organisation and programmes towards the practical implementation of the National Science and Technology Policy to-
 
@@ -200,7 +204,7 @@ Functions
 
 (iii) developmentoriented research in agriculture and forestry environmental conservation, fisheries and animal husbandry, nutrition, human and veterinary medicine, pharmaceutical materials and building and construction materials;
 
-(iv) collaboration with higher educational institutions and other relevant     Government institutions, organisations, agencies and commercial industries in the research and development of capital goods and in scientific and engineering manpower training;
+(iv) collaboration with higher educational institutions and other relevant Government institutions, organisations, agencies and commercial industries in the research and development of capital goods and in scientific and engineering manpower training;
 
 (v) such other activities, as the Agency may, from time to time, deem necessary for the purposes of this paragraph;
 
@@ -220,7 +224,7 @@ Functions
 
 (l) carry out such other activities as are necessary or expedient for the performance of its functions under this Act.
 
-7. Functions of the Board
+### 7. Functions of the Board
 
 The functions of the Board shall be to-
 
@@ -246,7 +250,7 @@ The functions of the Board shall be to-
 
 (g) carry out any other duties as the President may, from time to time, direct.
 
-8. Powers of the Board
+### 8. Powers of the Board
 
 The Board shall have power to—
 
@@ -258,13 +262,13 @@ The Board shall have power to—
 
 (d) devise and operate a programme of "Volunteers for National Science and Engineering Infrastructure" for securing the contributions of Nigerian experts who are resident abroad; and
 
-(e) do such other things as are necessary for the successful performance of the functions of theAgency.
+(e) do such other things as are necessary for the successful performance of the functions of the Agency.
 
-### PART III
+## PART III
 
-Structure of the Agency, etc.
+### Structure of the Agency, etc.
 
-9. Structure of the Agency
+### 9. Structure of the Agency
 
 The Agency shall have-
 
@@ -282,17 +286,17 @@ The Agency shall have-
 
 (c) specialised research and development institutions, to be established in such places in Nigeria as may be selected by the Agency with the approval of the President.
 
-10. Establishment of technical advisory committees
+### 10. Establishment of technical advisory committees
 
 (1) The Agency may establish technical advisory committees in areas of science and engineering, to assist the Agency in various aspects of its responsibilities.
 
 (2) The members of a technical advisory committee shall be appointed by the Agency and be persons who possess the expertise and the experience in the relevant areas of science and engineering.
 
-### PART IV
+## PART IV
 
 Establishment of science and engineering infrastructure institutions
 
-11. Establishment of institutions
+### 11. Establishment of institutions
 
 (1) The Agency may, with the approval of the President, by an order published in the Gazette-
 
@@ -314,11 +318,11 @@ Establishment of science and engineering infrastructure institutions
 
 (3) The provisions set out in the Second Schedule to this Act shall apply to an institution established under this section.
 
-### PART V
+## PART V
 
 Staff of the Agency
 
-12. Appointment of principal officers of the Agency
+### 12. Appointment of principal officers of the Agency
 
 (1) The Agency shall have the following principal officers, that is-
 
@@ -332,7 +336,7 @@ Staff of the Agency
 
 (2) The principal officers shall hold office in the first instance for a period of five years and be eligible for re-appointment for such further periods of five years as the Board may, with the approval of the President, determine.
 
-13. Secretary to the Agency
+### 13. Secretary to the Agency
 
 The secretary to the Agency shall also be the secretary to but not a member of the Board and shall-
 
@@ -352,7 +356,7 @@ The secretary to the Agency shall also be the secretary to but not a member of t
 
 (h) perform such other functions as may be determined by the vice-chairman or the Board, from time to time.
 
-14. Co-ordinating directors
+### 14. Co-ordinating directors
 
 (1) The co-ordinating directors shall assist the vice-chairman in the management of the Agency.
 
@@ -372,17 +376,17 @@ The secretary to the Agency shall also be the secretary to but not a member of t
 
 (j) perform such other functions as may be determined by the vice-chairman or the Board, from time to time.
 
-15. Appointment of directors and other members of staff of the Agency
+### 15. Appointment of directors and other members of staff of the Agency
 
 (1) The Board shall appoint for the Agency well-qualified and experienced persons as directors, to be in charge of technical departments, under the supervision of co-ordinating directors.
 
 (2) The Board shall appoint, for the Agency, such other members of staff as it may consider necessary for the performance of the functions set out in this Act.
 
-16. Remuneration of employees of the Agency
+### 16. Remuneration of employees of the Agency
 
 The salaries and benefits of all the members of staff of the Agency shall be in accordance with the conditions of service of the Agency as may be approved by the President.
 
-17. Staff regulations, etc.
+### 17. Staff regulations, etc.
 
 The Board may make staff regulations and adopt staff conditions of service which are independent of the civil service of the Federation and which may provide for-
 
@@ -392,7 +396,7 @@ The Board may make staff regulations and adopt staff conditions of service which
 
 (c) appeals of members of staff of the Agency against dismissal or other disciplinary measures.
 
-18. Removal and discipline of senior and junior staff
+### 18. Removal and discipline of senior and junior staff
 
 (1) The secretary to the Agency and the co-ordinating directors of the Agency may be removed from office by the Board with the approval of the President.
 
@@ -400,7 +404,7 @@ The Board may make staff regulations and adopt staff conditions of service which
 
 (3) The removal from office of junior staff shall be with the approval of the vice-chairman.
 
-19. Application of the Pensions Act
+### 19. Application of the Pensions Act
 
 (1) It is hereby declared that service in the employment of the Agency shall be an approved service under the Pensions Act, and accordingly, employees of the Agency shall, in respect of their services be entitled to pensions, gratuities and other retirement benefits as are prescribed thereunder.
 
@@ -410,7 +414,7 @@ The Board may make staff regulations and adopt staff conditions of service which
 
 (4) Subject to subsection (2) of this section, the Pensions Act shall in its application by virtue of subsection (3) of this section to any office, have effect as if the office were in the public service of the Federation within the meaning of the Constitution of the Federal Republic of Nigeria 1999.
 
-### PART VI
+## PART VI
 
 Financial provisions
 
@@ -422,7 +426,7 @@ Financial provisions
 
 (a) 1 per cent of the Federation Account in the first instance, to be increased to 3 per cent by the year 2000;
 
-(b) levy on income or turn-over of commercial companies and firms with turn-over of N4 million and above, which shall be-
+(b) levy on income or turn-over of commercial companies and firms with turn-over of N4 million and above, which shall be-
 
 (i) at the rate of 1A per cent in the first instance;
 
@@ -462,11 +466,11 @@ The Agency shall apply the funds at its disposal to—
 
 (f) provide scholarships and awards for specialised training of personnel;
 
-(g) publicise and promote research results and locally manufactured capital goods for adoption byindustry;
+(g) publicise and promote research results and locally manufactured capital goods for adoption by industry;
 
-(h) support national scientific bodies and pay annual and other contributions to international scientific organisations to which Nigeria subscribes;
+(h) support national scientific bodies and pay annual and other contributions to international scientific organisations to which Nigeria subscribes;
 
-(i) undertake any other activity in connection with all or any of the functions of  the Agency.
+(i) undertake any other activity in connection with all or any of the functions of the Agency.
 
 22. Exemption from income tax
 
@@ -496,7 +500,7 @@ The Board shall submit to the President, not later than 31 October in each year,
 
 (2) The Agency shall not, later than 30 September in each year, submit to the President, the annual report of each of its subsidiary institutions for the preceding year.
 
-### PART VII
+## PART VII
 
 Miscellaneous
 
@@ -564,7 +568,7 @@ The President may give to the Agency directives of a general character relating 
 
 (c) the rights, interests, obligations and liabilities of the Fund existing immediately before the commencement of this Act under any contract or instrument or at law or in equity shall, by virtue of this Act, be assigned to and vested in the Agency;
 
-(d) any contract or instrument, as is mentioned in paragraph (c) of this subsection, shall be of the same force and effect against or in favour of the Agency and shall be enforceable as fully and effectively as if, instead of the Fund, the said Agency had been named therein or had been a party thereto.
+(d) any contract or instrument, as is mentioned in paragraph (c) of this subsection, shall be of the same force and effect against or in favour of the Agency and shall be enforceable as fully and effectively as if, instead of the Fund, the said Agency had been named therein or had been a party thereto.
 
 (4) Any proceeding or cause of action pending or existing or which could have been taken by or against the Fund, immediately before the commencement of this Act in respect of any right, interest, obligation or liability of the Fund, may be continued, enforced or taken by or against the Agency as if the Agency and not the Fund had been a party thereto.
 
@@ -590,33 +594,35 @@ The Board may, with the approval of the President, make regulations
 
 In this Act, unless the context otherwise requires-
 
-"Agency" means the National Agency for Science and Engineering Infrastructure established by section 1 of this Act;
+"Agency" means the National Agency for Science and Engineering Infrastructure established by section 1 of this Act;
 
-"Board" means the Governing Board of the Agency established by section 2 of this Act;
+"Board" means the Governing Board of the Agency established by section 2 of this Act;
 
-"chairman" means the chairman of the Board of the Agency;
+"chairman" means the chairman of the Board of the Agency;
 
-''fund'' means the fund of the Agency as established under section 20 of this Act;
+''fund'' means the fund of the Agency as established under section 20 of this Act;
 
-"member" means a member of the Board and includes the chairman;
+"member" means a member of the Board and includes the chairman;
 
-"principal officer" means the co-ordinating directors and the secretary;
+"principal officer" means the co-ordinating directors and the secretary;
 
-"public service" has the meaning assigned to it in the Constitution of the Federal Republic of Nigeria;
+"public service" has the meaning assigned to it in the Constitution of the Federal Republic of Nigeria;
 
-"secretary" means the secretary to the Agency, who is also the secretary of the Board;
+"secretary" means the secretary to the Agency, who is also the secretary of the Board;
 
-"subsidiary" means a semi-autonomous corporate body, with its Board of Directors, which is supervised by the Agency;
+"subsidiary" means a semi-autonomous corporate body, with its Board of Directors, which is supervised by the Agency;
 
-"vice-chairman" means the vice-chairman and chief executive of the Agency.
+"vice-chairman" means the vice-chairman and chief executive of the Agency.
 
 37. Short title
 
 This Act may be cited as the National Agency for Science and Engineering Infrastructure Act.
 
-SCHEDULE
+## Schedule
 
-FIRST SCHEDULE [Section 2 (4).]
+## First Schedule
+
+[Section 2 (4).]
 
 Supplementary provisions relating to the Board, etc.
 
@@ -668,7 +674,9 @@ Miscellaneous
 
 (b) shall not vote on any question relating to the contract or arrangement.
 
-SECOND SCHEDULE [Section 11 (3).]
+## Second Schedule
+
+[Section 11 (3).]
 
 Provisions to be applied to institutions established under this Act
 
@@ -676,9 +684,9 @@ Provisions to be applied to institutions established under this Act
 
 An institution established under this Act shall-
 
-(a) be a body corporate with perpetual succession and a common seal and may sue and be sued in its corporate name;
+(a) be a body corporate with perpetual succession and a common seal and may sue and be sued in its corporate name;
 
-(b) have a Board of Directors whose members shall be appointed by the Agency, with the approval of the President.
+(b) have a Board of Directors whose members shall be appointed by the Agency, with the approval of the President.
 
 2. Functions of the institution
 
@@ -750,7 +758,7 @@ Each institution shall be charged with responsibility for research, development 
 
 (ii) detailed estimates of the expenditure which shall be required for carrying out the programme;
 
-(b) review and, if necessary, revise each year, the programmes approved under sub-paragraph (a) of this paragraph for the following year, together with    estimated budget for that year;
+(b) review and, if necessary, revise each year, the programmes approved under sub-paragraph (a) of this paragraph for the following year, together with estimated budget for that year;
 
 (c) carry out the programme of research, development and commercialisation of results approved by the Agency;
 
@@ -758,11 +766,11 @@ Each institution shall be charged with responsibility for research, development 
 
 (i) establishing effective mechanisms in active collaboration with Federal and State Ministries of Agriculture and the World Bank supported agricultural development projects in the States, for extension work to farmers and industrialists;
 
-(ii) establishing in-house pilot production units and plants, to demonstrate the commercial viability of research results;
+(ii) establishing in-house pilot production units and plants, to demonstrate the commercial viability of research results;
 
-(iii) collaborating with the Federal and State Ministries of Industries in the generation of private-sector industries, as satellites of science and  engineering infrastructure development institutions; and
+(iii) collaborating with the Federal and State Ministries of Industries in the generation of private-sector industries, as satellites of science and engineering infrastructure development institutions; and
 
-(iv) establishingsystems for an effective media publicity of research results.
+(iv) establishing systems for an effective media publicity of research results.
 
 (2) Subject to the provisions of this Act, each institution shall be self-accounting and shall have power to take such decisions and to enter into such transactions which in its opinion ought to be undertaken in the proper discharge of its functions.
 
@@ -776,7 +784,7 @@ Each institution shall be charged with responsibility for research, development 
 
 (b) divisional committees charged with the management of affairs of the division's programmes.
 
-(2) The Board of Directors of each institution may appoint such number of standing and ad hoc committees as it thinks fit to consider and report on any matter with which the Board is concerned.
+(2) The Board of Directors of each institution may appoint such number of standing and ad hoc committees as it thinks fit to consider and report on any matter with which the Board is concerned.
 
 5. Staff of the institution
 
@@ -798,11 +806,11 @@ Notwithstanding the provisions of paragraph 5 (2) of this Schedule, discipline o
 
 (b) in the case of senior members of staff below the rank of deputy and assistant directors-
 
-(i) all disciplinary cases shall be enquired into by the Internal Management Committee of the institution, under the chairmanship of the managing director or director of the institution;
+(i) all disciplinary cases shall be enquired into by the Internal Management Committee of the institution, under the chairmanship of the managing director or director of the institution;
 
 (ii) the report of the Internal Management Committee shall be submitted to the Board of Directors of the institution; and
 
-(iii) the decision of the Board of Directors shall be final and binding on the institution;
+(iii) the decision of the Board of Directors shall be final and binding on the institution;
 
 (c) in the case of the deputy and assistant directors, and the managing director or director-
 
@@ -822,13 +830,13 @@ Notwithstanding the provisions of paragraph 5 (2) of this Schedule, discipline o
 
 (c) such other assets as may accrue to the institution, from time to time.
 
-(3) The fund shall be managed in accordance with rules made by the       Federal Ministry of Finance, and without prejudice to the generality of the power to make rules conferred by this sub-paragraph, the rules shall in particular, include provisions-
+(3) The fund shall be managed in accordance with rules made by the Federal Ministry of Finance, and without prejudice to the generality of the power to make rules conferred by this sub-paragraph, the rules shall in particular, include provisions-
 
 (a) specifying the manner in which the assets and the fund are to be held and regulating the making of payments to and from the fund;
 
 (b) requiring the keeping of proper accounts and records for the purpose of the fund, in such form as may be specified by the rules;
 
-(c) for securing that the accounts are audited every year by auditors appointed by the Board of Directors of the institution from the list and in accordance with   guidelines supplied by the Auditor-General for the Federation;
+(c) for securing that the accounts are audited every year by auditors appointed by the Board of Directors of the institution from the list and in accordance with guidelines supplied by the Auditor-General for the Federation;
 
 (d) requiring copies of the accounts and of the auditors report on them to be forwarded to the Agency not later than three months after the end of the year to which the accounts relate.
 
@@ -848,15 +856,15 @@ Each institution may borrow money with the approval of the Agency.
 
 No institution may enter into any contract or arrangement with a foreign country or body without a prior clearance by the Board of the Agency.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
-List of Subsidiary Legislation
+### List of Subsidiary Legislation
 
 1. Research Institutes (Establishment, etc.) Order.
 
-RESEARCH INSTITUTES (ESTABLISHMENT, ET C.) ORDER
+### RESEARCH INSTITUTES (ESTABLISHMENT, ET C.) ORDER
 
-ARRANGEMENT OF ORDERS
+#### Arrangement of Orders
 
 ORDER
 
@@ -890,13 +898,13 @@ ORDER
 
 15. Short title.
 
-RESEARCH INSTITUTES (ESTABLISHMENT, ETC.) ORDER  [L.N. 54 of J 977.]
+RESEARCH INSTITUTES (ESTABLISHMENT, ETC.) ORDER [L.N. 54 of J 977.]
 
 under sections 11 and 33
 
-[29th September, 1977]               [Commencement.]
+[29th September, 1977] [Commencement.]
 
-1. Establishment of the research institutes
+#### 1. Establishment of the research institutes
 
 (1) There are hereby established the research institutes (hereinafter referred to as "the Institutes") designated as follows-
 
@@ -914,7 +922,7 @@ under sections 11 and 33
 
 (2) The Institutes shall be research institutes for the purposes of the National Science and Technology Act.
 
-2. Field of research of Institute of Industrial Research
+#### 2. Field of research of Institute of Industrial Research
 
 The Federal Institute of Industrial Research shall conduct research in industrial materials and processes to pilot plant stages, including engineering design, development and fabrication, and shall in particular conduct research into-
 
@@ -936,15 +944,15 @@ The Federal Institute of Industrial Research shall conduct research in industria
 
 (i) technical, analytical and consultancy services for existing and planned industries; and
 
-(j) any other related matters as may be determined from time to time by theMinister.
+(j) any other related matters as may be determined from time to time by the Minister.
 
-3. Field research of Projects Development Institute
+#### 3. Field research of Projects Development Institute
 
 The Projects Development Institute shall carry out research in industrial materials and processes to pilot plant stages, including engineering design, development and fabrication, and shall in particular conduct research into-
 
-(a     materials science and technology, including metallurgy, foundry work, plastics and synthetic fibres;
+(a materials science and technology, including metallurgy, foundry work, plastics and synthetic fibres;
 
-(b) processing of ceramic materials and other solid based minerals for industrial  use, including development of ceramic, glass and mineral technology;
+(b) processing of ceramic materials and other solid based minerals for industrial use, including development of ceramic, glass and mineral technology;
 
 (c) processing of local foodstuffs of economic value;
 
@@ -952,7 +960,7 @@ The Projects Development Institute shall carry out research in industrial materi
 
 (e) coal utilisation;
 
-(f) electrical and electronic elements particularly electrical generators, motors,  transformers and switchgear;
+(f) electrical and electronic elements particularly electrical generators, motors, transformers and switchgear;
 
 (g) science laboratory equipment development including apparatus for teaching of the physical sciences and engineering;
 
@@ -962,7 +970,7 @@ The Projects Development Institute shall carry out research in industrial materi
 
 (j) any other related matters as may be determined from time to time by the Minister.
 
-4. Field of research of National Institute of Medical Research
+#### 4. Field of research of National Institute of Medical Research
 
 The National Institute for Medical Research shall conduct research into the health problems of the country generally and shall in particular, conduct research into-
 
@@ -978,7 +986,7 @@ The National Institute for Medical Research shall conduct research into the heal
 
 (f) any other related matters as may be determined from time to time by the Minister.
 
-5. Field of research of Nigerian Stored Products Research Institute
+#### 5. Field of research of Nigerian Stored Products Research Institute
 
 The Nigerian Stored Products Research Institute shall carry out research into bulk storage problems of export commodities and local food crops, and in particular it shall conduct research into—
 
@@ -992,7 +1000,7 @@ The Nigerian Stored Products Research Institute shall carry out research into bu
 
 (e) any other related matters as may be determined from time to time by the Minister.
 
-6. Field of research of Nigerian Building and Road Research Institute
+#### 6. Field of research of Nigerian Building and Road Research Institute
 
 The Nigerian Building and Road Research Institute shall conduct research generally on building, road and allied construction materials and methods, socio-economics of construction and environmental factors that affect road and building performance in the country and in particular-
 
@@ -1000,7 +1008,7 @@ The Nigerian Building and Road Research Institute shall conduct research general
 
 (b) architectural design of buildings to suit Nigerian climatic conditions with respect to lighting, ventilation, thermal comfort and humidity;
 
-(c) the design and performance of functional units in buildings including electrical installations, plumbing, painting, drainage, ventilation and air-conditioning  systems;
+(c) the design and performance of functional units in buildings including electrical installations, plumbing, painting, drainage, ventilation and air-conditioning systems;
 
 (d) foundation and earth works for building bridges especially on problem soils;
 
@@ -1020,7 +1028,7 @@ The Nigerian Building and Road Research Institute shall conduct research general
 
 (l) any other related matters as may be determined from time to time by the Minister.
 
-7. Field of research of National Technology Development Centre
+#### 7. Field of research of National Technology Development Centre
 
 The National Technology Development Centre shall serve as a task force centre for the development and adaption of technologies on long and short-term bases, and as a focal point for the transfer of technology to the nation and for this purpose it shall undertake research and development work, in the undermentioned fields including design and fabrication of specified technologies as may be determined from time to time by the Minister, that is to say-
 
@@ -1034,11 +1042,11 @@ The National Technology Development Centre shall serve as a task force centre fo
 
 (e) development of basic standards of mass, length, time and temperature as well as derived physical standards for electricity, electronics and optics;
 
-(j) provision of technical consultancy services for adoption and selection of technologies as well as on engineering design of processes and products to existing  and planned industries particularly cottage industries; and
+(j) provision of technical consultancy services for adoption and selection of technologies as well as on engineering design of processes and products to existing and planned industries particularly cottage industries; and
 
 (g) any other matters as may be determined from time to time by the Minister.
 
-8. Vesting of assets, etc.
+#### 8. Vesting of assets, etc.
 
 On the coming into effect of this order, all assets, properties and rights hereinbefore vested in and exercised by the specified Federal or State research agencies, institutes or departments shall without further assurance apart from this order, vest in the respective research institutes specified hereinunder, being institutes established under this order, that is to say-
 
@@ -1052,7 +1060,7 @@ On the coming into effect of this order, all assets, properties and rights herei
 
 (e) in the case of the National Road Construction and Research Institute of the Federal Ministry of Works and Housing, the assets, properties and rights shall vest in the Nigerian Building and Road Research Institute.
 
-9. Constitution, etc., of the Governing Board of each Institute
+#### 9. Constitution, etc., of the Governing Board of each Institute
 
 (1) Subject to the provisions of the National Science and Technology Act, the affairs of each Institute shall be managed by a Board (in this Order referred to as "the Board").
 
@@ -1062,21 +1070,21 @@ On the coming into effect of this order, all assets, properties and rights herei
 
 (b) one representative of Science and Technology; and
 
-(c) the director of the Institute concerned, who shall be an ex-officio member but without the right to vote.
+(c) the director of the Institute concerned, who shall be an ex-officio member but without the right to vote.
 
 (3) There shall be a chairman of the Board of each Institute who shall be appointed by the Minister with the approval of the President and designated as such from among the members of the Board.
 
-(4) The chairman and any member of the Board (not being an ex-officio member) shall hold office for a term of three years from the date of their appointment and may be eligible for appointment for one further term of three years.
+(4) The chairman and any member of the Board (not being an ex-officio member) shall hold office for a term of three years from the date of their appointment and may be eligible for appointment for one further term of three years.
 
 (5) Without prejudice to the foregoing provisions, the Minister may appoint any person to act as temporary chairman or member of the Board of any Institute during the absence or temporary incapacity by illness or other cause of the chairman or such member and a person so appointed shall, while the appointment subsists, have the same powers as are exercisable by the chairman or the member.
 
-(6) The chairman or any member of the Board (not being an ex-officio member) may resign his appointment by a letter addressed to the Minister and if accepted, the resignation shall take effect from the date the Minister received the letter of resignation.
+(6) The chairman or any member of the Board (not being an ex-officio member) may resign his appointment by a letter addressed to the Minister and if accepted, the resignation shall take effect from the date the Minister received the letter of resignation.
 
-10. Co-opted members
+#### 10. Co-opted members
 
 Notwithstanding the provisions of section 9 (2) of this order, where the Board desires to obtain the advice of any person on any matter, the Board may co-opt that person as a member of the Board for such period as it may deem necessary, so however that such a co-opted member shall not be entitled to vote or count towards a quorum.
 
-11. Proceedings of the Board
+#### 11. Proceedings of the Board
 
 (1) The Board of each Institute may make standing orders regulating the proceedings of the Board or any committee thereof.
 
@@ -1090,19 +1098,19 @@ Notwithstanding the provisions of section 9 (2) of this order, where the Board d
 
 (c) by reason of the presence or participation in the proceedings of the Board or any of its committees by a person who is not a member thereof.
 
-12. Special disclosure by a member
+#### 12. Special disclosure by a member
 
 Any member of the Board of any institute or any committee thereof who has a personal interest in any contract or arrangement being entered into or proposed to be considered by the Board or any committee thereof shall forthwith declare and disclose his interest in such contract or arrangement to the Board and shall be disqualified to vote on any question relating to such contract or arrangement.
 
-13. Board meetings
+#### 13. Board meetings
 
 The Board of each Institute shall meet not less than twice in each year and the Board may meet on such other occasions as the Board may deem necessary.
 
-14. Association of Institutes with universities, etc.
+#### 14. Association of Institutes with universities, etc.
 
 The Board of an Institute may with the approval of the Minister enter into association agreement with the competent authorities of any university or other institution of higher learning in Nigeria for the purposes of promoting or furthering mutual co-operation in transferring scientific and technological expertise to the Institute.
 
-15. Short title
+#### 15. Short title
 
 This order may be cited as the Research Institutes (Establishment, etc.) Order.
 

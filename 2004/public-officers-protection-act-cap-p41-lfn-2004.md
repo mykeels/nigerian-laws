@@ -1,6 +1,10 @@
-# 
+# Public Officers Protection Act
 
-ARRANGEMENT OF SECTIONS
+CAP. P41 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 1. Short title.
 
@@ -10,13 +14,13 @@ PUBLIC OFFICERS PROTECTION ACT
 
 An Act to provide for the protection against actions of persons acting in the execution of public duties.
 
-[21st September, 1916]               [Commencement. I
+[21st September, 1916] [Commencement. I
 
-1. Short title
+## 1. Short title
 
 This Act may be cited as the Public Officers Protection Act.
 
-2. Actions against public officers
+## 2. Actions against public officers
 
 Where any action, prosecution, or other proceeding is commenced against any person for any act done in pursuance or execution or intended execution of any Act or Law or of any public duty or authority, or in respect of any alleged neglect or default in the execution of any such Act, Law, duty or authority, the following provisions shall have effect-
 
@@ -36,7 +40,7 @@ Tender of amends
 
 (d) if in the opinion of the court the plaintiff has not given the defendant a sufficient opportunity of tendering amends before the commencement of the proceeding, the court may award to the defendant all the costs which he has properly incurred in defending the action.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

@@ -1,6 +1,10 @@
-# 
+# National Youth Service Corps Act
 
-ARRANGEMENT OF SECTIONS
+CAP. N84 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 1. Establishment and objectives of the National Youth Service Corps.
 
@@ -50,7 +54,7 @@ ARRANGEMENT OF SECTIONS
 
 An Act to establish the National Youth Service Corps, specify the objectives of the Corps and the conditions of service for corp members under the Corps.
 
-1. Establishment and objectives of the National Youth Service Corps
+## 1. Establishment and objectives of the National Youth Service Corps
 
 (1) There is hereby established a scheme to be known as the National Youth Service Corps (in this Act referred to as “the service corps”).
 
@@ -90,13 +94,13 @@ An Act to establish the National Youth Service Corps, specify the objectives of 
 
 (d) that the Nigerian youths are exposed to the modes of living of the people in different parts of Nigeria;
 
-(e) that the Nigerian youths are encouraged to eschew religious      intolerance by accommodating religious differences;
+(e) that the Nigerian youths are encouraged to eschew religious intolerance by accommodating religious differences;
 
 (f) that members of the service corps are encouraged to seek at the end of their one year national service, career employment all over Nigeria, thus, promoting the free movement of labour;
 
 (g) that employers are induced partly through their experience with members of the service corps to employ more readily and on a permanent basis, qualified Nigerians, irrespective of their States of origin.
 
-2. Calling-up of members of service corps
+## 2. Calling-up of members of service corps
 
 (1) Subject to the provisions of this Act, every Nigerian shall—
 
@@ -130,7 +134,7 @@ An Act to establish the National Youth Service Corps, specify the objectives of 
 
 (4) The President may, by order published in the Gazette, extend the application of the provisions of subsection (1) of this section to other categories of Nigerians who shall have obtained such diplomas, certificates or other qualifications as may be prescribed in the Order from universities, colleges and other institutions of higher learning within or outside Nigeria, and the Order may specify different dates for call-up in relation to different categories of those affected or to be affected by the Order.
 
-3. Establishment and constitution of the National Directorate
+## 3. Establishment and constitution of the National Directorate
 
 (1) There shall be established, a National Directorate, (in this Act referred to as “the Directorate”) which shall be the governing body of the service corps.
 
@@ -154,7 +158,7 @@ An Act to establish the National Youth Service Corps, specify the objectives of 
 
 (3) A member of the Directorate, other than an ex officio member, shall hold office for a term of three years from the date of his appointment and shall be eligible for reappointment for one further term only.
 
-4. Principal functions of the Directorate
+## 4. Principal functions of the Directorate
 
 (1) The Directorate shall—
 
@@ -180,7 +184,7 @@ Provided that such delegation shall not prevent the Directorate from exercising 
 
 (4) The Directorate shall have power to appoint, (including power to appoint on promotion and transfer and on confirmation of appointments) advance, terminate and discipline employees holding or acting in any office in the Directorate.
 
-5. Director-General of the service corps
+## 5. Director-General of the service corps
 
 (1) There shall be for the service corps a Director-General who shall be appointed by the President.
 
@@ -188,7 +192,7 @@ Provided that such delegation shall not prevent the Directorate from exercising 
 
 (3) The Director-General shall be assisted by directors at the National Directorate headquarters and State co-ordinators at the State headquarters.
 
-6. Establishment and functions of the State Governing Boards
+## 6. Establishment and functions of the State Governing Boards
 
 (1) There is hereby established for each State, a National Youth Service Corps governing board with its office in the office of the Governor of the State (in this Act referred to as “the State governing board”).
 
@@ -208,7 +212,7 @@ Provided that such delegation shall not prevent the Directorate from exercising 
 
 Provided that such delegation shall not prevent the State governing board from exercising the functions so delegated.
 
-7. Membership of the State Governing Board
+## 7. Membership of the State Governing Board
 
 (1) The State Governing Board in each State shall consist of the following members, that is—
 
@@ -236,7 +240,7 @@ Provided that such delegation shall not prevent the State governing board from e
 
 (4) Every State Government shall be required to provide such other facilities and contribute to the implementation and achievement of the programmes and projects of the service corps in the State including but not limited to land for agriculture, orientation camps and transportation facilities.
 
-8. Establishment and functions of the National Youth Service Corps Local Government Committee and the State zonal offices, etc.
+## 8. Establishment and functions of the National Youth Service Corps Local Government Committee and the State zonal offices, etc.
 
 (1) There is hereby established in each local government area of a state, a National Youth Service Corps Local Government Committee (in this Act referred to as “the Committee”) with its office in the office of the chairman of the local government.
 
@@ -294,7 +298,7 @@ Provided that such delegation shall not prevent the State governing board from e
 
 (c) co-ordinate the activities of the service corps in the zone.
 
-9. Placing of members of the service corps
+## 9. Placing of members of the service corps
 
 (1) The Directorate shall determine the place and time each person qualified to be registered under the provisions of this Act shall be deployed.
 
@@ -336,7 +340,7 @@ Provided that such delegation shall not prevent the State governing board from e
 
 (6) An employer of corps members, whether in the private or public sector, pursuant to the provisions of this section, shall be required to expose the corps members to gainful working experience.
 
-10. Evaluation and report on members of the service corps
+## 10. Evaluation and report on members of the service corps
 
 (1) The Directorate shall cause quarterly returns and reports on each member of the service corps to be compiled by such officers including training officers as it may designate.
 
@@ -356,11 +360,11 @@ Provided that such delegation shall not prevent the State governing board from e
 
 (g) any other information which may assist in evaluating the character of each member of the service corps.
 
-11. Certificate of National Service
+## 11. Certificate of National Service
 
 The Directorate shall, on completion of the service of a member of the service corps unless such person is exempted under section 17 of this Act, issue him with a Certificate of National Service which shall contain such particulars as may be prescribed.
 
-12. Production of Certificate for employment purposes
+## 12. Production of Certificate for employment purposes
 
 (1) For the purposes of employment anywhere in the Federation and before employment, it shall be the duty of every prospective employer to demand and obtain from any person who claims to have obtained his first degree at the end of the academic year 1973-74 or, as the case may be, at the end of any subsequent academic year the following—
 
@@ -372,7 +376,7 @@ The Directorate shall, on completion of the service of a member of the service c
 
 (2) It shall also be the duty of every employer to produce on demand to a police officer, not below the rank of an assistant superintendent of Police, any such certificate and particulars or copies thereof.
 
-13. Offences and penalties, etc.
+## 13. Offences and penalties, etc.
 
 (1) Any person—
 
@@ -398,11 +402,11 @@ The Directorate shall, on completion of the service of a member of the service c
 
 (5) Where an offence under subsection (3) of this section which has been committed by a body corporate is proved to have been committed with the consent or connivance of, or to be attributable to any neglect on the part of any director, manager, secretary or other official of the body corporate, or any person purporting to act in such capacity, he as well as the body corporate shall be deemed to be guilty of that offence and shall be liable to be proceeded against and punished accordingly.
 
-14. Illegal wearing of service corps uniform
+## 14. Illegal wearing of service corps uniform
 
 Any person who, not being a person serving in the service corps or duly authorised so to do, wears the uniform or any part of the uniform of the service corps is guilty of an offence and liable on conviction to a fine of N1,000 or to imprisonment for a term of six months or to both such fine and imprisonment.
 
-15. Annual reports and accounts
+## 15. Annual reports and accounts
 
 (1) The Directorate shall prepare and submit to the Minister not later than 31st December in every year an estimate of its expenditure and income during the next succeeding year.
 
@@ -412,7 +416,7 @@ Any person who, not being a person serving in the service corps or duly authoris
 
 (4) The President shall cause a copy of the report made under this section to be laid before the National Defence and Security Council.
 
-16. Regulations
+## 16. Regulations
 
 (1) The President may make such regulations as may be necessary or expedient for the purposes of achieving the objects of this Act, and in particular, without prejudice to the generality of the foregoing provisions—
 
@@ -420,7 +424,7 @@ Any person who, not being a person serving in the service corps or duly authoris
 
 (b) setting out the programmes and schedules for the training of the members of the service corps;
 
-(c) specifying the procedure for call-up and the manner in which  notification of call-up shall be made to members and prospective members thereof;
+(c) specifying the procedure for call-up and the manner in which notification of call-up shall be made to members and prospective members thereof;
 
 (d) for providing funds for the use of the Directorate;
 
@@ -434,15 +438,15 @@ Any person who, not being a person serving in the service corps or duly authoris
 
 (b) in relation to the general discipline, control and welfare of members of the service corps.
 
-17. Exemptions from and deferment of service, etc.
+## 17. Exemptions from and deferment of service, etc.
 
-(1) Notwithstandinganything to the contrary, the Directorate may, with the prior approval of the National Defence and Security Council, by an order published in the Gazette exempt any person from all or any of the provisions of this Act, and may subject thereto and with such approval impose, in relation to any exemption, such conditions as it may think fit.
+(1) Notwithstanding anything to the contrary, the Directorate may, with the prior approval of the National Defence and Security Council, by an order published in the Gazette exempt any person from all or any of the provisions of this Act, and may subject thereto and with such approval impose, in relation to any exemption, such conditions as it may think fit.
 
 (2) For the purposes of subsection (1) of this section and with the approval of the National Defence and Security Council, the Directorate may, on being satisfied that there is reasonable cause for so doing by an order, defer the calling-up of any person or category of persons liable to be called up for service in the service corps for such period as may be specified in the order, and may subject to such approval reduce or extend the period of service specified in section 2 of this Act in relation to the service of any person or category of persons liable to be called up.
 
 (3) Where an order is made for an exemption of any person it shall be the duty of the Directorate to issue to that person a certificate of exemption in the prescribed form, and for the purposes of this section, where the service of any person in the service corps is deferred or where the period of service is extended or reduced, as the case may be, pursuant to subsection (2) of this section, a certificate of exemption setting out such particulars or the prescribed particulars shall be issued to such person.
 
-18. Employer to take account of period of service in the service corps
+## 18. Employer to take account of period of service in the service corps
 
 (1) An employer of corps members shall, in determining the seniority of and the salary or other remuneration, pension and gratuity payable to a graduate who has completed a period of service corps and been duly discharged therefrom, take account of that period of service, and such salary or other remuneration, pension and gratuity shall not be less than that normally due to a graduate in comparable employment for the same period as the duration of the first mentioned graduate’s service in the service corps.
 
@@ -454,15 +458,15 @@ Any person who, not being a person serving in the service corps or duly authoris
 
 (c) transport or where it is not available, pay the minimum sum of N150 per month in lieu of transport.
 
-19. Protection of members, etc.
+## 19. Protection of members, etc.
 
 The Public Officers Protection Act shall apply to every member of the service corps and to any other person employed under any undertaking or project for the duration of his service in the service corps.
 
-20. Appeals
+## 20. Appeals
 
 Notwithstanding the provisions of section 19 of this Act any person aggrieved by any decision of the Directorate or by the exercise by the Directorate of any power under this Act shall have the right of appeal to the Presidency in the first instance and the Presidency may, notwithstanding anything to the contrary in this Act and subject to the approval of the National Defence and Security Council confirm or reverse the decision of the Directorate or take such further measures in relation to the appeal as he may think just before any action may be commenced in any court of law in Nigeria.
 
-21. Repeal and savings
+## 21. Repeal and savings
 
 (1) The National Youth Service Corps Act is hereby repealed.
 
@@ -474,7 +478,7 @@ Notwithstanding the provisions of section 19 of this Act any person aggrieved by
 
 (c) any form used and the requirement as to the particulars to be entered in any form for the purposes of the repealed enactment which was in force or effect immediately before the date of commencement of this Act shall continue in force and have effect as things prescribed under this Act with forms or particulars so prescribed.
 
-22. Interpretation
+## 22. Interpretation
 
 In this Act, unless the context otherwise requires—
 
@@ -498,15 +502,15 @@ In this Act, unless the context otherwise requires—
 
 (2) For the purposes of this Act, the reference to a “member of the service corps” includes, unless the context otherwise requires or it is otherwise expressly provided, a prospective member of the service corps or any person who is registered as a member.
 
-23. Short title
+## 23. Short title
 
 This Act may be cited as the National Youth Service Corps Act.
 
 NATIONAL YOUTH SERVICE CORPS ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
-List of Subsidiary Legislation
+### List of Subsidiary Legislation
 
 1. National Youth Service Corps (Extension of Application) Order.
 
@@ -516,13 +520,13 @@ National youth service corps (Extension of application) order.
 
 [Commencement.]
 
-ARRANGEMENT OF ORDERS
+### Arrangement of Orders
 
 1. Extension of the Service Corps Scheme to Nigerians from universities outside Nigeria.
 
 2. Short title.
 
-1. Extension of the Service Corps Scheme to Nigerians from universities outside Nigeria
+### 1. Extension of the Service Corps Scheme to Nigerians from universities outside Nigeria
 
 (1) The application of section 2 (1) of the National Youth Service Corps Act shall extend to every Nigerian who—
 
@@ -532,13 +536,13 @@ ARRANGEMENT OF ORDERS
 
 (2) The application of section 2 (1) of the said Act shall extend to every Nigerian who, at the end of the 1974-75 academic year or any subsequent academic year, shall have successfully completed his first degree at a university or degree awarding institution of higher learning outside Nigeria.
 
-2. Short title
+### 2. Short title
 
 This Order may be cited as the National Youth Service Corps Extension of Application) Order.
 
-NATIONAL YOUTH SERVICE CORPS BYE-LAWS
+### NATIONAL YOUTH SERVICE CORPS BYE-LAWS
 
-ARRANGEMENT OF BYE-LAWS
+### ARRANGEMENT OF BYE-LAWS
 
 1. Motto of the National Youth Service Corps.
 
@@ -562,7 +566,7 @@ ARRANGEMENT OF BYE-LAWS
 
 11. Short title.
 
-NATIONAL YOUTH SERVICE CORPS BYE-LAWS
+### NATIONAL YOUTH SERVICE CORPS BYE-LAWS
 
 [Commencement.]
 
@@ -574,7 +578,7 @@ The motto of the National Youth Service Corps (hereinafter referred to as the �
 
 Every member of the service corps (hereinafter referred to as “member”) shall, as soon as possible after registration, subscribe to and signify a copy of the pledge set out in the First Schedule to these Bye-laws.
 
-3      Code of conduct and penalty for breaches thereof
+3 Code of conduct and penalty for breaches thereof
 
 (1) After registration every member shall observe the following code of conduct during the relevant period to which the code relates, that is to say—
 
@@ -716,13 +720,13 @@ Any member who takes ill while on duty shall avail himself of the nearest milita
 
 These Bye-laws may be cited as the National Youth Service Corps Bye-laws.
 
-First Schedule
+#### First Schedule
 
 THE PLEDGE
 
 In pursuance of our aspiration to build a united, peaceful, prosperous, hate-free,egalitarian society and a great nation and of our motto “Service and Humility”,
 
-I,…………………………………….(name of member) National Youth Service Corps 20 hereby pledge to follow at all times the leadershipof those in authority irrespective of their social and educational background and in particular I shall—
+I,…………………………………….(name of member) National Youth Service Corps 20 hereby pledge to follow at all times the leadership of those in authority irrespective of their social and educational background and in particular I shall—
 
 (a) at all times and in all places think, act, regard myself and speak first as a Nigerian before anything else;
 
@@ -756,7 +760,7 @@ Signature of member
 
 Date
 
-Second Schedule
+#### Second Schedule
 
 PENALTIES
 
@@ -810,7 +814,7 @@ The following fines shall be payable in the following circumstances
 
 (c) Wrongful channelling of communication Liable to a penalty to be decided upon by the Directorate having regard to the gravity of the offence
 
-Third Schedule
+#### Third Schedule
 
 [Bye-law 11.]
 
@@ -840,7 +844,7 @@ Period…………………………………………………………….....
 
 To ………………………………………………
 
-### PART I
+##### PART I
 
 Report by the officer in whose department the corps member is employed
 
@@ -924,7 +928,7 @@ Name of officer ……………………………………
 
 Date………………………………………………………
 
-### PART II
+##### PART II
 
 To be completed by the principal inspector personally
 

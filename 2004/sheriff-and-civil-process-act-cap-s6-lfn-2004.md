@@ -1,542 +1,312 @@
-# 
+# Sheriffs and Civil Process Act
 
-Arrangement of Sections
+CAP. S6 L.F.N. 2004
 
-### Part I: Short Title
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-1.
+## Arrangement of Sections
 
-Short title.
+### Part I : Short Title
 
-### Part II: Interpretation
+1. Short title.
 
-2.
+### Part II : Interpretation
 
-Interpretation.
+2. Interpretation.
 
 Sheriff and Deputy Sheriffs
 
-3.
+3. Appointment of sheriff.
 
-Appointment of sheriff.
-
-4.
-
-Appointment of deputy sheriffs.
+4. Appointment of deputy sheriffs.
 
 Bailiffs
 
-5.
+5. Appointment of bailiffs.
 
-Appointment of bailiffs.
-
-6.
-
-Declaration by bailiffs.
+6. Declaration by bailiffs.
 
 Powers, Duties and Liabilities of Sheriff, Deputy Sheriffs, Bailiffs and Police Officers
 
-7.
+7. Sheriff may command person to arrest felon.
 
-Sheriff may command person to arrest felon.
+8. Sheriff to make return of writs.
 
-8.
+9. Duties at assizes.
 
-Sheriff to make return of writs.
+10. Duties as to execution of writs.
 
-9.
+11. Other duties of sheriff.
 
-Duties at assizes.
+12. Duties as to execution of sentence of death.
 
-10.
+13. Duties of deputy sheriffs.
 
-Duties as to execution of writs.
+14. Liability for wrongful imprisonment.
 
-11.
-
-Other duties of sheriff.
-
-12.
-
-Duties as to execution of sentence of death.
-
-13.
-
-Duties of deputy sheriffs.
-
-14.
-
-Liability for wrongful imprisonment.
-
-15.
-
-Duty of police officers.
+15. Duty of police officers.
 
 Protection of Sheriffs
 
-16.
+16. Protection of sheriff selling goods under execution without notice of claim by third party.
 
-Protection of sheriff selling goods under execution without notice of claim by third party.
-
-17.
-
-Protection of sheriffs.
+17. Protection of sheriffs.
 
 Fees
 
-18.
+18. Fees to form part of Consolidated Revenue Fund.
 
-Fees to form part of Consolidated Revenue Fund.
-
-### Part III: Enforcement of judgements and orders
+### Part III : Enforcement of judgements and orders
 
 Execution and Committals
 
-19.
+19. Interpretation.
 
-Interpretation.
+20. Execution of judgments or orders for sum of money.
 
-20.
+21. Execution of orders for payment by instalments.
 
-Execution of judgments or orders for sum of money.
+22. Execution to be superseded on payment.
 
-21.
+23. Power to suspend execution.
 
-Execution of orders for payment by instalments.
-
-22.
-
-Execution to be superseded on payment.
-
-23.
-
-Power to suspend execution.
-
-24.
-
-Execution of warrants of possession.
+24. Execution of warrants of possession.
 
 Seizure of Goods and Securities and Custody thereof
 
-25.
+25. Goods which may be seized.
 
-Goods which may be seized.
+26. Custody of goods seized.
 
-26.
+27. Disposal of bills of exchange, etc., seized.
 
-Custody of goods seized.
-
-27.
-
-Disposal of bills of exchange, etc., seized.
-
-28.
-
-Penalty for obstructing execution.
+28. Penalty for obstructing execution.
 
 Sale of Goods Seized
 
-29.
+29. Period to elapse before sale.
 
-Period to elapse before sale.
+30. Sales under execution to be published unless otherwise ordered.
 
-30.
-
-Sales under execution to be published unless otherwise ordered.
-
-31.
-
-Delivery of movable property in possession of judgment debtor.
+31. Delivery of movable property in possession of judgment debtor.
 
 Claims in respect of Property Seized
 
-32.
+32. Priority of writs.
 
-Priority of writs.
-
-33.
-
-Sale of property where claim made thereto.
+33. Sale of property where claim made thereto.
 
 Inter-pleader
 
-34.
-
-Interpleader by sheriff.
+34. Interpleader by sheriff.
 
 Landlord's claim for Rents
 
-35.
-
-Claims for rent where goods seized in execution.
+35. Claims for rent where goods seized in execution.
 
 Lien
 
-36.
-
-Property subject to lien.
+36. Property subject to lien.
 
 Transfer of Proceedings for Execution
 
-37.
-
-Execution out of jurisdiction of court.
+37. Execution out of jurisdiction of court.
 
 Committals
 
-38.
+38. Issue and execution of orders of committal.
 
-Issue and execution of orders of committal.
+39. Execution of committal orders out of jurisdiction of court.
 
-39.
+40. Liability of bailiff for neglect to levy an execution.
 
-Execution of committal orders out of jurisdiction of court.
+41. Irregularity in executing warrants.
 
-40.
+42. Actions against bailiffs acting under warrants.
 
-Liability of bailiff for neglect to levy an execution.
-
-41.
-
-Irregularity in executing warrants.
-
-42.
-
-Actions against bailiffs acting under warrants.
-
-43.
-
-Process evidence of authority.
+43. Process evidence of authority.
 
 Execution against Immovable Property
 
-44.
+44. Levy of execution upon immovable property.
 
-Levy of execution upon immovable property.
+45. Levy of execution upon materials used in construction of a building.
 
-45.
+46. Mode of levying execution against buildings.
 
-Levy of execution upon materials used in construction of a building.
+47. Setting aside sale for irregularity.
 
-46.
+48. When sale becomes absolute.
 
-Mode of levying execution against buildings.
+49. Return of deposit or purchase money.
 
-47.
+50. Certificate of title.
 
-Setting aside sale for irregularity.
+51. Immovable property in possession of judgment debtor.
 
-48.
+52. Obstructing purchaser in obtaining possession.
 
-When sale becomes absolute.
+53. Certificate of title to be withheld on sale to an alien or of a right of occupancy.
 
-49.
+54. Application of Islamic law in the Northern States where parties are Muslims.
 
-Return of deposit or purchase money.
+### Part IV : Judgement Summons
 
-50.
+55. Application for judgment summons for examination of judgment debtor.
 
-Certificate of title.
+56. Different names.
 
-51.
+57. Judgment against firm.
 
-Immovable property in possession of judgment debtor.
+58. Order to bring judgment debtor before court.
 
-52.
+59. Enlargement of time and conditional order.
 
-Obstructing purchaser in obtaining possession.
+60. Discovery of property.
 
-53.
+61. Adjournment of examination.
 
-Certificate of title to be withheld on sale to an alien or of a right of occupancy.
+62. Interim order for protection of property.
 
-54.
+63. Orders on close of investigation.
 
-Application of Islamic law in the Northern States where parties are Muslims.
-
-### Part IV: Judgement Summons
-
-55.
-
-Application for judgment summons for examination of judgment debtor.
-
-56.
-
-Different names.
-
-57.
-
-Judgment against firm.
-
-58.
-
-Order to bring judgment debtor before court.
-
-59.
-
-Enlargement of time and conditional order.
-
-60.
-
-Discovery of property.
-
-61.
-
-Adjournment of examination.
-
-62.
-
-Interim order for protection of property.
-
-63.
-
-Orders on close of investigation.
-
-64.
-
-Power of court during hearing of a cause.
+64. Power of court during hearing of a cause.
 
 Committal in Prison
 
-65.
-
-Power to commit debtor to prison in certain cases.
+65. Power to commit debtor to prison in certain cases.
 
 Misconduct of Judgment Debtor
 
-66.
+66. Non-attendance of judgment debtor.
 
-Non-attendance of judgment debtor.
+(a) Refusal to satisfy judgment.
 
-(a)
+(b) Fraudulent disposition.
 
-Refusal to satisfy judgment.
+(c) Debt contracted by fraud.
 
-(b)
+(d) Forbearance obtained by fraud.
 
-Fraudulent disposition.
+(e) Debt recklessly contracted.
 
-(c)
-
-Debt contracted by fraud.
-
-(d)
-
-Forbearance obtained by fraud.
-
-(e)
-
-Debt recklessly contracted.
-
-(f)
-
-Disobedience of judgment other than for money.
+(f) Disobedience of judgment other than for money.
 
 67.
 
 ### Party in default to be brought before the court.
 
-68.
+68. Commitment of party in default.
 
-Commitment of party in default.
+69. Penalty on misconduct of judgment debtor.
 
-69.
+70. Labour may be ordered in certain cases.
 
-Penalty on misconduct of judgment debtor.
+71. Labour may be specified by regulations.
 
-70.
+72. Committal for refusal to comply with order.
 
-Labour may be ordered in certain cases.
+73. Release of judgment debtor upon satisfaction.
 
-71.
+74. Application for discharge.
 
-Labour may be specified by regulations.
+75. Procedure on application for discharge.
 
-72.
+76. Imprisonment does not extinguish debt.
 
-Committal for refusal to comply with order.
-
-73.
-
-Release of judgment debtor upon satisfaction.
-
-74.
-
-Application for discharge.
-
-75.
-
-Procedure on application for discharge.
-
-76.
-
-Imprisonment does not extinguish debt.
-
-77.
-
-Subsequent imprisonment for misconduct.
+77. Subsequent imprisonment for misconduct.
 
 Subsistence of Debtor Prisoners
 
-78.
+78. Subsistence allowance to debtor prisoners.
 
-Subsistence allowance to debtor prisoners.
+79. Removal of prisoner in case of illness.
 
-79.
+80. Subsistence money added to judgment.
 
-Removal of prisoner in case of illness.
-
-80.
-
-Subsistence money added to judgment.
-
-81.
-
-Expenses of imprisonment.
+81. Expenses of imprisonment.
 
 Sequestration
 
-82.
+82. Sequestration.
 
-Sequestration.
+### Part V : Attachment of debts by Garnishee Order
 
-### Part V: Attachment of debts by Garnishee Order
+83. Debts may be garnisheed.
 
-83.
+84. Consent of appropriate officer or court necessary if money is held by public officer or the court.
 
-Debts may be garnisheed.
+85. Order for attachment to bind debt.
 
-84.
+86. Execution against garnishee.
 
-Consent of appropriate officer or court necessary if money is held by public officer or the court.
+87. Trial of liability of garnishee.
 
-85.
+88. Lien or claim of third person on debt.
 
-Order for attachment to bind debt.
+89. Order may be made if third person does not appear.
 
-86.
+90. Procedure upon appearance of claimants.
 
-Execution against garnishee.
+91. Garnishee discharged.
 
-87.
+92. Private alienation after attachment void.
 
-Trial of liability of garnishee.
-
-88.
-
-Lien or claim of third person on debt.
-
-89.
-
-Order may be made if third person does not appear.
-
-90.
-
-Procedure upon appearance of claimants.
-
-91.
-
-Garnishee discharged.
-
-92.
-
-Private alienation after attachment void.
-
-### Part VI: Forms and rules
+### Part VI : Forms and rules
 
 Forms
 
-93.
-
-Use of forms in First Schedule.
+93. Use of forms in First Schedule.
 
 Rules
 
-94.
+94. Rules of court.
 
-Rules of court.
+## Part V II: Service of the Process and Enforcement of Judgements of Courts of the Federal Capital Territory, Abuja and
 
-### Part V II: Service of the Process and Enforcement of Judgements of Courts of the Federal Capital Territory, Abuja and
+95. Interpretation.
 
-95.
+96. Writ of summons may be served in any part of Federation.
 
-Interpretation.
+97. Endorsement on writ for service outside a State.
 
-96.
+98. Concurrent writs.
 
-Writ of summons may be served in any part of Federation.
+99. Time limited for answering to summons.
 
-97.
+100. Order for plaintiff to give security for costs.
 
-Endorsement on writ for service outside a State.
+101. Proceedings where defendant does not answer to summons.
 
-98.
+102. No increased jurisdiction conferred by this Part.
 
-Concurrent writs.
-
-99.
-
-Time limited for answering to summons.
-
-100.
-
-Order for plaintiff to give security for costs.
-
-101.
-
-Proceedings where defendant does not answer to summons.
-
-102.
-
-No increased jurisdiction conferred by this Part.
-
-103.
-
-Process may be served in any part of Federation.
+103. Process may be served in any part of Federation.
 
 Enforcement of Judgments
 
-104.
+104. Certificate of judgment.
 
-Certificate of judgment.
+105. Registration of judgments and proceedings thereunder.
 
-105.
+106. Costs of proceedings.
 
-Registration of judgments and proceedings thereunder.
+107. Execution not to issue unless affidavit filed.
 
-106.
+108. Proceedings subject to control of court.
 
-Costs of proceedings.
+109. Stay of proceedings.
 
-107.
+110. Notification of proceedings and of satisfaction of judgment.
 
-Execution not to issue unless affidavit filed.
+111. Power to make rules.
 
-108.
-
-Proceedings subject to control of court.
-
-109.
-
-Stay of proceedings.
-
-110.
-
-Notification of proceedings and of satisfaction of judgment.
-
-111.
-
-Power to make rules.
-
-112.
-
-Transitional provisions.
+112. Transitional provisions.
 
 First Schedule: Forms
 
 Second Schedule: Certificate of Judgment
 
-Subsidiary Legislation
+## Subsidiary Legislation
 
 Judgments (Enforcement) Rules
 
@@ -552,11 +322,11 @@ CITATION
 
 1st day of June 1945
 
-### Part I: Short Title
+### Part I : Short Title
 
 1. (1) This Act may be cited as the Sheriffs and Civil Process Act.
 
-### Part II: Interpretation
+### Part II : Interpretation
 
 Interpretation
 
@@ -566,11 +336,11 @@ Sheriff and Deputy Sheriffs
 
 3. There shall be appointed for each State of the Federation and the Federal Capital Territory, Abuja, a fit and proper person to be the Sheriff for the State or for the Federal Capital Territory, Abuja.
 
-4. Thereshall be appointed for each State of the Federation and the Federal Capital Territory, Abuja, a fit and proper person to be the Deputy Sheriff who shall be subject to the general control and direction of the Sheriff.
+4. There shall be appointed for each State of the Federation and the Federal Capital Territory, Abuja, a fit and proper person to be the Deputy Sheriff who shall be subject to the general control and direction of the Sheriff.
 
-5. Thesheriffs may appoint such number of persons as bailiffs as may be necessary.
+5. The sheriffs may appoint such number of persons as bailiffs as may be necessary.
 
-6. Everybailiff and every other person who has authority to intermeddle with the execution of writs issued by any court of record, shall before he does so make a declaration, which shall be exempt from stamp duty, in the form in the First Schedule to this Act, or to the like effect, before any judge or magistrate for the division or district in which he exercises such authority.
+6. Every bailiff and every other person who has authority to intermeddle with the execution of writs issued by any court of record, shall before he does so make a declaration, which shall be exempt from stamp duty, in the form in the First Schedule to this Act, or to the like effect, before any judge or magistrate for the division or district in which he exercises such authority.
 
 Powers, Duties and Liabilities of Sheriff, Deputy Sheriffs, Bailiffs and Police Officers
 
@@ -578,21 +348,21 @@ Powers, Duties and Liabilities of Sheriff, Deputy Sheriffs, Bailiffs and Police 
 
 8. The sheriff shall receive writs and process of a court issued in accordance with this Act and shall be charged with making returns thereto.
 
-9. Atthe sessions the sheriff shall direct a sufficient number of police constables to be employed to keep order in and within the precincts of the court.
+9. At the sessions the sheriff shall direct a sufficient number of police constables to be employed to keep order in and within the precincts of the court.
 
 10. The sheriff at the request of a person delivering a writ to him for execution shall give a receipt for that writ stating the hour and the day of its delivery.
 
-11. Thesheriff shall perform any other duty or duties as may be imposed upon him by any written law.
+11. The sheriff shall perform any other duty or duties as may be imposed upon him by any written law.
 
-12. Wheresentence of death has been pronounced upon any person and the President or Governor, as the case may be, has ordered that the sentence shall be carried into execution, the same shall be carried into execution by the sheriff or a deputy sheriff or by some person appointed by the sheriff or deputy sheriff:
+12. Where sentence of death has been pronounced upon any person and the President or Governor, as the case may be, has ordered that the sentence shall be carried into execution, the same shall be carried into execution by the sheriff or a deputy sheriff or by some person appointed by the sheriff or deputy sheriff:
 
-Providedthat if it appears to the President in the case of the Federal Capital Territory, Abuja or to the Governor in charge of a State that the attendance of the sheriff or a deputy sheriff at the place at which the execution is to be carried out cannot be obtained without undue delay or inconvenience, the President or Governor may detail any other officer in the Territory or in the State, as the case may be, to perform the duties of the sheriff in relation to such execution.
+Provided that if it appears to the President in the case of the Federal Capital Territory, Abuja or to the Governor in charge of a State that the attendance of the sheriff or a deputy sheriff at the place at which the execution is to be carried out cannot be obtained without undue delay or inconvenience, the President or Governor may detail any other officer in the Territory or in the State, as the case may be, to perform the duties of the sheriff in relation to such execution.
 
-13. Everydeputy sheriff may be charged generally with the duties of performance of the sheriff and shall be subject to the same liabilities and protection as the sheriff.
+13. Every deputy sheriff may be charged generally with the duties of performance of the sheriff and shall be subject to the same liabilities and protection as the sheriff.
 
-14. Aperson unlawfully imprisoned by the sheriff, deputy sheriff or any bailiff appointed by the sheriff shall have an action against such sheriff, deputy sheriff or bailiff, as the case may be, in like manner as against any other person that should imprison him without warrant.
+14. A person unlawfully imprisoned by the sheriff, deputy sheriff or any bailiff appointed by the sheriff shall have an action against such sheriff, deputy sheriff or bailiff, as the case may be, in like manner as against any other person that should imprison him without warrant.
 
-15. Itshall be the duty of every police officer to assist in the execution of process of the court.
+15. It shall be the duty of every police officer to assist in the execution of process of the court.
 
 Protection of Sheriffs
 
@@ -604,11 +374,11 @@ Protection of Sheriffs
 
 Provided that nothing in this section contained shall affect the right of any claimant who may prove that at the time of sale he had a title to any goods so seized and sold to any remedy to which he may be entitled against any person other than such sheriff, deputy sheriff, or other officer as aforesaid.
 
-17. Neitherthe sheriff nor any deputy sheriff shall be liable to be sued for any act or omission of any police officer or other person in the execution of any process, which shall have been done or may have occurred either through disobedience or neglect of the orders or instructions given by the sheriff or a deputy sheriff.
+17. Neither the sheriff nor any deputy sheriff shall be liable to be sued for any act or omission of any police officer or other person in the execution of any process, which shall have been done or may have occurred either through disobedience or neglect of the orders or instructions given by the sheriff or a deputy sheriff.
 
-18. Allfees received by the sheriff, deputy sheriff or bailiff in respect of any duty performed by him in the discharge of his official duties shall be paid into and form part of the Consolidated Revenue Fund of the State or part of the Federation in respect of which the fee is prescribed.
+18. All fees received by the sheriff, deputy sheriff or bailiff in respect of any duty performed by him in the discharge of his official duties shall be paid into and form part of the Consolidated Revenue Fund of the State or part of the Federation in respect of which the fee is prescribed.
 
-### Part III: Enforcement of judgements and orders
+### Part III : Enforcement of judgements and orders
 
 Execution and Committals
 
@@ -628,7 +398,7 @@ Execution and Committals
 
 "judgment creditor" means any person for the time being entitled to enforce a judgement;
 
-"judgmentdebtor" means a person liable under a judgment;
+"judgment debtor" means a person liable under a judgment;
 
 "magistrates' court" means a magistrate's court established under a Federal law or any law of the State or under any law having effect as if it were a law of the State.
 
@@ -642,11 +412,11 @@ Execution and Committals
 
 20. (1) Any sum of money payable under a judgment of a court may be recovered, in case of default or failure of payment thereof forthwith or at the time or times and in the manner thereby directed, by execution against the goods and chattels and the immovable property of the judgment debtor in accordance with the provisions of this Act.
 
-(2) Theregistrar on the application of the judgment creditor shall cause to be issued a writ of attachment and sale whereby the sheriff shall be empowered to levy or cause to be levied by distress and sale of goods and chattels, wherever they may be found within the division or district of the court, the money payable under the judgment and the costs of the execution.
+(2) The registrar on the application of the judgment creditor shall cause to be issued a writ of attachment and sale whereby the sheriff shall be empowered to levy or cause to be levied by distress and sale of goods and chattels, wherever they may be found within the division or district of the court, the money payable under the judgment and the costs of the execution.
 
-(3) Theprecise time of the making of an application to the registrar for the issue of a writ shall be entered by him in the book prescribed for the purpose and on the writ, and when more than one such writ is issued they shall be executed in the order of the times so entered.
+(3) The precise time of the making of an application to the registrar for the issue of a writ shall be entered by him in the book prescribed for the purpose and on the writ, and when more than one such writ is issued they shall be executed in the order of the times so entered.
 
-21. (1) Wherea court has made an order for payment of any sum of money by instalments, no writ of execution for the enforcement of the judgment shall be issued until after the default in payment of some instalment according to the order.
+21. (1) Where a court has made an order for payment of any sum of money by instalments, no writ of execution for the enforcement of the judgment shall be issued until after the default in payment of some instalment according to the order.
 
 (2) On any such default, execution or successive executions may issue for the whole of the said sum of money and costs then remaining unpaid, or for such part thereof as the court may order, either at the time of making the original order or at any subsequent time.
 
@@ -654,9 +424,9 @@ Execution and Committals
 
 (2) If the judgement debtor, before the actual sale of the property, pays or causes to be paid or tendered to the registrar of the court from which the writ issued, or to the bailiff holding the writ, the sum of money and costs inserted or endorsed as aforesaid, or such part thereof as the judgment creditor agrees to accept in full satisfaction, together with the fees inserted or endorsed as aforesaid, the execution shall be superseded, and the property of the judgment debtor shall be discharged and set at liberty.
 
-23. Ifat any time upon an inquiry made on the application of the judgment debtor, wherein the onus of proof shall be upon him, it appears to the satisfaction of the court that the judgment debtor has made a full surrender and disclosure of his property in the prescribed manner, and that he is unable because of unavoidable misfortune to satisfy the judgment, and that he has not been guilty of any misconduct cognizable under section 66 of this Act, and that his property ought to be released from attachment, the court may, in its discretion, stay any writ of execution issued in the proceedings for such time and upon such terms as the court thinks fit, and so from time to time until it appears that the cause of inability has ceased.
+23. If at any time upon an inquiry made on the application of the judgment debtor, wherein the onus of proof shall be upon him, it appears to the satisfaction of the court that the judgment debtor has made a full surrender and disclosure of his property in the prescribed manner, and that he is unable because of unavoidable misfortune to satisfy the judgment, and that he has not been guilty of any misconduct cognizable under section 66 of this Act, and that his property ought to be released from attachment, the court may, in its discretion, stay any writ of execution issued in the proceedings for such time and upon such terms as the court thinks fit, and so from time to time until it appears that the cause of inability has ceased.
 
-24. Forthe purpose of executing a writ to give possession of any premises, it shall not be necessary to remove any goods or chattels from those premises.
+24. For the purpose of executing a writ to give possession of any premises, it shall not be necessary to remove any goods or chattels from those premises.
 
 Seizure of Goods and Securities and Custody thereof
 
@@ -666,7 +436,7 @@ Seizure of Goods and Securities and Custody thereof
 
 (b) any money, bank notes, bills of exchange, promissory notes, bonds, specialities or securities for money belonging to that person.
 
-26. Goodsseized in execution under process of a court shall thereof-
+26. Goods seized in execution under process of a court shall thereof-
 
 (a) be deposited by the bailiff in some fit place; or
 
@@ -674,7 +444,7 @@ Seizure of Goods and Securities and Custody thereof
 
 (c) be safeguarded in such other manner as the sheriff directs.
 
-27. Thesheriff shall hold any bills of exchange, promissory notes, bonds, specialities or other securities for money seized in execution under process of a court as security for the amount directed to be levied by the execution, or for so much thereof as has not been otherwise levied or raised, for the benefit of the judgment creditor, and the judgment creditor may sue in the name of the judgment debtor, or in the name of any person in whose name the judgment debtor might have sued, for the recovery of the sum secured or made payable thereby, when the time of payment thereof arrives.
+27. The sheriff shall hold any bills of exchange, promissory notes, bonds, specialities or other securities for money seized in execution under process of a court as security for the amount directed to be levied by the execution, or for so much thereof as has not been otherwise levied or raised, for the benefit of the judgment creditor, and the judgment creditor may sue in the name of the judgment debtor, or in the name of any person in whose name the judgment debtor might have sued, for the recovery of the sum secured or made payable thereby, when the time of payment thereof arrives.
 
 28. If any person rescues or attempts to rescue any goods seized in execution under process of a court or in any other way resists or obstructs the execution of any process for the enforcement of a judgment of a court, he shall be liable, either on an order made in that behalf by the court from which the writ of execution or other process issues, or on summary conviction, to a fine not exceeding one hundred naira, and any bailiff of the court may take him into custody with or without warrant, and bring him before the court.
 
@@ -702,11 +472,11 @@ Provided that the judge or magistrate may, if he thinks fit, in any particular c
 
 (2) Where any goods are seized in execution and the registrar has notice of another execution or other executions, the court shall not consider an application for leave to sell privately until the prescribed notice has been given to the other execution creditor or creditors, who may appear before the court and be heard on the application.
 
-31. Wherethe property sold shall consist of goods, chattels, or other movable property in the possession of the judgment debtor, or to the immediate possession of which the judgment debtor is entitled, and of which actual seizure has been made, the property shall be delivered to the purchaser.
+31. Where the property sold shall consist of goods, chattels, or other movable property in the possession of the judgment debtor, or to the immediate possession of which the judgment debtor is entitled, and of which actual seizure has been made, the property shall be delivered to the purchaser.
 
 Claims in respect of Property Seized
 
-32. Whenwrits against the property of any person have been issued from more than one court, the right to the property attached shall be determined according to the order of priority of the respective times of application to the registrars for the issue of the writs.
+32. When writs against the property of any person have been issued from more than one court, the right to the property attached shall be determined according to the order of priority of the respective times of application to the registrars for the issue of the writs.
 
 33. (1) Where a claim is made to or in respect of any property attached in execution under process of a court, the claimant may-
 
@@ -758,7 +528,7 @@ Landlords’ claims for Rents
 
 (c) lastly, the amount for which the writ of execution issued.
 
-(4) If any replevin is made of the goods seized the bailiff shall nevertheless sell such        portion thereof as will satisfy the costs of and incidental to the sale under the execution and the amount for which the writ of execution issued.
+(4) If any replevin is made of the goods seized the bailiff shall nevertheless sell such portion thereof as will satisfy the costs of and incidental to the sale under the execution and the amount for which the writ of execution issued.
 
 (5) In any event the surplus of the sale, if any, and the residue of the goods shall be returned to the judgment debtor.
 
@@ -804,7 +574,7 @@ Committals
 
 (2) On any such complaint the court, if the neglect, connivance or omission is proved to its satisfaction, shall order the bailiff to pay such damages as it appears that the complainant has sustained by reason thereof, not exceeding in any case the sum for which the execution issued.
 
-41. Nosheriff or other officer in executing any process of a court, and no person at whose instance any such process is executed, shall be deemed a trespasser by reason of any irregularity or informality-
+41. No sheriff or other officer in executing any process of a court, and no person at whose instance any such process is executed, shall be deemed a trespasser by reason of any irregularity or informality-
 
 (a) in any proceedings on the validity of which the process depends; or
 
@@ -826,11 +596,11 @@ Provided that no costs shall be recovered in such an action unless the damages a
 
 Execution against Immovable Property
 
-44. Ifsufficient movable property of the judgment debtor can be found in the Federal Capital Territory, Abuja or the State as the case may be to satisfy the judgment and costs and the costs of execution, execution shall not issue against his immovable property, but if no movable property of the judgment debtor can with reasonable diligence be found, or if such property is insufficient to satisfy the judgment and costs and the costs of execution, and the judgment debtor is the owner of any immovable property, the judgment creditor may apply to the court for a writ of execution against the immovable property of the judgment debtor, and execution may issue from the court against the immovable property of the judgment debtor in accordance with the provisions of this Act, and any rules made thereunder:
+44. If sufficient movable property of the judgment debtor can be found in the Federal Capital Territory, Abuja or the State as the case may be to satisfy the judgment and costs and the costs of execution, execution shall not issue against his immovable property, but if no movable property of the judgment debtor can with reasonable diligence be found, or if such property is insufficient to satisfy the judgment and costs and the costs of execution, and the judgment debtor is the owner of any immovable property, the judgment creditor may apply to the court for a writ of execution against the immovable property of the judgment debtor, and execution may issue from the court against the immovable property of the judgment debtor in accordance with the provisions of this Act, and any rules made thereunder:
 
-Providedthat where the judgment has been obtained in a magistrate court execution shall not issue out of the magistrate' s court against the immovable property but shall issue out of the High Court upon the conditions and in the manner prescribed.
+Provided that where the judgment has been obtained in a magistrate court execution shall not issue out of the magistrate' s court against the immovable property but shall issue out of the High Court upon the conditions and in the manner prescribed.
 
-45. Wherethe judgment debtor is a citizen of Nigeria, and the property attached is the right, title or interest of the judgment debtor in a building owned or occupied by the judgment debtor which building or the right to occupy the building the judgment debtor is not entitled under customary law to alienate but the materials or some of the materials used in construction thereof the judgement debtor is entitled to remove, the right, title or interest of the judgement debtor in such building shall not be sold without the leave of the court first obtained, which leave may, at the discretion of the court, be refused or granted with or without conditions attached.
+45. Where the judgment debtor is a citizen of Nigeria, and the property attached is the right, title or interest of the judgment debtor in a building owned or occupied by the judgment debtor which building or the right to occupy the building the judgment debtor is not entitled under customary law to alienate but the materials or some of the materials used in construction thereof the judgement debtor is entitled to remove, the right, title or interest of the judgement debtor in such building shall not be sold without the leave of the court first obtained, which leave may, at the discretion of the court, be refused or granted with or without conditions attached.
 
 46. (1) Every house or other building belonging to the owner of the land on which it stands shall be dealt with as immovable property and may be taken in execution accordingly, and where any house or other building is on land which is not the property of the owner of the house or other building, or on land held under the provisions of the Land Use Act, all the right, title and interest of the owner of the house or other building in the land on which the house or building is erected may be sold, together with the house or other building, and the same shall be dealt with as immovable property, subject to the provisions of the said Act.
 
@@ -842,13 +612,13 @@ Providedthat where the judgment has been obtained in a magistrate court executio
 
 49. Wherevera sale of immovable property is set aside the shall be entitled to receive back any money deposited or purchase paid by him on account of such sale, with or without interest, to be paid by such parties and in such manner as it may appear proper to the court to direct in each instance.
 
-50. Aftera sale of immovable property shall have become absolute in manner aforesaid, the court shall grant a certificate to the person who may have been declared the purchaser at such sale, to the effect that he has purchased the right title and interest of the judgment debtor in the property sold, and such certificate shall be taken and deemed to be a valid transfer of such right title and interest.
+50. After a sale of immovable property shall have become absolute in manner aforesaid, the court shall grant a certificate to the person who may have been declared the purchaser at such sale, to the effect that he has purchased the right title and interest of the judgment debtor in the property sold, and such certificate shall be taken and deemed to be a valid transfer of such right title and interest.
 
-51. Ifthe property sold shall consist of a house, land or other immovable property in possession of a judgement debtor or some person on his behalf or of some person claiming under a title created by the judgment debtor subsequently to the attachment of such property, the court shall, on the application of the purchaser, order delivery thereof to be made by putting the party to whom the house, land or other immovable property may have been sold or any person whom he may appoint to receive delivery on his behalf, in possession thereof and, if need be, by removing any person who may refuse to vacate the same.
+51. If the property sold shall consist of a house, land or other immovable property in possession of a judgement debtor or some person on his behalf or of some person claiming under a title created by the judgment debtor subsequently to the attachment of such property, the court shall, on the application of the purchaser, order delivery thereof to be made by putting the party to whom the house, land or other immovable property may have been sold or any person whom he may appoint to receive delivery on his behalf, in possession thereof and, if need be, by removing any person who may refuse to vacate the same.
 
-52. Ifthe purchaser of any immovable property sold in execution shall, notwithstanding the order of the court, be resisted or obtaining obstructed in obtaining possession of the property the provisions.
+52. If the purchaser of any immovable property sold in execution shall, notwithstanding the order of the court, be resisted or obtaining obstructed in obtaining possession of the property the provisions.
 
-53. (1) Wherethe highest bidder at a sale is an alien for the purposes of the Land Use Act who were it not for the provisions of that Act would be held to be the purchaser, a certificate of title under section 50 of this Act shall not issue unless and until the approval of the Governor is signified in accordance with the terms of that Act.
+53. (1) Where the highest bidder at a sale is an alien for the purposes of the Land Use Act who were it not for the provisions of that Act would be held to be the purchaser, a certificate of title under section 50 of this Act shall not issue unless and until the approval of the Governor is signified in accordance with the terms of that Act.
 
 (2) Where the property sold in execution is a right of occupancy under the Land Use Act, a certificate of title under section 50 of this Act shall not issue unless and until such consent to the alienation of the right as is required by that Act shall have had and obtained.
 
@@ -862,7 +632,7 @@ the court to which application is made shall be guided by the principles of Isla
 
 (2) For the purpose of this section any firm, body of persons or company, other than a company limited by shares, the members of which are all Muslims, shall be deemed to be a Muslim as if such firm, body of persons or company were an individual person.
 
-### Part IV: Judgement Summons
+### Part IV : Judgement Summons
 
 55. (1) Where a judgment debtor makes default in payment of any sum recovered against him or any instalment thereof under a judgement, the judgement creditor may apply to any court for the issue of a summons, hereinafter called a judgment summons, requiring the judgment debtor to appear and be examined on oath as to his means, and the court shall, unless it sees good reason to the contrary, issue such a summons.
 
@@ -874,17 +644,17 @@ the court to which application is made shall be guided by the principles of Isla
 
 (3) The judgement creditor shall file a praecipe in the appropriate form containing the particulars required by that form, and thereupon a judgment summons shall be issued in such a form as is applicable to the case.
 
-56. Wherethe name or address of any person as given in the praecipe differs from the name or address in the judgment or order both names and addresses shall be inserted in the judgment summons as follows-
+56. Where the name or address of any person as given in the praecipe differs from the name or address in the judgment or order both names and addresses shall be inserted in the judgment summons as follows-
 
-C.D. of (name and address as given in the praecipe) sued or suing as A.B. of (nameand address in the judgment or order).
+C.D. of (name and address as given in the praecipe) sued or suing as A.B. of (name and address in the judgment or order).
 
 57. (1) Where a person entitled to enforce a judgment or order against a firm desires to issue a judgment summons against any person whom he alleges to be liable under the judgment or order he shall file a praecipe and affidavit in the required forms together with a copy of the affidavit which shall be served with the judgment summons.
 
 (2) If the person alleged to be liable does not appear on the day fixed for the hearing he shall be deemed to admit his liability to pay the amount due but if he appears and denies the liability the court may determine the question of liability on the evidence then before it or may order the issue of liability to be tried in such manner as it thinks fit.
 
-58. Whereit appears to the court that there is probable cause to believe the judgment debtor, for the purpose of avoiding examination, is about to leave the division or district in which he normally resides or carries on business, or where he does not appear in obedience to such summons, the court may in its discretion order that the judgment debtor be brought before the court and may issue a warrant for his arrest and for his custody in the debtors' prison until the day appointed for such examination when he shall be brought before the court under the said warrant unless sooner discharged by order of the court and if he is in custody the court may issue an order to the officer in charge of the prison in which he is detained to bring him before the court.
+58. Where it appears to the court that there is probable cause to believe the judgment debtor, for the purpose of avoiding examination, is about to leave the division or district in which he normally resides or carries on business, or where he does not appear in obedience to such summons, the court may in its discretion order that the judgment debtor be brought before the court and may issue a warrant for his arrest and for his custody in the debtors' prison until the day appointed for such examination when he shall be brought before the court under the said warrant unless sooner discharged by order of the court and if he is in custody the court may issue an order to the officer in charge of the prison in which he is detained to bring him before the court.
 
-59. Thecourt may enlarge the time for return to the order and may direct that the warrant shall only issue after a certain time and in the event of the continued refusal or neglect of the judgement debtor at that time to comply with the judgment summons.
+59. The court may enlarge the time for return to the order and may direct that the warrant shall only issue after a certain time and in the event of the continued refusal or neglect of the judgement debtor at that time to comply with the judgment summons.
 
 60. (1) On the appearance of the judgement debtor before the court on the summons or warrant, he may be examined on oath, by or on behalf of the judgment creditor and by the court-
 
@@ -894,11 +664,11 @@ C.D. of (name and address as given in the praecipe) sued or suing as A.B. of (na
 
 (2) Whether the judgement debtor appears or not the judgement creditor and all other witnesses whom the court thinks requisite may be examined on oath or otherwise respecting the matters aforesaid.
 
-61. Thecourt may, if it thinks fit, adjourn the examination from time to time, and require from the judgement debtor such security for his appearance at the adjourned hearing as seems fit, and in default of his finding security may commit him to prison, there to remain until the adjourned hearing, or may discharge him from custody.
+61. The court may, if it thinks fit, adjourn the examination from time to time, and require from the judgement debtor such security for his appearance at the adjourned hearing as seems fit, and in default of his finding security may commit him to prison, there to remain until the adjourned hearing, or may discharge him from custody.
 
 62. The court may, upon such investigation as aforesaid, make an interim order for the protection of any property applicable or available in discharge of the judgment debt, as it shall think expedient.
 
-63. Atthe conclusion of the investigation the court may make such one or more of the orders following as the case may require:-
+63. At the conclusion of the investigation the court may make such one or more of the orders following as the case may require:-
 
 (a) an order for the commitment of the judgment debtor to prison in accordance with the provisions of section 65 of this Act;
 
@@ -908,13 +678,13 @@ C.D. of (name and address as given in the praecipe) sued or suing as A.B. of (na
 
 (d) an order for the discharge of the judgment debtor from prison.
 
-64. Acourt at the hearing of a cause, or at any adjournment thereof, shall have the same power of examining the parties and other persons touching the several things mentioned in section 60 of this Act, and of making an order for the protection of property, as if the defendant had appeared in answer to a judgment summons.
+64. A court at the hearing of a cause, or at any adjournment thereof, shall have the same power of examining the parties and other persons touching the several things mentioned in section 60 of this Act, and of making an order for the protection of property, as if the defendant had appeared in answer to a judgment summons.
 
 Committal to Prison
 
 65. (1) Subject to the provisions hereinafter contained, the court at the conclusion of such investigation as aforesaid, but not otherwise, may commit to prison, for any term not exceeding six weeks, any person who makes default in payment of any debt or instalment of any debt due from him in pursuance of any judgment or order of any court for the payment of any sum:
 
-Providedthat such jurisdiction shall only be exercised where it is proved, to the satisfaction of the court, that the person making default either has, or has had since the date of the judgment or order, the means to pay the sum in respect of which he has made default.
+Provided that such jurisdiction shall only be exercised where it is proved, to the satisfaction of the court, that the person making default either has, or has had since the date of the judgment or order, the means to pay the sum in respect of which he has made default.
 
 (2) Proof of the means of the person making default may be given in such manner as the court thinks just; and, for the purposes of such proof, the debtor and any witnesses may be summoned and examined upon oath.
 
@@ -938,21 +708,21 @@ Misconduct of Judgment Debtor
 
 (f) that the judgment debtor under a judgment other than for the payment of money has then or has had since the judgment the power of complying with the judgment and has refused or neglected to do so, then and in any such case the court may, without prejudice to any of its powers in relation to judgment summonses hereinbefore conferred, issue a warrant for the arrest of such judgment debtor and his detention in custody, or for his detention if already in custody, until further order, or if it thinks fit may make an order calling upon such judgment debtor to show cause why he should not be punished for his misconduct.
 
-67. Ifsuch judgment debtor is arrested or in custody he shall be brought before the court on the first convenient opportunity, and shall then, or if an order to show cause as aforesaid has been made, he shall on appearing on the return-day of the order, have opportunity of showing cause why he should not be punished.
+67. If such judgment debtor is arrested or in custody he shall be brought before the court on the first convenient opportunity, and shall then, or if an order to show cause as aforesaid has been made, he shall on appearing on the return-day of the order, have opportunity of showing cause why he should not be punished.
 
 68. If such judgment debtor does not show cause to the satisfaction of the court why he should not be punished, or if being ordered to show cause as aforesaid he does not attend the court and does not establish sufficient reason for not attending, the court may remand the judgment debtor to prison if he has been already arrested, or issue a warrant for his arrest and commitment as for a contempt of court.
 
-69. Aperson committed on account of any misconduct enumerated in section 66 of this Act may not be committed to prison for a longer period than one year in any event, or for a longer period than six months if the judgment be for payment of money not exceeding two hundred naira, or for a longer period than three months if the judgment be for payment of money not exceeding thirty naira.
+69. A person committed on account of any misconduct enumerated in section 66 of this Act may not be committed to prison for a longer period than one year in any event, or for a longer period than six months if the judgment be for payment of money not exceeding two hundred naira, or for a longer period than three months if the judgment be for payment of money not exceeding thirty naira.
 
-70. Thecourt may in its discretion direct that any judgment debtor ordered to be imprisoned on account of any misconduct as aforesaid shall be employed in work within the prison during any period of such imprisonment.
+70. The court may in its discretion direct that any judgment debtor ordered to be imprisoned on account of any misconduct as aforesaid shall be employed in work within the prison during any period of such imprisonment.
 
-71. Thework shall be of such nature as may be specified by regulations made under the Prisons Act.
+71. The work shall be of such nature as may be specified by regulations made under the Prisons Act.
 
 72. If any person refuses or neglects to comply with an order made against him, other than for payment of money, the court, instead of dealing with him as a judgement debtor guilty of the misconduct defined in paragraph (f) of section 66 of this Act, may in order that he be committed to prison and detained in custody until he has obeyed the order in all things that are performed and given such security as the court thinks fit to obey the other parts of the order, if any, at the future times thereby appointed, or in case of his no longer having the power to obey the order then until he has been imprisoned for such time or until he has paid such fine as the court directs.
 
-73. Wherea judgment debtor has been imprisoned on account of any misconduct enumerated in section 66 of payment of the judgment debt, together with the prescribed costs, if any, or upon the request of the judgment creditor, or upon default by the judgment creditor in payment of the allowance, if any, for the subsistence of the judgement debtor, the court for his discharge, to take effect either immediately or after he has been imprisoned for such portion of the term of imprisonment ordered as the court in its discretion may think fit to appoint, and the court may also make any order respecting the expenses of his imprisonment that may be necessary and just.
+73. Where a judgment debtor has been imprisoned on account of any misconduct enumerated in section 66 of payment of the judgment debt, together with the prescribed costs, if any, or upon the request of the judgment creditor, or upon default by the judgment creditor in payment of the allowance, if any, for the subsistence of the judgement debtor, the court for his discharge, to take effect either immediately or after he has been imprisoned for such portion of the term of imprisonment ordered as the court in its discretion may think fit to appoint, and the court may also make any order respecting the expenses of his imprisonment that may be necessary and just.
 
-74. Anyperson imprisoned under the provisions of section 65 or 66 of this Act may apply to the court for his discharge. The application shall be accompanied by a full statement and account of all property of whatever nature belonging to the applicant, whether in expectancy or in possession, and whether held exclusively by himself or jointly with others, or by others in trust for him, excepting the necessary wearing apparel of himself and his family, and the necessary implements of his trade, if any, to the value of ten naira, and of the places respectively where such property is to be found. The application shall be verified by oath or affidavit.
+74. Any person imprisoned under the provisions of section 65 or 66 of this Act may apply to the court for his discharge. The application shall be accompanied by a full statement and account of all property of whatever nature belonging to the applicant, whether in expectancy or in possession, and whether held exclusively by himself or jointly with others, or by others in trust for him, excepting the necessary wearing apparel of himself and his family, and the necessary implements of his trade, if any, to the value of ten naira, and of the places respectively where such property is to be found. The application shall be verified by oath or affidavit.
 
 75. (1) On such application being made the court shall cause the judgment creditor to be furnished with a copy of the statement and account of the judgment debtor's property and shall fix a reasonable time within which the judgment creditor may cause the whole or any part of such property to be attached and shall fix a time for examining and hearing the parties.
 
@@ -964,21 +734,21 @@ Provided that if it shall subsequently be shown to the satisfaction of the court
 
 (b) where he has previously been committed on account of any misconduct enumerated in section 66 of this Act, for such time as may be specified by the court not exceeding the maximum period for which he might have been committed in the first instance.
 
-76. Noimprisonment under this Act shall operate as a satisfaction or extinguishment of any debt, demand or cause of action, or deprive extinguish any person of any right to take out execution against the movable or immovable property of the person imprisoned in the same manner as if such imprisonment had not taken place.
+76. No imprisonment under this Act shall operate as a satisfaction or extinguishment of any debt, demand or cause of action, or deprive extinguish any person of any right to take out execution against the movable or immovable property of the person imprisoned in the same manner as if such imprisonment had not taken place.
 
-77. Noimprisonment under this Act shall prevent a judgment debtor from being again imprisoned for any act of willful disobedience or other default or misconduct rendering him liable to be imprisoned, occurring or continuing after his imprisonment or release; but except in such cases, a party who has once been released from imprisonment shall not be imprisoned again upon the same judgment.
+77. No imprisonment under this Act shall prevent a judgment debtor from being again imprisoned for any act of willful disobedience or other default or misconduct rendering him liable to be imprisoned, occurring or continuing after his imprisonment or release; but except in such cases, a party who has once been released from imprisonment shall not be imprisoned again upon the same judgment.
 
 Subsistence of Debtor Prisoners
 
 78. Where the judgment debtor is committed to prison under this Act, the court shall fix whatever monthly allowance it shall think sufficient for his subsistence, not exceeding forty-five kobo per day, which shall, subject to the provisions of section 81 of this Act, be paid by the judgement creditor by equal monthly instalments in advance before the first day of each month to the registrar, the first payment to be made before the order or warrant of commitment is issued, for such portion of the current month as may remain unexpired:
 
-Providedthat if it shall be proved that any judgment debtor has sufficient means for maintaining himself, it shall be competent for the court, after hearing such judgment debtor, to order that no subsistence money be allowed.
+Provided that if it shall be proved that any judgment debtor has sufficient means for maintaining himself, it shall be competent for the court, after hearing such judgment debtor, to order that no subsistence money be allowed.
 
 79. (1) In case of the serious illness of any person imprisoned under this Act the court may, on the certificate of a medical officer, make an order for the removal of such person to a Government hospital, and for his treatment there under custody; the period of such person's stay in hospital shall be counted as part of his term of imprisonment and his subsistence allowance shall be paid unless the court shall see fit in either case to order otherwise.
 
 (2) The court may order that any hospital charges in excess of the subsistence allowance ordered to be paid shall be borne by the Government or the judgment creditor.
 
-80. Sumsdisbursed by an execution creditor for the subsistence of a judgment debtor in prison or hospital shall be added to the costs of the suit and shall be recoverable by the attachment and sale of the property of the judgment debtor but he shall not be detained in custody or arrested on account of any sums so disbursed.
+80. Sums disbursed by an execution creditor for the subsistence of a judgment debtor in prison or hospital shall be added to the costs of the suit and shall be recoverable by the attachment and sale of the property of the judgment debtor but he shall not be detained in custody or arrested on account of any sums so disbursed.
 
 81. (1) In every case where a person is committed to prison on account of any misconduct enumerated in section 66 of this Act as well as in every case of a person committed for contempt of court, the court may direct that the expenses of the conveyance of such person to prison and of his maintenance during his imprisonment shall be defrayed in the first instance by the principal officer of the Treasury of the State or, in the case of the Federal Capital Territory, Abuja, the Accountant-General of the Federation and if the court considers that it is expedient in the interests of justice that the expenses shall be so defrayed, the court shall so direct.
 
@@ -992,7 +762,7 @@ Sequestration
 
 82. In case the person against whom an order or warrant of arrest, commitment, or imprisonment issues is not and cannot be found, or is taken and detained in custody without obeying the judgment, the court may make an order that a writ of sequestration do issue against his property, and such writ shall be issued and executed in the prescribed manner.
 
-### Part V: Attachment of debts by garnishee order
+### Part V : Attachment of debts by garnishee order
 
 83. (1) The court may, upon the exparte application of any person who is entitled to the benefit of a judgement for the recovery or payment of money, either before or after any oral examination of the debtor liable under such judgment and upon affidavit by the applicant or his legal practitioner that judgment has been recovered and that it is still unsatisfied and to what amount and that any other person is indebted to such debtor and is within the State, order that debts owing from such third person, hereinafter called the garnishee, to such debtor shall be attached to satisfy the judgment or order, together with the costs of the garnishee proceedings and by the same or any subsequent order it may be ordered that the garnishee shall appear before the court to show cause why he should not pay to the person who has obtained such judgment or order the debt due from him to such debtor or so much thereof as may be sufficient to satisfy the judgment or order together with costs aforesaid.
 
@@ -1008,23 +778,23 @@ Sequestration
 
 (b) in relation to money which is in the custody of a public officer who holds a public office in the public service of the State, the Attorney-General of the State.
 
-85. Serviceof an order that a debt due or accruing to the judgment debtor shall be attached, or notice thereof to the garnishee, in such manner as the court may direct, shall bind such debt in his hands.
+85. Service of an order that a debt due or accruing to the judgment debtor shall be attached, or notice thereof to the garnishee, in such manner as the court may direct, shall bind such debt in his hands.
 
-86. Ifthe garnishee does not within the prescribed time pay into court the amount due from him to the judgment debtor, or an amount equal to the judgment debt, together with the costs of the garnishee proceedings, and does not dispute the debt due or claimed to be due from him to such debtor, or if he does not appear upon summons, the court upon proof of service may order execution to issue, and it may issue accordingly without any previous writ or process, to levy the amount due from such garnishee, or so much thereof as may be sufficient to satisfy the judgment or order, together with the costs of the garnishee proceedings.
+86. If the garnishee does not within the prescribed time pay into court the amount due from him to the judgment debtor, or an amount equal to the judgment debt, together with the costs of the garnishee proceedings, and does not dispute the debt due or claimed to be due from him to such debtor, or if he does not appear upon summons, the court upon proof of service may order execution to issue, and it may issue accordingly without any previous writ or process, to levy the amount due from such garnishee, or so much thereof as may be sufficient to satisfy the judgment or order, together with the costs of the garnishee proceedings.
 
 87. If the garnishee appears and disputes his liability the court, instead of making an order that execution shall issue, may order that any issue or question necessary for determining his liability be tried or determined in any manner in which any issue or question in any proceedings may be tried or determined, or may refer the matter to a referee.
 
-88. Wheneverin any proceedings to obtain an attachment of a debt it is suggested by the garnishee that the debt sought to be attached belongs to some third person or that any third person has a lien or charge upon it, the court may order such third person to appear and state the nature and particulars of his claim upon such debt.
+88. Whenever in any proceedings to obtain an attachment of a debt it is suggested by the garnishee that the debt sought to be attached belongs to some third person or that any third person has a lien or charge upon it, the court may order such third person to appear and state the nature and particulars of his claim upon such debt.
 
 89. If the third person as described in the last preceding section does not appear, the court on proof of service of a copy of the order may proceed to make an order as if such person had appeared.
 
 90. Upon the appearance of such third person, after hearing his allegations and those of any other person whom the court may order to appear, the court may order execution to issue to levy the amount due from the garnishee, or any issue or question to be tried and determined, and may bar the claim of such third person, or may make such other order, upon such terms with respect to any lien or charge or otherwise, as the court shall think just.
 
-91. Paymentmade by or execution levied upon a garnishee under any such proceedings shall be a valid discharge to him against the debtor liable under a judgment or order, to the amount paid or levied, even although such proceeding may be set aside or the judgment or order reversed.
+91. Payment made by or execution levied upon a garnishee under any such proceedings shall be a valid discharge to him against the debtor liable under a judgment or order, to the amount paid or levied, even although such proceeding may be set aside or the judgment or order reversed.
 
-92. Afteran attachment shall have been made by actual seizure or by written order as aforesaid and in case of attachment by written order, after it shall have been duly intimated and made known in manner aforesaid, any alienation without leave of the court of the property attached, whether by sale, gift or otherwise and any payment of any debt or debts or dividends or shares to the judgment debtor during the continuance of the attachment shall be null and void.
+92. After an attachment shall have been made by actual seizure or by written order as aforesaid and in case of attachment by written order, after it shall have been duly intimated and made known in manner aforesaid, any alienation without leave of the court of the property attached, whether by sale, gift or otherwise and any payment of any debt or debts or dividends or shares to the judgment debtor during the continuance of the attachment shall be null and void.
 
-### Part VI: Forms and Rules
+### Part VI : Forms and Rules
 
 Forms
 
@@ -1076,13 +846,13 @@ Rules
 
 95. (1) In this Part unless the context otherwise requires-
 
-"CapitalTerritory" means the Federal Capital Territory, Abuja;
+"Capital Territory" means the Federal Capital Territory, Abuja;
 
 "court"means a court to which Parts III, IV, V, and VI apply;
 
 "judgment"includes any judgment, decree or order given or made by a court in a suit whereby any sum of money is made payable or any person is required to do or not to do any act or thing other than payment of money;
 
-"writof summons" includes any writ or process by which a suit is commenced or of which the object is to require the appearance of any person against whom relief is sought in a suit or who is interested in resisting such relief.
+"writ of summons" includes any writ or process by which a suit is commenced or of which the object is to require the appearance of any person against whom relief is sought in a suit or who is interested in resisting such relief.
 
 Service of Process
 
@@ -1090,11 +860,11 @@ Service of Process
 
 (2) Such service may, subject to any rules of court which may be made under this Act, be effected in the same manner as if the writ was served on the defendant in the State or the Capital Territory in which the writ was issued.
 
-97. Everywrit of summons for service under this Part out of the State or the Capital Territory in which it was issued shall, in addition to any other endorsement or notice required by the law of such State or the Capital Territory, have endorsed thereon a notice to the following effect (that is to say)-
+97. Every writ of summons for service under this Part out of the State or the Capital Territory in which it was issued shall, in addition to any other endorsement or notice required by the law of such State or the Capital Territory, have endorsed thereon a notice to the following effect (that is to say)-
 
-"Thissummons (or as the case may be) is to be served out of the ............... State (or as the case may be) ............... and in the ....................... State (or as the case may be)."
+"This summons (or as the case may be) is to be served out of the ............... State (or as the case may be) ............... and in the ....................... State (or as the case may be)."
 
-98. Awrit of summons for service out of the State or the Capital Territory in which it was issued may be issued as a concurrent writ with one for service within such State or the Capital Territory and shall in that case be marked as concurrent.
+98. A writ of summons for service out of the State or the Capital Territory in which it was issued may be issued as a concurrent writ with one for service within such State or the Capital Territory and shall in that case be marked as concurrent.
 
 99. The period specified in a writ of summons for service under this Part as the period within which a defendant is required to answer before the court to the writ of summons shall be not less than thirty days after service of the writ has been effected, or if a longer period is prescribed by the rules of the court within which the writ of summons is issued, not less than that longer period.
 
@@ -1142,7 +912,7 @@ Enforcement of Judgments
 
 104. Any person in whose favour a judgment is given or made in a court of any State or the Capital Territory may obtain from the registrar or other proper officer of such court a certificate of such judgment in the form and containing the particulars set forth in the Second Schedule or as near thereto as the circumstances will permit, which certificate such officer is hereby required to grant under his hand and the seal of such court.
 
-105. (1) Uponproduction of such certificate to the registrar or other proper officer of any court of like jurisdiction in any other State or the Capital Territory such officer shall forthwith register the same by entering the particulars thereof in a book to be kept by such officer and to be called "The Nigerian Register of Judgment".
+105. (1) Up on production of such certificate to the registrar or other proper officer of any court of like jurisdiction in any other State or the Capital Territory such officer shall forthwith register the same by entering the particulars thereof in a book to be kept by such officer and to be called "The Nigerian Register of Judgment".
 
 (2) From the date of registration the certificate shall be a record of the court in which it is registered, and shall have the same force and effect in all respects as a judgment of that court, and the like proceedings may be taken upon the certificate as if the judgment had been a judgment of that court.
 
@@ -1152,7 +922,7 @@ Enforcement of Judgments
 
 (b) the magistrates' courts exercising jurisdiction in the several States and the Capital Territory are of like jurisdiction to one another.
 
-106. (1) Thecourt in which any such certificate of a judgment has been registered may, upon being satisfied that the registration of the judgment was reasonably justified under the circumstances, order that the judgment creditor's costs of registration and other proceedings under this Part, to an amount to be assessed by the court, but not exceeding the amount prescribed be paid by the judgment debtor to the judgment creditor.
+106. (1) The court in which any such certificate of a judgment has been registered may, upon being satisfied that the registration of the judgment was reasonably justified under the circumstances, order that the judgment creditor's costs of registration and other proceedings under this Part, to an amount to be assessed by the court, but not exceeding the amount prescribed be paid by the judgment debtor to the judgment creditor.
 
 (2) Any such order shall be deemed to be incorporated with the of certificate, and the amount payable thereunder to be payable under the certificate.
 
@@ -1194,7 +964,7 @@ Enforcement of Judgments
 
 (f) the manner of recovery of such fees or costs.
 
-112. (1) Ajudgment of the former Supreme Court which was given or made before the commencement of this Part shall be deemed for the purposes of this Act to be a judgment of the High Court of that State or the Capital Territory in which the judicial division in which it was given or made (as delimited on the date of the judgment) is included and the like proceedings may be taken under any of the provisions of this Act upon such judgment as if the judgment had been a judgment of the High Court of that State or the Capital Territory.
+112. (1) A judgment of the former Supreme Court which was given or made before the commencement of this Part shall be deemed for the purposes of this Act to be a judgment of the High Court of that State or the Capital Territory in which the judicial division in which it was given or made (as delimited on the date of the judgment) is included and the like proceedings may be taken under any of the provisions of this Act upon such judgment as if the judgment had been a judgment of the High Court of that State or the Capital Territory.
 
 (2) A judgment of a magistrate's court which was given or made before the commencement of this Part shall be deemed to be judgment of a magistrate's Court of that State or the Capital Territory in which the magisterial district in which it was given or made (as delimited at the date of the judgment) is included and the like proceedings may be taken under any of the provisions of this Act upon such judgment as if the judgment had been a judgment of a magistrate's court of that State or the Capital Territory.
 
@@ -1248,11 +1018,11 @@ Solicitor’s Address
 
 (strike out what is not applicable)
 
-Folio……………………………………………             Ledger……………………………………………….
+Folio…………………………………………… Ledger……………………………………………….
 
 ……………………………………………….
 
-N      K
+N K
 
 Sum in payment of which defendant has made default………………………………….
 
@@ -1272,13 +1042,13 @@ under Section 94
 
 Judgments (Enforcement) Rules
 
-Arrangement of Orders
+### Arrangement of Orders
 
-### Part I
+#### Part I
 
 Preliminary
 
-### Part II
+#### Part II
 
 Rules
 
@@ -1334,7 +1104,7 @@ Forms and Fees
 
 Preliminary
 
-1. TheseRules may be cited as the Judgments (Enforcement) Rules.
+1. These Rules may be cited as the Judgments (Enforcement) Rules.
 
 2. In these Rules, unless the context otherwise requires-
 
@@ -1352,7 +1122,7 @@ Preliminary
 
 "home court" means court from which process has been sent to another court for execution;
 
-"immovableproperty" includes any right, title, or interest in immovable property;
+"immovable property" includes any right, title, or interest in immovable property;
 
 "judgment"includes order on a judgment summons;
 
@@ -1424,7 +1194,7 @@ Provided that whenever the amount in hand in respect of such moneys shall exceed
 
 9. All writs, orders, and warrants are to be delivered or sent by the proper officer of court to a deputy sheriff, and not to a bailiff in the first instance:
 
-Providedthat writs of execution issued at the instance of the Commissioner of Income Tax may be delivered or sent to the Commissioner of Income Tax, and that writs of execution issued at the instance of the Secretary of a Local Government Council, may be delivered or sent to such Secretary, and the writs of execution issued at the instance of the Director of Federal Public Works may be delivered or sent to the Director of Federal Public Works.
+Provided that writs of execution issued at the instance of the Commissioner of Income Tax may be delivered or sent to the Commissioner of Income Tax, and that writs of execution issued at the instance of the Secretary of a Local Government Council, may be delivered or sent to such Secretary, and the writs of execution issued at the instance of the Director of Federal Public Works may be delivered or sent to the Director of Federal Public Works.
 
 10. The receipt to be given by the sheriff under section 10 of the Act shall be in Form 32.
 
@@ -1440,21 +1210,21 @@ Providedthat writs of execution issued at the instance of the Commissioner of In
 
 16. Any bailiff who fails to comply with any of the provisions of these regulations shall be guilty of an offence and liable to a fine of one hundred naira or to imprisonment for three months or to both such fine and imprisonment.
 
-17. Wherea complaint is made against a bailiff under section 40 of the Act, the registrar shall issue a summons in Form 34 which shall be served on the bailiff in accordance with the rules for service of ordinary summonses not less than ten clear days before the return day.
+17. Where a complaint is made against a bailiff under section 40 of the Act, the registrar shall issue a summons in Form 34 which shall be served on the bailiff in accordance with the rules for service of ordinary summonses not less than ten clear days before the return day.
 
 Order II
 
 General
 
-1. Subjectto any provision to the contrary, where anything is required by these Rules to be done before or by a court, the same shall be done before a judge or magistrate as the case may require sitting as a court; and where anything is required to be done before or by a judge or magistrate, the same may be done before or by a judge or magistrate, as the case may require, either sitting as a court or in chambers.
+1. Subject to any provision to the contrary, where anything is required by these Rules to be done before or by a court, the same shall be done before a judge or magistrate as the case may require sitting as a court; and where anything is required to be done before or by a judge or magistrate, the same may be done before or by a judge or magistrate, as the case may require, either sitting as a court or in chambers.
 
-2. Subjectto the provisions of any Act or Law as the case may be, fixing the times and places for sittings of the court, and to the provisions of any Act fixing the time for doing any act, a judge or magistrate, in his discretion-
+2. Subject to the provisions of any Act or Law as the case may be, fixing the times and places for sittings of the court, and to the provisions of any Act fixing the time for doing any act, a judge or magistrate, in his discretion-
 
 (a) where the time for doing any act is prescribed by these Rules or fixed by any judgment, may, as often as he thinks fit, and either before or after the expiration of that time, enlarge or abridge that time; and
 
 (b) where the time for doing any act is not prescribed by these Rules, may fix that time, and the time so fixed shall be deemed to be the time prescribed by these Rules, and may be enlarged or abridged accordingly.
 
-3. Theparties may not by consent enlarge or abridge any of the times prescribed by these Rules for doing any act.
+3. The parties may not by consent enlarge or abridge any of the times prescribed by these Rules for doing any act.
 
 4. Execution shall not be effected on a Sunday or public holiday, nor before 6 a.m. nor after 6 p.m., unless the judge or magistrate directs otherwise by order endorsed on the process to be executed.
 
@@ -1506,21 +1276,21 @@ then such sum or the balance thereof shall be payable to the judgment creditor b
 
 (b) if a defendant in any suit makes such default or failure the court may give judgment by default against such defendant, or make such other order as to the court may seem just; but any such judgment by default may be set aside by the court upon such terms as to the costs or otherwise as the court may think fit.
 
-13. Ifthere be cross judgments between the same parties for the payment of money, execution shall be taken out by that party only who shall have obtained a judgment for the larger sum, and for so much only as shall remain after deducting the smaller sum, and satisfaction for the smaller sum shall be entered on the judgment for the larger sum as well as satisfaction on the judgment for the smaller sum. , and if both sums shall be equal satisfaction shall be entered upon both judgment.
+13. If there be cross judgments between the same parties for the payment of money, execution shall be taken out by that party only who shall have obtained a judgment for the larger sum, and for so much only as shall remain after deducting the smaller sum, and satisfaction for the smaller sum shall be entered on the judgment for the larger sum as well as satisfaction on the judgment for the smaller sum. , and if both sums shall be equal satisfaction shall be entered upon both judgment.
 
-14. Wheneverany proceeding shall be pending in the court against the holder of a previous judgment of the court by the persons against whom the judgment was given, the court may, if it appear just and reasonable to do so, stay execution of the judgment either absolutely or on such terms as it may think just until a judgment shall be given in the pending proceeding.
+14. Whenever any proceeding shall be pending in the court against the holder of a previous judgment of the court by the persons against whom the judgment was given, the court may, if it appear just and reasonable to do so, stay execution of the judgment either absolutely or on such terms as it may think just until a judgment shall be given in the pending proceeding.
 
-15. Wherethe judgment is to the effect that any party is entitled to any relief, subject to or upon the fulfilment of any condition or contingency, the party so entitled may, upon the fulfilment of the condition or contingency, and demand made upon the party against whom he is entitled to relief, apply to the court for leave to issue execution; and the court may, if satisfied that the right to relief has arisen according to the terms of the judgment, order that execution issue accordingly, or may direct that any issue or question necessary for the determination of the rights of the parties be tried as in a suit.
+15. Where the judgment is to the effect that any party is entitled to any relief, subject to or upon the fulfilment of any condition or contingency, the party so entitled may, upon the fulfilment of the condition or contingency, and demand made upon the party against whom he is entitled to relief, apply to the court for leave to issue execution; and the court may, if satisfied that the right to relief has arisen according to the terms of the judgment, order that execution issue accordingly, or may direct that any issue or question necessary for the determination of the rights of the parties be tried as in a suit.
 
-16. Wherea person not being a party in a proceeding obtains an order or has an order made in his favour, he shall be entitled to enforce obedience to such order by the same process as if he were a party in the proceeding; and any person not being a party in a proceeding against whom obedience to any judgment may be enforced, shall be liable to the same process for enforcing obedience to such judgment as if he were a party to the proceeding.
+16. Where a person not being a party in a proceeding obtains an order or has an order made in his favour, he shall be entitled to enforce obedience to such order by the same process as if he were a party in the proceeding; and any person not being a party in a proceeding against whom obedience to any judgment may be enforced, shall be liable to the same process for enforcing obedience to such judgment as if he were a party to the proceeding.
 
 17. If any person against whom a judgment has been given shall die before execution has been fully had thereon, application for execution thereof may be made against the legal representative or the estate of the person so dying as aforesaid; and if the court shall think proper to grant such application the judgment may be executed accordingly.
 
 18. If the judgment is ordered to be executed against the legal representative, it shall be executed in the manner provided by the next succeeding rule of this Order for the execution of a judgment for money to be paid out of the property of a deceased person.
 
-19. Ifthe judgment be against a party as the representative of a deceased person, and such judgment be for money to be paid out of the property of the deceased person, it may be executed by the attachment and sale of any such property; or, if no such property can be found, and the judgment debtor fail to satisfy the court that he has duly applied such property of the deceased as shall be proved to have come into his possession, the judgment may be executed against the judgment debtor to the extent of the property not duly applied by him, in the same manner as if the judgment had been against the judgment debtor personally.
+19. If the judgment be against a party as the representative of a deceased person, and such judgment be for money to be paid out of the property of the deceased person, it may be executed by the attachment and sale of any such property; or, if no such property can be found, and the judgment debtor fail to satisfy the court that he has duly applied such property of the deceased as shall be proved to have come into his possession, the judgment may be executed against the judgment debtor to the extent of the property not duly applied by him, in the same manner as if the judgment had been against the judgment debtor personally.
 
-20. Whenevera person has become liable as security for the performance of a judgment or of any part thereof, the judgment may be executed against such person to the extent to which he has rendered himself liable, in the same manner as a judgment may be enforced against a judgment debtor.
+20. Whenever a person has become liable as security for the performance of a judgment or of any part thereof, the judgment may be executed against such person to the extent to which he has rendered himself liable, in the same manner as a judgment may be enforced against a judgment debtor.
 
 21. (1) Where a judgment is against a firm, execution may issue as follows- (a) against any property of the partnership;
 
@@ -1542,7 +1312,7 @@ then such sum or the balance thereof shall be payable to the judgment creditor b
 
 22. Every process may lawfully be carried into effect in any place within Nigeria where the defendant or judgment debtor or his movable or immovable property may be found or met with:
 
-Providedthat should any person not a party to the proceeding claim an interest in any attached property, real or personal, the sale thereof shall not proceed until the claim has been decided by a court being in the area where such property is situated and having jurisdiction to adjudicate upon such claim.
+Provided that should any person not a party to the proceeding claim an interest in any attached property, real or personal, the sale thereof shall not proceed until the claim has been decided by a court being in the area where such property is situated and having jurisdiction to adjudicate upon such claim.
 
 23. A court may, if it appears likely that process cannot be carried into effect without causing political or other trouble, address the same to the Governor of the State, or the Chairman of the Local Government Council, where it is to be executed with a request that it shall be carried into effect, and such Governor or Chairman shall thereupon cause the same to be carried into effect.
 
@@ -1554,7 +1324,7 @@ Providedthat should any person not a party to the proceeding claim an interest i
 
 (2) Where a process other than a judgment summons or a warrant issued in a magistrate's court to arrest an absconding defendant is required to be executed outside the division or district of the court from which it is issued, sections 37 and 39 of the Act and rule 28 of this Order shall apply:
 
-Providedthat no such process issued from a magistrate's court for the enforcement of a judgment given in that court shall be sent for execution to the High Court.
+Provided that no such process issued from a magistrate's court for the enforcement of a judgment given in that court shall be sent for execution to the High Court.
 
 27. (1) Where,subject to the provisions of rule 25 of this Order a judgment creditor desires to issue a judgment summons in a court judgment other than that in which the judgment was given, or the judgment was given in a magistrate's court and the judgment creditor desires to issue in the High Court any process affecting the immovable property of the judgment debtor which may not lawfully issue out of a magistrate's court, the judgment creditor may apply to the court in which the judgment was given for the transfer of the proceedings subsequent to judgment to a court having jurisdiction to issue the judgment summons or process against immovable property.
 
@@ -1588,7 +1358,7 @@ Providedthat no such process issued from a magistrate's court for the enforcemen
 
 31. Except as otherwise prescribed by the Act or these Rules, the costs, fees and expenses of and incidental to the issue and the execution, if any, of process, whether executed or unexecuted or unproductive, shall be allowed against the judgment debtor, unless the judge or magistrate otherwise directs.
 
-32. Thejudgment creditor may levy the costs of execution over and above the sum in the judgment unless the court shall otherwise order in cases where costs shall have been needlessly incurred, and may also levy any interest on the judgment which the court may have ordered.
+32. The judgment creditor may levy the costs of execution over and above the sum in the judgment unless the court shall otherwise order in cases where costs shall have been needlessly incurred, and may also levy any interest on the judgment which the court may have ordered.
 
 33. Where no sworn appraiser is available, any appraisement may be made by some person nominated in that behalf by the judge or magistrate, and if such person is a public officer, the appraisement fee shall be paid into the Consolidated Revenue Fund.
 
@@ -1602,7 +1372,7 @@ Stay of Judgments and Process
 
 (2) Where an order suspending or staying a judgment or any process has been made and process has issued, the process shall be recalled, but the court or magistrate may order the debtor to pay the costs of the process and any fees or expenses incurred before the recall of the process, and may authorise the sheriff to sell a portion of the property attached (if any) sufficient to realise such costs, fees, and expenses and the expenses of the sale, and any such process may be reissued by leave of the court or magistrate.
 
-3. Whereany execution is superseded under section 22 of the Act, or stayed under section 23 of the Act or otherwise, then, if the judgment creditor shall desire it, and shall deposit in court a sum sufficient to cover the expense, notice of supersession or stay shall be given in the same manner as in Order V prescribed respecting the notice of attachment and the delivery of office copies of the order of attachment; and such steps shall be taken as may be necessary for staying further proceedings in execution of the decree.
+3. Where any execution is superseded under section 22 of the Act, or stayed under section 23 of the Act or otherwise, then, if the judgment creditor shall desire it, and shall deposit in court a sum sufficient to cover the expense, notice of supersession or stay shall be given in the same manner as in Order V prescribed respecting the notice of attachment and the delivery of office copies of the order of attachment; and such steps shall be taken as may be necessary for staying further proceedings in execution of the decree.
 
 Order IV
 
@@ -1612,15 +1382,15 @@ Issue of Process
 
 (2) No other process shall, except by express leave of the court, be issued until after the expiration of three days from the day on which judgment is given.
 
-2. Executionmay issue on behalf of any person not a party to the suit, by leave of the court, upon proof of his title to the benefit of the judgment, and upon substitution of the name of the new judgment creditor, together with a statement of his derivative title, for that of the former judgment creditor.
+2. Execution may issue on behalf of any person not a party to the suit, by leave of the court, upon proof of his title to the benefit of the judgment, and upon substitution of the name of the new judgment creditor, together with a statement of his derivative title, for that of the former judgment creditor.
 
-3. Anapplication for the issue of any process which may issue without application to the court or a Judge or magistrate shall be made to the registrar in the first instance, and an application for the issue of any other process shall be made to the registrar after the order for its issue shall have been obtained.
+3. An application for the issue of any process which may issue without application to the court or a Judge or magistrate shall be made to the registrar in the first instance, and an application for the issue of any other process shall be made to the registrar after the order for its issue shall have been obtained.
 
-4. Anapplication to the registrar for the issue of any process in respect of which no praecipe is required or prescribed shall be made by filing a written request for the issue of the process specifying the number and title of the suit, the date of the judgment, the nature of the process, and the name of the party against whom, and the amount, if any, for which it is to be executed.
+4. An application to the registrar for the issue of any process in respect of which no praecipe is required or prescribed shall be made by filing a written request for the issue of the process specifying the number and title of the suit, the date of the judgment, the nature of the process, and the name of the party against whom, and the amount, if any, for which it is to be executed.
 
 5. Upon the application of the judgment creditor, the registrar shall, subject to the provisions of these Rules, issue the proper process for the execution of the judgment.
 
-6. Theregistrar may, at any time, take the direction of the court as to any application for the issue of process and in the meanwhile refuse to issue the process.
+6. The registrar may, at any time, take the direction of the court as to any application for the issue of process and in the meanwhile refuse to issue the process.
 
 7. The precise time of the making of an application to the registrar for the issue of any writ of execution shall be entered by him in a book in Form 37 and on the writ, and when more than one writ is issued they shall be executed in the order of the times so entered.
 
@@ -1650,9 +1420,9 @@ Issue of Process
 
 13. A writ of sequestration, and a writ of interim attachment directed against any immovable property of a defendant or judgment debtor, shall not issue out of a magistrate's court, but such writs may issue out of the High Court upon the transfer thereto of the proceedings.
 
-14. Nopraecipe shall be required upon the issue of a writ of interim attachment.
+14. No praecipe shall be required upon the issue of a writ of interim attachment.
 
-15. Whena judgment creditor desires a writ of attachment and sale against the movable property of the judgment debtor to be issued, he shall file a praecipe in Form 3.
+15. When a judgment creditor desires a writ of attachment and sale against the movable property of the judgment debtor to be issued, he shall file a praecipe in Form 3.
 
 16. (1) When a judgment creditor desires a writ of attachment and sale to be issued against the immovable property of the judgment debtor he shall apply to the High Court.
 
@@ -1688,7 +1458,7 @@ Order V
 
 Attachment
 
-1. Thesheriff or any bailiff executing any writ for the attachment and sale of any property of a judgment debtor-
+1. The sheriff or any bailiff executing any writ for the attachment and sale of any property of a judgment debtor-
 
 (a) where the writ is for the distress or attachment and sale of goods, may by virtue thereof attach and sell-
 
@@ -1704,9 +1474,9 @@ Attachment
 
 (b) the person in whose name the shares may be standing from making any transfer, or receiving payment of any dividends thereof, and the manager, secretary, or other proper officer of the corporation from permitting any such payment, until further order of the court, by delivering an office copy of the order to any person bound by it.
 
-3. Theattachment of immovable property shall be effected by the delivery of the notice of attachment in Form 41 mentioned in the next succeeding rule, and, unless the court shall otherwise order, by posting in a conspicuous place on the land a notice in Form 40 prohibiting all persons from receiving the same by purchase, gift, or otherwise; and the sheriff may also take and retain actual possession of the land, by putting into possession thereof some fit person approved by the sheriff.
+3. The attachment of immovable property shall be effected by the delivery of the notice of attachment in Form 41 mentioned in the next succeeding rule, and, unless the court shall otherwise order, by posting in a conspicuous place on the land a notice in Form 40 prohibiting all persons from receiving the same by purchase, gift, or otherwise; and the sheriff may also take and retain actual possession of the land, by putting into possession thereof some fit person approved by the sheriff.
 
-4. Theperson proceeding to attach any property shall deliver to the judgment debtor or leave at the place where the attachment is effected a notice of attachment in Form 41.
+4. The person proceeding to attach any property shall deliver to the judgment debtor or leave at the place where the attachment is effected a notice of attachment in Form 41.
 
 5. Property in the custody or under the control of any public officer in his official capacity shall be liable to attachment in execution of a judgment with the consent of the Attorney-General, and property in custodia legis shall be liable also to attachment by leave of the court. In such cases the order or notice of attachment must be delivered to such public officer, or to the registrar, as the case may be.
 
@@ -1716,7 +1486,7 @@ Attachment
 
 (3) The notification and inventory shall be given to the judgment debtor personally, or sent to him by post to his place of residence, or if his place of residence is not known may be left at or sent by post addressed to him at the place where the property was attached.
 
-7. Afteran attachment shall have been made by actual seizure, or by order or notice as aforesaid, and, in the case of an attachment by order or notice, after it shall have been duly intimated and made known in manner aforesaid, any alienation without leave of the court of the property attached, whether by sale, gift or otherwise, and any payment of the dividends or shares to the judgment debtor during the continuance of the attachment, shall be null and void, and the person making such alienation or payment shall be deemed to have committed a contempt of court.
+7. After an attachment shall have been made by actual seizure, or by order or notice as aforesaid, and, in the case of an attachment by order or notice, after it shall have been duly intimated and made known in manner aforesaid, any alienation without leave of the court of the property attached, whether by sale, gift or otherwise, and any payment of the dividends or shares to the judgment debtor during the continuance of the attachment, shall be null and void, and the person making such alienation or payment shall be deemed to have committed a contempt of court.
 
 8. (1) Where upon the attachment of any property under a writ of execution the judgment debtor disputes the amount alleged to be remaining due under the judgment, he may, without prejudice any other remedy he may have, apply to the court for a stay of execution and an inquiry as to what amount, if any, remains due under the judgment.
 
@@ -1766,9 +1536,9 @@ Provided that the court may, if it thinks fit, hear the proceedings although par
 
 the registrar shall notify the judgment creditor or plaintiff of the withdrawal, or the claimant of the admission, as the case may be, and the property attached or the proceeds of sale or the money paid into court shall be dealt with as if the claim had not been made or as if the attachment had been withdrawn, and the Judge or magistrate may make such order as to costs as may be just.
 
-8. TheJudge or magistrate may require the claimant to give security for costs as if such claimant were the plaintiff to a suit.
+8. The Judge or magistrate may require the claimant to give security for costs as if such claimant were the plaintiff to a suit.
 
-9. Wherethe summons relate to any immovable property and the parties whereto other than the sheriff are all parties ordinarily subject to the jurisdiction of a customary or area court the court shall on the return day of the summons adjourn the hearing and stay execution for one month to enable the claimant to institute proceedings in the competent customary or area court to establish as against the judgment creditor or plaintiff and judgment debtor or defendant the right, title or interest on which his claim to have the property released from attachment is based.
+9. Where the summons relate to any immovable property and the parties whereto other than the sheriff are all parties ordinarily subject to the jurisdiction of a customary or area court the court shall on the return day of the summons adjourn the hearing and stay execution for one month to enable the claimant to institute proceedings in the competent customary or area court to establish as against the judgment creditor or plaintiff and judgment debtor or defendant the right, title or interest on which his claim to have the property released from attachment is based.
 
 10. If the claimant fails to institute the required proceedings in the competent customary or area court within the said period of one month the court may forthwith dismiss the claim or may on special cause shown extend the period within which the claimant may institute the said proceedings and grant a further adjournment and stay of execution. If within the said period of one month or within any extension thereof which may have been allowed the claimant has instituted the required proceedings the court shall adjourn the hearing of the summons until such time as final judgment is given in the customary or area court or in any appeal which may be actually pending in regard to the proceedings instituted by the claimant in the competent customary or area court. At such adjourned hearing the court shall give judgment on the summons in accordance with such final judgment.
 
@@ -1778,7 +1548,7 @@ the registrar shall notify the judgment creditor or plaintiff of the withdrawal,
 
 13. Wherein the interpleader proceedings a claim for damages is made, the person from whom damages are claimed may pay money into the court in satisfaction of that claim, and the payment shall be made in the same manner and have the same effect as if the proceedings were an action in that court and the person claiming damages were plaintiff and the person from whom damages are claimed were defendant.
 
-14. Whereproperty has been attached and any claimant alleges that he is entitled to it under a mortgage or bill of sale or otherwise by way of security for a debt, the court may order the property or any part thereof to be sold, and may direct the proceeds of sale to be applied in such manner as may be just.
+14. Where property has been attached and any claimant alleges that he is entitled to it under a mortgage or bill of sale or otherwise by way of security for a debt, the court may order the property or any part thereof to be sold, and may direct the proceeds of sale to be applied in such manner as may be just.
 
 15. (1) The order made upon the hearing of interpleader proceedings shall contain directions by whom any court fees shall be paid and how any money in court shall be applied.
 
@@ -1788,9 +1558,9 @@ Order VII
 
 Sale
 
-1. Wherethe judgment debtor shall have been arrested and is detained in custody, no sale of any portion of his property attached in execution shall be made until one month shall have elapsed after his being so arrested, and at least fifteen days' notice shall have been given to the judgment debtor, specifying the property so taken and intended to be sold:
+1. Where the judgment debtor shall have been arrested and is detained in custody, no sale of any portion of his property attached in execution shall be made until one month shall have elapsed after his being so arrested, and at least fifteen days' notice shall have been given to the judgment debtor, specifying the property so taken and intended to be sold:
 
-Providedthat the sale may take place at any time in the case of perishable articles or where the judgment debtor has given his consent thereto in writing.
+Provided that the sale may take place at any time in the case of perishable articles or where the judgment debtor has given his consent thereto in writing.
 
 2. Subject to the provisions of any Art or rule, the sale of any property under a writ of execution shall be conducted according to such orders as the court may make on the application of any person concerned.
 
@@ -1802,9 +1572,9 @@ Providedthat the sale may take place at any time in the case of perishable artic
 
 (4) A copy of any order made on the application shall be sent to the sheriff.
 
-4. Whereany advertisement of sale of any property is required to be made, it may, subject to the directions, if any, of the court, be made in a newspaper published in Nigeria, or by means of posters or placards, or otherwise as the sheriff shall think fit having regard to the value of the property and the other circumstances of the case.
+4. Where any advertisement of sale of any property is required to be made, it may, subject to the directions, if any, of the court, be made in a newspaper published in Nigeria, or by means of posters or placards, or otherwise as the sheriff shall think fit having regard to the value of the property and the other circumstances of the case.
 
-5. Whereproperty is sold under a writ of execution the proceeds shall be disposed  as follows-
+5. Where property is sold under a writ of execution the proceeds shall be disposed as follows-
 
 (a) where the property is sold by the sheriff, he shall follow the procedure prescribed in rule 13 of Order I;
 
@@ -1846,17 +1616,17 @@ And provided further that the court may, if it thinks fit, direct that the sale 
 
 (2) Where any immovable property is attached and the registrar has notice of another attachment or other attachments, the court shall not consider an application for leave to sell privately until notice in Form 44 has been given to the other judgment creditor or creditors, who may appear before the court and be heard on the application.
 
-8. Thenotice required to be given under section 36 of the Act shall be in Form 45.
+8. The notice required to be given under section 36 of the Act shall be in Form 45.
 
 9. The certificate under section 50 of the Act shall be in Form 46.
 
-10. Wherethe property sold shall consist of immovable property in the occupancy of persons entitled to occupy the same, the court shall, on the application of the purchaser, order delivery thereof to be made by affixing a copy of the certificate of title in some conspicuous place on the land, or in the principal court building of the division.
+10. Where the property sold shall consist of immovable property in the occupancy of persons entitled to occupy the same, the court shall, on the application of the purchaser, order delivery thereof to be made by affixing a copy of the certificate of title in some conspicuous place on the land, or in the principal court building of the division.
 
-11. Wherethe property sold shall consist of shares in any public company or corporation, the court shall, on the application of the purchaser, make an order prohibiting the person in whose name the shares may be standing from making any transfer of the shares to any person except the purchaser, or receiving payment of any dividends thereon, and the manager, secretary, or other proper officer of the company or corporation from permitting any such transfer or making any such payment to any person except the purchaser.
+11. Where the property sold shall consist of shares in any public company or corporation, the court shall, on the application of the purchaser, make an order prohibiting the person in whose name the shares may be standing from making any transfer of the shares to any person except the purchaser, or receiving payment of any dividends thereon, and the manager, secretary, or other proper officer of the company or corporation from permitting any such transfer or making any such payment to any person except the purchaser.
 
-12. Wherethe property sold shall consist of negotiable securities, of which actual seizure has been made, the same shall be delivered to the purchaser thereof.
+12. Where the property sold shall consist of negotiable securities, of which actual seizure has been made, the same shall be delivered to the purchaser thereof.
 
-13. Ifthe endorsement, transfer, or conveyance of the party in whose name any negotiable security, or any share in a public company or corporation, is standing, or in whom any mortgage or equity of redemption shall be vested, shall be required to transfer the same, the registrar may endorse the security or the certificate of the share, or may execute such other document as may be necessary for transferring the same. The endorsement or execution shall be in the following form, or to the like effect:
+13. If the endorsement, transfer, or conveyance of the party in whose name any negotiable security, or any share in a public company or corporation, is standing, or in whom any mortgage or equity of redemption shall be vested, shall be required to transfer the same, the registrar may endorse the security or the certificate of the share, or may execute such other document as may be necessary for transferring the same. The endorsement or execution shall be in the following form, or to the like effect:
 
 "A.B by C.D., registrar of the High/Magistrate's Court of the ......................... Judicial Division/Magisterial District; in a suit by E. F. versus A.B."
 
@@ -1906,11 +1676,11 @@ Garnishee Proceedings
 
 (2) If an order is made under section 87 of the Act for the trial or determination of any issue or question it shall direct which of the persons interested, including such third person as is referred to in section 88 of the Act, shall be plaintiff and which shall be defendant.
 
-9. Wheregarnishee proceedings are taken in a court other than the court in which the judgment was given, the registrar of the first- mentioned court shall send to the registrar of the last-mentioned court a copy of the judgment given in the garnishee proceedings and also from time to time notice of any amount levied or paid into court in the proceedings.
+9. Where garnishee proceedings are taken in a court other than the court in which the judgment was given, the registrar of the first-mentioned court shall send to the registrar of the last-mentioned court a copy of the judgment given in the garnishee proceedings and also from time to time notice of any amount levied or paid into court in the proceedings.
 
 10. Any costs allowed to the judgment creditor, which are not ordered to be paid by the garnishee personally, shall, unless it is otherwise ordered, be retained by the judgment creditor out of the money recovered by him in the garnishee proceedings, in priority to the amount due under the judgment.
 
-11. AJudge or magistrate may, in his discretion, refuse to make or issue a garnishee order, where from the smallness of the amount to be recovered, or of the debt sought to be attached, or otherwise, the remedy sought would be worthless or vexatious.
+11. A Judge or magistrate may, in his discretion, refuse to make or issue a garnishee order, where from the smallness of the amount to be recovered, or of the debt sought to be attached, or otherwise, the remedy sought would be worthless or vexatious.
 
 12. PartIV of the Act and this Order shall apply to debts owing or accruing from a firm carrying on business within Nigeria, although one or more members of the firm may be resident abroad.
 
@@ -1926,7 +1696,7 @@ Judgment Summons
 
 (2) The judgment summons shall not be issued until the judgment creditor has paid any fees or expenses incurred in the execution of the writ.
 
-3. Theregistrar may refuse to issue a judgment summons against a judgment debtor who does not reside or carry on business within the division or district of the court to which the application for the summons is made unless at the time of filing the praecipe the judgment creditor deposits in the court registry a sum reasonably sufficient to cover the expenses of the judgment debtor in traveling to and from the court, the amount to be fixed by the registrar.
+3. The registrar may refuse to issue a judgment summons against a judgment debtor who does not reside or carry on business within the division or district of the court to which the application for the summons is made unless at the time of filing the praecipe the judgment creditor deposits in the court registry a sum reasonably sufficient to cover the expenses of the judgment debtor in traveling to and from the court, the amount to be fixed by the registrar.
 
 (2) The registrar shall pay the money so deposited to the registrar of the court of the division or district where the judgment debtor resides.
 
@@ -1982,7 +1752,7 @@ Provided that, if it shall subsequently be shown to the satisfaction of the cour
 
 (3) Detention under section 58 or 66, or committal under section 61, of the Act, shall not be deemed to be imprisonment for the purposes of this rule.
 
-12. Onthe hearing of a judgment summons no costs shall be allowed to the judgment creditor unless the court is satisfied that the judgment debtor has had, since the date of the original judgment or order, the means to pay the sum in payment of which he has made default, and a note thereof is entered in the minutes of the proceedings.
+12. On the hearing of a judgment summons no costs shall be allowed to the judgment creditor unless the court is satisfied that the judgment debtor has had, since the date of the original judgment or order, the means to pay the sum in payment of which he has made default, and a note thereof is entered in the minutes of the proceedings.
 
 (2) When on the hearing of a judgment summons the court makes a new order for payment of the amount remaining unpaid, the order shall be in Form 19 or Form 20, whichever is applicable.
 
@@ -2004,7 +1774,7 @@ Arrest and Imprisonment
 
 1. Where any order for the enforcement of a judgment is made where under process affecting the person of a judgment debtor may be or is to be issued or reissued the Judge or magistrate may by the same or a subsequent order direct that the process shall only issue after a certain time, and in the event of the continued refusal or neglect of the judgment debtor at that time to comply with the judgment.
 
-2. Wherean order has been made under the preceding rule and the judgment debtor subsequently desires to apply for a further extension of time to comply with the order, he shall apply to the registrar, stating the reasons for his inability to comply with the order, and the registrar shall fix a day for the hearing of the application by the court and notify the judgment creditor and the judgment debtor thereof in time for them to attend.
+2. Where an order has been made under the preceding rule and the judgment debtor subsequently desires to apply for a further extension of time to comply with the order, he shall apply to the registrar, stating the reasons for his inability to comply with the order, and the registrar shall fix a day for the hearing of the application by the court and notify the judgment creditor and the judgment debtor thereof in time for them to attend.
 
 3. Where an order of commitment or of arrest and detention is made, the Judge or magistrate shall record, as part of the minutes of the proceedings or the note of his determination of the proceedings, a note showing under what section of the Act it is made.
 
@@ -2046,7 +1816,7 @@ either of his own motion or on the application of the judgment debtor, direct ei
 
 8. Subject to the provisions of section 81 of the Act, the court in its discretion may order that any expenses of conveying a judgment debtor or absconding defendant in custody to prison or to court shall be defrayed by any party, and may make the payment of such expenses a condition precedent to any relief dependent on such conveyance; and such expenses, if paid by a judgment creditor, shall, unless the court orders them to be borne by the judgment creditor, be recoverable by the judgment creditor in like manner as subsistence money under section 80 of the Act.
 
-9. Theregistrar shall retain each amount received by him in respect of subsistence allowance until the expiry of the relevant period of the term of imprisonment, or the liberation of the judgment debtor, whichever shall be the sooner, and shall upon such expiry or liberation pay to the officer in charge of the prison all subsistence money then accrued due and payable to him.
+9. The registrar shall retain each amount received by him in respect of subsistence allowance until the expiry of the relevant period of the term of imprisonment, or the liberation of the judgment debtor, whichever shall be the sooner, and shall upon such expiry or liberation pay to the officer in charge of the prison all subsistence money then accrued due and payable to him.
 
 10. A warrant for the arrest and detention of a judgment debtor may be sent for execution to a foreign court in accordance with the provisions of section 39 of the Act and these Rules as if it were an order or warrant for the committal of a judgment debtor to prison.
 
@@ -2136,7 +1906,7 @@ then before the judgment debtor is imprisoned thereunder he, or anyone on his be
 
 (3) Upon hearing the judgment debtor, the court may make an order in accordance with the provisions of section 73 of the Act.
 
-19. Wherea judgment debtor prisoner makes an application for his discharge under section 74 of the Act, the court shall order the judgment debtor to be brought before it at the time fixed for the examination under section 75 (1) of the Act, and shall notify the judgment creditor of that time.
+19. Where a judgment debtor prisoner makes an application for his discharge under section 74 of the Act, the court shall order the judgment debtor to be brought before it at the time fixed for the examination under section 75 (1) of the Act, and shall notify the judgment creditor of that time.
 
 20. (1) A judgment debtor imprisoned under the provisions of section 72 or 66 (f) of the Act may apply to the court for his discharge or liberation. The application shall be accompanied by a statement of the grounds upon which it is made, and shall be verified by oath or affidavit.
 
@@ -2146,7 +1916,7 @@ then before the judgment debtor is imprisoned thereunder he, or anyone on his be
 
 (4) If the court is satisfied upon such inquiry, wherein the onus of proof shall be upon the judgment debtor-
 
-(a) that the judgment debtor has obeyed the order for non- compliance with which he was committed, or is not and will never be able to obey it, the court shall make an order for the discharge of the judgment debtor, to take effect either forthwith, or at the expiry of such term of imprisonment not exceeding one year as the court thinks fit, or upon payment, in lieu of such imprisonment, of a fine not exceeding the civil jurisdiction in damages of the court;
+(a) that the judgment debtor has obeyed the order for non-compliance with which he was committed, or is not and will never be able to obey it, the court shall make an order for the discharge of the judgment debtor, to take effect either forthwith, or at the expiry of such term of imprisonment not exceeding one year as the court thinks fit, or upon payment, in lieu of such imprisonment, of a fine not exceeding the civil jurisdiction in damages of the court;
 
 (b) that the judgment debtor is desirous of obeying the order, and is or will be able to obey it, and is willing and able to give security to obey it, the court shall make an order for the liberation of the judgment debtor, to take effect either forthwith and unconditionally, or forthwith and upon such terms, including liability to recommitment if the terms are not complied with, as the court thinks fit, or at the expiry of the period of imprisonment, or upon payment of the fine, mentioned in the last preceding sub-paragraph of this rule.
 
@@ -2164,7 +1934,7 @@ then before the judgment debtor is imprisoned thereunder he, or anyone on his be
 
 (ii) if an order is made for his discharge or liberation at a future date, or upon terms with which he refuses to comply, or if no order is made, he shall be sent back to the prison;
 
-(c) where the judgment debtor has remained in or is sent back to the prison, the officer in charge of the prison, upon receipt of the order or endorsement in Form 36 or endorsement or notice in Form 61, shall liberate the judgment debtor, or detain him and subsequently liberate him, in accordance with the original order or warrant of commitment and the first- mentioned order, endorsement, or notice;
+(c) where the judgment debtor has remained in or is sent back to the prison, the officer in charge of the prison, upon receipt of the order or endorsement in Form 36 or endorsement or notice in Form 61, shall liberate the judgment debtor, or detain him and subsequently liberate him, in accordance with the original order or warrant of commitment and the first-mentioned order, endorsement, or notice;
 
 (d) where after the failure of the judgment creditor to pay subsistence money an order for the discharge of the judgment debtor is refused, or is made to take effect at a future date, the court may make an order in accordance with the provisions of section 81 of the Act.
 
@@ -2188,9 +1958,9 @@ Order XI
 
 Other Process
 
-1. Anorder to stop the clearance of, or for the arrest and detention of, any ship, shall be enforceable by a warrant in interim attachment. Form 64.
+1. An order to stop the clearance of, or for the arrest and detention of, any ship, shall be enforceable by a warrant in interim attachment. Form 64.
 
-2. Anorder of interim attachment in an action shall be enforceable by a writ of interim attachment in Form 64.
+2. An order of interim attachment in an action shall be enforceable by a writ of interim attachment in Form 64.
 
 3. An order to arrest an absconding defendant shall be enforceable by a warrant in Form 65 or Form 66 according as the order is made in the High Court or a magistrate's court.
 
@@ -2200,17 +1970,17 @@ Other Process
 
 (3) Nothing in this rule shall prejudice the power of the court to enforce the judgment by commitment.
 
-5. Ajudgment or order for the recovery of land, or for the delivery of possession of land, in an action other than an action between landlord and tenant shall be enforceable by a writ of possession, which shall be in like form as a warrant of possession under the Recovery of Premises Law of a State, and shall be addressed to the sheriff.
+5. A judgment or order for the recovery of land, or for the delivery of possession of land, in an action other than an action between landlord and tenant shall be enforceable by a writ of possession, which shall be in like form as a warrant of possession under the Recovery of Premises Law of a State, and shall be addressed to the sheriff.
 
 6. Where,in an action for recovery of land, judgment is given for the recovery thereof (with or without rent or mesne profits) and costs, there may be either one writ or warrant or separate writs or warrants for possession of the land and for rent and mesne profits and for costs, and after the execution of the writ the sheriff shall fide a certificate as provided under the Recovery of Premises Law of a State.
 
-7. Anapplication for a writ of delivery or a writ or warrant of possession shall be made by filing a praecipe in Form 3, except where on by the same writ or warrant execution is to be levied upon immovable property, when the application shall be made under rule 16 of Order IV
+7. An application for a writ of delivery or a writ or warrant of possession shall be made by filing a praecipe in Form 3, except where on by the same writ or warrant execution is to be levied upon immovable property, when the application shall be made under rule 16 of Order IV
 
-8. Anapplication for a writ of sequestration shall be made to a Judge; and the writ shall be in Form 69.
+8. An application for a writ of sequestration shall be made to a Judge; and the writ shall be in Form 69.
 
-9. Awrit of sequestration shall be directed to two or more commissioners to be appointed by the court for the purpose, who shall be commanded and empowered to enter upon all the immovable property of the person against whom the writ shall issue, and to collect, take and get into their hands, not only the rents and profits of his immovable property, but also all his goods and movable property, and detain and keep the same under sequestration in their hands, until he shall clear his contempt or the court shall make other order to the contrary, and the court may order the payment out of the proceeds of such sequestration of all charges attending the execution thereof, including such reasonable remuneration to the commissioners as the court shall think fit to allow, and all the provisions of the rules respecting attachment of property under a decree for money shall, so far as applicable, apply in the case of a writ of sequestration.
+9. A writ of sequestration shall be directed to two or more commissioners to be appointed by the court for the purpose, who shall be commanded and empowered to enter upon all the immovable property of the person against whom the writ shall issue, and to collect, take and get into their hands, not only the rents and profits of his immovable property, but also all his goods and movable property, and detain and keep the same under sequestration in their hands, until he shall clear his contempt or the court shall make other order to the contrary, and the court may order the payment out of the proceeds of such sequestration of all charges attending the execution thereof, including such reasonable remuneration to the commissioners as the court shall think fit to allow, and all the provisions of the rules respecting attachment of property under a decree for money shall, so far as applicable, apply in the case of a writ of sequestration.
 
-10. Wherea judgment directs any deed to be prepared or executed, it shall state by which party the deed shall be prepared, and to whom it shall be submitted for approval, and, if the parties cannot agree upon the form of the deed, the court may, upon the application of any party on notice, settle the deed itself, or name a legal practitioner by whom it shall be settled, subject to the final approval of the court.
+10. Where a judgment directs any deed to be prepared or executed, it shall state by which party the deed shall be prepared, and to whom it shall be submitted for approval, and, if the parties cannot agree upon the form of the deed, the court may, upon the application of any party on notice, settle the deed itself, or name a legal practitioner by whom it shall be settled, subject to the final approval of the court.
 
 11. Where a judgment directs any deed to be executed or any negotiable instrument to be endorsed, and the party ordered to execute or endorse such deed or negotiable instrument shall neglect or refuse so to do, any party interested in having the same executed or endorsed, may prepare a deed or endorsement of the instrument in accordance with the terms of the judgment and tender the same to the court for execution, upon the proper stamp (if any is required by law), and the execution thereof by the registrar in the form prepared by rule 13 of Order VII shall have the same effect as the execution or endorsement thereof by the party ordered to execute.
 

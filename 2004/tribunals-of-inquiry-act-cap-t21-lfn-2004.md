@@ -1,94 +1,54 @@
-# 
+# Tribunals of Inquiry Act
 
-Arrangement of Sections
+CAP. T21 L.F.N. 2004
 
-1.
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-Power to constitute tribunal of inquiry
+## Arrangement of Sections
 
-2.
+1. Power to constitute tribunal of inquiry
 
-New members, and alterations, etc. of instrument constituting a tribunal
+2. New members, and alterations, etc. of instrument constituting a tribunal
 
-3.
+3. Oath of members.
 
-Oath of members.
+4. Tribunal may regulate its own proceedings.
 
-4.
+5. Powers of tribunal with regard to conduct of proceedings.
 
-Tribunal may regulate its own proceedings.
+6. Powers of Chairman to issue summons, etc.
 
-5.
+7. Interpreters.
 
-Powers of tribunal with regard to conduct of proceedings.
+8. Use of evidence taken under this Act in judicial proceedings.
 
-6.
+9. Penalty for threats to witnesses.
 
-Powers of Chairman to issue summons, etc.
+10. Penalty for failing to give evidence, etc.
 
-7.
+11. Contempt of tribunal.
 
-Interpreters.
+12. Contempt defined.
 
-8.
+13. Witnesses' fees and interpreters' remunerations.
 
-Use of evidence taken under this Act in judicial proceedings.
+14. Report.
 
-9.
+15. Order in relation to any property or matter dealt with in report.
 
-Penalty for threats to witnesses.
+16. Indemnity of members of tribunal.
 
-10.
+17. Restriction of power to review, etc.
 
-Penalty for failing to give evidence, etc.
+18. Appearance of counsel.
 
-11.
+19. Proper authority may restrict powers of tribunals.
 
-Contempt of tribunal.
+20. Vacating of office by tribunal.
 
-12.
+21. Preservation of power of Governor of a State to constitute tribunal of enquiry.
 
-Contempt defined.
-
-13.
-
-Witnesses' fees and interpreters' remunerations.
-
-14.
-
-Report.
-
-15.
-
-Order in relation to any property or matter dealt with in report.
-
-16.
-
-Indemnity of members of tribunal.
-
-17.
-
-Restriction of power to review, etc.
-
-18.
-
-Appearance of counsel.
-
-19.
-
-Proper authority may restrict powers of tribunals.
-
-20.
-
-Vacating of office by tribunal.
-
-21.
-
-Preservation of power of Governor of a State to constitute tribunal of enquiry.
-
-22.
-
-Short title.
+22. Short title.
 
 Schedule: Forms A, B, C And D
 
@@ -98,13 +58,13 @@ TRIBUNALS OF INQUIRY ACT
 
 An Act to empower the President to constitute Tribunals of Inquiry and other matters ancillary thereto.
 
-[Commencement]                        [2nd June, 1966]
+[Commencement] [2nd June, 1966]
 
 ______________________________
 
 1.(1) The President (hereinafter in this Act referred to as "the proper authority") may, whenever he deems it desirable, by instrument under his hand (hereafter in this Act referred to as "the instrument") constitute one or more persons (hereafter in this Act referred to as "member" or members") a tribunal to inquire into any matter or thing or into the conduct or affairs of any person in respect of which in his opinion an inquiry would be for the public welfare; and the proper authority may by the same instrument or by an order appoint a secretary to the tribunal who shall perform such duties as the members shall prescribe.
 
-(2) Theinstrument shall-
+(2) The instrument shall-
 
 (a) set out the terms of reference of the tribunal;
 

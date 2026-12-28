@@ -1,6 +1,10 @@
-# 
+# Council of Ministers (Evidence) Act
 
-ARRANGEMENT OF SECTIONS
+CAP. C32 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 1. Evidence of actions and decisions taken by Council of Ministers.
 
@@ -14,15 +18,15 @@ An Act to provide for the proof by certificate in certain cases of actions and d
 
 [1965 No. 32.]
 
-[Commencement. ]                                                                           [10th November, 1965]
+[Commencement. ] [10th November, 1965]
 
-1. Evidence of actions and decisions taken by Council of Ministers
+## 1. Evidence of actions and decisions taken by Council of Ministers
 
 (1) Subject to this section, where any enactment, in whatever words expressed-
 
 (a) confers any power or imposes any duty on the Council of Ministers; or
 
-(b) authorises or requires anything to be done subject to the approval or consent of the Council of Ministers, or in any other way makes the validity of anything dependent on   the taking of some action or decision by the Council of Ministers,
+(b) authorises or requires anything to be done subject to the approval or consent of the Council of Ministers, or in any other way makes the validity of anything dependent on the taking of some action or decision by the Council of Ministers,
 
 a certificate of the Secretary or Deputy Secretary to the Government giving particulars of anything done or decided by the Council of Ministers under or for the purposes of that enactment shall be conclusive evidence of the matters stated in the certificate.
 
@@ -42,7 +46,7 @@ a certificate of the Secretary or Deputy Secretary to the Government giving part
 
 COUNCIL OF MINISTERS (EVIDENCE) ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

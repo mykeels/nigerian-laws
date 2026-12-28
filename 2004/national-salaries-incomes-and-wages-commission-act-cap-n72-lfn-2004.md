@@ -1,10 +1,14 @@
-# NATIONAL SALARIES, INCOMES AND WAGES COMMISSION ACT
+# National Salaries, Incomes and Wages Commission Act
 
-ARRANGEMENT OF SECTIONS
+CAP. N72 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 ### PART I
 
-Establishment and membership of the National Salaries, Incomes  and Wages Commission
+Establishment and membership of the National Salaries, Incomes and Wages Commission
 
 1. Establishment of the National Salaries, Incomes and Wages Commission.
 
@@ -46,9 +50,9 @@ Miscellaneous
 
 SECTION
 
-SCHEDULE
+### Schedule
 
-Supplementary provisions relating to the Commission
+Supplementary provisions relating to the Commission
 
 NATIONAL SALARIES, INCOMES AND WAGES COMMISSION ACT
 
@@ -56,45 +60,45 @@ An Act to establish the National Salaries, Incomes and Wages Commission to, amon
 
 [1993 No. 99.]
 
-[23rd August, 1993]                     [Commencement.]
+[23rd August, 1993] [Commencement.]
 
 ### PARTl
 
-Establishment and membership of the National Salaries, Incomes and Wages Commission
+Establishment and membership of the National Salaries, Incomes and Wages Commission
 
-1. Establishment of the National Salaries, Incomes and Wages Commission
+## 1. Establishment of the National Salaries, Incomes and Wages Commission
 
 (1) There is hereby established a body to be known as the National Salaries, Incomes and Wages Commission (in this Act referred to as "the Commission").
 
-(2) The Commission shall be a body corporate with perpetual succession and a common seal and may sue and be sued in its corporate name.
+(2) The Commission shall be a body corporate with perpetual succession and a common seal and may sue and be sued in its corporate name.
 
-2. Membership of the Commission
+## 2. Membership of the Commission
 
 (1) The Commission shall comprise a chairman who shall be the chief executive of the Commission and the following other members, that is-
 
 (a) three full time Commissioners;
 
-(b) the Permanent-Secretary, Office of Establishments and Management Services of the Presidency;
+(b) the Permanent-Secretary, Office of Establishments and Management Services of the Presidency;
 
 (c) the Permanent-Secretary, Federal Ministry of Employment, Labour and Productivity;
 
 (d) one representative of the Nigerian Employer's Consultative Association;
 
-(e) onerepresentative of the Nigeria Labour Congress; and
+(e) one representative of the Nigeria Labour Congress; and
 
-(f) four other persons of proven integrity and relevant expertise.
+(f) four other persons of proven integrity and relevant expertise.
 
 (2) The chairman and members of the Commission shall be appointed by the President.
 
-(3) A member of the Commission shall, subject to the provisions of this Act hold office  for a period of five years from the date of his appointment as a member and shall be eligible for re-appointment for a further term of five years and no more.
+(3) A member of the Commission shall, subject to the provisions of this Act hold office for a period of five years from the date of his appointment as a member and shall be eligible for re-appointment for a further term of five years and no more.
 
 (4) The supplementary provisions contained in the Schedule to this Act shall have effect with respect to the proceedings of the Commission and the other matters therein mentioned.
 
-### PART II
+## PART II
 
 Functions
 
-3. Functions of the Commission
+### 3. Functions of the Commission
 
 The functions of the Commission shall be to-
 
@@ -118,7 +122,7 @@ The functions of the Commission shall be to-
 
 (j) inform and educate the public on prices, wages and productivity, their relationships with one another and their inter-play in determining standards of living and real economic growth;
 
-(k) examine and advise on any matter referred to it by the Federal and State Governments concerning any of the functions conferred on it by or pursuant to this Act;
+(k) examine and advise on any matter referred to it by the Federal and State Governments concerning any of the functions conferred on it by or pursuant to this Act;
 
 (l) examine, streamline and recommend salary scales applicable to each post in the public service;
 
@@ -134,11 +138,11 @@ The functions of the Commission shall be to-
 
 (r) undertake any other activity which is likely to assist in the performance of the functions conferred on it by or pursuant to this Act.
 
-### PART III
+## PART III
 
 Staff of the Commission
 
-4. Secretary and other employees of the Commission
+### 4. Secretary and other employees of the Commission
 
 (1) There shall be appointed by the President on the recommendation of the Commission, a secretary to the Commission who shall not be below the rank of a Permanent Secretary in the Civil Service of the Federation.
 
@@ -150,7 +154,7 @@ Staff of the Commission
 
 (i) in carrying out the day-to-day activities of the Commission; and
 
-(ii) in ensuring that all rules and regulations relating to management of    the human, material and financial resources of the Commission are adhered to in accordance with the objectives of the Federal Government; and
+(ii) in ensuring that all rules and regulations relating to management of the human, material and financial resources of the Commission are adhered to in accordance with the objectives of the Federal Government; and
 
 (c) carry out such other duties as may be required of him, from to time to time, by the chairman.
 
@@ -158,7 +162,7 @@ Staff of the Commission
 
 (4) The Commission may develop and submit to the President appropriate conditions of service covering remuneration, fringe benefits, pension schemes and other benefits which would enable it attract and retain high quality manpower.
 
-5. Application of Pensions Act
+### 5. Application of Pensions Act
 
 (1) Service in the Commission shall be pensionable under the Pensions Act, and accordingly, employees of the Commission shall, in respect of their service in the Commission be entitled to pensions, gratuities and other retirement benefits as are prescribed thereunder.
 
@@ -168,11 +172,11 @@ Staff of the Commission
 
 (4) Subject to subsection (2) of this section, the Pensions Act shall in its application by virtue of the subsection (3) of this section to any office, have effect as if the office were in the civil service of the Federation within the meaning of the Constitution of the Federal Republic of Nigeria 1999.
 
-### PART IV
+## PART IV
 
-Units of the Commission
+Units of the Commission
 
-6. Operational arms of the Commission and their duties
+### 6. Operational arms of the Commission and their duties
 
 (1) The Commission shall have at its discretion, the following operational arms and agencies, that is-
 
@@ -190,7 +194,7 @@ Units of the Commission
 
 (a) collecting and analysing data on the cost of living, productivity, levels of pay in the private sector and such other data as would enable it determine the extent of adjustments (if any) to be made in wages structure in the public service;
 
-(b     carrying out such other duties as may be assigned to it, from time to time, by the Commission.
+(b carrying out such other duties as may be assigned to it, from time to time, by the Commission.
 
 (3) The Incomes Analysis Unit shall be responsible to the Commission for
 
@@ -216,11 +220,11 @@ Units of the Commission
 
 (b) carrying out such other duties of a similar nature to the foregoing as may be assigned to it, from time to time, by the Commission.
 
-### PART V
+## PART V
 
 Financial provisions
 
-7. Fund of the Commission
+### 7. Fund of the Commission
 
 (1) The Commission shall establish and maintain a fund from which shall be defrayed all expenditure incurred by the Commission.
 
@@ -240,7 +244,7 @@ Financial provisions
 
 (b) requiring the keeping of proper accounts and records for the purposes of the fund in such form as may be specified in the rules.
 
-8. Expenditure of the Commission
+### 8. Expenditure of the Commission
 
 The Commission may, from time to time, apply the proceeds of the fund established pursuant to section 7 of this Act to-
 
@@ -248,13 +252,13 @@ The Commission may, from time to time, apply the proceeds of the fund establishe
 
 (b) the payments of the salaries, fees and other remuneration, allowances, pensions and gratuities payable to members or employees of the Commission.
 
-9. Annual estimates, accounts and audit
+### 9. Annual estimates, accounts and audit
 
 (1) The Commission shall not later than 31 October in each year, submit to the President an estimate of its expenditure and income during the next succeeding financial year.
 
 (2) The Commission shall keep proper accounts of the Commission in respect of each year and proper records in relation thereto and shall cause its accounts to be audited not later than six months after the end of each year by auditors appointed from the list of auditors and in accordance with the guidelines supplied by the Auditor-General for the Federation.
 
-### PART VI
+## PART VI
 
 Miscellaneous
 
@@ -274,7 +278,7 @@ Miscellaneous
 
 (2) A person guilty of an offence under subsection (I) of this section is liable on conviction to a fine of N I 0,000 or to imprisonment for a term of two years or to both such fine and imprisonment.
 
-12. Level of increase in salaries in trade disputes Notwithstanding anything contained in the Trade Disputes Act, where the Industrial Arbitration Panel is of the view after arbitration, that a case has been made for an increase in salaries, the Industrial Arbitration Panel shall then refer the decision as to the level of increase to the Commission for advice.
+12. Level of increase in salaries in trade disputes Notwithstanding anything contained in the Trade Disputes Act, where the Industrial Arbitration Panel is of the view after arbitration, that a case has been made for an increase in salaries, the Industrial Arbitration Panel shall then refer the decision as to the level of increase to the Commission for advice.
 
 13. Submission of collective agreements to the Commission
 
@@ -312,7 +316,7 @@ In the discharge of its duties of advising the Federal and State Governments on 
 
 (e) every person who was purporting to act in any such capacity as aforesaid, shall severally be guilty of that offence and liable to be proceeded against and punished for the offence in like manner as if he had himself committed the offence unless he proves that the act or omission constituting the offence took place without his knowledge, consent or connivance.
 
-(2) For the purposes of this section, "director" in relation to a body corporate established by or under any enactment or law for the purpose of carrying on under national ownership, an industry or undertaking or part of an industry or undertaking, being a body corporate whose affairs are managed by its members, means a member of that body corporate.
+(2) For the purposes of this section, "director" in relation to a body corporate established by or under any enactment or law for the purpose of carrying on under national ownership, an industry or undertaking or part of an industry or undertaking, being a body corporate whose affairs are managed by its members, means a member of that body corporate.
 
 18. Submission of annual report
 
@@ -368,9 +372,11 @@ In this Act, unless the context otherwise requires-
 
 This Act may be cited as the National Salaries, Incomes and Wages Commission Act.
 
-SCHEDULE [Section 2 (4).]
+## Schedule
 
-Supplementary provisions relating to the Commission Proceedings of the Commission
+[Section 2 (4).]
+
+Supplementary provisions relating to the Commission Proceedings of the Commission
 
 1. (1) The Commission shall meet for the conduct of its business at such time, place and on such day as the chairman may appoint but shall meet not less than twice in a year.
 
@@ -404,7 +410,7 @@ Miscellaneous
 
 (3) Any document purporting to be a document duly executed under the seal of Commission shall be received in evidence and shall unless the contrary is proved, be deemed to be so executed.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 NO SUBSIDIARY LEGISLATION
 

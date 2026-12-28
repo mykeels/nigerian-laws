@@ -1,8 +1,10 @@
-# 
+# National Human Rights Commission (Amendment) Act, 2010
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 ___________________________________________________________
 
-EXPLANATORY MEMORANDUM
+## Explanatory Memorandum
 
 This Act amends the National Human Rights Act cap. 61. N46 Laws of the Federation of Nigeria 2004 to provide, among other things for –
 
@@ -16,7 +18,7 @@ This Act amends the National Human Rights Act cap. 61. N46 Laws of the Federatio
 
 ___________________________________________________________
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Amendment of Cap. N46 LFN 2004
 
@@ -36,43 +38,43 @@ ARRANGEMENT OF SECTIONS
 
 9. Substitution for section 10
 
-10. Substitutionfor section 12
+10. Substitution for section 12
 
-11. Substitutionfor section 14
+11. Substitution for section 14
 
-12. Insertionof a new Section 15
+12. Insertion of a new Section 15
 
-13. Amendmentof Section 16
+13. Amendment of Section 16
 
-14. Substitutionfor section 17
+14. Substitution for section 17
 
-15. Insertionof a new section 18
+15. Insertion of a new section 18
 
-16. Insertionof a new section 19
+16. Insertion of a new section 19
 
-17. Insertionof a new section 20
+17. Insertion of a new section 20
 
-18. Insertionof a new section 21
+18. Insertion of a new section 21
 
-19. Insertionof a new section 22
+19. Insertion of a new section 22
 
-20. Substitutionfor the existing section 18 of the Principal Act
+20. Substitution for the existing section 18 of the Principal Act
 
-21. Amendmentof Schedule
+21. Amendment of Schedule
 
 22. Citation
 
-NATIONALHUMAN RIGHTS COMMISSION (AMENDMENT) ACT
+NATIONAL HUMAN RIGHTS COMMISSION (AMENDMENT) ACT
 
 An Act to amend the National Human Rights Commission Act Cap. N46 Laws of the Federation of Nigeria, 2004, to provide for, among other things, the independence in the conduct of the affairs of the Commission, the funds of the Commission to be a direct charge on the Consolidated Revenue Fund of the Federation; establishment of the Human Rights Fund and recognition of and enforcement of the awards and recommendations of the Commission as decisions of the High Court; and for related matters.
 
 ENACTED by the National Assembly of the Federal Republic of Nigeria –
 
-Amendment of Cap. N46 LFN 2004
+## Amendment of Cap. N46 LFN 2004
 
 1. The National Human Rights Commission Act Cap. N46 Laws of the Federation of Nigeria, 2004 (in this Act referred to as “the Principal Act”) is amended as set out in this Act.
 
-Amendment of Preamble
+## Amendment of Preamble
 
 2. The Preamble to the Principal Act is substituted for a new “Preamble”.
 
@@ -84,7 +86,7 @@ AND WHEREAS the Federal Government of Nigeria is desirous of creating an enablin
 
 AND WHEREAS in furtherance of the above objectives and its determination to provide a forum for public enlightenment and dialogue on and to limit controversy and configuration over allegations of human rights violations by individuals, corporate bodies, public officers and agencies and to reaffirm the sacred and inviolable nature of human and other fundamental rights.”
 
-Substitution for section 2
+## Substitution for section 2
 
 3. Section 2 of the Principal Act is substituted for a new section “2”.
 
@@ -126,13 +128,13 @@ Substitution for section 2
 
 (6) The supplementary provisions set out in the Schedule to this Act shall have effect with respect to the proceedings of the Council and other matters contained therein.
 
-Amendment of section 3
+## Amendment of section 3
 
 4. Section 3 (3) of the Principal Act is amended by susbstituting for a new section “3 (3)” –
 
 “3 (3) Members of the Council shall be paid such allowance as may be determined by the President, on the recommendation of the Revenue Mobilization, Allocation and Fiscal Commission”.
 
-Amendment of section 4
+## Amendment of section 4
 
 5. Section 4 of the Principal Act is amended by –
 
@@ -140,11 +142,11 @@ Amendment of section 4
 
 “(1) A member of the Council shall be removed from office by the President, Commander-in-Chief of the Armed Forces subject to confirmation by simple majority of the Senate, if he –
 
-(b) deletingsubsection (2); and
+(b) deleting subsection (2); and
 
-(c) renumberingthe section appropriately.
+(c) renumbering the section appropriately.
 
-Amendment of section 5
+## Amendment of section 5
 
 6. Section 5 of the Principal Act is amended by –
 
@@ -160,7 +162,7 @@ Amendment of section 5
 
 (h) participate in such a manner as it considers appropriate in all international activities relating to the promotion and protection of human rights:.
 
-(b) Insertingimmediately after paragraph (i) new paragraphs “(j)”- “(r)” -
+(b) Inserting immediately after paragraph (i) new paragraphs “(j)”- “(r)” -
 
 “(j) receive and investigate complaints concerning violations of human rights and make appropriate determination as may de deemed necessary in each circumstance;
 
@@ -182,11 +184,11 @@ Amendment of section 5
 
 (c) renumbering the existing paragraph (j) as paragraph (s).
 
-Substitution for section 6
+## Substitution for section 6
 
 7. Section 6 of the Principal Act is substituted for a new section “6”:
 
-“6 (1) TheCommission shall have power to –
+“6 (1) The Commission shall have power to –
 
 “(2) Whenever it appears to the Chairman upon information and after such inquiry as he shall think necessary, that there is reasonable cause to suspect that in any place there is an evidence of the commission of any offence under this Act, he may by written order direct an officer of the Commission to obtain a court order to –
 
@@ -214,19 +216,19 @@ Substitution for section 6
 
 “(5) A person who commits an offence under subsection (4) of this section is liable on conviction to imprisonment for a term of 6 months or to a fine of N100,000.00 or to both such punishment and fine.”
 
-Amendment of section 7
+## Amendment of section 7
 
 8. Section 7 (1) of the Principal Act is amended by substituting for a new section “7(1)” –
 
 “7 (1) There shall be for the Commission an Executive Secretary who shall be -
 
-Substitution for section 10
+## Substitution for section 10
 
 9. Section 10 of the Principal Act is substituted for a new section “10”
 
-“10”  The Council shall determine the conditions of service including salaries, pensions and gratuities as are appropriate for its employees”.
+“10” The Council shall determine the conditions of service including salaries, pensions and gratuities as are appropriate for its employees”.
 
-Substitution for section 12
+## Substitution for section 12
 
 10. Section 12 of the Principal Act is attended by –
 
@@ -234,9 +236,9 @@ Substitution for section 12
 
 “(2) The Fund of the Commission shall be a charge on the Consolidated Revenue Fund of the Federation”; and
 
-(b) renumberingthe subsection (2) as subsection (3).
+(b) renumbering the subsection (2) as subsection (3).
 
-Substitution for section 14
+## Substitution for section 14
 
 11. Section 14 of the Principal Act is substituted for a new section “14” –
 
@@ -248,7 +250,7 @@ Substitution for section 14
 
 “(4) Subject to the provisions of the Land Use Act, the Commission may acquire or lease any land required for its purpose under this Act.”
 
-Insertion of a new Section 15
+## Insertion of a new Section 15
 
 12. (1) insert, immediately after the existing section 14 of the Principal Act, a new section “15” –
 
@@ -268,19 +270,19 @@ Insertion of a new Section 15
 
 (2) Renumber the existing section 15 of the Principal Act as new section 16.
 
-Amendment of Section 16
+## Amendment of Section 16
 
 13. Section 16 of the Principal Act as renumbered is amended by deleting the words “through the Attorney – General of the Federation “.
 
-Substitution for section 17
+## Substitution for section 17
 
 14. Section 17 of the Principal Act as renumbered is substituted for a new section “17”-
 
 “17. The Commission shall, not later than 6 months after the end of each year, submit to the President and the National Assembly, a report on the activities of the Commission and its administration during the immediate preceding year and shall include in the report the audited accounts of the Commission and the auditor’s comments thereon.
 
-Insertion of a new section 18
+## Insertion of a new section 18
 
-15. insertimmediately after the new section 17 of the Principal Act a new section “18”.
+15. insert immediately after the new section 17 of the Principal Act a new section “18”.
 
 “18. (1) Subject to the provisions of this act, the provisions of the Public Officers Protection Act shall apply in relation to any suit instigated against any member of the Council, officer or employee of the Commission.
 
@@ -300,25 +302,25 @@ Insertion of a new section 18
 
 (d) the relief which he claims”.
 
-Insertion of a new section 19
+## Insertion of a new section 19
 
 16. Insert immediately after the new section 18 of the Principal Act a new section “19”
 
 “19. A notice, summons or other document required or authorized to be served upon the Commission under the provisions of this Act or any other law or enactment may be served by delivering it to the Executive Secretary or by sending it by registered post and addressed to the Executive Secretary at the principal office of the Commission.”
 
-Insertion of a new section 20
+## Insertion of a new section 20
 
 17. Insert immediately after the new section 19 of the Principal Act, a new section “20”.
 
 “20. Any sum of money which may by the judgment of any Court be awarded against the Commission shall be paid from the general reserve fund of the Commission subject to any direction given by the Court”
 
-Insertion of a new section 21
+## Insertion of a new section 21
 
 18. Insert immediately after the new section 20 of the Principal Act, a new section “21”
 
 “21. A member of the Council, the Executive Secretary, any officer or employee of the Commission shall be indemnified out of the assets of the Commission against any proceedings whether civil or criminal in which judgment is given in favour of another or in which he is acquitted, if any such proceeding is brought against him in his capacity as a member of the Council, the Executive Secretary, officer or employee of the Commission provided that he acted in good faith”.
 
-Insertion of a new section 22
+## Insertion of a new section 22
 
 19. Insert immediately after the new section 21 of the Principal Act, a new section “22” –
 
@@ -326,17 +328,17 @@ Insertion of a new section 22
 
 “(2) In this section, “court” means the Federal High Court or the High Court of the Federal Capital Territory or the High Court of a State.”
 
-Substitution for the existing section 18 of the Principal Act
+## Substitution for the existing section 18 of the Principal Act
 
-20. Theexisting section 18 of the Principal Act is substituted for a new section “23”
+20. The existing section 18 of the Principal Act is substituted for a new section “23”
 
 “The Commission may make such regulations as it deems necessary or expedient to give effect to the provisions of this Act.”
 
-Amendment of Schedule
+## Amendment of Schedule
 
-21. TheSchedule to the Principal Act is amended -
+21. The Schedule to the Principal Act is amended -
 
-(a) inparagraph 1(2) by substituting for a new paragraph “1(2)” –
+(a) in paragraph 1(2) by substituting for a new paragraph “1(2)” –
 
 “1(2) The quorum of the Council shall be 6 members, excluding the ex officio members but including the Chairman or in his absence, the person elected under paragraph 2(2) of this Schedule to preside and 5 other members and the quorum of any Committee of the Council shall be determined by the Council”; and
 
@@ -344,7 +346,7 @@ Amendment of Schedule
 
 “2(4) The quorum at any meeting of the Council shall be 6 excluding the ex-officio members”.
 
-Citation
+## Citation
 
 22. This Act may be cited as the National Human Rights Commission (Amendment) Act 2010.
 

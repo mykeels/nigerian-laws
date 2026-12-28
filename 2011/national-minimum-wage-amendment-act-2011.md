@@ -1,10 +1,12 @@
-# 
+# National Minimum Wage (Amendment) Act, 2011
 
-EXPLANATORY MEMORANDUM
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Explanatory Memorandum
 
 This Act further amends the National Minimum Wage Act, Cap. N61 Laws of the Federation of Nigeria, 2004 as amended, to provide for a revised national minimum wage and also to provide for a realistic penalty regime for violation of the provisions of the Act.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Amendment of Cap.N61 LFN, 2004.
 
@@ -24,17 +26,17 @@ Commencement
 
 ENACTED by the National Assembly of the Federal Republic of Nigeria:
 
-Amendment of Cap N61 LFN, 2004
+## Amendment of Cap N61 LFN, 2004
 
 1. The National Minimum Wage Act Cap. N61 Laws of the Federation of Nigeria, 2004 (in this Act referred to as "the Principal Act") as amended, is further amended as set out in this Act.
 
-Amendment of section 1
+## Amendment of section 1
 
 2. Section 1 of the Principal Act is amended in subsection (1) by substituting for the existing subsection (1) a new subsection "(1)":
 
 "(1) As from the commencement of this Act, it shall be the duty of every employer (except as provided for under the principal Act as amended) to pay a wage not less than the national minimum wage of N18,000.00 per month to every worker under his establishment".
 
-Amendment of section 3
+## Amendment of section 3
 
 3. Section 3 of the Principal Act is amended in subsection (1) by substituting for the amount:
 
@@ -42,7 +44,7 @@ Amendment of section 3
 
 (b) N10.00 in line 6, the amount N 1,000.
 
-Amendment of section 5
+## Amendment of section 5
 
 4. Section 5 of the Principal Act is amended by substituting for the amount:
 
@@ -50,7 +52,7 @@ Amendment of section 5
 
 (b) N100.00 in line 6 the amount N1, 000.
 
-Citation
+## Citation
 
 5. This Act may be cited as the National Minimum Wage (Amendment) Act, 2011.
 
@@ -60,7 +62,7 @@ SALISU ABUBAKAR MAIKASUW A, mni
 
 CLERK TO THE NATIONAL ASSEMBLY
 
-----  DAY OF MARCH, 2011
+---- DAY OF MARCH, 2011
 
 (1) SHORT TITLE OF THE BILL
 

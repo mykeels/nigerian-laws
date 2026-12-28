@@ -1,90 +1,62 @@
-# 
+# Petroleum Act
 
-Arrangement of Sections
+CAP. P10 L.F.N. 2004
 
-1.
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-Vesting of petroleum in the State, etc.
+## Arrangement of Sections
 
-2.
+1. Vesting of petroleum in the State, etc.
 
-Oil exploration licences, oil prospecting licences and oil mining leases
+2. Oil exploration licences, oil prospecting licences and oil mining leases
 
-3.
+3. Refineries.
 
-Refineries.
+4. Control of petroleum products.
 
-4.
+5. Offences in connection with the distribution of petroleum products
 
-Control of petroleum products.
+6. Price control.
 
-5.
+7. Rights of pre-emption.
 
-Offences in connection with the distribution of petroleum products
+8. Power and duties of public officers.
 
-6.
+9. Regulations.
 
-Price control.
+10. Discharge of obligation to make payments.
 
-7.
+11. Settlement of disputes by arbitration.
 
-Rights of pre-emption.
+12. Delegation of powers.
 
-8.
+13. Offences.
 
-Power and duties of public officers.
+14. Repeals, amendments, transitional and savings provisions.
 
-9.
+15. Interpretation.
 
-Regulations.
+16. Short title and commencement.
 
-10.
+### Schedules
 
-Discharge of obligation to make payments.
-
-11.
-
-Settlement of disputes by arbitration.
-
-12.
-
-Delegation of powers.
-
-13.
-
-Offences.
-
-14.
-
-Repeals, amendments, transitional and savings provisions.
-
-15.
-
-Interpretation.
-
-16.
-
-Short title and commencement.
-
-Schedules
-
-First Schedule
+### First Schedule
 
 Oil exploration licences, oil prospecting licences and oil mining leases
 
-Second Schedule
+### Second Schedule
 
 Rights of pre-emption
 
-Third Schedule
+### Third Schedule
 
 Repeals
 
-Fourth Schedule
+### Fourth Schedule
 
 Transitional and savings provisions
 
-Subsidiary Legislations
+### Subsidiary Legislations
 
 1. Minerals Oils (Safety) Regulations.
 
@@ -106,7 +78,7 @@ An Act to provide for the exploration of petroleum from the territorial waters a
 
 1. (1) The entire ownership and control of all petroleum in, under or upon any lands to which this section applies shall be vested in the State.
 
-(2) Thissection applies to all land (including land covered by water) which—
+(2) This section applies to all land (including land covered by water) which—
 
 (a) is in Nigeria; or
 
@@ -128,7 +100,7 @@ An Act to provide for the exploration of petroleum from the territorial waters a
 
 (2) A licence or lease under this section may be granted only to a company incorporated in Nigeria under the Companies and Allied Matters Act or any corresponding law.
 
-(3) Theprovisions of the First Schedule to this Act shall, in so far as they are applicable, have effect in relation to licences and leases granted under this section.
+(3) The provisions of the First Schedule to this Act shall, in so far as they are applicable, have effect in relation to licences and leases granted under this section.
 
 3. (1) No refinery shall be constructed or operated in Nigeria without a licence granted by the Minister.
 
@@ -142,7 +114,7 @@ An Act to provide for the exploration of petroleum from the territorial waters a
 
 (2) Subsection(1) of this section shall not apply in respect of—
 
-(a) thestorage, sale or distribution of not more than 500 litres of kerosene, and such other categories of petroleum products as may be exempted from the application of subsection (1) of this section by the Minister by order published in the Federal Gazette;
+(a) the storage, sale or distribution of not more than 500 litres of kerosene, and such other categories of petroleum products as may be exempted from the application of subsection (1) of this section by the Minister by order published in the Federal Gazette;
 
 (b) storage of petroleum products undertaken otherwise than in connection with the importation, sale or distribution of petroleum products.
 
@@ -166,7 +138,7 @@ An Act to provide for the exploration of petroleum from the territorial waters a
 
 7. (1) In the event of a state of national emergency or war the Minister shall have the right of pre-emption of all petroleum and petroleum products obtained, marketed or otherwise dealt with under any licence or lease granted under this Act.
 
-(2) Theprovisions of the Second Schedule to this Act shall have effect in relation to the right mentioned in subsection (1) of this section.
+(2) The provisions of the Second Schedule to this Act shall have effect in relation to the right mentioned in subsection (1) of this section.
 
 (3) Any person who, without reasonable excuse (the burden of proof of which shall lie on him), fails to comply with a requisition made by or on behalf of the Minister under paragraph 1, 2 or 7 of the Second Schedule to this Act, or fails to conform to or obey a direction issued by the Minister under paragraph 8 of the Second Schedule to this Act, shall be guilty of an offence and on conviction shall be liable to a fine not exceeding N2,000.
 
@@ -262,7 +234,7 @@ An Act to provide for the exploration of petroleum from the territorial waters a
 
 (2) Regulations made under subsection (1) (e) (viii) of this section shall apply only where petroleum or petroleum products are being transported—
 
-(a) on the waters mentioned in item 36 (a) and (b) of Part I of the Second Schedule to the Constitution of the Federal Republic of Nigeria 1999; or
+(a) on the waters mentioned in item 36 (a) and (b) of Part I of the Second Schedule to the Constitution of the Federal Republic of Nigeria 1999; or
 
 (b) by railway or transport ancillary thereto; or
 
@@ -306,7 +278,7 @@ shall be guilty of an offence and shall be liable on conviction to a fine not ex
 
 14. (1)The enactments specified in the Third Schedule to this Act are hereby repealed to the extent therein specified.
 
-(2) The reference to petroleum licence in section 140 (1) and (2) of the Minerals and Mining Act shall be construed as including a reference to this Act.
+(2) The reference to petroleum licence in section 140 (1) and (2) of the Minerals and Mining Act shall be construed as including a reference to this Act.
 
 (3) The transitional and savings provisions in the Fourth Schedule to this Act shall have effect notwithstanding any other provision of this Act.
 
@@ -318,23 +290,23 @@ shall be guilty of an offence and shall be liable on conviction to a fine not ex
 
 “Crude oil” means oil in its natural state before it has been refined or treated (excluding water and other foreign substances);
 
-“Explore” in relation to petroleum, means to make a preliminary search by surface geological and geophysical methods, including aerial surveys but excluding drilling below 91.44 metres;
+“Explore” in relation to petroleum, means to make a preliminary search by surface geological and geophysical methods, including aerial surveys but excluding drilling below 91.44 metres;
 
-“Minister” means the Minister of Petroleum Resources;
+“Minister” means the Minister of Petroleum Resources;
 
-“Natural gas” means gas obtained from boreholes and wells and consisting primarily of hydrocarbons;
+“Natural gas” means gas obtained from boreholes and wells and consisting primarily of hydrocarbons;
 
-“Petroleum”  means mineral oil (or any related hydrocarbon) or natural gas as it exists in its natural state in strata, and does not include coal or bituminous shales or other stratified deposits from which oil can be extracted by destructive distillation;
+“Petroleum” means mineral oil (or any related hydrocarbon) or natural gas as it exists in its natural state in strata, and does not include coal or bituminous shales or other stratified deposits from which oil can be extracted by destructive distillation;
 
-“petroleum products” includes motor spirit, gas oil, diesel oil, automotive gas oil, fuel oil, aviation fuel, kerosene, liquefied petroleum gases and any lubrication oil or grease or other lubricant;
+“petroleum products” includes motor spirit, gas oil, diesel oil, automotive gas oil, fuel oil, aviation fuel, kerosene, liquefied petroleum gases and any lubrication oil or grease or other lubricant;
 
-“Prospect” in relation to petroleum, means search for by all geological and geophysical methods, including drilling and seismic operations;
+“Prospect” in relation to petroleum, means search for by all geological and geophysical methods, including drilling and seismic operations;
 
-“Refinery” means petroleum refinery;
+“Refinery” means petroleum refinery;
 
-“Rent” includes any annual or other periodic charge made in respect of a licence granted under section 2 of this Act;
+“Rent” includes any annual or other periodic charge made in respect of a licence granted under section 2 of this Act;
 
-“State” except in section 1 of this Act, means a State of the Federation.
+“State” except in section 1 of this Act, means a State of the Federation.
 
 (2) References in this Act to the Director of Geological Survey are references to the persons for the time being holding, acting in or performing the functions of the offices so designated in the public service of the Federation as defined in the Constitution of the Federal Republic Nigeria 1999.
 
@@ -342,7 +314,7 @@ shall be guilty of an offence and shall be liable on conviction to a fine not ex
 
 (2) This Act, except section 6 and the Second Schedule thereof, shall come into force on 27 November 1969.
 
-First Schedule
+## First Schedule
 
 Oil exploration licences, oil prospecting licences and oil mining leases
 
@@ -424,7 +396,7 @@ Farm-out
 
 “Farm-out” means an agreement between the holder of an oil mining lease and a third party which permits the third party to explore, prospect, win, work and carry away any petroleum encountered in a specified area during the validity of the lease;
 
-“Marginal field” means such field as the President may, from time to time, identify as a marginal field.
+“Marginal field” means such field as the President may, from time to time, identify as a marginal field.
 
 Terminations
 
@@ -462,7 +434,7 @@ Revocations
 
 25. (1)The Minister may revoke any oil prospecting licence or oil mining lease if in his opinion the licensee or lessee—
 
-(a) isnot conducting operations—
+(a) is not conducting operations—
 
 (i) continuously;
 
@@ -470,7 +442,7 @@ Revocations
 
 (iii) in accordance with good oil field practice; or
 
-(b) hasfailed to comply with any provision of this Act or any regulation or direction given thereunder or is not fulfilling his obligations under the special conditions of his licence or lease; or
+(b) has failed to comply with any provision of this Act or any regulation or direction given thereunder or is not fulfilling his obligations under the special conditions of his licence or lease; or
 
 (c) fails to pay his due rent or royalties, whether or not they have been demanded by the Minister, within the period specified by or in pursuance of this Act; or
 
@@ -550,7 +522,7 @@ General and supplementary
 
 42. If any question or dispute arises in connection with any licence or lease to which this Schedule applies between the Minister and the licensee or lessee (including a question or dispute as to the payment of any fee, rent or royalty), the question or dispute shall be settled by arbitration unless it relates to a matter expressly excluded from arbitration or expressed to be at the discretion of the Minister.
 
-Second Schedule
+## Second Schedule
 
 Rights of pre-emption
 
@@ -574,7 +546,7 @@ Rights of pre-emption
 
 (b) if no such agreement has been entered into prior to the exercise of the right of pre-emption, a fair price at the port of delivery to be settled by agreement between the Minister and the licensee or lessee or, in default of agreement, by arbitration.
 
-7. To assist in arriving at a fair price for the purposes of paragraph 6 (b) of this Schedule, the licensee or lessee shall, if the Minister so requires—
+7. To assist in arriving at a fair price for the purposes of paragraph 6 (b) of this Schedule, the licensee or lessee shall, if the Minister so requires—
 
 (a) furnish for his confidential information particulars of the quantities, descriptions and prices of petroleum or petroleum products sold to other customers and of charters or contracts entered into for their carriage; and
 
@@ -586,7 +558,7 @@ Rights of pre-emption
 
 10. Any compensation payable under paragraph 9 of this Schedule shall be settled by agreement between the Minister and the licensee or lessee or, in default of agreement, by arbitration.
 
-Third Schedule
+## Third Schedule
 
 Repeals
 
@@ -626,7 +598,7 @@ Petroleum Control Act 1967
 
 Section 7.
 
-Fourth Schedule
+## Fourth Schedule
 
 Transitional and savings provisions
 
@@ -638,9 +610,9 @@ Transitional and savings provisions
 
 (b) on receipt of the application the Minister shall grant the licence subject to the payment of such fees (including application fees), such rent and such conditions as he thinks fit, if any; and
 
-(c) section 12 (2) of this Act shall not have effect in relation to the refinery during the said sixty days or any such further period or, if the application is duly made, until the application is finally disposed of.
+(c) section 12 (2) of this Act shall not have effect in relation to the refinery during the said sixty days or any such further period or, if the application is duly made, until the application is finally disposed of.
 
-3. (1) Any existing operator may, within sixty days of the commencement of this Act or within such further period as the Minister may allow, apply in writing to the Minister for a licence under section 4 (1) of this Act or under any regulations coming into force simultaneously with this Act, and section 16 (2) of this Act, in so far as it relates to the existing operator and to the licence—
+3. (1) Any existing operator may, within sixty days of the commencement of this Act or within such further period as the Minister may allow, apply in writing to the Minister for a licence under section 4 (1) of this Act or under any regulations coming into force simultaneously with this Act, and section 16 (2) of this Act, in so far as it relates to the existing operator and to the licence—
 
 (a) shall not have effect during the said sixty days or any such further period; or
 
@@ -648,7 +620,7 @@ Transitional and savings provisions
 
 (2) In this paragraph “existing operator”, in relation to a licence, means any person who immediately before the commencement of this Act was carrying on with the knowledge and approval of the Federal Government the activity regulated by the licence.
 
-4. (1) The Mineral Oils (Safety) Regulations 1963 and, to the extent that they were made under section 3 (1) of the Petroleum Act, the Petroleum Regulations 1967, shall be deemed to have been made under section 9 of this Act and may be added to, amended, varied or revoked accordingly.
+4. (1) The Mineral Oils (Safety) Regulations 1963 and, to the extent that they were made under section 3 (1) of the Petroleum Act, the Petroleum Regulations 1967, shall be deemed to have been made under section 9 of this Act and may be added to, amended, varied or revoked accordingly.
 
 (2) The power conferred by sub-paragraph (1) of this paragraph shall be deemed to include power to make any modifications necessary to bring the said regulations into conformity with the powers conferred by the said section 9.
 
@@ -658,17 +630,17 @@ Transitional and savings provisions
 
 Petroleum Act
 
-Subsidiary Legislation
+## Subsidiary Legislation
 
-List of Subsidiary Legislation
+### List of Subsidiary Legislation
 
 1. Minerals Oils (Safety) Regulations.
 
-2. PetroleumRegulations.
+2. Petroleum Regulations.
 
 3. Petroleum(Drilling and Production) Regulations.
 
-4. PetroleumRefining Regulations.
+4. Petroleum Refining Regulations.
 
 5. Crude Oil (Transportation and Shipment) Regulations.
 
@@ -676,215 +648,127 @@ List of Subsidiary Legislation
 
 Mineral Oils (Safety) Regulations
 
-Arrangement of Regulations
+### Arrangement of Regulations
 
-### Part I
+#### Part I
 
 Preliminary
 
-1.
+1. Short title.
 
-Short title.
+2. Interpretation.
 
-2.
-
-Interpretation.
-
-### Part II
+#### Part II
 
 Duties of licensees and lessees
 
-3.
+3. Duties of licensees and lessees.
 
-Duties of licensees and lessees.
+4. Offences.
 
-4.
-
-Offences.
-
-### Part III
+#### Part III
 
 Duties of managers
 
-5.
+5. Compliance with regulations.
 
-Compliance with regulations.
+6. Appointment of competent persons.
 
-6.
+7. Drilling and production operations.
 
-Appointment of competent persons.
+8. Approaches
 
-7.
-
-Drilling and production operations.
-
-8.
-
-Approaches
-
-9.
-
-Moving machinery
+9. Moving machinery
 
 10
 
 Hooks.
 
-11.
+11. Lifelines.
 
-Lifelines.
-
-12.
-
-Boilers and oil treaters.
+12. Boilers and oil treaters.
 
 13
 
 Internal combustion engines.
 
-14.
-
-Electricity.
+14. Electricity.
 
 15
 
 Pressure vessels.
 
-16.
+16. Tanks.
 
-Tanks.
+17. Fuel storage tanks.
 
-17.
+18. Persons entering tanks, etc.
 
-Fuel storage tanks.
+19. Safe access.
 
-18.
+20. Restricted areas.
 
-Persons entering tanks, etc.
+21. Fire precautions
 
-19.
+22. Hydrogen sulphide.
 
-Safe access.
+23. Explosives.
 
-20.
+24. Reporting of accidents.
 
-Restricted areas.
+25. Inquiries into accidents.
 
-21.
+26. Publication of Regulations.
 
-Fire precautions
+27. Offences.
 
-22.
-
-Hydrogen sulphide.
-
-23.
-
-Explosives.
-
-24.
-
-Reporting of accidents.
-
-25.
-
-Inquiries into accidents.
-
-26.
-
-Publication of Regulations.
-
-27.
-
-Offences.
-
-### Part IV
+#### Part IV
 
 Duties of employees
 
-28.
+28. Competent persons.
 
-Competent persons.
+29. Safety precautions.
 
-29.
+30. Accumulation of rubbish.
 
-Safety precautions.
+31. Safety belts, hats and boots
 
-30.
+32. Storage of loose tools in derricks.
 
-Accumulation of rubbish.
+33. Counterbalance.
 
-31.
+34. Machinery guards.
 
-Safety belts, hats and boots
+35. Electrical apparatus.
 
-32.
+36. Signalling equipment.
 
-Storage of loose tools in derricks.
+37. Sleeping, drinking, etc., on duty.
 
-33.
+38. Endangering safety by fire.
 
-Counterbalance.
+39. Examination of plant.
 
-34.
+40. Other safety measures.
 
-Machinery guards.
+41. Offences.
 
-35.
-
-Electrical apparatus.
-
-36.
-
-Signalling equipment.
-
-37.
-
-Sleeping, drinking, etc., on duty.
-
-38.
-
-Endangering safety by fire.
-
-39.
-
-Examination of plant.
-
-40.
-
-Other safety measures.
-
-41.
-
-Offences.
-
-### Part V
+#### Part V
 
 Miscellaneous
 
-42.
+42. Explosives.
 
-Explosives.
+43. Buildings.
 
-43.
+44. Reporting unusual circumstances.
 
-Buildings.
+45. Reporting of neighbouring workings
 
-44.
+46. Delegation of powers of Director of Petroleum Resources.
 
-Reporting unusual circumstances.
-
-45.
-
-Reporting of neighbouring workings
-
-46.
-
-Delegation of powers of Director of Petroleum Resources.
-
-47.
-
-Offences.
+47. Offences.
 
 Mineral Oils (Safety) Regulations
 
@@ -902,45 +786,45 @@ Preliminary
 
 “Child” or “younger person” shall have the same meaning as is assigned to it in the Children and Young Persons Act;
 
-“Class ‘A’ Petroleum” comprises all hydrocarbon liquids having a flash-point up to but not including 73 °F by Abel closed cup test and all petroleum stocks with a flash-point below 200 °F that are being handled at temperatures above their flash point;
+“Class ‘A’ Petroleum” comprises all hydrocarbon liquids having a flash-point up to but not including 73 °F by Abel closed cup test and all petroleum stocks with a flash-point below 200 °F that are being handled at temperatures above their flash point;
 
 “Competent person” means a person appointed by the manager under regulation 6;
 
-“Crude oil” means the natural product of wells or seepages of petroleum oil before such oil has been refined or otherwise treated;
+“Crude oil” means the natural product of wells or seepages of petroleum oil before such oil has been refined or otherwise treated;
 
-“Dangerous area” means—
+“Dangerous area” means—
 
 (a) any enclosed premises containing a dangerous location together with a space extending not less than fifty feet measured along the shortest possible path in air of flammable gases or vapour from any point of escape of such gases from such premises; or
 
 (b) any open premises containing one or more dangerous locations together with a space extending not less than fifty feet in all directions from every such dangerous location;
 
-“Dangerous atmosphere” means an atmosphere containing any flammable gases or vapour in a concentration capable of ignition by an open flame or electric spark;
+“Dangerous atmosphere” means an atmosphere containing any flammable gases or vapour in a concentration capable of ignition by an open flame or electric spark;
 
-“Dangerous location” means a location where a leakage or emission of a product which can produce a dangerous atmosphere is normally likely to occur;
+“Dangerous location” means a location where a leakage or emission of a product which can produce a dangerous atmosphere is normally likely to occur;
 
 “Director of Petroleum Resources” means an officer of the Ministry of Petroleum Resources appointed as such to exercise and perform those powers and duties, as the case may be, as are assigned to him by these Regulations;
 
 “Gas” or “natural gas” means gas obtained from boreholes or released from crude oil and consisting principally of hydrocarbons;
 
-“Gas-free” includes an absence of any concentration of combustible or toxic gases in a vessel, container or any area below the prescribed limits;
+“Gas-free” includes an absence of any concentration of combustible or toxic gases in a vessel, container or any area below the prescribed limits;
 
-“inspector” means a petroleum engineer or other officer appointed in writing by the Director of Petroleum Resources to perform any of the duties detailed in these Regulations or in any of the licences or leases granted under the repealed Mineral Oils Act;
+“inspector” means a petroleum engineer or other officer appointed in writing by the Director of Petroleum Resources to perform any of the duties detailed in these Regulations or in any of the licences or leases granted under the repealed Mineral Oils Act;
 
-“L.P.G.” means hydrocarbon gas components comprising mainly butane or propane or admixtures thereof capable of being condensed and stored in liquid form in pressure vessels while gaseous at normal temperature and atmospheric pressure;
+“L.P.G.” means hydrocarbon gas components comprising mainly butane or propane or admixtures thereof capable of being condensed and stored in liquid form in pressure vessels while gaseous at normal temperature and atmospheric pressure;
 
-“Manager” means the person appointed by the licensee under a licence or by the lessee under a lease to be in charge of all operations authorised by the licence or lease;
+“Manager” means the person appointed by the licensee under a licence or by the lessee under a lease to be in charge of all operations authorised by the licence or lease;
 
-“Pressure vessel” means a closed vessel of any capacity subjected or which may be subjected to an internal pressure above atmospheric;
+“Pressure vessel” means a closed vessel of any capacity subjected or which may be subjected to an internal pressure above atmospheric;
 
-“Restricted area” in an installation or oilfield means an area in which certain precautions are necessary to ensure safety by reason of the possible presence of dangerous atmosphere, or because of the operations executed therein;
+“Restricted area” in an installation or oilfield means an area in which certain precautions are necessary to ensure safety by reason of the possible presence of dangerous atmosphere, or because of the operations executed therein;
 
-“Unrestricted area” in an installation or oilfield means an area which is free from petroleum vapour in dangerous or hazardous quantities, and in which it is safe to accommodate boilers, open fires or flames, workshops, service buildings or any other similar structure;
+“Unrestricted area” in an installation or oilfield means an area which is free from petroleum vapour in dangerous or hazardous quantities, and in which it is safe to accommodate boilers, open fires or flames, workshops, service buildings or any other similar structure;
 
-“Wells” includes every borehole drilled or sunk or in the course of being drilled or sunk for the purpose of searching for or producing crude oil or natural gas, and, where the context so admits, all works adjacent to or connected with such boreholes except boreholes which shall have been reported to the Director of Petroleum Resources as abandoned.
+“Wells” includes every borehole drilled or sunk or in the course of being drilled or sunk for the purpose of searching for or producing crude oil or natural gas, and, where the context so admits, all works adjacent to or connected with such boreholes except boreholes which shall have been reported to the Director of Petroleum Resources as abandoned.
 
 ### Part II
 
-Duties of Licensees and Lessees
+#### Duties of Licensees and Lessees
 
 3. Every licensee or lessee under a licence or lease issued under the repealed Mineral Oils Act shall—
 
@@ -1046,7 +930,7 @@ Provided that the provisions of this paragraph shall not apply to motor vehicles
 
 17. All petrol, diesel oil or L.P.G. tanks shall be sited at least 100 feet from the centre of any well being drilled or worked over or any dangerous area in a direction downwind from the prevailing wind where possible; and all noxious or inflammable gases vented from storage tanks shall be carried a safe distance from regular operating areas and be properly disposed of.
 
-18. (1) Unlessa tank that has contained petroleum has been certified safe by a competent person it shall not be entered by any person without a lifeline and unless accompanied by a second person who shall stand at a safe distance but in a position to observe if the first person is overcome by gas or fumes.
+18. (1) Unless a tank that has contained petroleum has been certified safe by a competent person it shall not be entered by any person without a lifeline and unless accompanied by a second person who shall stand at a safe distance but in a position to observe if the first person is overcome by gas or fumes.
 
 (2) No person shall enter a sump or well cellar which has contained petroleum without a lifeline and unless accompanied by a second person who shall stand at a safe distance but in a position to observe if the first person is overcome by gas or fumes.
 
@@ -1122,7 +1006,7 @@ Duties of Employees
 
 31. (1) Every person working on a drilling rig shall wear a hard hat and safety boots.
 
-(2) Every person working at a fixed workstation above the derrick floor shall wear a safety belt:
+(2) Every person working at a fixed work station above the derrick floor shall wear a safety belt:
 
 Provided that the provisions of this paragraph shall not apply to routine maintenance operations conducted in accordance with normal oilfield practice.
 
@@ -1140,7 +1024,7 @@ Provided that the provisions of this paragraph shall not apply to routine mainte
 
 36. No person other than a duly qualified person shall repair, adjust or maintain any signalling equipment, and on completion of any repairs, adjustment or maintenance, he shall ensure that the intrinsic safety of the electrical circuit has not in any way been impaired.
 
-37   No person at any well or in any installation where petroleum is being handled shall—
+37 No person at any well or in any installation where petroleum is being handled shall—
 
 (a) sleep while in charge of boilers or machinery; or
 
@@ -1154,7 +1038,7 @@ Provided that the provisions of this paragraph shall not apply to routine mainte
 
 (b) discharge any firearm or explosives; or
 
-(c) useany naked light; or
+(c) use any naked light; or
 
 (d) make any fire,
 
@@ -1196,7 +1080,7 @@ Miscellaneous
 
 (2) Where under the provisions of these Regulations, a duty is placed upon any person, the onus of proving that all reasonable steps have been taken to fulfil that duty shall lie upon the person charged with the breach thereof.
 
-Schedule
+### Schedule
 
 Minerals Oils (Safety) Regulations
 
@@ -1210,7 +1094,7 @@ Insert name of intended witness.
 
 Insert address of intended witness
 
-You are hereby summoned to appear before the undersigned at…….. upon the…….day of….20……and to give evidence at any inquiry being held into an accident at on the…….day…….. of …..20 ……….., and you are required to bring with you—
+You are hereby summoned to appear before the undersigned at…….. upon the…….day of….20……and to give evidence at any inquiry being held into an accident at on the…….day…….. of …..20 ……….., and you are required to bring with you—
 
 (3) …………………………………………………..
 
@@ -1228,153 +1112,89 @@ Inspector
 
 Petroleum Regulations
 
-Arrangement of Regulations
+### Arrangement of Regulations
 
-1.
+1. Short title and extent.
 
-Short title and extent.
+2. Interpretation.
 
-2.
+3. Copy of licence for Director of Petroleum Resources.
 
-Interpretation.
+4. Prescribed returns.
 
-3.
+5. Application.
 
-Copy of licence for Director of Petroleum Resources.
-
-4.
-
-Prescribed returns.
-
-5.
-
-Application.
-
-### Part I
+#### Part I
 
 Importation, shipping, unshipping and landing of petroleum
 
 A. General
 
-6.
+6. Entry into prescribed port.
 
-Entry into prescribed port.
+7. Display of flag and light.
 
-7.
+8. Declaration of quantity and quality of petroleum carried by ships entering harbour.
 
-Display of flag and light.
+9. Declaration by ship leaving harbour.
 
-8.
+10. Delivery of declarations.
 
-Declaration of quantity and quality of petroleum carried by ships entering harbour.
+11. Anchorage of ship according to direction.
 
-9.
+12. Testing of samples of petroleum.
 
-Declaration by ship leaving harbour.
-
-10.
-
-Delivery of declarations.
-
-11.
-
-Anchorage of ship according to direction.
-
-12.
-
-Testing of samples of petroleum.
-
-13.
-
-Prohibition of discharge into waters.
+13. Prohibition of discharge into waters.
 
 B. Petroleum in Bulk — Loading or discharging of petroleum, etc.
 
-14.
+14. Requirements to be complied with while tanker is within harbour.
 
-Requirements to be complied with while tanker is within harbour.
-
-15.
-
-Fires, lights and electrical apparatus not to be used on or near quay.
+15. Fires, lights and electrical apparatus not to be used on or near quay.
 
 16
 
 Distance between ships.
 
-17.
+17. Tanker to be watched.
 
-Tanker to be watched.
+18. Fire-fighting alert.
 
-18.
+19. Police or fire officer to be on guard.
 
-Fire-fighting alert.
-
-19.
-
-Police or fire officer to be on guard.
-
-20.
-
-Tanker discharging at below the rate of eighty tons per hour.
+20. Tanker discharging at below the rate of eighty tons per hour.
 
 .
 
 C. Petroleum not in bulk — Class “A” petroleum
 
-21.
+21. Mode of carriage of class “A” petroleum.
 
-Mode of carriage of class “A” petroleum.
+22. Precautions before unshipping class “A” petroleum.
 
-22.
+23. Approval of vessel to convey class “A” petroleum.
 
-Precautions before unshipping class “A” petroleum.
+24. Prohibition of naked light on deck.
 
-23.
+25. Small craft carrying class “A” petroleum.
 
-Approval of vessel to convey class “A” petroleum.
+26. Precautions to be taken by craft carrying class “A” petroleum.
 
-24.
+27. Prohibition of naked light and smoking on small craft.
 
-Prohibition of naked light on deck.
+28. Conditions for loading or discharging class “A” petroleum.
 
-25.
+29. Loading or off-loading of class “A” petroleum.
 
-Small craft carrying class “A” petroleum.
+30. Petroleum carried with other cargo.
 
-26.
+31. Power-driven vessels carrying class “A” petroleum.
 
-Precautions to be taken by craft carrying class “A” petroleum.
+32. Carriage of class “B” petroleum.
 
-27.
+33. Power-driven vessels carrying class “B” petroleum.
 
-Prohibition of naked light and smoking on small craft.
-
-28.
-
-Conditions for loading or discharging class “A” petroleum.
-
-29.
-
-Loading or off-loading of class “A” petroleum.
-
-30.
-
-Petroleum carried with other cargo.
-
-31.
-
-Power-driven vessels carrying class “A” petroleum.
-
-32.
-
-Carriage of class “B” petroleum.
-
-33.
-
-Power-driven vessels carrying class “B” petroleum.
-
-### Part II
+#### Part II
 
 Storage of petroleum
 
@@ -1384,323 +1204,179 @@ A. General
 
 Premises to be licensed
 
-35.
+35. Issue of licences.
 
-Issue of licences.
+36. Storage sheds.
 
-36.
+37. Underground storage for kerbside and garage pumps, etc.
 
-Storage sheds.
+38. Storage in bins or pits of class “A” petroleum.
 
-37.
+39. Storage of petroleum in bulk.
 
-Underground storage for kerbside and garage pumps, etc.
+40. Adequate fire-fighting measures.
 
-38.
+41. Filling sheds.
 
-Storage in bins or pits of class “A” petroleum.
+42. Soldering filled tins
 
-39.
+43. Entry for the purpose of inspection.
 
-Storage of petroleum in bulk.
+44. Application for licence.
 
-40.
+45. Duration of licence.
 
-Adequate fire-fighting measures.
+46. Renewal of licences.
 
-41.
+47. Duration of renewal licence.
 
-Filling sheds.
-
-42.
-
-Soldering filled tins
-
-43.
-
-Entry for the purpose of inspection.
-
-44.
-
-Application for licence.
-
-45.
-
-Duration of licence.
-
-46.
-
-Renewal of licences.
-
-47.
-
-Duration of renewal licence.
-
-48.
-
-Fees for licence.
+48. Fees for licence.
 
 B. Storage in government petroleum stores
 
-49.
+49. Government petroleum store.
 
-Government petroleum store.
+50. Rents in government petroleum store.
 
-50.
+51. Accounts of receipts of petroleum into government petroleum store.
 
-Rents in government petroleum store.
+52. Separate storage of each consignment.
 
-51.
+53. Delivery of petroleum.
 
-Accounts of receipts of petroleum into government petroleum store.
+54. Loss in respect of petroleum received into government petroleum stores.
 
-52.
-
-Separate storage of each consignment.
-
-53.
-
-Delivery of petroleum.
-
-54.
-
-Loss in respect of petroleum received into government petroleum stores.
-
-### Part III
+#### Part III
 
 Transport of Petroleum
 
-55.
+55. Prohibition of transport without licence.
 
-Prohibition of transport without licence.
+56. Licence for transport.
 
-56.
+57. Issue of licence.
 
-Licence for transport.
+58. Permit to operate kerosine peddling truck
 
-57.
+59. Security measures against breakage.
 
-Issue of licence.
+60. Precaution against damages.
 
-58.
+61. Condition for transporting lidless cases by rail.
 
-Permit to operate kerosine peddling truck
+62. Transport of tins of petroleum by road on motor lorries.
 
-59.
-
-Security measures against breakage.
-
-60.
-
-Precaution against damages.
-
-61.
-
-Condition for transporting lidless cases by rail.
-
-62.
-
-Transport of tins of petroleum by road on motor lorries.
-
-### Part IV
+#### Part IV
 
 Open-air storage of Petroleum
 
-63.
+63. Meaning of approved.
 
-Meaning of approved.
+64. Storage in open-air premises.
 
-64.
+65. Drums for storage of petroleum.
 
-Storage in open-air premises.
+66. Fire-fighting equipment.
 
-65.
+67. Escape into sewer.
 
-Drums for storage of petroleum.
+68. Drums stored in open air.
 
-66.
+69. Draining of enclosed areas.
 
-Fire-fighting equipment.
+70. Other conditions.
 
-67.
+71. Application of certain regulations.
 
-Escape into sewer.
-
-68.
-
-Drums stored in open air.
-
-69.
-
-Draining of enclosed areas.
-
-70.
-
-Other conditions.
-
-71.
-
-Application of certain regulations.
-
-### Part V
+#### Part V
 
 Transport of petroleum in bulk on Federal trunk roads and other roads in the Federal Capital Territory, Abuja
 
-72.
+72. Petroleum to be carried in tank vehicles.
 
-Petroleum to be carried in tank vehicles.
+73. Maintenance and construction of tank vehicle.
 
-73.
+74. Separate compartments in tanks.
 
-Maintenance and construction of tank vehicle.
-
-74.
-
-Separate compartments in tanks.
-
-75.
-
-Engine requirements.
+75. Engine requirements.
 
 76
 
 Filling pipes.
 
-77.
+77. Control of tank vehicles.
 
-Control of tank vehicles.
+78. Precautions against fire.
 
-78.
+79. Pipes to be kept closed.
 
-Precautions against fire.
+80. Parking of tank vehicles on highway forbidden.
 
-79.
+81. Special permits.
 
-Pipes to be kept closed.
+82. Garaging of tank vehicles.
 
-80.
+83. Protection against theft.
 
-Parking of tank vehicles on highway forbidden.
+84. Inspection of tank vehicles and garages.
 
-81.
+85. Places where tank vehicles may be parked.
 
-Special permits.
+86. Safety precautions when loading and unloading.
 
-82.
+87. Unloading must be into approved storage tanks.
 
-Garaging of tank vehicles.
-
-83.
-
-Protection against theft.
-
-84.
-
-Inspection of tank vehicles and garages.
-
-85.
-
-Places where tank vehicles may be parked.
-
-86.
-
-Safety precautions when loading and unloading.
-
-87.
-
-Unloading must be into approved storage tanks.
-
-### Part VI
+#### Part VI
 
 Liquefied Petroleum Gases
 
-88.
+88. Additional precautions.
 
-Additional precautions.
+89. Licences for importation of liquefied petroleum gases.
 
-89.
+90. Storage of liquefied petroleum gases.
 
-Licences for importation of liquefied petroleum gases.
+91. Pipes and fitting.
 
-90.
+92. Container filling sheds.
 
-Storage of liquefied petroleum gases.
+93. Containers.
 
-91.
+94. Charging containers.
 
-Pipes and fitting.
+95. Handling maintenance and test.
 
-92.
+96. Pipes and hoses.
 
-Container filling sheds.
+97. Static electricity.
 
-93.
+98. Fire precautions.
 
-Containers.
-
-94.
-
-Charging containers.
-
-95.
-
-Handling maintenance and test.
-
-96.
-
-Pipes and hoses.
-
-97.
-
-Static electricity.
-
-98.
-
-Fire precautions.
-
-### Part VII
+#### Part VII
 
 Fuelling of Aircraft
 
-99.
+99. Precaution while fuelling aircraft.
 
-Precaution while fuelling aircraft.
+100. Earthing and bonding
 
-100.
+101. Operation of fuelling vehicles.
 
-Earthing and bonding
+102. Power to make further rules in respect of aircraft refuelling.
 
-101.
-
-Operation of fuelling vehicles.
-
-102.
-
-Power to make further rules in respect of aircraft refuelling.
-
-### Part VIII
+#### Part VIII
 
 General
 
-103.
+103. Form of licence.
 
-Form of licence.
+104. Revocation of licences.
 
-104.
+105. Right to enter and inspect premises in case of offences.
 
-Revocation of licences.
+106. Offences
 
-105.
-
-Right to enter and inspect premises in case of offences.
-
-106.
-
-Offences
-
-107.
-
-Savings.
+107. Savings.
 
 Petroleum Regulations
 
@@ -1710,13 +1386,13 @@ Under section 9
 
 1. (1) These Regulations may be cited as the Petroleum Regulations.
 
-(2) These Regulations shall in so far as they are made under powers conferred by section 9 (1) of the Petroleum Act (hereafter referred to as “the Act”) apply to the whole of the Federation, but in so far as they are made under the powers conferred in section 9 (2) thereof apply as set out in that subsection.
+(2) These Regulations shall in so far as they are made under powers conferred by section 9 (1) of the Petroleum Act (hereafter referred to as “the Act”) apply to the whole of the Federation, but in so far as they are made under the powers conferred in section 9 (2) thereof apply as set out in that subsection.
 
 2. In these Regulations, unless the context otherwise requires—
 
-“The Act” means the Petroleum Act;
+“The Act” means the Petroleum Act;
 
-“Appropriate authority” means—
+“Appropriate authority” means—
 
 (a) in relation to transport and storage of petroleum within the Federal territory, the chairman to either the Lagos Island or Lagos Mainland local government council;
 
@@ -1726,73 +1402,73 @@ Under section 9
 
 “approved electrical flame-proof installation” or “approved electrical flameproof appliances”, as the case may be, means equipment certified flame-proof for gases Buxton Group II in conformity with British Standard 229 or National Board of Fire Underwriters Regulations of the United States of America, or other approved regulations or code of practice for flame-proof or explosion-proof enclosures;
 
-“Approved type”, in relation to fire extinguishers, means a fire extinguisher of a type approved by the Chief Fire Officer as suitable for fighting a petroleum fire;
+“Approved type”, in relation to fire extinguishers, means a fire extinguisher of a type approved by the Chief Fire Officer as suitable for fighting a petroleum fire;
 
-“Approved vehicle” means a vehicle constructed in accordance with these regulations;
+“Approved vehicle” means a vehicle constructed in accordance with these regulations;
 
-“Articulated vehicle” means a motor vehicle with a trailer drawn thereby which is so constructed that a substantial part of the weight of the trailer is borne by the motor vehicle being free to articulate about the point of attachment when in motion and is readily detachable therefrom;
+“Articulated vehicle” means a motor vehicle with a trailer drawn thereby which is so constructed that a substantial part of the weight of the trailer is borne by the motor vehicle being free to articulate about the point of attachment when in motion and is readily detachable therefrom;
 
-“Boat”  means any vessel not propelled by mechanical power and includes any lighter or barge;
+“Boat” means any vessel not propelled by mechanical power and includes any lighter or barge;
 
-“Case of petroleum” means a wooden box (the thickness of the wood whereof shall not be less than three-eighths of an inch) containing two tins, each of which holds approximately, but not more than, four and one-sixth gallons of class “A” petroleum;
+“Case of petroleum” means a wooden box (the thickness of the wood whereof shall not be less than three-eighths of an inch) containing two tins, each of which holds approximately, but not more than, four and one-sixth gallons of class “A” petroleum;
 
-“Category A Licence” means a licence granted for the storage of petroleum products by industrial consumers;
+“Category A Licence” means a licence granted for the storage of petroleum products by industrial consumers;
 
-“Category B Licence” means a licence granted for the storage of petroleum products for sale at petrol filling stations or for the purpose of bunkering;
+“Category B Licence” means a licence granted for the storage of petroleum products for sale at petrol filling stations or for the purpose of bunkering;
 
-“Category C Licence” means a licence granted for the storage of kerosine in bulk or in tins for the purpose of sale;
+“Category C Licence” means a licence granted for the storage of kerosine in bulk or in tins for the purpose of sale;
 
-“Category D Licence” means a licence granted for the storage of liquefied petroleum gas (LPG) for sale at approved outlets;
+“Category D Licence” means a licence granted for the storage of liquefied petroleum gas (LPG) for sale at approved outlets;
 
-“Class ‘A’ petroleum” comprises all hydrocarbon liquids having a flash-point below 73 °F and all petroleum stocks with a flash-point below 200 °F that are being handled at temperatures above their flash-point;
+“Class ‘A’ petroleum” comprises all hydrocarbon liquids having a flash-point below 73 °F and all petroleum stocks with a flash-point below 200 °F that are being handled at temperatures above their flash-point;
 
-“Class, ‘B’ petroleum” comprises all hydrocarbon products having flash-points from 73° to 150°F inclusive;
+“Class, ‘B’ petroleum” comprises all hydrocarbon products having flash-points from 73° to 150°F inclusive;
 
-“Class ‘C’ petroleum” comprises all hydrocarbon products having flash-points above 150 °F;
+“Class ‘C’ petroleum” comprises all hydrocarbon products having flash-points above 150 °F;
 
-“Chief Fire Officer” means the Chief Fire Officer within the meaning of section 3 of the Fire Service Act;
+“Chief Fire Officer” means the Chief Fire Officer within the meaning of section 3 of the Fire Service Act;
 
-“Flash-point” means the degree of temperature at which petroleum gives off a flammable vapour upon being tested by either the Abel closed cup tester or the Pensky-Martens closed tester;
+“Flash-point” means the degree of temperature at which petroleum gives off a flammable vapour upon being tested by either the Abel closed cup tester or the Pensky-Martens closed tester;
 
-“Filling shed” means a building used for the purpose of filling petroleum containers;
+“Filling shed” means a building used for the purpose of filling petroleum containers;
 
-“Fine concrete” means concrete made up of one part of cement (which shall be sulphate-resisting where considered necessary by the appropriate authority) two parts of dry, clean, sharp, graded sand to pass three sixteenths of an inch mesh, and four parts of clean gravel or crushed stone to pass three quarters of an inch mesh;
+“Fine concrete” means concrete made up of one part of cement (which shall be sulphate-resisting where considered necessary by the appropriate authority) two parts of dry, clean, sharp, graded sand to pass three sixteenths of an inch mesh, and four parts of clean gravel or crushed stone to pass three quarters of an inch mesh;
 
 “Government inspector of shipping” means any officer so designated for the purposes of section 399 of the Merchant Shipping Act;
 
-“Government petroleum store”has the meaning assigned to it by regulation 34 (4) of these Regulations;
+“Government petroleum store”has the meaning assigned to it by regulation 34 (4) of these Regulations;
 
-“Harbour master” means a harbour master duly appointed by the Nigerian Ports Authority for a port under section 31 of the Nigerian Ports Authority Act and shall include any person authorised by that Authority to assist him;
+“Harbour master” means a harbour master duly appointed by the Nigerian Ports Authority for a port under section 31 of the Nigerian Ports Authority Act and shall include any person authorised by that Authority to assist him;
 
 “L.P.G.” or “liquefied petroleum gas” means any petroleum product which is gas at normal atmospheric temperature and pressure and, being liquefiable under pressure, is normally stored and handled as a liquid;
 
-“Motor vehicle” means any vehicle or vessel propelled by a motor in which petroleum is used as fuel and includes steam vehicles or vessels with petroleum-fired boilers;
+“Motor vehicle” means any vehicle or vessel propelled by a motor in which petroleum is used as fuel and includes steam vehicles or vessels with petroleum-fired boilers;
 
-“Naked light” includes any unprotected source of thermal or electrical action which produces sparks or is capable of igniting petroleum or petroleum vapours;
+“Naked light” includes any unprotected source of thermal or electrical action which produces sparks or is capable of igniting petroleum or petroleum vapours;
 
-“Director-General” means the Director-General of the Ministry responsible for matters relating to petroleum resources, and includes any other officer of that Ministry duly authorised by him to act on his behalf;
+“Director-General” means the Director-General of the Ministry responsible for matters relating to petroleum resources, and includes any other officer of that Ministry duly authorised by him to act on his behalf;
 
-“Person” includes company, business enterprise, individual and their agents, employees, contractors and sub-contractors;
+“Person” includes company, business enterprise, individual and their agents, employees, contractors and sub-contractors;
 
-“Petroleum in bulk” means petroleum in any receptacle having a capacity of 300 gallons or upwards, whether on a ship or on shore;
+“Petroleum in bulk” means petroleum in any receptacle having a capacity of 300 gallons or upwards, whether on a ship or on shore;
 
-“Prescribed port” means the Port of Lagos and includes any other port which the Director-General of the Ministry responsible for matters relating to ports may by notice in the Federal Gazette prescribe as such for the purposes of these Regulations;
+“Prescribed port” means the Port of Lagos and includes any other port which the Director-General of the Ministry responsible for matters relating to ports may by notice in the Federal Gazette prescribe as such for the purposes of these Regulations;
 
-“Protected works” includes buildings in which persons dwell or assemble, docks, wharves, timber yards, public roads, and any other place not forming part of an installation which the Director-General may by order declare as protected works, but does not include the timekeeper’s or administrative office of an installation;
+“Protected works” includes buildings in which persons dwell or assemble, docks, wharves, timber yards, public roads, and any other place not forming part of an installation which the Director-General may by order declare as protected works, but does not include the timekeeper’s or administrative office of an installation;
 
-“Railway tank wagon” means a wagon specially constructed for the carrying and distribution of petroleum in bulk by rail or a dual purpose tank wagon with separate containers to carry either mineral oil or vegetable oil;
+“Railway tank wagon” means a wagon specially constructed for the carrying and distribution of petroleum in bulk by rail or a dual purpose tank wagon with separate containers to carry either mineral oil or vegetable oil;
 
-“Small craft” includes any vessel not exceeding fifteen tons burden;
+“Small craft” includes any vessel not exceeding fifteen tons burden;
 
-“Storage shed” means a building used for the storage of class “A” petroleum exceeding forty gallons otherwise than in bulk or class “B” petroleum exceeding two hundred gallons otherwise than in bulk;
+“Storage shed” means a building used for the storage of class “A” petroleum exceeding forty gallons otherwise than in bulk or class “B” petroleum exceeding two hundred gallons otherwise than in bulk;
 
-“Tank vehicle” means a motor vehicle specially constructed in accordance with these Regulations for the carrying and distribution of petroleum in bulk by road, and includes an articulated vehicle;
+“Tank vehicle” means a motor vehicle specially constructed in accordance with these Regulations for the carrying and distribution of petroleum in bulk by road, and includes an articulated vehicle;
 
-“tanker” means any ship or vessel, as defined by the Merchant Shipping Act, in which the greater part of the cargo space is constructed or adapted for the transport of liquid petroleum, its derivatives or similar commodities in bulk and which is not for the time being carrying some other cargo in that part of its cargo space and shall include any ship having on board or about to take on board a cargo, the whole or any part of which consists of petroleum or having discharged petroleum if the holds, tanks and pipelines have not been rendered free from flammable vapour to the satisfaction of the harbour master;
+“tanker” means any ship or vessel, as defined by the Merchant Shipping Act, in which the greater part of the cargo space is constructed or adapted for the transport of liquid petroleum, its derivatives or similar commodities in bulk and which is not for the time being carrying some other cargo in that part of its cargo space and shall include any ship having on board or about to take on board a cargo, the whole or any part of which consists of petroleum or having discharged petroleum if the holds, tanks and pipelines have not been rendered free from flammable vapour to the satisfaction of the harbour master;
 
-“Testing officer” means a person appointed as testing officer for any port by the Director-General of the Ministry responsible for matters relating to ports;
+“Testing officer” means a person appointed as testing officer for any port by the Director-General of the Ministry responsible for matters relating to ports;
 
-“Tin of petroleum” means a metal receptacle, each of the sides whereof is of a thickness of not less than .0123 of an inch and the top and bottom parts thereof are of a thickness of not less than .0123 of an inch.
+“Tin of petroleum” means a metal receptacle, each of the sides whereof is of a thickness of not less than .0123 of an inch and the top and bottom parts thereof are of a thickness of not less than .0123 of an inch.
 
 3. An appropriate authority issuing any licence under these Regulations shall send a copy of the licence to the Director of Petroleum Resources.
 
@@ -1890,7 +1566,7 @@ Provided that this regulation shall not require to be gas-free the tanks of a ta
 
 Provided that if anything occurs during the loading or discharging of petroleum or ballast water between sunset and sunrise to necessitate a repair to the plant, pipes or connections, or to interfere in any way with the uninterrupted flow of the petroleum or ballast water, such operations shall be stopped and not resumed until adequate safety measures have been taken;
 
-(d) from the time when the holds or tanks are first opened for the purpose of loading or discharging petroleum or ballast water, until such time as the holds  or tanks shall have been securely closed down and in the case of complete discharge, rendered gas-free as required by this regulation, there shall be no fire or artificial light on board such ship:
+(d) from the time when the holds or tanks are first opened for the purpose of loading or discharging petroleum or ballast water, until such time as the holds or tanks shall have been securely closed down and in the case of complete discharge, rendered gas-free as required by this regulation, there shall be no fire or artificial light on board such ship:
 
 Provided that this regulation shall not prevent the use of lamps, heaters, cookers or other apparatus, electric or otherwise, designed and constructed in accordance with Lloyd’s Register of Shipping or other approved classification society’s requirements in relation to the position in the ship in which it is installed and maintained in accordance with such requirements:
 
@@ -1990,7 +1666,7 @@ Provided that tins, the outer covering of which has become damaged or has been a
 
 (2) Such petroleum may be unshipped into any boat which has the free-board prescribed for open boats by regulation 9 of the Merchant Shipping (Licensing and Control of Boats) Regulations.
 
-(3) A boat carrying class “B” petroleum shall not lie alongside any wharf for any period longer than is required for the loading or discharging, and whilst the loading or discharging is taking place no fire or light of any description except as described in regulation 14 (c) shall be allowed on or in the vicinity of the boat.
+(3) A boat carrying class “B” petroleum shall not lie alongside any wharf for any period longer than is required for the loading or discharging, and whilst the loading or discharging is taking place no fire or light of any description except as described in regulation 14 (c) shall be allowed on or in the vicinity of the boat.
 
 (4) Loading and discharging of class “B” petroleum shall not proceed between sunset and sunrise.
 
@@ -2018,11 +1694,11 @@ A. General
 
 (2) A licence shall be required under paragraph (1) of this regulation if the amount of class “A” petroleum
 
-(a) intins exceeds forty gallons; or
+(a) in tins exceeds forty gallons; or
 
-(b) indrums exceeds 92 gallons.
+(b) in drums exceeds 92 gallons.
 
-(3) Theprovisions of this regulation shall not apply—
+(3) The provisions of this regulation shall not apply—
 
 (a) to petroleum kept in a government petroleum store;
 
@@ -2038,31 +1714,31 @@ Provided that the appropriate authority may, with the prior approval of the Dire
 
 36. (1) Subject to paragraphs (2) and (3) of this regulation, the following conditions shall apply to the construction, maintenance and operation of storage sheds and shall be specified in all licences for the storage of petroleum—
 
-(a) wherelicences are granted for the storage of any quantity of petroleum in any one building—
+(a) where licences are granted for the storage of any quantity of petroleum in any one building—
 
 (i) the sills of the doorways and other openings of the storage shed shall, so as to form a well for the reception of the petroleum, be at a height not less than six inches above the floor level of the building, or
 
 (ii) the building itself shall be surrounded with a masonry wall or embankment or both not less than three feet high:
 
-Provided that the enclosures formed whether under sub-paragraph (a) (i) or (ii) of this paragraph shall be capable of retaining the total quantity of petroleum to be stored in the event of its escape from the receptacle or receptacles in which it is contained, but where the storage shed is to be used solely for the storage of petroleum in receptacles which comply with the provisions of regulation 38 (2) (a) and (b) of these Regulations the enclosure or well referred to in sub-paragraphs (a) (i) and (ii) of this paragraph may be constructed in accordance with plans and specifications approved by the engineer to the appropriate authority so as to be capable, in the event of the escape of petroleum from its receptacles, of containing such amount as may be decided on in each case by the engineer to the appropriate authority but that amount shall not be less than one quarter of the total quantity of petroleum to be stored in such building;
+Provided that the enclosures formed whether under sub-paragraph (a) (i) or (ii) of this paragraph shall be capable of retaining the total quantity of petroleum to be stored in the event of its escape from the receptacle or receptacles in which it is contained, but where the storage shed is to be used solely for the storage of petroleum in receptacles which comply with the provisions of regulation 38 (2) (a) and (b) of these Regulations the enclosure or well referred to in sub-paragraphs (a) (i) and (ii) of this paragraph may be constructed in accordance with plans and specifications approved by the engineer to the appropriate authority so as to be capable, in the event of the escape of petroleum from its receptacles, of containing such amount as may be decided on in each case by the engineer to the appropriate authority but that amount shall not be less than one quarter of the total quantity of petroleum to be stored in such building;
 
 (iii) no water shall be allowed to accumulate within an enclosure or well formed as provided in sub-paragraphs (a) (i) and (ii) of this paragraph and any drainage system, which has an outfall to beyond the enclosure or well, shall be constructed in accordance with plans and specifications approved by the engineer to the appropriate authority or any person authorised to give such approval on his behalf and shall be provided with an outlet controlled by a valve or valves which can be actuated from outside such enclosure or well; and such valve or valves shall be kept closed except when it is necessary to open them for the discharge of water;
 
 (b) a clear space of at least three feet in width must be left between the various storage sheds and a clear space of at least twenty feet, between such sheds and protected works and the boundaries separating adjoining plots;
 
-(c) thereshall be a space of at least fifty feet between storage sheds containing class “A” petroleum and sidings on which working locomotives pass;
+(c) there shall be a space of at least fifty feet between storage sheds containing class “A” petroleum and sidings on which working locomotives pass;
 
-(d) thestorage shed shall be constructed entirely of non-flammable material and may have had a rammed earth floor:
+(d) the storage shed shall be constructed entirely of non-flammable material and may have had a rammed earth floor:
 
 Provided always that elsewhere than in municipalities, wood may, at the discretion of the appropriate authority be employed in construction of such parts of the storage shed as are above ground level;
 
-(e) thebuilding itself shall be protected by a lightning conductor as approved by the appropriate authority, except in the case of a steel-framed structure which must be adequately earthed;
+(e) the building itself shall be protected by a lightning conductor as approved by the appropriate authority, except in the case of a steel-framed structure which must be adequately earthed;
 
-(f) adequateventilation shall be provided;
+(f) adequate ventilation shall be provided;
 
 (g) every person managing or employed on or in connection with a storage shed shall abstain from any act whatever which tends to cause a fire and which is not reasonably necessary and shall prevent any other person from doing such act;
 
-(h) nosmoking shall be permitted in or adjacent to a storage shed and suitable notice to this effect shall be conspicuously posted on the premises;
+(h) no smoking shall be permitted in or adjacent to a storage shed and suitable notice to this effect shall be conspicuously posted on the premises;
 
 (i) no fire or naked lights shall be permitted in or adjacent to a storage shed;
 
@@ -2098,7 +1774,7 @@ Provided always that elsewhere than in municipalities, wood may, at the discreti
 
 (b) a plan showing the buildings existing or proposed on the site and the relation of the site to the roadways and adjoining property;
 
-(c) a certificate signed by the Chief Fire Officer or by an officer authorised by him in that behalf, that he is satisfied that the arrangements proposed for the prevention of fire are satisfactory, and in accordance with paragraph 5 (u) of this regulation;
+(c) a certificate signed by the Chief Fire Officer or by an officer authorised by him in that behalf, that he is satisfied that the arrangements proposed for the prevention of fire are satisfactory, and in accordance with paragraph 5 (u) of this regulation;
 
 (d) a certificate signed by a Divisional Police Officer or the superior police officer in charge of a Police Motor Traffic Division that he is satisfied that the site and layout of the proposed filling station do not constitute an unnecessary traffic hazard.
 
@@ -2200,7 +1876,7 @@ Provided always that the appropriate authority may direct that installations sha
 
 (j) if the bins or pits containing the receptacles of such petroleum are enclosed in buildings, the buildings themselves shall be protected by an efficient lightning conductor.
 
-(3) In the case of receptacles to which this regulation applies, at no time are they to be filled or replenished with class “A” petroleum on the premises, nor shall the contents of any such receptacles be exposed in the presence of fire or artificial light (except such light and fittings of the construction, position and character described in regulation 36 (1) (j) of these Regulations as are not liable to ignite any flammable vapour arising from such petroleum), and no fire or artificial light capable of igniting flammable vapour shall be brought within dangerous proximity to the place where any receptacle containing this class of petroleum is kept.
+(3) In the case of receptacles to which this regulation applies, at no time are they to be filled or replenished with class “A” petroleum on the premises, nor shall the contents of any such receptacles be exposed in the presence of fire or artificial light (except such light and fittings of the construction, position and character described in regulation 36 (1) (j) of these Regulations as are not liable to ignite any flammable vapour arising from such petroleum), and no fire or artificial light capable of igniting flammable vapour shall be brought within dangerous proximity to the place where any receptacle containing this class of petroleum is kept.
 
 (4) Any licensee to whom a licence is granted under paragraph (1) of this regulation shall in respect of any class “A” petroleum conveyed or kept by him or on his behalf in his vehicles or on his premises, direct—
 
@@ -2236,7 +1912,7 @@ Provided always that the appropriate authority may direct that installations sha
 
 (ii) between tank and tank shall be the diameter of whichever is the smaller, or fifty feet, whichever is the less;
 
-(b) infloating-roof tanks, the minimum distance—
+(b) in floating-roof tanks, the minimum distance—
 
 (i) between the perimeter of the tank and the boundary of the installation; or
 
@@ -2260,13 +1936,13 @@ shall be 50 feet;
 
 (b) theLPG vessel exceeds 500 cubic metres, the minimum distance
 
-(i) fromclass “A” and class “B” petroleum shall be fifty feet;
+(i) from class “A” and class “B” petroleum shall be fifty feet;
 
 (ii) from the boundary of the installation, or of open fires, as the case may be,
 
 shall be 75 feet.
 
-(4) Storagetanks shall accord with standards approved by the Director-General of the Federal Ministry of Works and Housing, and be designed and constructed from mild steel or other material approved by him, and storage tanks in any event shall be adequately protected from rust and conspicuously marked with their capacity in gallons or barrels as the case may require, and if they are to be exposed to the elements above ground, be painted none or other light colour; and—
+(4) Storage tanks shall accord with standards approved by the Director-General of the Federal Ministry of Works and Housing, and be designed and constructed from mild steel or other material approved by him, and storage tanks in any event shall be adequately protected from rust and conspicuously marked with their capacity in gallons or barrels as the case may require, and if they are to be exposed to the elements above ground, be painted none or other light colour; and—
 
 (a) when sited below the surface of the ground, they shall be covered to a minimum depth of twelve inches with allowance made at surface level for manhole covers, and the tanks shall, (if in the event of serious leakage, contamination of water supplies, water courses or any drainage system is probable or likely), be surrounded with puddled clay not less in thickness than twelve inches, or by fine concrete of a thickness approved by the engineer to the appropriate authority;
 
@@ -2274,23 +1950,23 @@ shall be 75 feet.
 
 and in any event, the tanks—
 
-(c) shallbe fitted with manholes of a size sufficient to enable easy access to the insides and with vents capable of relieving any excess pressure or vacuum;
+(c) shall be fitted with manholes of a size sufficient to enable easy access to the insides and with vents capable of relieving any excess pressure or vacuum;
 
 (d) shall have access to their roofs by means of a ladder or staircase of a type approved by the Director of Petroleum Resources, anywhere a tank is of the class known as floating-roof tanks, it shall have an adequate wind girder;
 
 (e) shall be provided with efficient electrical earth connections independent of pipe connections, so however that they shall have an electrical resistance value not exceeding ten ohms measured by an earth resistance tester of the type known as “Megger”, or any type of tester of a similar nature designed to measure electrical resistance; and
 
-(f) inthe case of fixed-roof tanks, an air space of not less than 2½% of their capacity (including the manhole) shall be provided to allow for expansion.
+(f) in the case of fixed-roof tanks, an air space of not less than 2½% of their capacity (including the manhole) shall be provided to allow for expansion.
 
 (5) Where tanks are sited below the surface of the ground, the appropriate authority may require the area to be fenced if the position of the tanks is not obvious; and subject thereto—
 
 (a) if the tanks are protected by adequate concrete covering, the licensee may, with the approval in writing of the appropriate authority, use the open space without roof or other covering for the filling of vehicles; and
 
-(b) ifthe tanks are not protected by concrete covering the licensee may use the space only for the temporary storage of metallic packages.
+(b) if the tanks are not protected by concrete covering the licensee may use the space only for the temporary storage of metallic packages.
 
-(6) Openingsin storage tanks (other than vent pipes) shall be air-tight when closed; and pumping mains and pipes shall have affixed or used therewith efficient means of stopping the flow of petroleum in the event of damage to pipelines connected to or used with any storage tank.
+(6) Openings in storage tanks (other than vent pipes) shall be air-tight when closed; and pumping mains and pipes shall have affixed or used therewith efficient means of stopping the flow of petroleum in the event of damage to pipelines connected to or used with any storage tank.
 
-(7) Saveas to ventilating opening provided, the roof of a storage tank shall be gas-tight; and where there are open vents or pressure and vacuum valves intended for use with a storage tank, they shall be filled in such manner as to prevent any increase in pressure differentials over the appropriate storage tank design maximum, with the vent flow capacity of a size appropriate to cope with variation in volume due to any temperature change likely to be experienced in service, whether occasioned in filling, or discharging or by reason of ullage.
+(7) Save as to ventilating opening provided, the roof of a storage tank shall be gas-tight; and where there are open vents or pressure and vacuum valves intended for use with a storage tank, they shall be filled in such manner as to prevent any increase in pressure differentials over the appropriate storage tank design maximum, with the vent flow capacity of a size appropriate to cope with variation in volume due to any temperature change likely to be experienced in service, whether occasioned in filling, or discharging or by reason of ullage.
 
 (8) Where tank pits or wells are necessary for the siting of storage tanks under this regulation, they shall not at any time be connected with any drainage, designed or designated for any purpose other than the storage of petroleum.
 
@@ -2298,7 +1974,7 @@ and in any event, the tanks—
 
 (a) the total capacity of the storage tanks shall not exceed 60,000 water tons;
 
-(b) theenclosure shall be capable of containing the contents of the largest storage tank plus ten per cent of the contents of the remaining tanks, and if there is only one tank, the bund wall shall, in the event of any emergency or conflagration, be capable of containing the contents of the tank, unless there are adequate piping facilities approved by the Director-General of the Federal Ministry of Works and Housing, to remove them;
+(b) the enclosure shall be capable of containing the contents of the largest storage tank plus ten per cent of the contents of the remaining tanks, and if there is only one tank, the bund wall shall, in the event of any emergency or conflagration, be capable of containing the contents of the tank, unless there are adequate piping facilities approved by the Director-General of the Federal Ministry of Works and Housing, to remove them;
 
 (c) there shall be installed in the enclosure, an efficient oil interceptor with an isolating valve;
 
@@ -2314,7 +1990,7 @@ and in any event, the tanks—
 
 (c) workmenshall not be permitted to enter any storage tank until the concentration of gas is ascertained to be within the margin of safety or that it is free of gas, as the case may be, and thereafter while work is in progress, all feed and vent lines shall be disconnected and blanked off, and storage tank hatches shall be kept open;
 
-(d) adequateventilation shall be provided during any periodic cleaning of a storage tank, with frequent tests to be made in the course of the work to check on any increase in gas concentration, and where the concentration exceeds 0.05 per cent—
+(d) adequate ventilation shall be provided during any periodic cleaning of a storage tank, with frequent tests to be made in the course of the work to check on any increase in gas concentration, and where the concentration exceeds 0.05 per cent—
 
 (i) gas masks shall be worn by persons likely to be affected;
 
@@ -2374,23 +2050,17 @@ Provided that the wall may have in it a doorway giving direct communication betw
 
 N
 
-(a)
-
-Application Fee
+(a) Application Fee
 
 5,000
 
-(b)
-
-Grant Fee
+(b) Grant Fee
 
 2,000 per annum
 
 1,000 per annum
 
-(c)
-
-Renewal Fee
+(c) Renewal Fee
 
 2,500 per annum
 
@@ -2400,15 +2070,11 @@ Renewal Fee
 
 N
 
-(a)
-
-Application Fee
+(a) Application Fee
 
 3,000
 
-(b)
-
-Grant Fee
+(b) Grant Fee
 
 (i) Not exceeding 20,000 litres
 
@@ -2418,9 +2084,7 @@ Grant Fee
 
 500 per annum
 
-(c)
-
-Renewal, variation, validation fee
+(c) Renewal, variation, validation fee
 
 (i) Not exceeding 20,000 litres
 
@@ -2434,15 +2098,11 @@ Renewal, variation, validation fee
 
 N
 
-(a)
-
-Application Fee
+(a) Application Fee
 
 2,000
 
-(b)
-
-Grant Fee
+(b) Grant Fee
 
 (i) Not exceeding 20,000 litres
 
@@ -2452,9 +2112,7 @@ Grant Fee
 
 300 per annum
 
-(c)
-
-Renewal Fee
+(c) Renewal Fee
 
 (i) Not exceeding 20,000 litres
 
@@ -2468,15 +2126,11 @@ Renewal Fee
 
 N
 
-(a)
-
-Application Fee
+(a) Application Fee
 
 1,000
 
-(b)
-
-Grant Fee
+(b) Grant Fee
 
 (i) Not exceeding 500 kilogrammes
 
@@ -2490,9 +2144,7 @@ Grant Fee
 
 2,000 per annum
 
-(c)
-
-Renewal fee
+(c) Renewal fee
 
 (i) Not exceeding 500 kilogrammes
 
@@ -2510,21 +2162,15 @@ Renewal fee
 
 N
 
-(a)
-
-Application Fee
+(a) Application Fee
 
 100,000
 
-(b)
-
-Grant Fee
+(b) Grant Fee
 
 50,000 per annum
 
-(c)
-
-Renewal fee
+(c) Renewal fee
 
 50,000 per annum
 
@@ -2532,27 +2178,19 @@ Renewal fee
 
 $ (US Dollars)
 
-(a)
-
-Application Fee
+(a) Application Fee
 
 10,000 per annum
 
-(b)
-
-Accreditation Fee
+(b) Accreditation Fee
 
 50,000 per annum
 
-(c)
-
-Annual Vessel/Motorised Barge Licence Fee
+(c) Annual Vessel/Motorised Barge Licence Fee
 
 10,00 per annum
 
-(d)
-
-Renewal
+(d) Renewal
 
 50,000 per annum
 
@@ -2560,49 +2198,37 @@ Renewal
 
 (8) Permit to Construct Liquefied Petroleum Gas (LPG) filling plant
 
-(a)
-
-Application Fee
+(a) Application Fee
 
 10,000 per annum
 
-(9) Licenceto operate Liquefied Petroleum Gas (LPG) filling plants
+(9) Licence to operate Liquefied Petroleum Gas (LPG) filling plants
 
-(a)
-
-Grant Fee
+(a) Grant Fee
 
 10,000 per annum
 
-(b)
-
-Renewal Fee
+(b) Renewal Fee
 
 10,000 per annum
 
 (10) Permit to Construct Lube Oil Blending Plants—
 
-(a)
-
-Application Fee
+(a) Application Fee
 
 10,000 per annum
 
 (11) License to operate Lube Oil Blending Plants
 
-(a)
-
-Grant Fee
+(a) Grant Fee
 
 2,000 per 10,000 Litres pr part thereof per annum
 
-(b)
-
-Renewal Fee
+(b) Renewal Fee
 
 2,000 per 20,000 litres or part thereof per annum
 
-B. Storagein government petroleum stores
+B. Storage in government petroleum stores
 
 49. (1) The provisions of this regulation and regulations 50, 51, 52, 53 and 54 of these Regulations shall apply to storage of petroleum in government petroleum stores.
 
@@ -2642,9 +2268,9 @@ PETROLEUM CERTIFICATE
 
 I certify that the consignment of………………………..........................…………
 
-exss ………….............................................................……received
+exss ………….............................................................……received
 
-on and consigned to………………………………………………………………………… has been examined with the followingresults.
+on and consigned to………………………………………………………………………… has been examined with the following results.
 
 Class“A”...................................................................................
 
@@ -2654,13 +2280,13 @@ Good………………………………….....................................
 
 Leaking……………................................................................………………
 
-Used forfilling……….....................................……………….......................
+Used for filling……….....................................……………….......................
 
-Empty ………………………………...............................................................
+Empty ………………………………...............................................................
 
-…………………………                                                  …………………………
+………………………… …………………………
 
-Storekeeper                                                                  Owner
+Storekeeper Owner
 
 52. Each consignment of petroleum is to be stored separately in a government petroleum store and a label affixed thereto showing the date of receipt, the names of consignee and importing ship.
 
@@ -2836,7 +2462,7 @@ Open-air storage of petroleum
 
 71. (1) The provisions, conditions and stipulations contained in the regulations mentioned in paragraph (2)of this regulation shall apply to the storage of petroleum on premises in the open air as they apply to storage of petroleum in receptacles to which those regulations apply.
 
-(2) The said regulations are regulations 38 (2) (a) to (d), (3) and (4), 43, 44, 45, 46, 103 and 104 of these Regulations.
+(2) The said regulations are regulations 38 (2) (a) to (d), (3) and (4), 43, 44, 45, 46, 103 and 104 of these Regulations.
 
 ### Part V
 
@@ -2846,9 +2472,9 @@ Transport of petroleum in bulk on Federal trunk roads and other roads in the Fed
 
 (a) on federal trunk roads outside the Federal Capital Territory, Abuja;
 
-(b) onall roads in the Federal Capital Territory, Abuja.
+(b) on all roads in the Federal Capital Territory, Abuja.
 
-(2) Noperson shall carry petroleum in bulk by road except in a tank vehicle which complies with the provisions of this Part.
+(2) No person shall carry petroleum in bulk by road except in a tank vehicle which complies with the provisions of this Part.
 
 (3) No person shall tow a trailer behind a tank vehicle licensed for the carriage of petroleum products, unless a permit has first been obtained from the Director-General for the use of such a trailer on routes to be specified but such a permit will not be valid on routes other than those specified; and if the trailer is to carry class “A” petroleum in bulk, the construction of the trailer and of the tank fittings must comply with the regulations covering tank vehicles and their fittings on self-propelled bulk vehicles.
 
@@ -2874,13 +2500,13 @@ Transport of petroleum in bulk on Federal trunk roads and other roads in the Fed
 
 Provided that—
 
-(a) theend of such valances shall be insulated from the shield by a layer of heat-resisting material; and
+(a) the end of such valances shall be insulated from the shield by a layer of heat-resisting material; and
 
 (b) the valances shall not be turned inwards so as to obstruct the space between the tank and the shield.
 
-(3) Notwithstandingthe provisions of paragraph (1) of this regulation—
+(3) Notwithstanding the provisions of paragraph (1) of this regulation—
 
-(a) thefuel tank of a vehicle may be situated behind the shield if—
+(a) the fuel tank of a vehicle may be situated behind the shield if—
 
 (i) a fuel apparatus fixed in front of the shield is used to lift the contents from the fuel tank; and
 
@@ -2920,7 +2546,7 @@ Provided that this paragraph shall not apply to a vehicle in which a gravity fee
 
 (4) Nocan, drum, or other vessel containing petroleum spirit shall be carried separately between the cab and the tank of the vehicle.
 
-(5) Anapproved type of fire extinguisher shall be carried in an easily accessible position on every vehicle conveying petroleum spirit. All fire extinguishers shall be of approved quality, checked and fitted with a quick-release device.
+(5) An approved type of fire extinguisher shall be carried in an easily accessible position on every vehicle conveying petroleum spirit. All fire extinguishers shall be of approved quality, checked and fitted with a quick-release device.
 
 (6) No repairs involving the use of naked lights shall be carried out unless the tank is emptied and a gas-free certificate obtained from a responsible representative of the owners.
 
@@ -2940,21 +2566,21 @@ Provided that this paragraph shall not apply to a vehicle in which a gravity fee
 
 (c) the fire extinguishers on the vehicle are removed, if necessary, and placed where they may be readily available if the vehicle catches fire.
 
-(3) Thebreakdown must be reported to the Police as soon as possible.
+(3) The breakdown must be reported to the Police as soon as possible.
 
 81. The Director of Petroleum Resources or the appropriate authority may, by the issue of a permit, exempt any vehicle specified in the permit from complying with all or any of the provisions of this Part in respect of one journey specified in the permit.
 
 82. (1) The premises in which a tank vehicle is usually kept shall be maintained in a clean condition, free from grass, weeds and all flammable material of any description.
 
-(2) Approvedtype fire extinguishers shall be kept on such premises and maintained at all times in readiness for immediate use.
+(2) Approved type fire extinguishers shall be kept on such premises and maintained at all times in readiness for immediate use.
 
-(3) Noticesprohibiting smoking, the lighting of matches and the carrying of unprotected lights shall be fixed in a prominent position in and about such premises.
+(3) Notices prohibiting smoking, the lighting of matches and the carrying of unprotected lights shall be fixed in a prominent position in and about such premises.
 
 83. The licensee shall ensure that—
 
-(a) thepremises where the tank vehicle is kept are secured in such a manner as to prevent the unlawful entry of any person; and
+(a) the premises where the tank vehicle is kept are secured in such a manner as to prevent the unlawful entry of any person; and
 
-(b) thevehicle, when garaged on the premises, is protected against interference by an unauthorised person.
+(b) the vehicle, when garaged on the premises, is protected against interference by an unauthorised person.
 
 84. An officer authorised by the appropriate authority, or by the Director of Petroleum Resources, or a police officer not below the rank of Inspector may, upon production of evidence of identity, enter any premises where a tank vehicle is usually kept, for the purpose of inspecting such tank vehicle or the premises, or both such vehicle and premises.
 
@@ -2998,7 +2624,7 @@ Liquefied Petroleum Gases
 
 88. In this Part of these Regulations, the precautions to be observed in the handling and storage of liquefied petroleum gases are additional to those in any other regulations relating to class “A” petroleum and such other regulations shall be read accordingly.
 
-89. (1)Subjectto the prior approval in writing of the Director-General, the appropriate authority may issue licences for the importation of liquefied petroleum gases and for their storage at bulk installations and depots.
+89. (1)Subject to the prior approval in writing of the Director-General, the appropriate authority may issue licences for the importation of liquefied petroleum gases and for their storage at bulk installations and depots.
 
 (2) No liquefied petroleum gases may be imported, and no bulk installations or depots for such gases may be operated, without such a licence.
 
@@ -3112,13 +2738,13 @@ Fuelling of Aircraft
 
 (2) Special care shall be taken to avoid spillage of overflow, and if this occurs the following action shall be taken—
 
-(a) enginesof the fuelling vehicles shall be stopped;
+(a) engines of the fuelling vehicles shall be stopped;
 
 (b) any fuelling vehicle in the area of the operation shall be towed away by means of a long-tow rope attached to a vehicle in a safe area;
 
-(c) operationsshall not recommence until all spilled fuel has been cleared and the area is vapour-free;
+(c) operations shall not recommence until all spilled fuel has been cleared and the area is vapour-free;
 
-(d) ifthe fuelling vehicle itself is affected by spillage, it shall be cleaned down and its engine started in a safe area.
+(d) if the fuelling vehicle itself is affected by spillage, it shall be cleaned down and its engine started in a safe area.
 
 102. The Controller of Ground Service of the Federal Ministry of Aviation may make such other rules as he may think fit for the storage and handling of petroleum and the refuelling of aircraft on the ground in aerodrome areas.
 
@@ -3134,45 +2760,45 @@ General
 
 106. (1) Any person who—
 
-(a) commitsa breach of any of the provisions of these Regulations;
+(a) commits a breach of any of the provisions of these Regulations;
 
-(b) failsto comply with any provisions of these Regulations, any direction given thereunder or any condition of any licence issued thereunder;
+(b) fails to comply with any provisions of these Regulations, any direction given thereunder or any condition of any licence issued thereunder;
 
-(c) failsto permit any inspection authorised under these Regulations; or
+(c) fails to permit any inspection authorised under these Regulations; or
 
 (d) makes a return required by these Regulations, or wilfully furnishes information so required, which is in any respect false or insufficient,
 
 shall be guilty of an offence and be liable on summary conviction to a fine not exceeding N50,000 or to imprisonment for a term not exceeding six months or to both, and when the offender is the holder of a licence granted under these Regulations his licence may be cancelled by the Director-General.
 
-(2) Themaster of any ship or a person in charge of—
+(2) The master of any ship or a person in charge of—
 
-(a) anyboat or other vessel, as defined by the Merchant Shipping Act; or
+(a) any boat or other vessel, as defined by the Merchant Shipping Act; or
 
-(b) anymotor vessel, in relation to which any breach or non-compliance within the meaning of paragraph (1) of this regulation occurs, shall be guilty of an offence and on summary conviction shall be liable to a fine not exceeding N250,000 or to imprisonment for a term not exceeding six months or to both, in addition to the various penalties laid down in section 46 of the Merchant Shipping Act.
+(b) any motor vessel, in relation to which any breach or non-compliance within the meaning of paragraph (1) of this regulation occurs, shall be guilty of an offence and on summary conviction shall be liable to a fine not exceeding N250,000 or to imprisonment for a term not exceeding six months or to both, in addition to the various penalties laid down in section 46 of the Merchant Shipping Act.
 
 107. Nothing in these Regulations shall be construed as enabling any person to be held guilty of an offence thereunder of any act or omission that did not, at the time when it took place, constitute such an offence.
 
-Schedule
+### Schedule
 
-Forms of LicencesForm A
+Forms of Licences Form A
 
 Licence to store class “A” petroleum only* or class “A” and class “B” petroleum together
 
-No…………………………………………………….Fee ………………………………
+No…………………………………………………….Fee ………………………………
 
 Licence is hereby granted to…………………….......................................
 
-of …………………......................................................................………
+of …………………......................................................................………
 
 for the storage in the premises described below—
 
 ................................................................................................
 
-of……………………….........................…… gallonsclass “A” petroleum only,
+of……………………….........................…… gallons class “A” petroleum only,
 
-of…………………………......................................gallonsin all petroleum both class “A” and class “B” subject to the conditions prescribed by the Petroleum Regulations.
+of…………………………......................................gallons in all petroleum both class “A” and class “B” subject to the conditions prescribed by the Petroleum Regulations.
 
-This licence shall expire on the 31st day of December next following the date of issue hereof and may be renewed on application being made for this purpose not less than thirty days previous to the date ofexpiry.
+This licence shall expire on the 31st day of December next following the date of issue hereof and may be renewed on application being made for this purpose not less than thirty days previous to the date of expiry.
 
 Description of the premises above referred to—
 
@@ -3182,9 +2808,9 @@ Description of the premises above referred to—
 
 ......................................................................................................
 
-……………………………………………                                 ……………………………………………
+…………………………………………… ……………………………………………
 
-Date of Issue                                      Signature of Officer of appropriate authority
+Date of Issue Signature of Officer of appropriate authority
 
 …………………………………………
 
@@ -3202,9 +2828,9 @@ Licence to store petroleum other than class “A” petroleum
 
 No……….........................………………………Fee………………………............…….
 
-Licence is hereby granted to………………………………………. for the storage in the premises described below, of            gallons of petroleum other than class “A” petroleum, subject to the conditions prescribed by the Petroleum Regulations (Cap. P10).
+Licence is hereby granted to………………………………………. for the storage in the premises described below, of gallons of petroleum other than class “A” petroleum, subject to the conditions prescribed by the Petroleum Regulations (Cap. P10).
 
-This licence shall expire on the 31st day of December next following the date of issue hereof, and may be renewed on application being made for this purpose not less than thirty days previous to the date ofexpiry.
+This licence shall expire on the 31st day of December next following the date of issue hereof, and may be renewed on application being made for this purpose not less than thirty days previous to the date of expiry.
 
 Description of the premises above referred to—
 
@@ -3224,13 +2850,13 @@ Licence to store class “A” or class “B” petroleum in underground storage
 
 No. ………………………............……………………….Fee….......................................……………….
 
-Licence is hereby grantedto....................................................................................
+Licence is hereby granted to....................................................................................
 
 Of........................................................................................................................
 
-for the storage in an underground tank on the premises described below and shown on the plan annexed hereto of gallons of class “A” or class “B” *petroleum subject to the conditions of the Petroleum Regulations (Cap. P10).
+for the storage in an underground tank on the premises described below and shown on the plan annexed hereto of gallons of class “A” or class “B” *petroleum subject to the conditions of the Petroleum Regulations (Cap. P10).
 
-This licence shall expire on the 31st day of December next following the date of issue hereof, and may be renewed on application being made for this purpose not less than thirty days previous to the date ofexpiry.
+This licence shall expire on the 31st day of December next following the date of issue hereof, and may be renewed on application being made for this purpose not less than thirty days previous to the date of expiry.
 
 Description of the premises above referred to—
 
@@ -3238,7 +2864,7 @@ Delete whichever is not applicable.
 
 ………………………………………….. …………………………………………..
 
-Date of Issue                                          Signature of Officer of appropriate authority
+Date of Issue Signature of Officer of appropriate authority
 
 …………………………………………..Rank or office
 
@@ -3250,21 +2876,21 @@ Licence to store class “A” petroleum in bins or pits
 
 No.................................................. Fee...........................................................
 
-Licence is hereby grantedto ………….......................................................………………..
+Licence is hereby granted to ………….......................................................………………..
 
-for the storagein……………......................................................................…………………
+for the storage in……………......................................................................…………………
 
 on premises described below of.....................................................gallons of class “A”
 
 petroleum subject to the conditions of the Petroleum Regulations.
 
-This licence shall expire on the 31st day of December next following the date of issue hereof, and may be renewed on application being made for this purpose not less than thirty days previous to the date ofexpiry.
+This licence shall expire on the 31st day of December next following the date of issue hereof, and may be renewed on application being made for this purpose not less than thirty days previous to the date of expiry.
 
 Description of the premises above referred to—
 
 ………………………………………….. …………………………………………..
 
-Date of Issue                                          Signatureof Officer of appropriate authority
+Date of Issue Signature of Officer of appropriate authority
 
 …………………………………………..Rank or office
 
@@ -3298,7 +2924,7 @@ Description of the premises above referred to—
 
 ………………………………………….. …………………………………………..
 
-Date of Issue                                          Signatureof Officer of appropriate authority
+Date of Issue Signature of Officer of appropriate authority
 
 …………………………………………..Rank or office
 
@@ -3310,13 +2936,13 @@ Form F
 
 Licence to store class “A” petroleum in bulk
 
-No.................................................Fee ……………………………………………….
+No.................................................Fee ……………………………………………….
 
-Licence is hereby grantedto ……………............................................................…………….
+Licence is hereby granted to ……………............................................................…………….
 
-for the storage in the premises described below and shown on the plan             annexed hereto of..........................................................gallons of class “A” Petroleum in bulk subject to the conditions prescribed by the Petroleum Regulations.
+for the storage in the premises described below and shown on the plan annexed hereto of..........................................................gallons of class “A” Petroleum in bulk subject to the conditions prescribed by the Petroleum Regulations.
 
-This licence shall expire on    and may be renewed on application being made for this purpose not less than two months previous to the date of expiry.
+This licence shall expire on and may be renewed on application being made for this purpose not less than two months previous to the date of expiry.
 
 Description of the premises above referred to—
 
@@ -3326,7 +2952,7 @@ Description of the premises above referred to—
 
 ………………………………………….. …………………………………………..
 
-Date of Issue                                          Signatureof Officer of appropriate authority
+Date of Issue Signature of Officer of appropriate authority
 
 …………………………………………..
 
@@ -3344,7 +2970,7 @@ Licence is hereby granted to…for the transport of petroleum by means of the pi
 
 ………………………………………….. …………………………………………..
 
-Date of Issue                                          Signatureof Officer of appropriate authority
+Date of Issue Signature of Officer of appropriate authority
 
 …………………………………………..Rank or office
 
@@ -3382,7 +3008,7 @@ _________________________________________________________________
 
 13. Provision shall be made in the laying of pipelines to allow for maximum expansion and contraction of the lines and their contents, and for jarring and vibration of the lines and the ancillaries to which they are attached.
 
-14. Pipelinespassing under railways, roads and other points where loads may be applied on the pipe shall be enclosed in suitable load-carrying sleeves or culverts or otherwise protected against injury and the ends of the protective sleeves or culverts shall be left exposed where practicable.
+14. Pipelines passing under railways, roads and other points where loads may be applied on the pipe shall be enclosed in suitable load-carrying sleeves or culverts or otherwise protected against injury and the ends of the protective sleeves or culverts shall be left exposed where practicable.
 
 15. (1) Pipelines shall be tested in the presence of an inspecting officer before the lines are commissioned and thereafter at six-monthly intervals or such longer intervals as the Director of Petroleum Resources may in writing permit, or when required by an inspecting officer who shall give reasonable notice.
 
@@ -3418,7 +3044,7 @@ Licence is hereby granted for the transport of petroleum in bulk by barge as des
 
 ………………………………………….. …………………………………………..
 
-Date of Issue                                          Signatureof Officer of appropriate authority
+Date of Issue Signature of Officer of appropriate authority
 
 …………………………………………..Rank or office
 
@@ -3466,7 +3092,7 @@ Licence for transport of petroleum in bulk by road or rail
 
 No. ………………………………………………………
 
-Licence is hereby granted for the transport of petroleum in bulk as described below, subject to the provisions of the Petroleum Act and the regulations made thereunder, and to the further conditions on the back of thislicence.
+Licence is hereby granted for the transport of petroleum in bulk as described below, subject to the provisions of the Petroleum Act and the regulations made thereunder, and to the further conditions on the back of this licence.
 
 …………………………………..
 
@@ -3526,9 +3152,9 @@ Licence is hereby granted to……………………………………….......
 
 for the storage in the open air on the premises described below and shown on the plan
 
-annexed hereto, of ………………………………….............………………………………………of class “A”
+annexed hereto, of ………………………………….............………………………………………of class “A”
 
-petroleum and…..............………………………................................gallonsof class “B” petroleum subject to the conditions prescribed by the Petroleum Regulations.
+petroleum and…..............………………………................................gallons of class “B” petroleum subject to the conditions prescribed by the Petroleum Regulations.
 
 This licence shall expire on the 31st day of December next following the date of issue thereof and may be renewed on application being made for this purpose not less than two months previous to the date of expiry.
 
@@ -3538,7 +3164,7 @@ Description of the premises above referred to—
 
 ………………………………………….. …………………………………………..
 
-Date of Issue                                          Signatureof Officer of appropriate authority
+Date of Issue Signature of Officer of appropriate authority
 
 …………………………………………..
 
@@ -3550,77 +3176,49 @@ _______________________________
 
 Petroleum (Drilling and Production) Regulations
 
-Arrangement of Regulations
+### Arrangement of Regulations
 
-### Part I
+#### Part I
 
 Preliminary and General
 
-1.
+1. Form of applications, etc.
 
-Form of applications, etc.
+2. Areas.
 
-2.
+3. Withdrawal of applications
 
-Areas.
+4. Applications for assignment
 
-3.
+5. Publication.
 
-Withdrawal of applications
+6. Samples and specimens
 
-4.
+7. Samples and specimens: control of export.
 
-Applications for assignment
+8. Registration.
 
-5.
+9. Appointment of manager.
 
-Publication.
-
-6.
-
-Samples and specimens
-
-7.
-
-Samples and specimens: control of export.
-
-8.
-
-Registration.
-
-9.
-
-Appointment of manager.
-
-### Part II
+#### Part II
 
 Oil Exploration Licences
 
-10.
+10. Form.
 
-Form.
+11. Powers.
 
-11.
+12. Commencement of exploration
 
-Powers.
+13. Reports.
 
-12.
-
-Commencement of exploration
-
-13.
-
-Reports.
-
-### Part III
+#### Part III
 
 Oil Prospecting licences and Oil Mining leases
 
 Form, Rights and powers
 
-14.
-
-Form.
+14. Form.
 
 15
 
@@ -3632,221 +3230,131 @@ Reservations and exclusions.
 
 Restrictions
 
-17.
+17. Entry on land.
 
-Entry on land.
-
-18.
-
-Compliance with planning laws.
+18. Compliance with planning laws.
 
 19
 
 Roads.
 
-20.
-
-Cultivation.
+20. Cultivation.
 
 21
 
 Protected and productive trees.
 
-22.
+22. Venerated objects.
 
-Venerated objects.
+23. Fishing rights.
 
-23.
+24. Safety of navigation.
 
-Fishing rights.
+25. Prevention of pollution.
 
-24.
-
-Safety of navigation.
-
-25.
-
-Prevention of pollution.
-
-### Part IV
+#### Part IV
 
 Obligations of Lessees and Licensees
 
 Recruitment and training of Nigerians
 
-26.
+26. Training programmes: approval, etc
 
-Training programmes: approval, etc
+27. Scholarship schemes: approval
 
-27.
+28. Variations.
 
-Scholarship schemes: approval
-
-28.
-
-Variations.
-
-29.
-
-Reports.
+29. Reports.
 
 Exploration and drilling
 
-30.
-
-Commencement of exploration.
+30. Commencement of exploration.
 
 31
 
 Permit to conduct seismic data survey.
 
-32.
+32. Commencement of drilling.
 
-Commencement of drilling.
+33. Boreholes and wells.
 
-33.
+34. Wells and fields.
 
-Boreholes and wells.
-
-34.
-
-Wells and fields.
-
-35.
-
-Drilling rigs
+35. Drilling rigs
 
 Field development
 
-36.
+36. Abandonment, etc.
 
-Abandonment, etc.
+37. Maintenance of apparatus and conduct of operations.
 
-37.
+38. Field development programme
 
-Maintenance of apparatus and conduct of operations.
+39. Production of crude oil and natural gas.
 
-38.
+40. Confinement of petroleum.
 
-Field development programme
+41. Drainage of waste oil, etc.
 
-39.
+42. Pressure decline: study and report.
 
-Production of crude oil and natural gas.
+43. Utilisation of natural gas: feasibility study.
 
-40.
+44. Power to give certain directions.
 
-Confinement of petroleum.
+45. Compliance with safety regulations and instructions.
 
-41.
+46. Termination.
 
-Drainage of waste oil, etc.
+47. Boundary marks.
 
-42.
+48. Joint development schemes.
 
-Pressure decline: study and report.
-
-43.
-
-Utilisation of natural gas: feasibility study.
-
-44.
-
-Power to give certain directions.
-
-45.
-
-Compliance with safety regulations and instructions.
-
-46.
-
-Termination.
-
-47.
-
-Boundary marks.
-
-48.
-
-Joint development schemes.
-
-### Part V
+#### Part V
 
 Reports, accounts and records
 
-49.
+49. Records of boreholes and wells.
 
-Records of boreholes and wells.
+50. Discovery reports.
 
-50.
+51. Samples.
 
-Discovery reports.
+52. Measurement and weighing of crude oil and natural gas.
 
-51.
+53. Accounts and particulars.
 
-Samples.
+54. Progress reports.
 
-52.
+55. Records, etc.; miscellaneous provisions.
 
-Measurement and weighing of crude oil and natural gas.
+56. Power to enter relevant area for examination and checking.
 
-53.
+57. Records, etc., to be supplied at expense of licensee or lessee.
 
-Accounts and particulars.
+58. Information to be confidential.
 
-54.
-
-Progress reports.
-
-55.
-
-Records, etc.; miscellaneous provisions.
-
-56.
-
-Power to enter relevant area for examination and checking.
-
-57.
-
-Records, etc., to be supplied at expense of licensee or lessee.
-
-58.
-
-Information to be confidential.
-
-### Part VI
+#### Part VI
 
 Fees, rents and royalties
 
-59.
+59. Fees.
 
-Fees.
+60. Rents.
 
-60.
+61. Royalties.
 
-Rents.
+62. Royalties for onshore and shallow offshore production sharing contracts.
 
-61.
-
-Royalties.
-
-62.
-
-Royalties for onshore and shallow offshore production sharing contracts.
-
-### Part VII
+#### Part VII
 
 Supplemental
 
-63.
+63. Interpretation
 
-Interpretation
+64. Short title
 
-64.
-
-Short title
-
-Schedule
+#### Schedule
 
 Form A
 
@@ -3912,17 +3420,17 @@ Preliminary and General
 
 2. (1) The boundaries of the area applied for—
 
-(a) shallbe straight lines in North to South and East to West directions and, where so required by the Director of Petroleum Resources, shall be coincident with all or part of any existing licence or lease boundaries or international or inter-State boundaries or with grid lines designated by him; or
+(a) shall be straight lines in North to South and East to West directions and, where so required by the Director of Petroleum Resources, shall be coincident with all or part of any existing licence or lease boundaries or international or inter-State boundaries or with grid lines designated by him; or
 
-(b) wherethe boundaries of the area have been already delineated by or on behalf of the Minister, shall correspond to those boundaries.
+(b) where the boundaries of the area have been already delineated by or on behalf of the Minister, shall correspond to those boundaries.
 
 (2) The area applied for shall be a compact unit not exceeding in area—
 
-(a) inthe case of an oil exploration licence, 5,000 square miles;
+(a) in the case of an oil exploration licence, 5,000 square miles;
 
 (b) in the case of an oil prospecting licence, 1,000 square miles;
 
-(c) inthe case of an oil mining lease, 500 square miles.
+(c) in the case of an oil mining lease, 500 square miles.
 
 (3) All oil mining leases deriving from an oil prospecting licence shall be in compact blocks or units; and, where more than one block or unit is so derived, each block or unit shall be the subject of a separate and distinct lease.
 
@@ -3976,7 +3484,7 @@ Form, rights and powers
 
 14. Licences and leases shall be in the appropriate form in the Schedule to these Regulations.
 
-15   (1) The rights and powers conferred on licensees and lessees under the Act shall include the right, subject to all the applicable laws and the approval in writing of the Director of Petroleum Resources and of other appropriate government agencies and to such conditions as they may impose—
+15 (1) The rights and powers conferred on licensees and lessees under the Act shall include the right, subject to all the applicable laws and the approval in writing of the Director of Petroleum Resources and of other appropriate government agencies and to such conditions as they may impose—
 
 (a) to cut down and clear timber and undergrowth;
 
@@ -4062,7 +3570,7 @@ Provided that in the event of any dispute or uncertainty as to the owner of any 
 
 “other productive tree” means a tree having commercial value which is not a protected tree;
 
-“protected tree” means a tree protected by law, and includes all trees in a forest reserve.
+“protected tree” means a tree protected by law, and includes all trees in a forest reserve.
 
 22. Except with the permission of the State authority, given on such terms as he may direct, a licensee or lessee shall not injure or destroy any thing which is an object of veneration, and if any question arises as to whether anything is an object of veneration, that question shall be decided by that authority, whose decision shall be final.
 
@@ -4194,7 +3702,7 @@ Provided that—
 
 Field Development
 
-36  (1) No borehole or existing well shall be re-drilled, plugged or abandoned, and no cemented casing or other permanent form of casing shall be withdrawn from any borehole or existing well which it is proposed to abandon, without the written permission of the Director of
+36 (1) No borehole or existing well shall be re-drilled, plugged or abandoned, and no cemented casing or other permanent form of casing shall be withdrawn from any borehole or existing well which it is proposed to abandon, without the written permission of the Director of
 
 Petroleum Resources.
 
@@ -4202,7 +3710,7 @@ Petroleum Resources.
 
 (3) Except in an emergency, the Director of Petroleum Resources may in any case direct that no borehole or well may be plugged, or no works be executed, save in the presence of an officer of the Minister of Mines, Power and Steel designated by him.
 
-37  The licensee or lessee shall maintain all apparatus and appliances in use in his operations, and all boreholes and wells capable of producing petroleum, in good repair and condition, and shall carry out all his operations in a proper and workmanlike manner in accordance with these and other relevant regulations and methods and practices accepted by the Director of Petroleum Resources as good oilfield practice; and without prejudice to the generality of the foregoing he shall, in accordance with those practices, take all steps practicable—
+37 The licensee or lessee shall maintain all apparatus and appliances in use in his operations, and all boreholes and wells capable of producing petroleum, in good repair and condition, and shall carry out all his operations in a proper and workmanlike manner in accordance with these and other relevant regulations and methods and practices accepted by the Director of Petroleum Resources as good oilfield practice; and without prejudice to the generality of the foregoing he shall, in accordance with those practices, take all steps practicable—
 
 (a) to control the flow and to prevent the escape or avoidable waste of petroleum discovered in or obtained from the relevant area;
 
@@ -4368,7 +3876,7 @@ Reports, Accounts and Records
 
 (3) The licensee or lessee shall within two months of the end of each calendar year, or any such extended time as the Director of Petroleum Resources may allow, furnish a report containing such information regarding the progress of work in the relevant area in that year as the Director of Petroleum Resources may from time to time specify.
 
-55. (1) The licensee or lessee shall keep accurate geological and subsurface plans, maps, charts, sections and other appropriate geological records (including an estimate, revised to include information obtained up to the end of each calendar year, of the probable reserves and the recoverable amount of petroleum reasonably believed to be present as at the date of estimation or revision in the relevant area), and an extract therefrom or copy thereof shall form part of the annual report required to be furnished by regulation 53 (3) of these Regulations in so far as the information to which it relates has not already been furnished.
+55. (1) The licensee or lessee shall keep accurate geological and subsurface plans, maps, charts, sections and other appropriate geological records (including an estimate, revised to include information obtained up to the end of each calendar year, of the probable reserves and the recoverable amount of petroleum reasonably believed to be present as at the date of estimation or revision in the relevant area), and an extract therefrom or copy thereof shall form part of the annual report required to be furnished by regulation 53 (3) of these Regulations in so far as the information to which it relates has not already been furnished.
 
 (2) The information required to be included in the annual report by paragraph (1) of this regulation may be submitted as a separate volume of the annual report.
 
@@ -4404,69 +3912,47 @@ Provided that—
 
 (a) to examine or check anything which the licensee or lessee is authorised by the Act and these Regulations to perform, install, construct or take possession of; or
 
-(a)
-
-on an application for oil prospecting licence
+(a) on an application for oil prospecting licence
 
 US$10,000
 
-(b)
-
-for a processing fee .
+(b) for a processing fee .
 
 US$10,000
 
-(c)
-
-on an application for an oil mining lease
+(c) on an application for an oil mining lease
 
 US$500,000
 
-(d)
-
-on an application for a renewal of an oil mining lease
+(d) on an application for a renewal of an oil mining lease
 
 US$1,000,00
 
-(e)
-
-on an application to withdraw any of the applications specified in pragraphs (a), (b), (c) and (d) of this regulation
+(e) on an application to withdraw any of the applications specified in pragraphs (a), (b), (c) and (d) of this regulation
 
 N20,000
 
-(f)
-
-on an application to assign or sublet on contract an oil prospecting licence or an oil mining lease
+(f) on an application to assign or sublet on contract an oil prospecting licence or an oil mining lease
 
 N500,000
 
-(g)
-
-on an application to terminate or effect a partial surrender of an oil prospecting licence or an oil mining lease
+(g) on an application to terminate or effect a partial surrender of an oil prospecting licence or an oil mining lease
 
 N50,000
 
-(h)
-
-on an application for a licence to operate a drilling rig
+(h) on an application for a licence to operate a drilling rig
 
 N20,000
 
-(i)
-
-for a licence to operate a drilling rig
+(i) for a licence to operate a drilling rig
 
 N100,000
 
-(j)
-
-for a permit to export samples for analysis
+(j) for a permit to export samples for analysis
 
 N10,000
 
-(k)
-
-for renewal of a permit to export samples for analysis
+(k) for renewal of a permit to export samples for analysis
 
 N5,000
 
@@ -4488,7 +3974,7 @@ Fees, Rents and Royalties
 
 (2) The annual rent payable on an oil prospecting licence or an oil mining lease shall be—
 
-(a) on an oil prospecting licence, for each square mile or part thereof……    US$10;
+(a) on an oil prospecting licence, for each square mile or part thereof…… US$10;
 
 (b) on an oil mining lease—
 
@@ -4522,15 +4008,15 @@ Fees, Rents and Royalties
 
 (c) all natural gas liquids extracted from natural gas and spiked into the oil stream shall be treated as oil so however that all natural gas extracted and sold shall attract royalty at a rate per centum of the price received equivalent to the applicable rate per centum of the natural gas from which it was extracted.
 
-(2) Ifany dispute arises as to the amount of royalty due for a quarter, the licensee or lessee—
+(2) If any dispute arises as to the amount of royalty due for a quarter, the licensee or lessee—
 
-(a) shallpay within the time provided by or under paragraph (1) of this regulation whatever he admits to be due; and
+(a) shall pay within the time provided by or under paragraph (1) of this regulation whatever he admits to be due; and
 
 (b) where on the settlement of the dispute by agreement, arbitration or otherwise, any further amount is agreed or found to be due, shall pay that further amount within seven days of the settlement.
 
 (3) The chargeable value for the purposes of paragraph (1) (a) of this regulation shall be calculated by—
 
-(a) ascertainingthe quantity of crude oil and casing-head petroleum spirit produced in the relevant quarter from each field operated by the licensee or lessee in the relevant area;
+(a) ascertaining the quantity of crude oil and casing-head petroleum spirit produced in the relevant quarter from each field operated by the licensee or lessee in the relevant area;
 
 (b) reducing that quantity (which shall be certified by the Director of Petroleum Resources) by the deduction of—
 
@@ -4548,7 +4034,7 @@ Fees, Rents and Royalties
 
 (a) is from time to time established by the Minister as its price for Nigerian crude oil or Nigerian casing-head petroleum spirit, as the case may be, of that gravity and quality; and
 
-(b) bearsa fair and reasonable relationship—
+(b) bears a fair and reasonable relationship—
 
 (i) to the established posted prices of Nigerian crude oil or Nigerian casing-head petroleum spirit of comparable quality and gravity; or
 
@@ -4558,85 +4044,57 @@ due regard being had in either case to freight differentials and all other relev
 
 62. The following royalties for onshore and shallow offshore Production Sharing Contracts shall be applicable—
 
-(a)
-
-Onshore -
+(a) Onshore -
 
 for production below 2 thousand barrels of oil per day
 
 5.0%
 
-(ii)
-
-for production between 2 and 5 thousand barrels of oil per day
+(ii) for production between 2 and 5 thousand barrels of oil per day
 
 7.5%
 
-(iii)
-
-for production between 5 and 10 thousand barrels of oil per day
+(iii) for production between 5 and 10 thousand barrels of oil per day
 
 15%
 
-(iv)
-
-for production above 10 thousand barrels of oil per day
+(iv) for production above 10 thousand barrels of oil per day
 
 20%
 
-(b)
+(b) Offshore up to water depth of 100 metres—
 
-Offshore up to water depth of 100 metres—
-
-(i)
-
-for production below 5 thousand barrels of oil per day
+(i) for production below 5 thousand barrels of oil per day
 
 2.5%
 
-(ii)
-
-for production between 5 and 10 thousand barrels of oil per day
+(ii) for production between 5 and 10 thousand barrels of oil per day
 
 7.5%
 
-(iii)
-
-for production between 10 and 15 thousand barrels of oil per day
+(iii) for production between 10 and 15 thousand barrels of oil per day
 
 12.5%
 
-(iv)
-
-for production above 15 thousand barrels of oil per day
+(iv) for production above 15 thousand barrels of oil per day
 
 18.5%
 
-(c)
+(c) Offshore between water depth of 100 and 200 meters—
 
-Offshore between water depth of 100 and 200 meters—
-
-(i)
-
-for production below 5 thousand barrels of oil per day
+(i) for production below 5 thousand barrels of oil per day
 
 1.5%
 
-(ii)
-
-for production between 5 and 10 thousand barrels of oil per day
+(ii) for production between 5 and 10 thousand barrels of oil per day
 
 3%
 
-(iii)
-
-for production between 10 and 15 thousand barrels of oil per day
+(iii) for production between 10 and 15 thousand barrels of oil per day
 
 5.0%
 
-(iv)
-
-for production between 15 and 25 thousand barrels of oil per day
+(iv) for production between 15 and 25 thousand barrels of oil per day
 
 10%
 
@@ -4658,29 +4116,29 @@ Supplemental
 
 (b) have not been refined or otherwise treated;
 
-“Minister” means the Minister charged with responsibility for matters relating to petroleum resources and “Ministry” shall be construed accordingly;
+“Minister” means the Minister charged with responsibility for matters relating to petroleum resources and “Ministry” shall be construed accordingly;
 
-“Nigerian” means a citizen of Nigeria and “non-Nigerian” and “Nigerianisation” shall be construed accordingly;
+“Nigerian” means a citizen of Nigeria and “non-Nigerian” and “Nigerianisation” shall be construed accordingly;
 
-“quarter” means quarter of a calendar year;
+“quarter” means quarter of a calendar year;
 
-“relevant area”, in relation to an oil exploration licence, oil prospecting licence or oil mining lease, means the area affected by the licence or lease;
+“relevant area”, in relation to an oil exploration licence, oil prospecting licence or oil mining lease, means the area affected by the licence or lease;
 
 “State authority” means the Governor of a State or such other authority in the State as may be designated by the Governor;
 
-“State land” means State land within the meaning of the Land Use Act;
+“State land” means State land within the meaning of the Land Use Act;
 
-“termination”, in relation to an oil prospecting licence or an oil mining lease, means expiration by effluxion of time or otherwise or any other form of determination (including termination by the licensee or lessee and, in relation to any part of the relevant area in respect of which a lessee surrenders his lease, that surrender).
+“termination”, in relation to an oil prospecting licence or an oil mining lease, means expiration by effluxion of time or otherwise or any other form of determination (including termination by the licensee or lessee and, in relation to any part of the relevant area in respect of which a lessee surrenders his lease, that surrender).
 
 (2) In Parts III, IV and V of these Regulations and in regulation 60 thereof, “licence or lease” and
 
-“the licensee or lessee” means respectively, unless the context otherwise requires, an oil prospecting licence or an oil mining lease and the holder of such a licence or lease.
+“the licensee or lessee” means respectively, unless the context otherwise requires, an oil prospecting licence or an oil mining lease and the holder of such a licence or lease.
 
 (3) Any reference in these Regulations (however expressed) to an oil exploration licence, an oil prospecting licence or an oil mining lease includes, unless the context otherwise requires, a reference to any extension or renewal of the licence or lease.
 
 64. These Regulations may be cited as the Petroleum (Drilling and Production) Regulations.
 
-Schedule
+### Schedule
 
 Form of Application
 
@@ -4690,7 +4148,7 @@ Application for an Oil exploration/Prospecting Licence/Oil Mining Lease
 
 Description of the premises above referred to—
 
-1. Name ofapplicant
+1. Name of applicant
 
 2. Address
 
@@ -4698,7 +4156,7 @@ Description of the premises above referred to—
 
 4. Occupation
 
-5. Principal place of business inNigeria
+5. Principal place of business in Nigeria
 
 6. Directors:
 
@@ -4710,11 +4168,11 @@ Nationality
 
 7. Type of licence applied for
 
-8. Period for which licence isrequired
+8. Period for which licence is required
 
 9. Area applied for in sq.miles
 
-10. Capital available to the applicant for operations under thelicence
+10. Capital available to the applicant for operations under the licence
 
 I declare that all the foregoing particulars are correct.
 
@@ -4736,7 +4194,7 @@ Oil Exploration Licence No……….............................................
 
 This licence is hereby granted from the date hereof to…….....................
 
-(Name ofCompany).........................................................................
+(Name of Company).........................................................................
 
 (Registered address)
 
@@ -4758,7 +4216,7 @@ Dated this………. day of……..........……20......................
 
 Minister of Mines, Power and Steel
 
-Witness tosignature..........................................................................
+Witness to signature..........................................................................
 
 Signed on behalf of the company by.....................................................
 
@@ -4766,7 +4224,7 @@ Signed on behalf of the company by..............................................
 
 Attorney
 
-Witness tosignature..........................................................................
+Witness to signature..........................................................................
 
 _____________________________
 
@@ -4774,41 +4232,41 @@ Form C
 
 Oil Exploration Licence No…………......................................................…..
 
-This licence is hereby granted for a term of …………………. years commencing on the ……. day of………..........…..20 ….....…..to….......…………..
+This licence is hereby granted for a term of …………………. years commencing on the ……. day of………..........…..20 ….....…..to….......…………..
 
-(name ofcompany)...........................................................................
+(name of company)...........................................................................
 
-of…………………...................................................(addressof company)
+of…………………...................................................(address of company)
 
 to prospect for petroleum in, upon and under the lands described in the schedule hereto and delineated in red in the plan attached.
 
 2. The licence is granted subject to the Petroleum Act and the regulations thereunder now in force or which may come into force during the continuance of this licence *[and also subject to the special terms and conditions in the Annex attached hereto].
 
-3. In witness hereof the Minister of Mines, Power and Steel has hereunto set his hand and seal this……………….day of ……………20.........
+3. In witness hereof the Minister of Mines, Power and Steel has hereunto set his hand and seal this……………….day of ……………20.........
 
 …………………………………….
 
 Minister of Petroleum Resources
 
-Witnessedby: ............................................................(Occupation)
+Witnessed by: ............................................................(Occupation)
 
 (Address)………………….
 
-and the attorney of the company has on their behalf hereunto set his hand and sealthis
+and the attorney of the company has on their behalf hereunto set his hand and seal this
 
-dayof ……………. 20
+day of ……………. 20
 
 …………………
 
 Attorney
 
-Witnessedby: ...................................................................................(Name)
+Witnessed by: ...................................................................................(Name)
 
 …................................................................................(Occupation)
 
 ……....................................................................……..........(Address)
 
-*Delete ifinapplicable.
+*Delete if inapplicable.
 
 ______________________________
 
@@ -4816,41 +4274,41 @@ Form D
 
 Oil Mining Lease No………………................................................………….....
 
-This Oil Mining Lease is granted to ……………………………..........................…
+This Oil Mining Lease is granted to ……………………………..........................…
 
-...........................................................................(nameof company)
+...........................................................................(name of company)
 
-of …………………………....................…………………………….(addressof company)
+of …………………………....................…………………………….(address of company)
 
-for a term of………………….......……. years commencing on the ……….. day of………………. 20.................................to search for, win, work, carry away and dispose of all petroleum in, under or throughout the lands described in the schedule hereto and delineated in red in the plan attached.
+for a term of………………….......……. years commencing on the ……….. day of………………. 20.................................to search for, win, work, carry away and dispose of all petroleum in, under or throughout the lands described in the schedule hereto and delineated in red in the plan attached.
 
 The lease is granted subject to the Petroleum Act and the regulations thereunder now in force or which may come into force during the continuance of this lease [and also subject to the special terms and conditions in the Annex attached hereto].
 
-In witness hereof the Minister of Petroleum Resources has hereunto set his hand and seal this dayof…………………20……………….
+In witness hereof the Minister of Petroleum Resources has hereunto set his hand and seal this day of…………………20……………….
 
 ……………………………………..
 
 Minister of Mines, Power and Steel
 
-Witnessedby:......................................................................(Name)
+Witnessed by:......................................................................(Name)
 
 .....................................................................................(Occupation)
 
 ........................................................................................(Address)
 
-and the Attorney of the company has on their behalf hereunto set his hand and seal this......................day of …………………………20……………………..
+and the Attorney of the company has on their behalf hereunto set his hand and seal this......................day of …………………………20……………………..
 
 …………...........................……
 
 Attorney
 
-Witnessedby:....................................................................(Name)
+Witnessed by:....................................................................(Name)
 
 ...................................................................................(Occupation)
 
 .........................................................................…………………(Address)
 
-*Delete ifinapplicable.
+*Delete if inapplicable.
 
 __________________________________
 
@@ -4858,13 +4316,13 @@ Form E
 
 Application for a licence to operate a drilling rig
 
-1. Name ofCompany
+1. Name of Company
 
-2. Registered Address inNigeria
+2. Registered Address in Nigeria
 
-3. Subsidiary or Affiliateof
+3. Subsidiary or Affiliate of
 
-4. Nationality of Parent Company orAffiliate
+4. Nationality of Parent Company or Affiliate
 
 5. Directors:
 
@@ -4902,27 +4360,27 @@ Nationality
 
 7. Type of DrillingRig
 
-8. Year ofManufacture
+8. Year of Manufacture
 
 9. Specifications
 
 10. Other complementary equipment, tenders,etc.
 
-11. Company/Companies to which rig will becontracted
+11. Company/Companies to which rig will be contracted
 
 12. Present location ofRig
 
-13. Date of arrival inNigeria
+13. Date of arrival in Nigeria
 
-14. Probable duration of operation inNigeria
+14. Probable duration of operation in Nigeria
 
 15. Date of lastoverhaul
 
 16. Estimated date of nextoverhaul
 
-17. Place and date of last safetyinspection
+17. Place and date of last safety inspection
 
-18. Name of InspectingAuthority
+18. Name of Inspecting Authority
 
 I declare that all the foregoing particulars are correct.
 
@@ -4940,13 +4398,13 @@ Form F
 
 Licence to operate a drilling rig
 
-LicenceNo……………………………...............................................................
+Licence No……………………………...............................................................
 
 This licence is hereby granted to………………...........................................
 
-...........................................................................(nameof company)
+...........................................................................(name of company)
 
-Of.....................................................................(addressof company)
+Of.....................................................................(address of company)
 
 to operate the drilling rig of which particulars are given below:
 
@@ -4958,207 +4416,109 @@ Type ofRig…………………………........................................
 
 Fee paid: N500.
 
-Dated this……………..dayof.........………...........20……………........................
+Dated this……………..day of.........………...........20……………........................
 
 Petroleum Refining Regulations
 
-Arrangement of Regulations
+### Arrangement of Regulations
 
-1.
+1. Form of application for licence to construct or operate a refinery, etc
 
-Form of application for licence to construct or operate a refinery, etc
+2. Licence to construct or operate a refinery
 
-2.
+3. Enlargement or modification of existing refinery
 
-Licence to construct or operate a refinery
+4. Appointment of a manager.
 
-3.
+5. Manager to ensure compliance with provisions of regulations.
 
-Enlargement or modification of existing refinery
+6. Appointment of competent persons
 
-4.
+7. Observance of good refining practices.
 
-Appointment of a manager.
+8. Refinery areas to constitute restricted areas.
 
-5.
+9. Erection of fences.
 
-Manager to ensure compliance with provisions ofregulations.
+10. Observance of fire and safety regulations.
 
-6.
+11. Warning notices.
 
-Appointment of competent persons
+12. Safety clothing and appliances
 
-7.
+13. Medical facilities and first aid services.
 
-Observance of good refining practices.
+14. Protection against dangerous parts of machinery
 
-8.
+15. Training inexperienced workers.
 
-Refinery areas to constitute restricted areas.
+16. Instructions on emergency procedures.
 
-9.
+17. Reporting of accidents.
 
-Erection of fences.
+18. Inquiries into accidents
 
-10.
+19. Monthly statements on production, etc.
 
-Observance of fire and safety regulations.
+20. Annual report.
 
-11.
+21. Books, records, etc., to be made available to the Director.
 
-Warning notices.
+22. Special reports.
 
-12.
+23. Construction of plants, etc.
 
-Safety clothing and appliances
+24. Storage tanks.
 
-13.
+25. Entry into storage tanks, etc.
 
-Medical facilities and first aid services.
+26. Operational safeguards in relation to storage tanks.
 
-14.
+27. Disposal of residues, sludges, rusts, etc
 
-Protection against dangerous parts of machinery
+28. Storage tanks to be calibrated
 
-15.
+29. Storage of liquified petroleum gases.
 
-Training inexperienced workers.
+30. Construction and spacing of tanks.
 
-16.
+31. Disruption to continuous operation
 
-Instructions on emergency procedures.
+32. Abandonment or replacements of any plant.
 
-17.
+33. Pressure vessels.
 
-Reporting of accidents.
+34. Non-pressure vessels.
 
-18.
+35. Handling and blending of dangerous additives and chemicals.
 
-Inquiries into accidents
+36. Storage capacities.
 
-19.
+37. Spare parts
 
-Monthly statements on production, etc.
+38. Spillage in the refinery.
 
-20.
+39. Analysis of imported stock for use in the refinery.
 
-Annual report.
+40. Samples and specimens
 
-21.
+41. Samples and specimens: control of export.
 
-Books, records, etc., to be made available to the Director.
+42. Fires and explosions.
 
-22.
+43. Refinery effluent and drainage disposal.
 
-Special reports.
+44. Office and working accommodation.
 
-23.
+45. Offences.
 
-Construction of plants, etc.
+46. Fees.
 
-24.
+47. General power to issue directions, etc.
 
-Storage tanks.
+48. Interpretation.
 
-25.
-
-Entry into storage tanks, etc.
-
-26.
-
-Operational safeguards in relation to storage tanks.
-
-27.
-
-Disposal of residues, sludges, rusts, etc
-
-28.
-
-Storage tanks to be calibrated
-
-29.
-
-Storage of liquified petroleum gases.
-
-30.
-
-Construction and spacing of tanks.
-
-31.
-
-Disruption to continuous operation
-
-32.
-
-Abandonment or replacements of any plant.
-
-33.
-
-Pressure vessels.
-
-34.
-
-Non-pressure vessels.
-
-35.
-
-Handling and blending of dangerous additives and chemicals.
-
-36.
-
-Storage capacities.
-
-37.
-
-Spare parts
-
-38.
-
-Spillage in the refinery.
-
-39.
-
-Analysis of imported stock for use in the refinery.
-
-40.
-
-Samples and specimens
-
-41.
-
-Samples and specimens: control of export.
-
-42.
-
-Fires and explosions.
-
-43.
-
-Refinery effluent and drainage disposal.
-
-44.
-
-Office and working accommodation.
-
-45.
-
-Offences.
-
-46.
-
-Fees.
-
-47.
-
-General power to issue directions, etc.
-
-48.
-
-Interpretation.
-
-49.
-
-Short title.
+49. Short title.
 
 Petroleum Refining Regulations
 
@@ -5166,7 +4526,7 @@ Under section 9
 
 22nd July, 1974
 
-### Part I
+#### Part I
 
 Procedure Relating to Establishment, etc., of Refinery
 
@@ -5188,7 +4548,7 @@ Procedure Relating to Establishment, etc., of Refinery
 
 Duties of a Manager: General
 
-5. Itshall be the duty of the manager to ensure that the provisions of these Regulations are fully complied with in relation to his refinery.
+5. It shall be the duty of the manager to ensure that the provisions of these Regulations are fully complied with in relation to his refinery.
 
 6. The Manager shall appoint in writing competent persons for the purpose of general supervision of all operations in the refinery including all aspects of construction, maintenance and refining and shall submit for the approval of the Director each appointment and subsequent changes.
 
@@ -5314,7 +4674,7 @@ Miscellaneous
 
 (d) be provided with efficient electrical earth connections independent of pipe connections, having an electrical resistance value not exceeding ten ohms when measured by an earth resistance tester of the “Megger” or similar type.
 
-25   (1) Before permitting workmen to enter a tank which had previously contained petroleum products it shall be gas freed and the concentration of gas determined, and all feed and vent lines shall be disconnected and blanked off, and tank hatches shall be kept open.
+25 (1) Before permitting workmen to enter a tank which had previously contained petroleum products it shall be gas freed and the concentration of gas determined, and all feed and vent lines shall be disconnected and blanked off, and tank hatches shall be kept open.
 
 (2) During tank cleaning operations adequate ventilation shall be provided inside the tank and, as work progresses, frequent tests shall be made to detect increases in gas concentration.
 
@@ -5458,9 +4818,9 @@ shall not be less than forty-five metres.
 
 he shall be guilty of an offence and liable on conviction to a fine of N100 or imprisonment for a term of six months.
 
-(2) Anyperson who fails or refuses—
+(2) Any person who fails or refuses—
 
-(a) toappear as a witness following a summons to do so issued by an inspector under regulation 18 of these Regulations; or
+(a) to appear as a witness following a summons to do so issued by an inspector under regulation 18 of these Regulations; or
 
 (b) to produce any book or document required to be produced by an inspector for the purposes of an inquiry under regulation 18 of these Regulations, shall be guilty of an offence and liable on conviction to a fine of N100 or imprisonment for a term of six months.
 
@@ -5472,11 +4832,11 @@ Supplemental
 
 46. The following fees shall be payable—
 
-(a) onapplication for a refiner’s licence …………………………US $50,000
+(a) on application for a refiner’s licence …………………………US $50,000
 
-(b) onthe issue of a refiner’s licence……………………………..US $100,000
+(b) on the issue of a refiner’s licence……………………………..US $100,000
 
-(c) on the 31st December following the issue of the licence and on every 31st December thereafter—for every 2,000 tons, or part thereof, of the maximum crude oil capacity or hydro-carbon feed which the refinery is designed to process per calendar year …………………N100,000.00
+(c) on the 31st December following the issue of the licence and on every 31st December thereafter—for every 2,000 tons, or part thereof, of the maximum crude oil capacity or hydro-carbon feed which the refinery is designed to process per calendar year …………………N100,000.00
 
 (d) an application to modify a refinery or any of its installations……..N100,000.00
 
@@ -5568,17 +4928,17 @@ has the same meaning as the “refinery area”.
 
 49. These Regulations may be cited as the Petroleum Refining Regulations.
 
-Schedule
+### Schedule
 
 Form A
 
 Application for a licence to construct/operate a refinery in Nigeria
 
-1. Name ofapplicant..........................................................................
+1. Name of applicant..........................................................................
 
 2. Registered address in Nigeria..........................................................
 
-3. Nationality ofapplicant..................................................................
+3. Nationality of applicant..................................................................
 
 4a. Names, addresses and nationality of directors (where applicable).......
 
@@ -5592,11 +4952,11 @@ Application for a licence to construct/operate a refinery in Nigeria
 
 ................................................................................................
 
-5. Capitalavailable to applicant for the construction of the refinery and details of the method of financing proposed:..................................
+5. Capital available to applicant for the construction of the refinery and details of the method of financing proposed:..................................
 
 ...............................................................................................
 
-6. Proposed location of therefinery..................................................
+6. Proposed location of the refinery..................................................
 
 ................................................................................................
 
@@ -5614,11 +4974,11 @@ Application for a licence to construct/operate a refinery in Nigeria
 
 ................................................................................................
 
-10b. Detailed specifications of products (to be attached to thisapplication)...............................................................................
+10b. Detailed specifications of products (to be attached to this application)...............................................................................
 
 ...............................................................................................
 
-11. Proposedmarket for products produced........................................
+11. Proposed market for products produced........................................
 
 ..............................................................................................
 
@@ -5632,7 +4992,7 @@ Estimates, by product, grade, or proposed product exports, if any.....
 
 ..............................................................................................
 
-13. State if participants will accept participation of private Nigerianinvestors...................................................................................
+13. State if participants will accept participation of private Nigerian investors...................................................................................
 
 ................................................................................................
 
@@ -5646,7 +5006,7 @@ I declare that the foregoing particulars are true and correct.
 
 ……................................….. ……................................…..
 
-Date                          Signature of applicant or his attorney
+Date Signature of applicant or his attorney
 
 N.B:-(i) The application fee of N500 should be forwarded with this application.
 
@@ -5658,7 +5018,7 @@ Refiner’s licence
 
 Licence to Construct/Operate a Refinery
 
-1. This licence is granted to ………………………......…………………………………………
+1. This licence is granted to ………………………......…………………………………………
 
 …………………………………………………………………………………………....................……..
 
@@ -5668,11 +5028,11 @@ Licence to Construct/Operate a Refinery
 
 (address of licensee)
 
-to construct and operate a refinery at ……………………………….......................
+to construct and operate a refinery at ……………………………….......................
 
 .............................................................................................(place)
 
-more clearly defined on the site plan attached hereto for a term of years commencing on the……………..day of …………............…….. 20…………............
+more clearly defined on the site plan attached hereto for a term of years commencing on the……………..day of …………............…….. 20…………............
 
 2. This licence is issued subject to the Petroleum Act and to the regulations made thereunder as are now in force and as they may be amended from time and to the special terms and conditions attached hereto.
 
@@ -5692,13 +5052,13 @@ Application to enlarge or modify existing refinery
 
 [LN. 45 of 1974]
 
-1. Name oflicensee
+1. Name of licensee
 
-2. Registered address inNigeria
+2. Registered address in Nigeria
 
-3. Plant/component requiringmodification
+3. Plant/component requiring modification
 
-4. Particulars of modification desired: enlargement* alteration* addition* change of normal use of component plants.
+4. Particulars of modification desired: enlargement\* alteration\* addition\* change of normal use of component plants.
 
 5. Extent of alteration (if any) on refinery through-put capacity...........
 
@@ -5726,7 +5086,7 @@ Application to enlarge or modify existing refinery
 
 .............................................................................................
 
-11. I, …………………………………………………………………….............................……
+11. I, …………………………………………………………………….............................……
 
 (name of applicant)
 
@@ -5734,7 +5094,7 @@ certify that the particulars stated above are correct.
 
 ..........................……………………. ................................…………………….
 
-Name in full                   Signature of licensee or his attorney
+Name in full Signature of licensee or his attorney
 
 Dated this……………..day of…………….20……………………
 
@@ -5778,7 +5138,7 @@ Department of Petroleum Resources.
 
 (c)State..................................................................................
 
-4. Nature ofaccident.......................................................................
+4. Nature of accident.......................................................................
 
 5. How accident occurred.................................................................
 
@@ -5826,11 +5186,11 @@ To:
 
 2…………………………………..
 
-You are hereby summoned to appear before me at ………………....………….
+You are hereby summoned to appear before me at ………………....………….
 
-on the……………………day of ……………….20…………………………and to give
+on the……………………day of ……………….20…………………………and to give
 
-evidence at an inquiry being held into an accident at ……………………………....
+evidence at an inquiry being held into an accident at ……………………………....
 
 ......................................................................................................
 
@@ -5860,7 +5220,7 @@ Form F
 
 Notification of disruption to continuous refinery operation
 
-1. Name oflicensee.....................................................................
+1. Name of licensee.....................................................................
 
 2. Registered address in Nigeria......................................................
 
@@ -5872,9 +5232,9 @@ Notification of disruption to continuous refinery operation
 
 4. Effective date of disruption.........................................................
 
-5. Estimatedduration....................................................................
+5. Estimated duration....................................................................
 
-6. Reasons for disruption stated above (if necessary give reasons on a separateattachment).................................................................
+6. Reasons for disruption stated above (if necessary give reasons on a separate attachment).................................................................
 
 .............................................................................................
 
@@ -5882,7 +5242,7 @@ Notification of disruption to continuous refinery operation
 
 ..............................................................................................
 
-8. Plant/unit is to be permanently/temporarily put out ofcommission..............................................................................
+8. Plant/unit is to be permanently/temporarily put out of commission..............................................................................
 
 9. Plant/unit is to be replaced/not replaced by a similar plant.............
 
@@ -5892,7 +5252,7 @@ Notification of disruption to continuous refinery operation
 
 .............................................................................................
 
-11. Brief history of abandoned plant (provide on a separate sheet ifnecessary)..............................................................................
+11. Brief history of abandoned plant (provide on a separate sheet if necessary)..............................................................................
 
 ............................................................................................
 
@@ -5904,57 +5264,35 @@ certify that the above particulars are correct.
 
 ...........................………….. ...........................…………..
 
-Date                                          Signature
+Date Signature
 
 _____________________
 
 Crude Oil (Transportation and Shipment) Regulations
 
-Arrangement of Regulations
+### Arrangement of Regulations
 
-1.
+1. Ships, etc., not to carry part cargo or dead freight.
 
-Ships, etc., not to carry part cargo or dead freight.
+2. No topping to be made.
 
-2.
+3. Verification and certification of crude oil, etc.
 
-No topping to be made.
+4. Prohibition of loading crude oil into ballast tank, etc.
 
-3.
+5. False declaration.
 
-Verification and certification of crude oil, etc.
+6. Ship not to depart without full documentation.
 
-4.
+7. No loading, etc., of crude oil in unauthorised location
 
-Prohibition of loading crude oil into ballast tank, etc.
+8. Measures to be taken pending trial.
 
-5.
+9. Penalty for non-compliance.
 
-False declaration.
+10. Interpretation
 
-6.
-
-Ship not to depart without full documentation.
-
-7.
-
-No loading, etc., of crude oil in unauthorised location
-
-8.
-
-Measures to be taken pending trial.
-
-9.
-
-Penalty for non-compliance.
-
-10.
-
-Interpretation
-
-11.
-
-Short title.
+11. Short title.
 
 Crude Oil (Transportation and Shipment) Regulations
 
@@ -5964,7 +5302,7 @@ Under section 9
 
 1. As from the commencement of these Regulations, no ship, tanker or vehicle in which crude oil is carried shall take part cargo or carry dead freight except—
 
-(a) withinthe limits of operational practice; or
+(a) within the limits of operational practice; or
 
 (b) when loading the full complement from two or more terminals within Nigeria; or
 
@@ -5972,7 +5310,7 @@ Under section 9
 
 2. No topping shall be made, demanded or received for or by any ship, tanker, or vehicle in which crude oil is carried within or outside any loading port or terminal in Nigeria.
 
-3. Alldeclarations regarding the capacity of any ship, tanker or vehicle in which crude oil is carried shall be verified and certified by the appropriate Government authority or agency at the port of loading and no crude oil shall be loaded into any ship, tanker or vehicle other than that designated solely for that purpose.
+3. All declarations regarding the capacity of any ship, tanker or vehicle in which crude oil is carried shall be verified and certified by the appropriate Government authority or agency at the port of loading and no crude oil shall be loaded into any ship, tanker or vehicle other than that designated solely for that purpose.
 
 4. No loading shall be made into a ballast tank or any other tank, container or receptacle of a ship or tanker other than those designated, dedicated and designed for the storage and transportation of crude oil.
 
@@ -6012,15 +5350,15 @@ means any further loading of crude oil in any available space on the ship, tanke
 
 11. These Regulations may be cited as the Crude Oil (Transportation and Shipment) Regulations.
 
-­­­­­_____________________________
+_____________________________
 
-PETROLEUM   ACT
+PETROLEUM ACT
 
-NATIONAL DATA REPOSITORY REGULATIONS 2007
+### NATIONAL DATA REPOSITORY REGULATIONS 2007
 
 [18th February, 2007]
 
-In exercise of the powers conferred upon me by section 9(b) (iv), (f) and (g) of the  Petroleum Ac t 1990 and all other power s enabling me in that behalf , I DR EDMUND DAUKORU,  Honourable  Minister of Energy, hereby make the following Regulations —
+In exercise of the powers conferred upon me by section 9(b) (iv), (f) and (g) of the Petroleum Ac t 1990 and all other power s enabling me in that behalf , I DR EDMUND DAUKORU, Honourable Minister of Energy, hereby make the following Regulations —
 
 1. These Regulations may be cited as National Data Repository Regulations, 2007
 
@@ -6040,7 +5378,7 @@ In exercise of the powers conferred upon me by section 9(b) (iv), (f) and (g) of
 
 4. The Minister may, set up an Advisory Committee (otherwise referred to as "the Committee") to advise him on the management of the Repository.
 
-(a) definethe data scope for the National Data Repository project;
+(a) define the data scope for the National Data Repository project;
 
 (b) review data standards, quality-control procedures and data security strategies ;
 
@@ -6074,25 +5412,25 @@ In exercise of the powers conferred upon me by section 9(b) (iv), (f) and (g) of
 
 (v) Filling Stations ,......................................N100,000 per stand sheet.
 
-7.—(1)All records, reports, data, plant, maps, charts, accounts, and materials  and information which are required to be furnished to the Director of Petroleum Resources under the Petroleum Act and Regulations, shall be submitted by the holder   of an Oil Prospecting and Oil Mining leases to the Repository in a format specified by  the Director of Petroleum Resources.
+7.—(1)All records, reports, data, plant, maps, charts, accounts, and materials and information which are required to be furnished to the Director of Petroleum Resources under the Petroleum Act and Regulations, shall be submitted by the holder of an Oil Prospecting and Oil Mining leases to the Repository in a format specified by the Director of Petroleum Resources.
 
-(2) The  submission  of the data by the Licensee or Lessee shall be a discharge of its obligation to submit  data  to  the  Department  of  Petroleum  Resources under    the Petroleum Act and Regulations.
+(2) The submission of the data by the Licensee or Lessee shall be a discharge of its obligation to submit data to the Department of Petroleum Resources under the Petroleum Act and Regulations.
 
-(3) All  records, reports, data, plans, maps, charts, account, materials and   information which are required to  be  furnished to the Repository under these   Regulations or Petroleum Act shall be supplied at the expense of the licensee or lessee.
+(3) All records, reports, data, plans, maps, charts, account, materials and information which are required to be furnished to the Repository under these Regulations or Petroleum Act shall be supplied at the expense of the licensee or lessee.
 
-(4) No information required by these regulations to be furnished or submitted to the Repository in relation to work done or progress of operations in the relevant  area  shall be withheld on the grounds that the information is confidential or interpretational.
+(4) No information required by these regulations to be furnished or submitted to the Repository in relation to work done or progress of operations in the relevant area shall be withheld on the grounds that the information is confidential or interpretational.
 
-(5) Any information supplied by the licensee or lessee shall (except as otherwise provided by these Regulations), be treated by all public officers and other authorities entitled to the information as confidential, provided that, no information shall be  regarded as confidential, immediately after the expiration of the following periods :—
+(5) Any information supplied by the licensee or lessee shall (except as otherwise provided by these Regulations), be treated by all public officers and other authorities entitled to the information as confidential, provided that, no information shall be regarded as confidential, immediately after the expiration of the following periods :—
 
-(c) Welldata …………………………………………………………………….……2 years ;
+(c) Well data …………………………………………………………………….……2 years ;
 
-(b) Seismicdata………………………………………………………………………5 years ;
+(b) Seismic data………………………………………………………………………5 years ;
 
 (c) Speculativeseismic data ………………………………………………..10 years ; and
 
 (d) Interpreted data ……………………………………………………………..10 years.
 
-MAD E  at Abuja  this ........day of. ............... 2007.
+MAD E at Abuja this ........day of. ............... 2007.
 
 DR. EDMUN D DAUKORU ,
 

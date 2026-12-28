@@ -1,20 +1,24 @@
-# 
+# Trade Disputes (Essential Services) Act
 
-ARRANGEMENT OF SECTIONS
+CAP. T9 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 TRADE DISPUTES (ESSENTIAL SERVICES) ACT
 
-An Act to empower the President to proscribe any trade union or association the members of which are employed in any essential service if such union or association has been engaged in industrial unrest or acts calculated to disrupt the smooth running of any essential service.
+An Act to empower the President to proscribe any trade union or association the members of which are employed in any essential service if such union or association has been engaged in industrial unrest or acts calculated to disrupt the smooth running of any essential service.
 
-[21st May, 1976]  [Commencement.]
+[21st May, 1976] [Commencement.]
 
 (1) If the President is satisfied that any trade union or association any of the members of which are employed in any essential service-
 
 (a) is or has been engaged in acts calculated to disrupt the economy or acts calculated to obstruct or disrupt the smooth running of any essential service; or
 
-(b)`    has, where applicable, wilfully failed to comply with the procedure specified in the Trade Disputes Act in relation to the reporting and settlement of trade disputes,
+(b)` has, where applicable, wilfully failed to comply with the procedure specified in the Trade Disputes Act in relation to the reporting and settlement of trade disputes,
 
-he may by order published in the Federal Gazette proscribethe trade union or association (in this Act referred to as "the proscribed organisation") and the proscribed organization shall, as from the date of the order, cease to exist.
+he may by order published in the Federal Gazette proscribethe trade union or association (in this Act referred to as "the proscribed organisation") and the proscribed organization shall, as from the date of the order, cease to exist.
 
 (2) Where a proscribed organisation is a trade union, the union shall, not later than fourteen days from the date of the order under subsection (1) of this section, surrender its certificate of registration to the Registrar of Trade Unions who shall forthwith cancel such registration.
 
@@ -32,9 +36,9 @@ he may by order published in the Federal Gazette proscribethe trade union or a
 
 (2) Any person found guilty of an offence under subsection (1) of this section shall on conviction-
 
-(a) where such person is an employer or official thereof or an official of any association of employers, be liable to a tine of N I 0,000;
+(a) where such person is an employer or official thereof or an official of any association of employers, be liable to a tine of N I 0,000;
 
-(b) where such person is an official of a trade union or, not being an official of a trade union, is a person who in any way performs or assumes a leadership role in any such trade union or faction thereof, be liable to a fine of N 200 or to imprisonment for a term of six months or to both such fine and imprisonment, and in addition to the foregoing penalties, any such person shall not, at any time after conviction for an offence under this section, continue to be or become a member, or as the case may be, continue to be or become an official of any trade union (including any faction thereof) any of the members of which such association or trade union are employed in essential services.
+(b) where such person is an official of a trade union or, not being an official of a trade union, is a person who in any way performs or assumes a leadership role in any such trade union or faction thereof, be liable to a fine of N 200 or to imprisonment for a term of six months or to both such fine and imprisonment, and in addition to the foregoing penalties, any such person shall not, at any time after conviction for an offence under this section, continue to be or become a member, or as the case may be, continue to be or become an official of any trade union (including any faction thereof) any of the members of which such association or trade union are employed in essential services.
 
 (3) For the purposes of this Act, a person shall be taken as performing or assuming a leadership role in a trade union or faction thereof if it is proved that, at the material time or during the material period, he had performed functions or assumed duties which are normally within the competence of an official of a trade union or purported so to do.
 
@@ -60,7 +64,7 @@ Where a trade union or association has been proscribed under section 1 of this A
 
 5. Special power to refer disputes to Industrial Arbitration Panel for settlement
 
-Where any trade dispute exists or is apprehended and it appears to the Minister that the dispute is one to which persons employed in any essential service are a party or might become a party, the Minister may, whether or not a report in respect of the dispute has been received by him under section 6 of the Trade Disputes Act, refer the dispute for settlement to the Industrial Arbitration Panel established under section 9 of the Trade Disputes  Act, and the provisions of that section (as well as any other relevant provision of the Trade Disputes Act) shall apply in respect of the dispute to the same extent as they apply to any trade dispute referred to the Industrial Arbitration Panel under the Trade Disputes Act.
+Where any trade dispute exists or is apprehended and it appears to the Minister that the dispute is one to which persons employed in any essential service are a party or might become a party, the Minister may, whether or not a report in respect of the dispute has been received by him under section 6 of the Trade Disputes Act, refer the dispute for settlement to the Industrial Arbitration Panel established under section 9 of the Trade Disputes Act, and the provisions of that section (as well as any other relevant provision of the Trade Disputes Act) shall apply in respect of the dispute to the same extent as they apply to any trade dispute referred to the Industrial Arbitration Panel under the Trade Disputes Act.
 
 6. Registration of property and indemnity
 
@@ -84,7 +88,7 @@ Where any trade dispute exists or is apprehended and it appears to the Minister 
 
 (ii) for, or in connection with, sound broadcasting or postal, telegraphic, cable, wireless or telephonic communications;
 
-(iii) formaintaining ports, harbours, docks or aerodromes, of for, or in connection with, transportation of person, goods or livestock by road, rail, sea, river or air;
+(iii) for maintaining ports, harbours, docks or aerodromes, of for, or in connection with, transportation of person, goods or livestock by road, rail, sea, river or air;
 
 (iv) for, or in connection with, the burial of the -dead, hospitals, the treatment of the sick, the prevention of disease, or any of the following public health matters, namely, sanitation, road-cleansing and the disposal of night-soil and rubbish;
 
@@ -98,13 +102,13 @@ Where any trade dispute exists or is apprehended and it appears to the Minister 
 
 (ii) the Nigerian Security Printing and Minting Company Limited;
 
-(iii) any body corporate licensed to carryon banking business under the Banks and Other Financial Institutions Act;
+(iii) any body corporate licensed to carry on banking business under the Banks and Other Financial Institutions Act;
 
 [Cap. 83.]
 
-"official" in relation to a trade union or an association means any person holding an official position in that trade union or association and accordingly includes in particular any president, secretary or treasurer thereof and every member of its committee of management however described;
+"official" in relation to a trade union or an association means any person holding an official position in that trade union or association and accordingly includes in particular any president, secretary or treasurer thereof and every member of its committee of management however described;
 
-"proscribed organisation" means any trade union or association in respect of which an order has been made under section 1 of this Act.
+"proscribed organisation" means any trade union or association in respect of which an order has been made under section 1 of this Act.
 
 (2) Subject to subsection (1) of this section, expressions used in this Act have the same meaning as in the Trade Disputes Act.
 
@@ -114,7 +118,7 @@ Where any trade dispute exists or is apprehended and it appears to the Minister 
 
 (2) While this Act is in force sections 41 and 42 of the Trade Disputes Act shall stand suspended.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

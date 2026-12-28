@@ -1,6 +1,10 @@
-# 
+# National Economic Reconstruction Fund Act
 
-ARRANGEMENT OF SECTIONS
+CAP. N32 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 1. Establishment, aims and objectives of the National Economic Reconstruction Fund.
 
@@ -32,9 +36,9 @@ NATIONAL ECONOMIC RECONSTRUCTION FUND ACT
 
 An Act to establish the National Economic Reconstruction Fund, to correct, inadequacies in the provision of medium to long-term financing to small and medium-scale industrial enterprises, provide medium and long-term credit to commercial banks for on-lending and for matters connected therewith.
 
-[9th January, 1989]                                                                                [Commencement.]
+[9th January, 1989] [Commencement.]
 
-1. Establishment, aims and objectives of the National Economic Reconstruction Fund
+## 1. Establishment, aims and objectives of the National Economic Reconstruction Fund
 
 (1) There is hereby established a fund to be known as the National Economic reconstruction Fund (in this Act referred to as “the Fund”).
 
@@ -48,7 +52,7 @@ An Act to establish the National Economic Reconstruction Fund, to correct, inade
 
 (d) provide such loans either in naira or in foreign currencies or both currencies according to the sources of funds available to the Fund and the requirements of the eligible enterprise or project.
 
-2. Eligibility
+## 2. Eligibility
 
 (1) Manufacturing and agro-related projects, mining, quarrying, industrial support services, equipment leasing and such other enterprises or projects ancillary thereto shall be eligible for loans under this Act if-
 
@@ -60,7 +64,7 @@ An Act to establish the National Economic Reconstruction Fund, to correct, inade
 
 (2) In granting loans under this Act, preference shall be given to enterprises or projects located in the rural areas.
 
-3. Establishment and composition of the National Economic Reconstruction Committee, etc.
+## 3. Establishment and composition of the National Economic Reconstruction Committee, etc.
 
 (1) There is hereby established a committee to be known as the National Economic Reconstruction Fund Committee (in this Act referred to as “the Committee”) which shall comprise—
 
@@ -76,7 +80,7 @@ An Act to establish the National Economic Reconstruction Fund, to correct, inade
 
 (f) one representative of development banks; and
 
-(g) one representative of the Federal Ministry of  Finance who shall be the secretary to the Committee.
+(g) one representative of the Federal Ministry of Finance who shall be the secretary to the Committee.
 
 (2) The three representatives of the banks shall be appointed by the President, on the recommendation of the Minister.
 
@@ -88,7 +92,7 @@ An Act to establish the National Economic Reconstruction Fund, to correct, inade
 
 (6) The quorum of the Committee shall be four.
 
-4. Establishment of a monitoring office, etc.
+## 4. Establishment of a monitoring office, etc.
 
 (1) For the day-to-day operations of the Fund, there shall be established a monitoring office to be located at the Federal Ministry of Finance.
 
@@ -98,11 +102,11 @@ An Act to establish the National Economic Reconstruction Fund, to correct, inade
 
 (4) The Committee may appoint such other employees as it may deem necessary to assist the Fund General Manager in the performance of his functions under this Act.
 
-(5) The Fund General Manager and the other employees of the monitoring office shall be persons of proven professional competence  and be drawn from the Central Bank of Nigeria or other commercial and merchant banks.
+(5) The Fund General Manager and the other employees of the monitoring office shall be persons of proven professional competence and be drawn from the Central Bank of Nigeria or other commercial and merchant banks.
 
 (6) The Fund General Manager and other employees of the Fund shall be paid such remuneration, allowances and other benefits as the Fund may, with the approval of the Minister, determine.
 
-5. Functions and obligations of participating banks
+## 5. Functions and obligations of participating banks
 
 (1) The participating banks shall—
 
@@ -120,7 +124,7 @@ An Act to establish the National Economic Reconstruction Fund, to correct, inade
 
 (4) For loans disbursed in foreign currency, repayment by the participating banks shall be the naira equivalent of the amount of repayment due, at the prevailing exchange rate on the date of repayment in the inter-bank dealing of the Autonomous Foreign Exchange Market.
 
-6. Functions of the Fund
+## 6. Functions of the Fund
 
 (1) The Fund shall provide medium to long-term finance to participating banks for on-lending to eligible enterprises or projects.
 
@@ -132,7 +136,7 @@ An Act to establish the National Economic Reconstruction Fund, to correct, inade
 
 (5) The Fund shall be self-financing, service its loans and meet administrative expenses from its own resources, and shall not receive any government subvention except as provided under section 8 of this Act.
 
-7. Interest rates
+## 7. Interest rates
 
 (1) The naira loans made by the Fund shall be at interest rates slightly lower than the prevailing commercial rates in Nigeria.
 
@@ -148,7 +152,7 @@ An Act to establish the National Economic Reconstruction Fund, to correct, inade
 
 (7) Any profit made by the Fund shall be applied towards increasing the reserves of the Fund.
 
-8. Funding sources
+## 8. Funding sources
 
 Without prejudice to future capital increase, the Fund shall commence operation with an initial funding in the following amounts or any part thereof, that is—
 
@@ -158,27 +162,27 @@ Without prejudice to future capital increase, the Fund shall commence operation 
 
 (c) counterpart funding from the World Bank, the African Development Bank, Export Credit Agencies, Governments, Banks and other organisations or any such funding as may be acceptable to the Committee.
 
-9. Audit
+## 9. Audit
 
 (1) The Fund shall be audited, not later than three months after the end of each year, by an auditor appointed by the Committee from the list of qualified auditors submitted by the Auditor-General for the Federation.
 
 (2) The audited accounts, the auditor’s report and the comments of the Committee thereon, shall be submitted to the Federal Government not later than three months after the receipt of the audited account.
 
-10. Reports
+## 10. Reports
 
 (1) The Fund General Manager shall submit monthly reports on the operation of the Fund to the Committee.
 
 (2) The Committee shall submit reports on the activities of the Fund every quarter and every 31 December of each year to the Federal Government.
 
-11. Proceedings of the Committee
+## 11. Proceedings of the Committee
 
-(1) The Committee shall have power to regulate its own proceedings and may make standing orders not inconsistent with this Act for  that purpose, and subject to such standing orders, may function notwithstanding any vacancy in its membership or the absence of a member.
+(1) The Committee shall have power to regulate its own proceedings and may make standing orders not inconsistent with this Act for that purpose, and subject to such standing orders, may function notwithstanding any vacancy in its membership or the absence of a member.
 
 (2) The Committee shall meet for the performance of its functions under this Act whenever the chairman convenes a meeting of the Fund.
 
 (3) Where, upon any special occasion, the Committee desires to obtain the advice of any person on any particular matter, the Committee may co-opt that person to be a member for as many meetings as may be necessary and that person shall, while so co-opted, have all the privileges of a member except that he shall not be entitled to vote or count towards a quorum.
 
-12. Interpretation
+## 12. Interpretation
 
 In this Act, unless the context otherwise requires—
 
@@ -190,13 +194,13 @@ In this Act, unless the context otherwise requires—
 
 “Participating banks” means the commercial and merchant banks involved in granting loans to eligible enterprises and projects under this Act.
 
-13. Short title
+## 13. Short title
 
 This Act may be cited as the National Economic Reconstruction Fund Act.
 
 NATIONAL ECONOMIC RECONSTRUCTION FUND ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

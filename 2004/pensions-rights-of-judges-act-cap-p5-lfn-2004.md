@@ -1,6 +1,10 @@
-# 
+# Pensions Rights of Judges Act
 
-ARRANGEMENT OF SECTIONS
+CAP. P5 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 1. Pension rights of the Chief Justice of Nigeria.
 
@@ -16,15 +20,15 @@ PENSIONS RIGHTS OF JUDGES ACT
 
 An Act to provide for the retirement benefits of Judges.
 
-[1st January, 1985]        [Commencement.]
+[1st January, 1985] [Commencement.]
 
-1. Pension rights of the Chief Justice of Nigeria
+## 1. Pension rights of the Chief Justice of Nigeria
 
 A person holding the office of the Chief Justice of Nigeria shall, if he retires in pensionable circumstances, whether or not he has held office as a judicial officer for not less than fifteen years, be entitled to pension for life at a rate equivalent to his last annual salary plus his consolidated allowances and the annual salaries of four of his domestic staff in addition to any other retirement benefits to which he may be entitled.
 
 [1991 No. 62. 1991 No. 29.]
 
-2. Pension rights of Judges
+## 2. Pension rights of Judges
 
 (1) A person other than the Chief Justice of Nigeria, who has held office as a judicial officer for a period of not less than fifteen years shall be entitled to pension for life at a rate equivalent to his last annual salary plus his consolidated allowances and the annual salaries of four of his domestic staff in addition to any other retirement benefits to which he may be entitled.
 
@@ -36,7 +40,7 @@ A person holding the office of the Chief Justice of Nigeria shall, if he retires
 
 (b) pension for life calculated at a rate pro rata the number of years he served as a judicial officer in relation to the period of fifteen years.
 
-3. Incapacitated judicial officer
+## 3. Incapacitated judicial officer
 
 (1) A judicial officer, incapacitated in the course of his duty who is not otherwise qualified for pension under section 1 or subsection (1) of section 2 of this Act, shall be entitled to pension for life at a rate equivalent to his last annual salary in addition to any other benefits to which he may be entitled under subsection (3) (a) of section 2 of this Act.
 
@@ -44,19 +48,19 @@ A person holding the office of the Chief Justice of Nigeria shall, if he retires
 
 [1991 No. 62.]
 
-4. Interpretation
+## 4. Interpretation
 
 In this Act, unless the context otherwise requires-
 
-"judicial officer" has the meaning assigned thereto by section 318 (1) of the Constitution, that is to say, the holder of the office of the Chief Justice of Nigeria, a Justice of the Supreme Court or the President or Justice of the Court of Appeal, the office of the Chief Judge or a Judge of a High Court, a Grand Kadi or Kadi of the Sharia Court of Appeal of a State, or President or a Judge of the Customary Court of Appeal of a State;
+"judicial officer" has the meaning assigned thereto by section 318 (1) of the Constitution, that is to say, the holder of the office of the Chief Justice of Nigeria, a Justice of the Supreme Court or the President or Justice of the Court of Appeal, the office of the Chief Judge or a Judge of a High Court, a Grand Kadi or Kadi of the Sharia Court of Appeal of a State, or President or a Judge of the Customary Court of Appeal of a State;
 
-"Constitution" means the Constitution of the Federal Republic of Nigeria 1999.
+"Constitution" means the Constitution of the Federal Republic of Nigeria 1999.
 
-5. Short title
+## 5. Short title
 
 This Act may be cited as the Pension Rights of Judges Act.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

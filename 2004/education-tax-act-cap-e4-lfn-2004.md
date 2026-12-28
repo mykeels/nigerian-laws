@@ -1,40 +1,48 @@
-# [REPEALED BY TERTIARY EDUCATION TRUST FUND [ESTABLISHMENT, ETC.,] ACT
+# Education Tax Act
 
-EXPLANATORY MEMORANDUM
+CAP. E4 L.F.N. 2004
+
+> **Repealed** by the Tertiary Education Trust Fund (Establishment, etc.) Act, 2011.
+>
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+[REPEALED BY TERTIARY EDUCATION TRUST FUND [ESTABLISHMENT, ETC.,] ACT
+
+## Explanatory Memorandum
 
 An Act to impose an education tax on companies registered in Nigeria and to establish an Education Fund and a Board of Trustees to manage and administer the Fund.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
-1. Impositionof education tax.
+1. Imposition of education tax.
 
-2. Assessmentand collection of tax.
+2. Assessment and collection of tax.
 
-3. Establishmentof the Education Fund.
+3. Establishment of the Education Fund.
 
-4. Establishmentof Board of Trustees.
+4. Establishment of Board of Trustees.
 
-5. Cessationof membership.
+5. Cessation of membership.
 
-6. Functionsof the Board of Trustees.
+6. Functions of the Board of Trustees.
 
-7. Managementand administration of the Fund.
+7. Management and administration of the Fund.
 
-8. Appointmentof the executive secretary and other staff of the Fund.
+8. Appointment of the executive secretary and other staff of the Fund.
 
-9. Servicein the Fund to be pensionable.
+9. Service in the Fund to be pensionable.
 
 10. Offences.
 
 11. Penalties.
 
-12. Limitationof suits against the Fund, etc.
+12. Limitation of suits against the Fund, etc.
 
 13. Service of documents.
 
-14. Restrictionon execution against property of the Fund.
+14. Restriction on execution against property of the Fund.
 
-15. Indemnityof officers.
+15. Indemnity of officers.
 
 16. Regulations.
 
@@ -42,7 +50,7 @@ ARRANGEMENT OF SECTIONS
 
 18. Short Title.
 
-SCHEDULE
+### Schedule
 
 _______________
 
@@ -52,9 +60,9 @@ An Act to impose an education tax on companies registered in Nigeria and to esta
 
 [1993 No.7.]
 
-[1st January, 1993]                                      [Commencement.]
+[1st January, 1993] [Commencement.]
 
-1. Impositionof education tax
+## 1. Imposition of education tax
 
 (1) As from the commencement of this Act, there shall be charged and payable an annual education tax which shall be assessed, collected and administered in accordance with the provisions of this Act.
 
@@ -64,7 +72,7 @@ An Act to impose an education tax on companies registered in Nigeria and to esta
 
 [Cap. C21. Cap. P13.]
 
-2. Assessment and collection of tax
+## 2. Assessment and collection of tax
 
 1) The Federal Board of Inland Revenue (in this Act referred to as "the Board") shall assess and collect from a company the tax imposed by this Act and accordingly-
 
@@ -76,13 +84,13 @@ An Act to impose an education tax on companies registered in Nigeria and to esta
 
 (3) The Board may, for the purpose of assessment and collecting the tax imposed by this Act, devise such forms as it may deem necessary.
 
-3. Establishment of the Education Fund
+## 3. Establishment of the Education Fund
 
 (1) There is hereby established a fund to be known as the Education Fund (in this Act referred to as "the Fund) for the rehabilitation, restoration and consolidation of education in Nigeria and which shall be managed by the Board of Trustees established under section 4 of this Act.
 
 (2) The Fund-
 
-(a) shallbe a body corporate with perpetual succession and a common seal; and
+(a) shall be a body corporate with perpetual succession and a common seal; and
 
 (b) may sue and be sued in its corporate name.
 
@@ -96,7 +104,7 @@ An Act to impose an education tax on companies registered in Nigeria and to esta
 
 (d) such other information as may be required by the Board of Trustees for the proper administration of the tax.
 
-4. Establishment of Board of Trustees
+## 4. Establishment of Board of Trustees
 
 (1) There is hereby established for the management of the Fund an Education Trust Fund Board of Trustees (in this Act referred to as "the Board of Trustees") which shall consist of-
 
@@ -104,7 +112,7 @@ An Act to impose an education tax on companies registered in Nigeria and to esta
 
 (b) six persons each representing the six geo-political zones of the country;
 
-(c) theAccountant-General of the Federation;
+(c) the Accountant-General of the Federation;
 
 (d) a representative of –
 
@@ -134,7 +142,7 @@ An Act to impose an education tax on companies registered in Nigeria and to esta
 
 (2) The membership of the Board of Trustees shall reflect the six geo-political zones of the Federation.
 
-(3) Themembers of the Board of Trustees shall-
+(3) The members of the Board of Trustees shall-
 
 (a) be persons with considerable experience from both the public and private sectors to represent the business, financial and education sectors;
 
@@ -148,7 +156,7 @@ An Act to impose an education tax on companies registered in Nigeria and to esta
 
 (5) The supplementary provisions contained in the Schedule to this Act shall have effect with respect to the proceedings of the Board and other matters contained therein.
 
-5. Cessation of membership
+## 5. Cessation of membership
 
 (1) A member of the Board of Trustees shall cease to hold office if-
 
@@ -166,7 +174,7 @@ An Act to impose an education tax on companies registered in Nigeria and to esta
 
 (4) Where a vacancy occurs in the membership of the Board of Trustees, it shall be filled by the appointment of a successor to hold office for the remainder of the term of office of his predecessor, so however that the successor shall represent the same interest and shall be appointed by the President.
 
-6. Functions of the Board of Trustees
+## 6. Functions of the Board of Trustees
 
 The Board of Trustees shall have responsibility to-
 
@@ -178,19 +186,19 @@ The Board of Trustees shall have responsibility to-
 
 (d) receive requests and approve admittable projects after due consideration;
 
-(e) ensuredisbursement to various levels and categories of education;
+(e) ensure disbursement to various levels and categories of education;
 
-(f) monitorand evaluate execution of the projects;
+(f) monitor and evaluate execution of the projects;
 
-(g) investfunds in appropriate and safe securities;
+(g) invest funds in appropriate and safe securities;
 
 (h) update the Federal Government on its activities and progress through annual and audited reports;
 
-(i) reviewprogress and suggest improvement within the provisions of this Act;
+(i) review progress and suggest improvement within the provisions of this Act;
 
 (j) do such other things as are necessary or incidental to the objects of the Fund under this Act or as may be assigned by the Federal Government.
 
-7. Management and administration of the Fund
+## 7. Management and administration of the Fund
 
 (1) The Board of Trustees shall administer the tax imposed by this Act and disburse the amount in the Fund to Federal, State and Local Government educational institutions, including primary and secondary schools, for any other matter ancillary thereto, but specifically for the following-
 
@@ -206,7 +214,7 @@ The Board of Trustees shall have responsibility to-
 
 (f) redressing any imbalance in enrolment mix as between the higher educational institutions; and
 
-(g) executionof the nine-year compulsory education programme.
+(g) execution of the nine-year compulsory education programme.
 
 (2) In disbursing the tax as between the various levels of education-
 
@@ -220,23 +228,23 @@ The Board of Trustees shall have responsibility to-
 
 (4) The Board of Trustees shall administer, manage and disburse the tax imposed by this Act on the basis of-
 
-(a) equalityamong the six geo-political zones of the Federation;
+(a) equality among the six geo-political zones of the Federation;
 
-(b) equalityamong the States within a zone;
+(b) equality among the States within a zone;
 
 (c) equality among the local governments or area councils within a State or the Federal Capital Territory, Abuja respectively.
 
 (5) Notwithstanding the provisions of subsections (1), (2), (3) and (4) of this section, the Board of Trustees shall have power to give due consideration to the peculiarities of each geo-political zone in the disbursement and management of the tax imposed by this Act between the various levels of education.
 
-8. Appointment of the executive secretary and other staff of the Fund
+## 8. Appointment of the executive secretary and other staff of the Fund
 
-(1) Thereshall be for the Fund an executive secretary who shall-
+(1) There shall be for the Fund an executive secretary who shall-
 
-(a) beappointed by the President on the recommendation of the Minister;
+(a) be appointed by the President on the recommendation of the Minister;
 
 (b) bea person with good knowledge in administrative matters;
 
-(c) bethe chief executive and accounting officer of the Fund;
+(c) be the chief executive and accounting officer of the Fund;
 
 (d) have such qualifications and experience as are appropriate for a person required to perform the functions of that office under this Act; and
 
@@ -244,7 +252,7 @@ The Board of Trustees shall have responsibility to-
 
 (2) The executive secretary shall, subject to the general direction of the Board of Trustees, be responsible-
 
-(a) forthe day-to-day administration of the Fund;
+(a) for the day-to-day administration of the Fund;
 
 (b) for keeping the books and proper records of the proceedings of the Board of Trustees;
 
@@ -254,15 +262,15 @@ The Board of Trustees shall have responsibility to-
 
 (ii) the general direction and control of all other employees of the Fund.
 
-(3) TheBoard of Trustees shall have power to-
+(3) The Board of Trustees shall have power to-
 
 (a) employ either directly or on transfer or secondment from any civil or public service in the Federation such number of employees as may, in the opinion of the Board of Trustees, be required to assist the Board of Trustees and the executive secretary in the discharge of any of their functions under this Act; and
 
 (b) pay to persons so employed such remuneration (including allowances) as the Board of Trustees may, after consultation with appropriate bodies, determine.
 
-9. Service in the Fund to be pensionable
+## 9. Service in the Fund to be pensionable
 
-(1) Servicein the Fund shall be approved service for purposes of the Pensions Act.
+(1) Service in the Fund shall be approved service for purposes of the Pensions Act.
 
 (2) Employees of the Fund shall be entitled to pension, gratuities and other retirement benefits as are enjoyed by persons holding equivalent grades in the civil service of the Federation.
 
@@ -270,7 +278,7 @@ The Board of Trustees shall have responsibility to-
 
 (4) For the purposes of the application of the provisions of the Pensions Act, any power exercisable thereunder by a Minister or other authority of the Government of the Federation, other than the power to make regulations under section 23 thereof, is hereby vested in and shall be exercisable by the Board of Trustees.
 
-10. Offences
+## 10. Offences
 
 (1) A person who contravenes or fails to comply with provisions of this Act is guilty of an offence under this Act.
 
@@ -278,23 +286,23 @@ The Board of Trustees shall have responsibility to-
 
 (a) if a tax due under section 2 of this Act is not paid within the time specified in that section, the Board shall serve on the company a demand note for the unpaid tax plus a sum which is equal to five per cent of the tax; and
 
-(b) if a sum demanded under paragraph (a) of this subsection is not paid within two      months of the demand, the company is guilty of an offence under this Act.
+(b) if a sum demanded under paragraph (a) of this subsection is not paid within two months of the demand, the company is guilty of an offence under this Act.
 
 (3) The Board shall, with the approval of the Board of Trustees, remit in whole or in part a sum added to the unpaid tax under subsection (2) (a) of this section.
 
 (4) Where an offence under this Act is committed by a body corporate or firm or other association of individuals-
 
-(a) everydirector, manager, secretary or other similar officer of the body corporate;
+(a) every director, manager, secretary or other similar officer of the body corporate;
 
-(b) everypartner or officer of the firm;
+(b) every partner or officer of the firm;
 
-(c) everyperson concerned in the management of the affairs of the association; or
+(c) every person concerned in the management of the affairs of the association; or
 
-(d) everyperson who was purporting to act in the capacity as aforesaid,
+(d) every person who was purporting to act in the capacity as aforesaid,
 
 is severally guilty of that offence and liable to be proceeded against and punished for the offence in like manner as if he had himself committed the offence, unless he proves that the act or omission constituting the offence took place without his knowledge, consent or connivance.
 
-11. Penalties
+## 11. Penalties
 
 (1) Except as otherwise provided in this Act, a person who is guilty of an offence under this Act shall on conviction be liable-
 
@@ -304,7 +312,7 @@ is severally guilty of that offence and liable to be proceeded against and punis
 
 (2) The institution of proceedings or imposition of a penalty under this Act shall not relieve a company from liability to pay to the Board a tax which is or may become due under this Act.
 
-12. Limitation of suits against the Fund, etc.
+## 12. Limitation of suits against the Fund, etc.
 
 (1) Subject to the provisions of this Act, the provisions of the Public Officers Protection Act shall apply in relation to any suit instituted against any officer or employee of the Fund.
 
@@ -318,25 +326,25 @@ is severally guilty of that offence and liable to be proceeded against and punis
 
 (4) The notice referred to in subsection (3) of this section shall clearly and explicitly state the cause of action, the particulars of the claim, the name and place of abode of the intending plaintiff and the relief which he claims.
 
-13. Service of documents
+## 13. Service of documents
 
 A notice, summons or other document required or authorised to be served upon the Fund under the provisions of this Act or any other law or enactment may be served by delivering it to the executive secretary or by sending it by registered post and addressed to the executive secretary at the principal office of the Fund.
 
-14. Restriction on execution against property of the Fund
+## 14. Restriction on execution against property of the Fund
 
 (1) In any action or suit against the Fund, no execution or attachment of process in the nature thereof shall be issued against the Fund.
 
 (2) Any sum of money which may by the judgment of any court be awarded against the Fund shall, subject to any direction given by the court where notice of appeal of the said judgment has been given, be paid from the general reserve fund of the Fund.
 
-15. Indemnity of officers
+## 15. Indemnity of officers
 
 A member of the Board of Trustees, the executive secretary any officer or employee of the Fund, shall be indemnified out of the assets of the Fund against any proceeding, whether civil or criminal, in which judgment is given in his favour, or in which he is acquitted, if any such proceeding is brought against him in his capacity as a member of the Board of Trustees, the executive secretary, officer or employee of the Fund.
 
-16. Regulations
+## 16. Regulations
 
 The Minister may, with the approval of the President, make regulations generally for the purposes of this Act and the due administration thereof.
 
-17. Interpretation
+## 17. Interpretation
 
 (1) In this Act, unless the context otherwise requires-
 
@@ -354,13 +362,13 @@ The Minister may, with the approval of the President, make regulations generally
 
 (2) Where no provision is made in this Act for a matter relating to the assessment and collection of the tax imposed by this Act, the provisions of the Acts relating to the assessment and collection of companies income tax or petroleum profit tax, as the case may be, shall apply mutatis mutandis to that matter.
 
-18. Short title
+## 18. Short title
 
 This Act may be cited as the Education Tax Act.
 
 _________
 
-SCHEDULE
+## Schedule
 
 [Section 4 (5).]
 
@@ -396,7 +404,7 @@ Miscellaneous
 
 5. The validity of any proceeding of the Board of Trustees or of a committee thereof shall not be adversely affected by any vacancy in the membership of the Board of Trustees or committee, or by any defect in the appointment of a member of the Board of Trustees or of a committee, or by reason that a person not entitled to do so took part in the proceedings of the Board of Trustees or committee.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

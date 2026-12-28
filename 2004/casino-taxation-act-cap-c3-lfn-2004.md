@@ -1,62 +1,40 @@
-# 
+# Casino Taxation Act
 
-ARRANGEMENT OF SECTIONS
+CAP. C3 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 Section
 
 Section
 
-1
+1. Tax on net gaming revenue of companies licensed to operate casinos.
 
-Tax on net gaming revenue of companies licensed to operate casinos.
+2. Power to enter and inspect, etc., returns.
 
-2
+3. Returns and payment of tax. Indemnity.
 
-Power to enter and inspect, etc., returns.
+4. Chargeability to tax.
 
-3
+5. Books of account.
 
-Returns and payment of tax. Indemnity.
+6. Assessments, appeals, etc.
 
-4
+7. Time within which payment is to be made.
 
-Chargeability to tax.
+8. Errors and defects in assessment and notice.
 
-5
+9. Relief in respect of error or mistake.
 
-Books of account.
+10. Service of documents, and failure to comply with terms of any notice.
 
-6
+11. False statement and returns.
 
-Assessments, appeals, etc.
+12. Action for tax by board.
 
-7
-
-Time within which payment is to be made.
-
-8
-
-Errors and defects in assessment and notice.
-
-9
-
-Relief in respect of error or mistake.
-
-10
-
-Service of documents, and failure to comply with terms of any notice.
-
-11
-
-False statement and returns.
-
-12
-
-Action for tax by board.
-
-13
-
-Incorrect returns by licensee, etc.
+13. Incorrect returns by licensee, etc.
 
 14
 
@@ -112,15 +90,15 @@ Short title and interpretation.
 
 An Act to impose a tax on the net gaming revenue of casinos in the Lagos territory, and for related purposes.
 
-[Commencement.]                                                                                                       [1st April, 1965]
+[Commencement.] [1st April, 1965]
 
-1. Tax on net gaming revenue of companies licensed to operate casinos
+## 1. Tax on net gaming revenue of companies licensed to operate casinos
 
 (1) There shall be imposed in respect of every casino licensed under the Casino Licensing Act 1964 (hereafter referred to as a "casino") a tax on the net gaming revenue thereof to be known as casino revenue tax and payable by the licensee as hereafter provided.
 
 (2) Subject to the provisions of this section, the tax shall be twelve-and-one-half per cent of such revenue, and a license to operate a casino shall be granted only to a company having such purpose as its main object, and duly incorporated in Nigeria under the Companies and Allied Matters Act.
 
-(3) Tax under this Act shall rank in priority to tax under the Companies Income Tax Act and be a debt recoverable by the Federal Board of Inland Revenue (hereafter referred to as "the Board"); but for the purposes of this Act, the Companies Income Tax Act shall have effect and the provisions thereof, subject to this Act, shall apply so however that, as the case may require-
+(3) Tax under this Act shall rank in priority to tax under the Companies Income Tax Act and be a debt recoverable by the Federal Board of Inland Revenue (hereafter referred to as "the Board"); but for the purposes of this Act, the Companies Income Tax Act shall have effect and the provisions thereof, subject to this Act, shall apply so however that, as the case may require-
 
 (a) reference to any person in the Casino Licensing Act 1964 shall be construed as references to a company so incorporated;
 
@@ -134,13 +112,13 @@ An Act to impose a tax on the net gaming revenue of casinos in the Lagos territo
 
 (6) The House of Representatives may from time to time by resolution reduce or increase the rate of tax imposed by subsection (1) of this section, and the resolution may specify the date on which it is to take effect. A copy of the resolution certified by the clerk to the House shall be published in the Federal Gazette, and the resolution shall have effect on the date specified in the resolution, or the date of such publication, as the case may be.
 
-2. Power to enter and inspect, etc., returns
+## 2. Power to enter and inspect, etc., returns
 
 (1) Any person may, on production of a warrant signed by the chairman of the Board authorizing him in that behalf, enter on any part of the premises where the casino is, at any time during the hours of play or at reasonable times outside those hours and inspect statements or returns required for the purposes of this Act and where necessary certify as correct any such statement or return, whether or not it is intended to be delivered or sent to the Board.
 
 (2) The warrant of authority under this section shall in addition to authorizing the holder to do such things as the Board may require for the purposes of this Act, give information as to the name and status of the person authorized sufficient to identify him, and the warrant shall also be signed by such person.
 
-3. Returns and payment of tax. Indemnity
+## 3. Returns and payment of tax. Indemnity
 
 (1) The licensee shall in the afternoon of the day when play closes in the casino, or so soon thereafter as may be practicable, deliver a return to the Board showing the net gaming revenue received during the course of play in that period; and the return shall, before such delivery, be certified as correct by a person authorized for the purpose by the Board under this Act.
 
@@ -152,7 +130,7 @@ An Act to impose a tax on the net gaming revenue of casinos in the Lagos territo
 
 (5) Every person answerable for payment of tax under this section may retain out of moneys coming into his hands on behalf of a licensee so much thereof as shall be sufficient to pay the tax, and shall be indemnified accordingly by virtue of this Act for all payments of tax made by him for the purposes of this Act.
 
-4. Chargeability to tax
+## 4. Chargeability to tax
 
 A licensee shall, for the purposes of this Act, be chargeable to tax-
 
@@ -162,7 +140,7 @@ A licensee shall, for the purposes of this Act, be chargeable to tax-
 
 (c) in the name of a receiver or liquidator, or of any attorney, agent or representative thereof in Nigeria, in like manner and to like amount as the licensee would have been chargeable if no receiver or liquidator had been appointed.
 
-5. Books of account
+## 5. Books of account
 
 (1) If the licensee chargeable with tax under this Act fails or refuses to keep books of account which, in the opinion of the board, are adequate for the purpose of such tax, the Board may by notice in writing direct it to keep them in the English language and in such form as may be specified; and subject to the provisions of the next succeeding subsection, the licensee shall comply with any such direction.
 
@@ -170,7 +148,7 @@ A licensee shall, for the purposes of this Act, be chargeable to tax-
 
 (3) The failure to comply with any direction of the Board, or requirement of the Appeal Commissioners as the case may be, under this section, shall be an offence against this Act.
 
-6. Assessments, appeals, etc.
+## 6. Assessments, appeals, etc.
 
 (1) Anything to the contrary in this Act notwithstanding, the Board of its own motion, or a licensee, may require an assessment to be raised for any year of assessment to which payment of tax under this Act relates, and the Board shall raise an assessment accordingly.
 
@@ -186,9 +164,9 @@ A licensee shall, for the purposes of this Act, be chargeable to tax-
 
 (a) "Year of assessment" means the period of twelve months commencing on 1 January; and
 
-(b) notwithstandingthe fact that under the Companies Income Tax Act an assessment is final and conclusive, the Board may take into account the amount which ought to have been charged, and shall consider all other facts which in its opinion are relevant.
+(b) notwithstanding the fact that under the Companies Income Tax Act an assessment is final and conclusive, the Board may take into account the amount which ought to have been charged, and shall consider all other facts which in its opinion are relevant.
 
-7. Time within which payment is to be made
+## 7. Time within which payment is to be made
 
 (1) Subject to the provisions of this section, where an assessment to tax is raised under this Act and objections and appeals as the case may be have been disposed of, any tax then outstanding and unpaid shall be payable by the licensee at the place stated in the notice of assessment within two months after service of such notice upon the licensee or the disposal of any appeal or objection, whichever is the earlier, but the Board in its discretion may extend the time within which payment is to be made.
 
@@ -196,7 +174,7 @@ A licensee shall, for the purposes of this Act, be chargeable to tax-
 
 (3) If any tax is not paid as prescribed in this section, the licensee shall be guilty of an offence against this Act, and in addition the provisions of this Act as to distraint shall have effect.
 
-8. Errors and defects in assessment and notice
+## 8. Errors and defects in assessment and notice
 
 (1) No assessment, warrant or other proceeding purporting to be made in accordance with the provisions of this Act shall be quashed, or deemed to be void or voidable, for want of form, or be affected by reason of a mistake, defect or omission therein, if it is in substance and effect in conformity with or according to the intent and meaning of this Act and if the licensee assessed or intended to be assessed or affected thereby is designated therein according to common intent and understanding.
 
@@ -214,7 +192,7 @@ A licensee shall, for the purposes of this Act, be chargeable to tax-
 
 Provided that in cases of assessment the notice thereof shall be duly served on the licensee or the person in whose name the licensee is chargeable, and such notice shall contain, in substance and effect, the particulars on which the assessment is made.
 
-9. Relief in respect of error or mistake
+## 9. Relief in respect of error or mistake
 
 (1) If the licensee having paid tax for any year of assessment thereafter alleges that any assessment made upon it for that year was excessive by reason of some error or mistake in the return, statement or account made by or on behalf of the licensee for the purposes of the assessment, the licensee may, at any time not later than one year after the end of the year of assessment within which the assessment was made, make an application in writing to the Board for relief.
 
@@ -224,13 +202,13 @@ Provided that in cases of assessment the notice thereof shall be duly served on 
 
 (4) Any determination by the Board under this section shall be final and conclusive.
 
-10. Service of documents and failure to comply with terms of any notice
+## 10. Service of documents and failure to comply with terms of any notice
 
 (1) Except in the case of personal service under the Companies Income Tax Act as affected by this Act, it shall be sufficient compliance therewith if a duly stamped envelope containing the documents to be served by post is addressed to the registered office of the licensee, or to the last known address of the licensee, as the case may be.
 
 (2) Where the document served is a notice touching or concerning tax under this Act the failure to comply with its requirements shall be an offence against this Act.
 
-11. False statements and returns
+## 11. False statements and returns
 
 (1) Any person other than a licensee under this Act or any person in the employ of the licensee who-
 
@@ -340,7 +318,7 @@ Any offence under this Act shall be deemed to occur at the place where the offen
 
 21. Official secrecy
 
-(1      All returns and other documents whatsoever relating to the operation of a casino and tax payable under this Act shall be classified as confidential and be so dealt with by all persons engaged in administering this Act.
+(1 All returns and other documents whatsoever relating to the operation of a casino and tax payable under this Act shall be classified as confidential and be so dealt with by all persons engaged in administering this Act.
 
 (2) Any matter so classified may in any particular case, if the Minister thinks fit, be treated as classified matter under the Official Secrets Act, the disclosure of which would be prejudicial to the security of Nigeria, and that Act shall have effect accordingly.
 
@@ -348,7 +326,7 @@ Any offence under this Act shall be deemed to occur at the place where the offen
 
 22. Refund of tax
 
-(1) Unlessotherwise provided by this Act, a claim for refund of tax shall not be allowed unless it is made in writing within one year after the end of the year of assessment to which it relates.
+(1) Unless otherwise provided by this Act, a claim for refund of tax shall not be allowed unless it is made in writing within one year after the end of the year of assessment to which it relates.
 
 (2) If the Board certifies the amount of tax to be refunded under this Act or pursuant to any order of a court of competent jurisdiction, the Accountant-General of the Federation shall upon delivery to him of the certificate pay that amount to the person entitled.
 
@@ -384,11 +362,11 @@ The Minister may make Regulations generally for the purpose of this Act.
 
 "Licensee" means any company within the meaning of section 1 of this Act operating a casino in the Lagos territory, and liable to tax under this Act;
 
-“Minister” means the Minister  of the Government of the Federation charged with responsibility for finance;
+“Minister” means the Minister of the Government of the Federation charged with responsibility for finance;
 
 “Net gaming revenue” has the meaning assigned by section 1(3) of this Act.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

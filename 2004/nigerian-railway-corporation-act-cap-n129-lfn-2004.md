@@ -1,4 +1,12 @@
-# 92. Loitering
+# Nigerian Railway Corporation Act
+
+CAP. N129 L.F.N. 2004
+
+> **Incomplete.** Only part of this law is here.
+>
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+92. Loitering
 
 A person shall not loiter upon or about railway premises so as to create an obstruction or to be an annoyance or hindrance to railway servants or any person. Penalty: N40.
 
@@ -8,7 +16,7 @@ A person who is detected in a contravention of any of these Bye-laws, or who whi
 
 94. Nuisance by obstruction, etc., of railway
 
-A person shall not obstruct the railway in any manner so as to cause damage thereto or constitute a nuisance in the use of rolling stock thereon, or otherwise interrupt or en- danger the smooth running of the railway. Penalty: N40.
+A person shall not obstruct the railway in any manner so as to cause damage thereto or constitute a nuisance in the use of rolling stock thereon, or otherwise interrupt or endanger the smooth running of the railway. Penalty: N40.
 
 ## Reference
 

@@ -1,6 +1,10 @@
-# ADMINISTRATIVE STAFF COLLEGE OF NIGERIA ACT
+# Administrative Staff College of Nigeria Act
 
-## ARRANGEMENT OF SECTIONS
+CAP. A4 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 Establishment and Objects of the Administrative Staff College
 
@@ -50,17 +54,15 @@ Miscellaneous
 
 18. Short title.
 
- 
-
 ADMINISTRATIVE STAFF COLLEGE OF NIGERIA ACT
 
 An Act to provide for the establishment and objects of the Administrative Staff College of Nigeria and the management of the College.
 
-[Commencement.]                    [1st June, 1972]
+[Commencement.] [1st June, 1972]
 
 Establishment and Objects of the Administrative Staff College
 
-1. Establishment and objects of the Administrative Staff College of Nigeria
+## 1. Establishment and objects of the Administrative Staff College of Nigeria
 
 (1) There is hereby established a body to be known as the Administrative Staff College of Nigeria (in this Act referred to as "the College") which shall be a body corporate with perpetual succession and a common seal.
 
@@ -82,7 +84,7 @@ Establishment and Objects of the Administrative Staff College
 
 Establishment, Membership and Functions of the Board of the College
 
-2. Establishment and membership of the Board
+## 2. Establishment and membership of the Board
 
 (1) The College shall be governed by a Board which shall consist of a chairman and the following other members who shall be appointed by the President, that is-
 
@@ -104,11 +106,11 @@ Establishment, Membership and Functions of the Board of the College
 
 (2) The Director-General of the College shall be a member of the Board and the Secretary of the Board.
 
-3. General functions of the Board
+## 3. General functions of the Board
 
 Subject to the provisions of this Act, the Board shall be the governing body of the College and shall have the general management of the affairs of the College, and in particular, the general control of the College and power to do anything which in its opinion is calculated to facilitate the carrying out of the objects of the College and to promote its best interests.
 
-4. Powers and duties of the Board
+## 4. Powers and duties of the Board
 
 Without prejudice to the generality of the provisions of section 3, the Board shall have and exercise the power-
 
@@ -126,15 +128,15 @@ Without prejudice to the generality of the provisions of section 3, the Board sh
 
 (g) to enter into such contracts as may be necessary or expedient for carrying in to effect the provisions of this Act; and
 
-(h) to acquire and hold such movable or immovable property as may be   necessary or expedient for carrying into effect the provisions of this Act and for the same purpose may sell, lease, mortgage, or otherwise alienate or dispose of any property acquired.
+(h) to acquire and hold such movable or immovable property as may be necessary or expedient for carrying into effect the provisions of this Act and for the same purpose may sell, lease, mortgage, or otherwise alienate or dispose of any property acquired.
 
-5. Delegation of powers by the Board
+## 5. Delegation of powers by the Board
 
 (1) The Board may, subject to such conditions as it may think fit, delegate any or all of the powers conferred on it by this Act (including its powers to appoint and exercise disciplinary control) to its committees or the Director.
 
 (2) Nothing in this section shall prevent the Board from exercising any of the powers so delegated.
 
-6. Tenure of office
+## 6. Tenure of office
 
 (1) A member of the Board appointed otherwise than by office shall hold office for a term of three years; and subject to the provisions of subsection (2) of this section shall be eligible for re-appointment.
 
@@ -144,9 +146,9 @@ Without prejudice to the generality of the provisions of section 3, the Board sh
 
 (b) the Minister is satisfied that it is not in the interest of the College for the person appointed to continue in office, and notifies the member in writing to that effect.
 
-The Director and his Functions
+## The Director and his Functions
 
-7. The Director and his functions
+## 7. The Director and his functions
 
 (1) There shall be a Director who shall be appointed by the Board with the consent of the President.
 
@@ -168,7 +170,7 @@ The Director and his Functions
 
 Pensions
 
-8. Application of Pensions Act, etc.
+## 8. Application of Pensions Act, etc.
 
 (1) The Federal Civil Services Commission may by order published in the Federal Gazette declare the office of the Director or of any person employed by the Board to be a pensionable office for the purposes of the Pensions Act.
 
@@ -180,9 +182,9 @@ Pensions
 
 (b) the power under sections 3 (1) (b) and 4 (2) of that Act to require an officer to retire at any time after attaining the age of forty-five, subject to his being given three months' notice in writing, shall be exercisable by the Board and not by any other authority.
 
-Financial Provisions
+## Financial Provisions
 
-9. Financial provisions
+## 9. Financial provisions
 
 (1) The funds of the College shall consist of grants made to it by the Federal Government and such other sums as may accrue to it from time to time as provided for by the provisions of this Act.
 
@@ -190,7 +192,7 @@ Financial Provisions
 
 (3) The Board may invest any moneys belonging to the College by way of endowment (whether for general or special purposes) and any such moneys of the College as may not be immediately required for current expenditure in any investments or securities or in purchase or improvement of land, with power to vary any such investments and to deposit any moneys for the time being uninvested with any bank on deposit or current account.
 
-10. Audit of accounts and annual report thereon
+## 10. Audit of accounts and annual report thereon
 
 (1) The Director shall keep proper accounts and proper records in relation thereto and shall on a date not later than 18 months after the establishment of the College and subsequently once at least in every year, lay before the Board in a general meeting, a statement of an income and expenditure account, made up to a date not earlier than the date of the meeting by more than nine months.
 
@@ -204,7 +206,7 @@ Financial Provisions
 
 (b) detailed observations and the recommendations of the auditors on all aspects of the finances of the College for that year.
 
-11. Power to accept gifts
+## 11. Power to accept gifts
 
 (1) Subject to subsection (2) of this section, the College may accept gifts of land, money or other property, upon such trust or conditions, if any, as may be specified by the donor.
 
@@ -212,7 +214,7 @@ Financial Provisions
 
 Miscellaneous
 
-12. Meetings of the Board
+## 12. Meetings of the Board
 
 (1) The Board shall meet at least three times in every year as and when required for the due performance of its functions under this Act.
 
@@ -230,13 +232,13 @@ Miscellaneous
 
 (8) Where the Board desires to obtain advice for any particular purpose it may co-opt other persons for that purpose; and the persons co-opted may take part in the deliberations of the Board for that purpose only and shall not be entitled to vote.
 
-13. The seal of the College
+## 13. The seal of the College
 
 (1) The seal of the College shall not be affixed to any instrument except by the authority of a resolution of the Board and in the presence of the Chairman and of the Director-General or such other members as the Board may appoint for that purpose; and the Chairman and the Director-General or such other members as may be appointed, in whose presence the seal is affixed, shall sign the instrument.
 
 (2) Every document purporting to be an instrument made by the College and to be sealed with its seal shall be received in evidence and be deemed to be an instrument authenticated in accordance with this section without further proof unless the contrary is shown.
 
-14. Standing orders
+## 14. Standing orders
 
 Subject to the provisions of this Act, the Board may regulate its own procedure by standing orders, and without prejudice to the generality of the foregoing, the Board may make standing orders in respect of the following matters, that is to say-
 
@@ -252,15 +254,15 @@ Subject to the provisions of this Act, the Board may regulate its own procedure 
 
 (f) the procedure for transaction of business by any committee of the Board.
 
-15. Report of activities of the Board
+## 15. Report of activities of the Board
 
 The Board shall as soon as possible after the end of each year submit to the Minister a report on the activities of the College and researches conducted under the administration of the Board during the last preceding year.
 
-16. Regulations
+## 16. Regulations
 
 The Board may make regulations generally for its purpose under this Act and Regulations made hereunder shall not have effect until they are approved by the Minister, and when so approved, they shall be published in the Federal Gazette.
 
-17. Interpretation
+## 17. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -274,7 +276,7 @@ In this Act, unless the context otherwise requires-
 
 "Minister" means the Federal Minister charged with responsibility for matters relating to Establishments.
 
-18. Short title
+## 18. Short title
 
 This Act may be cited as the Administrative Staff College of Nigeria Act.
 

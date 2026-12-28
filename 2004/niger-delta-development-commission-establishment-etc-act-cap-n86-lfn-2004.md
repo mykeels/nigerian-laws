@@ -1,10 +1,14 @@
-# 
+# Niger-Delta Development Commission (Establishment etc.) Act
 
-EXPLANATORY MEMORANDUM
+CAP. N86 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Explanatory Memorandum
 
 An Act to provide for the repeal of the Oil, Mineral Producing Areas Commission Decree 1998, and among other things, establish a new Commission with a re-organised management and administrative structure for more effectiveness; and for the use of the sums received from the allocation of the Federation Account for tackling ecological problems which arise from the exploration of oil minerals in the Niger-Delta area and for connected purposes.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 ### Part I - Establishment, Etc of the Niger-Delta Commission and the Governing Board
 
@@ -88,7 +92,7 @@ An Act to provide for the repeal of the Oil, Mineral Producing Areas Commission 
 
 Enacted by the National Assembly of the Federal Republic of Nigeria
 
-### Part I - Establishment, Etc of the Niger-Delta Commission and the Governing Board
+## Part I - Establishment, Etc of the Niger-Delta Commission and the Governing Board
 
 1. (1) There is hereby established a body to be known as Niger-Delta Development Commission (in this Act referred to as "the Commission").
 
@@ -176,11 +180,11 @@ Enacted by the National Assembly of the Federal Republic of Nigeria
 
 (b) heis convicted of a felony or any offence involving dishonesty or fraud, or
 
-(c) hebecomes of unsound mind, or incapable of carrying out his duties; or
+(c) he becomes of unsound mind, or incapable of carrying out his duties; or
 
 (d) heis guilty of a serious misconduct in relation to his duties; or
 
-(e) inthe case of a person possessed of professional qualifications, he is disqualified or suspended, other than at his own request, from practising his profession in any part of the world by an order of a competent authority made in respect of that member: or
+(e) in the case of a person possessed of professional qualifications, he is disqualified or suspended, other than at his own request, from practising his profession in any part of the world by an order of a competent authority made in respect of that member: or
 
 (f) he resigns his appointment by a letter addressed to the President, Commander- in-Chief of the Armed Forces.
 
@@ -188,7 +192,7 @@ Enacted by the National Assembly of the Federal Republic of Nigeria
 
 6. There shall be paid to every member of the Board such remunerations, allowances and expenses as the Federal Government may, from time to time, direct.
 
-### Part II - Functions and Powers of the Commission
+## Part II - Functions and Powers of the Commission
 
 7. (1) The Commission shall-
 
@@ -196,7 +200,7 @@ Enacted by the National Assembly of the Federal Republic of Nigeria
 
 (b) conceive, plan and implement, in accordance with set rules and regulations, projects and programmes for the sustainable development of tie Niger-Delta area in the field of transportation including roads, jetties and waterways, health, education, employment, industrialization, agriculture and fisheries, housing and urban development, water supply, electricity and telecommunications;
 
-(c) cause the Niger-Delta area to be surveyed in order to ascertain measures which are necessary to promote its physical and socio- economic development,
+(c) cause the Niger-Delta area to be surveyed in order to ascertain measures which are necessary to promote its physical and socio-economic development,
 
 (d) prepare master plans and schemes designed to promote the physical development of the Niger-Delta area and the estimates of the costs of implementing such master plans and schemes;
 
@@ -230,7 +234,7 @@ Enacted by the National Assembly of the Federal Republic of Nigeria
 
 (f) do such other things as are necessary and expedient for the efficient performance of the functions of the Commission,
 
-### Part III - Structure of the Commission
+## Part III - Structure of the Commission
 
 9. (1) There shall be established in the head office of the Commission, the following Directorates-
 
@@ -274,7 +278,7 @@ Enacted by the National Assembly of the Federal Republic of Nigeria
 
 (3) The Advisory Committee may make rules regulating its own proceedings.
 
-### Part IV - Staff
+## Part IV - Staff
 
 12. (1) There shall be for the Commission, a Managing Director, and two Executive Directors who shall be indigenes of oil producing areas starting with the member states of the Commission with the highest production quantum of oil and shall rotate amongst member states in the order of production.
 
@@ -312,7 +316,7 @@ Enacted by the National Assembly of the Federal Republic of Nigeria
 
 (4) For the purposes of the application of the provisions of the Pensions Act, any power exercisable thereunder by the Minister or other authority of the Government of the Federation, other than the power to make regulations under section 23 thereof. is hereby vested in and shall be exercisable by the Commission, and not by any other person or authority.
 
-### Part V - Financial Provisions
+## Part V - Financial Provisions
 
 14. (1) The Commission shall establish and maintain a fund from which shall be defrayed all expenditure incurred by the Commission.
 
@@ -350,7 +354,7 @@ Enacted by the National Assembly of the Federal Republic of Nigeria
 
 16. (1) The Commission may accept gifts of land money, or other property on such terms and conditions, if any, as may be specified by the person or organisation making the gift.
 
-(2) The Commission shall not accept any gift if the conditions attached by the person or organisation making the giftare inconsistent with, the functions of the Commission under this Act.
+(2) The Commission shall not accept any gift if the conditions attached by the person or organisation making the gift are inconsistent with, the functions of the Commission under this Act.
 
 17. The Commission may, with the consent of the President, Commander- in-Chief of the Armed Forces, borrow, on such terms and conditions as the Commission may determine, such sums of money as the Commission may require in the exercise of its functions under this Act.
 
@@ -364,7 +368,7 @@ Enacted by the National Assembly of the Federal Republic of Nigeria
 
 (2) The President, Commander-in-Chief of the Armed Forces shall, upon receipt of the report referred to in subsection (1) of this section, cause a copy of the report and the audited accounts of the Commission and the auditor's report thereon to be submitted to each House of the National Assembly
 
-### Part VI - Miscellaneous
+## Part VI - Miscellaneous
 
 21. (1) There is hereby established for the Commission a Monitoring Committee which shall consist of such number of persons as the President, Commander-in-Chief of the Armed Forces may deem fit to appoint from the public or civil service of the Federation.
 
@@ -404,7 +408,7 @@ Enacted by the National Assembly of the Federal Republic of Nigeria
 
 (2) By virtue of this Act, there shall be vested in the Commission immediately at the commencement of this Act, without further assurance, all assets, funds, resources and other movable and immovable property which immediately before the commencement of this Act were vested in the dissolved Commission.
 
-(3) As from the date of the commencement of this Act, all rights, interests, obligations and liabilities of the dissolved Commission existing before the commencement of this Act under any contract or instrument or in law or equity, shall by virtue of this Act be assigned to and vested in the Winding- up Committee to be established and funded by the Federal Government to verify and settle outstanding debt of the dissolved Commission.
+(3) As from the date of the commencement of this Act, all rights, interests, obligations and liabilities of the dissolved Commission existing before the commencement of this Act under any contract or instrument or in law or equity, shall by virtue of this Act be assigned to and vested in the Winding-up Committee to be established and funded by the Federal Government to verify and settle outstanding debt of the dissolved Commission.
 
 (4) Any proceedings or cause of action pending or existing immediately before the commencement of this Act by or against the dissolved Commission in respect of any right, interest, obligation or liability of the dissolved commission may be commenced or continued, as the case may be, and any determination of any court of law, tribunal or other authority or person may be enforced by or against the Commission to the same extent that the proceedings, cause of action or determination might have been continued, commenced or enforced by or against the dissolved Commission as if this Act had not been made.
 

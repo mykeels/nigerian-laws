@@ -1,6 +1,10 @@
-# 
+# Import (Prohibition) Act
 
-ARRANGEMENT OF SECTIONS
+CAP. I3 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 1. Prohibition of importation of certain goods.
 
@@ -8,7 +12,7 @@ ARRANGEMENT OF SECTIONS
 
 3. Short title.
 
-SCHEDULE
+### Schedule
 
 IMPORT (PROHIBITION) ACT
 
@@ -16,15 +20,15 @@ An Act to provide for the prohibition of importation into Nigeria of certain foo
 
 [1989 No. 36.]
 
-[7th December, 1989]                           [Commencement.]
+[7th December, 1989] [Commencement.]
 
-1. Prohibition of importation of certain goods
+## 1. Prohibition of importation of certain goods
 
 Notwithstanding anything contained in the Customs, Excise Tariff, etc. (Consolidation) Act or in any Act or other enactment (including any statutory instrument or order), the goods specified in the Schedule to this Act shall be absolutely prohibited from being imported into Nigeria either by way of trade or otherwise.
 
 [Cap. C49. Schedule.]
 
-2. Offences, penalty, etc.
+## 2. Offences, penalty, etc.
 
 (1) Any person who brings, causes to be brought, induces any other person to bring or attempts to bring into Nigeria any of the goods specified in the Schedule to this Act shall be guilty of an offence and liable on conviction to imprisonment as stipulated in section 2 of the Export (Prohibition) Act.
 
@@ -40,11 +44,11 @@ Notwithstanding anything contained in the Customs, Excise Tariff, etc. (Consolid
 
 (4) An offence committed under this Act shall be triable by the Federal High Court.
 
-3. Short title
+## 3. Short title
 
 This Act may be cited as the Import (Prohibition) Act.
 
-SCHEDULE
+## Schedule
 
 [Sections 1 and 2.]
 
@@ -64,7 +68,7 @@ All imported foodstuff items (including fruits and vegetables) for which the Min
 
 IMPORT (PROHIBITION) ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

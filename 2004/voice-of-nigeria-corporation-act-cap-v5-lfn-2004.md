@@ -1,4 +1,8 @@
-# 
+# Voice of Nigeria Corporation Act
+
+CAP. V5 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 1. Establishment of the Voice of Nigeria Corporation.
 
@@ -64,9 +68,9 @@ Miscellaneous and supplementary
 
 31. Short title.
 
-Schedule
+## Schedule
 
-CHAPTER V5
+### CHAPTER V 5
 
 VOICE OF NIGERIA CORPORATION ACT
 
@@ -74,7 +78,7 @@ An Act to establish the Voice of Nigeria Corporation with power to provide radio
 
 [1991 No. 15.]
 
-[5th January, 1990]                                                                          [Commencement.]
+[5th January, 1990] [Commencement.]
 
 1. Establishment of the Voice of Nigeria Corporation
 
@@ -90,7 +94,7 @@ The Corporation shall consist of the following members to be appointed by the Pr
 
 (b) the Director-General of the Corporation;
 
-(c) one representative of the Federal Ministry of  Information and National Orientation;
+(c) one representative of the Federal Ministry of Information and National Orientation;
 
 (d) one representative of the Ministry of Foreign Affairs;
 
@@ -122,13 +126,13 @@ The Corporation shall consist of the following members to be appointed by the Pr
 
 (1) The Corporation shall—
 
-(a) provide as a public service, in the interest of Nigeria, radio broadcasting services for global reception in such  languages and at such time as the Corporation may specify;
+(a) provide as a public service, in the interest of Nigeria, radio broadcasting services for global reception in such languages and at such time as the Corporation may specify;
 
 (b) erect, maintain and operate radio transmitting and receiving stations;
 
 (c) enter into arrangements with the Federal or State Governments, companies, information centres, charitable organisations, foreign bodies or such other similar bodies for the purposes of obtaining information, licences, right or privilege;
 
-(d) collect, receive, provide or subscribe to the  News Agency of Nigeria, news or information in any part of the world and in the manner the Corporation deems fit;
+(d) collect, receive, provide or subscribe to the News Agency of Nigeria, news or information in any part of the world and in the manner the Corporation deems fit;
 
 (e) acquire copyright;
 
@@ -192,7 +196,7 @@ Subject to the provisions of this Act, the Minister may give the Corporation dir
 
 (d) no matter designed to serve the interest of any political party is included in the programme, provided that this shall not—
 
-(i) prevent the inclusion of properly balanced discussions or debates in which persons taking part express opinions and put  forward arguments of a political character; and
+(i) prevent the inclusion of properly balanced discussions or debates in which persons taking part express opinions and put forward arguments of a political character; and
 
 (ii) prevent the inclusion in the programme to party political broadcasts which seek to explain the views and policies of the various political parties.
 
@@ -256,7 +260,7 @@ The Corporation may, for the purpose of obtaining information to enable it to pl
 
 (2) Except for the purpose of removing a danger to life or property, nothing in this section shall be construed as authorising the Corporation—
 
-(a) to enter on any land which is a burial ground  or cemetery or which contains any grave, grotto, arena, tree or thing held to be sacred or the object of veneration; or
+(a) to enter on any land which is a burial ground or cemetery or which contains any grave, grotto, arena, tree or thing held to be sacred or the object of veneration; or
 
 (b) to cut any tree or under-wood held to be sacred or the object of veneration, unless the owners, occupiers or the persons in charge thereof give prior assent thereto.
 
@@ -276,7 +280,7 @@ The Corporation may, for the purpose of obtaining information to enable it to pl
 
 18. Restriction on alienation, etc., of property
 
-The Corporation shall not, without the approval of the Minister, alienate, mortgage, charge or demise any immovable property which has been vested in the Corporation under or pursuant to the provisions of this Act or  in respect of which a right of occupancy had been granted to it.
+The Corporation shall not, without the approval of the Minister, alienate, mortgage, charge or demise any immovable property which has been vested in the Corporation under or pursuant to the provisions of this Act or in respect of which a right of occupancy had been granted to it.
 
 19. Fund of the Corporation
 
@@ -286,13 +290,13 @@ The Corporation shall not, without the approval of the Minister, alienate, mortg
 
 (b) any fees charged for services rendered by the Corporation; and
 
-(c) all other sums accruing to the Corporation by  way of gifts, testamentary disposition and endowments or contributions from philanthropic persons or organisations or otherwise howsoever.
+(c) all other sums accruing to the Corporation by way of gifts, testamentary disposition and endowments or contributions from philanthropic persons or organisations or otherwise howsoever.
 
 (2) The Corporation shall, from time to time, apply the proceeds of the fund established pursuant to subsection (1) of this section—
 
 (a) to the cost of administration of the Corporation;
 
-(b) for reimbursing members of the Corporation or  of any committee for such expenses as may be expressly authorised by the Corporation in accordance with the rates approved by the President;
+(b) for reimbursing members of the Corporation or of any committee for such expenses as may be expressly authorised by the Corporation in accordance with the rates approved by the President;
 
 (c) to the payments of salaries, fees or other remuneration or allowances and pensions, gratuities and other retiring benefits payable to the employees of the Corporation, so however that no payment of any kind under this paragraph (except such as may be expressly authorised by the Corporation) shall be made to any person who is in receipt of emoluments from any Government of the Federation or State;
 
@@ -302,7 +306,7 @@ The Corporation shall not, without the approval of the Minister, alienate, mortg
 
 20. Borrowing powers
 
-The Corporation may, with the consent of or in accordance with the general authority given by the Minister, borrow by way of loan or overdraft from any source any moneys required by the Corporation for meeting its  obligations and discharging its functions under this Act.
+The Corporation may, with the consent of or in accordance with the general authority given by the Minister, borrow by way of loan or overdraft from any source any moneys required by the Corporation for meeting its obligations and discharging its functions under this Act.
 
 21. Annual estimates accounts and audit
 
@@ -344,7 +348,7 @@ Miscellaneous and supplementary
 
 Nothing in section 4 of the Telegraph Act shall apply to the broadcasting services provided by the Corporation in accordance with the provisions of this Act, so however that this subsection shall not exempt the Corporation—
 
-(a) from the provisions of section 4 of that Act in relation to any other telecommunication services ancillary to the broadcasting services, including telecommunication services to the broadcasting services which the Corporation may desire to operate for the purpose of the efficient  discharge of its functions under this Act; or
+(a) from the provisions of section 4 of that Act in relation to any other telecommunication services ancillary to the broadcasting services, including telecommunication services to the broadcasting services which the Corporation may desire to operate for the purpose of the efficient discharge of its functions under this Act; or
 
 (b) from operating broadcasting services provided by it in accordance with the terms, conditions and restrictions of a licence or licences granted, under that Act, the Wireless Telegraph Act or any other enactment of the Corporation or to any dissolved or affected body referred to in this Act.
 
@@ -376,7 +380,7 @@ In this Act, unless the context otherwise requires—
 
 This Act may be cited as the Voice of Nigeria Corporation Act.
 
-Schedule
+## Schedule
 
 SUPPLEMENTARY PROVISIONS RELATING TO THE CORPORATION
 
@@ -420,7 +424,7 @@ Miscellaneous
 
 VOICE OF NIGERIA CORPORATION ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

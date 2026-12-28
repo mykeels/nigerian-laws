@@ -1,6 +1,10 @@
-# COINS ACT
+# Coins Act
 
-ARRANGEMENTOF SECTIONS
+CAP. C16 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 1. Short title.
 
@@ -18,15 +22,15 @@ ARRANGEMENTOF SECTIONS
 
 8. Declaration of forfeiture.
 
-9. Onus of proof of kind ofcoins.
+9. Onus of proof of kind of coins.
 
 CITATION
 
 An Act to prohibit the importation into and exportation from Nigeria of coin, whether legal tender within Nigeria or not, and penalty for other matters connected therewith.
 
-COMMENCEMENT                                                                            [8th March, 1928]
+COMMENCEMENT [8th March, 1928]
 
-1. Short title
+## 1. Short title
 
 This Act may be cited as the Coins Act.
 
@@ -36,7 +40,7 @@ This Act may be cited as the Coins Act.
 
 "Coin" includes notes issued by a Government or by a banker.
 
-3. Power to prohibit importation and exportation of coin
+## 3. Power to prohibit importation and exportation of coin
 
 The President may by order-
 
@@ -52,11 +56,11 @@ The President may by order-
 
 (2) The President may by order prohibit the circulation in Nigeria of such foreign coins, not being legal tender within Nigeria, as are in such order specified.
 
-4. Penalty for contravention of order
+## 4. Penalty for contravention of order
 
 (1) Any person who, in contravention of any order made in pursuance of the last preceding section, imports or exports or attempts to import or export any coins in such order specified to the number of twenty or upwards shall be liable to a fine of two hundred naira:
 
-Providedthat, when a number has been fixed under section 3 (1) (e) of this Act as the number of coins the import or export of which is exempted from the operation of any such order, the number one above the number so fixed shall be deemed to be substituted for the number herein specified.
+Provided that, when a number has been fixed under section 3 (1) (e) of this Act as the number of coins the import or export of which is exempted from the operation of any such order, the number one above the number so fixed shall be deemed to be substituted for the number herein specified.
 
 (2) Any coin imported or exported or attempted to be imported or exported in contravention of any such order may be forfeited.
 
@@ -70,21 +74,21 @@ Providedthat, when a number has been fixed under section 3 (1) (e) of this Act a
 
 (7) For the purposes of this section, a person shall not be deemed to circulate coin who gives it to a banker in exchange for other coin.
 
-5. Forfeiture of prohibited coin
+## 5. Forfeiture of prohibited coin
 
 Any coin, the circulation of which in Nigeria is for the time being prohibited by any such order as aforesaid, found within Nigeria otherwise than in the possession of a banker, after the expiration of sixty days from the publication in the Federal Gazette of such order, may be forfeited, and may be seized without warrant by any police officer and detained pending adjudication.
 
-6. Search under warrants
+## 6. Search under warrants
 
 A magistrate, if satisfied by sworn information in writing that there is good cause to believe that any coin which has been imported, or is in the act of being imported or exported in contravention of any such order, is likely to be found in any place may by warrant under his hand direct any police officer named or specified therein, to enter such place and search the same and seize all coins found therein the import or export of which is for the time being prohibited and detain the same pending adjudication.
 
-7. Arrest without warrant
+## 7. Arrest without warrant
 
 Any person found offending against this Act may be arrested by any police officer without warrant.
 
-8. Declaration of forfeiture
+## 8. Declaration of forfeiture
 
-Forfeituresof coin may be declared under this Act by-
+Forfeitures of coin may be declared under this Act by-
 
 (a) a High Court upon information filed by the Attorney-General of the Federation or the Attorney-General of a State;
 
@@ -92,17 +96,17 @@ Forfeituresof coin may be declared under this Act by-
 
 (c) a magistrate's court where no person is convicted and the number of coins does not exceed one hundred.
 
-9. Onus of proof of kind of coins
+## 9. Onus of proof of kind of coins
 
 In any prosecution for an offence, and in any proceeding for the forfeiture of any coins, under this Act, any coins in respect of which such prosecution or proceeding has been instituted, shall be deemed to be coins of the kind specified in the charge, information, complaint, or application for such forfeiture unless the contrary is proved.
 
-SUBSIDIARYLEGISLATION
+## Subsidiary Legislation
 
-List of Subsidiary Legislation
+### List of Subsidiary Legislation
 
 1. Silver and Alloy Metal Coins Importation (Prohibition) Order.
 
-SILVER AND ALLOY METAL COINS IMPORTATION (PROHIBITION) ORDER
+### SILVER AND ALLOY METAL COINS IMPORTATION (PROHIBITION) ORDER
 
 [ORDER IN COUNCIL OF 1929.]
 

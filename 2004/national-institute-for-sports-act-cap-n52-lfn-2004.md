@@ -1,6 +1,10 @@
-# 
+# National Institute for Sports Act
 
-ARRANGEMENT OF SECTIONS
+CAP. N52 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 1. Establishment of the National Institute for Sports.
 
@@ -48,15 +52,15 @@ An Act to provide for the establishment of the National Institute for Sports and
 
 [1992 No. 31.]
 
-[8th July, 1992]                                                   [Commencement.]
+[8th July, 1992] [Commencement.]
 
-1. Establishment of the National Institute for Sports
+## 1. Establishment of the National Institute for Sports
 
 (1) There is hereby established a body to be known as the National Institute for Sports (in this Act referred to as “the Institute”) which shall have the functions assigned to it by this Act.
 
 (2) The Institute shall be a body corporate with perpetual succession and a common seal and shall have power to acquire property and may sue and be sued in its corporate name.
 
-2. Governing Council of the Institute
+## 2. Governing Council of the Institute
 
 (1) The government of the Institute and the direction of its affairs shall vest in the National Institute for Sports’ Governing Council (in this Act referred to as “the Council”).
 
@@ -74,7 +78,7 @@ An Act to provide for the establishment of the National Institute for Sports and
 
 (f) the investment plans of the Institute.
 
-3. Membership of the Council
+## 3. Membership of the Council
 
 (1) The Council shall consist of the following members-
 
@@ -106,7 +110,7 @@ An Act to provide for the establishment of the National Institute for Sports and
 
 [Schedule.]
 
-4. Powers of the Council
+## 4. Powers of the Council
 
 (1) For the purpose of carrying out the functions of the Institute as specified in this Act, the Council shall have power to-
 
@@ -126,13 +130,13 @@ An Act to provide for the establishment of the National Institute for Sports and
 
 (h) arrange for the general welfare of members of the staff;
 
-(i) erect, provide, equip and maintain libraries,  laboratories, lecture halls, halls of residence, refectories, sports grounds, playing fields and other buildings or structures necessary for the Institute; and
+(i) erect, provide, equip and maintain libraries, laboratories, lecture halls, halls of residence, refectories, sports grounds, playing fields and other buildings or structures necessary for the Institute; and
 
 (j) carry out such other activities as are necessary and expedient for the full discharge of any of its functions under or pursuant to this Act.
 
 (2) Notwithstanding any other provisions of this Act, the Council shall not establish additional educational units within the Institute without the prior approval of the Minister.
 
-5. Objectives and functions of the Council
+## 5. Objectives and functions of the Council
 
 The objectives of the Institute shall be to-
 
@@ -148,7 +152,7 @@ The objectives of the Institute shall be to-
 
 (f) disseminate by way of learned publications the academic activities of the Institute;
 
-(g) engage in extra-curricular activities towards  the full development of the mind and body of sportsmen;
+(g) engage in extra-curricular activities towards the full development of the mind and body of sportsmen;
 
 (h) award certificates of attendance to those who participate in and attain a sufficiently satisfactory standard in any of the courses organised by the Institute;
 
@@ -156,13 +160,13 @@ The objectives of the Institute shall be to-
 
 (j) promote or undertake such other activities (not inconsistent with the foregoing provisions of this section) as the Council considers will help to further the objectives of the Institute.
 
-6. Provision of library facilities
+## 6. Provision of library facilities
 
 The Institute shall establish and maintain a library comprising such books, records, reports and other publications as may be directed by the Council for the advancement of knowledge in the areas of work undertaken by it, for research purposes and for other purposes connected with the functions conferred on the Institute by or pursuant to this Act.
 
 Staff of the Institute
 
-7. Director of the Institute
+## 7. Director of the Institute
 
 (1) There shall be an officer of the Institute to be known as the Director.
 
@@ -172,7 +176,7 @@ Staff of the Institute
 
 (4) The Director shall hold office on such terms and conditions as may be specified in his letter of appointment and on such other conditions as may be determined from time to time by the Council with the concurrence of the President.
 
-8. Appointment of other staff of the Institute
+## 8. Appointment of other staff of the Institute
 
 (1) There shall be appointed by the Council the following officers of the Institute, that is-
 
@@ -196,17 +200,17 @@ Staff of the Institute
 
 (6) The librarian shall be responsible to the director for the administration of the Institute’s library.
 
-(7) There may be appointed, from time to time, by  the Council such other staff as may be required for the purpose of the efficient performance of the functions conferred on the Institute under this Act.
+(7) There may be appointed, from time to time, by the Council such other staff as may be required for the purpose of the efficient performance of the functions conferred on the Institute under this Act.
 
-9. Pensions
+## 9. Pensions
 
-(1) It is hereby declared that service in the Institute shall be public service for the purposes of the Pensions Act and, accordingly, officers and other persons employed in the Institute shall in respect of their service in  the Institute be entitled to pensions, gratuities and other retirement benefits as are prescribed thereunder, so however that nothing in this Act shall prevent the appointment of a person to any office on terms which preclude the grant of a pension or gratuity in respect of that office.
+(1) It is hereby declared that service in the Institute shall be public service for the purposes of the Pensions Act and, accordingly, officers and other persons employed in the Institute shall in respect of their service in the Institute be entitled to pensions, gratuities and other retirement benefits as are prescribed thereunder, so however that nothing in this Act shall prevent the appointment of a person to any office on terms which preclude the grant of a pension or gratuity in respect of that office.
 
 [Cap. P4.]
 
 (2) For the purposes of the application of the provisions of the Pensions Act any power exercisable thereunder by a Minister or other authority of the Government of the Federation (not being the power to make regulations under section 23 thereof), is hereby vested in and shall be exercisable by the Council and not by any other person or authority.
 
-10. Establishment and membership of the Academic Board
+## 10. Establishment and membership of the Academic Board
 
 (1) There is hereby established for the Institute, an Academic Board consisting of -
 
@@ -230,7 +234,7 @@ Staff of the Institute
 
 Financial provisions
 
-11. Establishment of the fund of the Institute
+## 11. Establishment of the fund of the Institute
 
 (1) The Institute shall establish and maintain a fund which shall be applied towards the promotion of the objectives specified in this Act.
 
@@ -242,13 +246,13 @@ Financial provisions
 
 (c) proceeds from sales of materials such as journals, workshops or seminar proceedings and research exhibits insofar as patent rights are vested in the Institute.
 
-12. Power to accept gifts
+## 12. Power to accept gifts
 
-(1) The Institute may accept gifts of land, money  or other property upon such terms and conditions, if any, as may be specified by the  person or organisation making the gift.
+(1) The Institute may accept gifts of land, money or other property upon such terms and conditions, if any, as may be specified by the person or organisation making the gift.
 
 (2) The Institute shall not accept any gift if the conditions attached by the person or organisation making the gift to the acceptance thereof are inconsistent with the functions of the Institute.
 
-13. Borrowing power, etc.
+## 13. Borrowing power, etc.
 
 (1) The Council may, with the consent or in accordance with any general direction given by the President, borrow by way of loan or overdraft from a source approved by the President, such specified amount of money as may be required by the Institute for meeting its obligations and discharging its functions under this Act.
 
@@ -258,9 +262,9 @@ Financial provisions
 
 (4) Subject to the provisions of the Land Use Act, and any special or general direction which the Minister may give in that behalf, the Council may acquire or lease any land required for its purposes under this Act.
 
-14. Annual estimates, accounts and audit
+## 14. Annual estimates, accounts and audit
 
-(1) The Council shall cause to be prepared, not later than six months before the end of each year or such other time as the Minister may direct, an estimate of the expenditure and income of the Institute during the  next succeeding year, and when prepared they shall be submitted through the Minister for approval by the President.
+(1) The Council shall cause to be prepared, not later than six months before the end of each year or such other time as the Minister may direct, an estimate of the expenditure and income of the Institute during the next succeeding year, and when prepared they shall be submitted through the Minister for approval by the President.
 
 (2) The Council shall cause to be kept proper accounts and proper records in relation thereto and when certified by the Council such accounts shall be audited as provided in subsection (3) of this section.
 
@@ -268,11 +272,11 @@ Financial provisions
 
 Miscellaneous and supplementary provisions
 
-15. Annual reports
+## 15. Annual reports
 
 The Council shall, not later than six months after the end of each year submit, through the Minister, to the President a report on the activities of the Institute and its administration during the immediately preceding year and shall include in such report the audited accounts of the Institute and the auditor’s comments thereon.
 
-16. Staff regulations
+## 16. Staff regulations
 
 (1) The Institute may, subject to the provisions of this Act, make staff regulations relating generally to the conditions of service of the employees of the Institute and, without prejudice to the generality of the foregoing, such regulations may provide for-
 
@@ -282,7 +286,7 @@ The Council shall, not later than six months after the end of each year submit, 
 
 (2) Staff regulations made under subsection (1) of this section shall not have effect until approved by the Minister and when so approved they need not be published in the Gazette but the Council shall cause them to be brought to the notice of all affected persons in such manner as it may, from time to time, determine.
 
-17. Discipline of students
+## 17. Discipline of students
 
 (1) Subject to the provisions of this section, where it appears to the Director that any student of the Institute has been found guilty of misconduct, the Director may, without prejudice to any other disciplinary powers conferred on him by rules, direct-
 
@@ -298,7 +302,7 @@ The Council shall, not later than six months after the end of each year submit, 
 
 (3) The fact that an appeal from a direction is brought in pursuance of the foregoing subsection shall not affect the operation of the direction while the appeal is pending.
 
-18. Interpretation
+## 18. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -310,11 +314,11 @@ In this Act, unless the context otherwise requires-
 
 “Member” includes the chairman of the Council.
 
-19. Short title
+## 19. Short title
 
 This Act may be cited as the National Institute for Sports Act.
 
-Schedule
+## Schedule
 
 SUPPLEMENTARY PROVISIONS RELATING TO THE COUNCIL
 
@@ -322,7 +326,7 @@ SUPPLEMENTARY PROVISIONS RELATING TO THE COUNCIL
 
 Proceedings of the Council
 
-1. (1) Subject to this Act and to section 27 of the Interpretation Act (which provides for the decisions of a statutory body to be taken by a majority of the members of the body and for the person presiding to have a second  or casting vote), the Council may make standing orders regulating its proceedings or of any committee thereof.
+1. (1) Subject to this Act and to section 27 of the Interpretation Act (which provides for the decisions of a statutory body to be taken by a majority of the members of the body and for the person presiding to have a second or casting vote), the Council may make standing orders regulating its proceedings or of any committee thereof.
 
 [Cap. I23.]
 
@@ -360,7 +364,7 @@ Miscellaneous
 
 NATIONAL INSTITUTE FOR SPORTS ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

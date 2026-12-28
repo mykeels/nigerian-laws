@@ -1,6 +1,10 @@
-# 
+# Medical and Dental Practitioners Act
 
-ARRANGEMENTOF SECTUIONS
+CAP. M8 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+ARRANGEMENT OF SECTUIONS
 
 Establishment,etc. of the Medical and Dental Council of Nigeria
 
@@ -40,7 +44,7 @@ Professional discipline
 
 16. Penalties for professional misconduct, etc.
 
-Miscellaneousand general
+Miscellaneous and general
 
 17. Offences and penalties.
 
@@ -54,19 +58,19 @@ Miscellaneousand general
 
 22. Short title.
 
-SCHEDULES
+## Schedules
 
-FIRST SCHEDULE
+## First Schedule
 
-Supplementaryprovisions relating to the Council.
+Supplementary provisions relating to the Council.
 
-SECOND SCHEDULE
+## Second Schedule
 
-Supplementaryprovisions relating to the Disciplinary Tribunal and Investigating Panel
+Supplementary provisions relating to the Disciplinary Tribunal and Investigating Panel
 
-MEDICALAND DENTAL PRACTITIONERS ACT
+MEDICAL AND DENTAL PRACTITIONERS ACT
 
-AnAct to establish the Medical and Dental Council of Nigeria for the registration of medical practitioners and dental surgeons and to provide for a Disciplinary Tribunal for the discipline of members.
+An Act to establish the Medical and Dental Council of Nigeria for the registration of medical practitioners and dental surgeons and to provide for a Disciplinary Tribunal for the discipline of members.
 
 (28thJune, 1988 ) [COMMENCEMENT]
 
@@ -78,13 +82,13 @@ Nigeria
 
 (2) The Council shall have responsibility for :-
 
-(a) determiningthe standards of knowledge and skill to be attained by persons seeking to become members of the medical or dental profession and reviewing those standards from time to time as circumstances may permit;
+(a) determining the standards of knowledge and skill to be attained by persons seeking to become members of the medical or dental profession and reviewing those standards from time to time as circumstances may permit;
 
-(b) Securingin accordance with the provisions of this Act, the establishment and maintenance of registers of persons entitled to practice as members of the medical or dental profession and the publication from time to time of lists of those persons;
+(b) Securing in accordance with the provisions of this Act, the establishment and maintenance of registers of persons entitled to practice as members of the medical or dental profession and the publication from time to time of lists of those persons;
 
-(c) Reviewingand preparing from time to time, a statement as to the code of conduct which the Council considers desirable for the practice of the professions in Nigeria
+(c) Reviewing and preparing from time to time, a statement as to the code of conduct which the Council considers desirable for the practice of the professions in Nigeria
 
-(d) supervisingand controlling the practice of homeopathy and other forms of alternative medicine;
+(d) supervising and controlling the practice of homeopathy and other forms of alternative medicine;
 
 (e) making regulations for the operation of clinical laboratory practical in the field of Pathology which includes Histoopathology, Forensic Pathology, Autopsy and Cytology, Clinical Cytogenetics, Haematology, Medical Micro-biology and Medical Parasitology, Chemical Pathology, Clinical Chemistry, Immunology and Medical Virology, and
 
@@ -92,7 +96,7 @@ Nigeria
 
 2. Composition of the Council
 
-(1) TheCouncil shall consist of a Chairman to be appointed by the President, and the following other members, that is –
+(1) The Council shall consist of a Chairman to be appointed by the President, and the following other members, that is –
 
 (a) two representatives of the Federal Ministry of Health both of whom shall be fully registered medical practitioners or dental surgeons;
 
@@ -324,7 +328,7 @@ ii. appeal against the refusal to a committee of the Council in accordance with 
 
 (6) The Council may make regulations to provide for the issuance of certificate of experience in respect of employment at institutions outside of Nigeria .
 
-(7) In this section and in section 12 of this Act. “recognized” meansrecognized for the time being for the purposes of those sections by order of the Council.
+(7) In this section and in section 12 of this Act. “recognized” means recognized for the time being for the purposes of those sections by order of the Council.
 
 12. Provisional registration of medical practitioners and dental surgeons
 
@@ -346,7 +350,7 @@ approved hospital or as the case may be, in any other approved institution in Ni
 
 following some qualifications granted outside Nigeria which is for the time being accepted by the Council for the purposes of this section as respect the capacity in which, if employed, he is to serve.
 
-TheCouncil may, if it thinks fit, give a direction that he shall be registered for a limited period as a medical practitioner or as a dental surgeon as the case may be.
+The Council may, if it thinks fit, give a direction that he shall be registered for a limited period as a medical practitioner or as a dental surgeon as the case may be.
 
 (2) The registration of a person for a limited period shall continue only while he is in such employment as is mentioned in subsection (1) (d) of this section and shall cease---
 
@@ -560,27 +564,27 @@ liable--
 
 (1) In this Act, unless the context otherwise requires—
 
-“AlternativeMedicine” means naturopathy, acupuncture and osteopathy;
+“Alternative Medicine” means naturopathy, acupuncture and osteopathy;
 
 “Approved” means for the time being approved under section 9 of this Act;
 
-“Approvedmedical or dental qualification” means a qualification which is
+“Approved medical or dental qualification” means a qualification which is
 
-approvedin respect of the medical or dental profession;
+approved in respect of the medical or dental profession;
 
-“Certificateof experience” means a certificate granted in pursuance of section 11 of this Act;
+“Certificate of experience” means a certificate granted in pursuance of section 11 of this Act;
 
 “Chairman”means the Chairman of the Council appointed under section 2(1) of this Act;
 
 “Council”means the Medical and Dental Council of Nigeria established
 
-pursuantto section 1(1) of this Act;
+pursuant to section 1(1) of this Act;
 
 “Dentistry” in relation to its practice includes the giving of any advice or
 
-treatmentor the performance of any operation necessary for the cure or
+treatment or the performance of any operation necessary for the cure or
 
-preservationof teeth unusually given by or performed by a Dental Surgeon and includes all operations necessary or incidental to the preparation and fitting of dentures, artificial teeth or other dental appliances or other maxillo-facial operation so however that—
+preservation of teeth unusually given by or performed by a Dental Surgeon and includes all operations necessary or incidental to the preparation and fitting of dentures, artificial teeth or other dental appliances or other maxillo-facial operation so however that—
 
 (a) in case of emergency of which the medical practitioner shall be the sole judge, nothing shall preclude a medical practitioner from extracting teeth; and
 
@@ -588,7 +592,7 @@ preservationof teeth unusually given by or performed by a Dental Surgeon and inc
 
 Registered Dental Surgeon may scale and polish teeth, extract and scale, polish and restore teeth respectively, advise on dental care and carry out post operative care on maxillo-facial patients;
 
-“DisciplinaryTribunal” has the meaning assigned to it by section 15 of this Act;
+“Disciplinary Tribunal” has the meaning assigned to it by section 15 of this Act;
 
 “Gazette” means the Gazette of the Federal Republic of Nigeria;
 
@@ -616,17 +620,17 @@ Registered Dental Surgeon may scale and polish teeth, extract and scale, polish 
 
 22. Short Title
 
-ThisAct may be cited as the Medical and Dental practitioners Act.
+This Act may be cited as the Medical and Dental practitioners Act.
 
-SCHEDULES
+## Schedules
 
-FIRST SCHEDULE
+## First Schedule
 
 [Section2 (2)]
 
-Supplementaryprovisions relating to the Council
+Supplementary provisions relating to the Council
 
-Qualificationsand tenure of office of members
+Qualifications and tenure of office of members
 
 1. (1) A person shall not be a member of the Council unless he is a fully registered medical practitioner or dental surgeon.
 
@@ -638,7 +642,7 @@ Qualificationsand tenure of office of members
 
 (5) The President shall have the power to remove from office the chairman or nay member of the Council or dissolve the Council at any time, if he is satisfied that it is in the interest of the public so to do.
 
-Vice-chairmanand Secretary
+Vice-chairman and Secretary
 
 2. (1) The Council shall elect from amongst its members a vice-chairman of the Council who shall act as the chairman in the absence of the Chairman.
 
@@ -684,21 +688,21 @@ being a body corporate, would not be required to be under seal may be made or ex
 
 (3) Any document purporting to be a document duly executed under the seal of the Council shall be received in evidence and shall, unless the contrary is proved, be deemed to be so executed.
 
-7. Thevalidity of any proceedings of the Council or a committee thereof shall not be affected by any vacancy in the membership of the Council or committee, or any defect in the appointment of a member of the Council of a person to serve on the committee, or by reason that a person not entitled to do so took part in the proceedings.
+7. The validity of any proceedings of the Council or a committee thereof shall not be affected by any vacancy in the membership of the Council or committee, or any defect in the appointment of a member of the Council of a person to serve on the committee, or by reason that a person not entitled to do so took part in the proceedings.
 
-8. Anymember of the Council, and any person holding office on a committee of a Council, who has a personal interest in any contract or arrangement entered into or proposed to be considered by the Council or a committee thereof shall forthwith disclose his interest to the Council or committee and shall not vote on any question relating to that contract or arrangement.
+8. Any member of the Council, and any person holding office on a committee of a Council, who has a personal interest in any contract or arrangement entered into or proposed to be considered by the Council or a committee thereof shall forthwith disclose his interest to the Council or committee and shall not vote on any question relating to that contract or arrangement.
 
 9. A person shall not, by reason of his membership of the Council, be treated as holding an office in the public service of the Federation.
 
-SECOND SCHEDULE
+## Second Schedule
 
 Section15 (5)
 
-Supplementaryprovisions relating to the Disciplinary Tribunal and Investigating Panel.
+Supplementary provisions relating to the Disciplinary Tribunal and Investigating Panel.
 
-TheDisciplinary Tribunal.
+The Disciplinary Tribunal.
 
-1. Thequorum of the Disciplinary Committee shall be determined by the
+1. The quorum of the Disciplinary Committee shall be determined by the
 
 Council of whom:
 
@@ -746,7 +750,7 @@ Assessors
 
 The Panel
 
-5. Thequorum of the Panel shall be five of whom:
+5. The quorum of the Panel shall be five of whom:
 
 (a) all shall be fully registered medical practitioners in a case relating to a registered medical practitioner and
 
@@ -762,35 +766,35 @@ Miscellaneous
 
 (2) A person may, if otherwise eligible, be a member of both the Disciplinary Tribunal and the Panel; but no person who acted as a member of the Panel with respect to any case shall act as a member of the Disciplinary Tribunal with respect to that case.
 
-8.(1) TheDisciplinary Tribunal or the Panel may act notwithstanding any vacancy in its membership; and the proceedings of either body shall not be invalidated by any irregularity in the appointment of a member of that body, or subject to subparagraph
+8.(1) The Disciplinary Tribunal or the Panel may act notwithstanding any vacancy in its membership; and the proceedings of either body shall not be invalidated by any irregularity in the appointment of a member of that body, or subject to subparagraph
 
 (2) of paragraph 7 of this Schedule, by reason of the fact that any
 
 person who was not entitled to do so took part in the proceedings of that body.
 
-9. TheDisciplinary Tribunal and the Panel may each sit in two or more
+9. The Disciplinary Tribunal and the Panel may each sit in two or more
 
 divisions.
 
-10. Anydocument authorized or required by virtue of this Act to be served on the Disciplinary Tribunal or the Panel shall be served on the Registrar.
+10. Any document authorized or required by virtue of this Act to be served on the Disciplinary Tribunal or the Panel shall be served on the Registrar.
 
-11. Anyexpenses of the Disciplinary Tribunal or the Panel shall be defrayed by the Council.
+11. Any expenses of the Disciplinary Tribunal or the Panel shall be defrayed by the Council.
 
 12. A person shall not, by reason only of his appointment as a legal assessor to the Disciplinary Tribunal or as a member of the Panel, be treated as holding an office in the public service of the Federation.
 
-MEDICALAND DENTAL PRACTITIONERS ACT
+MEDICAL AND DENTAL PRACTITIONERS ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
-Listof Subsidiary Legislation
+### List of Subsidiary Legislation
 
 1. Medical and Dental Practitioners (Disciplinary Tribunal) Rules.
 
-MEDICALAND DENTAL PRACTITIONERS (DISCIPLINARY TRIBUNAL)
+MEDICAL AND DENTAL PRACTITIONERS (DISCIPLINARY TRIBUNAL)
 
 RULES
 
-ARRANGEMENTOF RULES
+### Arrangement of Rules
 
 RULE
 
@@ -814,49 +818,49 @@ RULE
 
 10. Adjournment.
 
-11. Penaltyfor giving false evidence
+11. Penalty for giving false evidence
 
-12. Findingsof not guilty.
+12. Findings of not guilty.
 
 13. Costs.
 
-14. Publicationof directions of Tribunal.
+14. Publication of directions of Tribunal.
 
-15. Recordof Proceedings.
+15. Record of Proceedings.
 
-16. Dispensingwith provisions.
+16. Dispensing with provisions.
 
-17. Extensionof time
+17. Extension of time
 
-18. Exhibitsand books.
+18. Exhibits and books.
 
 19. Interpretation.
 
 20. Short title.
 
-MEDICALAND DENTAL PRACTITIONERS (DISCIPLINARY TRIBUNAL)
+MEDICAL AND DENTAL PRACTITIONERS (DISCIPLINARY TRIBUNAL)
 
 RULES
 
 (S.I. OF 1993)
 
-underparagraph 2 of the Second Schedule
+under paragraph 2 of the Second Schedule
 
-[19thMarch, 1993]                              [Commencement]
+[19thMarch, 1993] [Commencement]
 
-1. Reference to the Tribunal
+### 1. Reference to the Tribunal
 
-Inany case where in pursuance of section 15 (3) of the Act, the Panel is of the opinion that a prima facie caseis shown against a medical practitioner or a dental surgeon the Panel shall prepare a report of the case and formulate any appropriate charge or charges and forward them to the Registrar together with all the documents considered by the Panel.
+In any case where in pursuance of section 15 (3) of the Act, the Panel is of the opinion that a prima facie case is shown against a medical practitioner or a dental surgeon the Panel shall prepare a report of the case and formulate any appropriate charge or charges and forward them to the Registrar together with all the documents considered by the Panel.
 
-2. Chairman to convene the Tribunal
+### 2. Chairman to convene the Tribunal
 
-TheRegistrar shall refer the report and the charges of the chairman of the
+The Registrar shall refer the report and the charges of the chairman of the
 
-Medicaland Dental Practitioners Registration Council of Nigeria who shall
+Medical and Dental Practitioners Registration Council of Nigeria who shall
 
-convenea meeting of the Tribunal, as set up in accordance with rule 3 of these Rules.
+convene a meeting of the Tribunal, as set up in accordance with rule 3 of these Rules.
 
-3. Composition of the Tribunal
+### 3. Composition of the Tribunal
 
 (1) Whenever any case of professional misconduct against medical practitioner or a dental surgeon is referred to the Tribunal by the Panel such a case shall be heard by the chairman of the Council and ten other members of the Council appointed by the Council who shall include not less than two persons who are fully registered dental surgeons.
 
@@ -872,9 +876,9 @@ assessor on questions of laws as to evidence, procedure and as so compliance wit
 
 (6) Every party or his representative shall be informed whenever the advice tendered by the assessor has not been accepted.
 
-4. Parties to the proceedings before the Tribunal
+### 4. Parties to the proceedings before the Tribunal
 
-(1) Theparties to the proceedings before the Tribunal shall be:
+(1) The parties to the proceedings before the Tribunal shall be:
 
 (i) the chairman of the Panel;
 
@@ -886,69 +890,69 @@ assessor on questions of laws as to evidence, procedure and as so compliance wit
 
 subject matter of the proceedings may appear either in person or be represented and the Tribunal may also employ the services of a legal practitioner to present the case before it.
 
-5. Fixing of hearing day and service of notice, etc, thereof by the Registrar.
+### 5. Fixing of hearing day and service of notice, etc, thereof by the Registrar.
 
 (1) On the direction of the chairman of the Tribunal the Registrar shall fix a day for the hearing of the case and shall serve notice thereof on each party to the proceedings.
 
 (2) The Registrar shall serve on each party, other than the complainant, copies of report and all the charges prepared by the Panel and all the documents considered by the Panel. Service of any document on the medical practitioner or the dental surgeon whose conduct is the subject matter of the proceedings may be effected either by handing the documents to him personally or by sending it bay registered post to the address recorded in the register maintained under section 6 of the Act.
 
-6. Hearing in absence of parties
+### 6. Hearing in absence of parties
 
 (1) If any party fails to appear at the hearing, the Tribunal may, upon proof of service on such party of the notice of hearing, proceed to hear and determine the case in his absence.
 
 (2) Any party to a proceeding before the Tribunal who fails to appear at the hearing may within one calendar month from the pronouncement of the findings and directions of the Tribunal and upon giving notice to every other party and to Registrar, apply to the Tribunal for a hearing. The Tribunal, if satisfied that it is just that the case should be reheard, may grant the application on such terms and costs or otherwise as it thinks fit.
 
-7. Hearing of witnesses and reception of documents
+### 7. Hearing of witnesses and reception of documents
 
-TheTribunal may in the course of its proceedings hear such witnesses and
+The Tribunal may in the course of its proceedings hear such witnesses and
 
-receivesuch documentary evidence as in its opinion may assist it in arriving at a conclusion as to the truth or otherwise of the allegation of misconduct referred to it by the Panel.
+receive such documentary evidence as in its opinion may assist it in arriving at a conclusion as to the truth or otherwise of the allegation of misconduct referred to it by the Panel.
 
-8. Amendment of charges before the Tribunal
+### 8. Amendment of charges before the Tribunal
 
-Ifin the course of proceedings it appears to the Tribunal that the charges
+If in the course of proceedings it appears to the Tribunal that the charges
 
-forwardedto it by the Panel require to be amended or added to, the Tribunal
+forwarded to it by the Panel require to be amended or added to, the Tribunal
 
-maypresent such amendments or addition, as it shall think fit.
+may present such amendments or addition, as it shall think fit.
 
-9. Holding of proceedings in public
+### 9. Holding of proceedings in public
 
-Theproceedings of the Tribunal shall be held and its findings and directions
+The proceedings of the Tribunal shall be held and its findings and directions
 
-shallbe pronounced, in public.
+shall be pronounced, in public.
 
-10. Adjournment
+### 10. Adjournment
 
-TheTribunal may, of its own motion, or upon the application of any party,
+The Tribunal may, of its own motion, or upon the application of any party,
 
-adjournthe hearing on such terms as to cost or otherwise as the Tribunal may think fit.
+adjourn the hearing on such terms as to cost or otherwise as the Tribunal may think fit.
 
-11. Penalty for giving false evidence
+### 11. Penalty for giving false evidence
 
-Ifany person willfully gives false evidence on oath before the Tribunal during
+If any person willfully gives false evidence on oath before the Tribunal during
 
-thecourse of any proceedings or willfully makes a false statement in any
+the course of any proceedings or willfully makes a false statement in any
 
-affidavitsworn for the purpose of any such proceedings, the Tribunal may refer the matter to the Attorney General of the Federation for necessary action.
+affidavit sworn for the purpose of any such proceedings, the Tribunal may refer the matter to the Attorney General of the Federation for necessary action.
 
-12. Findings of not guilty
+### 12. Findings of not guilty
 
-Ifafter the hearing, the Tribunal adjudges that the allegations of infamous
+If after the hearing, the Tribunal adjudges that the allegations of infamous
 
-conductin a professional respect have not been proved, the Tribunal shall record a finding that the medical practitioner or the dental surgeon is not guilty of such conduct in respect of the matter to which the allegations relates.
+conduct in a professional respect have not been proved, the Tribunal shall record a finding that the medical practitioner or the dental surgeon is not guilty of such conduct in respect of the matter to which the allegations relates.
 
-13. Costs
+### 13. Costs
 
-TheTribunal may without finding any misconduct proved against a medical
+The Tribunal may without finding any misconduct proved against a medical
 
-practitioneror a dental surgeon nevertheless order any party to pay the costs of the proceedings if, having regard to his conduct and to all the circumstances of the case, the Tribunal shall think fit so to order.
+practitioner or a dental surgeon nevertheless order any party to pay the costs of the proceedings if, having regard to his conduct and to all the circumstances of the case, the Tribunal shall think fit so to order.
 
-14. Publication of directions of Tribunal
+### 14. Publication of directions of Tribunal
 
-Subjectto the provisions of section 16 of the Act (relating to the lodging of appeal against the direction of the Tribunal) any direction given by the Tribunal in accordance with section 16 (1) of the Act shall be published in the Gazette as soon as such direction takes effect.
+Subject to the provisions of section 16 of the Act (relating to the lodging of appeal against the direction of the Tribunal) any direction given by the Tribunal in accordance with section 16 (1) of the Act shall be published in the Gazette as soon as such direction takes effect.
 
-15. Record of proceedings
+### 15. Record of proceedings
 
 (1) Shorthand notes of proceedings may be taken by a person appointed by the Tribunal and any party who appeared at the proceedings shall be entitled to inspect the transcript thereof.
 
@@ -958,23 +962,23 @@ appeal against the directions of the Tribunal and to the Medical and Dental Prac
 
 (3) If no shorthand notes be taken, the Chairman of the Tribunal shall take a note of the proceedings and the provisions of these Rules as to inspection and taking of copies shall apply to such notes accordingly.
 
-16. Dispensing with provisions
+### 16. Dispensing with provisions
 
-TheTribunal may dispense with any requirement of these Rules respecting
+The Tribunal may dispense with any requirement of these Rules respecting
 
 notices,affidavits, documents, service or time in any case where it appears to the Tribunal to be just so to do.
 
-17. Extension of time
+### 17. Extension of time
 
-TheTribunal may in any given case extend the time to do anything under these Rules.
+The Tribunal may in any given case extend the time to do anything under these Rules.
 
-18. Exhibits and books
+### 18. Exhibits and books
 
-TheTribunal may order that any books or other exhibits, produced or used at a hearing, shall be retained by the Registrar until the time within which an appeal may be entered has expired, and if notice of appeal is given, until the appeal is heard or otherwise disposed of.
+The Tribunal may order that any books or other exhibits, produced or used at a hearing, shall be retained by the Registrar until the time within which an appeal may be entered has expired, and if notice of appeal is given, until the appeal is heard or otherwise disposed of.
 
-19. Interpretation
+### 19. Interpretation
 
-Inthese Rules, unless the context otherwise requires:
+In these Rules, unless the context otherwise requires:
 
 “Act” means the Medical and Dental Practitioners Act:
 
@@ -982,7 +986,7 @@ Inthese Rules, unless the context otherwise requires:
 
 “Complainant” means any person who makes allegation of professional
 
-misconductagainst a medical practitioner or a dental surgeon;
+misconduct against a medical practitioner or a dental surgeon;
 
 “Panel” means the Medical and Dental Practitioners Investigating Panel;
 
@@ -992,7 +996,7 @@ misconductagainst a medical practitioner or a dental surgeon;
 
 20. Citation
 
-TheseRules may be cited as the Medical and Dental Practitioners (Disciplinary Tribunal) Rules.
+These Rules may be cited as the Medical and Dental Practitioners (Disciplinary Tribunal) Rules.
 
 ## Reference
 

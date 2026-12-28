@@ -1,4 +1,6 @@
-# Freedom of Information Act - 2011
+# Freedom of Information Act, 2011
+
+> **Unofficial copy.** Source not recorded. Not checked against the Official Gazette.
 
 Laws of the Federation of Nigeria
 
@@ -126,7 +128,7 @@ Where information is applied for under this Act the public institution to which 
 
 ### Section 5
 
-(1) Where a public institution receives an application for access to information, and the institution is of the view that another public institution has greater interest in the information, the institution to which the application is made  may within 3 days but not later than 7 days after the application is received, transfer the application, and if necessary, the information, to the other public institution, in which case, the institution transferring the application shall give written notice of the transfer to the applicant, which notice shall contain a statement informing the applicant that such decision to transfer the application can be reviewed by the Court.
+(1) Where a public institution receives an application for access to information, and the institution is of the view that another public institution has greater interest in the information, the institution to which the application is made may within 3 days but not later than 7 days after the application is received, transfer the application, and if necessary, the information, to the other public institution, in which case, the institution transferring the application shall give written notice of the transfer to the applicant, which notice shall contain a statement informing the applicant that such decision to transfer the application can be reviewed by the Court.
 
 (2) Where an application is transferred under subsection (l), the application shall be deemed to have been made to
 the public institution to which it was transferred on the day the public institution received it.
@@ -180,7 +182,7 @@ It is a criminal offence punishable on conviction by the Court with a minimum of
 
 (1) A public institution may deny an application for any information the disclosure of which may be injurious to the conduct of international Affair and the defence of the Federal Republic of Nigeria
 
-(2) Notwithstanding subsection (1), an application for information shall not be denied where the public interest in  disclosing the information outweighs whatever injury that disclosure would cause.
+(2) Notwithstanding subsection (1), an application for information shall not be denied where the public interest in disclosing the information outweighs whatever injury that disclosure would cause.
 
 ### Section 12
 
@@ -326,7 +328,7 @@ This Act does not apply to
 
     (b) library or museum material made or acquired and preserved solely for public reference or exhibition purposes; or
 
-    (c) material placed in the National Library, National Museum or non- public section of the National Archives of the Federal Republic of Nigeria on behalf of any person or organization other than a government or public institution.
+    (c) material placed in the National Library, National Museum or non-public section of the National Archives of the Federal Republic of Nigeria on behalf of any person or organization other than a government or public institution.
 
 ### Section 27
 

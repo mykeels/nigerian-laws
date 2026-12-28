@@ -1,6 +1,10 @@
-# 
+# Territorial Waters Act
 
-ARRANGEMENT OF SECTIONS
+CAP. T5 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 1. Extension of limits of territorial waters.
 
@@ -14,9 +18,9 @@ TERRITORIAL WATERS ACT
 
 An Act to determine the limits of the territorial waters of Nigeria and for other matters connected therewith.
 
-[8th April, 1967]                 [Commencement.]
+[8th April, 1967] [Commencement.]
 
-1. Extension of limits of territorial waters
+## 1. Extension of limits of territorial waters
 
 (1) The territorial waters of Nigeria shall for all purposes include every part of the open sea within twelve nautical miles of the coast of Nigeria (measured from low water mark) or of the seaward limits of inland waters.
 
@@ -58,13 +62,13 @@ An Act to determine the limits of the territorial waters of Nigeria and for othe
 
 (6) In this section-
 
-"foreigner" means a person who is not a citizen of Nigeria;
+"foreigner" means a person who is not a citizen of Nigeria;
 
-''foreign ship" means a ship of any country other than Nigeria;
+''foreign ship" means a ship of any country other than Nigeria;
 
-"ship" includes floating craft and floating structures of every description.
+"ship" includes floating craft and floating structures of every description.
 
-3. Restriction on trial of persons other than Nigerian citizens for offences committed in territorial waters
+## 3. Restriction on trial of persons other than Nigerian citizens for offences committed in territorial waters
 
 (1) Subject to the provisions of this section, a Nigerian court shall not try a person who is not a citizen of Nigeria for any offence committed on the open sea within the territorial waters of Nigeria unless before the trial the Attorney-General of the Federation has issued a certificate signifying his consent to the trial of that person for that offence.
 
@@ -80,7 +84,7 @@ An Act to determine the limits of the territorial waters of Nigeria and for othe
 
 (e) shall, after the conclusion of a trial, be treated as having affected the validity of the trial if no such objection as aforesaid was made in the proceedings at any stage before the conclusion of the trial.
 
-(3) Subsection (1) of this section shall not apply to the trial of any act of piracy as de- fined by the law of nations.
+(3) Subsection (1) of this section shall not apply to the trial of any act of piracy as defined by the law of nations.
 
 (4) A document purporting to be a certificate issued for the purposes of subsection (1) of this section and to be signed by the Attorney-General of the Federation shall be received in evidence and shall, unless the contrary is proved, be taken to be a certificate issued by the said Attorney-General.
 
@@ -88,11 +92,11 @@ An Act to determine the limits of the territorial waters of Nigeria and for othe
 
 (6) In this section, "offence" means any act or omission which by virtue of section 2 of this Act or any other enactment is an offence under the law of Nigeria or any part thereof.
 
-4. Short title
+## 4. Short title
 
 (1) This Act may be cited as the Territorial Waters Act.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

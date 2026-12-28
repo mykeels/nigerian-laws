@@ -1,6 +1,10 @@
-# 
+# Export (Prohibition) Act
 
-ARRANGEMENT OF SECTIONS
+CAP. E22 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 1. Prohibition of exportation of certain goods.
 
@@ -8,15 +12,15 @@ ARRANGEMENT OF SECTIONS
 
 3. Short title.
 
-SCHEDULE
+### Schedule
 
 EXPORT (PROHIBITION) ACT
 
 An Act to provide for the exportation of certain foodstuff from Nigeria and the trial of offenders by the Federal High Court.
 
-[16th February, 1989]                               [Commencement. ]
+[16th February, 1989] [Commencement. ]
 
-1. Prohibition of exportation of certain goods
+## 1. Prohibition of exportation of certain goods
 
 Notwithstanding anything contained in the Customs Excise Tariff, etc. (Consolidation) Act or in any Act or other enactment (including any statutory instrument or order), the goods specified in the Schedule to this Act shall be absolutely prohibited from being exported out of Nigeria.
 
@@ -28,7 +32,7 @@ Notwithstanding anything contained in the Customs Excise Tariff, etc. (Consolida
 
 (a) the goods, as well as any vehicle, vessel, aircraft or other thing whatsoever used in connection with the exportation; and
 
-(b) all the assets, movable or immovable, including motor vehicles, of any person  convicted of the offence,
+(b) all the assets, movable or immovable, including motor vehicles, of any person convicted of the offence,
 
 shall be forfeited to the Federal Government.
 
@@ -36,11 +40,11 @@ shall be forfeited to the Federal Government.
 
 (4) Any offence committed under this Act shall be triable by the Federal High Court.
 
-3. Short title
+## 3. Short title
 
 This Act may be cited as the Export (Prohibition) Act.
 
-SCHEDULE
+## Schedule
 
 Goods the exportation of which is absolutely prohibited, absolute prohibition (Trade)
 
@@ -64,7 +68,7 @@ Goods the exportation of which is absolutely prohibited, absolute prohibition (T
 
 EXPORT (PROHIBITION) ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

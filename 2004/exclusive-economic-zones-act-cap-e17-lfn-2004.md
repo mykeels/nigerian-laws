@@ -1,6 +1,10 @@
-# 
+# Exclusive Economic Zones Act
 
-ARRANGEMENT OF SECTIONS
+CAP. E17 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 1. Delimitation of Exclusive Economic Zone of Nigeria.
 
@@ -22,21 +26,21 @@ EXCLUSIVE ECONOMIC ZONE ACT
 
 An Act to delimit the Exclusive Economic Zone of Nigeria being an area extending up to 200 nautical miles seawards from the coasts of Nigeria. Within this Zone, and subject to universally recognized rights of other States (including land-locked States), Nigeria would exercise certain sovereign rights especially in relation to the conservation or exploitation of the natural resources (minerals, living species, etc.) of the sea bed, its subsoil and superjacent waters and the right to regulate by law the establishment of artificial structures and installations and marine scientific research, amongst other things.
 
-[2nd October, 1978]               [Commencement. ]
+[2nd October, 1978] [Commencement. ]
 
-1. Delimitation of Exclusive Economic Zone of Nigeria
+## 1. Delimitation of Exclusive Economic Zone of Nigeria
 
 (1) Subject to the other provisions of this Act, there is hereby denominated a zone to be known as the Exclusive Economic Zone of Nigeria (in this Act referred to as the "Exclusive Zone") which shall be an area extending from the external limits of the territorial waters of Nigeria up to a distance of 200 nautical miles from the baseline from which the breadth of the territorial waters of Nigeria is measured.
 
 (2) The provisions of subsection (1) of this section shall not be applicable to the extent that under the provisions of any treaty or other written agreement between Nigeria and any neighbouring territorial State, the Exclusive Zone is agreed to be less than the distance specified in subsection (1) of this section.
 
-2. Exploitation, etc., of Exclusive Zone
+## 2. Exploitation, etc., of Exclusive Zone
 
 (1) Without prejudice to the Territorial Waters Act, the Petroleum Act or the Sea Fisheries Act, sovereign and exclusive rights with respect to the exploration and exploitation of the natural resources of the sea bed, subsoil and superjacent waters of the Exclusive Zone shall vest in the Federal Republic of Nigeria and such rights shall be exercisable by the Federal Government or by such Minister or agency as the Government may, from time to time, designate in that behalf either generally or in any special case.
 
 (2) Subsection(1) of this section shall be subject to the provisions of any treaty to which Nigeria is a party with respect to the exploitation of the living resources of the Exclusive Zone.
 
-3. Power to erect installations, etc., and offences in relation thereto
+## 3. Power to erect installations, etc., and offences in relation thereto
 
 (1) For the purpose of exploring and exploiting, conserving and managing the natural resources and other activities for the economic exploitation and exploration of the Exclusive Zone, the appropriate authority may establish, or permit the establishment, operation and use by any other person subject to such conditions as may be prescribed, in designated areas-
 
@@ -50,13 +54,13 @@ An Act to delimit the Exclusive Economic Zone of Nigeria being an area extending
 
 (4) In this section, "designated area" means any area of the Exclusive Zone so designated by the appropriate authority for the purposes of subsection (1) of this section.
 
-4. Applicability of criminal and civil laws,etc.
+## 4. Applicability of criminal and civil laws,etc.
 
 (1) Any act or omission which-
 
-(a) takes place on, under or above an installation in a designated area or any waters         within 200 meters of such an installation; and
+(a) takes place on, under or above an installation in a designated area or any waters within 200 meters of such an installation; and
 
-(b) would, if taking place in any part of Nigeria, constitute an offence under the       enactment in force in that part,
+(b) would, if taking place in any part of Nigeria, constitute an offence under the enactment in force in that part,
 
 shall be treated for the purposes of that law as taking place in Nigeria.
 
@@ -66,13 +70,13 @@ shall be treated for the purposes of that law as taking place in Nigeria.
 
 (4) In this section, "enactment" means any Act or law relating to criminal or civil law (including torts) and any subsidiary instrument made thereunder including rules of court and, in matters other than criminal matters, rules of law applicable to or adopted in any part of Nigeria.
 
-5. Offences by bodies corporate
+## 5. Offences by bodies corporate
 
 (1) Where a body corporate is guilty of an offence under this Act and the offence is proved to have been committed with the consent or connivance of, or to be attributable to any neglect on the part of, any director, manager, secretary, or other similar officer of the body corporate or of any person who was purporting to act in any such capacity he, as well as the body corporate shall be guilty of the offence and shall be liable to be proceeded against and punished accordingly.
 
 (2) For the purposes of this section, "director" in relation to a body corporate established for the purpose of carrying on under national ownership any industry or part of an industry or undertaking being a body corporate whose affairs are managed by its members, means a member of that body corporate.
 
-6. Interpretation
+## 6. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -86,7 +90,7 @@ In this Act, unless the context otherwise requires-
 
 [Cap. T5.]
 
-7. Short title
+## 7. Short title
 
 This Act may be cited as the Exclusive Economic Zone Act.
 
@@ -94,7 +98,7 @@ _______________________________
 
 EXCLUSIVE ECONOMIC ZONE ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 _________________________
 

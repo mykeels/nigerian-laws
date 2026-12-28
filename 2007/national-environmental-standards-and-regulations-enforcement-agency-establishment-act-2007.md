@@ -1,180 +1,108 @@
-# NATIONALENVIRONMENTAL STANDARDS AND REGULATIONS ENFORCEMENT AGENCY (ESTABLISHMENT) ACT, 2007
+# National Environmental Standards and Regulations Enforcement Agency (Establishment) Act, 2007
 
-EXPLANATORY MEMORANDUM
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Explanatory Memorandum
 
 This Act provides for the establishment of the National Environmental Standards and Regulations Enforcement Agency charged with responsibility for the protection and development of the environment in Nigeria; and for related matters.
 
-ARRANGEMENTOF SECTIONS
+## Arrangement of Sections
 
 ### PART I – ESTABLISHMENT OF THE NATIONAL ENVIRONMENTAL STANDARDS AND REGULATIONS ENFORCEMENT AGENCY
 
-1.
+1. Establishment of National Environmental Standards and Regulations Enforcement Agency.
 
-Establishment of National Environmental Standards and Regulations Enforcement Agency.
+2. Objectives of the Agency.
 
-2.
+3. Establishment and composition of Council
 
-Objectives of the Agency.
+4. Tenure of office
 
-3.
+5. Cessation of membership
 
-Establishment and composition of Council
-
-4.
-
-Tenure of office
-
-5.
-
-Cessation of membership
-
-6.
-
-Emolument, etc, of members
+6. Emolument, etc, of members
 
 ### PART II – FUNCTIONS AND POWERS OF THE AGENCY AND COUNCIL
 
-7.
+7. Functions of the Agency
 
-Functions of the Agency
+8. Powers of the Agency
 
-8.
-
-Powers of the Agency
-
-9.
-
-Functions of the Council
+9. Functions of the Council
 
 ### PART III – STRUCTURE OF THE AGENCY
 
-10.
-
-Directorates of the Agency
+10. Directorates of the Agency
 
 ### PART IV – STAFF OF THE AGENCY
 
-11.
+11. Appointment of Director –General and other staff of the Agency
 
-Appointment of Director –General and other staff of the Agency
+12. Pensions Act No.2 of 2004.
 
-12.
+### PART V —FINANCIAL PROVISIONS
 
-Pensions Act No.2 of 2004.
+13. Fund of the Agency
 
-### PART V—FINANCIAL PROVISIONS
+14. Expenditure of the Agency
 
-13.
+15. Exemption from the income tax
 
-Fund of the Agency
+16. Annual estimate
 
-14.
+17. Accounts and audit
 
-Expenditure of the Agency
+18. Annual report
 
-15.
+19. Investment
 
-Exemption from the income tax
+20. Air quality and atmospheric protection
 
-16.
+21. Ozone protection
 
-Annual estimate
+22. Noise
 
-17.
+23. Federal water quality standards
 
-Accounts and audit
+24. Effluent limitations.
 
-18.
+25. Environmental sanitation
 
-Annual report
+26. Land resources and watershed quality
 
-19.
+27. Discharge of hazardous substance and related offences
 
-Investment
+28. Removal methods, etc.
 
-20.
-
-Air quality and atmospheric protection
-
-21.
-
-Ozone protection
-
-22.
-
-Noise
-
-23.
-
-Federal water quality standards
-
-24.
-
-Effluent limitations.
-
-25.
-
-Environmental sanitation
-
-26.
-
-Land resources and watershed quality
-
-27.
-
-Discharge of hazardous substance and related offences
-
-28.
-
-Removal methods, etc.
-
-29.
-
-Co-operations with appropriate authorities.
+29. Co-operations with appropriate authorities.
 
 ### PART VI – MISCELLANEOUS PROVISIONS
 
-30.
+30. Power to enter premises
 
-Power to enter premises
+31. Offences and penalties
 
-31.
+32. Legal Proceedings
 
-Offences and penalties
+33. Power of Minister to give Directives
 
-32.
+34. Power to make regulations
 
-Legal Proceedings
+35. Application
 
-33.
+36. Repeal of Cap. F10 LFN, 2004.
 
-Power of Minister to give Directives
-
-34.
-
-Power to make regulations
-
-35.
-
-Application
-
-36.
-
-Repeal of Cap. F10 LFN, 2004.
-
-37.
-
-Interpretations.
+37. Interpretations.
 
 CITATION
 
 An Act to provide for the establishment of the National Environmental Standards and Regulations Enforcement Agency charged with responsibility for the protection and development of the environment in Nigeria; and for related matters.
 
-COMMENCEMENT                 (30th Day of July, 2007)
+COMMENCEMENT (30th Day of July, 2007)
 
 ENACTED by the National Assembly of the Federal Republic of Nigeria -
 
-### PART 1 – ESTABLISHMENT OF THE NATIONAL ENVIRONMENTAL STANDARDS AND REGULATIONS ENFORCEMENT AGENCY
+## PART 1 – ESTABLISHMENT OF THE NATIONAL ENVIRONMENTAL STANDARDS AND REGULATIONS ENFORCEMENT AGENCY
 
 1. (1) There is established a body known as National Environmental Standards and Regulations Enforcement Agency (in this Act referred to as ―the Agency).
 
@@ -186,11 +114,11 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria -
 
 (c) may sue and be sued in its corporate name.
 
-Objectives of the Agency
+### Objectives of the Agency
 
-2. The Agency, shall, subject to the provisions of this Act, have responsibility for the protection and development of the environment, biodiversity conservation and sustainable development of Nigeria‘s natural resources in general and environmental technology, including coordination and liaison with relevant stakeholders within and outside Nigeria on matters of enforcement of environmental  standards, regulations, rules, laws, policies and guidelines.
+2. The Agency, shall, subject to the provisions of this Act, have responsibility for the protection and development of the environment, biodiversity conservation and sustainable development of Nigeria‘s natural resources in general and environmental technology, including coordination and liaison with relevant stakeholders within and outside Nigeria on matters of enforcement of environmental standards, regulations, rules, laws, policies and guidelines.
 
-Establishment and composition of Council.
+### Establishment and composition of Council.
 
 3.(1) There is established for the Agency, a Governing Council (in this Act referred to as the Council) which shall consist of-
 
@@ -226,7 +154,7 @@ Establishment and composition of Council.
 
 (5) The provisions of the Schedule to this Act shall have effect with respect to the proceedings of the Council and other matters mentioned therein.
 
-Tenure of office.
+### Tenure of office.
 
 4. A member of the Council appointed, otherwise than by office and the Director-General, shall hold office for a term of four years and shall be eligible for reappointment for only one further term of four years.
 
@@ -242,11 +170,11 @@ Cessation of membership.
 
 (3) If the Minister, after making such enquiries as he considers necessary, approves the recommendation, the Minister shall, in writing, declare the office of such a member vacant.
 
-Emolument, etc of members.
+### Emolument, etc of members.
 
 6. The Chairman and members of the Council shall be paid such emoluments, allowances and benefits in accordance with the existing regulations on such payment.
 
-### PART II – FUNCTIONS AND POWERS OF THE AGENCY AND COUNCIL
+## PART II – FUNCTIONS AND POWERS OF THE AGENCY AND COUNCIL
 
 7. The Agency shall---
 
@@ -344,7 +272,7 @@ Emolument, etc of members.
 
 (s) do such other things other than in the oil and gas sector as are necessary for the efficient performance of the functions of the Agency.
 
-Functions of the Council.
+### Functions of the Council.
 
 9. The Council shall-
 
@@ -358,9 +286,9 @@ Functions of the Council.
 
 (e) carry out such other activities as may be directed by the Minister.
 
-### PART III— STRUCTURE OF THE AGENCY
+## PART III — STRUCTURE OF THE AGENCY
 
-Directorates of the Agency.
+### Directorates of the Agency.
 
 10. (1) The Agency shall have-
 
@@ -384,7 +312,7 @@ Directorates of the Agency.
 
 (6) The Agency may create such other departments, units or offices in any part of the Federation as may be required for the proper performance of the functions of the Agency.
 
-### PART IV- STAFF OF THE AGENCY
+## PART IV - STAFF OF THE AGENCY
 
 11.(1) The Director-General of the Agency shall be appointed by the President on the recommendation of the Minister.
 
@@ -414,7 +342,7 @@ Directorates of the Agency.
 
 (3) For the purpose of the Pension Reform Act, any power exerciseable thereunder by a Minister or other authority of the Government of the Federation, other than the power to make regulations under section 34 of this Act is vested in and shll be exercised by the Agency and not by any other person or authority.
 
-### PART V- FINANCIAL PROVISIONS
+## PART V - FINANCIAL PROVISIONS
 
 13.-(1)The Agency shall establish a Fund from which shall be defrayed all expenditure incurred by the Agency for the purposes of this Act.
 
@@ -506,7 +434,7 @@ Directorates of the Agency.
 
 (3) A person who violates the Regulations made pursuant to sub-section (1) of this section commits an offence and shall on conviction be liable to a fine not exceeding N50,000 or to imprisonment for a term not exceeding one year or to both such fine and imprisonment and an additional fine of N5,000 for every day the offence subsists.
 
-(4) Where an offence under subsection (3) of this section is committed by a body corporate, it shall on conviction be liable to a fine not exceeding N500,000 and an additional fineof N10,000 for every day the offence subsists
+(4) Where an offence under subsection (3) of this section is committed by a body corporate, it shall on conviction be liable to a fine not exceeding N500,000 and an additional fine of N10,000 for every day the offence subsists
 
 23.(1) The Agency shall in collaboration with other relevant agencies make regulations for the purpose of protecting public health or welfare and enhancing the quality of water to serve the purpose of this Act.
 
@@ -530,13 +458,13 @@ Effluent limitations.
 
 (5) Where an offence under subsection (3) of this section is committed by a body corporate, it shall on conviction, be liable to a fine, not exceeding N1,000,000 and an additional fine of N50,000 for every day the offence subsists.
 
-Environmental sanitation.
+### Environmental sanitation.
 
 25.(1) The Agency may make regulations for the purpose of protecting public health and promotion of sound environmental sanitation.
 
 (2) A person who violates the provisions of the regulations made pursuant to sub-section (1) of this section shall be guilty of an offence and punished under the penalties imposed in the regulations made pursuant thereto.
 
-Land resources and watershed quality.
+### Land resources and watershed quality.
 
 26.(1) The Agency may make regulations, guidelines and standards for the protection and enhancement of the quality of land resources, natural watershed, coastal zone, dams and reservoirs including prevention of flood and erosion, to serve the purpose of this Act.
 
@@ -556,7 +484,7 @@ Discharge of hazardous substances and related offences.
 
 (5) Notwithstanding the provisions of this section or any other sections of this Act, the provisions of the Harmful Waste (Special Criminal Provisions, etc) Act shall apply in respect of any hazardous substance constituting harmful waste as defined in section 37 of this Act.
 
-Removal Method etc.
+### Removal Method etc.
 
 28. The Minister for the purpose of implementing the provisions of this Act, shall by regulations prescribe any specific removal method, financial responsibility level for owners or operators of vessels, or onshore or offshore facilities notice and reporting requirements
 
@@ -564,7 +492,7 @@ Removal Method etc.
 
 Co-operation with appropriate authorities.
 
-### PART VII-MISCELLANEOUS PROVISIONS
+## PART VII -MISCELLANEOUS PROVISIONS
 
 Powers to enter premises
 
@@ -600,11 +528,11 @@ Powers to enter premises
 
 (d) such other articles or samples as may be determined by the Agency.
 
-Offences and penalties.
+### Offences and penalties.
 
 31. A person who obstructs an officer of the Agency in the performance of his duties under section 3 of this Act commits an offence and is liable on conviction to a fine of not less than N200,000 for an individual or to imprisonment for a term not exceeding one year or to both such fine and imprisonment, and an additional fine of N20,000 for each day the offence subsist and in the case of a body corporate, it shall be liable for a fine of N2,000,000, on conviction and an additional fine of N200,000 for everyday the offence subsist.
 
-Legal Proceedings.
+### Legal Proceedings.
 
 32.(1) A suit shall not be commenced against the Agency before the expiration of a period of one month, after written notice of intention to commence the suit shall have been served on the Agency by the intending plaintiff or his agent and the notice shall clearly state the:
 
@@ -626,11 +554,11 @@ Legal Proceedings.
 
 (4) In a judicial proceeding for an offence under this Act or any regulation made under it, the provisions of the Criminal Procedure Act or depending on the venue, the Criminal Procedure Code shall, with such modification as the circumstance may require, apply in respect of such matter to the same extent as they apply to the trial offences generally.
 
-Power of Minister to give directives.
+### Power of Minister to give directives.
 
 33. The Minister may give directives of a general or special nature to the Agency relating to its functions under this Act, and the Agency shall comply and give effect to the directives.
 
-Power to make regulations.
+### Power to make regulations.
 
 34. The Minister shall make regulations:
 

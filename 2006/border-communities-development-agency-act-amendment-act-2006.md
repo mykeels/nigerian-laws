@@ -1,6 +1,8 @@
-# BORDERCOMMUNITIES DEVELOPMENT AGENCY ACT (ESTABLISHMENT, ETC.,) (AMENDMENT) ACT, 2006
+# Border Communities Development Agency Act (Amendment) Act, 2006
 
-EXPLANATORY MEMORANDUM
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Explanatory Memorandum
 
 This Act amends the Border Communities Development Agency (Establishment, Etc.,) Act 2003 to provide for among other things:
 
@@ -12,7 +14,7 @@ This Act amends the Border Communities Development Agency (Establishment, Etc.,)
 
 ___________
 
-ARRANGEMENTOF SECTIONS
+## Arrangement of Sections
 
 1. Amendment of the Border Communities Development Agency Act, 2003
 
@@ -32,7 +34,7 @@ ARRANGEMENTOF SECTIONS
 
 9. Removal of Executive Secretary from office by the President
 
-10. Amendmentof section 9
+10. Amendment of section 9
 
 11. Funds of the Agency
 
@@ -48,7 +50,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria:
 
 1. The Border Communities Development Agency, Act 2003 ( in this Act referred to as “ the Principal Act) is amended as set out in this Act.
 
-Amendment of Section 2
+## Amendment of Section 2
 
 2. Section 2 of the Principal Act is amended:
 
@@ -118,7 +120,7 @@ Amendment of Section 5
 
 (a) in subsection (1) by substituting therefor the following new subsection:
 
-“ (1) There shall be for the Agency, an Executive Secretary who shall be a Member and Secretary to the Board and shall be appointed  by the President of the Federal Republic of Nigeria;”
+“ (1) There shall be for the Agency, an Executive Secretary who shall be a Member and Secretary to the Board and shall be appointed by the President of the Federal Republic of Nigeria;”
 
 (b) by inserting immediately after the existing subsection (3) thereof the following new subsections (4) and (5):
 

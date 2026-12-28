@@ -1,6 +1,10 @@
-# 
+# University Teaching Hospitals (Reconstitution of Boards, etc.) Act
 
-ARRANGEMENT OF SECTIONS
+CAP. U15 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 Composition of each University Teaching Hospital Management Board, etc.
 
@@ -58,11 +62,11 @@ An Act to provide uniform administrative structure, composition and functions of
 
 [1985 No. 10.]
 
-[1st January, 1985]                                                                                [Commencement.]
+[1st January, 1985] [Commencement.]
 
 Composition of each University Teaching Hospital Management Board, etc.
 
-1. Application of this Act
+## 1. Application of this Act
 
 (1) As from the commencement of this Act, the Board of Management of the teaching hospitals (in this Act referred to as the “Board”) controlled by the Government of the Federation and specified in the Schedule to this Act shall be constituted and have the functions and powers set out in the following provisions of this Act.
 
@@ -72,7 +76,7 @@ Composition of each University Teaching Hospital Management Board, etc.
 
 (b) apply the provisions of this Act to other teaching hospitals that may come under the control of the Federal Government.
 
-2. Composition of each Board
+## 2. Composition of each Board
 
 (1) Each Board shall consist of a chairman who shall be appointed by the President on the recommendation of the Minister and the following other members, that is to say—
 
@@ -98,11 +102,11 @@ Composition of each University Teaching Hospital Management Board, etc.
 
 (2) If the chairman is absent from any meeting of the Board, the members present shall appoint one of their number to preside at that particular meeting.
 
-3. Qualification of chairman of the Board
+## 3. Qualification of chairman of the Board
 
 The chairman of the Board shall be a person of proven integrity coupled with experience and outstanding ability in administration or in professional or technical education.
 
-4. Tenure of office of members
+## 4. Tenure of office of members
 
 (1) The chairman and any member of the Board other than ex-officio member shall—
 
@@ -124,7 +128,7 @@ Provided that nothing in this paragraph shall be construed as entitling any pers
 
 (i) that he has become incapable, by reason of mental or bodily infirmity, of discharging his duties;
 
-(ii) that he has become unfit for membership of the Board by reason of the fact that he has an interest in a contract entered  into by the Board and has not disclosed that fact;
+(ii) that he has become unfit for membership of the Board by reason of the fact that he has an interest in a contract entered into by the Board and has not disclosed that fact;
 
 (iii) that he has been absent from three consecutive meetings of the Board without leave of the Board; or
 
@@ -132,7 +136,7 @@ Provided that nothing in this paragraph shall be construed as entitling any pers
 
 (3) Soon after the office of a member of the Board has become vacant, the authority by which he was appointed shall appoint another person in his place in accordance with the provisions of this Act.
 
-5. Appointment of Chief Medical Director, Director of Administration and other staff
+## 5. Appointment of Chief Medical Director, Director of Administration and other staff
 
 (1) There shall be for each hospital a Chief Medical Director who shall be appointed by the President on such terms and conditions as may be specified in his letter of appointment or as may be determined from time to time by the Federal Government.
 
@@ -144,7 +148,7 @@ Provided that nothing in this paragraph shall be construed as entitling any pers
 
 (3) There shall be for each hospital a Director of Administration who shall—
 
-(a) be appointed by the Board and shall by virtue  of that office also be the Secretary to the Board;
+(a) be appointed by the Board and shall by virtue of that office also be the Secretary to the Board;
 
 (b) be responsible to the Chief Medical Director for the effective functioning of all the administrative divisions of the hospital;
 
@@ -158,13 +162,13 @@ Provided that nothing in this paragraph shall be construed as entitling any pers
 
 (6) Notwithstanding any provision of this Act to the contrary, the Board may, from time to time, appoint consultants outside the University to perform such medical duties as the Board or the Chief Medical Director may assign to such consultants.
 
-6. Chief Medical Director’s tenure of office
+## 6. Chief Medical Director’s tenure of office
 
 The Chief Medical Director shall hold office at the pleasure of the President.
 
-Functions of the Board
+## Functions of the Board
 
-7. Functions of the Board
+## 7. Functions of the Board
 
 (1) It shall be the duty of the Board—
 
@@ -182,7 +186,7 @@ Functions of the Board
 
 Discipline
 
-8. Discipline of students
+## 8. Discipline of students
 
 (1) Notwithstanding anything to the contrary contained in any other enactment, where it appears to the Board that any student of the hospital has been guilty of misconduct, the Board may, without prejudice to any other disciplinary powers conferred on it by regulations, direct—
 
@@ -204,7 +208,7 @@ Discipline
 
 (6) Nothing in this Act shall affect the provisions of any enactment relating to the discipline of medical practitioners, pharmacists, midwives, nurses or members of any other profession or calling.
 
-9. Removal and discipline of clinical, administrative and technical staff
+## 9. Removal and discipline of clinical, administrative and technical staff
 
 (1) If it appears to the Board that there are reasons for believing that any person employed as a member of the clinical, administrative or technical staff of the hospital, other than the Chief Medical Director, should be removed from his office or employment, the Board shall require the secretary to—
 
@@ -214,9 +218,9 @@ Discipline
 
 (c) if the person in question so requests within a period of one month beginning with the date of the notice, make arrangements—
 
-(i) for a committee to investigate the matter and  report on it to the Board; and
+(i) for a committee to investigate the matter and report on it to the Board; and
 
-(ii) for the person in question to be afforded an  opportunity of appearing before and being heard by the investigating committee with respect to the matter, and if the Board, after considering the report of the investigating committee, is satisfied that the person in question should be removed as aforesaid, the Board may so remove him by a letter signed on the direction of the Board.
+(ii) for the person in question to be afforded an opportunity of appearing before and being heard by the investigating committee with respect to the matter, and if the Board, after considering the report of the investigating committee, is satisfied that the person in question should be removed as aforesaid, the Board may so remove him by a letter signed on the direction of the Board.
 
 (2) The Chief Medical Director may, in a case of misconduct by a member of the staff which in the opinion of the Chief Medical Director is prejudicial to the interest of the hospital, suspend any such member and any such suspension shall forthwith be reported to the Board.
 
@@ -246,13 +250,13 @@ Discipline
 
 (7) Regulations made under subsection (6) above need not be published in the Federal Gazette but the Board shall bring them to the notice of all affected persons in such manner as it may from time to time determine.
 
-10. Discipline of junior staff
+## 10. Discipline of junior staff
 
 (1) If any junior staff is accused of misconduct or inefficiency, the Chief Medical Director may suspend him for not more than three months and forthwith shall direct a committee—
 
 (a) to consider the case; and
 
-(b) to make recommendations as to the appropriate  action to be taken by the Chief Medical Director.
+(b) to make recommendations as to the appropriate action to be taken by the Chief Medical Director.
 
 (2) In all cases under this section, the officer shall be informed of the charge against him and shall be given reasonable opportunity to defend himself.
 
@@ -262,13 +266,13 @@ Discipline
 
 Miscellaneous
 
-11. Bye-laws regulating behaviour of the public
+## 11. Bye-laws regulating behaviour of the public
 
 (1) The Board may, with the approval of the Minister, make bye-laws—
 
-(a) as to the access of members of the public either generally or of a particular class, to premises under the control of  the Board and as to the orderly conduct of members of the public on those premises; and
+(a) as to the access of members of the public either generally or of a particular class, to premises under the control of the Board and as to the orderly conduct of members of the public on those premises; and
 
-(b) for safeguarding any property belonging to or  controlled by the Board from damage by members of the public.
+(b) for safeguarding any property belonging to or controlled by the Board from damage by members of the public.
 
 (2) Bye-laws under this section shall not come into force until they are confirmed (with or without modification) by the Minister and published in such manner as he may direct.
 
@@ -276,17 +280,17 @@ Miscellaneous
 
 (4) Bye-laws made under this section shall not apply to any member of the Board and shall not, in their application to a particular institution, apply to an officer or servant of the Board employed in connection with the institution or to a student at the institution.
 
-12. Inspection of institutions controlled by the Board
+## 12. Inspection of institutions controlled by the Board
 
 (1) The Minister, the Permanent Secretary of the Ministry, the Director of Medical Services and Training and (on production if so required of his authority) any person authorised in that behalf by any of the persons aforesaid may at any time enter and inspect any institution controlled by the Board.
 
 (2) The Board shall render to the Director of Medical Services and Training at such times and in such form as he may specify such statistical and other returns as he may from time to time require.
 
-13. Mode of giving directions, etc.
+## 13. Mode of giving directions, etc.
 
 Any direction, notice, report, representation or request authorised or required to be given or made by or under this Act shall be in writing and may, without prejudice to any other method of service, be served by post.
 
-14. Financial provisions
+## 14. Financial provisions
 
 (1) The Board shall prepare and submit to the Minister not later than the 30th day of June in each financial year, an estimate of its income and expenditure during the next succeeding financial year; (and such estimate shall be submitted by the Minister for approval by the President).
 
@@ -298,25 +302,25 @@ Any direction, notice, report, representation or request authorised or required 
 
 (b) to charge fees for any facilities provided by or by arrangement with the Board (including in particular the provision of tuition, treatment and accommodation).
 
-15. Annual report
+## 15. Annual report
 
 The Board shall prepare and submit to the President, through the Minister, not later than the 30th day of June in each year, a report in such form as the Minister may direct on the activities of the Board during the immediate preceding financial year and shall include in such report a copy of the audited accounts of the Board for that year and of the auditor’s report thereon.
 
-16. Powers of the Board in relation to expansion, staff, etc., of the hospital
+## 16. Powers of the Board in relation to expansion, staff, etc., of the hospital
 
 (1) The Board shall be responsible for laying down general policies and guidelines relating to major expansion programmes of the hospital and the provision of facilities for the training of medical students of the associate university and it shall be the duty of the Board to execute such policies and to keep within such guidelines.
 
-(2) The Board shall subject to this Act have power of promotion, advancement, discipline and the determination of appointment of  members of the staff of the hospital.
+(2) The Board shall subject to this Act have power of promotion, advancement, discipline and the determination of appointment of members of the staff of the hospital.
 
-17. Power of Minister to give directions
+## 17. Power of Minister to give directions
 
-The Minister may give to the Board directions of a  general character or relating generally to particular matters (but not to any individual person or case) with regards to exercise by the Board of its functions under this Act, and it shall be the duty of the Board to comply with the directions; but no direction shall be given which is inconsistent with the duties of the Board under this Act.
+The Minister may give to the Board directions of a general character or relating generally to particular matters (but not to any individual person or case) with regards to exercise by the Board of its functions under this Act, and it shall be the duty of the Board to comply with the directions; but no direction shall be given which is inconsistent with the duties of the Board under this Act.
 
-18. Savings, etc.
+## 18. Savings, etc.
 
 The President may, notwithstanding any provision of this Act, take such measures as occasion may warrant in order to improve the efficiency or due administration of the teaching hospital specified in the Schedule to this Act.
 
-19. Interpretation
+## 19. Interpretation
 
 In this Act, unless the context otherwise requires—
 
@@ -334,7 +338,7 @@ In this Act, unless the context otherwise requires—
 
 “Medical student” means a student whose course of instruction is—
 
-(a) designed (either alone or in conjunction with  other courses) to enable him to qualify as a medical practitioner;
+(a) designed (either alone or in conjunction with other courses) to enable him to qualify as a medical practitioner;
 
 (b) designed for the further training of medical practitioners;
 
@@ -342,11 +346,11 @@ In this Act, unless the context otherwise requires—
 
 “Students” means a person enrolled at an institution controlled by the Board for the purpose of pursuing a course of instruction at the institution.
 
-20. Short title
+## 20. Short title
 
 This Act may be cited as the University Teaching Hospitals (Reconstitution of Boards, etc.) Act.
 
-Schedule
+## Schedule
 
 [Section 18.]
 

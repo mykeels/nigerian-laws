@@ -1,6 +1,10 @@
-# 
+# Maritime Academy of Nigeria Act
 
-ARRANGEMENT OF SECTIONS
+CAP. M3 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 Establishment of the Maritime Academy of Nigeria
 
@@ -18,7 +22,7 @@ Establishment of the Maritime Academy of Nigeria
 
 Staff of the Academy
 
-7. Appointmentof the Rector.
+7. Appointment of the Rector.
 
 8. Appointment of other staff of the Academy.
 
@@ -26,13 +30,13 @@ Staff of the Academy
 
 Financial provisions
 
-10. Establishmentof fund of the Academy.
+10. Establishment of fund of the Academy.
 
-11. Powerto accept gifts.
+11. Power to accept gifts.
 
 12. Borrowing power.
 
-13. Annualestimates, accounts and audit.
+13. Annual estimates, accounts and audit.
 
 Miscellaneous and supplementary
 
@@ -40,15 +44,15 @@ Miscellaneous and supplementary
 
 15. Staff Regulations.
 
-16. Disciplineof students.
+16. Discipline of students.
 
-17. Exclusionof discrimination on account of race, religion, etc.
+17. Exclusion of discrimination on account of race, religion, etc.
 
 18. Interpretation.
 
 19. Short title.
 
-SCHEDULE
+### Schedule
 
 Supplementary provisions relating to the Council
 
@@ -56,11 +60,11 @@ MARITIME ACADEMY OF NIGERIA ACT
 
 An Act, amongst other things, to establish the Maritime Academy of Nigeria to provide courses of instruction and training, inter alia, in marine technology, applied research in maritime technology and other relevant fields of applied maritime sciences.
 
-[20th April, 1988]                       [Commencement.)
+[20th April, 1988] [Commencement.)
 
-Establishment of the Maritime Academy of Nigeria
+## Establishment of the Maritime Academy of Nigeria
 
-1. Establishment of the Maritime Academy of Nigeria
+## 1. Establishment of the Maritime Academy of Nigeria
 
 (1) There is hereby established a body to be known as the Maritime Academy of Nigeria (in this Act referred to as "the Academy") which shall have the functions assigned to it by this Act.
 
@@ -86,7 +90,7 @@ Establishment of the Maritime Academy of Nigeria
 
 (i) such other educational units or departments or variations of the above as may,subject to this Act, be established from time to time by the Governing Council.
 
-2. Governing Council of the Academy and membership
+## 2. Governing Council of the Academy and membership
 
 (1) The affairs and running of the Academy shall vest in the Governing Council of the Academy (in this Act referred to as "the Council").
 
@@ -126,7 +130,7 @@ Establishment of the Maritime Academy of Nigeria
 
 (5) The supplementary provisions contained in the Schedule to this Act shall have effect with respect to the proceedings of the Council and the other matters therein metioned.
 
-3. Functions of the Academy
+## 3. Functions of the Academy
 
 The functions of the Academy shall be-
 
@@ -136,7 +140,7 @@ The functions of the Academy shall be-
 
 (c) to provide such other forms of instructions as the Academy may, from time to time, decide to undertake.
 
-4. Powers of the Council
+## 4. Powers of the Council
 
 (1) For the carrying out of the functions of the Academy as specified in this Act, the Council shall have power to--
 
@@ -146,7 +150,7 @@ The functions of the Academy shall be-
 
 (c) institute and award scholarship, and bursaries, on the advice of the Academic Board;
 
-(d) providefor the discipline and welfare of members of the Academy including the cadet regiment;
+(d) provide for the discipline and welfare of members of the Academy including the cadet regiment;
 
 (e) erect, provide, equip and maintain libraries, laboratories, lecture halls, halls of residence, refectories, sports grounds, playing fields and other buildings or structures necessary for the Academy;
 
@@ -154,7 +158,7 @@ The functions of the Academy shall be-
 
 (2) Notwithstanding any other provision of this Act, the Council may only establish additional educational units within the Academy with the prior approval of the Minister.
 
-5. Powers of the Academy
+## 5. Powers of the Academy
 
 (1) For the carrying out of its functions as specified in this Act the Academy shall have power-
 
@@ -164,7 +168,7 @@ The functions of the Academy shall be-
 
 (ii) in maritime sciences related to the needs and development of Nigeria in areas associated with maritime affairs; and
 
-(iii) inapplied research in maritime technology and related activities;
+(iii) in applied research in maritime technology and related activities;
 
 (b) to arrange conferences and seminars;
 
@@ -180,11 +184,11 @@ The functions of the Academy shall be-
 
 (h) to undertake any other activity appropriate for a maritime academy of the highest standard.
 
-6. Establishment of Academic Board
+## 6. Establishment of Academic Board
 
 (1) There shall be established an Academic Board which shall be responsible for the general direction and management of academic matters and other subjects referred to it from time to time by the Council.
 
-(2) Membershipof the Board shall consist of-
+(2) Membership of the Board shall consist of-
 
 (a) the Rector as the chairman;
 
@@ -192,7 +196,7 @@ The functions of the Academy shall be-
 
 (c) the Heads of the Academic Departments; and
 
-(d) suchother members of the teaching staff as may be approved from time to time by the Council.
+(d) such other members of the teaching staff as may be approved from time to time by the Council.
 
 Staff of the Academy
 
@@ -202,9 +206,9 @@ Staff of the Academy
 
 (3) The Rector shall hold office for four years in the first instance and shall be eligible for reappointment for only one further term of four years subject to the approval of the President, Commander-in-Chief of the Armed Forces on the recommendation of the Minister.
 
-8. Appointment of other staff of the Academy
+## 8. Appointment of other staff of the Academy
 
-(1) Thereshall be appointed by the Council the following officers of the Academy, that is-
+(1) There shall be appointed by the Council the following officers of the Academy, that is-
 
 (a) the Registrar;
 
@@ -216,7 +220,7 @@ Staff of the Academy
 
 (e) the Director of Works and Services; and
 
-(f) theRegimental Unit Commander who shall be a serving officer in the Nigerian Navy.
+(f) the Regimental Unit Commander who shall be a serving officer in the Nigerian Navy.
 
 (2) The Registrar shall be responsible to the Rector for the day-to-day administration of the Academy and shall be the Secretary to the Council and the Academic Board.
 
@@ -232,7 +236,7 @@ Staff of the Academy
 
 (8) There may be appointed from time to time by the Council such other staff as may be required for the purposes of the efficient performance of the functions conferred on the Academy under or pursuant to this Act.
 
-9. Pensions
+## 9. Pensions
 
 (1) It is hereby declared that service in the Academy shall be approved service for the purposes of the Pensions Act and, accordingly, officers and other persons employed in the Academy shall in respect of their service in the Academy be entitled to pensions, gratuities and other retirement benefits as are prescribed thereunder, so however, that nothing in this Act shall prevent the appointment of a person to any office on terms which preclude the grant of a pension and gratuity in respect of that office.
 
@@ -240,11 +244,11 @@ Staff of the Academy
 
 Financial provisions
 
-10. Establishment of fund of the Academy
+## 10. Establishment of fund of the Academy
 
 (1) The Academy shall establish and maintain a fund which shall be applied towards the promotion of the objectives specified in this Act.
 
-(2) Thereshall be paid and credited to the fund established pursuant to subsection (1) of this section-
+(2) There shall be paid and credited to the fund established pursuant to subsection (1) of this section-
 
 (a) such sums as may be provided by the Government of the Federation for payment into the fund;
 
@@ -252,13 +256,13 @@ Financial provisions
 
 (c) all other sums accruing to the Academy by way of gifts, testamentary disposition and endowments or contributions from philanthropic persons or organisations or otherwise howsoever.
 
-11. Power to accept gifts
+## 11. Power to accept gifts
 
 (1) The Academy may accept gifts of land, money or other property upon such terms and conditions, if any, as may be specified by the person or organisation making the gift.
 
 (2) The Academy shall not accept any gift if the conditions attached by the person or organisation making the gift to the acceptance thereof are inconsistent with the aims and objectives of the Academy.
 
-12. Borrowing power
+## 12. Borrowing power
 
 (1) The Council may with the consent or in accordance with any general authority given by the Minister borrow by way of loan or overdraft from any source any moneys required by the Academy for meeting its obligations and discharging its functions under this Act.
 
@@ -266,7 +270,7 @@ Financial provisions
 
 (3) The Council may invest any surplus funds of the Academy in securities prescribed by the Trustee Investment Act or such other securities as may from time to time be approved by the Minister.
 
-13. Annual estimates, accounts and audit
+## 13. Annual estimates, accounts and audit
 
 (1) The Council shall cause to be prepared not later than six months before the end of each financial year or such other time as the Minister may direct, an estimate of the expenditure and income of the Academy during the next succeeding financial year and when prepared they shall be submitted through the Minister for approval by the President.
 
@@ -278,11 +282,11 @@ Financial provisions
 
 Miscellaneous and supplementary
 
-14. Annual reports
+## 14. Annual reports
 
 The Council shall, not later than six months after the end of each financial year, submit through the Minister to the President, a report on the activities of the Academy and its administration during the immediately preceding year and shall include in such report the audited accounts of the Academy and the auditor's comments thereon.
 
-15. Staff regulations
+## 15. Staff regulations
 
 (1) The Academy may, subject to the provisions of this Act, make staff regulations relating generally to the conditions of service of the employees of the Academy and, without prejudice to the generality of the foregoing, such regulations may provide for-
 
@@ -292,11 +296,11 @@ The Council shall, not later than six months after the end of each financial yea
 
 and until such regulations are made, any instrument relating to the conditions of service of officers in the civil service of the Federation shall be applicable, with such modifications as may be necessary, to the employees of the Academy.
 
-(2) Thereshall be established an Accounting Manual for the Academy.
+(2) There shall be established an Accounting Manual for the Academy.
 
 (3) Staff regulations and the Accounting Manual made under subsections (I) and (2) of this section shall not have effect until approved by the Minister, and when so approved they need not be published in the Federal Gazette but the Council shall cause them to be brought to the notice of all affected persons in such manner as it may from time to time determine.
 
-16. Discipline of students
+## 16. Discipline of students
 
 (1) Subject to the provisions of this section, where it appears to the Rector that any student of the Academy has been guilty of misconduct, the Rector may, without prejudice to any other disciplinary powers conferred on him by rules made pursuant to this Act, direct-
 
@@ -306,7 +310,7 @@ and until such regulations are made, any instrument relating to the conditions o
 
 (c) that the student be rusticated for such period as may be specified in the direction; or
 
-(d) thatthe student be expelled from the Academy on the advice of a disciplinary board.
+(d) that the student be expelled from the Academy on the advice of a disciplinary board.
 
 (2) No student shall be expelled from the Academy in accordance with the provisions of subsection (1) (d) of this section without him being given a fair hearing and allowed to put forward his representations.
 
@@ -324,7 +328,7 @@ and until such regulations are made, any instrument relating to the conditions o
 
 Without prejudice to the provisions of the Land Use Act, the Academy shall not dispose of or charge any interest vested in it relating to any land except with the prior written consent, either general or special, of the Minister charged with responsibility for matters relating to Federal lands.
 
-18. Interpretation
+## 18. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -344,11 +348,11 @@ In this Act, unless the context otherwise requires-
 
 "student" means a person in statu pupillari at the Academy and includes a cadet.
 
-19. Short title
+## 19. Short title
 
 This Act may be cited as the Maritime Academy of Nigeria Act.
 
-SCHEDULE
+## Schedule
 
 Supplementary provisions relating to the Council
 
@@ -390,9 +394,9 @@ S. Members of the Council who are not public officers shall be paid out of money
 
 MARITIME ACADEMY OF NIGERIA ACT
 
-SUBSIDIARYLEGISLATION
+## Subsidiary Legislation
 
-NoSubsidiary Legislation
+No Subsidiary Legislation
 
 ## Reference
 

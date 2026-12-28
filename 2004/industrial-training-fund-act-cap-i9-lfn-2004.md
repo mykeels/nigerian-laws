@@ -1,8 +1,12 @@
-# 
+# Industrial Training Fund Act
+
+CAP. I9 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
 [Amended by the Industrial Training Fund (Amendment) Act, 2011]
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Establishment of Industrial Training Fund.
 
@@ -38,7 +42,7 @@ ARRANGEMENT OF SECTIONS
 
 17. Short title.
 
-SCHEDULE
+### Schedule
 
 Constitution, etc., of the Industrial Training Fund Governing Council
 
@@ -48,9 +52,9 @@ An Act to set up an Industrial Training Fund comprising sums provided by the Fed
 
 [1971 No. 47.]
 
-[8th October, 1971]                                                             [Commencement.]
+[8th October, 1971] [Commencement.]
 
-1. Establishment of Industrial Training Fund
+## 1. Establishment of Industrial Training Fund
 
 There is hereby established a fund to be known as the Industrial Training Fund (in this Act referred to as "the Fund") into which shall be paid-
 
@@ -62,13 +66,13 @@ There is hereby established a fund to be known as the Industrial Training Fund (
 
 [1990 No. 44.]
 
-2. Utilisation of the Fund
+## 2. Utilisation of the Fund
 
 The Fund shall be utilised to promote and encourage the acquisition of skills in industry or commerce with a view to generating a pool of indigenously trained manpower sufficient to meet the needs of the economy.
 
 [1973 No. 37.]
 
-3. Establishment of the Industrial Training Fund Governing Council
+## 3. Establishment of the Industrial Training Fund Governing Council
 
 (1) There shall be, for the purpose of administering the Fund in accordance with the provisions of this Act, a body to be known as the Industrial Training Fund Governing Council (in this Act referred to as "the Council").
 
@@ -80,7 +84,7 @@ The Fund shall be utilised to promote and encourage the acquisition of skills in
 
 [Schedule.]
 
-4. Powers of the Council
+## 4. Powers of the Council
 
 (1) The Council shall have power-
 
@@ -94,7 +98,7 @@ The Fund shall be utilised to promote and encourage the acquisition of skills in
 
 (e) to assist persons in finding facilities for being trained for employment in industry or commerce;
 
-(f) to carryon or assist other persons in carrying on research into any matter relating to training for employment in industry or commerce.
+(f) to carry on or assist other persons in carrying on research into any matter relating to training for employment in industry or commerce.
 
 (2) The Council shall have power-
 
@@ -104,7 +108,7 @@ The Fund shall be utilised to promote and encourage the acquisition of skills in
 
 (b) to enter into contracts.
 
-5. Director-General and other officers of the Fund
+## 5. Director-General and other officers of the Fund
 
 (1) The Minister may, with the prior approval of the President appoint a fit person to be called the Director-General of the Industrial Training Fund who shall be the administrative head of the Fund, and, subject to the directions of the Council, shall be responsible-
 
@@ -120,7 +124,7 @@ The Fund shall be utilised to promote and encourage the acquisition of skills in
 
 (2) The Council may, from time to time, appoint as officers or employees of the Fund such number of persons as may be necessary to assist the Director-General in the performance of his duties under this Act, who shall be subject to the general control of the Director-General, and who shall perform such duties as the Director-General may from time to time, determine.
 
-6. Liability to contribute to the Fund
+## 6. Liability to contribute to the Fund
 
 (1) Every employer having twenty-five or more employees in his establishment, shall in respect of each calendar year and or the prescribed date, contribute to the Fund one per centum of the amount of his annual pay roll.
 
@@ -130,19 +134,19 @@ The Fund shall be utilised to promote and encourage the acquisition of skills in
 
 (a) in respect of the year one thousand nine hundred and seventy-one, means a date not later than three months from the commencement of this Act; and
 
-(b) in respect of every subsequent year, means a date not later than 1 April of the following    year.
+(b) in respect of every subsequent year, means a date not later than 1 April of the following year.
 
 (3) The Minister may, with the approval of the President by order published in the Federal Gazette, vary the rate of contribution prescribed in subsection (1) of this section.
 
 (4) In this section, "employees" means all persons whether or not they are Nigerian, employed in any establishment in return for a salary, wages or other consideration, and whether employed full-time or part-time, and includes temporary employees who work for periods of not less than three months in a year.
 
-7. Refund
+## 7. Refund
 
 (1) The Council may make a refund of up to sixty per centum of the amount paid by an employer if the Council is satisfied that the training programme of the employer is adequate.
 
 (2) The Council shall notify the Federal Board of Inland Revenue of any refund made pursuant to this Act.
 
-8. Duty of employers to train indigenous staff, etc.
+## 8. Duty of employers to train indigenous staff, etc.
 
 (1) All employers who pay their annual training levies-
 
@@ -158,13 +162,13 @@ The Fund shall be utilised to promote and encourage the acquisition of skills in
 
 (b) in the case of the Chief Executive, Secretary or other principal officer of the company to a fine of N1,000 or two years imprisonment for a first breach and two years imprisonment without option of fine for each subsequent breach.
 
-9. Penalty for non-payment
+## 9. Penalty for non-payment
 
 (1) If any contribution is not paid within the time prescribed in section 6 of this Act, a sum equal to five per centum of the amount unpaid shall be added for each month or part of a month after the date on which payment should have been made.
 
 (2) Notwithstanding the provisions of subsection (1) of this section, the Council may if it thinks fit, remit in whole or in part any penalty imposed under this section.
 
-10. Accounts and audit
+## 10. Accounts and audit
 
 (1) The Council shall keep proper accounts and proper records in relation thereto, and shall prepare in respect of each financial year a statement of accounts in such form as the Minister may direct.
 
@@ -172,7 +176,7 @@ The Fund shall be utilised to promote and encourage the acquisition of skills in
 
 (3) The auditors shall on the completion of the audit of the accounts of each financial year prepare and submit to the Council a report setting out their observations and recommendations on all aspects of the accounts of the Council for that year; and the Council shall forward a copy of the report to the Minister.
 
-11. Civil proceedings
+## 11. Civil proceedings
 
 (1) Notwithstanding any other provisions of this Act, a contribution to the Fund shall be recoverable by action as a debt owing to the Fund at any time within six years from the date when the contribution became due.
 
@@ -180,23 +184,23 @@ The Fund shall be utilised to promote and encourage the acquisition of skills in
 
 (3) For the purposes of this section "contribution" includes any interest or penalty payable or imposed for non-payment or for late payment, as the case may be.
 
-12. Certificate as evidence
+## 12. Certificate as evidence
 
-A copy of an entry in the accounts of the Fund or other extract from the records of the Fund shall, when certified by the Director-General be received in all courts as prima facie  evidence of the truth of the contents thereof and, as the case may be, of the debt to the Fund by any person.
+A copy of an entry in the accounts of the Fund or other extract from the records of the Fund shall, when certified by the Director-General be received in all courts as prima facie evidence of the truth of the contents thereof and, as the case may be, of the debt to the Fund by any person.
 
 [1976 No. 14.]
 
-13. Power of Minister to determine questions in special cases
+## 13. Power of Minister to determine questions in special cases
 
 If any question of fact arises as to the liability of an employer to pay contributions under this Act, the question shall be determined by the Minister.
 
-14. Returns
+## 14. Returns
 
 The Director-General may require any employer to furnish such returns and other information and to keep such records and produce them for examination by or on behalf of, the Director-General as appears to the Director-General to be necessary for carrying out his functions under this Act.
 
 [1976 No. 14.]
 
-15. Offences
+## 15. Offences
 
 (1) If any employer fails, neglects or refuses to furnish the required returns specified in section 14 of this Act, the Director-General of the Fund or any staff authorised on his behalf shall be and is hereby empowered to assess, according to his best judgment, the appropriate levy or contribution the employer shall pay to the Fund; but such assessment shall not affect the authority of the Director-General or any staff authorised on his behalf to assess the actual amount of the employer's liability when the employer subsequently makes his returns.
 
@@ -214,11 +218,11 @@ The Director-General may require any employer to furnish such returns and other 
 
 (a) in the case of a body corporate to a fine of N5,000 for a first offence and N10,000 for each subsequent offence; and
 
-(b) in the case of the Chief Executive, Secretary or other principal officer of the company to a fine of N1,000 or two years imprisonment for a first offence and three years imprisonment without option of fine for each subsequent offence.
+(b) in the case of the Chief Executive, Secretary or other principal officer of the company to a fine of N1,000 or two years imprisonment for a first offence and three years imprisonment without option of fine for each subsequent offence.
 
 [1990 No. 44.]
 
-16. Interpretation
+## 16. Interpretation
 
 In this Act, except where the context otherwise requires-
 
@@ -232,11 +236,11 @@ In this Act, except where the context otherwise requires-
 
 "The Minister" means the Minister charged with responsibility for industry.
 
-17. Short title
+## 17. Short title
 
 This Act may be cited as the Industrial Training Fund Act.
 
-SCHEDULE
+## Schedule
 
 [Section 3 (3).]
 
@@ -324,7 +328,7 @@ The Council shall appoint a vice-chairman from among its members not being a mem
 
 INDUSTRIAL TRAINING FUND ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

@@ -1,6 +1,10 @@
-# 
+# Export (Incentives and Miscellaneous Provisions) Act
 
-ARRANGEMENTOF SECTIONS
+CAP. E19 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 ### PART I
 
@@ -14,7 +18,7 @@ Export incentives
 
 ### PART II
 
-Establishmentof fund
+Establishment of fund
 
 A. Export Development Fund
 
@@ -28,15 +32,15 @@ C. Export Adjustment Scheme Fund
 
 6. Establishment,etc., of Export Adjustment Scheme Fund.
 
-7. Participationin Schemes.
+7. Participation in Schemes.
 
-8. Administrationof Schemes.
+8. Administration of Schemes.
 
-9. Establishmentof Duty Draw-back Committee.
+9. Establishment of Duty Draw-back Committee.
 
-10. Specificationof rates, etc.
+10. Specification of rates, etc.
 
-11. Applicationof Cap.17 to export oriented industries.
+11. Application of Cap.17 to export oriented industries.
 
 ### PART III
 
@@ -52,13 +56,13 @@ An Act to provide incentives to manufacturing exporters of exportable products a
 
 [1986 No. 18.]
 
-[11th July,1986]      [Commencement. ]
+[11th July,1986] [Commencement. ]
 
-### PART I
+## PART I
 
 Export incentives
 
-1. Retention of export proceeds in foreign currency
+### 1. Retention of export proceeds in foreign currency
 
 (1) Notwithstanding the provisions of any enactment to the contrary, a Nigerian exporter may retain all his export proceeds in foreign currency in his bank account in Nigeria.
 
@@ -72,13 +76,13 @@ Export incentives
 
 [1992 No. 65.]
 
-2. Administration of incentives
+### 2. Administration of incentives
 
 The Nigerian Export Promotion Council shall, to the exclusion of any other Government body or authority, be charged with responsibilities for administering the incentives contained in this Act.
 
 [1992 No. 65.]
 
-3. Exportation of raw and unprocessed goods and commodities
+### 3. Exportation of raw and unprocessed goods and commodities
 
 (1) As from the commencement of this Act, all raw or unprocessed commodities, whether mineral or agricultural, shall be exportable on the payment of a levy as may be prescribed, from time to time, by order of the Nigerian Export Promotion Council.
 
@@ -92,13 +96,13 @@ The Nigerian Export Promotion Council shall, to the exclusion of any other Gover
 
 [1992 No. 65.]
 
-### PART II
+## PART II
 
-Establishmentof fund
+Establishment of fund
 
 A. Export Development Fund
 
-4. Establishment, etc., of Export Development Fund
+### 4. Establishment, etc., of Export Development Fund
 
 (1) There is hereby established a fund to be known as the Export Development Fund (in this Act referred to as "the Development Fund").
 
@@ -106,7 +110,7 @@ A. Export Development Fund
 
 (3) The Development Fund shall be used to provide financial assistance to private sector exporting companies to cover part of their initial expenses in respect of export promotion activities, that is-
 
-(a) participation in training courses, symposia, seminars and workshops in all aspects of  export promotion;
+(a) participation in training courses, symposia, seminars and workshops in all aspects of export promotion;
 
 (b) advertising and publicity campaigns in foreign markets;
 
@@ -140,7 +144,7 @@ A. Export Development Fund
 
 (5) It shall be the duty of the Trustees of the Development Fund to-
 
-(a) oversee the Development Fund by approving the annual budget, including proposals  for  investments;
+(a) oversee the Development Fund by approving the annual budget, including proposals for investments;
 
 (b) determine the use of incomes and profits accruing from investments; and
 
@@ -158,7 +162,7 @@ A. Export Development Fund
 
 B. Export Expansion Grant Fund
 
-5. Establishment, etc., of Export Expansion Grant Fund
+### 5. Establishment, etc., of Export Expansion Grant Fund
 
 (1) There is hereby established a fund to be known as the Export Expansion Grant Fund (in this Act referred to as "the Expansion Fund").
 
@@ -172,7 +176,7 @@ B. Export Expansion Grant Fund
 
 (3) The Expansion Fund shall be made available only to exporters who produce evidence of exporting with the proceeds paid into the foreign account of the Central Bank of Nigeria:
 
-Providedthat if there are divergences between the contents of the documents on the exports in the exporter's bank as against those of the Central Bank of Nigeria, the Nigerian Export Promotion Council shall rely on figures in the documents of the Central Bank of Nigeria.
+Provided that if there are divergences between the contents of the documents on the exports in the exporter's bank as against those of the Central Bank of Nigeria, the Nigerian Export Promotion Council shall rely on figures in the documents of the Central Bank of Nigeria.
 
 (4) The Nigerian Export Promotion Council shall be responsible for the day-to-day administration of the Expansion Fund established pursuant to subsection (1) of this section.
 
@@ -182,7 +186,7 @@ Providedthat if there are divergences between the contents of the documents on t
 
 C. Export Adjustment Scheme Fund
 
-6. Establishment, etc., of Export Adjustment Scheme Fund
+### 6. Establishment, etc., of Export Adjustment Scheme Fund
 
 (1) There is hereby established a fund to be known as the Export Adjustment Scheme Fund (in this Act referred to as the "Adjustment Fund").
 
@@ -198,19 +202,19 @@ C. Export Adjustment Scheme Fund
 
 (5) The Nigerian Export Promotion Council shall issue, from time to time, guidelines for the effective administration of the Adjustment Fund.
 
-7. Participation in Schemes
+### 7. Participation in Schemes
 
 An exporter wishing to benefit from the Duty Draw-back, Duty Suspension or Manufacture-in-Bond schemes shall direct his application for participation in any or all of the said schemes to the Nigerian Export Promotion Council.
 
 [1992 No. 65.]
 
-8. Administration of Schemes
+### 8. Administration of Schemes
 
 The Nigerian Export Promotion Council shall, to the exclusion of any government body or authority, after consultation with the Duty Draw-back Committee established under section 9 of this Act, be charged with the responsibility for the due administration of the Schemes.
 
 [1992 No. 65.]
 
-9. Establishment of Duty Draw-back Committee
+### 9. Establishment of Duty Draw-back Committee
 
 (1) There is hereby established a Duty Draw-back Committee (in this Act referred to "the Committee") which shall advise the Nigerian Export Promotion Council on the formulation of regulations for the efficient operation and administration of the Duty Draw-back, Duty Suspension and Manufacture-in-Bond Schemes.
 
@@ -246,37 +250,37 @@ The Nigerian Export Promotion Council shall, to the exclusion of any government 
 
 (d) grant, to the exclusion of any other government body or authority, to qualified exporters benefits and entitlement in respect of the suspension or refund of import duties, levies, surcharges and export duties payable or paid in respect of all imports, including raw materials. components and packaging materials used in export production or excise duties payable or paid in respect of all export products and components of export products.
 
-10. Specification of rates, etc.
+### 10. Specification of rates, etc.
 
 The Nigerian Export Promotions Council may by order prescribe such rate, entitlement and benefits as may be granted pursuant to the provisions of this Act.
 
-11. Application of Cap. 17 to export oriented industries
+### 11. Application of Cap. 17 to export oriented industries
 
 (1) The provisions of the Industrial Development (Income Tax Relief) Act with respect to pioneer status shall apply to any manufacturing exporter who exports at least fifty per cent of his annual turnover.
 
 (2) Application for the declaration of an export oriented industry to be a pioneer industry, shall be directed to the Nigerian Export Promotion Council for processing and it shall be the duty of the Nigerian Export Promotion Council to screen all applications and submit recommendations thereon for the approval of the Minister charged with responsibility for Industry.
 
-### PART III
+## PART III
 
 Miscellaneous
 
-12. Interpretation
+### 12. Interpretation
 
 In this Act, unless the context otherwise requires-
 
-"Exportableproducts" means any product of Nigerian origin;
+"Exportable products" means any product of Nigerian origin;
 
-"Manufacturedexporter" means a manufacturer who manufactures and adds value to its products and exports at least fifty per cent of its annual turnover.
+"Manufactured exporter" means a manufacturer who manufactures and adds value to its products and exports at least fifty per cent of its annual turnover.
 
 [1992 No. 65.]
 
-13. Short title
+### 13. Short title
 
 This Act may be cited as the Export (Incentives and Miscellaneous Provisions) Act.
 
 EXPORT (INCENTIVES AND MISCELLANEOUS PROVISIONS) ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

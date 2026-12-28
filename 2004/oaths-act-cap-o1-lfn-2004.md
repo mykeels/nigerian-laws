@@ -1,72 +1,44 @@
-# 
+# Oaths Act
 
-Arrangement of Sections
+CAP. O1 L.F.N. 2004
 
-1.
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-Oaths to be taken.
+## Arrangement of Sections
 
-2.
+1. Oaths to be taken.
 
-Officers to take oaths.
+2. Officers to take oaths.
 
-3.
+3. Unnecessary repetition of oath.
 
-Unnecessary repetition of oath.
+4. Omission or irregularity as to oath, etc.
 
-4.
+5. Form and manner in which oath may be taken.
 
-Omission or irregularity as to oath, etc.
+6. Place and date of oath.
 
-5.
+7. Absence of religious belief.
 
-Form and manner in which oath may be taken.
+8. Affirmations.
 
-6.
+9. Persons under age.
 
-Place and date of oath.
+10. Authority to administer oaths.
 
-7.
+11. Taking oaths out of Nigeria.
 
-Absence of religious belief.
+12. Power of Nigerian officials abroad.
 
-8.
+13. Voluntary declaration.
 
-Affirmations.
+14. Additional oaths.
 
-9.
+15. Effect of oath of allegiance, etc., on persons not citizens of Nigeria.
 
-Persons under age.
+16. Short title and repeal.
 
-10.
-
-Authority to administer oaths.
-
-11.
-
-Taking oaths out of Nigeria.
-
-12.
-
-Power of Nigerian officials abroad.
-
-13.
-
-Voluntary declaration.
-
-14.
-
-Additional oaths.
-
-15.
-
-Effect of oath of allegiance, etc., on persons not citizens of Nigeria.
-
-16.
-
-Short title and repeal.
-
-Schedules
+### Schedules
 
 Oaths Act 2003
 
@@ -164,17 +136,17 @@ Provided that, if any person declining or objecting to take an oath is, in the o
 
 (3) Nothing in this Act shall be construed to the prejudice of the allegiance which any such person may owe irrespective of the taking of the oath of allegiance for the time being to Nigeria.
 
-Short Title and Repeal.
+## Short Title and Repeal.
 
 16. (1)This Act may be cited as the Oaths Act, and shall in so far as other provisions to the contrary is not made by any State acting within the scope of its legislative authority, apply throughout the Federation.
 
 (2) The enactments mentioned in the Third Schedule to this Act are hereby repealed.
 
-SCHEDULES
+## Schedules
 
 Section 1
 
-FIRST SCHEDULE
+## First Schedule
 
 OATH OF ALLEGIANCE
 
@@ -236,7 +208,7 @@ I..............................................swear that I will not directly or
 
 OATH OF OFFICER OF COUNCIL OF MINISTERS
 
-I...................................beingcalled upon to exercise the functions of....................to the National Council of Ministers in the Federation swear that I will not directly or indirectly reveal such matters as shall be debated in the Council and committed to my secrecy. So help me God.
+I...................................being called upon to exercise the functions of....................to the National Council of Ministers in the Federation swear that I will not directly or indirectly reveal such matters as shall be debated in the Council and committed to my secrecy. So help me God.
 
 OATH OF A SENATOR OR A MEMBER OF PARLIAMENT
 
@@ -270,7 +242,7 @@ I..........................................swear by Almighty God that I will to 
 
 VOIRE DIRE
 
-I.........................................swearby Almighty God that I shall true answer make to all such questions as the Court (or as the case may be) shall demand.
+I.........................................swear by Almighty God that I shall true answer make to all such questions as the Court (or as the case may be) shall demand.
 
 STATUTORY DECLARATION
 
@@ -278,7 +250,7 @@ I...........................................do solemnly and sincerely declare th
 
 FORM OF ATTESTATION
 
-DECLARED at..................................in..................................this..................dateof............................
+DECLARED at..................................in..................................this..................date of............................
 
 Before me ......................................... Commissioner for Oaths/ Notary Public, etc.
 
@@ -294,11 +266,11 @@ I.................................................do hereby solemnly swear by Al
 
 FORM OF JURAT
 
-(a) Where the Commissioner has read the Affidavit to Deponent SWORN at....................................in...........................this.............dayof................... before me, I having first truly, distinctly and audibly read over the contents of this affidavit to the deponent he being blind or illiterate and explained the nature and contents of the exhibits therein referred to in the....................................language when he appeared perfectly to understand the same, and made his mark (or signature) thereto in my presence.
+(a) Where the Commissioner has read the Affidavit to Deponent SWORN at....................................in...........................this.............day of................... before me, I having first truly, distinctly and audibly read over the contents of this affidavit to the deponent he being blind or illiterate and explained the nature and contents of the exhibits therein referred to in the....................................language when he appeared perfectly to understand the same, and made his mark (or signature) thereto in my presence.
 
 ......................................... Commissioner for Oaths
 
-(b) Where a third person has read the Affidavit to Deponent SWORN at.................................in.................................this..........dayof......................... before me; and I certify that this affidavit was read over in my presence to the deponent he being blind or illiterate and the nature and contents of exhibits therein referred...............in the........language, when the deponent appeared perfectly to understand the same, and made his mark (or signature) thereto in my presence.
+(b) Where a third person has read the Affidavit to Deponent SWORN at.................................in.................................this..........day of......................... before me; and I certify that this affidavit was read over in my presence to the deponent he being blind or illiterate and the nature and contents of exhibits therein referred...............in the........language, when the deponent appeared perfectly to understand the same, and made his mark (or signature) thereto in my presence.
 
 ............................... Commissioner for Oaths
 
@@ -314,7 +286,7 @@ SWORN at.....................in.....................this .....................da
 
 If the deponent is incapable of affixing any distinguishable mark whatever to the affidavit, the jurat should be as follows-
 
-SWORN by the above-named deponent A.B. at......................in.....................this...................dayof.................. without the deponent affixing thereto any mark or signature, he being physically incapable of so doing.
+SWORN by the above-named deponent A.B. at......................in.....................this...................day of.................. without the deponent affixing thereto any mark or signature, he being physically incapable of so doing.
 
 Before me
 
@@ -328,7 +300,7 @@ I swear by Almighty God that I well understand the English language and the.....
 
 Form of Jurat
 
-SWORN at...................................in....................................this...............................dayof ...............................through the interpretation of.....................of (address) the said.....................having first been sworn that he had truly and faithfully interpreted the contents of this affidavit to the deponent.......................and that he truly and faithfully interpreted the oath administered to him.
+SWORN at...................................in....................................this...............................day of ...............................through the interpretation of.....................of (address) the said.....................having first been sworn that he had truly and faithfully interpreted the contents of this affidavit to the deponent.......................and that he truly and faithfully interpreted the oath administered to him.
 
 Before me
 
@@ -374,7 +346,7 @@ LOCAL FORCES (SUPPLEMENTARY RESERVE) OATH
 
 (To be taken by officers and cadets of the Supplementary Reserve)
 
-I...............................................swearthat I will bear true and faithful allegiance to the President, Commander-in-Chief of the Armed Forces of Nigeria and that I will in Nigeria serve the Federal Republic of Nigeria as by law established against all its enemies and opposers whatsoever, according to the conditions of my service.
+I...............................................swear that I will bear true and faithful allegiance to the President, Commander-in-Chief of the Armed Forces of Nigeria and that I will in Nigeria serve the Federal Republic of Nigeria as by law established against all its enemies and opposers whatsoever, according to the conditions of my service.
 
 ......................................... Signature of officer or cadet
 
@@ -412,7 +384,7 @@ Before me
 
 Section 2
 
-SECOND SCHEDULE
+## Second Schedule
 
 Nature of Oath
 
@@ -548,7 +520,7 @@ the Supreme Court or of the Federal High Court authorised in that behalf by the 
 
 Section 16(2)
 
-Third Schedule
+## Third Schedule
 
 Enactments Repealed
 
@@ -576,7 +548,7 @@ Official Oaths Act
 
 The whole Act
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

@@ -1,8 +1,12 @@
-# 
+# Orthopaedic Hospitals Management Board Act
 
-ARRANGEMENT OF SECTIONS
+CAP. O10 L.F.N. 2004
 
-Establishment of Board of Management, etc.
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
+
+Establishment of Board of Management, etc.
 
 1. Establishment of Orthopaedic Hospitals Management Board.
 
@@ -22,7 +26,7 @@ Establishment of Board of Management, etc.
 
 9. Power of Minister to give direction.
 
-Finance and discipline, etc.
+Finance and discipline, etc.
 
 10. Financial provisions.
 
@@ -34,7 +38,7 @@ Finance and discipline, etc.
 
 14. Discipline of junior staff.
 
-Miscellaneous and supplementary  15. Bye-laws regulating behaviour of the public.
+Miscellaneous and supplementary 15. Bye-laws regulating behaviour of the public.
 
 16. Inspection of institutions controlled by the Board.
 
@@ -46,17 +50,17 @@ Miscellaneous and supplementary  15. Bye-laws regulating behaviour of the publ
 
 20. Short title.
 
-SCHEDULES
+### Schedules
 
-FIRST SCHEDULE
+### First Schedule
 
-Constitution, etc., of the Board
+Constitution, etc., of the Board
 
-SECOND SCHEDULE
+### Second Schedule
 
 Hospitals under the control and management of the Board
 
-THIRD SCHEDULE
+### Third Schedule
 
 Affiliations
 
@@ -64,11 +68,11 @@ ORTHOPAEDIC HOSPITALS MANAGEMENT BOARD ACT
 
 An Act to establish a management board for the running of the Orthopaedic Hospitals established by the Federal Government and to provide for their affiliation with teaching hospitals mentioned in the Act.
 
-[28th September, 1979]     [Commencement.]
+[28th September, 1979] [Commencement.]
 
 Establishment of the Board of Management, etc.
 
-1. Establishment of Orthopaedic Hospitals Management Board
+## 1. Establishment of Orthopaedic Hospitals Management Board
 
 (1) There is hereby established, a board by the name of the Orthopaedic Hospitals Management Board (in this Act referred to as "the Board") to be responsible for the management of Orthopaedic Hospitals specified in the Second Schedule to this Act, for the purpose of providing medicine and surgery and facilities for the training of orthopaedic personnel at all levels.
 
@@ -76,7 +80,7 @@ Establishment of the Board of Management, etc.
 
 (2) The Board shall be a body corporate with perpetual succession and a common seal.
 
-2. Composition of the Board
+## 2. Composition of the Board
 
 (1) The Board shall consist of a chairman and the following other members, that is-
 
@@ -98,13 +102,13 @@ Establishment of the Board of Management, etc.
 
 (3) The chairman shall be appointed by the President on the recommendation of the Minister.
 
-(4) The members specified in paragraphs (a) to (c) and(f) and (g) in subsection (1) of this section are hereafter referred to as "ex-officio members".
+(4) The members specified in paragraphs (a) to (c) and(f) and (g) in subsection (1) of this section are hereafter referred to as "ex-officio members".
 
 (5) The provisions of the First Schedule to this Act shall have effect with respect to the constitution of the Board and other matters therein mentioned.
 
-3. Tenure of office of members
+## 3. Tenure of office of members
 
-(1) The chairman or any member of the Board other than an ex-officio member shall-
+(1) The chairman or any member of the Board other than an ex-officio member shall-
 
 (a) hold office for such period, not exceeding four years and on such terms as may be specified in his letter of appointment;
 
@@ -126,13 +130,13 @@ Provided that nothing in this paragraph shall be construed as entitling any pers
 
 (ii) that he has become unfit for membership of the Board by reason of the fact that he has an interest in a contract entered into by the Board and has not disclosed that fact; or
 
-(iii) thathe has been absent from three consecutive meetings of the Board without leave of the Board; or
+(iii) that he has been absent from three consecutive meetings of the Board without leave of the Board; or
 
 (iv) he is convicted of an offence which involves moral turpitude.
 
 (3) Soon after the office of a member of the Board has become vacant, the authority by which he was appointed shall appoint another person in his place in accordance with the provisions of this Act.
 
-4. Functions of the Board
+## 4. Functions of the Board
 
 (1) It shall be the duty of the Board-
 
@@ -148,7 +152,7 @@ Provided that nothing in this paragraph shall be construed as entitling any pers
 
 (4) Subject to this Act, the Board shall have power to do anything which, in its opinion, is calculated to facilitate the carrying out of its functions under this Act.
 
-5. Secretary to the Board and other staff
+## 5. Secretary to the Board and other staff
 
 (1) There shall be appointed a secretary to the Board who shall have such experience and qualifications as are appropriate for a person required to perform the functions conferred on the secretary by or under this Act.
 
@@ -160,7 +164,7 @@ Provided that nothing in this paragraph shall be construed as entitling any pers
 
 (b) to pay its employees such remuneration and allowances as the Board may with the approval of the Minister determine.
 
-6. Composition of Management Committees of the various hospitals
+## 6. Composition of Management Committees of the various hospitals
 
 (1) There shall be established under the Management Board the Hospital Management Committees which shall exercise powers delegated by the Management Board thereto for the effective day-to-day administration of the various hospitals.
 
@@ -178,27 +182,27 @@ Provided that nothing in this paragraph shall be construed as entitling any pers
 
 (e) a representative of the Ministry of Social Welfare of the State in which the hospital is situated;
 
-(f) the Director of Administration of the affiliate teachinghospital;
+(f) the Director of Administration of the affiliate teaching hospital;
 
 (g) two persons from the local government area where the hospital is situated, to be appointed by the Minister for their interest in medical care or social welfare.
 
-7. Use of State Government medical institutions by the Board
+## 7. Use of State Government medical institutions by the Board
 
 Subject to the provisions of this section, the Minister may at the request of the Board arrange with the person in charge of any State Government medical institution for the person aforesaid to make available to the Board such facilities at that institution as the Board may request.
 
-8. Powers of the Board in relation to expansion, staff, etc., of the hospitals
+## 8. Powers of the Board in relation to expansion, staff, etc., of the hospitals
 
 (1) The Board shall be responsible for laying down general policies and guidelines relating to major expansions of the hospital and the provision of facilities for the training of medical students of the affiliate hospitals and it shall be the duty of the Board to execute such policies and to keep within such guidelines.
 
 (2) The Board shall have power of promotion, advancement, discipline and the determination of appointment of members of the staff of the hospitals.
 
-9. Power of Minister to give directions
+## 9. Power of Minister to give directions
 
 The Minister may give to the Board directions of a general character or relating generally to particular matters (but not to any individual person or case) with regard to exercise by the Board of its functions under this Act and it shall be the duty of the Board to comply with the directions; but no direction shall be given which is inconsistent with the duties of the Board under this Act.
 
-Finance and discipline, etc.
+Finance and discipline, etc.
 
-10. Financial provisions
+## 10. Financial provisions
 
 (1) The Board shall prepare and submit to the Minister, not later than the 31st day of October in each financial year, an estimate of its income and expenditure during the next succeeding financial year; and such estimates shall be submitted by the Minister for approval by the President.
 
@@ -210,13 +214,13 @@ Finance and discipline, etc.
 
 (b) to charge fees for any facilities provided by or by arrangement with the Board (including in particular the provision of tuition, treatment and accommodation).
 
-11. Affiliation of hospitals under the Board with teaching hospitals
+## 11. Affiliation of hospitals under the Board with teaching hospitals
 
 (1) For the purposes of interflow of knowledge, the hospitals under the management of the Board shall be affiliated with the teaching hospitals specified in the Third Schedule to this Act.
 
 (2) The affiliation provided for in subsection (1) of this section shall not affect the independent status of the Boards of the teaching hospitals and the Board established under this Act, but shall be confined to exchange of staff, experience in the areas of training and research, services and hospital facilities.
 
-12. Discipline of students
+## 12. Discipline of students
 
 (1) Subject to the provisions of this section, where it appears to the Board that any student of any of the hospitals has been guilty of misconduct, the Board may, without prejudice to any other disciplinary powers conferred on it by regulations, direct-
 
@@ -238,7 +242,7 @@ Finance and discipline, etc.
 
 (6) Nothing in this section shall affect the provisions of any enactment relating to the discipline of medical practitioners, pharmacists, midwives, nurses or members of any other profession or calling.
 
-13. Removal and discipline of the clinical administrative and technical staff
+## 13. Removal and discipline of the clinical administrative and technical staff
 
 (1) If it appears to the Board that there are reasons for believing that any person employed as a member of the clinical, administrative or technical staff of the Hospitals, other than Medical Directors, should be removed from his office or employment, the Board shall require the secretary to--
 
@@ -256,7 +260,7 @@ Finance and discipline, etc.
 
 (3) For good cause, any member of the staff may be suspended from his duties or his appointment may be terminated by the Board; and for the purposes of this section,
 
-"good cause" means-
+"good cause" means-
 
 (a) a conviction for any offence which the Board considers to be such as to render the person concerned unfit for the discharge of the functions of his office; or
 
@@ -280,9 +284,9 @@ Finance and discipline, etc.
 
 (6) Nothing in the foregoing provisions of this section shall prevent the Board from making regulations for the discipline of students and all other categories of employees of the hospitals as the Board may prescribe.
 
-(7) Regulations made under subsection (6) of this section need not be published in the Federal Gazette but the Board shall bring them to the notice of all affected persons in such manner as it may from time to time determine.
+(7) Regulations made under subsection (6) of this section need not be published in the Federal Gazette but the Board shall bring them to the notice of all affected persons in such manner as it may from time to time determine.
 
-14. Discipline of junior staff
+## 14. Discipline of junior staff
 
 (1) If any junior staff is accused of misconduct or inefficiency, the Medical Director may suspend him for not more than three months and forthwith shall direct a committee--
 
@@ -296,7 +300,7 @@ Finance and discipline, etc.
 
 (4) Any person aggrieved by the Medical Director's decision under subsection (3) of this section may, within a period of twenty-one days from the date of the letter communicating the decision to him, address a petition to the Board to reconsider his case.
 
-Miscellaneous and supplementary
+Miscellaneous and supplementary
 
 15. By-laws regulating behaviour of the public
 
@@ -308,11 +312,11 @@ Miscellaneous and supplementary
 
 (2) By-laws under this section shall not come into force until they are confirmed (with or without modification) by the Minister and published in such manner as he may direct.
 
-(3) By-laws made under this section may provide that a breach of the by-laws or of a particular provision of the by-laws shall be punishable by a fine (not exceeding N10) and in default of payment of the fine by imprisonment for such a term as may be so specified, not exceeding seven days.
+(3) By-laws made under this section may provide that a breach of the by-laws or of a particular provision of the by-laws shall be punishable by a fine (not exceeding N10) and in default of payment of the fine by imprisonment for such a term as may be so specified, not exceeding seven days.
 
 (4) By-laws under this section shall not apply to any member of the Board and shall not, in their application to a particular institution, apply to an officer or servant of the Board employed in connection with the institution or to a student at the institution.
 
-16. Inspection of institutions controlled by the Board
+## 16. Inspection of institutions controlled by the Board
 
 (1) The Minister, the Permanent Secretary, Federal Ministry of Health, the Director of Medical Services and Training and (on production, if so required, of his authority) any person authorised in that behalf by any of the persons aforesaid may at any time enter and inspect any institution controlled by the Board.
 
@@ -320,53 +324,55 @@ Miscellaneous and supplementary
 
 (3) Any direction, notice, report, representation or request authorised or required to be given or made by or under this Act shall be in writing and may, without prejudice to any other method of service, be served by post.
 
-17. Special provisions as to staff
+## 17. Special provisions as to staff
 
 The affiliate teaching hospital may make available to the Board if the Board so requests, the specialised services of officers in the service of the University Teaching Hospital (including the Chief Engineer, the Chief Accountant, the Estate Officer and such other officer whose services the Board may require) to assist the Board in the discharge of its functions under this Act.
 
-18. Annual reports
+## 18. Annual reports
 
 The Board shall prepare and submit to the President, through the Minister, not later than the 30th day of June in each year, a report in such form as the Minister may direct on the activities of the Board during the immediately preceding financial year and shall include in such report a copy of the audited accounts of the Board for that year and of the auditor's report thereon.
 
-19. Interpretation
+## 19. Interpretation
 
 In this Act, unless the context otherwise requires-
 
-"Board" means the Orthopaedic Hospitals Management Board established by section 1 of this Act;
+"Board" means the Orthopaedic Hospitals Management Board established by section 1 of this Act;
 
-"chairman" means the chairman of the Board;
+"chairman" means the chairman of the Board;
 
-"functions" includes powers and duties;
+"functions" includes powers and duties;
 
-"the hospitals" includes all institutions (however called) controlled by the Board;
+"the hospitals" includes all institutions (however called) controlled by the Board;
 
-"junior staff' means staff of such grade as may be determined from time to time by the Board;
+"junior staff' means staff of such grade as may be determined from time to time by the Board;
 
-"medical student" means a student whose course of instruction is-
+"medical student" means a student whose course of instruction is-
 
 (a) designed (either alone or in conjunction with other courses) to enable him to qualify as a medical practitioner; or
 
 (b) designed for the further training of medical practitioners;
 
-"Minister" means the Minister charged with responsibility for health matters;
+"Minister" means the Minister charged with responsibility for health matters;
 
-"student" means a person enrolled at an institution controlled by the Board for the purpose of pursuing a course of instruction at the institution.
+"student" means a person enrolled at an institution controlled by the Board for the purpose of pursuing a course of instruction at the institution.
 
-20. Short title
+## 20. Short title
 
 This Act may be cited as the Orthopaedic Hospitals Management Board Act.
 
-SCHEDULES
+## Schedules
 
-FIRST SCHEDULE [Section 2 (5).]
+## First Schedule
 
-Constitution, etc., of the Board
+[Section 2 (5).]
 
-Proceedings of the Board
+Constitution, etc., of the Board
 
-1. Subject to the provisions of this Act and section 27 of the Interpretation Act (which pro- vides for the decisions of a statutory body to be taken by a majority of the members of the body and for the person presiding to have a second or casting vote), the Board may make standing orders regulating the proceedings of the Board or any committee thereof.
+Proceedings of the Board
 
-2. The quorum of the Board shall be five which shall include the chairman and at least one other member who is not an ex-officio member;and the quorum of any committee of the Board shall be determined by the Board.
+1. Subject to the provisions of this Act and section 27 of the Interpretation Act (which provides for the decisions of a statutory body to be taken by a majority of the members of the body and for the person presiding to have a second or casting vote), the Board may make standing orders regulating the proceedings of the Board or any committee thereof.
+
+2. The quorum of the Board shall be five which shall include the chairman and at least one other member who is not an ex-officio member;and the quorum of any committee of the Board shall be determined by the Board.
 
 3. (1) The Board shall elect from among its number a member to be deputy chairman of the Board for such period as the Board may determine, so however that a deputy chairman who ceases to be a member shall cease to be chairman.
 
@@ -410,11 +416,11 @@ Miscellaneous
 
 9. Any member, and any person holding office on a committee of the Board, who has a personal interest in any contract or arrangement entered into or proposed to be considered by the Board shall forthwith disclose his interest to the Board and shall not vote on any question relating to the contract or arrangement.
 
-SECOND SCHEDULE
+## Second Schedule
 
 [Section 1 (1 ).]
 
-Hospitals under the control and management of the Board
+Hospitals under the control and management of the Board
 
 1. The Orthopaedic Hospital, Igbobi, Lagos.
 
@@ -422,7 +428,9 @@ Hospitals under the control and management of the Board
 
 3. The Orthopaedic Hospital, Kano.
 
-THIRD SCHEDULE [Section 11 (1).]
+## Third Schedule
+
+[Section 11 (1).]
 
 Affiliations
 
@@ -430,27 +438,21 @@ Hospital
 
 Name of Teaching to which it is affiliated
 
-1.
-
-The Orthopaedic Hospital, Igbobi, Lagos
+1. The Orthopaedic Hospital, Igbobi, Lagos
 
 Lagos University Teaching Hospital
 
-2.
-
-The Orthopaedic Hospital, Enugu
+2. The Orthopaedic Hospital, Enugu
 
 University of Nigeria Teaching Hospital, Enugu
 
-3.
-
-The Orthopaedic Hospital, Kano
+3. The Orthopaedic Hospital, Kano
 
 Ahmadu Bello University Teaching Hospital, Zaria
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
-No Subsidiary Legislation
+No Subsidiary Legislation
 
 ## Reference
 

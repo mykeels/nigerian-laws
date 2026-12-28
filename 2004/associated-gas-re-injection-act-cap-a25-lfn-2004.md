@@ -1,50 +1,38 @@
-# 
+# Associated Gas Re-Injection Act
 
-ARRANGEMENT OF SECTIONS
+CAP. A25 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 Section
 
 Section
 
-1
+1. Duty to submit preliminary programme for gas re-injection.
 
-Duty to submit preliminary programme for gas re-injection.
+2. Duty to submit detailed plans for implementation of gas re-injection.
 
-2
+3. Flaring of gas to cease
 
-Duty to submit detailed plans for implementation of gas re-injection.
+4. Penalty
 
-3
+5. Power to make regulations
 
-Flaring of gas to cease
+6. Act to apply in Exclusive Zone
 
-4
+7. Interpretation
 
-Penalty
-
-5
-
-Power to make regulations
-
-6
-
-Act to apply in Exclusive Zone
-
-7
-
-Interpretation
-
-8
-
-Short title
+8. Short title
 
 CITATION
 
 An Act to compel every company producing oil and gas in Nigeria to submit preliminary programmes for gas re-injection and detailed plans for implementation of gas re-injection.
 
-COMMENCEMENT                       [28th September, 1979
+COMMENCEMENT [28th September, 1979
 
-Duty to submit preliminary programme for gas re-injection
+## Duty to submit preliminary programme for gas re-injection
 
 1. Notwithstanding the provisions of regulation 42 of the Petroleum (Drilling and Production) Regulations made under the Petroleum Act, every company producing oil and gas in Nigeria, shall not later than 1 April, 1980 submit to the Minister a preliminary programme for-
 
@@ -52,7 +40,7 @@ Duty to submit preliminary programme for gas re-injection
 
 (b) project or projects to re-inject all gas produced in association with oil but not utilized in an industrial project.
 
-Duty to submit detailed plans for implementation of gas re-injection
+## Duty to submit detailed plans for implementation of gas re-injection
 
 2. (1) Not later than 1 October, 1980, every company producing oil and gas in Nigeria shall submit to the Minister detailed programmes and plans for either-
 
@@ -62,7 +50,7 @@ Duty to submit detailed plans for implementation of gas re-injection
 
 (2) The fact that some of the gas produced in association with oil has been earmarked for some alternative utilization shall not exempt compliance with section 1 of this Act and subsection (1) of this section.
 
-Flaring of gas to cease
+## Flaring of gas to cease
 
 3. (1) Subject to subsection (2) of this section, no company engaged in the production of oil or gas shall after 1 January, 1984 flare gas produced in association with oil without the permission in writing of the Minister.
 
@@ -74,21 +62,21 @@ Flaring of gas to cease
 
 Provided that, any payment due under this paragraph shall be made in the same manner and be subject to the same procedure as for the payment of royalties to the Federal Government by companies engaged in the production of oil.
 
-Penalty
+## Penalty
 
 4. (1) Where any person commits an offence under section 3 of this Act, the person concerned shall forfeit the concessions granted to him in the particular field or fields in relation to which the offence was committed.
 
 (2) In addition to the penalty specified in subsection (1) of this section, the Minister may order the withholding of all or part of any entitlements of any offending person towards the cost of completion or implementation of a desirable re-injection scheme, or the repair or restoration of any reservoir in the field in accordance with good oil-field practice.
 
-Power to make regulations
+## Power to make regulations
 
 5. The Minister may make regulations prescribing anything requiring to be prescribed for the purposes of this Act.
 
-Act to apply in Exclusive Zone
+## Act to apply in Exclusive Zone
 
 6. The provisions of this Act shall apply to the Exclusive Zone as they apply to land as defined in section 1 of the Petroleum Act.
 
-Interpretation
+## Interpretation
 
 7. In this Act, unless the context otherwise requires-
 
@@ -96,17 +84,17 @@ Interpretation
 
 "Minister" means the Minister charged with responsibilities for matters relating to Petroleum.
 
-Short title
+## Short title
 
 8. This Act may be cited as the Associated Gas Re-injection Act.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
-List of Subsidiary Legislation
+### List of Subsidiary Legislation
 
 1. ASSOCIATED GAS RE-INJECTION (CONTINUED FLARING OF GAS) REGULATIONS
 
-COMMENCEMENT                                              [1stJanuary, 1985]
+COMMENCEMENT [1stJanuary, 1985]
 
 1. Conditions for issuance of certificate for continued flaring of gas
 

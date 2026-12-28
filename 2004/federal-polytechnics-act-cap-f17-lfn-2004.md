@@ -1,6 +1,10 @@
-# 
+# Federal Polytechnics Act
 
-ARRANGEMENT OF SECTIONS
+CAP. F17 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 Establishment of Federal Polytechnics
 
@@ -80,13 +84,13 @@ Miscellaneous and Supplemental
 
 32. Short title.
 
-SCHEDULE
+### Schedule
 
-FIRST SCHEDULE
+### First Schedule
 
 Polytechnics
 
-SECOND SCHEDULE
+### Second Schedule
 
 Supplementary Provisions relating to the Council
 
@@ -94,15 +98,15 @@ FEDERAL POLYTECHNICS ACT
 
 An Act to establish polytechnics in various parts of the country to provide full-time courses in technology, applied science management and other fields of studies and to make provisions for the general administration of such polytechnics.
 
-[25th July, 1979]                                                               [Commencement.]
+[25th July, 1979] [Commencement.]
 
-Establishment of Federal Polytechnics
+## Establishment of Federal Polytechnics
 
-1. Establishment of Federal Polytechnics
+## 1. Establishment of Federal Polytechnics
 
 There are hereby established the Federal Polytechnics specified in the First Schedule to this Act (in this Act severally referred to as "the polytechnic") which shall have such powers and exercise such functions as are specified in this Act.
 
-2. Functions of each Polytechnic
+## 2. Functions of each Polytechnic
 
 (1) The functions of each polytechnic shall be-
 
@@ -110,15 +114,15 @@ There are hereby established the Federal Polytechnics specified in the First Sch
 
 (i) in technology, applied science, commerce and management; and
 
-(ii) in such other fields of applied learning relevant to the needs of the development of Nigeria  in the area of industrial and agricultural production and distribution and for research in the development and adaptation of techniques as the Council may from time to time determine;
+(ii) in such other fields of applied learning relevant to the needs of the development of Nigeria in the area of industrial and agricultural production and distribution and for research in the development and adaptation of techniques as the Council may from time to time determine;
 
 (b) to arrange conferences, seminars and study groups relative to the fields of learning specified in paragraph (a) of this subsection (1);
 
-(c) to perform such other functions as in the opinion of the Council may serve to promote  the objectives of the polytechnic.
+(c) to perform such other functions as in the opinion of the Council may serve to promote the objectives of the polytechnic.
 
 (2) Nothing in this section shall preclude the government of a State or any of its agencies from setting up a polytechnic similar to any polytechnic established under this Act.
 
-3. Establishment and constitution of each Council, etc.
+## 3. Establishment and constitution of each Council, etc.
 
 (1) There shall be established for each polytechnic a Council (hereafter in this Act referred to as "the Council") which shall be a body corporate with perpetual succession and a common seal and may sue and be sued in its corporate name.
 
@@ -150,17 +154,17 @@ There are hereby established the Federal Polytechnics specified in the First Sch
 
 (4) The provisions set out in the Second Schedule to this Act shall apply in relation to the constitution of the Council and the other matters therein specified.
 
-4. Visitation
+## 4. Visitation
 
 (1) The Minister of Education shall be the Visitor to each Polytechnic.
 
 (2) The Visitor shall, not less than once in every five years, conduct a visitation of the college or appoint a Visitation Panel, consisting of not less than five experts. To conduct the visitation-
 
-(a) for the purpose of evaluating the academic and administrative performance of the  polytechnic;
+(a) for the purpose of evaluating the academic and administrative performance of the polytechnic;
 
-(b) for such other purpose or in respect of any other affairs of the polytechnic as the Visitor  may deem fit.
+(b) for such other purpose or in respect of any other affairs of the polytechnic as the Visitor may deem fit.
 
-5. Registrar of each polytechnic
+## 5. Registrar of each polytechnic
 
 (1) There shall be a Registrar to each polytechnic who shall be responsible to the Rector for the day- to-day administration of the polytechnic and shall perform such other duties as the Councilor, as the case may be, the Rector may from time to time require him to do.
 
@@ -170,7 +174,7 @@ There are hereby established the Federal Polytechnics specified in the First Sch
 
 (4) The secretary to the Councilor a person appointed to act under subsection (3) of this section, shall not vote on any question before the Councilor count towards a quorum unless he is so entitled as a member of the Council.
 
-6. Tenure of office of the Registrar
+## 6. Tenure of office of the Registrar
 
 (1) A Registrar-
 
@@ -182,11 +186,11 @@ There are hereby established the Federal Polytechnics specified in the First Sch
 
 (a) for five years or less, he shall be deemed to be serving his first term of office and may be re-appointed for a further term of five years;
 
-(b) for more than five years but less than ten years, he shall complete the maximum period  of ten years and thereafter relinquish his post and be assigned other duties in the polytechnic;
+(b) for more than five years but less than ten years, he shall complete the maximum period of ten years and thereafter relinquish his post and be assigned other duties in the polytechnic;
 
-(c) for ten years or more, the Council may allow him to serve as Registrar for a further  period of one year only and thereafter he shall relinquish his post and be assigned other duties in the polytechnic.
+(c) for ten years or more, the Council may allow him to serve as Registrar for a further period of one year only and thereafter he shall relinquish his post and be assigned other duties in the polytechnic.
 
-7. General functions of each Council
+## 7. General functions of each Council
 
 (1) Subject to provision of this Act, each Council shall be the governing body of the polytechnic concerned and shall have the general management of the affairs of the polytechnic, and in particular, the control of the property and finances of the polytechnic; and shall also have power to do anything which in its opinion is calculated to facilitate the carrying out of the activities of the polytechnic and promote its best interests.
 
@@ -198,13 +202,13 @@ There are hereby established the Federal Polytechnics specified in the First Sch
 
 Staff
 
-8. The Rector of each polytechnic
+## 8. The Rector of each polytechnic
 
 (1) There shall be a Rector of each polytechnic ("the Rector") who shall be appointed by the President in accordance with the provisions of this section.
 
 (2) Where a vacancy occurs in the post of Rector, the Council shall-
 
-(a) advertise the vacancy in a reputable journal or widely read newspaper in Nigeria,  specifying-
+(a) advertise the vacancy in a reputable journal or widely read newspaper in Nigeria, specifying-
 
 (i) the qualities of the person who may apply for the post; and
 
@@ -218,7 +222,7 @@ and thereafter, draw up a short list of suitable candidates for consideration;
 
 (iii) two members of the Academic Community of the college not below the rank of Chief Lecturer, to be selected by Council,
 
-to identify and draw up a short list of persons who are not likely to apply on their own volition  because they feel that it is not proper to do so.
+to identify and draw up a short list of persons who are not likely to apply on their own volition because they feel that it is not proper to do so.
 
 (3) A Joint Council and Academic Board Selection Board consisting of-
 
@@ -234,11 +238,11 @@ to identify and draw up a short list of persons who are not likely to apply on t
 
 (6) The Rector-
 
-(a) shall hold office for a period of four years beginning with the effective date of his  appointment and on such terms and conditions as may be specified in his letter of appointment;
+(a) shall hold office for a period of four years beginning with the effective date of his appointment and on such terms and conditions as may be specified in his letter of appointment;
 
 (b) may be re-appointed for a further period of four years and no more.
 
-9. Deputy Rectors
+## 9. Deputy Rectors
 
 (1) There shall be for each polytechnic a Deputy Rector.
 
@@ -246,7 +250,7 @@ to identify and draw up a short list of persons who are not likely to apply on t
 
 (a) from a list of three candidates, in order of preference, submitted by the Rector; or
 
-(b) on the recommendation of a Selection Board constituted under this section for that  purpose; or
+(b) on the recommendation of a Selection Board constituted under this section for that purpose; or
 
 (c) on the nomination of the Rector.
 
@@ -262,7 +266,7 @@ to identify and draw up a short list of persons who are not likely to apply on t
 
 (iv) two members of the Academic Board; and
 
-(b) make such inquiries as it deems fit before making the commendation required under  that subsection.
+(b) make such inquiries as it deems fit before making the commendation required under that subsection.
 
 (4) The Deputy Rector-
 
@@ -274,11 +278,11 @@ to identify and draw up a short list of persons who are not likely to apply on t
 
 (5) The Deputy Rector-
 
-(a) shall hold office for a period of two years beginning from the effective date of his appointment   and on such terms and conditions as may be specified in his letter of appointment; and
+(a) shall hold office for a period of two years beginning from the effective date of his appointment and on such terms and conditions as may be specified in his letter of appointment; and
 
 (b) maybe re-appointed for one further period of two years and no more.
 
-10. Other principal officers of each polytechnic
+## 10. Other principal officers of each polytechnic
 
 (1) There shall be for each polytechnic the following other principal officers in addition to the Registrar, that is-
 
@@ -300,13 +304,13 @@ who shall be appointed by the Council on the recommendation of the Selection Boa
 
 (5) Where on the commencement of this section, a Bursar or Librarian has held office-
 
-(a) for five years or less, he shall be deemed to be serving his first term of office and may be  reappointed for a further term of five years;
+(a) for five years or less, he shall be deemed to be serving his first term of office and may be reappointed for a further term of five years;
 
-(b) for more than five years but less than ten years, he shall complete the maximum period  of ten years and thereafter relinquish his post and be assigned other duties in the polytechnic;
+(b) for more than five years but less than ten years, he shall complete the maximum period of ten years and thereafter relinquish his post and be assigned other duties in the polytechnic;
 
 (c) for ten years or more, the Council may allow him to serve as Registrar for a further period of one year only and thereafter he shall relinquish his post and be assigned other duties in the polytechnic.
 
-11. Resignation of appointment of principal officers
+## 11. Resignation of appointment of principal officers
 
 A principal officer may resign his appointment-
 
@@ -316,7 +320,7 @@ A principal officer may resign his appointment-
 
 by notice to the Council.
 
-12. Selection Board for other principal officers
+## 12. Selection Board for other principal officers
 
 (1) There shall be, for each college, a Selection Board which shall consist of-
 
@@ -330,7 +334,7 @@ by notice to the Council.
 
 (2) The functions and procedure and other matters relating to the Selection Board constituted under subsection (1) of this section shall be as the Council may, from time to time, determine.
 
-13. Other employees of the polytechnic
+## 13. Other employees of the polytechnic
 
 (1) The Council may appoint such other persons to be employees of the polytechnic as the Council may determine to assist the Rector and the principal officers of the polytechnic in the performance of their functions under this Act.
 
@@ -342,7 +346,7 @@ by notice to the Council.
 
 (3) Subject to the provisions of this Act, the remuneration, tenure of office and conditions of service of the employees of the Council shall be determined by the Council in consultation with the Federal Civil Service Commission.
 
-14. Application of the Pensions Act
+## 14. Application of the Pensions Act
 
 (1) The Federal Civil Service Commission may by order published in the Federal Gazette declare the office of the Rector or any other person employed by the Council to be a pensionable office for the purposes of the Pensions Act.
 
@@ -350,7 +354,7 @@ by notice to the Council.
 
 Establishment of the Academic Board
 
-15. The Academic Board
+## 15. The Academic Board
 
 (1) There shall be established for each polytechnic a board to be known as the Academic Board which shall consist of the following members-
 
@@ -374,19 +378,19 @@ Establishment of the Academic Board
 
 Tenure of Office
 
-16. Removal from office of members of the Council and the Rector
+## 16. Removal from office of members of the Council and the Rector
 
 (1) If it appears to the Council that a member of the Council (other than an ex-officio member) or the Rector should be removed from office on the ground of misconduct or inability to perform the functions of his office, the Council shall make a recommendation to that effect to the President, and if the President, after making such inquiries as he considers necessary, approves the recommendation, the President, shall, in writing, declare the office of such member vacant.
 
 (2) The President may remove any member of the Council if he is satisfied that it is not in the public interest or in the interest of the polytechnic that such member should continue as a member of the Council.
 
-17. Removal and discipline of academic, administrative and technical staff
+## 17. Removal and discipline of academic, administrative and technical staff
 
 (1) If it appears to the Council that there are reasons for believing that any person employed as a member of the academic, administrative or technical staff of the polytechnic, other than the Rector, should be removed from office on the ground of misconduct or inability to perform the functions of his office, the Council shall-
 
 (a) give notice of those reasons to the person in question;
 
-(b) afford him an opportunity of making representations in person on the matter to the   Council; and
+(b) afford him an opportunity of making representations in person on the matter to the Council; and
 
 (c) if he or any three members of the Council so request within the period of one month beginning with the date of the notice, make arrangements-
 
@@ -394,7 +398,7 @@ Tenure of Office
 
 (ii) for a committee of the Council to investigate the matter, where it relates to any other member of the staff of the polytechnic and to report on it to the Council; and
 
-(iii) for the person in question to be afforded an opportunity of appearing before and being heard by   the investigating committee with respect to the matter,
+(iii) for the person in question to be afforded an opportunity of appearing before and being heard by the investigating committee with respect to the matter,
 
 and if the Council, after considering the report of the investigating committee, is satisfied that the person in question should be removed as aforesaid, the Council may so remove him by an instrument in writing signed on the directions of the Council.
 
@@ -414,9 +418,9 @@ and if the Council, after considering the report of the investigating committee,
 
 (a) whether to continue such person's, suspension and if so on what terms (including the proportion of this emoluments to be paid to him);
 
-(b) whether to reinstate such person, in which case the Council shall restore his full  emoluments to him with effect from the date of suspension;
+(b) whether to reinstate such person, in which case the Council shall restore his full emoluments to him with effect from the date of suspension;
 
-(c) whether to terminate the appointment of the person in question, in which case such a  person, will not be entitled to the proportion of his emoluments withheld during the period of suspension; or
+(c) whether to terminate the appointment of the person in question, in which case such a person, will not be entitled to the proportion of his emoluments withheld during the period of suspension; or
 
 (d) whether to take such lesser disciplinary action against such person (including the restoration of such proportion of his emoluments that might have been withheld) as the Council may determine,
 
@@ -428,13 +432,13 @@ and in any case where the Council, pursuant to this section, decides to continue
 
 Discipline
 
-18. Discipline of students
+## 18. Discipline of students
 
 (1) Subject to the provisions of this section, where it appears to the Rector that any student of the polytechnic has been guilty of misconduct, the Rector may, without prejudice to any other disciplinary powers conferred on him by this Act or regulations made hereunder direct-
 
 (a) that the student shall not during such period as may be specified in the direction, participate in such activities of the polytechnic, or make use of such facilities of the polytechnic, as he may specify; or
 
-(b) that the activities of the student shall, during such period as may be specified in the directions, be restricted in  such manner as may be so specified; or
+(b) that the activities of the student shall, during such period as may be specified in the directions, be restricted in such manner as may be so specified; or
 
 (c) that the student be suspended for such period as may be specified in the directions; or
 
@@ -454,13 +458,13 @@ Discipline
 
 (8) In all cases under this section, the decision of the Council shall be final.
 
-19. Discipline of junior staff
+## 19. Discipline of junior staff
 
 (1) If any junior staff is accused of misconduct or inefficiency, the Rector may suspend him for not more than three months and forthwith shall direct the Junior Staff Appointments and Promotions Committee-
 
 (a) to consider the case; and
 
-(b) tomake recommendations as to the appropriate action to be taken by the Rector.
+(b) to make recommendations as to the appropriate action to be taken by the Rector.
 
 (2) In all cases under this section, the officer shall be informed of the charge against him and shall be given reasonable opportunity to defend himself.
 
@@ -472,7 +476,7 @@ Discipline
 
 Financial Provisions
 
-20. Audits of accounts
+## 20. Audits of accounts
 
 (1) Each Council shall keep proper accounts and proper records in relation thereto and shall cause to be prepared, not later than 1 October in each financial year, an estimate of its revenue and expenditure for the ensuing financial year and when prepared, the estimate shall be submitted to the National Board for Technical Education for approval.
 
@@ -480,7 +484,7 @@ Financial Provisions
 
 (3) The statement of accounts referred to in subsection (2) of this section shall, when certified by the Rector, be audited by a firm of auditors appointed from the list and in accordance with the guidelines supplied by the Auditor-General of the Federation and shall be published in the annual report of the polytechnic.
 
-21. Funds of each Council
+## 21. Funds of each Council
 
 The funds of the Council shall include-
 
@@ -488,27 +492,27 @@ The funds of the Council shall include-
 
 (b) any other amounts due to or recoverable by the Council;
 
-(c) revenue from time to time accruing to the Council from the Federal Government by way   of subvention, grant-in-aid, endowment or otherwise howsoever;
+(c) revenue from time to time accruing to the Council from the Federal Government by way of subvention, grant-in-aid, endowment or otherwise howsoever;
 
-(d) donationsand legacies accruing to the Council from any source for the special purpose of the Council.
+(d) donations and legacies accruing to the Council from any source for the special purpose of the Council.
 
-22. Donations for particular purposes
+## 22. Donations for particular purposes
 
 (1) Donations of money to be applied to any particular purpose shall be placed to the credit of a special reserve account approved by the Council until such time as they may be expended in fulfilment of such purpose.
 
 (2) No Council shall be obliged to accept a donation for a particular purpose unless it approves of the terms and conditions attached to such donation.
 
-23. Payment into bank
+## 23. Payment into bank
 
 All sums of money received on account of each Council shall be paid into such bank for the credit of the Council as may be approved by the Council.
 
-24. Annual report
+## 24. Annual report
 
 Each Council shall on or before 31 December in each year prepare and submit to the President through the Minister, a report of the activities during the preceding financial year and shall include in the report, the audited accounts of the polytechnic in respect of that financial year and the auditors' comments on the account.
 
 Miscellaneous and Supplemental
 
-25. Power to make bye-laws
+## 25. Power to make bye-laws
 
 (1) Each Council may make bye-laws relating to any matter within its competence under this Act other than matters for which provision is to be made by standing orders pursuant to paragraph 7 of the Schedule to this Act.
 
@@ -516,31 +520,31 @@ Miscellaneous and Supplemental
 
 (3) Nothing in subsection (2) of this section, shall make it obligatory for the Council to publish any of the said bye-laws in the Federal Gazette but the Council shall bring such bye-laws to the notice of all affected thereby.
 
-26. Exclusion of discrimination on account of race, religion, etc.
+## 26. Exclusion of discrimination on account of race, religion, etc.
 
 No person shall be required to satisfy requirements as to any of the following matters, that is to say race (including ethnic grouping), sex, place of birth or of the family origin or religious or political persuasion or as a condition of becoming or continuing to be a student at the polytechnic or as a holder of any certificate of the polytechnic, or of any appointment or employment at the polytechnic, or a member of any body established by virtue of this Act; and no person shall be subjected to any disadvantage or accorded any advantage in relation to the polytechnic by reference to any of those matters:
 
 Provided that, nothing in this section shall be construed as preventing the polytechnic from imposing any disability or restriction on any of the aforementioned persons where such a person wilfully refuses or fails on grounds of religious belief to undertake any duty generally and uniformly imposed on all such persons or any group of them which duty, having regard to its nature and the special circumstances pertaining thereto is, in the opinion of the polytechnic, reasonably justifiable in the national interest.
 
-27. Quorum and procedure of bodies established under this Act
+## 27. Quorum and procedure of bodies established under this Act
 
 Subject to the provisions of paragraph 6 (2) of the Second Schedule to this Act and any standing orders or bye-law made under this Act, the quorum and procedure of any body of persons established by this Act shall be such as may be determined by that body.
 
-28. Repeal of 1969 No. 23
+## 28. Repeal of 1969 No. 23
 
 (1) The Yaba College of Technology Act 1969, is hereby repealed.
 
 (2) Accordingly, the body known as the Yaba College of Technology is hereby dissolved.
 
-29. Vesting of all the assets and liabilities of the dissolved Yaba College of Technology
+## 29. Vesting of all the assets and liabilities of the dissolved Yaba College of Technology
 
 (1) By virtue of this Act, all property (movable and immovable) held by or on behalf of the Yaba College of Technology (hereafter in this section referred to as "the College") shall, as from the commencement of this Act, vest in the Federal Polytechnic, Yaba (hereafter in this section referred to as "the polytechnic").
 
 (2) Upon the commencement of this Act-
 
-(a) the rights, interests, obligations and liabilities of the College existing immediately before  the commencement of this Act under any contract or instrument, or at law or in equity, apart from any contract or instrument, shall, by virtue of this Act, be assigned to and  vested in the polytechnic;
+(a) the rights, interests, obligations and liabilities of the College existing immediately before the commencement of this Act under any contract or instrument, or at law or in equity, apart from any contract or instrument, shall, by virtue of this Act, be assigned to and vested in the polytechnic;
 
-(b) any such contract or instrument as is mentioned in sub-paragraph (a) of this subsection,   shall be of the same force and effect against or in favour of the polytechnic and shall be enforced fully and effectively as if, instead of the College, the polytechnic had been  named therein or had been a party thereto; and
+(b) any such contract or instrument as is mentioned in sub-paragraph (a) of this subsection, shall be of the same force and effect against or in favour of the polytechnic and shall be enforced fully and effectively as if, instead of the College, the polytechnic had been named therein or had been a party thereto; and
 
 (c) the polytechnic shall be subject to all the obligations and liabilities to which the College was subject immediately before the commencement of this Act and all other persons shall, as from the commencement of this Act, have the same rights, power and remedies against the polytechnic as they had against the College immediately before the said commencement.
 
@@ -548,11 +552,11 @@ Subject to the provisions of paragraph 6 (2) of the Second Schedule to this Act 
 
 (4) Any proceeding or cause of action pending or existing before the commencement of this Act by or against the College may be commenced, continued or enforced by or against the polytechnic as it might have been against the College if this Act had not been made.
 
-30. Vesting of property of Kaduna Polytechnic
+## 30. Vesting of property of Kaduna Polytechnic
 
 By virtue of this Act, all property (movable and immovable) held by or on behalf of the Kaduna Polytechnic by the Kaduna Polytechnic Board of Governors or any State, shall vest in the Federal Polytechnic, Kaduna with effect from 27 August 1991.
 
-31. Interpretation
+## 31. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -568,11 +572,11 @@ In this Act, unless the context otherwise requires-
 
 "The Registrar" means the Registrar of each polytechnic appointed under section 4 (1) of this Act.
 
-32. Short title
+## 32. Short title
 
 This Act may be cited as the Federal Polytechnics Act.
 
-FIRST SCHEDULE
+## First Schedule
 
 Polytechnics
 
@@ -596,7 +600,7 @@ The polytechnics referred to in section 1 of this Act are as followings-
 
 (h) the Federal Polytechnic, Mubi;
 
-(i) theFederal Polytechnic, Nasarawa;
+(i) the Federal Polytechnic, Nasarawa;
 
 (j) the Federal Polytechnic, Unwana-Afikpo;
 
@@ -606,13 +610,13 @@ The polytechnics referred to in section 1 of this Act are as followings-
 
 (m) Federal Polytechnic, Offa;
 
-(n) FederalPolytechnic, Damaturu;
+(n) Federal Polytechnic, Damaturu;
 
 (o) Federal Polytechnic, Okoh;
 
 (p) Federal Polytechnic, Nekede
 
-SECOND SCHEDULE
+## Second Schedule
 
 [Section 7.]
 
@@ -644,7 +648,7 @@ Committees
 
 (ii) be charged with the responsibility for making recommendations to the Council on the appointment and promotion of the academic and senior staff of the polytechnic and have a quorum of three members;
 
-(b) the Junior Staff Appointments and Promotions Committee which shall consist of a  chairman and four other members to be appointed by the Council and shall have the powers set out in sections 7 (5) and 14 of this Act;
+(b) the Junior Staff Appointments and Promotions Committee which shall consist of a chairman and four other members to be appointed by the Council and shall have the powers set out in sections 7 (5) and 14 of this Act;
 
 (c) the Committee on Students' Affairs which shall consist of the following members-
 
@@ -662,7 +666,7 @@ and the Committee on Students' Affairs shall be charged with the duty of-
 
 (ii) any other matter referred to it by either the Council or students of the polytechnic;
 
-(iii) any matter which the students wish to refer to the Council shall be referred to the Committee on Students'  Affairs in the first instance.
+(iii) any matter which the students wish to refer to the Council shall be referred to the Committee on Students' Affairs in the first instance.
 
 (3) No decision of a committee shall have effect unless it is confirmed by the Council.
 
@@ -700,7 +704,7 @@ Miscellaneous
 
 FEDERAL POLYTECHNICS ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

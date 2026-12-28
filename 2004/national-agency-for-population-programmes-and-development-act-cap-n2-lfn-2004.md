@@ -1,6 +1,10 @@
-# NATIONAL AGENCY FOR POPULATION PROGRAMMES AND DEVELOPMENT ACT
+# National Agency for Population Programmes and Development Act
 
-### PART I
+CAP. N2 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## PART I
 
 Establishment of the National Agency for Population Programmes and Development and its Governing Board
 
@@ -10,7 +14,7 @@ Establishment of the National Agency for Population Programmes and Development a
 
 3. Tenure of office.
 
-### PART II
+## PART II
 
 Functions and powers
 
@@ -26,7 +30,7 @@ Health care zones
 
 7. Health zones.
 
-### PART IV
+## PART IV
 
 Establishment, etc., of special committees and working groups for the Agency
 
@@ -46,7 +50,7 @@ Establishment, etc., of special committees and working groups for the Agency
 
 15. Proceedings of bodies established under this Part.
 
-### PART V
+## PART V
 
 Staff of the Agency
 
@@ -54,13 +58,13 @@ Staff of the Agency
 
 17. Pension.
 
-### PART VI
+## PART VI
 
 Financial provisions
 
 SECTION
 
-### PART VII
+## PART VII
 
 Miscellaneous
 
@@ -70,9 +74,9 @@ NATIONAL AGENCY FOR POPULATION PROGRAMMES AND DEVELOPMENT ACT
 
 An Act to establish the National Agency for Population Programmes and Development to ensure successful implementation of the National Policy on Population at all levels in accordance with set goals and objectives.
 
-[2 1st July, 1993]                [Commencement.]
+[2 1st July, 1993] [Commencement.]
 
-### PART I
+## PART I
 
 Establishment of the National Agency for Population Programmes and Development and its Governing Board
 
@@ -118,7 +122,7 @@ Establishment of the National Agency for Population Programmes and Development a
 
 (n) the executive director of the Agency who shall be the secretary to the Board.
 
-(2) A member of the Board, under paragraphs (l) and (m) of subsection (1) of this section shall be appointed by the Minister of Health on the recommendation of the body, if any, he represents.
+(2) A member of the Board, under paragraphs (l) and (m) of subsection (1) of this section shall be appointed by the Minister of Health on the recommendation of the body, if any, he represents.
 
 (3) The provisions of the Schedule to this Act shall have effect with respect to the proceedings of the Board and the other matters mentioned therein.
 
@@ -132,7 +136,7 @@ Establishment of the National Agency for Population Programmes and Development a
 
 (b) the Minister is satisfied that it is not in the interest of the Agency for the person appointed to continue in office and notifies the member in writing to that effect.
 
-### PART II
+## PART II
 
 Functions and powers
 
@@ -166,7 +170,7 @@ The Agency shall-
 
 (m) collect, process, analyse and disseminate national population programmes and other related data;
 
-(n) receive from the Federal Government such money as may be made available for purposes of population programmes and disburse the money to such bodies or organisations    engaged in population activities in accordance with such formula as the Agency may prescribe, from time to time;
+(n) receive from the Federal Government such money as may be made available for purposes of population programmes and disburse the money to such bodies or organisations engaged in population activities in accordance with such formula as the Agency may prescribe, from time to time;
 
 (0) act as the agency for channelling external aid into population programmes;
 
@@ -204,7 +208,7 @@ The Board shall have power-
 
 (c) to do such other things as are necessary for the successful performance of its functions under this Act.
 
-### PART III
+## PART III
 
 Health care zones
 
@@ -222,11 +226,11 @@ Health care zones
 
 (2) A health zone shall have a zonal office to co-ordinate population programmes and activities in that zone.
 
-### PART IV
+## PART IV
 
 Establishment, etc., of special committees and working groups for the Agency
 
-8. Establishment, membership and functions of the Committee of Experts on Population
+8. Establishment, membership and functions of the Committee of Experts on Population
 
 (1) There is hereby established for the Agency, a committee to be known as the Committee of Experts on Population (in this Act referred to as "the Committee of Experts").
 
@@ -234,7 +238,7 @@ Establishment, etc., of special committees and working groups for the Agency
 
 (a) the executive director of the Agency as chairman;
 
-(b) one representative from each Federal agency and private and non-governmental organisation involved in the implementation of population programmes as may be determined by the  Minister.
+(b) one representative from each Federal agency and private and non-governmental organisation involved in the implementation of population programmes as may be determined by the Minister.
 
 (3) The Committee of Experts shall-
 
@@ -258,7 +262,7 @@ Establishment, etc., of special committees and working groups for the Agency
 
 (iii) Education;
 
-(iv) Information and National Orientation;  (v) Internal Affairs;
+(iv) Information and National Orientation; (v) Internal Affairs;
 
 (vi) Justice;
 
@@ -280,7 +284,7 @@ Establishment, etc., of special committees and working groups for the Agency
 
 (iv) the Permanent Secretary, Governor's Office of a State in the zone;
 
-(v) the Commissioner of Finance and Economic Development of a State in                 the zone;
+(v) the Commissioner of Finance and Economic Development of a State in the zone;
 
 (vi) the Commissioner for Justice of a State in the zone;
 
@@ -322,7 +326,7 @@ The functions of the National Consultative Group shall be to-
 
 11. Establishment and composition of the State Consultative Committee on Population for Development
 
-(1) There is hereby established for each State of the Federation, a State Consultative Committee on Population for Development (in this Act referred to as "the State Consultative  Committee") which shall be an integral part of the State Ministry of Health.
+(1) There is hereby established for each State of the Federation, a State Consultative Committee on Population for Development (in this Act referred to as "the State Consultative Committee") which shall be an integral part of the State Ministry of Health.
 
 (2) The State Consultative Committee shall consist of-
 
@@ -372,7 +376,7 @@ The State Consultative Committee shall-
 
 (a) advise on and assist in the co-ordination of the implementation of the National Population Policy for development, unity, progress and self-reliance;
 
-(b) advise on, define and approve strategies and budgets for the implementation of  all population programmes;
+(b) advise on, define and approve strategies and budgets for the implementation of all population programmes;
 
 (c) assist the State Ministry of Health in the evaluation of population programmes in the State; and
 
@@ -414,7 +418,7 @@ The State Consultative Committee shall establish a group to be known as the Stat
 
 (p) one person to represent the Local Government areas in family planning.
 
-14. Functions of the State Working Group
+14. Functions of the State Working Group
 
 The State Working Group shall-
 
@@ -436,7 +440,7 @@ The State Working Group shall-
 
 A body established under this Part of this Act shall determine its quorum and otherwise regulate its own procedure.
 
-### PART V
+## PART V
 
 Staff of the Agency
 
@@ -448,7 +452,7 @@ Staff of the Agency
 
 (a) be the head of the secretariat of the Agency;
 
-(b) be responsible for the day-to day administration of the Agency and keep the  books and records of the Agency; and
+(b) be responsible for the day-to day administration of the Agency and keep the books and records of the Agency; and
 
 (c) be subject to the supervision and control of the chairman and of the Board.
 
@@ -466,7 +470,7 @@ Staff of the Agency
 
 (3) For the purpose of the application of the provisions of the Pensions Act, any power exercisable thereunder by a Minister or other authority of the Government of the Federation, other than the power to make regulations under section 23 thereof, is hereby vested in and shall be exercisable by the Agency and not by any other person or authority.
 
-### PART VI
+## PART VI
 
 Financial provisions
 
@@ -482,7 +486,7 @@ The Agency may, from time to time, apply the proceeds of the fund established in
 
 (a) to the cost of administration of the Agency;
 
-(b) for reimbursing members of the Board or of any committee set up by the Board for such expenses as may be expressly authorised by the Agency in accordance with the rates approved by  the President;
+(b) for reimbursing members of the Board or of any committee set up by the Board for such expenses as may be expressly authorised by the Agency in accordance with the rates approved by the President;
 
 (c) to the payment of salaries, fees or other remuneration, allowances, pensions and gratuities payable to the employees of the Agency;
 
@@ -496,7 +500,7 @@ The Agency may, from time to time, apply the proceeds of the fund established in
 
 (2) The Board shall keep proper accounts of the Agency in respect of each year and proper records in relation thereto and shall cause the accounts to be audited not later than six months after the end of each year by auditors appointed from the list and in accordance with guidelines supplied by the Auditor-General for the Federation.
 
-### PART VII
+## PART VII
 
 Miscellaneous
 
@@ -526,19 +530,21 @@ The Minister may make regulations for carrying into effect the provisions of thi
 
 In this Act, unless the context otherwise requires-
 
-"Agency" means the National Agency for Population Programmes and Development established by section 1 of this Act;
+"Agency" means the National Agency for Population Programmes and Development established by section 1 of this Act;
 
-"functions" includes duties and powers;
+"functions" includes duties and powers;
 
-"Minister" means the Minister charged with responsibility for matters relating to health;
+"Minister" means the Minister charged with responsibility for matters relating to health;
 
-"zone" means a health zone established by section 7 of this Act.
+"zone" means a health zone established by section 7 of this Act.
 
 26. Short title
 
 This Act may be cited as the National Agency for Population Programmes and Development Act.
 
-SCHEDULE [Section 2 (3).]
+## Schedule
+
+[Section 2 (3).]
 
 Supplementary provisions relating to the Board and the Agency
 
@@ -554,7 +560,7 @@ Proceedings of the Board
 
 Committees
 
-5. (1) Subject to its standing orders, the Board may appoint such number of standing and ad hoc committees as it thinks fit to consider and report on any matter with which the Agency is concerned.
+5. (1) Subject to its standing orders, the Board may appoint such number of standing and ad hoc committees as it thinks fit to consider and report on any matter with which the Agency is concerned.
 
 (2) Every committee appointed under the provisions of sub-paragraph (1) of this para-graph shall be presided over by a member of the Board and shall be made up of such number of persons, not necessarily members of the Board, as the Board may determine in each case.
 
@@ -578,7 +584,7 @@ Miscellaneous
 
 11. A member of the Board or committee who has a personal interest in a contract or an arrangement entered into or proposed to be considered by the Board or committee shall forthwith disclose his interest to the Board or committee and shall not vote on any question relating to the contract or arrangement.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

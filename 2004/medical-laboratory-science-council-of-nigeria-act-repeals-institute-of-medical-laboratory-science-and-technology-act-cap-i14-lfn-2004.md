@@ -1,74 +1,78 @@
-# 
+# Medical Laboratory Science Council of Nigeria Act
 
-EXPLANATORY MEMORANDUM
+CAP. I14 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Explanatory Memorandum
 
 An Act to establish the Medical Laboratory Science Council of Nigeria, repeal the Institute of Medical Laboratory Technology Act, Cap. 114 Laws of the Federation of Nigeria 2004; and for related matters.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
-1. Repealof L.F.N. 2004 Cap. I14.
+1. Repeal of L.F.N. 2004 Cap. I14.
 
-2. Establishmentof the Medical Laboratory Science Council of Nigeria.
+2. Establishment of the Medical Laboratory Science Council of Nigeria.
 
-3. Establishmentand membership of the Governing Board.
+3. Establishment and membership of the Governing Board.
 
 Functions of the Board.
 
-4. Appointmentof the Registrar.
+4. Appointment of the Registrar.
 
-5. Dutiesof the Registrar.
+5. Duties of the Registrar.
 
-6. Powersof the Board.
+6. Powers of the Board.
 
-7. Publicationof Register.
+7. Publication of Register.
 
-8. Admissibilityof Publication in evidence.
+8. Admissibility of Publication in evidence.
 
-9. Categoriesof members.
+9. Categories of members.
 
 10. Correspondence by the Registrar and removal of particulars of a member from the Register.
 
-11. Registrationof scientists, etc.
+11. Registration of scientists, etc.
 
-12. Approvedqualification, etc.
+12. Approved qualification, etc.
 
-13. Supervisionof instructions and examinations leading to approved qualifications.
+13. Supervision of instructions and examinations leading to approved qualifications.
 
-14. Establishmentof Disciplinary Committee and Investigation Panel.
+14. Establishment of Disciplinary Committee and Investigation Panel.
 
-15. Penaltiesfor unprofessional conduct.
+15. Penalties for unprofessional conduct.
 
 Miscellaneous and General
 
-17. Applicationof this Act to un-enrolled persons.
+17. Application of this Act to un-enrolled persons.
 
 18. When a person is deemed to practise as a member of the profession.
 
-19. Rulesas to practice, etc.
+19. Rules as to practice, etc.
 
-20. Provisionof library facilities, etc.
+20. Provision of library facilities, etc.
 
-21. Publicationof rules.
+21. Publication of rules.
 
 22. Offences.
 
-23. Directionby the Minister.
+23. Direction by the Minister.
 
 24. Fund of the Council
 
-25. Estimateof revenue and expenditure of the council.
+25. Estimate of revenue and expenditure of the council.
 
 26. Accounts.
 
 27. Annual reports.
 
-28. ThirdSchedule.
+28. Third Schedule.
 
 29. Interpretation.
 
 30. Citation.
 
-SCHEDULES
+### Schedules
 
 FIRST SCHEDULE - Supplementary Provisions relating to the Board
 
@@ -80,19 +84,19 @@ MEDICAL LABORATORY SCIENCE COUNCIL OF NIGERIA
 
 An Act to establish the Medical Laboratory Science Council of Nigeria, repeal the Institute of Medical Laboratory Technology Act, Cap. 114 Laws of the Federation of Nigeria 2004; and for related matters.
 
-[26th June, 2003]                               [Commencement. ]
+[26th June, 2003] [Commencement. ]
 
-1. Repeal of L.N.F. 2004 Cap. 114
+## 1. Repeal of L.N.F. 2004 Cap. 114
 
 The Institute of Medical Laboratory Science and Technology Act is repealed.
 
-2. Establishment of the Medical Laboratory Science Council of Nigeria
+## 2. Establishment of the Medical Laboratory Science Council of Nigeria
 
 (1) There is established a body to be known as the Medical Laboratory Science Council of Nigeria (in this Act referred to as "the Council") to regulate the practice of Medical Laboratory Science.
 
 (2) The Council shall be a body corporate with perpetual succession and a common seal and may sue and be sued in its corporate name.
 
-3. Establishment and membership of the Governing Board
+## 3. Establishment and membership of the Governing Board
 
 (1) There is established for the Council a Governing Board (in this Act referred to as "the Board") consisting of-
 
@@ -120,7 +124,7 @@ The Institute of Medical Laboratory Science and Technology Act is repealed.
 
 The functions of the Board are to-
 
-(a) determine, from time to time, the standard of knowledge and skill to be attained by persons seeking to become Medical Laboratory Scientists, Medical Laboratory   Technicians and Medical Laboratory Assistants (in this Act referred to as "scientists", "technicians" and "assistants" respectively);
+(a) determine, from time to time, the standard of knowledge and skill to be attained by persons seeking to become Medical Laboratory Scientists, Medical Laboratory Technicians and Medical Laboratory Assistants (in this Act referred to as "scientists", "technicians" and "assistants" respectively);
 
 (b) regulate the practice of Medical Laboratory Science in Nigeria;
 
@@ -132,11 +136,11 @@ The functions of the Board are to-
 
 (f) assess, evaluate and register foreign graduates of Medical Laboratory Science;
 
-(g) conductexaminations for technicians and assistants;
+(g) conduct examinations for technicians and assistants;
 
 (h) inspect, regulate and accredit medical laboratories; and
 
-(i) performsuch other functions as may be conferred on it by this Act.
+(i) perform such other functions as may be conferred on it by this Act.
 
 5. Appointment of the Registrar
 
@@ -150,7 +154,7 @@ The functions of the Board are to-
 
 The Registrar shall perform the following duties-
 
-(a      keep the records and conduct the correspondence of the Council;
+(a keep the records and conduct the correspondence of the Council;
 
 (b) prepare and maintain in accordance with rules made by the Council, a Register of names, addresses, qualifications and other particulars of persons entitled in accordance with the provisions of this Act to be registered;
 
@@ -160,7 +164,7 @@ The Registrar shall perform the following duties-
 
 (e) strike off the names of deceased members from the Register; and
 
-(f) publish the names of members who are in default in the payment of their annual subscriptions for more than fourmonths.
+(f) publish the names of members who are in default in the payment of their annual subscriptions for more than four months.
 
 7. Powers of the Board
 
@@ -248,7 +252,7 @@ and shall be accorded all the privileges approved by the Council by its rules, p
 
 (a) any course of training, at an accredited institution which is intended for persons who are seeking to become or are already scientists or associates and which the Board considers is designed to confer on persons undergoing it, is sufficient knowledge and skill for admission to status in the Council; and
 
-(b) any qualification which, as a result of examination taken in conjunction with a course of training approved by the Board under this section, is granted to candidates attaining standard at the examination indicating in the opinion of the members of the Board that the candidates have sufficient knowledge and skill  in the work performed in the laboratory.
+(b) any qualification which, as a result of examination taken in conjunction with a course of training approved by the Board under this section, is granted to candidates attaining standard at the examination indicating in the opinion of the members of the Board that the candidates have sufficient knowledge and skill in the work performed in the laboratory.
 
 (2) The Board may, if it thinks fit, withdraw any approval or accreditation given under this section in respect of any course, qualification or institution, but before withdrawing such approval or accreditation the Board shall-
 
@@ -268,7 +272,7 @@ and shall be accorded all the privileges approved by the Council by its rules, p
 
 14. Supervision of instructions and examinations leading to approved qualifications
 
-(1) TheBoard shall itself keep informed of the nature of-
+(1) The Board shall itself keep informed of the nature of-
 
 (a) the instruction given at an accredited institution to persons attending approved courses of training; and
 
@@ -300,7 +304,7 @@ and shall be accorded all the privileges approved by the Council by its rules, p
 
 (5) The provisions of the Second Schedule to this Act shall, so far as applicable to the Committee and the Panel respectively, have effect with respect to the bodies.
 
-(6) TheBoard may make rules as to acts which constitute professional misconduct.
+(6) The Board may make rules as to acts which constitute professional misconduct.
 
 16. Penalties for unprofessional conduct
 
@@ -338,11 +342,11 @@ the Committee may, if it thinks fit, give a direction reprimanding that person a
 
 Miscellaneous and General
 
-17. Application of this Act to un-enrolled persons
+## 17. Application of this Act to un-enrolled persons
 
 A person not being a member of the Council, who but for this Act would have been qualified to apply for and obtain membership of an approved Council outside Nigeria may within the period of three months apply for the membership of the Council in such manner as may be subscribed by rules made by the Council, and if approved, he shall be registered according to his qualification.
 
-18. When a person is deemed to practise as a member of the profession
+## 18. When a person is deemed to practise as a member of the profession
 
 (1) Subject to subsection (2) of this section, a person shall be deemed to be actively engaged as a member of the Council if, in consideration of remuneration received or to be received, and whether by himself or in partnership with any other person-
 
@@ -356,11 +360,11 @@ A person not being a member of the Council, who but for this Act would have been
 
 (2) Subject to the provision of this Act, no person not being a fully registered medical laboratory scientist under this Act shall be entitled to hold any appointment in the Public Service of the Federation or State or any public or private establishment, body or institution, if the holding of such appointment involves the performance by him in Nigeria of any act pertaining to the profession of medical laboratory sciences for gain.
 
-19. Rules as to practice, etc.
+## 19. Rules as to practice, etc.
 
-(1) TheBoard may make rules for-
+(1) The Board may make rules for-
 
-(a) thetraining with suitable persons of approved members;
+(a) the training with suitable persons of approved members;
 
 (b) the supervision and regulation of the engagement, training and transfer of such approved members;
 
@@ -368,7 +372,7 @@ A person not being a member of the Council, who but for this Act would have been
 
 (d) the maintenance of good standard of medical laboratory practice and services with respect to regulation and control of private practice including statutory inspection, approval and monitoring of all medical laboratories including those adjoined to clinics, private and public health institutions
 
-(2) TheBoard may also make rules-
+(2) The Board may also make rules-
 
 (a) prescribing the amount and due date for payment of the annual subscription and for such purpose, different amounts may be prescribed by the rules in accordance with the standing of the member in the profession either as a Fellow, an Associate, or a Student Member;
 
@@ -378,27 +382,27 @@ A person not being a member of the Council, who but for this Act would have been
 
 (3) The rules, when made, shall, if the Board so directs, be published in Federal Gazette.
 
-20. Provision of library facilities, etc.
+## 20. Provision of library facilities, etc.
 
-(1) TheCouncil shall-
+(1) The Council shall-
 
 (a) provide and maintain a library comprising books and publications for the advancement of knowledge of medical laboratory sciences, and such other books and publications as the Council may think necessary for the purpose; and
 
 (b) encourage research into medical laboratory sciences and allied subject to the extent that the Council may, from time to time, consider necessary.
 
-21. Publication of rules
+## 21. Publication of rules
 
 (1) The rules made under this Act shall be published in the Federal Gazette as soon as they are made.
 
 (2) The rules made for the purpose of this Act shall be subject to confirmation by the Council at its general meeting or at any special general Council meeting convened for the purpose and if then annulled shall cease to have effect on the day after the date of annulment, but without prejudice to anything done in pursuance or intended pursuance of any such rule.
 
-22. Offences
+## 22. Offences
 
 (1) A person shall not-
 
 (a) for the purpose of procuring the registration of any name, qualification or other matter under this Act-
 
-(i) make a statement which he knows to be false in any material particular;  or
+(i) make a statement which he knows to be false in any material particular; or
 
 (ii) recklessly make a statement which is false in any material particular.
 
@@ -428,13 +432,13 @@ A person not being a member of the Council, who but for this Act would have been
 
 (a) in the case of a first offence, to a fine twice the prescribed fee; and
 
-(b) in the case of a second or subsequent offence, to a fine not less than three times the prescribed practising fee, and if the scientist is in the employment of any person, that person commits an offence and shall be punished in like manner as the scientist unless he proves that the failure to pay the practising fee was without his knowledge, consent or connivance.
+(b) in the case of a second or subsequent offence, to a fine not less than three times the prescribed practising fee, and if the scientist is in the employment of any person, that person commits an offence and shall be punished in like manner as the scientist unless he proves that the failure to pay the practising fee was without his knowledge, consent or connivance.
 
-23. Direction by the Minister
+## 23. Direction by the Minister
 
 The Minister may give to the Council directions of general character or relating generally to particular matters (but not to any individual person or case) with regard to the exercise by the Council of its functions and the Council shall comply with the direction.
 
-24. Fund of the Council
+## 24. Fund of the Council
 
 (1) The Council shall establish and maintain a fund into which shall be paid and credited-
 
@@ -444,27 +448,27 @@ The Minister may give to the Council directions of general character or relating
 
 (c) all subscriptions, fees and charges for services rendered by the Council and all other sums that may accrue to the Council from any source.
 
-25. Estimate of revenue and expenditure of the Council
+## 25. Estimate of revenue and expenditure of the Council
 
 The Council shall submit to the Minister in each financial year an estimate of its revenue and expenditure.
 
-26. Accounts
+## 26. Accounts
 
 (1) The Council shall keep proper accounts and proper records in relation thereto and shall prepare in respect of each financial year a statement of accounts in such form as the Minister may direct.
 
 (2) The Council shall as soon as may be after the end of the financial year to which the accounts relate cause its accounts to be audited by qualified auditors approved by the Minister from the list of Auditors, and in accordance with guidelines, supplied by the Auditor-General of the Federation.
 
-27. Annual reports
+## 27. Annual reports
 
 (1) The Council shall prepare and submit to the Minister not later than 30th June in each financial year, a report in such form as the Minister may direct on the activities of the Council during the immediate preceding financial year and shall include in the report a copy of the audited account of the Council for that year and of the Auditor's report on the accounts.
 
 (2) The Minister shall submit the report and any recommendation made by him to the Federal Executive Council.
 
-28. Third Schedule
+## 28. Third Schedule
 
 The provisions of the Third Schedule to this Act shall have effect with respect to matters arising from the transfer by this section to the Council, of the property of the Institute of Medical Laboratory Technology and with respect to the other matters mentioned therein.
 
-29. Interpretation
+## 29. Interpretation
 
 In this Act-
 
@@ -500,13 +504,15 @@ In this Act-
 
 "scientist" means a person qualified for enrolment with the Council as a Fellow or as an Associate, as the case may be, but does not include any person entitled in an honorary capacity.
 
-30. Citation
+## 30. Citation
 
 This Act may be cited as the Medical Laboratory Science Council of Nigeria Act.
 
-SCHEDULES
+## Schedules
 
-FIRST SCHEDULE [Section 3 (3).]
+## First Schedule
+
+[Section 3 (3).]
 
 Supplementary Provisions relating to the Board
 
@@ -564,7 +570,7 @@ The Board shall meet for not less than four times in any financial year and subj
 
 (6) A person shall not by reason only of his membership of the Board be treated as holding an office of emolument with the Civil Service of the Federation.
 
-SECOND SCHEDULE
+## Second Schedule
 
 [Section 15 (5).]
 
@@ -576,7 +582,7 @@ l. The quorum of the Committee shall be by simple majority.
 
 2. (1)The Chief Justice of Nigeria shall make rules as to the selection of members of the Committee for the purposes of any proceeding and as to the procedure to be followed and the rules of evidence to be observed in the proceedings before the Committee.
 
-(2) Therules shall in particular provide-
+(2) The rules shall in particular provide-
 
 (a) for securing that notice of the proceedings shall be given at such time and in such manner as may be specified by the rules, to the person who is the subject of the proceedings;
 
@@ -624,7 +630,9 @@ The quorum of the Panel shall be three.
 
 8. The Committee or the Panel may act notwithstanding any vacancy in its membership and the proceedings of either body shall not be invalidated by any irregularity in the appointment of a member of that body, or (subject to paragraph 7 (2) above) by reason of the fact that any person who was not entitled to do so took part in the proceedings of that body.
 
-THIRD SCHEDULE [Section 28.]
+## Third Schedule
+
+[Section 28.]
 
 Transitional and Saving Provisions
 
@@ -644,7 +652,7 @@ Transitional and Saving Provisions
 
 3. All regulations, rules and similar instruments for the purpose of the Committee that were in force immediately before the making of this Act shall, except in so far as they are subsequently revoked or amended by any authority having power in that behalf, have effect, with any necessary modification, as if duly made for the corresponding purposes of the Council.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

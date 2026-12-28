@@ -1,6 +1,10 @@
-# 
+# Institute of Chartered Secretaries and Administrators of Nigeria Act
 
-ARRANGEMENT OF SECTIONS
+CAP. I13 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 Establishment of the Institute of Chartered Secretaries and Administrators of Nigeria
 
@@ -42,19 +46,19 @@ Establishment of the Institute of Chartered Secretaries and Administrators of Ni
 
 19. Short title.
 
-SCHEDULES
+### Schedules
 
-FIRST SCHEDULE
+### First Schedule
 
 Supplementary provisions relating to the Council
 
-SECOND SCHEDULE
+### Second Schedule
 
 Transitional provisions as to assets and liabilities
 
-THIRD SCHEDULE
+### Third Schedule
 
-Supplementary provisions relating to the Disciplinary      Tribunal and Investigating Panel of the Tribunal
+Supplementary provisions relating to the Disciplinary Tribunal and Investigating Panel of the Tribunal
 
 INSTITUTE OF CHARTERED SECRETARIES AND ADMINISTRATORS OF NIGERIA ACT
 
@@ -62,11 +66,11 @@ An Act to establish the Institute of Chartered Secretaries and Administrators of
 
 [1991 No. 19.]
 
-[30th May, 1991]                                                                                    [Commencement. ]
+[30th May, 1991] [Commencement. ]
 
-Establishment of the Institute of Chartered Secretaries and Administrators of Nigeria
+## Establishment of the Institute of Chartered Secretaries and Administrators of Nigeria
 
-1. Establishment of the Institute of Chartered Secretaries and Administrators of Nigeria
+## 1. Establishment of the Institute of Chartered Secretaries and Administrators of Nigeria
 
 (1) There is hereby established a body to be known as the Institute of Chartered Secretaries and Administrators of Nigeria (in this Act referred to as "the Institute") which shall be a body corporate under that name and be charged with the general duty of-
 
@@ -116,7 +120,7 @@ Establishment of the Institute of Chartered Secretaries and Administrators of Ni
 
 (c) Graduates of the Institute of Chartered Secretaries and Administrators shall be "Grad ICSA" which shall be a temporary grade, during which a member may either apply for membership as an associate or a fellow of the Institute.
 
-2. Election of President and Vice-President of the Institute
+## 2. Election of President and Vice-President of the Institute
 
 (1) There shall be a President and a Vice-President of the Institute who, shall be fellows of the Institute, to be elected by the Council and hold office each for a term of two years from the date of election.
 
@@ -126,7 +130,7 @@ Establishment of the Institute of Chartered Secretaries and Administrators of Ni
 
 (4) If the President or Vice-President ceases to be a member of the Institute he shall ipso facto cease to hold any of the offices designated under this section.
 
-3. Governing Council
+## 3. Governing Council
 
 (1) There shall be, as the governing body of the Institute, a Council charged with responsibility for the administration and general management of the Institute.
 
@@ -148,7 +152,7 @@ Establishment of the Institute of Chartered Secretaries and Administrators of Ni
 
 (4) Regulations made by the Council with the approval of the Minister may provide for an increase or reduction in the membership of the Council and may make such amendments of subsection (1) of this section and The First Schedule to this Act as the Minister considers expedient for the purpose of or in consequence of the increase or reduction.
 
-4. Fund of the Institute
+## 4. Fund of the Institute
 
 (1) There shall be established for the Institute a fund which shall be managed and controlled by the Council.
 
@@ -176,7 +180,7 @@ Establishment of the Institute of Chartered Secretaries and Administrators of Ni
 
 (7) The auditor, appointed for the purposes of this section, shall not be a member of the Council.
 
-5. Transfer to the Institute of certain assets and liabilities
+## 5. Transfer to the Institute of certain assets and liabilities
 
 (1) On the commencement of this Act-
 
@@ -188,7 +192,7 @@ Establishment of the Institute of Chartered Secretaries and Administrators of Ni
 
 (2) The provision of the Second Schedule to this Act shall have effect with respect to matters arising from the transfer by this section to the Institute of the property of the Incorporated Institute and with respect to the other matters mentioned therein.
 
-6. Appointment of Registrar, etc.
+## 6. Appointment of Registrar, etc.
 
 (1) It shall be the duty of the Council to appoint a fit and proper person who shall be a member of the Institute to be the Registrar for the purposes of this Act, and such other persons as the Institute may, from time to time, think necessary.
 
@@ -224,7 +228,7 @@ Establishment of the Institute of Chartered Secretaries and Administrators of Ni
 
 (b) upon the expiration of that period sends in the like manner to the person in question a second similar letter and receives no reply to that letter within three months from the date of posting it, the Registrar may remove the particulars relating to the person from the register and the Council may direct the Registrar to restore to the appropriate part of the register any particulars removed therefrom under this subsection.
 
-7. Publication of register and list of corrections
+## 7. Publication of register and list of corrections
 
 (1) It shall be the duty of the Registrar-
 
@@ -232,13 +236,13 @@ Establishment of the Institute of Chartered Secretaries and Administrators of Ni
 
 (b) in each year after that in which the register is first published under paragraph (a) of this subsection, to cause to be printed, published and put on sale as aforesaid, either a corrected edition of the register or a list of alterations made to the register since it was last printed; and
 
-(c) to cause a print of each edition of the register and of each list of corrections to be deposited at the principal office of the Institute, and it shall be the duty of the Council to keep the register and lists so deposited available at all reason- able times for inspection by members of the public.
+(c) to cause a print of each edition of the register and of each list of corrections to be deposited at the principal office of the Institute, and it shall be the duty of the Council to keep the register and lists so deposited available at all reasonable times for inspection by members of the public.
 
 (2) A document purporting to be a print of an edition of the register published under this section by authority of the Registrar or documents purporting to be prints of an edition of the register so published and of a list of corrections to that edition so published, shall (without prejudice to any other mode of proof) be admissible in any proceedings as evidence that any person specified in the document, or the documents read together, as being registered, was so registered at the date of the edition or of the list of corrections, as the case may be, and that any person not so specified was not so registered.
 
 (3) Where in accordance with subsection (2) of this section, a person is in any proceedings, shown to have been or not to have been registered at a particular date, he shall, unless the contrary is proved, be taken for the purposes of those proceedings as having at all material times thereafter continued to be or not to be so registered.
 
-8. Registration of chartered secretaries and administrators
+## 8. Registration of chartered secretaries and administrators
 
 (1) Subject to section 14 of this Act and to rules made under section 6 of this Act, a person shall be entitled to be enrolled or registered as a chartered secretary and administrator if
 
@@ -260,7 +264,7 @@ Establishment of the Institute of Chartered Secretaries and Administrators of Ni
 
 (5) The Council shall, from time to time, publish in the Gazette particulars of qualifications for the time being acceptable for enrolment or registration by the Institute.
 
-9. Approval of qualifications, etc.
+## 9. Approval of qualifications, etc.
 
 (1) The council may approve any qualifications for the purposes of this Act and may for those purposes approve-
 
@@ -284,7 +288,7 @@ Establishment of the Institute of Chartered Secretaries and Administrators of Ni
 
 (b) not later than seven days before its publication, send a copy of the instrument to the Minister.
 
-10. Supervisionof instruction, etc.
+## 10. Supervision of instruction, etc.
 
 (1) It shall be the duty of the Council to keep itself informed of the nature of-
 
@@ -302,7 +306,7 @@ Establishment of the Institute of Chartered Secretaries and Administrators of Ni
 
 (3) On receipt of a report made in pursuance of this section, the Council may, if it thinks fit and shall, if so required by the Institute, send a copy of the report to the person appearing to the Council to be in charge of the institution or responsible for the examinations to which the report relates requesting that person to make observations on the report to the Council within such period as may be specified in the request, not being less than one month beginning with the date of the request.
 
-11. Establishment of Disciplinary Tribunal and Investigating Panel
+## 11. Establishment of Disciplinary Tribunal and Investigating Panel
 
 (1) There shall be established a body to be known as the Chartered Secretaries and administrators Disciplinary Tribunal (in this Act referred to as "the Tribunal") which shall be charged with the duty of considering and determining any case referred to it by the panel established under subsection (3) of this section, and any other case of which the Tribunal has cognisance under the following provisions of this Act.
 
@@ -322,7 +326,7 @@ Establishment of the Institute of Chartered Secretaries and Administrators of Ni
 
 (6) The Council may make rules not inconsistent with this Act as to acts which constitute professional misconduct.
 
-12. Penalties for unprofessional conduct, etc.
+## 12. Penalties for unprofessional conduct, etc.
 
 (1) Where-
 
@@ -356,7 +360,7 @@ Establishment of the Institute of Chartered Secretaries and Administrators of Ni
 
 (10) A direction under this section for the removal of a person's name from the register may prohibit an application under subsection (9) of this section by that person until the expiration of such period from the date of the direction (and where he has duly made such an application, from the date of his last application) or as may be specified in the direction.
 
-13. When persons are deemed to practise as chartered secretaries and administrators
+## 13. When persons are deemed to practise as chartered secretaries and administrators
 
 (1) Subject to subsection (2) of this section, a person shall be deemed to practise as a chartered secretary and administrator if, in consideration of remuneration received or to be received, and whether by himself or in partnership with any other person, he-
 
@@ -368,7 +372,7 @@ Establishment of the Institute of Chartered Secretaries and Administrators of Ni
 
 (2) Nothing in this section shall be construed so as to apply to persons who, while in the employment of any government or person, are required under the terms or in the course of such employment, to perform the duties of a chartered secretary and administrator or any of them.
 
-14. Rules as to articles, etc.
+## 14. Rules as to articles, etc.
 
 (1) The Council may make rules for-
 
@@ -392,7 +396,7 @@ Establishment of the Institute of Chartered Secretaries and Administrators of Ni
 
 (3) Rules when made shall, if the chairman of the Council so directs, be published in the Gazette.
 
-15. Provision of library
+## 15. Provision of library
 
 The Institute shall-
 
@@ -400,13 +404,13 @@ The Institute shall-
 
 (b) encourage research into chartered secretary-ship and administration and allied subjects to the extent that the Council may, from time to time, consider necessary.
 
-16. Regulations
+## 16. Regulations
 
 (1) Any regulations, made under this Act shall be published in the Gazette as soon as may be after they are made; and the Minister shall as soon as may be after they are so published lay a copy of any such regulation before the President.
 
 (2) Rules made for the purposes of this Act shall be subject to confirmation by the Institute at its next annual meeting or any special meeting of the Institute convened for the purpose, and if then annulled shall cease to have effect on the day after the date of annulment, but without prejudice to anything done in pursuance or intended pursuance of any such rules.
 
-17. Offences and penalties
+## 17. Offences and penalties
 
 (1) If any person for the purpose of procuring the enrolment or registration of any name, qualification or other matter-
 
@@ -428,7 +432,7 @@ The Institute shall-
 
 (6) In this section, "the relevant date" means the first anniversary of the commencement of this Act.
 
-18. Interpretation
+## 18. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -462,13 +466,15 @@ In this Act, unless the context otherwise requires-
 
 "Tribunal" has the meaning assigned thereto by section 11 of this Act.
 
-19. Short title
+## 19. Short title
 
 This Act may be cited as the Institute of Chartered Secretaries and Administrators of Nigeria Act.
 
-SCHEDULES
+## Schedules
 
-FIRST SCHEDULE [Section 3 (3).]
+## First Schedule
+
+[Section 3 (3).]
 
 Supplementary provision relating to the Council
 
@@ -546,7 +552,7 @@ Miscellaneous
 
 10. Any member of the Institute or of the Council, and any person holding office on a committee of the Council, who has a personal interest in any contract or arrangement entered into or proposed to be considered by the Council on behalf of the Institute, or on behalf of the Councillor a committee thereof, shall forthwith disclose his interest to the President of the Institute or the Council, as the case may be, and shall not vote on any question relating to the contract or arrangement.
 
-SECOND SCHEDULE
+## Second Schedule
 
 [Section 5 (2).]
 
@@ -588,7 +594,7 @@ Transfer of functions, etc.
 
 (6) All regulations, rules and similar instruments made for the purposes of the Incorporated Institute and in force immediately before the appointed day shall, except in so far as they are subsequently revoked or amended by any authority having power in that behalf, have effect, with any necessary modifications, as duly made for the corresponding purposes of the Institute.
 
-THIRD SCHEDULE
+## Third Schedule
 
 [Section 11 (2).]
 
@@ -612,7 +618,7 @@ Supplementary provisions relating to the Disciplinary Tribunal and Investigating
 
 (f) for requiring in a case where it is alleged that the person who is subject of the proceedings is guilty of infamous conduct in any professional respect, that where the Tribunal adjudges that the allegation has not been proved it shall record a finding that the person is not guilty of such conduct in respect of the matters to which the allegation relates;
 
-(g) for publication in the Gazette notice of any direction of the tribunal which has   taken effect providing that a person's name shall be struck off a register.
+(g) for publication in the Gazette notice of any direction of the tribunal which has taken effect providing that a person's name shall be struck off a register.
 
 3. For the purposes of any proceedings before the Tribunal, any member of the Tribunal may administer oaths and any party to the proceedings may issue out of the registry of the Court of Appeal writs of subpoena ad testificandum and duces tecum; but no person appearing before the Tribunal shall be compelled-
 
@@ -626,7 +632,7 @@ Supplementary provisions relating to the Disciplinary Tribunal and Investigating
 
 (a) where an assessor advises the Tribunal on any question of law as to evidence, procedure or any other maters specified by the rules, he shall do so in the presence of every party or person representing a party to the proceedings who appears thereat or, if the advise is tendered while the Tribunal is deliberating in private, that every such party or person as aforesaid shall be informed what advise the assessor has tendered;
 
-(b) every such party or person as aforesaid shall be informed if in any case the Tribunal does not accept the advise of the assessor on such a question as afore- said.
+(b) every such party or person as aforesaid shall be informed if in any case the Tribunal does not accept the advise of the assessor on such a question as aforesaid.
 
 (3) An assessor may be appointed under this paragraph either generally or for any particular proceedings or class of proceedings and shall hold and vacate office in accordance with the terms of the instrument by which he is appointed.
 
@@ -650,9 +656,9 @@ Miscellaneous
 
 10. Any expenses of the Tribunal or the Panel shall be defrayed by the Institute.
 
-INSTITUTE OF CHARTERED SECRETARIES AND ADMINISTRATORS OF NIGERIA ACT
+INSTITUTE OF CHARTERED SECRETARIES AND ADMINISTRATORS OF NIGERIA ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

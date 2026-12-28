@@ -1,76 +1,46 @@
-# AGRICULTURALAND RURAL MANAGEMENT TRAINING INSTITUTE ACT, 1980
+# Agricultural and Rural Management Training Institute Act
 
-ARRANGEMENT OF SECTIONS
+CAP. A10 L.F.N. 2004
 
-1
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-Establishment of the Agricultural and Rural Management Training Institute
+## Arrangement of Sections
 
-2
+1. Establishment of the Agricultural and Rural Management Training Institute
 
-Governing Board of the Institute, etc
+2. Governing Board of the Institute, etc
 
-3
+3. Functions of the Institute
 
-Functions of the Institute
+4. The Director of the Institute and other staff
 
-4
+5. Service in the Institute to be pensionable
 
-The Director of the Institute and other staff
+6. Financial provisions
 
-5
+7. Power to accept gifts
 
-Service in the Institute to be pensionable
+8. Borrowing power
 
-6
+9. Annual estimates, accounts and audit
 
-Financial provisions
+10. Annual report
 
-7
+11. Staff regulations
 
-Power to accept gifts
+12. Procedure in respect of suits against the Institute, etc
 
-8
+13. Service of documents
 
-Borrowing power
+14. Restriction on execution against the property of the Institute
 
-9
+15. Power to give directions
 
-Annual estimates, accounts and audit
+16. Interpretation
 
-10
+17. Short title
 
-Annual report
-
-11
-
-Staff regulations
-
-12
-
-Procedure in respect of suits against the Institute, etc
-
-13
-
-Service of documents
-
-14
-
-Restriction on execution against the property of the Institute
-
-15
-
-Power to give directions
-
-16
-
-Interpretation
-
-17
-
-Short title
-
-SCHEDULE
+### Schedule
 
 CITATION
 
@@ -78,13 +48,13 @@ An Act to establish a training organization known as the Agricultural and Rural 
 
 COMMENCEMENT: [1st February, 1980]
 
-Establishment of the Agricultural and Rural Management Training Institute
+## Establishment of the Agricultural and Rural Management Training Institute
 
 1. (1) There is hereby established at Ilorin a training institute to be known as the Agricultural and Rural Management Training Institute (in this Act referred to as "the Institute") which shall have the functions assigned to it by this Act.
 
 (2) The Institute shall be a body corporate with perpetual succession and a common seal and may sue and be sued in its corporate name.
 
-Governing Board of the Institute, etc.
+## Governing Board of the Institute, etc.
 
 2. (1) The government of the Institute and the direction of its affairs shall vest in the Board of Governors of the Institute (in this Act referred to as "the Board").
 
@@ -108,7 +78,7 @@ Governing Board of the Institute, etc.
 
 (6) The supplementary provisions contained in the Schedule to this Act shall have effect with respect to the proceedings of the Board and the other matters therein mentioned.
 
-Functions of the Institute
+## Functions of the Institute
 
 3. (1) The functions of the Institute shall be to-
 
@@ -124,7 +94,7 @@ Functions of the Institute
 
 (2) The Institute shall ensure that the training approach to be followed at the Institute shall be highly job-specific and practical and shall utilize modern methods of management skills development usually utilized by similar establishments in order to attain the highest standards.
 
-The Director of the Institute and other staff
+## The Director of the Institute and other staff
 
 4. (1) There shall be an officer of the Institute to be known as the Director who shall be appointed by the President.
 
@@ -134,11 +104,11 @@ The Director of the Institute and other staff
 
 (4) There may be appointed, from time to time, by the Board such other staff as may be required for the purpose of the efficient performance of the functions conferred on the Institute under or pursuant to this Act.
 
-Service in the Institute to be pensionable
+## Service in the Institute to be pensionable
 
 5. Service in the Institute shall be approved service for the purposes of the Pensions Act and, accordingly, officers and other persons employed in the Institute shall in respect of their services in the Institute be entitled to pensions, gratuities and other retirement benefits as are enjoyed by persons holding equivalent grades in the civil service of the Federation.
 
-Financial provisions
+## Financial provisions
 
 6. (1) The Institute shall establish and maintain a fund which shall be applied towards the promotion of the objectives specified in this Act.
 
@@ -150,13 +120,13 @@ Financial provisions
 
 (c) all sums accruing to the Institute by way of gifts, testamentary disposition and endowments or contributions from philanthropic persons or organizations or otherwise howsoever.
 
-Power to accept gifts
+## Power to accept gifts
 
 7. (1) The Institute may accept gifts of land, money or other property upon such terms and conditions, if any, as may be specified by the person or organization making the gifts.
 
 (2) The Institute shall not accept any gift if the conditions attached by the person or organization making the gift to the acceptance thereof are inconsistent with the functions of the Institute.
 
-Borrowing power
+## Borrowing power
 
 8. (1) The Institute may, with the consent of the Minister or in accordance with the general guidelines approved by the President, borrow by way of loan or overdraft from any source any moneys required by the Institute for meeting its obligations and discharging its functions under this Act so however that where the sum or the aggregate of the sums involved at any one time does not exceed N100,000.00 such consent or authority shall not be required.
 
@@ -164,7 +134,7 @@ Borrowing power
 
 (3) The Board may invest any surplus funds of the Institute in such securities as may be approved by the President.
 
-Annual estimates accounts and audit
+## Annual estimates accounts and audit
 
 9. (1) The Board shall cause to be prepared not later than 30 June in each year an estimate of the expenditure and income of the Institute during the next succeeding year and when prepared they shall be submitted to the Minister.
 
@@ -172,13 +142,13 @@ Annual estimates accounts and audit
 
 (3) The accounts of the Institute shall be audited as soon as may be after the end of each year.
 
-Annual report
+## Annual report
 
 10. The Board shall, not later than 30 September in each year, submit to the Minister a report on the activities of the Institute and its administration during the immediately preceding year and shall include in such report the audited accounts of the Institute.
 
-Staff regulations
+## Staff regulations
 
-11. (1) The Board may, subject to the provisions of this Act, make staff regulations          relating generally to the conditions of service of the employees of the Institute and without prejudice to the generality of the foregoing, such regulations may provide for-
+11. (1) The Board may, subject to the provisions of this Act, make staff regulations relating generally to the conditions of service of the employees of the Institute and without prejudice to the generality of the foregoing, such regulations may provide for-
 
 (a) the appointment, promotion and disciplinary control (including dismissal) of employees of the Institute; and
 
@@ -186,7 +156,7 @@ Staff regulations
 
 (2) Staff regulations made under subsection (1) or this section, shall not have effect until approved by the Minister and when so approved they need not be published in the Federal Gazette but the Board shall cause them to be brought to the notice of all affected persons in such manner as it may, from time to time, determine.
 
-Procedure in respect of suits against the Institute, etc.
+## Procedure in respect of suits against the Institute, etc.
 
 12. No suit shall be commenced against the Institute before the expiration of a period of one month after written notice of intention to commence the suit shall have been served upon the Institute by the intending plaintiff or his agent; and the notice shall clearly and explicitly state-
 
@@ -194,19 +164,19 @@ Procedure in respect of suits against the Institute, etc.
 
 (b) the particulars of the claim; (c) the name and place of abode of the intending plaintiff; and (d) the relief which he claims.
 
-Service of documents
+## Service of documents
 
 13. The notice referred to in section 12 of this Act and any summons, notice or other document required or authorized to be served upon the Institute under the provisions of this Act or any other enactment or law may be served by delivering the same to the chairman or the Director of the Institute, or by sending it by registered post addressed to the Director at the principal office of the Institute.
 
-Restriction on execution against the property of the Institute
+## Restriction on execution against the property of the Institute
 
 14. In any action or suit against the Institute, no execution or attachment or process in the nature thereof shall be issued against the Institute, but any sums of money which may, by the judgment of the court, be awarded against the Institute shall subject to any directions given by the Institute, be paid from the general reserve fund of the Institute.
 
-Power to give directions
+## Power to give directions
 
 15. The Minister may give the Board directions of a general character or relating generally to particular matters (but not to any individual or case) with regard to the exercise by the Board of its functions under this Act, and it shall be the duty of the Board to comply with such directions.
 
-Interpretation
+## Interpretation
 
 16. In this Act, unless the context otherwise requires-
 
@@ -222,15 +192,15 @@ Interpretation
 
 "Minister" means the Minister charged with responsibility for Agriculture.
 
-Short title
+## Short title
 
 17. This Act may be cited as the Agricultural and Rural Management Training Institute Act.
 
-SCHEDULE
+## Schedule
 
 [Section 2 (6.]
 
-PROCEEDINGS OFTHE BOARD
+PROCEEDINGS OF THE BOARD
 
 Meetings
 
@@ -264,7 +234,7 @@ Supplementary
 
 7. Any member of the Board, and any person holding office on a committee of the Board, who has a personal interest in any contract or arrangement entered into or proposed to be considered by the Board or a committee thereof shall forthwith disclose his interest to the Board and shall not vote on any question relating to the contract or arrangement.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

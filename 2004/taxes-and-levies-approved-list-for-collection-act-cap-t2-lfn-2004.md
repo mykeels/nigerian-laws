@@ -1,34 +1,28 @@
-# 
+# Taxes and Levies (Approved List for Collection) Act
 
-Arrangement of Sections
+CAP. T2 L.F.N. 2004
 
-1.
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-Responsibility for collection taxes and levies, etc.
+## Arrangement of Sections
 
-2.
+1. Responsibility for collection taxes and levies, etc.
 
-Assessment and collection of taxes.
+2. Assessment and collection of taxes.
 
-3.
+3. Offences.
 
-Offences.
+4. Interpretation.
 
-4.
+3. Citation.
 
-Interpretation.
-
-3.
-
-Citation.
-
-[COMMENCEMENT]                              [30th day of September 1998]
+[COMMENCEMENT] [30th day of September 1998]
 
 The [Federal Government] hereby enacts as follows:-
 
 1. (1) Notwithstanding anything contained in the Constitution of the Federal Republic of Nigeria 1979, as amended, or in any other enactment or law, the Federal Government, State Government and Local Government shall be responsible for collecting the taxes and levies listed in Part I, Part II and Part III of the Schedule to this Act, respectively.
 
-(2) TheMinister of Finance may, on the advice of the Joint Tax Board and by Order published in the Gazette, amend the Schedule to this Act.
+(2) The Minister of Finance may, on the advice of the Joint Tax Board and by Order published in the Gazette, amend the Schedule to this Act.
 
 1. (1) Notwithstanding anything contained in the Constitution of the Federal Republic of Nigeria 1979, as amended, or in any other enactment or law, no person, other than the appropriate tax authority, shall assess or collect, on behalf of the Government, any tax or levy listed in the Schedule to this. Act, and members of the Nigeria Police Force shall only be used in accordance with the provisions of the tax laws.
 
@@ -36,7 +30,7 @@ The [Federal Government] hereby enacts as follows:-
 
 3. A person who –
 
-(a) collectsor levies any tax or levy; or
+(a) collects or levies any tax or levy; or
 
 (b) mounts a road block or causes a road block to be mounted for the purpose of collecting any tax or levy, in contravention of section 2 of this Act, is guilty of an offence and liable on conviction to a fine of N50,000 or imprisonment for 3 years or to both such fine and imprisonment.
 
@@ -48,7 +42,7 @@ The [Federal Government] hereby enacts as follows:-
 
 levy"includes any fee and charge,;
 
-"taxauthority" means –
+"tax authority" means –
 
 (a) the Federal Board of Inland Revenue, the State Board of Internal Revenue or the Local Government Revenue Committee; or
 
@@ -56,41 +50,25 @@ levy"includes any fee and charge,;
 
 5. This Act may be cited as the Taxes and Levies (Approved List for Collection) Act 1998.
 
-Schedule
+## Schedule
 
-### Part I: Taxes to be collection by the Federal Government
+### Part I : Taxes to be collection by the Federal Government
 
-1.
+1. Companies income tax.
 
-Companies income tax.
+2. Withholding tax on companies, residents of the Federal Capital Territory, Abuja and non-resident individuals.
 
-2.
+3. Petroleum profits tax.
 
-Withholding tax on companies, residents of the Federal Capital Territory, Abuja and non-resident individuals.
+4. Value added tax.
 
-3.
+5. Education tax.
 
-Petroleum profits tax.
+6. Capital gains tax on residents of the Federal Capital Territory, Abuja, bodies corporate and non-resident individuals.
 
-4.
+7. Stamp duties on bodies corporate and residents of the Federal Capital Territory, Abuja.
 
-Value added tax.
-
-5.
-
-Education tax.
-
-6.
-
-Capital gains tax on residents of the Federal Capital Territory, Abuja, bodies corporate and non-resident individuals.
-
-7.
-
-Stamp duties on bodies corporate and residents of the Federal Capital Territory, Abuja.
-
-8.
-
-Personal income tax in respect of –
+8. Personal income tax in respect of –
 
 (a) members of the Armed Forces of the Federation;
 
@@ -98,7 +76,7 @@ Personal income tax in respect of –
 
 (c) residents of the Federal Capital Territory, Abuja; and
 
-(d) staffof the Ministry of Foreign Affairs and non- resident individuals.
+(d) staff of the Ministry of Foreign Affairs and non-resident individuals.
 
 ### Part II
 
@@ -108,143 +86,83 @@ Taxes and Levies to be collected by the State Government
 
 (a) Pay-As-You-Earn(PAYE); and
 
-(b) directtaxation (Self Assessment).
+(b) direct taxation (Self Assessment).
 
-1.
+1. Withholding tax (individuals only).
 
-Withholding tax (individuals only).
+2. Capital gains tax (individuals only).
 
-2.
+3. Stamp duties on instruments executed by individuals.
 
-Capital gains tax (individuals only).
+4. Pools betting and lotteries, gaming and casino taxes.
 
-3.
+5. Road taxes.
 
-Stamp duties on instruments executed by individuals.
+6. Business premises registration fee in respect of –
 
-4.
-
-Pools betting and lotteries, gaming and casino taxes.
-
-5.
-
-Road taxes.
-
-6.
-
-Business premises registration fee in respect of –
-
-(a) urbanareas as defined by each State, maximum of –
+(a) urban areas as defined by each State, maximum of –
 
 (i) N 10,000 for registration, and
 
 (ii) N5,000per annum for renewal of registration; and
 
-(b) ruralareas –
+(b) rural areas –
 
 (i) N2,000 for registration, and
 
 (ii) N1,000 per annum for renewal of registration.
 
-1.
+1. Development levy (individuals Only) not more than N 100 per annum on all taxable individuals.
 
-Development levy (individuals Only) not more than N 100 per annum on all taxable individuals.
+2. Naming of street registration fees in the State Capital.
 
-2.
+3. Right of Occupancy fees on lands owned by the State Government in urban areas of the State.
 
-Naming of street registration fees in the State Capital.
-
-3.
-
-Right of Occupancy fees on lands owned by the State Government in urban areas of the State.
-
-4.
-
-Market taxes and levies where State finance is involved.
+4. Market taxes and levies where State finance is involved.
 
 ### Part III
 
 Taxes and Levies to be collected by the Local Government
 
-1.
+1. Shops and kiosks rates.
 
-Shops and kiosks rates.
+2. Tenement rates.
 
-2.
+3. On and Off Liquor Licence fees.
 
-Tenement rates.
+4. Slaughter slab fees.
 
-3.
+5. Marriage, birth and death registration fees.
 
-On and Off Liquor Licence fees.
+6. Naming of street registration fee, excluding any street in the State Capital.
 
-4.
+7. Right of Occupancy fees on lands in rural areas, excluding those collectable by the Federal and State Governments.
 
-Slaughter slab fees.
+8. Market taxes and levies excluding any market where State finance is involved.
 
-5.
+9. Motor park levies.
 
-Marriage, birth and death registration fees.
+10. Domestic animal licence fees.
 
-6.
+11. Bicycle, truck. canoe, wheelbarrow and cart fees, other than a mechanically propelled truck.
 
-Naming of street registration fee, excluding any street in the State Capital.
+12. Cattle tax payable by cattle farmers only.
 
-7.
+13. Merriment and road closure levy.
 
-Right of Occupancy fees on lands in rural areas, excluding those collectable by the Federal and State Governments.
+14. Radio and television licence fees (other than radio and television transmitter).
 
-8.
+15. Vehicle radio licence fees (to be imposed by the Local Government of the State in which the car is registered).
 
-Market taxes and levies excluding any market where State finance is involved.
+16. Wrong parking charges.
 
-9.
+17. Public convenience, sewage and refuse disposal fees.
 
-Motor park levies.
+18. Customary burial ground permit fees.
 
-10.
+19. Religious places establishment permit fees.
 
-Domestic animal licence fees.
-
-11.
-
-Bicycle, truck. canoe, wheelbarrow and cart fees, other than a mechanically propelled truck.
-
-12.
-
-Cattle tax payable by cattle farmers only.
-
-13.
-
-Merriment and road closure levy.
-
-14.
-
-Radio and television licence fees (other than radio and television transmitter).
-
-15.
-
-Vehicle radio licence fees (to be imposed by the Local Government of the State in which the car is registered).
-
-16.
-
-Wrong parking charges.
-
-17.
-
-Public convenience, sewage and refuse disposal fees.
-
-18.
-
-Customary burial ground permit fees.
-
-19.
-
-Religious places establishment permit fees.
-
-20.
-
-Signboard and Advertisement permit fees.
+20. Signboard and Advertisement permit fees.
 
 Made at Abuja this 30th day of September 1998
 

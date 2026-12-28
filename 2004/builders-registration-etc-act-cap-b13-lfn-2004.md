@@ -1,106 +1,62 @@
-# 
+# Builders (Registration, etc.) Act
 
-ARRANGEMENT OF SECTIONS
+CAP. B13 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 Section
 
 Section
 
-1
+1. Establishment of the Council of Registered Builders of Nigeria
 
-Establishment of the Council of Registered Builders of Nigeria
+2. Membership of the Council
 
-2
+3. Powers of the Council
 
-Membership of the Council
+4. Fund of the Council
 
-3
+5. Financial Provisions
 
-Powers of the Council
+6. Power of Minister to issue directives to the Council
 
-4
+7. Registrar and other staff of the Council
 
-Fund of the Council
+8. Preparation and maintenance of the register
 
-5
+9. Publication of register and lists of corrections
 
-Financial Provisions
+10. Registration as builders
 
-6
+11. Special registration
 
-Power of Minister to issue directives to the Council
+12. Approval of courses, qualifications and institutions
 
-7
+13. Supervision of instruction and examinations leading to approved qualifications
 
-Registrar and other staff of the Council
+14. Certificate of experience
 
-8
+15. Provisional registration of builders
 
-Preparation and maintenance of the register
+16. Establishment of Disciplinary Tribunal and Investigating Panel
 
-9
+17. Penalties for unprofessional conduct, etc
 
-Publication of register and lists of corrections
+18. Temporary registration of persons not citizens of Nigeria
 
-10
+19. Offences
 
-Registration as builders
+20. Miscellaneous Supplementary Provisions
 
-11
+21. Recovery of fees
 
-Special registration
+22. Regulations, rules and orders
 
-12
+23. Interpretation, etc.
 
-Approval of courses, qualifications and institutions
-
-13
-
-Supervision of instruction and examinations leading to approved qualifications
-
-14
-
-Certificate of experience
-
-15
-
-Provisional registration of builders
-
-16
-
-Establishment of Disciplinary Tribunal and Investigating Panel
-
-17
-
-Penalties for unprofessional conduct, etc
-
-18
-
-Temporary registration of persons not citizens of Nigeria
-
-19
-
-Offences
-
-20
-
-Miscellaneous Supplementary Provisions
-
-21
-
-Recovery of fees
-
-22
-
-Regulations, rules and orders
-
-23
-
-Interpretation, etc.
-
-24
-
-Short title
+24. Short title
 
 1st Schedule
 
@@ -116,9 +72,9 @@ CITATION
 
 An Act to establish the Council of Registered Builders of Nigeria as a body corporate with the general duty of determining who shall be builders and the standard of knowledge and skill to be attained by persons to be registered as builders.
 
-COMMENCEMENT:                                                          [15th December, 1989]
+COMMENCEMENT: [15th December, 1989]
 
-Establishment of the Council of Registered Builders of Nigeria
+## Establishment of the Council of Registered Builders of Nigeria
 
 1. (1) There is hereby established a body to be known as the Council of Registered Builders of Nigeria (hereafter in this Act referred to as "the Council").
 
@@ -134,7 +90,7 @@ Establishment of the Council of Registered Builders of Nigeria
 
 (e) performing such other functions conferred on the Council by this Act.
 
-Membership of the Council
+## Membership of the Council
 
 2. (1) Subject to the provisions of this Act, the Council shall consist of the following members, that is-
 
@@ -152,13 +108,13 @@ Membership of the Council
 
 (3) The provisions of the First Schedule to this Act shall have effect with respect to the qualifications and tenure of office of members of the Council, procedure of the Council and the other matters mentioned therein.
 
-Powers of the Council
+## Powers of the Council
 
 3. (1) Subject to subsection (2) of this section and to any directions of the Minister under this Act, the Council shall have powers to do anything which in its opinion is calculated to facilitate the carrying on of its functions under this Act.
 
 (2) The Council shall not have power to borrow or to dispose of any property except with the prior consent of the Minister and shall not have power to pay remuneration (including pensions), allowances or expenses to any employee of the Council or any other person except in accordance with scales approved by the Minister.
 
-Fund of the Council
+## Fund of the Council
 
 4. (1) The fund of the Council shall consist of-
 
@@ -174,17 +130,17 @@ Fund of the Council
 
 (c) any other expenses incurred by the Council in the discharge of its functions under this Act.
 
-Financial provisions
+## Financial provisions
 
 5. (1) The Council shall prepare and submit to the Minister, not later than September of each year, an estimate of its expenditure and income during the next succeeding year.
 
 (2) The Council shall keep proper accounts in respect of each year, and proper records in relation to those accounts, and shall cause the accounts to be audited within six months after the end of the year to which the accounts relate by a firm of auditors to be appointed by the Council from the list and in accordance with the guidelines supplied by the Auditor-General for the Federation.
 
-Power of Minister to issue directives to Council
+## Power of Minister to issue directives to Council
 
 6. The Minister may give to the Council directives of a general character or relating generally to particular matters (but not to any individual person or case) with regard to the exercise by the Council of its functions under this Act and it shall be the duty of the Council to comply with the directives.
 
-Registrar and other staff of the Council
+## Registrar and other staff of the Council
 
 7. (1) The Council shall appoint a registered person of proven integrity to be the Registrar for the purposes of this Act.
 
@@ -196,7 +152,7 @@ Registrar and other staff of the Council
 
 (5) The Registrar and other staff of the Council shall hold office on such terms and conditions as the council may, from time to time, with the approval of the Minister, determine.
 
-Preparation and maintenance of the register
+## Preparation and maintenance of the register
 
 8. (1) The Registrar shall prepare and maintain in accordance with rules made by the Council under this section, a register of the names, addresses and approved qualifications, and of such other particulars as may be specified by the Council, of all persons who are entitled in accordance with the provisions of this Act to be registered as builders and who apply in the specified manner to be so registered.
 
@@ -238,7 +194,7 @@ Preparation and maintenance of the register
 
 (b) upon the expiration of that period, sends in like manner to the person in question a second similar letter and receives no reply to that letter within three months from the date of posting it, the Registrar may remove the particulars relating to the person in question from the relevant part of the register; but the Council may direct the Registrar to restore to the appropriate part of the register any particulars removed there from under this subsection.
 
-Publication of register and lists of corrections
+## Publication of register and lists of corrections
 
 9. (1) The Registrar shall-
 
@@ -250,7 +206,7 @@ Publication of register and lists of corrections
 
 (2) A document purporting to be a print of an edition of a register published under this section by authority of the Registrar in the current year, or documents purporting to be prints of an edition of a register so published in a previous year and of a list of corrections to that edition so published in the current year, shall (without prejudice to any other mode of proof) be admissible in any proceedings as evidence that any person specified in the document, or the documents read together, as being fully, provisionally or temporarily registered is so registered, and that any person not so specified was not so registered.
 
-Registration as builders
+## Registration as builders
 
 10. (1) Subject to section 22 and to rules made under section 8 (3) of this Act, a person shall be entitled to be fully registered as a builder under this Act if-
 
@@ -278,7 +234,7 @@ Registration as builders
 
 (4) A person shall be entitled to be provisionally or temporarily registered under this Act in the cases specified in sections 15 or 18 of this Act, as the case may be.
 
-Special registration
+## Special registration
 
 11. Notwithstanding section 10 (1) of this Act but subject to section 22 and to rules made under section 8 (3) of this Act, a person shall be entitled to be fully registered as a builder under this Act if-
 
@@ -292,7 +248,7 @@ Special registration
 
 (e) the Council considers that he is otherwise a fit and proper person to be registered.
 
-Approval of courses, qualifications and institutions
+## Approval of courses, qualifications and institutions
 
 12. (1) Subject to subsection (2) of this section, the Council may approve for the purposes of section 10 of this Act-
 
@@ -320,9 +276,9 @@ Approval of courses, qualifications and institutions
 
 (b) not later than seven days before its publication as aforesaid, send a copy of the instrument to the Minister for approval.
 
-Supervision of instruction and examinations leading to approved qualifications
+## Supervision of instruction and examinations leading to approved qualifications
 
-13. (1) TheCouncil shall keep itself informed of the nature of-
+13. (1) The Council shall keep itself informed of the nature of-
 
 (a) the instruction given at approved institutions to persons attending approved courses of training; and
 
@@ -340,7 +296,7 @@ Supervision of instruction and examinations leading to approved qualifications
 
 (4) On receiving a report made in pursuance of this section, the Council shall, as soon as may be thereafter, send a copy of the report to the person appearing to the Council to be in charge of the institution or responsible for the examinations to which the report relates, requesting that person to make observations on the report to the Council within such period as may be specified in the request, not being less than thirty days beginning with the date of the request.
 
-Certificate of experience
+## Certificate of experience
 
 14. (1) A person who, after obtaining an approved qualification, satisfies the conditions specified in subsection (2) of this section, shall be entitled to receive free of charge a certificate of experience in the prescribed form from the person in charge of the establishment, undertaking or organization specified in the subsection.
 
@@ -362,13 +318,13 @@ Certificate of experience
 
 (5) Regulations may provide for the issue of certificates of experience in respect of employment and institutions outside Nigeria.
 
-Provisional registration of builders
+## Provisional registration of builders
 
 15. (1) A person who has obtained an approved qualification and satisfies the Registrar that he is of good character and he is about to be employed as mentioned in paragraph (a) of section 14 of this Act shall, subject to section 17 and to rules made under section 8 of this Act, be entitled to be provisionally registered as a builder.
 
 (2) A person who is provisionally registered shall, for the purposes of his employment as a builder with a view to obtaining a certificate of experience, but not for any other purposes, be deemed to be fully registered.
 
-Establishment of Disciplinary Tribunal and Investigating Panel
+## Establishment of Disciplinary Tribunal and Investigating Panel
 
 16. (1) There shall be a tribunal to be known as the Registered Builders Disciplinary Tribunal (hereafter in this Act referred to as "the Disciplinary Tribunal") which shall be charged with the duty of considering and determining any case referred to it by the panel established under subsection (3) of this section and any other case of which the Disciplinary Tribunal has cognisance under the following provisions of this Act.
 
@@ -384,7 +340,7 @@ Establishment of Disciplinary Tribunal and Investigating Panel
 
 (5) The provisions of the Second Schedule to this Act shall, so far as applicable to the Disciplinary Tribunal and the Investigating Panel respectively, has effect with respect to those bodies.
 
-Penalties for unprofessional conduct, etc.
+## Penalties for unprofessional conduct, etc.
 
 17. (1) Where-
 
@@ -416,9 +372,9 @@ Penalties for unprofessional conduct, etc.
 
 (7) A person whose name is removed from the register in pursuance of a direction of the Disciplinary Tribunal under this section shall not be entitled to be registered again except in pursuance of a direction in that behalf given by the Disciplinary Tribunal on the application of that person; and a direction under this section for the removal of a person's name from the register may prohibit an application under this subsection by that person until the expiration of such period from the date of the direction (and where he has duly made such an application, from the date of his last application) as may be specified in the direction.
 
-Temporary registration of persons not citizens of Nigeria
+## Temporary registration of persons not citizens of Nigeria
 
-18. (1) Wherea person satisfies the Council-
+18. (1) Where a person satisfies the Council-
 
 (a) that he has been selected for employment for a specified period in a capacity in which a person fully registered as a builder under this Act would normally be employed and that he is or intends to be in Nigeria temporarily for the purposes of serving for that period in the employment in question; and
 
@@ -442,7 +398,7 @@ Temporary registration of persons not citizens of Nigeria
 
 Offences
 
-10. (1) Anyperson, not being a registered builder who-
+10. (1) Any person, not being a registered builder who-
 
 (a) for or in expectation of reward, practices or holds himself out to practice as such; or
 
@@ -470,7 +426,7 @@ Offences
 
 (6) Where an offence under this Act which has been committed by a body corporate is proved to have been committed with the consent or connivance of, or to be attributable to any neglect on the part of, any director, manager, secretary or other similar officer of the body corporate, or any person purporting to act in any such capacity, he, as well as the body corporate, shall be deemed to be guilty of that offence and shall be liable to be proceeded against and punished accordingly.
 
-Miscellaneous supplementary provisions
+## Miscellaneous supplementary provisions
 
 20. (1) Subject to the following provisions of this section, a person shall not hold any appointment requiring status as a registered builder under this Act in the public service of the Federation or of a State or in the armed forces of the Federation unless he is a builder registered under this Act or otherwise exempted.
 
@@ -478,11 +434,11 @@ Miscellaneous supplementary provisions
 
 (3) It shall be the duty of the person in charge of each university or other institution of higher education (including colleges of technology and polytechnics) having attached thereto a faculty or department (howsoever called) of building or building technology at which there is held a course of training intended for persons who are seeking to become registered builders under this Act to furnish to the Registrar, not later than 31 March in every year, a list of the names and of such other particulars as the Council may by order specify, of all persons who attended any such course at the institution in question at any time during the preceding year.
 
-Recovery of fees
+## Recovery of fees
 
 21. A person other than a fully registered builder shall not be entitled to recover by process of law, fees or other valuable consideration whatsoever in respect of any act, matter or thing done or omitted to be done by him in pursuance of any contract while purporting to act as a registered builder.
 
-Regulations, rules and orders
+## Regulations, rules and orders
 
 22. Any power to make regulations, rules or orders conferred by this Act shall include power-
 
@@ -490,9 +446,9 @@ Regulations, rules and orders
 
 (b) to make different provisions for different circumstances.
 
-Interpretation, etc.
+## Interpretation, etc.
 
-23. (1) Inthis Act, unless the context otherwise requires-
+23. (1) In this Act, unless the context otherwise requires-
 
 "Approved" means for the time being approved under section 12 of this Act;
 
@@ -516,7 +472,7 @@ Interpretation, etc.
 
 "Profession" means the building profession;
 
-"Public service" means public service of the Federation or of a State, as defined by the Constitution  of the Federal Republic of Nigeria, 1999;
+"Public service" means public service of the Federation or of a State, as defined by the Constitution of the Federal Republic of Nigeria, 1999;
 
 "Register" means the register maintained under this Act and "registered" shall be construed accordingly;
 
@@ -532,13 +488,15 @@ Interpretation, etc.
 
 (3) Any approval, consent, direction, notice, observation, report, representation or request authorized or required to be given or made by or under this Act shall be in writing and may, without prejudice to any other method of service but subject to the provisions of rules made under paragraph 2 of the Second Schedule to this Act, be served by post.
 
-Short title
+## Short title
 
 24. This Act may be cited as the Builders (Registration, etc.) Act.
 
-SCHEDULES
+## Schedules
 
-FIRST SCHEDULE [Section 2 (3).]
+## First Schedule
+
+[Section 2 (3).]
 
 Supplementary provisions relating to the council
 
@@ -656,7 +614,7 @@ Miscellaneous
 
 BUILDERS (REGISTRATION, ETC.) ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

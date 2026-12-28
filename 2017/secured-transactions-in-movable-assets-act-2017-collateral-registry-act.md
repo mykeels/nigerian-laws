@@ -1,10 +1,14 @@
-# EXPLANATORY MEMORADUM
+# Secured Transactions in Movable Assets Act, 2017
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Explanatory Memoradum
 
 This Act provides for secured transaction, regulation of security interests in movable assets.
 
 SECURED TRANSACTIONS IN MOVABLE ASSETS ACT, 2017
 
-Arrangement of Sections
+## Arrangement of Sections
 
 Section:
 
@@ -40,7 +44,7 @@ Section:
 
 15. Description of collateral.
 
-16      Error in a financing statement.
+16 Error in a financing statement.
 
 17. Consequences of other errors in the registration.
 
@@ -94,7 +98,7 @@ Section:
 
 40. Repossession of collateral.
 
-41      Establishment of the mediation and dispute resolution panel.
+41 Establishment of the mediation and dispute resolution panel.
 
 42. Creditor may render collateral inoperative.
 
@@ -112,7 +116,7 @@ Section:
 
 49. Right to redeem the collateral.
 
-50      Reinstatement  of security agreement.
+50 Reinstatement of security agreement.
 
 ### PART VIII – APPLIABLE LAW AND CONFLICT OF LAW
 
@@ -150,13 +154,13 @@ SECURED TRANSACTIONS IN MOVABLE ASSETS ACT, 2017
 
 An Act to provide for secured transactions, registration and regulation of security interests in movable assets; and for related matters.
 
-[30TH MAY 2017]            Commencement.
+[30TH MAY 2017] Commencement.
 
 ENACTED by the National Assembly of the Federal Republic of Nigeria.
 
 ### PART – OBJECTIVES AND SCOPE
 
-Objectives
+## Objectives
 
 1. The objectives of this Act are to:
 
@@ -170,7 +174,7 @@ Objectives
 
 (e) establish a collateral registry and provide for its operations.
 
-Scope
+## Scope
 
 2. (1) This Act applies to:-
 
@@ -186,15 +190,15 @@ Scope
 
 (b) the creation or transfer of an interest in land other than account receivables; and
 
-(c) any interest created by a transfer, assignment or mortgage in movable  property governed by a law for which a registry has been established with regards to ships and aircrafts.
+(c) any interest created by a transfer, assignment or mortgage in movable property governed by a law for which a registry has been established with regards to ships and aircrafts.
 
 Cap. C20. LFN 21
 
 (3) Nothing in this Act shall prevent the creation of security interest in the form of charges by companies registered under the Companies and Allied Matters Act.
 
-### PART II – SECURITY INTERESTS
+## PART II – SECURITY INTERESTS
 
-Creation of a security interest.
+### Creation of a security interest.
 
 3. (1) A security interest is created by a security agreement between a grantor and creditor.
 
@@ -204,7 +208,7 @@ Creation of a security interest.
 
 (b) the Security Agreement provide that the security interest extends to the grantor’s present and future assets.
 
-Grantor’s rights in collateral.
+### Grantor’s rights in collateral.
 
 4. (1) A security interest shall be created to the extent of the rights that the Grantor has in the collateral.
 
@@ -216,7 +220,7 @@ Grantor’s rights in collateral.
 
 (3) A creation of a security interest in any movable asset is effective notwithstanding any agreement limiting the grantors right to create such security interest.
 
-Content of security agreement.
+### Content of security agreement.
 
 5. A security agreement shall:
 
@@ -244,7 +248,7 @@ Description of Collateral in a security agreement
 
 (2) A security interest shall extend to the identifiable or traceable proceeds of a collateral, whether or not the security agreement contains a description of the proceeds.
 
-Continuation of a security interest
+### Continuation of a security interest
 
 7. (1) A security interest shall extend to the identifiable or traceable proceeds of a collateral, whether or not the security agreement contains a description of the proceeds.
 
@@ -256,7 +260,7 @@ Perfection of security interest.
 
 (2) For the purposes of this Act, a secured creditor may take possession of the collateral but mere possession does not perfect the security interest.
 
-Perfection of security interest in proceeds.
+### Perfection of security interest in proceeds.
 
 9. (1) A security interest in any proceeds of the collateral is perfected automatically without any further action by the grantor or the creditor when the proceeds arise or are acquired if:
 
@@ -266,9 +270,9 @@ Perfection of security interest in proceeds.
 
 (2) If the proceeds are not of the kind covered in the preceding sub section, the security interest will remain perfected if the creditor registers an amendment adding a description of the asset that is proceeds within 15 days after they arose.
 
-### PART III – NATIONAL COLLATERAL REGISTRY
+## PART III – NATIONAL COLLATERAL REGISTRY
 
-Establishment of the National collateral registry.
+### Establishment of the National collateral registry.
 
 10. (1) There is established in the Central Bank, a registry to be known as the National Collateral Registry (in this Act referred to as “the Collateral Registry”)
 
@@ -276,7 +280,7 @@ Establishment of the National collateral registry.
 
 (3) The Registrar shall supervise and administer the operations of the Collateral Registry.
 
-Functions of the collateral registry.
+### Functions of the collateral registry.
 
 11. The Collateral Registry shall:
 
@@ -286,9 +290,9 @@ Functions of the collateral registry.
 
 (c) perform such other functions as may be prescribed by regulations made under this Act.
 
-### PART IV – REGISTRATION FINANCING STATEMENTS
+## PART IV – REGISTRATION FINANCING STATEMENTS
 
-Procedure for registration of a financing statement
+### Procedure for registration of a financing statement
 
 12. (1) A financing statement may be registered by or on behalf of a creditor at any time with the consent of the grantor as required under this Act.
 
@@ -296,7 +300,7 @@ Procedure for registration of a financing statement
 
 (3) A Collateral Registry shall, after a financing statement has been registered, issue a confirmation statement to the creditor who files the financing statement for registration.
 
-Consent to register a financing statement.
+### Consent to register a financing statement.
 
 13. (1) A Registration of an initial financing statement is ineffective unless the Grantor consented to it in writing.
 
@@ -308,9 +312,9 @@ Consent to register a financing statement.
 
 (a) adds a description of new collateral; or
 
-(b) adds a new grantor unless the new grantor  is a transferee of the collateral already described in the registration.
+(b) adds a new grantor unless the new grantor is a transferee of the collateral already described in the registration.
 
-Contents of a financing statement.
+### Contents of a financing statement.
 
 14. (1) A creditor shall provide in a financing Statement the following information:
 
@@ -330,15 +334,15 @@ Contents of a financing statement.
 
 (h) such other information as the Registrar may consider necessary.
 
-(2) A financing statement may inn addition also identify a borrower according to the preceding sub section even if  that person has not created a security interest.
+(2) A financing statement may inn addition also identify a borrower according to the preceding sub section even if that person has not created a security interest.
 
 (3) If there is more than one grantor or creditor, the required information must be entered in the designated field separately for each grantor or creditor.
 
 (4) If the grantor is an individual who is neither a citizen nor a resident of Nigeria, the secured creditor shall enter the debtor’s name and unique identification number that appear on the Grantor’s passport issued by a foreign government or any other document as the Central Bank of Nigeria may prescribe.
 
-(5) A confirmation that parties have agreed to submit themselves to the mediation and arbitration mechanism  empowered under this Act, as first recourse, in a situation that any civil dispute arises.
+(5) A confirmation that parties have agreed to submit themselves to the mediation and arbitration mechanism empowered under this Act, as first recourse, in a situation that any civil dispute arises.
 
-Description of collateral
+### Description of collateral
 
 15. (1) The Financing Statement must include a description of the collateral that reasonably allows its identification.
 
@@ -370,7 +374,7 @@ Error in a financing statement.
 
 (b) the serial number of a collateral shall render the registered Financing Statement ineffective only with respect to the collateral identified by such serial number.
 
-Consequences of other errors in the registration.
+### Consequences of other errors in the registration.
 
 17. (1) An error in:
 
@@ -386,7 +390,7 @@ Consequences of other errors in the registration.
 
 (4) An error in other information does not render the registered Financing Statement ineffective.
 
-Duration of registered financing statement.
+### Duration of registered financing statement.
 
 18. (1) The registered Financing Statement shall be valid until:
 
@@ -402,7 +406,7 @@ Duration of registered financing statement.
 
 (5) A cancelled or expired registered financing statement shall be identified as such in a search.
 
-Amendment of a registered financing statement.
+### Amendment of a registered financing statement.
 
 19. (1) A registered financing statement may be amended by a creditor upon the registration of an amendment financing statement.
 
@@ -410,11 +414,11 @@ Amendment of a registered financing statement.
 
 (3) An amendment to a registered financing statement shall be in accordance with Regulations made under this Act.
 
-Unauthorised transfer of a collateral
+### Unauthorised transfer of a collateral
 
 20. Where a collateral described in a registered financing statement is transferred and the secured creditor registers an amendment financing statement adding the transferee as a new grantor within 15 days after the Secured Creditor becomes aware of the transfer, the security interest shall retain its perfection and priority.
 
-Cancellation of a registered financing statement.
+### Cancellation of a registered financing statement.
 
 21. (1) A registered financing statement may be cancelled upon the filing of a cancellation statement by a creditor.
 
@@ -440,7 +444,7 @@ Cancellation of a registered financing statement.
 
 (7) The decision of the Registrar on the request shall be final and he shall give effect to his decision.
 
-Search of information in the registry.
+### Search of information in the registry.
 
 22. (1) A person may conduct a search in the Registry for information provided in registered financing statements according to criteria set in subsection (3).
 
@@ -454,19 +458,19 @@ Search of information in the registry.
 
 (c) such other criterion as may be prescribed by regulations.
 
-### PART V – PRIORITY OF A SECURITY INTEREST.
+## PART V – PRIORITY OF A SECURITY INTEREST.
 
-Priority o security interest.
+### Priority o security interest.
 
 23. The priority between perfected security interests in the same collateral shall be determined by the order of registration.
 
-Same priority for original collateral, proceeds and advances.
+### Same priority for original collateral, proceeds and advances.
 
 24. (1) Subject to Section 9, the priority of a security interest in a collateral shall be determined by the order of registration.
 
 (2) A security interest shall have the same priority in respect of all secured obligations and advances, whether existing or future.
 
-Transfer does not affect priority.
+### Transfer does not affect priority.
 
 25.(1) A secured creditor may transfer a secured obligation notwithstanding any agreement with the Grantor or the Borrower limiting the right to transfer the secured obligation and without having to obtain consent of the Grantor or the Borrower.
 
@@ -474,7 +478,7 @@ Transfer does not affect priority.
 
 (3) Transfer of a security interest perfected by registrations is valid without registering an amendment financing statement in the Registry.
 
-Voluntary subordination of priority.
+### Voluntary subordination of priority.
 
 26. (1) A creditor may enter into an agreement to subordinate its priority in favour of any other claimant.
 
@@ -482,17 +486,17 @@ Voluntary subordination of priority.
 
 (3) An agreement to subordinate shall not adversely affect the rights of a person that is not a party to the agreement.
 
-Priority of purchase money security interest and its proceeds.
+### Priority of purchase money security interest and its proceeds.
 
 27. A purchase money security interest in a collateral or its proceeds shall have priority over a non-purchase money security interest in the same collateral created by the same Grantor if the purchase money security interest in the collateral or its proceeds is perfected when the Grantor obtained possession of the collateral.
 
-Priority of security interest in processed or co-mingled goods
+### Priority of security interest in processed or co-mingled goods
 
 28. (1) A perfected security interest in goods that subsequently become part of a product or mass shall continue as a perfected security interest in the product or mass if the goods are so manufactured, processed, assembled or co-mingle that their identity is lost in the product or mass.
 
 (2) If more than one Security Interest is perfected in the goods before they become part of a product or mass, the Security Interests rank equally in proportion to the value of the goods at the time they became part of the product or mass.
 
-Priority with respect to receipt of funds or cash.
+### Priority with respect to receipt of funds or cash.
 
 29. (1) A financial institution’s right of set-off shall have priority over a perfected security interest that extends to a deposit account.
 
@@ -500,11 +504,11 @@ Priority with respect to receipt of funds or cash.
 
 (3) A transferee of cash for the purpose of this section does not include a bailee.
 
-Priority of holders of liens.
+### Priority of holders of liens.
 
 30. A lien arising out of materials or services provided in the ordinary course of business in respect of goods that are subject to a security interest shall have priority over that security interest.
 
-Priority of holders of negotiable instruments and title document.
+### Priority of holders of negotiable instruments and title document.
 
 31. A holder of a negotiable instrument or title document shall have priority over a perfected security interest in the negotiable instrument or the title document where the holder:
 
@@ -514,13 +518,13 @@ Priority of holders of negotiable instruments and title document.
 
 (c) took possession of the negotiable instrument o the title document.
 
-Rights of a buyer or leases of goods.
+### Rights of a buyer or leases of goods.
 
 32. (1) A buyer or lessee who acquires goods for value and receives possession of the goods shall take the goods free of an unperfected security interest.
 
 (2) A buyer of goods sold in the ordinary course of business of the seller and a lessee of goods leased in the ordinary course of business of the lessor shall take the goods free of a security interest created by the seller or lessor unless the buyer or lessee knows that the sale or the lease constitutes a breach of the security agreement under which the security interest was created.
 
-Rights and priority of assignee.
+### Rights and priority of assignee.
 
 33. (1) The rights of an assignee of an account receivable shall be subject to:
 
@@ -532,7 +536,7 @@ Rights and priority of assignee.
 
 (3) Priority between competing assignees is determined according to the time of registration in the Registry irrespective of the time when the account debtor receives a notification of the assignment.
 
-Priority of judgment creditor.
+### Priority of judgment creditor.
 
 34. (1) Notwithstanding the provisions of the Sherriff and Civil Process Act, a perfected security interest has priority over the rights of an unsecured creditor that has obtained a judgment or an order of attachment, unless the judgment creditor, before the security interest is perfected:
 
@@ -548,9 +552,9 @@ Priority of judgment creditor.
 
 (b) pursuant to an irrevocable commitment in a fixed amount without any limitation if the commitment was made before the judgment creditor notified the creditor.
 
-### PART VI – RIGHTS AND DUTIES OF A GRANTOR, BORROWER AND CREDITOR
+## PART VI – RIGHTS AND DUTIES OF A GRANTOR, BORROWER AND CREDITOR
 
-Good faith and commercial reasonableness.
+### Good faith and commercial reasonableness.
 
 35. (1) All rights and duties that arise under this Act shall be exercised and discharged in good faith and in accordance with reasonable commercial standards.
 
@@ -558,17 +562,17 @@ Good faith and commercial reasonableness.
 
 (3) A person in possession of an encumbered asset shall preserve the asset from damage, impairment and loss, excluding fair wear and tear having regard to the nature of the asset.
 
-Entitlement to damages.
+### Entitlement to damages.
 
 36. Where a person fails to discharge a duty or obligation imposed by this Act, the person to whom the duty or obligation is owed shall have a right to recover damages for any loss or damage.
 
-Creditor to provide confirmation statement to the grantor and the borrower.
+### Creditor to provide confirmation statement to the grantor and the borrower.
 
 37. (1) A creditor shall, not later than 15 working days after the day on which the confirmation statement of the registration was received, provide the Grantor and the Borrower a copy of the Confirmation Statement.
 
 (2) The Confirmation Statement may be sent in the same manner prescribed for giving notices under section 40 (2) of this Act.
 
-Provision of certain information by a creditor.
+### Provision of certain information by a creditor.
 
 38. (1) A grantor or borrower may request the Creditor to make available to any person, at an address specified by the Grantor or the Borrower, any or all of the following:
 
@@ -586,9 +590,9 @@ Provision of certain information by a creditor.
 
 (4) A creditor may only charge the Grantor or the Borrower the reasonable costs for providing the information and the Grantor or the Borrower shall be entitled to one response free of charge every 6 months.
 
-### PART VII – REALISATION OF SECURITY INTERESTS
+## PART VII – REALISATION OF SECURITY INTERESTS
 
-Scope of the application of this part.
+### Scope of the application of this part.
 
 39. (1) In case of default, a creditor may:
 
@@ -604,7 +608,7 @@ Scope of the application of this part.
 
 (5) The remedies available under this Part are in addition to those available under the Companies and Allied Masters Act, including the right to appoint a receiver.
 
-Repossession of collateral.
+### Repossession of collateral.
 
 40. (1) In case of default by a borrower, a creditor shall give the borrower and the Grantor a notice of the default and intention to repossess the collateral.
 
@@ -648,17 +652,17 @@ Establishment of the mediation and dispute resolution panel.
 
 Provided, that in exercising the power granted in subsection (3), the Governor shall ensure that three (3) persons shall constitute the membership of any panel set up to arbitrate on any civil dispute under this Act.
 
-Creditor may render collateral inoperative.
+### Creditor may render collateral inoperative.
 
 42. A creditor may render a collateral inoperative if the Collateral is of a kind that cannot be easily moved from the Grantor’s premises or is of a kind for which adequate storage facilities are not easily available.
 
-Creditor may collect account receivable.
+### Creditor may collect account receivable.
 
 43.(1) A creditor may collect and apply an account receivable, money or a negotiable instrument taken as collateral to the satisfaction of the obligation secure by the security interest if the Grantor or the Borrower is in default.
 
 (2) The secured creditor may notify the account debtor and collect payment even prior to default.
 
-Creditor may dispose of a collateral.
+### Creditor may dispose of a collateral.
 
 44. (1) A creditor may dispose of a collateral by sale, lease, licence or other form of disposal in its present condition or following any commercially reasonable preparation or processing.
 
@@ -668,7 +672,7 @@ Creditor may dispose of a collateral.
 
 (4) A creditor may dispose of a collateral on the Grantor’s premises provided that it shall not cause any person in possession of the premises, other than the Grantor, any serious inconvenience.
 
-Notice of sale of collateral.
+### Notice of sale of collateral.
 
 45. (1) A creditor who intends to sell collateral shall not less than 10 working days before selling the collateral, send notice in the manner stipulated in section 40 (2) of this Act to the following:
 
@@ -684,15 +688,15 @@ Notice of sale of collateral.
 
 (b) the Creditor believes on reasonable grounds that the Collateral will decline substantially in value if it is not disposed of immediately;
 
-(c) the cost of care and storage of the Collateral is disproportionately large in  relation to its value; or
+(c) the cost of care and storage of the Collateral is disproportionately large in relation to its value; or
 
 (d) the Collateral consists of inventory or farm products.
 
-Discharge of subordinate security interests.
+### Discharge of subordinate security interests.
 
 46. If the collateral has been sold under this part, al security interests in the collateral that are subordinate to the security interest of the Creditor ho sold the Collateral shall be discharged.
 
-Creditor to give statement of account.
+### Creditor to give statement of account.
 
 47. A creditor shall, within 15 working days after the sale of a collateral, give to the persons entitled to receive a notice of sale, a statement of account in writing, stating the :
 
@@ -702,9 +706,9 @@ Creditor to give statement of account.
 
 (c) balance due to the Grantor or to the Creditor, as the case may be.
 
-Distribution of proceeds of sale.
+### Distribution of proceeds of sale.
 
-48. (1) A creditor who has sold a collateral, shall, before applying the amount realized from the sale towards the satisfaction of the  debt or other obligation secured by the Security Interest, apply the proceeds of the sale towards the reasonable costs and expenses of the sale, and to the extent provided for in an agreement other reasonable expense.
+48. (1) A creditor who has sold a collateral, shall, before applying the amount realized from the sale towards the satisfaction of the debt or other obligation secured by the Security Interest, apply the proceeds of the sale towards the reasonable costs and expenses of the sale, and to the extent provided for in an agreement other reasonable expense.
 
 (2) The Creditor shall pay the following persons any surplus accrued from the sale in the following order.
 
@@ -716,7 +720,7 @@ Distribution of proceeds of sale.
 
 (4) A borrower remains liable for any outstanding financial liabilities.
 
-Right to redeem the collateral.
+### Right to redeem the collateral.
 
 49. (1) At any time before a creditor sells the collateral the Borrower, Grantor, or other creditor may redeem the collateral by:
 
@@ -726,7 +730,7 @@ Right to redeem the collateral.
 
 (2) A grantor’s right to redeem the collateral shall have priority over any other person’s right of redemption.
 
-Reinstatement  of security agreement.
+Reinstatement of security agreement.
 
 50. (1) At any time before a creditor sells the collateral, a borrower may reinstate the Security Agreement by:
 
@@ -738,9 +742,9 @@ Reinstatement  of security agreement.
 
 (2) Unless otherwise agreed, a borrower shall not be entitled to reinstate a security agreement more than twice in each year.
 
-### PART VIII – APPLIABLE LAW AND CONFLICT OF LAW
+## PART VIII – APPLIABLE LAW AND CONFLICT OF LAW
 
-Applicable law.
+### Applicable law.
 
 51. (1) The law applicable to the creation, perfection and priority of a security interest in tangible property when the tangible asset is located in Nigeria is this Act.
 
@@ -754,19 +758,19 @@ Applicable law.
 
 (6) The law applicable to issues relating to the enforcement of a security interest in intangible assets is the law of the state where the Grantor is located.
 
-Law governing the security agreement.
+### Law governing the security agreement.
 
 52. The law applicable to the mutual rights and obligations of the grantor, the borrower and the secured party arising from their security agreement is the law chosen by the parties and, in the absence of a choice of law, the law governing the security agreement.
 
-Insolvency proceeding.
+### Insolvency proceeding.
 
 53. The commencement of insolvency proceedings under the relevant insolvency laws does not displace the conflict of law’s provisions that determine the law applicable to the creation, perfection, priority and enforcement of a security interest.
 
-Non applicability of Stamp Duties Act.
+### Non applicability of Stamp Duties Act.
 
 54. The provisions of the Stamp Duties Act shall not apply to any secured transactions subject under this Act.
 
-General.
+### General.
 
 55. (1) For the purpose of this Act, the Grantor is located in Nigeria if it has a place of business in Nigeria.
 
@@ -774,17 +778,17 @@ General.
 
 (3) The location of the property or of the Grantor shall be determined, for creation purposes, at the time of the creation of the security interest and, for perfection and priority purposes, at the time the issue arises.
 
-Jurisdiction.
+### Jurisdiction.
 
-56. Any action or  proceeding as between parties arising out of a transaction governed by this Act shall be actionable in a court within an State of the Federation vested with jurisdiction to entertain commercial borrower and lender claims.
+56. Any action or proceeding as between parties arising out of a transaction governed by this Act shall be actionable in a court within an State of the Federation vested with jurisdiction to entertain commercial borrower and lender claims.
 
-### PART IX – MISCELLANEOUS
+## PART IX – MISCELLANEOUS
 
-Fees and charges.
+### Fees and charges.
 
 57. The Registrar shall fix, impose and review such fees and other charges for services of the Registry as may be specified by regulations made under this Act.
 
-Offences and penalties.
+### Offences and penalties.
 
 58. (1) A person who, being required to supply information for the registration, amendment or cancellation of a financing statement under this Act, knowingly provides a false or misleading information to the Registry, commits an offence and is liable on conviction to:
 
@@ -804,27 +808,27 @@ Offences and penalties.
 
 (3) In this section, “false or misleading information” means the entry of information of facts required to assure the public of the truth and accuracy of the information by a person who knew that the entry is false in any material particular or is recklessly neglectful of the duty to ensure the truth or accuracy of the information supplied by that person.
 
-Criminal jurisdiction.
+### Criminal jurisdiction.
 
 59. All offences under this Act shall be tried by a court of competent jurisdiction in the place where the offence is alleged to have been committed.
 
-Grievance procedure.
+### Grievance procedure.
 
 60. A person aggrieved by any decision or action of the Registry ma, within 60 working days of the decision, give notice to the Registry addressed to the Registrar, to address the grievance and if no response or satisfactory response is obtained within 30 working days, the aggrieved person may appeal to the Court for judicial determination.
 
-Rules and guidelines.
+### Rules and guidelines.
 
 61. The Registrar may make rules and issues guidelines for the proper administration of the Registry.
 
-Transitional provisions.
+### Transitional provisions.
 
 62. (1) Security interests in movable assets created before the coming into effect of this Act shall continue to remain valid and effective on the terms and conditions agreed to by the Grantor and Creditor.
 
-(2) Security interests in movable assets created by a grantor under the Central Bank  of Nigeria (Registration of Security Interests in Movable Property by Banks and other Financial Institutions in Nigeria) (Regulations, No. 1, 2015) shall continue to remain valid and effective and be deemed to have been entered into under this Act if the transaction is still current and subsisting upon the coming into effect of this Act.
+(2) Security interests in movable assets created by a grantor under the Central Bank of Nigeria (Registration of Security Interests in Movable Property by Banks and other Financial Institutions in Nigeria) (Regulations, No. 1, 2015) shall continue to remain valid and effective and be deemed to have been entered into under this Act if the transaction is still current and subsisting upon the coming into effect of this Act.
 
 (3) Transactions creating security interests referred to in subsections (2), shall be valid only for a period of 180 days after the commencement of this Act, unless financing statements in respect of those transactions are registered and brought into compliance with the provisions of this Act before the expiration of the period.
 
-Interpretation.
+### Interpretation.
 
 63. (1) In this Act:
 
@@ -908,7 +912,7 @@ Interpretation.
 
 (2) For the purpose of this Act, the determination of whether goods are consumer goods, equipment, farm products or inventory is to be made at the time when the Security Agreement is concluded and the Creditor may rely on the representations of the Grantor as to the intended use.
 
-Short title.
+### Short title.
 
 64. This Act may be cited as the Secured Transactions in Movable Assets Act, 2017.
 

@@ -1,4 +1,12 @@
-# No Subsidiary Legislation
+# Nigerian Technical Aid Corps Act
+
+CAP. N135 L.F.N. 2004
+
+> **Text missing.** The text of this law has not been added yet.
+>
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+No Subsidiary Legislation
 
 ## Reference
 

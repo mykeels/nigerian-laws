@@ -1,6 +1,8 @@
-# 
+# Investments and Securities Act, 2007
 
-EXPLANATORY MEMORANDUM
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Explanatory Memorandum
 
 The Act, amongst other things, provides for-
 
@@ -12,9 +14,9 @@ The Act, amongst other things, provides for-
 
 (d) a set of new market infrastructures and wide-ranging system of regulation of investment and securities business in Nigeria, especially in the area of Mergers, Acquisitions and Take-Over, and collective Investment Schemes, where new provisions were made.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
-### PART I— ESTABLISHMENT AND MANAGEMENT OF THE SECURITIES AND EXCHANGE COMMISSION
+### PART I — ESTABLISHMENT AND MANAGEMENT OF THE SECURITIES AND EXCHANGE COMMISSION
 
 1. Establishment of the securities and exchange Commission.
 
@@ -80,7 +82,7 @@ ARRANGEMENT OF SECTIONS
 
 29. Conditions for registration. No 1 of 1990.
 
-### PART V: REGISTRATION AND REGULATION OF SECURITIES EXCHANGES, CAPITAL TRADE POINTS AND OTHER SELF REGULATORY ORGANIZATIONS
+### PART V : REGISTRATION AND REGULATION OF SECURITIES EXCHANGES, CAPITAL TRADE POINTS AND OTHER SELF REGULATORY ORGANIZATIONS
 
 30. Revocation of certificate of a securities exchange or capital trade point.
 
@@ -98,7 +100,7 @@ ARRANGEMENT OF SECTIONS
 
 37. Securities exchange, etc. to maintain proper books of account.
 
-### PART VI: REGISTRATION AND REGULATION OF CAPITAL MARKET OPERATORS
+### PART VI : REGISTRATION AND REGULATION OF CAPITAL MARKET OPERATORS
 
 38. Registration of capital market operators.
 
@@ -114,7 +116,7 @@ ARRANGEMENT OF SECTIONS
 
 44. Right to copies of book entries of transactions and to inspect contract notes.
 
-### PART VII: INSPECTIONS AND INVESTIGATIONS
+### PART VII : INSPECTIONS AND INVESTIGATIONS
 
 45. Designation of officers of the Commission for supervision of certain capital market operators.
 
@@ -134,7 +136,7 @@ ARRANGEMENT OF SECTIONS
 
 53. Application to the Federal High Court for winding up.
 
-### PART VIII: REGULATION OF SECURITIES
+### PART VIII : REGULATION OF SECURITIES
 
 A— REGISTRATION OF SECURITIES
 
@@ -168,7 +170,7 @@ C — IN GENERAL
 
 66. Contravention of part VIII by bodies corporate.
 
-### PART IX: PUBLIC OFFER AND SALE OF SECURITIES AND INVITATIONS TO THE PUBLIC
+### PART IX : PUBLIC OFFER AND SALE OF SECURITIES AND INVITATIONS TO THE PUBLIC
 
 67. Control of invitations to the public.
 
@@ -230,7 +232,7 @@ C — IN GENERAL
 
 96. Return of surplus monies to subscribers, etc.
 
-### PART X: CONDUCT OF SECURITIES BUSINESS
+### PART X : CONDUCT OF SECURITIES BUSINESS
 
 97. Prohibition of certain cash transactions.
 
@@ -248,7 +250,7 @@ C — IN GENERAL
 
 104. Securities lending and margin requirements.
 
-### PART XI: TRADING IN SECURITIES
+### PART XI : TRADING IN SECURITIES
 
 105. False trading and market rigging transactions.
 
@@ -266,7 +268,7 @@ C — IN GENERAL
 
 112. Abuse of information obtained in official capacity.
 
-113. Actionsnot prohibited by sections 111 and 112 as dealings in securities by insiders.
+113. Actions not prohibited by sections 111 and 112 as dealings in securities by insiders.
 
 114. Effect of contravention.
 
@@ -274,7 +276,7 @@ C — IN GENERAL
 
 116. Compensation to be determined by the Commission or Tribunal.
 
-### PART XII: MERGERS, TAKE-OVERS AND ACQUISITIONS
+### PART XII : MERGERS, TAKE-OVERS AND ACQUISITIONS
 
 117. Meaning of certain words used in this part.
 
@@ -346,7 +348,7 @@ C — IN GENERAL
 
 151. Offences in relation to take-over bids.
 
-### PART XIII: COLLECTIVE INVESTMENT SCHEMES
+### PART XIII : COLLECTIVE INVESTMENT SCHEMES
 
 A— GENERAL
 
@@ -370,7 +372,7 @@ A— GENERAL
 
 161. Registration of units or securities of a scheme.
 
-162. Alterationof trust deed, custodial agreement or change of name of scheme to be approved by the Commission.
+162. Alteration of trust deed, custodial agreement or change of name of scheme to be approved by the Commission.
 
 163. Revocation of authorisation of scheme.
 
@@ -394,9 +396,9 @@ A— GENERAL
 
 173. Powers of the Commission after an investigation.
 
-174    Cancellation or suspension of registration of a manager.
+174 Cancellation or suspension of registration of a manager.
 
-175. Commissionmay object to publication or distribution of misleading, objectionable, etc. documents.
+175. Commission may object to publication or distribution of misleading, objectionable, etc. documents.
 
 176. Power of Commission to request audit.
 
@@ -418,7 +420,7 @@ A— GENERAL
 
 185. Duty of auditor to disclose irregularity or undesirable practice.
 
-186. Powerto make regulations on the constitution and management of collective investment schemes.
+186. Power to make regulations on the constitution and management of collective investment schemes.
 
 187. Alteration of schemes and change of manager, trustee or custodian.
 
@@ -440,7 +442,7 @@ A— GENERAL
 
 196. Supplemental investigations.
 
-### PART XIV: INVESTORS PROTECTION FUND
+### PART XIV : INVESTORS PROTECTION FUND
 
 197. Establishment of an investors protection fund.
 
@@ -460,7 +462,7 @@ A— GENERAL
 
 205. Accounts of an investor protection fund.
 
-206. Powerof the board of trustees to delegate functions to its management subcommittee.
+206. Power of the board of trustees to delegate functions to its management subcommittee.
 
 207. Minimum amount in the investor protection fund.
 
@@ -468,7 +470,7 @@ A— GENERAL
 
 209. Levy to meet liabilities.
 
-210. Powerof a securities exchange or capital trade point to make advance to an investor protection fund.
+210. Power of a securities exchange or capital trade point to make advance to an investor protection fund.
 
 211. Investment of the funds of an investor protection fund.
 
@@ -492,7 +494,7 @@ A— GENERAL
 
 221. Interpretation.
 
-### PART XV: BORROWING BY FEDERAL, STATE, AND LOCAL GOVERNMENTS AND THEIR AGENCIES.
+### PART XV : BORROWING BY FEDERAL, STATE, AND LOCAL GOVERNMENTS AND THEIR AGENCIES.
 
 222. Bodies to which this Part applies.
 
@@ -598,7 +600,7 @@ A— GENERAL
 
 273. Interpretation of certain words used in this part.
 
-### PART XVI: ESTABLISHMENT, JURISDICTION, AUTHORITY AND PROCEDURE OF THE INVESTMENTS AND SECURITIES TRIBUNAL
+### PART XVI : ESTABLISHMENT, JURISDICTION, AUTHORITY AND PROCEDURE OF THE INVESTMENTS AND SECURITIES TRIBUNAL
 
 274. Establishment of the Investments and Securities Tribunal.
 
@@ -648,7 +650,7 @@ A— GENERAL
 
 297. Further appeals.
 
-### PART XVII: MISCELLANEOUS
+### PART XVII : MISCELLANEOUS
 
 298. Power of Minister to issue directives.
 
@@ -666,9 +668,9 @@ A— GENERAL
 
 305. Offences by companies and market participants.
 
-306. Obligationof persons to disclose information connected with activities of their employer.
+306. Obligation of persons to disclose information connected with activities of their employer.
 
-307. Changeof name of capital market operators, managers, portfolio or collective investment scheme and change of shareholding or directors.
+307. Change of name of capital market operators, managers, portfolio or collective investment scheme and change of shareholding or directors.
 
 308. Removal of appointees.
 
@@ -684,7 +686,7 @@ A— GENERAL
 
 314. Repeals and savings.
 
-### PART XVIII: INTERPRETATION AND CITATION
+### PART XVIII : INTERPRETATION AND CITATION
 
 315. Interpretation.
 
@@ -696,23 +698,23 @@ THE INVESTMENTS AND SECURITIES ACT, 2007
 
 INVESTMENT AND SECURITIES ACT 2007
 
-An Act to repeal the Investments And Securities Act 1999 and to establish the SecuritiesAnd Exchange Commission as the apex Regulatory Authority for the NigerianCapital Market as well as Regulation of the Market to ensure the protection of investors,maintain fair, efficient and transparent market and reduction of systemicrisk; and for related matters,
+An Act to repeal the Investments And Securities Act 1999 and to establish the Securities And Exchange Commission as the apex Regulatory Authority for the Nigerian Capital Market as well as Regulation of the Market to ensure the protection of investors,maintain fair, efficient and transparent market and reduction of systemicrisk; and for related matters,
 
-Commencement    [25th Day of June, 2007]
+Commencement [25th Day of June, 2007]
 
 ENACTED by the National Assembly of the Federal Republic of Nigeria-
 
-### PART I: ESTABLISHMENT AND MANAGEMENT OF THE SECURITIES AND EXCHANGE COMMISSION
+## PART I : ESTABLISHMENT AND MANAGEMENT OF THE SECURITIES AND EXCHANGE COMMISSION
 
 Establishment of the securities and exchange Commission.
 
 1 (1). There is established a body to be known as the Securities and Exchange Commission (in this Act referred to as "the Commission")
 
-(2) TheCommission shall be a body corporate with perpetual succession and a common seal and may sue and be sued in its corporate name.
+(2) The Commission shall be a body corporate with perpetual succession and a common seal and may sue and be sued in its corporate name.
 
-(3) TheCommission shall have power to acquire, hold or dispose of any property, movable or immovable for the purpose of carrying out any of its functions under this Act.
+(3) The Commission shall have power to acquire, hold or dispose of any property, movable or immovable for the purpose of carrying out any of its functions under this Act.
 
-Head office of the Commission.
+### Head office of the Commission.
 
 2. The Commission shall have its head office in a location which is by law designated as the Capital of the Federal Republic of Nigeria and may establish zonal offices in any part of Nigeria in accordance with the decision of the Board of the Commission.
 
@@ -742,7 +744,7 @@ Composition of the board of the Commission.
 
 Duties of the board.
 
-4  (1). The Board shall be responsible for the general administration of the Commission and, in particular, shall-
+4 (1). The Board shall be responsible for the general administration of the Commission and, in particular, shall-
 
 (a) formulate general policies for the regulation and development of the capital market and the achievement and exercise of the functions of the Commission;
 
@@ -756,27 +758,27 @@ Duties of the board.
 
 (f) carry out such other activities as are necessary and expedient for the purposes of achieving the objectives of the Commission.
 
-(2) TheBoard shall, on the recommendation of the Director-General, approve the duties of the full time Commissioners.
+(2) The Board shall, on the recommendation of the Director-General, approve the duties of the full time Commissioners.
 
-(3) TheBoard shall also approve the reassignment of the full time Commissioners by the Director-General.
+(3) The Board shall also approve the reassignment of the full time Commissioners by the Director-General.
 
 Appointment and tenure of office of members of the board.
 
 5 (1) The Director-General and the three full time Commissioners shall be appointed by the President upon the recommendation of the Minister and confirmation by the Senate.
 
-(2) TheDirector-General shall hold office for a period of 5 years in the first instance and may be reappointed for a further period of five years and no more.
+(2) The Director-General shall hold office for a period of 5 years in the first instance and may be reappointed for a further period of five years and no more.
 
-(3) Thethree full time Commissioners shall hold office in the first instance for a period of four years and may be re-appointed for a further term of four years and no more.
+(3) The three full time Commissioners shall hold office in the first instance for a period of four years and may be re-appointed for a further term of four years and no more.
 
-(4) TheChairman and part-time Commissioners (other than the ex-officio Commissioners) shall each hold office for a term of four years and no more.
+(4) The Chairman and part-time Commissioners (other than the ex-officio Commissioners) shall each hold office for a term of four years and no more.
 
-(5) Notwithstandingthe provisions of subsections (1) and (2) of this section, the President may extend the tenure of office of the Director-General and any of the Commissioners whose term of office has expired until a successor to such Director-General or Commissioner is appointed.
+(5) Notwithstanding the provisions of subsections (1) and (2) of this section, the President may extend the tenure of office of the Director-General and any of the Commissioners whose term of office has expired until a successor to such Director-General or Commissioner is appointed.
 
-Director-General and full time Commissioners to be fully devoted to the service of the Commission.
+### Director-General and full time Commissioners to be fully devoted to the service of the Commission.
 
 6. The Director-General and the full time Commissioners shall devote their full time to the service of the Commission and while holding office shall not hold any other office or employment except where appointed by virtue of their office in the Commission into the membership of the Board of any agency of the government in Nigeria or any international organization to which the Commission is a member or an affiliate.
 
-Management of the Commission.
+### Management of the Commission.
 
 7. The Director-General or, in his absence, one of the Commissioners nominated by the Director-General shall be responsible for the day to day management and administration of the Commission and shall be answerable to the Board of the Commission.
 
@@ -794,29 +796,29 @@ Disqualification and cessation of appointment.
 
 (e) is a person who has a professional qualification, and is disqualified or suspended (other than at his own request) from practicing his profession in any part of Nigeria by the order of any competent authority made in respect of him personally.
 
-(2) ThePresident may at any time and upon the recommendation of the Minister remove a person to whom subsection (1) of this section applies:
+(2) The President may at any time and upon the recommendation of the Minister remove a person to whom subsection (1) of this section applies:
 
 Provided no full time member of the Board of the Commission shall be removed from office without the approval of the Senate.
 
 Remuneration and allowances of members of the board.
 
-9  (1). The Director-General and the three full time Commissioners shall be paid such remuneration and allowances as may be determined by the Board of the Commission.
+9 (1). The Director-General and the three full time Commissioners shall be paid such remuneration and allowances as may be determined by the Board of the Commission.
 
-(2) Theallowances for the part-time members shall be in accordance with the prevailing guidelines on remuneration for part-time members of public bodies issued by the appropriate agency of the Federal Government.
+(2) The allowances for the part-time members shall be in accordance with the prevailing guidelines on remuneration for part-time members of public bodies issued by the appropriate agency of the Federal Government.
 
 Meetings of the board of the Commission.
 
 10 (1). Meetings of the Board of the Commission shall take place as often as may be required but not less than four times in any financial year of the Commission.
 
-(2) TheChairman shall preside at every meeting of the Commission and in his absence, the members present at such meeting shall appoint one of their members to preside.
+(2) The Chairman shall preside at every meeting of the Commission and in his absence, the members present at such meeting shall appoint one of their members to preside.
 
-(3) Fivemembers of the Board shall form a quorum at any meeting, two of whom shall be non-executive members.
+(3) Five members of the Board shall form a quorum at any meeting, two of whom shall be non-executive members.
 
-(4) Unlessas otherwise provided in this Act, decisions shall be by a simple majority of the vote of the members present but, in case of equality of vote, the presiding chairman shall have a casting vote.
+(4) Unless as otherwise provided in this Act, decisions shall be by a simple majority of the vote of the members present but, in case of equality of vote, the presiding chairman shall have a casting vote.
 
-First Schedule
+## First Schedule
 
-(5) Thesupplementary provisions set out in the first schedule to this Act shall have effect with respect to the proceedings of the Board of the Commission and the other matters contained therein.
+(5) The supplementary provisions set out in the first schedule to this Act shall have effect with respect to the proceedings of the Board of the Commission and the other matters contained therein.
 
 Disclosure of interest.
 
@@ -836,7 +838,7 @@ Code of ethics for members of the Board.
 
 12. The members of the Board of the Commission shall subscribe to, and be bound by a code of ethics to be approved by the Minister.
 
-### PART II: FUNCTIONS AND POWERS OF THE COMMISSION
+### PART II : FUNCTIONS AND POWERS OF THE COMMISSION
 
 Functions and powers of the Commission.
 
@@ -908,21 +910,21 @@ Powers to establish departments.
 
 14. The Commission may establish specialised departments for the purpose of regulating and developing the Nigerian capital market.
 
-### PART III: STAFF OF THE COMMISSION
+### PART III : STAFF OF THE COMMISSION
 
 Appointment of the Secretary and other staff of the Commission.
 
 15 (1). There shall be for the Commission a Secretary who shall be appointed by the Commission.
 
-(2) TheSecretary shall be a legal practitioner of not less than 10 years post call experience.
+(2) The Secretary shall be a legal practitioner of not less than 10 years post call experience.
 
-(3) TheSecretary shall act as Secretary to the Board of the Commission and its committees and carry out other functions as may be prescribed by the Board.
+(3) The Secretary shall act as Secretary to the Board of the Commission and its committees and carry out other functions as may be prescribed by the Board.
 
-(4) Thereshall also be appointed by the Commission other staff as the Commission may deem necessary for the efficient performance of its functions under this Act.
+(4) There shall also be appointed by the Commission other staff as the Commission may deem necessary for the efficient performance of its functions under this Act.
 
 Remuneration of the Secretary and other staff of the Commission.
 
-16     The remuneration (including allowances) and the terms and conditions of service of the Secretary and other staff of the Commission shall be determined by the Board of the Commission.
+16 The remuneration (including allowances) and the terms and conditions of service of the Secretary and other staff of the Commission shall be determined by the Board of the Commission.
 
 Duties of the Secretary.
 
@@ -934,15 +936,15 @@ Duties of the Secretary.
 
 (c) carry out such administrative and other secretarial duties as may be required by the Board of the Commission or the Director- General;
 
-(2) TheSecretary shall exercise the powers of the Board only with the authority of the commission.
+(2) The Secretary shall exercise the powers of the Board only with the authority of the commission.
 
 Service in the Commission to be pensionable.
 
 18 (1). Every staff of the Commission shall be entitled to pension and other retirement benefits as prescribed by law.
 
-(2) Nothingin this section shall prevent the appointment of a person to any office on such terms and conditions, which preclude the grant of pension and other retirement benefits.
+(2) Nothing in this section shall prevent the appointment of a person to any office on such terms and conditions, which preclude the grant of pension and other retirement benefits.
 
-### PART IV: FINANCIAL PROVISIONS
+### PART IV : FINANCIAL PROVISIONS
 
 Funds of the Commission.
 
@@ -954,7 +956,7 @@ Funds of the Commission.
 
 (c) monetary gifts, contributions and other funds that may be received by the Commission.
 
-(2) TheCommission shall maintain and operate bank accounts for funds as approved by the Board of the Commission.
+(2) The Commission shall maintain and operate bank accounts for funds as approved by the Board of the Commission.
 
 Application of the funds of the Commission.
 
@@ -976,15 +978,15 @@ Reserve account.
 
 21 (1). The Commission shall establish a reserve account into which all surpluses from the Fund shall be paid.
 
-(2) Disbursementfrom the reserve account shall be approved by the Board of the Commission.
+(2) Disbursement from the reserve account shall be approved by the Board of the Commission.
 
-(3) TheCommission may invest funds in the reserve account in securities prescribed by the Trustee Investments Act and such other modifying or substituting legislation or in such other securities as may be approved by the Board of the Commission.
+(3) The Commission may invest funds in the reserve account in securities prescribed by the Trustee Investments Act and such other modifying or substituting legislation or in such other securities as may be approved by the Board of the Commission.
 
 Power to accept gifts.
 
 22(1). The Commission may accept gifts of land, money or other testamentary dispositions, endowments and contributions on such terms and conditions, if any, as may be specified by the donor of the gift.
 
-(2) TheCommission shall not accept any gift if the conditions attached by the donor are inconsistent with the functions and objectives of the Commission.
+(2) The Commission shall not accept any gift if the conditions attached by the donor are inconsistent with the functions and objectives of the Commission.
 
 Penalties, fees, etc. to be retained and utilized by the Commission.
 
@@ -996,7 +998,7 @@ Penalties, fees, etc. to be retained and utilized by the Commission.
 
 Borrowing by the Commission.
 
-24     The Commission may, subject to the approval of the Board, borrow by way of loan a specified amount of money as it may require for meeting its obligations and discharging its functions under this Act.
+24 The Commission may, subject to the approval of the Board, borrow by way of loan a specified amount of money as it may require for meeting its obligations and discharging its functions under this Act.
 
 Investment by the Commission.
 
@@ -1006,11 +1008,11 @@ Annual report.
 
 26 (1). The Board of the Commission shall cause to be prepared, not later than the thirtieth day of September in each year, an estimate of the income and expenditure of the Commission during the next succeeding year and when prepared, they shall be submitted to the Minister and the National Assembly.
 
-(2) TheCommission shall cause to be kept, proper books of records and accounts which shall be audited by auditors appointed by the Board of the Commission Annual estimates, account and audit.
+(2) The Commission shall cause to be kept, proper books of records and accounts which shall be audited by auditors appointed by the Board of the Commission Annual estimates, account and audit.
 
 27. The Commission, shall not later than three months after the end of each year, submit to the Minister and the National Assembly, a report on the activities and administration of the Commission during the immediately preceding year and, shall include in such reports, audited accounts of the Commission and the report of the Auditor on the accounts.
 
-### PART V: REGISTRATION AND REGULATION OF SECURITIES EXCHANGES, CAPITAL TRADE POINTS AND OTHER SELF REGULATORY ORGANIZATIONS
+### PART V : REGISTRATION AND REGULATION OF SECURITIES EXCHANGES, CAPITAL TRADE POINTS AND OTHER SELF REGULATORY ORGANIZATIONS
 
 Registration of securities exchanges and capital trade points.
 
@@ -1022,7 +1024,7 @@ Conditions for registration.
 
 29(1) Every securities exchange or capital trade point shall be a body corporate incorporated under the Companies and Allied Matters Act.
 
-(2) TheCommission may register a body corporate as a securities exchange or capital trade point if it is satisfied that the rules of the body corporate make satisfactory provisions-
+(2) The Commission may register a body corporate as a securities exchange or capital trade point if it is satisfied that the rules of the body corporate make satisfactory provisions-
 
 (a) for the exclusion from its membership persons who are not of good character and who do not possess a high degree of business integrity;
 
@@ -1036,9 +1038,9 @@ Conditions for registration.
 
 (f) with respect to a fair representation of persons in the selection of members of the Board of the securities exchange or capital trade point and the administration of its affairs and provided that listed companies and investors shall each be represented by one or more members on its board.
 
-(3) TheCommission, in granting approval to register a securities exchange or capital trade point under this section, shall ensure that the interest of the public will be served by the grant of the approval.
+(3) The Commission, in granting approval to register a securities exchange or capital trade point under this section, shall ensure that the interest of the public will be served by the grant of the approval.
 
-(4) TheCommission shall issue a certificate of registration to a body corporate registered pursuant to this section.
+(4) The Commission shall issue a certificate of registration to a body corporate registered pursuant to this section.
 
 Revocation of certificate of a securities exchange or capital trade point.
 
@@ -1050,7 +1052,7 @@ Revocation of certificate of a securities exchange or capital trade point.
 
 (c) the body corporate is operating in a manner detrimental to the interests of investors and the public.
 
-(2) Noorder of revocation under this section shall be made unless the body corporate has been given the opportunity of being heard.
+(2) No order of revocation under this section shall be made unless the body corporate has been given the opportunity of being heard.
 
 Approval of amendments to listing rules
 
@@ -1058,7 +1060,7 @@ Approval of amendments to listing rules
 
 (2) The Commission shall notify the securities exchange, capital trade point or other self regulatory organisation as to whether or not the Commission approves the whole or any specified part of the amendment in question, and until such notification is received, the amendment shall be of no effect.
 
-(3) Nothingin this section shall preclude the Commission, after consultation with the board of a securities exchange, capital trade point or other self regulatory organisation from amending the rules or the listing requirements of the securities exchange, capital trade point or other self regulatory organisation by a notice in writing specifying the amendment and the date the amendment shall come into effect.
+(3) Nothing in this section shall preclude the Commission, after consultation with the board of a securities exchange, capital trade point or other self regulatory organisation from amending the rules or the listing requirements of the securities exchange, capital trade point or other self regulatory organisation by a notice in writing specifying the amendment and the date the amendment shall come into effect.
 
 (4) Any notice under this section may be served personally or by registered post.
 
@@ -1078,7 +1080,7 @@ Review of disciplinary actions taken by a securities exchange, capital trade poi
 
 34 (1). The Commission may review any disciplinary action taken by a securities exchange, capital trade point or other self regulatory organisation against its members and may affirm or set aside such decision after giving the member and the securities exchange, capital trade point or self regulatory organisation an opportunity of being heard.
 
-(2) Nothingin this section shall preclude the Commission from suspending, expelling or otherwise imposing or causing disciplinary action to be taken against a member of a securities exchange, capital trade point or other self regulatory organisation where a securities exchange, capital trade point or other self regulatory organisation fails to act against a member:
+(2) Nothing in this section shall preclude the Commission from suspending, expelling or otherwise imposing or causing disciplinary action to be taken against a member of a securities exchange, capital trade point or other self regulatory organisation where a securities exchange, capital trade point or other self regulatory organisation fails to act against a member:
 
 Provided that, before exercising the power conferred upon it by this subsection, the Commission shall give the affected member and the securities exchange, capital trade point or self regulatory organisation an opportunity of being heard.
 
@@ -1092,13 +1094,13 @@ Power to issue directives to a securities exchange, capital trade point or self 
 
 (c) any other matter which the Commission considers necessary for the effective administration of this Act, and the securities exchange, capital trade point or self regulatory organisation shall comply with the directives.
 
-(2) Noaction shall be competent before any court of law or tribunal with regard to any directive by the Commission under subsection (1) of this section without the joinder of the Commission as a party.
+(2) No action shall be competent before any court of law or tribunal with regard to any directive by the Commission under subsection (1) of this section without the joinder of the Commission as a party.
 
 (3) A securities exchange, capital trade point or any other self regulatory organization which, without reasonable excuse, fails or refuses to comply with a directive given under subsection (1) of this section shall be liable to a penalty of N1,000,000 and a further penalty of not less than N50,000 for every day during which the non-compliance continues.
 
-(4) Wherethe Commission, after giving an executive officer of a securities exchange, capital trade point or any other self regulatory organisation an opportunity of being heard, is satisfied that such officer has contravened, failed or refused to comply with the provisions of this Act or any regulations made thereunder or the rules of the securities exchange, capital trade point or self regulatory organisation, the Commission may suspend or remove the executive officer from office.
+(4) Where the Commission, after giving an executive officer of a securities exchange, capital trade point or any other self regulatory organisation an opportunity of being heard, is satisfied that such officer has contravened, failed or refused to comply with the provisions of this Act or any regulations made thereunder or the rules of the securities exchange, capital trade point or self regulatory organisation, the Commission may suspend or remove the executive officer from office.
 
-(5) TheCommission may, in the public interest or for the protection of investors, and after giving the executive officer an opportunity of being heard, direct the securities exchange or capital trade point or any other self regulatory organisation in writing to remove the executive officer and where the securities exchange or capital trade point or self regulatory organisation fails to comply with the directive of the Commission under subsection (4) of this section, the Commission may suspend or remove the executive officer from office.
+(5) The Commission may, in the public interest or for the protection of investors, and after giving the executive officer an opportunity of being heard, direct the securities exchange or capital trade point or any other self regulatory organisation in writing to remove the executive officer and where the securities exchange or capital trade point or self regulatory organisation fails to comply with the directive of the Commission under subsection (4) of this section, the Commission may suspend or remove the executive officer from office.
 
 Power of the Commission to prohibit trading in particular securities.
 
@@ -1130,7 +1132,7 @@ Securities exchange, etc. to maintain proper books of account.
 
 37. A securities exchange, capital trade point or any other self regulatory organisation shall maintain proper books of account and records relating to its operations which shall be made available for inspection by the Commission.
 
-### PART VI: REGISTRATION AND REGULATION OF CAPITAL MARKET OPERATORS
+### PART VI : REGISTRATION AND REGULATION OF CAPITAL MARKET OPERATORS
 
 Registration of capital market operators.
 
@@ -1140,15 +1142,15 @@ Registration of capital market operators.
 
 (b) carry on investments and securities business unless the person is registered in accordance with this Act and the rules and regulations made thereunder.
 
-(2) TheCommission shall prescribe the conditions for registration including the level of knowledge and skill required to operate in the capital market
+(2) The Commission shall prescribe the conditions for registration including the level of knowledge and skill required to operate in the capital market
 
-(3) Anapplication for registration under this part of this Act shall be in the manner and upon payment of the fees prescribed by the Commission.
+(3) An application for registration under this part of this Act shall be in the manner and upon payment of the fees prescribed by the Commission.
 
-(4) TheCommission may by order suspend or cancel a certificate of registration in the manner prescribed but no order under this subsection shall be made unless the person concerned has been given a reasonable opportunity of being heard.
+(4) The Commission may by order suspend or cancel a certificate of registration in the manner prescribed but no order under this subsection shall be made unless the person concerned has been given a reasonable opportunity of being heard.
 
-(5) Wherethe Commission, after giving an officer of a capital market operator, an opportunity of being heard, is satisfied that such officer has contravened, failed or refused to comply with the provisions of this Act or any regulations made there under, the Commission may suspend or remove that officer from office.
+(5) Where the Commission, after giving an officer of a capital market operator, an opportunity of being heard, is satisfied that such officer has contravened, failed or refused to comply with the provisions of this Act or any regulations made there under, the Commission may suspend or remove that officer from office.
 
-(6) Wherethe Commission, after giving an officer of a capital market operator an opportunity of being heard, is satisfied that such officer has contravened, failed or refused to comply with any provision of this Act or any regulations made thereunder, the Commission may in the public interest or for the protection of investors, direct the capital market operator to suspend or remove the officer from office and where the capital market operator fails to comply with the directive of the Commission, the Commission may suspend or remove the officer from office.
+(6) Where the Commission, after giving an officer of a capital market operator an opportunity of being heard, is satisfied that such officer has contravened, failed or refused to comply with any provision of this Act or any regulations made thereunder, the Commission may in the public interest or for the protection of investors, direct the capital market operator to suspend or remove the officer from office and where the capital market operator fails to comply with the directive of the Commission, the Commission may suspend or remove the officer from office.
 
 Accounts to be kept by capital market operator.
 
@@ -1162,7 +1164,7 @@ Accounts to be kept by capital market operator.
 
 (a) are kept in sufficient detail to show particulars of-
 
-(i) all monies received or paid by the capital market operator, including   monies paid to or disbursed from a trust account,
+(i) all monies received or paid by the capital market operator, including monies paid to or disbursed from a trust account,
 
 (ii) all purchases and sales of securities made by the capital market operator, the charges and credits arising from them, and the names of the buyers and sellers, respectively of each of those securities,
 
@@ -1186,7 +1188,7 @@ Accounts to be kept by capital market operator.
 
 (d) contain copies of acknowledgements of the receipt of securities or of documents of title to securities received by the capital market operator from clients for sale or safe custody clearly showing the name or names in which the particular securities are registered.
 
-(3) Withoutprejudice to subsection (2) of this section, a capital market operator shall keep records in sufficient detail to show particulars of all transactions by the capital market operator with or for the account of-
+(3) Without prejudice to subsection (2) of this section, a capital market operator shall keep records in sufficient detail to show particulars of all transactions by the capital market operator with or for the account of-
 
 (a) clients of the capital market operator;
 
@@ -1196,13 +1198,13 @@ Accounts to be kept by capital market operator.
 
 (4) A capital market operator who contravenes or fails to comply with any of the provisions of this section commits an offence and is liable on conviction to a fine of not less than N500,000 or to a term of imprisonment of not less than one year or to both such fine and imprisonment.
 
-(5) TheCommission may, in lieu of prosecution for the offence prescribed in subsection (4) of this section, sanction a capital market operator who violates the provisions of this section by imposing a penalty of not less than N500,000 and a further sum of not less than N5,000 for every day in which the violation continues.
+(5) The Commission may, in lieu of prosecution for the offence prescribed in subsection (4) of this section, sanction a capital market operator who violates the provisions of this section by imposing a penalty of not less than N500,000 and a further sum of not less than N5,000 for every day in which the violation continues.
 
 Maintenance of separate accounts and payment into certain trust accounts.
 
 40 (1). A capital market operator shall maintain separate accounts for transactions carried out on behalf of different clients.
 
-(2) Nocapital market operator shall mix the proceeds of the account of a client with other accounts whether belonging to the capital market operator or his clients.
+(2) No capital market operator shall mix the proceeds of the account of a client with other accounts whether belonging to the capital market operator or his clients.
 
 (3) A capital market operator shall establish and keep in a bank or banks one or more trust accounts to be designated or evidenced as trust accounts, into which the capital market operator shall pay-
 
@@ -1210,7 +1212,7 @@ Maintenance of separate accounts and payment into certain trust accounts.
 
 (b) all amounts (less any brokerage and other proper charges) received for or on account of any person (other than a capital market operator) from the sale of securities which are not paid to that person or as that person directs not later than the next banking business day following the day on which they were received by the capital market operator.
 
-(4) Thepayment of amounts required by subsection (3) of this section to be made by a capital market operator shall be made by the capital market operator not later than the next banking business day following the day on which the amounts were received by the capital market operator.
+(4) The payment of amounts required by subsection (3) of this section to be made by a capital market operator shall be made by the capital market operator not later than the next banking business day following the day on which the amounts were received by the capital market operator.
 
 (5) A capital market operator who contravenes or fails to comply with any of the provisions of this section is liable to a penalty of N100,000 and a further sum of N5,000 for every day the violation continues.
 
@@ -1218,7 +1220,7 @@ Penalty for withdrawing money from trust account without authority.
 
 41 (1). A capital market operator who withdraws money from a trust account without the requisite authority commits an offence and is liable on conviction to a fine of not less than N500,000 or to a term of imprisonment not less than one year or to both such fine and imprisonment.
 
-(2) Forthe purpose of subsection (1) of this section, a withdrawal from a trust account shall be deemed to be without requisite authority where the withdrawal is made for a purpose other than-
+(2) For the purpose of subsection (1) of this section, a withdrawal from a trust account shall be deemed to be without requisite authority where the withdrawal is made for a purpose other than-
 
 (a) to pay the person entitled to the payment;
 
@@ -1226,9 +1228,9 @@ Penalty for withdrawing money from trust account without authority.
 
 (c) as may otherwise be authorised by law.
 
-(3) TheCommission may, in lieu of prosecution for the offence prescribed under subsection (1) of this section, sanction a capital market operator who violates the provisions of this section by imposing a penalty of not less than N500,000.
+(3) The Commission may, in lieu of prosecution for the offence prescribed under subsection (1) of this section, sanction a capital market operator who violates the provisions of this section by imposing a penalty of not less than N500,000.
 
-(4) Inaddition to the penalty prescribed under subsection (3) of this section, the Commission shall direct the capital market operator to refund the monies received together with the interest thereon at a rate to be determined by the Commission.
+(4) In addition to the penalty prescribed under subsection (3) of this section, the Commission shall direct the capital market operator to refund the monies received together with the interest thereon at a rate to be determined by the Commission.
 
 (5) A capital market operator who, withdraws money from a trust account with intent to defraud, commits an offence and is liable on conviction to a fine of not less than N500,000 or to imprisonment for a term of not less than one year or to both such fine and imprisonment.
 
@@ -1248,7 +1250,7 @@ Right to copies of book entries of transactions and to inspect contract notes.
 
 (2) A client or any person authorised by the client shall be entitled at any time, free of charge either personally or by his agent, to inspect any contract notes and vouchers relating to the said transaction.
 
-### PART VII: INSPECTIONS AND INVESTIGATIONS
+### PART VII : INSPECTIONS AND INVESTIGATIONS
 
 Designation of officers of the Commission for supervision of certain capital market operators.
 
@@ -1256,7 +1258,7 @@ Designation of officers of the Commission for supervision of certain capital mar
 
 (2) There shall be an officer of the Commission who shall be assigned responsibility for the inspection and investigation of capital market operators to which this part applies.
 
-(3) Theofficer shall carry on supervisory duties in respect of affected capital market operators and for that purpose shall-
+(3) The officer shall carry on supervisory duties in respect of affected capital market operators and for that purpose shall-
 
 (a) under conditions of confidentiality, examine periodically the books and affairs of each capital market operators;
 
@@ -1264,17 +1266,17 @@ Designation of officers of the Commission for supervision of certain capital mar
 
 (c) require from directors, managers and officers of capital market operators such information and explanation as he may deem necessary to the performance of his duties under this Act.
 
-(4) TheCommission shall where necessary, appoint other officers of the Commission to assist the officer designated under subsection (2) of this section.
+(4) The Commission shall where necessary, appoint other officers of the Commission to assist the officer designated under subsection (2) of this section.
 
-(5) Theofficers may be designated examiners or have other titles as the Commission may specify.
+(5) The officers may be designated examiners or have other titles as the Commission may specify.
 
-(6) Forthe purpose of this part, references to examiners are references to the officers referred to in subsections (2) and (4) of this section.
+(6) For the purpose of this part, references to examiners are references to the officers referred to in subsections (2) and (4) of this section.
 
-(7) Inexamining the affairs of any capital market operator under this Act, an examiner shall at all times avoid unreasonable hindrance to the daily business of the capital market operator.
+(7) In examining the affairs of any capital market operator under this Act, an examiner shall at all times avoid unreasonable hindrance to the daily business of the capital market operator.
 
-(8) Everycapital market operator shall produce to the examiners at such times as the examiners may specify, all books, accounts, documents and information which they may require.
+(8) Every capital market operator shall produce to the examiners at such times as the examiners may specify, all books, accounts, documents and information which they may require.
 
-(9) Thispart of this Act applies to any capital market operator who is involved in the administration, management or custody of funds for or on behalf of clients including the management and operation of a collective investment scheme or the soliciting of investment in a collective investment scheme.
+(9) This part of this Act applies to any capital market operator who is involved in the administration, management or custody of funds for or on behalf of clients including the management and operation of a collective investment scheme or the soliciting of investment in a collective investment scheme.
 
 Routine examination and report.
 
@@ -1300,9 +1302,9 @@ Special examination.
 
 Provided that in the case of paragraph (e) of this subsection, the Commission may not order a special examination or investigation of the books and affairs of a capital market operator if the Commission is satisfied that it is not necessary to do so.
 
-(2) Forthe purpose of subsection (1) of this section, the Commission shall appoint one or more qualified persons other than the officers of the Commission to conduct special examination or investigation, under conditions of confidentiality, of the books and affairs of the capital market operator.
+(2) For the purpose of subsection (1) of this section, the Commission shall appoint one or more qualified persons other than the officers of the Commission to conduct special examination or investigation, under conditions of confidentiality, of the books and affairs of the capital market operator.
 
-(3) Nothingin this section or in any other section of this Act shall be construed as precluding the Commission from appointing one or more officers of the Commission as examiner apart from those mentioned under section 45 of this Act and ascribing to such officers such other designations as it deems fit, and from directing or requiring all or any of the officers to exercise all or any of the powers of the Commission under this Act.
+(3) Nothing in this section or in any other section of this Act shall be construed as precluding the Commission from appointing one or more officers of the Commission as examiner apart from those mentioned under section 45 of this Act and ascribing to such officers such other designations as it deems fit, and from directing or requiring all or any of the officers to exercise all or any of the powers of the Commission under this Act.
 
 48 (1) Where, after an examination under section 49 of this Act or otherwise howsoever, the Commission is satisfied that the capital market operator is in a grave situation as regards the matters referred to under subsection (1) of section 49, or the capital market operator informs the Commission that-
 
@@ -1314,7 +1316,7 @@ Provided that in the case of paragraph (e) of this subsection, the Commission ma
 
 the Commission may by order in writing exercise any one or more of the powers specified in subsection (2) of this section.
 
-(2) TheCommission may by order in writing pursuant to subsection (1) of this section-
+(2) The Commission may by order in writing pursuant to subsection (1) of this section-
 
 (a) prohibit the capital market operator from receiving funds or other assets from the public for a period as may be set out in the order, and make the prohibition subject to such exceptions, and impose such conditions in relation to the exceptions as may be set out in the order, and from time to time, by further order similarly made, extend the period;
 
@@ -1334,7 +1336,7 @@ Control of failing capital market operator.
 
 49 (1). If, after taking steps under section 48 of this Act as in the opinion of the Commission may be appropriate in the circumstance, the state of affairs of the capital market operator concerned does not improve significantly, the Commission may assume control of the whole of the property and affairs of the capital market operator, carry on the whole of its business and affairs or assume control of such part of its property, business and affairs as the Commission considers necessary or appoint persons to do so on behalf of the Commission.
 
-(2) Wherethe Commission or an appointed person has assumed control of the business of a capital market operator in pursuance of subsection (1) of this section, the capital market operator shall submit its capital market business to the control of the Commission and shall provide the Commission or appointed person with such facilities as the Commission or the appointed person may require to carry on the business of the capital market operator and notwithstanding the provisions of this section, all capital market operators shall cooperate with the Commission at all times.
+(2) Where the Commission or an appointed person has assumed control of the business of a capital market operator in pursuance of subsection (1) of this section, the capital market operator shall submit its capital market business to the control of the Commission and shall provide the Commission or appointed person with such facilities as the Commission or the appointed person may require to carry on the business of the capital market operator and notwithstanding the provisions of this section, all capital market operators shall cooperate with the Commission at all times.
 
 Management of failing capital market operator.
 
@@ -1344,7 +1346,7 @@ Management of failing capital market operator.
 
 (b) in the opinion of the Commission, it is no longer necessary for the Commission to remain in control of the business of the capital market operator.
 
-(2) Thecost and expenses of the Commission or the remuneration of an appointed person, as the case may be, shall be payable from the funds and properties of the capital market operator as a first charge on the funds of the capital market operator.
+(2) The cost and expenses of the Commission or the remuneration of an appointed person, as the case may be, shall be payable from the funds and properties of the capital market operator as a first charge on the funds of the capital market operator.
 
 Power of the Commission to revoke registration or apply to Court.
 
@@ -1358,21 +1360,21 @@ Duty to notify capital market operator or person to be affected.
 
 52 (1). No order under sections 48 and 51 of this Act shall be made unless the capital market operator in respect of which the order is to be made, and in the case of an order under paragraph (c) or (d) of subsection (2) of section 48 of this Act, the director, manager or officer who is to be removed from office, has been given a reasonable opportunity of making representations against or otherwise in respect of the proposed order.
 
-(2) TheCommission, after due consideration of any representation made pursuant to subsection (1) of this section, may either confirm, modify, alter, vary or replace the earlier order in respect of which representation had been made.
+(2) The Commission, after due consideration of any representation made pursuant to subsection (1) of this section, may either confirm, modify, alter, vary or replace the earlier order in respect of which representation had been made.
 
 Application to the Federal High Court for winding up.
 
 53 (1). Where the Commission makes an order revoking the registration of a capital market operator and requiring the business of that capital market operator to be wound up, the capital market operator shall, within fourteen days of the date of the order, apply to the Federal High Court for an order of winding up the affairs of that capital market operator and the Federal High Court shall hear the application in priority to all other matters.
 
-(2) Ifthe capital market operator fails to apply to the Federal High Court within the period specified in subsection (1) of this section the Commission may apply to the Federal High Court for the winding up of the capital market operator.
+(2) If the capital market operator fails to apply to the Federal High Court within the period specified in subsection (1) of this section the Commission may apply to the Federal High Court for the winding up of the capital market operator.
 
-(3) TheCommission, if satisfied that it is in the public interest to do so, may, without waiting for the period mentioned in subsection (1) of this section to elapse, appoint any person as the official receiver or provisional liquidator and the person so appointed shall have the power conferred by or under the Companies and Allied Matters Act 1990 and shall be deemed to have been appointed provisional liquidator by the Federal High Court for the purpose of that Act.
+(3) The Commission, if satisfied that it is in the public interest to do so, may, without waiting for the period mentioned in subsection (1) of this section to elapse, appoint any person as the official receiver or provisional liquidator and the person so appointed shall have the power conferred by or under the Companies and Allied Matters Act 1990 and shall be deemed to have been appointed provisional liquidator by the Federal High Court for the purpose of that Act.
 
-(4) Thissection shall have effect and section 408 of the Companies and Allied Matters Act 1990 shall be construed as if the cancellation of the registration of a capital market operator under this Act had been included as a ground for winding up by the Federal High Court under this section.
+(4) This section shall have effect and section 408 of the Companies and Allied Matters Act 1990 shall be construed as if the cancellation of the registration of a capital market operator under this Act had been included as a ground for winding up by the Federal High Court under this section.
 
-(5) Theliquidator of a registered capital market operator shall forward to the Commission copies of any returns which he is required to make under the Companies and Allied Matters Act 1990.
+(5) The liquidator of a registered capital market operator shall forward to the Commission copies of any returns which he is required to make under the Companies and Allied Matters Act 1990.
 
-### PART VIII: REGULATION OF SECURITIES
+### PART VIII : REGULATION OF SECURITIES
 
 A — REGISTRATION OF SECURITIES
 
@@ -1380,41 +1382,41 @@ Companies and collective investment schemes.
 
 54 (1) All securities of a public company and all securities or investments of a collective investment scheme shall be registered with the Commission under the terms and conditions herein contained and as may be supplemented by regulations prescribed by the Compulsory registration of securities and investments of public Commission from time to time.
 
-(2) Theissuer shall file with the Commission a registration statement which shall be signed by each issuer, its chief executive officer or officers, its principal financial officer and every person named as a member of the board of directors or persons performing similar functions and in case the issuer is a foreign person, by its duly authorised representative in Nigeria.
+(2) The issuer shall file with the Commission a registration statement which shall be signed by each issuer, its chief executive officer or officers, its principal financial officer and every person named as a member of the board of directors or persons performing similar functions and in case the issuer is a foreign person, by its duly authorised representative in Nigeria.
 
 (3) A registration statement shall be deemed effective only as to the securities or investments specified therein as proposed to be issued.
 
-(4) TheCommission shall issue a certificate of registration in respect of securities and investments registered by it.
+(4) The Commission shall issue a certificate of registration in respect of securities and investments registered by it.
 
-(5) Nosecurities or investments of a public company or collective investment scheme shall be issued, transferred, sold or offered for subscription by or sale to the public without the prior registration of the securities or investment with the Commission.
+(5) No securities or investments of a public company or collective investment scheme shall be issued, transferred, sold or offered for subscription by or sale to the public without the prior registration of the securities or investment with the Commission.
 
-(6) Anyperson who issues, transfers, sells, or offers for subscription or sale to the public, the securities or investments of a public company or collective investment scheme without the prior registration of the securities or investments with the Commission commits an offence and is liable on conviction to a fine of N1,000,000 or to a term of imprisonment of 3 years or to both such fine and imprisonment.
+(6) Any person who issues, transfers, sells, or offers for subscription or sale to the public, the securities or investments of a public company or collective investment scheme without the prior registration of the securities or investments with the Commission commits an offence and is liable on conviction to a fine of N1,000,000 or to a term of imprisonment of 3 years or to both such fine and imprisonment.
 
-(7) TheCommission may, in lieu of a prosecution under subsection (2) of this section, impose a penalty of N1,000,000 and a further sum of N5,000 for every day which the violation continues.
+(7) The Commission may, in lieu of a prosecution under subsection (2) of this section, impose a penalty of N1,000,000 and a further sum of N5,000 for every day which the violation continues.
 
 Electronic and other means of issuing and transferring securities.
 
 55 (1) Securities registered by the Commission including securities issued pursuant to part XIII of this Act, may be issued or transferred electronically or by any other means or system approved by the Commission under such terms and conditions as the Commission may prescribe, through a securities exchange or capital trade point or any other self regulatory organisation.
 
-(2) TheCommission shall prescribe the documents and information to be provided by the issuer, an issuing house, stockbroker or any other person authorised by the Commission to offer securities for sale or subscription to the public.
+(2) The Commission shall prescribe the documents and information to be provided by the issuer, an issuing house, stockbroker or any other person authorised by the Commission to offer securities for sale or subscription to the public.
 
 Register of securities.
 
 56 (1)A capital market operator shall keep a register, in the prescribed form, of the securities in which he has an interest.
 
-(2) Particularsof the securities in which a capital market operator has an interest shall be entered in the register within 7 days of the acquisition of the interest.
+(2) Particulars of the securities in which a capital market operator has an interest shall be entered in the register within 7 days of the acquisition of the interest.
 
-(3) Wherea change in securities (not being a prescribed change) occurs in the interest of a person to whom this part of this Act applies, he shall, within 7 days after the change, enter in the register full particulars of the change, including the date of the change and the reason for the change.
+(3) Where a change in securities (not being a prescribed change) occurs in the interest of a person to whom this part of this Act applies, he shall, within 7 days after the change, enter in the register full particulars of the change, including the date of the change and the reason for the change.
 
-(4) Forthe purposes of this subsection, an acquisition or disposal of securities, shall be deemed to be a change in the interest of any person.
+(4) For the purposes of this subsection, an acquisition or disposal of securities, shall be deemed to be a change in the interest of any person.
 
-(5) TheCommission may by order extend the provisions of subsection (1) of this section to include any other person whose activities are connected with securities transactions.
+(5) The Commission may by order extend the provisions of subsection (1) of this section to include any other person whose activities are connected with securities transactions.
 
 ### Particulars of register.
 
 57 (1)A capital market operator to whom this part of this Act applies shall, in the prescribed form, give notice to the Commission of such particulars relating to the register of securities as may be prescribed including the location of the register.
 
-(2) Thenotice required to be given under subsection (1) of this section shall be given :-
+(2) The notice required to be given under subsection (1) of this section shall be given :-
 
 (a) in the case of a person who is required by this Act to hold a Commission's registration Certificate, on his application for the Certificate; and
 
@@ -1424,15 +1426,15 @@ Register of securities.
 
 (4) A person who fails or neglects to give the notice required under this section commits an offence and is liable on conviction to a fine not less than N100,000 or to a term of imprisonment not less than six months or to such fine and imprisonment.
 
-(5) TheCommission may, in lieu of a prosecution under subsection (4) of this section, impose a penalty of not less than N100,000 and a further sum of not less than N5,000 for every day violation continues.
+(5) The Commission may, in lieu of a prosecution under subsection (4) of this section, impose a penalty of not less than N100,000 and a further sum of not less than N5,000 for every day violation continues.
 
 Production of register.
 
 58 (1) The Commission or any person authorised by it in that behalf may require any person to whom this part of this Act applies to produce for inspection, the register required to be kept pursuant to section 56 of this Act and the Commission or any person so authorised may take extracts there from.
 
-(2) Anyperson who fails to produce a register for inspection or fails to allow any person authorised under subsection (1) of this section to make a copy of or take extracts from the register commits an offence and is liable on conviction to a fine of not less than N50,000 or for a term of imprisonment of not less than six months or to both fine or imprisonment.
+(2) Any person who fails to produce a register for inspection or fails to allow any person authorised under subsection (1) of this section to make a copy of or take extracts from the register commits an offence and is liable on conviction to a fine of not less than N50,000 or for a term of imprisonment of not less than six months or to both fine or imprisonment.
 
-(3) TheCommission may, in lieu of a prosecution under subsection (2) of this section, impose a penalty of not less than x100,000 and a further sum of N5,000 for every day during which the violation continues.
+(3) The Commission may, in lieu of a prosecution under subsection (2) of this section, impose a penalty of not less than x100,000 and a further sum of N5,000 for every day during which the violation continues.
 
 Extracts of register.
 
@@ -1444,7 +1446,7 @@ Filing of annual and periodic reports with the Commission.
 
 60 (1) A public company whose securities are required to be registered under this Act shall file with the Commission on a periodic or annual basis, its audited financial statements and such other returns as may be prescribed by the Commission from time to time.
 
-(2) Thechief executive officer and the chief financial officer or officers or persons performing similar functions in a public company filing periodic or annual reports under subsection (1) of this section, shall certify in each annual or periodic report filed, that-
+(2) The chief executive officer and the chief financial officer or officers or persons performing similar functions in a public company filing periodic or annual reports under subsection (1) of this section, shall certify in each annual or periodic report filed, that-
 
 (a) the signing officer has reviewed the report;
 
@@ -1478,9 +1480,9 @@ System of internal control of public companies.
 
 61 (1)A public company shall establish a system of internal controls over its financial reporting and security of its assets and it shall be the responsibility of the board of directors to ensure the integrity of the company's financial controls and reporting.
 
-(2) Theboard of directors of a public company shall report on the effectiveness of the company's internal control system in its annual report.
+(2) The board of directors of a public company shall report on the effectiveness of the company's internal control system in its annual report.
 
-(3) Inthis section, "internal control" means policies, procedures and practices put in place by management to ensure safety of assets, accuracy of financial records and reports, achievement of corporate objectives and compliance with laws and regulations.
+(3) In this section, "internal control" means policies, procedures and practices put in place by management to ensure safety of assets, accuracy of financial records and reports, achievement of corporate objectives and compliance with laws and regulations.
 
 Auditors of public companies to register with the Commission.
 
@@ -1498,7 +1500,7 @@ Penalties for contravention of sections 60, 61, 62, 63 and 64.
 
 65 (1) A public company who contravenes the provisions of sections 60, 61, 62, 63 and 64 is liable to a penalty of not less than N1,000,000 and a further penalty of N25,000 per day for the period the violation continues.
 
-(2) AnAuditor who contravenes the provisions of sections 60, 61, 62, 63 and 64 is liable to a penalty of N100,000 and a further penalty of N5,000 per day for the period the violation continues.
+(2) An Auditor who contravenes the provisions of sections 60, 61, 62, 63 and 64 is liable to a penalty of N100,000 and a further penalty of N5,000 per day for the period the violation continues.
 
 Contravention of part VIII by bodies corporate.
 
@@ -1510,9 +1512,9 @@ C — IN GENERAL
 
 (b) as a result of a director, manager, secretary or other similar officer, servant or agent of the body corporate or any person purporting to act in any such capacity knowingly or wilfully authorising the contravention, the director, manager, secretary or other similar officer, servant or agent of the body corporate or any person purporting to act in any such capacity shall be deemed liable to the same extent as the corporate body.
 
-(2) TheCommission may administratively apply any of the penalties prescribed for the contravention of any of the provisions of this part.
+(2) The Commission may administratively apply any of the penalties prescribed for the contravention of any of the provisions of this part.
 
-### PART IX: PUBLIC OFFER AND SALE OF SECURITIES AND INVITATIONS TO THE PUBLIC
+### PART IX : PUBLIC OFFER AND SALE OF SECURITIES AND INVITATIONS TO THE PUBLIC
 
 Control of invitations to the public.
 
@@ -1524,13 +1526,13 @@ Control of invitations to the public.
 
 Provided that nothing in this subsection shall render unlawful the sale of any shares by or under the supervision of any court or tribunal as may be authorised by law.
 
-(2) Ifan invitation to the public is made in breach of subsection (1) of this section, all persons making the invitation and every officer who is in default or any body corporate making the invitation shall each be separately liable to a penalty of N500,000 in the case of a body corporate and x100,000 in the case of an individual.
+(2) If an invitation to the public is made in breach of subsection (1) of this section, all persons making the invitation and every officer who is in default or any body corporate making the invitation shall each be separately liable to a penalty of N500,000 in the case of a body corporate and x100,000 in the case of an individual.
 
 (3) If,any person acquires or disposes of any securities, or deposits money with any company, as a result of any invitation to the public made in breach of subsection (1) of this section, he shall be entitled to-
 
 (a) rescind such transactions; and
 
-(b) eitherin addition to or in place of rescinding the transaction, recover compensation for any loss sustained by him from any person who is liable whether convicted or not, in respect of the breach.
+(b) either in addition to or in place of rescinding the transaction, recover compensation for any loss sustained by him from any person who is liable whether convicted or not, in respect of the breach.
 
 (4) Where,in accordance with subsection (3) of this section, any person claims to rescind any transaction, he shall do so within a reasonable time and shall not be entitled to rescind any transaction with the body corporate or to recover compensation from it unless he takes steps to rescind the transaction before the commencement of the winding up of the body corporate:
 
@@ -1540,17 +1542,17 @@ Invitation to the public to deposit money by public companies.
 
 68 (1) A public company making an invitation to the public to deposit money with it shall, prior to the making of the invitation, obtain the written consent of the Commission and shall only make the invitation in accordance with such conditions and restrictions as may be imposed by the Commission.
 
-(2) TheCommission may in its absolute discretion grant or withhold the consent referred to in subsection (1) of this section, and without prejudice to the generality of the foregoing, may require that any advertisement or circular to be used in connection with the invitation shall be registered with or approved by the Commission.
+(2) The Commission may in its absolute discretion grant or withhold the consent referred to in subsection (1) of this section, and without prejudice to the generality of the foregoing, may require that any advertisement or circular to be used in connection with the invitation shall be registered with or approved by the Commission.
 
-(3) Ifany advertisement or circular used in connection with the invitation contains any untrue statement then, subject to subsection (4) of this section, any person who made the invitation and every person who was a director of a company making the invitation at the time when the advertisement or circular was published commits an offence and is liable on conviction to pay compensation to any person who deposited money with the public company having relied on the advertisement or circular, for any loss they may have sustained by reason of such untrue statement.
+(3) If any advertisement or circular used in connection with the invitation contains any untrue statement then, subject to subsection (4) of this section, any person who made the invitation and every person who was a director of a company making the invitation at the time when the advertisement or circular was published commits an offence and is liable on conviction to pay compensation to any person who deposited money with the public company having relied on the advertisement or circular, for any loss they may have sustained by reason of such untrue statement.
 
-(4) Noperson shall be liable under subsection (3) of this section, if he proves that-
+(4) No person shall be liable under subsection (3) of this section, if he proves that-
 
 (a) he had reasonable ground to believe and did believe up to the time of publication of the advertisement or circular that the statement was true; or
 
 (b) the advertisement or circular was published without his knowledge and that on becoming aware of its publication he immediately gave reasonable public notice that it was published without his knowledge.
 
-(5) Ifany person deposits any money with a public company as a result of an untrue statement of a material fact made, whether innocently or fraudulently, in any advertisement or circular published in connection with any invitation to the public made by or on behalf of that public company, the person shall be entitled to require the public company immediately to repay such money with interest at the current bank rate per annum or such higher rate as may have been agreed to be paid on the deposit.
+(5) If any person deposits any money with a public company as a result of an untrue statement of a material fact made, whether innocently or fraudulently, in any advertisement or circular published in connection with any invitation to the public made by or on behalf of that public company, the person shall be entitled to require the public company immediately to repay such money with interest at the current bank rate per annum or such higher rate as may have been agreed to be paid on the deposit.
 
 Meaning of invitation to the public.
 
@@ -1560,13 +1562,13 @@ Meaning of invitation to the public.
 
 (b) made to or circulated among any persons whether selected as members or as debenture holders of the company concerned or as clients of the persons making or circulating the invitation or in any other manner;
 
-(c) made to anyone or more persons upon the terms that the person or persons to  whom it is made may renounce or assign the benefit of the offer or invitation or any of the securities to be obtained under it in favour of any other person or persons;
+(c) made to anyone or more persons upon the terms that the person or persons to whom it is made may renounce or assign the benefit of the offer or invitation or any of the securities to be obtained under it in favour of any other person or persons;
 
 (d) made to any one or more persons to acquire any securities dealt in by a securities exchange or capital trade point or in respect of which the invitation states that an application has been or shall be made for permission to deal in those securities on a securities exchange or capital trade point.
 
-(2) Nothingcontained in this section shall be taken as requiring any invitation to be treated as an invitation to the public if it can properly be regarded in all circumstances as not being calculated to result, directly or indirectly, in the shares or debentures becoming available for subscription or purchase by persons other than those receiving the offer or invitation, or otherwise as being a domestic concern of the persons making and receiving it.
+(2) Nothing contained in this section shall be taken as requiring any invitation to be treated as an invitation to the public if it can properly be regarded in all circumstances as not being calculated to result, directly or indirectly, in the shares or debentures becoming available for subscription or purchase by persons other than those receiving the offer or invitation, or otherwise as being a domestic concern of the persons making and receiving it.
 
-(3) Forthe purpose of this section, the issuance of any form of application for securities or of any form whatsoever to be completed on the deposit of money with a company shall be deemed to be an invitation to acquire those shares or to deposit money.
+(3) For the purpose of this section, the issuance of any form of application for securities or of any form whatsoever to be completed on the deposit of money with a company shall be deemed to be an invitation to acquire those shares or to deposit money.
 
 Offers for sale deemed to be made by the company.
 
@@ -1582,9 +1584,9 @@ Form of application for shares to be issued with prospectus.
 
 71 (1) Subject to the provisions of section 76 of this Act, no person shall issue any form of application to deposit money for the purpose of subscribing to, purchasing or in any way acquiring the securities of a public company unless the form is issued with a prospectus which complies with the requirements of section 79 of this Act:
 
-(2) Wherethe form of application to deposit money referred to in subsection (1) of this section is issued in respect of debenture securities, the form shall in addition be accompanied with a trust deed.
+(2) Where the form of application to deposit money referred to in subsection (1) of this section is issued in respect of debenture securities, the form shall in addition be accompanied with a trust deed.
 
-(3) Thissection shall not apply if it is shown that the form of application was issued either -
+(3) This section shall not apply if it is shown that the form of application was issued either -
 
 (a) in connection with a bona fide invitation to a person to enter into an underwriting agreement with respect to the shares; or
 
@@ -1598,13 +1600,13 @@ Effective date of a prospectus.
 
 Contents of a prospectus.
 
-Schedule
+## Schedule
 
 73 (1) Subject to the provisions of section 76 of this Act, every prospectus issued by or on behalf of a company, or by or on behalf of any person who is or has been engaged or interested in the formation of the company, shall state the matters specified in part I of the third Schedule to this Bill and set out the reports specified in part II of that Schedule and parts I and II shall have effect subject to the provisions contained in that Schedule.
 
-(2) Anycondition requiring or binding an applicant for shares in a company to waive compliance with any requirement of this section or purporting to affect him with notice of any contract, document or matter not specifically referred to in the prospectus, shall be void.
+(2) Any condition requiring or binding an applicant for shares in a company to waive compliance with any requirement of this section or purporting to affect him with notice of any contract, document or matter not specifically referred to in the prospectus, shall be void.
 
-(3) Wherethere is non-compliance with or contravention of any of the requirements of this section, a director or other person responsible for the prospectus shall not incur any liability by reason of the non-compliance or contravention, if he proves that-
+(3) Where there is non-compliance with or contravention of any of the requirements of this section, a director or other person responsible for the prospectus shall not incur any liability by reason of the non-compliance or contravention, if he proves that-
 
 (a) as regards any matter not disclosed, he was not a party to it; or
 
@@ -1668,7 +1670,7 @@ Prohibition of issuance, circulation, etc of certain notices, circulars and adve
 
 (iv) where the person is an underwriter or sub-underwriter of an issue of securities to which the notice or circular relates, contains a statement that the person making the recommendation is an underwriter or sub-underwriter as the case may be.
 
-(3) Thissection applies to notices, circulars and advertisements published or disseminated by a newspaper, radio or television broadcasting, cinematograph or any other means.
+(3) This section applies to notices, circulars and advertisements published or disseminated by a newspaper, radio or television broadcasting, cinematograph or any other means.
 
 (4) A person who-
 
@@ -1676,9 +1678,9 @@ Prohibition of issuance, circulation, etc of certain notices, circulars and adve
 
 (b) knowingly authorises or permits an act which constitutes a contravention of this section, commits an offence and is liable on conviction to a fine of N100,000 or to a term of imprisonment of not less than three years or to both such fine and imprisonment.
 
-(5) TheCommission may, in lieu of a prosecution pursuant to subsection (4) of this section, sanction a person who contravenes the provisions of this section by imposing a penalty of not less than N100,000 and a further sum of not less than N5,000 for every day the violation continues.
+(5) The Commission may, in lieu of a prosecution pursuant to subsection (4) of this section, sanction a person who contravenes the provisions of this section by imposing a penalty of not less than N100,000 and a further sum of not less than N5,000 for every day the violation continues.
 
-(6) Wherea notice, circular or advertisement relating to a company is issued, circulated, published, disseminated or distributed in contravention of this section by or with the authority or permission of an officer of the company, the company is liable to a penalty of N500,000 and a further sum of not less than N25,000 for every day the violation continues.
+(6) Where a notice, circular or advertisement relating to a company is issued, circulated, published, disseminated or distributed in contravention of this section by or with the authority or permission of an officer of the company, the company is liable to a penalty of N500,000 and a further sum of not less than N25,000 for every day the violation continues.
 
 Exemption certificate and effect.
 
@@ -1704,9 +1706,9 @@ Expert 's statement on prospectus.
 
 (b) a statement appears in the prospectus that the expert has given and has not withdrawn his consent.
 
-(2) Ifany prospectus is issued in contravention of this section, the company and every person who is knowingly a party to the issue commits an offence and is liable on conviction to a fine of x100,000 or a term of imprisonment of not less than three years or to both such fine and imprisonment.
+(2) If any prospectus is issued in contravention of this section, the company and every person who is knowingly a party to the issue commits an offence and is liable on conviction to a fine of x100,000 or a term of imprisonment of not less than three years or to both such fine and imprisonment.
 
-(3) TheCommission may, in lieu of a prosecution for the offence prescribed in subsection two of this section, impose a penalty of not less than x100,000 and a further penalty of not less than x5,000 for every day the violation continues.
+(3) The Commission may, in lieu of a prosecution for the offence prescribed in subsection two of this section, impose a penalty of not less than x100,000 and a further penalty of not less than x5,000 for every day the violation continues.
 
 Prospectus on invitation to the public to acquire or dispose of securities.
 
@@ -1718,7 +1720,7 @@ Prospectus on invitation to the public to acquire or dispose of securities.
 
 (c) every copy of the prospectus states on its face that it has been registered with the Commission at the time when the invitation is first made and the date of registration is reflected thereon .
 
-(2) Theprovisions of paragraph (b) of subsection (1) of this section does not apply to an invitation made by or through a member of a securities exchange or capital trade point to a client of that member or to an invitation made by or through an exempted dealer.
+(2) The provisions of paragraph (b) of subsection (1) of this section does not apply to an invitation made by or through a member of a securities exchange or capital trade point to a client of that member or to an invitation made by or through an exempted dealer.
 
 General and restricted invitations to the public.
 
@@ -1738,7 +1740,7 @@ General and restricted invitations to the public.
 
 (c) contain the particulars and information required by that securities exchange or capital trade point, and in any other case, shall state that the securities are not dealt in on any securities exchange or capital trade point.
 
-(4) Aninvitation falling within subsection (1) of this section shall, hereafter in this Act be described as a "general invitation" and an invitation falling within subsection (2) of this section shall, hereafter in this Act be described as a" restricted invitation".
+(4) An invitation falling within subsection (1) of this section shall, hereafter in this Act be described as a "general invitation" and an invitation falling within subsection (2) of this section shall, hereafter in this Act be described as a" restricted invitation".
 
 Registration of prospectus.
 
@@ -1752,7 +1754,7 @@ Registration of prospectus.
 
 (d) where the persons making any report required by Part II of the Third Schedule to this Act have made in it or without giving the reasons have indicated in it any such adjustments as are mentioned in paragraph 21 of the Third Schedule, a written statement signed by those persons setting out the adjustments and giving the reasons for them.
 
-(2) Thereferences in paragraphs (b) and (c) of subsection (1) of this section to the copy of a contract required to be endorsed on or attached to a prospectus shall-
+(2) The references in paragraphs (b) and (c) of subsection (1) of this section to the copy of a contract required to be endorsed on or attached to a prospectus shall-
 
 (a) in the case of a contract wholly or partly in any language other than English, be taken as references to a copy of a translation in English of the parts of the contract that are in any other languages other than English from the original language of the contract being a translation certified in any manner acceptable to the Commission to be a correct translation.
 
@@ -1772,7 +1774,7 @@ Registration of prospectus.
 
 (c) the prospectus otherwise complies with the requirements of this Act.
 
-(5) Wherethe Commission refuses to register a prospectus on the ground that it fails to comply with the requirements of this Act, an aggrieved person may appeal to the Tribunal established by this Act within twenty-one days after notification of the refusal by the Commission.
+(5) Where the Commission refuses to register a prospectus on the ground that it fails to comply with the requirements of this Act, an aggrieved person may appeal to the Tribunal established by this Act within twenty-one days after notification of the refusal by the Commission.
 
 (6) Ifa prospectus is issued without a copy of it being delivered under this section to the Commission or without the copy so delivered having endorsed on it or attached to it the documents required under this Act the company and every person who is knowingly a party to the issue of the prospectus, shall be jointly and severally liable to a penalty of not less than N25,000 in the case of a company and not less than N5,000 in the case of other persons for every day from the date of issue of the prospectus until a copy of it is so delivered with the required documents endorsed on it or attached to it.
 
@@ -1788,19 +1790,19 @@ Document with offer of securities for sale to be deemed a prospectus.
 
 (b) persons accepting the offer in respect of any shares, are subscribers for those securities but without prejudice to the liability, if any, of the persons by whom the offer is made, in respect of mis-statements contained in the document or otherwise.
 
-(2) Forthe purposes of this Act shall, unless the contrary is proved, be evidence that an allotment of, or an agreement to allot securities was made with a view to the shares being offered for sale to the public if it is shown-
+(2) For the purposes of this Act shall, unless the contrary is proved, be evidence that an allotment of, or an agreement to allot securities was made with a view to the shares being offered for sale to the public if it is shown-
 
 (a) that an offer of all or any part of the securities for sale to the public was made within six months after the allotment or agreement to allot; or.
 
 (b) that at the date when the offer was made the whole consideration to be received by the company in respect of the securities had been so received.
 
-(3) Theprovisions of section 73 of this Act as applicable to this section shall have effect as if it requires a prospectus to state in addition to the matters required by that section to be stated in a prospectus, the following-
+(3) The provisions of section 73 of this Act as applicable to this section shall have effect as if it requires a prospectus to state in addition to the matters required by that section to be stated in a prospectus, the following-
 
 (a) the amount of the consideration received by the company in respect of the securities to which the offer relates; and
 
 (b) the place and time at which the contract under which the said securities have been or are to be allotted may be inspected, and section 80 of this Act as applied by this section shall have effect as though the persons making the offer were named in a prospectus as directors of that company.
 
-(4) Wherea person making an offer to which this section relates is a company it shall be sufficient if the document is signed on behalf of the company by two directors of the company or by such other persons as may be authorised in writing by the company.
+(4) Where a person making an offer to which this section relates is a company it shall be sufficient if the document is signed on behalf of the company by two directors of the company or by such other persons as may be authorised in writing by the company.
 
 Interpretation as to prospectus statements.
 
@@ -1846,7 +1848,7 @@ Civil liability for misstatements in prospectus.
 
 (iii) purporting to be a statement made by an official person or contained in what purports to be a copy of or an extract from an official public document, it was a correct and fair representation of the statement or copy of or extract from the document.
 
-(5) Theprovisions of subsection (4) of this section shall not apply in the case of a person liable by reason of his having given a consent required of him by section 77 of this Act as a person who has authorised the issue of a prospectus in respect of an untrue statement purporting to be made by him as an expert.
+(5) The provisions of subsection (4) of this section shall not apply in the case of a person liable by reason of his having given a consent required of him by section 77 of this Act as a person who has authorised the issue of a prospectus in respect of an untrue statement purporting to be made by him as an expert.
 
 (6) A person who, apart from this subsection, would under subsection (1) of this section be liable, by reason of his having given a consent required of him by section 60 of this Act as a person who has authorised the issue of a prospectus in respect of an untrue statement purporting to be made by him as an expert, shall not be so liable if he proves that -
 
@@ -1898,15 +1900,15 @@ Opening of subscription lists.
 
 89 (1) No allotment shall be made of any securities in a company in pursuance of a prospectus issued generally and no proceedings shall be taken on applications made in pursuance of a prospectus so issued, until the beginning of the third day after that on which the prospectus is first so issued or such later time (if any) as may be specified in the prospectus; and in this Act, the beginning of the said third day or such later time, as mentioned in this subsection, is hereafter referred to as "the time of the opening of the subscriptions lists."
 
-(2) Insubsection (1) of this section, the reference to the day on which the prospectus is first issued generally shall be construed as referring to the day on which it is first so issued as a newspaper advertisement, provided that, if it is not so issued as a newspaper advertisement before the third day after that on which it is first so issued in any other manner, the said reference shall be construed as referring to the day on which it is first so issued in any manner.
+(2) In subsection (1) of this section, the reference to the day on which the prospectus is first issued generally shall be construed as referring to the day on which it is first so issued as a newspaper advertisement, provided that, if it is not so issued as a newspaper advertisement before the third day after that on which it is first so issued in any other manner, the said reference shall be construed as referring to the day on which it is first so issued in any manner.
 
-(3) Thevalidity of an allotment shall not be affected by any contravention of the provisions of subsection (1) or (2) of this section but, in the event of any such contravention, the company and every director or officer is liable to a penalty of not less than N50,000.
+(3) The validity of an allotment shall not be affected by any contravention of the provisions of subsection (1) or (2) of this section but, in the event of any such contravention, the company and every director or officer is liable to a penalty of not less than N50,000.
 
-(4) Inthe application of this section to a prospectus offering securities for sale, the provisions of subsections (1), (2) and (3) of this section shall have effect with the substitution of references to sale, for references to allotment, and with the substitution for reference to the company and every director or officer of the company who is in default, or reference to any person by or through whom the offer is made and who knowingly and wilfully authorises or permits the contravention.
+(4) In the application of this section to a prospectus offering securities for sale, the provisions of subsections (1), (2) and (3) of this section shall have effect with the substitution of references to sale, for references to allotment, and with the substitution for reference to the company and every director or officer of the company who is in default, or reference to any person by or through whom the offer is made and who knowingly and wilfully authorises or permits the contravention.
 
-(5) Anapplication for securities in a company made in pursuance of a prospectus issued generally shall not be revocable until after the expiration of the third day following the opening of the subscription lists, unless before the expiration of the said third day, a person responsible under section 86 of this Act for the prospectus, has given a public notice having the effect under that section of excluding or limiting the responsibility of the person giving the public notice.
+(5) An application for securities in a company made in pursuance of a prospectus issued generally shall not be revocable until after the expiration of the third day following the opening of the subscription lists, unless before the expiration of the said third day, a person responsible under section 86 of this Act for the prospectus, has given a public notice having the effect under that section of excluding or limiting the responsibility of the person giving the public notice.
 
-(6) Inreckoning for the purposes of this section and section 95 of this Act, the third day after another day or any intervening day which is a Saturday or Sunday or which is a public holiday in any part of Nigeria shall be disregarded, and if the third day (as so reckoned) is itself a Saturday or Sunday or such a public holiday there shall for the said purpose be substituted the first day after which is none of them.
+(6) In reckoning for the purposes of this section and section 95 of this Act, the third day after another day or any intervening day which is a Saturday or Sunday or which is a public holiday in any part of Nigeria shall be disregarded, and if the third day (as so reckoned) is itself a Saturday or Sunday or such a public holiday there shall for the said purpose be substituted the first day after which is none of them.
 
 No allotment unless minimum subscription received.
 
@@ -1916,9 +1918,9 @@ Application monies to be held in trust until allotment.
 
 91 (1) Application monies and other monies paid prior to allotment of shares by an applicant on account of shares or other securities shall, until the allotment of the shares or other securities, be held in a separate account as deposit by the issuing house on such terms and condition as may be prescribed by the Commission.
 
-(2) Ifany default is made in complying with the provisions of subsection (1) of this section, the issuing house who knowingly and wilfully authorises or permits the default is liable on conviction to pay a fine of not less than N100,000 or to imprisonment for a term of not less than six months or to both such fine and imprisonment.
+(2) If any default is made in complying with the provisions of subsection (1) of this section, the issuing house who knowingly and wilfully authorises or permits the default is liable on conviction to pay a fine of not less than N100,000 or to imprisonment for a term of not less than six months or to both such fine and imprisonment.
 
-(3) TheCommission may, in lieu of a prosecution under subsection (2) of this section, also sanction a person who contravenes the provisions of subsection (1) of this section by imposing a penalty of not less than N500,000 and a further sum of not less than N5,000 for every day in which the violation continues.
+(3) The Commission may, in lieu of a prosecution under subsection (2) of this section, also sanction a person who contravenes the provisions of subsection (1) of this section by imposing a penalty of not less than N500,000 and a further sum of not less than N5,000 for every day in which the violation continues.
 
 Prohibition of allotment in certain cases.
 
@@ -1928,11 +1930,11 @@ Prohibition of allotment in certain cases.
 
 (b) in the cases mentioned in Part II of the Fourth Schedule, setting out the specified reports, and the said Parts I and II of the Fourth Schedule shall have effect subject to the provisions contained in Part III of that schedule.
 
-(2) Everystatement in lieu of a prospectus delivered under subsection (1) of this section shall, where the persons making any such statement have made in it or have, without giving the reasons, indicated in it any such adjustments as are mentioned in paragraph 6 of the Fourth Schedule to this Act have endorsed on or attached to it a written statement signed by those persons setting out the adjustments and giving the reasons for the adjustments.
+(2) Every statement in lieu of a prospectus delivered under subsection (1) of this section shall, where the persons making any such statement have made in it or have, without giving the reasons, indicated in it any such adjustments as are mentioned in paragraph 6 of the Fourth Schedule to this Act have endorsed on or attached to it a written statement signed by those persons setting out the adjustments and giving the reasons for the adjustments.
 
 (3) Ifa company acts in contravention of subsection (1) or (2) of this section, the company and every director of the company who knowingly and willfully authorises or permits the contravention commits an offence and is liable on conviction to a fine of not less than N100,000 or to a term of imprisonment of not less than three years or to both such fine and imprisonment.
 
-(4) TheCommission may, in lieu of a prosecution under subsection (3) of this section, sanction a person who contravenes the provisions of this section by imposing a penalty of not less than N500,000 and a further penalty of not less than N5,000 for every day the violation continues.
+(4) The Commission may, in lieu of a prosecution under subsection (3) of this section, sanction a person who contravenes the provisions of this section by imposing a penalty of not less than N500,000 and a further penalty of not less than N5,000 for every day the violation continues.
 
 Effect of irregular allotment.
 
@@ -1942,7 +1944,7 @@ Effect of irregular allotment.
 
 (b) where the allotment is made after the holding of the statutory meeting, within one month after the date of the allotment and the allotments shall be so voidable notwithstanding that the company is in the course of being wound up.
 
-(2) Ifany director of a company knowingly contravenes, or permits or authorises the contravention of the provisions of sections 90 and 92 of this Act with respect to an allotment, he shall be liable to compensate the company and the allottee respectively, for any loss, damage or costs which the company or the allottee may have sustained or incurred thereby but proceedings to recover any such loss, damages, or costs shall not be commenced after the expiration of two years from the date of the allotment.
+(2) If any director of a company knowingly contravenes, or permits or authorises the contravention of the provisions of sections 90 and 92 of this Act with respect to an allotment, he shall be liable to compensate the company and the allottee respectively, for any loss, damage or costs which the company or the allottee may have sustained or incurred thereby but proceedings to recover any such loss, damages, or costs shall not be commenced after the expiration of two years from the date of the allotment.
 
 Action for rescission.
 
@@ -1960,13 +1962,13 @@ Allotment of securities and dealing on securities exchange, etc.
 
 (b) been refused before the expiration of three weeks from the date of the closing of the subscription lists or such longer period not exceeding six weeks as may, within the said three weeks, be notified to the applicant for permission by or on behalf of the securities exchange or capital trade point.
 
-(2) Wherepermission for a dealing referred to in subsection (1) of this section has been applied for or if applied for has been refused, the company shall immediately repay, without interest, all monies received from applicants in pursuance of the prospectus and if the monies are not repaid within eight days after the company becomes liable to repay it, the directors of the company shall be jointly and severally liable to repay the monies with interest at the current bank rate per annum from the expiration of the eight days, but a director shall not be liable if he proves that the default in the repayment of the monies was not due to any misconduct or negligence on his part.
+(2) Where permission for a dealing referred to in subsection (1) of this section has been applied for or if applied for has been refused, the company shall immediately repay, without interest, all monies received from applicants in pursuance of the prospectus and if the monies are not repaid within eight days after the company becomes liable to repay it, the directors of the company shall be jointly and severally liable to repay the monies with interest at the current bank rate per annum from the expiration of the eight days, but a director shall not be liable if he proves that the default in the repayment of the monies was not due to any misconduct or negligence on his part.
 
-(3) Allmonies received by virtue of this section shall be kept in a separate trust account on such terms and conditions as may be prescribed by the Commission so long as the issuing house may become liable to repay the monies specified under subsection (2) of this section; and if default is made in complying with this subsection, the issuing house and any of its officers, who is in default shall be jointly and severally liable to a penalty of N1,000,000 and a further sum of not less than N50,000 for everyday the violation continues.
+(3) All monies received by virtue of this section shall be kept in a separate trust account on such terms and conditions as may be prescribed by the Commission so long as the issuing house may become liable to repay the monies specified under subsection (2) of this section; and if default is made in complying with this subsection, the issuing house and any of its officers, who is in default shall be jointly and severally liable to a penalty of N1,000,000 and a further sum of not less than N50,000 for everyday the violation continues.
 
-(4) Anycondition requiring or binding any applicant for securities to waive compliance with any requirement of this section is void.
+(4) Any condition requiring or binding any applicant for securities to waive compliance with any requirement of this section is void.
 
-(5) Forthe purposes of this section, permission shall not be deemed to be refused if it is intimated that the application for permission, though not at the time granted, shall be given further consideration.
+(5) For the purposes of this section, permission shall not be deemed to be refused if it is intimated that the application for permission, though not at the time granted, shall be given further consideration.
 
 (6) This section shall have effect-
 
@@ -1984,13 +1986,13 @@ Return of surplus monies to subscribers, etc.
 
 96 (1)The Commission shall have the power to prescribe the maximum period within which surplus monies due to subscribers shall be returned.
 
-(2) TheCommission may, subject to subsection (3) of this section, prescribe the rate of interest payable to subscribers whose surplus monies are held beyond the period prescribed pursuant to subsection (1) of this section.
+(2) The Commission may, subject to subsection (3) of this section, prescribe the rate of interest payable to subscribers whose surplus monies are held beyond the period prescribed pursuant to subsection (1) of this section.
 
-(3) Theinterest due and payable under subsection (2) of this section shall not be less than one per cent above the Central Bank of Nigeria minimum rediscount rate and the Commission may, in addition, require a company which fails to honour its obligation under this subsection to pay a higher rate of interest on the surplus monies.
+(3) The interest due and payable under subsection (2) of this section shall not be less than one per cent above the Central Bank of Nigeria minimum rediscount rate and the Commission may, in addition, require a company which fails to honour its obligation under this subsection to pay a higher rate of interest on the surplus monies.
 
 (4) A person who fails to comply with the provisions of this section is liable to a penalty of N1,000,000 and a further sum of not less than x50,000 for every day the violation continues.
 
-### PART X: CONDUCT OF SECURITIES BUSINESS
+### PART X : CONDUCT OF SECURITIES BUSINESS
 
 Prohibition of certain cash transactions.
 
@@ -2038,21 +2040,21 @@ Contents of contract notes.
 
 (b) a transaction takes place in the ordinary course of business at a securities exchange or capital trade point in the prescribed circumstances or is a transaction that is a prescribed transaction for the purposes of this section.
 
-(5) Forthe purpose of this section, a person is not associated with another person by reason only that he is a director of a body corporate of which the other person is also a director whether or not the body corporate carries on a business of dealing in securities.
+(5) For the purpose of this section, a person is not associated with another person by reason only that he is a director of a body corporate of which the other person is also a director whether or not the body corporate carries on a business of dealing in securities.
 
 (6) A securities dealer who fails to issue a contract note is liable to a penalty of not less than N50,000 and not more than N100,000.
 
-(7) Anysecurities dealer or its principal officer who issues a contract note containing false or misleading information commits an offence and is liable to a penalty of N100,000, or an amount equivalent to four times the amount involved in the transaction, which ever is higher or on to a term of imprisonment not exceeding 3 years.
+(7) Any securities dealer or its principal officer who issues a contract note containing false or misleading information commits an offence and is liable to a penalty of N100,000, or an amount equivalent to four times the amount involved in the transaction, which ever is higher or on to a term of imprisonment not exceeding 3 years.
 
-(8) Wherean investor suffers a loss as a result of the contravention of sections 98 and 99 of this Act, the securities dealer shall refund to the investor an amount equivalent to the loss, together with interest at a rate to be prescribed by the Commission from time to time.
+(8) Where an investor suffers a loss as a result of the contravention of sections 98 and 99 of this Act, the securities dealer shall refund to the investor an amount equivalent to the loss, together with interest at a rate to be prescribed by the Commission from time to time.
 
 Disclosure of certain interests in securities by securities dealers, etc.
 
 100 (1) Where a securities dealer, investment adviser, underwriter or an associated person of a securities dealer, investment adviser or underwriter, issues circulars or other similar written communications with respect to securities or a class of securities in which he has interest, he shall disclose in legible form, the nature of that interest.
 
-(2) Forthe purposes of subsection (1) of this section, interest shall include any financial benefit or advantage which will, or is likely to, accrue directly or indirectly on or arising out of the disposal of the securities.
+(2) For the purposes of subsection (1) of this section, interest shall include any financial benefit or advantage which will, or is likely to, accrue directly or indirectly on or arising out of the disposal of the securities.
 
-(3) Wherea securities dealer, investment adviser, underwriter or an associated person of a securities dealer, investment adviser or underwriter-
+(3) Where a securities dealer, investment adviser, underwriter or an associated person of a securities dealer, investment adviser or underwriter-
 
 (a) has purchased securities for the purpose of offering all or any of them to the public for purchase; and
 
@@ -2064,15 +2066,15 @@ Disclosure of certain interests in securities by securities dealers, etc.
 
 (b) a person has subscribed for or purchased or is or will or may be required to subscribe for or purchase, any of those securities under an underwriting or sub-underwriting agreement by reason that some or all of the securities have not been subscribed for or purchased, he shall not, during the period of 90 days after the close of the offer, make an offer to sell those securities, otherwise than in the ordinary course of trading on a securities exchange or capital trade point, or make a recommendation with respect to those securities within a period to be prescribed by the Commission from time to time, unless the offer or recommendation complies with the provisions of subsection (5).
 
-(5) Anoffer or recommendation shall not be made under subsection (4) of this section unless it contains or is accompanied by a statement to the effect that the offer or recommendation relates to securities which he has acquired, or is or will or may be required to acquire under an underwriting or sub-underwriting agreement by reason that some or all of the securities have not been subscribed for or purchased.
+(5) An offer or recommendation shall not be made under subsection (4) of this section unless it contains or is accompanied by a statement to the effect that the offer or recommendation relates to securities which he has acquired, or is or will or may be required to acquire under an underwriting or sub-underwriting agreement by reason that some or all of the securities have not been subscribed for or purchased.
 
 (6) A person who is a securities dealer, investment adviser, or the representative of a securities dealer or investment adviser shall not issue to any person any circular or other communication or written offer or recommendation to which subsection (1), (3) or (4) of this section applies unless the circular or other communication or the written offer or recommendation is signed by a director, executive officer or secretary in the case of a corporate body, and that individual in the case of a natural person.
 
-(7) Wherea person who is a securities dealer, investment adviser, or the representative of a securities dealer or investment adviser issues to any person a circular or other communication or a written offer or recommendation to which subsection (1), (3), (4) or (5) of this section applies, the first mentioned person shall preserve for a period of 7 years a copy of the circular or other communication or of the written offer or recommendation, duly signed by any of the persons mentioned in subsection (6) of this section.
+(7) Where a person who is a securities dealer, investment adviser, or the representative of a securities dealer or investment adviser issues to any person a circular or other communication or a written offer or recommendation to which subsection (1), (3), (4) or (5) of this section applies, the first mentioned person shall preserve for a period of 7 years a copy of the circular or other communication or of the written offer or recommendation, duly signed by any of the persons mentioned in subsection (6) of this section.
 
-(8) Referencein this section to an offer of securities shall be construed to include a reference to a statement that is not an offer but expressly or impliedly invites a person to whom it is made, to offer to acquire securities.
+(8) Reference in this section to an offer of securities shall be construed to include a reference to a statement that is not an offer but expressly or impliedly invites a person to whom it is made, to offer to acquire securities.
 
-(9) Anyperson who contravenes the provisions of this section commits an offence and is liable on conviction to a fine of not less than N100,000 and not more than N500,000, or to imprisonment for a term not exceeding three years or to both such fine and imprisonment.
+(9) Any person who contravenes the provisions of this section commits an offence and is liable on conviction to a fine of not less than N100,000 and not more than N500,000, or to imprisonment for a term not exceeding three years or to both such fine and imprisonment.
 
 Dealing as principal.
 
@@ -2082,19 +2084,19 @@ Dealing as principal.
 
 (a) dealing or entering into a transaction on behalf of a person associated with him;
 
-(b) dealing in securities on behalf of a body corporate in which he has a  controlling interest; or
+(b) dealing in securities on behalf of a body corporate in which he has a controlling interest; or
 
 (c) where he carries on business as a dealer for a body corporate in which his interest and the interests of his directors together constitute a controlling interest.
 
 (3) A securities dealer who, as a principal, enters into a transaction of sale or purchase of securities with a person who is not a securities dealer shall state in the contract note that he is acting in the transaction as principal and not as agent.
 
-(4) Theprovisions of subsection (1) of this section shall not apply in relation to a transaction entered into by a dealer who is a member of a securities exchange or capital trade point and specialises in transactions relating to odd lots of securities being a transaction of sale or purchase of an odd lot of securities.
+(4) The provisions of subsection (1) of this section shall not apply in relation to a transaction entered into by a dealer who is a member of a securities exchange or capital trade point and specialises in transactions relating to odd lots of securities being a transaction of sale or purchase of an odd lot of securities.
 
-(5) Wherea securities dealer fails to comply with subsection (1) or (3) of this section in respect of a contract for sale of securities by him, the purchaser of the securities may, if he has not disposed of them, rescind the contract by a notice of rescission in writing given to the securities dealer not later than 30 days after the receipt of the contract note.
+(5) Where a securities dealer fails to comply with subsection (1) or (3) of this section in respect of a contract for sale of securities by him, the purchaser of the securities may, if he has not disposed of them, rescind the contract by a notice of rescission in writing given to the securities dealer not later than 30 days after the receipt of the contract note.
 
-(6) Wherea dealer fails to comply with subsection (1) or (3) of this section in respect of a contract for the purchase of securities by him, the vendor of the securities may, in like manner , rescind the contract.
+(6) Where a dealer fails to comply with subsection (1) or (3) of this section in respect of a contract for the purchase of securities by him, the vendor of the securities may, in like manner , rescind the contract.
 
-(7) Nothingin subsections (5) and (6) of this section shall affect any right which a person has apart from the provisions of these subsections.
+(7) Nothing in subsections (5) and (6) of this section shall affect any right which a person has apart from the provisions of these subsections.
 
 (8) A person who contravenes or fails to comply with any of the provisions of this section commits an offence and is liable on conviction to a fine of not less than N20,000 or to imprisonment for a term not exceeding six months or to both such fine and imprisonment.
 
@@ -2114,7 +2116,7 @@ Securities dealers to give priority to client's orders.
 
 (2) A securities dealer who contravenes the provisions of this section commits an offence and is liable on conviction to a fine of not less than x100,000 and not more than N500,000.
 
-(3) Theprovisions of subsection (1) of this section shall not apply in relation to the entering into of a transaction by a securities dealer as principal or on behalf of a person associated with him if-
+(3) The provisions of subsection (1) of this section shall not apply in relation to the entering into of a transaction by a securities dealer as principal or on behalf of a person associated with him if-
 
 (a) the instruction from the client of the securities dealer requires the purchase or sale of securities on behalf of the client to be effected only on specified conditions at which the securities were to be purchased or sold and the dealer has been unable to purchase or sell the securities by reasons of those conditions; or
 
@@ -2124,9 +2126,9 @@ Securities lending and margin requirements.
 
 104 (1) For the purpose of preventing the excessive use of credit for the purchase or carrying of securities by dealers or member companies, the Commission may make regulations to provide for margin requirements, for the amount of credit which may, from time to time, be extended and maintained by securities dealers on all or specified securities or transactions or class of securities and transactions and for matters connected.
 
-(2) TheCommission may also make regulations for securities lending transactions by securities dealers.
+(2) The Commission may also make regulations for securities lending transactions by securities dealers.
 
-### PART XI: TRADING IN SECURITIES
+### PART XI : TRADING IN SECURITIES
 
 False trading and market rigging transactions.
 
@@ -2142,7 +2144,7 @@ False trading and market rigging transactions.
 
 (b) by any fictitious transactions or devices, maintain, inflate, depress, or cause fluctuations in the market price of any securities.
 
-(3) Withoutprejudice to the generality of subsection (1) of this section, a person who-
+(3) Without prejudice to the generality of subsection (1) of this section, a person who-
 
 (a) effects, participates in, is concerned with or carries out, either directly or indirectly, any transaction, sale or purchase of any securities, being a transaction, sale or purchase which does not involve any change in the beneficial ownership of the securities; or
 
@@ -2150,7 +2152,7 @@ False trading and market rigging transactions.
 
 (c) makes or causes to be made an offer to purchase any securities at a specified price where he has made or caused to be made or proposes to make or cause to be made, or knows that a person associated with him has made or caused to be made or proposes to make or cause to be made, an offer to sell the same number of securities at a price which is substantially the same as the first-mentioned price, shall be deemed to have created a false or misleading appearance of active trading in securities on a securities exchange or capital trade point.
 
-(4) Foran act referred to in subsection (3) of this section, it is a defence if a person establishes that the purpose or purposes for which he did the act was not, or did not include, the purpose of creating a false or misleading appearance of active trading in securities on a securities exchange or capital trade point.
+(4) For an act referred to in subsection (3) of this section, it is a defence if a person establishes that the purpose or purposes for which he did the act was not, or did not include, the purpose of creating a false or misleading appearance of active trading in securities on a securities exchange or capital trade point.
 
 Securities market manipulation.
 
@@ -2164,9 +2166,9 @@ Securities market manipulation.
 
 (b) a reference to the making of an invitation however made which expressly or impliedly invites a person to offer to subscribe, sell or purchase such securities of the body corporate.
 
-(4) Nosecurities of a public company listed on any recognized securities exchange shall be bought or sold outside the facilities of a recognized exchange on which the securities are listed.
+(4) No securities of a public company listed on any recognized securities exchange shall be bought or sold outside the facilities of a recognized exchange on which the securities are listed.
 
-(5) Anyperson who contravenes the provisions of subsection (4) above shall be liable to a penalty of N500,000 in addition to a nullification of the said transaction.
+(5) Any person who contravenes the provisions of subsection (4) above shall be liable to a penalty of N500,000 in addition to a nullification of the said transaction.
 
 False or misleading statements.
 
@@ -2186,9 +2188,9 @@ Fraudulently inducing persons to deal in securities.
 
 (e) make any untrue statement of a material fact or omit to state a material fact necessary in order to make the statements made in the light of the circumstances under which they were made, not misleading.
 
-(2) Itis a defence to any liability under subsection (1) of this section if it is established that, at the time when the person so recorded or stored the information, he had no reasonable grounds for expecting that the information would be available to any other person.
+(2) It is a defence to any liability under subsection (1) of this section if it is established that, at the time when the person so recorded or stored the information, he had no reasonable grounds for expecting that the information would be available to any other person.
 
-Dissemination  of illegal information.
+Dissemination of illegal information.
 
 109. A person shall not circulate or disseminate, or authorise or be concerned in the circulation or dissemination of any statement or illegal information to the effect that the price of any securities of a body corporate will or is likely to rise or fall or be maintained by reason of any transaction entered into or other act or thing done in relation to securities of that body corporate, or of a body corporate which is related to that body corporate if —
 
@@ -2224,9 +2226,9 @@ Prohibition of dealing in securities by insiders.
 
 (b) shall not himself deal in securities of any other company if he knows that the information is unpublished price sensitive information in relation to those securities and it relates to any transaction (actual or contemplated) involving the first company and the other company, or involving one of them and securities of the other, or to the fact that any such transaction is no longer contemplated.
 
-(4) Wherea person is contemplating or has contemplated making (with or without another person) a take-over offer for a company in a particular capacity, that person shall not deal in securities of that company in another capacity if he knows that the offer is contemplated or is no longer contemplated and the offer is unpublished price sensitive information in relation to those securities.
+(4) Where a person is contemplating or has contemplated making (with or without another person) a take-over offer for a company in a particular capacity, that person shall not deal in securities of that company in another capacity if he knows that the offer is contemplated or is no longer contemplated and the offer is unpublished price sensitive information in relation to those securities.
 
-(5) Wherea person has knowingly obtained (directly or indirectly) from an individual to whom subsection (4) of this section applies, information that the offer referred to in that subsection is being contemplated or is no longer contemplated, the former person shall not himself deal in securities of that company if he knows that the information is unpublished price sensitive information in relation to those securities.
+(5) Where a person has knowingly obtained (directly or indirectly) from an individual to whom subsection (4) of this section applies, information that the offer referred to in that subsection is being contemplated or is no longer contemplated, the former person shall not himself deal in securities of that company if he knows that the information is unpublished price sensitive information in relation to those securities.
 
 (6) A person who is for the time being prohibited by the provisions of this section from dealing on an approved securities exchange or capital trade point in any securities shall not counsel or procure any other person to deal in those securities, knowing or having reasonable cause to believe that that person would deal in those securities.
 
@@ -2240,17 +2242,17 @@ Abuse of information obtained in official capacity.
 
 (c) the person holding it knows it is unpublished price sensitive information in relation to securities of a particular company (hereinafter referred to as "relevant securities").
 
-(2) Thissection applies to a public officer holding information to which this section applies and to a person who knowingly obtained any such information (directly or indirectly) from a public officer or former public officer who that person knows or has reasonable cause to believe held the information by virtue of his position or former position as a public officer.
+(2) This section applies to a public officer holding information to which this section applies and to a person who knowingly obtained any such information (directly or indirectly) from a public officer or former public officer who that person knows or has reasonable cause to believe held the information by virtue of his position or former position as a public officer.
 
-(3) Subjectto section 113 of this Act a person to whom this section applies shall  not-
+(3) Subject to section 113 of this Act a person to whom this section applies shall not-
 
 (a) deal in any relevant securities;
 
-(b) counsel or procure any other person to deal in any such securities, knowingly  or having reasonable cause to believe that other person, would deal in those securities; or
+(b) counsel or procure any other person to deal in any such securities, knowingly or having reasonable cause to believe that other person, would deal in those securities; or
 
 (c) communicate to any other person the information held or (as the case may be) obtained as mentioned in subsection (2) of this section if he knows or has reasonable cause to believe that he or some other person shall make use of the information for the purpose of dealing or of counselling or procuring any other person to deal on a securities exchange or capital trade point in any such securities.
 
-(4) Ifit appears to the Commission that the members, officers or employees of or persons otherwise connected with any body by appearing to it to exercise public functions may have access to unpublished price sensitive information relating to securities, the Commission may declare that those persons are public officers for the purposes of this section.
+(4) If it appears to the Commission that the members, officers or employees of or persons otherwise connected with any body by appearing to it to exercise public functions may have access to unpublished price sensitive information relating to securities, the Commission may declare that those persons are public officers for the purposes of this section.
 
 Actions not prohibited by sections 111 and 112 as dealings in securities by insiders.
 
@@ -2288,9 +2290,9 @@ Compensation to be determined by the Commission or Tribunal.
 
 116 (1) A person who is liable under this part of this Act shall pay compensation at the order of the Commission or the Tribunal, as the case may be, to any aggrieved person who, in a transaction for the purchase or sale of securities entered into with the first-mentioned person or with a person acting for or on his behalf, suffers a loss by reason of the difference between the price at which the securities would have likely been dealt in such a transaction at the time when the first-mentioned transaction took place if the contravention had not occurred.
 
-(2) Theamount of compensation for which a person is liable under subsection (1) of this section is the amount of the loss sustained by the person claiming the compensation or any other amount as may be determined by the Commission or the Tribunal.
+(2) The amount of compensation for which a person is liable under subsection (1) of this section is the amount of the loss sustained by the person claiming the compensation or any other amount as may be determined by the Commission or the Tribunal.
 
-### PART XII: MERGERS, TAKE-OVERS AND ACQUISITIONS
+### PART XII : MERGERS, TAKE-OVERS AND ACQUISITIONS
 
 Meaning of certain words used in this part.
 
@@ -2330,9 +2332,9 @@ Extent of application of this part.
 
 (2) The provisions of this part of the Act shall apply to partnerships.
 
-(3) Nothingin this section shall apply to holding companies acquiring shares solely for the purpose of investment and not using same by voting or otherwise to cause or attempt to cause a substantial restraint of competition or tend to create a monopoly in any line of business enterprise.
+(3) Nothing in this section shall apply to holding companies acquiring shares solely for the purpose of investment and not using same by voting or otherwise to cause or attempt to cause a substantial restraint of competition or tend to create a monopoly in any line of business enterprise.
 
-(4) Anytransaction consumated pursuant to authority given by any Federal Government owned agency under any statutory provisions vesting such power in the agency, shall in addition be subject to the Commission's approval.
+(4) Any transaction consumated pursuant to authority given by any Federal Government owned agency under any statutory provisions vesting such power in the agency, shall in addition be subject to the Commission's approval.
 
 Meaning of merger.
 
@@ -2374,7 +2376,7 @@ Thresholds and categories of mergers.
 
 (c) "a large merger" means a merger or proposed merger with a value at or above the upper threshold established in terms of subsection 1(a).
 
-(4) Pendingthe time the Commission prescribes the thresholds referred to in subsection (1) of this section, the lower threshold shall be N500,000,000, while the upper threshold shall be N5,000,000,000.
+(4) Pending the time the Commission prescribes the thresholds referred to in subsection (1) of this section, the lower threshold shall be N500,000,000, while the upper threshold shall be N5,000,000,000.
 
 Consideration of mergers.
 
@@ -2392,7 +2394,7 @@ Consideration of mergers.
 
 (d) determine whether all shareholders are fairly, equitably and similarly treated and given sufficient information regarding the merger.
 
-(2) Whendetermining whether or not a merger is likely to substantially prevent or lessen competition, the Commission shall assess the strength of competition in the relevant market, and the probability that the company, in the market after the merger, will behave competitively or co-operatively, taking into account any factor that is relevant to competition in that market, including —
+(2) When determining whether or not a merger is likely to substantially prevent or lessen competition, the Commission shall assess the strength of competition in the relevant market, and the probability that the company, in the market after the merger, will behave competitively or co-operatively, taking into account any factor that is relevant to competition in that market, including —
 
 (a) the actual and potential level of import competition in the market;
 
@@ -2410,7 +2412,7 @@ Consideration of mergers.
 
 (h) whether the merger will result in the removal of an effective competitor.
 
-(3) Whendetermining whether a merger can or cannot be justified on public interest grounds, the Commission shall consider the effect that the merger will have on-
+(3) When determining whether a merger can or cannot be justified on public interest grounds, the Commission shall consider the effect that the merger will have on-
 
 (a) a particular industrial sector or region;
 
@@ -2420,7 +2422,7 @@ Consideration of mergers.
 
 (d) the ability of national industries to compete in international markets.
 
-(4) Aftermaking the initial determination, the Commission may grant an approval in principle to the merger and direct the merging companies to make an application to the court to order separate meetings of shareholders of the merging companies in order to get their concurrence to the proposed merger.
+(4) After making the initial determination, the Commission may grant an approval in principle to the merger and direct the merging companies to make an application to the court to order separate meetings of shareholders of the merging companies in order to get their concurrence to the proposed merger.
 
 (5) Ifa majority representing not less than three quarters in value of the shares of members being present and voting either in person or by proxy at each of the separate meetings agree to the scheme, the scheme shall be referred to the Commission for approval.
 
@@ -2428,7 +2430,7 @@ Small merger notification and implementation.
 
 122 (1) A party to a small merger-
 
-(a) is not required to notify the Commission of that merger unless the  Commissionrequires it to do so; and
+(a) is not required to notify the Commission of that merger unless the Commission requires it to do so; and
 
 (b) may implement the merger without approval unless required to notify the Commission.
 
@@ -2456,7 +2458,7 @@ Small merger notification and implementation.
 
 (iv) if already implemented, a declaration that that merger is prohibited.
 
-(6) Ifthe merger is approved by the Commission, the parties shall apply to the court for the merger to be sanctioned and when so sanctioned, the same shall become binding on the companies and the court may by the order sanctioning the merger or by the subsequent order make provision for any or all of the following matters :-
+(6) If the merger is approved by the Commission, the parties shall apply to the court for the merger to be sanctioned and when so sanctioned, the same shall become binding on the companies and the court may by the order sanctioning the merger or by the subsequent order make provision for any or all of the following matters :-
 
 (a) the transfer to the transferee company of the whole or any part of the undertaking and of the property or liabilities of any transferor company;
 
@@ -2470,15 +2472,15 @@ Small merger notification and implementation.
 
 (f) such incidental, consequential and supplemental matters as are necessary to secure that the reconstruction or merger shall be fully and effectively carried out.
 
-(7) Anorder under paragraph (d) of subsection (6) of this section shall not be made unless-
+(7) An order under paragraph (d) of subsection (6) of this section shall not be made unless-
 
 (a) the whole of the undertaking and the property, assets and liabilities of the transferor company are being transferred into the transferee company; and
 
 (b) the court is satisfied that adequate provision by way of compensation or otherwise have been made with respect to the employees of the company to be dissolved.
 
-(8) Wherean order under this section provides for the transfer of property or liabilities, that property or liabilities shall by virtue of the order, be transferred to and become the property or liabilities of the transferee company, and in the case of any property, if the order so directs, be freed from any charge which is by virtue of the compromise or arrangement cease to have effect.
+(8) Where an order under this section provides for the transfer of property or liabilities, that property or liabilities shall by virtue of the order, be transferred to and become the property or liabilities of the transferee company, and in the case of any property, if the order so directs, be freed from any charge which is by virtue of the compromise or arrangement cease to have effect.
 
-(9) Wherean order is made under this section, every company in relation to which the order is made shall cause an office copy thereof to be delivered to the Commission for registration within seven days after the making of the order and a notice of the order shall be published in the Gazette and in at least one national newspaper and if in default is liable to a fine of not less than N20,000.
+(9) Where an order is made under this section, every company in relation to which the order is made shall cause an office copy thereof to be delivered to the Commission for registration within seven days after the making of the order and a notice of the order shall be published in the Gazette and in at least one national newspaper and if in default is liable to a fine of not less than N20,000.
 
 (10) In this section-
 
@@ -2502,21 +2504,21 @@ Notification and implementation of intermediate and large mergers.
 
 123 (1) A party to an intermediate or a large merger shall notify the Commission of that merger in the prescribed manner and form.
 
-(2) Inthe case of an intermediate or a large merger, the primary acquiring company and the primary target company shall each provide a copy of the notice contemplated in subsection (1) to-
+(2) In the case of an intermediate or a large merger, the primary acquiring company and the primary target company shall each provide a copy of the notice contemplated in subsection (1) to-
 
 (a) any registered trade union that represents a substantial number of its employees; or
 
 (b) the employees concerned or representatives of the employees concerned, if there are no such registered trade unions.
 
-(3) Theparties to an intermediate or large merger shall not implement the merger until it has been approved, with or without conditions, by the Commission.
+(3) The parties to an intermediate or large merger shall not implement the merger until it has been approved, with or without conditions, by the Commission.
 
 Merger investigations.
 
 124 (1) The Commission may investigate or appoint an inspector to investigate any merger, and may designate one or more persons to assist the inspector.
 
-(2) TheCommission may require any party to a merger to provide additional information in respect of the merger.
+(2) The Commission may require any party to a merger to provide additional information in respect of the merger.
 
-(3) Anyperson may voluntarily file any document, affidavit, statement or other relevant information in respect of a merger.
+(3) Any person may voluntarily file any document, affidavit, statement or other relevant information in respect of a merger.
 
 Intermediate merger procedure before the Commission.
 
@@ -2528,7 +2530,7 @@ Intermediate merger procedure before the Commission.
 
 (c) prohibiting implementation of the merger.
 
-(2) TheCommission may extend the period in which it has to consider the proposed merger as provided by subsection (1) of this section by a single period not exceeding 40 working days and, in that case, shall issue an extension certificate to any party who notified it of the merger.
+(2) The Commission may extend the period in which it has to consider the proposed merger as provided by subsection (1) of this section by a single period not exceeding 40 working days and, in that case, shall issue an extension certificate to any party who notified it of the merger.
 
 (3) If,upon the expiration of the 20 working days period provided for in subsection (1) of this section or of an extension contemplated in subsection (2) of this section, the Commission has not issued a certificate referred to in subsection (1) of this section, the merger shall be deemed as having been approved, subject to section 127 of this Act.
 
@@ -2566,13 +2568,13 @@ Revocation of merger approval.
 
 (c) a company concerned in the merger has breached an obligation attached to the decision.
 
-(2) Ifthe Commission revokes a decision to approve a merger under subsection (1) of this section, it may prohibit the merger even though a time limit prescribed in this part may have elapsed.
+(2) If the Commission revokes a decision to approve a merger under subsection (1) of this section, it may prohibit the merger even though a time limit prescribed in this part may have elapsed.
 
 Power to order the break-up of company.
 
 128 (1) Where the Commission determines that the business practice of a company substantially prevents or lessens competition, the Commission may in the public interest order the break- up of the company into separate entities in such a way that its operations do not cause a substantial restraint of competition in its line of business or in the market.
 
-(2) Beforethe break-up order becomes effective, the affected company shall have been notified by the Commission and given a specified time within which to make representation to the Commission.
+(2) Before the break-up order becomes effective, the affected company shall have been notified by the Commission and given a specified time within which to make representation to the Commission.
 
 (3) Thereafter the Commission shall refer the order to the Court for sanctioning.
 
@@ -2580,31 +2582,31 @@ Power to acquire shares of dissenting shareholder.
 
 129 (1) Where a scheme or contract (not being a take-over bid under this part involving the transfer of shares or any class of shares in a company (in this section referred to as "the transferor company") to another company, whether a company within the meaning of this Act or not (in this section referred to as "the transferee company") has, within four months after the making of the offer in that behalf by the transferee company, been approved by the holders of not less than nine-tenths in value of the shares whose transfer is involved (other than shares already held at the date of the offer by, or by a nominee for the transferee company or its subsidiary), the transferee company may at any time within two months after the expiration of the said four months give notice in the prescribed manner to any dissenting shareholder that it desires to acquire his shares.
 
-(2) Whena notice under subsection (1) of this section is given, the transferee company shall be entitled and bound to acquire those shares on the terms on which, under the scheme or contract, the shares of the approving shareholders are to be transferred to the transferee company unless on an application made by the dissenting shareholder within one month from the date on which the notice was given the court thinks it fit to order otherwise.
+(2) When a notice under subsection (1) of this section is given, the transferee company shall be entitled and bound to acquire those shares on the terms on which, under the scheme or contract, the shares of the approving shareholders are to be transferred to the transferee company unless on an application made by the dissenting shareholder within one month from the date on which the notice was given the court thinks it fit to order otherwise.
 
-(3) Whereshares in the transferor company of the said class or classes as the shares whose transfer is involved are already held as specified in subsection (1) of this section to a value greater than one-tenth of the aggregate of their value and that of the share (other than those already held as specified in the said subsection) whose transfer is involved, the foregoing provisions of this section shall not apply unless-
+(3) Where shares in the transferor company of the said class or classes as the shares whose transfer is involved are already held as specified in subsection (1) of this section to a value greater than one-tenth of the aggregate of their value and that of the share (other than those already held as specified in the said subsection) whose transfer is involved, the foregoing provisions of this section shall not apply unless-
 
 (a) the transferee company offers the same terms to all holders of the shares (other than those already held as aforesaid) whose transfer is involved, or where those shares include shares, of different classes, of each class of them; and
 
 (b) the holders who approve the scheme or contract besides holding not less than nine tenth in value of the shares (other than those already held as aforesaid) whose transfer is involved, shall not be less than three-quarters in number of the holders of those shares.
 
-(4) Wherea notice has been given by the transferee company under subsection (1) of this section and the court has not, on an application made by the dissenting shareholder, ordered to the contrary, the transferee company shall-
+(4) Where a notice has been given by the transferee company under subsection (1) of this section and the court has not, on an application made by the dissenting shareholder, ordered to the contrary, the transferee company shall-
 
 (a) on the expiration of one month from the date on which the notice has been given, or if an application to the court by the dissenting shareholder is then pending, after that application has been disposed of, transmit a copy of the notice to the transferor company together with an instrument of transfer executed on behalf of the shareholder by any person appointed by the transferee company and on its behalf by the transferee company;
 
 (b) pay or transfer to the transferor company the amount or other consideration representing the price payable by the transferee company for the shares which by virtue of this section that company is entitled to acquire, and the transferor company shall thereupon register the transferee company as the holder of those shares.
 
-(5) Anysums received by the transferor company under this section shall be paid into a separate bank account, and any such sums and any other consideration so received shall be held by that company on trust for the several persons entitled to the shares in respect of which the said sums or other consideration were respectively received.
+(5) Any sums received by the transferor company under this section shall be paid into a separate bank account, and any such sums and any other consideration so received shall be held by that company on trust for the several persons entitled to the shares in respect of which the said sums or other consideration were respectively received.
 
 (6) In this section, "dissenting shareholder" includes a shareholder who has not assented to the scheme or contract and any shareholder who has failed or refused to transfer to the transferee company in accordance with the scheme or contract.
 
 Right of a dissenting shareholder to compel acquisition of his shares.
 
-130 (1) This section shall apply where, in pursuance of any such scheme of merger, shares in a company are transferred to another company or its nominee, and those shares together with any other shares in the first- mentioned company held by, or by a nominee for the transferee company or its subsidiary at the date of the transfer comprise or include nineteenths in value of the shares in the first-mentioned company or of any class of those shares.
+130 (1) This section shall apply where, in pursuance of any such scheme of merger, shares in a company are transferred to another company or its nominee, and those shares together with any other shares in the first-mentioned company held by, or by a nominee for the transferee company or its subsidiary at the date of the transfer comprise or include nineteenths in value of the shares in the first-mentioned company or of any class of those shares.
 
-(2) Thetransferee company shall within one month from the date of the transfer (unless on a previous transfer in pursuance of the scheme or contract it has already complied with this requirement) give notice of that fact in the prescribed manner to the holder of the remaining shares or of the remaining shares of that class, as the case may be, who have not assented to the scheme or contract.
+(2) The transferee company shall within one month from the date of the transfer (unless on a previous transfer in pursuance of the scheme or contract it has already complied with this requirement) give notice of that fact in the prescribed manner to the holder of the remaining shares or of the remaining shares of that class, as the case may be, who have not assented to the scheme or contract.
 
-(3) Anysuch holder may, within three months from the giving of the notice to him, require the transferee company to acquire the shares in question.
+(3) Any such holder may, within three months from the giving of the notice to him, require the transferee company to acquire the shares in question.
 
 (4) Ifa shareholder gives notice under subsection (3) of this section with respect to any shares, the transferee company shall be entitled and bound to acquire those shares on the terms on which under the scheme or contract the shares of the approving shareholders were transferred to it, or on such other terms as may be agreed on as the court hearing the application of either the transferee company or the shareholder thinks fit.
 
@@ -2616,9 +2618,9 @@ Take over.
 
 (b) together with persons acting in concert with him, holds not less than 30% but not more than 50 per cent (or a lower or higher threshold as may be prescribed by the Commission from time to time) of the voting rights and such person or any person acting in concert with him, acquires additional shares which increase his percentage of the voting rights, such person shall make a take over offer to the holder of any class of equity share capital in which such person or any person acting in concert with him holds shares.
 
-(2) Allshareholders of the same class of an offeree company shall be treated similarly by an offeror.
+(2) All shareholders of the same class of an offeree company shall be treated similarly by an offeror.
 
-(3) Duringthe course of an offer or when an offer is in contemplation, neither an offeror nor the offeree company nor any of the representatives and advisers of the offeror or offeree shall furnish information to some shareholders which is not made available to all shareholders.
+(3) During the course of an offer or when an offer is in contemplation, neither an offeror nor the offeree company nor any of the representatives and advisers of the offeror or offeree shall furnish information to some shareholders which is not made available to all shareholders.
 
 Take-over bid.
 
@@ -2626,7 +2628,7 @@ Take-over bid.
 
 (2) A take-over bid shall be deemed to be dated as of the date on which a bid under the takeover bid is despatched or if such a bid is despatched on more than one date, on the latest date on which such a bid is despatched and for this purpose, a bid despatched by post shall be deemed dated as of the date on which it is posted.
 
-(3) Forthe purposes of this section, where two or more persons acting separately, or acting separately through one or more than one agent each despatching a bid at approximately the same time to shareholders of the same company they shall, unless the contrary is proved, be deemed to have despatched a bid in concert if those persons so acting are persons comprised in any one of the following groups, namely-
+(3) For the purposes of this section, where two or more persons acting separately, or acting separately through one or more than one agent each despatching a bid at approximately the same time to shareholders of the same company they shall, unless the contrary is proved, be deemed to have despatched a bid in concert if those persons so acting are persons comprised in any one of the following groups, namely-
 
 (a) a holding company and its subsidiary or subsidiaries;
 
@@ -2648,7 +2650,7 @@ Take-over bid.
 
 (iii) any such officer or officers and any such member or members, and for this purpose, the family of an officer includes a person (not being an officer) who is the husband or wife (including the reputed husband or wife), a child or the parents, of the officer.
 
-(4) Wherethe shares in a company are not divided into two or more classes those shares shall, for the purposes of this Act, be deemed to constitute a class.
+(4) Where the shares in a company are not divided into two or more classes those shares shall, for the purposes of this Act, be deemed to constitute a class.
 
 Person making a take-over bid.
 
@@ -2664,7 +2666,7 @@ Person making a take-over bid.
 
 (c) sufficient shares in the offeree company to enable that person or, as the case may be, those persons or any of them to exercise or to control the exercise of not less than 30 per cent (or any lower or higher threshold as determined by the Commission from time to time) of the voting power at any general meeting of offeree company.
 
-(2) Subjectto this section, a take-over bid shall be deemed to be made by a company either by itself or through its agent, when it despatches a bid to its shareholders at approximately the same time in order to re-purchase the company's own shares.
+(2) Subject to this section, a take-over bid shall be deemed to be made by a company either by itself or through its agent, when it despatches a bid to its shareholders at approximately the same time in order to re-purchase the company's own shares.
 
 (3) A take-over bid shall not be made in any case where a bid is despatched-
 
@@ -2690,13 +2692,13 @@ Authority to proceed with take-over bid.
 
 (c) give particulars of the proposed bid and contain such information and be accompanied by documents or reports of such a kind as may be prescribed by regulations.
 
-(3) TheCommission may require the person or persons making an application to furnish it with such further information as it reasonably considers necessary to enable it make a decision on the application and that person or those persons shall, if it is in their power to do so, give the information to the Commission.
+(3) The Commission may require the person or persons making an application to furnish it with such further information as it reasonably considers necessary to enable it make a decision on the application and that person or those persons shall, if it is in their power to do so, give the information to the Commission.
 
-(4) TheCommission may consult with such persons as it deems necessary in order to make a decision on an application.
+(4) The Commission may consult with such persons as it deems necessary in order to make a decision on an application.
 
-(5) Exceptas may be necessary for the purpose of any consultation pursuant to subsection (4) of this section, the Commission shall keep confidential the contents of an application, any document or report accompanying an application and any information given pursuant to subsection (3) of this section.
+(5) Except as may be necessary for the purpose of any consultation pursuant to subsection (4) of this section, the Commission shall keep confidential the contents of an application, any document or report accompanying an application and any information given pursuant to subsection (3) of this section.
 
-(6) Forthe purpose of deciding whether or not to grant an authority to proceed with a takeover bid, the Commission shall have regard only to the likely effect of the takeover bid if successfully made-
+(6) For the purpose of deciding whether or not to grant an authority to proceed with a takeover bid, the Commission shall have regard only to the likely effect of the takeover bid if successfully made-
 
 (a) on the economy of Nigeria; and
 
@@ -2724,13 +2726,13 @@ Registration of copy of proposed bid.
 
 (b) if the Commission is not so satisfied, shall refuse to register the copy, and the Commission shall inform the person, or each person who signed the copy or on whose behalf the copy was signed, by a notice served on him, at an address provided by the person when the copy was lodged, that it has registered or, as the case may be, not registered the copy and give, its reasons for not doing so.
 
-(3) Withinthirty days after the service on him of a notice under subsection (2) of this section, a person may appeal the fact of the Commission's refusal to register a copy of a proposed bid to the Tribunal.
+(3) Within thirty days after the service on him of a notice under subsection (2) of this section, a person may appeal the fact of the Commission's refusal to register a copy of a proposed bid to the Tribunal.
 
-(4) TheTribunal may, after hearing an appeal under subsection (3) of this section, either order the Commission to register a copy of the proposed bid or uphold the decision of the Commission in which case the copy of the proposed bid shall not be registered.
+(4) The Tribunal may, after hearing an appeal under subsection (3) of this section, either order the Commission to register a copy of the proposed bid or uphold the decision of the Commission in which case the copy of the proposed bid shall not be registered.
 
-(5) Thefact that the Commission registers a copy of a proposed bid may not be relied on in any proceedings by any person as a representation that the bid satisfies the requirements of subsection (1) or (2) of section 133 of this Act.
+(5) The fact that the Commission registers a copy of a proposed bid may not be relied on in any proceedings by any person as a representation that the bid satisfies the requirements of subsection (1) or (2) of section 133 of this Act.
 
-(6) TheCommission shall not register a copy of a proposed bid unless, where required, an authority to proceed with the take-over bid has been granted under section 134 of this Act and is then in force.
+(6) The Commission shall not register a copy of a proposed bid unless, where required, an authority to proceed with the take-over bid has been granted under section 134 of this Act and is then in force.
 
 Requirements as to bid under take-over bid.
 
@@ -2770,7 +2772,7 @@ Requirements as to bid under take-over bid.
 
 137 (1) A corporation shall not make a take-over bid either alone or with any other person, unless the making of the take over bid has been approved by a resolution of the board of directors of the corporation.
 
-(2) Ifdefault is made in complying with the provisions of subsection (1) of this section, each director in default commits an offence and is liable on conviction to a fine of not less than so N100,000 or to imprisonment for a term not exceeding twelve months or to both such fine and imprisonment.
+(2) If default is made in complying with the provisions of subsection (1) of this section, each director in default commits an offence and is liable on conviction to a fine of not less than so N100,000 or to imprisonment for a term not exceeding twelve months or to both such fine and imprisonment.
 
 Despatch of bid to shareholders, etc.
 
@@ -2788,13 +2790,13 @@ Directors ' circular.
 
 140 (1) Where, under section 138 of this Act, a bid under a take-over bid is dispatched to each of the directors of an offeree company, the directors shall send a directors' circular to each shareholder of the offeree company and to the Commission at least seven days before the date on which the take-over bid, whichever is the earlier is, to take effect.
 
-(2) Unlessthe directors of an offeree company send a directors' circular as required by subsection (1) of this section within ten days of the date of a take-over bid, the directors shall forthwith notify the shareholders and the Commission that a directors' circular shall be sent to them, and may recommend that no shares be tendered pursuant to the take-over bid until the directors' circular is sent.
+(2) Unless the directors of an offeree company send a directors' circular as required by subsection (1) of this section within ten days of the date of a take-over bid, the directors shall forthwith notify the shareholders and the Commission that a directors' circular shall be sent to them, and may recommend that no shares be tendered pursuant to the take-over bid until the directors' circular is sent.
 
-(3) Thenotice required by subsection (2) of this section shall be in the form prescribed by regulations.
+(3) The notice required by subsection (2) of this section shall be in the form prescribed by regulations.
 
-(4) Wherea director of an offeree company is of the opinion that a take-over bid is not advantageous to the shareholders of the offeree company, or where a director disagrees with any statement in a directors' circular, he shall be entitled to indicate his opinion or disagreement in the directors' circular requiring his opinion or disagreement, he shall include in the circular a statement setting out the reasons for his opinion or disagreement.
+(4) Where a director of an offeree company is of the opinion that a take-over bid is not advantageous to the shareholders of the offeree company, or where a director disagrees with any statement in a directors' circular, he shall be entitled to indicate his opinion or disagreement in the directors' circular requiring his opinion or disagreement, he shall include in the circular a statement setting out the reasons for his opinion or disagreement.
 
-(5) Thedirectors of an offeree company shall approve a directors' circular which contains the recommendations of a majority of them, and the approval shall be evidenced by the signature of one or more than one director.
+(5) The directors of an offeree company shall approve a directors' circular which contains the recommendations of a majority of them, and the approval shall be evidenced by the signature of one or more than one director.
 
 (6) A directors' circular shall include particulars of any payment made to an officer or former officer of an offeree company by way of compensation for loss of his office, or of any office in connection with the management of the company's affairs, or of any office in connection with the management of any subsidiary of the company, or as consideration for or in connection with his retirement from any office.
 
@@ -2802,7 +2804,7 @@ Inclusion of expert's opinion in a bid.
 
 141 (1) A bid under a take-over bid or a directors' circular shall not include a report, opinion or statement of legal practitioner, auditor, accountant, engineer, appraiser or other expert unless that person has consented in writing to the inclusion of the report, opinion or statement in the bid or circular.
 
-(2) Uponthe demand of the Commission, a person referred to in subsection (1) of this section, shall forthwith send to the Commission a copy of any report, opinion or statement referred to in that subsection which is made by that person and included in a bid or directors' circular, together with his consent to its inclusion.
+(2) Upon the demand of the Commission, a person referred to in subsection (1) of this section, shall forthwith send to the Commission a copy of any report, opinion or statement referred to in that subsection which is made by that person and included in a bid or directors' circular, together with his consent to its inclusion.
 
 Bid for all shares.
 
@@ -2824,7 +2826,7 @@ Bid for less than all shares.
 
 (c) if a greater number of shares is deposited pursuant to the bid than the offeror is bound or willing to take up and pay for, the shares taken up by the offeror shall be taken up rateably, disregarding fractions, according to the number of shares deposited by each shareholder.
 
-(2) Wherea bid under a take-over bid for all the shares of any class in the offeree company is converted by amendment or otherwise to a bid for less than all those shares, the bid shall be deemed to be a bid to which subsection (1) of this section applies.
+(2) Where a bid under a take-over bid for all the shares of any class in the offeree company is converted by amendment or otherwise to a bid for less than all those shares, the bid shall be deemed to be a bid to which subsection (1) of this section applies.
 
 Provisions applicable to every bid.
 
@@ -2836,7 +2838,7 @@ Provisions applicable to every bid.
 
 (c) the period of time within which shares may be deposited pursuant to a bid shall be at least twenty-one days after the date of the take-over bid;
 
-(d) if the terms of the bid are amended by increasing the consideration offered for the  shares, the offeror shall pay the increased consideration to each shareholder whose shares are taken up pursuant to the bid, whether or not the shares have been taken up before the amendment;
+(d) if the terms of the bid are amended by increasing the consideration offered for the shares, the offeror shall pay the increased consideration to each shareholder whose shares are taken up pursuant to the bid, whether or not the shares have been taken up before the amendment;
 
 (e) if the offeror intends to purchase shares in the offeree company in the market during the period of time within which shares may be deposited pursuant to the bid, the offeror shall so state in the bid; and
 
@@ -2868,7 +2870,7 @@ Acquisition of shares of dissenting shareholders.
 
 (c) a "dissenting offeree" means a person who is, or is entitled to be registered as a holder of outstanding shares.
 
-(2) Wherea take-over bid in respect of shares included in the class of shares referred to in paragraph (a) of subsection (1) of this section representing not less than ninety per cent in number of shares subject to acquisition has been accepted, the offeror may, within one month after the date on which acceptance of the shares representing not less than that per cent is completed, give notice as prescribed to a dissenting offeree —
+(2) Where a take-over bid in respect of shares included in the class of shares referred to in paragraph (a) of subsection (1) of this section representing not less than ninety per cent in number of shares subject to acquisition has been accepted, the offeror may, within one month after the date on which acceptance of the shares representing not less than that per cent is completed, give notice as prescribed to a dissenting offeree —
 
 (a) to the effect that the take-over bid has been accepted as mentioned in this section;
 
@@ -2888,7 +2890,7 @@ Acquisition of shares of dissenting shareholders.
 
 (5) A dissenting offeree shall, within twenty days after receiving a notice sent under subsection (2) of this section, send to the offeree company his share certificate of the class of shares to which the take-over bid relates.
 
-(6) Anofferor shall, within twenty days after he sends a notice under subsection (2) of this section to a dissenting offeree, pay or transfer to the offeree company the amount of money or other consideration that the offeror would have to pay if the dissenting offeree made an election under paragraph (a) of subsection (3) of this section, and the offeree company —
+(6) An offeror shall, within twenty days after he sends a notice under subsection (2) of this section to a dissenting offeree, pay or transfer to the offeree company the amount of money or other consideration that the offeror would have to pay if the dissenting offeree made an election under paragraph (a) of subsection (3) of this section, and the offeree company —
 
 (a) shall be deemed to hold that amount of money or consideration in trust for the dissenting offeree; and
 
@@ -2900,15 +2902,15 @@ Acquisition of shares of dissenting shareholders.
 
 (b) notify the offeree company of the election made by a dissenting offeree under subsection (3) of this section or deemed to have been made by him under subsection (4) of this section.
 
-(8) Anofferor shall send to the Commission a copy of every notice sent to a dissenting offeree under subsection (2) of this section not later than one month after the date on which it is so sent.
+(8) An offeror shall send to the Commission a copy of every notice sent to a dissenting offeree under subsection (2) of this section not later than one month after the date on which it is so sent.
 
 Procedure where dissenting offeree makes election.
 
 147. (1) This section applies where a dissenting offeree makes an election under paragraph (b) of subsection (3) of section 146 of this Act.
 
-(2) Theofferor may, within twenty days after he had paid the money or transferred the other consideration under subsection (6) of this section apply to the court to fix the fair value of shares of the dissenting offeree.
+(2) The offeror may, within twenty days after he had paid the money or transferred the other consideration under subsection (6) of this section apply to the court to fix the fair value of shares of the dissenting offeree.
 
-(3) Ifan offeror fails to apply to the court under subsection (2) of this section, a dissenting offeree may apply to the court for the same purpose within a further period of twenty days.
+(3) If an offeror fails to apply to the court under subsection (2) of this section, a dissenting offeree may apply to the court for the same purpose within a further period of twenty days.
 
 (4) A dissenting offeree shall not be required to give securities for costs in an application made under subsection (2) or (3) of this section.
 
@@ -2918,13 +2920,13 @@ Procedure where dissenting offeree makes election.
 
 (b) the offeror shall notify each affected dissenting offeree of the date and place of the application and of his right to appear and be heard in person or by counsel.
 
-(6) Uponan application to the court under subsection (2) or (3) of this section, the court shall fix a fair value for the shares of all dissenting offerees who made an election under paragraph (b) of subsection (3) of section 146 of this Act.
+(6) Upon an application to the court under subsection (2) or (3) of this section, the court shall fix a fair value for the shares of all dissenting offerees who made an election under paragraph (b) of subsection (3) of section 146 of this Act.
 
-(7) Thecourt may, in its discretion, appoint one or more than one independent valuer to assist the court in fixing a fair value for the shares of a dissenting offeree.
+(7) The court may, in its discretion, appoint one or more than one independent valuer to assist the court in fixing a fair value for the shares of a dissenting offeree.
 
-(8) Thefinal order of the court shall be made against the offeror in favour of each dissenting offeree who made an election under paragraph (b) of subsection (3) of section 146 of this Act and for the amount for his shares as fixed by the court.
+(8) The final order of the court shall be made against the offeror in favour of each dissenting offeree who made an election under paragraph (b) of subsection (3) of section 146 of this Act and for the amount for his shares as fixed by the court.
 
-(9) Thecourt may, in connection with proceedings under this section, make an order, if it thinks fit and, without limiting the generality of the foregoing may :-
+(9) The court may, in connection with proceedings under this section, make an order, if it thinks fit and, without limiting the generality of the foregoing may :-
 
 (a) by order, fix the amount of money or other consideration that is required to be held in trust under subsection (6) of section 146 of this Act;
 
@@ -2952,7 +2954,7 @@ Duties of offeree company.
 
 (b) in the case of a dissenting offeree who made an election under paragraph (b) of subsection (3) of section 146 of this Act that the offeror has, in addition to making that payment or transfer, made any payment or transfer required under subsection (1) of section 147 of this Bill to be made by the offeror, the offeree company shall issue to the offeror a share certificate in respect of the shares that were held by the dissenting offeree.
 
-(2) Wherean offeree company is satisfied as provided in paragraph (a) or (b) of subsection (1) of this section, it shall:-
+(2) Where an offeree company is satisfied as provided in paragraph (a) or (b) of subsection (1) of this section, it shall:-
 
 (a) in the case of a dissenting offeree who has complied with subsection (5) of section 146 of this Act, give to the dissenting offeree the money or other consideration to which he is entitled on application being made by him for that purpose or, if an order is made under paragraph (b) of subsection (9) of section 147 of this Act, notify the person holding the money or the property in trust that the dissenting offeree has complied with subsection (5) of section 146 of this Act; or
 
@@ -2986,17 +2988,17 @@ Rights of remaining shareholders.
 
 (b) any other shares included in that class to which the offeror or, where two or more persons constitute the offeror, any of those persons, or any company belonging to the same group of companies as that person or any of those persons, was entitled before any bid under the take-over bid was despatched, is not less than ninety per cent of the issued shares included in that class.
 
-(2) Theofferor shall, within two months after the date on which the aggregate number of shares referred to in paragraphs (a) and (b) of subsection (1) of this section becomes not less than ninety per cent of the issued shares, give notice of that fact to the holders of the remaining shares included in that class who when the notice is given had not been given notice under subsection (2) of section 146 of this Act.
+(2) The offeror shall, within two months after the date on which the aggregate number of shares referred to in paragraphs (a) and (b) of subsection (1) of this section becomes not less than ninety per cent of the issued shares, give notice of that fact to the holders of the remaining shares included in that class who when the notice is given had not been given notice under subsection (2) of section 146 of this Act.
 
 (3) A holder of the remaining shares referred to in subsection (2) of this section may, within two months after the giving of notice to him under that subsection, require the offeror to acquire shares included in that class of which he is the holder.
 
-(4) Wherea shareholder gives notice under subsection (3) of this section with respect to his shares, the offeror shall be entitled and bound to acquire those shares-
+(4) Where a shareholder gives notice under subsection (3) of this section with respect to his shares, the offeror shall be entitled and bound to acquire those shares-
 
 (a) on the term on which shares were acquired under the take-over bid; or
 
 (b) on such terms as are agreed or as the court, on the application of the offeror or the shareholder, thinks fit to order.
 
-(5) Indetermining, for the purposes of paragraph (a) of subsection (4) of this section, the terms on which shares are acquired under a take-over bid, the terms on which the shares of any dissenting offeree were acquired shall be ignored.
+(5) In determining, for the purposes of paragraph (a) of subsection (4) of this section, the terms on which shares are acquired under a take-over bid, the terms on which the shares of any dissenting offeree were acquired shall be ignored.
 
 Offences in relation to takeover bids.
 
@@ -3006,25 +3008,25 @@ Offences in relation to takeover bids.
 
 (b) to which section 135 of this Act applies and a copy of a bid under the take-over bid has not been registered under that section, that person commits an offence and is liable on conviction to a fine of not less than N100,000 or to imprisonment for a term not exceeding twelve months or to both such fine and imprisonment.
 
-(2) Wherea person makes a take-over bid and a bid under the take-over bid does not comply-
+(2) Where a person makes a take-over bid and a bid under the take-over bid does not comply-
 
 (a) in the case of an invitation, with the requirements of subsection (1) of section 136 of this Act; or
 
 (b) in the case of an offer, with the requirements of subsection (2) of section 136 of this Act, that person or each of those persons commits an offence and is liable on conviction to a fine of not less than N100,000 or to imprisonment for a term not exceeding twelve months or to both fine and imprisonment.
 
-(3) Wherea report, an opinion or a statement referred to in subsection (1) of section 141 of this Act is included contrary to that subsection-
+(3) Where a report, an opinion or a statement referred to in subsection (1) of section 141 of this Act is included contrary to that subsection-
 
 (a) in a bid under a take-over bid, the offeror commits an offence; or
 
 (b) in a directors' circular, each of the directors commits an offence, and is liable on conviction to a fine of not less than N100,000 or to imprisonment for a term not exceeding twelve months or to both such fine and imprisonment.
 
-(4) Anyperson who fails to comply with a demand made by the Commission under subsection (2) of section 141 of this Act as required by that subsection commits an offence and is liable on conviction to a fine of not less than N100,000 or to imprisonment for a term not exceeding twelve months or to both such fine and imprisonment.
+(4) Any person who fails to comply with a demand made by the Commission under subsection (2) of section 141 of this Act as required by that subsection commits an offence and is liable on conviction to a fine of not less than N100,000 or to imprisonment for a term not exceeding twelve months or to both such fine and imprisonment.
 
-(5) Wherean offence under any provision of this section (except paragraph (b) of subsection (3) of this section is committed by a body corporate, every director of the body corporate in default shall be deemed to have committed the offence and liable on conviction to a fine of not less than N100,000 or to imprisonment for a term not less than twelve months or to both such fine and imprisonment.
+(5) Where an offence under any provision of this section (except paragraph (b) of subsection (3) of this section is committed by a body corporate, every director of the body corporate in default shall be deemed to have committed the offence and liable on conviction to a fine of not less than N100,000 or to imprisonment for a term not less than twelve months or to both such fine and imprisonment.
 
-(6) TheCommission may in addition impose administrative sanctions on any person or persons contravening any of the provisions of this part of this Act.
+(6) The Commission may in addition impose administrative sanctions on any person or persons contravening any of the provisions of this part of this Act.
 
-### PART XIII: COLLECTIVE INVESTMENT SCHEMES
+### PART XIII : COLLECTIVE INVESTMENT SCHEMES
 
 A — GENERAL
 
@@ -3086,9 +3088,9 @@ Types of collective investment scheme. Cap
 
 (c) real estate investment company or trust.
 
-(2) TheCommission may by notice published in the Gazette, designate a scheme as constituting a collective investment scheme.
+(2) The Commission may by notice published in the Gazette, designate a scheme as constituting a collective investment scheme.
 
-(3) Forthe purpose of this part of this Act the provisions of sections 160 and 161 of the Companies and Allied Matters Act 1990 shall not apply to a scheme constituted as an open ended investment company or real estate investment company.
+(3) For the purpose of this part of this Act the provisions of sections 160 and 161 of the Companies and Allied Matters Act 1990 shall not apply to a scheme constituted as an open ended investment company or real estate investment company.
 
 Principles for the administration of the scheme.
 
@@ -3100,7 +3102,7 @@ Principles for the administration of the scheme.
 
 (c) in the interest of investors and the securities industry.
 
-(2) Everyauthorised scheme shall adhere to the principle of segregation and identification, as may be prescribed by the Commission from time to time.
+(2) Every authorised scheme shall adhere to the principle of segregation and identification, as may be prescribed by the Commission from time to time.
 
 Disclosure of information.
 
@@ -3138,21 +3140,21 @@ Requirements for administration of collective investment schemes.
 
 (b) registered as a fund or portfolio manager by the Commission.
 
-(2) Anyperson who contravenes the provisions of this section is liable to a penalty of not less than N100,000 and a further sum of N5,000 per day during which the contravention continues.
+(2) Any person who contravenes the provisions of this section is liable to a penalty of not less than N100,000 and a further sum of N5,000 per day during which the contravention continues.
 
 Prohibition of misleading names and acts.
 
 159 (1) No person may, unless registered as a manager under this Act, include in or have as part of the name of its business or in any description of his business any reference to a collective investment scheme, open ended investment company, unit trust or real estate investment and no person who is not registered as a manager or trustee or custodian under this Act may perform any act calculated to lead the public to believe that any business carried on by such person consists of or is connected with the administration of a collective investment scheme.
 
-(2) Anyperson who contravenes the provision of this section is liable to a fine of not less than N100,000 and a further sum of N5,000 per day during which the contravention continues.
+(2) Any person who contravenes the provision of this section is liable to a fine of not less than N100,000 and a further sum of N5,000 per day during which the contravention continues.
 
 Authorisation of collective investment scheme.
 
 160 (1) No person shall establish or operate a collective investment scheme or carry on or purport to carry on the business of a collective investment scheme unless such scheme is authorised by and registered with the Commission.
 
-(2) Anapplication for authorization under this section shall be in the form prescribed by the Commission and shall be accompanied by such documents as may be prescribed, from time to time, by the Commission.
+(2) An application for authorization under this section shall be in the form prescribed by the Commission and shall be accompanied by such documents as may be prescribed, from time to time, by the Commission.
 
-(3) Uponapplication to the Commission in accordance with this Act by the manager of a scheme, the Commission may authorise and register the scheme where-
+(3) Upon application to the Commission in accordance with this Act by the manager of a scheme, the Commission may authorise and register the scheme where-
 
 (a) the Commission is satisfied that the competence in respect of matters of the kind with which they would be concerned in relation to a scheme and probity of the manager and its directors and management as well as external auditors, trustee or custodian, as the case may be, are such as to render them suitable to act as manager, trustee or custodian in respect of the scheme;
 
@@ -3170,17 +3172,17 @@ Authorisation of collective investment scheme.
 
 (e) the name of the scheme is not, in the opinion of the Commission, undesirable.
 
-(4) TheCommission may refuse to authorise a scheme if in the opinion of the Commission it fails to comply with the provisions of this part of this Act and shall so notify the manager, trustee or custodian under the scheme stating its reasons for refusal within sixty days of filing the application.
+(4) The Commission may refuse to authorise a scheme if in the opinion of the Commission it fails to comply with the provisions of this part of this Act and shall so notify the manager, trustee or custodian under the scheme stating its reasons for refusal within sixty days of filing the application.
 
 161 (1) It shall not be lawful for any person, directly or indirectly to deal in units or securities of a scheme (described whether as units, securities or otherwise) unless such units or securities have been duly registered with the Commission.
 
 (2) A scheme, or any other arrangement may be registered pursuant to this Act by the issuer filing an application with the Commission in accordance with the provisions of this part of this Act and the rules and regulations thereunder.
 
-(3) Anyapplication for registration of units or securities of a scheme or any other arrangement, filed pursuant to this section shall become effective on the sixtieth day after filing or such earlier date as the Commission may determine having due regard to the adequacy of the information contained in such application and registration shall be deemed effective only as regards the units or securities specified therein as proposed to be offered.
+(3) Any application for registration of units or securities of a scheme or any other arrangement, filed pursuant to this section shall become effective on the sixtieth day after filing or such earlier date as the Commission may determine having due regard to the adequacy of the information contained in such application and registration shall be deemed effective only as regards the units or securities specified therein as proposed to be offered.
 
-(4) TheCommission shall establish and maintain a register of units or securities and collective investments schemes (in this part of this Act referred to as the "register")
+(4) The Commission shall establish and maintain a register of units or securities and collective investments schemes (in this part of this Act referred to as the "register")
 
-(5) Anyperson who contravenes the provisions of this section is liable to a fine of not less than N100,000 and a further sum of N5,000 for every day the contravention continues.
+(5) Any person who contravenes the provisions of this section is liable to a fine of not less than N100,000 and a further sum of N5,000 for every day the contravention continues.
 
 Alteration of trust deed, custodial agreement or change of name of scheme to be approved by the Commission.
 
@@ -3204,23 +3206,23 @@ Revocation of authorisation of scheme.
 
 (b) consider any representation duly made by the manager and trustee under the scheme.
 
-(3) TheCommission shall communicate its decision to revoke its authorisation of the scheme within thirty days after the making of the representations or if none are made within thirty days after the last day for making of the representation under this section.
+(3) The Commission shall communicate its decision to revoke its authorisation of the scheme within thirty days after the making of the representations or if none are made within thirty days after the last day for making of the representation under this section.
 
-(4) Wheneverthe authorisation of a scheme under this Act is revoked, the Commission shall appoint-
+(4) Whenever the authorisation of a scheme under this Act is revoked, the Commission shall appoint-
 
 (a) the trustee for the scheme; or
 
 (b) if the trustee was found negligent in the discharge of its duties, an administrator to take over the property or undertaking of the manager to the scheme and the trustee or administrator so appointed shall be an agent of the unit holders and observe the utmost good faith towards them in any transaction on their behalf.
 
-(5) Wheneverthe trustee or an administrator is so appointed, notice shall be given to the unit holders by publication of the revocation of the scheme and the appointment of the trustee or administrator in three (3) daily newspapers.
+(5) Whenever the trustee or an administrator is so appointed, notice shall be given to the unit holders by publication of the revocation of the scheme and the appointment of the trustee or administrator in three (3) daily newspapers.
 
-(6) Themanager shall within seven days after the revocation, file with the Commission, a statement of the affairs of the scheme including names, addresses of all creditors, the securities held and such other information as may be prescribed by the Commission.
+(6) The manager shall within seven days after the revocation, file with the Commission, a statement of the affairs of the scheme including names, addresses of all creditors, the securities held and such other information as may be prescribed by the Commission.
 
-(7) Themanager shall also submit a copy of the statement of affairs filed with the Commission pursuant to subsection (6) of this section to the trustee or administrator as the case may be.
+(7) The manager shall also submit a copy of the statement of affairs filed with the Commission pursuant to subsection (6) of this section to the trustee or administrator as the case may be.
 
-(8) Ifany manager makes default in complying with the requirements of subsection (c) above, he shall be guilty of an offence and shall be liable to a fine of not less than N50,000 for every day during which the default continues.
+(8) If any manager makes default in complying with the requirements of subsection (c) above, he shall be guilty of an offence and shall be liable to a fine of not less than N50,000 for every day during which the default continues.
 
-(9) Thetrustee or administrator shall realise all the property or undertaking and buy all the units of the scheme at the price at which, for the time being, the manager buys units of the scheme subject to deduction of costs of realisation as well as the remuneration for the appointment and other costs as shall be approved by the Commission.
+(9) The trustee or administrator shall realise all the property or undertaking and buy all the units of the scheme at the price at which, for the time being, the manager buys units of the scheme subject to deduction of costs of realisation as well as the remuneration for the appointment and other costs as shall be approved by the Commission.
 
 (10) The trustee or administrator so appointed shall within one month after his ceasing to act as the administrator or trustee, deliver to the Commission a statement of his receipts and payments during the period.
 
@@ -3230,7 +3232,7 @@ Approval of prospectus and other offer documents on scheme.
 
 164 (1) Any letter, notice, circular or document prepared by the manager for the purpose of offering units or securities of a scheme to the public, shall be approved by the trustee or custodian as the case may be and submitted to the Commission for approval before such letter, notice, circular or document is published.
 
-(2) Thereshall be included in the document referred to in subsection (1) of this section, information in relation to such matters (if any) as may be prescribed, from time to time, by the Commission.
+(2) There shall be included in the document referred to in subsection (1) of this section, information in relation to such matters (if any) as may be prescribed, from time to time, by the Commission.
 
 Civil liabilities arising from prospectus.
 
@@ -3244,9 +3246,9 @@ Redemption of units or securities.
 
 166 (1) Whenever the holder of units or securities of an authorised scheme so requests, the manager under the scheme, shall, within the time prescribed by the Commission, buy from the holder such number of those units or securities as the holder may specify at the price for the time being at which the manager buys units or securities of the scheme.
 
-(2) Nomanager of a scheme shall suspend the right or postpone the date of redemption of units or securities by a holder provided that such suspension or postponement may be done during public holidays or emergencies or when the stock exchange is closed or whenever the Commission permits it.
+(2) No manager of a scheme shall suspend the right or postpone the date of redemption of units or securities by a holder provided that such suspension or postponement may be done during public holidays or emergencies or when the stock exchange is closed or whenever the Commission permits it.
 
-(3) Anymanager of a scheme who contravenes the provisions of this section is liable to a fine of N500,000 and in addition shall be liable to a penalty of N50,000 for everyday the contravention continues.
+(3) Any manager of a scheme who contravenes the provisions of this section is liable to a fine of N500,000 and in addition shall be liable to a penalty of N50,000 for everyday the contravention continues.
 
 Prohibition of certain transactions and profits by manager under a scheme.
 
@@ -3262,9 +3264,9 @@ Prohibition of certain transactions and profits by manager under a scheme.
 
 (d) engage in any transaction that is not in the interest of unit or security holders and of the scheme.
 
-(3) Anyperson who contravenes the provisions of this section, commits an offence and is liable on conviction to a fine of N100,000 or to a term of imprisonment of not less than three years or to both such fine and imprisonment.
+(3) Any person who contravenes the provisions of this section, commits an offence and is liable on conviction to a fine of N100,000 or to a term of imprisonment of not less than three years or to both such fine and imprisonment.
 
-(4) TheCommission may, in addition to a prosecution under subsection (3) of this section, sanction a person who contravenes the provisions of this section by imposing a penalty in an amount that is equal to the profits made from any such transaction or an amount of N50,000 whichever is higher.
+(4) The Commission may, in addition to a prosecution under subsection (3) of this section, sanction a person who contravenes the provisions of this section by imposing a penalty in an amount that is equal to the profits made from any such transaction or an amount of N50,000 whichever is higher.
 
 Liability of trustees and custodian under a scheme.
 
@@ -3276,11 +3278,11 @@ Audit of accounts of a scheme and annual general meetings.
 
 (2) A copy of the Auditors' report on the accounts and of such account certified by an Auditor shall be sent by the manager to the Commission and also published in national newspapers within three months after the end of the period to which the accounts relate or as the Commission may, from time to time, prescribe.
 
-(3) TheAuditor shall certify that the scheme has been operated within the provisions of this Act and the regulations prescribed by the Commission.
+(3) The Auditor shall certify that the scheme has been operated within the provisions of this Act and the regulations prescribed by the Commission.
 
-(4) Themanager of an open-ended investment company and real estate investment company shall call an annual general meeting of investors with the consent of the trustee or custodian not later than four months after each year end to consider the accounts and other matters affecting the scheme.
+(4) The manager of an open-ended investment company and real estate investment company shall call an annual general meeting of investors with the consent of the trustee or custodian not later than four months after each year end to consider the accounts and other matters affecting the scheme.
 
-(5) Anextraordinary general meeting of unit holders of a scheme may be convened-
+(5) An extraordinary general meeting of unit holders of a scheme may be convened-
 
 (a) at the request of the trustees;
 
@@ -3292,13 +3294,13 @@ Determination of market price of units or securities.
 
 170 (1) A unit or security shall be valued at its fair market price.
 
-(2) TheCommission may by regulation prescribe the mode and method of determining the fair market price.
+(2) The Commission may by regulation prescribe the mode and method of determining the fair market price.
 
 Investment of a collective investment scheme.
 
 171 (1) A scheme fund shall be invested by a manager in accordance with the provisions of the trust deed or custodial agreement with the objectives of safety and maintenance of fair returns on amounts invested.
 
-(2) Subjectto guidelines issued by the Commission, from time to time, the funds and assets of a scheme shall be invested in any of the following-
+(2) Subject to guidelines issued by the Commission, from time to time, the funds and assets of a scheme shall be invested in any of the following-
 
 (a) bonds, bills and other securities issued or guaranteed by the Federal Government and the Central Bank of Nigeria;
 
@@ -3318,15 +3320,15 @@ Investment of a collective investment scheme.
 
 (3) A manager may invest the funds and assets of a scheme fund in units of any investment funds: Provided that such investment fund may only be invested in the categories of investments set out in subsection (2) of this section and in real estate.
 
-(4) TheCommission may, by regulation, impose additional restrictions on investments by a manager where such additional restrictions are imposed with the objects of protecting the interest of a scheme or its beneficiaries.
+(4) The Commission may, by regulation, impose additional restrictions on investments by a manager where such additional restrictions are imposed with the objects of protecting the interest of a scheme or its beneficiaries.
 
-(5) Forthe purpose of complying with any guideline set by the Commission as to the quality of instruments and banks that scheme fund assets may be invested in, and to ensure the safety of scheme assets in general, a manager shall have due regard to the risk rating of instruments that has been undertaken by a rating company registered under this Act.
+(5) For the purpose of complying with any guideline set by the Commission as to the quality of instruments and banks that scheme fund assets may be invested in, and to ensure the safety of scheme assets in general, a manager shall have due regard to the risk rating of instruments that has been undertaken by a rating company registered under this Act.
 
 Inspection and investigation.
 
 172 (1) The Commission may conduct an investigation into the business of a person whether registered or authorised in pursuance to this Act or not, who is involved in the administration of a collective investment scheme or the soliciting of investment in a collective investment scheme.
 
-(2) Forthe purposes of an investigation in terms of subsection (1) the Commission may in writing direct such person to-
+(2) For the purposes of an investigation in terms of subsection (1) the Commission may in writing direct such person to-
 
 (a) provide it with any information, document or record about such business;
 
@@ -3358,7 +3360,7 @@ Powers of the Commission after an investigation.
 
 (c) the winding-up of a portfolio of a collective investment scheme.
 
-(3) Anyperson who intends to make an application contemplated in subsection (2) must give timely notice of such application to the Commission.
+(3) Any person who intends to make an application contemplated in subsection (2) must give timely notice of such application to the Commission.
 
 (4) A person who refuses or fails to comply with a request or direction referred to in paragraphs (c), (d), (e), (f) or (g) of subsection (1) commits an offence and is liable on conviction to a fine of not less than N100,000 or to imprisonment for a period not exceeding one year or to both such fine and imprisonment.
 
@@ -3374,9 +3376,9 @@ Cancellation or suspension of registration of a manager.
 
 (d) the manager is wound up, either voluntarily or by the court.
 
-(2) Wheneverthere is cause to cancel the registration of a manager on any of the grounds referred to in paragraph (a), (b) or (c) of subsection (1), the Commission may, in lieu of such cancellation, suspend the registration of the affected manager for a period not exceeding 12 months at a time subject to such conditions as the Commission may determine.
+(2) Whenever there is cause to cancel the registration of a manager on any of the grounds referred to in paragraph (a), (b) or (c) of subsection (1), the Commission may, in lieu of such cancellation, suspend the registration of the affected manager for a period not exceeding 12 months at a time subject to such conditions as the Commission may determine.
 
-(3) TheCommission may not cancel or suspend the registration of a manager on any ground contemplated in subsection (1) (a), (b) or (c) unless it has —
+(3) The Commission may not cancel or suspend the registration of a manager on any ground contemplated in subsection (1) (a), (b) or (c) unless it has —
 
 (a) notified the manager of its intention and of the grounds upon which it proposes to do so;
 
@@ -3384,13 +3386,13 @@ Cancellation or suspension of registration of a manager.
 
 (c) afforded the manager a reasonable opportunity to rectify or eliminate the defect, irregularity or undesirable practice.
 
-(4) Anapplication for re-registration as a manager by a company whose registration has been cancelled under this section shall be dealt with as if it were its first application for registration.
+(4) An application for re-registration as a manager by a company whose registration has been cancelled under this section shall be dealt with as if it were its first application for registration.
 
-(5) Ifthe registration of a manager is cancelled in pursuance of subsection (1)(a), (b) or
+(5) If the registration of a manager is cancelled in pursuance of subsection (1)(a), (b) or
 
-(c) theprovisions of this Act with regard to the continuance or the winding-up of the portfolio of a collective investment scheme or the winding-up of the manager shall apply: Provided that the Commission may in any such case direct the former manager to defray, in whole or in part, the expenses incurred in continuing the administration of the collective investment scheme, or in realising any of its assets, and also any remuneration to which a trustee or custodian may be entitled.
+(c) the provisions of this Act with regard to the continuance or the winding-up of the portfolio of a collective investment scheme or the winding-up of the manager shall apply: Provided that the Commission may in any such case direct the former manager to defray, in whole or in part, the expenses incurred in continuing the administration of the collective investment scheme, or in realising any of its assets, and also any remuneration to which a trustee or custodian may be entitled.
 
-(6) Ifthe registration of a manager has been suspended under subsection (2) of this section, the manager shall not, during the period of suspension, issue any fresh participatory interests, but shall, in respect of participatory interests issued, transfer the administration of the scheme to another manager approved by the Commission on the recommendation of the trustee or custodian.
+(6) If the registration of a manager has been suspended under subsection (2) of this section, the manager shall not, during the period of suspension, issue any fresh participatory interests, but shall, in respect of participatory interests issued, transfer the administration of the scheme to another manager approved by the Commission on the recommendation of the trustee or custodian.
 
 Commission may object to publication or distribution of misleading, objectionable, etc. documents.
 
@@ -3400,15 +3402,15 @@ Power of Commission to request audit.
 
 176 (1) The Commission may direct a manager to have all books of accounts and financial statements audited and to submit the results of such an audit to the Commission within the time specified by the Commission.
 
-(2) Anyperson who, in respect of an audit contemplated in subsection (1), gives information, an explanation or access to records which he or she knows to be false or misleading commits an offence and is liable on conviction to a fine of N1,000,000 or imprisonment for one year or both such fine and imprisonment.
+(2) Any person who, in respect of an audit contemplated in subsection (1), gives information, an explanation or access to records which he or she knows to be false or misleading commits an offence and is liable on conviction to a fine of N1,000,000 or imprisonment for one year or both such fine and imprisonment.
 
 Declaration of certain practices as irregular or undesirable.
 
 177 (1) The Commission may, by notice declare a particular practice or manner of administration of schemes to be an "irregular or undesirable practice" or an "undesirable manner of administration".
 
-(2) Noperson shall, after 21 days from the date of publication of the notice whereby a practice or manner of administration has been declared to be irregular or undesirable, employ such a practice or manner of administration otherwise than for the sole purpose of fulfilling any obligations entered into before the date of such notice or to comply with any directives by the Commission under subsection (3).
+(2) No person shall, after 21 days from the date of publication of the notice whereby a practice or manner of administration has been declared to be irregular or undesirable, employ such a practice or manner of administration otherwise than for the sole purpose of fulfilling any obligations entered into before the date of such notice or to comply with any directives by the Commission under subsection (3).
 
-(3) TheCommission may in writing direct any person who employed a practice or manner of administration which was declared to be irregular or undesirable (pursuant to subsection (1) of this section) to rectify anything which was caused by or arose out of the employment of that irregular or undesirable practice or manner of administration whether or not it occurred before, during or after the date of the declaration referred to in subsection (1), of this section.
+(3) The Commission may in writing direct any person who employed a practice or manner of administration which was declared to be irregular or undesirable (pursuant to subsection (1) of this section) to rectify anything which was caused by or arose out of the employment of that irregular or undesirable practice or manner of administration whether or not it occurred before, during or after the date of the declaration referred to in subsection (1), of this section.
 
 (4) A person who has been directed in terms of subsection (3) to rectify anything shall effect such rectification within seven days after being so directed or within such longer time as the Commission may approve.
 
@@ -3428,7 +3430,7 @@ Appointment and termination of appointment of trustee or custodian.
 
 (3) A trustee or custodian intending to retire from an appointment in terms of this section, shall give to the manager and the Commission not less than three months' notice of such intention, and during the said period of three months the manager concerned shall take steps to appoint another trustee or custodian competent to act as such.
 
-(4) Whenthe appointment of a trustee or custodian is terminated, that trustee or custodian shall within 7 days submit a report to the Commission stating-
+(4) When the appointment of a trustee or custodian is terminated, that trustee or custodian shall within 7 days submit a report to the Commission stating-
 
 (a) the assets and liabilities of the scheme;
 
@@ -3440,7 +3442,7 @@ Appointment and termination of appointment of trustee or custodian.
 
 (5) Ifa manager fails to take the steps specified in subsection (4) of this section within the said period of three months, the Commission may, after consultation with the manager, direct the manager to appoint as trustee or custodian a competent person nominated by the Commission.
 
-(6) Whenit is impracticable for a trustee or custodian to perform any or all its duties, the trustee or custodian may with the approval of the Commission appoint a representative which is independent from the manager and any of its agents, to perform such duties.
+(6) When it is impracticable for a trustee or custodian to perform any or all its duties, the trustee or custodian may with the approval of the Commission appoint a representative which is independent from the manager and any of its agents, to perform such duties.
 
 (7) A trustee or custodian of a scheme who has appointed a representative under subsection (6) of this section, is not thereby relieved of any of its responsibilities or duties under the scheme.
 
@@ -3450,7 +3452,7 @@ Qualification and registration of trustee or custodian.
 
 (2) A company or institution referred to in subsection (1) of this section may not become or act as a manager, trustee or custodian unless it maintains capital and reserves as may be prescribed by the Commission from time to time.
 
-(3) TheCommission may not register a person as a trustee or custodian unless it is satisfied that-
+(3) The Commission may not register a person as a trustee or custodian unless it is satisfied that-
 
 (a) the person is not in relation to the manager, either a holding company or a subsidiary or fellow subsidiary company within the meaning of those terms as defined in the Companies and Allied Matters Act; and
 
@@ -3460,7 +3462,7 @@ Suspension or revocation of the registration of trustee or custodian.
 
 180 (1) The Commission may revoke or suspend the registration of a trustee or custodian, whenever the Commission is no longer satisfied that the requirements contained in subsection (3) of section 179 of this Act are met by the trustee or custodian.
 
-(2) TheCommission shall, before revoking or suspending a registration in terms of subsection (1), notify the trustee or custodian concerned of the grounds upon which such action is contemplated against it, and must give it a reasonable opportunity of showing cause why the proposed action should not be taken.
+(2) The Commission shall, before revoking or suspending a registration in terms of subsection (1), notify the trustee or custodian concerned of the grounds upon which such action is contemplated against it, and must give it a reasonable opportunity of showing cause why the proposed action should not be taken.
 
 Duties of trustee or custodian.
 
@@ -3490,11 +3492,11 @@ Duties of trustee or custodian.
 
 (2) A trustee or custodian shall report to the manager any irregularity or undesirable practice, concerning the collective investment scheme of which it is aware and if steps to rectify the irregularity or practice in question are not taken to the satisfaction of the trustee or custodian, it shall as soon as possible report such irregularity or undesirable practice to the Commission.
 
-(3) Thetrustee or custodian shall satisfy itself that every income statement, balance sheet or other return prepared by the manager in terms of section 169 fairly represents the assets and liabilities, as well as the income and distribution of income, of every portfolio of the scheme administered by the manager.
+(3) The trustee or custodian shall satisfy itself that every income statement, balance sheet or other return prepared by the manager in terms of section 169 fairly represents the assets and liabilities, as well as the income and distribution of income, of every portfolio of the scheme administered by the manager.
 
-(4) Atthe request of the trustee or custodian, every director or employee of the manager shall submit to the trustee or custodian any book or document or information relating to the administration by the manager of its collective investment scheme which is in its possession or at its disposal, and which the trustee or custodian may consider necessary to perform its functions.
+(4) At the request of the trustee or custodian, every director or employee of the manager shall submit to the trustee or custodian any book or document or information relating to the administration by the manager of its collective investment scheme which is in its possession or at its disposal, and which the trustee or custodian may consider necessary to perform its functions.
 
-(5) Noperson shall interfere with the performance by a trustee or custodian of its functions under this Act.
+(5) No person shall interfere with the performance by a trustee or custodian of its functions under this Act.
 
 (6) A trustee or custodian of a collective investment scheme which fails to perform any of its duties referred to in this section, is liable to a penalty of N500,000.
 
@@ -3514,13 +3516,13 @@ Appointment and removal of auditor.
 
 184 (1) A manager in consultation with the trustee or custodian, shall appoint an Auditor registered by the Commission for the purpose of auditing the whole of the business of the scheme administered by it.
 
-(2) Nodirector or employee of a manager, trustee or custodian and no firm of which any such director or employee is a member may be appointed as an Auditor of a scheme;
+(2) No director or employee of a manager, trustee or custodian and no firm of which any such director or employee is a member may be appointed as an Auditor of a scheme;
 
 (3) A manager shall within thirty days from the date of appointment of an Auditor apply to the Commission for the approval of such appointment;
 
-(4) TheCommission may withdraw a prior approval of the appointment of an Auditor;
+(4) The Commission may withdraw a prior approval of the appointment of an Auditor;
 
-(5) AnAuditor may be removed by the manager in consultation with the trustee or custodian and the Commission shall accordingly be informed by the manager.
+(5) An Auditor may be removed by the manager in consultation with the trustee or custodian and the Commission shall accordingly be informed by the manager.
 
 Duty of auditor to disclose irregularity or undesirable practice.
 
@@ -3530,15 +3532,15 @@ Duty of auditor to disclose irregularity or undesirable practice.
 
 (b) if there is reasonable cause to believe that such report is or might be of material significance to the Commission, submit a copy of such report to the Commission.
 
-(2) Forthe purposes of this section, a report is of material significance to the Commission if it deals with a matter which, because of its nature or potential financial impact, has caused or is likely to cause financial loss to the scheme or any of its investors or creditors.
+(2) For the purposes of this section, a report is of material significance to the Commission if it deals with a matter which, because of its nature or potential financial impact, has caused or is likely to cause financial loss to the scheme or any of its investors or creditors.
 
-(3) AnAuditor who fails to perform any of the duties referred to in this section, is liable to a penalty of N100,000.
+(3) An Auditor who fails to perform any of the duties referred to in this section, is liable to a penalty of N100,000.
 
 Power to make regulations on the constitution and management of collective investment schemes.
 
 186 (1) The Commission may make regulations as to the constitution and management of collective investment schemes, the powers and duties of the manager and trustee or custodian of any such scheme, and the rights and obligations of persons participating in any such scheme.
 
-(2) Withoutprejudice to the generality of subsection (1) of this section, the Commission may make regulations under this section-
+(2) Without prejudice to the generality of subsection (1) of this section, the Commission may make regulations under this section-
 
 (a) as to the issue and redemption of the units or securities under the scheme;
 
@@ -3572,17 +3574,17 @@ Alteration of schemes and change of manager, trustee or custodian.
 
 (b) any proposal to replace the trustee or custodian of the scheme.
 
-(2) Anynotice given in respect of a proposed alteration involving a change in the trust deed or custodial agreement shall be accompanied by a certificate signed by a legal practitioner to the effect that the change will not affect the compliance of the trust deed or custodial agreement with this Act and the regulations made under section 186 of this Act.
+(2) Any notice given in respect of a proposed alteration involving a change in the trust deed or custodial agreement shall be accompanied by a certificate signed by a legal practitioner to the effect that the change will not affect the compliance of the trust deed or custodial agreement with this Act and the regulations made under section 186 of this Act.
 
-(3) Thetrustee or custodian of an authorised scheme shall give written notice to the Commission of any proposal to replace the manager of the scheme or in the case of an open ended investment company replace the board of directors or transfer the assets of the scheme to a new scheme or wind-up the scheme.
+(3) The trustee or custodian of an authorised scheme shall give written notice to the Commission of any proposal to replace the manager of the scheme or in the case of an open ended investment company replace the board of directors or transfer the assets of the scheme to a new scheme or wind-up the scheme.
 
-(4) Noeffect shall be given to any of the proposals referred to in subsections (1) and (3) of this section unless-
+(4) No effect shall be given to any of the proposals referred to in subsections (1) and (3) of this section unless-
 
 (a) the Commission has given its approval to the proposal; or
 
 (b) one month has elapsed since the date on which the notice was given under subsection (1) or (3) of this section without the Commission having notified the manager or trustee that the proposal is not approved.
 
-(5) Themanager or the trustee or custodian of an authorised scheme shall not be replaced except by persons who satisfy the requirements of section 188 of this Act or regulations made thereunder: Provided that where any of them has been so replaced, the former manager or trustee or custodian, shall within 14 days, handover all properties and documents of the scheme in his possession to the trustee or custodian and, in the case of a trustee or custodian, to the manager.
+(5) The manager or the trustee or custodian of an authorised scheme shall not be replaced except by persons who satisfy the requirements of section 188 of this Act or regulations made thereunder: Provided that where any of them has been so replaced, the former manager or trustee or custodian, shall within 14 days, handover all properties and documents of the scheme in his possession to the trustee or custodian and, in the case of a trustee or custodian, to the manager.
 
 Restriction on activities of managers.
 
@@ -3616,7 +3618,7 @@ Restriction on activities of managers.
 
 (ii) or the omission from the particulars of any matter required by the regulations to be included by the person or persons who in accordance with the regulations are treated as responsible for any scheme particulars.
 
-(4) Regulationsunder this section shall not affect any liability which any person may incur apart from the regulations.
+(4) Regulations under this section shall not affect any liability which any person may incur apart from the regulations.
 
 Power of intervention.
 
@@ -3636,7 +3638,7 @@ Power of intervention.
 
 (c) appoint any person to take over and perform the duties of the manager or trustee or custodian for such interim period as may be required pending the appointment of such manager, trustee or custodian pursuant to the provisions of the trust deed or custodial agreement.
 
-(3) Therevocation of the registration of an authorised scheme shall not affect the operation of any directive under subsection (1) of this section which is then in force; and a directive may be given under that subsection in relation to a scheme in the case of which the order declaring it to be an authorised scheme has been revoked if a directive under that subsection was already in force at the time of revocation.
+(3) The revocation of the registration of an authorised scheme shall not affect the operation of any directive under subsection (1) of this section which is then in force; and a directive may be given under that subsection in relation to a scheme in the case of which the order declaring it to be an authorised scheme has been revoked if a directive under that subsection was already in force at the time of revocation.
 
 Representation against directive or its revocation.
 
@@ -3648,7 +3650,7 @@ Representation against directive or its revocation.
 
 (2) A person on whom a notice is served under subsection (1) of this section may, within twenty one days of the date of service, make written representations to the Commission and, if desired, oral representations to a person appointed for that purpose by the Commission.
 
-(3) TheCommission shall have regard to any representations made in accordance with subsection (2) of this section in determining whether to refuse the application or revoke the order, as the case may be.
+(3) The Commission shall have regard to any representations made in accordance with subsection (2) of this section in determining whether to refuse the application or revoke the order, as the case may be.
 
 Open-ended investment company.
 
@@ -3662,7 +3664,7 @@ Open-ended investment company.
 
 (d) it satisfies all other conditions which may be prescribed by the commission from time to time.
 
-(2) Theassets and investments of an open-ended investment company shall be in the custody of a registered custodian or trustee.
+(2) The assets and investments of an open-ended investment company shall be in the custody of a registered custodian or trustee.
 
 companies or trusts.
 
@@ -3672,15 +3674,15 @@ companies or trusts.
 
 (b) an ordinary share in the body corporate giving the investor voting rights in the management of that body corporate.
 
-(2) Underthis Act, a trust may be constituted for the sole purpose of acquiring a property on a ' 'trust for sale" for the investors.
+(2) Under this Act, a trust may be constituted for the sole purpose of acquiring a property on a ' 'trust for sale" for the investors.
 
-(3) Thetrust referred to in subsection (2) of this section shall have the following characteristics :-
+(3) The trust referred to in subsection (2) of this section shall have the following characteristics :-
 
 (a) the investors shall acquire units in the trust through which they shall be entitled to receive periodic distribution of income and participate in any capital appreciation of the property concerned; and
 
 (b) the investors shall also be entitled to retain control over their investments by investing directly in a particular property rather than in a portfolio of investments.
 
-(4) TheCommission shall, from time to time, make rules and regulations regulating the activities and securities (whether the securities are described as asset backed-securities or otherwise) of real estate investment companies or trusts referred to in subsections (1) and (2) of this section.
+(4) The Commission shall, from time to time, make rules and regulations regulating the activities and securities (whether the securities are described as asset backed-securities or otherwise) of real estate investment companies or trusts referred to in subsections (1) and (2) of this section.
 
 194. A real estate investment company or trust may be registered by the Commission if it-
 
@@ -3700,7 +3702,7 @@ Foreign collective investment schemes.
 
 (b) a copy of the approval or registration by the relevant foreign jurisdiction authorising the foreign collective investment scheme to act as such is filed with the Commission.
 
-(2) Anyperson who solicits investment in a foreign collective investment scheme which is not approved by the Commission, is liable to a penalty of not less than N100,000 and a further penalty of N5,000 for every day the contravention continues.
+(2) Any person who solicits investment in a foreign collective investment scheme which is not approved by the Commission, is liable to a penalty of not less than N100,000 and a further penalty of N5,000 for every day the contravention continues.
 
 Supplemental investigations.
 
@@ -3712,19 +3714,19 @@ Supplemental investigations.
 
 (c) the affairs of, or of the operator or trustee or custodian of, any other scheme if it appears to the Commission that it is in the interest of the participants to do so or that the matter is of public concern.
 
-(2) Anyinspector appointed under subsection (1) of this section to investigate the affairs of, or of the manager, trustee or operator of any scheme may also, if he thinks it necessary for the purposes of that investigation, investigate the affairs of or the manager, trustee or operator of, any other such scheme as is mentioned in that subsection whose manager, trustee or operator is the same person as the manager, trustee or operator of the first mentioned scheme.
+(2) Any inspector appointed under subsection (1) of this section to investigate the affairs of, or of the manager, trustee or operator of any scheme may also, if he thinks it necessary for the purposes of that investigation, investigate the affairs of or the manager, trustee or operator of, any other such scheme as is mentioned in that subsection whose manager, trustee or operator is the same person as the manager, trustee or operator of the first mentioned scheme.
 
 (3) A person shall not under this section be required to disclose any information or produce any document which he would be entitled to refuse to disclose or produce on grounds of legal professional privilege in judicial proceedings or on grounds of confidentiality as between a client and professional legal adviser in proceedings in any court except that a legal practitioner may be required to furnish the name and address of his client.
 
-(4) Wherea person claims a lien on a document its production under this section shall be without prejudice to the lien.
+(4) Where a person claims a lien on a document its production under this section shall be without prejudice to the lien.
 
-(5) Nothingin this section shall require a person carrying on the business of banking to disclose any information or produce any document relating to the affairs of a customer unless-
+(5) Nothing in this section shall require a person carrying on the business of banking to disclose any information or produce any document relating to the affairs of a customer unless-
 
 (a) the customer is a person who the inspector has reason to believe may be able to give information relevant to the investigation; and
 
 (b) the Commission is satisfied that the disclosure or production is necessary for the purposes of the investigation.
 
-(6) Aninspector appointed under this section may, and if so directed by the Commission, make interim reports to the Commission and on the conclusion of his investigation shall make a final report to the Commission.
+(6) An inspector appointed under this section may, and if so directed by the Commission, make interim reports to the Commission and on the conclusion of his investigation shall make a final report to the Commission.
 
 (7) A report made under subsection (6) of this section shall be written or printed as the Commission may direct and the Commission may, if it thinks fit-
 
@@ -3732,15 +3734,15 @@ Supplemental investigations.
 
 (b) cause the report to be published.
 
-### PART XIV: INVESTORS PROTECTION FUND
+### PART XIV : INVESTORS PROTECTION FUND
 
 Establishment of an investors protection fund.
 
 197 (1) A securities exchange or capital trade point shall establish and maintain a fund to be known as the investor protection fund.
 
-(2) Aninvestor protection fund shall be administered by a board of trustees subject to the regulatory supervision of the Commission.
+(2) An investor protection fund shall be administered by a board of trustees subject to the regulatory supervision of the Commission.
 
-(3) Theassets of an investor protection fund shall be vested in the board of trustees and kept separate and applied for the purposes as set out in this part of this Act.
+(3) The assets of an investor protection fund shall be vested in the board of trustees and kept separate and applied for the purposes as set out in this part of this Act.
 
 Objectives of an investor protection fund.
 
@@ -3842,19 +3844,19 @@ protection fund.
 
 (2) A securities exchange or capital trade point shall, on the recommendation of the board of trustees appoint an Auditor to audit the accounts of the investor protection fund established by it.
 
-(3) TheAuditor appointed pursuant to subsection (2) of this section shall regularly and fully audit the accounts of the investor protection fund and shall complete the audit not later than one month following the period referred to in subsection (1) of this section to enable the audited accounts to be submitted by the board of trustees to the Commission not later than two months following the period referred to in subsection (1) of this section.
+(3) The Auditor appointed pursuant to subsection (2) of this section shall regularly and fully audit the accounts of the investor protection fund and shall complete the audit not later than one month following the period referred to in subsection (1) of this section to enable the audited accounts to be submitted by the board of trustees to the Commission not later than two months following the period referred to in subsection (1) of this section.
 
-Power of the board of trustees to delegate functions to its  management subcommittee.
+Power of the board of trustees to delegate functions to its management subcommittee.
 
 206 (1) The board of trustees may for the purpose of management of the investor protection fund appoint a management subcommittee of not less than 3 and not more than 5 persons.
 
-(2) Theboard of trustees may by resolution delegate to a subcommittee appointed under subsection (1) of this section all or any of its powers.
+(2) The board of trustees may by resolution delegate to a subcommittee appointed under subsection (1) of this section all or any of its powers.
 
-(3) Anypower, authority or discretion so delegated by the board of trustees may be exercised by members forming a majority of the sub-committee as if that power, authority or discretion had been conferred on a majority of the members of the subcommittee.
+(3) Any power, authority or discretion so delegated by the board of trustees may be exercised by members forming a majority of the sub-committee as if that power, authority or discretion had been conferred on a majority of the members of the subcommittee.
 
-(4) Anysuch delegation by the board of trustees may at any time in like manner be rescinded or varied.
+(4) Any such delegation by the board of trustees may at any time in like manner be rescinded or varied.
 
-(5) Theboard of trustees may at any time remove any member of a sub-committee appointed by it under this section and may fill any vacancy in the sub-committee howsoever arising.
+(5) The board of trustees may at any time remove any member of a sub-committee appointed by it under this section and may fill any vacancy in the sub-committee howsoever arising.
 
 (6) A decision of a sub-committee of the board of trustees shall be of no effect until it is confirmed or ratified by the board of trustees.
 
@@ -3862,7 +3864,7 @@ Minimum amount in the investor protection fund.
 
 207 (1) An investor protection fund shall consist of such minimum amount as may by regulation be approved by the Commission, from time to time, to be paid to the credit of the investor protection fund on the establishment of a securities exchange or capital trade point.
 
-(2) Theboard of trustees shall have the discretion to determine the amount or minimum amounts to be contributed by each dealing member firm to the Fund subject to the approval of the securities exchange or capital trade point.
+(2) The board of trustees shall have the discretion to determine the amount or minimum amounts to be contributed by each dealing member firm to the Fund subject to the approval of the securities exchange or capital trade point.
 
 Protection of the investor protection fund in the event of any reduction.
 
@@ -3876,9 +3878,9 @@ Levy to meet liabilities.
 
 209 (1) If at any time the amount available in an investor protection fund is not sufficient to satisfy the liabilities which are ascertained against any dealing member firm, the securities exchange or capital trade point on the recommendation of the board of trustees may impose on any or every dealing member firm a levy of such amount as it thinks fit to meet the deficiency.
 
-(2) Wherethe amount available in the investor protection fund is insufficient to pay the whole amount of all claims against it which have been allowed or in respect of which orders have been made, then the amount at the credit of the investor protection fund shall, be apportioned between the claimants in such manner as the board of trustees thinks equitable, and any such claim so far as it then remains unpaid shall be charged against future receipts of the investor protection fund and paid out of its funds when monies are available therein.
+(2) Where the amount available in the investor protection fund is insufficient to pay the whole amount of all claims against it which have been allowed or in respect of which orders have been made, then the amount at the credit of the investor protection fund shall, be apportioned between the claimants in such manner as the board of trustees thinks equitable, and any such claim so far as it then remains unpaid shall be charged against future receipts of the investor protection fund and paid out of its funds when monies are available therein.
 
-(3) Theamount of such levy shall be paid within the time and in the manner specified by the board of trustees either generally or in relation to any particular case.
+(3) The amount of such levy shall be paid within the time and in the manner specified by the board of trustees either generally or in relation to any particular case.
 
 Power of a securities exchange or capital trade point to make advance to an investor protection fund.
 
@@ -3898,7 +3900,7 @@ Application of the investor protection fund.
 
 (c) any defalcation committed by a member company or any of its directors or employees in relation to any money or other property which, was entrusted or received or deemed received by a member company or any of its directors or employees whether before or after commencement of this Act in the course of or in connection with the business of that company or any other occurrence in respect of which the claim arose.
 
-(2) Forthe purposes of this section, "a director of a member company" includes a person who, as at the time of the defalcation in question has been or has ceased to be a director of a member company if, at the time of the defalcation the person claiming compensation has reasonable grounds for believing that person to be a director of a member company.
+(2) For the purposes of this section, "a director of a member company" includes a person who, as at the time of the defalcation in question has been or has ceased to be a director of a member company if, at the time of the defalcation the person claiming compensation has reasonable grounds for believing that person to be a director of a member company.
 
 Claims against an investor protection fund.
 
@@ -3908,13 +3910,13 @@ Claims against an investor protection fund.
 
 (3) A verified claim shall be paid by the investor protection fund to an investor within 14 days of such verification by the securities exchange or capital trade point.
 
-(4) Theprovisions of subsection (2) of this section shall be without prejudice to the power of the Commission or the Tribunal to direct or order the payment of compensation in accordance with the provisions of this Act.
+(4) The provisions of subsection (2) of this section shall be without prejudice to the power of the Commission or the Tribunal to direct or order the payment of compensation in accordance with the provisions of this Act.
 
-(5) Subjectto subsections (2) and (3) of this section, a person shall not have any claim against an investor protection fund in respect of a defalcation concerning money or other property which, prior to the commission of the defalcation, had in the due course of the administration of a trust ceased to be under the control of the director or directors of the dealing member firm concerned.
+(5) Subject to subsections (2) and (3) of this section, a person shall not have any claim against an investor protection fund in respect of a defalcation concerning money or other property which, prior to the commission of the defalcation, had in the due course of the administration of a trust ceased to be under the control of the director or directors of the dealing member firm concerned.
 
-(6) Subjectto this part of this Act and any limit that may be determined by the securities exchange or capital trade point and approved by the Commission from time to time, the amount which any claimant shall be entitled to claim as compensation from an investor protection fund shall be the amount of the actual pecuniary loss suffered by him (including the reasonable cost of disbursement incidental to the making and proving of his claim) less any amount or value of all monies or other benefits received or receivable by him from any source other than the investor protection fund in reduction of the loss.
+(6) Subject to this part of this Act and any limit that may be determined by the securities exchange or capital trade point and approved by the Commission from time to time, the amount which any claimant shall be entitled to claim as compensation from an investor protection fund shall be the amount of the actual pecuniary loss suffered by him (including the reasonable cost of disbursement incidental to the making and proving of his claim) less any amount or value of all monies or other benefits received or receivable by him from any source other than the investor protection fund in reduction of the loss.
 
-(7) Inaddition to any compensation payable under this part of this Act, interest shall be payable out of the investor protection fund concerned on the amount of the compensation, less any amount attributable to costs and disbursements, at the rate of five per cent per annum calculated from the day upon which a claim arose and continuing until the day upon which the claim is satisfied.
+(7) In addition to any compensation payable under this part of this Act, interest shall be payable out of the investor protection fund concerned on the amount of the compensation, less any amount attributable to costs and disbursements, at the rate of five per cent per annum calculated from the day upon which a claim arose and continuing until the day upon which the claim is satisfied.
 
 Notice calling for claims against the investor protection fund.
 
@@ -3922,7 +3924,7 @@ Notice calling for claims against the investor protection fund.
 
 (2) A claim for compensation from an investor protection fund in respect of a defalcation shall be made in writing to the board of trustees within 6 months after the claimant became aware of the defalcation, and any claim which is not so made shall be barred unless the Commission otherwise determines.
 
-(3) Noaction for damages shall lie against a securities exchange or capital trade point or against any member or employee of a securities exchange or capital trade point or of a board of trustees or management sub-committee by reason of any notice published in good faith and without malice for the purposes of this section.
+(3) No action for damages shall lie against a securities exchange or capital trade point or against any member or employee of a securities exchange or capital trade point or of a board of trustees or management sub-committee by reason of any notice published in good faith and without malice for the purposes of this section.
 
 Power to settle claims.
 
@@ -3938,9 +3940,9 @@ Form of order of the Tribunal.
 
 (c) direct that the investor protection fund concerned settles the claim so declared and deal with the same in accordance with the provisions of this part of this Act.
 
-(2) TheTribunal may make rules of practice and procedure generally for proceedings under this part of this Act.
+(2) The Tribunal may make rules of practice and procedure generally for proceedings under this part of this Act.
 
-(3) Inany proceedings under this part of this Act all questions of costs shall be at the discretion of the Tribunal.
+(3) In any proceedings under this part of this Act all questions of costs shall be at the discretion of the Tribunal.
 
 Power to require production of evidence.
 
@@ -3970,7 +3972,7 @@ exchange or capital trade point pursuant to the provisions of this part to mitig
 
 "securities exchange or capital trade point" in relation to a protection fund, means the securities exchange or capital trade point which established the fund.
 
-### PART XV: BORROWING BY FEDERAL, STATE, AND LOCAL GOVERNMENTS AND THEIR AGENCIES.
+### PART XV : BORROWING BY FEDERAL, STATE, AND LOCAL GOVERNMENTS AND THEIR AGENCIES.
 
 Bodies to which this part applies.
 
@@ -3996,17 +3998,17 @@ Issue of registered bonds or promissory notes.
 
 (b) by the issue of securities in the form of promissory notes; Provided that the total amount of loans outstanding at any particular time including the proposed loan shall not exceed fifty per cent of the actual revenue of the body concerned for the preceding year.
 
-(2) Everyissue of a registered bond or other securities for the purpose of raising any specified sum of money shall be deemed to be by bond or securities issued in respect of a separate loan notwithstanding that the sum of money so raised is part only of a sum of money authorised by any other law to be raised by way of a loan.
+(2) Every issue of a registered bond or other securities for the purpose of raising any specified sum of money shall be deemed to be by bond or securities issued in respect of a separate loan notwithstanding that the sum of money so raised is part only of a sum of money authorised by any other law to be raised by way of a loan.
 
-(3) Securitiescreated or issued under this part of this Act shall be securities to which the Trustee Investments Act applies.
+(3) Securities created or issued under this part of this Act shall be securities to which the Trustee Investments Act applies.
 
 Restriction on raising of funds from the capital market.
 
 224 (1) A body to which this part of this Act applies shall not raise sums of money or any part thereof by way of any internal loan directly from the capital market except in accordance with the provisions of this Act and the rules and regulations made thereunder.
 
-(2) Anapplication to raise a loan under this part of this Act shall be in such form as the Commission may direct.
+(2) An application to raise a loan under this part of this Act shall be in such form as the Commission may direct.
 
-(3) Anapplication made under this section shall, be accompanied by such documents as may be prescribed by the Commission, from time to time, and shall include —
+(3) An application made under this section shall, be accompanied by such documents as may be prescribed by the Commission, from time to time, and shall include —
 
 (a) in the case of a State Government and the Federal Capital Territory-
 
@@ -4024,13 +4026,13 @@ Restriction on raising of funds from the capital market.
 
 (iii) an irrevocable letter of authority issued by the Accountant-General of the State on behalf of the local government, guaranteeing the deduction at source from the statutory allocation due to the local government, in the event of default by or failure of the local government to meet its payment obligations; and
 
-(c) in the case of a Federal or State Government agency or a company wholly   owned by the Federal or State Government -
+(c) in the case of a Federal or State Government agency or a company wholly owned by the Federal or State Government -
 
 (i) a copy of the law or instrument establishing the agency or company authorizing the agency or company to issue the bond; and
 
 (ii) an irrevocable letter of guarantee of repayment of the loan issued by the Federal or State Government that owns the agency or company.
 
-(4) TheCommission may, in addition to conditions that may be prescribed in subsection (4) of this section, prescribe conditions or issue directives relating to any borrowing by State Governments and their agencies concerning any of the following matters —
+(4) The Commission may, in addition to conditions that may be prescribed in subsection (4) of this section, prescribe conditions or issue directives relating to any borrowing by State Governments and their agencies concerning any of the following matters —
 
 (a) the funding of the sinking fund;
 
@@ -4040,9 +4042,9 @@ Restriction on raising of funds from the capital market.
 
 (d) completion of the project, as would guarantee the repayment to the subscribers.
 
-(5) Thefund shall be managed by a corporate trustee registered by the Commission.
+(5) The fund shall be managed by a corporate trustee registered by the Commission.
 
-(6) TheCommission may impose any penalty on a defaulting body and this may include —
+(6) The Commission may impose any penalty on a defaulting body and this may include —
 
 (i) reprimand;
 
@@ -4050,11 +4052,11 @@ Restriction on raising of funds from the capital market.
 
 (iii) blacklisting or foreclosure from raising further facility in the capital market.
 
-(7) Thetrustee shall have the power to take legal action against the defaulting body failing which bondholders, holding at least 10 per cent of the value of the bond shall have the right to call a meeting to pass a resolution compelling the trustee to take legal action.
+(7) The trustee shall have the power to take legal action against the defaulting body failing which bondholders, holding at least 10 per cent of the value of the bond shall have the right to call a meeting to pass a resolution compelling the trustee to take legal action.
 
 (8) A bondholder who feels dissatisfied may personally initiate legal action to enforce his rights under the trust deed irrespective of the legal duty of the trustee to take such legal action.
 
-(9) Wherethe Commission is satisfied with the securities offered by the issuer, it shall on an application by the issuing house waive the requirement for an irrevocable letter of authority provided that the issuing house shall not revert to the use of the irrevocable letter of authority to the office of the Accountant-General of the Federation for the recovery of the loan.
+(9) Where the Commission is satisfied with the securities offered by the issuer, it shall on an application by the issuing house waive the requirement for an irrevocable letter of authority provided that the issuing house shall not revert to the use of the irrevocable letter of authority to the office of the Accountant-General of the Federation for the recovery of the loan.
 
 (10) Where the body raising funds is the Federal Government of Nigeria, the requirements for approval of primary issues shall not apply, provided that where the securities are to be traded on a securities exchange or capital trade point, they shall be subject to the regulatory requirements relating to secondary market transactions.
 
@@ -4084,9 +4086,9 @@ Loans to be charged upon revenue:
 
 (h) any other information relating to the loan considered necessary to effectively raise the loan.
 
-(2) Thedate of redemption of any registered bond or securities shall not be later than twenty five years from the date of the issuance of the registered bond or securities.
+(2) The date of redemption of any registered bond or securities shall not be later than twenty five years from the date of the issuance of the registered bond or securities.
 
-(3) Whereit is deemed expedient by a body to reserve an option to redeem any registered bond or securities at any date earlier than the date of redemption specified for such bond or securities by the directions under subsection (1) of this section, the body shall by such directions further specify the terms and conditions upon which the bond or securities may be redeemed at such earlier date.
+(3) Where it is deemed expedient by a body to reserve an option to redeem any registered bond or securities at any date earlier than the date of redemption specified for such bond or securities by the directions under subsection (1) of this section, the body shall by such directions further specify the terms and conditions upon which the bond or securities may be redeemed at such earlier date.
 
 Register of securities and appointment of registrar.
 
@@ -4102,7 +4104,7 @@ Register of securities and appointment of registrar.
 
 (c) the date on which the name of every holder is entered in respect of the securities held in his name.
 
-(4) Theregistrar may be required to submit his books of account in connection with his functions under this part of this Act to an independent audit.
+(4) The registrar may be required to submit his books of account in connection with his functions under this part of this Act to an independent audit.
 
 Appointment of issuing house.
 
@@ -4124,25 +4126,25 @@ Bond certificate.
 
 232 (1) Every bond holder shall be entitled to receive from the registrar a bond certificate covering the amount of his holding and no bond holder, other than the first bond holder shall be entitled to receive a bond certificate or any other duly authorised evidence of title to such bonds provided by a recognised securities exchange, capital trade point or clearing house unless he has paid the prescribed fee.
 
-(2) Theregistrar may, with the approval of the approving authority of the body and on payment of the prescribed fee, issue more than one bond certificate in the aggregate covering any holding by one person.
+(2) The registrar may, with the approval of the approving authority of the body and on payment of the prescribed fee, issue more than one bond certificate in the aggregate covering any holding by one person.
 
 Transfer of registered bond.
 
 233 (1) For the purposes of this part of this Act, the title of any bond holder to a registered bond, shall not be deemed to be transferred to any other person except upon the execution of an approved instrument of transfer to the other person and upon the registration of the transferee as the bond holder as provided under section 234 of this Act.
 
-(2) Interestwhich is due in respect of a registered bond but which has not been paid to a bond holder for the time being shall not be deemed to be payable to a transferee of that bond unless the instrument of transfer expressly provides for the payment of that interest to the transferee.
+(2) Interest which is due in respect of a registered bond but which has not been paid to a bond holder for the time being shall not be deemed to be payable to a transferee of that bond unless the instrument of transfer expressly provides for the payment of that interest to the transferee.
 
 Registration of transfer of bonds.
 
 234 (1) No person shall be registered as the transferee of a registered bond except on surrender, to the body or the appointed registrar, of the bond certificate and the instrument of transfer relating to the bond and on the payment of the prescribed fees.
 
-(2) Theregistrar shall effect the transfer of the title to a bond within the period stipulated by the securities exchange or capital trade point and he shall post a written notice of the receipt of an application for transfer to the registered holder in whose name the application is made.
+(2) The registrar shall effect the transfer of the title to a bond within the period stipulated by the securities exchange or capital trade point and he shall post a written notice of the receipt of an application for transfer to the registered holder in whose name the application is made.
 
 Registration of liens on bonds.
 
 235 (1) The registrar may register a lien on any registered bond in accordance with such provisions as are prescribed by the rules and regulations of a securities exchange or capital trade point and on the payment of the prescribed fees.
 
-(2) Asfrom the commencement of the Act, a lien which is registered under this section of this Act shall have priority over any lien not so registered or which is registered subsequent thereto.
+(2) As from the commencement of the Act, a lien which is registered under this section of this Act shall have priority over any lien not so registered or which is registered subsequent thereto.
 
 Closing of register.
 
@@ -4158,7 +4160,7 @@ Promissory notes.
 
 238 (1) Every promissory note shall be signed by the Minister, Commissioner or Chairman or such other appropriate officer of a body and shall, when issued, bind the relevant body to pay the principal sum mentioned in that note and the interest thereon in accordance with the provisions of this part of this Act at the rate and on the dates specified by the directions issued pursuant to section 226 of this Act or in pursuance of an option to redeem the note reserved in the directives.
 
-(2) Promissorynotes shall be issued in such denominations as the Minister, Commissioner or Chairman or such other appropriate officer of a body may, with the approval of the approving authority of the body, direct.
+(2) Promissory notes shall be issued in such denominations as the Minister, Commissioner or Chairman or such other appropriate officer of a body may, with the approval of the approving authority of the body, direct.
 
 Manner and effect of endorsement.
 
@@ -4176,13 +4178,13 @@ Rights of survivorship.
 
 (b) where a promissory note is payable to two or more persons severally, and either or any of them dies, the note shall be payable to the survivor or survivors of the deceased person or persons or to the representative of the deceased or to any of them.
 
-(2) Nothingcontained in this section shall affect any claim which any representative of a deceased person may have against the survivor or survivors under or in respect of any promissory note to which subsection (1) of this section applies.
+(2) Nothing contained in this section shall affect any claim which any representative of a deceased person may have against the survivor or survivors under or in respect of any promissory note to which subsection (1) of this section applies.
 
 Registered bonds.
 
 241 (1) Every registered bond shall be signed by the Minister, Commissioner or Chairman or such other appropriate officer of a body and shall, when issued, bind the issuer to pay the principal sum and the interest on that sum in accordance with the provisions of this Bill at the rate and on the dates specified in the trust deed.
 
-(2) Registeredbonds shall be issued in such denominations as the Minister, Commissioner, Chairman or such other appropriate officer of a body with the consent of the Commission may direct.
+(2) Registered bonds shall be issued in such denominations as the Minister, Commissioner, Chairman or such other appropriate officer of a body with the consent of the Commission may direct.
 
 Appropriation of revenue.
 
@@ -4192,7 +4194,7 @@ Payment of interest.
 
 243 (1) The interest due on a registered bond or securities shall be payable half yearly or quarterly on the dates specified in a trust deed made pursuant to this Act.
 
-(2) Whereany amount has become payable on any date as interest due on any registered bond or securities, interest on that amount shall, after that date, be paid or payable by a body or any other person responsible for the default in payment to any person.
+(2) Where any amount has become payable on any date as interest due on any registered bond or securities, interest on that amount shall, after that date, be paid or payable by a body or any other person responsible for the default in payment to any person.
 
 Payments.
 
@@ -4248,15 +4250,15 @@ Investment of sinking fund.
 
 252 (1) All monies appropriated under section 250 of this Act as contributions to the sinking fund established for any loan shall be paid to the trustees appointed under section 245 of this Act and may be invested in such securities as are specified in the Trustee Investments Act.
 
-(2) Thetrustees may, from time to time, with the approval of the appropriate authority vary any investment made pursuant to subsection (1) of this section or may realise and re-invest any moneys invested under that subsection.
+(2) The trustees may, from time to time, with the approval of the appropriate authority vary any investment made pursuant to subsection (1) of this section or may realise and re-invest any moneys invested under that subsection.
 
-(3) Thedividends, interest, bonus and other profits of any investment of any part of any sinking fund shall be invested by the trustees so as to form a part of that sinking fund in like manner as moneys appropriated under section 250 of this Act as contributions to that sinking fund.
+(3) The dividends, interest, bonus and other profits of any investment of any part of any sinking fund shall be invested by the trustees so as to form a part of that sinking fund in like manner as moneys appropriated under section 250 of this Act as contributions to that sinking fund.
 
 Cessation of contribution to sinking fund.
 
 253 (1) Notwithstanding anything to the contrary contained in this part of this Act, if at any time the trustees are satisfied that the sinking fund of any loan raised under the provisions of this part of this Act will be sufficient with further accumulations of interest, but without further payments of contributions, to enable the loan to be redeemed at the time fixed for its redemption they shall inform the body accordingly, and the Minister, Commissioner, or Chairman or any appropriate officer shall be authorised in such event to suspend further payments of half-yearly or quarterly contributions to that sinking fund.
 
-(2) Thecontributions to that sinking fund shall be recommenced if the trustees at any time thereafter inform the appropriate authority that they are no longer satisfied that the sinking fund without further accumulations of interest will be sufficient for the redemption of that loan.
+(2) The contributions to that sinking fund shall be recommenced if the trustees at any time thereafter inform the appropriate authority that they are no longer satisfied that the sinking fund without further accumulations of interest will be sufficient for the redemption of that loan.
 
 Expenses to be paid out of sinking fund.
 
@@ -4274,7 +4276,7 @@ Issue of duplicate and renewal of bonds certificate and promissory notes.
 
 257 (1) The registrar may issue duplicate bond certificates and duplicate securities in such circumstances as may be prescribed.
 
-(2) Theregistrar may issue renewals of bond certificates and promissory notes in such circumstances as may be prescribed.
+(2) The registrar may issue renewals of bond certificates and promissory notes in such circumstances as may be prescribed.
 
 Right of registrar to compel application to issue renewal of promissory notes.
 
@@ -4286,7 +4288,7 @@ Right of registrar to compel application to issue renewal of promissory notes.
 
 Consolidation and subdivision of bonds and securities.
 
-259. Subject to such condition as the Minister, Commissioner, Chairman or an appropriate  officer of a body may specify, the registrar may-
+259. Subject to such condition as the Minister, Commissioner, Chairman or an appropriate officer of a body may specify, the registrar may-
 
 (a) on the application of a person claiming to be entitled to any bond or securities; or
 
@@ -4322,7 +4324,7 @@ Summary procedure in special cases.
 
 (b) where any such bond or securities relates to a loan not due for repayment, authorise the registration of the name of such survivor or survivors in substitution for the name of the deceased.
 
-(2) Anycreditor or claimant against the estate of the deceased person may recover his debt or claim out of money paid to any survivor or survivors under subsection (1) of this section and remaining in his hands unadministered in the same manner and to the same extent as if the said person had obtained letters of administration of the estate of the deceased, and nothing in this section shall affect any claim of an executor or administrator or other representative of the deceased against such person other than a claim to recover amounts lawfully paid by him in the course of the administration of the estate of the deceased.
+(2) Any creditor or claimant against the estate of the deceased person may recover his debt or claim out of money paid to any survivor or survivors under subsection (1) of this section and remaining in his hands unadministered in the same manner and to the same extent as if the said person had obtained letters of administration of the estate of the deceased, and nothing in this section shall affect any claim of an executor or administrator or other representative of the deceased against such person other than a claim to recover amounts lawfully paid by him in the course of the administration of the estate of the deceased.
 
 Signature to be printed on certificates.
 
@@ -4340,7 +4342,7 @@ Notice of trust not receivable except as provided.
 
 265 (1) Except as otherwise provided in or under this part of this Act, no notice of any trust in respect of any registered bond or securities shall be receivable by the registrar or a relevant body.
 
-(2) Theregistrar shall not be deemed to have received notice of a trust by reason only of the fact that he has recognised an endorsement on a bond or securities by an executor or an administrator as such, nor shall he inquire into the terms of any will by which such executor or administrator may be bound.
+(2) The registrar shall not be deemed to have received notice of a trust by reason only of the fact that he has recognised an endorsement on a bond or securities by an executor or an administrator as such, nor shall he inquire into the terms of any will by which such executor or administrator may be bound.
 
 Exemption from stamp duties.
 
@@ -4354,7 +4356,7 @@ Inspection of register and documents, etc.
 
 268 (1) No person shall be entitled to inspect, or to receive information in relation to registered bonds or securities, except on payment of such fee and in such circumstances and on such terms and conditions as may be approved from time to time by the Commission.
 
-(2) Nothingin this section shall apply to the Auditor-General of the Federation or of a State, the Accountant-General of the Federation or of a State or such other appropriate officer of the Federal or State Government or any public officer acting in his official capacity.
+(2) Nothing in this section shall apply to the Auditor-General of the Federation or of a State, the Accountant-General of the Federation or of a State or such other appropriate officer of the Federal or State Government or any public officer acting in his official capacity.
 
 Power to make rules and regulations under this Part.
 
@@ -4434,7 +4436,7 @@ registrar for purposes of this part of this Act;
 
 "trustee" means the trustee appointed under the provisions of this part of this Act.
 
-### PART XVI: ESTABLISHMENT, JURISDICTION, AUTHORITY AND PROCEDURE OF THE INVESTMENTS AND SECURITIES TRIBUNAL
+### PART XVI : ESTABLISHMENT, JURISDICTION, AUTHORITY AND PROCEDURE OF THE INVESTMENTS AND SECURITIES TRIBUNAL
 
 Establishment of the Investments and Securities Tribunal.
 
@@ -4450,13 +4452,13 @@ Composition of the Tribunal.
 
 (c) five other part time members who shall be persons of proven ability and expertise in corporate and capital market matters.
 
-(2) TheChairman shall be the Chief Executive and Accounting Officer and shall be responsible for the overall control, supervision and administration of the Tribunal.
+(2) The Chairman shall be the Chief Executive and Accounting Officer and shall be responsible for the overall control, supervision and administration of the Tribunal.
 
 Constitution of the Tribunal.
 
 276 (1) For the purpose of exercising any jurisdiction conferred by this Act, the Tribunal shall be duly constituted if it consists of not less than 3 members of the Tribunal
 
-(2) TheChairman of the Tribunal may constitute a panel of three (3) from its membership whenever he deems it necessary for the purpose of exercising the jurisdiction vested in the Tribunal by this Act or any other Act provided that:
+(2) The Chairman of the Tribunal may constitute a panel of three (3) from its membership whenever he deems it necessary for the purpose of exercising the jurisdiction vested in the Tribunal by this Act or any other Act provided that:
 
 (a) a member presiding as chairman of any panel shall be a legal practitioner; and
 
@@ -4466,7 +4468,7 @@ Term of office.
 
 277 (1) The Chairman shall hold office for a term of 5 years renewable for another term of 5 years and no more.
 
-(2) Othermembers shall hold office for a term of 4 years renewable for another term of 4 years and no more.
+(2) Other members shall hold office for a term of 4 years renewable for another term of 4 years and no more.
 
 Disqualification of members of the Tribunal.
 
@@ -4506,23 +4508,23 @@ Chief Registrar to the Tribunal.
 
 282 (1) The Minister may from time to time, appoint a fit and proper person to be Chief Registrar of the Tribunal, who shall perform such duties in exercise of powers and as may from time to time, be assigned to him by the rules of the Tribunal and subject thereto by any special order of the Chairman.
 
-(2) TheChief Registrar, Deputy Chief Registrar and Registrar, shall have power to administer oaths and perform such other duties with respect to any proceedings in the Tribunal as may be prescribed by the rules or by any special order of the Chairman.
+(2) The Chief Registrar, Deputy Chief Registrar and Registrar, shall have power to administer oaths and perform such other duties with respect to any proceedings in the Tribunal as may be prescribed by the rules or by any special order of the Chairman.
 
 Other staff of the Tribunal, etc.
 
 283 (1) The Tribunal shall employ the services of such staff as the Tribunal may deem necessary for the efficient performance of its functions under or pursuant to this part of this Act.
 
-(2) Theremuneration (including allowances) and terms and conditions of service of the staff of the Tribunal shall be as may be determined by the Tribunal provided that it is not less than what is obtainable in similar institutions in the Capital Market.
+(2) The remuneration (including allowances) and terms and conditions of service of the staff of the Tribunal shall be as may be determined by the Tribunal provided that it is not less than what is obtainable in similar institutions in the Capital Market.
 
-(3) Allsums payable by virtue of this section and under section 280 of this Act shall be charged on and paid out of the Consolidated Revenue Fund of the Federation.
+(3) All sums payable by virtue of this section and under section 280 of this Act shall be charged on and paid out of the Consolidated Revenue Fund of the Federation.
 
-(4) Allemployees of the Tribunal shall be entitled to pensions and other retirement benefits.
+(4) All employees of the Tribunal shall be entitled to pensions and other retirement benefits.
 
-(5) Nothingin this section shall prevent the appointment of a person to any office, on terms which preclude the grant of pension and other retirement benefits.
+(5) Nothing in this section shall prevent the appointment of a person to any office, on terms which preclude the grant of pension and other retirement benefits.
 
 284 (1) The Tribunal shall, to the exclusion of any other court of law or body in Nigeria, exercise jurisdiction to hear and determine any question of law or dispute involving-
 
-(a) a decision or determination of the Commission in the operation and  applicationof this Act, and in particular, relating to any dispute-
+(a) a decision or determination of the Commission in the operation and application of this Act, and in particular, relating to any dispute-
 
 (i) between capital market operators;
 
@@ -4542,15 +4544,15 @@ Other staff of the Tribunal, etc.
 
 (f) disputes arising from the administration, management and operation of collective investment schemes.
 
-(2) TheTribunal shall also exercise jurisdiction in any other matter as may be prescribed by an Act of the National Assembly.
+(2) The Tribunal shall also exercise jurisdiction in any other matter as may be prescribed by an Act of the National Assembly.
 
-(3) Inthe exercise of its jurisdiction the Tribunal shall have the power to interpret any law, rules or regulation as may be applicable.
+(3) In the exercise of its jurisdiction the Tribunal shall have the power to interpret any law, rules or regulation as may be applicable.
 
 Funds of the Tribunal.
 
 285 (1) The Tribunal shall establish and maintain a fund, which shall be applied towards the discharge of its functions under this Act.
 
-(2) Thereshall be paid and credited to the Fund established under subsection (1) of this section-
+(2) There shall be paid and credited to the Fund established under subsection (1) of this section-
 
 (a) annual subventions from the Federal Government with respect to recurrent and capital expenditures;
 
@@ -4582,21 +4584,21 @@ Appeals from decisions of the Commission.
 
 Provided that the aggrieved person shall give to the Commission 14 days notice in writing of his intention to institute an action or appeal against its decision.
 
-(2) Anappeal under this part of this Act shall be filed within a period of thirty days from the date on which a copy of the order which is being appealed against is made, or deemed to have been made by the Commission and it shall be in such form and be accompanied by such fees as may be prescribed:
+(2) An appeal under this part of this Act shall be filed within a period of thirty days from the date on which a copy of the order which is being appealed against is made, or deemed to have been made by the Commission and it shall be in such form and be accompanied by such fees as may be prescribed:
 
 Provided that the Tribunal may entertain an appeal after the expiry of the said period of thirty days if it is satisfied that there was sufficient cause for the delay.
 
-(3) Onreceipt of an appeal under subsection (2) of this section the Tribunal may, after giving the parties an opportunity of being heard, make such orders thereon as it deems fit, confirming, modifying or setting aside the order appealed against.
+(3) On receipt of an appeal under subsection (2) of this section the Tribunal may, after giving the parties an opportunity of being heard, make such orders thereon as it deems fit, confirming, modifying or setting aside the order appealed against.
 
-(4) TheTribunal shall cause a copy of every order so made to be forwarded to the parties to the appeal and to the Commission.
+(4) The Tribunal shall cause a copy of every order so made to be forwarded to the parties to the appeal and to the Commission.
 
-(5) TheTribunal, shall in the exercise of its powers under this Act, conduct its proceedings in such manners as to avoid undue delays and shall dispose of any matter before it finally within three months from the date of the commencement of the hearing of the substantive action.
+(5) The Tribunal, shall in the exercise of its powers under this Act, conduct its proceedings in such manners as to avoid undue delays and shall dispose of any matter before it finally within three months from the date of the commencement of the hearing of the substantive action.
 
 Powers and procedures of the Tribunal.
 
 290 (1) The Tribunal may make rules regulating its procedures.
 
-(2) TheTribunal shall have, for the purposes of discharging its functions under this Act, power to-
+(2) The Tribunal shall have, for the purposes of discharging its functions under this Act, power to-
 
 (a) summon and enforce the attendance of any person and examine him on oath;
 
@@ -4614,9 +4616,9 @@ Powers and procedures of the Tribunal.
 
 (h) do anything which in the opinion of the Tribunal is incidental or ancillary to its functions under this Act.
 
-(3) Anyproceeding before the Tribunal shall be deemed to be a judicial proceeding and the Tribunal shall be deemed to be a civil court for all purposes.
+(3) Any proceeding before the Tribunal shall be deemed to be a judicial proceeding and the Tribunal shall be deemed to be a civil court for all purposes.
 
-(4) Proceedingsof the Tribunal may be held in camera as and when deemed appropriate in the interest of the public.
+(4) Proceedings of the Tribunal may be held in camera as and when deemed appropriate in the interest of the public.
 
 Right to legal representation.
 
@@ -4632,7 +4634,7 @@ Chief Registrar of the Federal High Court by the Tribunal.
 
 (2) A certified true copy of the decision of the Tribunal shall be supplied to the parties upon request.
 
-(3) Anaward or judgment of the Tribunal shall be enforced as if it were a judgment of the Federal High Court upon registration of a copy of such award or judgment with the Judgment of the Tribunal.
+(3) An award or judgment of the Tribunal shall be enforced as if it were a judgment of the Federal High Court upon registration of a copy of such award or judgment with the Judgment of the Tribunal.
 
 Exclusion of proceedings.
 
@@ -4648,7 +4650,7 @@ Appeal to the Court of Appeal.
 
 (c) it is an interlocutory decision of the tribunal, on points of law only.
 
-(2) Withoutprejudice to the power of the Tribunal to review its own decision, only persons who participated in the proceedings of the Tribunal may appeal against the decision of the Tribunal.
+(2) Without prejudice to the power of the Tribunal to review its own decision, only persons who participated in the proceedings of the Tribunal may appeal against the decision of the Tribunal.
 
 Costs.
 
@@ -4658,7 +4660,7 @@ Further appeals.
 
 297. An appeal against the decision of the Court of Appeal at the instance of either party or the Commission shall lie to the Supreme Court.
 
-### PART XVII: MISCELLANEOUS
+### PART XVII : MISCELLANEOUS
 
 Power of Minister to issue directives.
 
@@ -4684,13 +4686,13 @@ Penalty.
 
 303 (1). Except as otherwise specifically provided under the provisions of this Act, any person who violates or contribute in the violation of the provisions of this Act or of any rule and regulation made thereunder is liable to a penalty of not less than N100,000 and a further sum of N5,000 per day for every day that the violation continues
 
-(2) TheCommission may in addition to any penalty that may be prescribed under this Act, direct any person who has contravened of any of the provisions of this Act and any regulation made thereunder, to compensate any person who may have suffered any direct loss as a result of the contravention.
+(2) The Commission may in addition to any penalty that may be prescribed under this Act, direct any person who has contravened of any of the provisions of this Act and any regulation made thereunder, to compensate any person who may have suffered any direct loss as a result of the contravention.
 
 (3) Inappropriate cases, the Commission may also direct the forfeiture to the victim, any direct benefit or advantage received or receivable by the person in contravention.
 
-(4) Notwithstandingthe provisions of subsections (2) and (3), of this section the complainant of a contravention may seek by action, consequential or punitive damages or any other remedy that may be available under the law.
+(4) Notwithstanding the provisions of subsections (2) and (3), of this section the complainant of a contravention may seek by action, consequential or punitive damages or any other remedy that may be available under the law.
 
-(5) Inthe exercise of its powers to impose a penalty under this Bill, the Commission shall accord the person in violation a fair hearing.
+(5) In the exercise of its powers to impose a penalty under this Bill, the Commission shall accord the person in violation a fair hearing.
 
 Criminal prosecution.
 
@@ -4700,7 +4702,7 @@ Offences by companies and market participants.
 
 305 (1) Where an offence under this Act has been committed by a company, every person who at the time the offence was committed was in charge of, and was responsible to, the company for the conduct of the business of the company, as well as the company, shall be deemed to be guilty of the offence and shall be liable to be proceeded against.
 
-(2) Notwithstandinganything contained in subsection (1), where an offence under this Act has been committed by a company and it is proved that the offence has been committed with the consent or connivance of, or is attributable to any neglect on the part of, any director, manager, secretary or other officer of the company, such director, manager, secretary or other officer shall also be deemed to be guilty of the offence and shall be liable to be proceeded against.
+(2) Notwithstanding anything contained in subsection (1), where an offence under this Act has been committed by a company and it is proved that the offence has been committed with the consent or connivance of, or is attributable to any neglect on the part of, any director, manager, secretary or other officer of the company, such director, manager, secretary or other officer shall also be deemed to be guilty of the offence and shall be liable to be proceeded against.
 
 (3) If the Commission is satisfied that a person (corporate or individual)-
 
@@ -4736,7 +4738,7 @@ Obligation of persons to disclose information connected with activities of their
 
 (c) in all the circumstances of the case, it is reasonable for the employee to make the disclosure.
 
-(4) Indetermining whether it is reasonable for the employee to make the disclosure, regard shall be had to the following-
+(4) In determining whether it is reasonable for the employee to make the disclosure, regard shall be had to the following-
 
 (a) the identity of the person to whom the disclosure is made;
 
@@ -4744,15 +4746,15 @@ Obligation of persons to disclose information connected with activities of their
 
 (c) whether the relevant failure is continuing or is likely to occur in the future.
 
-(5) Noemployer shall subject an employee to any detriment by any act or any deliberate failure to act on the ground that the employee has made a disclosure in accordance with the provisions of this Act.
+(5) No employer shall subject an employee to any detriment by any act or any deliberate failure to act on the ground that the employee has made a disclosure in accordance with the provisions of this Act.
 
-(6) Wherean employee has been subjected to any detriment in contravention of subsection (5) of this section, he may present a complaint to the Commission.
+(6) Where an employee has been subjected to any detriment in contravention of subsection (5) of this section, he may present a complaint to the Commission.
 
-(7) Uponreceipt by the Commission of such complaint, the Commission shall cause an investigation to be carried out and if satisfied that the provision of this section has been contravened, the Commission shall direct the affected capital market operator or public company to reinstate the affected employee or pay compensation in accordance with subsection (9) of this section within one (1) month of such directive.
+(7) Upon receipt by the Commission of such complaint, the Commission shall cause an investigation to be carried out and if satisfied that the provision of this section has been contravened, the Commission shall direct the affected capital market operator or public company to reinstate the affected employee or pay compensation in accordance with subsection (9) of this section within one (1) month of such directive.
 
-(8) Wherethe detriment suffered is other than dismissal or termination, the Commission shall direct the capital market operator or public company to restore the affected employee to his appropriate position within one (1) month of such directive.
+(8) Where the detriment suffered is other than dismissal or termination, the Commission shall direct the capital market operator or public company to restore the affected employee to his appropriate position within one (1) month of such directive.
 
-(9) Anyemployee relieved of his employment without any just cause other than for reason of disclosure made pursuant to the provision of this section shall be entitled to a compensation which shall be calculated as if he had attained the maximum age of retirement or had served the maximum period of service, in accordance with his conditions of service.
+(9) Any employee relieved of his employment without any just cause other than for reason of disclosure made pursuant to the provision of this section shall be entitled to a compensation which shall be calculated as if he had attained the maximum age of retirement or had served the maximum period of service, in accordance with his conditions of service.
 
 (10) Any capital market operator or public company which contravenes the provisions of this section is liable to a penalty not exceeding N5,000,000 in addition to the payment of compensation to the employee in accordance with subsection (9) of this section.
 
@@ -4780,7 +4782,7 @@ Removal of appointees.
 
 308 (1) The Commission may by notice require a capital market operator to terminate the appointment of a director or officer of that capital market operator, if the director or officer is no longer a fit and proper person to hold the office in question.
 
-(2) Whenthe Commission intends to act as in subsection (1) of this section, the Commission shall give notice to the capital market operator, and, unless it is impracticable to do so, the director or officer concerned, of the Commission's intention and the reasons therefor, and the director or officer shall thereupon cease to perform the functions of the office in question pending the final outcome of any appeal (if any) to the Tribunal under the provisions of this Act.
+(2) When the Commission intends to act as in subsection (1) of this section, the Commission shall give notice to the capital market operator, and, unless it is impracticable to do so, the director or officer concerned, of the Commission's intention and the reasons therefor, and the director or officer shall thereupon cease to perform the functions of the office in question pending the final outcome of any appeal (if any) to the Tribunal under the provisions of this Act.
 
 Power to exempt.
 
@@ -4798,11 +4800,11 @@ Seal of the Commission.
 
 311 (1) The fixing of the seal of the Commission shall be authenticated by the signature of the Director-General and the Secretary or any two members of the Commission duly authorised in that regard.
 
-(2) Anycontract or instrument which, if made or executed by a person not being a body corporate, would not be required to be under seal may be made or executed by or on behalf of the Commission by the Chairman or any person specially authorised to act for that purpose by the Commission.
+(2) Any contract or instrument which, if made or executed by a person not being a body corporate, would not be required to be under seal may be made or executed by or on behalf of the Commission by the Chairman or any person specially authorised to act for that purpose by the Commission.
 
-(3) Anydocument purporting to be a document duly executed under the seal of the Commission shall be received in evidence and shall, unless and until the contrary is proved, be presumed to be so executed.
+(3) Any document purporting to be a document duly executed under the seal of the Commission shall be received in evidence and shall, unless and until the contrary is proved, be presumed to be so executed.
 
-(4) Thevalidity of any proceedings of the Commission or of a committee thereof shall not be adversely affected by any vacancy in the membership of the Commission or committee, or by any defect in the appointment of a member of the Commission or of a committee, or by reason that a person not entitled to do so took part in the proceedings of the Commission or committee.
+(4) The validity of any proceedings of the Commission or of a committee thereof shall not be adversely affected by any vacancy in the membership of the Commission or committee, or by any defect in the appointment of a member of the Commission or of a committee, or by reason that a person not entitled to do so took part in the proceedings of the Commission or committee.
 
 Application and relevance of other laws not barred.
 
@@ -4828,9 +4830,9 @@ Application and relevance of other laws not barred.
 
 (j) the Chartered Institute of Stockbrokers Act, shall be read with such modification as to bring them into conformity with the provisions of this Act in relation to capital market matters.
 
-(2) Withoutprejudice to the generality of subsection (1) of this section, the provisions of this Act shall be in addition to the application of other laws not barred and not in derogation of the provisions of any other law or enactment for the time being in force.
+(2) Without prejudice to the generality of subsection (1) of this section, the provisions of this Act shall be in addition to the application of other laws not barred and not in derogation of the provisions of any other law or enactment for the time being in force.
 
-(3) Apartfrom the Constitution of the Federal Republic of Nigeria, if the provisions of any other law, in relation to capital market matters including the enactments specified in subsection (1) of this section, are inconsistent with the provisions of this Act, the provisions of this Act shall prevail and the provisions of that other law shall, to the extent of the inconsistency, be void.
+(3) Apart from the Constitution of the Federal Republic of Nigeria, if the provisions of any other law, in relation to capital market matters including the enactments specified in subsection (1) of this section, are inconsistent with the provisions of this Act, the provisions of this Act shall prevail and the provisions of that other law shall, to the extent of the inconsistency, be void.
 
 Rules and regulations.
 
@@ -4876,27 +4878,27 @@ Rules and regulations.
 
 (p) generally for carrying out the principles and objectives of this Act.
 
-(2) TheCommission shall in the exercise of powers to make rules in this section consult with stakeholders.
+(2) The Commission shall in the exercise of powers to make rules in this section consult with stakeholders.
 
-(3) Anyinstrument issued under subsection (1) of this section shall be under the signature of the Director-General of the Commission and the Secretary or any two members as may be authorised.
+(3) Any instrument issued under subsection (1) of this section shall be under the signature of the Director-General of the Commission and the Secretary or any two members as may be authorised.
 
-(4) Anyregulation under this Act shall be deemed made fifteen days after receipt by the Minister unless the Minister, before the expiration of the fifteen days, directs that it be modified, amended or rescinded.
+(4) Any regulation under this Act shall be deemed made fifteen days after receipt by the Minister unless the Minister, before the expiration of the fifteen days, directs that it be modified, amended or rescinded.
 
-(5) Everyregulation made by the Commission shall be published in the Gazette or any official document.
+(5) Every regulation made by the Commission shall be published in the Gazette or any official document.
 
-(6) Notwithstandingthe provisions of subsection (1) of this section the Commission may, from time to time, amend or revoke rules or regulations for purposes of giving effect to the provisions of this Bill and the rules and regulations made thereunder.
+(6) Notwithstanding the provisions of subsection (1) of this section the Commission may, from time to time, amend or revoke rules or regulations for purposes of giving effect to the provisions of this Bill and the rules and regulations made thereunder.
 
-(7) Anyregulations or rules made under this Act may, where appropriate, prescribe penalties for default.
+(7) Any regulations or rules made under this Act may, where appropriate, prescribe penalties for default.
 
 Repeals and savings.
 
 314 (1) The Investments and Securities Act No 45, 1999 is repealed.
 
-(2) Itis hereby declared that without limiting the provisions of the Interpretation Act, the repeal of the Act shall not affect any document made or anything whatsoever done or purported to have been done under the enactment so repealed.
+(2) It is hereby declared that without limiting the provisions of the Interpretation Act, the repeal of the Act shall not affect any document made or anything whatsoever done or purported to have been done under the enactment so repealed.
 
-(3) Everyorder, requirement, certificate, notice, direction, decision, authorisation, consent, application, request or thing made, issued, given or done under the enactment repealed by this Act shall, if in force at the commencement of this Act, continue in force and have effect as if made, issued, given or done under the corresponding provisions of this Act.
+(3) Every order, requirement, certificate, notice, direction, decision, authorisation, consent, application, request or thing made, issued, given or done under the enactment repealed by this Act shall, if in force at the commencement of this Act, continue in force and have effect as if made, issued, given or done under the corresponding provisions of this Act.
 
-### PART XVIII: INTERPRETATION AND CITATION
+### PART XVIII : INTERPRETATION AND CITATION
 
 Interpretation.
 
@@ -5080,7 +5082,7 @@ Provided that the term investment adviser shall not include-
 
 "share certificate" means an instrument of a body corporate certifying that the person named is entitled to a certain number of shares and is prima facie evidence of his ownership whether electronically expressed or otherwise as may be approved by the Commission and kept, lodged or stored with a licensed depository or custodian company in accordance with the provisions of this Act;
 
-"stockbroker" means a member of the Chartered Institute of Stockbrokers recognized by an  Act, or any other enactment, registered by the Commission as a market operator or a dealing member of a securities exchange or capital trade point, or any other recognized mode of securities transaction and engaged in the business of effecting transactions in securities;
+"stockbroker" means a member of the Chartered Institute of Stockbrokers recognized by an Act, or any other enactment, registered by the Commission as a market operator or a dealing member of a securities exchange or capital trade point, or any other recognized mode of securities transaction and engaged in the business of effecting transactions in securities;
 
 "stock market" or other place or facility at which or on which securities are traded;
 
@@ -5118,7 +5120,7 @@ Citation.
 
 316. This Act may be cited as the Investments and Securities Act, 2007.
 
-SCHEDULES
+## Schedules
 
 FIRST SCHEDULE Section 2 (4)
 
@@ -5126,11 +5128,11 @@ PROCEEDINGS OF THE BOARD OF THE COMMISSION
 
 1 (1) Subject to this Act and section 27 of the Interpretation Act, the Commission may make standing orders regulating its proceedings or those of any of its committees.
 
-(2) Atany meeting of the Commission the Chairman shall preside but if he is absent, the members present at the meeting shall appoint one of their number to preside at that meeting.
+(2) At any meeting of the Commission the Chairman shall preside but if he is absent, the members present at the meeting shall appoint one of their number to preside at that meeting.
 
-(3) Thequorum for the meeting of the Board of the Commission shall be five (5), two (2) of whom must be non-executive members”.
+(3) The quorum for the meeting of the Board of the Commission shall be five (5), two (2) of whom must be non-executive members”.
 
-(4) Wherethe Commission desires to obtain the advice of any person on a particular matter, the Commission may co-opt him as a member for such period as it thinks fit; but a person who is a member by virtue of this paragraph shall not be entitled to vote at any meeting of the Commission and shall not count towards a quorum.
+(4) Where the Commission desires to obtain the advice of any person on a particular matter, the Commission may co-opt him as a member for such period as it thinks fit; but a person who is a member by virtue of this paragraph shall not be entitled to vote at any meeting of the Commission and shall not count towards a quorum.
 
 (5) The Chairman shall have a casting vote.
 
@@ -5142,19 +5144,19 @@ Committees
 
 (3) A decision of a committee of the Commission shall be of no effect until it is confirmed by the Commission.
 
-(4) Thequorum of a meeting of the committee of the Commission shall be as determined by the Board.
+(4) The quorum of a meeting of the committee of the Commission shall be as determined by the Board.
 
 (5) The Chairman shall have casting vote.
 
 3. Any member of the Commission and any person holding office on a committee of the Commission who has a personal interest in any contract or arrangement entered into or proposed to be considered by the Commission or a committee thereof shall forthwith disclose his interest to the Commission and shall not vote on any question relating to the contract or arrangement.
 
-SECOND SCHEDULE
+## Second Schedule
 
 Section 304
 
 INVESTMENTS AND INVESTMENT BUSINESS
 
-### PART I: TYPES OF INVESTMENTS
+### PART I : TYPES OF INVESTMENTS
 
 Investments include-
 
@@ -5206,7 +5208,7 @@ Futures
 
 9. Or any other forms of investment or capital instrument within the meaning of investment generally.
 
-### PART II: ACTIVITIES CONSTITUTING INVESTMENT BUSINESS
+### PART II : ACTIVITIES CONSTITUTING INVESTMENT BUSINESS
 
 Dealing in Securities
 
@@ -5238,13 +5240,13 @@ Establishing, etc, Collective Investment Schemes
 
 6. Any other activity falling within the definition of activities constituting investment business.
 
-THIRD SCHEDULE
+## Third Schedule
 
 Sections 64 (1), 67 (1)]
 
 MANDATORY CONTENTS OF PROSPECTUS
 
-### PART I: MATTERS TO BE STATED
+### PART I : MATTERS TO BE STATED
 
 The Company’s Proprietorship, Management and its Capital Requirement
 
@@ -5278,7 +5280,7 @@ Details Relating to the Offer
 
 (b) the amount payable on application and allotment on each (including the amount, if any, payable by way of premium).
 
-(2) Inthe case of second or subsequent offer of shares, there shall also be stated the amount offered for subscription on each previous allotment made within the two preceding years, the amount actually allotted and the amount (if any) paid on the shares so allotted, including the amount (if any) paid by way of premium.
+(2) In the case of second or subsequent offer of shares, there shall also be stated the amount offered for subscription on each previous allotment made within the two preceding years, the amount actually allotted and the amount (if any) paid on the shares so allotted, including the amount (if any) paid by way of premium.
 
 4 (1) There shall be stated the number, description and amount of any shares or debentures of the company which any person has, or is entitled to be given an option to subscribe for.
 
@@ -5292,7 +5294,7 @@ Details Relating to the Offer
 
 (d) the names and addresses of the persons to whom it or the right to it, was given or, if given to existing shareholders or debenture holders as such the relevant shares or debentures.
 
-(3) Referencesin this paragraph to subscribing for shares or debentures include acquiring them from a person to whom they have been allotted or agreed to be allotted with a view to his offering them for sale.
+(3) References in this paragraph to subscribing for shares or debentures include acquiring them from a person to whom they have been allotted or agreed to be allotted with a view to his offering them for sale.
 
 5. The prospectus shall state the number and amount of shares and debentures which within the two preceding years have been issued, or agreed to be issued, as fully or partly paid up otherwise than in cash; and-
 
@@ -5326,7 +5328,7 @@ Property acquired or to be acquired by the Company
 
 9 (1) Subparagraphs (2) to (4) of this paragraph shall apply with respect to the interpretation of paragraphs 6, 7 and 8 of this Schedule.
 
-(2) Everyperson is deemed a vendor who has entered into any contract (absolute or conditional) for the sale or purchase, or for any option of purchase of any property to be acquired by the company, in any case where-
+(2) Every person is deemed a vendor who has entered into any contract (absolute or conditional) for the sale or purchase, or for any option of purchase of any property to be acquired by the company, in any case where-
 
 (a) the purchase money is not fully paid at the date of the issue of the prospectus;
 
@@ -5334,9 +5336,9 @@ Property acquired or to be acquired by the Company
 
 (c) the contract depends for its validity or fulfillment on the result of that issue.
 
-(3) Whereany property to be acquired by the company is to be taken on lease, the provisions of paragraphs 6, 7 and 8 of this Schedule shall apply as if “the vendor” includes the lessor, ‘purchase money’ includes the consideration for the lease, and ‘subpurchaser’ includes a sub-lessor.
+(3) Where any property to be acquired by the company is to be taken on lease, the provisions of paragraphs 6, 7 and 8 of this Schedule shall apply as if “the vendor” includes the lessor, ‘purchase money’ includes the consideration for the lease, and ‘subpurchaser’ includes a sub-lessor.
 
-(4) Forthe purposes of paragraph 8 of this Schedule, where the vendors or any of them are a firm, the members of the firm are not to be treated as separate vendors.
+(4) For the purposes of paragraph 8 of this Schedule, where the vendors or any of them are a firm, the members of the firm are not to be treated as separate vendors.
 
 Commissions, Preliminary Expenses, etc.
 
@@ -5368,9 +5370,9 @@ Interests of Directors
 
 (b) where the interest of such a director consists in being a partner in a firm, the nature and extent of the interest of the firm.
 
-(2) Withthe particulars under subparagraph (1) (b) of this paragraph must be provided a statement of all sums paid or agreed to be paid to the director or the firm in cash or shares or otherwise by any person either to induce him to become, or to qualify him as, a director or otherwise for services rendered by him or the firm in connection with the promotion of the company.
+(2) With the particulars under subparagraph (1) (b) of this paragraph must be provided a statement of all sums paid or agreed to be paid to the director or the firm in cash or shares or otherwise by any person either to induce him to become, or to qualify him as, a director or otherwise for services rendered by him or the firm in connection with the promotion of the company.
 
-(3) Thisparagraph does not apply in the case of a prospectus issued more than two years after the date at which the company is entitled to commence business.
+(3) This paragraph does not apply in the case of a prospectus issued more than two years after the date at which the company is entitled to commence business.
 
 Other Matters
 
@@ -5378,7 +5380,7 @@ Other Matters
 
 15. In the case of a company which has been carrying on business or of a business which has been carried on for less than three years, the prospectus shall state the length of time during which the business of the company (or the business to be acquired, as the case may be) has been carried on.
 
-### PART II: AUDITORS’ AND ACCOUNTANTS’ REPORTS TO BE SET OUT IN PROSPECTUS
+### PART II : AUDITORS’ AND ACCOUNTANTS’ REPORTS TO BE SET OUT IN PROSPECTUS
 
 Sections 64 (1), 67 (1)
 
@@ -5440,21 +5442,21 @@ Provisions Interpreting Preceding Paragraphs and Modifying them in Certain Cases
 
 20. The expression financial year, in this part means the year in respect of which the accounts of the company or of the business (as the case may be) are made up; and where by reason of any alteration of the date on which the financial year of the company or business terminates the accounts have been made up for a period greater or less than one year, that greater or lesser period is for purposes of this part deemed to be a year.
 
-21     Any report required by this part shall either indicate by way of note any adjustments as respects the figures of any profits or losses or assets and liabilities dealt with by the report which appear to the persons making the report necessary, or shall make those adjustments and indicate that adjustments have been made.
+21 Any report required by this part shall either indicate by way of note any adjustments as respects the figures of any profits or losses or assets and liabilities dealt with by the report which appear to the persons making the report necessary, or shall make those adjustments and indicate that adjustments have been made.
 
 22 (1) A report required by paragraph 17 or 18 of this Schedule shall be made by accountants qualified under this Act for appointments as auditors of a company.
 
-(2) Sucha report shall not be made by any accountant who is an officer or servant, or partner of or in the employment of an officer or servant, of the company or the company’s subsidiary or holding company or of a subsidiary of the company’s holding company; and in this sub-paragraph, “officer” includes a proposed director, but not an auditor.
+(2) Such a report shall not be made by any accountant who is an officer or servant, or partner of or in the employment of an officer or servant, of the company or the company’s subsidiary or holding company or of a subsidiary of the company’s holding company; and in this sub-paragraph, “officer” includes a proposed director, but not an auditor.
 
-(3) Theaccountant making any report for purposes of paragraph 17 or 18 of this Schedule shall be named in the prospectus.
+(3) The accountant making any report for purposes of paragraph 17 or 18 of this Schedule shall be named in the prospectus.
 
-FOURTH SCHEDULE
+## Fourth Schedule
 
 Sections 75, 83 (1)
 
 FORM OF STATEMENT IN LIEU OF PROSPECTUS TO BE DELIVERED TO THE COMMISSION BY A COMPANY UNDER SECTIONS 64, 56 OR 561 OF THE COMPANIES AND ALLIED MATTERS ACT 1990 AND REPORTS TO BE SET OUT IN IT
 
-### PART I: FORM OF STATEMENT AND PARTICULARS TO BE CONTAINED IN IT
+### PART I : FORM OF STATEMENT AND PARTICULARS TO BE CONTAINED IN IT
 
 Statement in lieu of prospectus delivered for registration by ……………………………
 
@@ -5502,11 +5504,11 @@ Amount of preliminary expenses ..........................Naira ……….…....
 
 By whom those expenses have been paid or are Payable .........…….......................
 
-Name ofPromoters..............…………………………………………..…….…………………………………….
+Name of Promoters..............…………………………………………..…….…………………………………….
 
 Amount paid or intended to be paid to promoter …...............................................
 
-Consideration forpayment................................................................................
+Consideration for payment................................................................................
 
 Amount (Naira) paid…………..... intended to be Paid …….........................................
 
@@ -5514,7 +5516,7 @@ consideration.......................……………………………………..
 
 Any other benefit given to any promoter….........................................................
 
-Name ofpromoter……….……..............................................................................
+Name of promoter……….……..............................................................................
 
 Nature and value of benefit..............................................................................
 
@@ -5630,7 +5632,7 @@ Rates of dividends ……………………………………………………�
 
 Date........................................................................................................
 
-### PART II: REPORTS TO BE SET OUT
+### PART II : REPORTS TO BE SET OUT
 
 1. Where it is proposed to acquire a business, there shall be set out a report made by accountants (who shall be named in the statement) upon:-
 
@@ -5664,7 +5666,7 @@ Date............................................................................
 
 (f) individually with the assets and liabilities of each subsidiary; and shall indicate as respects the assets and liabilities of the subsidiaries the allowance to be made for persons other than members of the company.
 
-### PART II: PROVISIONS APPLYING TO PART I AND II OF THIS SCHEDULE
+### PART II : PROVISIONS APPLYING TO PART I AND II OF THIS SCHEDULE
 
 4. In this Schedule the expression “vendor” includes a vendor as defined in paragraph 9 of the third Schedule of this Act.
 

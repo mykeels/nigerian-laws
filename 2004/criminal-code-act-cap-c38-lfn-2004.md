@@ -1,44 +1,34 @@
-# 
+# Criminal Code Act
 
-(Editor’s Note: What is known as the Criminal Code is contained in the Schedule to this law  establishing the Criminal Code of criminal law in Nigeria)
+CAP. C38 L.F.N. 2004
 
-ARRANGEMENT OF SECTIONS
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-1
+(Editor’s Note: What is known as the Criminal Code is contained in the Schedule to this law establishing the Criminal Code of criminal law in Nigeria)
 
-Short title
+## Arrangement of Sections
 
-2
+1. Short title
 
-The criminal code and extent
+2. The criminal code and extent
 
-3
+3. Construction of Acts, Laws, rules, regulations, and other instruments
 
-Construction of Acts, Laws, rules, regulations, and other instruments
+4. Provisions of code, exclusive with certain exceptions
 
-4
+5. Civil remedies
 
-Provisions of code, exclusive with certain exceptions
+6. Contempt of court
 
-5
+7. Printing of amendments
 
-Civil remedies
-
-6
-
-Contempt of court
-
-7
-
-Printing of amendments
-
-Schedules
+### Schedules
 
 CRIMINAL CODE ACT
 
 An Act to establish a code of criminal law
 
-[ 1st day of June 1916 ]                                [Commencement]
+[ 1st day of June 1916 ] [Commencement]
 
 1A. The provisions of this Act shall take effect subject to the provisions of the Penal Code (Northern States) Federal Provisions Act.
 
@@ -48,9 +38,9 @@ An Act to establish a code of criminal law
 
 (3) The code may be cited as the Criminal Code.
 
-(4) Theprovisions of Chapters 2, 4 and 5 of the Criminal Code shall apply in relation to any offence against any Order, Act, Law, or Statute and to all persons charged with any such offence.
+(4) The provisions of Chapters 2, 4 and 5 of the Criminal Code shall apply in relation to any offence against any Order, Act, Law, or Statute and to all persons charged with any such offence.
 
-CONSTRUCTION OF ACTS, LAWS, RULES, REGULATIONS AND OTHER INSTRUMENTS
+## CONSTRUCTION OF ACTS, LAWS, RULES, REGULATIONS AND OTHER INSTRUMENTS
 
 3. The following rules shall, unless the context otherwise indicates, apply with respect to the construction of Acts, Laws regulations, and other instruments-
 
@@ -62,29 +52,29 @@ CONSTRUCTION OF ACTS, LAWS, RULES, REGULATIONS AND OTHER INSTRUMENTS
 
 (4) When in any Act, Law or other instrument, public or private, reference is made to any of the provisions hereby repealed, it shall be taken that reference is intended to be the corresponding provisions or substituted provisions of the code.
 
-PROVISIONS OF CODE EXCLUSIVE WITH CERTAIN EXCEPTIONS
+## PROVISIONS OF CODE EXCLUSIVE WITH CERTAIN EXCEPTIONS
 
-4. No person shall be liable to be tried or punished in any court in Nigeria for an offence, except under the express provisions   of the code or of some Act or Law which is in force in, or forms part of the law of Nigeria:
+4. No person shall be liable to be tried or punished in any court in Nigeria for an offence, except under the express provisions of the code or of some Act or Law which is in force in, or forms part of the law of Nigeria:
 
-Providedthat in the case of an offence committed before the commencement of this Act the offender may be tried and punished either under the law in force when the offence was committed or under the code, provided that the offender shall not be punished to any greater extent than was authorised by the former law.
+Provided that in the case of an offence committed before the commencement of this Act the offender may be tried and punished either under the law in force when the offence was committed or under the code, provided that the offender shall not be punished to any greater extent than was authorised by the former law.
 
-CIVIL REMEDIES
+## CIVIL REMEDIES
 
 5. When by the code any act is declared to be lawful, no action can be brought in respect thereof.
 
-Exceptas aforesaid, the provisions of this Act shall not affect any right of action which any person would have had against another if this Act had not been passed; nor shall the omission from the code of any penal provision in respect of any act or omission which before the time of the coming into operation of the code constituted an actionable wrong affect any right of action in respect thereof.
+Except as aforesaid, the provisions of this Act shall not affect any right of action which any person would have had against another if this Act had not been passed; nor shall the omission from the code of any penal provision in respect of any act or omission which before the time of the coming into operation of the code constituted an actionable wrong affect any right of action in respect thereof.
 
-CONTEMPT OF COURT
+## CONTEMPT OF COURT
 
-6. Nothingin this Act or in the code shall affect the authority of courts of record to punish a person summarily for the offence commonly known as contempt of court; but so that a person cannot be so punished and also punished under the provisions of the code for the same act or omission.
+6. Nothing in this Act or in the code shall affect the authority of courts of record to punish a person summarily for the offence commonly known as contempt of court; but so that a person cannot be so punished and also punished under the provisions of the code for the same act or omission.
 
 PRINTING OF AMENDMENT OF CODE
 
-7. Wheneverany amendment is made in the code, all copies thereof printed by the Federal Government Printer after the amendment shall be so printed as to set forth the actual provisions of the code after omitting all repealed provisions or words, and embodying all newly enacted or substituted provisions or words.
+7. Whenever any amendment is made in the code, all copies thereof printed by the Federal Government Printer after the amendment shall be so printed as to set forth the actual provisions of the code after omitting all repealed provisions or words, and embodying all newly enacted or substituted provisions or words.
 
 SCHEDULE: Code of Criminal Law
 
-### Part 1
+## Part 1
 
 Chapter 1: Interpretation
 
@@ -94,7 +84,7 @@ Chapter 1: Interpretation
 
 "Christian marriage" means a marriage which is recognised by the law of the place where it is contracted as the voluntary union for life of one man and one woman to the exclusion of all others;
 
-"clerk" and "servant" include any person employed for any purpose as or in the capacity of a clerk, or servant, or as a collector of  money, although temporarily only, or although employed also by other persons than the person alleged to be his employer, or although employed to pay as well as receive money, and any person employed as or in the capacity of a commission agent for the collection or disbursement of money or in any similar capacity, although he has no authority from his employer to receive money or other property on his account;
+"clerk" and "servant" include any person employed for any purpose as or in the capacity of a clerk, or servant, or as a collector of money, although temporarily only, or although employed also by other persons than the person alleged to be his employer, or although employed to pay as well as receive money, and any person employed as or in the capacity of a commission agent for the collection or disbursement of money or in any similar capacity, although he has no authority from his employer to receive money or other property on his account;
 
 "company" means an incorporated company;
 
@@ -104,13 +94,13 @@ Chapter 1: Interpretation
 
 (b) a magistrate being engaged in any judicial act or proceeding or inquiry;
 
-(c) anadministrative officer being engaged in any judicial act or proceeding or inquiry;
+(c) an administrative officer being engaged in any judicial act or proceeding or inquiry;
 
 (d) the Federal High Court and the Chief Judge and other Judges of that Court;
 
 (e) the Court of Appeal and the President and the Justices thereof sitting together or separately;
 
-(f) theSupreme Court, and the Justices thereof sitting together or separately;
+(f) the Supreme Court, and the Justices thereof sitting together or separately;
 
 "criminally responsible" means liable to punishment as for an offence; and
 
@@ -120,7 +110,7 @@ Chapter 1: Interpretation
 
 "dwelling-house" includes any building or structure, or part of a building or structure, which is for the time being kept by the owner or occupier for the residence therein of himself, his family, or servants, or any of them: it is immaterial that it is from time to time uninhabited:
 
-A building or structure adjacent to, and occupied with, a dwelling- house is deemed to he part of the dwelling-house if there is a communication between such building or structure and the dwelling- house, either immediate or by means of a covered and enclosed passage leading from the one to the other, but not otherwise;
+A building or structure adjacent to, and occupied with, a dwelling-house is deemed to he part of the dwelling-house if there is a communication between such building or structure and the dwelling-house, either immediate or by means of a covered and enclosed passage leading from the one to the other, but not otherwise;
 
 "explosive substance" includes a gaseous substance in such a state of compression as to be capable of explosion;
 
@@ -172,7 +162,7 @@ A building or structure adjacent to, and occupied with, a dwelling- house is dee
 
 (5) a member of a commission of inquiry appointed under any Act or Law;
 
-andthe said term further includes-
+and the said term further includes-
 
 (1) any justice of the peace;
 
@@ -190,17 +180,17 @@ andthe said term further includes-
 
 (8) a person in the employ of a Local Government Council in connection with any powers or duties exercised or performed by such Local Government Council and in respect of the duties for which the employment actually exists;
 
-"policeofficer" means any member of the police forces;
+"police officer" means any member of the police forces;
 
-"postalmatter" includes any letter, newspaper, packet, parcel, or other thing, authorised by law to be transmitted by post, which has been posted or received at a post office for delivery or transmission by post, and which is in course of transmission by post, and any movable receptacle which contains any such thing, and which is in course of transmission by post;
+"postal matter" includes any letter, newspaper, packet, parcel, or other thing, authorised by law to be transmitted by post, which has been posted or received at a post office for delivery or transmission by post, and which is in course of transmission by post, and any movable receptacle which contains any such thing, and which is in course of transmission by post;
 
 Athing is deemed to be in course of transmission by post or telegraph from the time of its being delivered to a post or telegraph office to the time of its being delivered to the person to whom it is addressed:
 
-Adelivery at the house or office of the person to whom any postal matter or telegram is addressed, either to him or to some person apparently authorised to receive it according to the usual manner of delivering postal matter or telegrams addressed to him, is deemed a delivery to such first-named person;
+A delivery at the house or office of the person to whom any postal matter or telegram is addressed, either to him or to some person apparently authorised to receive it according to the usual manner of delivering postal matter or telegrams addressed to him, is deemed a delivery to such first-named person;
 
-"postalmatter bag" includes any bag, or box, or parcel, or other envelope or covering, in which postal matter is conveyed, whether it does or does not contain postal matter;
+"postal matter bag" includes any bag, or box, or parcel, or other envelope or covering, in which postal matter is conveyed, whether it does or does not contain postal matter;
 
-"postoffice" and "telegraph office" respectively, include any structure room, place or receptacle, of any kind, appointed in pursuance of the Nigerian Postal Services Department Act or, as the case may be, of the Wireless Telegraphy Act for the receipt, despatch, or delivery, of any postal matter or telegram, or for the transaction of the business of the department relating to posts and telegraphs; and "telegraph office" includes any room or place used by a telegraph company for the receipt, despatch or delivery of telegrams;
+"post office" and "telegraph office" respectively, include any structure room, place or receptacle, of any kind, appointed in pursuance of the Nigerian Postal Services Department Act or, as the case may be, of the Wireless Telegraphy Act for the receipt, despatch, or delivery, of any postal matter or telegram, or for the transaction of the business of the department relating to posts and telegraphs; and "telegraph office" includes any room or place used by a telegraph company for the receipt, despatch or delivery of telegrams;
 
 "property"includes everything, animate or inanimate, capable or being the subject of ownership;
 
@@ -208,11 +198,11 @@ Adelivery at the house or office of the person to whom any postal matter or tele
 
 "public"refers not only to all persons within Nigeria, but also to the persons inhabiting or using any particular place or any number of such persons, and also to such indeterminate persons as may happen to be affected by the conduct with respect to which such expression is used;
 
-"publicplace" includes any public way, and any building, place, or conveyance, to which for the time being the public are entitled or permitted to have access, either without any conditions or upon condition of making any payment, and any building or place which is for the time being used for any public or religious meeting or assembly, or as an open court;
+"public place" includes any public way, and any building, place, or conveyance, to which for the time being the public are entitled or permitted to have access, either without any conditions or upon condition of making any payment, and any building or place which is for the time being used for any public or religious meeting or assembly, or as an open court;
 
-"publicway" includes any highway, market place, square, street, bridge, or other way, which is lawfully used by the public;
+"public way" includes any highway, market place, square, street, bridge, or other way, which is lawfully used by the public;
 
-actsare done "publicly"-
+acts are done "publicly"-
 
 (a) if they are so done in any public place as to he likely to be seen by any person, whether such person be, or be not, in a public place; or
 
@@ -220,7 +210,7 @@ actsare done "publicly"-
 
 "railway"includes every kind of way on which vehicles are borne upon a rail or rails, whatever may be the means of propulsion;
 
-"railwayservant" means any person employed by a railway administration in connection with the services of a railway;
+"railway servant" means any person employed by a railway administration in connection with the services of a railway;
 
 "Statute"means a Statute of the Imperial Parliament which is in force in, or forms a part, of the law of, Nigeria;
 
@@ -228,15 +218,15 @@ actsare done "publicly"-
 
 "telegraph"means a wire or wires used for the purpose of telegraphic communications, with any casing, coating, tube, or pipe enclosing the same, and any apparatus connected therewith, for the purpose of telegraphic communications, and includes a telephone, and submarine cable: it also includes any apparatus for transmitting messages or other communications by means of electric signals, whether with or without the aid of wires;
 
-"telegraphcompany" means any company, corporation or person, authorised under the provisions of any Act to carry on the business of sending telegrams for the public;
+"telegraph company" means any company, corporation or person, authorised under the provisions of any Act to carry on the business of sending telegrams for the public;
 
-"telegraphofficial" means any person employed in the Nigerian Postal Services Department or by a telegraph company in and about the reception, transmission, and delivery of telegrams, or in the construction, maintenance, or setting up of telegraphs;
+"telegraph official" means any person employed in the Nigerian Postal Services Department or by a telegraph company in and about the reception, transmission, and delivery of telegrams, or in the construction, maintenance, or setting up of telegraphs;
 
-"telegraphpost" includes a post, pole, standard, stay, strut, or other above-ground contrivance for carrying, suspending,or supporting, a telegraph, and also includes a tree used for a like purpose;
+"telegraph post" includes a post, pole, standard, stay, strut, or other above-ground contrivance for carrying, suspending,or supporting, a telegraph, and also includes a tree used for a like purpose;
 
-"telegraphworks" includes any wire insulator or telegraph post, and also any instrument, furniture, plant, office, building, machinery, engine, excavation, work, matter, or thing of whatever description, in any way connected with a telegraph;
+"telegraph works" includes any wire insulator or telegraph post, and also any instrument, furniture, plant, office, building, machinery, engine, excavation, work, matter, or thing of whatever description, in any way connected with a telegraph;
 
-"uncorroboratedtestimony" means testimony which is not corroborated in some material particular by other evidence implicating the accused person;
+"uncorroborated testimony" means testimony which is not corroborated in some material particular by other evidence implicating the accused person;
 
 "utter"includes using or dealing with, and attempting to use or deal with, and attempting to induce any person to use, deal with, or act upon, the thing in question; valuable security" includes any document which is the property of any person, and which is evidence of the ownership of any property or of the right to recover or receive any property;
 
@@ -248,31 +238,31 @@ actsare done "publicly"-
 
 3. Offences are of three kinds, namely, felonies, misdemeanours, and simple offence.
 
-Afelony is any offence which is declared by law to be a felony, or is punishable, without proof of previous conviction, with death or with imprisonment for three years or more.
+A felony is any offence which is declared by law to be a felony, or is punishable, without proof of previous conviction, with death or with imprisonment for three years or more.
 
-Amisdemeanour is any offence which is declared by law to be a misdemeanour, or is punishable by imprisonment for not less than six months, but less than three years.
+A misdemeanour is any offence which is declared by law to be a misdemeanour, or is punishable by imprisonment for not less than six months, but less than three years.
 
-Alloffences, other than felonies and misdemeanours, are simple offences.
+All offences, other than felonies and misdemeanours, are simple offences.
 
 4. When a person, intending to commit an offence, begins to put his intention into execution by means adapted to its fulfilment, and manifests his intention by some overt act, but does not fulfil his intention to such an extent as to commit the offence, he is said to attempt to commit the offence.
 
-Itis immaterial, except so far as regards punishment, whether the offender does all that is necessary on his part for completing the Commission of the offence, or whether the complete fulfilment of his intention is prevented by circumstances independent of his will, or whether he desists of his own motion from the further Prosecution of his intention.
+It is immaterial, except so far as regards punishment, whether the offender does all that is necessary on his part for completing the Commission of the offence, or whether the complete fulfilment of his intention is prevented by circumstances independent of his will, or whether he desists of his own motion from the further Prosecution of his intention.
 
-Itis immaterial that by reason of circumstances not known to the offender it is impossible in fact to commit the offence.
+It is immaterial that by reason of circumstances not known to the offender it is impossible in fact to commit the offence.
 
-Thesame facts may constitute one offence and an attempt to commit another offence.
+The same facts may constitute one offence and an attempt to commit another offence.
 
-5. Theexpression "the offender may be arrested without warrant" means that the provisions of this code relating to the arrest of offenders or suspected offenders without warrant are applicable to the offence in question, either generally or subject to such conditions, if any, as to time, place, or circumstance, or as to the person authorised to make the arrest, as, are specified in the particular case.
+5. The expression "the offender may be arrested without warrant" means that the provisions of this code relating to the arrest of offenders or suspected offenders without warrant are applicable to the offence in question, either generally or subject to such conditions, if any, as to time, place, or circumstance, or as to the person authorised to make the arrest, as, are specified in the particular case.
 
-Exceptwhen otherwise stated, the fact that an offence is within the definition of a felony as set forth in this code imports that the offender may be arrested without warrant.
+Except when otherwise stated, the fact that an offence is within the definition of a felony as set forth in this code imports that the offender may be arrested without warrant.
 
-Theexpression "the offender cannot be arrested without warrant" means that the provisions of this code relating to the arrest of offenders pr suspected offenders without warrant are not applicable to the offence in question, except subject to such conditions, if any, as to time, place, or circumstance, or as to the person authorised to make the arrest, as are specified in the particular case.
+The expression "the offender cannot be arrested without warrant" means that the provisions of this code relating to the arrest of offenders pr suspected offenders without warrant are not applicable to the offence in question, except subject to such conditions, if any, as to time, place, or circumstance, or as to the person authorised to make the arrest, as are specified in the particular case.
 
 6. When the term "carnal knowledge" or the term "carnal connection" is used in defining an offence, it is implied that the offence, so far as regards that element of it, is complete upon penetration.
 
-"unlawfulcarnal knowledge" means carnal connection which takes place otherwise than between husband and wife.
+"unlawful carnal knowledge" means carnal connection which takes place otherwise than between husband and wife.
 
-Chapter 2: Partiesto Offences
+Chapter 2: Parties to Offences
 
 7. When an offence is committed, each of the following persons is deemed to have taken part in committing the offence and to be guilty of the offence, and may be charged with actually committing it, that is to say-
 
@@ -290,41 +280,41 @@ Any person who procures another to do or omit to do any act of such a nature tha
 
 8. When two or more persons form a common intention to prosecute an unlawful purpose in conjunction with one another, and in the prosecution of such purpose an offence is committed of such a nature that its commission was a probable consequence of the prosecution of such purpose, each of them is deemed to have committed the offence.
 
-9. Whena person counsels another to commit an offence, and an offence is actually committed after such counsel by the person to whom it is given, it is immaterial whether the offence actually committed is the same as that counselled or a different one, or whether the offence is committed in the way counselled or in a different way, provided in either case that the facts constituting the offence actually committed are a probable consequence of carrying out the counsel.
+9. When a person counsels another to commit an offence, and an offence is actually committed after such counsel by the person to whom it is given, it is immaterial whether the offence actually committed is the same as that counselled or a different one, or whether the offence is committed in the way counselled or in a different way, provided in either case that the facts constituting the offence actually committed are a probable consequence of carrying out the counsel.
 
-Ineither case the person who gave the counsel is deemed to have counselled the other person to commit the offence actually committed by him.
+In either case the person who gave the counsel is deemed to have counselled the other person to commit the offence actually committed by him.
 
-10. Aperson who receives or assists another who is, to his knowledge guilty of an offence, in order to enable him to escape punishment, is said to become an accessory after the fact to the offence.
+10. A person who receives or assists another who is, to his knowledge guilty of an offence, in order to enable him to escape punishment, is said to become an accessory after the fact to the offence.
 
-Awife does not become an accessory after the fact to an offence of which her husband is guilty by receiving or; assisting him in order to enable him to escape punishment; nor by receiving or assisting, in her husband's presence and by his authority, another person who is guilty of an offence in the commission of which her husband has taken part, in order to enable that other person to escape punishment; nor does a husband become accessory after the fact to an offence of which his wife is guilty by receiving or assisting her in order to enable her to escape punishment.
+A wife does not become an accessory after the fact to an offence of which her husband is guilty by receiving or; assisting him in order to enable him to escape punishment; nor by receiving or assisting, in her husband's presence and by his authority, another person who is guilty of an offence in the commission of which her husband has taken part, in order to enable that other person to escape punishment; nor does a husband become accessory after the fact to an offence of which his wife is guilty by receiving or assisting her in order to enable her to escape punishment.
 
-Inthis section the terms "wife" and "husband" mean respectively the wife and husband of a Christian marriage.
+In this section the terms "wife" and "husband" mean respectively the wife and husband of a Christian marriage.
 
-Chapter 3: Applicationof Criminal Law
+Chapter 3: Application of Criminal Law
 
 10A. (1) In this Chapter-
 
-"Federallaw" means any Act enacted by National Assembly having effect with respect to the Federation and any Act enacted before the 1st day of October, 1960, which under the Constitution of the Federation has effect with respect to the Federation;
+"Federal law" means any Act enacted by National Assembly having effect with respect to the Federation and any Act enacted before the 1st day of October, 1960, which under the Constitution of the Federation has effect with respect to the Federation;
 
-"lawof a State" means any written law enacted by the House of Assembly of the State or having effect as if it were enacted by the said House of Assembly;
+"law of a State" means any written law enacted by the House of Assembly of the State or having effect as if it were enacted by the said House of Assembly;
 
 "law"includes any order, rule of court, regulation or proclamation made under the authority of such law.
 
-11. Aperson shall not be punished for doing or omitting to do an act of unless the act or omission constituted an offence under the law in force when it occurred.
+11. A person shall not be punished for doing or omitting to do an act of unless the act or omission constituted an offence under the law in force when it occurred.
 
 12. Where by the provisions of any Federal law the doing of any act or the making of any omission is constituted an offence those provisions shall apply to every person who is in Nigeria at the time of his doing the act or making the omission.
 
-Withregard to such offences which are of such a nature that they comprise several elements, if any acts or omissions or events actually occur, which, if they all occurred in Nigeria, would constitute an offence, and any of such acts or omissions or events occur in Nigeria, although all pr some of the other acts or omissions or events which, if they occurred in Nigeria, would be elements of the offence occur elsewhere than in Nigeria; then-
+With regard to such offences which are of such a nature that they comprise several elements, if any acts or omissions or events actually occur, which, if they all occurred in Nigeria, would constitute an offence, and any of such acts or omissions or events occur in Nigeria, although all pr some of the other acts or omissions or events which, if they occurred in Nigeria, would be elements of the offence occur elsewhere than in Nigeria; then-
 
 (1) if the act or omission, which in the case of an offence wholly committed in Nigeria would be the initial element of the offence, occurs in Nigeria, the person who does that act or makes that omission is guilty of an offence of the same kind and is liable to the same punishment, as if all the subsequent elements of the offence had occurred in Nigeria; and
 
 (2) if that act or omission occurs elsewhere than in Nigeria, and the person who does that act or makes that omission afterwards comes into Nigeria, he is by such coming into Nigeria guilty of an offence of the same kind, and is liable to the same punishment, as if that act or omission had occurred in Nigeria and he had been in Nigeria when it occurred.
 
-Butin any such case it is a defence to the charge to prove that the accused person did not intend that the act or omission   should have effect in Nigeria. This section does not extend to a case in which the only material event that occurs in Nigeria is the death in Nigeria of a person whose death is caused by an act, done or omitted to be done, at a place not in Nigeria and at a time when he was not in Nigeria.
+Butin any such case it is a defence to the charge to prove that the accused person did not intend that the act or omission should have effect in Nigeria. This section does not extend to a case in which the only material event that occurs in Nigeria is the death in Nigeria of a person whose death is caused by an act, done or omitted to be done, at a place not in Nigeria and at a time when he was not in Nigeria.
 
 12A. (1) Where by the provisions of any law of a State the doing of any act or the making of any omission is constituted an offence, those provisions shall apply to every person who is in the State at the time of his doing the act or making the omission.
 
-(2) Withregard to any such offence which is of such a nature that it comprises several elements, if any acts or omissions or events actually occur, which, if they all occurred in the State, would constitute an offence, and any of such acts or omissions or events occur in the State, although all or some of the other acts or omissions or events which, if they occurred in the State, would be elements of the offence occur elsewhere than in the State, then-
+(2) With regard to any such offence which is of such a nature that it comprises several elements, if any acts or omissions or events actually occur, which, if they all occurred in the State, would constitute an offence, and any of such acts or omissions or events occur in the State, although all or some of the other acts or omissions or events which, if they occurred in the State, would be elements of the offence occur elsewhere than in the State, then-
 
 (a) if the act or omission, which in the case of an offence committed wholly in the State would be the initial element of the offence, occurs in the State, the person who does that act or makes that omission is guilty of an offence of the same kind and is liable to the same punishment as if all the subsequent elements of ,the offence had occurred in the State; and
 
@@ -334,31 +324,31 @@ Butin any such case it is a defence to the charge to prove that the Focused pers
 
 13. (1) Any person who, having while out of Nigeria procured another to do or omit to do in Nigeria an act of such a nature that if he had himself done the act or made the omission in Nigeria, he would have been guilty of an offence, afterwards comes into Nigeria, is by such coming into Nigeria guilty of an offence of the same kind, and is liable to the same punishment, as if he himself had done the act or made the omission in Nigeria.
 
-Anyperson who, having while out of Nigeria counselled or procured the commission of an offence which is actually committed in Nigeria, afterwards comes into Nigeria, is by such coming into Nigeria guilty of an offence of the same kind, and is liable to the same punishment, as if he had been in Nigeria when the offence was committed.
+Any person who, having while out of Nigeria counselled or procured the commission of an offence which is actually committed in Nigeria, afterwards comes into Nigeria, is by such coming into Nigeria guilty of an offence of the same kind, and is liable to the same punishment, as if he had been in Nigeria when the offence was committed.
 
 (2) In this section, "offence" means an offence against any Federal law.
 
 13A. The provisions of section 13 shall apply in relation to Offences against a law of the State as they apply in relation to offences against a Federal law but as if references to Nigeria were references to the State.
 
-14. Anyperson who while in Nigeria procures another to do an act or make an omission at a place not in Nigeria of such a nature that, if he had himself done the act or made the omission in Nigeria, he would have been guilty of an offence, and that, if he had himself done the act or made the omission, he would have been guilty of an offence under the laws in force in the place where the act or omission is done or made, is guilty of an offence of the same kind, and is liable to the same punishment, as if the act had been done or the omission had been made in Nigeria.
+14. Any person who while in Nigeria procures another to do an act or make an omission at a place not in Nigeria of such a nature that, if he had himself done the act or made the omission in Nigeria, he would have been guilty of an offence, and that, if he had himself done the act or made the omission, he would have been guilty of an offence under the laws in force in the place where the act or omission is done or made, is guilty of an offence of the same kind, and is liable to the same punishment, as if the act had been done or the omission had been made in Nigeria.
 
 14A. Any person who while in a State procures another to do an act or make an omission at a place not in the State of such a nature that if he had himself done the act or made the omission in the State he would have been himself guilty of an offence against a law of the State, and that, if he had done the act or made the omission he would have been guilty of an offence under the laws of the place where the act or omission is done or made, is guilty of an offence of the same kind, and is liable to the same punishment, as if the act had been done or the omission had been made in the State.
 
-15. Membersof the armed forces and of the police forces of Nigeria are subject to the special laws relating to the forces to which they respectively belong, but are not exempt from the provisions of this code.
+15. Members of the armed forces and of the police forces of Nigeria are subject to the special laws relating to the forces to which they respectively belong, but are not exempt from the provisions of this code.
 
 16. (Repealed by No. 43 of 1945.)
 
 Chapter 4: Punishments
 
-17. Subjectto the provisions of any other written law, the punishments which may be inflicted under this code are death, imprisonment, caning, fine and forfeiture.
+17. Subject to the provisions of any other written law, the punishments which may be inflicted under this code are death, imprisonment, caning, fine and forfeiture.
 
 18. Whenever a male person who in the opinion of the court has not attained seventeen years of age has been found guilty of any offence the court may, in its discretion, order him to be caned in addition to or in substitution for any other punishments to which he is liable.
 
-19. Whenany person is convicted of an offence under section 98, 98A, 98B, 99, 112, 117, 126, 128 or 494, the court may, in addition to or in lieu of any penalty which may be imposed, order the forfeiture to the State of any property which has passed in connection with the commission of the offence or if such property cannot be forfeited or cannot be found of such sum as the court shall assess as the value of such property, and any property or sum so forfeited shall he dealt with in such manner as the Governor may direct. Payment of any sum so ordered to be forfeited may be enforced in the same manner and subject to the same incidents as in the case of the payment of a fine.
+19. When any person is convicted of an offence under section 98, 98A, 98B, 99, 112, 117, 126, 128 or 494, the court may, in addition to or in lieu of any penalty which may be imposed, order the forfeiture to the State of any property which has passed in connection with the commission of the offence or if such property cannot be forfeited or cannot be found of such sum as the court shall assess as the value of such property, and any property or sum so forfeited shall he dealt with in such manner as the Governor may direct. Payment of any sum so ordered to be forfeited may be enforced in the same manner and subject to the same incidents as in the case of the payment of a fine.
 
-20. Whenany person is convicted of an offence under section 170, 175, 177, 179, 180 or 183, the court may, in the addition to or in lieu of any penalty which may be imposed, order the forfeiture of any personal property which has been used in the commission of the offence or in respect of which the offence has been committed and may order such property to be destroyed or otherwise dealt with as to it may seem fit.
+20. When any person is convicted of an offence under section 170, 175, 177, 179, 180 or 183, the court may, in the addition to or in lieu of any penalty which may be imposed, order the forfeiture of any personal property which has been used in the commission of the offence or in respect of which the offence has been committed and may order such property to be destroyed or otherwise dealt with as to it may seem fit.
 
-21. Nothingin this code affects the prerogative of mercy where of exercised in accordance with the Constitution of the Federation.
+21. Nothing in this code affects the prerogative of mercy where of exercised in accordance with the Constitution of the Federation.
 
 Chapter 5: Criminal Responsibility
 
@@ -368,25 +358,25 @@ Chapter 5: Criminal Responsibility
 
 24. Subject to the express provisions of this code relating to negligent acts and omissions, a person is not criminally responsible for an act or omission, which occurs independently of the exercise of his will, or for an event which occurs by accident. ,
 
-Unlessthe intention to cause a particular result is expressly declared to be an element of the offence constituted, in whole or part, by an act or omission, the result intended to be caused by an act or omission is immaterial
+Unless the intention to cause a particular result is expressly declared to be an element of the offence constituted, in whole or part, by an act or omission, the result intended to be caused by an act or omission is immaterial
 
-Unlessotherwise expressly declared, the motive by which a person is induced to do or omit to do an act, or to form an intention, is immaterial so far as regards criminal responsibility.
+Unless otherwise expressly declared, the motive by which a person is induced to do or omit to do an act, or to form an intention, is immaterial so far as regards criminal responsibility.
 
-25. Aperson who does or omits to do an act under an honest and reasonable, but mistaken, belief in the existence of any state of things is not criminally responsible for the act or omission to any greater extent than if the real state of things had been such as he believed to exist.
+25. A person who does or omits to do an act under an honest and reasonable, but mistaken, belief in the existence of any state of things is not criminally responsible for the act or omission to any greater extent than if the real state of things had been such as he believed to exist.
 
-Theoperation of this rule may be excluded by the express or implied provisions of the law relating to the subject.
+The operation of this rule may be excluded by the express or implied provisions of the law relating to the subject.
 
-26. Subjectto the express provisions of this code relating to acts done upon compulsion or provocation or in self-defence, a person is not criminally responsible for an act done or omission made under such circumstances of sudden or extraordinary emergency that an ordinary person possessing ordinary power of self-control could not reasonably be expected to act otherwise.
+26. Subject to the express provisions of this code relating to acts done upon compulsion or provocation or in self-defence, a person is not criminally responsible for an act done or omission made under such circumstances of sudden or extraordinary emergency that an ordinary person possessing ordinary power of self-control could not reasonably be expected to act otherwise.
 
 27. Every person is presumed to be of sound mind, and to have been of sound mind at any time which comes in question, until the contrary is proved.
 
 28. A person is not criminally responsible for an act or omission if at the time of doing the act or making the omission he is in such a state of mental disease or natural mental infirmity as to deprive him of capacity to understand what he is doing, or of capacity to control his actions, or of capacity to know that he ought not to do the act or make the omission.
 
-Aperson whose mind, at the time of his doing or omitting to do an act, is affected by delusions on some specific matter or matters, but who is not otherwise entitled to the benefit of the foregoing provisions of this section, is criminally responsible for the act or omission to the same extent as if the real state of things had been such as he was induced by the delusions to believe to exist.
+A person whose mind, at the time of his doing or omitting to do an act, is affected by delusions on some specific matter or matters, but who is not otherwise entitled to the benefit of the foregoing provisions of this section, is criminally responsible for the act or omission to the same extent as if the real state of things had been such as he was induced by the delusions to believe to exist.
 
 29. (1) Save as provided in this section, intoxication shall not constitute a defence to any criminal charge.
 
-(2) Intoxicationshall be a defence to any criminal charge if by reason thereof the person charged at the time of the act or omission complained of did not know that such act or omission was wrong or did not know what he was doing and-
+(2) Intoxication shall be a defence to any criminal charge if by reason thereof the person charged at the time of the act or omission complained of did not know that such act or omission was wrong or did not know what he was doing and-
 
 (a) the state of intoxication was caused without his consent by the malicious or negligent act of another person; or
 
@@ -400,11 +390,11 @@ Aperson whose mind, at the time of his doing or omitting to do an act, is affect
 
 30. A person under the age of seven years is not criminally responsible for any act or omission.
 
-Aperson under the age of twelve years is not criminally responsible for an act or omission, unless it is proved that at the time of doing the act or making the omission he had capacity to know that he ought not to do the act or make the omission.
+A person under the age of twelve years is not criminally responsible for an act or omission, unless it is proved that at the time of doing the act or making the omission he had capacity to know that he ought not to do the act or make the omission.
 
-Amale person under the age of twelve years is presumed to be incapable of having carnal knowledge.
+A male person under the age of twelve years is presumed to be incapable of having carnal knowledge.
 
-31. Exceptas expressly provided by this code, a judicial officer is not criminally responsible for anything done or omitted to be done by him in the exercise of his judicial functions, although the act done is in excess of his judicial authority or although he is bound to do the act omitted to be done.
+31. Except as expressly provided by this code, a judicial officer is not criminally responsible for anything done or omitted to be done by him in the exercise of his judicial functions, although the act done is in excess of his judicial authority or although he is bound to do the act omitted to be done.
 
 32. A person is not criminally responsible for an act or omission if he does or omits to do the act under any of the following circumstances-
 
@@ -414,31 +404,31 @@ Amale person under the age of twelve years is presumed to be incapable of having
 
 (3) when the act is reasonably necessary in order to resist actual and unlawful violence threatened to him, or to another person in his presence;
 
-(4) when he does or omits to do the act in order to save himself from immediate death or grievous        harm threatened to be inflicted upon him by some person actually present and in a position to execute the threats, and believing himself to he unable otherwise to escape the carrying of the threats into execution:
+(4) when he does or omits to do the act in order to save himself from immediate death or grievous harm threatened to be inflicted upon him by some person actually present and in a position to execute the threats, and believing himself to he unable otherwise to escape the carrying of the threats into execution:
 
 but this protection does not extend to an act or omission which would constitute an offence punishable with death, or an offence of which grievous to the person of another, or an intention to cause such harm, is an element, nor to a person who has by entering into an unlawful association or conspiracy rendered himself liable to have such threats made to him.
 
 Whether an order is or is not manifestly unlawful is a question of law.
 
-33. Amarried woman is not free from criminal responsibility for doing or omitting to do an act merely because the act or omission takes place in the presence of her husband.
+33. A married woman is not free from criminal responsibility for doing or omitting to do an act merely because the act or omission takes place in the presence of her husband.
 
 Buta wife of a Christian marriage is not criminally responsible for doing or omitting to do an act which she is actually compelled by her husband to do or omit to do, and which is done or omitted to be done in his presence, except in the case of an act or omission which would constitute an offence punishable with death, or an offence of which grievous harm to the person of another, or an intention to cause such harm, is an element, in which case the presence of her husband is immaterial.
 
 34. A husband and wife of Christian marriage are not criminally responsible for a conspiracy between themselves alone.
 
-35. Aperson who, being a member of a co-partnership, corporation, or joint stock company, does or omits to do any act with respect to the property of the co-partnership, corporation, or company, which, if he were not a member of the co-partnership, corporation or company, would constitute an offence, is criminally responsible to the same extent as if he were not such member.
+35. A person who, being a member of a co-partnership, corporation, or joint stock company, does or omits to do any act with respect to the property of the co-partnership, corporation, or company, which, if he were not a member of the co-partnership, corporation or company, would constitute an offence, is criminally responsible to the same extent as if he were not such member.
 
 36. When a husband and wife of a Christian marriage are living together, neither of them incurs any criminal responsibility for doing or omitting to do any act with respect to the property of the other, except in the case of an act or omission of which an intention to injure or defraud some other person is an element, and except in the case of an act done by either of them when leaving or deserting, or when about to leave or desert, the other.
 
-Subjectto the foregoing provisions a husband and wife are, each of them, criminally responsible for any act done by him or her with respect to the property of the other, which would be an offence if they were not husband and wife, and to the same extent as if they were not husband and wife.
+Subject to the foregoing provisions a husband and wife are, each of them, criminally responsible for any act done by him or her with respect to the property of the other, which would be an offence if they were not husband and wife, and to the same extent as if they were not husband and wife.
 
 Butin the case of a Christian marriage neither of them can institute criminal proceedings against the other while they are living together.
 
-Inthis section, the term "property" used with respect to a wife means her separate property.
+In this section, the term "property" used with respect to a wife means her separate property.
 
-### Part 2: Offences against Public Order
+## Part 2 : Offences against Public Order
 
-Chapter 6: Treasonand certain other Offences
+Chapter 6: Treason and certain other Offences
 
 37. (1) Any person who levies war against the State, in order to intimidate or overawe the President or the Governor of a State, is guilty of treason, and is liable to the punishment of death.
 
@@ -452,29 +442,29 @@ Provided that nothing in this section shall prevent any act from being treason w
 
 39. (1) Where an offender who in the opinion of the court had not attained the age of seventeen years at the time the offence was committed has been found guilty of an offence against either section 37 or section 38 such offender shall not be sentenced to death but shall be ordered to be detained during the pleasure of the President and upon such an order being made the provisions of Part 44 of the Criminal Procedure Act shall apply.
 
-(2) Wherea woman who has been convicted of an offence against either section 37 or section 38 alleges she is pregnant or where the judge before whom she is convicted considers it advisable to have inquiries made as to whether or not she be pregnant the procedure laid down in section 376 of the Criminal Procedure Act shall first be complied with.
+(2) Where a woman who has been convicted of an offence against either section 37 or section 38 alleges she is pregnant or where the judge before whom she is convicted considers it advisable to have inquiries made as to whether or not she be pregnant the procedure laid down in section 376 of the Criminal Procedure Act shall first be complied with.
 
 41. Any person who-
 
 (1) becomes an accessory after the fact to treason; or
 
-(2) knowing that any person intends to commit treason, does not give information thereof with all reasonable despatch to  the President or the Governor of the State or a peace officer, or use other reasonable endeavours to prevent the commission of the offence;
+(2) knowing that any person intends to commit treason, does not give information thereof with all reasonable despatch to the President or the Governor of the State or a peace officer, or use other reasonable endeavours to prevent the commission of the offence;
 
 is guilty of a felony, and is liable to imprisonment for life.
 
 41. Any person who forms an intention to effect any of the following purposes, that is to say-
 
-(a) toremove during his term of office otherwise than by constitutional means the President as Head of State of the Federation and Commander-in-Chief of the armed forces thereof; or
+(a) to remove during his term of office otherwise than by constitutional means the President as Head of State of the Federation and Commander-in-Chief of the armed forces thereof; or
 
 (b) to likewise remove during his term of office the Governor of a State; or
 
 (c) to levy war against Nigeria in order by force or constraint to compel the President to change his measures or counsels, or in order to put any force or constraint upon, or in order to intimidate or overawe any House of the National Assembly or any other Legislature or legislative authority; or
 
-(d) toinstigate any foreigner to make any armed invasion of Nigeria or of any of the territories thereof; and manifests such intention by an overt act, is guilty of a felony and is liable to imprisonment for life.
+(d) to instigate any foreigner to make any armed invasion of Nigeria or of any of the territories thereof; and manifests such intention by an overt act, is guilty of a felony and is liable to imprisonment for life.
 
-Aperson charged with any of the felonies defined in this section is not entitled to he acquitted on the ground that any act proved to have been committed by him constitutes the offence of treason; but a person who has been tried, and convicted or acquitted, on a charge of any such offence cannot he afterwards prosecuted for treason in respect of the same facts.
+A person charged with any of the felonies defined in this section is not entitled to he acquitted on the ground that any act proved to have been committed by him constitutes the offence of treason; but a person who has been tried, and convicted or acquitted, on a charge of any such offence cannot he afterwards prosecuted for treason in respect of the same facts.
 
-42. Anyperson who, without lawful authority, carries on, or makes preparation for carrying on, or aids in or advises the carrying on of, or preparation for, any war or warlike undertaking with, for, by, or against, any traditional chief, or with, for, by, or against any band of citizens, is guilty of a felony, and is liable to imprisonment for life.
+42. Any person who, without lawful authority, carries on, or makes preparation for carrying on, or aids in or advises the carrying on of, or preparation for, any war or warlike undertaking with, for, by, or against, any traditional chief, or with, for, by, or against any band of citizens, is guilty of a felony, and is liable to imprisonment for life.
 
 43. A person cannot be tried for treason, or for any of the felonies defined in the three last preceding sections, unless the prosecution is commenced within two years after the offence is committed.
 
@@ -502,7 +492,7 @@ any warrant or other officer below commissioned rank and others inferior in rank
 
 (b) aids,abets, or is accessory to the desertion of; or
 
-(c) havingreason to believe he is a deserter, habours or aids in concealing
+(c) having reason to believe he is a deserter, habours or aids in concealing
 
 any warrant or other officer below commissioned rank and others inferior in rank to them and by whatever name described in any of the said armed forces, or any police officer, is guilty of a misdemeanour, and is liable to imprisonment for six months and to a fine of one hundred naira.
 
@@ -510,13 +500,13 @@ any warrant or other officer below commissioned rank and others inferior in rank
 
 (a) members o the armed forces of Nigeria;
 
-(b) policeofficers; or
+(b) police officers; or
 
 (c) prison officers,
 
 or does any act calculated to induce any person serving as aforesaid to hold his services or to commit breaches of discipline, shall be guilty of an offence and shall be liable on conviction to imprisonment for a term not exceeding three years or to a fine not exceeding six hundred naira or to both such imprisonment and fine and, if a police officer or prison officer, shall forfeit all pension rights and be disqualified for being a police officer or prison officer as the case may be.
 
-(2) In this section, the expression "prison officer" has the same meaning as in subsection (1) of section 10 of the Prisons   Act.
+(2) In this section, the expression "prison officer" has the same meaning as in subsection (1) of section 10 of the Prisons Act.
 
 47. A person who has been tried, and convicted or acquitted, on a charge of any of the offences defined in sections 44 and 45 of this Code, cannot be afterwards prosecuted for any other offence defined in this Chapter in respect of the same facts.
 
@@ -524,7 +514,7 @@ or does any act calculated to induce any person serving as aforesaid to hold his
 
 (1) knowingly and advisedly aids an alien enemy of Nigeria, being a prisoner of war in Nigeria, whether such prisoner is confined in a prison or elsewhere, or is suffered to be at large on his parole, to escape from his prison or place of confinement, or, if he is at large on his parole, to escape from Nigeria, is guilty of a felony, and is liable to imprisonment for life;
 
-(2) negligentlyand unlawfully permits the escape of any such person as is mentioned in the last preceding subsection is guilty of a misdemeanour, and is liable to imprisonment for two years.
+(2) negligently and unlawfully permits the escape of any such person as is mentioned in the last preceding subsection is guilty of a misdemeanour, and is liable to imprisonment for two years.
 
 49. In the case of any of the offences defined in this Chapter, when the manifestation by an overt act of an intention to effect any purpose is an element of the offence, every act of conspiring with any person to effect that purpose, and every act done in furtherance of the purpose by any of the persons conspiring, is deemed to be an overt act manifesting the intention.
 
@@ -532,7 +522,7 @@ Chapter 6A: Treachery
 
 49A. (1) If, with intent to help the enemy in any war in which Nigeria may be engaged, any person does, or attempts to do, any act which is designed or likely to give assistance to the naval, military or air operations of the enemy, to impede such operations of the armed forces of Nigeria, or to endanger life, he shall be guilty of felony and shall on conviction suffer death.
 
-(2) Noprosecution in respect of any offence against this section shall be instituted except by, or with the consent of, the Attorney-General or Solicitor-General of the Federation:
+(2) No prosecution in respect of any offence against this section shall be instituted except by, or with the consent of, the Attorney-General or Solicitor-General of the Federation:
 
 Provided that this subsection shall not prevent the arrest, or the issue or the execution of a warrant for the arrest, of any person in respect of any offence, or the remanding, in custody or on bail, of any person charged with such an offence notwithstanding that the consent of the Attorney- General or Solicitor-General of the Federation to the institution of a prosecution for the offence has not been obtained.
 
@@ -560,11 +550,11 @@ Chapter 7: Seditionand the Importation of Seditious or Undesirable Publications
 
 (a) to bring into hatred or contempt or excite disaffection against the person of the President or of the Governor of a State or the Government of the Federation; or
 
-(b) toexcite the citizens or other inhabitants of Nigeria to attempt to procure the alteration, otherwise than by lawful means, of any other matter in Nigeria as by law established; or
+(b) to excite the citizens or other inhabitants of Nigeria to attempt to procure the alteration, otherwise than by lawful means, of any other matter in Nigeria as by law established; or
 
 (c) to raise discontent or disaffection amongst the citizens or other inhabitants of Nigeria; or
 
-(d) topromote feelings of ill-will and hostility between different classes of the population of Nigeria.
+(d) to promote feelings of ill-will and hostility between different classes of the population of Nigeria.
 
 But an act, speech or publication is not seditious by reason only that it intends-
 
@@ -582,15 +572,15 @@ But an act, speech or publication is not seditious by reason only that it intend
 
 (a) does or attempts to do, or makes any preparation to do, or conspires with any person to do, any act with a seditious intention;
 
-(b) uttersany seditious words;
+(b) utters any seditious words;
 
 (c) prints,publishes, sells, offers for sale, distributes or reproduces any seditious publication;
 
-(d) importsany seditious publication, unless he has no reason to believe that it is seditious;
+(d) imports any seditious publication, unless he has no reason to believe that it is seditious;
 
 shall be guilty of an offence and liable on conviction for a first offence to imprisonment for two years or to a fine of two hundred naira or to both such imprisonment and fine and for a subsequent offence to imprisonment for three years and any seditious publication shall he forfeited to the State.
 
-(2) Anyperson who without lawful excuse has in his possession any seditious publication shall be guilty of an offence and liable on conviction, for a first offence to imprisonment for one year or to a fine of one hundred naira or to both such imprisonment and fine, and for a subsequent offence to imprisonment for two years; and such publication shall be forfeited to the State.
+(2) Any person who without lawful excuse has in his possession any seditious publication shall be guilty of an offence and liable on conviction, for a first offence to imprisonment for one year or to a fine of one hundred naira or to both such imprisonment and fine, and for a subsequent offence to imprisonment for two years; and such publication shall be forfeited to the State.
 
 52. (1) No prosecution for an offence under section 51 shall be begun except within six months after the offence is committed.
 
@@ -602,7 +592,7 @@ shall be guilty of an offence and liable on conviction for a first offence to im
 
 (1) administers,or is present at and consents to the administering of, any oath, or engagement in the nature of an oath, purporting to bind the person who takes it to commit any offence punishable with death; or
 
-(2) takesany such oath or engagement, not being compelled to do so; or
+(2) takes any such oath or engagement, not being compelled to do so; or
 
 (3) attempts to induce any person to take any such oath or engagement;
 
@@ -636,7 +626,7 @@ not to reveal or discover any unlawful association, society, or confederacy, or 
 
 (a) without the permission of the President or of the Governor of the State concerned trains or drills any other person to the use of arms or the practice of military exercises, movements, or evolutions; or
 
-(b) ispresent at any meeting or assembly of persons, held without the permission of the President or of   the Governor of the State concerned, for the purpose of training or drilling any other persons to the use of arms or the, practice of military exercises, movements, or evolutions; is guilty of a felony, and is liable to imprisonment for seven years.
+(b) is present at any meeting or assembly of persons, held without the permission of the President or of the Governor of the State concerned, for the purpose of training or drilling any other persons to the use of arms or the, practice of military exercises, movements, or evolutions; is guilty of a felony, and is liable to imprisonment for seven years.
 
 (2) Any person who at any meeting or assembly held without the permission of the President or of the Governor of the State concerned is trained or drilled to the use of arms or the practice of military exercises, movements, or evolutions or who is present at any such meeting or assembly for the purpose of being so trained or drilled, is guilty of a misdemeanour and is liable to imprisonment for two years.
 
@@ -650,7 +640,7 @@ The offender may be arrested without warrant.
 
 (3) An order made under the provisions of subsection (1) of this section shall, unless a contrary intention is expressed therein, have effect-
 
-(a) withrespect to all subsequent issues of such publication; and
+(a) with respect to all subsequent issues of such publication; and
 
 (b) not only with respect to any publication under the name specified in relation thereto in the order, but also with respect to any publication published under any other name if the publishing thereof is in any respect in continuation of, or in substitution for, the publishing of the publication named in the order.
 
@@ -658,9 +648,9 @@ The offender may be arrested without warrant.
 
 (5) An order made under the provisions of subsection (1) or subsection (2) of this section shall, unless a contrary intention is expressed therein, apply to any translation into any language whatsoever of the publication specified in the order.
 
-(6) Anyperson who imports, publishes, sells, offers for sale, distributes or reproduces any publication, the importation of which has been prohibited under subsection (1) or subsection (2), or any extract there from, shall be guilty of an offence and liable, on conviction, for a first offence to imprisonment for two years or to a fine of two hundred naira or to both such imprisonment and fine and for a subsequent offence to imprisonment for three years; and such publication or extract therefrom shall he forfeited to the State.
+(6) Any person who imports, publishes, sells, offers for sale, distributes or reproduces any publication, the importation of which has been prohibited under subsection (1) or subsection (2), or any extract there from, shall be guilty of an offence and liable, on conviction, for a first offence to imprisonment for two years or to a fine of two hundred naira or to both such imprisonment and fine and for a subsequent offence to imprisonment for three years; and such publication or extract therefrom shall he forfeited to the State.
 
-(7) Anyperson who without lawful excuse has in his possession any publication the importation of which has been prohibited under sub-section (1) or subsection (2), or any extract therefrom, shall he guilty of an offence and liable, on conviction, for a first offence to imprisonment for one year or to a fine of one hundred naira or to both such imprisonment and fine, and for a subsequent offence to imprisonment for two years; and such publication or extract therefrom shall be forfeited to the State.
+(7) Any person who without lawful excuse has in his possession any publication the importation of which has been prohibited under sub-section (1) or subsection (2), or any extract therefrom, shall he guilty of an offence and liable, on conviction, for a first offence to imprisonment for one year or to a fine of one hundred naira or to both such imprisonment and fine, and for a subsequent offence to imprisonment for two years; and such publication or extract therefrom shall be forfeited to the State.
 
 (8) (a) Any person to whom any publication the importation of which has been prohibited under subsection (1) or subsection (2) or any extract therefrom, is sent without his knowledge or privity or in response to a request made before the prohibition of the importation of such publication came into effect, or who has such a publication or extract therefrom in his possession at the time when the prohibition of its importation comes into effect, shall forthwith if or as soon as the nature of its contents has become known to him, or in the case of a publication or extract therefrom coming into the possession of such person before an order prohibiting its importation has been made, forthwith upon the coming into effect of an order prohibiting the importation of such publication deliver such publication or extract therefrom to the officer in charge of the nearest police station or to the nearest administrative officer, and in default thereof shall he guilty of an offence and liable, on conviction, to imprisonment for one year or to a fine of one hundred naira or to both such imprisonment and fine; and such publication or extract therefrom shall be forfeited to the State.
 
@@ -684,15 +674,15 @@ The offender may be arrested without warrant.
 
 60. Any person who, without such justification or excuse as would be sufficient in the case of the defamation of a private person, publishes anything intended to be read, or any sign or visible representation, tending to expose to hatred or contempt in the estimation of the people of any foreign State any person exercising sovereign authority over that State is guilty of a misdemeanour, and is liable to imprisonment for two years.
 
-Chapter 8: Offencesagainst the Executive and Legislative Power
+Chapter 8: Offences against the Executive and Legislative Power
 
-61. Any person who advisedly does any unlawful act calculated to interfere with the free exercise by the President or a Governor of the duties or authority of his office or with the free exercise by a member of the National Council of Ministers, or a State Executive Council of his duties as such member is guilty of a felony, and is liable to imprisonment for three years.
+61. Any person who advisedly does any unlawful act calculated to interfere with the free exercise by the President or a Governor of the duties or authority of his office or with the free exercise by a member of the National Council of Ministers, or a State Executive Council of his duties as such member is guilty of a felony, and is liable to imprisonment for three years.
 
 The offender cannot be arrested without warrant.
 
 A prosecution for an offence under this section shall not be instituted except by or with the consent of a law officer.
 
-Chapter 9:  Unlawful Societies
+Chapter 9: Unlawful Societies
 
 62. (1) A society includes any combination of ten or more persons whether the society be known by any name or not.
 
@@ -712,13 +702,13 @@ Chapter 9:  Unlawful Societies
 
 (g) disturbingor encouraging the disturbance of peace and order in any part of Nigeria; or
 
-(ii) ifdeclared by an order of the President to be a society dangerous to the good government of Nigeria or of any part thereof.
+(ii) if declared by an order of the President to be a society dangerous to the good government of Nigeria or of any part thereof.
 
 62A. Without prejudice to the provisions of section 62, a society is an unlawful society if it is declared by an order of the National Council of Ministers to be a society dangerous to the good government of Nigeria Or of any part thereof, and for such purpose the consent of the Attorney-General of the Federation referred to in section 65 shall he construed as a reference to the consent of the Attorney-General of the State.
 
 63. Any person who manages or assists in the management of an unlawful society is guilty of a felony and is liable to imprisonment for seven years.
 
-64. Anyperson who-
+64. Any person who-
 
 (a) is a member of an unlawful society; or
 
@@ -730,7 +720,7 @@ Provided that a person charged with such an offence may be arrested, or a warran
 
 (2) In any prosecution for an offence under the two last preceding sections it shall not be necessary to prove that the society consisted of ten or more members; but it shall he sufficient to prove the existence of a combination of persons, and the onus shall then rest with the accused to prove that the number of members of such combination did not amount to ten.
 
-(3) Anyperson who attends a meeting of an unlawful society shall be presumed, until and unless the contrary is proved, to be a member of the society.
+(3) Any person who attends a meeting of an unlawful society shall be presumed, until and unless the contrary is proved, to be a member of the society.
 
 (4) Any person who has in his possession or custody or under his control any of the insignia, banners, arms, books, papers, documents, or other property belonging to an unlawful society, or wears any of the insignia or is marked with any mark of the society, shall be presumed, unless and until the contrary is proved, to be a member of the society.
 
@@ -742,15 +732,15 @@ Provided that a person charged with such an offence may be arrested, or a warran
 
 (b) the officer appointed by the President shall proceed to wind up the affairs of the society, and, after satisfying and providing for all debts and liabilities of the society and the costs of the winding up, if there shall then be any surplus assets, shall prepare and submit to the President a scheme for the application of such surplus assets;
 
-(c) suchscheme, when submitted for approval, may be amended by the President in such way as he shall think proper in the circumstances of the case;
+(c) such scheme, when submitted for approval, may be amended by the President in such way as he shall think proper in the circumstances of the case;
 
-(d) theapproval of the President to such scheme shall be denoted by the endorsement thereon of a memorandum of such approval signed by the President, and, upon this being done, the surplus assets, the subject of the scheme, shall be held by such officer upon the terms and to the purposes thereby prescribed;
+(d) the approval of the President to such scheme shall be denoted by the endorsement thereon of a memorandum of such approval signed by the President, and, upon this being done, the surplus assets, the subject of the scheme, shall be held by such officer upon the terms and to the purposes thereby prescribed;
 
 (e) for the purpose of the winding up, the officer appointed by the President shall have all the powers vested in a magistrate for the purpose of the discovering of the property of a debtor and the realisation thereof.
 
 (2) The President may, for the purpose of enabling a society to wind up its own affairs, suspend the operation of this section for such period as to him shall seem expedient.
 
-(3) Theprovisions of subsection (1) shall not apply to any property seized at any time under section 66.
+(3) The provisions of subsection (1) shall not apply to any property seized at any time under section 66.
 
 68. Subject to the provisions of the last preceding section, the insignia, banners, arms, books, papers, documents and other property belonging to an unlawful society shall be forfeited to the State, and shall be dealt with in such manner as the President may direct.
 
@@ -772,11 +762,11 @@ When an unlawful assembly has begun to act in so tumultuous a manner as to distu
 
 73. If upon the expiration of a reasonable time after such proclamation made, or after the making of such proclamation has been prevented by force, twelve or more persons continue riotously assembled together, any person authorised to make proclamation, or any police officer, or any other person acting in aid of such person or police officer, may do all things necessary for dispersing the persons so continuing assembled, or for apprehending them or any of them, and, if any person makes resistance, may use all such force as is reasonably necessary for overcoming such resistance, and shall not be liable in any criminal or civil proceeding for having, by the use of such force, caused harm or death to any person.
 
-74. Ifproclamation is made, commanding the persons engaged in a riot, or assembled with the purpose of committing a riot, to disperse, every person who, at or after the expiration of a reasonable time from the making of such proclamation, takes or continues to take part in the riot or assembly, is guilty of a felony, and is liable to imprisonment for five years.
+74. If proclamation is made, commanding the persons engaged in a riot, or assembled with the purpose of committing a riot, to disperse, every person who, at or after the expiration of a reasonable time from the making of such proclamation, takes or continues to take part in the riot or assembly, is guilty of a felony, and is liable to imprisonment for five years.
 
-75. Anyperson who forcibly prevents or obstructs the making of such proclamation as is in the last section mentioned, is guilty of a felony, and is liable to imprisonment for ten years; and if the making of the proclamation is so prevented, every person who, knowing that it has been so prevented, takes or continues to take part in the riot or assembly, is liable to imprisonment for five years.
+75. Any person who forcibly prevents or obstructs the making of such proclamation as is in the last section mentioned, is guilty of a felony, and is liable to imprisonment for ten years; and if the making of the proclamation is so prevented, every person who, knowing that it has been so prevented, takes or continues to take part in the riot or assembly, is liable to imprisonment for five years.
 
-76. Anypersons who, being riotously assembled together, unlawfully pull down or destroy, or begin to pull down or destroy any building, railway, machinery or structures are guilty of a felony and each of them is liable to imprisonment for life.
+76. Any persons who, being riotously assembled together, unlawfully pull down or destroy, or begin to pull down or destroy any building, railway, machinery or structures are guilty of a felony and each of them is liable to imprisonment for life.
 
 77. Any persons who, being riotously assembled together, unlawfully damage any of the things in the last preceding section mentioned, are guilty of a felony, and each of them is liable to imprisonment for seven years.
 
@@ -788,9 +778,9 @@ When an unlawful assembly has begun to act in so tumultuous a manner as to distu
 
 (c) the rescuing of any person who has been arrested on a charge of any offence relating to the customs;
 
-(d) theprevention of the arrest of any person guilty of any such offence, or of any person aiding in effecting any of the purposes in this section mentioned;
+(d) the prevention of the arrest of any person guilty of any such offence, or of any person aiding in effecting any of the purposes in this section mentioned;
 
-areguilty of a felony, and each of them is liable to imprisonment for seven years.
+are guilty of a felony, and each of them is liable to imprisonment for seven years.
 
 79. Any persons who are found assembled together, to the number of six or more, having with them any goods liable to forfeiture under any law relating to the customs, and carrying firearms, bows and arrows, spears, swords, knives, or other dangerous or offensive weapons, or disguised, are guilty of a felony, and each of them is liable to imprisonment for seven years.
 
@@ -798,7 +788,7 @@ areguilty of a felony, and each of them is liable to imprisonment for seven year
 
 81. Any person who, in a manner likely to cause a breach of the peace or reasonable apprehension of a breach of the peace, enters on land which is in actual and peaceable possession of another is guilty of a misdemeanour, and is liable to imprisonment for one year.
 
-Itis immaterial whether he is entitled to enter on the land or not.
+It is immaterial whether he is entitled to enter on the land or not.
 
 82. Any person who, being in actual possession of land without colour of right, holds possession of it, in a manner likely to cause a breach of the peace or reasonable apprehension of a breach of the peace, against a person entitled by law to the possession of the land is guilty of a misdemeanour, and is liable to imprisonment for one year.
 
@@ -812,7 +802,7 @@ Itis immaterial whether he is entitled to enter on the land or not.
 
 (1) with intent to intimidate or annoy any person, threatens to break or injure a dwelling-house; or
 
-(2) withintent to alarm any person in a dwelling-house, discharges loaded firearms or commits any other breach of the peace; is guilty of a misdemeanour, and is liable to imprisonment for one year. If the offence is committed in the night the offender is guilty of a felony, and is liable to imprisonment for three years.
+(2) with intent to alarm any person in a dwelling-house, discharges loaded firearms or commits any other breach of the peace; is guilty of a misdemeanour, and is liable to imprisonment for one year. If the offence is committed in the night the offender is guilty of a felony, and is liable to imprisonment for three years.
 
 87. Any persons who assemble together, to the number of three or more, for the purpose of unshipping, carrying or concealing, any goods subject to customs duty and liable to forfeiture under any law relating to the customs, are guilty of a misdemeanour, and each of them is liable to a fine not exceeding two hundred naira or to imprisonment for six months.
 
@@ -822,7 +812,7 @@ Itis immaterial whether he is entitled to enter on the land or not.
 
 (b) publiclyexhibiting any banner, emblem, Mg, or symbol, the displaying of which is calculated to promote animosity between persons of different religious faiths or different factions, or
 
-(c) beingaccompanied by any music, beating of drums, or other noise calculated to promote such animosity;
+(c) being accompanied by any music, beating of drums, or other noise calculated to promote such animosity;
 
 and, being so assembled, join in any parade or procession for the purpose of celebrating or commemorating any festival, anniversary, or event, relating to or connected with any religious or other distinction or difference between persons residing in Nigeria or of demonstrating any such religious or other distinction or difference, are guilty of an offence;
 
@@ -840,9 +830,9 @@ Any persons who, being so assembled, continue together to the number of three or
 
 (a) in any manner or form publishes or displays or offers to the public the pictorial representation of any person living or dead in a manner likely to provoke any section of the community; or
 
-(b) publishesor circulates publications either in the form of newspapers, or leaflets, periodicals, pamphlets or posters, if such publications are likely to provoke or bring into disaffection any section of the community; or
+(b) publishes or circulates publications either in the form of newspapers, or leaflets, periodicals, pamphlets or posters, if such publications are likely to provoke or bring into disaffection any section of the community; or
 
-(c) singssongs, plays any instrument or recording of sounds, or sells, lends, or lets on hire any record       of sounds, the words of which are likely to provoke any section of the Community,
+(c) singssongs, plays any instrument or recording of sounds, or sells, lends, or lets on hire any record of sounds, the words of which are likely to provoke any section of the Community,
 
 shall be guilty of an offence for which he may he arrested without warrant by any police officer or member of the armed forces in uniform, and upon conviction shall be liable to a fine of one hundred naira or to imprisonment for a term of three months, or to both; and the court convicting may order confiscation of any material (including records) used for purposes contemplated by this section, and of any instrument used in connection therewith.
 
@@ -850,7 +840,7 @@ shall be guilty of an offence for which he may he arrested without warrant by an
 
 (3) It shall be a defence to any person charged under this section with selling, lending or letting on hire of any record that after reasonable inquiry was made by him before the sale, lending or hiring out as the case may be, (the proof of which inquiry shall lie upon the person charged with the offence), he was unaware of the possibility that it might be used for purposes mentioned in subsection (1) above, and thereafter withdrew the record from sale or recalled any record lent or hired out by him.
 
-(4) Thissection shall have effect notwithstanding any other penalty, which may be prescribed for an offence of a similar nature in any criminal code or penal code in force in Nigeria.
+(4) This section shall have effect notwithstanding any other penalty, which may be prescribed for an offence of a similar nature in any criminal code or penal code in force in Nigeria.
 
 (5) In this section unless the context otherwise requires-
 
@@ -860,11 +850,11 @@ shall be guilty of an offence for which he may he arrested without warrant by an
 
 “sounds" includes speech and mere noise.
 
-### Part 3: Offences against the Administration of Law and Justice and against Public Authority
+## Part 3 : Offences against the Administration of Law and Justice and against Public Authority
 
-Chapter 11: Disclosure of 0fficial Secrets and Abstracting Document
+Chapter 11: Disclosure of Official Secrets and Abstracting Document
 
-89  to  96  inclusive. (Deleted by No. 31 of 1941.)
+89 to 96 inclusive. (Deleted by No. 31 of 1941.)
 
 97. (1) Any person who, being employed in the public service, publishes or communicates any fact which comes to his knowledge by virtue of his office, and which it is his duty to keep secret, or any document which comes to his possession by virtue of his office and which it is his duty to keep secret, except to some person to whom he is bound to publish or communicate it, is guilty of a misdemeanour, and is liable to imprisonment for two years.
 
@@ -878,7 +868,7 @@ Chapter 12: Corruption and Abuse of Office
 
 (a) corruptly asks for, receives or obtains any property or benefit of any kind for himself or any other person; or bribes, etc.,
 
-(b) corruptly agrees or attempts to receive or obtain any property or benefit of any kind for himself or       any other person, on account of-
+(b) corruptly agrees or attempts to receive or obtain any property or benefit of any kind for himself or any other person, on account of-
 
 (i) anything already, done or omitted, or any favour or disfavour already shown to any person, by himself in the discharge of his official duties or in relation to any matter connected with the functions, affairs or business of a Government department, public body or other organisation or institution in which he is serving as a public official, or
 
@@ -902,7 +892,7 @@ Chapter 12: Corruption and Abuse of Office
 
 (b) an omission to arrest, detain or prosecute any person for an alleged offence; or
 
-(c) theinvestigation of an alleged offence,
+(c) the investigation of an alleged offence,
 
 it shall not be necessary to prove that the accused believed that the offence mentioned in paragraph (a), (b),or (c), or any other offence, had been committed.
 
@@ -932,7 +922,7 @@ or by or from any person acting on behalf of or related to such a person, the pr
 
 (ii) anything to be afterwards done or omitted, or any favour or disfavour to be afterwards shown to any person, by a public official in the discharge of his official duties or in relation to any such matter as aforesaid,
 
-isguilty of the felony of official corruption and is liable to imprisonment for seven years.
+is guilty of the felony of official corruption and is liable to imprisonment for seven years.
 
 (2) In any proceedings for an offence under this section it shall not be necessary to prove-
 
@@ -946,23 +936,23 @@ isguilty of the felony of official corruption and is liable to imprisonment for 
 
 98C. (1) A judicial officer cannot be arrested without warrant for an offence under section 98, 98A Or 98B.
 
-(2) Noproceedings for an offence under section 98, 98A Or 98B shall he instituted against a judicial officer except on a complaint or information Signed by or on behalf of the Attorney-General of the Federation or by or on behalf of the Attorney-General of the State in which the offence is alleged to have been committed.
+(2) No proceedings for an offence under section 98, 98A Or 98B shall he instituted against a judicial officer except on a complaint or information Signed by or on behalf of the Attorney-General of the Federation or by or on behalf of the Attorney-General of the State in which the offence is alleged to have been committed.
 
 (3) In this section, "judicial officer" means, in addition to the officers mentioned in the definition of that expression contained in section 1(1)-
 
-(a) amember of a customary court;
+(a) a member of a customary court;
 
-(b) amember of a juvenile court;
+(b) a member of a juvenile court;
 
-(c) anarbitrator, umpire or referee;
+(c) an arbitrator, umpire or referee;
 
-(d) aperson called upon to serve as an assessor in any civil or criminal proceedings;
+(d) a person called upon to serve as an assessor in any civil or criminal proceedings;
 
-(e) amember of a jury;
+(e) a member of a jury;
 
 (f) a member of a tribunal of inquiry constituted under the Tribunals of Inquiry Act; and
 
-(g) anyperson before whom, under any law in force in Nigeria or any part thereof, there may be held proceedings in which evidence may be taken on oath.
+(g) any person before whom, under any law in force in Nigeria or any part thereof, there may be held proceedings in which evidence may be taken on oath.
 
 98D. In sections 98 to 98B, "public official" means any person employed in the public service (within the meaning of that expression as defined in section 1(1)) or any judicial officer within the meaning of section 98c.
 
@@ -972,7 +962,7 @@ isguilty of the felony of official corruption and is liable to imprisonment for 
 
 101. Any person who, being employed in the public service, knowingly acquires or holds, directly or indirectly, otherwise than as a member of a registered joint stock company consisting of more than twenty persons, a private interest in any contract or agreement which is made on account of the public service with respect to any matter concerning the department of the service in which he is employed, is guilty of a felony, and is liable to imprisonment for three years, and to be fined at the discretion of the court.
 
-Theoffender cannot be arrested without warrant.
+The offender cannot be arrested without warrant.
 
 102. Any person who, being employed in the public service, and being charged by virtue of his employment with any judicial or administrative duties respecting property of a special character, respecting the carrying on of any manufacture, trade, or business of a special character, and having acquired or holding, directly or indirectly, a private interest in any such property, manufacture, trade, or business, discharges any such duties with respect to the property, manufacture, trade, or business in which he has such interest, or with respect to the conduct of any person in relation thereto, is guilty of a misdemeanour, and is liable to imprisonment for one year.
 
@@ -980,9 +970,9 @@ Theoffender cannot be arrested without warrant.
 
 104. Any person who, being employed in the public service, does or directs to be done, in abuse of the authority of his office, any arbitrary act prejudicial to the rights of another is guilty of a misdemeanour, and is liable to imprisonment for two years.
 
-Ifthe act is done or directed to be done for purposes of gain he is guilty of a felony, and is liable to imprisonment for three years.
+If the act is done or directed to be done for purposes of gain he is guilty of a felony, and is liable to imprisonment for three years.
 
-Theoffender cannot be arrested without warrant.
+The offender cannot be arrested without warrant.
 
 A prosecution for any offence under this or any of the last three preceding sections shall not be instituted except by or with the consent of a law officer.
 
@@ -1000,7 +990,7 @@ The offender cannot be arrested without warrant.
 
 (3) represents himself to be a person authorised by law to sign a document testifying to the contents of any register or record kept by lawful authority, or testifying to any fact or event, and signs such document as being so authorised, when he is not, and knows that he is not, in fact, so authorised; is guilty of a felony, and is liable to imprisonment for three years.
 
-Theoffender cannot be arrested without warrant.
+The offender cannot be arrested without warrant.
 
 108. Any person who-
 
@@ -1018,13 +1008,13 @@ is guilty of a misdemeanour and is liable to imprisonment for one year.
 
 110. Any person who- Unlawfully wearing the uniform of forces, etc. L.N. 112 of 1964. 1967 No. 27.
 
-(1) notbeing a person serving in any of the armed forces of Nigeria, wears the uniform or any part of the uniform of such forces, or any the armed dress having the appearance or bearing any of the regimental or other distinctive marks of such uniforms; or
+(1) not being a person serving in any of the armed forces of Nigeria, wears the uniform or any part of the uniform of such forces, or any the armed dress having the appearance or bearing any of the regimental or other distinctive marks of such uniforms; or
 
-(2) notbeing a person holding any office or authority under the Government of Nigeria or of any part thereof, wears any uniform or distinctive badge or mark or carries any token calculated to convey the impression that such person holds any office or authority under the government;
+(2) not being a person holding any office or authority under the Government of Nigeria or of any part thereof, wears any uniform or distinctive badge or mark or carries any token calculated to convey the impression that such person holds any office or authority under the government;
 
-isguilty of an offence and is liable to imprisonment for one month, or to a fine of ten naira, unless he proves that he had the permission of the President or of the Governor of a State or wear such uniform or dress, badge or mark or to carry such token:
+is guilty of an offence and is liable to imprisonment for one month, or to a fine of ten naira, unless he proves that he had the permission of the President or of the Governor of a State or wear such uniform or dress, badge or mark or to carry such token:
 
-Providedthat this section shall not apply to the wearing of any uniform or dress in the course of a stage play or in any bona fide public entertainment.
+Provided that this section shall not apply to the wearing of any uniform or dress in the course of a stage play or in any bona fide public entertainment.
 
 111. Any person who sells or gives any uniform, or part of a or any dress, badge or mark, as in the last preceding section mentioned, to any person who is not authorised to wear the same, is guilty of an offence and is liable to the penalties prescribed in the said section.
 
@@ -1042,23 +1032,23 @@ Chapter 14: Offences relating to the Administration of Justice
 
 113. In this chapter, the term "judicial proceeding" includes any proceeding had or taken in or before any court, tribunal, commission of inquiry, or person, in which evidence may or may not be taken on oath.
 
-114-116   inclusive. (Deleted by 1966 No. 84.)
+114-116 inclusive. (Deleted by 1966 No. 84.)
 
 117. Any person who, in any judicial proceeding, or for the purpose of instituting any judicial proceeding, knowingly gives false testimony touching any matter which is material to any question then depending in that proceeding, or intended to be raised in that proceeding, is guilty of an offence, which is called perjury.
 
-Itis immaterial whether the testimony is given on oath or under any other sanction authorised by law.
+It is immaterial whether the testimony is given on oath or under any other sanction authorised by law.
 
 The forms and ceremonies used in administering the oath or in otherwise binding the person giving the testimony to speak the truth" are immaterial, if he assent to the forms and ceremonies actually used.
 
 It is immaterial whether the false testimony is given orally or in writing. It is immaterial whether the court or tribunal is properly constituted, or is held in the proper place, or not, if it actually acts as a court or tribunal in the proceeding in which the testimony is given.
 
-Itis immaterial whether the person who gives the testimony is a competent witness or not, or whether the testimony is admissible in the proceeding or not.
+It is immaterial whether the person who gives the testimony is a competent witness or not, or whether the testimony is admissible in the proceeding or not.
 
-Theoffender cannot be arrested without warrant.
+The offender cannot be arrested without warrant.
 
 118. Any person who commits perjury is liable to imprisonment for Punishment fourteen years. of perjury.
 
-Ifthe offender commits the offence in order to procure the conviction of another person for an offence punishable with death or with imprisonment for life, he is liable to imprisonment for life.
+If the offender commits the offence in order to procure the conviction of another person for an offence punishable with death or with imprisonment for life, he is liable to imprisonment for life.
 
 119. A person cannot be convicted of committing perjury, or of counselling or procuring the commission of perjury, upon the uncorroborated testimony of one witness.
 
@@ -1078,29 +1068,29 @@ The offender cannot be arrested without warrant.
 
 (2) attempts by any other means to induce a person called or to be called as a witness in any judicial proceeding to give false testimony or to withhold true testimony; or
 
-(3) asks, receives or obtains, or agrees or attempts to receive or obtain any property or benefit of any kind for himself or any other person, upon any agreement or understanding that any person shall as a witness in any judicial, proceeding give false testimony or withold true testimony;
+(3) asks, receives or obtains, or agrees or attempts to receive or obtain any property or benefit of any kind for himself or any other person, upon any agreement or understanding that any person shall as a witness in any judicial, proceeding give false testimony or withhold true testimony;
 
-isguilty of a felony, and is liable to imprisonment for seven years. The offender cannot be arrested without warrant.
+is guilty of a felony, and is liable to imprisonment for seven years. The offender cannot be arrested without warrant.
 
 122. Any person who practises any fraud or deceit, or knowingly makes or exhibits any false statement, representation, token, or writing, to any person called or to be called as a witness in any judicial proceeding, with intent to affect the testimony of such person as a witness,
 
-isguilty of a felony, and is liable to imprisonment for three years.
+is guilty of a felony, and is liable to imprisonment for three years.
 
-Theoffender cannot be arrested without warrant.
+The offender cannot be arrested without warrant.
 
 123. Any person who, knowing that any book, document, or other thing of any kind, is or may be required in evidence in a judicial proceeding, wilfully removes, conceals or destroys it or renders it illegible or undecipherable or incapable of identification, with intent thereby to prevent it from being used in evidence is guilty of a felony, and is liable to imprisonment for three years.
 
-Theoffender cannot be arrested without warrant.
+The offender cannot be arrested without warrant.
 
 124. Any person who wilfully prevents or attempts to prevent any person who has been duly summoned to attend as a witness before any court or tribunal from attending as a witness, or from producing anything in evidence pursuant to the subpoena or summons, is guilty of a misdemeanour, and is liable to imprisonment for one year.
 
 125. Any person who conspires with another to charge any person or cause any person to he charged with any offence, whether alleged to have been committed in Nigeria or elsewhere, knowing that such person is innocent of the alleged offence, or not believing him to be guilty of the alleged offence, is guilty of a felony.
 
-Ifthe offence is such that a person convicted of it is liable to be sentenced to death or to imprisonment for life, the offender is liable to imprisonment for life.
+If the offence is such that a person convicted of it is liable to be sentenced to death or to imprisonment for life, the offender is liable to imprisonment for life.
 
-Ifthe offence is such that a person convicted of it is liable to be sentenced to imprisonment, but for a term less than life, the offender is liable to imprisonment for fourteen years.
+If the offence is such that a person convicted of it is liable to be sentenced to imprisonment, but for a term less than life, the offender is liable to imprisonment for fourteen years.
 
-Inany other case the offender is liable to imprisonment for seven years. The offender cannot be arrested without warrant.
+In any other case the offender is liable to imprisonment for seven years. The offender cannot be arrested without warrant.
 
 125A. (1) Any individual who gives any information which he knows or believes to be false, to any person employed in the public service with the intention of causing such person-
 
@@ -1112,31 +1102,31 @@ is guilty of an offence and liable to imprisonment for one year.
 
 (2) A prosecution for an offence under this section shall not be instituted-
 
-(a) withoutthe consent of a superior police officer; or
+(a) without the consent of a superior police officer; or
 
 (b) where in any division an administrative officer has been duly appointed to have charge of the police therein under the provisions of subsection (1) of section 7 of the Police Act, without the consent of that administrative officer.
 
 126. (1) Any person who conspires with another to obstruct, prevent, pervert, or defeat the course of justice is guilty of a felony, and is liable to imprisonment for seven years.
 
-Theoffender cannot be arrested without warrant.
+The offender cannot be arrested without warrant.
 
 (2) Any person who attempts, in any way not specially defined in this code, to obstruct, prevent, pervert, or defeat, the course of justice is guilty of a misdemeanour, and is liable to imprisonment for two years.
 
 127. Any person who asks, receives, or obtains, or agrees or attempts to receive or obtain any property or benefit of any kind for himself or any other person upon any agreement or understanding that he will compound or conceal a felony, or will abstain from, discontinue, or delay a prosecution for a felony, or will withhold any evidence thereof, is guilty of an offence.
 
-Ifthe felony is such that a person convicted of it is liable to be sentenced to death or imprisonment for life, the offender is guilty of a felony, and is liable to imprisonment for seven years.
+If the felony is such that a person convicted of it is liable to be sentenced to death or imprisonment for life, the offender is guilty of a felony, and is liable to imprisonment for seven years.
 
-Inany other case the offender is liable to imprisonment for three years. The offender cannot be arrested without warrant.
+In any other case the offender is liable to imprisonment for three years. The offender cannot be arrested without warrant.
 
 128. Any person who, having brought, or under pretence of bringing, an action against another person upon a penal Act, Law or Statute in order to obtain from him a penalty for any offence committed or alleged to have been committed by him, compounds the action without the order or consent of the court in which the action is brought or is to be brought, is guilty of a misdemeanour, and is liable to imprisonment for one year.
 
 129. Any person who--
 
-(1) publiclyoffers a reward for the return of any property which has been stolen or lost, and in the offer makes use of any words purporting that no questions will he asked, or that the person producing such property will not be seized or molested; or
+(1) publicly offers a reward for the return of any property which has been stolen or lost, and in the offer makes use of any words purporting that no questions will he asked, or that the person producing such property will not be seized or molested; or
 
-(2) publiclyoffers to return to any person who may have bought or advanced money by way of loan upon any stolen or lost property the money so paid or advanced, or any other sum of money or reward for the return of such property; or
+(2) publicly offers to return to any person who may have bought or advanced money by way of loan upon any stolen or lost property the money so paid or advanced, or any other sum of money or reward for the return of such property; or
 
-(3) printsor publishes any such offer; is guilty of a simple offence, and is liable to a fine of one hundred naira.
+(3) prints or publishes any such offer; is guilty of a simple offence, and is liable to a fine of one hundred naira.
 
 130. Any person who, having arrested another upon a charge of an offence, wilfully delays to take him before a court to be dealt with according to law is guilty of a misdemeanour, and is liable to imprisonment for two years.
 
@@ -1148,7 +1138,7 @@ Inany other case the offender is liable to imprisonment for three years. The off
 
 (1) within the premises in which any judicial proceeding is being had or taken, or within the precincts of the same, shows disrespect, in speech or manner, to or with reference to such proceeding, or any person before whom such proceeding is being had or taken; or
 
-(2) havingbeen called upon to give evidence in a judicial proceeding, fails to attend or, having attended, refuses to be sworn or to make an affirmation, or, having been sworn or affirmed, refuses without lawful excuse to answer a question, or to produce a document, or prevaricates, or remains in the room in which such proceeding is being had or taken, after the witnesses have been ordered to leave such room; or
+(2) having been called upon to give evidence in a judicial proceeding, fails to attend or, having attended, refuses to be sworn or to make an affirmation, or, having been sworn or affirmed, refuses without lawful excuse to answer a question, or to produce a document, or prevaricates, or remains in the room in which such proceeding is being had or taken, after the witnesses have been ordered to leave such room; or
 
 (3) causes an obstruction or disturbance in the course of a judicial proceeding; or
 
@@ -1168,7 +1158,7 @@ is guilty of a simple offence, and liable to imprisonment for three months.
 
 Chapter 15: Escapes; Rescues; Obstructing 0fficers of Courts
 
-134. (1) Anyperson who by force rescues or attempts to rescue from Rescue. lawful custody any other person-
+134. (1) Any person who by force rescues or attempts to rescue from Rescue. lawful custody any other person-
 
 (a) is, if such last-named person is under sentence of death or penal servitude or imprisonment for life, or charged with an offence punishable with death, or penal servitude or imprisonment for life, guilty of a felony, and is liable to imprisonment for life; and
 
@@ -1230,7 +1220,7 @@ counterfeit"applied to coin, means coin not genuine but resembling or apparently
 
 "metal"includes any mixture or alloy of metals;
 
-"nickelcoin" includes any coin made of metal of a less value than the silver or alloy of silver used in the silver coin of the country in question, save that it does not include any of the coins of mixed metal current in Nigeria by virtue of any Act or the provisions of the Coins Act;
+"nickel coin" includes any coin made of metal of a less value than the silver or alloy of silver used in the silver coin of the country in question, save that it does not include any of the coins of mixed metal current in Nigeria by virtue of any Act or the provisions of the Coins Act;
 
 "silver coin" (except where it is used in the definition of "nickel coin) includes any of the coins of mixed metal current in Nigeria by virtue of any Act or the provisions of the Coins Act; and
 
@@ -1244,7 +1234,7 @@ counterfeit"applied to coin, means coin not genuine but resembling or apparently
 
 (1) gilds or silvers any piece of metal of a fit size or figure to be coined, with intent that it shall be coined into counterfeit gold or silver coin; or
 
-(2) makesany piece of metal into a fit size or figure to facilitate the coining from it of any counterfeit gold or silver coin, with intent that such counterfeit coin shall be made from it; or
+(2) makes any piece of metal into a fit size or figure to facilitate the coining from it of any counterfeit gold or silver coin, with intent that such counterfeit coin shall be made from it; or
 
 (3) without lawful authority or excuse, the proof of which lies on him,
 
@@ -1252,7 +1242,7 @@ counterfeit"applied to coin, means coin not genuine but resembling or apparently
 
 (b) makes or mends, or begins or prepares to make or mend, or has in his possession, or disposes of, any stamp or mould which is adapted to make the resemblance of both or either of the sides of any gold or silver coin, or any part of either side thereof, knowing the same to be such a stamp or mould or to be so adapted; or
 
-(c) makesor mends, or begins or prepares to make or mend, or has in his possession, or disposes of, any tool, instrument, or machine, which is adapted and intended to be used for marking coin round the edges with marks or figures apparently resembling those on the edges of any gold or silver coin, knowing the same to be so adapted and intended; or
+(c) makes or mends, or begins or prepares to make or mend, or has in his possession, or disposes of, any tool, instrument, or machine, which is adapted and intended to be used for marking coin round the edges with marks or figures apparently resembling those on the edges of any gold or silver coin, knowing the same to be so adapted and intended; or
 
 (d) makes or mends, or begins or prepares to make or mend, or has in his possession, or disposes of, any press for coinage, or any tool, instrument, or machine, which is adapted for cutting round blanks out of gold, silver, or other metal, knowing such press, tool, instrument, or machine, to have been used or to be intended to be used for making any counterfeit gold or silver coin; or
 
@@ -1284,7 +1274,7 @@ shall be guilty of an offence and shall be liable to imprisonment for one year.
 
 A person found committing the offence may be arrested without warrant.
 
-152. (1) Anyperson who-
+152. (1) Any person who-
 
 (a) utters any counterfeit gold or silver coin, knowing it to be counterfeit, and at the time of such uttering has in his possession any other counterfeit gold or silver coin; or
 
@@ -1292,7 +1282,7 @@ A person found committing the offence may be arrested without warrant.
 
 (c) has in his possession three or more pieces of counterfeit current gold or silver coin, knowing them to be counterfeit, and with intent to utter any of them;
 
-isguilty of a felony, and is liable to imprisonment for ten years.
+is guilty of a felony, and is liable to imprisonment for ten years.
 
 (2) Where a person has ten more counterfeit coins in his possession the court may presume an intent to utter unless he proves the contrary.
 
@@ -1308,19 +1298,19 @@ isguilty of a felony, and is liable to imprisonment for ten years.
 
 A person found committing the offence may be arrested without warrant.
 
-155. (1) Anyperson who-
+155. (1) Any person who-
 
 (a) utters any counterfeit current nickel coin, knowing it to be counterfeit; or
 
 (b) has in his possession three or more pieces of counterfeit current nickel coin, knowing them to be counterfeit, and with intent to utter any of them; is guilty of a misdemeanour, and is liable to imprisonment for one year.
 
-Aperson found committing the offence may be arrested without warrant.
+A person found committing the offence may be arrested without warrant.
 
 (2) Where a person has ten or more counterfeit coins in his possession the court may presume an intent to utter unless he proves the contrary.
 
 156. Any person who defaces any current coin by stamping thereon any name or word whether the weight of the coin is or is not thereby diminished, is guilty of a misdemeanour, and is liable to imprisonment for one year.
 
-Aperson found committing the offence may be arrested without warrant.
+A person found committing the offence may be arrested without warrant.
 
 157. Any person who, with intent to defraud, utters as and for current gold or silver coin-
 
@@ -1330,23 +1320,23 @@ Aperson found committing the offence may be arrested without warrant.
 
 158. Any person who, without lawful authority or excuse, the proof of which lies on him, exports or puts on board of a vessel or vehicle of any kind for the purpose of being exported from Nigeria, any counterfeit current coin whatever, knowing it to be counterfeit, is guilty of a felony, and is liable to imprisonment for fourteen years.
 
-Aperson found committing the offence may be arrested without warrant.
+A person found committing the offence may be arrested without warrant.
 
 159. Any person who without lawful authority or excuse, the proof Of which lies on him imports or receives into Nigeria any counterfeit coin whatever, knowing it to be counterfeit, is guilty of a felony, and is liable to imprisonment for fourteen years.
 
-Aperson found committing the offence may be arrested without warrant.
+A person found committing the offence may be arrested without warrant.
 
 160. Any person who utters any current coin which is defaced by the stamping of any name or word thereon is guilty of an offence, and is liable to a fine of four naira.
 
-Aprosecution for any such offence cannot be commenced without the consent of a law officer.
+A prosecution for any such offence cannot be commenced without the consent of a law officer.
 
-Atender of payment in money made in any coin so defaced is not a legal tender.
+A tender of payment in money made in any coin so defaced is not a legal tender.
 
 160A. Any person other than the Central Bank of Nigeria who makes or issues within Nigeria promissory notes payable to bearer on demand or circulates within Nigeria any promissory note payable to bearer on demand is guilty of a misdemeanour and liable on conviction to a fine equal to double the value of any promissory note unlawfully made, issued or circulated or to imprisonment for a term of twelve months, or to both.
 
 160B. Any person who, without the written permission of the Minister of the Federation charged with responsibility for matters relating to finance, makes or sells, or exposes or offers for sale, or uses for the purpose of advertising any material or document on or in which is portrayed a note or coin in any way resembling a currency note, bank note or coin current in Nigeria is guilty of a misdemeanour and is liable to imprisonment for one year, or to a fine of two hundred naira.
 
-Chapter 17: Offencesrelating to Posts and Telecommunications
+Chapter 17: Offences relating to Posts and Telecommunications
 
 161. Any person who stops a mail with intent to search or rob postal matter is guilty of a felony, and is liable to imprisonment for life.
 
@@ -1364,7 +1354,7 @@ Chapter 17: Offencesrelating to Posts and Telecommunications
 
 168. Any person who, being employed by or under the Nigerian Postal Services Department, and being charged by virtue of his employment with any duty in connection with money orders, sends to any other person, with intent to defraud, any false or misleading letter, telegram, or message concerning a money order, or concerning any money payable under a money order, is guilty of a felony, and is liable to imprisonment for three years.
 
-Theoffender cannot be arrested without warrant.
+The offender cannot be arrested without warrant.
 
 169. Any person who, being empowered under the provisions of any enactment or authorised by the Minister charged with responsibility for postal matter to frank postal matter, superscribes any postal matter-
 
@@ -1406,7 +1396,7 @@ is guilty of a misdemeanour, and is liable to imprisonment for one year.
 
 (g) does not convey postal matter at the speed fixed by the Postmaster-General for the conveyance thereof, unless prevented by some cause beyond his control, the proof whereof lies on the person charged,
 
-isguilty of a simple offence, and is liable to a fine of twenty naira.
+is guilty of a simple offence, and is liable to a fine of twenty naira.
 
 (2) Any person, who being employed by or under the Nigerian Postal Services Department, negligently loses any postal matter or telegram or negligently detains or delays, or permits the detention or delay of, any postal matter or telegram, is guilty of a simple offence, and is liable to a fine of twenty naira.
 
@@ -1422,7 +1412,7 @@ isguilty of a simple offence, and is liable to a fine of twenty naira.
 
 is guilty of a misdemeanour, and is liable to imprisonment for one year, or to a fine of one hundred naira.
 
-Onthe trial of a person charged with the offence of knowingly using a postage stamp which has been obliterated or defaced by a mark made thereon at a post office, proof that the person charged is the writer of the address of anything sent by post on which the stamp is affixed is sufficient evidence that he is the person who used the stamp, until the contrary is shown.
+On the trial of a person charged with the offence of knowingly using a postage stamp which has been obliterated or defaced by a mark made thereon at a post office, proof that the person charged is the writer of the address of anything sent by post on which the stamp is affixed is sufficient evidence that he is the person who used the stamp, until the contrary is shown.
 
 175. Any person who-
 
@@ -1440,9 +1430,9 @@ is guilty of a simple offence, and is liable to a fine of one hundred naira.
 
 is guilty of a simple offence, and is liable to a fine of one hundred naira.
 
-Thissection does not extend to a letter sent or conveyed to a place in Nigeria with which postal communication has not been established, nor to a letter exceeding the weight prescribed by law for letters sent by post, nor to a letter sent by a private friend without hire or reward, on his way, journey, or travel, so as such letter be delivered to the party to whom it is directed, nor to a letter to be sent out of Nigeria by a vessel not being a packet boat, nor to a letter concerning goods sent and to be delivered with it, without any hire or reward being paid or received in respect thereof, or containing process of, or proceedings or pleadings in, a court of justice, or briefs or cases of instructions for counsel and their opinions thereon, or containing a deed, affidavit, or power of attorney, nor to a letter sent by special messenger and concerning the private affair of the sender, nor to a letter sent or carried to or from the nearest post office:
+This section does not extend to a letter sent or conveyed to a place in Nigeria with which postal communication has not been established, nor to a letter exceeding the weight prescribed by law for letters sent by post, nor to a letter sent by a private friend without hire or reward, on his way, journey, or travel, so as such letter be delivered to the party to whom it is directed, nor to a letter to be sent out of Nigeria by a vessel not being a packet boat, nor to a letter concerning goods sent and to be delivered with it, without any hire or reward being paid or received in respect thereof, or containing process of, or proceedings or pleadings in, a court of justice, or briefs or cases of instructions for counsel and their opinions thereon, or containing a deed, affidavit, or power of attorney, nor to a letter sent by special messenger and concerning the private affair of the sender, nor to a letter sent or carried to or from the nearest post office:
 
-Providedalways that nothing herein before set forth shall authorized any of the person hereafter , named to carried a letter, or to receive or collect or deliver a letter, although they shall not receive hire or reward for the same:
+Provided always that nothing herein before set forth shall authorized any of the person hereafter , named to carried a letter, or to receive or collect or deliver a letter, although they shall not receive hire or reward for the same:
 
 (a) common carriers, except a letter concerning goods which they are conveying;
 
@@ -1458,21 +1448,21 @@ Providedalways that nothing herein before set forth shall authorized any of the 
 
 (1) without lawful authority or excuse, the proof of which lies on him-
 
-(a) makesany envelope, wrapper, card, form, or paper, in imitation of one issued by or under the authority of the Postmaster-General or of the postal authority of any other country, or having thereon any word, letter, or mark, which signifies or implies, or may reasonably induce a person receiving it to believe, that a letter, newspaper, packet, or parcel, bearing such word, letter, or mark, is sent on State service, or on the public service of another country; or
+(a) makes any envelope, wrapper, card, form, or paper, in imitation of one issued by or under the authority of the Postmaster-General or of the postal authority of any other country, or having thereon any word, letter, or mark, which signifies or implies, or may reasonably induce a person receiving it to believe, that a letter, newspaper, packet, or parcel, bearing such word, letter, or mark, is sent on State service, or on the public service of another country; or
 
 (b) makes on any envelope, wrapper, card, form, or paper, in order to its being issued or sent by post or otherwise, any stamp or mark in imitation of a stamp or mark of any post office under the control of the Postmaster-General or of the postal authority of any other country, or any other stamp or mark, or any word or letter, which signifies or implies, or may reasonably induce a person receiving it to believe, that a letter, newspaper, packet, or parcel, bearing such stamp, mark, word, or letter, is sent on State service, or on the public service of another country; or
 
 (c) issues or sends by post or otherwise, any envelope, wrapper, card, form, or paper, so marked; or
 
-(2) withoutthe authority of the Postmaster-General, the proof of which lies on the person charged, places or maintains, or permits to be placed or maintained, or to remain in, on, or near, any place under his control-
+(2) without the authority of the Postmaster-General, the proof of which lies on the person charged, places or maintains, or permits to be placed or maintained, or to remain in, on, or near, any place under his control-
 
 (i) the words "post office"; or
 
-(ii) thewords "letter box", accompanied with words, letters or marks which signify or imply, or may reasonably lead the public to believe, that it is a receptacle provided by the authority of the Postmaster-General for the  reception of postal matter; or
+(ii) the words "letter box", accompanied with words, letters or marks which signify or imply, or may reasonably lead the public to believe, that it is a receptacle provided by the authority of the Postmaster-General for the reception of postal matter; or
 
-(iii) anywords, letters or marks which signify or imply, or may reasonably lead the public to believe, that any place is a post office, or that any such receptacle is provided by the authority of the Postmaster-General as aforesaid; or
+(iii) any words, letters or marks which signify or imply, or may reasonably lead the public to believe, that any place is a post office, or that any such receptacle is provided by the authority of the Postmaster-General as aforesaid; or
 
-(3) withoutthe authority of the postmaster-General, the proof of which lies on the person charged, places, or permits to be placed or to remain, on any vehicle or vessel under his control the words "royal mail", or any word, letter or mark, which signifies or implies, or may reasonably induce any person to believe, that the vehicle or vessel is used for the conveyance of mails; or
+(3) without the authority of the postmaster-General, the proof of which lies on the person charged, places, or permits to be placed or to remain, on any vehicle or vessel under his control the words "royal mail", or any word, letter or mark, which signifies or implies, or may reasonably induce any person to believe, that the vehicle or vessel is used for the conveyance of mails; or
 
 (4) without the licence of the Minister charged with responsibility for postal matters, the proof of which lies on the person charged,
 
@@ -1480,7 +1470,7 @@ Providedalways that nothing herein before set forth shall authorized any of the 
 
 (e) places,permits to be placed or to remain, on or near to his house or premises the words "licensed to sell stamps", or any word, letter or mark, which signifies or implies, or may reasonably induce any person to believe, that he is duly licensed to sell postage stamps;
 
-isguilty of a simple offence, and is liable to a fine of ten naira.
+is guilty of a simple offence, and is liable to a fine of ten naira.
 
 178. Any person who wilfully destroys or damages any receptacle provided by authority of the Postmaster-General for the receipt of postal matter, or any card or notice relating to the postal or telegraph service set up by authority of the Postmaster-General, or obliterates any letter or figure on any such thing, is guilty of a simple offence, and is liable to a fine of one hundred naira.
 
@@ -1498,11 +1488,11 @@ isguilty of a simple offence, and is liable to a fine of ten naira.
 
 (3) without the permission of a competent authority enters any part of a telegraph office to which the public are not admitted;
 
-isguilty of a simple offence, and is liable to a fine of four naira.
+is guilty of a simple offence, and is liable to a fine of four naira.
 
-Anyperson employed by or under the Nigerian Postal Services Department or any telegraph official may require any person committing any of the offences defined in this section to leave the post office, or telegraph office, or premises.
+Any person employed by or under the Nigerian Postal Services Department or any telegraph official may require any person committing any of the offences defined in this section to leave the post office, or telegraph office, or premises.
 
-Anyperson who refuses or fails to comply with such request is guilty of a simple offence, and is liable to a further fine of ten naira, and may be removed by any person authorised to make the request; and all members of the police forces are required, on demand, to remove or assist in removing such person.
+Any person who refuses or fails to comply with such request is guilty of a simple offence, and is liable to a further fine of ten naira, and may be removed by any person authorised to make the request; and all members of the police forces are required, on demand, to remove or assist in removing such person.
 
 183. Any person who-
 
@@ -1522,7 +1512,7 @@ Anyperson who refuses or fails to comply with such request is guilty of a simple
 
 (2) In case of any offence under this code in respect of any telegram, telegraph line or telegraph works, established under the provisions of the Wireless Telegraphs Act, or the Telegraphs Proclamation, or in respect of any form, paper, book, or other thing used for the purpose of carrying out the provisions of such Act or Proclamation, it shall be sufficient in any proceedings to lay the ownership in the Postmaster-General.
 
-(3) Inany such proceedings as aforesaid, it shall not be necessary to prove ownership, or to allege or prove any value.
+(3) In any such proceedings as aforesaid, it shall not be necessary to prove ownership, or to allege or prove any value.
 
 Chapter 18: Miscellaneous Offences Against Public Authority
 
@@ -1532,7 +1522,7 @@ Chapter 18: Miscellaneous Offences Against Public Authority
 
 191. Any person who, on any occasion on which a person making a statement touching any matter is required by law to make it on oath, or under some sanction which may by law be substituted for an oath, of is required to verify it by solemn declaration or affirmation, makes a statement touching such matter which, in any material particular, is to his knowledge false, and verifies it on oath, or under such other sanction or by solemn declaration or affirmation, is guilty of a felony, and is liable to imprisonment for seven years.
 
-Theoffender cannot be arrested without warrant.
+The offender cannot be arrested without warrant.
 
 192. Any person who, on any occasion on which he is permitted or required by law to make a statement or declaration before any person authorised by law to permit it to be made before him, makes a statement or declaration before that person which, in any material particular, is to his knowledge false, is guilty of a felony, and is liable to imprisonment for three years.
 
@@ -1542,17 +1532,17 @@ The offender cannot be arrested without warrant.
 
 194. Any person who-
 
-(1) shootsat a vessel of any kind which is in use by a customs officer while engaged in the execution of his duty as such officer; or
+(1) shoots at a vessel of any kind which is in use by a customs officer while engaged in the execution of his duty as such officer; or
 
 (2) shoots at, wounds, or causes any grievous harm to a customs officer while engaged in the execution of his duty in the prevention of smuggling, or any person acting in aid of a customs officer while so engaged;
 
-isguilty of a felony, and is liable to imprisonment for life.
+is guilty of a felony, and is liable to imprisonment for life.
 
 195. Any person who with violence assaults, obstructs, or resists a customs officer, or any person duly employed for the prevention of smuggling, while engaged in the execution of his duty in the prevention of smuggling, or any person acting in aid of any such officer or person while so engaged, is guilty of a felony, and is liable to imprisonment for three years.
 
 196. Any person who-
 
-(1) assaultsor obstructs a customs officer, or any person duly employed for the prevention of smuggling, while engaged in the execution of his duty under any law relating to the customs, or in the seizure of any goods claimed to be liable to forfeiture under any such law, or any person acting in aid of any such officer or person while so engaged; or
+(1) assaults or obstructs a customs officer, or any person duly employed for the prevention of smuggling, while engaged in the execution of his duty under any law relating to the customs, or in the seizure of any goods claimed to be liable to forfeiture under any such law, or any person acting in aid of any such officer or person while so engaged; or
 
 (2) rescues or attempts to rescue any goods which have been seized under any such law; or
 
@@ -1576,9 +1566,9 @@ In this section, the terms "Act" and "Law" do not include an order, regulation o
 
 203. Any person who, without lawful excuse, the proof of which lies on him, disobeys any lawful order issued by any person authorised by any Order, Act, Law, or Statute, to make the order, is guilty of a misdemeanour, unless some mode of proceeding against him for such disobedience is expressly provided by Order, Act, Law, or Statute, and is intended to be exclusive of all other punishment.
 
-Theoffender is liable to imprisonment for one year.
+The offender is liable to imprisonment for one year.
 
-### Part 4: Acts Injurious to the Public in General
+## Part 4 : Acts Injurious to the Public in General
 
 Chapter 19: Offences relating to Religious Worship
 
@@ -1588,11 +1578,11 @@ Chapter 19: Offences relating to Religious Worship
 
 (1) by threats or force prevents or attempts to prevent any minister of religion from lawfully officiating in any place of religious worship, or from performing his duty in the lawful burial of the dead in any cemetery or other burial place; or
 
-(2) bythreats or force obstructs or attempts to obstruct any minister of religion while so officiating or performing his duty; or
+(2) by threats or force obstructs or attempts to obstruct any minister of religion while so officiating or performing his duty; or
 
 (3) assaults, or, upon or under the pretence of executing any civil process, arrests any minister of religion who is engaged in, or is, to the knowledge of the offender about to engage in, any of the offices or duties aforesaid, or who is, to the knowledge of the offender, going to perform the same or returning from the performance thereof;
 
-isguilty of a misdemeanour, and is liable to imprisonment for two years.
+is guilty of a misdemeanour, and is liable to imprisonment for two years.
 
 206. Any person who wilfully and without lawful justification or excuse, the proof of which lies on him, disquiets, or disturbs any meeting of persons lawfully assembled for religious worship, or assaults any person lawfully officiating at any such meeting, or any of the persons there assembled is guilty of a simple offence, and is liable to imprisonment for two months, or to a fine of ten naira.
 
@@ -1614,23 +1604,23 @@ is guilty of a misdemeanour, and is liable to imprisonment for one year.
 
 210. Any person who-
 
-(a) byhis statements or actions represents himself to be a witch or to have the power of witchcraft; or
+(a) by his statements or actions represents himself to be a witch or to have the power of witchcraft; or
 
-(b) accusesor threatens to accuse any person with being a witch or with having the power of witchcraft; or
+(b) accuses or threatens to accuse any person with being a witch or with having the power of witchcraft; or
 
-(c) makesor sells or uses, or assists or takes part in making or selling or using, or has in his possession or represents himself to be in possession of any juju, drug or charm which is intended to be used or reported to possess the power to prevent or delay any person from doing an act which such person has a legal right to do, or to compel any person to do an act which such person has a legal right to refrain from doing, or which is alleged or reported to possess the power of causing any natural phenomenon or any disease or epidemic; or
+(c) makes or sells or uses, or assists or takes part in making or selling or using, or has in his possession or represents himself to be in possession of any juju, drug or charm which is intended to be used or reported to possess the power to prevent or delay any person from doing an act which such person has a legal right to do, or to compel any person to do an act which such person has a legal right to refrain from doing, or which is alleged or reported to possess the power of causing any natural phenomenon or any disease or epidemic; or
 
-(d) directsor controls or presides at or is present at or takes part in the worship or invocation of any juju which is prohibited by an order of the State Commissioner; or
+(d) directs or controls or presides at or is present at or takes part in the worship or invocation of any juju which is prohibited by an order of the State Commissioner; or
 
-(e) isin possession of or has control over any human remains which are used or are intended to be used in connection with the worship of invocation of any juju; or
+(e) is in possession of or has control over any human remains which are used or are intended to be used in connection with the worship of invocation of any juju; or
 
-(f) makesor uses or assists in making or using, or has in his possession anything whatsoever the making, use or possession of which has been prohibited by an order as being or believed to be associated with human sacrifice or other unlawful practice;
+(f) makes or uses or assists in making or using, or has in his possession anything whatsoever the making, use or possession of which has been prohibited by an order as being or believed to be associated with human sacrifice or other unlawful practice;
 
-isguilty of a misdemeanour, and is liable to imprisonment for two years.
+is guilty of a misdemeanour, and is liable to imprisonment for two years.
 
 211. Any chief who directly or indirectly permits, promotes, encourages or facilitates any trial by ordeal which is-'unlawful, or the worship or invocation of any juju which has been prohibited by an order, or who, knowing of such trial, worship or invocation, or intended trial, worship or invocation, does not forthwith report the same to an administrative officer is guilty of a felony, and is liable to imprisonment for three years.
 
-Theoffender cannot be arrested without warrant.
+The offender cannot be arrested without warrant.
 
 212. Any house, grove or place in which it has been customary to hold any trial by ordeal which is unlawful, or the worship or invocation of any juju which is prohibited by an order, may, together with all articles found therein, be destroyed or erased upon the order of any court by such persons as the court may direct.
 
@@ -1652,7 +1642,7 @@ Chapter 21: Offences against Morality
 
 (3) permits a male person to have carnal knowledge of him or her against the order of nature;
 
-isguilty of a felony, and is liable to imprisonment for fourteen years.
+is guilty of a felony, and is liable to imprisonment for fourteen years.
 
 215. Any person who attempts to commit any of the offences defined in the last preceding section is guilty of a felony, and is liable to imprisonment for seven years.
 
@@ -1660,11 +1650,11 @@ The offender cannot be arrested without warrant.
 
 216. Any person who unlawfully and indecently deals with a boy under the age of fourteen years is guilty of a felony, and is liable to imprisonment for seven years.
 
-Theterm "deal with" includes doing any act which, if done without consent, would constitute an assault as hereinafter defined.
+The term "deal with" includes doing any act which, if done without consent, would constitute an assault as hereinafter defined.
 
 217. Any male person who, whether in public or private, commits any act of gross indecency with another male person, or procures another male person to commit any act of gross indecency with him, or attempts to procure the commission of any such act by any male person with himself or with another male person, whether in public or private, is guilty of a felony, and is liable to imprisonment for three years.
 
-Theoffender cannot be arrested without warrant.
+The offender cannot be arrested without warrant.
 
 218. Any person who has unlawful carnal knowledge of a girl under the age of thirteen years is guilty of a felony, and is liable to imprisonment for life, with or without caning.
 
@@ -1690,7 +1680,7 @@ If the girl is under the age of thirteen years, he is guilty of felony, and is l
 
 is guilty of a misdemeanour, and is liable to imprisonment for two years, with or without caning.
 
-*Itis a defence to a charge of either of the offences firstly defined in this section to prove that the accused person believed, on reasonable grounds, that the girl was of or above the age of sixteen years.
+*It is a defence to a charge of either of the offences firstly defined in this section to prove that the accused person believed, on reasonable grounds, that the girl was of or above the age of sixteen years.
 
 A prosecution for any of the offences defined in this section shall be begun within two months after the offence is committed.
 
@@ -1710,7 +1700,7 @@ The term "deal with" includes doing any act which, if done without consent, woul
 
 222B. (1) Whoever, having the custody, charge or care of a child or young person who has attained the age of four years and is under the age of sixteen years, allows that child or young person to reside in or frequent a brothel, shall be liable. to a fine of one hundred naira or to imprisonment for six months or to both such fine and imprisonment.
 
-(2) Ifupon the trial of a person charged with an offence against section 219 the facts proved in evidence authorise a conviction for an offence against this section, the person charged may be convicted of the offence against this section although he was not charged with that offence.
+(2) If upon the trial of a person charged with an offence against section 219 the facts proved in evidence authorise a conviction for an offence against this section, the person charged may be convicted of the offence against this section although he was not charged with that offence.
 
 222C. Notwithstanding anything contained in sections 220, 221 and 222, it shall only be a defence to a charge of any of the offences defined in section 219, paragraph (1) of section 221 and section 222 to prove that the accused person believed, on reasonable grounds, that the girl was of or above the age of sixteen years if the accused person was under the age of twenty-one years at the time when the offence is alleged to have been committed and has not previously been charged with any of such offences.
 
@@ -1746,7 +1736,7 @@ It is a defence to a charge of any of the offences defined in this section to pr
 
 225A. (1) Every male person who-
 
-(a) knowinglylives wholly or in part on the earnings of prostitution; or
+(a) knowingly lives wholly or in part on the earnings of prostitution; or
 
 (b) in any public place persistently solicits or importunes for immoral purposes, shall be liable to imprisonment for two years, and, in the case of a second or subsequent conviction, shall, in addition to any term of imprisonment awarded, be liable to caning.
 
@@ -1754,7 +1744,7 @@ It is a defence to a charge of any of the offences defined in this section to pr
 
 (3) Where a male person is proved to live with or to be habitually in the company of a prostitute or is proved to have exercised control, direction, or influence over the movements of a prostitute in such a manner as to show that he is aiding, abetting, or compelling her prostitution with any other person or generally, he shall, unless he can satisfy the court to the contrary, be deemed to be knowingly living on the earnings of prostitution.
 
-(4) Every female who is proved to have, for the purposes of gain, 5xercised control, direction or influence over the movements of a prostitute in such a manner as to show that she is aiding, abetting or compelling her prostitution with any person or generally shall be liable to imprisonment for two years.
+(4) Every female who is proved to have, for the purposes of gain, exercised control, direction or influence over the movements of a prostitute in such a manner as to show that she is aiding, abetting or compelling her prostitution with any person or generally shall be liable to imprisonment for two years.
 
 225B. Whoever-
 
@@ -1774,7 +1764,7 @@ It is a defence to a charge of any of the offences defined in this section to pr
 
 (2) detainsa woman or girl against her will in a brothel; is guilty of a misdemeanour, and is liable to imprisonment for two years. When a woman or girl is in or upon any premises in order to her being unlawfully carnally known by any man, whether a particular man or not, or is in a brothel, a person is deemed to detain such woman or girl in or upon such premises in order to her being so unlawfully carnally known, or to detain her in such brothel if, with intent to compel or induce her to remain in or upon the premises or in the brothel, he withholds from her any wearing apparel or other property belonging to her, or if, after wearing apparel has been lent or otherwise supplied to the woman or girl by or by the direction of such person or any other person, he threatens the woman or girl with legal proceedings if she takes away with her the wearing apparel so lent or supplied.
 
-Itis lawful for a woman or girl to take any such wearing apparel as may be necessary to enable her to leave a brothel or any premises in or upon which she is in order to her being unlawfully carnally known by any man.
+It is lawful for a woman or girl to take any such wearing apparel as may be necessary to enable her to leave a brothel or any premises in or upon which she is in order to her being unlawfully carnally known by any man.
 
 227. Any person who conspires with another to induce any woman or girl, by means of any false pretence or other fraudulent means, to permit any man to have unlawful carnal knowledge of her is guilty of a felony, and is liable to imprisonment for three years.
 
@@ -1802,7 +1792,7 @@ is guilty of a misdemeanour, and is liable to imprisonment for two years.
 
 233A. (1) Any person not being a citizen of Nigeria shall, upon conviction of an offence against section 219, 222A, 222B, 223, 225A, or 225B, be liable to be deported by order of the Minister, and the provisions of the Immigration Act shall apply, mutatis mutandis, in the case of a deportation under this section.
 
-(2) Whereany person being a citizen of Nigeria is deported from any British possession to Nigeria under the provisions of any law of such possession and for offences similar to the offences contained in section 219, 222A, 222B, 223, 225A, or 225B, such person may, on arrival in Nigeria, be kept temporarily in custody and returned under police escort to the place in Nigeria to which such person belongs.
+(2) Where any person being a citizen of Nigeria is deported from any British possession to Nigeria under the provisions of any law of such possession and for offences similar to the offences contained in section 219, 222A, 222B, 223, 225A, or 225B, such person may, on arrival in Nigeria, be kept temporarily in custody and returned under police escort to the place in Nigeria to which such person belongs.
 
 Chapter 21A: Obscene Publications
 
@@ -1868,11 +1858,11 @@ The owner of a vessel wrecked in a navigable river is not guilty of a common nui
 
 236. (1) A person being the owner or occupier, of having the use of, any house, room or place, who shall open, keep or use the same for the purpose of unlawful gaming being carried on therein, and any person, who, being the owner or occupier of any house, room or place, shall knowingly and wilfully permit the same to be opened, kept or used by any other person for the purpose aforesaid, and any person having the care or management of or in any manner assisting in conducting the business of any house, room or place opened, kept or used for the purpose aforesaid, is said to keep a common gaming house.
 
-(2) Inthis section, "unlawful gaming" includes roulette, every game of dice except backgammon, every game of cards which is not a game of skill, the game known as chacha and other games of cowries, and any game the chances of which are not alike favourable to all the players including the banker or other person or persons by whom the game is managed or against whom the other players stake, play or bet.
+(2) In this section, "unlawful gaming" includes roulette, every game of dice except backgammon, every game of cards which is not a game of skill, the game known as chacha and other games of cowries, and any game the chances of which are not alike favourable to all the players including the banker or other person or persons by whom the game is managed or against whom the other players stake, play or bet.
 
-(3) Anyperson who keeps a common gaming house is guilty of a misdemeanour and is liable to a fine of one thousand naira or imprisonment for two years or to both such fine and imprisonment.
+(3) Any person who keeps a common gaming house is guilty of a misdemeanour and is liable to a fine of one thousand naira or imprisonment for two years or to both such fine and imprisonment.
 
-(4) Anyperson other than the persons mentioned in subsection (1) who is found in a common gaming house shall be deemed, unless the contrary is proved, to be there for the purpose of unlawful gaming and shall be guilty of an offence and shall be liable to a fine of ten naira for the first offence and for each subsequent offence to a fine of forty naira or imprisonment for three months or to both such fine and imprisonment.
+(4) Any person other than the persons mentioned in subsection (1) who is found in a common gaming house shall be deemed, unless the contrary is proved, to be there for the purpose of unlawful gaming and shall be guilty of an offence and shall be liable to a fine of ten naira for the first offence and for each subsequent offence to a fine of forty naira or imprisonment for three months or to both such fine and imprisonment.
 
 237. (1) A superior police officer or an administrative officer in charge of police, if he has reasonable grounds for believing that any house, room or place is kept as a common gaming house, may by order in writing authorise any police officer to enter and search such house, room or place at any time and if necessary, to use force for the purpose of effecting such entry, whether by breaking open doors or otherwise, and to arrest all persons who shall be found therein, and to seize all instruments of gaming found in such house or premises, and also to seize all money found therein.
 
@@ -1982,7 +1972,7 @@ is guilty of a misdemeanour, and is liable to imprisonment for two years.
 
 (b) does any act which is, and which he knows or has reason to believe to be, likely to spread the infection of any disease dangerous to life, whether human or animal;
 
-isguilty of a misdemeanour, and is liable to imprisonment for six months.
+is guilty of a misdemeanour, and is liable to imprisonment for six months.
 
 248. Any person who-
 
@@ -2004,7 +1994,7 @@ Chapter 24: Idle and Disorderly Persons; Rogues and Vagabonds; Bringing Contempt
 
 (c) every person playing at any game of chance for money or money's worth in any public place; and
 
-(d) everyperson who, in any public place, conducts himself in a manner likely to cause a breach of the peace,
+(d) every person who, in any public place, conducts himself in a manner likely to cause a breach of the peace,
 
 shall be deemed idle and disorderly persons, and may be arrested without warrant, and shall be guilty of a simple offence, and shall be liable to imprisonment for one month.
 
@@ -2012,15 +2002,15 @@ shall be deemed idle and disorderly persons, and may be arrested without warrant
 
 (1) every person convicted of an offence under the last preceding section after having been previously convicted as an idle and disorderly person;
 
-(2) everyperson wandering abroad and endeavouring by the exposure of wounds or deformation to obtain or gather alms;
+(2) every person wandering abroad and endeavouring by the exposure of wounds or deformation to obtain or gather alms;
 
-(3) everyperson going about as a gatherer or collector of alms, or endeavouring to procure charitable contributions of any nature or kind, under any false or fraudulent pretence;
+(3) every person going about as a gatherer or collector of alms, or endeavouring to procure charitable contributions of any nature or kind, under any false or fraudulent pretence;
 
-(4) everysuspected person or reputed thief who has no visible means of subsistence and cannot give a good account of himself;
+(4) every suspected person or reputed thief who has no visible means of subsistence and cannot give a good account of himself;
 
-(5) everyperson who exercises control, direction or influence over the movements of a prostitute in such a manner as to show that he is aiding, abetting, or controlling, her prostitution with any man, whether a particular man or not;
+(5) every person who exercises control, direction or influence over the movements of a prostitute in such a manner as to show that he is aiding, abetting, or controlling, her prostitution with any man, whether a particular man or not;
 
-(6) everyperson found wandering in or upon or near any premises or in any road or highway or any place adjacent thereto or in any public place at such time and under such circumstances as to lead to the conclusion that such person is there for an illegal or disorderly purpose; shall be deemed to be a rogue and vagabond, and is guilty of a misdemeanour, and is liable on summary conviction for the first offence to imprisonment for three months, and for every subsequent offence to imprisonment for one year.
+(6) every person found wandering in or upon or near any premises or in any road or highway or any place adjacent thereto or in any public place at such time and under such circumstances as to lead to the conclusion that such person is there for an illegal or disorderly purpose; shall be deemed to be a rogue and vagabond, and is guilty of a misdemeanour, and is liable on summary conviction for the first offence to imprisonment for three months, and for every subsequent offence to imprisonment for one year.
 
 An offender may be arrested without warrant.
 
@@ -2032,11 +2022,11 @@ Chapter 25: Assaults and Violence to the Person generally: Justification and Exc
 
 252. A person who strikes, touches, or moves, or otherwise applies force of any kind to, the person of another, either directly or indirectly, without his consent, or with his consent, if the consent is obtained by fraud, or who by any bodily act or gesture attempts or threatens to apply force of any kind to the person of another without his consent, in such circumstances that the person making the attempt or threat has actually or apparently a present ability to effect his purpose, is said to assault that other person, and the act is called an assault.
 
-Theterm "applies force" includes the case of applying heat, light, electrical force, gas, odour, or any other substance of thing whatever, if applied in such a degree as to cause injury or personal discomfort.
+The term "applies force" includes the case of applying heat, light, electrical force, gas, odour, or any other substance of thing whatever, if applied in such a degree as to cause injury or personal discomfort.
 
 253. An assault is unlawful, and constitutes an offence unless it is authorised or justified or excused by law.
 
-Theapplication of force by one person to the person of another may be unlawful, although it is done with the consent of that other person.
+The application of force by one person to the person of another may be unlawful, although it is done with the consent of that other person.
 
 254. It is lawful for a person who is charged by law with the duty of executing or giving effect to the lawful sentence of a court (including a Customary and an Area Court) to execute or give effect to that sentence.
 
@@ -2050,7 +2040,7 @@ Theapplication of force by one person to the person of another may be unlawful, 
 
 259. A person who, being duly authorised to execute a warrant to arrest one person, arrests another person, believing in good faith and on reasonable grounds that the person arrested is the person named in the warrant, is not criminally responsible for doing so to any greater extent than if the person arrested had been the person named in the warrant.
 
-Anyperson who lawfully assists in making such an arrest believing that the person arrested is the person named in the warrant, or who, being required by the warrant to receive and detain the person named in it, receives and detains the person so arrested, is not criminally responsible for doing so to any greater extent than if the person arrested had been the person named in the warrant.
+Any person who lawfully assists in making such an arrest believing that the person arrested is the person named in the warrant, or who, being required by the warrant to receive and detain the person named in it, receives and detains the person so arrested, is not criminally responsible for doing so to any greater extent than if the person arrested had been the person named in the warrant.
 
 260. When any process or warrant is bad in law by reason of some defect in substance or in form apparent on the face of it, a person who, in good faith and believing that it is good in law, acts in the execution of the process or warrant, is not criminally responsible for anything done in such execution to any greater extent than if the process or warrant were good in law.
 
@@ -2072,9 +2062,9 @@ But,if the offence is not one which is such that the offender may be arr5sted wi
 
 275. It is lawful for any person who witnesses a breach of the peace to interfere to prevent the continuance or renewal of it, and to use such force as is reasonably necessary for such prevention and is reasonably proportioned to the danger to be apprehended from such continuance or renewal, and to detain any person who is committing or who is about to join in or to renew the breach of the peace for such time as may be reasonably necessary in order to give him into the custody of a peace officer or police officer.
 
-Itis lawful for a peace officer or police officer who witnesses a breach of the peace, and for any person lawfully assisting him, to arrest any person whom he finds committing it, or whom he believes on reasonable grounds to be about to join in or renew the breach of the peace.
+It is lawful for a peace officer or police officer who witnesses a breach of the peace, and for any person lawfully assisting him, to arrest any person whom he finds committing it, or whom he believes on reasonable grounds to be about to join in or renew the breach of the peace.
 
-Itis lawful for a peace officer or police officer to receive into custody and detain in custody any person given into his charge as having been a party to a breach of the peace by a person whom the peace officer or police officer believes, on reasonable grounds, to have witnessed the breach of the peace.
+It is lawful for a peace officer or police officer to receive into custody and detain in custody any person given into his charge as having been a party to a breach of the peace by a person whom the peace officer or police officer believes, on reasonable grounds, to have witnessed the breach of the peace.
 
 276. It is lawful for any person to use such force as is necessary to suppress a riot, and is reasonably proportioned to the danger to be apprehended from its continuance.
 
@@ -2088,33 +2078,33 @@ Itis lawful for a peace officer or police officer to receive into custody and de
 
 281. It is lawful for any person to use such force as is reasonably necessary in order to prevent the commission of an offence which is such that the offender may be arrested without warrant; or in order to prevent any act from being done as to which he believes, on reasonable grounds, that it would, if done, amount to any such offence; or in order to prevent a person whom he believes, on reasonable grounds, to be of unsound mind, from doing violence to any person or property.
 
-282. It is lawful for any person who is in peaceable possession of a dwelling-house, and for any person lawfully assisting him or acting by his authority, to use such force as he believes, on reasonable grounds, to be necessary in order to prevent the forcible breaking and entering of the dwelling-house, either by night or day, by any person whom he believes, on reasonable grounds, to be attempting to break and enter the dwelling- house with intent to commit a felony or misdemeanour therein.
+282. It is lawful for any person who is in peaceable possession of a dwelling-house, and for any person lawfully assisting him or acting by his authority, to use such force as he believes, on reasonable grounds, to be necessary in order to prevent the forcible breaking and entering of the dwelling-house, either by night or day, by any person whom he believes, on reasonable grounds, to be attempting to break and enter the dwelling-house with intent to commit a felony or misdemeanour therein.
 
 283. The term "provocation", used with reference to an offence of which an assault is an element, includes, except as hereinafter stated, any wrongful act or insult of such a nature as to be likely, when done to an ordinary person, or in the presence of an ordinary person to another person who is under his immediate care, or to whom he stands in a conjugal, parental, filial, or fraternal, relation, or in the relation of master or servant, to deprive him of the power of self-control, and to induce him to assault the person by whom the act or insult is done or offered.
 
-Whensuch an act or insult is done or offered by one person to another, or in the presence of another to a person who is under the immediate care of that other, or to whom the latter stands in any such relation as aforesaid, the former is said to give to the latter provocation for an assault.
+When such an act or insult is done or offered by one person to another, or in the presence of another to a person who is under the immediate care of that other, or to whom the latter stands in any such relation as aforesaid, the former is said to give to the latter provocation for an assault.
 
-Alawful act is not provocation to any person for an assault. An act which a person does in consequence of excitement given by another person in order to induce him to do the act, and thereby to furnish an excuse for committing an assault, is not provocation to that other person for an assault.
+A lawful act is not provocation to any person for an assault. An act which a person does in consequence of excitement given by another person in order to induce him to do the act, and thereby to furnish an excuse for committing an assault, is not provocation to that other person for an assault.
 
-Anarrest which is unlawful is not necessarily provocation for an assault, but it may be evidence of provocation to a person who knows of the illegality.
+An arrest which is unlawful is not necessarily provocation for an assault, but it may be evidence of provocation to a person who knows of the illegality.
 
 284. A person is not criminally responsible for an assault committed upon a person who gives him provocation for the assault, if he is in fact deprived by the provocation of the power of self-control, and acts upon it on the sudden and before there is time for his passion to cool; provided that the force used is not disproportionate to the provocation, and is not intended, and is not such as is likely, to cause death or grievous harm.
 
-Whetherany particular act or insult is such as to be likely to deprive an ordinary person of the power of self-control and to induce him to assault the person by-whom the act or insult is done or offered, and whether, in any particular case, the person provoked was actually deprived by the provocation of the power of self-control, and whether any force used is or is not disproportionate to the provocation, are questions of fact.
+Whether any particular act or insult is such as to be likely to deprive an ordinary person of the power of self-control and to induce him to assault the person by-whom the act or insult is done or offered, and whether, in any particular case, the person provoked was actually deprived by the provocation of the power of self-control, and whether any force used is or is not disproportionate to the provocation, are questions of fact.
 
 285. It is lawful for any person to use such force as is reasonably necessary to prevent the repetition of an act or insult of such a nature as to be provocation to him for an assault:
 
-Providedthat the force used is not intended and is not such as is likely, to cause death or grievous harm.
+Provided that the force used is not intended and is not such as is likely, to cause death or grievous harm.
 
 286. When a person is unlawfully assaulted, and has not provoked the assault, it is lawful for him to use such force to the assailant as is reasonably necessary to make effectual defence against the assault:
 
-Providedthat the force used is not intended, and is not such as is likely, to cause death or grievous harm.
+Provided that the force used is not intended, and is not such as is likely, to cause death or grievous harm.
 
-Ifthe nature of the assault is such as to cause reasonable apprehension of death or grievous harm, and the person using force by way of defence believes, on reasonable grounds, that he cannot otherwise preserve the person defended from death or grievous harm, it is lawful for him to use any such force to the assailant as is necessary for defence, even though such force may cause death or grievous harm.
+If the nature of the assault is such as to cause reasonable apprehension of death or grievous harm, and the person using force by way of defence believes, on reasonable grounds, that he cannot otherwise preserve the person defended from death or grievous harm, it is lawful for him to use any such force to the assailant as is necessary for defence, even though such force may cause death or grievous harm.
 
 287. When a person has unlawfully assaulted another or has provoked an assault from another, and that other assaults him with such violence as to cause reasonable apprehension of death or grievous harm, and to induce against provoked him to believe, on reasonable grounds, that it is necessary for his preservation from death or grievous harm to use force in self-defence, he is not criminally responsible for using any such force as is reasonably necessary for such preservation, although such force may cause death or grievous harm.
 
-Thisprotection does not extend to a case in which the person using force, which causes death or grievous harm, first began the assault with intent to kill or to do grievous harm to some person; nor to a case in which the person using force which causes death or grievous harm endeavoured to kill or to do grievous harm to some person before the necessity of so preserving himself arose; nor, in either case, unless, before such necessity arose, the person using such force declined further conflict, and quitted it or retreated from it as far as was practicable.
+This protection does not extend to a case in which the person using force, which causes death or grievous harm, first began the assault with intent to kill or to do grievous harm to some person; nor to a case in which the person using force which causes death or grievous harm endeavoured to kill or to do grievous harm to some person before the necessity of so preserving himself arose; nor, in either case, unless, before such necessity arose, the person using such force declined further conflict, and quitted it or retreated from it as far as was practicable.
 
 288. In any case in which it is lawful for any person to use force in any degree for the purpose a defending himself against an assault, it is lawful for any other person acting in, good faith in his aid to use a like degree of force for the purpose of defending such first-mentioned person.
 
@@ -2126,9 +2116,9 @@ Thisprotection does not extend to a case in which the person using force, which 
 
 292. It is lawful for a person who is in peaceable possession of any land, structure, vessel or place, or who is entitled to the control or management of any land, structure, vessel, or place, and for any person acting by his authority, to use such force as is reasonably necessary in order to prevent any person from wrongfully entering upon such land, structure, vessel, or place, or in order to remove therefrom a person who wrongfully remains therein, provided that he does not do harm to such person.
 
-Itis lawful for a person who is in peaceable possession of any land, structure, vessel, or place, or who is entitled to the control or management of any land, structure, vessel, or place, and for any person acting by his authority, to use force in order to remove therefrom any person who conducts himself in a disorderly manner therein, provided that he does not do him harm.
+It is lawful for a person who is in peaceable possession of any land, structure, vessel, or place, or who is entitled to the control or management of any land, structure, vessel, or place, and for any person acting by his authority, to use force in order to remove therefrom any person who conducts himself in a disorderly manner therein, provided that he does not do him harm.
 
-Theterm "place" includes any part of an enclosure or structure, whether separated from the rest of the enclosure or structure, by a partition, fence, rope, or any other means, or not.
+The term "place" includes any part of an enclosure or structure, whether separated from the rest of the enclosure or structure, by a partition, fence, rope, or any other means, or not.
 
 293. When a person is in peaceable possession of any land, structure, or vessel, with a claim of right, it is lawful for him, and for any person acting by his authority, to use such force as is reasonably necessary in order to defend his possession, even against a person who is entitled by law to the possession of the property, provided that he does not do harm to such person.
 
@@ -2144,9 +2134,9 @@ Theterm "place" includes any part of an enclosure or structure, whether separate
 
 (4) a father or mother or guardian, or a person acting as a guardian, may delegate to any person whom he or she entrusts permanently or temporarily with the governance or custody of his or her child or ward all his or her own authority for correction, including the power to determine in what cases correction ought to he inflicted; and such a delegation shall be presumed, except in so far as it may be expressly withheld, in the case of a schoolmaster or a person acting as a schoolmaster, in respect of a child or ward;
 
-(5) aperson who is authorised to inflict correction as in this section mentioned may, in any particular case, delegate to any fit person the infliction of such correction; and
+(5) a person who is authorised to inflict correction as in this section mentioned may, in any particular case, delegate to any fit person the infliction of such correction; and
 
-(6) nocorrection can be justified which is unreasonable in kind or in degree, regard being had to the age and physical and mental condition of the person on whom it is inflicted; and no correction can be justified in the case of a person who, by reason of tender years or otherwise, is incapable of understanding the purpose for which it is inflicted.
+(6) no correction can be justified which is unreasonable in kind or in degree, regard being had to the age and physical and mental condition of the person on whom it is inflicted; and no correction can be justified in the case of a person who, by reason of tender years or otherwise, is incapable of understanding the purpose for which it is inflicted.
 
 296. The master of a vessel, or any person acting by his order, may justify the use of any such force against any person on board the vessel as is necessary for suppressing any mutiny or disorder on board the vessel, whether among officers, seamen, or passengers, whereby the safety of the vessel, or of any person therein or about to enter or quitting the same, is likely to be endangered, or the master is threatened to be subjected to the commands of any other person; and may kill any person who is guilty of or abets such mutiny or disorder, if the safety of the vessel, or the preservation of any such person as aforesaid, cannot be otherwise secured.
 
@@ -2204,33 +2194,33 @@ Chapter 27: Homicide. Suicide,- Infanticide; Concealment of Birth; Unlawful Poss
 
 314. A person is not deemed to have killed another, if the death of that other person does not take place within a year and a day of the cause of death.
 
-Suchperiod is reckoned inclusive of the day on which the last unlawful act contributing to the cause of death was done.
+Such period is reckoned inclusive of the day on which the last unlawful act contributing to the cause of death was done.
 
-Whenthe cause of death is an omission to observe or perform a duty, the period is reckoned inclusive of the day on which the omission ceased.
+When the cause of death is an omission to observe or perform a duty, the period is reckoned inclusive of the day on which the omission ceased.
 
-Whenthe cause of death is in part an unlawful act, and in part an omission to observe or perform a duty, the period is reckoned inclusive of the day on which the last unlawful act was done or the day on which the omission ceased, whichever is the later.
+When the cause of death is in part an unlawful act, and in part an omission to observe or perform a duty, the period is reckoned inclusive of the day on which the last unlawful act was done or the day on which the omission ceased, whichever is the later.
 
 315. Any person who unlawfully kills another is guilty of an offence which is called murder or manslaughter, according to the circumstances of the case.
 
 316. Except as hereinafter set forth, a person who unlawfully kills, another under any of the following circumstances, that is to say-
 
-(1) ifthe offender intends to cause the death of the person killed, or that of some other person;
+(1) if the offender intends to cause the death of the person killed, or that of some other person;
 
-(2) ifthe offender intends to do to the person killed or to some other person some grievous harm;
+(2) if the offender intends to do to the person killed or to some other person some grievous harm;
 
 (3) ifdeath is caused by means of an act done in the prosecution of an unlawful purpose, which act is of such a nature as to be likely to endanger human life;
 
-(4) ifthe offender intends to do grievous harm to some person for the purpose of facilitating the commission of an offence which is such that the offender may be arrested without warrant, or for the purpose of facilitating the flight of an offender who has committed or attempted to commit any such offence;
+(4) if the offender intends to do grievous harm to some person for the purpose of facilitating the commission of an offence which is such that the offender may be arrested without warrant, or for the purpose of facilitating the flight of an offender who has committed or attempted to commit any such offence;
 
 (5) ifdeath is caused by administering any stupefying or overpowering things for either of the purposes last aforesaid;
 
 (6) ifdeath is caused by wilfully stopping the breath of any person for either of such purposes;
 
-isguilty of murder.
+is guilty of murder.
 
-Inthe second case it is immaterial that the offender did not intend to hurt the particular person who is killed.
+In the second case it is immaterial that the offender did not intend to hurt the particular person who is killed.
 
-Inthe third case it is immaterial that the offender did not intend to hurt any person.
+In the third case it is immaterial that the offender did not intend to hurt any person.
 
 In the three last cases it is immaterial that the offender did not intend to cause death or did not know that death was likely to result.
 
@@ -2242,7 +2232,7 @@ In the three last cases it is immaterial that the offender did not intend to cau
 
 (2) Where an offender who in the opinion of the court had not attained the age of seventeen years at the time the offence was committed has been found guilty of murder such offender shall not be sentenced to death but shall be ordered to be detained during the pleasure of the President and upon such an order being made the provisions of Part 44 of the Criminal Procedure Act shall apply.
 
-(3) Wherea woman who has been convicted of murder alleges she is pregnant or where the judge before whom she is convicted considers it advisable to have inquiries made as to whether or not she be pregnant the procedure laid down in section 376 of the Criminal Procedure Act shall first he complied with.
+(3) Where a woman who has been convicted of murder alleges she is pregnant or where the judge before whom she is convicted considers it advisable to have inquiries made as to whether or not she be pregnant the procedure laid down in section 376 of the Criminal Procedure Act shall first he complied with.
 
 320. Any person who-
 
@@ -2250,7 +2240,7 @@ In the three last cases it is immaterial that the offender did not intend to cau
 
 (2) with intent unlawfully to kill another does any act, or omits to do any act which it is his duty to do, such act or omission being of such a nature as to be likely to endanger human life;
 
-isguilty of a felony, and is liable to imprisonment for life.
+is guilty of a felony, and is liable to imprisonment for life.
 
 321. Any person who, being under sentence of penal servitude or of imprisonment for three years or more, attempts to commit murder, is liable to imprisonment for life.
 
@@ -2308,7 +2298,7 @@ Chapter 28: Offences Endangering Life or Health
 
 (7) unlawfully casts or throws any such fluid or substance at or upon any person, or otherwise applies any such fluid or substance to the person of any person;
 
-isguilty of a felony, and is liable to imprisonment for life.
+is guilty of a felony, and is liable to imprisonment for life.
 
 333. Any person who unlawfully-
 
@@ -2340,29 +2330,29 @@ is guilty of a felony, and is liable to imprisonment for life, with or without c
 
 338. Any person who-
 
-(1) unlawfullywounds another; or
+(1) unlawfully wounds another; or
 
 (2) unlawfully, and with intent to injure or annoy any person, causes any poison or other noxious thing to be administered to, or taken by, any person, is guilty of a felony, and is liable to imprisonment for three years.
 
 339. Any person who, being charged with the duty of providing for another the necessaries of life, without lawful excuse fails to do so, whereby the life of that other person is or is likely to he endangered, or his health is or is likely to be permanently injured, is guilty of a felony, and is liable to imprisonment for three years.
 
-Theoffender cannot be arrested without warrant.
+The offender cannot be arrested without warrant.
 
 340. Any person who, being charged as a master or mistress with the duty of providing necessary food, clothing, or lodging, for a servant or apprentice under the age of sixteen years, unlawfully fails to perform that duty, or in any other manner does any harm or causes any harm to be done to such servant or apprentice, whereby, in either case, the life of such servant or apprentice is or is likely to be endangered, or his health is or is likely to be permanently injured, is guilty of a felony, and is liable to imprisonment for three years.
 
-Theoffender cannot be arrested without warrant.
+The offender cannot be arrested without warrant.
 
 341. Any person who unlawfully abandons or exposes a child under the age of seven years, in such a manner that any grievous harm is likely to be caused to it, is guilty of a felony, and is liable to imprisonment for five years.
 
 342. Any person who sets or places any spring-gun, man-trap or other engine calculated to destroy human life or to inflict grievous harm, or causes any such thing to be set or placed in any place with the intent that it may kill or inflict grievous harm upon a trespasser or any person coming in contact with it, or sets or places any such thing in any such place and in any such manner that it is likely to cause any such result, is guilty of a felony, and is liable to imprisonment for three years.
 
-Anyperson who knowingly permits any such spring-gun, man-trap, or other engine, which has been set or placed by another person in any such place and in any such manner that it is likely to cause any such result, to continue so set or placed in any place which is then in, or afterwards comes into, his possession or occupation, is deemed to have set and placed the gun, trap, or engine, with the intent aforesaid.
+Any person who knowingly permits any such spring-gun, man-trap, or other engine, which has been set or placed by another person in any such place and in any such manner that it is likely to cause any such result, to continue so set or placed in any place which is then in, or afterwards comes into, his possession or occupation, is deemed to have set and placed the gun, trap, or engine, with the intent aforesaid.
 
 This section does not make it unlawful to set any gin or trap such as is usually set for the purpose of destroying vermin, or to set any spring-gun, man-trap, or engine, at night in a dwelling-house for the protection of the dwelling-house.
 
 The offender cannot be arrested without warrant.
 
-343. (1) Anyperson who in a manner so rash or negligent as to endanger human life or to be likely to cause harm to any other person-
+343. (1) Any person who in a manner so rash or negligent as to endanger human life or to be likely to cause harm to any other person-
 
 (a) drives any vehicle or rides on any public way; or
 
@@ -2376,15 +2366,15 @@ The offender cannot be arrested without warrant.
 
 (f) dispenses, supplies, sells, administers, or gives away, any medicine, or poisonous or dangerous matter; or
 
-(g) does any act with respect to, or omits to take proper precautions against any proper precautions against any probable danger from, any explosive in his possession is guilty of a misemeanour, and is liable to imprisonment for one year.
+(g) does any act with respect to, or omits to take proper precautions against any proper precautions against any probable danger from, any explosive in his possession is guilty of a misdemeanour, and is liable to imprisonment for one year.
 
 344. Any person who unlawfully does any act, or omits to do any act which it is his duty to do, not being an act or omission specified in the preceding section, by which act or omission harm is caused to any person, is guilty of a misdemeanour, and is liable to imprisonment for six months.
 
-345. (1) Anyperson who sends or attempts to send or is party to sending or attempting to send a Nigerian ship to sea in such an unseaworthy state that the fife of any person is likely to be thereby endangered, is guilty of a misdemeanour, unless he proves either that he used all reasonable means to insure her being sent to sea in a seaworthy state, or that her going to sea in such an unseaworthy state was in the circumstances reasonable and justifiable.
+345. (1) Any person who sends or attempts to send or is party to sending or attempting to send a Nigerian ship to sea in such an unseaworthy state that the fife of any person is likely to be thereby endangered, is guilty of a misdemeanour, unless he proves either that he used all reasonable means to insure her being sent to sea in a seaworthy state, or that her going to sea in such an unseaworthy state was in the circumstances reasonable and justifiable.
 
 (2) The master of a Nigerian ship who knowingly takes the same to sea in such an unseaworthy state that the life of any person is likely to be thereby endangered is guilty of a misdemeanour, unless he proves that her going to sea in such an unseaworthy state was in the circumstances reasonable and justifiable.
 
-(3) Anyperson convicted of a misdemeanour under this section is liable to imprisonment for two years.
+(3) Any person convicted of a misdemeanour under this section is liable to imprisonment for two years.
 
 (4) A prosecution shall not be instituted in respect of an offence under this section otherwise than by or with the consent of a law officer.
 
@@ -2392,7 +2382,7 @@ The offender cannot be arrested without warrant.
 
 347. Any person who, being a person having actual control over a steam vessel, or over any part of the machinery of a steam vessel, does any act or makes any omission or is privy to any act or omission with respect to the machinery of the vessel, whereby to his knowledge, the safety of any person on board the vessel is or is likely to be endangered, is guilty of a felony, and is liable to imprisonment for three years.
 
-Theoffender cannot be arrested without warrant.
+The offender cannot be arrested without warrant.
 
 348. Any person who is an engineer, or one of the engineers, in charge of the machinery of a steam vessel at any time when any act is done or omitted to be done by any other person with respect to the machinery of the vessel, whereby the safety of any person on board the vessel is, or is likely to be, endangered, is guilty of a simple offence, and is liable to a fine of two hundred naira.
 
@@ -2408,7 +2398,7 @@ The offender cannot be arrested without warrant.
 
 (2) being concerned in the shipping, unshipping, landing, putting off shore, conveyance, delivery or storage of any such substance, acid or thing violates the provisions of the laws relating to such shipping, unshipping, landing, putting off shore, conveyance, delivery or storage;
 
-isguilty of a felony, and is liable to imprisonment for three years.
+is guilty of a felony, and is liable to imprisonment for three years.
 
 This section does not apply to any explosive, acid or other thing the property of the State while it is under the control of an officer of the armed forces of Nigeria.
 
@@ -2438,7 +2428,7 @@ Chapter 29: Assaults
 
 (5) assaults any person on account of any act done by him in the execution of any duty imposed on him by law; or
 
-(6) assaults any person in pursuance of any unlawful conspiracy respecting any manufacture, trade, business, or  occupation, or respecting any person or persons concerned or employed in any manufacture, trade, business, or occupation, or the wages of any such person or persons;
+(6) assaults any person in pursuance of any unlawful conspiracy respecting any manufacture, trade, business, or occupation, or respecting any person or persons concerned or employed in any manufacture, trade, business, or occupation, or the wages of any such person or persons;
 
 is guilty of a felony, and is liable to imprisonment for three years.
 
@@ -2466,7 +2456,7 @@ Chapter 31: Offences against Liberty: Slave dealing:
 
 364. Any person who—
 
-(1) unlawfullyimprisons any person, and takes him out of Nigeria, without his consent; or
+(1) unlawfully imprisons any person, and takes him out of Nigeria, without his consent; or
 
 (2) unlawfully imprisons any person within Nigeria in such a manner as to prevent him from applying to a court for his release or from discovering to any other person the place where he is imprisoned, or in such a manner as to prevent any person entitled to have access to him from discovering the place where he is imprisoned; is guilty of a felony, and is liable to imprisonment for ten years.
 
@@ -2498,7 +2488,7 @@ is guilty of an offence and is liable on conviction to imprisonment for one year
 
 (b) gives to any person to whom he is so required to give it, information touching any such matter which, in any material particular, is, to his knowledge, false;
 
-isguilty of a felony, and is liable to imprisonment for three years.
+is guilty of a felony, and is liable to imprisonment for three years.
 
 369. Any person who-
 
@@ -2508,9 +2498,9 @@ isguilty of a felony, and is liable to imprisonment for three years.
 
 (3) places or receives any person in servitude as a pledge or security for debt whether then due and owing, or to be incurred or contingent, whether under the name of a pawn or by whatever other name such person may be called or known;
 
-(4) conveysor induces any person to come within the limits of Nigeria in order or so that such person should be held, possessed, dealt or traded in, purchased, sold, or transferred as a slave, or be placed in servitude as a pledge or security for debt;
+(4) conveys or induces any person to come within the limits of Nigeria in order or so that such person should be held, possessed, dealt or traded in, purchased, sold, or transferred as a slave, or be placed in servitude as a pledge or security for debt;
 
-(5) conveysor sends or induces any person to go out of the limits of Nigeria in order or so that such person should be possessed, dealt or traded in, purchased, sold, or transferred as a slave, or be placed in servitude as a pledge or security for debt;
+(5) conveys or sends or induces any person to go out of the limits of Nigeria in order or so that such person should be possessed, dealt or traded in, purchased, sold, or transferred as a slave, or be placed in servitude as a pledge or security for debt;
 
 (6) whether or not a citizen of Nigeria holds or possesses in Nigeria any person as a slave;
 
@@ -2522,7 +2512,7 @@ Chapter 32: Offences relating to Marriage and Parental Rights and duties
 
 370. Any person who, having a husband or wife living, marries in any case in which such marriage is void by reason of its taking place during the life of such. husband or wife, is guilty of a felony, and is liable to imprisonment for seven years.
 
-Thissection does not extend to any person whose marriage with such husband or wife has been dissolved or declared void by a court of competent jurisdiction, nor to any person who contracts a marriage during the life of a former husband or wife, if such husband or wife, at the time of the subsequent marriage, shall have been absent from such person for the space of seven years, and shall not have been heard of by such person as being alive within that time.
+This section does not extend to any person whose marriage with such husband or wife has been dissolved or declared void by a court of competent jurisdiction, nor to any person who contracts a marriage during the life of a former husband or wife, if such husband or wife, at the time of the subsequent marriage, shall have been absent from such person for the space of seven years, and shall not have been heard of by such person as being alive within that time.
 
 371. Any person who, with intent to deprive any parent, guardian, or other person who has the lawful care or charge of a child under the age of twelve years, of the possession of such child, or with intent to steal any article upon or about the person of any such child-
 
@@ -2542,7 +2532,7 @@ Chapter 33: Defamation
 
 Such matter may he expressed in spoken words or in any audible sounds, or in words legibly marked on any substance whatever, or by any sign or object signifying such matter otherwise than by words, and may be expressed either directly or by insinuation or irony.
 
-Itis immaterial whether at the time of the publication of the defamatory matter, the person concerning whom such matter is published is living or dead:
+It is immaterial whether at the time of the publication of the defamatory matter, the person concerning whom such matter is published is living or dead:
 
 Provided that no prosecution for the publication of defamatory matter concerning a dead person shall be instituted without the consent of the Attorney-General of the Federation.
 
@@ -2562,7 +2552,7 @@ Provided that no prosecution for the publication of defamatory matter concerning
 
 376. Any person who publishes, or threatens to publish, or offers to abstain from publishing, or offers to prevent the publication of defamatory matter, with intent to extort money or other property, or with intent to induce any person to give, confer, procure, or attempt to procure, to, upon, or for, any person, any property or benefit of any kind. is guilty of a felony, and is liable to imprisonment for seven years.
 
-Theoffender cannot be arrested without warrant.
+The offender cannot be arrested without warrant.
 
 377. The publication of defamatory matter is not an offence if the of publication is, at the time it is made, for the public benefit, and if the defamatory matter is true.
 
@@ -2598,13 +2588,13 @@ Theoffender cannot be arrested without warrant.
 
 (9) if the publication is made on the invitation or challenge of the person defamed; or
 
-(10) ifthe publication is made in order to answer or refute some other defamatory matter published by the person defamed, concerning the person making the publication or some other person; or
+(10) if the publication is made in order to answer or refute some other defamatory matter published by the person defamed, concerning the person making the publication or some other person; or
 
-(11) ifthe defamatory matter constitutes an answer to inquiries made of the person publishing it, relating to some subject as to which the person by whom or on whose behalf the inquiry is made, has, or on reasonable grounds is believed by the person publishing to have, an interest in knowing the truth, and if the publication is made in good faith for the purpose of giving information in respect of that matter to that person; or
+(11) if the defamatory matter constitutes an answer to inquiries made of the person publishing it, relating to some subject as to which the person by whom or on whose behalf the inquiry is made, has, or on reasonable grounds is believed by the person publishing to have, an interest in knowing the truth, and if the publication is made in good faith for the purpose of giving information in respect of that matter to that person; or
 
-(12) ifthe defamatory matter constitutes information given to the person to whom the defamatory matter is published, with respect to some subject as to which he has, or is on reasonable grounds believed to have, such an interest in knowing the truth, as to make the conduct of the person giving the information reasonable in the circumstances:
+(12) if the defamatory matter constitutes information given to the person to whom the defamatory matter is published, with respect to some subject as to which he has, or is on reasonable grounds believed to have, such an interest in knowing the truth, as to make the conduct of the person giving the information reasonable in the circumstances:
 
-Providedthat as regards paragraphs (7), (8), (9), (10) and (11), the person making the publication honestly believes the matter published to be true, the matter published is relevant to the matters the existence of which may excuse the publication of defamatory matter, and the manner and extent of the publication do not exceed what is reasonably sufficient for the occasion; and as regards paragraph (12) that the defamatory matter is relevant to the subject therein mentioned, and that it is either true, or is made without ill-will to the person defamed and in the honest belief, on reasonable grounds, that it is true.
+Provided that as regards paragraphs (7), (8), (9), (10) and (11), the person making the publication honestly believes the matter published to be true, the matter published is relevant to the matters the existence of which may excuse the publication of defamatory matter, and the manner and extent of the publication do not exceed what is reasonably sufficient for the occasion; and as regards paragraph (12) that the defamatory matter is relevant to the subject therein mentioned, and that it is either true, or is made without ill-will to the person defamed and in the honest belief, on reasonable grounds, that it is true.
 
 380. (1) In this and the next succeeding section, the term "periodical" includes any newspaper, review, magazine, or other writing or print, published periodically.
 
@@ -2612,7 +2602,7 @@ Providedthat as regards paragraphs (7), (8), (9), (10) and (11), the person maki
 
 381. The sale by any person of any book, pamphlet, or other printed or written matter, or of any number or part of any periodical, is not a publication thereof for the purposes of this chapter, unless such person knows that such book pamphlet printed or written matter, or number of any or part, contains defamatory matter, or in the case of any part or number of any periodical, that such periodical habitually contains defamatory matter
 
-### Part 6: Offences Relating to property and contracts
+## Part 6 : Offences Relating to property and contracts
 
 Division 1: Stealing and Like offences
 
@@ -2620,7 +2610,7 @@ Chapter 34: Stealing
 
 382. Every inanimate thing whatever which is the property of any person, and which is movable, is capable of being stolen
 
-Everyinanimate thing which is the property of any person, and which is capable of being made movable, is capable of being stolen as soon as it becomes movable, although it is made movable in order to steal it.
+Every inanimate thing which is the property of any person, and which is capable of being made movable, is capable of being stolen as soon as it becomes movable, although it is made movable in order to steal it.
 
 Everytame animal, whether tame by nature or wild by nature and tamed, which is the property of any person, is capable of being stolen: but tame pigeons are not capable of being stolen except while they are in a pigeon-house or on their owner's land.
 
@@ -2630,15 +2620,15 @@ Animalswild by nature, of a kind which is not ordinarily found in a condition of
 
 Animalswild by nature, of a kind which is ordinarily found in a condition of natural liberty in Nigeria, which are the property of any person, are capable of being stolen while they are in confinement and while they are being actually pursued after escaping from confinement, but not at any other time.
 
-Ananimal wild by nature is deemed to he in a state of confinement so long as it is in a den, cage, sty, tank, or other small enclosure, or is otherwise so placed that it cannot escape and that its owner can take possession of it at pleasure.
+An animal wild by nature is deemed to he in a state of confinement so long as it is in a den, cage, sty, tank, or other small enclosure, or is otherwise so placed that it cannot escape and that its owner can take possession of it at pleasure.
 
 An ostrich on an enclosed ostrich farm is capable of being stolen.
 
 The term "animal" includes any Loving creature other than mankind.
 
-Wildanimals in the enjoyment of their natural Liberty are not capable of being stolen, but their dead bodies are capable of being stolen.
+Wild animals in the enjoyment of their natural Liberty are not capable of being stolen, but their dead bodies are capable of being stolen.
 
-Everythingproduced by or forming part of the body of an animal capable of being stolen is capable of being stolen.
+Everything produced by or forming part of the body of an animal capable of being stolen is capable of being stolen.
 
 383. (1) A person who fraudulently takes anything capable of being stolen, or fraudulently converts to his own use or to the use of any other person anything capable of being stolen, is said to steal that thing.
 
@@ -2670,19 +2660,19 @@ The term "special property" includes any charge or lien upon the thing in questi
 
 (2) When a servant, contrary to his master's orders, takes from his possession any food in order that it may be given to an animal belonging to or in the possession of his master, such taking is not deemed to he stealing.
 
-385. Whena person receives, either alone or jointly with another person, any money or valuable security or a power of attorney for the sale mortgage, pledge, or other disposition, of any property, whether capable of being stolen or not, with a direction in either case that such money or any part thereof, or any other money received in exchange for it, or any part thereof, or the proceeds or any part of the proceeds of such security, or of such security, or of such mortgage, pledge, or other disposition, shall he applied to any purpose or paid to any person specified in the direction, such money and proceeds are deemed to he the property of the person from whom the money, security, or power of attorney, was received until the direction has been complied with:
+385. When a person receives, either alone or jointly with another person, any money or valuable security or a power of attorney for the sale mortgage, pledge, or other disposition, of any property, whether capable of being stolen or not, with a direction in either case that such money or any part thereof, or any other money received in exchange for it, or any part thereof, or the proceeds or any part of the proceeds of such security, or of such security, or of such mortgage, pledge, or other disposition, shall he applied to any purpose or paid to any person specified in the direction, such money and proceeds are deemed to he the property of the person from whom the money, security, or power of attorney, was received until the direction has been complied with:
 
-Providedthat if the person receiving the money, security, or power of attorney, and the person from whom he receives it, ordinarily deal with each other on such terms that in the absence of any special direction all money paid to the former on account of the latter would be properly treated as an item in a debtor and creditor account between them, the former cannot be charged with stealing the money or any such proceeds unless the direction is in writing.
+Provided that if the person receiving the money, security, or power of attorney, and the person from whom he receives it, ordinarily deal with each other on such terms that in the absence of any special direction all money paid to the former on account of the latter would be properly treated as an item in a debtor and creditor account between them, the former cannot be charged with stealing the money or any such proceeds unless the direction is in writing.
 
-386. Whena person receives, either alone or jointly with another person, any property from another on terms authorising or requiring him to sell it or otherwise dispose of it, and requiring him to pay or account for the proceeds of the property, or any part of such proceeds, or to deliver anything received in exchange for the property, to the person whom it is received, or some other person, then the proceeds of the property, and anything so received in exchange for it, are deemed to be the property of the person from whom the property was so received, until they have been disposed of in accordance with the terms on which the property was received, unless it is a part of those terms that the proceeds, if any, shall form an item in a debtor and creditor account between him and the person to whom he is to pay them or
+386. When a person receives, either alone or jointly with another person, any property from another on terms authorising or requiring him to sell it or otherwise dispose of it, and requiring him to pay or account for the proceeds of the property, or any part of such proceeds, or to deliver anything received in exchange for the property, to the person whom it is received, or some other person, then the proceeds of the property, and anything so received in exchange for it, are deemed to be the property of the person from whom the property was so received, until they have been disposed of in accordance with the terms on which the property was received, unless it is a part of those terms that the proceeds, if any, shall form an item in a debtor and creditor account between him and the person to whom he is to pay them or
 
 387. When a person receives, either alone or jointly with another person, any money on behalf of another, the money is deemed to be the property of the person on whose behalf it is received, unless the money is received on the terms that it shall form an item in a debtor and creditor account, and that the relation of debtor and creditor only shall exist between the parties in respect of it.
 
-388. Whenany person takes or converts anything capable of being stolen, in such circumstances as would otherwise amount to stealing, it is immaterial that he himself has a special property or interest therein, or that he himself is the owner of the thing taken or converted subject to some special property or interest of some other person therein; or that he is lessee of the thing, or that he himself is one of two or more joint owners of the thing; or that he is a director or officer of a corporation or company or society who are the owners of it.
+388. When any person takes or converts anything capable of being stolen, in such circumstances as would otherwise amount to stealing, it is immaterial that he himself has a special property or interest therein, or that he himself is the owner of the thing taken or converted subject to some special property or interest of some other person therein; or that he is lessee of the thing, or that he himself is one of two or more joint owners of the thing; or that he is a director or officer of a corporation or company or society who are the owners of it.
 
-389. Aperson who, while a man and his wife are living together, procures either of them to deal with anything which is, to his knowledge, the property of the other in a manner which would be stealing if they were not married, is deemed to have stolen the thing, and may be charged with stealing it.
+389. A person who, while a man and his wife are living together, procures either of them to deal with anything which is, to his knowledge, the property of the other in a manner which would be stealing if they were not married, is deemed to have stolen the thing, and may be charged with stealing it.
 
-390. Anyperson who steals anything capable of being stolen is guilty of a felony, and is liable, if no other punishment is provided, to imprisonment for three years.
+390. Any person who steals anything capable of being stolen is guilty of a felony, and is liable, if no other punishment is provided, to imprisonment for three years.
 
 Punishment in Special Cases
 
@@ -2694,11 +2684,11 @@ Punishment in Special Cases
 
 (4) If the offence is committed in any of the following circumstances-
 
-(a) ifthe thing is stolen from the person of another;
+(a) if the thing is stolen from the person of another;
 
 (b) if the thing is stolen in a dwelling-house, and its value exceeds ten naira, or the offender at or immediately before or after the time of stealing uses or threatens to use violence to any person in the dwelling-house;
 
-(c) ifthe thing is stolen from any kind of vessel or vehicle or place of deposit used for the conveyance or custody of goods in transit from one place to another;
+(c) if the thing is stolen from any kind of vessel or vehicle or place of deposit used for the conveyance or custody of goods in transit from one place to another;
 
 (d) if the thing is stolen is attached to or forms part of a railway;
 
@@ -2718,9 +2708,9 @@ the offender is liable to imprisonment for seven years.
 
 (8) If the thing stolen is any of the following things-
 
-(a) propertywhich has been received by the offender with a power of attorney for the disposition thereof;
+(a) property which has been received by the offender with a power of attorney for the disposition thereof;
 
-(b) propertywhich has been entrusted to the offender either alone or jointly with any other person for him to retain in safe custody or to apply, pay or deliver for any purpose or to any person the same or any part thereof or any proceeds thereof;
+(b) property which has been entrusted to the offender either alone or jointly with any other person for him to retain in safe custody or to apply, pay or deliver for any purpose or to any person the same or any part thereof or any proceeds thereof;
 
 (c) property which has been received by the offender either alone or jointly with any other person for or on account of any other person;
 
@@ -2728,7 +2718,7 @@ the offender is liable to imprisonment for seven years.
 
 (e) the whole or part of the proceeds arising from any disposition of any property which have been received by the offender by virtue of a power of attorney for such disposition, such power of attorney having been received by the offender with a direction that such proceeds should be applied to any purpose or paid to any person specified in the direction;
 
-theoffender is liable to imprisonment for seven years.
+the offender is liable to imprisonment for seven years.
 
 (9) If the thing stolen is of the value of one thousand naira or upwards, the offender is liable to imprisonment for seven years.
 
@@ -2740,33 +2730,33 @@ theoffender is liable to imprisonment for seven years.
 
 Chapter 35: Offencesanalogous to Stealing
 
-391. Anyperson who, with intent to defraud, conceals or takes from its place of deposit any register which is authorised or required by law to be kept for authenticating or recording the title to any property, or for recording births, baptisms, marriages, deaths, or burials, or a copy of any part of any such register which is required by law to be sent to any public office, is guilty of a felony, and is liable to imprisonment for fourteen years.
+391. Any person who, with intent to defraud, conceals or takes from its place of deposit any register which is authorised or required by law to be kept for authenticating or recording the title to any property, or for recording births, baptisms, marriages, deaths, or burials, or a copy of any part of any such register which is required by law to be sent to any public office, is guilty of a felony, and is liable to imprisonment for fourteen years.
 
-392. Anyperson who, with intent to defraud, conceals any testamentary instrument, whether the testator is living or dead, is guilty of a felony, and is liable to imprisonment for fourteen years.
+392. Any person who, with intent to defraud, conceals any testamentary instrument, whether the testator is living or dead, is guilty of a felony, and is liable to imprisonment for fourteen years.
 
-393. Anyperson who, with intent to defraud, conceals the whole or part of any document which is evidence of title to any land or estate in land is guilty of a felony, and is liable to imprisonment for three years.
+393. Any person who, with intent to defraud, conceals the whole or part of any document which is evidence of title to any land or estate in land is guilty of a felony, and is liable to imprisonment for three years.
 
-394. Anyperson who kills any animal capable of being stolen with intent to steal the skin or carcass, or any part of the skin or carcass, is guilty of an offence, and is liable to the same punishment as if he had stolen the animal.
+394. Any person who kills any animal capable of being stolen with intent to steal the skin or carcass, or any part of the skin or carcass, is guilty of an offence, and is liable to the same punishment as if he had stolen the animal.
 
-395. Anyperson who makes anything movable with the intent to steal it is guilty of an offence, and is liable to the same punishment as if he had stolen the thing after it had become movable.
+395. Any person who makes anything movable with the intent to steal it is guilty of an offence, and is liable to the same punishment as if he had stolen the thing after it had become movable.
 
-396. Anyperson who takes, conceals, or otherwise disposes of, any ore of any metal or mineral in or about a mine, with intent to defraud any person, is guilty of a felony, and is liable to imprisonment for three years.
+396. Any person who takes, conceals, or otherwise disposes of, any ore of any metal or mineral in or about a mine, with intent to defraud any person, is guilty of a felony, and is liable to imprisonment for three years.
 
-397. Anyperson who, having at any place not in Nigeria obtained any property by any act which if it had been done in Nigeria would have constituted the offence of stealing, and which is an offence under the laws in force in the place where it was done, brings such property into the country, or has it in his possession in Nigeria, is guilty of an offence, and is liable to the same punishment as if he had stolen it in Nigeria; but so that the punishment does not exceed that which would be incurred for the same act under the laws in force in the place where the act by which he obtained the property was done.
+397. Any person who, having at any place not in Nigeria obtained any property by any act which if it had been done in Nigeria would have constituted the offence of stealing, and which is an offence under the laws in force in the place where it was done, brings such property into the country, or has it in his possession in Nigeria, is guilty of an offence, and is liable to the same punishment as if he had stolen it in Nigeria; but so that the punishment does not exceed that which would be incurred for the same act under the laws in force in the place where the act by which he obtained the property was done.
 
 398. Any person who, being the mortgagor of mortgaged goods, removes or disposes of the goods without the consent of the mortgagee and with intent to defraud, is guilty of a felony, and is liable to imprisonment for three years.
 
-Theoffender cannot be arrested without warrant.
+The offender cannot be arrested without warrant.
 
-399. Inthe preceding section the term "mortgaged goods" includes any goods and chattels of any kind, and any live animals, and any progeny of any animals, and any crops or produce of the earth, whether growing or severed, which are subject for the time being to the provisions of any written instrument by which a valid charge or Hen is created upon them by way of security or any debt or obligation.
+399. In the preceding section the term "mortgaged goods" includes any goods and chattels of any kind, and any live animals, and any progeny of any animals, and any crops or produce of the earth, whether growing or severed, which are subject for the time being to the provisions of any written instrument by which a valid charge or Hen is created upon them by way of security or any debt or obligation.
 
-Theconsent of the mortgagee may be either express or implied from the nature of the property mortgaged.
+The consent of the mortgagee may be either express or implied from the nature of the property mortgaged.
 
 400. Any person who fraudulently abstracts or diverts to his own use or to the use of any other person any mechanical, illuminating, or electrical power derived from any machine, apparatus, or substance, the property of another person, is guilty of a felony, and is liable to imprisonment for three years.
 
-Theoffender cannot be arrested without warrant.
+The offender cannot be arrested without warrant.
 
-Chapter 36: Stealingwith Violence: Extortion by Threats
+Chapter 36: Stealing with Violence: Extortion by Threats
 
 401. Any person who steals anything, and, at or immediately before or immediately after the time of stealing it, uses or threatens to use actual violence to any person or property in order to obtain or retain the thing stolen or to prevent or overcome resistance to its being stolen or retained, is said to be guilty of robbery.
 
@@ -2774,7 +2764,7 @@ Chapter 36: Stealingwith Violence: Extortion by Threats
 
 (2) If-
 
-(a) anyoffender mentioned in subsection (1) of this section is armed with any firearms or any offensive weapon or any obnoxious or chemical materials or is in company with any person so armed; or
+(a) any offender mentioned in subsection (1) of this section is armed with any firearms or any offensive weapon or any obnoxious or chemical materials or is in company with any person so armed; or
 
 (b) at or immediately before or immediately after the time of robbery, the said offender wounds any person, the offender shall upon conviction be sentenced to death.
 
@@ -2782,9 +2772,9 @@ Chapter 36: Stealingwith Violence: Extortion by Threats
 
 (2) If-
 
-(a) anyoffender mentioned in subsection (1) of this section, is armed with any firearms or any offensive weapon or is in company with any other person so armed; or
+(a) any offender mentioned in subsection (1) of this section, is armed with any firearms or any offensive weapon or is in company with any other person so armed; or
 
-(b) ator immediately before or immediately after the time of the assault the said offender wounds or uses any other personal violence to any person, the offender shall upon conviction be sentenced to imprisonment for life with or without whipping.
+(b) at or immediately before or immediately after the time of the assault the said offender wounds or uses any other personal violence to any person, the offender shall upon conviction be sentenced to imprisonment for life with or without whipping.
 
 (3) Any person found in any public place in possession of any firearms whether real or imitation and in circumstances reasonably indicating that the possession of the firearms is with intent to the immediate or eventual commission by that person or any other person of any offence under section 402 of this Act shall upon conviction be sentenced to imprisonment for not less than fourteen years nor more than twenty years.
 
@@ -2798,7 +2788,7 @@ Chapter 36: Stealingwith Violence: Extortion by Threats
 
 404. (1) Any person who, being employed in the public service of Nigeria, or in that of any other Government, corruptly and under colour of his employment-
 
-(a) demandsor takes property from any person; or
+(a) demands or takes property from any person; or
 
 (b) compelsany person to sell any property at other than its fair market value; or
 
@@ -2810,7 +2800,7 @@ is guilty of a felony, and is liable to imprisonment for five years.
 
 (2) Any person who, falsely representing himself by words, conduct, or otherwise, to be a person employed in the public service "of Nigeria, or of any other Government, or to he an agent of, or acting under the authority of, the Government of Nigeria, or of any other Government, unlawfully and in such assumed character-
 
-(a) doesany of the acts or things specified in (a), (b), (c), and (d) in the last preceding subsection; or
+(a) does any of the acts or things specified in (a), (b), (c), and (d) in the last preceding subsection; or
 
 (b) compels or orders any person to hand any property over to any other person, whether such property does or does not rightly belong, or is or is not rightly due, to the last-named person; is guilty of a felony, and is liable to imprisonment for five years.
 
@@ -2818,11 +2808,11 @@ is guilty of a felony, and is liable to imprisonment for five years.
 
 405. Any person who assaults any person with intent to steal anything is guilty of a felony, and is liable to imprisonment for three years.
 
-406. Anyperson who, with intent to steal anything, demands it from any person with threats of any injury or detriment of any kind to be caused to him, either by the offender or by any other person, if the demand is not complied with, is guilty of a felony, and is liable to imprisonment for three years.
+406. Any person who, with intent to steal anything, demands it from any person with threats of any injury or detriment of any kind to be caused to him, either by the offender or by any other person, if the demand is not complied with, is guilty of a felony, and is liable to imprisonment for three years.
 
-407. Anyperson who, with intent to extort or gain anything from any person, and knowing the contents of the writing, causes any person to receive any writing demanding anything from any person without reasonable or probable cause, and containing threats of any injury or detriment of any kind to be caused to any person, either by the offender or any other person, if the demand is not complied with, is guilty of a felony, and is liable to imprisonment for fourteen years.
+407. Any person who, with intent to extort or gain anything from any person, and knowing the contents of the writing, causes any person to receive any writing demanding anything from any person without reasonable or probable cause, and containing threats of any injury or detriment of any kind to be caused to any person, either by the offender or any other person, if the demand is not complied with, is guilty of a felony, and is liable to imprisonment for fourteen years.
 
-408. Anyperson who, with intent to extort or gain anything from any person-
+408. Any person who, with intent to extort or gain anything from any person-
 
 (1) accuses or threatens to accuse any person of committing any felony or misdemeanour, or of offering or making any solicitation or threat to any person as an inducement to commit or permit the commission of any felony or misdemeanour; or
 
@@ -2830,9 +2820,9 @@ is guilty of a felony, and is liable to imprisonment for five years.
 
 (3) knowing the contents of the writing, causes any person to receive any writing containing any such accusation or threat as aforesaid;
 
-isguilty of a felony, and if the accusation or threat of accusation is of-
+is guilty of a felony, and if the accusation or threat of accusation is of-
 
-(a) anoffence for which the punishment of death or imprisonment for life may be inflicted; or
+(a) an offence for which the punishment of death or imprisonment for life may be inflicted; or
 
 (b) any of the offences defined in Chapter 21, or an attempt to commit any of such offences; or
 
@@ -2848,39 +2838,39 @@ In any other case the offender is liable to imprisonment for three years. It is 
 
 409. Any person who, with intent to defraud, and by means of any unlawful violence to, or restraint of, the person of another, or by means of any threat of violence or restraint to be used to the person of another, or by means of accusing or threatening to accuse any person of committing any felony or misdemeanour, or by offering or making any solicitation or threat to any person as an inducement to commit or permit the commission of any offence, compels or induces any person-
 
-(a) toexecute, make, accept, endorse, alter, or destroy, the whole or any part of any valuable security; or
+(a) to execute, make, accept, endorse, alter, or destroy, the whole or any part of any valuable security; or
 
 (b) to write, impress or affix, any name or seal upon or to any paper or parchment, in order that it may be afterwards made or converted into or used or dealt with as a valuable security;
 
-isguilty of a felony, and is liable to imprisonment for fourteen years.
+is guilty of a felony, and is liable to imprisonment for fourteen years.
 
 Chapter 37: Burglary:Housebreaking: and like Offences
 
 410. A person who breaks any part, whether external or internal, of a building, or opens by unlocking, pulling, pushing, lifting, or any other means whatever, any door, window, shutter, cellar flap, or other thing, intended to close or cover an opening in a building, or an opening giving passage from one part of a building to another, is said to break the building.
 
-Aperson is said to enter a building as soon as any part of his body or any part of any instrument used by him is within the building.
+A person is said to enter a building as soon as any part of his body or any part of any instrument used by him is within the building.
 
 A person who obtains entrance into a building by means of any threat or artifice used for that purpose, or by collusion with any person in the building, or who enters any chimney or other aperture of the building permanently left open for any necessary purpose, but not intended to be ordinarily used as a means of entrance, is deemed to have broken and entered the building.
 
-411. Anyperson who-
+411. Any person who-
 
 (1) breaks and enters the dwelling-house of another with intent to commit a felony therein; or
 
 (2) having entered the dwelling-house of another with intent to commit a felony therein, or having committed a felony in the dwelling-house of another, breaks out of the dwelling-house;
 
-isguilty of a felony, and is liable to imprisonment for fourteen years.
+is guilty of a felony, and is liable to imprisonment for fourteen years.
 
-ifthe offence is committed in the night, the offender is liable to imprisonment for life.
+if the offence is committed in the night, the offender is liable to imprisonment for life.
 
 412. Any person who enters or is in the dwelling-house of another with intent to commit a felony therein is guilty of a felony, and is liable to imprisonment for seven years. If the offence is committed in the night, the offender is liable to imprisonment for fourteen years.
 
-413. Anyperson who-
+413. Any person who-
 
 (1) breaks and enters a schoolhouse, shop, warehouse, store, office or counting-house, or a building which is adjacent to a dwelling-house and occupied with it but is not part of it, and commits a felony therein; or
 
 (2) having committed a felony in a schoolhouse, shop, warehouse, store, office, or counting-house, or in any such other building as last mentioned, breaks out of the building;
 
-isguilty of a felony, and is liable to imprisonment for fourteen years.
+is guilty of a felony, and is liable to imprisonment for fourteen years.
 
 414. Any person who breaks and enters a schoolhouse, shop, warehouse, store, office, or counting-house, or a building which is adjacent to a dwelling-house and occupied with it but is not part of it, with intent to commit a felony therein, is guilty of a felony, and is liable to imprisonment for seven years.
 
@@ -2888,7 +2878,7 @@ isguilty of a felony, and is liable to imprisonment for fourteen years.
 
 416. Any person who breaks and enters a building ordinarily used for religious worship, with intent to commit a felony therein, is guilty of a felony, and is liable to imprisonment for seven years.
 
-417. Anyperson who is found in any of the following circumstances-
+417. Any person who is found in any of the following circumstances-
 
 (a) being armed with any dangerous or offensive weapon or instrument, and being so armed with intent to break or enter a dwelling-house, and to commit a felony therein;
 
@@ -2902,19 +2892,19 @@ isguilty of a felony, and is liable to imprisonment for fourteen years.
 
 (f) being in any building whatever by night with intent to commit a felony therein; or
 
-(g) beingin any building whatever by day with intent to commit a felony therein, and having taken precautions to conceal his presence,
+(g) being in any building whatever by day with intent to commit a felony therein, and having taken precautions to conceal his presence,
 
-isguilty of a felony, and is liable to imprisonment for three years.
+is guilty of a felony, and is liable to imprisonment for three years.
 
-Ifthe offender has been previously convicted of a felony relating to property, he is liable to imprisonment for seven years.
+If the offender has been previously convicted of a felony relating to property, he is liable to imprisonment for seven years.
 
-Chapter 38: ObtainingProperty by false pretences; Cheating
+Chapter 38: Obtaining Property by false pretences; Cheating
 
 418. Any representation made by words, writing, or conduct, of a matter of fact, either past or present, which representation is false in fact, and which the person making it knows to be false or does not believe to be true, is a false pretence.
 
 419. Any person who by any false pretence, and with intent to defraud, obtains from any other person anything capable of being stolen, or induces any other person to deliver to any person anything capable of being stolen, is guilty of a felony, and is liable to imprisonment for three years.
 
-Ifthe thing is of the value of one thousand naira or upwards, he is liable to imprisonment for seven years.
+If the thing is of the value of one thousand naira or upwards, he is liable to imprisonment for seven years.
 
 It is immaterial that the thing is obtained or its delivery is induced through the medium of a contract induced by the false pretence.
 
@@ -2922,9 +2912,9 @@ The offender cannot be arrested without warrant unless found committing the offe
 
 419A. (1) Any person who by any false pretence or by means of any other fraud obtains credit for himself or any other person-
 
-(a) inincurring any debt or liability; or
+(a) in incurring any debt or liability; or
 
-(b) bymeans of an entry in a debtor and creditor account between the person giving and the person receiving credit,
+(b) by means of an entry in a debtor and creditor account between the person giving and the person receiving credit,
 
 is guilty of a felony and is liable to imprisonment for three years.
 
@@ -2932,49 +2922,49 @@ is guilty of a felony and is liable to imprisonment for three years.
 
 419B. Where in any proceedings for an -offence under section 419 or 419A it is proved that the accused-
 
-(a) obtainedor induced the delivery of anything capable of being stolen; or
+(a) obtained or induced the delivery of anything capable of being stolen; or
 
 (b) obtained credit for himself or any other person, by means of a cheque that, when presented for payment within a reasonable time, was dishonoured on the ground that no funds or insufficient funds were standing to the credit of the drawer of the cheque in the bank on which the cheque was drawn, the thing or its delivery shall be deemed to have been obtained or induced, or the credit shall he deemed to have been obtained, by a false pretence unless the court is satisfied by evidence that when the accused issued the cheque he had reasonable grounds for believing, and did in fact believe, that it would be honoured if presented for payment within a reasonable time after its issue by him.
 
-420. Anyperson who by any false pretence, and with intent to defraud, induces any person to execute, make, accept, endorse, alter, or destroy, the whole or any part of any valuable security, or to write, impress, or affix, any name or seal upon or to any paper or parchment in order that it may be afterwards made or converted into or used or dealt with as a valuable security, is
+420. Any person who by any false pretence, and with intent to defraud, induces any person to execute, make, accept, endorse, alter, or destroy, the whole or any part of any valuable security, or to write, impress, or affix, any name or seal upon or to any paper or parchment in order that it may be afterwards made or converted into or used or dealt with as a valuable security, is
 
-Theoffender cannot be arrested without warrant unless found committing the offence.
+The offender cannot be arrested without warrant unless found committing the offence.
 
 421. Any person who by means of any fraudulent trick or device obtains from any other person anything capable of being stolen, or induces any other person to deliver to any person anything capable of being stolen or to pay or deliver to any person any money or goods, or any greater sum of money or greater quantity of goods than he would have paid or delivered but for such trick or device, is guilty of a misdemeanour, and is liable to imprisonment for two years.
 
-Aperson found committing the offence may be arrested without warrant.
+A person found committing the offence may be arrested without warrant.
 
-422. Anyperson who conspires with another by deceit or any fraudulent means to affect the market price of anything publicly sold, or to defraud the public, or any person, whether a particular person or not, or to extort any property from any person, is guilty of a felony, and is liable to imprisonment for seven years.
+422. Any person who conspires with another by deceit or any fraudulent means to affect the market price of anything publicly sold, or to defraud the public, or any person, whether a particular person or not, or to extort any property from any person, is guilty of a felony, and is liable to imprisonment for seven years.
 
-Theoffender cannot be arrested without warrant.
+The offender cannot be arrested without warrant.
 
-423. Anyperson who, being a seller or mortgagor of any property, or being the solicitor or agent of any such seller or mortgagor, with intent to induce the purchaser or mortgagee to accept the title offered or produced to him, and with intent to defraud-
+423. Any person who, being a seller or mortgagor of any property, or being the solicitor or agent of any such seller or mortgagor, with intent to induce the purchaser or mortgagee to accept the title offered or produced to him, and with intent to defraud-
 
-(1) concealsfrom the purchaser or mortgagee any instrument material to the title, or any incumbrance; or
+(1) conceals from the purchaser or mortgagee any instrument material to the title, or any incumbrance; or
 
 (2) falsifies any pedigree on which the title depends or may depend; or
 
 (3) makes any false statement as to the title offered or conceals any fact material thereto, is guilty of a misdemeanour, and is liable to imprisonment for two years.
 
-424. Anyperson who for gain or reward pretends to exercise or use any kind of witchcraft, juju, sorcery, enchantment, or conjuration, or under- takes to tell fortunes, or pretends from his skill or knowledge in any occult science to discover where or in what manner anything supposed to have been stolen or lost may be found, is guilty of a misdemeanour, and is liable to imprisonment for one year.
+424. Any person who for gain or reward pretends to exercise or use any kind of witchcraft, juju, sorcery, enchantment, or conjuration, or undertakes to tell fortunes, or pretends from his skill or knowledge in any occult science to discover where or in what manner anything supposed to have been stolen or lost may be found, is guilty of a misdemeanour, and is liable to imprisonment for one year.
 
-425. Anyperson who wilfully procures or attempts to procure for himself or any other person any registration, licence or certificate under any Act or Law or under any regulation made under the Nigeria (Constitution) Order in Council, 1951, or the Nigeria (Constitution) Order in Council, 1954, or the Constitution of the Federal Republic of Nigeria, by any false pretence is guilty of a misdemeanour, and is liable to imprisonment for one year.
+425. Any person who wilfully procures or attempts to procure for himself or any other person any registration, licence or certificate under any Act or Law or under any regulation made under the Nigeria (Constitution) Order in Council, 1951, or the Nigeria (Constitution) Order in Council, 1954, or the Constitution of the Federal Republic of Nigeria, by any false pretence is guilty of a misdemeanour, and is liable to imprisonment for one year.
 
-426. (Repealedby Ordinance No. 20 of 1955.)
+426. (Repealed by Ordinance No. 20 of 1955.)
 
-Chapter 39: ReceivingProperty Stolen or Fraudulently Obtained and like Offences
+Chapter 39: Receiving Property Stolen or Fraudulently Obtained and like Offences
 
 427. Any person who receives anything which has been obtained by means of any act constituting a felony or misdemeanour, or by means of any act done at a place not in Nigeria, which if it had been done in Nigeria would have constituted a felony or misdemeanour, and which is an offence under the laws in force in the place where it was done, knowing the same to have been so obtained, is guilty of a felony.
 
-Ifthe offence by means of which the thing was obtained is a felony, the offender is liable to imprisonment for fourteen years, except in the case in which the thing so obtained was postal matter, or any chattel, money or valuable security contained therein, in which case the offender is liable to imprisonment for life.
+If the offence by means of which the thing was obtained is a felony, the offender is liable to imprisonment for fourteen years, except in the case in which the thing so obtained was postal matter, or any chattel, money or valuable security contained therein, in which case the offender is liable to imprisonment for life.
 
-Inany other case the offender is liable to imprisonment for seven years.
+In any other case the offender is liable to imprisonment for seven years.
 
 For the purpose of proving the receiving of anything it is sufficient to show that the accused person has, either alone or jointly with some other person, had the thing in his possession, or has aided in concealing it or disposing of it.
 
-428. Anyperson who-
+428. Any person who-
 
-(a) knowinglydetains, buys, exchanges, or receives, from any non- commissioned officer or private of the armed forces of Nigeria or from any member of the police forces, or from any deserter from either of such forces, or from any person acting for and on behalf of any of the persons above named; or
+(a) knowinglydetains, buys, exchanges, or receives, from any non-commissioned officer or private of the armed forces of Nigeria or from any member of the police forces, or from any deserter from either of such forces, or from any person acting for and on behalf of any of the persons above named; or
 
 (b) solicits or entices any of the said persons to sell, make away with, or dispose of; or
 
@@ -2982,7 +2972,7 @@ For the purpose of proving the receiving of anything it is sufficient to show th
 
 (d) shall have in his possession and not give a satisfactory account of his possession of any arms, ammunition, clothing, accoutrements, medals or other appointments, furnished for the use of the armed forces of Nigeria or of the police forces,
 
-isliable to a fine of forty naira and to pay double the value of all or any of the several articles which he shall so become or be possessed of.
+is liable to a fine of forty naira and to pay double the value of all or any of the several articles which he shall so become or be possessed of.
 
 429. When a thing has been obtained by means of any act constituting a felony or misdemeanour, or by means of an act done at a place not in Nigeria, which if it had been done in Nigeria would have constituted an offence, and which is an offence under the laws in force in the place where it was done, and another person has acquired a lawful title to it, a subsequent receiving of the thing is not an offence although the receiver knows that the thing had previously been so obtained.
 
@@ -3004,23 +2994,23 @@ The offender may be arrested without warrant by a police officer, or by the owne
 
 433. Any person who corruptly receives or obtains, or corruptly agrees to receive or obtain, any property or benefit of any kind upon an agreement or understanding that he will help any person to recover anything which has been obtained by means of any act constituting a felony or misdemeanour, or by any act done at a place not in Nigeria, which if it had been done in Nigeria would have constituted an offence, and which is an offence under the laws in force in the place where it was done, is, unless he has used all due diligence to cause the offender to be brought to trial for the offence,
 
-Chapter 40: Fraudsby Trustees and 0fficers of Companies and Corporations: False Accounting.
+Chapter 40: Frauds by Trustees and Officers of Companies and Corporations: False Accounting.
 
-434. Anyperson who, being a trustee of any property, destroys the property with intent to defraud, or, with intent to defraud, converts the property to any use not authorised by the trust, is guilty of a felony, and is liable to imprisonment for seven years.
+434. Any person who, being a trustee of any property, destroys the property with intent to defraud, or, with intent to defraud, converts the property to any use not authorised by the trust, is guilty of a felony, and is liable to imprisonment for seven years.
 
-Theoffender cannot be arrested without warrant.
+The offender cannot be arrested without warrant.
 
 Ifcivil proceedings have been taken against a trustee in respect of any act done by him, which is an offence under the provisions of this section, he cannot be afterwards prosecuted for the same cause, as for an offence, on the complaint of the person by whom the civil proceedings were taken, without the sanction of the court or judge before whom the civil proceedings were had or are pending.
 
-Forthe purposes of this section, the term "trustee" includes the following persons and no others-
+For the purposes of this section, the term "trustee" includes the following persons and no others-
 
-(a) trusteesupon express trusts created by a deed, will, or instrument in writing, whether for a public or private or charitable purpose;
+(a) trustees upon express trusts created by a deed, will, or instrument in writing, whether for a public or private or charitable purpose;
 
-(b) trusteesappointed by or under the authority of an Act, Law or Statute for any such purpose;
+(b) trustees appointed by or under the authority of an Act, Law or Statute for any such purpose;
 
-(c) personsupon whom the duties of any such trust as aforesaid devolve;
+(c) persons upon whom the duties of any such trust as aforesaid devolve;
 
-(d) executorsand administrators.
+(d) executors and administrators.
 
 435. Any person who-
 
@@ -3036,17 +3026,17 @@ Forthe purposes of this section, the term "trustee" includes the following perso
 
 is guilty of a felony, and is liable to imprisonment for seven years. The offender cannot be arrested without warrant.
 
-436. Anyperson who, being a promoter, director, officer, or auditor, of a corporation or company, either existing or intended to be formed, makes, circulates, or- publishes, or concurs in making, circulating, or publishing, any written statement or account which, in any material particular, is to his knowledge false, with intent thereby to effect any of the following purposes-
+436. Any person who, being a promoter, director, officer, or auditor, of a corporation or company, either existing or intended to be formed, makes, circulates, or- publishes, or concurs in making, circulating, or publishing, any written statement or account which, in any material particular, is to his knowledge false, with intent thereby to effect any of the following purposes-
 
 (a) to deceive or to defraud any member, shareholder, or creditor, of the corporation or company, whether a particular person or not;
 
-(b) toinduce any person, whether a particular person or not, to become a member of, or to entrust or advance any property to, the corporation or company, or to enter into any security for the benefit thereof;
+(b) to induce any person, whether a particular person or not, to become a member of, or to entrust or advance any property to, the corporation or company, or to enter into any security for the benefit thereof;
 
 is guilty of a felony, and is liable to imprisonment for seven years. The offender cannot be arrested without warrant.
 
-437. Itis a defence to a charge of any of the offences herein before in this chapter defined to prove that the accused person, before being charged with the offence, and in consequence of the compulsory process of a court in any action or proceeding instituted in good faith by a party aggrieved, or in a compulsory examination or deposition before a court, disclosed on oath the act alleged to constitute the offence.
+437. It is a defence to a charge of any of the offences herein before in this chapter defined to prove that the accused person, before being charged with the offence, and in consequence of the compulsory process of a court in any action or proceeding instituted in good faith by a party aggrieved, or in a compulsory examination or deposition before a court, disclosed on oath the act alleged to constitute the offence.
 
-Aperson is not entitled to refuse to answer any question or interrogatory in any civil proceeding in any court, on the ground that his doing so might tend to show that he had committed any such offence.
+A person is not entitled to refuse to answer any question or interrogatory in any civil proceeding in any court, on the ground that his doing so might tend to show that he had committed any such offence.
 
 438. Any person who, being a clerk or servant, or being employed or acting in the capacity of a clerk or servant, does any of the following acts with intent to defraud-
 
@@ -3056,9 +3046,9 @@ Aperson is not entitled to refuse to answer any question or interrogatory in any
 
 (c) omits, or is privy to omitting, any material particular from any such book, document, or account;
 
-isguilty of a felony, and is liable to imprisonment for seven years.
+is guilty of a felony, and is liable to imprisonment for seven years.
 
-439. Anyperson who, being an officer charged with the receipt, custody, or management of any part of the public revenue or property, knowingly furnishes any false statement or return of any money or property received by him or entrusted to his care, or of any balance of money or property his possession or under his control, is guilty of a misdemeanour, and is liable to imprisonment for two years.
+439. Any person who, being an officer charged with the receipt, custody, or management of any part of the public revenue or property, knowingly furnishes any false statement or return of any money or property received by him or entrusted to his care, or of any balance of money or property his possession or under his control, is guilty of a misdemeanour, and is liable to imprisonment for two years.
 
 Division 2: Injuries to Property
 
@@ -3066,11 +3056,11 @@ Chapter 41: Definitions
 
 440. An act which causes injury to the property of another, and which is done without his consent, is unlawful, unless it is authorised or justified or excused by law.
 
-Itis immaterial that the person who does the injury is in possession of the property injured, or has a partial interest in it.
+It is immaterial that the person who does the injury is in possession of the property injured, or has a partial interest in it.
 
-Aperson is not criminally responsible for any injury caused to property by the use of such force as is reasonably necessary for the purpose of defending or protecting himself, or any other person, or any property, from injury which he believes, on reasonable grounds, to be imminent.
+A person is not criminally responsible for any injury caused to property by the use of such force as is reasonably necessary for the purpose of defending or protecting himself, or any other person, or any property, from injury which he believes, on reasonable grounds, to be imminent.
 
-441. Whenan act which causes injury to property, and which would be otherwise lawful, is done with intent to defraud any person, it is unlawful. When an act which causes injury to property is done with intent to defraud any person, it is immaterial that the property in question is the property of the offender himself.
+441. When an act which causes injury to property, and which would be otherwise lawful, is done with intent to defraud any person, it is unlawful. When an act which causes injury to property is done with intent to defraud any person, it is immaterial that the property in question is the property of the offender himself.
 
 442. The term "damage" used in relation to a document, or to a writing or inscription, includes obliterating and rendering illegible, either in whole or in part.
 
@@ -3078,21 +3068,21 @@ Chapter 42: Offences
 
 443. Any person who wilfully and unlawfully sets fire to any of the following things-
 
-(a) anybuilding or structure whatever, whether completed or not;
+(a) any building or structure whatever, whether completed or not;
 
-(b) anyvessel, whether completed or not;
+(b) any vessel, whether completed or not;
 
-(c) anystack of cultivated vegetable produce, or of mineral or vegetable fuel;
+(c) any stack of cultivated vegetable produce, or of mineral or vegetable fuel;
 
 (d) amine, or the workings, fittings, or appliances of a mine; is guilty of a felony, and is liable to imprisonment for life.
 
 444. Any person who--
 
-(1) attemptsunlawfully to set fire to any such thing as is mentioned in the last preceding section; or
+(1) attempts unlawfully to set fire to any such thing as is mentioned in the last preceding section; or
 
 (2) wilfully and unlawfully sets fire to anything which is so situated that any such thing as is mentioned in the last preceding section is likely to catch fire from it,
 
-isguilty of a felony, and is liable to imprisonment for fourteen years.
+is guilty of a felony, and is liable to imprisonment for fourteen years.
 
 445. Any person who wilfully and unlawfully sets fire to any of the following things-
 
@@ -3100,39 +3090,39 @@ isguilty of a felony, and is liable to imprisonment for fourteen years.
 
 (b) a crop of hay or grass under cultivation, whether the natural or indigenous product of the soil or not, and whether standing or cut;
 
-(c) anystanding trees, saplings, or shrubs, whether indigenous or not, under cultivation,
+(c) any standing trees, saplings, or shrubs, whether indigenous or not, under cultivation,
 
-isguilty of a felony, and is liable to imprisonment for fourteen years.
+is guilty of a felony, and is liable to imprisonment for fourteen years.
 
 446. Any person who-
 
-(1) attemptsunlawfully to set fire to any such thing as is mentioned in the last preceding section; or
+(1) attempts unlawfully to set fire to any such thing as is mentioned in the last preceding section; or
 
 (2) wilfully and unlawfully sets fire to anything which is so situated that any such thing as is mentioned in the last preceding section is likely to catch fire from it,
 
-isguilty of a felony, and is liable to imprisonment for seven years.
+is guilty of a felony, and is liable to imprisonment for seven years.
 
 447. Any person who-
 
-(1) wilfullyand unlawfully casts away or destroys any vessel, whether complete or not; or
+(1) wilfully and unlawfully casts away or destroys any vessel, whether complete or not; or
 
 (2) wilfully and unlawfully does any act which tends to the immediate loss or destruction of a vessel in distress; or
 
 (3) with intent to bring a vessel into danger, interferes with any light, beacon, buoy, mark, or signal, used for purposes of navigation, or exhibits any false light or signal;
 
-isguilty of a felony, and is liable to imprisonment for life.
+is guilty of a felony, and is liable to imprisonment for life.
 
-448. Anyperson who attempts unlawfully to cast away or destroy a vessel, whether completed or not, or attempts unlawfully to do any act tending to the immediate loss or destruction of a vessel in distress, is guilty of a felony, and is liable to imprisonment for fourteen years.
+448. Any person who attempts unlawfully to cast away or destroy a vessel, whether completed or not, or attempts unlawfully to do any act tending to the immediate loss or destruction of a vessel in distress, is guilty of a felony, and is liable to imprisonment for fourteen years.
 
-449. Anyperson who unlawfully and with intent to obstruct the use of a railway or to injure any property upon a railway-
+449. Any person who unlawfully and with intent to obstruct the use of a railway or to injure any property upon a railway-
 
-(1) dealswith the railway or with anything whatever upon or near the railway in such a manner as to affect or endanger the free and safe use of the railway; or
+(1) deals with the railway or with anything whatever upon or near the railway in such a manner as to affect or endanger the free and safe use of the railway; or
 
-(2) showsany light or signal, or in any way deals with any existing light or signal, upon or near the railway; or
+(2) shows any light or signal, or in any way deals with any existing light or signal, upon or near the railway; or
 
-(3) byany omission to do any act which it is his duty to do causes the free and safe use of the railway to be endangered;
+(3) by any omission to do any act which it is his duty to do causes the free and safe use of the railway to be endangered;
 
-isguilty of a felony, and is liable to imprisonment for life.
+is guilty of a felony, and is liable to imprisonment for life.
 
 450. Any person who wilfully and unlawfully kills, maims, or wounds, any animal capable of being stolen is guilty of an offence.
 
@@ -3144,11 +3134,11 @@ In any other case the offender is guilty of a misdemeanour, and is liable to imp
 
 Punishment in Special Cases
 
-(1) Ifthe property in question is a dwelling-house or a vessel, and the injury is caused by the explosion of any
+(1) If the property in question is a dwelling-house or a vessel, and the injury is caused by the explosion of any
 
-(a) anyperson is in the dwelling-house or vessel; or
+(a) any person is in the dwelling-house or vessel; or
 
-(b) thedestruction or damage actually endangers the life of any person; the offender is guilty of a felony, and is liable to imprisonment for life.
+(b) the destruction or damage actually endangers the life of any person; the offender is guilty of a felony, and is liable to imprisonment for life.
 
 (2) (a) If the property in question is a bank or wall of a river, canal aqueduct, reservoir, or inland water, or work which appertains to a dock: reservoir, or inland water, and the injury causes actual danger of inundation or damage to any land or building; or
 
@@ -3166,7 +3156,7 @@ the offender is guilty of a felony, and is liable to imprisonment for life.
 
 (6) (a) If the property in question, being a vessel, whether complete or not is destroyed; or
 
-(b) ifthe property in question, being a vessel, whether complete or not, is damaged, and the damage is done with intent to destroy it or render it useless; or
+(b) if the property in question, being a vessel, whether complete or not, is damaged, and the damage is done with intent to destroy it or render it useless; or
 
 (c) if the property in question is a light, beacon, buoy, mark, or signal, used for the purposes of navigation, or for the guidance of persons engaged in navigation; or
 
@@ -3186,23 +3176,23 @@ the offender is guilty of a felony, and is liable to imprisonment for life.
 
 (k) if the property in question, being any such rope, chain, or tackle, as last aforesaid, is damaged, and the damage is done with intent to destroy the thing in question or to render it useless; or
 
-(l) ifthe property in question is a well, or bore for water, or the dam, bank 'wall, or floodgate of a millpond or pool;
+(l) if the property in question is a well, or bore for water, or the dam, bank 'wall, or floodgate of a millpond or pool;
 
 the offender is guilty of a felony, and is liable to imprisonment for seven years.
 
 (7) If the property in question is a document which is deposited or kept in a public office, or which is evidence of title to any land or estate in land, the offender is guilty of a felony, and is liable to imprisonment for seven years.
 
-452. Anyperson who, unlawfully and with intent to destroy or damage any property, puts any explosive substance in any place whatever, is guilty of a felony, and is liable to imprisonment for fourteen years.
+452. Any person who, unlawfully and with intent to destroy or damage any property, puts any explosive substance in any place whatever, is guilty of a felony, and is liable to imprisonment for fourteen years.
 
-453. Anyperson who with intent to injure a mine or to obstruct the working of a mine-
+453. Any person who with intent to injure a mine or to obstruct the working of a mine-
 
 (1) unlawfully,and otherwise than by an act done underground in the course of working an adjoining mine-
 
-(a) causeswater to run into the mine or into any subterranean passage communicating with the mine; or
+(a) causes water to run into the mine or into any subterranean passage communicating with the mine; or
 
 (b) obstructs any shaft or passage of the mine; or
 
-(2) unlawfullyobstructs the working of any machine, appliance, or apparatus, appertaining to or used with the mine, whether the thing in question is completed or not; or
+(2) unlawfully obstructs the working of any machine, appliance, or apparatus, appertaining to or used with the mine, whether the thing in question is completed or not; or
 
 (3) unlawfully,and with intent to render it useless 5injures or unfastens a rope, chain, or tackle of whatever material, which is used in the mine or upon any way or work appertaining to or used with the mine;
 
@@ -3210,23 +3200,23 @@ is guilty of a felony, and is liable to imprisonment for seven years.
 
 454. Any person who wilfully and unlawfully removes, defaces, or renders invisible, any light, beacon, buoy, mark, or signal, used for Purposes of navigation, or for the guidance of persons engaged in navigation, or unlawfully attempts to remove, deface, or render invisible, any such thing, is guilty of a felony, and is liable to imprisonment for seven years.
 
-455. Anyperson who-
+455. Any person who-
 
-(1) wilfullyand unlawfully removes or disturbs any fixed objects or materials used for securing a bank or wall of a river, canal, aqueduct, reservoir, or inland water, or for securing any work which appertains to a dock, canal, aqueduct, reservoir, or inland water, or which Is used for purposes of navigation or lading or unlading goods; or
+(1) wilfully and unlawfully removes or disturbs any fixed objects or materials used for securing a bank or wall of a river, canal, aqueduct, reservoir, or inland water, or for securing any work which appertains to a dock, canal, aqueduct, reservoir, or inland water, or which Is used for purposes of navigation or lading or unlading goods; or
 
-(2) unlawfullydoes any act with intent to obstruct the carrying on, completion, or maintenance of the navigation of a navigable river or canal, and thereby obstructs such carrying on, completion, or maintenance;
+(2) unlawfully does any act with intent to obstruct the carrying on, completion, or maintenance of the navigation of a navigable river or canal, and thereby obstructs such carrying on, completion, or maintenance;
 
-isguilty of a felony, and is liable to imprisonment for seven years.
+is guilty of a felony, and is liable to imprisonment for seven years.
 
-456. Anyperson who wilfully and unlawfully causes, or is concerned in causing, or attempts to cause, any infectious disease to be communicated to or among any animal or animals capable of being stolen, is guilty of a felony, and is liable to imprisonment for seven years.
+456. Any person who wilfully and unlawfully causes, or is concerned in causing, or attempts to cause, any infectious disease to be communicated to or among any animal or animals capable of being stolen, is guilty of a felony, and is liable to imprisonment for seven years.
 
 457. Any person who wilfully and unlawfully, and with intent to defraud, removes or defaces any object or mark which has been lawfully erected or made as an indication of the boundary of any land is guilty of a felony, and is liable to imprisonment for three years.
 
-458. Anyperson who-
+458. Any person who-
 
-(1) wilfullyremoves, defaces or injures any survey mark or boundary mark which shall have been made or erected by or under the direction of any Government department or in the course of or for the purposes of a Government survey; or
+(1) wilfully removes, defaces or injures any survey mark or boundary mark which shall have been made or erected by or under the direction of any Government department or in the course of or for the purposes of a Government survey; or
 
-(2) beingunder an obligation to maintain in repair any boundary mark made or erected as aforesaid, neglects or refuses to repair the same; or
+(2) being under an obligation to maintain in repair any boundary mark made or erected as aforesaid, neglects or refuses to repair the same; or
 
 (3) wilfully removes, defaces or injures any mark erected by an intending applicant for any lease, licence or right under the Minerals Act,
 
@@ -3236,11 +3226,11 @@ is guilty of a simple offence and is liable to imprisonment for three months or 
 
 459A. Any person who, by any unlawful act, obstructs, causes an alteration to be made in the course of or in any way whatsoever hinders or impedes the movement of any aircraft, which is in motion on or in flight over any aerodrome, is guilty of a misdemeanour, and is liable to imprisonment for two years.
 
-459B. Anyperson who commits any nuisance or trespass in or upon any aerodrome or in or upon any building or premises situated on any aerodrome is guilty of a simple offence and is liable to imprisonment for three months or to a fine of forty naira.
+459B. Any person who commits any nuisance or trespass in or upon any aerodrome or in or upon any building or premises situated on any aerodrome is guilty of a simple offence and is liable to imprisonment for three months or to a fine of forty naira.
 
-460. Anyperson who.-
+460. Any person who.-
 
-(1) wilfullydamages, injures, or obstructs any work, way, road, building, turnstile, gate, toll bar, fence, weighing machine engine, tender, carriage, waggon, truck, material, or plant, acquired for or belonging to any railway works; or
+(1) wilfully damages, injures, or obstructs any work, way, road, building, turnstile, gate, toll bar, fence, weighing machine engine, tender, carriage, waggon, truck, material, or plant, acquired for or belonging to any railway works; or
 
 (2) pulls up, removes, defaces, or destroys, or in any way interferes with, any poles, stakes, flags, pegs, lines, marks, or anything driven or placed in or upon the ground, trees, stones, or buildings, or any other material, belonging to any railway works; or
 
@@ -3250,9 +3240,9 @@ is guilty of a simple offence and is liable to imprisonment for three months or 
 
 is guilty of a simple offence, and is liable to imprisonment for three months or to a fine of forty naira.
 
-461. Anyperson who, knowing the contents of the writing, causes any Person to receive any writing threatening that any building or vessel whether complete or not, or any stack of cultivated vegetable produce, or any such produce that is in or under a building, shall he burnt or destroyed, is guilty of a felony, and is liable to imprisonment for seven years.
+461. Any person who, knowing the contents of the writing, causes any Person to receive any writing threatening that any building or vessel whether complete or not, or any stack of cultivated vegetable produce, or any such produce that is in or under a building, shall he burnt or destroyed, is guilty of a felony, and is liable to imprisonment for seven years.
 
-462. Aperson found committing any of the misdemeanours or simple offences defined in this chapter may be arrested without warrant by a peace officer or a member of the police force, or by the owner of the property injured or his servant, or by any person authorised by such owner or servant.
+462. A person found committing any of the misdemeanours or simple offences defined in this chapter may be arrested without warrant by a peace officer or a member of the police force, or by the owner of the property injured or his servant, or by any person authorised by such owner or servant.
 
 Division 3: Forgery and like Offence: Personation
 
@@ -3268,37 +3258,37 @@ seal"includes any stamp, die, or other thing, of whatever material, from which a
 
 "writing"includes an inscription on wood, stone, metal, or other material; it also includes a mere signature and a mark of any kind.
 
-464. Adocument or writing is said to be false-
+464. A document or writing is said to be false-
 
-(a) inthe ca1se of a document which is a register or record kept by lawful authority, 1or an entry in any such register, or which purports to be issued by lawful authority as testifying to the contents of any register or record kept by lawful authority, or as testifying to any fact or event, if any material particular stated in the document is untrue; or
+(a) in the ca1se of a document which is a register or record kept by lawful authority, 1or an entry in any such register, or which purports to be issued by lawful authority as testifying to the contents of any register or record kept by lawful authority, or as testifying to any fact or event, if any material particular stated in the document is untrue; or
 
-(b) ifthe whole or some material part of the document or writing purports to be made by or on behalf of some person who did not make it or authorise it to be made, or if, in a case where the time or place of making is material, although the document or writing is made by or by the authority of the person by whom it purports to be made, it is with a fraudulent intent falsely dated as to the time or place of making; or
+(b) if the whole or some material part of the document or writing purports to be made by or on behalf of some person who did not make it or authorise it to be made, or if, in a case where the time or place of making is material, although the document or writing is made by or by the authority of the person by whom it purports to be made, it is with a fraudulent intent falsely dated as to the time or place of making; or
 
-(c) ifthe whole or some material part of the document or writing purports to be made by or on behalf of some person who does not, in fact, exist; or
+(c) if the whole or some material part of the document or writing purports to be made by or on behalf of some person who does not, in fact, exist; or
 
-(d) ifthe document or writing is made in the name of an existing person, either by that person himself or by his authority, with the fraudulent intention that it should pass as being made by some person, real or fictitious, other than the person who makes it or authorises it to be made.
+(d) if the document or writing is made in the name of an existing person, either by that person himself or by his authority, with the fraudulent intention that it should pass as being made by some person, real or fictitious, other than the person who makes it or authorises it to be made.
 
-Aseal or mark is said to be counterfeit if it is made without lawful authority, and is in such a form as to resemble a genuine seal or mark, or, In the case of a seal, in such a form as to be capable of producing impressions resembling those produced by a genuine seal.
+A seal or mark is said to be counterfeit if it is made without lawful authority, and is in such a form as to resemble a genuine seal or mark, or, In the case of a seal, in such a form as to be capable of producing impressions resembling those produced by a genuine seal.
 
-Arepresentation of the impression of a seal is said to be counterfeit if it is not in fact made by the seal.
+A representation of the impression of a seal is said to be counterfeit if it is not in fact made by the seal.
 
-Theterm "resemble", applied to anything, includes the case where the thing is made to resemble, or is apparently intended to resemble, the object spoken of.
+The term "resemble", applied to anything, includes the case where the thing is made to resemble, or is apparently intended to resemble, the object spoken of.
 
 465. A person who makes a false document or writing knowing it to be false, and with intent that it may in any way be used or acted upon as genuine, whether in the State or elsewhere, to the prejudice of any person, pr with intent that any person may, in the belief that it is genuine, be induced to do or refrain from doing any act, whether in the State or elsewhere, is said to forge the document or writing.
 
-Aperson who makes a counterfeit seal or mark, or makes an impression of a counterfeit seal knowing the seal to be counterfeit, or makes a counterfeit representation of the impression of a genuine seal, or makes without lawful authority an impression of a genuine seal, with intent in either case that the thing so made may in any way be used or acted upon as genuine, whether in the State or elsewhere, to the prejudice of any person, or with intent that any person may, in the belief that it is genuine, he induced to do or refrain from doing any act, whether in the State or elsewhere, is said to forge the seal or mark.
+A person who makes a counterfeit seal or mark, or makes an impression of a counterfeit seal knowing the seal to be counterfeit, or makes a counterfeit representation of the impression of a genuine seal, or makes without lawful authority an impression of a genuine seal, with intent in either case that the thing so made may in any way be used or acted upon as genuine, whether in the State or elsewhere, to the prejudice of any person, or with intent that any person may, in the belief that it is genuine, he induced to do or refrain from doing any act, whether in the State or elsewhere, is said to forge the seal or mark.
 
-Theterm "make a false document or writing" includes altering a genuine document or writing in any material part, either by erasure, obliteration, removal, or otherwise; and making any material addition to the body of a genuine document or writing; and adding to a genuine document or writing any false date, attestation, seal or other material matter.
+The term "make a false document or writing" includes altering a genuine document or writing in any material part, either by erasure, obliteration, removal, or otherwise; and making any material addition to the body of a genuine document or writing; and adding to a genuine document or writing any false date, attestation, seal or other material matter.
 
-Itis immaterial in what language a forged document or writing is expressed.
+It is immaterial in what language a forged document or writing is expressed.
 
-Itis immaterial that the forger of anything forged may not have intended that any particular person should use or act upon it, or that any particular person should be prejudiced by it, or be induced to do or refrain from doing any act.
+It is immaterial that the forger of anything forged may not have intended that any particular person should use or act upon it, or that any particular person should be prejudiced by it, or be induced to do or refrain from doing any act.
 
-Itis immaterial that the thing forged is incomplete or does not purport to be a document, writing, or seal, which would be binding in law for any particular purpose, if it is so made, and is of such a kind, as to indicate that it was intended to be used or acted upon.
+It is immaterial that the thing forged is incomplete or does not purport to be a document, writing, or seal, which would be binding in law for any particular purpose, if it is so made, and is of such a kind, as to indicate that it was intended to be used or acted upon.
 
 466. In the case of an offence which involves the forging or uttering of a document or writing relating to the payment of money, or to the delivery or transfer of any property, or to the creation or performance of any obligation, it is immaterial in what country the money or property is, or purports to be, payable, deliverable, or transferable, or the obligation is, or purports to be, an obligation to be performed; and, if the money or the property purports to be payable, deliverable, or transferable, or the obligation purports to be an obligation to be performed, in some country out of Nigeria, it is immaterial whether the document or writing is under seal or not.
 
-Chapter 44: Punishmentof Forgery and like Offences
+Chapter 44: Punishment of Forgery and like Offences
 
 467. Any person who forges any document, writing, or seal, is guilty of an offence which, unless otherwise stated, is a felony, and he is liable, if no other punishment is provided, to imprisonment for three years.
 
@@ -3306,15 +3296,15 @@ Punishment in Special Cases
 
 (1) If the thing forged-
 
-(a) purportsto be, or is intended by the offender to be understood to be or to be used as, the public seal of Nigeria or of any State of Nigeria or the great or privy seal of any country of the Commonwealth or under the protection of a Commonwealth country, or the seal of the President, or a Governor of a State; or
+(a) purports to be, or is intended by the offender to be understood to be or to be used as, the public seal of Nigeria or of any State of Nigeria or the great or privy seal of any country of the Commonwealth or under the protection of a Commonwealth country, or the seal of the President, or a Governor of a State; or
 
 (b) is a document having on it or affixed to it any such seal, signet, or sign manual, or anything which purports to be, or is intended by the offender to be understood to be, any such seal, signet, or sign manual;
 
-theoffender is liable to imprisonment for life.
+the offender is liable to imprisonment for life.
 
 (2) If the thing forged purports to be, or is intended by the offender to be understood to be or to be used as, any of the following things-
 
-(a) adocument which is evidence of title to any portion of the public debt of Nigeria or of any State thereof or of any other country, or to any dividend or interest payable in respect of any such debt, or a transfer or assignment of any such document, or a receipt or certificate for any interest or money payable or accruing on or in respect of any such public debt;
+(a) a document which is evidence of title to any portion of the public debt of Nigeria or of any State thereof or of any other country, or to any dividend or interest payable in respect of any such debt, or a transfer or assignment of any such document, or a receipt or certificate for any interest or money payable or accruing on or in respect of any such public debt;
 
 (b) a transfer or assignment of a share in any corporation, company, or society, whether domestic or foreign, or of any share or interest in the capital stock of any such corporation, company, or society, or in the debt of any such corporation, company or society, or a receipt or certificate for any interest or money payable or accruing on or in respect of any such share, interest, or debt;
 
@@ -3350,7 +3340,7 @@ the offender is liable to imprisonment for fourteen years.
 
 (3) If the thing forged purports to be, or is intended by the offender to be understood to be or to be used as, any of the following things--
 
-(a) thesignature of the President or a Governor of a State or of a Commissioner, as the case may be, upon any grant, commission, warrant, or order;
+(a) the signature of the President or a Governor of a State or of a Commissioner, as the case may be, upon any grant, commission, warrant, or order;
 
 (b) a seal or stamp used for the purpose of the public revenue in Nigeria or in any other country;
 
@@ -3358,9 +3348,9 @@ the offender is liable to imprisonment for fourteen years.
 
 the offender is liable to imprisonment for fourteen years.
 
-(4) Ifthe thing forged purports to be, or is intended by the offender to be understood to be or to be used as, any of the following things-
+(4) If the thing forged purports to be, or is intended by the offender to be understood to be or to be used as, any of the following things-
 
-(a) theseal of a court of record in any part of a country of the Commonwealth or of a country under the protection of a Commonwealth country, or a seal used at the chambers of a Justice of the Supreme Court or a High Court for stamping or sealing summonses or orders;
+(a) the seal of a court of record in any part of a country of the Commonwealth or of a country under the protection of a Commonwealth country, or a seal used at the chambers of a Justice of the Supreme Court or a High Court for stamping or sealing summonses or orders;
 
 (b) a seal or signature by virtue whereof any document can by law be used as evidence;
 
@@ -3370,41 +3360,41 @@ the offender is liable to imprisonment for fourteen years.
 
 (e) a document or copy of a document of any kind, which document or copy is intended by the offender to be used as evidence in any such court as last aforesaid;
 
-(f) arecord or other document of or belonging to a court of record in any part of a country of the Commonwealth or of a country under the protection of a Commonwealth country;
+(f) a record or other document of or belonging to a court of record in any part of a country of the Commonwealth or of a country under the protection of a Commonwealth country;
 
 (g) a copy or certificate of any record of any such court as last aforesaid;
 
-(h) aninstrument, whether written or printed, or partly written and partly printed, which is made evidence by any Act,  Law, Statute, or Order, in force in Nigeria;
+(h) an instrument, whether written or printed, or partly written and partly printed, which is made evidence by any Act, Law, Statute, or Order, in force in Nigeria;
 
-(i) adocument which a judicial officer is required or authorised by law to make, attest, or issue, and purporting to be made, attested, or issued, by a judicial officer;
+(i) a document which a judicial officer is required or authorised by law to make, attest, or issue, and purporting to be made, attested, or issued, by a judicial officer;
 
-(j) astamp used for denoting the payment of fees or percentages in any court;
+(j) a stamp used for denoting the payment of fees or percentages in any court;
 
 (k) a licence or certificate required or authorised by law to be given for the celebration of a marriage;
 
-(l) aconsent to the marriage of a minor given by a person authorized by law to give it;
+(l) a consent to the marriage of a minor given by a person authorized by law to give it;
 
-(m) acertificate of marriage given under the provisions of the laws relating to the solemnisation of marriage;
+(m) a certificate of marriage given under the provisions of the laws relating to the solemnisation of marriage;
 
 (n) a copy of the registration of a marriage;
 
 (o) a stamp issued or made under the laws relating to the post office;
 
-(p) apower of attorney or a letter of attorney;
+(p) a power of attorney or a letter of attorney;
 
-(q) thesignature of a witness to a power of attorney or letter of attorney;
+(q) the signature of a witness to a power of attorney or letter of attorney;
 
 (r) thesuperscription of any postal matter by any person empowered under any enactment to frank postal matter;
 
-(s) acontract or a writing which with other writings constitutes a contract or is evidence of a contract;
+(s) a contract or a writing which with other writings constitutes a contract or is evidence of a contract;
 
-(t) anauthority or request ,the payment of money or for the delivery of property;
+(t) an authority or request ,the payment of money or for the delivery of property;
 
-(u) anacquittal or discharge or a voucher of having received any property, or any document which is evidence of the receipt of any property;
+(u) an acquittal or discharge or a voucher of having received any property, or any document which is evidence of the receipt of any property;
 
-(v) anymark which under the authority of any Act, Law, Statute, or Order, is impressed upon or otherwise attached to or connected with any article for the purpose of denoting the quality of the article or the fact that it has been examined or approved by or under the authority of some public body or public officer; the offender is liable to imprisonment for seven years.
+(v) any mark which under the authority of any Act, Law, Statute, or Order, is impressed upon or otherwise attached to or connected with any article for the purpose of denoting the quality of the article or the fact that it has been examined or approved by or under the authority of some public body or public officer; the offender is liable to imprisonment for seven years.
 
-(5) Ifthe thing forged purports to be, or is intended by the offender to be understood to be or to be used as, a message to be sent by telegraph, or a message received by telegraph, the offender is liable to the same punishment as if he had forged a document to the same effect as the message.
+(5) If the thing forged purports to be, or is intended by the offender to be understood to be or to be used as, a message to be sent by telegraph, or a message received by telegraph, the offender is liable to the same punishment as if he had forged a document to the same effect as the message.
 
 468. Any person who knowingly avid fraudulently utters a false document or writing, or a counterfeit seal is guilty of an offence of the same kind and is liable to the same punishment as if he had forged the thing in question.
 
@@ -3412,11 +3402,11 @@ It is immaterial whether the false document or writing, or counterfeit seal, was
 
 The term "fraudulently" means an intention that the thing in question shall be used or acted upon as genuine, whether in Nigeria or elsewhere, to the prejudice of some person, whether a particular person or not, or that some person whether a particular person, or not, shall, in the belief that the thing in question is genuine, be induced to do or refrain from doing some act, whether in Nigeria or elsewhere.
 
-469. Anyperson who knowingly utters as and for a subsisting and effectual document any document which has by any lawful authority been ordered to be revoked, cancelled, or suspended, or the operation of which has ceased by effluxion of time, or by death, or by the happening of any other event, is guilty of an offence of the same kind and is liable to the same punishment as if he had forged the document.
+469. Any person who knowingly utters as and for a subsisting and effectual document any document which has by any lawful authority been ordered to be revoked, cancelled, or suspended, or the operation of which has ceased by effluxion of time, or by death, or by the happening of any other event, is guilty of an offence of the same kind and is liable to the same punishment as if he had forged the document.
 
-470. Anyperson who knowingly utters as and for a valid and uncancelled stamp a stamp, or an impression of a seal, used for any purpose connected with the public revenue of Nigeria or of any part of a Commonwealth country or any country under the protection of a Commonwealth country which has been already used or which has been cancelled, is guilty of an offence of the same kind and is liable to the same punishment as if he had forged the stamp or seal.
+470. Any person who knowingly utters as and for a valid and uncancelled stamp a stamp, or an impression of a seal, used for any purpose connected with the public revenue of Nigeria or of any part of a Commonwealth country or any country under the protection of a Commonwealth country which has been already used or which has been cancelled, is guilty of an offence of the same kind and is liable to the same punishment as if he had forged the stamp or seal.
 
-471. Anyperson who, by means of any false and fraudulent representation as to the nature, contents, or operation, of a document, procures another to sign or execute the document, is guilty of an offence of the same kind and is liable to the same punishment as if he had forged the document.
+471. Any person who, by means of any false and fraudulent representation as to the nature, contents, or operation, of a document, procures another to sign or execute the document, is guilty of an offence of the same kind and is liable to the same punishment as if he had forged the document.
 
 472. Any person who, with intent to defraud-
 
@@ -3432,29 +3422,29 @@ is guilty of a felony, and is liable to imprisonment for seven years.
 
 (2) knowingly utters any document or writing so made, signed, or executed, by another person;
 
-isguilty of a felony, and is liable to imprisonment for seven years.
+is guilty of a felony, and is liable to imprisonment for seven years.
 
 474. Any person who procures the delivery or payment to himself or any other person of any property or money by virtue of any probate or letters of administration granted upon a forged testamentary instrument, knowing the testamentary instrument to have been forged, or upon or by virtue of any probate or letters of administration obtained by false evidence, knowing the grant to have been so obtained, is guilty of an offence of the same kind and is liable to the same punishment as if he had forged the document or thing by virtue whereof he procures the delivery or payment.
 
 475. Any person who, without lawful authority or excuse, the proof of which lies on him, purchases or receives from any person, or has in his possession, a forged bank note, whether filled up or in blank, knowing it to be forged, is guilty of a felony, and. is liable to imprisonment for seven years.
 
-476. Anyperson who, being employed in the public service, knowingly and with intent to defraud makes out or delivers to any person a warrant for the payment of any money payable by public authority, for a greater or less amount than that to which the person on whose behalf the warrant is made out is entitled, is guilty of a felony, and is liable to imprisonment for seven years.
+476. Any person who, being employed in the public service, knowingly and with intent to defraud makes out or delivers to any person a warrant for the payment of any money payable by public authority, for a greater or less amount than that to which the person on whose behalf the warrant is made out is entitled, is guilty of a felony, and is liable to imprisonment for seven years.
 
-477. Anyperson who, having the actual custody of any register or record kept by lawful authority, knowingly permits any entry which, in any material particular, is to his knowledge false, to be made in the register or record, is guilty of a felony, and is liable to imprisonment for seven years.
+477. Any person who, having the actual custody of any register or record kept by lawful authority, knowingly permits any entry which, in any material particular, is to his knowledge false, to be made in the register or record, is guilty of a felony, and is liable to imprisonment for seven years.
 
-478. Anyperson who signs or transmits to a person authorised by law to register marriages, a certificate of marriage, or any document purporting to be a certificate of marriage, which in any material particular is to his knowledge false, is guilty of a felony, and is liable to imprisonment for seven years.
+478. Any person who signs or transmits to a person authorised by law to register marriages, a certificate of marriage, or any document purporting to be a certificate of marriage, which in any material particular is to his knowledge false, is guilty of a felony, and is liable to imprisonment for seven years.
 
-479. Anyperson who knowingly and with intent to procure the same to be inserted in a register of births, deaths, or marriages, makes any false statement touching any matter required by law to be registered in any such register, is guilty of a felony, and is liable to imprisonment for three years.
+479. Any person who knowingly and with intent to procure the same to be inserted in a register of births, deaths, or marriages, makes any false statement touching any matter required by law to be registered in any such register, is guilty of a felony, and is liable to imprisonment for three years.
 
-Theoffender cannot be arrested without warrant.
+The offender cannot be arrested without warrant.
 
-Chapter 45: Preparationfor Forgery
+Chapter 45: Preparation for Forgery
 
 480. Any person who, without lawful authority or excuse, the proof of which lies on him-
 
 (1) makes,or begins or prepares to make, or uses, or knowingly has in his possession or disposes of, any paper resembling any paper such as is specially provided by the proper authority for the purpose of being used for making any of the following things-
 
-(a) anydocument acknowledging or being evidence of the indebtedness of the Government of Nigeria or of any part of Nigeria or of the Government of any Commonwealth country or any country under the protection of a Commonwealth country, or of any foreign prince or State, or of any person carrying on the. business of banking, to any person; or
+(a) any document acknowledging or being evidence of the indebtedness of the Government of Nigeria or of any part of Nigeria or of the Government of any Commonwealth country or any country under the protection of a Commonwealth country, or of any foreign prince or State, or of any person carrying on the. business of banking, to any person; or
 
 (b) any stamp, licence, permit, or other document, used for the purposes of the public revenue of Nigeria or of any part of -Nigeria or of any part of a Commonwealth country or any country under the protection of a Commonwealth country; or
 
@@ -3470,7 +3460,7 @@ is guilty of a felony, and is liable to imprisonment for fourteen years, and any
 
 480A. (1) Any person who, without lawful authority or excuse the proof of which lies on him, either orally or in writing makes inquiries of any other person, whether in Nigeria or at any place not in Nigeria-
 
-(a) asto the cost of obtaining or the cost of supplying or as to obtaining or supplying any machinery or instrument or material for the making of any paper or capable of producing in or on any paper any words, figures, letters, marks or lines resembling any words, figures, letters, marks or lines used in or on paper specially provided for any purpose mentioned in paragraph (1) of section 480; or
+(a) as to the cost of obtaining or the cost of supplying or as to obtaining or supplying any machinery or instrument or material for the making of any paper or capable of producing in or on any paper any words, figures, letters, marks or lines resembling any words, figures, letters, marks or lines used in or on paper specially provided for any purpose mentioned in paragraph (1) of section 480; or
 
 (b) as to the cost of printing or otherwise reproducing or as to printing or otherwise reproducing any document referred to in paragraph (1) of section 480; no matter by what name such document may be referred to; or
 
@@ -3482,9 +3472,9 @@ is guilty of a felony, and is liable to imprisonment for fourteen years, and any
 
 481. Any person who, without lawful authority or excuse, the proof of which lies on him-
 
-(1) makesor mends, or begins, or prepares to make or mend, or uses, or knowingly has in his possession or disposes of, any die, plate, or instrument, capable of making an impression resembling that made by any die, plate or instrument, used for the purpose of making any stamp, whether impressed or adhesive, which is used for the purposes of the public revenue or of the Nigerian Postal Services Department in Nigeria or in any other country, or capable of producing in or on paper any words, figures, letters, marks, or lines, resembling any words, figures, letters, marks, or lines used in or on any paper specially provided by the proper authority for any such purpose; or
+(1) makes or mends, or begins, or prepares to make or mend, or uses, or knowingly has in his possession or disposes of, any die, plate, or instrument, capable of making an impression resembling that made by any die, plate or instrument, used for the purpose of making any stamp, whether impressed or adhesive, which is used for the purposes of the public revenue or of the Nigerian Postal Services Department in Nigeria or in any other country, or capable of producing in or on paper any words, figures, letters, marks, or lines, resembling any words, figures, letters, marks, or lines used in or on any paper specially provided by the proper authority for any such purpose; or
 
-(2) knowinglyhas in his possession or disposes of any paper or other material which has on it the impression of any such die, plate, or instrument, or any paper which has on it or in it any such words, figures, letters, marks, or lines, as aforesaid; or
+(2) knowingly has in his possession or disposes of any paper or other material which has on it the impression of any such die, plate, or instrument, or any paper which has on it or in it any such words, figures, letters, marks, or lines, as aforesaid; or
 
 (3) fraudulently,and with intent that use may be made of any such stamp as aforesaid, or of any part of it, removes the stamp from any material in any way whatever; or
 
@@ -3494,13 +3484,13 @@ is guilty of a felony, and is liable to imprisonment for fourteen years, and any
 
 (6) fraudulently,and with intent that use may be made of any such stamp which has been already impressed upon or attached to any material, erases or otherwise removes, either really or apparently, from such material anything whatever written on it; or
 
-(7) knowinglyhas in his possession or disposes of anything obtained or prepared by any such unlawful act as aforesaid;
+(7) knowingly has in his possession or disposes of anything obtained or prepared by any such unlawful act as aforesaid;
 
-isguilty of a felony, and is liable to imprisonment for fourteen years.
+is guilty of a felony, and is liable to imprisonment for fourteen years.
 
 482. Any person who, without lawful authority or excuse, the proof of which lies on him, knowingly has in his possession or disposes of any paper which has been specially provided by the proper authority for the purpose of being used for postage stamps, money orders, or postal orders, before such paper has been lawfully issued for public use, is guilty of a misdemeanour, and is liable to imprisonment for two years.
 
-483. Anyperson who, without lawful authority or excuse, the proof of which lies on him-
+483. Any person who, without lawful authority or excuse, the proof of which lies on him-
 
 (1) makes,or begins or prepares to make, or uses for any postal purpose, or has in his possession, or disposes of any imitation or representation on paper or any other material, of any stamp used for denoting any rate of postage of Nigeria, or of any other country; or
 
@@ -3516,27 +3506,27 @@ Chapter 46: Personation
 
 485. Any person who, without lawful authority or excuse, the proof of which lies on him, makes, in the name of any other person, before any court or person lawfully authorised to take such an acknowledgment, an acknowledgment of liability of any kind, or an acknowledgment of a deed or other instrument, is guilty of a felony, and liable to imprisonment for seven years.
 
-486. Anyperson who utters any document which has been issued by lawful authority to another person, and whereby that other person is certified to be a person possessed of any qualification recognised by law for any purpose, or to be the holder of any office, or to be entitled to exercise any profession, trade, or business, or to be entitled to any right or privilege, or to enjoy any rank or status, and falsely represents himself to be the person named in the document, is guilty of an offence of the same kind and is liable to the same punishment as if he had forged the document.
+486. Any person who utters any document which has been issued by lawful authority to another person, and whereby that other person is certified to be a person possessed of any qualification recognised by law for any purpose, or to be the holder of any office, or to be entitled to exercise any profession, trade, or business, or to be entitled to any right or privilege, or to enjoy any rank or status, and falsely represents himself to be the person named in the document, is guilty of an offence of the same kind and is liable to the same punishment as if he had forged the document.
 
-487. Anyperson who, being a person to whom any document has been issued by lawful authority whereby he is certified to be a person possessed of any qualification recognised by law for any purpose, or to be the holder of any office, or to be entitled to exercise any profession, trade, or business, or to be entitled to any right or privilege, or to enjoy any rank or status, sells, gives or lends the document to another person with intent that that other person may represent himself to be the person named therein, is guilty of a felony, and is liable to imprisonment for three years. The offender cannot be arrested without warrant.
+487. Any person who, being a person to whom any document has been issued by lawful authority whereby he is certified to be a person possessed of any qualification recognised by law for any purpose, or to be the holder of any office, or to be entitled to exercise any profession, trade, or business, or to be entitled to any right or privilege, or to enjoy any rank or status, sells, gives or lends the document to another person with intent that that other person may represent himself to be the person named therein, is guilty of a felony, and is liable to imprisonment for three years. The offender cannot be arrested without warrant.
 
-488. Anyperson who, with the purpose of obtaining any employment, utters any document of the nature of a testimonial or character given to another person, is guilty of a misdemeanour and is liable to imprisonment for one year.
+488. Any person who, with the purpose of obtaining any employment, utters any document of the nature of a testimonial or character given to another person, is guilty of a misdemeanour and is liable to imprisonment for one year.
 
-489. Anyperson who, being a person to whom any such document as is mentioned in the preceding section has been given, gives, sells or lends such document to another person with the intent that that other person may utter such document for the purpose of obtaining any employment is guilty of a misdemeanour, and is liable to imprisonment for three years.
+489. Any person who, being a person to whom any such document as is mentioned in the preceding section has been given, gives, sells or lends such document to another person with the intent that that other person may utter such document for the purpose of obtaining any employment is guilty of a misdemeanour, and is liable to imprisonment for three years.
 
-Division 4:                Offences Connected with Trade and Bread of Contract
+Division 4: Offences Connected with Trade and Bread of Contract
 
 Chapter 47: Fraudulent Debtors
 
 490. Any person who, with intent to defraud his creditors or any of them-
 
-(1) makesany gift, delivery, or transfer of his property, or any charge on his property; or
+(1) makes any gift, delivery, or transfer of his property, or any charge on his property; or
 
-(2) concealsor removes any part of his property after or within two months before the date of any unsatisfied judgment or order for payment of money obtained against him;
+(2) conceals or removes any part of his property after or within two months before the date of any unsatisfied judgment or order for payment of money obtained against him;
 
 is guilty of a misdemeanour, and is liable to imprisonment for one year.
 
-Chapter 48: Offencesin relation to Design Layout Copyright
+Chapter 48: Offences in relation to Design Layout Copyright
 
 Cross-reference Section of the Copyright Act
 
@@ -3550,19 +3540,19 @@ Cross-reference Section of the Copyright Act
 
 (d) by way of trade exhibits in public any infringing copy of any such work; is guilty of a simple offence and is liable to a fine not exceeding four naira for every copy dealt with in contravention of this section, but not exceeding one hundred naira in respect of the same transaction; or, in the case of a second or subsequent offence, either to such fine or to imprisonment for two months.
 
-492. Anyperson who knowingly makes or has in his possession any plate for the purposes of making infringing copies of any work in which copyright subsists, or knowingly and for his private profit causes any such work to be performed in public without the, consent of the owner of the copyright, is guilty of a simple offence and is liable to a fine of one hundred naira; or, in the case of a second or subsequent offence, either to such fine or to imprisonment for two months.
+492. Any person who knowingly makes or has in his possession any plate for the purposes of making infringing copies of any work in which copyright subsists, or knowingly and for his private profit causes any such work to be performed in public without the, consent of the owner of the copyright, is guilty of a simple offence and is liable to a fine of one hundred naira; or, in the case of a second or subsequent offence, either to such fine or to imprisonment for two months.
 
-493. Thecourt before which any proceedings are taken for any offence under the two last preceding sections may, whether the alleged offender is convicted or not, order all copies of the work or all plates in the possession of the alleged offender, which appear to it to be infringing copies or plates for the purpose of making infringing copies, to be destroyed or delivered up to the owner of the copyright or otherwise dealt with as the court may think fit.
+493. The court before which any proceedings are taken for any offence under the two last preceding sections may, whether the alleged offender is convicted or not, order all copies of the work or all plates in the possession of the alleged offender, which appear to it to be infringing copies or plates for the purpose of making infringing copies, to be destroyed or delivered up to the owner of the copyright or otherwise dealt with as the court may think fit.
 
-Chapter 49: SecretCommissions and Corrupt Practices
+Chapter 49: Secret Commissions and Corrupt Practices
 
 494. (1) Any person who-
 
-(a) beingan agent corruptly accepts or obtains or agrees to accept or attempts to obtain, from any person, for himself or for any other person, any gift or consideration as an inducement or reward for doing or for forbearing to do or for having after the commencement of this code done or forborne to do, any act in relation to his principal's affairs or business, or for showing or forbearing to show favour or do favour to any person in relation to his principal's affairs or business; or
+(a) being an agent corruptly accepts or obtains or agrees to accept or attempts to obtain, from any person, for himself or for any other person, any gift or consideration as an inducement or reward for doing or for forbearing to do or for having after the commencement of this code done or forborne to do, any act in relation to his principal's affairs or business, or for showing or forbearing to show favour or do favour to any person in relation to his principal's affairs or business; or
 
-(b) corruptlygives or agrees to give or offers any gift or consideration to any agent as an inducement or reward for doing or forbearing to do, or for having after the commencement of this code done or forborne to do, any act in relation to his principal's affairs or business, or for showing or forbearing to show favour or disfavour to any person in relation to his principal's affairs or business; or
+(b) corruptly gives or agrees to give or offers any gift or consideration to any agent as an inducement or reward for doing or forbearing to do, or for having after the commencement of this code done or forborne to do, any act in relation to his principal's affairs or business, or for showing or forbearing to show favour or disfavour to any person in relation to his principal's affairs or business; or
 
-(c) knowinglygives to any agent, or being an agent knowingly uses with intent to deceive his principal, any receipt, account or other document in respect of which the principal is interested and which contains any statement which is false or erroneous or defective in any material particulars, and which, to his knowledge, is intended to mislead his principal,
+(c) knowingly gives to any agent, or being an agent knowingly uses with intent to deceive his principal, any receipt, account or other document in respect of which the principal is interested and which contains any statement which is false or erroneous or defective in any material particulars, and which, to his knowledge, is intended to mislead his principal,
 
 is guilty of a misdemeanour, and is liable to imprisonment for two years or to a fine of one thousand naira or to both such imprisonment and fine.
 
@@ -3572,7 +3562,7 @@ is guilty of a misdemeanour, and is liable to imprisonment for two years or to a
 
 (4) A prosecution for an offence under this section shall not be instituted except by or with the consent of a law officer.
 
-### Part 7: Miscellaneous Offences
+## Part 7 : Miscellaneous Offences
 
 Chapter 50: Cruelty to Animals
 
@@ -3592,7 +3582,7 @@ Chapter 50: Cruelty to Animals
 
 is guilty of an offence of cruelty and is liable to imprisonment for six months or to a fine of fifty naira, or to both such imprisonment and fine.
 
-(2) Forthe purposes of this section, an owner shall he deemed to have committed cruelty within the meaning of this Chapter if he shall have failed to exercise reasonable care and supervision in respect of the protection of the animal therefrom:
+(2) For the purposes of this section, an owner shall he deemed to have committed cruelty within the meaning of this Chapter if he shall have failed to exercise reasonable care and supervision in respect of the protection of the animal therefrom:
 
 Provided that, when an owner is convicted of permitting cruelty within the meaning of this Chapter by reason only of his having failed to exercise such care and supervision, he is not liable to imprisonment without the option of a fine.
 
@@ -3602,21 +3592,21 @@ Provided that, when an owner is convicted of permitting cruelty within the meani
 
 (b) to the coursing or hunting of any captive animal, unless such animal is liberated in an injured, mutilated or exhausted condition; but a captive animal shall not, for the purposes of this section, be deemed to be coursed or hunted before it is liberated for the purpose of being coursed or hunted, or after it has been recaptured, or if it is under control.
 
-496. Whenthe owner of any animal is convicted of an offence of cruelty under the last preceding section, it shall he lawful for the court, if the court is satisfied that it would be cruel to keep the animal alive, to direct that the animal be destroyed, and to assign the animal to a suitable person for that purpose. Any reasonable expenses incurred in destroying the animal may be ordered by the court to be paid by the owner, and thereupon shall be recoverable in like manner as a fine.
+496. When the owner of any animal is convicted of an offence of cruelty under the last preceding section, it shall he lawful for the court, if the court is satisfied that it would be cruel to keep the animal alive, to direct that the animal be destroyed, and to assign the animal to a suitable person for that purpose. Any reasonable expenses incurred in destroying the animal may be ordered by the court to be paid by the owner, and thereupon shall be recoverable in like manner as a fine.
 
 497. If the owner of any animal shall be guilty of cruelty within the meaning of this Chapter to any animal, the court upon his conviction thereof, may if it thinks fit, in addition to any other punishment, deprive such person of the ownership of the animal, and may make such order as to the disposal of the animal as it may think fit:
 
-Providedthat no order shall be made under this section, unless it is shown by evidence as to a previous conviction, or as to the character of the owner, or otherwise, that the animal, if left with the owner, is likely to be exposed to further cruelty.
+Provided that no order shall be made under this section, unless it is shown by evidence as to a previous conviction, or as to the character of the owner, or otherwise, that the animal, if left with the owner, is likely to be exposed to further cruelty.
 
-498. Whena person in charge of an animal or vehicle is arrested it shall be lawful for any police officer to take charge of such animal or vehicle and to deposit the same in a place of safe custody until the termination of the proceedings or until the court shall direct such animal or vehicle to be delivered to the person charged or to the owner, and the reasonable costs of such detention, including the reasonable costs of any veterinary treatment shall, in the event of a conviction in respect of the animal, be paid by the owner, and such costs may be recovered in like manner as a fine.
+498. When a person in charge of an animal or vehicle is arrested it shall be lawful for any police officer to take charge of such animal or vehicle and to deposit the same in a place of safe custody until the termination of the proceedings or until the court shall direct such animal or vehicle to be delivered to the person charged or to the owner, and the reasonable costs of such detention, including the reasonable costs of any veterinary treatment shall, in the event of a conviction in respect of the animal, be paid by the owner, and such costs may be recovered in like manner as a fine.
 
-499. Inthis Chapter, unless the context otherwise requires-
+499. In this Chapter, unless the context otherwise requires-
 
 "animal"means any domestic or captive animal;
 
-"captiveanimal" means any animal (not being a domestic animal) of whatsoever kind or species, including any bird, fish or reptile, which is in captivity, or confinement, or which is maimed, pinioned or subjected to any appliance or contrivance for the purpose of hindering or preventing its escape from captivity or confinement;
+"captive animal" means any animal (not being a domestic animal) of whatsoever kind or species, including any bird, fish or reptile, which is in captivity, or confinement, or which is maimed, pinioned or subjected to any appliance or contrivance for the purpose of hindering or preventing its escape from captivity or confinement;
 
-"domesticanimal" means any animal or bird which is tamed or which has been or is being sufficiently tamed to serve some purpose for the use of man.
+"domestic animal" means any animal or bird which is tamed or which has been or is being sufficiently tamed to serve some purpose for the use of man.
 
 Chapter 51: Miscellaneous offences in relation to Ships and Wharves
 
@@ -3626,13 +3616,13 @@ Chapter 51: Miscellaneous offences in relation to Ships and Wharves
 
 "Government"means the government of the Federation and includes a State government;
 
-"passengersteamer" means every steamship carrying one or more persons other than the crew, and the owner, his family, friends and servants;
+"passenger steamer" means every steamship carrying one or more persons other than the crew, and the owner, his family, friends and servants;
 
 "ship"includes every description of vessel in the service of the Government and every passenger steamer employed in local navigation on the inland and territorial waters of Nigeria.
 
 501. (1) If any of the following offences is committed on any ship-
 
-(a) ifany person being drunk or disorderly has been on that account refused admission thereto by any duly authorised member of the crew and nevertheless persists in. attempting to enter the ship;
+(a) if any person being drunk or disorderly has been on that account refused admission thereto by any duly authorised member of the crew and nevertheless persists in. attempting to enter the ship;
 
 (b) if any person being drunk or disorderly on board the ship is requested by any duly authorised member of the crew to leave the ship at any place at which he can conveniently do so, and does not comply with the request;
 
@@ -3652,31 +3642,31 @@ Chapter 51: Miscellaneous offences in relation to Ships and Wharves
 
 (j) if any person on board the ship fails when requested by any duly authorised member of the crew either to pay his fare or exhibit such ticket or other receipt, if any, showing the payment of his fare, as is usually given to persons travelling by and paying their fare on the ship;
 
-(k) ifany person travels or attempts to travel in that part of a ship which is set apart for passengers of a superior class to that for which he holds a ticket;
+(k) if any person travels or attempts to travel in that part of a ship which is set apart for passengers of a superior class to that for which he holds a ticket;
 
 (l) if any person travels or attempts to travel in any ship or part of a ship which is not set apart for public passengers and on being ordered by any duly authorised member of the crew to leave such place refuses so to do; the person so offending shall for such offence be liable to a fine of ten naira but that liability shall not prejudice the recovery of any fare payable by him.
 
 (2) Any member of the crew in charge of any ship, and all persons called by him to his assistance, may, without warrant, arrest any person who commits any offence against this section and whose name and address are unknown to him.
 
-(3) Anyperson who commits an offence against this section and on the application of the officer or quartermaster in charge of the ship, refuses to give his name and address, or gives a false name or address, shall be liable to a fine of forty naira.
+(3) Any person who commits an offence against this section and on the application of the officer or quartermaster in charge of the ship, refuses to give his name and address, or gives a false name or address, shall be liable to a fine of forty naira.
 
 502. (1) Any person who-
 
-(a) notbeing a passenger by a ship or not having purchased a ticket to travel by a ship enters upon any enclosed quay, wharf, or landing place, and on being ordered to leave such quay, wharf, or landing place by any servant of the Nigerian Ports Authority or person in charge of such quay, wharf, or landing place or any police officer refuses to do so; or
+(a) not being a passenger by a ship or not having purchased a ticket to travel by a ship enters upon any enclosed quay, wharf, or landing place, and on being ordered to leave such quay, wharf, or landing place by any servant of the Nigerian Ports Authority or person in charge of such quay, wharf, or landing place or any police officer refuses to do so; or
 
 (b) not being a passenger by a ship or not having purchased a ticket to travel by a ship attempts to enter upon any enclosed quay, wharf or landing place, and on being ordered to desist by any servant of the Nigerian Ports Authority or person in charge of such quay, wharf or landing place, or any police officer persists in so doing;
 
-isguilty of a simple offence and is liable to a fine of four naira or in default to imprisonment for one month.
+is guilty of a simple offence and is liable to a fine of four naira or in default to imprisonment for one month.
 
 (2) Any duly authorised member of the crew or any police officer and all persons called by him to his assistance may, without warrant, arrest any person who commits any offence against this section and whose name and address are unknown to him.
 
-503. Anyduly authorised member of the crew of any ship may refuse to receive on board thereof any person who by reason of drunkenness or otherwise is in such a state, or misconducts himself in such a manner, as to cause annoyance or injury to passengers on board, and if any such person is on board, may put him on shore at any convenient place.
+503. Any duly authorised member of the crew of any ship may refuse to receive on board thereof any person who by reason of drunkenness or otherwise is in such a state, or misconducts himself in such a manner, as to cause annoyance or injury to passengers on board, and if any such person is on board, may put him on shore at any convenient place.
 
-504. Forthe purpose of giving jurisdiction under this Chapter, every offence shall be deemed to have been committed and every cause of complaint to have arisen either in the district in which the same actually was committed or arose, or in any district in which the offender or person complained against is or may he found.
+504. For the purpose of giving jurisdiction under this Chapter, every offence shall be deemed to have been committed and every cause of complaint to have arisen either in the district in which the same actually was committed or arose, or in any district in which the offender or person complained against is or may he found.
 
-Chapter 52: Offencesby Members of a Crew
+Chapter 52: Offences by Members of a Crew
 
-505. Inthis Chapter unless the context otherwise requires- "Government" means the government of the Federation and includes a State government;
+505. In this Chapter unless the context otherwise requires- "Government" means the government of the Federation and includes a State government;
 
 "ship"includes every description of vessel used in inland navigation or in the service of the Government, but does not include-
 
@@ -3688,43 +3678,43 @@ voyage"means the period from the date of the entry of the starting of a ship in 
 
 506. A person serving in the crew of a ship shall complete any voyage the ship may be engaged in making when the period of his engagement expires:
 
-Providedthat the person serving after the term of his agreement has expired shall be paid up to the date of the termination of the voyage, at the rate stipulated for under the terms of the agreement under which he is serving.
+Provided that the person serving after the term of his agreement has expired shall be paid up to the date of the termination of the voyage, at the rate stipulated for under the terms of the agreement under which he is serving.
 
 507. (1) Any person who-
 
 (i) having entered into an agreement to serve in the crew of any ship fails to enter upon his employment; or
 
-(ii) beinga member of the crew of any ship,
+(ii) being a member of the crew of any ship,
 
 (a) desertsor without leave or lawful cause absents himself from duty;
 
 (b) isintoxicated during working hours;
 
-(c) refuseswithout reasonable excuse therefor to obey the order of any person in authority over him;
+(c) refuses without reasonable excuse therefor to obey the order of any person in authority over him;
 
 (d) usesabusive or insulting language to any person in authority over him;
 
-(e) wilfullydoes any act tending to the loss of or damage or serious risk to his employers' property;
+(e) wilfully does any act tending to the loss of or damage or serious risk to his employers' property;
 
-(f) refusesor omits without reasonable cause to do any act proper and requisite to be done by him for preserving his employers' property;
+(f) refuses or omits without reasonable cause to do any act proper and requisite to be done by him for preserving his employers' property;
 
 is guilty of a simple offence and is liable to a fine of ten naira.
 
 (2) Any person serving in the crew of any ship who combines with any of the crew to disobey lawful commands, or to neglect duty, or to impede the navigation of the ship or the progress of the voyage shall be liable to imprisonment for three months.
 
-(3) Theoffender may be tried in any place where he is or to which he may be brought.
+(3) The offender may be tried in any place where he is or to which he may be brought.
 
-(4) Amaster or person in charge of an ocean-going ship may inquire into any offence under this section, and may impose upon the offender a fine not exceeding ten naira to be levied by stoppage from the offender's wages.
+(4) A master or person in charge of an ocean-going ship may inquire into any offence under this section, and may impose upon the offender a fine not exceeding ten naira to be levied by stoppage from the offender's wages.
 
-### Part 8: Preparationto Commit Offences: Conspiracy: Accessories after the Fact
+## Part 8 : Preparation to Commit Offences: Conspiracy: Accessories after the Fact
 
 Chapter 53: Attempts,Incitements, and Preparations to Commit Offences: Neglect to prevent Commission of Felony
 
-508. Anyperson who attempts to commit a felony or misdemeanour is guilty of an offence, which, unless otherwise stated, is a misdemeanour.
+508. Any person who attempts to commit a felony or misdemeanour is guilty of an offence, which, unless otherwise stated, is a misdemeanour.
 
 509. Any person who attempts to commit a felony of such a kind that person convicted of it is liable to the punishment of death or of imprisonment for a term of fourteen years or upwards, with or without other punishment, is guilty of a felony, and is liable, if no other punishment is provided, to imprisonment for seven years.
 
-Anyperson who attempts to commit a felony of any other kind is liable, if no other punishment is provided, to a punishment equal to one-half of the greatest punishment to which an offender convicted of the felony which he attempted to commit is liable.
+Any person who attempts to commit a felony of any other kind is liable, if no other punishment is provided, to a punishment equal to one-half of the greatest punishment to which an offender convicted of the felony which he attempted to commit is liable.
 
 510. Any person who attempts to commit a misdemeanour is liable if no other punishment is provided, to a punishment equal to one-half of the greatest punishment to which an offender convicted of the offence which he attempted to commit is liable.
 
@@ -3734,59 +3724,59 @@ Anyperson who attempts to commit a felony of any other kind is liable, if no oth
 
 513. (1) Any person who attempts to procure another to do an act or make an omission of such a nature that if he himself were to do the act or make the omission he would be guilty of an offence, is himself to be deemed guilty of attempting to commit such offence and to be punishable accordingly.
 
-(2) Anyperson who while in Nigeria attempts to procure another to do an act or make an omission at a place not in Nigeria of such a nature--
+(2) Any person who while in Nigeria attempts to procure another to do an act or make an omission at a place not in Nigeria of such a nature--
 
-(a) thatif he were himself to do the act or make the omission in Nigeria he would he guilty of an offence; and
+(a) that if he were himself to do the act or make the omission in Nigeria he would he guilty of an offence; and
 
 (b) that if he were himself to do the act or make the omission at the place where the act or omission is proposed to be done or made he would himself be guilty of an offence under the laws in force at that place, is guilty of an offence of the same kind and is liable to the same punishment as if he were himself to attempt to do the same act or make the same omission in Nigeria.
 
-514. Anyperson who makes or knowingly has in his possession any explosive substance, or any dangerous or noxious engine, instrument, or thing whatever, with intent by means thereof to commit, or for the purpose of enabling any other person by means thereof to commit, any felony, is guilty of a felony, and is liable to imprisonment for three years.
+514. Any person who makes or knowingly has in his possession any explosive substance, or any dangerous or noxious engine, instrument, or thing whatever, with intent by means thereof to commit, or for the purpose of enabling any other person by means thereof to commit, any felony, is guilty of a felony, and is liable to imprisonment for three years.
 
-515. Everyperson who, knowing that a person designs to commit or is committing a felony, fails to use all reasonable means to prevent the commission or completion thereof, is guilty of a misdemeanour, and is liable to imprisonment for two years.
+515. Every person who, knowing that a person designs to commit or is committing a felony, fails to use all reasonable means to prevent the commission or completion thereof, is guilty of a misdemeanour, and is liable to imprisonment for two years.
 
 Chapter 54: Conspiracy
 
-516. Anyperson who conspires with another to commit any felony, or to do any act in any part of the world which if done in Nigeria would be a felony, and which is an offence under the laws in force in the place where it is proposed to be done, is guilty of a felony, and is liable, if no other punishment is provided, to imprisonment for seven years, or, if the greatest punishment to which a person convicted of the felony in question is liable is less than imprisonment for seven years, then to such lesser punishment.
+516. Any person who conspires with another to commit any felony, or to do any act in any part of the world which if done in Nigeria would be a felony, and which is an offence under the laws in force in the place where it is proposed to be done, is guilty of a felony, and is liable, if no other punishment is provided, to imprisonment for seven years, or, if the greatest punishment to which a person convicted of the felony in question is liable is less than imprisonment for seven years, then to such lesser punishment.
 
 516A. (1) Any person who while in a State conspires with another to do any act not in the State which if done in the State would be a felony against the law of the State and which is an offence against the law of the place where it is proposed to be done, is guilty of a felony and is liable, if no other punishment is provided, to imprisonment for seven years, or, if the greatest punishment to which a person convicted of the felony in question is liable is less than imprisonment for seven years, then to such lesser punishment.
 
-(2) Inthis section and section 517A "law of a State" has the meaning assigned to it in section 10A of this code.
+(2) In this section and section 517A "law of a State" has the meaning assigned to it in section 10A of this code.
 
-517. Anyperson who conspires with another to commit any offence which is not a felony, or to do any act in any part of the world, which if done in Nigeria would be an offence but not a felony, and which is an offence under the laws in force in the place where it is proposed to be done, is guilty of a misdemeanour and is liable to imprisonment for two years.
+517. Any person who conspires with another to commit any offence which is not a felony, or to do any act in any part of the world, which if done in Nigeria would be an offence but not a felony, and which is an offence under the laws in force in the place where it is proposed to be done, is guilty of a misdemeanour and is liable to imprisonment for two years.
 
-Theoffender cannot be arrested without warrant.
+The offender cannot be arrested without warrant.
 
 517A. Any person who while in a State conspires with another to do any act not in the State which if done in the State would be an offence against the law of the State (other than a felony) and, which is an offence against the law of the place where it is proposed to be done is guilty of a misdemeanour and is liable to imprisonment for two years.
 
 The offender cannot be arrested without warrant.
 
-518. Anyperson who conspires with another to effect any of the following purposes-
+518. Any person who conspires with another to effect any of the following purposes-
 
-(1) toprevent or defeat the execution or enforcement of any Act, Law, Statute, or Order; or
+(1) to prevent or defeat the execution or enforcement of any Act, Law, Statute, or Order; or
 
-(2) tocause any injury to the person or reputation of any person, or to depreciate the value of any property of any person; or
+(2) to cause any injury to the person or reputation of any person, or to depreciate the value of any property of any person; or
 
-(3) toprevent or obstruct the free and lawful disposition of any property by the owner thereof for its fair value; or
+(3) to prevent or obstruct the free and lawful disposition of any property by the owner thereof for its fair value; or
 
-(4) toinjure any person in his trade or profession; or
+(4) to injure any person in his trade or profession; or
 
-(5) toprevent or obstruct, by means of any act or acts which if done by an individual person would constitute an offence on his part, the free and lawful exercise by any person of his trade, profession, or occupation; or
+(5) to prevent or obstruct, by means of any act or acts which if done by an individual person would constitute an offence on his part, the free and lawful exercise by any person of his trade, profession, or occupation; or
 
-(6) toeffect any unlawful purpose; or
+(6) to effect any unlawful purpose; or
 
-(7) toeffect any lawful purpose by any unlawful means;
+(7) to effect any lawful purpose by any unlawful means;
 
-isguilty of a misdemeanour, and is liable to imprisonment for two years. An offender cannot be arrested without warrant.
+is guilty of a misdemeanour, and is liable to imprisonment for two years. An offender cannot be arrested without warrant.
 
 518A. (1) The provisions of sections 516 to 518 shall not apply to an agreement or combination of two or more persons to do or procure to be done any act in contemplation or furtherance of a trade dispute if such act committed by one person would not he punishable as an offence: Provided that nothing in this section shall exempt from punishment any persons guilty of a conspiracy for which a punishment is provided by any other enactment:
 
-Andprovided further that nothing in this section shall affect the law relating to riot, unlawful assembly, breach of the peace, or sedition, or any offence against the State.
+And provided further that nothing in this section shall affect the law relating to riot, unlawful assembly, breach of the peace, or sedition, or any offence against the State.
 
-(2) Forthe purposes of this section-
+(2) For the purposes of this section-
 
 "offence"does not include an offence punishable only by a fine; and
 
-"tradedispute" has the same meaning as in the Trade Unions Act. CHAPTER 55-Accessories after the Fact
+"trade dispute" has the same meaning as in the Trade Unions Act. CHAPTER 55-Accessories after the Fact
 
 519. Any person who becomes an accessory after the fact to a felony is guilty of a felony, and is liable, if no other punishment is provided, to imprisonment for two years.
 
@@ -3794,7 +3784,7 @@ Andprovided further that nothing in this section shall affect the law relating t
 
 521. Any person who becomes an accessory after the fact to a simple offence is guilty of a simple offence, and is liable to a punishment equal to one-half of the greatest punishment to which the principal offender is liable on conviction.
 
-Subsidiary Legislation
+## Subsidiary Legislation
 
 Subsidiary Legislation
 
@@ -3828,11 +3818,11 @@ Prohibited Publications Orders: Under section 58(1) of the Criminal Code
 
 2. The importation into Nigeria of the following publication, that is to say, the cinematograph film entitled "Song of the Rivers" is hereby prohibited.
 
-1. ThisOrder may be cited as the Criminal Code (Prohibited Importations) Order.
+1. This Order may be cited as the Criminal Code (Prohibited Importations) Order.
 
 2. The importation into Nigeria of-
 
-(a) anyof the publications specified in Part A of the Schedule to this Order; and
+(a) any of the publications specified in Part A of the Schedule to this Order; and
 
 (b) any past or future issue of the periodical publications specified in Part B of the Schedule to this Order, is hereby prohibited.
 
@@ -3984,15 +3974,15 @@ Unlawful Societies Order: under section 62(2)(ii) of the Criminal Code Act
 
 The following societies are hereby declared to be dangerous to the good government of Nigeria-
 
-(a) Thesociety known as "Akpambe".
+(a) The society known as "Akpambe".
 
 (b) The society known as "Ukikwe".
 
 (c) The society known as "Ogrinia".
 
-(d) Thesociety known as "Ekpa".
+(d) The society known as "Ekpa".
 
-(e) Thesociety now operating in the ljebu Province and purporting to operate under the style of Majeobaje or Majekobaje.
+(e) The society now operating in the ljebu Province and purporting to operate under the style of Majeobaje or Majekobaje.
 
 The following societies are hereby declared for the purposes of Chapter 9 of the Criminal Code to be societies dangerous to the good government of Nigeria-
 
@@ -4000,13 +3990,13 @@ The following societies are hereby declared for the purposes of Chapter 9 of the
 
 (g) The society commonly known as Gbogbo Agbaiye.
 
-(h) Thesociety commonly known as Aiye Peju.
+(h) The society commonly known as Aiye Peju.
 
-(i) Thesociety commonly known as the Union des Populations du Cameroun.
+(i) The society commonly known as the Union des Populations du Cameroun.
 
-(j) Thesociety commonly known as the Cameroons Democratic Youth but with the alternative French title Jeunesse Democratique Camerounaise.
+(j) The society commonly known as the Cameroons Democratic Youth but with the alternative French title Jeunesse Democratique Camerounaise.
 
-(k) Thesociety commonly known as the Kamerun Women's Democratic Union but with the alternative French title Union des Femmes Camerounaises.
+(k) The society commonly known as the Kamerun Women's Democratic Union but with the alternative French title Union des Femmes Camerounaises.
 
 (l) The society commonly. known as the "Sawaba Party" or alternatively Parti Sawaba.
 
@@ -4014,23 +4004,23 @@ Witchcraft and Juju Order: under sections 207(2) and 210(f)
 
 The worship or invocation of the jujus hereinafter mentioned is hereby prohibited-
 
-(1) Thejuju commonly called Sopono, the god of smallpox;
+(1) The juju commonly called Sopono, the god of smallpox;
 
-(2) Thejuju commonly called Chuku, or the Long Juju;
+(2) The juju commonly called Chuku, or the Long Juju;
 
 (3) The juju commonly called Obonorio or Obonorie;
 
-(4) Thejuju commonly called Iffalluni;
+(4) The juju commonly called Iffalluni;
 
 (5) The juju commonly called Afa;
 
-(6) Thejuju known as Akpakpage, situated in the town of Asagba in the Warri Province;
+(6) The juju known as Akpakpage, situated in the town of Asagba in the Warri Province;
 
 (7) The juju commonly known as Nwadiani;
 
 (8) The jujus known as Abara (Agbara, Abala) or Igwe and Raba.
 
-(9) Thejuju commonly called Nwa-Chuku or Onyilora.
+(9) The juju commonly called Nwa-Chuku or Onyilora.
 
 (10) The juju commonly called Odene.
 
@@ -4062,7 +4052,7 @@ The making, use or possession of the drum known as the Ikoro drum, which is beli
 
 1. This Order may be cited as the Prohibited Juju (Angulama-nom- awo) Order.
 
-2. Theworship or invocation of the juju known as "Angulama-nom-awo" is hereby prohibited.
+2. The worship or invocation of the juju known as "Angulama-nom-awo" is hereby prohibited.
 
 3. The making, use or possession of any drug, charm, image or other article whatsoever which is associated with the invocation or cult of the juju "Angulama-nom-awo" is hereby prohibited.
 

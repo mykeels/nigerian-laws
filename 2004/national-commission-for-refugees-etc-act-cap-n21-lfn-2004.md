@@ -1,6 +1,10 @@
-# 
+# National Commission for Refugees, etc. Act
 
-ARRANGEMENT OF SECTIONS
+CAP. N21 L.F.N. 2004
+
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+
+## Arrangement of Sections
 
 ### PART I
 
@@ -28,7 +32,7 @@ The Federal Commissioner for Refugees, etc.
 
 ### PART IV
 
-Appeal Board  7. Establishment of Refugees Appeal Board.
+Appeal Board 7. Establishment of Refugees Appeal Board.
 
 ### PART V
 
@@ -64,37 +68,37 @@ SECTION
 
 Miscellaneous
 
-SCHEDULES
+### Schedules
 
-FIRST SCHEDULE
+### First Schedule
 
 Articles of conventions applicable to recognised refugees and protected persons
 
-SECOND SCHEDULE
+### Second Schedule
 
-Protocol relating to the status of refugees of  31 st January, 1967
+Protocol relating to the status of refugees of 31 st January, 1967
 
-THIRD SCHEDULE
+### Third Schedule
 
-Organisation of African Unity Convention governing the specific aspects of refugee problems in Africa
+Organisation of African Unity Convention governing the specific aspects of refugee problems in Africa
 
 NATIONAL COMMISSION FOR REFUGEES (ESTABLISHMENT ETC.) ACT
 
 An Act to establish the National Commission for Refugees for safeguarding the interest and treatment of persons who are seeking to become refugees in Nigeria or persons seeking political asylum in Nigeria and other matters incidental thereto.
 
-[29th December, 1989]        [Commencement.]
+[29th December, 1989] [Commencement.]
 
-### PART I
+## PART I
 
 Prohibition of expulsion of refugees, etc.
 
-1. Prohibition of expulsion or return of refugees
+### 1. Prohibition of expulsion or return of refugees
 
 (1) As from the commencement of this Act and notwithstanding any other law or enactment, no person who is a refugee within the meaning of this Act shall be refused entry into Nigeria, expelled, extradited or returned in any manner whatsoever, to the frontiers of any territory where-
 
 (a) his life or freedom would be threatened on account of his race, religion, nationality, membership of a particular group or political opinion; or
 
-(b) his life, physical integrity or liberty could be threatened on account of external aggression, occupation, foreign domination or events seriously disrupting public order in any  part or   the whole of that territory.
+(b) his life, physical integrity or liberty could be threatened on account of external aggression, occupation, foreign domination or events seriously disrupting public order in any part or the whole of that territory.
 
 (2) The provisions of subsection (1) of this section, shall not apply to a refugee who-
 
@@ -102,19 +106,19 @@ Prohibition of expulsion of refugees, etc.
 
 (b) is convicted by a court or tribunal for committing any serious crime as stipulated in the conventions contained in First to Third Schedules to this Act.
 
-(3) No person, claiming to be a refugee within the meaning of this Act who has illegally entered into or is illegally present in Nigeria, shall be expelled, extradited or returned merely by reason   of his illegal entry or presence in Nigeria or any part of Nigeria pending the determination of his application for a refugee status.
+(3) No person, claiming to be a refugee within the meaning of this Act who has illegally entered into or is illegally present in Nigeria, shall be expelled, extradited or returned merely by reason of his illegal entry or presence in Nigeria or any part of Nigeria pending the determination of his application for a refugee status.
 
 (4) A person who has lawfully entered into or is lawfully present in Nigeria and who wishes to remain in Nigeria on the grounds that he is a refugee within the meaning of this Act, shall not be compelled to leave Nigeria unless he has found another country of asylum.
 
-2. Officeto be responsible for matters relating to refugees
+### 2. Office to be responsible for matters relating to refugees
 
 The office of the Secretary to the Federal Government shall, subject to the provisions of this Act, be charged with responsibility for matters relating to refugees or refugee status.
 
-### PART II
+## PART II
 
-Establishment and functions of the National Commission for Refugees
+### Establishment and functions of the National Commission for Refugees
 
-3. Establishment and composition of the National Commission for Refugees
+### 3. Establishment and composition of the National Commission for Refugees
 
 (1) There is hereby established, under the supervision of the Secretary to the Federal Government, a commission to be called the National Commission for Refugees (in this Act referred to as "the Commission") which shall consist of-
 
@@ -128,13 +132,13 @@ Establishment and functions of the National Commission for Refugees
 
 (e) the Permanent Secretary of the Ministry of Internal Affairs or his representative; and
 
-(f) the representative of the United Nations High Commissioner for Refugees in Nigeria, as observer to be invited by the Commission, from time to time, to the meetings of the Commission   when matters to be considered by the Commission have international import or are of global importance to refugees.
+(f) the representative of the United Nations High Commissioner for Refugees in Nigeria, as observer to be invited by the Commission, from time to time, to the meetings of the Commission when matters to be considered by the Commission have international import or are of global importance to refugees.
 
 (2) The Commission shall hold its meetings as and when the chairman is of the opinion that the Commission should meet and shall keep and furnish the Secretary to the Federal Government with records of its meetings.
 
 (3) A member of the staff of the secretariat of the Federal Commissioner for Refugees shall perform secretarial duties during the meetings of the Commission.
 
-4. Functions of the Commission, etc.
+### 4. Functions of the Commission, etc.
 
 (1) The functions of the Commission shall be to-
 
@@ -150,11 +154,11 @@ Establishment and functions of the National Commission for Refugees
 
 (4) When there is a large scale influx of persons claiming to fall within the meaning of refugees under this Act, the Commission shall meet on an emergency basis and advise the Federal Government on the appropriate measures to be taken, including the provision of adequate facilities and services, necessary for the care of the particular group of persons affected by the influx.
 
-### PART III
+## PART III
 
 The Federal Commissioner for Refugees, etc.
 
-5. Appointment of the Federal Commissioner for Refugees
+### 5. Appointment of the Federal Commissioner for Refugees
 
 (1) There shall be appointed by the President, a Federal Commissioner for Refugees (in this Act referred to as "the Federal Commissioner") who shall-
 
@@ -170,11 +174,11 @@ The Federal Commissioner for Refugees, etc.
 
 (2) The Federal Commissioner shall perform the functions conferred upon him by this section under the supervision of the Secretary to the Federal Government, including compliance with any general instructions that may be given to him by the Secretary to the Federal Government.
 
-6. Eligibility Committee
+### 6. Eligibility Committee
 
 (1) There is hereby established, under the supervision of the Federal Commissioner, a committee to be known as the Eligibility Committee for Refugees (in this Act referred to as "the Eligibility Committee"), which shall consist of-
 
-(a) the Permanent Secretary, Ministry of Foreign Affairs or his representative, as  chairman;
+(a) the Permanent Secretary, Ministry of Foreign Affairs or his representative, as chairman;
 
 (b) the director of the Immigration Department or his representative;
 
@@ -188,9 +192,9 @@ The Federal Commissioner for Refugees, etc.
 
 (b) register persons who have been granted refugee status under this Act; and
 
-(c) exercise any other powers and perform any other duties that may be assigned to it, from time to time, by the Federal Commissioner for the Secretary to the  Federal Government.
+(c) exercise any other powers and perform any other duties that may be assigned to it, from time to time, by the Federal Commissioner for the Secretary to the Federal Government.
 
-### PART IV
+## PART IV
 
 Appeal Board
 
@@ -208,11 +212,11 @@ Appeal Board
 
 (6) The Board may invite the appellant for an oral interview and shall allow him to be represented by a legal practitioner, if he so desires.
 
-### PART V
+## PART V
 
 Procedures for seeking refugee status
 
-8. Application for refugee's status
+### 8. Application for refugee's status
 
 (1) Application for the grant of a refugee's status shall be made to the Federal Commissioner through the nearest competent officer or through the office of the United Nations High Commissioner for Refugees in Nigeria.
 
@@ -232,7 +236,7 @@ Procedures for seeking refugee status
 
 (9) If the applicant is finally refused a refugee status, he shall be given reasonable time to seek admission as a refugee into another country.
 
-9. Residence in Nigeria pending recognition as refugee or after refusal of recognition
+### 9. Residence in Nigeria pending recognition as refugee or after refusal of recognition
 
 Notwithstanding the provision of any other law, any person who has applied under section 8 of this Act for grant of refugee status and every member of his family, shall have the right to remain within Nigeria-
 
@@ -242,15 +246,15 @@ Notwithstanding the provision of any other law, any person who has applied under
 
 (c) where such person has appealed under subsection (7) of section 8 of this Act and his appeal has been unsuccessful, until such person has been allowed a reasonable time and if he is in detention, has in addition been afforded reasonable facilities to seek admission to another country of his choice.
 
-10. Cessation or stay of proceedings in respect of illegal entry by refugees and protected persons
+### 10. Cessation or stay of proceedings in respect of illegal entry by refugees and protected persons
 
 Notwithstanding the provisions of the Customs, Excise, and Tariff, etc., (Consolidation) Act, as amended, no proceedings shall be instituted or continued against any person or any member of his family in respect of his unlawful entry into or unlawful presence within Nigeria-
 
-(a) if such person applies under section 8 of this Act for the grant of a refugee status, until a decision has been made on the application and, where appropriate, until such person has   had an opportunity of exhausting his right of appeal under that section; or
+(a) if such person applies under section 8 of this Act for the grant of a refugee status, until a decision has been made on the application and, where appropriate, until such person has had an opportunity of exhausting his right of appeal under that section; or
 
 (b) if such person has been granted refugee status
 
-11. Residence in Nigeria of persons granted refugees status, etc.
+### 11. Residence in Nigeria of persons granted refugees status, etc.
 
 (l) Every person who has been granted refugee status under this Act and members of his family shall, subject to the provisions of this Act, be-
 
@@ -262,7 +266,7 @@ Notwithstanding the provisions of the Customs, Excise, and Tariff, etc., (Consol
 
 (2) Every refugee and members of his family lawfully staying in Nigeria shall, in accordance with Article 28 of the 1951 United Nations Refugees Convention and Article VI of the Organisation of African Unity Convention of 10th September, 1969, Governing the Specific Aspects of Refugees Problems in Africa (hereafter referred to as "the 1969 OAU Convention"), be issued with the United Nations Travel Document.
 
-12. Withdrawal of status of refugee
+### 12. Withdrawal of status of refugee
 
 (1) If, at any time, the Federal Commissioner considers that there are reasonable grounds for believing that a person who has been granted a refugee status for the purposes of this Act-
 
@@ -284,7 +288,7 @@ Notwithstanding the provisions of the Customs, Excise, and Tariff, etc., (Consol
 
 (b) shall cause the person concerned to be notified in writing of his decision on the matter.
 
-13. Right of appeal to the Secretary to the Federal Government
+### 13. Right of appeal to the Secretary to the Federal Government
 
 (1) Any person who is aggrieved by a decision of the Federal Commissioner to withdraw the grant of refugee status may, within seven days of being notified of such withdrawal, appeal in writing to the Secretary to the Federal Government.
 
@@ -304,11 +308,11 @@ Provided that, before reaching a decision on an appeal, the Secretary to the Fed
 
 (b) where the person concerned has appealed to the Secretary to the Federal Government under subsection (1) of this section, the date on which the Secretary to the Federal Government notifies the person that he confirms the decision of the Federal Commissioner: Provided that nothing contained in this section shall be construed as preventing a person who became a refugee by virtue of being a member of the family of the person concerned, from himself applying for the grant of a refugee status.
 
-### PART VI
+## PART VI
 
 Treatment of members of the family of a refugee
 
-14. Family members of refugees
+### 14. Family members of refugees
 
 The Federal Commissioner and all competent officers shall ensure that-
 
@@ -316,11 +320,11 @@ The Federal Commissioner and all competent officers shall ensure that-
 
 (b) the members of the family of a refugee are permitted to enter Nigeria and to remain therein as long as the refugee concerned is permitted to remain in Nigeria under this Act.
 
-### PART VII
+## PART VII
 
-Rights and duties of refugees
+### Rights and duties of refugees
 
-15. Rights and duties of refugees
+### 15. Rights and duties of refugees
 
 Every person granted a refugee status in Nigeria shall be entitled to the rights and subject to the duties contained in-
 
@@ -342,7 +346,7 @@ Every person granted a refugee status in Nigeria shall be entitled to the rights
 
 Subject to the provisions of relevant laws and regulations relating to naturalisation, the Federal Commissioner shall use his best endeavours to assist a refugee, who has satisfied the criteria relating to the acquisition of Nigerian nationality, to acquire the status of naturalisation under such relevant laws and regulations.
 
-### PART VIII
+## PART VIII
 
 Miscellaneous
 
@@ -368,7 +372,7 @@ The Commission may-
 
 (b) the appointment of additional committee and the assignment to such committees of functions to be exercised, subject to the direction and control of the Federal Commissioner or the Eligibility Committee, in relation to the reception, treatment and welfare of refugees;
 
-(c) the procedure at meetings of the Eligibility Committee and of additional committees, referred to in paragraph (b)of this subsection, including the participation at such meetings of the representative of the United Nations High Commissioner for Refugees in Nigeria;
+(c) the procedure at meetings of the Eligibility Committee and of additional committees, referred to in paragraph (b)of this subsection, including the participation at such meetings of the representative of the United Nations High Commissioner for Refugees in Nigeria;
 
 (d) the procedure for the consideration of application for the grant of refugee status and the form in which such applications shall be made;
 
@@ -384,7 +388,7 @@ The Commission may-
 
 Provided that the Secretary to the Government of the Federation shall not make regulations for such a purpose, except with the approval of the Minister, to whom the administration of the Prisons Act has been assigned;
 
-(j) requiring employers, when considering applications for employment made by persons who are not citizens of Nigeria, to give preference to applicants who are refugees;
+(j) requiring employers, when considering applications for employment made by persons who are not citizens of Nigeria, to give preference to applicants who are refugees;
 
 (k) co-operation and consultation with the United Nations High Commissioner for Refugees concerning applicants for refugee status;
 
@@ -424,25 +428,27 @@ Provided that the Secretary to the Government of the Federation shall not make r
 
 In this Act, unless the context otherwise requires-
 
-"country of nationality" in relation to a person who has more than one nationality, means each of the countries of which that person is a national;
+"country of nationality" in relation to a person who has more than one nationality, means each of the countries of which that person is a national;
 
-"competent officer" means immigration officer, customs officer, police or security officer;
+"competent officer" means immigration officer, customs officer, police or security officer;
 
-"frontier" means land-frontier, sea-frontier, port or airport of entry;
+"frontier" means land-frontier, sea-frontier, port or airport of entry;
 
-"members of the family" in relation to a refugee means spouse or spouses, unmarried children under the age of maturity and any other relative of the refugee who is dependent on him.
+"members of the family" in relation to a refugee means spouse or spouses, unmarried children under the age of maturity and any other relative of the refugee who is dependent on him.
 
 22. Short title
 
 This Act may be cited as the National Commission for Refugees, etc. Act.
 
-SCHEDULES
+## Schedules
 
-FIRST SCHEDULE [Section 15 (a).]
+## First Schedule
+
+[Section 15 (a).]
 
 Articles of Conventions applicable to recognised refugees and protected persons
 
-CHAPTER I
+### CHAPTER I
 
 Articles of Convention relating to the status of refugees of the 28th July, 1951
 
@@ -450,7 +456,7 @@ ARTICLE I
 
 Definition of the term "refugee"
 
-A. For the purposes of the present Convention, the term "refugee" shall apply to any person who-
+A. For the purposes of the present Convention, the term "refugee" shall apply to any person who-
 
 (1) Has been considered a refugee under the Arrangements of 12 May, 1926 and 30 June, 1928 or under the Conventions of 28 October, 1933 and 10 February, 1938, the Protocol of 14 September, 1939 or the Constitution of the International Refugee Organisation;
 
@@ -458,9 +464,9 @@ Decisions of non-eligibility taken by the International Refugee Organisation dur
 
 (2) As a result of events occurring before 1 January, 1951 and owing to well-founded fear of being persecuted for reasons of race, religion, nationality, membership of a particular social group or political opinion, is outside the country of his nationality and is unable or, owing to such fear, is unwilling to avail himself of the protection of that country; or who, not having a nationality and being outside the country of his former habitual residence as a result of such events, is unable or, owing to such fear, is willing to return to it.
 
-In the case of a person who has more than one nationality, the term "the country of his nationality" shall mean each of the countries of which he is a national, and a person shall not be deemed to be lacking the protection of the country of his nationality if, without any valid reason based on well-founded fear, he has not availed himself of the protection of one of the countries of which he is a national.
+In the case of a person who has more than one nationality, the term "the country of his nationality" shall mean each of the countries of which he is a national, and a person shall not be deemed to be lacking the protection of the country of his nationality if, without any valid reason based on well-founded fear, he has not availed himself of the protection of one of the countries of which he is a national.
 
-B. (1) For the purposes of this Convention, the words "events occurring before 1 January, 1951" in Article 1, section A, shall be understood to mean either-
+B. (1) For the purposes of this Convention, the words "events occurring before 1 January, 1951" in Article 1, section A, shall be understood to mean either-
 
 (a) "events occurring in Europe before 1 January, 1951"; or
 
@@ -468,7 +474,7 @@ B. (1) For the purposes of this Convention, the words "events occurring before 
 
 and each Contracting State shall make a declaration at the time of signature, ratification or accession, specifying which of these meanings it applies for the purpose of its obligations under this Convention.
 
-(2) Any Contracting State which has adopted alternative (a) may at any time extend its obligations by adopting alternative (b) by means of notification addressed to the Secretary-General of the United Nations.
+(2) Any Contracting State which has adopted alternative (a) may at any time extend its obligations by adopting alternative (b) by means of notification addressed to the Secretary-General of the United Nations.
 
 C. This Convention shall cease to apply to any person falling under the terms of section A if-
 
@@ -490,7 +496,7 @@ Provided that this paragraph shall not apply to a refugee falling under section 
 
 D. This Convention shall not apply to persons who are at present receiving from organs or agencies of the United Nations, other than the United Nations High Commissioner for Refugees, protection or assistance.
 
-When such protection or assistance has ceased for any reason, without the position of such person being definitively settled in accordance with the relevant resolutions adopted by the General Assembly of the United Nations, these persons shall ipso facto be entitled to the benefits of this Convention.
+When such protection or assistance has ceased for any reason, without the position of such person being definitively settled in accordance with the relevant resolutions adopted by the General Assembly of the United Nations, these persons shall ipso facto be entitled to the benefits of this Convention.
 
 E. This Convention shall not apply to a person who is recognised by the competent authorities of the country in which he has taken residence as having the rights and obligations which are attached to the possession of the nationality of that country.
 
@@ -530,7 +536,7 @@ ARTICLE 6
 
 The term "in the same circumstances"
 
-For the purpose of this Convention, the term "in the same circumstances" implies that any requirements (including requirements as to length and conditions of sojourn or residence), which the particular individual would have to fulfil for the enjoyment of the right in question, if he were not a refugee, must be fulfilled by him, with the exception of requirements which, by their nature, a refugee is incapable of fulfilling.
+For the purpose of this Convention, the term "in the same circumstances" implies that any requirements (including requirements as to length and conditions of sojourn or residence), which the particular individual would have to fulfil for the enjoyment of the right in question, if he were not a refugee, must be fulfilled by him, with the exception of requirements which, by their nature, a refugee is incapable of fulfilling.
 
 ARTICLE 7
 
@@ -574,7 +580,7 @@ Refugee seamen
 
 In the case of refugees regularly serving as crew members on board a ship flying the nag of a Contracting State, that State shall give sympathetic consideration to their establishment on its territory and the issue of travel documents to them or their temporary admission to its territory, particularly with a view to facilitating their establishment in another country.
 
-CHAPTER II
+### CHAPTER II
 
 Juridical status
 
@@ -610,11 +616,11 @@ Access to courts
 
 1. A refugee shall have free access to the courts of law on the territory of all Contracting States.
 
-2. A refugee shall enjoy in the Contracting State in which he has his habitual residence the same treatment as a national in matters pertaining to access to the courts, including assistance and exemption from cautio judicatum solvi.
+2. A refugee shall enjoy in the Contracting State in which he has his habitual residence the same treatment as a national in matters pertaining to access to the courts, including assistance and exemption from cautio judicatum solvi.
 
 3. A refugee shall be accorded in the matters referred to in paragraph 2 in countries other than that in which he has his habitual residence, the treatment granted to a national of the country of his habitual residence.
 
-CHAPTER III
+### CHAPTER III
 
 Gainful employment
 
@@ -648,9 +654,9 @@ Liberal professions
 
 2. The Contracting States shall use their best endeavours consistently with their laws and constitutions to secure the settlement of such refugees in the territories other than the metropolitan territory, for whose international relation they are responsible.
 
-CHAPTER IV
+### CHAPTER IV
 
-Welfare  ARTICLE 20
+Welfare ARTICLE 20
 
 Rationing
 
@@ -696,7 +702,7 @@ Labour legislation and social security
 
 4. The Contracting States will give sympathetic consideration to extending to refugees so far as possible the benefits of similar agreements which may at any time be in force between such Contracting States and non-Contracting States.
 
-CHAPTER V
+### CHAPTER V
 
 Administrative measures
 
@@ -770,7 +776,7 @@ Expulsion
 
 ARTICLE 33
 
-Prohibition of expulsion or return ("refoulement")
+Prohibition of expulsion or return ("refoulement")
 
 1. No Contracting State shall expel or return ("refouler") a refugee in any manner whatsoever, to the frontiers of territories where his life or freedom would be threatened, on account of his race, religion, nationality, membership of a particular social group or political opinion.
 
@@ -782,7 +788,7 @@ Naturalisation
 
 The Contracting States shall as far as possible facilitate the assimilation and naturalisation of refugees. They shall in particular make every effort to expedite naturalisation proceedings and to reduce as far as possible the charges and costs of such proceedings.
 
-CHAPTER VI
+### CHAPTER VI
 
 Executory and transitory provisions
 
@@ -798,9 +804,11 @@ Co-operation of the national authorities with the United Nations
 
 (b) the implementation of this Convention; and
 
-(c) laws, regulations and decrees which are, or may hereafter be, in force relating  to refugees.
+(c) laws, regulations and decrees which are, or may hereafter be, in force relating to refugees.
 
-SCHEDULE [Article 28.]
+## Schedule
+
+[Article 28.]
 
 Travel document
 
@@ -834,19 +842,21 @@ Paragraph 6
 
 3. The Contracting States shall give sympathetic consideration to renewing or extending the validity of travel documents.
 
-SECOND SCHEDULE [Section 15 (b).]
+## Second Schedule
 
-Protocol relating to the status of refugees of  31 January, 1967
+[Section 15 (b).]
 
-Entry into force: 4 October, 1967, inaccordance with Article Vlll
+Protocol relating to the status of refugees of 31 January, 1967
 
-Text: United Nations Treaty Series No. 8791 Vo/. 606 P. 267  The States Parties to the present Protocol-
+Entry into force: 4 October, 1967, inaccordance with Article Vlll
+
+Text: United Nations Treaty Series No. 8791 Vo/. 606 P. 267 The States Parties to the present Protocol-
 
 Considering that the Convention relating to the Status of refugees done at Geneva on 28 July, 1951 (hereinafter referred to as "the Convention"), covers only those persons who have become refugees as a result of events occurring before 1 January, 1951.
 
 Considering that new refugee situations have arisen since the Convention was adopted and that the refugees concerned may therefore not fall within the scope of the Convention.
 
-Considering that it is desirable that equal status should be enjoyed by all refugees covered by the definition in the Convention, irrespective of the dateline 1 January, 1951.
+Considering that it is desirable that equal status should be enjoyed by all refugees covered by the definition in the Convention, irrespective of the date line 1 January, 1951.
 
 Have agreed as follows-
 
@@ -856,7 +866,7 @@ General provision
 
 1. The States Parties to the present Protocol undertake to apply Articles 2 to 34 inclusive of the Convention to refugees as herein after defined.
 
-2. For the purposes of the present Protocol, the term "refugees" shall, except as regards the applications of paragraph 3 of this Article, mean any person within the definition of Article 1 of the Convention as if the words "As a result of events occurring before I January, 1951 and and the words " ... as a result of such events" in Article lA (2) were omitted.
+2. For the purposes of the present Protocol, the term "refugees" shall, except as regards the applications of paragraph 3 of this Article, mean any person within the definition of Article 1 of the Convention as if the words "As a result of events occurring before I January, 1951 and and the words " ... as a result of such events" in Article lA (2) were omitted.
 
 3. The present Protocol shall be applied by the States Parties hereto, without any geographic limitation, save that existing declarations made by States already parties to the Convention in accordance with Article IB (l) (a) of the Convention, shall, unless extended under Article IB (2) thereof, apply also under the present Protocol.
 
@@ -914,7 +924,7 @@ Reservations and declarations
 
 3. Any State making a reservation in accordance with paragraph I of this Article may, at any time, withdraw such reservation by a communication to that effect, addressed to the Secretary-General of the United Nations.
 
-4. Declarations made under Article 40, paragraphs I and 2 of the Convention by a State Party thereto which accedes to the present Protocol shall be deemed to apply in respect of the present Protocol, unless upon accession, a notification to the contrary is addressed by the State Party concerned, to the Secretary-General of the United Nations. The provisions of Article 40, paragraphs 2 and 3, and of Article 44, paragraph 3, of the Convention, shall be deemed to apply mutatis mutandis to the present Protocol.
+4. Declarations made under Article 40, paragraphs I and 2 of the Convention by a State Party thereto which accedes to the present Protocol shall be deemed to apply in respect of the present Protocol, unless upon accession, a notification to the contrary is addressed by the State Party concerned, to the Secretary-General of the United Nations. The provisions of Article 40, paragraphs 2 and 3, and of Article 44, paragraph 3, of the Convention, shall be deemed to apply mutatis mutandis to the present Protocol.
 
 ARTICLE IX
 
@@ -938,7 +948,7 @@ A copy of the present Protocol, of which the Chinese, English, French, Russian a
 
 APPENDIX
 
-General Assembly Resolution 2/98 (XXI)Protocol relating to the Status of Refugees The General Assembly,
+General Assembly Resolution 2/98 (XXI)Protocol relating to the Status of Refugees The General Assembly,
 
 Considering that the Convention relating to the Status of Refugees signed at Geneva on 28 July, 1951, covers only those persons who have become refugees as a result of events occurring before I January, 1951.
 
@@ -956,13 +966,15 @@ Considering that the Economic and Social Council, in its resolution 1186 (XII) o
 
 1495th plenary meeting, 16 December, 1966.
 
-THIRD SCHEDULE [Section 16 (c).]
+## Third Schedule
+
+[Section 16 (c).]
 
 Organisation of African Unity Convention governing the specific aspects of refugee problems in Africa
 
-Adopted by the Assembly of Heads of State and Government at its ordinary session (Addis Ababa, 10 September, /969)
+Adopted by the Assembly of Heads of State and Government at its ordinary session (Addis Ababa, 10 September, /969)
 
-Entry into Force: 20 June, 1974, inaccordance with Article XI Text: United Nations Treaty Series No. 1469/                                        Preamble
+Entry into Force: 20 June, 1974, inaccordance with Article XI Text: United Nations Treaty Series No. 1469/ Preamble
 
 We, the Heads of State and Government assembled in the city of Addis Ababa, from 6-10 September, 1969.
 
@@ -992,9 +1004,9 @@ ARTICLE I
 
 Definition of the term "refugee"
 
-1. For the purposes of this Convention, the term "refugee" shall mean every person who, owing to well-founded fear of being persecuted for reasons of race, religion, nationality, membership of a particular social group or political opinion, is outside the country of his nationality and is unable or, owing to such fear, is unwilling to avail himself of the protection of that country, or who, not having a nationality and being outside the country of his former habitual residence as a result of such events, is unable or, owing to such fear, unwilling to return to it.
+1. For the purposes of this Convention, the term "refugee" shall mean every person who, owing to well-founded fear of being persecuted for reasons of race, religion, nationality, membership of a particular social group or political opinion, is outside the country of his nationality and is unable or, owing to such fear, is unwilling to avail himself of the protection of that country, or who, not having a nationality and being outside the country of his former habitual residence as a result of such events, is unable or, owing to such fear, unwilling to return to it.
 
-2. The term "refugee" shall also apply to every person who, owing to external aggression, occupation, foreign domination or events seriously disturbing public order in either part or the whole of his country of origin or nationality, is compelled to leave his place of habitual residence in order to seek refuge in another place outside his country of origin or nationality.
+2. The term "refugee" shall also apply to every person who, owing to external aggression, occupation, foreign domination or events seriously disturbing public order in either part or the whole of his country of origin or nationality, is compelled to leave his place of habitual residence in order to seek refuge in another place outside his country of origin or nationality.
 
 3. In the case of a person who has several nationalities, the term "a country of which he is a national" shall mean each of the countries of which he is a national, and a person shall not be deemed to be lacking the protection of the country of which he is a national if, without any valid reason based on well-founded fear, he has not availed himself of the protection of one of the countries of which he is a national.
 
@@ -1074,7 +1086,7 @@ ARTICLE VI
 
 Travel documents
 
-1. Subject to Article III, Member States shall issue to refugees lawfully staying in their territories travel documents in accordance with the United Nations Convention relating to the Status of Refugees and the Schedule and Annex thereto, for the purpose of travel outside their territory, unless compelling reasons of national security or public order otherwise require. Member States may issue such a travel document to any other refugee in their territory.
+1. Subject to Article III, Member States shall issue to refugees lawfully staying in their territories travel documents in accordance with the United Nations Convention relating to the Status of Refugees and the Schedule and Annex thereto, for the purpose of travel outside their territory, unless compelling reasons of national security or public order otherwise require. Member States may issue such a travel document to any other refugee in their territory.
 
 2. Where an African country of second asylum accepts a refugee from a country of first asylum, the country of first asylum may be dispensed from issuing a document with a return clause.
 
@@ -1148,147 +1160,79 @@ Notifications by the Administrative Secretary-General of the Organisation of Afr
 
 The Administrative Secretary-General of the Organisation of African Unity shall inform all members of the Organisation-
 
-(a) of signatures, ratifications and accessions in accordance with Article X;   (b) of entry into force, in accordance with Article XI;
+(a) of signatures, ratifications and accessions in accordance with Article X; (b) of entry into force, in accordance with Article XI;
 
-(c) of requests for amendments submitted under the terms of Article XII;   (d) of denunciations, in accordance with Article XIII.
+(c) of requests for amendments submitted under the terms of Article XII; (d) of denunciations, in accordance with Article XIII.
 
 IN WITNESS WHEREOF WE, the Heads of African State and Government, have signed this Convention.
 
-1.
+1. Algeria
 
-Algeria
+2. Botswana
 
-2.
+3. Burundi
 
-Botswana
+4. Cameroon
 
-3.
+5. Central African Republic
 
-Burundi
+6. Chad
 
-4.
+7. Congo (Brazzaville)
 
-Cameroon
+8. Congo (Kinshasa)
 
-5.
+9. Dahomey
 
-Central African Republic
+10. Equatorial Guinea
 
-6.
+11. Ethiopia
 
-Chad
+12. Gabon
 
-7.
+13. Gambia
 
-Congo (Brazzaville)
+14. Ghana
 
-8.
+15. Guinea
 
-Congo (Kinshasa)
+16. Cote D'Ivoire
 
-9.
+17. Kenya
 
-Dahomey
+18. Lesotho
 
-10.
+19. Liberia
 
-Equatorial Guinea
+20. Libya
 
-11.
+21. Madagascar
 
-Ethiopia
+22. Malawi
 
-12.
+23. Mali
 
-Gabon
+24. Mauritania
 
-13.
+25. Mauritius
 
-Gambia
+26. Morocco
 
-14.
+27. Niger
 
-Ghana
+28. Nigeria
 
-15.
+29. Rwanda
 
-Guinea
+30. Senegal
 
-16.
+31. Sierra Leone
 
-Cote D'Ivoire
+32. Somalia
 
-17.
+33. Sudan
 
-Kenya
-
-18.
-
-Lesotho
-
-19.
-
-Liberia
-
-20.
-
-Libya
-
-21.
-
-Madagascar
-
-22.
-
-Malawi
-
-23.
-
-Mali
-
-24.
-
-Mauritania
-
-25.
-
-Mauritius
-
-26.
-
-Morocco
-
-27.
-
-Niger
-
-28.
-
-Nigeria
-
-29.
-
-Rwanda
-
-30.
-
-Senegal
-
-31.
-
-Sierra Leone
-
-32.
-
-Somalia
-
-33.
-
-Sudan
-
-34.
-
-Swaziland
+34. Swaziland
 
 35
 
@@ -1318,7 +1262,7 @@ Burkina Faso
 
 Zambia
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 
