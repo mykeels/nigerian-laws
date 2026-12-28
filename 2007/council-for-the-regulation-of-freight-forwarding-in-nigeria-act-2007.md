@@ -100,11 +100,11 @@ An Act to establish a council for the regulation of freight forwarding in Nigeri
 
 [2007 No. 59.]
 
-[30th April, 2007]                                                                                      [Commencement.]
+[30th April, 2007] [Commencement.]
 
 ENACTED by the National Assembly of the Federal Republic of Nigeria.
 
-### PART I - Establishment, Membership, Tenure of Office and Functions of the Council for the  Regulation of Freight Forwarding in Nigeria.
+### PART I - Establishment, Membership, Tenure of Office and Functions of the Council for the Regulation of Freight Forwarding in Nigeria.
 
 1. Establishmentof the Council for the Regulation of Freight Forwarding in Nigeria
 
@@ -116,17 +116,17 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria.
 
 2. Membership of the Council
 
-(1) The Council shall consist of the following members from the Register of  Freight Forwarders--
+(1) The Council shall consist of the following members from the Register of Freight Forwarders--
 
 (a) one person who shall be elected by the Council from members of Council as Chairman;
 
 (b) one person who shall be elected by the Council from members of Council as Vice-Chairman;
 
-(c) eight persons to be elected by the freight forwarders for the first four years reflect   the practitioners at the two major maritime zones as well as cargo airport and land borders in accordance with the provision of the Third Schedule to this Act.
+(c) eight persons to be elected by the freight forwarders for the first four years reflect the practitioners at the two major maritime zones as well as cargo airport and land borders in accordance with the provision of the Third Schedule to this Act.
 
 [Third Schedule.]
 
-(d) six persons appointed by the Minister to represent the six geo-political zones of the   Federation in rotation for two years at a time, no two of whom shall be indigenes of the same State;
+(d) six persons appointed by the Minister to represent the six geo-political zones of the Federation in rotation for two years at a time, no two of whom shall be indigenes of the same State;
 
 (e) two persons appointed by the Minister to represent institutions of higher learning offering courses in international trade and transport and any related courses in rotation;
 
@@ -148,7 +148,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria.
 
 (viii) Nigerian Railway Corporation;
 
-(ix) Nigerian Association of Chambers of Commerce, Industry, Mining and Agriculture;
+(ix) Nigerian Association of Chambers of Commerce, Industry, Mining and Agriculture;
 
 (g) five (5) persons elected from amongst registered freight forwarders operating in each of the following zones-
 
@@ -178,7 +178,7 @@ Functions of the Council
 
 (a) determining the persons or classes of persons who constitute freight forwarders for the purposes of this Act;
 
-(b) determining the standards of knowledge and skill to be attained by persons seeking to   be registered as freight forwarders and raising those standards from time to time in accordance with international industry practice;
+(b) determining the standards of knowledge and skill to be attained by persons seeking to be registered as freight forwarders and raising those standards from time to time in accordance with international industry practice;
 
 (c) regulating and controlling the practice of freight forwarding;
 
@@ -188,9 +188,9 @@ Functions of the Council
 
 (f) ensuring uniform standards of professional conduct and education relevant to freight forwarding practice;
 
-(g) promoting the highest standard of competence, practice and conduct among members  of the profession;
+(g) promoting the highest standard of competence, practice and conduct among members of the profession;
 
-(h) securing, in accordance with the provisions of this Act the establishment and  maintenance of registers of persons entitled to practice as registered freight forwarders and the publication from time to time of the list of such persons;
+(h) securing, in accordance with the provisions of this Act the establishment and maintenance of registers of persons entitled to practice as registered freight forwarders and the publication from time to time of the list of such persons;
 
 (i) encouragingparticipation of members in international exchange programme; and
 
@@ -210,17 +210,17 @@ Functions of the Council
 
 (2) There shall be paid into the Fund of the Council-
 
-(a) an annual practicing fee payable by every freight forwarder in an amount determined   by the Council;
+(a) an annual practicing fee payable by every freight forwarder in an amount determined by the Council;
 
 (b) allfees and other moneys payable to the Council under this Act; and
 
-(c) such other moneys as may be payable to the Council, in the Course of the discharge of  its functions.
+(c) such other moneys as may be payable to the Council, in the Course of the discharge of its functions.
 
 (3) There shall be paid out of the Fund of the Council established pursuant to subsection (1) of this Section--
 
 (a) the remuneration and allowances of the Registrar and other employees of the Council;
 
-(b) such reasonable travelling and subsistence allowance of members of the Council in  respect of the time spent on the business of the Council as the Council may approve;
+(b) such reasonable travelling and subsistence allowance of members of the Council in respect of the time spent on the business of the Council as the Council may approve;
 
 (c) any other expenses approved and incurred by the Council in the discharge of its functions under this Act.
 
@@ -252,41 +252,41 @@ Expenditure of the Council
 
 (4) Subject to the foregoing provision of this section, the Council shall make rules with respect to the form and keeping of the register and the making of entries therein, and in particular--
 
-(a) regulating the making of application for enrolment or registration, as the case may be,   and providing for the evidence to be produce in support of such applications;
+(a) regulating the making of application for enrolment or registration, as the case may be, and providing for the evidence to be produce in support of such applications;
 
-(b) providing for the notification to the Registrar, by the person to whom any registered   particulars relates, of any change in those particulars;
+(b) providing for the notification to the Registrar, by the person to whom any registered particulars relates, of any change in those particulars;
 
-(c) authorizing a registered person to have any qualification which is in relation to the  profession, either an approved qualification or an accepted qualification for the purposes of this Act, registered in relation to his name in addition to or, as he may elect, in substitution for any other qualification so registered;
+(c) authorizing a registered person to have any qualification which is in relation to the profession, either an approved qualification or an accepted qualification for the purposes of this Act, registered in relation to his name in addition to or, as he may elect, in substitution for any other qualification so registered;
 
 (d) specifying the fees, including any annual subscription, to be paid to the Council in respect of the entry of names on the register, and authorizing the Registrar to refuse to enter a name on the register until any fee specified for the entry has been paid;
 
-(e) specifying anything falling to be specified under the foregoing provisions of this section,  but rules made for the purposes of paragraph (d) of this subsection shall not come into force until they are confirmed by order of the Minister.
+(e) specifying anything falling to be specified under the foregoing provisions of this section, but rules made for the purposes of paragraph (d) of this subsection shall not come into force until they are confirmed by order of the Minister.
 
 (5) The Registrar shall under the direction and subject to the requirement of the Council- -
 
 (a) correct in accordance with the Council's directions, any entry in the Register which the Council directs him to correct as being in the Council's opinion an entry which was incorrectly made;
 
-(b) make, from time to time, any necessary alteration to the registered particulars of  registered persons;
+(b) make, from time to time, any necessary alteration to the registered particulars of registered persons;
 
 (c) removefrom the Register, the name of any registered person who has died; and
 
-(d) record the names of members of the Council who are in default for more than six  months in the payments of annual subscriptions, and to take such action in relation thereto (including removal of the names of defaulters from the Register) as the Council may direct or require.
+(d) record the names of members of the Council who are in default for more than six months in the payments of annual subscriptions, and to take such action in relation thereto (including removal of the names of defaulters from the Register) as the Council may direct or require.
 
 (6) If the Registrar--
 
 (a) sends by post to any registered person a registered letter addressed to him at his address on the Register enquiring whether the registered particulars relating to him are correct and receives no reply to letter within the period of six months from the date of posting it; and
 
-(b) upon the expiration of that period sends in the like manner to the person in question a  second similar letter and receives no reply to that letter within three months from the date of posting it, the Registrar may remove the particulars relating to the person in question from the Register; and that the council may direct the Registrar to restore to the appropriate part of the Register any particulars removed therefrom under this subsection.
+(b) upon the expiration of that period sends in the like manner to the person in question a second similar letter and receives no reply to that letter within three months from the date of posting it, the Registrar may remove the particulars relating to the person in question from the Register; and that the council may direct the Registrar to restore to the appropriate part of the Register any particulars removed therefrom under this subsection.
 
 12. Publicationof Register and list of corrections
 
 (1) The Registrar shall-
 
-(a) cause the Register to be printed, published and put on sale to members of the public  not  later  two years from the commencement of this Act; and
+(a) cause the Register to be printed, published and put on sale to members of the public not later two years from the commencement of this Act; and
 
-(b) thereafter in each year to cause to be printed, published and put on sale as aforesaid,  either a corrected edition of the Register or a list of corrections made to the Register, since it was last printed; and
+(b) thereafter in each year to cause to be printed, published and put on sale as aforesaid, either a corrected edition of the Register or a list of corrections made to the Register, since it was last printed; and
 
-(c) cause a print of each edition of the Register and of each list or corrections to be  deposited at the principal office of the Council; and
+(c) cause a print of each edition of the Register and of each list or corrections to be deposited at the principal office of the Council; and
 
 (d) keep the Register and lists so deposited to be made available to members of the public at all reasonable times for inspection.
 
@@ -302,29 +302,29 @@ Expenditure of the Council
 
 (a) he has attended a course of training approved by the Council under section 15 of this Act;
 
-(b) the course was conducted at an institution approved by the Council, or partly at one  such institution and partly at another or others;
+(b) the course was conducted at an institution approved by the Council, or partly at one such institution and partly at another or others;
 
 (c) heholds a qualification approved by the Council;
 
 (d) heholds a certificate of experience issued pursuant to section 20 (1);
 
-(f) he has completed a minimum of five years practical working experience in an  approved freight forwarding establishment and submits an acceptable certificate of experience;
+(f) he has completed a minimum of five years practical working experience in an approved freight forwarding establishment and submits an acceptable certificate of experience;
 
 (2) Subject as aforesaid, a person shall also be entitled to be registered under this Act if -
 
-(a) he passes the qualifying examination conducted by an institution approved   by the Council and completes the practical training prescribed; or
+(a) he passes the qualifying examination conducted by an institution approved by the Council and completes the practical training prescribed; or
 
-(b) holds a qualification granted outside Nigeria and for the time being accepted by the  Council and is by law entitled to practice for all purposes as a freight forwarder in the country in which the qualification was granted and, if the Council so requires, he satisfies the Council that he has had sufficient experience as a freight forwarder;
+(b) holds a qualification granted outside Nigeria and for the time being accepted by the Council and is by law entitled to practice for all purposes as a freight forwarder in the country in which the qualification was granted and, if the Council so requires, he satisfies the Council that he has had sufficient experience as a freight forwarder;
 
-(c) he holds an approved degree in transport or maritime studies from a     recognized higher institution and has passed the professional examinations  approved by the Council.
+(c) he holds an approved degree in transport or maritime studies from a recognized higher institution and has passed the professional examinations approved by the Council.
 
-(3) An applicant for registration shall in addition to evidence of qualification,  satisfy the Council that-
+(3) An applicant for registration shall in addition to evidence of qualification, satisfy the Council that-
 
 (a) heis of good character;
 
 (b) he has attained the age of twenty-one years; and
 
-(c) hehas not been convicted in Nigeria or elsewhere of an offence involving  fraud or  dishonesty.
+(c) hehas not been convicted in Nigeria or elsewhere of an offence involving fraud or dishonesty.
 
 (4) The Council may, in its sole discretion, provisionally, accept a qualification produced in respect of an application for registration under this section or direct that the application be renewed within such period as may be specified in the direction.
 
@@ -342,17 +342,17 @@ Expenditure of the Council
 
 (1) Subject to subsection 2 of this section, the Council may approve any institution for the purposes of this Act and may for those purposes approve--
 
-(a) any course of training at any approved institution which is intended for persons seeking  to become or are already freight forwarders and which the Council considers is designed to confer on persons completing it sufficient knowledge and skill for practice of that  profession;
+(a) any course of training at any approved institution which is intended for persons seeking to become or are already freight forwarders and which the Council considers is designed to confer on persons completing it sufficient knowledge and skill for practice of that profession;
 
-(b) any qualification which, as a result of an examination taken in conjunction with a course   of training approved by the Council under this section is granted to candidates reaching a standard at the examination indicating in the opinion of the Council that the  candidates have sufficient knowledge and skill to practice as freight forwarders;
+(b) any qualification which, as a result of an examination taken in conjunction with a course of training approved by the Council under this section is granted to candidates reaching a standard at the examination indicating in the opinion of the Council that the candidates have sufficient knowledge and skill to practice as freight forwarders;
 
-(c) any institution either in Nigeria or elsewhere, which the Council considers is properly  organized and equipped for conducting the whole or any part of a course of training approved by the Council under this section.
+(c) any institution either in Nigeria or elsewhere, which the Council considers is properly organized and equipped for conducting the whole or any part of a course of training approved by the Council under this section.
 
 (2) The Council shall from time to time publish in the Federal Gazette a list of qualifications in the profession of freight forwarding approved by it, and subject thereto the Council shall not approve for the purposes of subsection (1) of this section, a qualification granted by an institution in Nigeria unless the qualification has been so published by the Council.
 
 (3) The Council may, if it thinks fit, withdraw any approval given under this section in respect or any course, qualification or institution; but before withdrawing such an approval the Council shall--
 
-(a) give notice that it proposes to do so to each person in Nigeria appearing to the Council     to be a person by whom the course is conducted or the qualification is granted or the institution is controlled, as the case may be;
+(a) give notice that it proposes to do so to each person in Nigeria appearing to the Council to be a person by whom the course is conducted or the qualification is granted or the institution is controlled, as the case may be;
 
 (b) afford each such person an opportunity of making to the Council representations with regard to the proposal; and
 
@@ -366,23 +366,23 @@ Expenditure of the Council
 
 (a) as soon as possible publish a copy of every such instrument in the Gazette; and
 
-(b) not later than seven days before its publication as aforesaid, send a copy of the  instrument to the Minister.
+(b) not later than seven days before its publication as aforesaid, send a copy of the instrument to the Minister.
 
 16. Supervision of instructions and examinations leading to approved qualifications
 
 (1) The Council shall keep itself informed of the nature of--
 
-(a) the instruction given at approved institutions to persons attending approved courses of  training; and
+(a) the instruction given at approved institutions to persons attending approved courses of training; and
 
 (b) the examination as a result of which approved qualifications are granted, and for the purposes of performing that duty, the Council may appoint, either from among its members or otherwise, persons to visit approved institutions or to observe such examinations.
 
 (2) A visitor appointed under this section shall report to the Council on—
 
-(a) the adequacy of the instructions given to persons attending approved courses of  training at institutions visited by him;
+(a) the adequacy of the instructions given to persons attending approved courses of training at institutions visited by him;
 
 (b) the adequacy of the examinations attended by him; and
 
-(c) any other matters relating the institutions or examinations on which the Council may, either generally or in a particular case, request him to report, but no such visitor shall interfere with the giving of any instruction or the holding of any examination.
+(c) any other matters relating the institutions or examinations on which the Council may, either generally or in a particular case, request him to report, but no such visitor shall interfere with the giving of any instruction or the holding of any examination.
 
 (3) On receiving a report made in pursuance of this section, the Council may, if it thinks fit, and shall, if so required by the institution send a copy of the report to the person appearing to the Council to be in charge of the institution or responsible for the examination to which the report relates, requesting that person to make an observation on the report to the Council within such period as may be specified in the request, not being less than one month beginning with the date of the request.
 
@@ -418,9 +418,9 @@ Expenditure of the Council
 
 (2) The conditions aforesaid are—
 
-(a) he shall have served for the prescribed period in Nigeria with a view to obtaining a   certificate of experience;
+(a) he shall have served for the prescribed period in Nigeria with a view to obtaining a certificate of experience;
 
-(b) he shall have acquired during his employment practical experience under the personal   supervision and guidance of one or more registered freight forwarders for such periods as may be prescribed; and
+(b) he shall have acquired during his employment practical experience under the personal supervision and guidance of one or more registered freight forwarders for such periods as may be prescribed; and
 
 (c) the manner in which he carried out the duties of his employment and his conduct during the period of his employment shall have been satisfactory.
 
@@ -430,7 +430,7 @@ Expenditure of the Council
 
 (a) receive from his employer particulars in writing of the grounds of the refusal; and
 
-(b) appeal from the refusal to a Committee of the Council in accordance with rules made by  the Council in that behalf (including rules as to the time within which appeals are to be brought,
+(b) appeal from the refusal to a Committee of the Council in accordance with rules made by the Council in that behalf (including rules as to the time within which appeals are to be brought,
 
 and on any such appeal the Committee shall either dismiss the appeal or itself issue the certificate of experience in question or give such other discretions in matter as it considers just.
 
@@ -440,13 +440,13 @@ and on any such appeal the Committee shall either dismiss the appeal or itself i
 
 21. Establishment of Disciplinary Tribunal and Investigation Panel
 
-(1) There shall be a tribunal to be known as the Registered Freight Forwarders Disciplinary   Tribunal (in this Act referred to as “the Tribunal”) which shall be charged with the duty of considering and determining any case referred to it by the Investigating Panel   established by the following provisions of this section and any other case of which the Tribunal has cognisance under the following provisions of this Act.
+(1) There shall be a tribunal to be known as the Registered Freight Forwarders Disciplinary Tribunal (in this Act referred to as “the Tribunal”) which shall be charged with the duty of considering and determining any case referred to it by the Investigating Panel established by the following provisions of this section and any other case of which the Tribunal has cognisance under the following provisions of this Act.
 
-(2) The Tribunal shall consist of the Chairman of the Council and eight other members of   the Council appointed by the Council.
+(2) The Tribunal shall consist of the Chairman of the Council and eight other members of the Council appointed by the Council.
 
-(3) There shall be a body to be known as the Registered Freight Forwarders Investigating  Panel (in this Act referred to as “the Panel”) which shall be charged with the duty of-
+(3) There shall be a body to be known as the Registered Freight Forwarders Investigating Panel (in this Act referred to as “the Panel”) which shall be charged with the duty of-
 
-(a) conducting a preliminary investigation into any case where it is alleged that a person  registered has misbehaved in his capacity as a freight forwarder  or should for any other reason be subject of proceedings before the tribunal; and
+(a) conducting a preliminary investigation into any case where it is alleged that a person registered has misbehaved in his capacity as a freight forwarder or should for any other reason be subject of proceedings before the tribunal; and
 
 (b) deciding whether the case should be referred to the Tribunal.
 
@@ -460,23 +460,23 @@ and on any such appeal the Committee shall either dismiss the appeal or itself i
 
 (1) Where-
 
-(a) a member is convicted, by any court or tribunal in Nigeria or elsewhere having power to  award imprisonment, of an offence (whether or not punishable with imprisonment) which in the opinion of the Tribunal is incompatible with the status of a registered    freight forwarder; or
+(a) a member is convicted, by any court or tribunal in Nigeria or elsewhere having power to award imprisonment, of an offence (whether or not punishable with imprisonment) which in the opinion of the Tribunal is incompatible with the status of a registered freight forwarder; or
 
-(b) a person provisionally registered under this Act is likewise convicted in circumstances   such that the Council is satisfied that his name ought to be removed from the Register;  or
+(b) a person provisionally registered under this Act is likewise convicted in circumstances such that the Council is satisfied that his name ought to be removed from the Register; or
 
-(c) a person fully registered under this Act is judged by the Tribunal to be guilty of infamous  conduct in any professional respect; or
+(c) a person fully registered under this Act is judged by the Tribunal to be guilty of infamous conduct in any professional respect; or
 
-(d) the Tribunal is satisfied that the name of any person has been fraudulently registered;    or
+(d) the Tribunal is satisfied that the name of any person has been fraudulently registered; or
 
-(e) The Tribunal is satisfied that the partnership, firm, or organization has been practicing as  freight forwarders without the annual registration,
+(e) The Tribunal is satisfied that the partnership, firm, or organization has been practicing as freight forwarders without the annual registration,
 
 the Tribunal may, if it thinks fit, give a direction reprimanding that person or ordering the Registrar to strike his name off the relevant part of the Register.
 
 (2) The Tribunal may, if it thinks fit, defer or further defer its decision as to the giving of a direction under subsection (1) of this section until a subsequent meeting of the Tribunal; but--
 
-(a) no decision shall be deferred under this subsection for periods exceeding two years in   the aggregate; and
+(a) no decision shall be deferred under this subsection for periods exceeding two years in the aggregate; and
 
-(b) no person shall be a member of the Tribunal for the purpose of reaching a decision,   which has been deferred or further deferred, unless he unless he was present as a member of the Tribunal when the decision was deferred.
+(b) no person shall be a member of the Tribunal for the purpose of reaching a decision, which has been deferred or further deferred, unless he unless he was present as a member of the Tribunal when the decision was deferred.
 
 (3) For the purpose of subsection (1) of this section, a person shall not be treated as convicted, unless the conviction stands at a time when no appeal or further appeal is pending or may (without extension of time) be brought in connection with the conviction.
 
@@ -496,7 +496,7 @@ and shall not take effect except in accordance with the foregoing provision of t
 
 (7) A person whose name is struck off the Register in pursuance of a direction of the Tribunal under this section, shall not be entitled to be enrolled or registered again except in pursuance of a direction in that behalf given by the Tribunal on the application of that person; and a direction under this section far the striking off of a person’s name from the Register may prohibit an application under this subsection by that person until the expiration of such period from the date of the direction (and where he has duly made such an application, from the date of his last application) as may be specified in the direction:
 
-### PART VI  - Miscellaneous
+### PART VI - Miscellaneous
 
 23. Application of this Act to unregistered persons
 
@@ -510,7 +510,7 @@ Any person not a registered freight forwarders who but for this Act, would have 
 
 (b) he renders professional service or assistance in or about matters of principle or detail relating to freight forwarding; or
 
-(c) he renders any other service which may by regulations made by the Council, be  designated as service constituting freight forwarding practice.
+(c) he renders any other service which may by regulations made by the Council, be designated as service constituting freight forwarding practice.
 
 (2) Nothing in this section shall be construed so as to apply to persons who, while in the employment of any Government or, are required under the terms of or in the course of such employment to perform the duties or any of the duties of a freight forwarder.
 
@@ -520,17 +520,17 @@ Any person not a registered freight forwarders who but for this Act, would have 
 
 (a) for the training of suitable persons in freight forwarding;
 
-(b) for the supervision and regulation of the engagement, training and transfer of such  persons.
+(b) for the supervision and regulation of the engagement, training and transfer of such persons.
 
 (2) The Council may also make rules—
 
 (a) prescribing the amount and due date for payment of the annual subscription;
 
-(b) prescribing the form of licence to practice to be issued annually or, if the Council thinks   fit, by endorsement on an existing licence; and
+(b) prescribing the form of licence to practice to be issued annually or, if the Council thinks fit, by endorsement on an existing licence; and
 
 (c) restricting the right to practice in default of payment of the amount of the annual subscription where the default continues for longer than such period as may be prescribed by the rules.
 
-(3       Rules made under this section shall, if the Chairman of the Council so directs, be published in the Gazette.
+(3 Rules made under this section shall, if the Chairman of the Council so directs, be published in the Gazette.
 
 26. Provisions of library facilities, etc.
 
@@ -538,7 +538,7 @@ The Council shall-
 
 (a) provide and maintain a library comprising books and publications for the advancement of knowledge of freight forwarding and such other books and publications as the Council may think necessary for the purpose; and
 
-(b) encourage research into freight forwarding methods and allied subjects to the extent  that the Council may from time to time consider necessary.
+(b) encourage research into freight forwarding methods and allied subjects to the extent that the Council may from time to time consider necessary.
 
 27. Offences
 
@@ -546,13 +546,13 @@ The Council shall-
 
 (a) for or in expectation of reward holds himself out to practice as such; or
 
-(b) without reasonable excuse takes or uses any name, title, addition or description  implying that he is authorized by law to practice as a registered freight forwarder, commits an offence.
+(b) without reasonable excuse takes or uses any name, title, addition or description implying that he is authorized by law to practice as a registered freight forwarder, commits an offence.
 
 (2) Any person on the provisional Register who, otherwise than in accordance with section 13(4) of this Act—
 
 (a) for or in expectation of reward holds himself out to practice as such; or
 
-(b) without reasonable excuse takes or uses any name, title, addition or description  implying that he is authorized by law to practice as a registered freight forwarder,
+(b) without reasonable excuse takes or uses any name, title, addition or description implying that he is authorized by law to practice as a registered freight forwarder,
 
 commits an offence.
 
@@ -570,7 +570,7 @@ commits an offence.
 
 (a) on summary conviction, to a fine of an amount not exceeding N50,000.00;
 
-(b) on conviction on indictment, to a fine of an amount not exceeding N150,000.00 or to  imprisonment for a term not exceeding one year or to both such fine and imprisonment.
+(b) on conviction on indictment, to a fine of an amount not exceeding N150,000.00 or to imprisonment for a term not exceeding one year or to both such fine and imprisonment.
 
 (6) Where an offence under this section which has been committed by a body corporate is proved to have been committed with the consent or connivance of or to be attributable to any neglect on the part of any director, manager, secretary or other similar officer of the body corporate or any person purporting to at in any such capacity, he, as well as the body corporate, shall be deemed to be guilty of that offence and shall be liable to be proceeded against and punished accordingly.
 
@@ -588,7 +588,7 @@ commits an offence.
 
 (1) Any power to make regulations, rules or orders conferred by this Act shall include power, to make-
 
-(a) provisions for such incidental and supplementary matters as the authority making the  instrument considers expedient for the purposes of the instrument; and
+(a) provisions for such incidental and supplementary matters as the authority making the instrument considers expedient for the purposes of the instrument; and
 
 (b) different provisions for different circumstances.
 
@@ -612,7 +612,7 @@ In this Act-
 
 “Investigating Panel" means the Registered Freight Forwarders Investigating Panel established under section 21 of this Act;
 
-“member"  means persons whose names are listed in the Register kept by the Council under Part III ;
+“member" means persons whose names are listed in the Register kept by the Council under Part III ;
 
 "Minister" means the Minister of the Government of the Federation charged with the responsibility for matters relating to Transport generally;
 
@@ -648,9 +648,9 @@ Supplementary Provisions relating to the Council
 
 (6) If for any reason, there is a vacation of Office by a member and-
 
-(a) such member was appointed by the Minister or any other body, the Minister or that body may  appoint another fit person from the area in respect of which the vacancy occurs; or
+(a) such member was appointed by the Minister or any other body, the Minister or that body may appoint another fit person from the area in respect of which the vacancy occurs; or
 
-(b) Such member was elected, the Council may, if the time between the unexpired portion of the   term of Office and the next general meeting of the Council appears to warrant the filling of the  vacancy, co-opt some fit person for such time as aforesaid.
+(b) Such member was elected, the Council may, if the time between the unexpired portion of the term of Office and the next general meeting of the Council appears to warrant the filling of the vacancy, co-opt some fit person for such time as aforesaid.
 
 2. Proceeding of the Council
 
@@ -684,7 +684,7 @@ Supplementary Provisions relating to the Council
 
 (2) A committee appointed under this paragraph shall consist of the number of persons determined by the Council of whom not more than one-third may be persons who are not members of the Council and a person other than a member of the Council shall hold office on the committee in accordance with the terms of the letter by which he was appointed.
 
-(3) A decision of a committee of the council shall be no effect until it is confirmed  by the Council.
+(3) A decision of a committee of the council shall be no effect until it is confirmed by the Council.
 
 7. Miscellaneous
 
@@ -718,33 +718,33 @@ The quorum of the Disciplinary Tribunal shall be four of whom at least two shall
 
 (a) for securing that notice of the proceedings shall be given at such time and in such manner, as may be specified by the rules, to the person who is the subject of the proceedings;
 
-(b) for determining who, in addition to the person aforesaid, shall be a party to  the  proceedings;
+(b) for determining who, in addition to the person aforesaid, shall be a party to the proceedings;
 
-(c) for securing that any party to the proceedings shall, if he so requires, be  entitled to be heard by the Disciplinary Tribunal;
+(c) for securing that any party to the proceedings shall, if he so requires, be entitled to be heard by the Disciplinary Tribunal;
 
 (d) for securing that any party to the proceedings may be represented by a legal practitioner;
 
 (e) subject to the provisions of section 15 (5) of this Act, as to the costs of proceedings before the Disciplinary Tribunal.
 
-(f) for requiring, in a case where it is alleged that the person who is the subject of the proceedings   is guilty of infamous conduct in any processional respect, that where the Disciplinary Tribunal          adjudges that the allegation has not been proved it shall record a finding that the person is not guilty of such conduct in respect of the matters to which the allegation relates;
+(f) for requiring, in a case where it is alleged that the person who is the subject of the proceedings is guilty of infamous conduct in any processional respect, that where the Disciplinary Tribunal adjudges that the allegation has not been proved it shall record a finding that the person is not guilty of such conduct in respect of the matters to which the allegation relates;
 
-(g) for publishing in the Gazette notice of any direction of the Disciplinary   Tribunal, which has taken effect providing that a person’s name shall be struck off a register.
+(g) for publishing in the Gazette notice of any direction of the Disciplinary Tribunal, which has taken effect providing that a person’s name shall be struck off a register.
 
 3. For the purposes of any proceedings before the Disciplinary Tribunal any member of the Disciplinary Tribunal may administer oath and any party to the proceedings may site out of the registry of the High Court writs of subpoena ad testificandum and deuces tecum but no person appearing before the Disciplinary Tribunal shall be compelled—
 
 (a) to make any statement before the Disciplinary Tribunal tending to incriminate himself; or
 
-(b) to produce any document under such a writ which he could not be compelled to produce  at the trial of an action.
+(b) to produce any document under such a writ which he could not be compelled to produce at the trial of an action.
 
 4. (1) For the purpose of advising the Disciplinary Tribunal on questions of law arising in proceedings before it, there shall in all such proceedings be an Assessor to the Disciplinary Tribunal who shall be appointed by the Council on the nomination of the Attorney-General of the Federation and shall be a legal practitioner of not less than seven years standing.
 
 (2) The Attorney-General of the Federation shall make rules as to the functions of Assessors appointed under this paragraph and in particular such rules shall contain provisions for securing--
 
-(a) that where an Assessor advises the Disciplinary Tribunal on any question of law as to evidence,   procedure or any other matters specified by the rules, he shall do so in the presence of every         party or person representing a party to   the proceedings who appear thereat or, if the advice is   tendered while the Disciplinary Tribunal is deliberating in private, that every such party or                person as aforesaid shrill be informed what advice the Assessor has tendered;
+(a) that where an Assessor advises the Disciplinary Tribunal on any question of law as to evidence, procedure or any other matters specified by the rules, he shall do so in the presence of every party or person representing a party to the proceedings who appear thereat or, if the advice is tendered while the Disciplinary Tribunal is deliberating in private, that every such party or person as aforesaid shrill be informed what advice the Assessor has tendered;
 
 (b) that every such party or person as aforesaid shall be informed if in any base the Disciplinary Tribunal does not accept the advice of the Assessor on such a question as aforesaid.
 
-(3        An Assessor may be appointed under this paragraph either generally or for any particular proceedings or class of proceedings and shall hold and vacate Office in accordance with the terms of the letter by which he is appointed.
+(3 An Assessor may be appointed under this paragraph either generally or for any particular proceedings or class of proceedings and shall hold and vacate Office in accordance with the terms of the letter by which he is appointed.
 
 5. The Investigating Panel
 

@@ -1,4 +1,4 @@
-# 
+#
 
 EXPLANATORY MEMORANDUM
 
@@ -248,7 +248,7 @@ I 02. Power of the Commission to impose additional sanctions.
 
 104. Penalty for refusing to give information, etc.
 
-105   Jurisdiction.
+105 Jurisdiction.
 
 ### PART XV - MISCELLANEOUS
 

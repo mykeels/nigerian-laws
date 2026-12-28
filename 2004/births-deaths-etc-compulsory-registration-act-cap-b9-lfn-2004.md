@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -16,7 +16,7 @@ ARRANGEMENT OF SECTIONS
 
 6. Establishment of registration centres.
 
-### PART II: Registration of births
+### PART II: Registration of births
 
 7. Registration of births in Nigeria.
 
@@ -38,7 +38,7 @@ ARRANGEMENT OF SECTIONS
 
 16. Registrar may summon persons to register births.
 
-### PART III: Registration of deaths
+### PART III: Registration of deaths
 
 17. Particulars of death to be registered.
 
@@ -54,7 +54,7 @@ ARRANGEMENT OF SECTIONS
 
 23. Burial of deceased child as still-born.
 
-### PART IV:Returns of births, deaths, etc., by certain bodies
+### PART IV:Returns of births, deaths, etc., by certain bodies
 
 24. Information about deaths to be furnished by registrars of professional bodies.
 
@@ -68,7 +68,7 @@ ARRANGEMENT OF SECTIONS
 
 29. Registration of adoption order.
 
-### PART V:Registration of customary marriages or divorces
+### PART V:Registration of customary marriages or divorces
 
 30. Registration of customary marriages.
 
@@ -80,7 +80,7 @@ ARRANGEMENT OF SECTIONS
 
 34. Application of certain provisions of the Marriage Act.
 
-### PART VI: Returns by registrars, etc.
+### PART VI: Returns by registrars, etc.
 
 35. Returns to be made by registrar.
 
@@ -106,7 +106,7 @@ ARRANGEMENT OF SECTIONS
 
 45. Power to compound offences.
 
-### PART VIII: Offences, etc.
+### PART VIII: Offences, etc.
 
 46. Offences.
 
@@ -128,7 +128,7 @@ BIRTHS, DEATHS, ETC. (COMPULSORY REGISTRATION) ACT
 
 An Act to provide for the registration of births, deaths, etc., and for matters connected therewith.
 
-COMMENCEMENT   [14th December, 1992]
+COMMENCEMENT [14th December, 1992]
 
 1. Compulsory registration of births, deaths, etc.
 
@@ -164,7 +164,7 @@ For each State in the Federation and the Federal Capital Territory, Abuja, there
 
 (2) Notwithstanding anything contained in subsection (1) of this section, the Commission may appoint in the case of a prescribed institution, any officer or other employee thereof as institutional registrar for the purposes of this Part of this Act.
 
-### PART II: Registration of births
+### PART II: Registration of births
 
 7. Registration of births in Nigeria
 
@@ -262,7 +262,7 @@ The registrar shall upon registering a birth deliver to the informant, free of c
 
 When a birth has not been registered within such time as may be specified, the registrar may, by notice in writing, summon any of the persons required by law to register the birth to attend personally at the registry within such time as may be specified in the summons, being not less than two days after the receipt thereof and register the birth.
 
-### PART III: Registration of deaths
+### PART III: Registration of deaths
 
 17. Particulars of death to be registered
 
@@ -336,7 +336,7 @@ Provided that a registrar shall not, without the written authority of a coroner,
 
 (b) a declaration in the prescribed form signed by some person who would, if the child had been born alive, have been required to register the birth, to the effect that no medical certificate can be obtained and that the child was not born alive.
 
-### PART IV:Returns of births, deaths, etc., by certain bodies
+### PART IV:Returns of births, deaths, etc., by certain bodies
 
 24. Information about deaths to be furnished by registrars of professional bodies
 
@@ -400,7 +400,7 @@ Where under the Immigration Act, the captain or commander, as the case may be, o
 
 (2) The Registrar-General shall maintain a register to be called "Adopted Children's Register" in which shall be made such entries as may be directed to be made therein by adoption orders.
 
-### PART V:Registration of customary marriages or divorces
+### PART V:Registration of customary marriages or divorces
 
 30. Registration of customary marriages
 
@@ -430,7 +430,7 @@ All registers, records, indexes and other documents relating to the registration
 
 Any provision under the Marriage Act relating to the forwarding by the registrar of marriages to the principal registrar of a certified copy of all entries made by him during the preceding months in the marriage register of his area shall have effect and be construed as if references to the principal registrar were reference to the Chief Registrar under this Act.
 
-### PART VI: Returns by registrars, etc.
+### PART VI: Returns by registrars, etc.
 
 35. Returns to be made by registrar
 
@@ -520,7 +520,7 @@ The Registrar-General shall send to the Commission annually in such form as the 
 
 (5) The money received under this section shall be dealt with as if it were a fine imposed by a court.
 
-### PART VIII: Offences, etc.
+### PART VIII: Offences, etc.
 
 46. Offences
 
@@ -528,7 +528,7 @@ If any person commits any of the following offences, that is-
 
 (a) being a registrar, he refuses or without reasonable cause omits to register any birth or death, or particulars concerning which information has been tendered to him by a qualified informant and which he is required by or under this Act to register; or
 
-(b) being a person having custody of any register of births or deaths he carelessly loses or damages the register or allows the register to be damaged,  he shall be guilty of an offence and liable on conviction to a fine of N1,000 or imprisonment for a term of six months or to both such fine and imprisonment.
+(b) being a person having custody of any register of births or deaths he carelessly loses or damages the register or allows the register to be damaged, he shall be guilty of an offence and liable on conviction to a fine of N1,000 or imprisonment for a term of six months or to both such fine and imprisonment.
 
 47. Penalty for forging certificates, etc.
 
@@ -680,9 +680,9 @@ delete the second schedule;
 
 renumber the existing sections 31, 32, 33
 
-34 ,36 ,37, 38, 39, 40, 41, 42, 43 and 48 as  new sections 3, 4, 5, 6, 7, 8, 9, 10,11, 12, 13, 14 and 15 respectively;
+34 ,36 ,37, 38, 39, 40, 41, 42, 43 and 48 as new sections 3, 4, 5, 6, 7, 8, 9, 10,11, 12, 13, 14 and 15 respectively;
 
-renumber the existing Forms C and L as  “Form A’’ and “Form B’’ respectively.
+renumber the existing Forms C and L as “Form A’’ and “Form B’’ respectively.
 
 in the heading to the Law and in capital letters-
 
@@ -754,11 +754,11 @@ BIRTHS, DEATH, MARRIAGES, ETC., REGULATIONS
 
 ARRANGEMENT OF REGULATIONS
 
-### PART I: Appointment of Registrar‐General, etc.
+### PART I: Appointment of Registrar‐General, etc.
 
 1. Chairman of the Commission to act as the Registrar-General, etc.
 
-### PART II: Duties of the Registrar‐General
+### PART II: Duties of the Registrar‐General
 
 2. Duties of the Registrar-General.
 
@@ -770,7 +770,7 @@ ARRANGEMENT OF REGULATIONS
 
 6. Duties of the registrar.
 
-### PART III: The registers
+### PART III: The registers
 
 7. Registers.
 
@@ -830,7 +830,7 @@ ARRANGEMENT OF REGULATIONS
 
 33. Burial in the interest of public health.
 
-### PART VI: Statutory marriages
+### PART VI: Statutory marriages
 
 34. Marriages to be registered.
 
@@ -848,7 +848,7 @@ ARRANGEMENT OF REGULATIONS
 
 41. Registration of dissolution of marriage.
 
-### PART VII: Customary marriages
+### PART VII: Customary marriages
 
 42. Registration of customary marriages.
 
@@ -882,9 +882,9 @@ BIRTHS, DEATH, MARRIAGES, ETC., REGULATIONS
 
 [S.I. 9 of 1996.] Under section 49
 
-COMMENCEMENT  [26th March, 1996]
+COMMENCEMENT [26th March, 1996]
 
-### PART I: Appointment of Registrar‐General, etc.
+### PART I: Appointment of Registrar‐General, etc.
 
 1. Chairman of the Commission to act as the Registrar-General, etc.
 
@@ -900,7 +900,7 @@ Regulations referred to as "the Act") the Chairman of the Commission shall also 
 
 (5) The Commission may appoint such other officers for the Regulation Centres from the Local Government office or the Area Council office of the Commission to be known as registrars.
 
-### PART II: Duties of the Registrar‐General, etc.
+### PART II: Duties of the Registrar‐General, etc.
 
 2. Duties of the Registrar-General
 
@@ -986,7 +986,7 @@ A registrar shall-
 
 (d) perform the other duties assigned to him under these Regulations.
 
-### PART III: The registers
+### PART III: The registers
 
 7. Registers
 
@@ -1482,7 +1482,7 @@ The registrar shall, on receiving information of the birth of a child as stillbo
 
 (2) A medical practitioner making an order under paragraph (1) of this regulation shall notify the registrar in the Form D10 set out in the First Schedule to these regulations or any similar form.
 
-### PART VI: Statutory marriages
+### PART VI: Statutory marriages
 
 34. Marriages to be registered
 
@@ -1634,7 +1634,7 @@ The Registrar shall supply, free of charge, the Forms M.1 and M.2 set out in the
 
 (3) The registrar for the area in which a statutory marriage has been dissolved shall furnish to the Chief Registrar a certified copy of all entries made during the preceding month.
 
-### PART VII: Customary marriages
+### PART VII: Customary marriages
 
 42. Registration of customary marriages
 
@@ -1818,7 +1818,7 @@ FIRST SCHEDULE
 
 FORM B.1 (Regulation 11 (2)).]
 
-Information required for registration of birth
+Information required for registration of birth
 
 Registration Centre..………….………….Birth Register Volume ………………….
 
@@ -1886,11 +1886,11 @@ Address of usual place of residence ……………………………………�
 
 ………………………................. ……………………………………
 
-Signature or left thumb mark of informant                                 Signature of registrar
+Signature or left thumb mark of informant Signature of registrar
 
 FORM B.2 (Regulation 16).]
 
-Certificate of birth
+Certificate of birth
 
 Registration centre............................... Certificate number: ………………………
 
@@ -1928,11 +1928,11 @@ Name of registrar: ……………………………………………………�
 
 …………….............. ………………………………..
 
-Date                                                                                                   Signature of registrar
+Date Signature of registrar
 
 FORM B.3. Regulation 12 (3)).]
 
-Register of births
+Register of births
 
 Registration centre.................................................... Year: ………...................................................
 
@@ -1940,35 +1940,35 @@ Town/village.............................................................. Volum
 
 LGA............................................................................State………....................................................
 
-Entry No. in Birth Registration Form
+Entry No. in Birth Registration Form
 
-Date of registration
+Date of registration
 
-Date of birth
+Date of birth
 
-Sex M/F
+Sex M/F
 
-Place of birth
+Place of birth
 
-Full name of child
+Full name of child
 
-Full name of mother
+Full name of mother
 
-Age of mother
+Age of mother
 
-State of origin of mother
+State of origin of mother
 
-Address of usual place of residence of mother
+Address of usual place of residence of mother
 
-Full name of father
+Full name of father
 
-State of origin of father
+State of origin of father
 
-Address of usual place of residence of father
+Address of usual place of residence of father
 
-Name and address of informant
+Name and address of informant
 
-Relationship to child
+Relationship to child
 
 Remarks
 
@@ -1980,21 +1980,21 @@ Name of registrar...........................................
 
 FORM BA (Regulation 9 (3)).]
 
-Notification of birth
+Notification of birth
 
 To the registrar ………………………………………………………………….Date………………………
 
-Date of birth  Sex of child
+Date of birth Sex of child
 
-Name of child
+Name of child
 
-Place of birth:
+Place of birth:
 
-full address
+full address
 
-Name of mother
+Name of mother
 
-Address of mother
+Address of mother
 
 Remarks
 
@@ -2012,13 +2012,13 @@ FOR USE IN REGISTRATION OFFICE
 
 (c) Form SB.1 No(s)…………………………………………………………………………………
 
-.…………………                                         ………………………..
+.………………… ………………………..
 
-Date                                                           Signature of registrar
+Date Signature of registrar
 
 …………………………. ………………………………..
 
-Name of informant                                          Signature of informant
+Name of informant Signature of informant
 
 3. If "No"-
 
@@ -2026,7 +2026,7 @@ Name and address of institution …………………………………………
 
 FORM B.5 (Regulation 16).]
 
-Certificate of registration of birth
+Certificate of registration of birth
 
 Regn.No............................................
 
@@ -2040,13 +2040,13 @@ at …………………………………………………………………�
 
 WITNESS MY HAND this …………………day of......................20 ……………………… …………………………………………………….
 
-Signature of registrar
+Signature of registrar
 
-Insert the names of the parents and the maiden name of the mother
+Insert the names of the parents and the maiden name of the mother
 
 FORM B.6 (Regulation 17).]
 
-Registrar's summons to appear and testify
+Registrar's summons to appear and testify
 
 To……………………………….………......................of ……………………………………………….
 
@@ -2062,7 +2062,7 @@ GIVEN UNDER MY HAND this …….……………day of ……………………�
 
 ……………………………………………………
 
-Signature of registrar
+Signature of registrar
 
 Registration centre: …………………………………………………………..
 
@@ -2070,7 +2070,7 @@ Address: ………………………………..……………………………
 
 FORM B.7 (Regulation 18 (27)).]
 
-Notice to register by religious minister or other person baptizing an infant without production of certificate of registration of birth
+Notice to register by religious minister or other person baptizing an infant without production of certificate of registration of birth
 
 In Registrar of Births and Deaths ………………………………………………………………….
 
@@ -2080,15 +2080,15 @@ I baptized an infant of the ……………………………of ……………�
 
 This.......................... day of........................................................... 20 ……………………………
 
-…………..………………                                                          ……………………….……
+…………..……………… ……………………….……
 
-Signature                                                                         Office Rank
+Signature Office Rank
 
-Date full names, office or rank and address
+Date full names, office or rank and address
 
 FORM B.8 (Regulation 19 (1)).]
 
-Application for change of name of child
+Application for change of name of child
 
 In Registrar of Births and Deaths …………………………………..….……………...................
 
@@ -2100,9 +2100,9 @@ I…………………………………….………………………………
 
 DATED this ……………………day of ……………………20 ………………..
 
-…………………………                                                       …………………….
+………………………… …………………….
 
-Signature                                                                Occupation
+Signature Occupation
 
 ……………………………………..
 
@@ -2110,9 +2110,9 @@ Address
 
 FORM B.9 (Regulation 19 (1)).]
 
-Application to have name of child entered in register
+Application to have name of child entered in register
 
-In Registrar of Births and Deaths …………………………………..….…………..................of ……………………………………………………….…………………………………………................... hereby apply for have the name of the male/female child born on the …………….day  of……………………………………..at......................................... and to……………………………………….of ....................................and………………………………………………..his wife, whose birth was registered at ………………………on the……………….day of …………...... 20 ………registered in the Register of Births as……………………………………..(state full name)
+In Registrar of Births and Deaths …………………………………..….…………..................of ……………………………………………………….…………………………………………................... hereby apply for have the name of the male/female child born on the …………….day of……………………………………..at......................................... and to……………………………………….of ....................................and………………………………………………..his wife, whose birth was registered at ………………………on the……………….day of …………...... 20 ………registered in the Register of Births as……………………………………..(state full name)
 
 This ……………………………day of ………………………………20 ………….........
 
@@ -2130,7 +2130,7 @@ Address
 
 FORM B.10 (Regulation 19 (3)).]
 
-Supplementary returns of names added after registration
+Supplementary returns of names added after registration
 
 Registration area.................................................State………………………………………………………
 
@@ -2140,35 +2140,35 @@ LGA ……………………………………………………………...
 
 Registration. No.
 
-Date of birth of child
+Date of birth of child
 
-Place of birth of child
+Place of birth of child
 
-Name (if any) of the child
+Name (if any) of the child
 
-Sex of child
+Sex of child
 
-Name and surname of father
+Name and surname of father
 
-Residential address of father
+Residential address of father
 
-Name, surname and maiden surname of mother
+Name, surname and maiden surname of mother
 
-Residential address of mother
+Residential address of mother
 
-Name,signature and relationship of informant
+Name,signature and relationship of informant
 
-Residential address of informant
+Residential address of informant
 
-Date of registration
+Date of registration
 
-Registrar’s signature
+Registrar’s signature
 
-Name, if added after registration of birth
+Name, if added after registration of birth
 
 FORM SB.2 (Regulation 13 (3)).]
 
-Register of births
+Register of births
 
 Registrationcentre.....................................Year.................................
 
@@ -2176,27 +2176,27 @@ Town/village ………………………………….... Volume.................
 
 LGA ……………………………………… State................................
 
-Entry no. in stillbirth report
+Entry no. in stillbirth report
 
-Date of stillborn
+Date of stillborn
 
-Sex M/F
+Sex M/F
 
-Place of birth
+Place of birth
 
-Full name of mother
+Full name of mother
 
-Age of mother
+Age of mother
 
-State of origin of mother
+State of origin of mother
 
-Full address of usual place of residence of mother
+Full address of usual place of residence of mother
 
-Type of delivery
+Type of delivery
 
-Name of informant
+Name of informant
 
-Relationship with stillborn child
+Relationship with stillborn child
 
 Remarks
 
@@ -2208,17 +2208,17 @@ Name of Registrar...............................................,
 
 FORM SB.3 (Regulation 9 (3)).]
 
-Notification of stillbirth
+Notification of stillbirth
 
 To the registrar ……………………………………………………………. Date ……………………………………………………………..
 
-Date of birth
+Date of birth
 
 Sex
 
-Full address of place of birth
+Full address of place of birth
 
-Full name and address of mother
+Full name and address of mother
 
 FOR USE IN REGISTRATION OFFICE
 
@@ -2238,7 +2238,7 @@ Date
 
 FORM AC.1 (Regulation 21 (4)).]
 
-Adopted children's register
+Adopted children's register
 
 Registration area...................................................
 
@@ -2282,7 +2282,7 @@ Signature of officer authorized by Chief Registrar to attest entry
 
 FORM BF.2 (Regulation 12 (3)).]
 
-Register of foundlings
+Register of foundlings
 
 Registration area....................................................
 
@@ -2294,31 +2294,31 @@ LGA ................................................ ……………………..
 
 Registration. No.
 
-Name of child
+Name of child
 
 Sex
 
-Age when found
+Age when found
 
-Date and time when found
+Date and time when found
 
-Place where found
+Place where found
 
-Distinct body features or marks
+Distinct body features or marks
 
-Condition of the child when found
+Condition of the child when found
 
-Full name, signature and relationship of informant
+Full name, signature and relationship of informant
 
-Residential address of informant
+Residential address of informant
 
-Date of registration
+Date of registration
 
-Date of entry
+Date of entry
 
 FORM D.l (Regulation 25 (2)).]
 
-Information required for registration of death
+Information required for registration of death
 
 Registration centre...................................... Death Register Volume …..........................................
 
@@ -2384,13 +2384,13 @@ Address of usual place of residence ……………………………………�
 
 …………………………………………………………
 
-Signature of left thumb mark of informant
+Signature of left thumb mark of informant
 
-Signature of registrar
+Signature of registrar
 
 FORM D.IA (Regulation 24 (1)).]
 
-Medical certificate for cause of death
+Medical certificate for cause of death
 
 I,…......................................................................of………………………………………………………………………………..do hereby certify that I have medically attended ……................of ………………………………………. who was (a) apparently, or stated to be …………………years that I last saw ………………on the ……………………………………20 ……………………was suffering from ………………………….that …………………………………………….died as I am aware, or (b) informed, on the ……..day of …………………………………….,20 ……………………………, at (c)…………………………………..and that the cause of death was to the best of my knowledge or belief as herein stated—
 
@@ -2408,23 +2408,23 @@ Signature
 
 ……………………………………….....
 
-Medical qualification address
+Medical qualification address
 
-State address
+State address
 
-(a) Omit "apparently" or "or stated to be" as the case may be;
+(a) Omit "apparently" or "or stated to be" as the case may be;
 
-(b) Omit "aware or" when hour of death is known from report;
+(b) Omit "aware or" when hour of death is known from report;
 
-(c) State the time;
+(c) State the time;
 
-(d) State duration of illness if possible.
+(d) State duration of illness if possible.
 
 Note that by "primary cause of death" is meant the decease present at the time of death which initiated the train of events leading thereto, and not a secondary contributory or immediate cause or a terminal condition or mode of death.
 
 FORM D.2 (Regulation 29).]
 
-Certificate of death
+Certificate of death
 
 Registration centre............................................. Certificate number:...........................
 
@@ -2458,11 +2458,11 @@ Name of registrar:……………………………………………………�
 
 ................................ ………………………….
 
-Date                                                                                                                          Signature of registrar
+Date Signature of registrar
 
 FORM D.2A (Regulation 29).]
 
-Certificate of registration of death
+Certificate of registration of death
 
 Registration. No..............................................
 
@@ -2472,11 +2472,11 @@ Witness my hand this............................ day of.........................
 
 ..........................
 
-Signature of registrar
+Signature of registrar
 
 FORM D.3 (Regulation 26 (3)).]
 
-Register of births
+Register of births
 
 Registration centre.................................................. Year......................
 
@@ -2514,19 +2514,19 @@ Name of registrar................................
 
 FORM D.3 (Regulation 26 (3)).]
 
-Notification of death
+Notification of death
 
 To the registrar............................................. Date ...............................
 
-Date of death
+Date of death
 
 Sex
 
-Name of deceased
+Name of deceased
 
-Full address of place of death
+Full address of place of death
 
-Place of usual residence of deceased
+Place of usual residence of deceased
 
 Remarks
 
@@ -2548,21 +2548,21 @@ FOR USE IN REGISTRATION OFFICE
 
 Date
 
-Signature of registrar
+Signature of registrar
 
 …………………………
 
 ………………………..........
 
-Name of informant
+Name of informant
 
-Signature of informant
+Signature of informant
 
 Name and address of institution……………………………………………………………………….......
 
 FORM D.5 (Regulation 30).]
 
-Registrar's summons to appear and testify
+Registrar's summons to appear and testify
 
 I.........................................................of ………………………………….........................hereby required to appear before me, the undersigned Registrar of Births and Deaths, at................................on the..................... day of................................. 20............at........o'clock in the............in the........noon, then and there testify of your knowledge concerning the..................................................................of ……………………………..If you fail to appear, you will be liable to a penalty of N50,00.
 
@@ -2574,17 +2574,17 @@ Address.........................................................................
 
 FORM D.6 (Regulation 31).]
 
-Certificate of burial
+Certificate of burial
 
 This is to certify the death of ……………………………..…….late of ……………………………..……….been duly registered at page …………………………………..of volume ……………………………..…….of the Register of deaths at ……………………………………………………………………………………....I hereby give permission for the body to be interred. Given under my hand at..................... this................. day of................ 20......
 
 ……………………………………………….
 
-Signature of registrar
+Signature of registrar
 
 FORM D.7 (Regulation 32 (b)).]
 
-Certificate of burial of stillborn child
+Certificate of burial of stillborn child
 
 This is to certify that I have been notified that a child of ………………………………………………of ……………………………………….....................and of ……………………………………………………….of …………………………………born on the ……………………………................day of………………….. 20..........................was stillborn.
 
@@ -2594,11 +2594,11 @@ GIVEN under my hand at..................... this.................. day of.......
 
 ………………………………………………….
 
-Signature of registrar
+Signature of registrar
 
 FORM D.9 (Regulation 32 (b).]
 
-Certificate that child was stillborn by medical practitioner present at birth
+Certificate that child was stillborn by medical practitioner present at birth
 
 I............................................................................................of…………………………………………………… medical practitioner, hereby certify that I was present at …………………………………………………..on the.......................... of......... when ………………………………………………………………………….gave birth to a male/female child; and the said child was not alive.
 
@@ -2612,15 +2612,15 @@ Signature
 
 Qualification
 
-State full name and address of mother of the child
+State full name and address of mother of the child
 
-Delete where not applicable
+Delete where not applicable
 
 FORM D.9 (Regulation 32 (b)).]
 
-Certificate that child was stillborn by medical practitioner who has examined the body
+Certificate that child was stillborn by medical practitioner who has examined the body
 
-I...................................................................................of……………………………………………………………  medical practitioner believe was given to by ………………………………of........................................... at ………………………………………………………………….....on the ..................day of…………………….and that in my opinion, the said child was not born alive. Dated at................................. this................day of......... 20………………….
+I...................................................................................of…………………………………………………………… medical practitioner believe was given to by ………………………………of........................................... at ………………………………………………………………….....on the ..................day of…………………….and that in my opinion, the said child was not born alive. Dated at................................. this................day of......... 20………………….
 
 …………………………………..
 
@@ -2634,7 +2634,7 @@ State full name and address of mother of the child
 
 FORM D.10 (Regulation 33 (2)).]
 
-Notice to registrar by the magistrate or medical officer ordering burial
+Notice to registrar by the magistrate or medical officer ordering burial
 
 I………………………………………………………………….of………......…………………………………………………….do hereby give notice that on the ………………………………….....day of ………………….20…………… I ordered the body of …………………………………………........of ………………………………………………….to be buried.
 
@@ -2650,7 +2650,7 @@ Office
 
 FORM M.I (Regulation 35 (2)).]
 
-Notice of marriage
+Notice of marriage
 
 Registrar of Marriage for the ……………………………………………district of Nigeria hereby give notice that a marriage is intended to be had within three months from the date hereof on me, the undersigned, and the other party herein named.
 
@@ -2658,13 +2658,13 @@ Name
 
 Condition
 
-Occupation, rank or profession
+Occupation, rank or profession
 
 Age
 
-Dwelling or place of abode
+Dwelling or place of abode
 
-Consent if any, and by whom given
+Consent if any, and by whom given
 
 WITNESS my hand this........................... day of............................ 20..............
 
@@ -2682,7 +2682,7 @@ Address
 
 FORM M.2 (Regulation 36).]
 
-Form of attestation
+Form of attestation
 
 Signed by the said....................................................of ………………………………….……..this day of.............. 20.................. this notice having been first read over to him (her) or read............................... interpreted to him (her) in the................................. language …………………………………....................................he (she) seemed to understand the scope and made him (her) thereto in my presence.
 
@@ -2692,7 +2692,7 @@ Signature
 
 FORM M.3 (Regulation 38 (1)).]
 
-Registrar's certificate
+Registrar's certificate
 
 I........................................ Registrar of Marriages in the.................................district of Nigeria, do hereby certify that on the............ day of............................................... 20 …………notice was entered in the Marriage Notice Book of this District, of the marriage intended between the parties named described, such notice being delivered under the hand of…………………………………………..one of the parties, that is-
 
@@ -2700,7 +2700,7 @@ Name
 
 Condition
 
-Occupation, rank or profession
+Occupation, rank or profession
 
 Age
 
@@ -2708,7 +2708,7 @@ Consent
 
 Dwelling
 
-Length of residence
+Length of residence
 
 Notice entered...................................................................20.....................
 
@@ -2722,7 +2722,7 @@ WITNESS MY HAND this.................................... day of.................
 
 .....................................
 
-Registrar of Marriage
+Registrar of Marriage
 
 .....................................
 
@@ -2730,7 +2730,7 @@ District
 
 FORM M.4 (Regulation 39 (2)).]
 
-Certificate of marriage
+Certificate of marriage
 
 District................................................... LGA ................................................
 
@@ -2738,21 +2738,21 @@ Town/village............................................State...................
 
 No.......
 
-Date 20.....
+Date 20.....
 
-Number When married
+Number When married
 
-Names and surname
+Names and surname
 
-Full age of mother
+Full age of mother
 
-Condition Rank or profession
+Condition Rank or profession
 
-Residence at time of marriage
+Residence at time of marriage
 
-Father’s name and surname
+Father’s name and surname
 
-Occupation, rank or profession of father
+Occupation, rank or profession of father
 
 Name of husband
 
@@ -2762,7 +2762,7 @@ Witness
 
 FORM M.5 (Regulation 40 (1)).]
 
-Form of entry of Marriage Register Book
+Form of entry of Marriage Register Book
 
 District..................................................LGA..................................................
 
@@ -2770,51 +2770,51 @@ Town/village........................................... State...................
 
 Registration. No
 
-Date of entry
+Date of entry
 
-Date of marriage
+Date of marriage
 
-Names and surnames
+Names and surnames
 
-Whether full age or minor
+Whether full age or minor
 
 Condition
 
 Occupation
 
-Residential address
+Residential address
 
-Father's name and occupation
+Father's name and occupation
 
-Registrar’s signature
+Registrar’s signature
 
 FORM MD. 1 (Regulation 41 (2)).]
 
-Register of Divorces (Statutory)
+Register of Divorces (Statutory)
 
 Registration area.......................................... LGA........................................
 
 Town/village............................................... State......................................
 
-Date of entry
+Date of entry
 
-Name of entry
+Name of entry
 
-Name and address of husband
+Name and address of husband
 
-Name and address of wife
+Name and address of wife
 
-Date of marriage
+Date of marriage
 
-Date of divorce
+Date of divorce
 
-Name of court granting divorce
+Name of court granting divorce
 
-Signature of registrar
+Signature of registrar
 
 FORM CM.I (Regulation 42 (3)).]
 
-Customary Marriage Register
+Customary Marriage Register
 
 District................................................... LGA................................................
 
@@ -2822,11 +2822,11 @@ Town/village............................................State...................
 
 Registration. no.
 
-Date of entry
+Date of entry
 
-Date of marriage
+Date of marriage
 
-Names and surname
+Names and surname
 
 Age
 
@@ -2834,39 +2834,39 @@ Condition
 
 Occupation
 
-Residential address
+Residential address
 
-Father name at occupation
+Father name at occupation
 
-Signature of Court Registrar
+Signature of Court Registrar
 
 FORM CMD.I (Regulation 43 (2)).]
 
-Register of Divorces (customary)
+Register of Divorces (customary)
 
 District................................................... LGA .............................................
 
 Town/village............................................State...........................................
 
-Date of entry
+Date of entry
 
-Name of entry
+Name of entry
 
-Name and address of husband
+Name and address of husband
 
-Name and address of wife
+Name and address of wife
 
-Date of marriage
+Date of marriage
 
-Date of divorce
+Date of divorce
 
-Name of court granting divorce
+Name of court granting divorce
 
-Signature of Registrar
+Signature of Registrar
 
 FORM CC.1 (Regulation 47).]
 
-Certificate of correctness of copy of entry in a register
+Certificate of correctness of copy of entry in a register
 
 I..........................................................................................Registrarof.........................................
 
@@ -2880,39 +2880,39 @@ WITNESS MY HAND this........................................ day of.............
 
 ……………………………………
 
-Signature of registrar
+Signature of registrar
 
 FORM CFR.l (Regulation 48 (1)).]
 
-Returns by registrars
+Returns by registrars
 
 To the Assistant Chief Registrar………………………………………. Local Government Area ……………………………..
 
-Area covered by registrar
+Area covered by registrar
 
-Type of register
+Type of register
 
-Number of entries for the period
+Number of entries for the period
 
-Remarks if any
+Remarks if any
 
 I................................................................................ registrar of.............................................. registration area of ...................................................Local Government Area of …..…………………..State, do hereby furnish the above return and certify that the *attached are the certified true copies of the entries: birth/stillbirths/adoptions/deaths/marriage/divorces which occurred in the registration area during the period from.......................................
 
 WITNESS MY HAND this.......................... day of........................... 20................ ……………………………………..
 
-Signature of registrar
+Signature of registrar
 
 FORM CFR (Regulation 48 (1)).]
 
-Returns by deputy Chief Registrars
+Returns by deputy Chief Registrars
 
 To the Chief Registrar.......................................................................State...........................
 
-Local Government Area  Type of register
+Local Government Area Type of register
 
-Number of entries for the period
+Number of entries for the period
 
-Remarks, if any
+Remarks, if any
 
 I.................................................................................Deputy Chief Registrar of................................
 
@@ -2922,11 +2922,11 @@ WITNESS MY HAND this................................. day of................. 20
 
 ...........................................
 
-Signature of Deputy Chief Registrar
+Signature of Deputy Chief Registrar
 
 FORM (Regulation 48 (1)).]
 
-Returns by Chief Registrars
+Returns by Chief Registrars
 
 To theRegistrar-General...................................................................................
 
@@ -2942,11 +2942,11 @@ I...............................................................................
 
 WITNESS MY HAND this....................................... day of...................... 20............. .................................
 
-Signature of Chief Registrar
+Signature of Chief Registrar
 
-FORM CFR.4  (Regulation 48 (2)).]
+FORM CFR.4 (Regulation 48 (2)).]
 
-Certificate of non‐registration
+Certificate of non‐registration
 
 To…………………………………………………………………………………………………………………………………………..
 
@@ -2956,11 +2956,11 @@ WITNESS MY HAND this.................................. day of...................
 
 ………………………………………………………….
 
-Signature of*Registrar/Deputy Chief Registrar/Chief Registrar
+Signature of*Registrar/Deputy Chief Registrar/Chief Registrar
 
 SECOND SCHEDULE [Regulation 49.]
 
-FEES (In Naira)
+FEES (In Naira)
 
 1. For Certificate and Registration of birth:
 
@@ -2990,7 +2990,7 @@ FEES (In Naira)
 
 6. For correction of an error of fact in the register 50.00
 
-The fees specified in this Schedule are subject to changes by the Registrar‐General without prior
+The fees specified in this Schedule are subject to changes by the Registrar‐General without prior
 
 ## Reference
 

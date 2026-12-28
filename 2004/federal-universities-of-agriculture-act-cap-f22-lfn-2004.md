@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -90,7 +90,7 @@ An Act to provide for the establishment of Federal Universities of Agriculture a
 
 [1992 No. 48.]
 
-[2nd November, 1992]                                                                         [ Commencement.]
+[2nd November, 1992] [ Commencement.]
 
 Establishment, constitution and functions of the Universities of Agriculture
 
@@ -294,7 +294,7 @@ The Council of each University shall consist of-
 
 (e) the establishment, organisation and control of halls of residence and similar institutions at the University;
 
-(f) the supervision of the welfare of students at the University and the regulation of            their conduct;
+(f) the supervision of the welfare of students at the University and the regulation of their conduct;
 
 (g) the granting of fellowships, scholarships, prizes and similar awards in so far as the awards are within the control of the University; and
 
@@ -678,7 +678,7 @@ The Vice-Chancellor
 
 (a) the Pro-Chancellor, as chairman;
 
-(b) two members of the Council, not being members of the  Senate;
+(b) two members of the Council, not being members of the Senate;
 
 (c) two members of the Senate who are professors, but who were not members of the Search Team, shall consider the candidates and persons on the short list drawn up under subparagraph (2) of this paragraph through an examination of their curriculum vitae and interaction with them, and recommend to the Council suitable candidates for further consideration.
 

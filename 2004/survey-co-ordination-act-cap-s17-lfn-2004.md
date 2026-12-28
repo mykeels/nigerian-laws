@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -14,7 +14,7 @@ SURVEY CO-ORDINATION ACT
 
 An Act to provide for the furnishing to the Director of Federal Surveys of information relating to survey work; to provide for the carrying out of certain additional operations, by persons doing the work; and for purposes connected with the matters aforesaid.
 
-[13th September, 1962]                                              [Commencement.]
+[13th September, 1962] [Commencement.]
 
 1. Duty to furnish information and power to require works in connection with certain surveys
 
@@ -24,7 +24,7 @@ An Act to provide for the furnishing to the Director of Federal Surveys of infor
 
 (2) A notice under the foregoing subsection shall state—
 
-(a) the name and address of the person giving the  notice and, if he is carrying out the survey work in question in pursuance of a contract or arrangement with any other person, the name and address of that other person;
+(a) the name and address of the person giving the notice and, if he is carrying out the survey work in question in pursuance of a contract or arrangement with any other person, the name and address of that other person;
 
 (b) particulars of the work and the purposes of the work, and of the area to which the work relates; and
 
@@ -36,7 +36,7 @@ An Act to provide for the furnishing to the Director of Federal Surveys of infor
 
 (b) to process all aerial films in connection with the survey work in question in Nigeria, and submit them for examination before prints are made from them or before they are used for any purposes whatsoever;
 
-(c) within the period of one month beginning with  the date of the completion of the work or of the production of the  thing or information in question, whichever last occurs, to furnish the Director with—
+(c) within the period of one month beginning with the date of the completion of the work or of the production of the thing or information in question, whichever last occurs, to furnish the Director with—
 
 (i) two copies of every map and plan produced by or on behalf of that person in consequence of the work, showing the date on which they were made and indicating all connections with any such survey marks as are mentioned in sub-paragraph (iii) of this paragraph;
 
@@ -52,11 +52,11 @@ An Act to provide for the furnishing to the Director of Federal Surveys of infor
 
 (a) all marks erected in pursuance of paragraph (a) of subsection (3) of this section; and
 
-(b) any of the marks of which particulars are furnished in pursuance of sub-paragraph (iii) of paragraph (c) of subsection  (3) of this section as to which the Director gives to the person mentioned in that subsection, within the period of one month beginning with the date of the giving of the particulars, notice that the marks are to vest in the Minister, shall, by virtue of this section and without further assurance, vest in the Minister absolutely; and any matter furnished to the Director in pursuance of paragraph (c) of that subsection shall be the property of the Minister and may be used by the Director for the purposes of his office in such manner as he thinks fit.
+(b) any of the marks of which particulars are furnished in pursuance of sub-paragraph (iii) of paragraph (c) of subsection (3) of this section as to which the Director gives to the person mentioned in that subsection, within the period of one month beginning with the date of the giving of the particulars, notice that the marks are to vest in the Minister, shall, by virtue of this section and without further assurance, vest in the Minister absolutely; and any matter furnished to the Director in pursuance of paragraph (c) of that subsection shall be the property of the Minister and may be used by the Director for the purposes of his office in such manner as he thinks fit.
 
 (6) Without prejudice to any other means of service, a document authorised or required to be served under this section may be served by post, but shall not be treated as duly served by post unless it is sent in a registered letter.
 
-(7) In this Act, “survey work” means the carrying  out or ascertaining, with a view to determining the shape or size of any part of the surface of any land (including any natural feature of the land), of all or any of the following, that is to say—
+(7) In this Act, “survey work” means the carrying out or ascertaining, with a view to determining the shape or size of any part of the surface of any land (including any natural feature of the land), of all or any of the following, that is to say—
 
 (a) traverses observed by angular and linear measurements;
 
@@ -72,7 +72,7 @@ An Act to provide for the furnishing to the Director of Federal Surveys of infor
 
 (g) heighting of points by aneroid barometer, altimeter, hypsometer, airborne profile recorder or any airborne auxiliary equipment;
 
-(h) astronomical observations for the determination of azimuth, latitude or longitude, but does not include any activity mentioned in the  foregoingparagraphs which is undertaken—
+(h) astronomical observations for the determination of azimuth, latitude or longitude, but does not include any activity mentioned in the foregoingparagraphs which is undertaken—
 
 (i) by or on the instructions of the Nigerian Army, the Nigerian Navy, the Nigerian Air Force or the survey department of the Federation or of a State;
 

@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -48,7 +48,7 @@ Miscellaneous
 
 SCHEDULE
 
-Supplementary provisions relatingto the Board
+Supplementary provisions relatingto the Board
 
 NIGERIIA CUSTOMS SERVICE BOARD
 
@@ -56,11 +56,11 @@ An Act to establish the Nigerian Customs Service Board and for matters connected
 
 [1992 No. 45.1993 No. 77.]
 
-[1st June,1992]                    [Commencement.]
+[1st June,1992] [Commencement.]
 
 ### PART I
 
-Establishment and composition of the Nigerian Customs Service Board
+Establishment and composition of the Nigerian Customs Service Board
 
 1. Establishment of the Nigerian Customs Service Board
 
@@ -110,15 +110,15 @@ Establishment and composition of the Nigerian Customs Service Board
 
 (j) the chairman of the Federal Inland Revenue Service.
 
-(2) The Minister of Finance shall appoint the persons mentioned in paragraphs (d) to (g) and(i) of subsection 1 of this section, after due consultation with the appropriate Ministry or institution.
+(2) The Minister of Finance shall appoint the persons mentioned in paragraphs (d) to (g) and(i) of subsection 1 of this section, after due consultation with the appropriate Ministry or institution.
 
 (3) The provisions set out in the Schedule to this Act shall have effect with respect to the proceedings of the Board and the other matters therein mentioned.
 
 ### PART II
 
-Functions and powers of the Board
+Functions and powers of the Board
 
-3. Functions of the Board
+3. Functions of the Board
 
 The Board shall be responsible for-
 
@@ -130,7 +130,7 @@ The Board shall be responsible for-
 
 (ii) collect the revenues of customs and excise and account for them in such manner as the Minister shall, from time to time, direct.
 
-4. Powers of the Board
+4. Powers of the Board
 
 (1) The powers, being exercised by the Customs, Immigration and Prisons Service Board to appoint, promote and exercise disciplinary control over staff of the Service are hereby vested in the Board.
 
@@ -138,7 +138,7 @@ The Board shall be responsible for-
 
 (a) to appoint persons to hold or act in all the offices in the Service, including power to make appointments on promotion or transfer and to confirm appointments; and
 
-(b) to dismiss and exercise other disciplinary control over persons appointed pursuant to paragraph (a) of this subsection.
+(b) to dismiss and exercise other disciplinary control over persons appointed pursuant to paragraph (a) of this subsection.
 
 (3) If the Board thinks it expedient that any vacancy in the staff of the Service should be filled by a person holding office in the civil service of the Federation or of a State, it shall notify the appropriate Civil Service Commission to that effect and thereafter the Board may, by arrangement with the Civil Service Commission concerned, cause such vacancy to be filled by way of secondment or transfer.
 
@@ -218,7 +218,7 @@ Miscellaneous
 
 (c) appeals by such staff against dismissal or other disciplinary measures, and until such regulations are made, any instrument relating to the conditions of service of. the civil service of the Federation shall, with such modifications as may be necessary, be applicable to the staff of the Board and of the Service.
 
-(2) Any regulations made under subsection (I) of this section need not be published in the Gazette, but the Board shall cause them to be brought to the notice of all affected persons in such manner as it may, from time to time determine.
+(2) Any regulations made under subsection (I) of this section need not be published in the Gazette, but the Board shall cause them to be brought to the notice of all affected persons in such manner as it may, from time to time determine.
 
 10. Transitional provisions
 
@@ -240,9 +240,9 @@ This Act may be cited as the Nigerian Customs Service Board Act.
 
 SCHEDULE [Section 2 (3).]
 
-Supplementary provisions relating to the Board
+Supplementary provisions relating to the Board
 
-Proceedings of the Board
+Proceedings of the Board
 
 1. Subject to the provisions of this Schedule and section 27 of the Interpretation Act, the Board may make such standing orders regulating the proceedings of the Board or any committee thereof.
 

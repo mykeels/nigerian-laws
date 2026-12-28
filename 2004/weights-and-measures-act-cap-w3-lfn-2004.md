@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -746,7 +746,7 @@ Supplementary
 
 (ii) theuse is for the purpose of the determination of statement of that quantity, but, except where the transaction is a retail transaction for the making of a payment in respect of a toll or duty leviable in Nigeria or in respect of carriage within or from Nigeria, does not include any case where the goods in respect of which the determination or statement of quantity is made are goods required for despatch to a destination outside Nigeria.
 
-(3) The expression “pre-packed” means made up in advance ready for retail sale in or     on a container; and on any premises where articles of any description are so made up, or are kept or stored for sale after being so made up, any article of that description found made up in or on a container shall be deemed to be pre-packed unless the contrary is proved; and it shall not be sufficient proof of the contrary to show that the container has not been marked in accordance with the requirements of this Act or any instrument made thereunder with respect to the pre-packing of such articles.
+(3) The expression “pre-packed” means made up in advance ready for retail sale in or on a container; and on any premises where articles of any description are so made up, or are kept or stored for sale after being so made up, any article of that description found made up in or on a container shall be deemed to be pre-packed unless the contrary is proved; and it shall not be sufficient proof of the contrary to show that the container has not been marked in accordance with the requirements of this Act or any instrument made thereunder with respect to the pre-packing of such articles.
 
 (4) Unlessthe context otherwise requires, any reference in this Act to any person, other than a reference to an inspector, shall be construed as a reference to that person or some other person acting on his behalf in the matter in question.
 
@@ -770,33 +770,33 @@ DEFINITIONS OF METRIC UNITS OF MEASUREMENT
 
 Measurement of length
 
-Kilometre                   1,000 metres
+Kilometre 1,000 metres
 
 Metre shall have the meaning from time to time assigned by order by the Minster being the meaning appearing to the Minister to reproduce in English the international definition of the metre in force at the date of the making of the order.
 
-Decimetre                  1/10 metre
+Decimetre 1/10 metre
 
-Centimetre                         1/100 metre
+Centimetre 1/100 metre
 
-Millimetre                   1/1000 metre
+Millimetre 1/1000 metre
 
 ### PART II
 
 Measurement of area
 
-Hectare             100 acres
+Hectare 100 acres
 
-Dekar                        10 acres
+Dekar 10 acres
 
-Area                  100 square metres
+Area 100 square metres
 
-Square Metre:  a superficial area equal to that of a square, each side of which measures one metre.
+Square Metre: a superficial area equal to that of a square, each side of which measures one metre.
 
-Square Decimetre                       1/10 square metre
+Square Decimetre 1/10 square metre
 
-Square Centimetre                      1/100 square metre
+Square Centimetre 1/100 square metre
 
-Square Millimetre                        1/100 square centimetre
+Square Millimetre 1/100 square centimetre
 
 ### PART III
 
@@ -804,25 +804,25 @@ Measurement of volume
 
 Cubic Metre a volume equal to that of a cube each edge of which measures one metre
 
-Cubic Decimetre                  1/1000 cubic metre
+Cubic Decimetre 1/1000 cubic metre
 
-Cubic Centimetre                 1/1000 cubic decimetre
+Cubic Centimetre 1/1000 cubic decimetre
 
-Cubic Millimetre                   1/1000 cubic centimetre
+Cubic Millimetre 1/1000 cubic centimetre
 
 ### PART IV
 
 Measurement of capacity
 
-Hectolitre                   100 litres
+Hectolitre 100 litres
 
 Litre shall have the meaning from time to time assigned by order by the Minister being the meaning appearing to the Minister to reproduce in English the international definition of the litre in force at the date of the making of the order.
 
-Decilitre             1/10 litre
+Decilitre 1/10 litre
 
-Centilitre            1/100 litre
+Centilitre 1/100 litre
 
-Millilitre              1/1000 litre
+Millilitre 1/1000 litre
 
 ### PART V
 
@@ -830,17 +830,17 @@ Measurement of mass or weight
 
 Metric ton (tonne) 1,000 kilogrammes
 
-Quintal                               100 kilogrammes
+Quintal 100 kilogrammes
 
 Kilogramme shall have the meaning from time to time assigned by order by the Minister being the meaning appearing to the Minister to reproduce in English the international definition of the kilogramme in force at the date of the making of the order.
 
-Hectogramme             1/10 kilogramme
+Hectogramme 1/10 kilogramme
 
-Gramme            `      1/1000 kilogramme
+Gramme ` 1/1000 kilogramme
 
 Carat (metric) 1/5 gramme
 
-Milligramme                1/1000 gramme
+Milligramme 1/1000 gramme
 
 ### PART VI
 
@@ -996,13 +996,13 @@ TABLE OF FEES (In Naira and Kobo)
 
 [under Section 48]
 
-[21st July, 1992]         [Commencement.]
+[21st July, 1992] [Commencement.]
 
 N: k
 
 A. Measures of length
 
-(i) Not exceeding 3 metres, each measure  -10.00
+(i) Not exceeding 3 metres, each measure -10.00
 
 (ii) Above 3 metres, but not exceeding 25 metres, each measure - 25.00
 
@@ -1016,7 +1016,7 @@ B. Measures of capacity
 
 For each additional 5 litres - 5.00
 
-(iii) Storage tanks not exceeding 1,000 hectolitres  - 1,000.00
+(iii) Storage tanks not exceeding 1,000 hectolitres - 1,000.00
 
 (iv) Above 1,000 hectolitres, for the first 1,000 hectolitres - 1,000.00
 
@@ -1176,15 +1176,15 @@ Measurement of length
 
 Mile - 1,760 yards
 
-Furlong  - 220 yards
+Furlong - 220 yards
 
 Chain - 22 yards
 
 Yard - 0.9144 metre
 
-Foot  - 1/3 yard
+Foot - 1/3 yard
 
-Inch  - 1/36 yard
+Inch - 1/36 yard
 
 ### PART II
 
@@ -1720,7 +1720,7 @@ WEIGHTS AND MEASURES REGULATIONS
 
 under section 47
 
-[1st December, 1965]          [Commencement.]
+[1st December, 1965] [Commencement.]
 
 ### PART I
 
@@ -4672,7 +4672,7 @@ Allowances on platform machines of capacities not specified above shall be in pr
 
 * The errors permissible at intermediate loads shall be in proportion to the load applied, provided that from zero to half load, half the errors prescribed at full load may be allowed at any point (see regulation 36 (2)).
 
-Error up to ½ load                                               Error over ½ load to full load
+Error up to ½ load Error over ½ load to full load
 
 Self-indicating and semi-self-indicating platform machines as defined in para. (ii) of regulation 63. 1½ smallest sub-division of chart or dial in excess or deficiency. One smallest sub-division of charge or dial in excess or deficiency.
 
@@ -5080,7 +5080,7 @@ THE NIGERIAN PRIMARY STANDARDS
 
 The Nigerian primary standard of the metre
 
-A bar of nickel steel of “H”-section about 103 centimetres in length and 24 millimetres square in overall section marked “SIP GENEVE No. 12202 20°C NI 58%.” The upper surface of the web of the “H” is chromed and highly polished and is engraved with a main scale of fine transverse lines 1 centimetre apart numbered “0” to “100”, the spaces between these lines being further divided by shorter  transverse lines 1 millimetre apart. This scale is cut by two longitudinal fine lines parallel to the axis of the bar. The length of the Nigerian Primary Standard Metre shall be measured between those two fine transverse lines of the main scale which are marked “0” and “100”, the plane of measurement to be co-incidental with the upper surface of the web of the “H” and the line of measurement to be halfway between the two fine longitudinal lines and parallel thereto. Measurement shall be made at a temperature of 20° Celsius, the bar being supported on rollers approximately 1 centimetre in diameter at the points indicated by the arrows on one flank of the bar.
+A bar of nickel steel of “H”-section about 103 centimetres in length and 24 millimetres square in overall section marked “SIP GENEVE No. 12202 20°C NI 58%.” The upper surface of the web of the “H” is chromed and highly polished and is engraved with a main scale of fine transverse lines 1 centimetre apart numbered “0” to “100”, the spaces between these lines being further divided by shorter transverse lines 1 millimetre apart. This scale is cut by two longitudinal fine lines parallel to the axis of the bar. The length of the Nigerian Primary Standard Metre shall be measured between those two fine transverse lines of the main scale which are marked “0” and “100”, the plane of measurement to be co-incidental with the upper surface of the web of the “H” and the line of measurement to be halfway between the two fine longitudinal lines and parallel thereto. Measurement shall be made at a temperature of 20° Celsius, the bar being supported on rollers approximately 1 centimetre in diameter at the points indicated by the arrows on one flank of the bar.
 
 ### PART II
 
@@ -5172,7 +5172,7 @@ Weights and measures (revocation) order
 
 [under section 47]
 
-[21st August, 1975]                     [Commencement.]
+[21st August, 1975] [Commencement.]
 
 1. Revocation of Sixth and Seventh Schedules of L.N. 98 of 1975 The Sixth and Seventh Schedules to the Weights and Measures Act are hereby revoked in relation to the trades and sectors of the economy specified in the first column of the Schedule hereto, as from the dates respectively specified in the second column of that Schedule.
 
@@ -5206,7 +5206,7 @@ Trades and Sectors of Economy Dates of Revocation
 
 10. Anyother trade sector not mentioned above 1st December, 1977 Weights and measures (standardisation of indegenous measures) regulations under sections 8 and 47 (2) (c)
 
-[21st July, 1992]                 [Commencement.
+[21st July, 1992] [Commencement.
 
 1. Application
 

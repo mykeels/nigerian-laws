@@ -170,7 +170,7 @@ CITATION
 
 An Act to provide for the establishment of the National Environmental Standards and Regulations Enforcement Agency charged with responsibility for the protection and development of the environment in Nigeria; and for related matters.
 
-COMMENCEMENT                 (30th Day of July, 2007)
+COMMENCEMENT (30th Day of July, 2007)
 
 ENACTED by the National Assembly of the Federal Republic of Nigeria -
 
@@ -188,7 +188,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria -
 
 Objectives of the Agency
 
-2. The Agency, shall, subject to the provisions of this Act, have responsibility for the protection and development of the environment, biodiversity conservation and sustainable development of Nigeria‘s natural resources in general and environmental technology, including coordination and liaison with relevant stakeholders within and outside Nigeria on matters of enforcement of environmental  standards, regulations, rules, laws, policies and guidelines.
+2. The Agency, shall, subject to the provisions of this Act, have responsibility for the protection and development of the environment, biodiversity conservation and sustainable development of Nigeria‘s natural resources in general and environmental technology, including coordination and liaison with relevant stakeholders within and outside Nigeria on matters of enforcement of environmental standards, regulations, rules, laws, policies and guidelines.
 
 Establishment and composition of Council.
 

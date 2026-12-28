@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -116,7 +116,7 @@ CITATION
 
 An Act to establish the Council of Registered Builders of Nigeria as a body corporate with the general duty of determining who shall be builders and the standard of knowledge and skill to be attained by persons to be registered as builders.
 
-COMMENCEMENT:                                                          [15th December, 1989]
+COMMENCEMENT: [15th December, 1989]
 
 Establishment of the Council of Registered Builders of Nigeria
 
@@ -516,7 +516,7 @@ Interpretation, etc.
 
 "Profession" means the building profession;
 
-"Public service" means public service of the Federation or of a State, as defined by the Constitution  of the Federal Republic of Nigeria, 1999;
+"Public service" means public service of the Federation or of a State, as defined by the Constitution of the Federal Republic of Nigeria, 1999;
 
 "Register" means the register maintained under this Act and "registered" shall be construed accordingly;
 

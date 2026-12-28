@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTION
 
@@ -82,7 +82,7 @@ An Act to deal amongst other things with the specification of various authoritie
 
 [1985 No. 16.]
 
-[6th August, 1985]       [Commencement.]
+[6th August, 1985] [Commencement.]
 
 ### PART I
 

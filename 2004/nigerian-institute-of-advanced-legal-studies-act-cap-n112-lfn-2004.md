@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -16,13 +16,13 @@ ARRANGEMENT OF SECTIONS
 
 7. Appointment of other staff.
 
-8. Conditions of service and remuneration of the Director-General and other staff of the Institute.
+8. Conditions of service and remuneration of the Director-General and other staff of the Institute.
 
 9. Pensions.
 
 10. Special provisions relating to pension of professors employed at the Institute.
 
-11. Power to accept gifts.
+11. Power to accept gifts.
 
 12. Residences, offices and premises.
 
@@ -56,11 +56,11 @@ Supplementary provisions relating to the Council, etc.
 
 NIGERIAN INSTITUTE OF ADVANCED LEGAL STUDIES ACT
 
-An Act to establish the Nigerian Institute of Advanced Legal Studies to be responsible, amongst other things, for the conduct of research into any branch of law with a view to applying the result in the interest of Nigeria, providing information, supervision, guidance and advice to post-graduate students and other researchers in the field of law and law related subjects.
+An Act to establish the Nigerian Institute of Advanced Legal Studies to be responsible, amongst other things, for the conduct of research into any branch of law with a view to applying the result in the interest of Nigeria, providing information, supervision, guidance and advice to post-graduate students and other researchers in the field of law and law related subjects.
 
 [1984 No. 18.]
 
-[27th June, 1984]                [Commencement. ]
+[27th June, 1984] [Commencement. ]
 
 1. Establishment of the Nigerian Institute of Advanced Legal Studies
 
@@ -80,7 +80,7 @@ An Act to establish the Nigerian Institute of Advanced Legal Studies to be respo
 
 (c) a representative of the Federal Ministry charged with responsibility for higher education;
 
-(d) six deans or heads of faculties, or other formations of Nigerian universities offering degree courses in law at not less than graduate level, to be appointed by the President;
+(d) six deans or heads of faculties, or other formations of Nigerian universities offering degree courses in law at not less than graduate level, to be appointed by the President;
 
 (e) the Director-General of the Nigerian Law School;
 
@@ -92,11 +92,11 @@ An Act to establish the Nigerian Institute of Advanced Legal Studies to be respo
 
 (i) the Director-General of the Institute.
 
-(3) The provisions of the Schedule to this Act shall have effect with respect to the proceedings of the Council and the other matters therein mentioned.
+(3) The provisions of the Schedule to this Act shall have effect with respect to the proceedings of the Council and the other matters therein mentioned.
 
 3. Functions of the Council
 
-(1) The Council shall be responsible for the determination of the overall policy of the Institute and in particular for the financial and operational programmes of the Institute and for ensuring implementation of such policies and programmes.
+(1) The Council shall be responsible for the determination of the overall policy of the Institute and in particular for the financial and operational programmes of the Institute and for ensuring implementation of such policies and programmes.
 
 (2) Without prejudice to the generality of subsection (1) of this section, it shall be the duty of the Council to—
 
@@ -104,23 +104,23 @@ An Act to establish the Nigerian Institute of Advanced Legal Studies to be respo
 
 (b) determine the fees to be paid for research, consulting, training and any other services that may be offered by the Institute; and
 
-(c) promote or undertake any other activity that in the opinion of the Council is calculated to help achieve the purposes of t he Institute.
+(c) promote or undertake any other activity that in the opinion of the Council is calculated to help achieve the purposes of t he Institute.
 
 4. Functions of the Institute
 
 The functions of the Institute shall be-
 
-(a) to provide information, supervision, guidance and advice to post-graduate students and other researchers who are working for post-      graduate degree of any University in the field of law and related subjects;
+(a) to provide information, supervision, guidance and advice to post-graduate students and other researchers who are working for post- graduate degree of any University in the field of law and related subjects;
 
 (b) to conduct research into any branch of the law or related subjects with a view to the application of the results thereof in the interest of Nigeria;
 
 (c) to conduct courses of instruction in legislative drafting leading to the award of post-graduate diploma or a post-graduate degree;
 
-(d) from time to time to organise, host, arrange and conduct national or international seminars, symposia, conferences, workshops, lectures on any branch of the law or related subject;
+(d) from time to time to organise, host, arrange and conduct national or international seminars, symposia, conferences, workshops, lectures on any branch of the law or related subject;
 
-(e) to prepare and publish books, records, reports, journals as may seem desirable for the dissemination of research findings, seminars,  symposia, conferences,findings of workshops and lectures as aforesaid;
+(e) to prepare and publish books, records, reports, journals as may seem desirable for the dissemination of research findings, seminars, symposia, conferences,findings of workshops and lectures as aforesaid;
 
-(f) to co-operate with Nigerian universities, the Nigerian Law School, the Nigerian Law Reform Commission and such other bodies (whether  in Nigeria or elsewhere) engaged in any major field relating to law reform, development or research in the mobilisation of Nigeria's  research potentials for the task of national development and dissemination of research findings for the use of policy makers at all levels;
+(f) to co-operate with Nigerian universities, the Nigerian Law School, the Nigerian Law Reform Commission and such other bodies (whether in Nigeria or elsewhere) engaged in any major field relating to law reform, development or research in the mobilisation of Nigeria's research potentials for the task of national development and dissemination of research findings for the use of policy makers at all levels;
 
 (g) to carry out other activities as are necessary and expedient for the full discharge of any of its functions under or pursuant to this Act.
 
@@ -138,17 +138,17 @@ The other principal officers of the Institute shall be-
 
 (b) the secretary who shall be responsible to the Director-General for the day-to-day administrative work of the Institute and who shall also be the secretary to the Council and, where no other person is so designated, act as Secretary to any of its committees;
 
-(c) the Bursar who shall be responsible to the Director-General for the day-to-day administration and control of the financial affairs of the  Institute.
+(c) the Bursar who shall be responsible to the Director-General for the day-to-day administration and control of the financial affairs of the Institute.
 
 7. Appointment of other staff
 
 (1) The Council may appoint such fit and proper persons on permanent, temporary or contract basis as employees of the Institute as it may consider necessary.
 
-(2) Without prejudice to the generality of subsection (1) of this section, the Council may appoint persons as employees of the Institute, either by way of transfer or secondment from any of the public services in the Federation or otherwise howsoever, as it considers necessary.
+(2) Without prejudice to the generality of subsection (1) of this section, the Council may appoint persons as employees of the Institute, either by way of transfer or secondment from any of the public services in the Federation or otherwise howsoever, as it considers necessary.
 
 8. Conditions of service and remuneration of the Director-General and other staff of the Institute
 
-(1) The Director-General shall hold office for four years in the first instance renewable for a period of four years at a time thereafter, on such terms as to the emoluments of his office, and otherwise as may be specified in his letter of appointment.
+(1) The Director-General shall hold office for four years in the first instance renewable for a period of four years at a time thereafter, on such terms as to the emoluments of his office, and otherwise as may be specified in his letter of appointment.
 
 (2) The remuneration, tenure and conditions of service of employees of the Institute (including the Director-General) shall be as those applicable to staff in Nigerian Universities or otherwise as may be determined, from time to time, by the Federal Government.
 
@@ -168,7 +168,7 @@ A person who retires as a professor having served-
 
 (a) a minimum period of fifteen years as a professor in the Institute or continuously in the service of the Institute up to the retiring age; and
 
-(b) who during the period of service was absent from the Institute only on approved national or the Institute's assignment, shall be entitled to pension at a rate equivalent to his last annual salary and such allowances as the Council may, from time to time, determine as qualifying for pension and gratuity, in addition to any other retirement benefits to which he may be entitled.
+(b) who during the period of service was absent from the Institute only on approved national or the Institute's assignment, shall be entitled to pension at a rate equivalent to his last annual salary and such allowances as the Council may, from time to time, determine as qualifying for pension and gratuity, in addition to any other retirement benefits to which he may be entitled.
 
 11. Power to accept gifts
 
@@ -196,7 +196,7 @@ A person who retires as a professor having served-
 
 (b) all monies raised for the purposes of the Institute by way of gifts, grants-in-aid, testamentary dispositions and sales of publications;
 
-(c) all subscriptions, fees and charges for services rendered by the Institute and all other sums that may accrue to the Institute from any source.
+(c) all subscriptions, fees and charges for services rendered by the Institute and all other sums that may accrue to the Institute from any source.
 
 14. Borrowing power
 
@@ -204,7 +204,7 @@ A person who retires as a professor having served-
 
 (2) The Institute may, subject to the provisions of this Act and the conditions of any trust created in respect of any property, invest all or any of its funds with the like consent or general authority.
 
-(3) The Council may invest any surplus funds of the Institute in such securities as may be permitted by law.
+(3) The Council may invest any surplus funds of the Institute in such securities as may be permitted by law.
 
 15. Annual estimates, accounts and audit
 
@@ -250,9 +250,9 @@ The Council shall, not later than 30 September in each year, submit to the Attor
 
 (a) the appointment, promotion and disciplinary control (including dismissal) of employees of the Institute; and
 
-(b) appeals by such employees against dismissal or other disciplinary measures, and until such regulations are made, any instrument relating to the conditions of service in the civil service of the Federation shall be applicable, with such modifications as may be necessary, to the employees of the Institute.
+(b) appeals by such employees against dismissal or other disciplinary measures, and until such regulations are made, any instrument relating to the conditions of service in the civil service of the Federation shall be applicable, with such modifications as may be necessary, to the employees of the Institute.
 
-(2) Staff regulations made under subsection (1) of this section, shall not have effect until approved by the Attorney-General, and when so approved they need not be published in the Federal Gazette but the Council shall cause them to be brought to the notice of all affected persons in such manner as it may, from time to time, determine.
+(2) Staff regulations made under subsection (1) of this section, shall not have effect until approved by the Attorney-General, and when so approved they need not be published in the Federal Gazette but the Council shall cause them to be brought to the notice of all affected persons in such manner as it may, from time to time, determine.
 
 22. Transitional provisions
 
@@ -262,15 +262,15 @@ All appointments of officers made by the Institute previous to the date of comme
 
 In this Act, unless the context otherwise requires-
 
-"Attorney-General" means the Attorney-General of the Federation;
+"Attorney-General" means the Attorney-General of the Federation;
 
-"Council" means the Council of the Institute established pursuant to section 2 of this Act;
+"Council" means the Council of the Institute established pursuant to section 2 of this Act;
 
-"chairman" means the chairman of the Council;
+"chairman" means the chairman of the Council;
 
-"Director-General" means the Director-General of the Institute appointed pursuant to section 5 of this Act;
+"Director-General" means the Director-General of the Institute appointed pursuant to section 5 of this Act;
 
-"Institute" means the Nigerian Institute of Advanced Legal Studies established by section 1 of this Act;
+"Institute" means the Nigerian Institute of Advanced Legal Studies established by section 1 of this Act;
 
 "member" includes the chairman of the Council.
 
@@ -300,15 +300,15 @@ Committees
 
 (2) Every such committee shall consist of-
 
-(a) a chairman who shall be appointed by the Council from among the members of the Council;
+(a) a chairman who shall be appointed by the Council from among the members of the Council;
 
 (b) not more than five other members including co-opted members.
 
-(c) Co-opted members shall enjoy all the rights and privileges of members except that they shall have no right to vote.
+(c) Co-opted members shall enjoy all the rights and privileges of members except that they shall have no right to vote.
 
 Proceedings of the Council
 
-4. (1) TheCouncil shall meet for the conduct of business at such times, places and on such days as the chairman may appoint but shall meet not less than two times in a year.
+4. (1) TheCouncil shall meet for the conduct of business at such times, places and on such days as the chairman may appoint but shall meet not less than two times in a year.
 
 (2) The chairman may at any time, and shall at the request in writing of not less than four members of the Council, summon a meeting; and if the chairman shall fail to do so within two months of such a request, the Attorney-General may summon a meeting.
 
@@ -346,7 +346,7 @@ Appointment of principal officers of the Institute
 
 (d) at least two other persons, not being members of the Council, who have special knowledge or experience in the relevant field: Provided that no person as specified in sub-paragraph (l) of this paragraph who is himself a candidate shall serve on the selection board.
 
-(2) A quorum of the selection board shall be the chairman and at least three others, one of whom shall be a person who is a member under sub-paragraph (1) (d) of this paragraph.
+(2) A quorum of the selection board shall be the chairman and at least three others, one of whom shall be a person who is a member under sub-paragraph (1) (d) of this paragraph.
 
 (3) In recommending appointments the selection board shall adhere to such rules and regulations as may be laid down in that behalf by the Council.
 
@@ -354,7 +354,7 @@ Appointment of principal officers of the Institute
 
 Appointment of other officers of the Institute
 
-11. The Council may make rules and regulations governing appointments and promotions to posts established in the Institute other than that of the Director-General and those mentioned in paragraph 10 of this Schedule and may delegate its powers of appointments of certain grades of officers to the Director-General or to committees under the chairmanship of the Director-General; and in the case of academic posts such rules and regulations shall provide that the standards of learning and scholarship in respect of candidates to be appointed are comparative to the standards required for similar appointments in Nigerian universities.
+11. The Council may make rules and regulations governing appointments and promotions to posts established in the Institute other than that of the Director-General and those mentioned in paragraph 10 of this Schedule and may delegate its powers of appointments of certain grades of officers to the Director-General or to committees under the chairmanship of the Director-General; and in the case of academic posts such rules and regulations shall provide that the standards of learning and scholarship in respect of candidates to be appointed are comparative to the standards required for similar appointments in Nigerian universities.
 
 Miscellaneous
 

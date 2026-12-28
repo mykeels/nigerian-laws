@@ -44,7 +44,7 @@ CITATION
 
 An Act to provide for the establishment of an Advisory Council on Religious Affairs charged with responsibility for fostering religious harmony in the Country.
 
-COMMENCEMNENT:     2ndOctober, 1987
+COMMENCEMNENT: 2ndOctober, 1987
 
 Establishment of the Advisory Council on Religious Affairs
 

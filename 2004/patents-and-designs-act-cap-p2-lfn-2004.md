@@ -1,4 +1,4 @@
-# 
+#
 
 Arrangement of Sections
 
@@ -152,7 +152,7 @@ Patents and Designs Act
 
 An Act to make comprehensive provisions for the registration and proprietorship of Patents and Designs in Nigeria and other matter ancillary thereto.
 
-[Commencement]       [1st December 1971]
+[Commencement] [1st December 1971]
 
 Patents
 
@@ -160,7 +160,7 @@ Patents
 
 (a) if it is new, results from inventive activity and is capable of industrial application; or
 
-(b) if it constitutes an improvement upon a patented invention and also is new, results       from inventive activity and is capable of industrial application.
+(b) if it constitutes an improvement upon a patented invention and also is new, results from inventive activity and is capable of industrial application.
 
 (2) For the purposes of subsection (1) of this section-
 
@@ -168,7 +168,7 @@ Patents
 
 (b) aninvention results from inventive activity if it does not obviously follow from the state of the art, either as to the method, the application, the combination of methods, or the product which it concerns, or as to the industrial result it produces; and
 
-(c) aninvention is capable of industrial application if it can be manufactured or used in      any kind of industry, including agriculture.
+(c) aninvention is capable of industrial application if it can be manufactured or used in any kind of industry, including agriculture.
 
 (3) Insubsection (2) of this section, "the art" means the art or field of knowledge to which an invention relates and "the state of the art" means everything concerning that art or field of knowledge which has been made available to the public anywhere and at any time whatever (by means of a written or oral description, by use or in any other way) before the date of the filing of the patent application relating to the invention or the foreign priority date validly claimed in respect thereof, so however that an invention shall not be deemed to have been made available to the public merely by reason of the fact that, within the period of six months preceding the filing of a patent application in respect of the invention, the inventor or his successor in title has exhibited it in an official or officially recognised international exhibition.
 
@@ -182,17 +182,17 @@ Patents
 
 2. (1) Subject to this section, the right to a patent in respect of an invention is vested in the statutory inventor, that is to say, the person who, whether or not he is the true inventor, is the first to file, or validly to claim a foreign priority for, a patent application in respect of the invention.
 
-(2) Thetrue inventor is entitled to be named as such in the patent, whether or not he is also the statutory inventor, and, the entitlement in question shall not be modifiable by      contract.
+(2) Thetrue inventor is entitled to be named as such in the patent, whether or not he is also the statutory inventor, and, the entitlement in question shall not be modifiable by contract.
 
 (3) If the essential elements of a patent application have been obtained by the purported applicant from the invention of another person (or from that other person's successor in title) without the consent of that other person (or his said successor) both to the obtaining of those essential elements and to the filing of the application, all rights in the application and in any patent granted in pursuance of it shall be deemed to be transferred to that other person or his said successor, as the case may be.
 
-(4) Wherean invention is made in the course of employment or in the execution of a      contract for the performance of specified work, the right to a patent in the invention is   vested in the employer or, as the case may be, in the person who commissioned the work:
+(4) Wherean invention is made in the course of employment or in the execution of a contract for the performance of specified work, the right to a patent in the invention is vested in the employer or, as the case may be, in the person who commissioned the work:
 
 Provided that, where the inventor is an employee, then-
 
 (a) if-
 
-(i) hiscontract of employment does not require him to exercise any inventive activity but         he has in making the invention used data or means that his employment has put at his    disposal, or
+(i) hiscontract of employment does not require him to exercise any inventive activity but he has in making the invention used data or means that his employment has put at his disposal, or
 
 (ii) the invention is of exceptional importance, he is entitled to fair remuneration taking into account his salary and the importance of the invention; and
 
@@ -202,19 +202,19 @@ Provided that, where the inventor is an employee, then-
 
 3. (1) Every patent application-
 
-(a) shall be made to the Registrar and shall contain- the applicant's full name and address and, if    that address is outside Nigeria, an address for service in Nigeria,  a description of the relevant invention with any appropriate plans and drawings,
+(a) shall be made to the Registrar and shall contain- the applicant's full name and address and, if that address is outside Nigeria, an address for service in Nigeria, a description of the relevant invention with any appropriate plans and drawings,
 
-(iii) a claim or claims, and  such other matter as may be prescribed; and
+(iii) a claim or claims, and such other matter as may be prescribed; and
 
 (b) shallbe accompanied by-
 
 (i) theprescribed fee,
 
-(ii) where appropriate, a declaration signed by the true inventor requesting that he be mentioned as such in the patent and giving his name and address, and  if the application is made by an agent, a signed power of attorney (so however that, notwithstanding any rule of law, legalisation or certification of the signature of the power of attorney shall be unnecessary).
+(ii) where appropriate, a declaration signed by the true inventor requesting that he be mentioned as such in the patent and giving his name and address, and if the application is made by an agent, a signed power of attorney (so however that, notwithstanding any rule of law, legalisation or certification of the signature of the power of attorney shall be unnecessary).
 
 (2) The description referred to in subsection (1) (a)(ii) of this section shall disclose the relevant invention in a manner sufficiently clear and complete for the invention to be put into effect by a person skilled in the art or field of knowledge to which the invention relates; and the claim or claims referred to in subsection (1) (a) (iii) of this section shall define the protection sought and shall not go beyond the limits of the said description.
 
-(3) A patent application shall relate to only one invention, but may include in connection with   that invention  claims-
+(3) A patent application shall relate to only one invention, but may include in connection with that invention claims-
 
 (i) for any number of products,
 
@@ -264,13 +264,13 @@ Provided that, where the inventor is an employee, then-
 
 (4) Patentsare granted at the risk of the patentee and without guarantee of their validity.
 
-5. (1) A patent shall be granted by the issue to the patentee of a document containing- the number of the patent in the order of grant;  the name and address of the patentee and, if that address is outside Nigeria, an address for service in Nigeria;  the dates of the patent application and the grant;
+5. (1) A patent shall be granted by the issue to the patentee of a document containing- the number of the patent in the order of grant; the name and address of the patentee and, if that address is outside Nigeria, an address for service in Nigeria; the dates of the patent application and the grant;
 
 (d) if foreign priority is claimed-
 
 (i) an indication of the fact, and
 
-(ii) the number and date of the application on which the claim is based and the name of the       country where it was made;
+(ii) the number and date of the application on which the claim is based and the name of the country where it was made;
 
 (e) thedescription of the invention (with any relevant plans and drawings) and the claims; and
 
@@ -288,11 +288,11 @@ Provided that, where the inventor is an employee, then-
 
 (a) where the patent has been granted in respect of a product, the act of making, importing, selling or using the product, or stocking it for the purpose of sale or use; and
 
-(b) where the patent has been granted in respect of a process, the act of applying the process or     doing, in respect of a product obtained directly by means of the process, any of the acts mentioned in paragraph (a) of this subsection.
+(b) where the patent has been granted in respect of a process, the act of applying the process or doing, in respect of a product obtained directly by means of the process, any of the acts mentioned in paragraph (a) of this subsection.
 
 (2) The scope of the protection conferred by a patent shall be determined by the terms of the claims; and the description (and the plans and drawings, if any) included in the patent shall be used to interpret the claims.
 
-(3) The rights under a patent-  shall extend only to acts done for industrial or commercial purposes; and shall not extend to acts done in respect of a product covered by the patent after the product has been lawfully sold in Nigeria, except in so far as the patent makes      provision for a special application of the product, in which case the special application shall continue to be reserved to the patentee notwithstanding this paragraph,
+(3) The rights under a patent- shall extend only to acts done for industrial or commercial purposes; and shall not extend to acts done in respect of a product covered by the patent after the product has been lawfully sold in Nigeria, except in so far as the patent makes provision for a special application of the product, in which case the special application shall continue to be reserved to the patentee notwithstanding this paragraph,
 
 (4) Where, at the date of the filing of a patent application in respect of a product or process or at the date of a foreign priority validly claimed in respect of the application, a person other than the applicant-
 
@@ -302,7 +302,7 @@ Provided that, where the inventor is an employee, then-
 
 7. (1) Subject to this Act, a patent shall expire at the end of the twentieth year from the date of the filing of the relevant patent application.
 
-(2) A patent shall lapse if the prescribed annual fees are not duly paid in respect of it:  Provided that- a period of grace of six months shall be allowed for the payment of the fees; and
+(2) A patent shall lapse if the prescribed annual fees are not duly paid in respect of it: Provided that- a period of grace of six months shall be allowed for the payment of the fees; and
 
 (b) if the fees and any prescribed surcharge are paid within that period, the patent shall continue as if the fees had been duly paid.
 
@@ -310,11 +310,11 @@ Provided that, where the inventor is an employee, then-
 
 8. (1) Subject to subsection (2) of this section, a patent, may be surrendered by the patentee by written declaration addressed to the Registrar.
 
-(2) The surrender of a patent-  may relate to all or any of the claims made by the patent; subject to paragraph (d) of this subsection, shall be registered and notified;  shall not be effective until it has been registered; and
+(2) The surrender of a patent- may relate to all or any of the claims made by the patent; subject to paragraph (d) of this subsection, shall be registered and notified; shall not be effective until it has been registered; and
 
 (d) if it relates to a patent as to which a contractual licence or licence of right is registered, shall be registered only if it is accompanied by the written consent of the licensee.
 
-9. (1) Subject to this section, on the application of any person (including a public officer acting in the exercise of his functions) the court shall declare a patent null and void - if the subject of      the patent is not patentable under section 1 of this Act; or if the description of the invention or the claim does not conform with section 3(2) of this Act; or
+9. (1) Subject to this section, on the application of any person (including a public officer acting in the exercise of his functions) the court shall declare a patent null and void - if the subject of the patent is not patentable under section 1 of this Act; or if the description of the invention or the claim does not conform with section 3(2) of this Act; or
 
 (c) if for the same invention a patent has been granted in Nigeria as the result of a prior application or an application benefiting from an earlier foreign priority.
 
@@ -336,11 +336,11 @@ Provided that, where the inventor is an employee, then-
 
 (5) Thecourt-
 
-(a) shall not make a declaration under subsection (1) of this section without first giving the   patentee an opportunity to be heard;
+(a) shall not make a declaration under subsection (1) of this section without first giving the patentee an opportunity to be heard;
 
-(b) in applying subsection (1) of this section, shall have regard only to the state of affairs existing    when the proceedings were instituted; and
+(b) in applying subsection (1) of this section, shall have regard only to the state of affairs existing when the proceedings were instituted; and
 
-(c) shall dismiss an application under subsection (1) of this section if the applicant (not being a        public officer) fails to satisfy the court that he has a material interest in making the application.
+(c) shall dismiss an application under subsection (1) of this section if the applicant (not being a public officer) fails to satisfy the court that he has a material interest in making the application.
 
 10. (1) Subject to this section, if a patentee (not being precluded by the terms of any previously registered licence from granting a further licence) applies in writing to the Registrar for the words "licences of right" to be registered in respect of his patent, the Registrar shall enter the words accordingly in the Register and notify the entry.
 
@@ -350,9 +350,9 @@ Provided that, where the inventor is an employee, then-
 
 (b) the amount of the actual fees payable in respect of the patent shall be reduced by half, the reduction first taking effect in relation to the annual fees first payable after the date of the entry
 
-(3) A patentee may at any time apply to the Registrar for an entry under subsection (1) of this section to be cancelled; and, if no licences have been granted under this section or all the       grantees agree, the Registrar shall thereupon cancel the entry and notify the cancellation, but only after payment of all annual or other fees which would have been payable if the entry had never been made.
+(3) A patentee may at any time apply to the Registrar for an entry under subsection (1) of this section to be cancelled; and, if no licences have been granted under this section or all the grantees agree, the Registrar shall thereupon cancel the entry and notify the cancellation, but only after payment of all annual or other fees which would have been payable if the entry had never been made.
 
-(4) The grantee of a licence under this section shall not be entitled to assign the licence or grant   further licences under it.
+(4) The grantee of a licence under this section shall not be entitled to assign the licence or grant further licences under it.
 
 (5) Subsections (1)(b), (2)(a), (3) and (6) of section 23 of this Act shall apply in relation to licences granted under this section as they apply to licences and contracts under section 23 of this Act.
 
@@ -362,7 +362,7 @@ Designs
 
 12. Any combination of lines or colours or both, and any three-dimensional form, whether or not associated with colours, is an industrial design, if it is intended by the creator to be used as a model or pattern to be multiplied by industrial process and is not intended solely to obtain a technical result.
 
-13. (1) Subject to this section, an industrial design is registrable if-  it is new; and  it is not contrary to public order or morality,
+13. (1) Subject to this section, an industrial design is registrable if- it is new; and it is not contrary to public order or morality,
 
 (2) Where application is made for the registration of an industrial design, the design shall be presumed to be new at the time of the application except in so far as the following provisions of this section provide otherwise-
 
@@ -372,7 +372,7 @@ Designs
 
 (5) An industrial design is not new merely because it differs in minor or inessential ways from an earlier design or concerns a type of product other than the type with which an earlier design is concerned.
 
-14. (1) Subject to this section, the right to registration of Right to an industrial design shall be    vested in the statutory creator, registration, that is to say, the person who, whether or not he is the true creator, is the first to file, or validly to claim a foreign priority for, an application for registration of the design.
+14. (1) Subject to this section, the right to registration of Right to an industrial design shall be vested in the statutory creator, registration, that is to say, the person who, whether or not he is the true creator, is the first to file, or validly to claim a foreign priority for, an application for registration of the design.
 
 (2) The true creator shall be entitled to be named as such in the Register, and the entitlement in question shall not be modifiable by contract.
 
@@ -380,11 +380,11 @@ Designs
 
 (4) Where an industrial design is created in the course of employment or in the execution of a contract for the performance of specified work, the ownership of the design shall be vested in the employer or, as the case may be, in the person who commissioned the work:
 
-Provided that, where the creator is an employee, then, if his contract of employment does        not require him to exercise any creative activity but he has in creating the design used data       or means that his employment has put at his disposal-
+Provided that, where the creator is an employee, then, if his contract of employment does not require him to exercise any creative activity but he has in creating the design used data or means that his employment has put at his disposal-
 
-(a) he shall be entitled to fair remuneration taking into account his salary and the importance         of the design which he has created; and
+(a) he shall be entitled to fair remuneration taking into account his salary and the importance of the design which he has created; and
 
-(b) the entitlement in question is not modifiable by contract and may be enforced by civil       proceedings.
+(b) the entitlement in question is not modifiable by contract and may be enforced by civil proceedings.
 
 15. (1) An, application for the registration of an industrial design shall be made to the Registrar and
 
@@ -392,11 +392,11 @@ Provided that, where the creator is an employee, then, if his contract of employ
 
 (i) a request for registration of the design,
 
-(ii) the applicant's full name and address and, if that address is outside Nigeria, an address for         service in Nigeria,
+(ii) the applicant's full name and address and, if that address is outside Nigeria, an address for service in Nigeria,
 
-(iii) a specimen of the design or a photographic or graphic representation of the design with any   printing block or other means of reproduction from which the representation was derived,
+(iii) a specimen of the design or a photographic or graphic representation of the design with any printing block or other means of reproduction from which the representation was derived,
 
-(iv) an indication of the kind of product (or, where a classification has been prescribed, the class    of product) for which the design will be used, and
+(iv) an indication of the kind of product (or, where a classification has been prescribed, the class of product) for which the design will be used, and
 
 (v) suchother matter as may be prescribed, and
 
@@ -404,31 +404,31 @@ Provided that, where the creator is an employee, then, if his contract of employ
 
 (i) the prescribed fee,
 
-(ii) where appropriate, a declaration signed by the true creator requesting that he be named as      such in the Register and giving his name and address, and
+(ii) where appropriate, a declaration signed by the true creator requesting that he be named as such in the Register and giving his name and address, and
 
-(iii) if the application is made by an agent, a signed power of attorney (so however that, notwithstandingany rule of law, legalisation or certification of the signature of the power of      attorney shall be unnecessary).
+(iii) if the application is made by an agent, a signed power of attorney (so however that, notwithstandingany rule of law, legalisation or certification of the signature of the power of attorney shall be unnecessary).
 
-(2) A single application may relate to any number of industrial designs not exceeding fifty, if the   products to which the designs relate are of the same kind or, where a classification has been prescribed, of the same class.
+(2) A single application may relate to any number of industrial designs not exceeding fifty, if the products to which the designs relate are of the same kind or, where a classification has been prescribed, of the same class.
 
-(3) Where an applicant for the registration of an industrial design seeks to avail himself of a        foreign priority in respect of an earlier application made in a country outside Nigeria-
+(3) Where an applicant for the registration of an industrial design seeks to avail himself of a foreign priority in respect of an earlier application made in a country outside Nigeria-
 
-(a) heshall append to his application under subsection (1) of this section a written declaration         showing-
+(a) heshall append to his application under subsection (1) of this section a written declaration showing-
 
 (i) thedate and number of the earlier application,
 
-(ii) the country in which the earlier application was made, and  the name of the person who        made the earlier application; and
+(ii) the country in which the earlier application was made, and the name of the person who made the earlier application; and
 
 (b) not more than three months after the making of the application under subsection (1) of this section, he shall furnish the Registrar with a copy of the earlier application certified correct by the Industrial Property Office (or its equivalent) in the country where the earlier application was made.
 
-16. (1) The Registrar shall examine every application for registration of an industrial design as to its       conformity with sections 13(1)(b) and 15 of this Act, and-
+16. (1) The Registrar shall examine every application for registration of an industrial design as to its conformity with sections 13(1)(b) and 15 of this Act, and-
 
-(a) if the application fails in any respect to conform with section 13(1)(b) or 15(1) or (2) of this       Act, the Registrar shall reject the application; and
+(a) if the application fails in any respect to conform with section 13(1)(b) or 15(1) or (2) of this Act, the Registrar shall reject the application; and
 
-(b) if the application fails in any respect to conform with section 15(3) of this Act, the Registrar       shall disregard any claim for foreign priority.
+(b) if the application fails in any respect to conform with section 15(3) of this Act, the Registrar shall disregard any claim for foreign priority.
 
-(2) Where the examination mentioned in subsection (1) of this section shows that an application for the registration of an industrial design satisfies the requirements of sections 13(1)(b} and 15 of this Act, the design shall be registered in accordance with the application without further examination and, in particular, without examination of the question whether the registration might be contrary to section 13(1)(a) of this Act; and, where the said examination shows that section 15(3) of this Act has been complied with as respects a         claim for foreign priority, the foreign priority claimed shall be recorded in the Register.
+(2) Where the examination mentioned in subsection (1) of this section shows that an application for the registration of an industrial design satisfies the requirements of sections 13(1)(b} and 15 of this Act, the design shall be registered in accordance with the application without further examination and, in particular, without examination of the question whether the registration might be contrary to section 13(1)(a) of this Act; and, where the said examination shows that section 15(3) of this Act has been complied with as respects a claim for foreign priority, the foreign priority claimed shall be recorded in the Register.
 
-17. (1) An industrial design shall be registered by the issue to the applicant of a registration         certificate containing-
+17. (1) An industrial design shall be registered by the issue to the applicant of a registration certificate containing-
 
 (a) thenumber of the design in order of registration;
 
@@ -436,9 +436,9 @@ Provided that, where the creator is an employee, then, if his contract of employ
 
 (c) thedate of the application and of the issue of the registration certificate;
 
-(d) if foreign priority is claimed- an indication of the fact, and  the number and date of the        application on which the claim is based and the name of the country where the application   was made;
+(d) if foreign priority is claimed- an indication of the fact, and the number and date of the application on which the claim is based and the name of the country where the application was made;
 
-(e) a reproduction or representation of the design and an indication of the kind (or, where a     classification has been prescribed, the class} of products for which it will be used; and
+(e) a reproduction or representation of the design and an indication of the kind (or, where a classification has been prescribed, the class} of products for which it will be used; and
 
 (f) where appropriate, the name and address of the true creator.
 
@@ -456,7 +456,7 @@ Provided that, where the creator is an employee, then, if his contract of employ
 
 (i) when the specified period as elapsed, or
 
-(ii) if, before the specified period has elapsed, the applicant asks for the application to be converted into an open application, or  if the package is still sealed, at the expiration of twelve months after the date of the application,
+(ii) if, before the specified period has elapsed, the applicant asks for the application to be converted into an open application, or if the package is still sealed, at the expiration of twelve months after the date of the application,
 
 (b) a provisional registration certificate shall be issued and a provisional notification published under section 17 of this Act, each of which shall exclude the reproduction and other matters mentioned in section 17(1)(e) of this Act;
 
@@ -464,7 +464,7 @@ Provided that, where the creator is an employee, then, if his contract of employ
 
 (d) when the sealed package has been opened pursuant to paragraph (a) of this subsection, the Registrar shall proceed in accordance with sections 16 and 17 of this Act in so far as he has not already done so and, if authorised by those sections, shall issue a revised registration certificate and publish a revised notification which shall have the same effect as any other certificate issued or notification published under section 17 of this Act.
 
-(2) Notwithstanding subsection (1) of this section, a sealed package may be opened by the       Registrar at any time on the direction of a court and shall be revealed when the court no longer requires it:
+(2) Notwithstanding subsection (1) of this section, a sealed package may be opened by the Registrar at any time on the direction of a court and shall be revealed when the court no longer requires it:
 
 Provided that, if the time at which the package may be opened under subsection (1)(a) of this section arrives before the court has ceased to require it, the package shall be deemed to have been duly opened at that time and shall not be released.
 
@@ -476,7 +476,7 @@ Provided that, if the time at which the package may be opened under subsection (
 
 (c) holding such a product for the purpose of selling it or of utilising it for commercial purposes.
 
-(2) The reproduction of a registered industrial design is not lawful for the purposes of     subsection(1) of this section merely because it differs in minor or inessential ways from the     design or because it concerns a type of product other than the type with which the design is concerned.
+(2) The reproduction of a registered industrial design is not lawful for the purposes of subsection(1) of this section merely because it differs in minor or inessential ways from the design or because it concerns a type of product other than the type with which the design is concerned.
 
 (2) The rights conferred by this section-
 
@@ -498,7 +498,7 @@ Provided that, if the time at which the package may be opened under subsection (
 
 (3) The fact that the registration of an industrial design has ceased to be effective or has been renewed shall be registered and notified.
 
-21. (1) Subject to subsection (2) ofthis section, the registered owner of an industrial design may   renounce the registration by a written declaration addressed to the Registrar.
+21. (1) Subject to subsection (2) ofthis section, the registered owner of an industrial design may renounce the registration by a written declaration addressed to the Registrar.
 
 (2) A renunciation under subsection (1) of this section-
 
@@ -506,7 +506,7 @@ Provided that, if the time at which the package may be opened under subsection (
 
 (i) to any particular kind or kinds of product, or
 
-(ii) if a classification of products has been prescribed, to any particular class or classes of   product, or
+(ii) if a classification of products has been prescribed, to any particular class or classes of product, or
 
 (iii) if the application for registration comprised several designs, to any one or more of those designs;
 
@@ -530,17 +530,17 @@ Provided that, if the time at which the package may be opened under subsection (
 
 (a) a declaration under subsection (1) of this section relates to an application comprising several designs; and
 
-(b) the grounds for making the declaration affect only some of those designs, the declaration         shall apply only to the designs so affected.
+(b) the grounds for making the declaration affect only some of those designs, the declaration shall apply only to the designs so affected.
 
 (3) Wherea declaration is made under subsection (1) of this section-
 
-(a) the registration in question shall be deemed, to the extent specified in the declaration, to    have been null and void ab initio, so however that it shall not be necessary to repay royalties     paid by any licensee unless the court so orders; and
+(a) the registration in question shall be deemed, to the extent specified in the declaration, to have been null and void ab initio, so however that it shall not be necessary to repay royalties paid by any licensee unless the court so orders; and
 
-(b) the proper officer of the court shall inform the Registrar, who shall register and notify the   declaration.
+(b) the proper officer of the court shall inform the Registrar, who shall register and notify the declaration.
 
 (4) The court-
 
-(a) shall not make a declaration under subsection (1) of this section without first giving the   design owner an opportunity to be heard;
+(a) shall not make a declaration under subsection (1) of this section without first giving the design owner an opportunity to be heard;
 
 (b) in applying subsection (1)(a) of this section, shall have regard only to the state of affairs existing when the proceedings were instituted; and
 
@@ -552,7 +552,7 @@ General
 
 (a) a patentee or design owner may by a written contract signed by the parties grant a licence to any person to exploit the relevant invention or design; and
 
-(b) in the absence of any provision to the contrary in the contract, the licensee shall be entitled to do at, anywhere in Nigeria in relation to the patent or design, any of the acts mentioned    in section 6 or 9 of this Act, as the case may be.
+(b) in the absence of any provision to the contrary in the contract, the licensee shall be entitled to do at, anywhere in Nigeria in relation to the patent or design, any of the acts mentioned in section 6 or 9 of this Act, as the case may be.
 
 (2) Wherea licensee is granted under subsection (1) of this section
 
@@ -560,7 +560,7 @@ General
 
 (b) the registration shall be cancelled at the request of the licensor if the Registrar is satisfied that the licence, has been terminated.
 
-(3) Any clause in a contract for a license under subsection (1) of this section is null and void in so     far as it imposes on the licensee in the industrial or commercial field restrictions which do not derive from the rights conferred by the relevant patent or design or are necessary for the safeguarding of those rights
+(3) Any clause in a contract for a license under subsection (1) of this section is null and void in so far as it imposes on the licensee in the industrial or commercial field restrictions which do not derive from the rights conferred by the relevant patent or design or are necessary for the safeguarding of those rights
 
 Provided that-
 
@@ -572,7 +572,7 @@ Provided that-
 
 (4) In the absence of any provision to the contrary in a contract for a licence under subsection (1) of this section-
 
-(a) the grant of the licence shall not prevent the licensor from- granting further licences to other persons, or  himself exploiting the relevant patent or design;
+(a) the grant of the licence shall not prevent the licensor from- granting further licences to other persons, or himself exploiting the relevant patent or design;
 
 (b) the licensee shall not be assignable by the licensee; and
 
@@ -580,7 +580,7 @@ Provided that-
 
 (5) Where a contract under subsection (1) of this section provides for a licensee to grant further licences, this section shall apply in relation to any such further license as it applies in relation to license granted under the said subsection (1).
 
-(6) The Minister, if he is satisfied that it is in the interest of Nigeria and its economic         development to do so, may by order in the Federal Gazette provide that contracts under subsection (1) of this section (or any specified class thereof) shall, in so far as they involve the payment of royalties outside Nigeria, be invalid without the approval of such authority as may be specified in the order.
+(6) The Minister, if he is satisfied that it is in the interest of Nigeria and its economic development to do so, may by order in the Federal Gazette provide that contracts under subsection (1) of this section (or any specified class thereof) shall, in so far as they involve the payment of royalties outside Nigeria, be invalid without the approval of such authority as may be specified in the order.
 
 24. (1) Subject to this section, a person's rights in a patent application, in an application for the registration of a design, in a patent or in a registered design may be assigned, transferred by succession or held in joint ownership.
 
@@ -590,7 +590,7 @@ Provided that-
 
 (4) In the absence of any provision to the contrary among themselves, joint owners of a patent or registered design may separately transfer their shares, exploit the patented invention, utilise the registered design or exercise the rights conferred by section 6 or 9 of this Act, as the case may be; but a licensee under this Act may not be granted by joint owners otherwise than jointly.
 
-(5) Any reference (however expressed) in this Act to an applicant for a patent, an applicant for the registration of a design, a patentee or a design owner includes, unless the context       otherwise requires, a reference to any predecessors or successors in title and, where appropriate, to joint applicants, joint patentees or joint owners, as the case may be.
+(5) Any reference (however expressed) in this Act to an applicant for a patent, an applicant for the registration of a design, a patentee or a design owner includes, unless the context otherwise requires, a reference to any predecessors or successors in title and, where appropriate, to joint applicants, joint patentees or joint owners, as the case may be.
 
 25. (1) The rights of a patentee or design owner are infringed if another person, without the licensee of the patentee or design owner, does or causes the doing of any act which that other person is precluded from doing under section 6 or 9 of this Act, as the case may be.
 
@@ -620,7 +620,7 @@ Provided that this subsection shall not apply where the earlier application was 
 
 (b) in the case of a design, more than six months, before the application in Nigeria.
 
-(3) Where a person has applied for the protection of an invention or the registration of a design         by an application which-
+(3) Where a person has applied for the protection of an invention or the registration of a design by an application which-
 
 (a) in accordance with a treaty, convention or other international arrangement or agreement subsisting between any two or more convention countries is equivalent to an application duly made in any one of those convention countries; or
 
@@ -628,7 +628,7 @@ Provided that this subsection shall not apply where the earlier application was 
 
 he shall be deemed for the purposes of this Act to have applied in each of those convention countries or in that convention country, as the case may be.
 
-(4) Where a patent application or a design application is to be treated by virtue of subsection (2) of this section as having been made on the date of an earlier application in a convention    country, that earlier date is referred to in this Act as a foreign priority, and in this Act the expression "foreign priority" shall be construed accordingly-
+(4) Where a patent application or a design application is to be treated by virtue of subsection (2) of this section as having been made on the date of an earlier application in a convention country, that earlier date is referred to in this Act as a foreign priority, and in this Act the expression "foreign priority" shall be construed accordingly-
 
 28. (1) There shall be a Registrar of Patents and Designs, who shall be appointed by the Federal Civil Service Commission.
 
@@ -640,17 +640,17 @@ he shall be deemed for the purposes of this Act to have applied in each of those
 
 (b) on payment of the prescribed fee, may obtain a copy of any entry in the Register.
 
-(4) A copy of an entry in the Register sealed with the Registrar's seal shall be admissible as      evidence of what is stated therein; and any document purporting to be such a copy shall be presumed, until the contrary is proved, to be what it purports to be.
+(4) A copy of an entry in the Register sealed with the Registrar's seal shall be admissible as evidence of what is stated therein; and any document purporting to be such a copy shall be presumed, until the contrary is proved, to be what it purports to be.
 
 (5) Any person aggrieved by a decision of the Registrar in the exercise of his functions under this Act may appeal to the court.
 
-(6) If the Minister so directs, the Registrar shall from time to time publish a journal to be known       as the Patents and Designs Journal in which shall be published all such matters as are required by this Act to be published or notified and such other matters relating to patents    anddesigns as the Registrar thinks fit:
+(6) If the Minister so directs, the Registrar shall from time to time publish a journal to be known as the Patents and Designs Journal in which shall be published all such matters as are required by this Act to be published or notified and such other matters relating to patents anddesigns as the Registrar thinks fit:
 
 Provided that, if there is no such direction in force, any matter required by this Act to be published or notified shall be published by the Registrar in the Federal Gazette.
 
-(7) Subject to this Act and any such rules made under section 30(b) of this Act, the Registrar shall maintain and make entries in the Register in whatever manner appears to him to be    most suitable and convenient.
+(7) Subject to this Act and any such rules made under section 30(b) of this Act, the Registrar shall maintain and make entries in the Register in whatever manner appears to him to be most suitable and convenient.
 
-29. Subject to Part II of the First Schedule to this Act, a patent or registered design shall have the     same effect against the State as against an individual.
+29. Subject to Part II of the First Schedule to this Act, a patent or registered design shall have the same effect against the State as against an individual.
 
 30. (1) The Minister may make rules-
 
@@ -658,11 +658,11 @@ Provided that, if there is no such direction in force, any matter required by th
 
 (b) regulating the mariner in which the Registrar shall maintain and make entries in the Register; and containing such administrative or procedural provisions as appear to him to be necessary or expedient in order to facilitate the operation of this Act.
 
-(2) TheMinister for Industries with the approval of the National Council of Ministers may make rules establishing schemes to encourage inventive activity; and, without prejudice to the generality of the foregoing, any such scheme may include provision for the payment of grants to persons who have discovered or perfected, or appear to have reasonable prospects of discovering or perfecting, important inventions    which cannot be further developed for financial reasons.
+(2) TheMinister for Industries with the approval of the National Council of Ministers may make rules establishing schemes to encourage inventive activity; and, without prejudice to the generality of the foregoing, any such scheme may include provision for the payment of grants to persons who have discovered or perfected, or appear to have reasonable prospects of discovering or perfecting, important inventions which cannot be further developed for financial reasons.
 
 31. (1) The Registration of United Kingdom Patents Act, the United Kingdom Designs (Protection) Act, the Patent Rights (Limitation) Act 1968 and (in so far as they are in force in Nigeria) the Patents Act 1949 of the United Kingdom and amendments thereof are hereby repealed.
 
-(2) The transitional and saving provisions in the Second Schedule shall have effect         notwithstanding subsection (1) of this section or any other provision of this Act.
+(2) The transitional and saving provisions in the Second Schedule shall have effect notwithstanding subsection (1) of this section or any other provision of this Act.
 
 32. (1) In this Act, unless the context otherwise requires- "court" means the Federal High Court;
 
@@ -686,7 +686,7 @@ Provided that, if there is no such direction in force, any matter required by th
 
 "Registrar" means the Registrar of Patents and Designs.
 
-(2) In this Act, unless the context otherwise requires, a reference to a numbered section       or schedule is a reference to the section or schedule so numbered in this Act.
+(2) In this Act, unless the context otherwise requires, a reference to a numbered section or schedule is a reference to the section or schedule so numbered in this Act.
 
 33. This Act may be cited as the Patents and Designs Act.
 
@@ -700,71 +700,71 @@ Compulsory Licences
 
 (a) thatthe patented invention, being capable of being worked in Nigeria, has not been so worked;
 
-(b) thatthe existing degree of working, of the patented invention in Nigeria does not    meet on reasonable terms the demand for the product;
+(b) thatthe existing degree of working, of the patented invention in Nigeria does not meet on reasonable terms the demand for the product;
 
 (c) thatthe working of the patented invention in Nigeria is being hindered or prevented by the importation of the patented article; and
 
 (d) that,by reason of the refusal of the patentee to grant licences on reasonable terms, the establishment or development of industrial or commercial activities in Nigeria is unfairly and substantially prejudiced.
 
-2      If an invention protected by a patent in Nigeria cannot be worked without infringing rights derived from a patent granted on an earlier application or benefiting from an       earlier foreign priority, a compulsory licence may be granted to the patentee of the       later patent to the extent necessary for the working of his invention if the invention-
+2 If an invention protected by a patent in Nigeria cannot be worked without infringing rights derived from a patent granted on an earlier application or benefiting from an earlier foreign priority, a compulsory licence may be granted to the patentee of the later patent to the extent necessary for the working of his invention if the invention-
 
 (a) Serves industrial purposes different from those served by the it, invention which is the subject of the earlier patent; or
 
 (b) constitutes substantial technical progress in relation to that last mentioned invention.
 
-3. If the two inventions mentioned in paragraph 2 of this Schedule serve the same         industrial purposes, a compulsory licence may be granted under that paragraph only on condition that a compulsory licence shall also be granted in respect of the later patent to the patentee of the earlier patent, if he so requests.
+3. If the two inventions mentioned in paragraph 2 of this Schedule serve the same industrial purposes, a compulsory licence may be granted under that paragraph only on condition that a compulsory licence shall also be granted in respect of the later patent to the patentee of the earlier patent, if he so requests.
 
-4. A compulsory licence shall not be granted in respect of a patent if the patentee         satisfies the court that his actions in relation to the patented invention are justifiable in        the circumstances, but he shall not be held to have so satisfied the court if he merely        shows that the patented article is freely available for importation.
+4. A compulsory licence shall not be granted in respect of a patent if the patentee satisfies the court that his actions in relation to the patented invention are justifiable in the circumstances, but he shall not be held to have so satisfied the court if he merely shows that the patented article is freely available for importation.
 
 5. A compulsory licence shall not be granted unless the applicant-
 
-(a) satisfies the court that he has asked the patentee for a contractual licence but has been    unable to obtain such a license on reasonable terms and within a reasonable time; and
+(a) satisfies the court that he has asked the patentee for a contractual licence but has been unable to obtain such a license on reasonable terms and within a reasonable time; and
 
-(b) offers guarantees satisfactory to the court to work the relevant invention sufficiently to remedy the deficiencies (or to satisfy the requirements) which gave rise to his   application.
+(b) offers guarantees satisfactory to the court to work the relevant invention sufficiently to remedy the deficiencies (or to satisfy the requirements) which gave rise to his application.
 
-6. A compulsory license-  (a) entitles the licensee to do any act mentioned in section 6 of this Act except         importation;
+6. A compulsory license- (a) entitles the licensee to do any act mentioned in section 6 of this Act except importation;
 
 (b) does not entitle the licensee to grant further licences;
 
 (c) Shall be non-exclusive, and
 
-(d) may contain additional obligations and restrictions as regards both the licensee and   the patentee.
+(d) may contain additional obligations and restrictions as regards both the licensee and the patentee.
 
-7. A compulsory licence may be transferred only with the industrial undertaking in         which the relevant invention is used, and no such transfer shall be valid until the         consent of the court has been obtained.
+7. A compulsory licence may be transferred only with the industrial undertaking in which the relevant invention is used, and no such transfer shall be valid until the consent of the court has been obtained.
 
-8. On hearing an application for a compulsory licence, the court shall first decide         whether a compulsory licence may be granted and shall then, if it decides in favour of    the grant and the parties cannot agree on the terms, proceed to fix the terms (including adequate royalties having regard extent to which the relevant invention is to be         worked which shall be deemed to constitute a valid contract between the parties.
+8. On hearing an application for a compulsory licence, the court shall first decide whether a compulsory licence may be granted and shall then, if it decides in favour of the grant and the parties cannot agree on the terms, proceed to fix the terms (including adequate royalties having regard extent to which the relevant invention is to be worked which shall be deemed to constitute a valid contract between the parties.
 
 9. On the application of the patentee, the court may cancel a compulsory licence if-
 
 (a) the licensee fails to comply with the terms of the licence; or
 
-(b) the conditions which justified the grant of the licence have ceased to exist, so         however that in the latter case a reasonable time shall be given to the licensee to cease     working the relevant invention if an immediate cessation would cause him to suffer     substantial damage.
+(b) the conditions which justified the grant of the licence have ceased to exist, so however that in the latter case a reasonable time shall be given to the licensee to cease working the relevant invention if an immediate cessation would cause him to suffer substantial damage.
 
-10. On the application of the patentee or licensee, the court may vary the terms of a      compulsory licence if new facts justify the variation, and in particular (without         prejudice to the generality of the foregoing) if the patentee has granted contractual         licences on more favourable terms.
+10. On the application of the patentee or licensee, the court may vary the terms of a compulsory licence if new facts justify the variation, and in particular (without prejudice to the generality of the foregoing) if the patentee has granted contractual licences on more favourable terms.
 
 11. Where the court grants, cancels or varies the terms of a compulsory licence-
 
-(a) the proper officer of the court shall inform the Registrar, who shall register the grant,        cancellation or variation without fee; and
+(a) the proper officer of the court shall inform the Registrar, who shall register the grant, cancellation or variation without fee; and
 
-(b) the grant, cancellation or variation shall have no effect as against third parties until it        has been registered.
+(b) the grant, cancellation or variation shall have no effect as against third parties until it has been registered.
 
-12. A representative of the Minister shall have the right to appear and be heard at the    hearingof an application for a compulsory licence.
+12. A representative of the Minister shall have the right to appear and be heard at the hearingof an application for a compulsory licence.
 
-13. The Minister by order in the Federal Gazette may provide that, for certain patented    productsand processes (or for certain categories thereof) declared by the order to be         of vital importance for the defence or the economy of Nigeria or for public        health, compulsory licences may be granted before the expiration of the period        mentioned in      paragraph 1 above and may permit importation.
+13. The Minister by order in the Federal Gazette may provide that, for certain patented productsand processes (or for certain categories thereof) declared by the order to be of vital importance for the defence or the economy of Nigeria or for public health, compulsory licences may be granted before the expiration of the period mentioned in paragraph 1 above and may permit importation.
 
-14. For the purposes of this Part, references to the working of a patented invention are to        be construed as references to-
+14. For the purposes of this Part, references to the working of a patented invention are to be construed as references to-
 
 (a) the manufacture of a patented article; or
 
 (b) the application of a patented process; or
 
-(c) the use in manufacture of a patented machine, by an effective and serious         establishment existing in Nigeria on a scale which is adequate and reasonable in the    circumstances.
+(c) the use in manufacture of a patented machine, by an effective and serious establishment existing in Nigeria on a scale which is adequate and reasonable in the circumstances.
 
 ### Part II
 
 Use of Patents for service of government agencies
 
-15. Notwithstanding anything in this Act, where a Minister is satisfied that it is in the         public interest to do so, he may authorise any person to purchase, make, exercise or         vend any patented article or invention for the service of a government agency in the    Federal Republic.
+15. Notwithstanding anything in this Act, where a Minister is satisfied that it is in the public interest to do so, he may authorise any person to purchase, make, exercise or vend any patented article or invention for the service of a government agency in the Federal Republic.
 
 16. The authority of a Minister under paragraph 15 of this Schedule may be given-
 
@@ -772,7 +772,7 @@ Use of Patents for service of government agencies
 
 (b) before or after the doing of the acts in respect of which the authority is given; and
 
-(c) to any person whether or not he is authorised directly or indirectly by the patentee to        make, use, exercise or vend the relevant article or invention.
+(c) to any person whether or not he is authorised directly or indirectly by the patentee to make, use, exercise or vend the relevant article or invention.
 
 17. Paragraphs 15 and 16 of this Schedule shall have effect so as to exempt-
 
@@ -782,33 +782,33 @@ Use of Patents for service of government agencies
 
 (c) any supplier of the Government or of any such person; and
 
-(d) any agent of any such supplier, from liability for the infringement of any patent         relating to the relevant article or invention and from liability to make any payment to        the patentee by way of royalty or otherwise.
+(d) any agent of any such supplier, from liability for the infringement of any patent relating to the relevant article or invention and from liability to make any payment to the patentee by way of royalty or otherwise.
 
-18. Where any act is done in respect of an article on the authority of a Minister under        paragraph 15 of this Schedule, then, unless it appears to the Minister that it would be contrary to the public interest to do so, the Ministry concerned with the act shall     furnishthe patentee with such information, as to the extent of the act as the patentee       may from time to time require.
+18. Where any act is done in respect of an article on the authority of a Minister under paragraph 15 of this Schedule, then, unless it appears to the Minister that it would be contrary to the public interest to do so, the Ministry concerned with the act shall furnishthe patentee with such information, as to the extent of the act as the patentee may from time to time require.
 
-19. The revisions of any licence, assignment or agreement made before or after the         commencement of this Act between a patentee and any person, other than the         Government, or a Ministry shall be of no effect in so far as those provisions restrict or   regulate the use of a patented article or invention or provide for the making of payment in respect of any such use, or are calculated by reference thereto.
+19. The revisions of any licence, assignment or agreement made before or after the commencement of this Act between a patentee and any person, other than the Government, or a Ministry shall be of no effect in so far as those provisions restrict or regulate the use of a patented article or invention or provide for the making of payment in respect of any such use, or are calculated by reference thereto.
 
-20. During any period of emergency the powers exercisable in relation to a patented    articleor invention on the authority of a Minister under paragraph 15 of this Schedule      shall include power to purchase make, use, exercise and vend the article or invention       for any purpose which appears to the Minister necessary or expedient-  (a) for the efficient prosecution of any war in which the Federal Republic may be         engaged; or
+20. During any period of emergency the powers exercisable in relation to a patented articleor invention on the authority of a Minister under paragraph 15 of this Schedule shall include power to purchase make, use, exercise and vend the article or invention for any purpose which appears to the Minister necessary or expedient- (a) for the efficient prosecution of any war in which the Federal Republic may be engaged; or
 
 (b) for the maintenance of supplies and services essential to the life of the community; or
 
-(c) for securing a sufficiency of supplies and services essential to the well-being of the    community; or
+(c) for securing a sufficiency of supplies and services essential to the well-being of the community; or
 
 (d) for promoting the productivity of industry, commerce and agriculture; or
 
-(e) for fostering and directing exports and reducing imports (or any class or classes of   imports) from all or any countries and fear redressing the balance of trade; or
+(e) for fostering and directing exports and reducing imports (or any class or classes of imports) from all or any countries and fear redressing the balance of trade; or
 
-(f) generallyfor ensuring that the whole resources of the community are available for    use, and are used, in a manner best calculated to serve the interests of the community.
+(f) generallyfor ensuring that the whole resources of the community are available for use, and are used, in a manner best calculated to serve the interests of the community.
 
-21. Where a patented article is purchased, made, used, exercised or vended by or on     behalf of a government agency, the benefit of this Part shall extend to the agency and        to persons acting in any capacity on its behalf.
+21. Where a patented article is purchased, made, used, exercised or vended by or on behalf of a government agency, the benefit of this Part shall extend to the agency and to persons acting in any capacity on its behalf.
 
-22. This Part shall apply to a patented article forfeited under any law relating to customs     andexcise; and, on any such forfeiture, the Government may use or sell the article as      if it had been imported for the use of a government agency in Nigeria.
+22. This Part shall apply to a patented article forfeited under any law relating to customs andexcise; and, on any such forfeiture, the Government may use or sell the article as if it had been imported for the use of a government agency in Nigeria.
 
 23. In this Part, unless the context otherwise requires- "articles" includes-
 
 (a) any drugs or pharmaceutical preparations, substances or materials; and
 
-(b) any plant, machinery or apparatus, whether fixed to the land or not after importation,         patented under the law of a country other than Nigeria;
+(b) any plant, machinery or apparatus, whether fixed to the land or not after importation, patented under the law of a country other than Nigeria;
 
 "export" means export from Nigeria;
 
@@ -818,11 +818,11 @@ Use of Patents for service of government agencies
 
 "Government agency" means any Federal or State Ministry or Department of Government, and includes-
 
-(a) a voluntary agency hospital, that is to say, an hospital in Nigeria (not being a hospital      operated by the government) which is wholly or partly maintained by the Federation or a State by way of grant in aid or otherwise;
+(a) a voluntary agency hospital, that is to say, an hospital in Nigeria (not being a hospital operated by the government) which is wholly or partly maintained by the Federation or a State by way of grant in aid or otherwise;
 
-(b) a local authority, that is to say, any administration, council or other authority         exercising limited governmental powers in a defined area within a State;
+(b) a local authority, that is to say, any administration, council or other authority exercising limited governmental powers in a defined area within a State;
 
-(c) a statutory corporation, that is to say, a body corporate directly established by law to        which in the performance of its functions the Government or a Minister is empowered        by law to give directions; and
+(c) a statutory corporation, that is to say, a body corporate directly established by law to which in the performance of its functions the Government or a Minister is empowered by law to give directions; and
 
 (d) Any company which is owned or controlled by the Government;
 
@@ -840,37 +840,37 @@ Second Schedule
 
 Transitional and saving provisions
 
-1. The person who, immediately before the commencement of this Act, was Registrar of        Patents under the former patents law shall on the commencement of this Act become       Registrar of Patents and Designs for the purposes of this Act.
+1. The person who, immediately before the commencement of this Act, was Registrar of Patents under the former patents law shall on the commencement of this Act become Registrar of Patents and Designs for the purposes of this Act.
 
-2. Where a patent has been registered in Nigeria under the former patent law and the    privilegesand rights conferred by the registration were effective immediately before       the commencement of this Act, then-
+2. Where a patent has been registered in Nigeria under the former patent law and the privilegesand rights conferred by the registration were effective immediately before the commencement of this Act, then-
 
-(a) subject to the following sub-paragraphs, the patent shall be treated in Nigeria as if it        had been granted under this Act;
+(a) subject to the following sub-paragraphs, the patent shall be treated in Nigeria as if it had been granted under this Act;
 
-(b) The patent shall expire as regards Nigeria when those privileges and rights would        have expired if this Act had not been made;
+(b) The patent shall expire as regards Nigeria when those privileges and rights would have expired if this Act had not been made;
 
 (c) The certificate of registration shall be admissible as prima facie evidence of the date and fact of registration; and
 
-(d) An action for infringement shall lie under this Act only if the alleged infringement       occurred on or after the commencement of this Act, and in any other case may be      instituted and disposed of as if this Act had not been made.
+(d) An action for infringement shall lie under this Act only if the alleged infringement occurred on or after the commencement of this Act, and in any other case may be instituted and disposed of as if this Act had not been made.
 
-3. So far as is necessary for the purposes of paragraph 2 of this Schedule, the register of patents under the former patent law shall be maintained as nearly as may be, and shall       be regarded and dealt with, as if it were part of the Register under this Act.
+3. So far as is necessary for the purposes of paragraph 2 of this Schedule, the register of patents under the former patent law shall be maintained as nearly as may be, and shall be regarded and dealt with, as if it were part of the Register under this Act.
 
-4. Where immediately before the commencement of this Act any person enjoyed any   privilegesor rights in respect of a design by virtue of the United Kingdom Designs      (Protection) Act-  (a) that person shall continue to enjoy those privileges and rights for twelve months after       the commencement of this Act or, if he applies within those twelve months for registration of the design under this Act, until the application is disposed of;
+4. Where immediately before the commencement of this Act any person enjoyed any privilegesor rights in respect of a design by virtue of the United Kingdom Designs (Protection) Act- (a) that person shall continue to enjoy those privileges and rights for twelve months after the commencement of this Act or, if he applies within those twelve months for registration of the design under this Act, until the application is disposed of;
 
-(b) at the end of the said twelve months or on the disposal of the said application, as the        case may be, those privileges and rights shall cease to exist; and
+(b) at the end of the said twelve months or on the disposal of the said application, as the case may be, those privileges and rights shall cease to exist; and
 
-(c) So long as that person continues to enjoy those privileges and rights, no other person       shall have any right to registration of the design under this Act.
+(c) So long as that person continues to enjoy those privileges and rights, no other person shall have any right to registration of the design under this Act.
 
-5. Any authorisation given under the Patent Rights (Limitation) Act 1968 shall, if it was   still effective immediately before the commencement of this Act, be deemed to have been given under Part II of Schedule 1 and shall continue in force accordingly.
+5. Any authorisation given under the Patent Rights (Limitation) Act 1968 shall, if it was still effective immediately before the commencement of this Act, be deemed to have been given under Part II of Schedule 1 and shall continue in force accordingly.
 
 6. The Patents (Fees) Regulations 1961 shall, as far as may be-
 
-(a) applyin relation to patents under this Act as they applied in relation to patents under        the former patent law; and
+(a) applyin relation to patents under this Act as they applied in relation to patents under the former patent law; and
 
-(b) Applyin relation to designs under this Act as they apply in relation to patents under        this Act, and may be amended or revoked by rules made under section 30 of this Act
+(b) Applyin relation to designs under this Act as they apply in relation to patents under this Act, and may be amended or revoked by rules made under section 30 of this Act
 
-7. Within twelve months after the commencement of this Act the Minister may by order         in the Federal Gazette make any further transitional saving provisions (not         inconsistent with this Schedule) which appear to him to be necessary or desirable.
+7. Within twelve months after the commencement of this Act the Minister may by order in the Federal Gazette make any further transitional saving provisions (not inconsistent with this Schedule) which appear to him to be necessary or desirable.
 
-8. In this Schedule, "the former patents law" means the Registration of United Kingdom    Patents Act.
+8. In this Schedule, "the former patents law" means the Registration of United Kingdom Patents Act.
 
 Subsidiary Legislation
 

@@ -12,9 +12,9 @@ ARRANGEMENT OF SECTIONS
 
 GAMING MACHINES (PROHIBITION) ACT
 
-An Act to ban the importation, ownership and operation of any gaming machines  and other related matters.
+An Act to ban the importation, ownership and operation of any gaming machines and other related matters.
 
-[1st January, 1977]                      [Commencement.]
+[1st January, 1977] [Commencement.]
 
 1. Ownership and operation of gaming machines declared illegal
 

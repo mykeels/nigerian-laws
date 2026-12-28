@@ -1,4 +1,4 @@
-# 
+#
 
 EXPLANATORY MEMORANDUM
 
@@ -290,7 +290,7 @@ Second Schedule
 
 Section 7(1)
 
-Provisions Relating to Compulsory Reinsurance with the Corporation by Registered Insurers
+Provisions Relating to Compulsory Reinsurance with the Corporation by Registered Insurers
 
 1. The liability of the Corporation shall commence simultaneously with that of the registered insurer.
 

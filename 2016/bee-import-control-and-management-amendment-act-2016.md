@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -40,11 +40,11 @@ Short title
 
 CITATION
 
-An Act to make provisions for the importation and management of bees and apicultural material.
+An Act to make provisions for the importation and management of bees and apicultural material.
 
 COMMENCEMENT: 1st April, 1970]
 
-1.Control of importation of bees and apicultural material
+1.Control of importation of bees and apicultural material
 
 (1) Subject to the provisions of this Act, no person shall on and after the appointed day import into Nigeria any bees, or any apicultural material for use in connection with bees or bee-keeping, unless that person is the holder of a permit in the prescribed form issued under this Act.
 
@@ -60,19 +60,19 @@ COMMENCEMENT: 1st April, 1970]
 
 (b) Contravenes the conditions of a permit under this Act; or
 
-(c) fails to comply with the terms of any undertaking given by him pursuant to this  Act, shall be guilty of an offence.
+(c) fails to comply with the terms of any undertaking given by him pursuant to this Act, shall be guilty of an offence.
 
-Importation of bees, etc., by a State
+Importation of bees, etc., by a State
 
 2. (1) Where a State of the Federation is desirous of importing bees or apicultural material the provisions of subsection (2) of this section shall apply.
 
 (2) The Ministry concerned with apiculture in that State shall give notice in writing to the Minister and to the Nigerian Custom Service of its intention to import bees or apicultural material, and the notice shall be accepted without payment of any fee and operate so as to exclude that State from the requirement of a permit under this Act, so how- ever that upon importation pursuant to the notice so given, the Ministry so concerned as aforesaid shall be deemed to have agreed with the Minister under this Act that section 1 (3) of this Actshall apply to the subject matter of the importation.
 
-Power for Minister to order forms, etc.
+Power for Minister to order forms, etc.
 
 3. The Minister may by order prescribe the forms and fees in respect of application for permits to import under this Act.
 
-4. Regulations for control of spread of disease, etc., among bees
+4. Regulations for control of spread of disease, etc., among bees
 
 (1) Notwithstanding the provisions of any other enactment or law, the President may, for the prevention of the spread of disease or parasitic state among bees and for providing a measure of uniform control in the Federation, authorize the Ministry to make regulations generally for the purposes of this Act, and effective throughout the Federation; and without prejudice to the generality of the power hereby conferred, regulations may provide-
 
@@ -132,13 +132,13 @@ Interpretation
 
 7. (1) In this Act unless the context otherwise requires-
 
-"Apicultural material"includes any implement, or comb, used in connection with bees or beekeeping;
+"Apicultural material"includes any implement, or comb, used in connection with bees or beekeeping;
 
 "Bees" means honey-bees in any stage of their life cycle;
 
 "Comb" means a honeycomb designed for, or prepared, or used in a hive;
 
-"Disease or parasitic state"in relation to bees, include any insect, virus or thing whatsoever which is known or suspected as a source or as the carrier, as the case may be, of a form of disease or infection to which bees are or may be liable, and in respect of which immunity thereto has at the time of the infection not been built up by the bees themselves, or immunity has not been developed by outside sources;
+"Disease or parasitic state"in relation to bees, include any insect, virus or thing whatsoever which is known or suspected as a source or as the carrier, as the case may be, of a form of disease or infection to which bees are or may be liable, and in respect of which immunity thereto has at the time of the infection not been built up by the bees themselves, or immunity has not been developed by outside sources;
 
 "Hive" includes any artificial container for a swarm of bees;
 
@@ -150,11 +150,11 @@ Interpretation
 
 (2) Nothing in this Act shall be construed as derogating from any provisions made by or under any other enactment or law relating to the importation of commodities, so how- ever that on the coming into operation of section 1 of this Act, any form of prohibition on the import of bees or apicultural material (however described in the prohibition) shall cease to have effect.
 
-Short title
+Short title
 
 8. This Act may be cited as the Bees (Import Control and Management) Act.
 
-SUBSIDIARY LEGISLATION
+SUBSIDIARY LEGISLATION
 
 List of Subsidiary Legislation
 
@@ -166,7 +166,7 @@ IMPORT CONTROL OF BEES (FORMS ETC.) ORDER
 
 COMMENCEMENT: [1st April, 1970]
 
-Form of application, etc., for leave to import bees, etc.
+Form of application, etc., for leave to import bees, etc.
 
 1. (1) Every application under section I of the Act for a permit to import bees or apicultural material into Nigeria shall be in the Form No. 1 in the Schedule to this Order and the application shall be accompanied by an undertaking by the applicant in the Form No.2 in that Schedule.
 
@@ -180,7 +180,7 @@ Form of application, etc., for leave to import bees, etc.
 
 The fee payable in respect of an application to import bees and apicultural material or either shall be four naira.
 
-3. Short title
+3. Short title
 
 This Order may be cited as the Import Control of Bees (Forms, etc.) Order.
 
@@ -240,11 +240,11 @@ FORM 2
 
 Form of Undertaking
 
-(To be submitted in quadruplicate and accompany the application for permit to import bees or apicultural material) In consideration of the approval of my application for a permit to import bees or apicultural material or both but not otherwise I…………………………………………..
+(To be submitted in quadruplicate and accompany the application for permit to import bees or apicultural material) In consideration of the approval of my application for a permit to import bees or apicultural material or both but not otherwise I…………………………………………..
 
 (Full name of person) of …………………………………………………………………………….(address) hereby undertake as follows ………………………………………………………………………….................................
 
-(1) If the Minister of Agriculture so requires as to the bees and apicultural material intended to be imported shall at my expense in all things subject them to quarantine as directed by the Federal Department of Agricultural Research, Ibadan or, as the case may require, deliver them for treatment as likewise so directed.
+(1) If the Minister of Agriculture so requires as to the bees and apicultural material intended to be imported shall at my expense in all things subject them to quarantine as directed by the Federal Department of Agricultural Research, Ibadan or, as the case may require, deliver them for treatment as likewise so directed.
 
 (2) That the hives for the bees will be located in a position on my premises approved by an inspector duly authorized by the Director of the Federal Department of Agricultural Research, Ibadan and nearest to my premises and to the best of my ability shall maintain the hives in that location.
 

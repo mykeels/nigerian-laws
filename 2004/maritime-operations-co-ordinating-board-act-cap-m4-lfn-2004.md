@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -30,7 +30,7 @@ An Act to establish the Maritime Operations Co-ordinating Board to formulate pol
 
 [1992 No. 74.]
 
-[24th November, 1992]                                                                        [Commencement.]
+[24th November, 1992] [Commencement.]
 
 1. Establishment of the Maritime Operations Co-ordinating Board
 

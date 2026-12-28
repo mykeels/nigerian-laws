@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -410,7 +410,7 @@ All the facts and circumstances affecting the liability of any instrument to dut
 
 (a) executes any instrument in which all the said facts and circumstances are not fully and truly set forth; or
 
-(b) being employed or concerned in or about the preparation of any instrument, neglects or omits fully and truly to set forth therein all the said facts and circumstances,  shall be guilty of an offence and liable on conviction to a fine of forty naira.
+(b) being employed or concerned in or about the preparation of any instrument, neglects or omits fully and truly to set forth therein all the said facts and circumstances, shall be guilty of an offence and liable on conviction to a fine of forty naira.
 
 10. Modeof calculating ad valorem duty in certain cases
 
@@ -418,7 +418,7 @@ All the facts and circumstances affecting the liability of any instrument to dut
 
 (a) anymoney in any foreign currency; or
 
-(b) any stock or marketable security,  the duty shall be calculated on the value, on the day of the date of the instrument, of the money in United States dollars according to the current rate of exchange, or of the stock or security according to the average price thereof.
+(b) any stock or marketable security, the duty shall be calculated on the value, on the day of the date of the instrument, of the money in United States dollars according to the current rate of exchange, or of the stock or security according to the average price thereof.
 
 (2) Where an instrument contains a statement of current rate of exchange, or average rate of exchange, or average price, as the case may require, and is stamped in accordance with that statement, it shall, so far as regards the subject matter of the statement, be deemed duly stamped, unless or until it is shown that the statement is untrue, and that the instrument is in fact insufficiently stamped.
 
@@ -446,7 +446,7 @@ Provided that where an instrument is prepared or attested by or executed before 
 
 (a) fraudulently removes or causes to be removed from any instrument any adhesive stamp, or affixes to any other instrument or uses for any postal purpose any adhesive stamp which has been so removed, with intent that the stamp may be used again; or
 
-(b) sells or offers for sale, or utters any adhesive stamp which has been so removed, or utters any instrument having thereon any adhesive stamp which has to his knowledge been so removed as aforesaid,  he shall be guilty of an offence and liable on conviction in addition to any other fine or penalty to which he may be liable, to a fine of one hundred naira.
+(b) sells or offers for sale, or utters any adhesive stamp which has been so removed, or utters any instrument having thereon any adhesive stamp which has to his knowledge been so removed as aforesaid, he shall be guilty of an offence and liable on conviction in addition to any other fine or penalty to which he may be liable, to a fine of one hundred naira.
 
 (2) The expression "instrument" in this section, includes a telegram and any postal article within the meaning of the Nigerian Postal Services Act.
 
@@ -524,7 +524,7 @@ Stamping of instruments after execution
 
 (a) in the case of impressed stamps, be impressed on the instrument; and
 
-(b) in the case of adhesive stamps, be affixed to the instrument,  in the presence of a commissioner, who shall thereupon, in the case of adhesive stamps, cancel the stamps by writing his initials and the date thereon, and in addition, in the case of those stamps whether impressed or adhesive which do not clearly indicate that they represent a penalty, write the word "Penalty" thereon, and any such cancellation shall be effective for all purposes.
+(b) in the case of adhesive stamps, be affixed to the instrument, in the presence of a commissioner, who shall thereupon, in the case of adhesive stamps, cancel the stamps by writing his initials and the date thereon, and in addition, in the case of those stamps whether impressed or adhesive which do not clearly indicate that they represent a penalty, write the word "Penalty" thereon, and any such cancellation shall be effective for all purposes.
 
 (3) In the case of such instruments hereinafter mentioned as are chargeable with ad valorem duty, the following provisions shall have effect-
 

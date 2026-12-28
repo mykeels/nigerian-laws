@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -44,7 +44,7 @@ An Act to establish the National Board for Technical Education as a body corpora
 
 [1977 No. 9.]
 
-[11th January, 1977]                    [Commencement.]
+[11th January, 1977] [Commencement.]
 
 Establishment, etc., of National Board for Technical Education
 
@@ -86,13 +86,13 @@ Establishment, etc., of National Board for Technical Education
 
 (n) two persons to be appointed on individual merit on a nationwide basis who should have wide experience of service in the public or private sector; and
 
-(o) the executive secretary of the Board who shall be an ex-officio member of the Board but shall not have the right to vote at meetings of the Board.
+(o) the executive secretary of the Board who shall be an ex-officio member of the Board but shall not have the right to vote at meetings of the Board.
 
-(2) The chairman and the members of the Board, not mentioned under paragraphs (a), (b), (c) and (d) of subsection (1) of this section, shall be appointed by the President.
+(2) The chairman and the members of the Board, not mentioned under paragraphs (a), (b), (c) and (d) of subsection (1) of this section, shall be appointed by the President.
 
 3. Tenure of office
 
-(1) Subject to the provisions of this Act, a person appointed to be a member of the Board, not being a public officer or appointed under paragraph (h) of section 2 (1) of this Act, shall hold office for a period of three years from the date of his appointment and shall be eligible for re-appointment.
+(1) Subject to the provisions of this Act, a person appointed to be a member of the Board, not being a public officer or appointed under paragraph (h) of section 2 (1) of this Act, shall hold office for a period of three years from the date of his appointment and shall be eligible for re-appointment.
 
 (2) Any member, not being a public officer, may resign his appointment by a notice in writing under his hand addressed to the Minister.
 
@@ -174,7 +174,7 @@ In its role of advising on all aspects of technical education, the Board shall m
 
 9. Application of Pensions Act
 
-(1) The Federal Civil Service Commission may by order published in the Federal Gazette declarethe office of any person employed by the Board to be a pensionable office for the purposed of the Pensions Act.
+(1) The Federal Civil Service Commission may by order published in the Federal Gazette declarethe office of any person employed by the Board to be a pensionable office for the purposed of the Pensions Act.
 
 (2) Subject to subsections (3) and (4) of this section, the Pensions Act shall in its application by virtue of the foregoing subsection to any office have effect as if the office were in the public service of the Federation within the meaning of the Constitution of the Federal Republic of Nigeria.
 
@@ -194,7 +194,7 @@ Finance
 
 (2) There shall be paid and credited to the fund established in pursuance of subsection (1) of this section-
 
-(a) such sums as may be made available to the Board for the purpose of making grants to polytechnics and colleges of technology in pursuance of paragraph (d) of section 5 of this Act; and
+(a) such sums as may be made available to the Board for the purpose of making grants to polytechnics and colleges of technology in pursuance of paragraph (d) of section 5 of this Act; and
 
 (b) such sums as may, from time to time, be credited to the fund by way of payment of the principal and interest on and other charges in respect of any loan made out of the fund, and also any interest from investments made from the fund.
 
@@ -258,15 +258,15 @@ Subject to the provisions of this Act, the Minister may give to the Board direct
 
 In this Act, unless the context otherwise requires-
 
-"Board" means the National Board for Technical Education established under section I of this Act;
+"Board" means the National Board for Technical Education established under section I of this Act;
 
-"chairman" means the chairman of the National Board for Technical Education;
+"chairman" means the chairman of the National Board for Technical Education;
 
-"executive secretary" means the person appointed as the executive secretary to the Board in pursuance of section 7 (1) of this Act;
+"executive secretary" means the person appointed as the executive secretary to the Board in pursuance of section 7 (1) of this Act;
 
-"member" means a member of the Board and includes the chairman;
+"member" means a member of the Board and includes the chairman;
 
-"Minister" means the Minister charged with responsibility for Education.
+"Minister" means the Minister charged with responsibility for Education.
 
 18. Short title
 
@@ -286,7 +286,7 @@ Supplementary provisions relating to the Board, etc., proceedings
 
 Committees
 
-5. (1     Subject to its standing orders, the Board may appoint such number of standing and ad hoc committees as it thinks fit to consider and report on any matter with which the Board is concerned.
+5. (1 Subject to its standing orders, the Board may appoint such number of standing and ad hoc committees as it thinks fit to consider and report on any matter with which the Board is concerned.
 
 (2) Every committee appointed under the foregoing provisions of this paragraph shall be presided over by a member of the Board and shall be made up of such number of persons, not necessarily members of the Board, as the Board may determine in each case.
 
@@ -308,7 +308,7 @@ Committees
 
 11. Any member of the Board or a committee thereof who has a personal interest in any contract or arrangement entered into or proposed to be considered by the Board or committee shall forthwith disclose his interest to the Board or committee and shall not vote on any question relating to the contract or arrangement.
 
-SUBSIDIARY LEGISLATION
+SUBSIDIARY LEGISLATION
 
 No Subsidiary Legislation
 

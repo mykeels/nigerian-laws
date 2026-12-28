@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -68,13 +68,13 @@ Transitional provisions as to property, ete.
 
 College of Medicine of the University of Ibadan Statute
 
-University of Ibadan Statute No.2
+University of Ibadan Statute No.2
 
 UNIVERSITY OF IBADAN ACT
 
-An Act to establish the University of Ibadan; to transfer to the University the property of the  University College, Ibadan; and for purposes connected with the matters aforesaid.
+An Act to establish the University of Ibadan; to transfer to the University the property of the University College, Ibadan; and for purposes connected with the matters aforesaid.
 
-[21st September, 1963] [Commencement.]
+[21st September, 1963] [Commencement.]
 
 Establishment, Constitution and Functions of the University and its constituent bodies, etc.
 
@@ -82,7 +82,7 @@ Establishment, Constitution and Functions of the University and its constituent 
 
 (1) There is hereby established, as the successor of the University College, Ibadan, a university which shall be a body corporate by the name of the University of Ibadan (in this Act referred to as "the University") and shall be constituted in accordance with the provisions of this Act.
 
-(2) It shall be the general function of the university to encourage the advancement of learning throughout Nigeria and to hold out to all persons, without distinction of race, creed or sex, the opportunity of acquiring a liberal education; and for the purpose of carrying out that function it shall be the duty of the University, so far as its resources permit-
+(2) It shall be the general function of the university to encourage the advancement of learning throughout Nigeria and to hold out to all persons, without distinction of race, creed or sex, the opportunity of acquiring a liberal education; and for the purpose of carrying out that function it shall be the duty of the University, so far as its resources permit-
 
 (a) to provide such facilities for the pursuit of learning and the acquisition of a liberal education as are appropriate for a university of the highest standing; and
 
@@ -106,7 +106,7 @@ Establishment, Constitution and Functions of the University and its constituent 
 
 (g) all graduates and undergraduates; and
 
-(h) all otherpersons who are members of the University in accordance with provision made by statute in that behalf.
+(h) all otherpersons who are members of the University in accordance with provision made by statute in that behalf.
 
 (2) The First Schedule to this Act shall have effect with respect to the principal officers of the University therein mentioned; and subject to section 4 of this Act, the Second Schedule to this Act shall have effect with respect to the bodies referred to in the foregoing subsection.
 
@@ -114,7 +114,7 @@ Establishment, Constitution and Functions of the University and its constituent 
 
 (1) The Chancellor shall, in relation to the University, take precedence before all other members of the University, and when he is present shall preside at all meetings of Congregation held for conferring degrees and at all meetings of Convocation.
 
-(2) The Pro-Chancellor shall, in relation to the University, take precedence before all other members of the University except the Chancellor and except the Vice-Chancellor when acting as chairman of Congregation or Convocation and except the deputy Vice- Chancellor when so acting and the Pro-Chancellor shall when he is present be the chairman  at all meetings of the Council.
+(2) The Pro-Chancellor shall, in relation to the University, take precedence before all other members of the University except the Chancellor and except the Vice-Chancellor when acting as chairman of Congregation or Convocation and except the deputy Vice- Chancellor when so acting and the Pro-Chancellor shall when he is present be the chairman at all meetings of the Council.
 
 4. Composition of the Council
 
@@ -138,9 +138,9 @@ The Council of the University shall consist of-
 
 5. Functions of the Council
 
-(1) Subject to the provisions of this Act relating to the Visitor, the Council shall be the governing body of the University and shall have the general management of the affairs of the University and in particular the control of the property and expenditure of the University.
+(1) Subject to the provisions of this Act relating to the Visitor, the Council shall be the governing body of the University and shall have the general management of the affairs of the University and in particular the control of the property and expenditure of the University.
 
-(2) Subject to subsection (6) of this section, the Council shall have power to do anything which in its opinion is calculated to facilitate the carrying on of the activities of the University.
+(2) Subject to subsection (6) of this section, the Council shall have power to do anything which in its opinion is calculated to facilitate the carrying on of the activities of the University.
 
 (3) The Council may make statutes regulating the constitution and conduct of the University and regulating any authority or matter connected with the university; and a statute may alter or repeal any provision of this Act but shall not-
 
@@ -150,7 +150,7 @@ The Council of the University shall consist of-
 
 (4) The Minister shall, on confirming a statute, forthwith lay a copy of it before each House of the National Assembly; and if either House, on any of the twenty days on which it sits next after the day on which the statute is laid before it, resolves that the statute be annulled, it shall cease to have effect on the day next following the date of the resolution and be deemed never to have had effect.
 
-(5) Nothing in subsection (3) or (4) of this section shall be construed as preventing the Council from giving instructions, in writing or otherwise, for the purpose of exercising  any power conferred on it by subsection (2) of this section.
+(5) Nothing in subsection (3) or (4) of this section shall be construed as preventing the Council from giving instructions, in writing or otherwise, for the purpose of exercising any power conferred on it by subsection (2) of this section.
 
 (6) The Council shall not have power to dispose of or charge any lands or an interest in any lands (including any lands transferred to the University by this Act) which are held by or on behalf of the University except with the prior written consent, either general or special, of the Minister.
 
@@ -194,7 +194,7 @@ The Council of the University shall consist of-
 
 (i) the grant of fellowship, scholarships, prizes and similar awards, in so far as the awards are within the control of the University; and
 
-(j) determining what descriptions of dress shall be academic dress for the purposes of the University, and regulating the use of academic dress.
+(j) determining what descriptions of dress shall be academic dress for the purposes of the University, and regulating the use of academic dress.
 
 (3) The Senate may make regulations for the purpose of exercising any function conferred on it either by the foregoing provisions of this section or otherwise.
 
@@ -264,7 +264,7 @@ Supervision and discipline
 
 11. Discipline of students
 
-(1) Where it appears to the Vice-Chancellor that any student at the University has been guilty of misconduct, the Vice-Chancellor may, without prejudice to any other disciplinary powers conferred on him by regulations, direct that-
+(1) Where it appears to the Vice-Chancellor that any student at the University has been guilty of misconduct, the Vice-Chancellor may, without prejudice to any other disciplinary powers conferred on him by regulations, direct that-
 
 (a) the student shall not, during such period as may be specified in the direction, participate in such activities of the University, or make use of such facilities of the University, as may be so specified;
 
@@ -274,13 +274,13 @@ Supervision and discipline
 
 (d) the student be expelled from the University.
 
-(2) Where a direction is given under paragraph (c) or (d) of the foregoing subsection in respect of any student, the student may, within the prescribed period and in the prescribed manner, appeal from the direction to the Council; and where such an appeal is brought the Council shall, after causing such inquiry to be made in the matter as the Council considers just, either confirm or set aside the direction or modify it in such manner as the Council thinks fit.
+(2) Where a direction is given under paragraph (c) or (d) of the foregoing subsection in respect of any student, the student may, within the prescribed period and in the prescribed manner, appeal from the direction to the Council; and where such an appeal is brought the Council shall, after causing such inquiry to be made in the matter as the Council considers just, either confirm or set aside the direction or modify it in such manner as the Council thinks fit.
 
 (3) The fact that an appeal from a direction is brought in pursuance of the last foregoing subsection shall not affect the operation of the direction while the appeal is pending.
 
 (4) Lack of diligence shall be treated as misconduct for the purposes of this section.
 
-(5) Nothing in this section shall be construed as preventing the restriction or termination of a student's activities at the University otherwise than on the ground of misconduct.
+(5) Nothing in this section shall be construed as preventing the restriction or termination of a student's activities at the University otherwise than on the ground of misconduct.
 
 Miscellaneous and general
 
@@ -310,7 +310,7 @@ For the purposes of the Land Use Act (which provides for the compulsory acquisit
 
 15. Retiring age of academic staff of the University
 
-(1) Notwithstanding anything to the contrary in the Pensions Act, the compulsory retiring age  of an academic staff of a University shall be 65 years.
+(1) Notwithstanding anything to the contrary in the Pensions Act, the compulsory retiring age of an academic staff of a University shall be 65 years.
 
 (2) A law or rule requiring a person to retire from the public service after serving for 35 years, shall not apply to an academic staff of the University.
 
@@ -318,23 +318,23 @@ For the purposes of the Land Use Act (which provides for the compulsory acquisit
 
 A person who retires as a professor having served-
 
-(a) a minimum period of fifteen years as a professor in the University or continuously  in the service of a university in Nigeria up to the retiring age; and
+(a) a minimum period of fifteen years as a professor in the University or continuously in the service of a university in Nigeria up to the retiring age; and
 
-(b) who during the period of service was absent from the University only on approved national or University assignments, shall be entitled to pension at a rate equivalent to his last annual salary and such allowances, as the Council may, from time to time, determine as qualifying for pension and gratuity, in addition to any other retirement benefits to which he may be entitled.
+(b) who during the period of service was absent from the University only on approved national or University assignments, shall be entitled to pension at a rate equivalent to his last annual salary and such allowances, as the Council may, from time to time, determine as qualifying for pension and gratuity, in addition to any other retirement benefits to which he may be entitled.
 
 17. Miscellaneous administrative provisions
 
-(1) The seal of the University shall be such as may be determined by the Council and approved by the Chancellor; and the fixing of the seal of the University shall be authenticated by the signature of the Chancellor or the Pro-Chancellor or the Vice-Chancellor or such other person as may be provided by statute.
+(1) The seal of the University shall be such as may be determined by the Council and approved by the Chancellor; and the fixing of the seal of the University shall be authenticated by the signature of the Chancellor or the Pro-Chancellor or the Vice-Chancellor or such other person as may be provided by statute.
 
-(2) Any document purporting to be a document executed under the seal of the University authenticated  as aforesaid shall be received in evidence and shall, unless the contrary is proved, be deemed to be so executed.
+(2) Any document purporting to be a document executed under the seal of the University authenticated as aforesaid shall be received in evidence and shall, unless the contrary is proved, be deemed to be so executed.
 
-(3) Any contract or instrument which, if made or executed by a person not being a body corporate, would not be required to be under seal may be made or executed on  behalf of the University by any person generally or specially authorised by the Council to do so.
+(3) Any contract or instrument which, if made or executed by a person not being a body corporate, would not be required to be under seal may be made or executed on behalf of the University by any person generally or specially authorised by the Council to do so.
 
 (4) The validity of any proceedings of any body established in pursuance of this Act shall not be affected by any vacancy in the membership of the body, or by any defect in the appointment of a member of the body, or by reason that any person not entitled to do so took part in the proceedings.
 
 (5) Any member of any such body who has a personal interest in any matter proposed to be considered by that body shall forthwith disclose his interest to the body and shall not vote on any question relating to that matter.
 
-(6) Nothing in section 12 of the Interpretation Act (which provides for the application, in relation to subordinate legislation, of certain incidental provisions) shall apply to statutes  or regulations made in pursuance of this Act; but the power conferred by this Act to make statutes or regulations shall include power to revoke or vary any statute or regulation  by a subsequent statute or, as the case may be, by a subsequent regulation, and statutes  and regulations may make different provision in relation to different circumstances.
+(6) Nothing in section 12 of the Interpretation Act (which provides for the application, in relation to subordinate legislation, of certain incidental provisions) shall apply to statutes or regulations made in pursuance of this Act; but the power conferred by this Act to make statutes or regulations shall include power to revoke or vary any statute or regulation by a subsequent statute or, as the case may be, by a subsequent regulation, and statutes and regulations may make different provision in relation to different circumstances.
 
 (7) No stamp or other duty shall be payable in respect of any transfer of property to the University by virtue of section 8 or section 13 of this Act.
 
@@ -344,37 +344,37 @@ A person who retires as a professor having served-
 
 (1) In this Act, unless the context otherwise requires, the following expressions shall have the meanings hereby assigned to them respectively, that is to say-
 
-"appointed day" means the day on which this Act comes into force;
+"appointed day" means the day on which this Act comes into force;
 
-"College" means the University College, Ibadan;
+"College" means the University College, Ibadan;
 
-"Council" means the Council established by this Act for the university;
+"Council" means the Council established by this Act for the university;
 
-"graduate" means a person on whom a degree (other than an honorary degree) has been conferred by the University, and includes a person on whom a degree has been conferred by the University of London, or such other university as may be prescribed, as the result of an examination taken in conjunction with a course of study at the College;
+"graduate" means a person on whom a degree (other than an honorary degree) has been conferred by the University, and includes a person on whom a degree has been conferred by the University of London, or such other university as may be prescribed, as the result of an examination taken in conjunction with a course of study at the College;
 
-"Minister" means the Minister charged with responsibility for matters relating to education;
+"Minister" means the Minister charged with responsibility for matters relating to education;
 
-"notice" means notice in writing;
+"notice" means notice in writing;
 
-"prescribed" means prescribed by regulations;
+"prescribed" means prescribed by regulations;
 
 "property" includes rights, liabilities and obligations;
 
-"professor" means a person designated as a professor of the University in accordance with provision in that behalf made by regulations;
+"professor" means a person designated as a professor of the University in accordance with provision in that behalf made by regulations;
 
-"regulations" means regulations made by the Senate;
+"regulations" means regulations made by the Senate;
 
-"Senate" means the Senate established by this Act for the University;
+"Senate" means the Senate established by this Act for the University;
 
-"statute" means a statute made by the council and having effect in accordance with section 5 of this Act;
+"statute" means a statute made by the council and having effect in accordance with section 5 of this Act;
 
 "student" means an undergraduate and a person of such description as may be prescribed for the purposes of this definition;
 
 "teacher" means a person holding a full-time appointment as a member of the teaching or research staff of the University;
 
-"undergraduate" means a person in statu pupillari at the University, other than a graduate or a person of such description as may be prescribed for the purposes of this definition; and
+"undergraduate" means a person in statu pupillari at the University, other than a graduate or a person of such description as may be prescribed for the purposes of this definition; and
 
-"University" means the university established by this Act.
+"University" means the university established by this Act.
 
 (2) References in this Act to any other enactment are references to that enactment as amended by or under any subsequent enactment.
 
@@ -392,9 +392,9 @@ The Chancellor
 
 1. The Chancellor shall be appointed by the President.
 
-1. (1) The Chancellor shall take office on the date when notice of his appointment is published in the  Federal Gazette of the Federation and, subject to the provisions of this Act, shall hold office for a period of seven years beginning with that date.
+1. (1) The Chancellor shall take office on the date when notice of his appointment is published in the Federal Gazette of the Federation and, subject to the provisions of this Act, shall hold office for a period of seven years beginning with that date.
 
-(2) If it appears to the Visitor that the Chancellor should be removed from office on the ground of misconduct or of inability to perform the functions of his office, the Visitor may by notice in the Federal Gazette remove the Chancellor from office.
+(2) If it appears to the Visitor that the Chancellor should be removed from office on the ground of misconduct or of inability to perform the functions of his office, the Visitor may by notice in the Federal Gazette remove the Chancellor from office.
 
 The Pro-Chancellor
 
@@ -418,7 +418,7 @@ The Vice-Chancellor
 
 (i) a member of the Council, who is not a member of the Senate, as chairman;
 
-(ii) two members of the Senate who are not members of the Council, one of whom shall be a professor;
+(ii) two members of the Senate who are not members of the Council, one of whom shall be a professor;
 
 (iii) two members of Congregation who are not members of the Council, one of whom shall be a professor, to identify and nominate for consideration, suitable persons who are not likely to apply for the post of their own volition because they feel that it is not proper to do so.
 
@@ -428,7 +428,7 @@ The Vice-Chancellor
 
 (b) two members of the Council, not being members of the Senate;
 
-(c) two members of the Senate who are professors, but who were not members of the search team, shall consider the candidates and persons on the short list drawn up under subparagraph (2) of this paragraph through an examination of their curriculum vitae and interaction with them, and recommend to the Council suitable candidates for further consideration.
+(c) two members of the Senate who are professors, but who were not members of the search team, shall consider the candidates and persons on the short list drawn up under subparagraph (2) of this paragraph through an examination of their curriculum vitae and interaction with them, and recommend to the Council suitable candidates for further consideration.
 
 (4) The Council shall select three candidates from among the candidates recommended to it under subparagraph (3) of this paragraph and may indicate its order of preference stating the reasons therefore and forward the names to the President.
 
@@ -522,15 +522,15 @@ The Council
 
 1. (1) The composition of the Council shall be as provided in section 4 of this Act.
 
-(2) Any member of the Council holding office otherwise than in pursuance of section 4 (a), (b), (c) or (d) of this Act may, by notice to the Council, resign his office.
+(2) Any member of the Council holding office otherwise than in pursuance of section 4 (a), (b), (c) or (d) of this Act may, by notice to the Council, resign his office.
 
-(3) A member of the Council holding office otherwise than in pursuance of section 4 (a), (b), (c) or (d) of this Act shall, unless he previously vacates it, vacate that office on the expiration of the period of four years beginning with effect from the 1st of August in the year in which he was appointed.
+(3) A member of the Council holding office otherwise than in pursuance of section 4 (a), (b), (c) or (d) of this Act shall, unless he previously vacates it, vacate that office on the expiration of the period of four years beginning with effect from the 1st of August in the year in which he was appointed.
 
-(4) Where a member of the Council holding office otherwise than in pursuance of section 4 (a), (b), (c) or (d) of this Act vacates office before the expiration of the period aforesaid, the body or person by whom he was appointed may appoint a successor to hold office for the residue of the term of his predecessor.
+(4) Where a member of the Council holding office otherwise than in pursuance of section 4 (a), (b), (c) or (d) of this Act vacates office before the expiration of the period aforesaid, the body or person by whom he was appointed may appoint a successor to hold office for the residue of the term of his predecessor.
 
 (5) A person ceasing to hold office as a member of the Council otherwise than by the removal for misconduct shall be eligible for re-appointment for only one further period of four years.
 
-(6) The quorum of the Council shall be seven, at least one of whom shall be a member appointed pursuant to section 4 (d), (e) or (h) of this Act.
+(6) The quorum of the Council shall be seven, at least one of whom shall be a member appointed pursuant to section 4 (d), (e) or (h) of this Act.
 
 (7) If the Pro-Chancellor is not present at a meeting of the Council, such other member of the Council present at the meeting as the Council may appoint as respects that meeting shall be the chairman at that meeting, and subject to section S of the Act and the foregoing provisions of this paragraph, the Council may regulate its own procedure.
 
@@ -564,9 +564,9 @@ The Senate
 
 (d) the Librarian;
 
-(e) the persons for the time being holding such appointments on the staff of the         University as may be specified by the Vice-Chancellor;
+(e) the persons for the time being holding such appointments on the staff of the University as may be specified by the Vice-Chancellor;
 
-(f) such teachers as may be elected to be members of the Senate in accordance with paragraph 5 of this Schedule (hereafter in this Schedule referred to as "elected members").
+(f) such teachers as may be elected to be members of the Senate in accordance with paragraph 5 of this Schedule (hereafter in this Schedule referred to as "elected members").
 
 4. (1) The Vice-Chancellor shall be the chairman at all meetings of the Senate when he is present; and when he is not present the Deputy Vice-Chancellor, or in his absence such other member of the senate present at the meeting as the senate may appoint for that meeting, shall be the chairman at the meeting.
 
@@ -582,7 +582,7 @@ The Senate
 
 (4) An elected member shall hold office for a period of two years beginning with the first day of August in the year of his election, and may be a candidate at any election held in pursuance of this paragraph in the year in which his period of office expires, so however that no person shall be such a candidate if at the end of his current period of officer he will have held office as an elected member for a continuous period of six years or would have so held office if he had not resigned it.
 
-(5) No election shall be held in pursuance of this paragraph in any year if the number specified in the certificate given in pursuance of the next following subparagraph does not exceed by more than one the figure, which is twice the number of those elected members holding office on the date of the certificate who do not vacate office during that year in pursuance of the last foregoing subparagraph; but for the avoidance of doubt, it is hereby declared that no person shall be precluded from continuing in or taking office as an elected member by reason only of a reduction in the total of non-elected members occurring on or after the thirtieth day of April in any year in which he is to continue in or take office as an elected member.
+(5) No election shall be held in pursuance of this paragraph in any year if the number specified in the certificate given in pursuance of the next following subparagraph does not exceed by more than one the figure, which is twice the number of those elected members holding office on the date of the certificate who do not vacate office during that year in pursuance of the last foregoing subparagraph; but for the avoidance of doubt, it is hereby declared that no person shall be precluded from continuing in or taking office as an elected member by reason only of a reduction in the total of non-elected members occurring on or after the thirtieth day of April in any year in which he is to continue in or take office as an elected member.
 
 (6) In this paragraph, "total of non-elected members" means, as respects any year, such number as may be certified by the Vice-Chancellor on the thirtieth day of April of that year to be the number of persons holding office as members of the Senate on that day otherwise than as elected members.
 
@@ -624,9 +624,9 @@ Convocation
 
 (a) he is either a graduate or a person satisfying such requirements as may be prescribed for the purposes of this paragraph; and
 
-(b) he applies for the registration of his name in the prescribed manner and pays the prescribed fees, and regulations shall provide for the establishment and maintenance of a register for the purposes of this paragraph and, subject to the next following subparagraph, may provide for the payment from time to time of further fees by persons whose names are on the register and for the removal from the register of the name of any person who fails to pay those fees.
+(b) he applies for the registration of his name in the prescribed manner and pays the prescribed fees, and regulations shall provide for the establishment and maintenance of a register for the purposes of this paragraph and, subject to the next following subparagraph, may provide for the payment from time to time of further fees by persons whose names are on the register and for the removal from the register of the name of any person who fails to pay those fees.
 
-(2) The person responsible for maintaining the register shall, without the payment of any fee, ensure that the names of all persons who are for the time being members of Convocation by virtue of paragraph (a) or (b) of paragraph 8 above are entered and retained on the register.
+(2) The person responsible for maintaining the register shall, without the payment of any fee, ensure that the names of all persons who are for the time being members of Convocation by virtue of paragraph (a) or (b) of paragraph 8 above are entered and retained on the register.
 
 (3) A person who reasonably claims that he is entitled to have his name on the register shall be entitled on demand to inspect the register, or a copy of the register, at the principal offices of the university at all reasonable times.
 
@@ -636,7 +636,7 @@ Convocation
 
 (2) Subject to section 3 of this Act, the Vice-Chancellor shall be the chairman at all meetings of Convocation when he is present, and when he is not present the Deputy Vice-Chancellor, or in his absence such other member of Convocation present at the meeting as Convocation may appoint for that meeting, shall be the chairman at that meeting.
 
-11. Convocation shall have such functions, in addition to the function of appointing a member of the Council, as may be provided by statute.
+11. Convocation shall have such functions, in addition to the function of appointing a member of the Council, as may be provided by statute.
 
 THIRD SCHEDULE
 
@@ -652,7 +652,7 @@ The faculty board
 
 2. (1) The faculty shall be under the direct control of a body, to be known as the faculty board (and hereafter in this Schedule referred to as "the board"), which shall consist of-
 
-(a) the Vice-Chancellor and the Deputy Vice-Chancellor;
+(a) the Vice-Chancellor and the Deputy Vice-Chancellor;
 
 (b) the persons severally in charge of the branches of the faculty;
 
@@ -660,15 +660,15 @@ The faculty board
 
 (d) such persons, whether or not members of the University, as the board may determine with the general or special approval of the Senate.
 
-(2) The quorum of the board shall be three or one third (or the whole number nearest to one third) of the members for the time being of the board, whichever is the greater; and, subject to paragraph 3 of this Schedule and to any provision made by regulations in that behalf, the board may regulate its own procedure.
+(2) The quorum of the board shall be three or one third (or the whole number nearest to one third) of the members for the time being of the board, whichever is the greater; and, subject to paragraph 3 of this Schedule and to any provision made by regulations in that behalf, the board may regulate its own procedure.
 
 The Dean of the faculty
 
-3. (1) The board shall, in the prescribed manner, from time to time appoint one of the professors assigned to the faculty to be the Dean of the faculty; and the person so appointed shall, on his appointment being confirmed by the Senate, hold office as Dean on such terms (including terms as to the period of tenure of office) as may be prescribed.
+3. (1) The board shall, in the prescribed manner, from time to time appoint one of the professors assigned to the faculty to be the Dean of the faculty; and the person so appointed shall, on his appointment being confirmed by the Senate, hold office as Dean on such terms (including terms as to the period of tenure of office) as may be prescribed.
 
 (2) The Dean shall be the chairman at all meetings of the board when he is present.
 
-(3) It shall be a function of the Dean to present to Congregation for the conferment of degrees, persons who have qualified for degrees of the University at examinations held in the branches of learning for which responsibility is allocated to the faculty.
+(3) It shall be a function of the Dean to present to Congregation for the conferment of degrees, persons who have qualified for degrees of the University at examinations held in the branches of learning for which responsibility is allocated to the faculty.
 
 FOURTH SCHEDULE
 
@@ -688,7 +688,7 @@ Transfer of property
 
 (2) Other documents, including enactments, which refer, whether specially or generally, to the College shall be construed in accordance with subparagraph (1) of this paragraph so far as applicable.
 
-(3) Without prejudice to the generality of the foregoing provisions of this Schedule, where, by the operation of any of them or of section 8 of this Act, any right, liability or obligation vests in the University, the University and all other persons shall, as from the appointed day, have the same rights, powers and remedies (and, in particular, the same rights as to the taking or resisting of legal proceedings or the making or resisting of applications to any authority) for ascertaining, perfecting or enforcing that right, liability or obligation as they would have had if it had at all times been a right, liability or obligation of the University.
+(3) Without prejudice to the generality of the foregoing provisions of this Schedule, where, by the operation of any of them or of section 8 of this Act, any right, liability or obligation vests in the University, the University and all other persons shall, as from the appointed day, have the same rights, powers and remedies (and, in particular, the same rights as to the taking or resisting of legal proceedings or the making or resisting of applications to any authority) for ascertaining, perfecting or enforcing that right, liability or obligation as they would have had if it had at all times been a right, liability or obligation of the University.
 
 (4) Any legal proceedings or application to any authority pending on the appointed day or against the College and relating to property transferred by this Act to the University may be continued on or after that day by or against University.
 
@@ -706,13 +706,13 @@ Transfer of functions. etc.
 
 (a) to have been appointed to that office in pursuance of the provision of this Act corresponding to the repealed provisions in question; and
 
-(b) to have been so appointed on the date on which he took office, or last took office, in pursuance of the relevant repealed provision, and for the purposes of this sub-paragraph, the provisions of sub-paragraph (i) and (ii) of paragraph (a) of Statute 3 set out in the First Schedule to the University College, Ibadan, Act, shall be treated as corresponding to the provisions of paragraph (c) of sub-paragraph (1) of paragraph 1 of the Second Schedule to this Act.
+(b) to have been so appointed on the date on which he took office, or last took office, in pursuance of the relevant repealed provision, and for the purposes of this sub-paragraph, the provisions of sub-paragraph (i) and (ii) of paragraph (a) of Statute 3 set out in the First Schedule to the University College, Ibadan, Act, shall be treated as corresponding to the provisions of paragraph (c) of sub-paragraph (1) of paragraph 1 of the Second Schedule to this Act.
 
 (5) The faculties, faculty boards and students of the College shall, on the appointed day, become students of the University; and, without prejudice to the generality of the provision of this Schedule relating to the transfer of property, any person who, immediately before the appointed day, was a member of the staff of the College within the meaning of the University College, Ibadan, Act shall on that day become the holder of an appointment at the University with the status, designation and functions which correspond as nearly as may be to those which appertained to him in his capacity as a member of that staff.
 
 (6) For the purposes of paragraph 5 of the First Schedule to this Act, a person holding office as Deputy Vice-Chancellor by virtue of this Schedule shall be treated as having held that office during any period when he was vice-principal of the College, and as having been appointed to the office on the first day of August of the year in which his appointment as vice-principal was last renewed.
 
-(7) All regulations, rules and similar instruments made for the purposes of the College and in force immediately before the appointed day shall, except in so far as they are subsequently revoked or amended by any authority having power in that behalf, have effect, with any necessary modifications, as if duly made for the corresponding purposes of the University.
+(7) All regulations, rules and similar instruments made for the purposes of the College and in force immediately before the appointed day shall, except in so far as they are subsequently revoked or amended by any authority having power in that behalf, have effect, with any necessary modifications, as if duly made for the corresponding purposes of the University.
 
 COLLEGE OF MEDICINE OF THE UNIVERSITY OF lBADAN STATUTE
 
@@ -754,9 +754,9 @@ COLLEGE OF MEDICINE OF THE UNIVERSITY OF lBADAN STATUTE
 
 [S.l. 30 of 1984.]
 
-University of lbadan Statute No. 2*  [under section 5 (3)
+University of lbadan Statute No. 2* [under section 5 (3)
 
-[Commencement.]              [See paragraph 14]
+[Commencement.] [See paragraph 14]
 
 [Note: *University of Ibadan Statute No. I published as L.N. 69 of 1968 is already, incorporated in the First Schedule.]
 
@@ -766,7 +766,7 @@ College of Medicine
 
 (2) Without prejudice to the provision of subsection (2) of section 1 of the University of Ibadan Act, the College shall-
 
-(a) provide courses of instruction leading to the award of degrees, diplomas, certificates and other university distinctions in the medical and such allied professions as the Council may prescribe;
+(a) provide courses of instruction leading to the award of degrees, diplomas, certificates and other university distinctions in the medical and such allied professions as the Council may prescribe;
 
 (b) provide special training courses, whether leading to university distinctions or not, for such persons as the Council may prescribe taking into account at all times the requirements of the Federal Ministry of Health;
 
@@ -774,7 +774,7 @@ College of Medicine
 
 (d) arrange conferences, seminars, study groups and other similar activities in the field of medical science.
 
-(3) Subject to the provisions of the University of Ibadan Act, as amended by the University of Ibadan (Amendment) Act and the University of Ibadan (Amendment) Act (relating to the functions of the Visitor, the Council, the Senate and the Vice-Chancellor), the College shall-
+(3) Subject to the provisions of the University of Ibadan Act, as amended by the University of Ibadan (Amendment) Act and the University of Ibadan (Amendment) Act (relating to the functions of the Visitor, the Council, the Senate and the Vice-Chancellor), the College shall-
 
 (a) as respects academic matters, be responsible to the Senate;
 
@@ -796,7 +796,7 @@ Provost
 
 (6) A meeting of the Academic Staff Assembly for the election of a Provost shall be held in the month of Mayor June immediately preceding the expiration of the term of office of an incumbent and the Vice-Chancellor or his nominee shall preside over such meeting.
 
-(7) Without prejudice to the foregoing provisions of this paragraph, Ebenezer Oluwole Akande shall be the first Provost of the College and shall be deemed to have been appointed in accordance with the provisions of sub-paragraph (2) of this paragraph with effect from 1 August 1980 and shall vacate office in accordance with the provisions of sub-paragraph (4) of this paragraph.
+(7) Without prejudice to the foregoing provisions of this paragraph, Ebenezer Oluwole Akande shall be the first Provost of the College and shall be deemed to have been appointed in accordance with the provisions of sub-paragraph (2) of this paragraph with effect from 1 August 1980 and shall vacate office in accordance with the provisions of sub-paragraph (4) of this paragraph.
 
 Deputy Provost
 
@@ -830,7 +830,7 @@ Faculties
 
 Board of the faculty
 
-5. (1) There shall be established a Board for each facultr of the  collage (in the statute hereinafter referred to as "the Board").
+5. (1) There shall be established a Board for each facultr of the collage (in the statute hereinafter referred to as "the Board").
 
 (2) The Board shall consist of-
 
@@ -850,7 +850,7 @@ Board of the faculty
 
 (4) The Board shall-
 
-(a) advise and report to the Academic Board on all matters relating to the organisation of education, teaching and research in the subjects of the faculty, including the development and review of curricula andthe conduct of examinations;
+(a) advise and report to the Academic Board on all matters relating to the organisation of education, teaching and research in the subjects of the faculty, including the development and review of curricula andthe conduct of examinations;
 
 (b) consider the progress and conduct of students in each teaching unit within the College and report thereon to the Academic Board;
 
@@ -902,7 +902,7 @@ Board of governors of the College
 
 (4) The quorum of the Board shall be six or one third of the entire members for the time being, whichever is the lesser.
 
-(5) Members of the Board appointed under sub-paragraphs (e) to (i) of sub-paragraph (3) of this Article, shall hold office for such period, not exceeding four years as the Board may determine: Provided that the persons appointed under sub-paragraph (i) of paragraph (3) hereof shall cease to be members at the expiration of the tenure of office of the Board that appointed them.
+(5) Members of the Board appointed under sub-paragraphs (e) to (i) of sub-paragraph (3) of this Article, shall hold office for such period, not exceeding four years as the Board may determine: Provided that the persons appointed under sub-paragraph (i) of paragraph (3) hereof shall cease to be members at the expiration of the tenure of office of the Board that appointed them.
 
 (6) A member whose term of office has expired shall be eligible for re-appointment for one further term only.
 
@@ -946,7 +946,7 @@ Academic Board
 
 (5) An elected member may, by notice in writing to the Academic Board, resign his membership.
 
-(6) The procedure for electing members under sub-paragraph 9 (2) (f) of this article, shall be determined by the Board, and the member so elected shall hold office for a period of two years beginning with the 1st  day of August in the year of his election and shall be eligible for re-election under this paragraph in the year in which his period of office expires, so however that no person shall be such a candidate if at the end of his current period of office he will have held office as an elected member of the Board for a continuous period of six years or would have so held office if he had not resigned it.
+(6) The procedure for electing members under sub-paragraph 9 (2) (f) of this article, shall be determined by the Board, and the member so elected shall hold office for a period of two years beginning with the 1st day of August in the year of his election and shall be eligible for re-election under this paragraph in the year in which his period of office expires, so however that no person shall be such a candidate if at the end of his current period of office he will have held office as an elected member of the Board for a continuous period of six years or would have so held office if he had not resigned it.
 
 Post-Graduate Institute for Medical Research and Training
 
@@ -970,7 +970,7 @@ Post-Graduate Institute for Medical Research and Training
 
 (d) the Dean of the Post-Graduate School of the University;
 
-(e     the immediate Post-Provost of the College;
+(e the immediate Post-Provost of the College;
 
 (f) the Dean of the Faculty of Science of the University;
 
@@ -1030,17 +1030,17 @@ Interpretation
 
 (2) Without prejudice to the generality of the provisions of paragraph (1) of this article, in this Statute, unless the context otherwise requires-
 
-"Assembly" means the Academic Staff Assembly of the College set up under paragraph II of this Statute;
+"Assembly" means the Academic Staff Assembly of the College set up under paragraph II of this Statute;
 
-"Board" means the Board of governors of the College set up under paragraph 6 hereof;
+"Board" means the Board of governors of the College set up under paragraph 6 hereof;
 
-"College" means the College of Medicine of the University of Ibadan set up under paragraph 1 of this Statute;
+"College" means the College of Medicine of the University of Ibadan set up under paragraph 1 of this Statute;
 
-"Faculty Board" means the Faculty Board of Studies of the College set up under paragraph 5 of this Statute;
+"Faculty Board" means the Faculty Board of Studies of the College set up under paragraph 5 of this Statute;
 
-"Institute" means the Post-Graduate Institute for Medical Research and Training of the College of Medicine set up under paragraph 10 (1) of this Statute;
+"Institute" means the Post-Graduate Institute for Medical Research and Training of the College of Medicine set up under paragraph 10 (1) of this Statute;
 
-"Provost and Deputy Provost" mean employees of the College by that name respectively appointed under paragraph 2 and 3 of this Statute.
+"Provost and Deputy Provost" mean employees of the College by that name respectively appointed under paragraph 2 and 3 of this Statute.
 
 Short title
 

@@ -12,7 +12,7 @@ NIGERIAN INDUSTRIAL DEVELOPMENT BANK (GUARANTEE) ACT
 
 An Act to authorise the Federal Government to give guarantees in respect of proposed loans to the Nigerian Industrial Development Bank.
 
-[Commencement.]    [Section1: 28th September, 1966. Section 2: 1st June, 1970]
+[Commencement.] [Section1: 28th September, 1966. Section 2: 1st June, 1970]
 
 1. Power to give guarantee in respect of proposed loan of six million dollars to N.I.D.B.
 

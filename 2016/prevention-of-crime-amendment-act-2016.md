@@ -16,7 +16,7 @@ PREVENTION OF CRIMES (AMENDMENT) ACT, 2016
 
 An Act to amend the Prevention of Crimes Act, P27, Laws of the Federation of Nigeria, 2004 by increasing the prescribed penalties and for related matters.
 
-20TH OCTOBER, 2016                         (Commencement)
+20TH OCTOBER, 2016 (Commencement)
 
 ENACTED by the National Assembly of the Federal Republic of Nigeria –
 

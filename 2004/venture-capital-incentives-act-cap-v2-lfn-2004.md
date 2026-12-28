@@ -1,4 +1,4 @@
-# 
+#
 
 1. Qualification and participation in the National Risk Fund.
 
@@ -18,7 +18,7 @@ VENTURE CAPITAL (INCENTIVES) ACT
 
 An Act to provide for the grant of tax relief and other incentives on personal investments in the National Risk Fund, venture capital companies and venture capital projects and other matters related thereto.
 
-[25th August, 1993]                                                                         [Commencement.]
+[25th August, 1993] [Commencement.]
 
 1. Qualification and participation in the National Risk Fund
 

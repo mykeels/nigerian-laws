@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -32,7 +32,7 @@ SCHEDULES
 
 FIRST SCHEDULE
 
-Supplementary provisions relating to the Council
+Supplementary provisions relating to the Council
 
 SECOND SCHEDULE
 
@@ -40,11 +40,11 @@ Transitional and savings provisions relating to the employees and assets and lia
 
 NATIONAL STEEL COUNCIL ACT
 
-An Actto establish the National Steel Council to be responsible for the  central planning of the iron and steel industry, to provide for the exploration for iron ore and other related minerals and for other matters ancillary  thereto.
+An Actto establish the National Steel Council to be responsible for the central planning of the iron and steel industry, to provide for the exploration for iron ore and other related minerals and for other matters ancillary thereto.
 
 [1979 No. 60.]
 
-[18th September, 1979]               [Commencement.]
+[18th September, 1979] [Commencement.]
 
 1. Establishment of National Steel Council
 
@@ -74,7 +74,7 @@ An Actto establish the National Steel Council to be responsible for the  cen
 
 (d) four persons to be appointed by the Minister, being persons who by reason of their ability, experience or speciaiised knowledge of the steel industry or of professional or business attainments, are in his opinion, capable of making useful contributions to the work of the Council.
 
-(2) The companies referred to in paragraph (b) ofsubsection (I) of this section are as follows, that is to say-
+(2) The companies referred to in paragraph (b) ofsubsection (I) of this section are as follows, that is to say-
 
 (a) the Ajaokuta Steel Company Limited;
 
@@ -86,11 +86,11 @@ An Actto establish the National Steel Council to be responsible for the  cen
 
 (e) the Oshogbo Steel Company Limited; and
 
-(f) the Associated Ores Mining Company Limited, and the Minister may, by order published in the Federal Gazette, add to, delete from or otherwise amend the foregoing list of companies and references to companies in paragraph (b) ofsubsection (I) of this section shall be construed accordingly.
+(f) the Associated Ores Mining Company Limited, and the Minister may, by order published in the Federal Gazette, add to, delete from or otherwise amend the foregoing list of companies and references to companies in paragraph (b) ofsubsection (I) of this section shall be construed accordingly.
 
-(3) Subject to subsection (4) of this section, a person appointed as a member of the Council (not being an ex-officio member), shall hold office for three years and shall be eligible for reappointment for one further period of three years.
+(3) Subject to subsection (4) of this section, a person appointed as a member of the Council (not being an ex-officio member), shall hold office for three years and shall be eligible for reappointment for one further period of three years.
 
-(4) The appointing authority may terminate the appointment of a member (not being an ex officio member), on grounds of misbehaviour or inability to discharge the duties of his office, by reason of physical or mental incapacity.
+(4) The appointing authority may terminate the appointment of a member (not being an ex officio member), on grounds of misbehaviour or inability to discharge the duties of his office, by reason of physical or mental incapacity.
 
 (5) The supplementary provisions contained in the First Schedule of this Act shall have effect with respect to the proceedings of the Council and the other matters therein mentioned.
 
@@ -130,7 +130,7 @@ Subject to this Act, the Minister may give to the Council directions of a genera
 
 6. Application of Pensions Act
 
-(1) The Federal Civil Service Commission may, by order published in the Federal Gazette, declare the office of the Executive Secretary or of any other employee of the Council to be a pensionable office for the purposes of the Pensions Act.
+(1) The Federal Civil Service Commission may, by order published in the Federal Gazette, declare the office of the Executive Secretary or of any other employee of the Council to be a pensionable office for the purposes of the Pensions Act.
 
 (2) Subject to subsections (3) and (4) of this section, the Pensions Act shall, in its application by virtue of subsection (1) of this section to any office, have effect as if the office were in the public service of the Federation within the meaning of the Constitution of the Federal Republic of Nigeria 1999.
 
@@ -196,9 +196,9 @@ SCHEDULES
 
 FIRST SCHEDULE [Section 2 (5).]
 
-Supplementary provisions relating to the Council
+Supplementary provisions relating to the Council
 
-Proceedings of the Council
+Proceedings of the Council
 
 1. Subject to this Act and to section 27 of the Interpretation Act (which provides for the decisions of a statutory body to be taken by a majority of the members of the body and for the person presiding to have a second or casting vote), the Council may make standing orders regulating the proceedings of the Councilor of any committee thereof.
 
@@ -214,7 +214,7 @@ S. (1) Subjectto the provisions of any standing orders of the Council, the Counc
 
 (3) Notwithstanding anything in the foregoing provisions of this paragraph, the first meeting of the Council shall be summoned by the Minister.
 
-6. (1) The chief executive officer (howsoever designated), of any company referred to in paragraph (b) ofsection 2 (I) of this Act, shall have a right to attend meetings of the Council and participate in its proceedings, but shall not be entitled to vote thereat or count towards a quorum.
+6. (1) The chief executive officer (howsoever designated), of any company referred to in paragraph (b) ofsection 2 (I) of this Act, shall have a right to attend meetings of the Council and participate in its proceedings, but shall not be entitled to vote thereat or count towards a quorum.
 
 (2) Without prejudice to sub-paragraph (I) of this paragraph, where the Council desires to obtain the advice of any person on a particular matter, the Council may co-opt him as a member for such period as it thinks fit, but a person who is a member by virtue of this sub- paragraph shall not be entitled to vote or count towards a quorum.
 
@@ -242,17 +242,17 @@ Miscellaneous
 
 SECOND SCHEDULE [Section 9 (2).]
 
-Transitional and savings provisions relating to the employees and assets  and liabilities of the dissolved authority
+Transitional and savings provisions relating to the employees and assets and liabilities of the dissolved authority
 
 1. By virtue of this Act, there shall, on the appointed day, be vested in- (a) the Council; and
 
-(b) the companies referred to in paragraph (b) of section 2 (1) of this Act (in this Schedule referred to as "the beneficiary companies"),all assets, funds, resources and other movable or immovable property, which immediately before the appointed day were vested in the Nigeria Steel Development Authority (hereinafter in this Schedule referred to as the "dissolved Authority") and in accordance with such formula for apportionment between the bodies herein first mentioned, as the Minister may deem appropriate.
+(b) the companies referred to in paragraph (b) of section 2 (1) of this Act (in this Schedule referred to as "the beneficiary companies"),all assets, funds, resources and other movable or immovable property, which immediately before the appointed day were vested in the Nigeria Steel Development Authority (hereinafter in this Schedule referred to as the "dissolved Authority") and in accordance with such formula for apportionment between the bodies herein first mentioned, as the Minister may deem appropriate.
 
 2. As from the appointed day and subject as provided in paragraph 1 above-
 
 (a) the rights, interests, obligations and liabilities of the dissolved Authority existing immediately before the appointed day under any contract or instrument, or at law or in equity shall by virtue of this Act be deemed to have been assigned to and vested in the Councilor, as the case may be, the beneficiary companies;
 
-(b) any such contract or instrument as is mentioned in sub-paragraph (a) of this paragraph, shall be of the same force and effect against or in favour of the Councilor, as the case may be, of any of the beneficiary companies and shall be enforceable as fully and effectively as if instead of the dissolved Authority, the Council or the relevant beneficiary company had been named therein or had been a party thereto; and
+(b) any such contract or instrument as is mentioned in sub-paragraph (a) of this paragraph, shall be of the same force and effect against or in favour of the Councilor, as the case may be, of any of the beneficiary companies and shall be enforceable as fully and effectively as if instead of the dissolved Authority, the Council or the relevant beneficiary company had been named therein or had been a party thereto; and
 
 (c) the Council, or as the case may be, the relevant beneficiary company, shall be subject to all the obligations and liabilities to which the dissolved Authority was subject immediately before the appointed day and all persons shall, as from the appointed day, have the same rights, powers and remedies against the Councilor the relevant beneficiary company as they had against the dissolved Authority immediately before the appointed day.
 
@@ -262,7 +262,7 @@ Transitional and savings provisions relating to the employees and assets  a
 
 5. For the purposes of paragraph 4 of this Schedule, the terms and conditions comprised in any transferred appointment, shall not be construed as being less favourable merely because they are not in all respects identical or superior to the terms and conditions enjoyed by any person concerned, immediately before the appointed day, if the first-mentioned terms and conditions taken as a whole offer substantially equivalent or greater benefits.
 
-6. Within the twelve months next after the making of this Act, the Minister, if he thinks fit, may by order published in the Federal Gazette make additional transitional or saving provisions, for the better carrying out of the objectives of this Schedule.
+6. Within the twelve months next after the making of this Act, the Minister, if he thinks fit, may by order published in the Federal Gazette make additional transitional or saving provisions, for the better carrying out of the objectives of this Schedule.
 
 7. In this Schedule-
 
@@ -274,7 +274,7 @@ Transitional and savings provisions relating to the employees and assets  a
 
 SUBSIDIARY LEGISLATION
 
-No Subsidiary Legislation
+No Subsidiary Legislation
 
 ## Reference
 

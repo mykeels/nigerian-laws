@@ -68,7 +68,7 @@ CITATION
 
 An Act to make provisions for the declaration of assets by employees of banks operating in Nigeria and to empower the President to extend its application to other categories of persons.
 
-[Commencement.]        [26th September, 1986]
+[Commencement.] [26th September, 1986]
 
 1.Employees to make full disclosure of assets
 

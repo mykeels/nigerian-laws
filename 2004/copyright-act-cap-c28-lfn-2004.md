@@ -1,12 +1,12 @@
-# 
+#
 
 ___________________________________
 
 This copy integrates the following amendments
 
-1. Copyright (Amendment) Act No 98 of 1992
+1. Copyright (Amendment) Act No 98 of 1992
 
-2. Copyright (Amendment) Act No 42 of 1999
+2. Copyright (Amendment) Act No 42 of 1999
 
 And the following subsidiary legislations
 
@@ -604,7 +604,7 @@ Civil and criminal actions may be simultaneous.
 
 Order for inspection and seizure.
 
-22. (1) In any action for infringement of any right under this Act, where an ex parte application is made to the court, supported by affidavit, that there is reasonable cause for suspecting that there is in any house or premises any infringing copy or any plate, film or contrivance used or intended to be used for making infringing copies ir capable of being used for the purpose of making copies or any other article, book or document by means of or in relation to which any infringement under this Act has been commited, the court may issue an order upon such terms as it deems just, authorising the applicant to enter the house or premises at any reasonable time by day or night accompanied by a police officer not below the rank of an Assistant Superintendent of Police, and
+22. (1) In any action for infringement of any right under this Act, where an ex parte application is made to the court, supported by affidavit, that there is reasonable cause for suspecting that there is in any house or premises any infringing copy or any plate, film or contrivance used or intended to be used for making infringing copies ir capable of being used for the purpose of making copies or any other article, book or document by means of or in relation to which any infringement under this Act has been commited, the court may issue an order upon such terms as it deems just, authorising the applicant to enter the house or premises at any reasonable time by day or night accompanied by a police officer not below the rank of an Assistant Superintendent of Police, and
 
 (a) seize, detain and preserve any such infringing copy or contrivance;
 
@@ -662,11 +662,11 @@ Provided that where the consent sought is to make a recording of the work for re
 
 27. (1) Notwithstanding the provisions of section 25 of this Act, a person who does any of the acts set out in the said section 25 shall, unless he proves to the satisfaction of the court that he did not know that this conduct was an infringement of the performer’s right, be liable on conviction-
 
-(a) in the case of an individual, to a fine not exceeding N10,000;
+(a) in the case of an individual, to a fine not exceeding N10,000;
 
-(b) in the case of a body corporate, to a fine of N50,000;
+(b) in the case of a body corporate, to a fine of N50,000;
 
-(c) in all other cases, to a fine of N100 for each copy dealt with in contravention or to imprisonment for twelve months or to both such fine and imprisonment.
+(c) in all other cases, to a fine of N100 for each copy dealt with in contravention or to imprisonment for twelve months or to both such fine and imprisonment.
 
 (2) A court before which an offence under this section is tried shall order that the recording or any other part thereof be delivered to the performer.
 
@@ -810,7 +810,7 @@ Miscellaneous
 
 Reciprocal extension of protection.
 
-33. Where any country is a party to a treaty or other international agreement to which Nigeria is also a party and the Minister is satisfied that the country in question provides for protection of copyright in works which are protected under this Act, the Minister may by Order in the Federal Gazette extend the application of this Act in respect of any or all the works referred to in section 1 (1) of this Act-
+33. Where any country is a party to a treaty or other international agreement to which Nigeria is also a party and the Minister is satisfied that the country in question provides for protection of copyright in works which are protected under this Act, the Minister may by Order in the Federal Gazette extend the application of this Act in respect of any or all the works referred to in section 1 (1) of this Act-
 
 (a) to individuals who are citizens of or domiciled in that country;
 
@@ -1042,7 +1042,7 @@ Interpretation.
 
 (a) in section 36 of this Act, a period of twelve months; and
 
-(b) elsewhere in this Act, a calendar year, that is to say, a period of twelve months beginning on 1st January and ending of 31st December.
+(b) elsewhere in this Act, a calendar year, that is to say, a period of twelve months beginning on 1st January and ending of 31st December.
 
 (2) The following provisions shall apply with respect to publication, that is to say-
 
@@ -1190,7 +1190,7 @@ Provided that paragraph 1 of this Schedule-
 
 9. Nothing in this Schedule shall be construed as authorising the importation of records which could not lawfully be imported apart from this Schedule; and accordingly, for the purposes of any provision of this act relating to imported articles, where the question arises whether the making of a record outside Nigeria would have constituted an infringement of copyright if the record had been made in Nigeria, that question shall be determined as if paragraph 1 of this schedule had not been enacted.
 
-10. In this Schedule "prescribed" means prescribed by Regulations made under this Schedule by the Commission and any such Regulations made for the purpose of sub-paragraph (d) of paragraph 1 of this Schedule may provide that the taking of such steps as the Commission  considers most convenient for ensuring the receipt of the royalties (by the owner of the copyright) shall be treated as constituting payment of the royalties in accordance with that paragraph.
+10. In this Schedule "prescribed" means prescribed by Regulations made under this Schedule by the Commission and any such Regulations made for the purpose of sub-paragraph (d) of paragraph 1 of this Schedule may provide that the taking of such steps as the Commission considers most convenient for ensuring the receipt of the royalties (by the owner of the copyright) shall be treated as constituting payment of the royalties in accordance with that paragraph.
 
 Fourth Schedule
 

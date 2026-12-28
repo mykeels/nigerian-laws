@@ -48,7 +48,7 @@ Proceedings of the Board, etc.
 
 An Act to establish the National Centre for Agricultural Mechanisation, amongst others, to accelerate agricultural mechanisation in Nigeria, utilising mechanisation in Nigeria, utilising local materials, skills and facilities and matters connected therewith.
 
-[10th October, 1990]          [Commencement.]
+[10th October, 1990] [Commencement.]
 
 ### PART I
 
@@ -66,7 +66,7 @@ There is hereby established a body to be known as the National Centre for Agricu
 
 (a) encourage and engage in adaptive and innovative research towards the development of indigenous machines for farming and processing techniques;
 
-(b) design and develop simple and low-cost equipment which can be manufactured with local materials, skills and facilities;
+(b) design and develop simple and low-cost equipment which can be manufactured with local materials, skills and facilities;
 
 (c) standardise and certify in collaboration with the Standards Organisation of Nigeria agricultural machines, equipment and engineering practices in use in Nigeria;
 
@@ -128,7 +128,7 @@ There is hereby established a body to be known as the National Centre for Agricu
 
 (5) Soon after the office of a member of the Board becomes vacant, the authority by whom he was appointed shall appoint another person in his place in accordance with the provisions of this Act.
 
-(6) Members of the Board, other than ex-officio members, shall be paid, out of the moneys at the disposal of the Board, such remunerations and allowances as the Minister may, with the approval of the President, determine.
+(6) Members of the Board, other than ex-officio members, shall be paid, out of the moneys at the disposal of the Board, such remunerations and allowances as the Minister may, with the approval of the President, determine.
 
 6. Proceedings of the Board
 
@@ -232,7 +232,7 @@ Director and other staff of the Centre
 
 13. Appointment of other staff
 
-(1) Subject to section 11  of this Act, the Board may appoint such other staff for the Centre as it may determine and pay to its staff such remuneration and allowances as are payable to persons on equivalent grades in the civil service of the Federation.
+(1) Subject to section 11 of this Act, the Board may appoint such other staff for the Centre as it may determine and pay to its staff such remuneration and allowances as are payable to persons on equivalent grades in the civil service of the Federation.
 
 (2) The power of the Board under subsection (1) of this section shall include the power to-
 
@@ -304,25 +304,25 @@ The Minister may give to the Board directives of a general nature with regard to
 
 (1) The Board may, with the approval of the Minister, make regulations for prescribing fees to be charged for services rendered by the Centre and generally for carrying into effect the provisions of this Act and the due administration of the Centre.
 
-(2) Any regulations made under subsection (1) of this section shall be published in the Gazette.
+(2) Any regulations made under subsection (1) of this section shall be published in the Gazette.
 
 21. Interpretation
 
 In this Act, unless the context otherwise requires-
 
-"Board" means the National Centre for Agricultural Mechanisation Board established by section 3 of this Act;
+"Board" means the National Centre for Agricultural Mechanisation Board established by section 3 of this Act;
 
-"Centre" means the National Centre for Agricultural Mechanisation established by section I of this Act;
+"Centre" means the National Centre for Agricultural Mechanisation established by section I of this Act;
 
-"chairman" means the chairman of the Board;
+"chairman" means the chairman of the Board;
 
-"director" means the director of the Centre appointed under section 11 of this Act;
+"director" means the director of the Centre appointed under section 11 of this Act;
 
-"member" means a member of the Board and includes the chairman;
+"member" means a member of the Board and includes the chairman;
 
-"Minister" means the Minister charged with responsibility for matters relating to agriculture;
+"Minister" means the Minister charged with responsibility for matters relating to agriculture;
 
-"powers" include duties and functions.
+"powers" include duties and functions.
 
 22. Short title
 

@@ -8,7 +8,7 @@ NATIONAL CROP VARIETIES AND LIVESTOCK BREED (REGISTRATION, ETC.) (AMENDMENT) ACT
 
 An Act to amend the National Crop Varieties and Livestock Breeds (Registration. Etc.) Act. Cap. N27, Laws of the Federation of Nigeria, 2004 by reviewing the penalties imposed under the Act; and for related matters.
 
-[  ]                                  Commencement.
+[ ] Commencement.
 
 ENACTED by the National Assembly of the Federal Republic of Nigeria-
 
@@ -22,7 +22,7 @@ Amendment of section 8
 
 (a) in subsection (2) by substituting for the expression. “N200”, in line 2. the expression. “N100,000”; and
 
-(b) in subsection (3), by substituting for the expression. “N5,000”, in line 5,  the expression. “N500,000”
+(b) in subsection (3), by substituting for the expression. “N5,000”, in line 5, the expression. “N500,000”
 
 Citation.
 

@@ -24,7 +24,7 @@ CITATION
 
 An Act to prohibit the importation into and exportation from Nigeria of coin, whether legal tender within Nigeria or not, and penalty for other matters connected therewith.
 
-COMMENCEMENT                                                                            [8th March, 1928]
+COMMENCEMENT [8th March, 1928]
 
 1. Short title
 

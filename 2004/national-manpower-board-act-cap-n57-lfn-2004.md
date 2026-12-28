@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -56,7 +56,7 @@ NATIONAL MANPOWER BOARD ACT
 
 An Act to establish the National Manpower Board to, among other things, determine and advise the Government on the nation’s manpower needs in all occupations.
 
-[Commencement.]                       [30th May, 1991]
+[Commencement.] [30th May, 1991]
 
 1. Establishment of the National Manpower Board etc.
 
@@ -140,7 +140,7 @@ Without prejudice to the provisions of section 5 of this Act the Board shall be 
 
 (c) manpower, issues concerning—
 
-(i) the Federal and State Ministries of Education  and of Employment, Labour and Productivity;
+(i) the Federal and State Ministries of Education and of Employment, Labour and Productivity;
 
 (ii) the National Board for Technical Education;
 
@@ -174,9 +174,9 @@ Without prejudice to the provisions of section 5 of this Act the Board shall be 
 
 (ii) policies governing scholarships and students’ loans tenable within or outside ’’Nigeria’’;
 
-(f) matters pertaining to the under-employment in  Nigeria of trained manpower;
+(f) matters pertaining to the under-employment in Nigeria of trained manpower;
 
-(g) the formation of employment policies including measures for promoting employment as well as skills development  and enhanced productivity of employed persons; and
+(g) the formation of employment policies including measures for promoting employment as well as skills development and enhanced productivity of employed persons; and
 
 (h) the implementation of manpower policies and programmes relating to—
 
@@ -220,7 +220,7 @@ The Board shall organise and conduct seminars, workshops, conferences, symposia 
 
 (3) For the purpose of the application of the provisions of the Pensions Act, any power exercisable thereunder by a Minister or other authority of the Government of the Federation (not being the power to make regulations under section 23 thereof) is hereby vested in and shall be exercisable by the Board and not by any other person or authority.
 
-(4) Subject to subsection (2) of this section, the Pensions Act shall in its application by virtue of subsection (3) of this section to any  office, have effect as if the office were in the civil service of the Federation within  the meaning of the Constitution of the Federal Republic of Nigeria 1999.
+(4) Subject to subsection (2) of this section, the Pensions Act shall in its application by virtue of subsection (3) of this section to any office, have effect as if the office were in the civil service of the Federation within the meaning of the Constitution of the Federal Republic of Nigeria 1999.
 
 12. Fund of the Board
 
@@ -262,7 +262,7 @@ The Board may, with the consent of the Minister, borrow, on such terms and condi
 
 16. Award of contracts
 
-The Minister shall, subject to such limitations as  may be imposed on him by the President, stipulate conditions for the award of contracts by the Board.
+The Minister shall, subject to such limitations as may be imposed on him by the President, stipulate conditions for the award of contracts by the Board.
 
 17. Office and premises
 
@@ -288,7 +288,7 @@ The Board shall prepare and submit to the President through the Minister, not la
 
 (a) shall have a right of access at all reasonable times to all training and employment records of any establishment or institution;
 
-(b) may by notice in writing served on any person  in charge of any such establishment or institution require that person to furnish information on such matters as may be specified in that notice.
+(b) may by notice in writing served on any person in charge of any such establishment or institution require that person to furnish information on such matters as may be specified in that notice.
 
 (2) It shall be the duty of any person required to furnish any information pursuant to subsection (1) of this section, to comply with the notice within a reasonable period of time.
 
@@ -318,7 +318,7 @@ This Act may be cited as the National Manpower Board Act.
 
 SCHEDULE
 
-PROCEEDINGS OF THE BOARD  [Section 2 (4).]
+PROCEEDINGS OF THE BOARD [Section 2 (4).]
 
 1. (1) The Board shall meet for the conduct of its business at such time, place and on such day as the chairman may appoint but shall meet not less than twice in a year.
 

@@ -2,7 +2,7 @@
 
 ARRANGEMENT OF SECTIONS
 
-1. Power of the Council to hold disciplinary proceedings concurrently with criminal proceedings in court       on same matter.
+1. Power of the Council to hold disciplinary proceedings concurrently with criminal proceedings in court on same matter.
 
 2. Power of the Council to punish following an acquittal.
 
@@ -18,7 +18,7 @@ ______________________
 
 An Act to enable the appropriate Council to take disciplinary proceedings against any person subject to military law irrespective of the institution or contemplation of criminal proceedings against him in any court on substantially the same grounds as those on which he is to be disciplined.
 
-[Commencement.]                       [29th July, 1975]
+[Commencement.] [29th July, 1975]
 
 1. Power of the Council to hold disciplinary proceedings concurrently with criminal proceedings in court on same matter
 

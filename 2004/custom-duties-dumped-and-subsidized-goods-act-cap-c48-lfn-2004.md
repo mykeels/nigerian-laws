@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENTOF SECTIONS
 
@@ -30,7 +30,7 @@ An Act to authorise the imposition of duties of customs where goods have been du
 
 [1958 No.9.]
 
-[16th October, 1958]        [Commencement.]
+[16th October, 1958] [Commencement.]
 
 1. Short title
 
@@ -68,13 +68,13 @@ Provided that where the President is not satisfied that the effect of the dumpin
 
 (2) For the purposes of this Act, imported goods shall be regarded as having been dumped
 
-(a) if the export price from the country in which the goods originated is less than the fair market   price of the goods in that country; or
+(a) if the export price from the country in which the goods originated is less than the fair market price of the goods in that country; or
 
-(b) in a case where the country from which the goods were exported to Nigeria is different   from  the country in which they originated-
+(b) in a case where the country from which the goods were exported to Nigeria is different from the country in which they originated-
 
-(i) if the export price from the country in which the goods were so exported is less  than the fair market price of those goods in that country; or
+(i) if the export price from the country in which the goods were so exported is less than the fair market price of those goods in that country; or
 
-(ii) if the export price from the country from which the goods were so exported is  less than the fair market price of those goods in that country.
+(ii) if the export price from the country from which the goods were so exported is less than the fair market price of those goods in that country.
 
 (3) References in this Act to giving a subsidy are references to giving directly or indirectly, a bounty or subsidy on the production or export of goods (whether by grant, loan, tax relief or in any other way and whether related directly to the goods themselves, to materials of the goods or to something else), and include-
 
@@ -90,13 +90,13 @@ Provided that where the President is not satisfied that the effect of the dumpin
 
 (3) Subject to the provisions of subsection (2) of this section, an order under this section may include such provisions with respect to the description of the goods chargeable with duty and with respect to the cases in which duty is chargeable, as may appear to the President to be required for the purposes of this Act, and, in particular-
 
-(a) provisions limiting the description of the goods by reference to the particular persons or  organisations by whom the goods were produced or who were concerned with the  production of the goods in some specified manner;
+(a) provisions limiting the description of the goods by reference to the particular persons or organisations by whom the goods were produced or who were concerned with the production of the goods in some specified manner;
 
-(b) provisions defining the rate of duty by reference to value or weight or other measure of        quantity;
+(b) provisions defining the rate of duty by reference to value or weight or other measure of quantity;
 
 (c) provisions directing that duty be charged for any period or periods, whether continuous or not, or without any limit of periods, or at different rates for different periods or parts or periods; and
 
-(d) in connection with the commencement, variation or termination of a duty, provisions  authorising repayments in respect of duty where it is shown that the prescribed  conditions are fulfilled.
+(d) in connection with the commencement, variation or termination of a duty, provisions authorising repayments in respect of duty where it is shown that the prescribed conditions are fulfilled.
 
 (4) Any duty chargeable under this Act on any goods shall be chargeable in addition to any other duty of customs for the time being chargeable thereon and the charge of duty under this Act shall not affect liability to customs duty chargeable under any other Act or the amount of any such duty.
 
@@ -148,7 +148,7 @@ Provided that the Director shall require proof of the country in which goods ori
 
 (2) Subject to subsection (3) of this section, the fair market price shall be taken to be the price at which goods of the description in question (that is to say, any identical or comparable goods) are being sold in the ordinary course of trade in the said country for consumption or use there, but subject to any necessary adjustments, whether for differences in conditions and terms of sale, for differences in taxation or otherwise, which may be required for the purpose of ensuring that the comparison between the fair market price and the export price is effectively a comparison between the prices on two similar sales.
 
-(3) If it appears to the Minister that goods of that description are not being sold in the said            country, or not in such circumstances that the fair market price can be determined in accordance with subsection (2) of this section, the fair market price shall be determined by him by reference to any price obtained for goods of that description when exported from the said country with adjustment made for the purpose mentioned in subsection (2) of this section, or, if he thinks fit, by reference to the cost or estimated cost of production of the goods the dumping of which is in question with such additions in respect of selling cost and profit as may appear to him to be proper.
+(3) If it appears to the Minister that goods of that description are not being sold in the said country, or not in such circumstances that the fair market price can be determined in accordance with subsection (2) of this section, the fair market price shall be determined by him by reference to any price obtained for goods of that description when exported from the said country with adjustment made for the purpose mentioned in subsection (2) of this section, or, if he thinks fit, by reference to the cost or estimated cost of production of the goods the dumping of which is in question with such additions in respect of selling cost and profit as may appear to him to be proper.
 
 (4) No account shall be taken under this section of any application of restrictions or charges on the export of materials from any country so as to favour producers in that country who use those materials in goods produced by them.
 
@@ -160,7 +160,7 @@ Provided that the Director shall require proof of the country in which goods ori
 
 (b) if some stage in the production of the goods was carried out in that country and the cost of carrying out such stage, if any, in the production of the goods as was carried out after those goods last left that country (but before the import of the goods into Nigeria) was less than 25 per cent of the cost of production of the goods as so imported; or
 
-(c) if some stage in the production of any components or materials incorporated in the goods was carried out in that country and the cost of carrying out such stage in production as was carried out after those components or materials last left that country  to convert those components or materials into the goods as imported into Nigeria was less than 25 per cent of the cost of production of the goods as so imported.
+(c) if some stage in the production of any components or materials incorporated in the goods was carried out in that country and the cost of carrying out such stage in production as was carried out after those components or materials last left that country to convert those components or materials into the goods as imported into Nigeria was less than 25 per cent of the cost of production of the goods as so imported.
 
 (2) Where the export price of any goods from the country in which they originated is in question and some stage in the production of the goods, or of any components or materials incorporated in the goods, was carried out after they last left that country, the deductions to be made in the price by reference to which the export price is to be ascertained, shall include a deduction for the cost of carrying out any such stage in the production of the goods and in the production of any components or materials incorporated in the goods; and the fair market price shall be the fair market price of those goods or, as the case may be, of those components or materials, in the state in which they left that country.
 

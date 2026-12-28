@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -34,7 +34,7 @@ FEDERALGOVERNMENT STAFF HOUSING BOARD ACT
 
 An Act to establish the Federal Government Staff Housing Board to administer a housing loan scheme for Federal Public Officers and for other matters connected therewith.
 
-[Commencement.]                      [17th May, 1972]
+[Commencement.] [17th May, 1972]
 
 1. Establishment of the Federal Government Staff Housing Board
 
@@ -74,7 +74,7 @@ andfor such other matters in connection with anyone or more of the foregoing as 
 
 (g) a representative of the Staff side of the Federal Public Service Negotiating Council III;
 
-(h) the Permanent Secretary of the Federal Civil Service Commission, Establishment  Department; and
+(h) the Permanent Secretary of the Federal Civil Service Commission, Establishment Department; and
 
 (i) a representative of the Armed Forces.
 
@@ -160,7 +160,7 @@ The Board may, with the approval of the Minister, make regulations generally for
 
 (a) provide for the making of applications for advances;
 
-(b) prescribe the amount of advance available in any particular case and the conditions  applicable to the granting of such advance;
+(b) prescribe the amount of advance available in any particular case and the conditions applicable to the granting of such advance;
 
 (c) specify the nature of title to land acceptable to the Board;
 

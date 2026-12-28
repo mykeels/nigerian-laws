@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -68,7 +68,7 @@ GOVERNMENT PROMISSORY NOTES ACT
 
 An Act to make provision for the creation and issue of Government Promissory Notes for the purpose of raising loans.
 
-[12th May, 1960]                                                                                    [Commencement.]
+[12th May, 1960] [Commencement.]
 
 ### PART I
 

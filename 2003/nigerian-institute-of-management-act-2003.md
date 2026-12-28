@@ -1,4 +1,4 @@
-# 
+#
 
 EXPLANATORY MEMORANDUM
 
@@ -76,7 +76,7 @@ CHAPTERN149 - NIGERIAN INSTITUTE OF MANAGEMENT ACT
 
 An Act to establish the Nigerian Institute of Management; and for related matters.
 
-[19thJune, 2003]                [Commencement.]
+[19thJune, 2003] [Commencement.]
 
 ### Part I - Establishment of the Nigerian Institute of Management, Governing Council and its Duties
 
@@ -256,7 +256,7 @@ Provided they satisfy all the criteria as stipulated by the Council, from time t
 
 (7) If the Registrar—
 
-(a) sends by post to any registered person a letter addressed to him at his address on the Register enquiring whether the registered particulars relating to him are correct and receives no reply to the letter within the period of six months from the  date of posting; and
+(a) sends by post to any registered person a letter addressed to him at his address on the Register enquiring whether the registered particulars relating to him are correct and receives no reply to the letter within the period of six months from the date of posting; and
 
 (b) upon the expiration of that period sends in the like manner to the person in question a second similar letter and receives no reply to that letter within three months from the date of posting it, the Registrar may remove the particulars relating to the person in question from the Register and the Council may direct the Registrar to restore to the appropriate part of the Register any particulars removed there from under this subsection.
 
@@ -314,7 +314,7 @@ Provided they satisfy all the criteria as stipulated by the Council, from time t
 
 (c) take into consideration any representations made in respect of the proposal.
 
-(3) Any period during which the approval of the Council under this section for a course, qualification or institution is withdrawn, the course, qualification or institution shall not be treated as approved under this section, but the withdrawal of such an approval shall not prejudice the registration or eligibility for registration of any person who by virtue of the approval was registered or eligible for registration immediately   before the approval was withdrawn.
+(3) Any period during which the approval of the Council under this section for a course, qualification or institution is withdrawn, the course, qualification or institution shall not be treated as approved under this section, but the withdrawal of such an approval shall not prejudice the registration or eligibility for registration of any person who by virtue of the approval was registered or eligible for registration immediately before the approval was withdrawn.
 
 (4) The giving or withdrawal of an approval under this section shall have effect from such date, either before or after the execution of the instrument signifying the giving or withdrawal of the approval, as the Council may specify in that instrument, and the Council shall—
 
@@ -322,7 +322,7 @@ Provided they satisfy all the criteria as stipulated by the Council, from time t
 
 (b) not later than seven days before its publication, send a copy of the instrument to the Minister.
 
-10. Supervision of instruction and examinations leading to approved         qualifications
+10. Supervision of instruction and examinations leading to approved qualifications
 
 (1) It shall be the duty of the members of the Council to keep themselves informed of the nature of—
 
@@ -468,7 +468,7 @@ Providedthat, in the case of a person falling within section 4 of this Act—
 
 (a) this subsection shall not apply in respect of anything done by him during the period of three months mentioned in that subsection;
 
-(b) if within that period he duly applies for membership of the Institute, then, unless within that period he is notified that his application has not been  approved,this subsection shall not apply in respect of anything done by him between the end of that period and the date on which he is enrolled or registered or is notified.
+(b) if within that period he duly applies for membership of the Institute, then, unless within that period he is notified that his application has not been approved,this subsection shall not apply in respect of anything done by him between the end of that period and the date on which he is enrolled or registered or is notified.
 
 (3) If, on or after the commencement of this Act, a registered member of the Institute holds himself out as, or takes or uses any name, title, addition or description implying that he is, a management practitioner, he is guilty of an offence.
 
@@ -604,7 +604,7 @@ Proceedingsof the Council
 
 (4) A notice—
 
-(a) may be served by the Institute upon any member of the Council, its  Committeesand the Institute either personally or by sending it through the post in prepaid letter addressed to such member at his address as appearing in the Professional Register of members or other records of members not being professional members; and
+(a) may be served by the Institute upon any member of the Council, its Committeesand the Institute either personally or by sending it through the post in prepaid letter addressed to such member at his address as appearing in the Professional Register of members or other records of members not being professional members; and
 
 (b) if served by post shall be deemed to have been served on the day following that on which the letter containing the same is put into the post and in proving such service; and
 

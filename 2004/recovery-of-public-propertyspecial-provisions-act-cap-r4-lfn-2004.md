@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGMENT OF SECTIONS
 
@@ -32,7 +32,7 @@ An Act to make provisions for the Investigation of the Assets of any Public Offi
 
 [1984 No. 3.]
 
-[31st December, 1983]                [Commencement]
+[31st December, 1983] [Commencement]
 
 ### PART I
 
@@ -294,7 +294,7 @@ Other Banks (to be named by the person completing the form)
 
 Banks outside Nigeria (Countries/Banks to be named)
 
-6. Amounts  held on behalf of or as trustees for any person other than your wife/husband
+6. Amounts held on behalf of or as trustees for any person other than your wife/husband
 
 Bank
 

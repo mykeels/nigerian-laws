@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -14,7 +14,7 @@ Organisation and administration
 
 The Federal Fire Commissioner
 
-4. Responsibility of the Fire Commissioner and   delegation of powers.
+4. Responsibility of the Fire Commissioner and delegation of powers.
 
 The Minister
 
@@ -94,7 +94,7 @@ Offences
 
 31. Communication of confidential or secret information.
 
-32. Obstruction of and assault on members of the Fire Service and obstruction of fire engines         .
+32. Obstruction of and assault on members of the Fire Service and obstruction of fire engines .
 
 33. Failure to yield right of way to fire engines.
 
@@ -118,9 +118,9 @@ Application, etc.
 
 FIRE SERVICE ACT
 
-An Act to make provision for the organisation, discipline, powers and duties of the Federal Fire Service, and for matters incidental thereto or connected therewith.
+An Act to make provision for the organisation, discipline, powers and duties of the Federal Fire Service, and for matters incidental thereto or connected therewith.
 
-[1st April, 1964]                                                                          [Commencement.]
+[1st April, 1964] [Commencement.]
 
 ### PART I
 
@@ -300,7 +300,7 @@ Impaired………………………………………………………. ten-six
 
 Materially impaired…………………………………….. fifteen-sixtieths
 
-Totally destroyed…………………………………………                  twenty-sixtieths
+Totally destroyed………………………………………… twenty-sixtieths
 
 Provided that the amount of such pension may be reduced to such an extent as the Minister deems reasonable where the injury or sickness is not the sole cause of discharge or where the fireman so incapacitated has continued to serve for not less than one year after sustaining the injury contracting the sickness in respect of which he receives his discharge:
 
@@ -408,7 +408,7 @@ and for this purpose the Minister may classify such buildings, structures or pla
 
 (i) to the organisation and administration of the Fire Service;
 
-(ii) to appointments to the Fire Service and to the promotion,   transfer, discipline and control of members of the Fire Service;
+(ii) to appointments to the Fire Service and to the promotion, transfer, discipline and control of members of the Fire Service;
 
 (iii) to the discipline and control of persons undergoing training under section 26 of this Act;
 
@@ -416,7 +416,7 @@ and for this purpose the Minister may classify such buildings, structures or pla
 
 (b) with respect to the description and issue of fire-fighting and fire prevention equipment, accoutrements, uniforms and other necessaries to be supplied to the Fire Service;
 
-(c) with respect to the management and good government of fire stations,  training schools, recreation centres and canteens.
+(c) with respect to the management and good government of fire stations, training schools, recreation centres and canteens.
 
 (2) Such standing orders shall be binding upon all members of the Fire Service and on all persons under training but need not be published in the Federal Gazette.
 
@@ -442,7 +442,7 @@ and for this purpose the Minister may classify such buildings, structures or pla
 
 (1) The Minister, on the recommendation of the Fire Commissioner, and on such terms as to payment or otherwise as may be agreed, may enter into arrangements with-
 
-(a) the Government of any State, or any fire authority within any State,  which maintains a fire-fighting service; or
+(a) the Government of any State, or any fire authority within any State, which maintains a fire-fighting service; or
 
 (b) any person who maintains a fire-fighting unit outside Lagos-
 

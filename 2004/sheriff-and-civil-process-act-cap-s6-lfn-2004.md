@@ -1,4 +1,4 @@
-# 
+#
 
 Arrangement of Sections
 
@@ -758,7 +758,7 @@ Landlords’ claims for Rents
 
 (c) lastly, the amount for which the writ of execution issued.
 
-(4) If any replevin is made of the goods seized the bailiff shall nevertheless sell such        portion thereof as will satisfy the costs of and incidental to the sale under the execution and the amount for which the writ of execution issued.
+(4) If any replevin is made of the goods seized the bailiff shall nevertheless sell such portion thereof as will satisfy the costs of and incidental to the sale under the execution and the amount for which the writ of execution issued.
 
 (5) In any event the surplus of the sale, if any, and the residue of the goods shall be returned to the judgment debtor.
 
@@ -1248,11 +1248,11 @@ Solicitor’s Address
 
 (strike out what is not applicable)
 
-Folio……………………………………………             Ledger……………………………………………….
+Folio…………………………………………… Ledger……………………………………………….
 
 ……………………………………………….
 
-N      K
+N K
 
 Sum in payment of which defendant has made default………………………………….
 
@@ -1804,7 +1804,7 @@ Providedthat the sale may take place at any time in the case of perishable artic
 
 4. Whereany advertisement of sale of any property is required to be made, it may, subject to the directions, if any, of the court, be made in a newspaper published in Nigeria, or by means of posters or placards, or otherwise as the sheriff shall think fit having regard to the value of the property and the other circumstances of the case.
 
-5. Whereproperty is sold under a writ of execution the proceeds shall be disposed  as follows-
+5. Whereproperty is sold under a writ of execution the proceeds shall be disposed as follows-
 
 (a) where the property is sold by the sheriff, he shall follow the procedure prescribed in rule 13 of Order I;
 

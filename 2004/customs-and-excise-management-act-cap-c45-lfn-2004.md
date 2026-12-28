@@ -454,7 +454,7 @@ CITATION
 
 An Act to regulate the management and collection of duties of customs and excise, and for purposes ancillary thereto
 
-[COMMENCEMENT                    [1st April, 1959]
+[COMMENCEMENT [1st April, 1959]
 
 ### PART I. — PRELIMINARY
 
@@ -570,7 +570,7 @@ he shall be liable to a fine of two hundred naira or to imprisonment for six mon
 
 9. (1) The Board may, by notice in the Federal Gazette —
 
-(a) prescribe the hours between which offices of customs and excise are to be open or officers  are to be available for the performance of particular duties; and
+(a) prescribe the hours between which offices of customs and excise are to be open or officers are to be available for the performance of particular duties; and
 
 (b) direct the form and manner in which a request for an extension of the hours prescribed under paragraph (a) this subsection shall be made to the proper officer and the fees which shall be paid for any such extension granted.
 
@@ -622,7 +622,7 @@ Provided that nothing in this subsection shall prohibit the landing or unloading
 
 (b) at any time for reasonable cause, revoke or vary the terms of any approval given under this section.
 
-(2) Any appointment or allowance of a place at customs port as an approved place of unloading, an approved place of loading or a sufferance wharf in force immediately before the commencement of this Act shall have effect as if it were an approval of that place as an approved wharf under  this section on the same terms as that appointment or allowance.
+(2) Any appointment or allowance of a place at customs port as an approved place of unloading, an approved place of loading or a sufferance wharf in force immediately before the commencement of this Act shall have effect as if it were an approval of that place as an approved wharf under this section on the same terms as that appointment or allowance.
 
 (3) Any person who contravenes or fails to comply with any conditions or restriction imposed under this section shall be liable to a fine of two hundred naira.
 
@@ -1362,7 +1362,7 @@ Provided that the Board may, if it thinks fit, permit such goods to be re-wareho
 
 (c) for use as stores, where so eligible;
 
-(d) subject to such conditions as the Board sees fit to impose, for removal to another  warehouse.
+(d) subject to such conditions as the Board sees fit to impose, for removal to another warehouse.
 
 (3) Goods shall be deemed to have been duly entered under this section when the entry has been signed by the proper officer.
 
@@ -2458,7 +2458,7 @@ VALUE OF IMPORTED GOODS
 
 (2) Delay in the final determination of customs value as stated in sub-paragraph (I) of this paragraph shall not be later than 30 days from the date of valuation commenced.
 
-11.-   An information which is by nature confidential or which is provided on a confidential basis for the purposes of Customs valuation shall be treated as strictly confidential by the Board, to be disclosed only-
+11.- An information which is by nature confidential or which is provided on a confidential basis for the purposes of Customs valuation shall be treated as strictly confidential by the Board, to be disclosed only-
 
 (a) on the specific permission of the person or government providing such information ; or
 
@@ -2850,7 +2850,7 @@ G —BOARD’S DISCRETIONARY POWER IN SPECIAL CIRCUMSTANCES
 
 14. Notwithstanding anything contained in these Regulations, the Board may permit such deviation from the customary operations in the course of brewing and the keeping of the brewing book as it may consider necessary to meet the exigencies of any case to which these Regulations may not be conveniently applicable.
 
-DRAWBACK (CUSTOMS) REGULATIONS  - under section 137
+DRAWBACK (CUSTOMS) REGULATIONS - under section 137
 
 Commencement: 1st April, 1959
 

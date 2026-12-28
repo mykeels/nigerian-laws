@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -74,7 +74,7 @@ FAMILY SUPPORT TRUST FUND ACT
 
 An Act to establish the Family Support Trust Fund for the improvement of Family Health Care Delivery, the promotion of Family Economic Advancement, and for matters connected therein.
 
-[15th June, 1995]                          [Commencement. ]
+[15th June, 1995] [Commencement. ]
 
 ### PART I
 
@@ -238,7 +238,7 @@ Financial provisions
 
 (a) specifying the manner in which the assets of the Fund are to be held and regulating the making of payments into and out of the Fund; and
 
-(b) requiring the keeping of proper accounts and records for the purposes of the Fund in      such form as may be specified in the rules.
+(b) requiring the keeping of proper accounts and records for the purposes of the Fund in such form as may be specified in the rules.
 
 (3) The Board may, from time to time, apply the proceeds of the Fund for the following purposes-
 

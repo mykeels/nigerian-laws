@@ -36,7 +36,7 @@ CITATION
 
 An Act to establish the Centre for Black and African Arts and Civilisation and a Board for the management of the affairs of the Centre.
 
-COMMENCEMENT                                                             [24th September, 1979]
+COMMENCEMENT [24th September, 1979]
 
 1. Establishment of the Centre for Black and African Arts and Civilization
 
@@ -130,7 +130,7 @@ donated to the Centre either directly or through the International Festival Comm
 
 (a) to appoint such other employees as it may determine;
 
-(b     to pay its employees such remuneration and allowances as are payable to persons of equivalent grades in the public service of the Federation; and
+(b to pay its employees such remuneration and allowances as are payable to persons of equivalent grades in the public service of the Federation; and
 
 (c) to determine the conditions of service (including pensions and other retirement benefits) of such employees.
 

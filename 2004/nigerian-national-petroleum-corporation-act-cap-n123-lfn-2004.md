@@ -1,4 +1,4 @@
-# 
+#
 
 EXPLANATORY MEMORANDUM
 
@@ -26,7 +26,7 @@ ARRANGEMENT OF SECTIONS
 
 9. Disposal of surplus funds.
 
-### Part II-  Petroleum Inspectorate
+### Part II- Petroleum Inspectorate
 
 10. Petroleum Inspectorate.
 
@@ -76,9 +76,9 @@ CITATION
 
 An Act to dissolve the Nigerian National Oil Corporation and to establish the Nigerian National Petroleum Corporation empowered to engage in all commercial activities relating to the Petroleum industry and to enforce all regulatory measures relating to the general control of the Petroleum sector through its Petroleum Inspectorate department.
 
-[COMMENCEMENT       1st April 1977]
+[COMMENCEMENT 1st April 1977]
 
-### Part I -  Establishmentof the Corporation.
+### Part I - Establishmentof the Corporation.
 
 Establishment of the corporation
 
@@ -92,7 +92,7 @@ Establishment of the Nigerian National Petroleum Corporation.
 
 (b) the Managing Director of the Corporation; and
 
-(c) threepersons to be appointed by the National Council of Ministers, being persons who by reason of their ability,  experience or specialised knowledge of the oil industry or of business or professional attainments are capable of making useful contributions to the work of the Corporation.
+(c) threepersons to be appointed by the National Council of Ministers, being persons who by reason of their ability, experience or specialised knowledge of the oil industry or of business or professional attainments are capable of making useful contributions to the work of the Corporation.
 
 (3) TheChairman shall be a Minister in the Government of the Federation to be known and styled as the Minister of Petroleum Resources.
 

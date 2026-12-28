@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -54,7 +54,7 @@ An Act to establish the National Commission for Nomadic Education which will, am
 
 [1989 No. 41.]
 
-[12th December, 1989]        [Commencement.]
+[12th December, 1989] [Commencement.]
 
 ### PART I
 
@@ -94,7 +94,7 @@ Establishment of the National Commission for Nomadic Education, etc.
 
 (4) The chairman and members of the Board who are not representing Ministries and other statutory bodies, shall be appointed by the President, on the recommendation of the Minister.
 
-(5) A member of the Board, other than an ex-officio member, shall hold office for a term of four years, renewable for another term of four years only.
+(5) A member of the Board, other than an ex-officio member, shall hold office for a term of four years, renewable for another term of four years only.
 
 (6) The Minister may, with the approval of the President, and in writing, remove any member of the Board if he is satisfied that it is not in the interest of the Commission that the person concerned should continue in office.
 
@@ -126,7 +126,7 @@ The objectives of the Commission are to-
 
 In addition to the objectives set out in section 3 of this Act, the Commission shall-
 
-(a     implement guidelines and ensure geographical spread of nomadic education activities and targets for the nomadic people who cross State boundaries;
+(a implement guidelines and ensure geographical spread of nomadic education activities and targets for the nomadic people who cross State boundaries;
 
 (b) liaise with the Livestock Department of the Ministry of Agriculture and with the State Governments to form an effective inter-Ministerial Committee that will carve out reserves, settlements, grazing areas and dams for the nomadic people;
 
@@ -170,9 +170,9 @@ In addition to the objectives set out in section 3 of this Act, the Commission s
 
 (iv) contribution towards the acquisition of sites for the establishment of schools and supporting grazing reserves;
 
-(v) all other payment relating to the performance of its functions under this Act; and
+(v) all other payment relating to the performance of its functions under this Act; and
 
-(m) undertake any other action desirable for the promotion of its responsibilities for nomadic education, including soliciting for funds and other support activities, organising  activities to promote peaceful co-existence between the nomadic people and settled farmers and formation of inter-disciplinary and sectoral committees with Ministries, agencies and communities.
+(m) undertake any other action desirable for the promotion of its responsibilities for nomadic education, including soliciting for funds and other support activities, organising activities to promote peaceful co-existence between the nomadic people and settled farmers and formation of inter-disciplinary and sectoral committees with Ministries, agencies and communities.
 
 5. Powers of the Commission
 
@@ -248,7 +248,7 @@ Nomadic Education Centres
 
 (a) develop and maintain nomadic education teacher training programmes; and
 
-(b) develop and maintain nomadic education outreach programmes, including electronically mediated ones, and to do this in collaboration with other Centres as well as other institutions, such as the National Teachers Institute and the National Educational Technology Centre.
+(b) develop and maintain nomadic education outreach programmes, including electronically mediated ones, and to do this in collaboration with other Centres as well as other institutions, such as the National Teachers Institute and the National Educational Technology Centre.
 
 ### PART V
 
@@ -272,7 +272,7 @@ The Commission shall, from time to time, apply the proceeds of a fund establishe
 
 (a) to the cost of administration of the Commission;
 
-(b) to the payment of the salaries, fees or other remuneration or allowances and  pensions, superannuation, allowances and gratuities payable to members of the Board and employees of the Commission, so however that no payment of any kind under this paragraph shall be made to any person who is in receipt of emoluments from the Government of the Federation or of a State;
+(b) to the payment of the salaries, fees or other remuneration or allowances and pensions, superannuation, allowances and gratuities payable to members of the Board and employees of the Commission, so however that no payment of any kind under this paragraph shall be made to any person who is in receipt of emoluments from the Government of the Federation or of a State;
 
 (c) for the maintenance of any property vested in the Commission; and
 
@@ -308,15 +308,15 @@ Miscellaneous
 
 In this Act, unless the context otherwise requires-
 
-"chairman" means the chairman of the Commission;
+"chairman" means the chairman of the Commission;
 
-"Commission" means the National Commission for Nomadic Education, established by section I of this Act;
+"Commission" means the National Commission for Nomadic Education, established by section I of this Act;
 
-"member" means a member of the Board and includes the chairman;
+"member" means a member of the Board and includes the chairman;
 
-"executive secretary" means the person appointed as the executive secretary of the Commission in pursuance of section 7 (1) of this Act;
+"executive secretary" means the person appointed as the executive secretary of the Commission in pursuance of section 7 (1) of this Act;
 
-"Minister" means the Minister charged with responsibility for matters relating to education.
+"Minister" means the Minister charged with responsibility for matters relating to education.
 
 18. Short title
 
@@ -336,7 +336,7 @@ Supplementary provisions relating to the Board
 
 Committees
 
-5. (1) Subject to its standing orders, the Board may appoint such number of standing ad hoc  committees as it thinks fit to consider and report on any matter with which the Board is concerned.
+5. (1) Subject to its standing orders, the Board may appoint such number of standing ad hoc committees as it thinks fit to consider and report on any matter with which the Board is concerned.
 
 (2) Every committee appointed under the provisions of sub-paragraph (1) of this paragraph, shall be presided over by a member of the Board and shall be made up of such number of persons, not necessarily members of the Board, as the Board may determine in each case.
 

@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -52,7 +52,7 @@ FEDERAL CAPITAL TERRITORY ACT
 
 An Act to establish for Nigeria, a Federal Capital Territory and to provide for the constitution of a Federal Capital Development Authority for exercising the various powers set out in this Act, to execute other projects connected therewith, to provide for the laws applicable to that Territory and for appeals from the Upper Area Court and the law applicable thereto; and to provide for the delegation to the Minister of Federal Capital Territory of the executive powers vested in the President and those vested in him and the Governor of a State under the applicable laws.
 
-[COMMENCEMENT               4th day of February 1976]
+[COMMENCEMENT 4th day of February 1976]
 
 Creation of Federal Capital Territory for Nigeria
 
@@ -284,193 +284,193 @@ Laws Applicable in the Federal Capital Territory
 
 [Under Section 13]
 
-Serial No    Chapter or Number                      Short Title
+Serial No Chapter or Number Short Title
 
-1. LL of N 1958 Cap. 2                     Administration (Real Estate) Act
+1. LL of N 1958 Cap. 2 Administration (Real Estate) Act
 
-2. LL of N 1958 Cap. 4                     Administrator-General Act
+2. LL of N 1958 Cap. 4 Administrator-General Act
 
-3. LL of N 1990 Cap. 17                   Anatomy Act
+3. LL of N 1990 Cap. 17 Anatomy Act
 
-4. LL of NN 1963 Cap. 6                   Animal (Diseases) Law
+4. LL of NN 1963 Cap. 6 Animal (Diseases) Law
 
-5. LL of N 1990 Cap. 19                   Arbitration and Conciliation Act
+5. LL of N 1990 Cap. 19 Arbitration and Conciliation Act
 
-6. LL of NW State of Nigeria 1967      Area Courts Edict 1967
+6. LL of NW State of Nigeria 1967 Area Courts Edict 1967
 
-7. LL of NN 1963 Cap. 13                 Bills of Sale Law
+7. LL of NN 1963 Cap. 13 Bills of Sale Law
 
-8. LL of N 1958 Cap. 23                   Births, Deaths and Burials Act
+8. LL of N 1958 Cap. 23 Births, Deaths and Burials Act
 
-9. LL of N 1960 No. 33                     Borstal Institutions and Remand Centres Act 1960
+9. LL of N 1960 No. 33 Borstal Institutions and Remand Centres Act 1960
 
-10. LL of N 1960 No. 29                     Borstal Training (Lagos) Act 1960
+10. LL of N 1960 No. 29 Borstal Training (Lagos) Act 1960
 
-11. LL of NN 1963 Cap. 16                 Boy Scouts Association Law
+11. LL of NN 1963 Cap. 16 Boy Scouts Association Law
 
-12. LL of N 1958 Cap. 28                   Building Lines Regulation Act
+12. LL of N 1958 Cap. 28 Building Lines Regulation Act
 
-13. LL of N 1990 Cap. 42                   Capital Gains Tax Act
+13. LL of N 1990 Cap. 42 Capital Gains Tax Act
 
-14. LL of NN 1963 Cap. 18                 Carp Cultivation (Control) Law
+14. LL of NN 1963 Cap. 18 Carp Cultivation (Control) Law
 
-15. LL of N 1958 Cap. 32                   Children and Young Persons Act
+15. LL of N 1958 Cap. 32 Children and Young Persons Act
 
-16. LL of N 1965 No. 11                     Children and Young Persons (Amendment) Act 1965
+16. LL of N 1965 No. 11 Children and Young Persons (Amendment) Act 1965
 
-17. LL of N 1961 No. 52                     Children and Young Persons (Harmful Publications) Act 1961
+17. LL of N 1961 No. 52 Children and Young Persons (Harmful Publications) Act 1961
 
-18. LL of N 1961 No. 33                     Civil Liability (Miscellaneous Provisions) Act 1961
+18. LL of N 1961 No. 33 Civil Liability (Miscellaneous Provisions) Act 1961
 
-19. LL of N 1958 Cap. 29                   Co-operative Societies Act
+19. LL of N 1958 Cap. 29 Co-operative Societies Act
 
-20. LL of NN 1963 Cap. 27                 Coroners Law
+20. LL of NN 1963 Cap. 27 Coroners Law
 
-21. LL of NN 1963 Cap. 89                 Penal Code Law
+21. LL of NN 1963 Cap. 89 Penal Code Law
 
-22. LL of NN 1963 Cap. 30                 Criminal Procedure Code Law
+22. LL of NN 1963 Cap. 30 Criminal Procedure Code Law
 
-23. LL of NN 1963 Cap. 29                 Crimes (Prevention) Law
+23. LL of NN 1963 Cap. 29 Crimes (Prevention) Law
 
-24. LL of N 1961 No. 66                     Defamation Act 1961
+24. LL of N 1961 No. 66 Defamation Act 1961
 
-25. LL of N 1990 Cap. 93                   Defamatory and Offensive Publications Act
+25. LL of N 1990 Cap. 93 Defamatory and Offensive Publications Act
 
-26. LL of N 1958 Cap. 50                   Destruction of Mosquitoes Act
+26. LL of N 1958 Cap. 50 Destruction of Mosquitoes Act
 
-27. LL of NN 1963 Cap. 33                 District Courts Law
+27. LL of NN 1963 Cap. 33 District Courts Law
 
-28. LL of N 1958 Cap. 55                   Dogs Act
+28. LL of N 1958 Cap. 55 Dogs Act
 
-29. LL of NN 1963 Cap. 36                 Education Law
+29. LL of NN 1963 Cap. 36 Education Law
 
-30. LL of N 1958 Cap. 59                   Employment of Ex-Servicemen Act
+30. LL of N 1958 Cap. 59 Employment of Ex-Servicemen Act
 
-31. LL of N 1958 Cap. 60                   Entertainment Tax Act
+31. LL of N 1958 Cap. 60 Entertainment Tax Act
 
-32. LL of N 1962 No. V                      Escort of Prisoners and Other Persons Act 1962
+32. LL of N 1962 No. V Escort of Prisoners and Other Persons Act 1962
 
-33. LL of NN 1963 Cap. 42                 Explosives Law
+33. LL of NN 1963 Cap. 42 Explosives Law
 
-34. LL of N 1961 No. 34                     Fatal Accidents Act 1961
+34. LL of N 1961 No. 34 Fatal Accidents Act 1961
 
-35. LL of N 1963 No. 11                     Fire Service Act 1963
+35. LL of N 1963 No. 11 Fire Service Act 1963
 
-36. LL of N 1958 No. 70                     Folded Woven Goods Act
+36. LL of N 1958 No. 70 Folded Woven Goods Act
 
-37. LL of N 1990 Cap. 150                  Food and Drugs Act
+37. LL of N 1990 Cap. 150 Food and Drugs Act
 
-38. LL of NN 1963 Cap. 44         `      Forestry Law
+38. LL of NN 1963 Cap. 44 ` Forestry Law
 
-39. LL of NN 1963 Cap. 46                 Goldsmiths Law
+39. LL of NN 1963 Cap. 46 Goldsmiths Law
 
-40. LL of NN 1963 Cap. 48                 Hides and Skins Law
+40. LL of NN 1963 Cap. 48 Hides and Skins Law
 
-41. LL of NN 1963 Cap. 49                 High Court Law
+41. LL of NN 1963 Cap. 49 High Court Law
 
-42. LL of NN 1963 Cap. 50                 Hospital Fees Law
+42. LL of NN 1963 Cap. 50 Hospital Fees Law
 
-43. LL of N 1958 Cap. 83                   Illiterates Protection Act
+43. LL of N 1958 Cap. 83 Illiterates Protection Act
 
-44. LL of N 1963 No. 10                     Judicial, Etc. Officers and Appeals by Prosecutors Act 1963
+44. LL of N 1963 No. 10 Judicial, Etc. Officers and Appeals by Prosecutors Act 1963
 
-45. LL of 1958 Cap. 77                      Land Development (Provision for Roads) Act
+45. LL of 1958 Cap. 77 Land Development (Provision for Roads) Act
 
-46. LL of NN 1958 Cap. 97                 Land Registration Law
+46. LL of NN 1958 Cap. 97 Land Registration Law
 
-47. LL of N 1961 No. 64                     Law Reform (Contracts) Act 1961
+47. LL of N 1961 No. 64 Law Reform (Contracts) Act 1961
 
-48. LL of N 1961 No. 63                     Law Reform (Torts) Act 1961
+48. LL of N 1961 No. 63 Law Reform (Torts) Act 1961
 
-49. LL of N 1958 Cap. 89                   Law (Miscellaneous Provisions) Act
+49. LL of N 1958 Cap. 89 Law (Miscellaneous Provisions) Act
 
-50. LL of N 1958 Cap. 103                  Legitimacy Act
+50. LL of N 1958 Cap. 103 Legitimacy Act
 
-51. LL of N 1958 Cap. 104                  Leprosy Act
+51. LL of N 1958 Cap. 104 Leprosy Act
 
-52. LL of NN 1963 No. 64                   Liquor Law
+52. LL of NN 1963 No. 64 Liquor Law
 
-53. LL of N 1966 No. 88                     Limitation Act 1966
+53. LL of N 1966 No. 88 Limitation Act 1966
 
-54. LL of NN 1963 Cap. 68                 Local Loans (Registered Stock) Law
+54. LL of NN 1963 Cap. 68 Local Loans (Registered Stock) Law
 
-55. LL of Niger State 1976                 Local Government Edict 1976
+55. LL of Niger State 1976 Local Government Edict 1976
 
-56. LL of N 1958 Cap. 112                  Lunacy Act
+56. LL of N 1958 Cap. 112 Lunacy Act
 
-57. LL of N 1958 Cap. 124                  Moneylenders Act
+57. LL of N 1958 Cap. 124 Moneylenders Act
 
-58. LL of N 1990 Cap. 233                  Motor Vehicles (Third Party) Insurance Act
+58. LL of N 1990 Cap. 233 Motor Vehicles (Third Party) Insurance Act
 
-59. LL of N 1990 Cap. 264                  National Library Act
+59. LL of N 1990 Cap. 264 National Library Act
 
-60. LL of N 1990 Cap. 291                  Newspapers Act
+60. LL of N 1990 Cap. 291 Newspapers Act
 
-61. LL of N 1964 No. V                      Newspapers (Amendment) Act 1964
+61. LL of N 1964 No. V Newspapers (Amendment) Act 1964
 
-62. LL of N 1990 Cap. 333                  Oaths Act
+62. LL of N 1990 Cap. 333 Oaths Act
 
-63. LL of N 1961 No. 51                     Obscene Publications Act 1961
+63. LL of N 1961 No. 51 Obscene Publications Act 1961
 
-64. LL of N 1958 Cap. 146                  Pawnbrokers Act
+64. LL of N 1958 Cap. 146 Pawnbrokers Act
 
-65. LL of N 1961 No. 23                     Personal Income Tax (Lagos) Act 1961
+65. LL of N 1961 No. 23 Personal Income Tax (Lagos) Act 1961
 
-66. LL of N 1958 Cap. 152                  Poisons and Pharmacy Act
+66. LL of N 1958 Cap. 152 Poisons and Pharmacy Act
 
-67. LL of N 1958 Cap. 158                  Printing Presses Regulation Act
+67. LL of N 1958 Cap. 158 Printing Presses Regulation Act
 
-68. LL of NN 1953 Cap. 102                Produce Adulteration Law
+68. LL of NN 1953 Cap. 102 Produce Adulteration Law
 
-69. LL of NN 1963 Cap. 104                Produce Sales Tax Law
+69. LL of NN 1963 Cap. 104 Produce Sales Tax Law
 
-70. LL of NN 1963 Cap. 100                Private Hospital Law
+70. LL of NN 1963 Cap. 100 Private Hospital Law
 
-71. LL of N 1958 Cap. 164                  Public Collections (Regulation) Act
+71. LL of N 1958 Cap. 164 Public Collections (Regulation) Act
 
-72. LL of N 1958 Cap. 165                  Public Health Act
+72. LL of N 1958 Cap. 165 Public Health Act
 
-73. LL of N 1990 Cap. 379                  Public Officers Protection Act
+73. LL of N 1990 Cap. 379 Public Officers Protection Act
 
-74. LL of N 1958 Cap. 171                  Publications Act
+74. LL of N 1958 Cap. 171 Publications Act
 
-75. LL of N 1958 Cap. 176                  Recovery of Premises Act
+75. LL of N 1958 Cap. 176 Recovery of Premises Act
 
-76. LL of N 1958 Cap. 178                  Registration (Births, Deaths and Marriages) Act
+76. LL of N 1958 Cap. 178 Registration (Births, Deaths and Marriages) Act
 
-77. LL of N 1958 Cap. 181                  Registration of Titles Act
+77. LL of N 1958 Cap. 181 Registration of Titles Act
 
-78. LL of NN 1963 Cap. 117                Riot Damages Law
+78. LL of NN 1963 Cap. 117 Riot Damages Law
 
-79. LL of N 1958 Cap. 184                  Road Traffic Act
+79. LL of N 1958 Cap. 184 Road Traffic Act
 
-80. LL of N 1961 No. 36                     Road Traffic (Amendment) Act 1961
+80. LL of N 1961 No. 36 Road Traffic (Amendment) Act 1961
 
-81. LL of N 1958 Cap. 187                  Sales by Auction Act
+81. LL of N 1958 Cap. 187 Sales by Auction Act
 
-82. LL of NN 1963 Cap. 122                Sharia Court of Appeal Law
+82. LL of NN 1963 Cap. 122 Sharia Court of Appeal Law
 
-83. LL of N 1990 Cap. 407                  Sheriffs and Civil Process Act
+83. LL of N 1990 Cap. 407 Sheriffs and Civil Process Act
 
-84. LL of N 1990 Cap. 411                  Stamp Duties Act
+84. LL of N 1990 Cap. 411 Stamp Duties Act
 
-85. LL of N 1958 Cap. 45                   State Lands Act
+85. LL of N 1958 Cap. 45 State Lands Act
 
-86. LL of NN Cap. 129                       Survey Law
+86. LL of NN Cap. 129 Survey Law
 
-87. LL of NN Cap. 130                       Town and Country Planning Law
+87. LL of NN Cap. 130 Town and Country Planning Law
 
-88. LL of N 1958 Cap. 207                  Unlicensed Guides (Prohibition) Act
+88. LL of N 1958 Cap. 207 Unlicensed Guides (Prohibition) Act
 
-89. LL of N 1958 Cap. 208                  Vaccination Act
+89. LL of N 1958 Cap. 208 Vaccination Act
 
-90. LL of N 1962 Vo. VI                     Vehicle Licenses Act 1962
+90. LL of N 1962 Vo. VI Vehicle Licenses Act 1962
 
-91. LL of N 1958 Cap. 213                  Water Works Act
+91. LL of N 1958 Cap. 213 Water Works Act
 
-92. LL of NN 1963 Cap. 140                Wild Animals Preservation Law
+92. LL of NN 1963 Cap. 140 Wild Animals Preservation Law
 
-93. LL of NN 1963 Cap. 141                Yellow Fever and Infectious Diseases (Immunisation) Law
+93. LL of NN 1963 Cap. 141 Yellow Fever and Infectious Diseases (Immunisation) Law
 
 Federal Capital Territory Act
 

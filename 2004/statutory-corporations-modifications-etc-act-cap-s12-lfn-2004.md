@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -18,9 +18,9 @@ STATUTORY CORPORATIONS (MODIFICATIONS, ETC.) ACT
 
 An Act to effect a reconstitution of the board of the statutory corporations affected to re-designate the chief executive as managing director who shall be a full member but not the chairman of the board.
 
-[29th May, 1985]                      [Commencement]
+[29th May, 1985] [Commencement]
 
-1. Statutory corporations, etc., affected
+1. Statutory corporations, etc., affected
 
 (1) The statutory corporations and companies controlled by the Federal Government mentioned in the Schedule to this Act (in this Act individually referred to as "corporation affected") shall operate and have effect subject to this Act; and where constituted under any special enactment, that enactment shall be affected by this Act and be deemed to have been amended to the extent necessary to give effect hereto.
 

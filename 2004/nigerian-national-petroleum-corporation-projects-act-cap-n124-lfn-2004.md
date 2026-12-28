@@ -16,7 +16,7 @@ NIGERIAN NATIONAL PETROLEUM CORPORATION (PROJECTS) ACT
 
 An Act to empower the Nigerian National Petroleum Corporation to borrow money in any currency for the purposes of executing an approved project.
 
-[23rd August, 1993]                    [Commencement.]
+[23rd August, 1993] [Commencement.]
 
 1. Power of Corporation to borrow in any currency, etc.
 

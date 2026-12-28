@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -24,7 +24,7 @@ MINISTRY OF FINANCE INCORPORATED ACT
 
 An Act to make new provision for the corporation sole known as the Ministry of Finance Incorporated, and for matters relating thereto.
 
-[12th March, 1959]                      [Commencement.]
+[12th March, 1959] [Commencement.]
 
 1. Short title
 

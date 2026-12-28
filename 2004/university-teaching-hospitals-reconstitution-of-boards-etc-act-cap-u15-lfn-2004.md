@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -58,7 +58,7 @@ An Act to provide uniform administrative structure, composition and functions of
 
 [1985 No. 10.]
 
-[1st January, 1985]                                                                                [Commencement.]
+[1st January, 1985] [Commencement.]
 
 Composition of each University Teaching Hospital Management Board, etc.
 
@@ -124,7 +124,7 @@ Provided that nothing in this paragraph shall be construed as entitling any pers
 
 (i) that he has become incapable, by reason of mental or bodily infirmity, of discharging his duties;
 
-(ii) that he has become unfit for membership of the Board by reason of the fact that he has an interest in a contract entered  into by the Board and has not disclosed that fact;
+(ii) that he has become unfit for membership of the Board by reason of the fact that he has an interest in a contract entered into by the Board and has not disclosed that fact;
 
 (iii) that he has been absent from three consecutive meetings of the Board without leave of the Board; or
 
@@ -144,7 +144,7 @@ Provided that nothing in this paragraph shall be construed as entitling any pers
 
 (3) There shall be for each hospital a Director of Administration who shall—
 
-(a) be appointed by the Board and shall by virtue  of that office also be the Secretary to the Board;
+(a) be appointed by the Board and shall by virtue of that office also be the Secretary to the Board;
 
 (b) be responsible to the Chief Medical Director for the effective functioning of all the administrative divisions of the hospital;
 
@@ -214,9 +214,9 @@ Discipline
 
 (c) if the person in question so requests within a period of one month beginning with the date of the notice, make arrangements—
 
-(i) for a committee to investigate the matter and  report on it to the Board; and
+(i) for a committee to investigate the matter and report on it to the Board; and
 
-(ii) for the person in question to be afforded an  opportunity of appearing before and being heard by the investigating committee with respect to the matter, and if the Board, after considering the report of the investigating committee, is satisfied that the person in question should be removed as aforesaid, the Board may so remove him by a letter signed on the direction of the Board.
+(ii) for the person in question to be afforded an opportunity of appearing before and being heard by the investigating committee with respect to the matter, and if the Board, after considering the report of the investigating committee, is satisfied that the person in question should be removed as aforesaid, the Board may so remove him by a letter signed on the direction of the Board.
 
 (2) The Chief Medical Director may, in a case of misconduct by a member of the staff which in the opinion of the Chief Medical Director is prejudicial to the interest of the hospital, suspend any such member and any such suspension shall forthwith be reported to the Board.
 
@@ -252,7 +252,7 @@ Discipline
 
 (a) to consider the case; and
 
-(b) to make recommendations as to the appropriate  action to be taken by the Chief Medical Director.
+(b) to make recommendations as to the appropriate action to be taken by the Chief Medical Director.
 
 (2) In all cases under this section, the officer shall be informed of the charge against him and shall be given reasonable opportunity to defend himself.
 
@@ -266,9 +266,9 @@ Miscellaneous
 
 (1) The Board may, with the approval of the Minister, make bye-laws—
 
-(a) as to the access of members of the public either generally or of a particular class, to premises under the control of  the Board and as to the orderly conduct of members of the public on those premises; and
+(a) as to the access of members of the public either generally or of a particular class, to premises under the control of the Board and as to the orderly conduct of members of the public on those premises; and
 
-(b) for safeguarding any property belonging to or  controlled by the Board from damage by members of the public.
+(b) for safeguarding any property belonging to or controlled by the Board from damage by members of the public.
 
 (2) Bye-laws under this section shall not come into force until they are confirmed (with or without modification) by the Minister and published in such manner as he may direct.
 
@@ -306,11 +306,11 @@ The Board shall prepare and submit to the President, through the Minister, not l
 
 (1) The Board shall be responsible for laying down general policies and guidelines relating to major expansion programmes of the hospital and the provision of facilities for the training of medical students of the associate university and it shall be the duty of the Board to execute such policies and to keep within such guidelines.
 
-(2) The Board shall subject to this Act have power of promotion, advancement, discipline and the determination of appointment of  members of the staff of the hospital.
+(2) The Board shall subject to this Act have power of promotion, advancement, discipline and the determination of appointment of members of the staff of the hospital.
 
 17. Power of Minister to give directions
 
-The Minister may give to the Board directions of a  general character or relating generally to particular matters (but not to any individual person or case) with regards to exercise by the Board of its functions under this Act, and it shall be the duty of the Board to comply with the directions; but no direction shall be given which is inconsistent with the duties of the Board under this Act.
+The Minister may give to the Board directions of a general character or relating generally to particular matters (but not to any individual person or case) with regards to exercise by the Board of its functions under this Act, and it shall be the duty of the Board to comply with the directions; but no direction shall be given which is inconsistent with the duties of the Board under this Act.
 
 18. Savings, etc.
 
@@ -334,7 +334,7 @@ In this Act, unless the context otherwise requires—
 
 “Medical student” means a student whose course of instruction is—
 
-(a) designed (either alone or in conjunction with  other courses) to enable him to qualify as a medical practitioner;
+(a) designed (either alone or in conjunction with other courses) to enable him to qualify as a medical practitioner;
 
 (b) designed for the further training of medical practitioners;
 

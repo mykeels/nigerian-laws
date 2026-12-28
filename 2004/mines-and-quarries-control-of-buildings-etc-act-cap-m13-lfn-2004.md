@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -8,9 +8,9 @@ MINES AND QUARRIES (CONTROL OF BUILDINGS, ETC.) ACT
 
 An Act to make provisions for the control of buildings or other structure used in connection with mines or quarries.
 
-[2nd April, 1970]                                                                           [Commencement.]
+[2nd April, 1970] [Commencement.]
 
-1. Control of building or other structure used in connection with mines  or quarries
+1. Control of building or other structure used in connection with mines or quarries
 
 (1) As from the commencement of this Act, any building or other structure used only in or in conjunction with the extraction of minerals from a mine or quarry shall be deemed not to be a factory for the purposes of the Factories Act and such building or other structure shall be subject to the direction and control of the Chief Inspector of Mines; and the Factories Act shall have effect as hereby amended.
 

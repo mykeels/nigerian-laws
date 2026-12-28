@@ -50,7 +50,7 @@ Enacted by the National Assembly of the Federal Republic of Nigeria as follows-
 
 (a) substituting for the existing section 3(1) a new section”3(1)”-
 
-“(1)”  The Commission shall –
+“(1)” The Commission shall –
 
 (a) Monitor and enforce the provisions of this Act and by so doing, promote the economic objectives contained in section 16 of the Constitution;
 
@@ -78,7 +78,7 @@ Enacted by the National Assembly of the Federal Republic of Nigeria as follows-
 
 (m) Perform any other function consistent with the promotions of the objectives of this Act.
 
-“(b)”  Substituting for the existing section 3(2) a new section “3(2)”-
+“(b)” Substituting for the existing section 3(2) a new section “3(2)”-
 
 (2) The Commission shall be an independent and autonomous body and shall not be subject to the direction or control of any other authority or person in the exercise of its powers and functions under this Act.
 

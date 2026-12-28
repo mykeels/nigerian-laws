@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -16,7 +16,7 @@ LOAN ACT
 
 An Act to authorise the raising outside Nigeria of a loan or loans not exceeding eighty million naira for purposes in connection with the Economic Programmes and Development Programmes of the Government of the Federation and of other governments in Nigeria and with certain statutory corporations, and to repeal the Loans Act, 1954.
 
-[12th May, 1960]                [Commencement. ]
+[12th May, 1960] [Commencement. ]
 
 1. Short title
 

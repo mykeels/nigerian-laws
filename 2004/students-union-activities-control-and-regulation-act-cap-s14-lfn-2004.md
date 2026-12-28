@@ -22,7 +22,7 @@ STUDENTS UNION ACTIVITIES (CONTROL AND REGULATION) ACT
 
 An Act to vest in university authorities the power to regulate the activities of students' union and associations and to empower the Minister to suspend or expel any student.
 
-[27th December, 1989]     [Commencement.]
+[27th December, 1989] [Commencement.]
 
 1. Students' participation in union activities to be voluntary
 
@@ -52,7 +52,7 @@ An Act to vest in university authorities the power to regulate the activities of
 
 (b) the Governing Council, Vice-Chancellor or any authority or person in charge of or in control of that institution:
 
-Provided that any student affected by paragraph (b) of this section may, within 28 days on receiving notification to that effect make representations to the President, whose decision on the matter shall be final and conclusive.
+Provided that any student affected by paragraph (b) of this section may, within 28 days on receiving notification to that effect make representations to the President, whose decision on the matter shall be final and conclusive.
 
 (3) The powers conferred by subsections (1) and (2) of this section shall be exercised without prejudice to any other legal proceedings (whether criminal or civil), as may be instituted or intended to be instituted against any student or any person aiding or abetting such student or person affected by this Act by the appropriate authorities or persons.
 
@@ -64,7 +64,7 @@ Provided that any student affected by paragraph (b) of this section may, within
 
 (b) illegal, inimical, destructive or unlawful,
 
-he may by order published in the Federal Gazette, proscribe such students union or association and the students union or association shall as from the date of the order cease to exist.
+he may by order published in the Federal Gazette, proscribe such students union or association and the students union or association shall as from the date of the order cease to exist.
 
 (2) Whenever any students union is proscribed under subsection (1) or this section-
 
@@ -82,7 +82,7 @@ he may by order published in the Federal Gazette, proscribe such students unio
 
 (3) Any student or person who commits an offence under this Act shall be tried by the High Court of the State concerned.
 
-(4) Any person convicted of an offence under this Act shall be liable on conviction to a fine not exceeding N50,000 or imprisonment for a term not exceeding five years or to both such fine and imprisonment.
+(4) Any person convicted of an offence under this Act shall be liable on conviction to a fine not exceeding N50,000 or imprisonment for a term not exceeding five years or to both such fine and imprisonment.
 
 6. Application of this Act to other enactments
 
@@ -90,15 +90,15 @@ The provisions of any enactment, law or instrument relating to any matter to whi
 
 7. Duration of the Act
 
-The Minister, with the approval of the President, may designate, from time to time by order published in the Federal Gazette, any other educational institution to be affected by the provisions of this Act.
+The Minister, with the approval of the President, may designate, from time to time by order published in the Federal Gazette, any other educational institution to be affected by the provisions of this Act.
 
 8. Interpretation
 
 "competent authority" means the Governing Council, Vice-Chancellor or any authority or person in charge of or in control of any affected institution authorised in that behalf by the President;
 
-"institution of higher learning" includes college of technology, teachers' training college or any other educational institution as the Minister may, by order published in the Federal Gazette, from time to time, determine;
+"institution of higher learning" includes college of technology, teachers' training college or any other educational institution as the Minister may, by order published in the Federal Gazette, from time to time, determine;
 
-"Minister" means the Minister charged with responsibility for matters relating to education.
+"Minister" means the Minister charged with responsibility for matters relating to education.
 
 9. Short title
 

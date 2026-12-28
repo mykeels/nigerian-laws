@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGMENT OF SECTIONS
 
@@ -18,7 +18,7 @@ ACTS AUTHENTICATION ACT
 
 An Act to make provision for theauthentication and recording of Acts of NationalAssembly
 
-1st dayofJanuary, 1962
+1st dayofJanuary, 1962
 
 1. (1) This Act may be cited as the ActsAuthentication Act.
 
@@ -28,7 +28,7 @@ An Act to make provision for theauthentication and recording of Acts of National
 
 (2) TheClerkof the National Assembly shall as from time totime directed by the Speaker of the House ofRepresentatives prepare a Schedule of Bills passedat any time during a session and intended to bepresented for assent; and shall certify on theSchedule that it is a true and correct record.
 
-(3) TheScheduleshall set forth the long title of a Bill and asummary of its contents and the respective dateson which each Bill was passed by each house of theNational Assembly; and subject to the provisionsof this section, when signed by the Clerk of theNational Assembly, the certificate shall beconclusive for all purposes, and if a Bill in theSchedule is one to which section  54(5) of55(4) of the Constitution of the Federal Republicof Nigeria applies, the Schedule shall, inaddition, be endorsed with the prescribedcertificate of the Speaker of the House ofRepresentatives in respect of that Bill.
+(3) TheScheduleshall set forth the long title of a Bill and asummary of its contents and the respective dateson which each Bill was passed by each house of theNational Assembly; and subject to the provisionsof this section, when signed by the Clerk of theNational Assembly, the certificate shall beconclusive for all purposes, and if a Bill in theSchedule is one to which section 54(5) of55(4) of the Constitution of the Federal Republicof Nigeria applies, the Schedule shall, inaddition, be endorsed with the prescribedcertificate of the Speaker of the House ofRepresentatives in respect of that Bill.
 
 (4) Nothinginthis section shall abrogate any specialrequirements prescribed for the entrenchedsections of the Constitution of the FederalRepublic of Nigeria, and any other certificateshall be endorsed and signed by the Clerk of theNational Assembly as directed by the Speaker ofthe House of Representatives, on the Bill beforethe preparation of the Schedule.
 

@@ -1,4 +1,4 @@
-# 
+#
 
 Arrangement of Sections
 
@@ -398,7 +398,7 @@ Labour Act
 
 An Act to repeal and replace the Labour Code Act and consolidate the law relating to labour
 
-[1st August 1971]                         [COMMENCEMENT]
+[1st August 1971] [COMMENCEMENT]
 
 ### Part I
 
@@ -1354,7 +1354,7 @@ Special Classes of Worker and Miscellaneous Special Provisions
 
 (b) theemployment of women and domestic servants;
 
-(c) thehousing accommodation and sanitary arrangement of domestic    servants; and
+(c) thehousing accommodation and sanitary arrangement of domestic servants; and
 
 (d) theconditions of domestic service generally.
 
@@ -1610,7 +1610,7 @@ Supplemental
 
 (4) An authorized labour officer shall treat as absolutely confidential the source of any complaint alleging a contravention of this Act, and where he visits an employer's premises in consequence of such a complaint, shall give no indication to the employer or the employer's representative that the visit was made in consequence of the complaint.
 
-78. (1) In addition to any other powers conferred by this Act, an authorized labour office       may for the purpose of facilitating or ensuring the proper operation of this Act-
+78. (1) In addition to any other powers conferred by this Act, an authorized labour office may for the purpose of facilitating or ensuring the proper operation of this Act-
 
 (a) enter,inspect and examine by day or night any labour encampment, farm, factory or other land or workplace whatsoever (and every part thereof) if he has reasonable cause to believe that any worker is employed therein or thereon;
 
@@ -1636,7 +1636,7 @@ Supplemental
 
 (j) withthe consent in writing of the Minister and subject to any powers conferred by the Constitution of the Federal Republic of Nigeria on the Attorney-General or Director of Public Prosecutions of the Federation or a State, prosecute, conduct or defend before a magistrate's court, a district court or a court given jurisdiction under section 80 (2) of this Act in his own name (or, where he is acting under section 83 (5) of this Act, in the name of the complainant) any complaint or other proceeding arising under this Act or otherwise in the exercise of his functions as an authorized labour officer;
 
-(k     direct any person who has in his opinion contravened any provision of this Act, to remedy the contravention within a specified and reasonable period; and
+(k direct any person who has in his opinion contravened any provision of this Act, to remedy the contravention within a specified and reasonable period; and
 
 (l) direct the posting of a notice in any premises if he is satisfied that it is necessary or expedient for the proper implementation of this Act.
 

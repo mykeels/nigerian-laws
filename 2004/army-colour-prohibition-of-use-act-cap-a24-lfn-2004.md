@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -34,7 +34,7 @@ CITATION
 
 An Act to prohibit the use of army green color (as specified in the Schedule) by vehicles other than Nigerian Army vehicles.
 
-COMMENCEMENT:                       [4th April, 1977]
+COMMENCEMENT: [4th April, 1977]
 
 Prohibition of use of vehicles painted in army green
 

@@ -1,4 +1,4 @@
-# 
+#
 
 EXPLANATORY MEMORANDUM
 
@@ -56,7 +56,7 @@ ARRANGEMENT OF SECTIONS
 
 20. Practiceand Procedure.
 
-21     Right of Audience.
+21 Right of Audience.
 
 22. RepresentationBefore Customary Court.
 
@@ -180,7 +180,7 @@ FEDERAL CAPITAL TERRITORY CUSTOMARY COURT ACT, 2007
 
 An Act For An Act To Establish A Customary Court For The Federal Capital Territory Abuja And To Prescribe The Mode Of Its Operation And Supervision
 
-[28thDay of May, 2007]       [Commencement]
+[28thDay of May, 2007] [Commencement]
 
 BE IT ENACTED by the National Assembly of the Federal Republic of Nigeria-
 

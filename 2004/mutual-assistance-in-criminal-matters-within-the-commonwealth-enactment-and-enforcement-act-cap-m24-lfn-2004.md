@@ -80,7 +80,7 @@ MUTUAL ASSISTANCE IN CRIMINAL MATTERS WITHIN THE COMMONWEALTH (ENACTMENT AND ENF
 
 An Act to make legislative provisions to give the force of law to the Scheme for Mutual Assistance in Criminal Matters within the Commonwealth.
 
-[Commencement]                                                 . [1998 No. 13.]
+[Commencement] . [1998 No. 13.]
 
 1. Enactment and enforcement of the provisions of the Scheme on Mutual Assistance in Criminal Matters
 
@@ -124,7 +124,7 @@ An Act to make legislative provisions to give the force of law to the Scheme for
 
 (e) obtaining evidence;
 
-(f) facilitating the personal appearance of witnesses before an administrative panel, a court, a tribunal or such similar proceedings;
+(f) facilitating the personal appearance of witnesses before an administrative panel, a court, a tribunal or such similar proceedings;
 
 (g) effecting a temporary transfer of a person in custody to enable him appear as a witness;
 
@@ -300,7 +300,7 @@ A requesting country under this Act shall not use any information or evidence ob
 
 (b) the reasons for which the personal appearance of the witness is required; and
 
-(c) details of the travelling, subsistence and other expenses payable by the requesting country in respect of the personal appearance of the witness.
+(c) details of the travelling, subsistence and other expenses payable by the requesting country in respect of the personal appearance of the witness.
 
 (3) The competent authorities of the requested country shall invite persons whose appearance as witness in the requesting country is desired; and-
 
@@ -308,7 +308,7 @@ A requesting country under this Act shall not use any information or evidence ob
 
 (b) inform the Central Authority of the requesting country of the answer of the witnesses;
 
-(c) if they are willing to appear, make appropriate arrangements to facilitate the personal appearance of the witnesses.
+(c) if they are willing to appear, make appropriate arrangements to facilitate the personal appearance of the witnesses.
 
 18. Personal appearance of persons in custody
 

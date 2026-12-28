@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENTOF SECTIONS
 
@@ -76,7 +76,7 @@ EXTRADITION ACT
 
 An Act to repeal the former Extradition Laws made by or applicable to Nigeria and to make more comprehensive provisions for extradition of fugitive offenders for Nigeria.
 
-[31st January, 1967]                                [Commencement]
+[31st January, 1967] [Commencement]
 
 Applicationof Act
 
@@ -140,7 +140,7 @@ it would, having regard to all the circumstances in which the offence was commit
 
 (6) A fugitive criminal-
 
-(a) who has been charged with an offence under the law of Nigeria or any part thereof, not  being the offence for which his surrender is sought; or
+(a) who has been charged with an offence under the law of Nigeria or any part thereof, not being the offence for which his surrender is sought; or
 
 (b) who is serving a sentence imposed in respect of any such offence by a court in Nigeria, shall not be surrendered until such time as he has been discharged whether by acquittal or on the expiration of his sentence, or otherwise.
 
@@ -198,9 +198,9 @@ Every fugitive criminal of a country to which this Act applies shall, subject to
 
 (5) A fugitive criminal arrested on a provisional warrant issued under this section shall be brought before a magistrate as soon as is practicable after he is so arrested, and the magistrate-
 
-(a) shall remand him, either in custody or on bail, pending receipt from the Attorney-  General of an order under section 6 of this Act signifying that a request for his surrender has been received, or an order under subsection (3) of this section for the cancellation  of the warrant and the release of the fugitive; and
+(a) shall remand him, either in custody or on bail, pending receipt from the Attorney- General of an order under section 6 of this Act signifying that a request for his surrender has been received, or an order under subsection (3) of this section for the cancellation of the warrant and the release of the fugitive; and
 
-(b) shall forthwith inform the Attorney-General of the fact that the fugitive has been  arrested and remanded as aforesaid, and for the purposes of paragraph (a) of this subsection, the magistrate shall have the same powers of remand as if the fugitive were brought before him charged with an offence committed within his jurisdiction.
+(b) shall forthwith inform the Attorney-General of the fact that the fugitive has been arrested and remanded as aforesaid, and for the purposes of paragraph (a) of this subsection, the magistrate shall have the same powers of remand as if the fugitive were brought before him charged with an offence committed within his jurisdiction.
 
 (6) Without prejudice to section 14 of this Act, if within the period of thirty days beginning with the day on which he was arrested, no such order as is mentioned in subsection (5) (a) of this section is received from the Attorney-General, the fugitive criminal shall be released at the end of that period.
 
@@ -214,21 +214,21 @@ Every fugitive criminal of a country to which this Act applies shall, subject to
 
 (3) In the case of a fugitive criminal accused of an offence claimed to be an extradition offence, if there is produced to the magistrate, a warrant issued outside Nigeria authorising the arrest of the fugitive, and the magistrate is satisfied-
 
-(a) that the warrant was issued in a country to which this Act applies, is duly  authenticated, and relates to the prisoner;
+(a) that the warrant was issued in a country to which this Act applies, is duly authenticated, and relates to the prisoner;
 
-(b) that the offence of which the fugitive is accused is an extradition offence in relation to  that country;
+(b) that the offence of which the fugitive is accused is an extradition offence in relation to that country;
 
 (c) that the evidence produced would, according to the law of Nigeria, justify the committal of the prisoner for trial if the offence of which he is accused had been committed in Nigeria; and
 
-(d) that the surrender of the fugitive is not precluded by this Act (and in particular by any of subsections (1) to (6) of section 3 thereof) and, where the country requesting the surrender of the fugitive is one to which this Act applies by virtue of an order under   section 1 of this Act, is also not prohibited by the terms of the extradition agreement as recited or embodied in the order, the magistrate shall, subject to subsection (5) of this section, commit the fugitive to prison to await the order of the Attorney-General for his surrender.
+(d) that the surrender of the fugitive is not precluded by this Act (and in particular by any of subsections (1) to (6) of section 3 thereof) and, where the country requesting the surrender of the fugitive is one to which this Act applies by virtue of an order under section 1 of this Act, is also not prohibited by the terms of the extradition agreement as recited or embodied in the order, the magistrate shall, subject to subsection (5) of this section, commit the fugitive to prison to await the order of the Attorney-General for his surrender.
 
 (4) In the case of a fugitive criminal alleged to be unlawfully at large after conviction of an offence claimed to be an extradition offence, if there is produced to the magistrate a certificate of the fugitive's conviction of that offence, and the magistrate is satisfied-
 
-(a) that the certificate of conviction records a conviction in a country to which this Act  applies, is duly authenticated and relates to the prisoner;
+(a) that the certificate of conviction records a conviction in a country to which this Act applies, is duly authenticated and relates to the prisoner;
 
-(b) that the offence of which the fugitive is stated to have been convicted is an extradition  offence in relation to that country; and
+(b) that the offence of which the fugitive is stated to have been convicted is an extradition offence in relation to that country; and
 
-(c) that the surrender of the fugitive is not precluded by this Act (and in particular by any of subsections (1) to (6) of section 3 of this Act) and, where the country requesting the surrender of the fugitive is one to which this Act applies by virtue of an order under section 1 of this Act, is also not prohibited by the terms of the extradition agreement as recited or embodied in the order, the magistrate shall, subject to subsection (5) of this section, commit the fugitive to prison to await the order of the Attorney-General for his surrender.
+(c) that the surrender of the fugitive is not precluded by this Act (and in particular by any of subsections (1) to (6) of section 3 of this Act) and, where the country requesting the surrender of the fugitive is one to which this Act applies by virtue of an order under section 1 of this Act, is also not prohibited by the terms of the extradition agreement as recited or embodied in the order, the magistrate shall, subject to subsection (5) of this section, commit the fugitive to prison to await the order of the Attorney-General for his surrender.
 
 (5) If, on committing a fugitive criminal to prison under subsection (3) or (4) of this section, the magistrate is of the opinion that it would be dangerous to the life or prejudicial to the health of the fugitive to remove him from prison, he may order him to be detained in custody in any place named in the order instead of in prison, and while so detained the fugitive shall be deemed to be in legal custody.
 
@@ -236,7 +236,7 @@ Every fugitive criminal of a country to which this Act applies shall, subject to
 
 (a) inform the fugitive that he will not be surrendered until after the expiration of fifteen days beginning with the day on which he is so committed, and that he has a right to apply for writ of habeas corpus; and
 
-(b) forthwith send to the Attorney-General a certificate of the committal and such report on the case as the magistrate thinks fit.
+(b) forthwith send to the Attorney-General a certificate of the committal and such report on the case as the magistrate thinks fit.
 
 (7) Where the circumstances are not such as to require the magistrate to commit the prisoner to prison under the provisions of subsections (3), (4), (5) and (6) of this section, the magistrate shall order the prisoner to be discharged.
 
@@ -274,9 +274,9 @@ If a fugitive criminal who has been committed to prison under section 9 of this 
 
 If it appears to the Attorney-General at any time, in the case of any fugitive criminal who is on remand or awaiting his surrender under this Act-
 
-(a) that his surrender is precluded by this Act or by the extradition agreement (if any) in force  between Nigeria and the country seeking his surrender; or
+(a) that his surrender is precluded by this Act or by the extradition agreement (if any) in force between Nigeria and the country seeking his surrender; or
 
-(b) that a request for his surrender is not forthcoming or, where such a request has been made,  that it is not being proceeded with, the Attorney-General may order all proceedings for the surrender of that fugitive to the country in question to be discontinued and the fugitive, if in custody, to be released.
+(b) that a request for his surrender is not forthcoming or, where such a request has been made, that it is not being proceeded with, the Attorney-General may order all proceedings for the surrender of that fugitive to the country in question to be discontinued and the fugitive, if in custody, to be released.
 
 Fugitivesurrendered to Nigeria not triable for previous crimes
 
@@ -284,9 +284,9 @@ Fugitivesurrendered to Nigeria not triable for previous crimes
 
 Where, in accordance with the law of any county within the Commonwealth or in pursuance of an extradition agreement between Nigeria and another country (whether within the Commonwealth or not), any person accused of or unlawfully at large after conviction of an offence committed within the jurisdiction of Nigeria is surrendered to Nigeria by the county in question, then, so long as he has not had a reasonable opportunity of returning to that country, that person shall not be detained (whether under this Act or otherwise), tried or otherwise dealt with in Nigeria for or in respect of an offence committed by him before his surrender to Nigeria other than-
 
-(a) the offence for which he was surrendered or any lesser offence which may be proved  by  the facts on which his surrender was granted; or
+(a) the offence for which he was surrendered or any lesser offence which may be proved by the facts on which his surrender was granted; or
 
-(b) any other offence (being one corresponding to an offence described in section 20 of  this Act) of the same nature as the offence for which he was surrendered:
+(b) any other offence (being one corresponding to an offence described in section 20 of this Act) of the same nature as the offence for which he was surrendered:
 
 Providedthat a person falling within this section shall not be detained or tried for an offence by virtue of paragraph (b) of this section without the prior consent of the country surrendering him.
 
@@ -296,7 +296,7 @@ Transit of surrendered fugitives through Nigeria
 
 (1) Transit through Nigeria of a person being or about to be conveyed from one country to another on his surrender pursuant to-
 
-(a) a treaty or other agreement in the nature of an extradition agreement, whether or not  Nigeria is a party thereto; or
+(a) a treaty or other agreement in the nature of an extradition agreement, whether or not Nigeria is a party thereto; or
 
 (b) the law of any country within the Commonwealth relating to the surrender of person wanted for prosecution or punishment, may, subject to the provisions of any relevant extradition agreement and to such conditions, if any, as the Attorney-General thinks fit, be granted by the Attorney-General upon a request to that effect made by the country to which he is being or is about to be conveyed.
 
@@ -316,7 +316,7 @@ Evidence
 
 (2) For the purposes of this Act, any such document as is mentioned in subsection (1) of this section shall be taken to be duly authenticated-
 
-(a) if, apart from this section, it is authenticated in any manner for the time being  provided by law; or
+(a) if, apart from this section, it is authenticated in any manner for the time being provided by law; or
 
 (b) if it complies with the requirements of subsection (3) of this section and is authenticated by the oath or affirmation of some witness or by being sealed with the official seal of a minister of state of the country in which it was issued or taken.
 
@@ -370,7 +370,7 @@ General
 
 (a) any person accused of an extradition offence committed within the jurisdiction of a country other than Nigeria; or
 
-(b) any person, who, having been convicted of an extradition offence in a country other   than Nigeria, is unlawfully at large before the expiration of a sentence imposed on him for that offence, being in either case a person who is, or is suspected of being, in Nigeria;
+(b) any person, who, having been convicted of an extradition offence in a country other than Nigeria, is unlawfully at large before the expiration of a sentence imposed on him for that offence, being in either case a person who is, or is suspected of being, in Nigeria;
 
 "Magistrate"means a chief magistrate, a senior magistrate or a magistrate grade I or grade II;
 
@@ -382,7 +382,7 @@ General
 
 (3) For the purposes of this Act-
 
-(a) every colony, dependent territory and constituent part of any country to which this  Act applies by virtue of section 1 thereof; and
+(a) every colony, dependent territory and constituent part of any country to which this Act applies by virtue of section 1 thereof; and
 
 (b) every vessel and aircraft of any country, whether within the Commonwealth or not, shall be treated as being within the jurisdiction of, and as forming part of, that country.
 
@@ -390,11 +390,11 @@ General
 
 Where,before the commencement of this Act-
 
-(a) a requisition for the surrender of any person has been made to any authority in  Nigeria under the Extradition Acts 1870 to 1935 or the Fugitive Criminals Surrender Act; or
+(a) a requisition for the surrender of any person has been made to any authority in Nigeria under the Extradition Acts 1870 to 1935 or the Fugitive Criminals Surrender Act; or
 
 [Cap. 73 of 1958 Edition.]
 
-(b) a warrant for the apprehension of any person has been endorsed in Nigeria under  section   3 of the Fugitive Offenders Act 1881, the Acts or Act in question shall, for the purposes of any proceedings arising out of that requisition or warrant, continue to apply as if this Act had not been made, and the person in question shall be liable to be apprehended and surrendered accordingly.
+(b) a warrant for the apprehension of any person has been endorsed in Nigeria under section 3 of the Fugitive Offenders Act 1881, the Acts or Act in question shall, for the purposes of any proceedings arising out of that requisition or warrant, continue to apply as if this Act had not been made, and the person in question shall be liable to be apprehended and surrendered accordingly.
 
 23. Short title
 
@@ -402,7 +402,7 @@ This Act may be cited as the Extradition Act.
 
 SCHEDULES
 
-FIRST SCHEDULE     [Section 1(5).]
+FIRST SCHEDULE [Section 1(5).]
 
 Countries in respect of which orders under section 1 are in force
 
@@ -444,7 +444,7 @@ Given under my hand this…………………………………………. day of
 
 Attorney-Generalof the Federation
 
-FORM II    [Section 7.]
+FORM II [Section 7.]
 
 Form of warrant of arrest for issue after receipt of order of Attorney-General
 
@@ -452,13 +452,13 @@ To each and all police officers.
 
 Whereas the Attorney-General of the Federation has by order under his hand signified to me that a request had been made to him for the surrender of ........................................accused of/unlawfully at large after conviction of the offence of ...........................................within the jurisdiction of …………………………………………………………………………………………………………..you are therefore hereby commanded to arrest the said .............................................................wherever he may be found in Nigeria and bring him before me or some other magistrate, to show cause why he should not be surrendered in pursuance of the Extradition Act.
 
-Dated this................................dayof.................................20            ..................................................
+Dated this................................dayof.................................20 ..................................................
 
 …………………………………………………..
 
 Magistrate
 
-FORM III     [Section 8.]
+FORM III [Section 8.]
 
 Form of provisional warrant of arrest
 
@@ -476,7 +476,7 @@ Magistrate
 
 FORM IV
 
-Form of warrant of committal    [Section 9.]
+Form of warrant of committal [Section 9.]
 
 To ......................................................................................................................................apolice officer, and to the superintendent of…………………………………………………………………..prison ……………………………………………………………………………………………………………………………………………………having been brought before me this.........................................day of.............20.......................to show cause why he should not be surrendered in pursuance of the Extradition Act on the ground of his being accused of/unlawfully at large after conviction of the offence of within the jurisdiction of…………………………………………………………………………………………………………………………and no sufficient cause having been shown to me why he should not be surrendered in pursuance of the said Act:
 
@@ -490,7 +490,7 @@ Magistrate
 
 SECOND SCHEDULE
 
-FORM V      [Section 10.]
+FORM V [Section 10.]
 
 Form of order by Attorney-General for surrender of fugitive criminal
 

@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OFSECTIONS
 
@@ -40,15 +40,15 @@ ARRANGEMENT OFSECTIONS
 
 SCHEDULE
 
-Supplementary provisions relating to theCouncil, etc.
+Supplementary provisions relating to theCouncil, etc.
 
 NATIONAL TEACHERS' INSTITUTE ACT
 
-An Act to establish the National Teachers' Institute to be managed by a National  Teachers' Institute Council and to be responsible for the organisation and provision of programmes for the training, development, upgrading and certification  of teachers and to provide for other matters related thereto.
+An Act to establish the National Teachers' Institute to be managed by a National Teachers' Institute Council and to be responsible for the organisation and provision of programmes for the training, development, upgrading and certification of teachers and to provide for other matters related thereto.
 
 [1978 No.7.]
 
-[10th April, 1978]                [Commencement.]
+[10th April, 1978] [Commencement.]
 
 1. Establishment of the National Teachers' Institute and the Council
 
@@ -78,7 +78,7 @@ An Act to establish the National Teachers' Institute to be managed by a National
 
 (2) The chairman and members of the Council shall be appointed by the President on the recommendation of the Minister.
 
-(3) The members specified in paragraphs (a) to (d) ofsubsection (I) of this section are hereafter referred to as "ex-officio members".
+(3) The members specified in paragraphs (a) to (d) ofsubsection (I) of this section are hereafter referred to as "ex-officio members".
 
 (4) The provisions of the Schedule to this Act shall have effect with respect to the constitution of the Council and the other matters therein mentioned.
 
@@ -120,7 +120,7 @@ It shall be the duty of the Council to-
 
 6. Application of the Pensions Act, etc.
 
-(1) The Federal Civil Service Commission may by order published in the Federal Gazette declarethe office of the Director or of any person employed by the Council to be a pensionable office for the purposes of the Pensions Act.
+(1) The Federal Civil Service Commission may by order published in the Federal Gazette declarethe office of the Director or of any person employed by the Council to be a pensionable office for the purposes of the Pensions Act.
 
 (2) Subject to the provisions of subsections (3) and (4) of this section, the Pensions Act shall, in its application by virtue of subsection (l) of this section to any office, have effect as if the office were in the public service of the Federation within the meaning of the Constitution of the Federal Republic of Nigeria 1999.
 
@@ -178,7 +178,7 @@ It shall be the duty of the Council to-
 
 (a) such sums as may, from time to time, be granted to the Council by the Federal Government;
 
-(b) all moneys raised for the purposes of the Council by way of gifts,       grants-in- aid, testamentary dispositions and sales of publications; and
+(b) all moneys raised for the purposes of the Council by way of gifts, grants-in- aid, testamentary dispositions and sales of publications; and
 
 (c) all subscriptions, fees and charges for services rendered by the Council and all other sums that may accrue to the Council from any source.
 
@@ -272,7 +272,7 @@ The Council shall keep proper accounts of its receipts, payments, assets and lia
 
 (5) The decision of the Council shall have effect from the date of making of the decision unless reversed by the Minister on an appeal.
 
-15. Power of Minister to give directions to the Council
+15. Power of Minister to give directions to the Council
 
 Subject to the provisions of this Act, the Minister may give to the Council directions of a general character or relating generally to matters of policy with regard to the exercise by the Council of its functions under this Act and it shall be the duty of the Council to comply with such directions.
 
@@ -306,7 +306,7 @@ This Act may be cited as the National Teachers' Institute Act.
 
 SCHEDULE [Section 2 (4).]
 
-Supplementary provisions relating tothe Council, etc.
+Supplementary provisions relating tothe Council, etc.
 
 Terms of service
 

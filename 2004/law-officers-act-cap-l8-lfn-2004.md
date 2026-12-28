@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -14,7 +14,7 @@ LAW OFFICERS ACT
 
 An Act to provide that the State Legal Advisers be entitled to practise in the courts of Nigeria.
 
-[1st October, 1936]                                              [Commencement.]
+[1st October, 1936] [Commencement.]
 
 1. Short title
 

@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -198,7 +198,7 @@ Powers of the University and their exercise
 
 (f) to grant honorary degrees, fellowships or academic titles;
 
-(g) to demand and receive from any student or any other person attending the  University for  the  purpose or instruction such fees as the University may from time to time determine subject to the overall directives of the Minister;
+(g) to demand and receive from any student or any other person attending the University for the purpose or instruction such fees as the University may from time to time determine subject to the overall directives of the Minister;
 
 (h) subject to section 20 of this Act, to acquire, hold, grant, charge or otherwise deal with or dispose of movable and immovable property wherever situate;
 
@@ -376,7 +376,7 @@ Supervisionand Discipline
 
 The Visitor
 
-14       (1) The President shall be the Visitor of the University.
+14 (1) The President shall be the Visitor of the University.
 
 (2) The Visitor shall as often as the circumstances may require, not being less than once every five years, conduct a visitation of the University or direct that such a visitation be conducted by such persons as the Visitor may deem fit and in respect of any of the affairs of the University.
 
@@ -438,7 +438,7 @@ Removal of and discipline of academic, administrative and professional staff
 
 Removal of examiners
 
-17. (1) If, on the recommendation of the Senate, it appears to the Vice-Chancellor that a person appointed as an examiner for any examination of the University ought to be re- moved from his office or appointment, then except in such cases as may be prescribed, he may, after affording the examiner an opportunity of making representations in person on the matter to the Vice-Chancellor, remove the examiner from the  appointment by an instrument in writing signed by the Vice-Chancellor and, subject to the provisions of regulations made in pursuance of section 7 (5) of this Act, the Vice-Chancellor may, on the recommendation of the Senate, appoint an appropriate person as examiner in the place of the examiner removed in pursuance of this subsection.
+17. (1) If, on the recommendation of the Senate, it appears to the Vice-Chancellor that a person appointed as an examiner for any examination of the University ought to be re- moved from his office or appointment, then except in such cases as may be prescribed, he may, after affording the examiner an opportunity of making representations in person on the matter to the Vice-Chancellor, remove the examiner from the appointment by an instrument in writing signed by the Vice-Chancellor and, subject to the provisions of regulations made in pursuance of section 7 (5) of this Act, the Vice-Chancellor may, on the recommendation of the Senate, appoint an appropriate person as examiner in the place of the examiner removed in pursuance of this subsection.
 
 (2) It shall be the duty of the Vice-Chancellor, on signing an instrument of removal in pursuance of this section, to use his best endeavors to cause a copy of the instrument to be served as soon as reasonably practicable on the person to whom it relates.
 
@@ -584,7 +584,7 @@ Short title
 
 SCHEDULES
 
-FIRST  SCHEDULE
+FIRST SCHEDULE
 
 [Section 2 (2).]
 
@@ -674,9 +674,9 @@ Office of the Registrar
 
 [1993 No. 11. 1993 No. 55.]
 
-(2) The person holding the office of the Registrar shall by virtue of that office be secretary             to the Council, the Senate, Congregation and Convocation.
+(2) The person holding the office of the Registrar shall by virtue of that office be secretary to the Council, the Senate, Congregation and Convocation.
 
-(3) The Registrar shall hold office, for such period and on such terms as to the emoluments             of his office and otherwise as may be specified.
+(3) The Registrar shall hold office, for such period and on such terms as to the emoluments of his office and otherwise as may be specified.
 
 Other Principal Officers of the University
 
@@ -746,7 +746,7 @@ Transfer of Functions. etc.
 
 4. (1) The first meeting of the Council shall be convened by the Pro-Chancellor on such date and in such manner as he may determine.
 
-(2) The persons who were members of the provisional Council shall be deemed to constitute the Council until the date when the Council set up under the Third Schedule to this Act shall have been duly constituted.
+(2) The persons who were members of the provisional Council shall be deemed to constitute the Council until the date when the Council set up under the Third Schedule to this Act shall have been duly constituted.
 
 (3) The first meeting of the Senate as constituted by this Act shall be convened by the Vice-Chancellor on such date and in such manner as he may determine.
 
@@ -758,7 +758,7 @@ Transfer of Functions. etc.
 
 5. Any person who was a member of the staff of the University as established, or was other-wise employed by the provisional Council, shall become the holder of an appointment at the University with the status, designation and functions which correspond as nearly as may be to those which appertained to him as a member of that staff or as such an employee.
 
-THIRD  SCHEDULE [Section 9 (3).]
+THIRD SCHEDULE [Section 9 (3).]
 
 BAYERO UNIVERSITY OF STATUTE NO. 1
 
@@ -800,23 +800,23 @@ The Council
 
 (2) Any member of the Council holding office otherwise than in pursuance of section 5 (a), (b), (c) or (d) of this Act may, by notice to the Council, resign his office.
 
-(3) A member of the Council holding office otherwise than in pursuance of section  5 (a), (b), (c) or (d) of this Act shall, unless he previously vacates it, vacate that office on the expiration of the period of four years beginning with effect from the 1st of August in the year in which he was appointed.
+(3) A member of the Council holding office otherwise than in pursuance of section 5 (a), (b), (c) or (d) of this Act shall, unless he previously vacates it, vacate that office on the expiration of the period of four years beginning with effect from the 1st of August in the year in which he was appointed.
 
-(4) Where a number of the Council holding office otherwise than in pursuance of section  5 (a), (b), (c) or (d) of this Act vacates office before the expiration of the period aforesaid, the body or person by whom he was appointed may appoint a successor to hold office for the residue of the term of his predecessor.
+(4) Where a number of the Council holding office otherwise than in pursuance of section 5 (a), (b), (c) or (d) of this Act vacates office before the expiration of the period aforesaid, the body or person by whom he was appointed may appoint a successor to hold office for the residue of the term of his predecessor.
 
 (5) A person ceasing to hold office as a member of the Council otherwise than by the removal for misconduct shall be eligible for re-appointment for only one further period of four years.
 
 (6) The quorum of the Council shall be seven, at least one of whom shall be a member appointed pursuant to section 5 (d), (e) or (h) of this Act.
 
-(7) If the Pro-Chancellor is not present at a meeting of the Council such other member or the Council present at the meeting as the Council may appoint as respects that meeting shall be the chairman at that meeting, and subject to section 4 of the Act and the foregoing provisions of this paragraph, the Council may regulate its own procedure.
+(7) If the Pro-Chancellor is not present at a meeting of the Council such other member or the Council present at the meeting as the Council may appoint as respects that meeting shall be the chairman at that meeting, and subject to section 4 of the Act and the foregoing provisions of this paragraph, the Council may regulate its own procedure.
 
-(8) Where the Council desires to obtain advice with respect to any particular matter, it may co-opt not more than two persons for that purpose; and the persons co-opted may take  part in the deliberations of the Council at any meeting but shall not be entitled to vote.
+(8) Where the Council desires to obtain advice with respect to any particular matter, it may co-opt not more than two persons for that purpose; and the persons co-opted may take part in the deliberations of the Council at any meeting but shall not be entitled to vote.
 
 The Finance and General Purposes Committee
 
 2. (1) The Finance and General Purposes Committee of the Council shall consist of-
 
-(a) the Pro-Chancellor, who shall be the chairman of the Committee at any meeting at which he is present;
+(a) the Pro-Chancellor, who shall be the chairman of the Committee at any meeting at which he is present;
 
 (b) the Vice-Chancellor and the Deputy Vice-Chancellors;
 
@@ -860,7 +860,7 @@ The Senate
 
 (6) An elected member shall hold office for the period of two years beginning with 1 August in the year of his election, and may be a candidate at any election held in pursuance of paragraphs (5) above in the year in which his period of office expires, so however that no person shall be such a candidate if at the end of his current period of office he will have held office as an elected member for a continuous period of six years or would have so held office if he had not resigned it.
 
-(7) No election shall be held in pursuance of this article in any year if the number specified  in the certificate given in pursuance of paragraph (9) of this article does not exceed by more than one the figure which is thrice the number of those elected members holding office on the date of the certificate who do not vacate office during that year in pursuance of para-graph (6) of this article; but for the avoidance of doubt it is hereby declared that no person shall be precluded from continuing in or taking office as an elected member by reasons only of a reduction in the total of non-elected members occurring on or after 30 April in anyone year in which he is to continue in or take office as an elected member.
+(7) No election shall be held in pursuance of this article in any year if the number specified in the certificate given in pursuance of paragraph (9) of this article does not exceed by more than one the figure which is thrice the number of those elected members holding office on the date of the certificate who do not vacate office during that year in pursuance of para-graph (6) of this article; but for the avoidance of doubt it is hereby declared that no person shall be precluded from continuing in or taking office as an elected member by reasons only of a reduction in the total of non-elected members occurring on or after 30 April in anyone year in which he is to continue in or take office as an elected member.
 
 (8) If so requested in writing by any ten members of the Senate, the Vice-Chancellor, or in his absence a person duly appointed by him, shall convene a meeting of the Senate to be held not later than the tenth day following that on which the request was received.
 
@@ -886,7 +886,7 @@ Congregation
 
 (4) A certificate signed by the Vice-Chancellor specifying-
 
-(a) the total  number of members of Congregation for the purposes of any particular meeting or meetings of Congregation; or
+(a) the total number of members of Congregation for the purposes of any particular meeting or meetings of Congregation; or
 
 (b) the names of the person who are members of Congregation during a particular period, shall be conclusive evidence of that number or, as the case may be, of the names of those persons.
 
@@ -902,13 +902,13 @@ Convocation
 
 (b) all teachers within the meaning of the Act; and
 
-(c) all other persons whose names are registered as in accordance with   paragraph (2) below.
+(c) all other persons whose names are registered as in accordance with paragraph (2) below.
 
 (2) A person shall be entitled to have his name registered as a member of Convocation if-
 
 (a) he is either a graduate of the University or a person satisfying such requirements as may be prescribed for the purposes of this paragraph; and
 
-(b) he applies for the registration of his name in the prescribed manner and pays the prescribed fees, and regulations shall provide for the establishment and maintenance of a register for the purposes of this paragraph and, subject to paragraph (3) below, may provide for the payment from lime to time of further fees by persons whose names are on the register and for the removal from the register of the name of any person who fails to pay those fees.
+(b) he applies for the registration of his name in the prescribed manner and pays the prescribed fees, and regulations shall provide for the establishment and maintenance of a register for the purposes of this paragraph and, subject to paragraph (3) below, may provide for the payment from lime to time of further fees by persons whose names are on the register and for the removal from the register of the name of any person who fails to pay those fees.
 
 (3) The person responsible for maintaining the register shall, without the payment of any fees, ensure that the names of all persons who are for the time being members of Convocation by virtue of paragraph (1) (a) or (b) above are entered and retained on the register.
 
@@ -948,7 +948,7 @@ Faculty Boards
 
 (d) such of the teachers assigned to the Faculty and having the prescribed qualifications as the Board may determine; and
 
-(e        such persons whether or not members of the University as the Board may determine with the general or special approval of the Senate.
+(e such persons whether or not members of the University as the Board may determine with the general or special approval of the Senate.
 
 (3) The quorum of the Board shall be eight members or one-quarter (whichever is greater) of the members for the time being of the Board; and subject to the provisions of this statute and to any provision made by regulations in that behalf, the Board may regulate its own procedure.
 

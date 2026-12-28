@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -44,7 +44,7 @@ RAW MATERIALS RESEARCH AND DEVELOPMENT COUNCIL
 
 An Act to establish a council known as the Raw Materials Research and Development Council to develop local raw materials and co-ordinate research efforts especially in relation to raw materials acquisition, exploitation, conservation and development.
 
-[17th December, 1987]       [Commencement.]
+[17th December, 1987] [Commencement.]
 
 1. Establishment of the Raw Materials Research and Development Council
 
@@ -156,7 +156,7 @@ The functions of the Council shall be--
 
 (3) The Council may invest any surplus funds of the Council in such securities as may be approved by the President.
 
-9. Annual estimates and accounts
+9. Annual estimates and accounts
 
 (1) The Council shall cause to be prepared not later than the 30th June in each year, an estimate of the expenditure and income of the Council during the next year and when prepared they shall be submitted to the Minister.
 
@@ -164,7 +164,7 @@ The functions of the Council shall be--
 
 (3) The accounts of the Council shall be audited within six months after the end of each year by an auditor appointed by the Council from the list of auditors and in accordance with the guidelines supplied by the Auditor-General for the Federation.
 
-10. Annual report
+10. Annual report
 
 The Council shall, not later than 30th September in each year, submit to the Minister a report on the activities of the Council and its administration during the immediately preceding year and shall include in such report the audited accounts of the Council.
 
@@ -178,7 +178,7 @@ The Council shall, not later than 30th September in each year, submit to the Min
 
 and until such regulations are made any instrument relating to the conditions of service of officers in the civil service of the Federation shall be applicable, with such modifications as may be necessary, to the staff of the Council.
 
-(2) Staff regulations made under subsection (1) of this section, shall not have effect until approved by the Minister and when so approved the same shall not be published in the Federal Gazette but the Council shall cause them to be brought to the notice of all affected persons in such manner as it may from time to time determine.
+(2) Staff regulations made under subsection (1) of this section, shall not have effect until approved by the Minister and when so approved the same shall not be published in the Federal Gazette but the Council shall cause them to be brought to the notice of all affected persons in such manner as it may from time to time determine.
 
 12. Procedure in respect of suits against the Council, etc.
 
@@ -208,13 +208,13 @@ The Minister may give the Council directions of a general character or relating 
 
 In this Act, unless the context otherwise requires-
 
-"chairman" means the chairman of the Council;
+"chairman" means the chairman of the Council;
 
-"Council" means the Raw Materials Research and Development Council established by section 1 of this Act;
+"Council" means the Raw Materials Research and Development Council established by section 1 of this Act;
 
-"member" means any member of the Council including the chairman;
+"member" means any member of the Council including the chairman;
 
-"Minister" means the Minister charged with responsibility for science and technology.
+"Minister" means the Minister charged with responsibility for science and technology.
 
 17. Short title
 
@@ -224,11 +224,11 @@ SCHEDULE
 
 [Section 2 (2).]
 
-Tenure of office of membe rs
+Tenure of office of membe rs
 
-1. (1) A member of the Council other than an ex-officio membershall, subject to the following provisions of this paragraph, hold office for the period of four years beginning with the date of his appointment as a member.
+1. (1) A member of the Council other than an ex-officio membershall, subject to the following provisions of this paragraph, hold office for the period of four years beginning with the date of his appointment as a member.
 
-(2) Any member of the Council other than an ex-officio member may, by notice to the Council, resign his office.
+(2) Any member of the Council other than an ex-officio member may, by notice to the Council, resign his office.
 
 (3) A person who has ceased to be a member of the Council shall be eligible for reappointment as a member of the Council.
 
@@ -264,7 +264,7 @@ Proceedings of the Council
 
 SUBSIDIARY LEGISLATION
 
-No Subsidiary Legislation
+No Subsidiary Legislation
 
 ## Reference
 

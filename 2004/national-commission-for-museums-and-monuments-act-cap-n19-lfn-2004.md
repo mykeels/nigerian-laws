@@ -1,4 +1,4 @@
-# 
+#
 
 Arrangement of Sections
 
@@ -156,7 +156,7 @@ Third Schedule: Transitional and Savings Provisions
 
 National Commission for Museums and Monuments Act
 
-COMMENCEMENT                         28th September 1979
+COMMENCEMENT 28th September 1979
 
 CITATION
 
@@ -170,7 +170,7 @@ An Act to provide for the dissolution of both the Antiquities Commission and the
 
 2. (1) The Commission shall consist of a Chairman to be appointed by the National Council of Ministers on the recommendation of the Minister and the following other members, that is—
 
-(a) fivepersons to be appointed by the National Counsel of Ministers on the recommendation  of the Minister, being persons who by reason of their ability, experience or specialised knowledge in -
+(a) fivepersons to be appointed by the National Counsel of Ministers on the recommendation of the Minister, being persons who by reason of their ability, experience or specialised knowledge in -
 
 (i) education,
 
@@ -382,7 +382,7 @@ Excavations and Discoveries
 
 (5) Any person who contravenes the provisions of subsection (1) or (4) of this section or fails to comply with any conditions of a permit granted to him under this section, shall be guilty of an offence and liable on conviction to a fine of N500 or to imprisonment for six months or to both such fine and imprisonment.
 
-20. (1        Any person who discovers an object of archaeological interest in the course of operations permitted under section 19 of this Act shall, not later than seven days thereafter, give notice thereof to the Commission.
+20. (1 Any person who discovers an object of archaeological interest in the course of operations permitted under section 19 of this Act shall, not later than seven days thereafter, give notice thereof to the Commission.
 
 (2) Any person who discovers an object of archaeological interest otherwise than in the coure of operations mentioned in subsection (1) of this section shall, not later than seven days thereafter, give notice thereof together with particulars of the place and the circumstances of the discovery to the Commission and to the Secretary to the local government where such discovery is made or to such other person an may be prescribed.
 
@@ -648,7 +648,7 @@ What should be a fair and reasonable local price for the antiquity for which –
 
 (a) ……………………………………………………………… demands a price of …………………………
 
-(b) the National Commission for Museums and Monuments has paid/offered to pay  ..............………
+(b) the National Commission for Museums and Monuments has paid/offered to pay ..............………
 
 and any other questions connected with the local price of the antiquity.
 
@@ -662,25 +662,25 @@ List of subsidiary Legislation
 
 2. National Commission for Museums and Monuments (Monuments) Notice 1956
 
-3. National Commission for Museums and Monuments (Export Permits) Regulations
+3. National Commission for Museums and Monuments (Export Permits) Regulations
 
-4. Nation Commission for Museums and Monuments (Monuments) Declaration Notice 1959
+4. Nation Commission for Museums and Monuments (Monuments) Declaration Notice 1959
 
-5. NationalCommission for Museums and Monuments (Monuments) Declaration (No.2) Notice 1959
+5. NationalCommission for Museums and Monuments (Monuments) Declaration (No.2) Notice 1959
 
-6. NationalCommission for Museums and Monuments (Monuments) Declaration (No.3) Notice 1959
+6. NationalCommission for Museums and Monuments (Monuments) Declaration (No.3) Notice 1959
 
-7. NationalCommission for Museums and Monuments (Monuments) Declaration (No.5) Notice 1959
+7. NationalCommission for Museums and Monuments (Monuments) Declaration (No.5) Notice 1959
 
 8. Lagos (Control and Preservation of Antiquities) Bye-Laws
 
-9. National Commission for Museums and Monuments (Monuments) Declaration Notice 1963
+9. National Commission for Museums and Monuments (Monuments) Declaration Notice 1963
 
-10. National Commission for Museums and Monuments (Monuments) Declaration Notice 1964
+10. National Commission for Museums and Monuments (Monuments) Declaration Notice 1964
 
-11. National Commission for Museums and Monuments (Monuments) Declaration (No.2) Notice 1964
+11. National Commission for Museums and Monuments (Monuments) Declaration (No.2) Notice 1964
 
-12. National Commission for Museums and Monuments (Monuments) Declaration Notice
+12. National Commission for Museums and Monuments (Monuments) Declaration Notice
 
 National Monument (Old Secretariat Building) Declaration Order
 
@@ -788,7 +788,7 @@ From the date hereof the following antiquity ……………….………….
 
 (bearing the following identification marks ……………………………)
 
-Dated the   .......................day of.......................20......
+Dated the .......................day of.......................20......
 
 ..........................................................
 
@@ -1006,7 +1006,7 @@ Schedule
 
 National Commission for Museums and Monuments (Monuments) Declaration
 
-Notice 1964
+Notice 1964
 
 Under section 13
 

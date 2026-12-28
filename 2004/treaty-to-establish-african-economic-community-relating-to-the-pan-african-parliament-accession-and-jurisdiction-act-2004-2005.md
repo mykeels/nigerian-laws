@@ -16,7 +16,7 @@ TREATYTO ESTABLISH AFRICAN ECONOMIC COMMUNITY RELATING TO THE PAN-AFRICAN PARLIA
 
 AnAct to amend the Treaty to Establish African Economic Community Relating to the Pan-African Parliament (Accession and Jurisdiction) Act, 2004 (2005) by giving it additional powers to propose, submit or recommend Draft Model Laws to the Assembly; and for related matters
 
-{20TH DECEMBER 2017}         Commencement
+{20TH DECEMBER 2017} Commencement
 
 ENACTEDby the National Assembly of the Federal Republic of Nigeria-
 

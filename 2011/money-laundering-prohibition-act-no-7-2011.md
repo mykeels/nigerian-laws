@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENTOF SECTIONS
 
@@ -178,7 +178,7 @@ Special surveillance on certain transactions.
 
 (c) appears to have no economic justification or lawful objective; or
 
-(d) in the opinion of the Financial Institution or Designated Non-Financial Institution  involves terrorist financing or is inconsistent with the known transaction pattern of the account or business relationship, that transaction shall be deemed to be suspicious and the Financial Institution involved in such transaction shall seek information from the customer as to the origin and destination of the fund, the aim of the transaction and the identity of the beneficiary.
+(d) in the opinion of the Financial Institution or Designated Non-Financial Institution involves terrorist financing or is inconsistent with the known transaction pattern of the account or business relationship, that transaction shall be deemed to be suspicious and the Financial Institution involved in such transaction shall seek information from the customer as to the origin and destination of the fund, the aim of the transaction and the identity of the beneficiary.
 
 (2) A Financial Institution or Designated Non-Financial Institution shall within 7 days after the transaction referred to in subsection (1) of this section –
 
@@ -264,7 +264,7 @@ Liability of Directors, etc. of financial institutions
 
 Surveillance of bank accounts.
 
-13. (1) The Commission, Agency, Central Bank of Nigeria or other regulatory authorities pursuant to an order of the Federal High Court obtained upon an ex-parte application supported by  sworn declaration made by the Chairman of the Commission or an authorised officer of the Central Bank of Nigeria or other regulatory authorities justifying the request, may in order to identify and locate proceeds, properties, objects or other things related to the commission of an offence under this Act, the Economic and Financial Crimes Commission (Establishment) Act or any other law –
+13. (1) The Commission, Agency, Central Bank of Nigeria or other regulatory authorities pursuant to an order of the Federal High Court obtained upon an ex-parte application supported by sworn declaration made by the Chairman of the Commission or an authorised officer of the Central Bank of Nigeria or other regulatory authorities justifying the request, may in order to identify and locate proceeds, properties, objects or other things related to the commission of an offence under this Act, the Economic and Financial Crimes Commission (Establishment) Act or any other law –
 
 (a) place any bank account or any other account comparable to a bank account under surveillance;
 

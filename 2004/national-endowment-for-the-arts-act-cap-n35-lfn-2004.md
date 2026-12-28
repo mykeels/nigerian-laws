@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -38,7 +38,7 @@ An Act to provide for National Endowment for the Arts.
 
 [1991 No. 52.]
 
-[23rd November, 1991]                       [Commencement.]
+[23rd November, 1991] [Commencement.]
 
 1. Establishment of the National Endowment for the Arts
 
@@ -60,7 +60,7 @@ The objectives of the Endowment shall be—
 
 (e) to support creativity among talented artists in Nigeria in order to ascertain and pick, for the development of cultural activities, the best talents among Nigerians; and
 
-(f) to foster professional excellence in the arts  and create a climate in which it might flourish and be enjoyed by the generality of Nigerians.
+(f) to foster professional excellence in the arts and create a climate in which it might flourish and be enjoyed by the generality of Nigerians.
 
 3. Establishment and membership of the Board of Trustees
 
@@ -118,7 +118,7 @@ The Endowment shall draw its funds from the following sources, that is—
 
 8. Power to accept gifts
 
-The Endowment may accept gifts of money or other property and upon such terms and conditions, if any, as may be specified by the person or organisation making the gift provided that such gifts are not inconsistent  with the objectives and functions of the Endowment under this Act.
+The Endowment may accept gifts of money or other property and upon such terms and conditions, if any, as may be specified by the person or organisation making the gift provided that such gifts are not inconsistent with the objectives and functions of the Endowment under this Act.
 
 9. Beneficiaries of the Endowment
 

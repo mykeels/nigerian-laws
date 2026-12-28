@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -18,7 +18,7 @@ TRUSTEE INVESTMENTS ACT
 
 An Act to facilitate the investment of trust and other funds in Nigeria in locally issued securities, and for purposes connected therewith.
 
-[23rd May, 1957]          [Commencement.]
+[23rd May, 1957] [Commencement.]
 
 1. Short title
 
@@ -30,11 +30,11 @@ This Act may be cited as the Trustee Investments Act.
 
 (a) all securities hereafter created or issued by or on behalf of the Government of the Federation;
 
-(b) securities hereafter created or issued by or on behalf of the Government of a State which are declared by the President by notice in the Federal Gazette to be securities to which this Act applies;
+(b) securities hereafter created or issued by or on behalf of the Government of a State which are declared by the President by notice in the Federal Gazette to be securities to which this Act applies;
 
-(c) securities which are declared by the President by notice in the Federal Gazette to be securities to which this Act applies, being securities created or issued by companies or corporations incorporated directly by an Act enacted by the National Assembly or by a Law enacted by the House of Assembly of a State or by an Act or Law having effect as if it were so enacted, which companies or corporations are specified in the Schedule hereto or which may be added to such Schedule by the President by notification in the Federal Gazette;
+(c) securities which are declared by the President by notice in the Federal Gazette to be securities to which this Act applies, being securities created or issued by companies or corporations incorporated directly by an Act enacted by the National Assembly or by a Law enacted by the House of Assembly of a State or by an Act or Law having effect as if it were so enacted, which companies or corporations are specified in the Schedule hereto or which may be added to such Schedule by the President by notification in the Federal Gazette;
 
-(d) debentures and fully paid-up shares of any company incorporated by and registered under the Companies and Allied Matters Act (other than a private company within the meaning of that Act).
+(d) debentures and fully paid-up shares of any company incorporated by and registered under the Companies and Allied Matters Act (other than a private company within the meaning of that Act).
 
 (2) The power conferred by the foregoing subsection shall not be exercisable unless, at the time when it is proposed to exercise it-
 
@@ -42,7 +42,7 @@ This Act may be cited as the Trustee Investments Act.
 
 (b) the price of the debentures or shares of the class in question is quoted on the Nigerian Stock Exchange; and
 
-(c) in the case of an investment in shares of a company, dividends have been paid during each of the three calendar years immediately preceding the current year on all the shares of the company issued when the dividends became due, and the aggregate amount of the dividends paid during each of those years in respect of each share ranking for dividend throughout that year was not less than five per cent of the nominal value of the share.
+(c) in the case of an investment in shares of a company, dividends have been paid during each of the three calendar years immediately preceding the current year on all the shares of the company issued when the dividends became due, and the aggregate amount of the dividends paid during each of those years in respect of each share ranking for dividend throughout that year was not less than five per cent of the nominal value of the share.
 
 (3) No investment shall be made in exercise of the power conferred by subsection (1) of this section if the investment would cause-
 
@@ -80,7 +80,7 @@ The Minister of the Government of the Federation responsible for finance may by 
 
 SCHEDULE
 
-[Section 2 (1) (c).]
+[Section 2 (1) (c).]
 
 1. The Nigerian Coal Corporation.
 

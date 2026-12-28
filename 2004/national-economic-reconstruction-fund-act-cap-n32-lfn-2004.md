@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -32,7 +32,7 @@ NATIONAL ECONOMIC RECONSTRUCTION FUND ACT
 
 An Act to establish the National Economic Reconstruction Fund, to correct, inadequacies in the provision of medium to long-term financing to small and medium-scale industrial enterprises, provide medium and long-term credit to commercial banks for on-lending and for matters connected therewith.
 
-[9th January, 1989]                                                                                [Commencement.]
+[9th January, 1989] [Commencement.]
 
 1. Establishment, aims and objectives of the National Economic Reconstruction Fund
 
@@ -76,7 +76,7 @@ An Act to establish the National Economic Reconstruction Fund, to correct, inade
 
 (f) one representative of development banks; and
 
-(g) one representative of the Federal Ministry of  Finance who shall be the secretary to the Committee.
+(g) one representative of the Federal Ministry of Finance who shall be the secretary to the Committee.
 
 (2) The three representatives of the banks shall be appointed by the President, on the recommendation of the Minister.
 
@@ -98,7 +98,7 @@ An Act to establish the National Economic Reconstruction Fund, to correct, inade
 
 (4) The Committee may appoint such other employees as it may deem necessary to assist the Fund General Manager in the performance of his functions under this Act.
 
-(5) The Fund General Manager and the other employees of the monitoring office shall be persons of proven professional competence  and be drawn from the Central Bank of Nigeria or other commercial and merchant banks.
+(5) The Fund General Manager and the other employees of the monitoring office shall be persons of proven professional competence and be drawn from the Central Bank of Nigeria or other commercial and merchant banks.
 
 (6) The Fund General Manager and other employees of the Fund shall be paid such remuneration, allowances and other benefits as the Fund may, with the approval of the Minister, determine.
 
@@ -172,7 +172,7 @@ Without prejudice to future capital increase, the Fund shall commence operation 
 
 11. Proceedings of the Committee
 
-(1) The Committee shall have power to regulate its own proceedings and may make standing orders not inconsistent with this Act for  that purpose, and subject to such standing orders, may function notwithstanding any vacancy in its membership or the absence of a member.
+(1) The Committee shall have power to regulate its own proceedings and may make standing orders not inconsistent with this Act for that purpose, and subject to such standing orders, may function notwithstanding any vacancy in its membership or the absence of a member.
 
 (2) The Committee shall meet for the performance of its functions under this Act whenever the chairman convenes a meeting of the Fund.
 

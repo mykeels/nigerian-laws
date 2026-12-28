@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -50,7 +50,7 @@ An Act to establish the Federal Urban Mass Transit Agency and to provide, among 
 
 [1993 No. 67.]
 
-[3rd August, 1993]                                                                                 [Commencement.]
+[3rd August, 1993] [Commencement.]
 
 1. Establishment of the Federal Urban Mass Transit Agency
 

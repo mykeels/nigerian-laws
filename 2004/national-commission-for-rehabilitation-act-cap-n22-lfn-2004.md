@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -30,7 +30,7 @@ NATIONAL COMMISSION FOR REHABILITATION ACT
 
 An Act to establish the National Commission for Rehabilitation and to provide for other matters in connection therewith.
 
-[8th October, 1969]             [Commencement.]
+[8th October, 1969] [Commencement.]
 
 1. The Commission
 
@@ -54,7 +54,7 @@ An Act to establish the National Commission for Rehabilitation and to provide fo
 
 (f) the receipt of financial and technical aid through the appropriate Federal Ministries (that is to say, the Federal Ministry of Finance and Economic Development in the case of grants and loans and technical assistance).
 
-(2) The appropriate authority may make regulations (which shall be published in the Federal Gazette) regulatingthe exercise of the functions of the Commission.
+(2) The appropriate authority may make regulations (which shall be published in the Federal Gazette) regulatingthe exercise of the functions of the Commission.
 
 (3) Subject to any regulations made under subsection (2) of this section, the Commission may delegate the exercise of any of its functions to the Nigerian Red Cross Society or to any other body or person approved by the appropriate authority.
 
@@ -134,7 +134,7 @@ Subject to any regulations made under section 2 (2) of this Act, the Commission 
 
 (a) acquire, build, equip or maintain offices or other premises, and for that purpose buy or take on lease any land; and
 
-(b) sell or lease any land, offices or premises held by it pursuant to paragraph (a) of this section.
+(b) sell or lease any land, offices or premises held by it pursuant to paragraph (a) of this section.
 
 10. Offences
 
@@ -150,13 +150,13 @@ shall be guilty of an offence and on conviction shall be liable to a fine not ex
 
 In this Act, unless the context otherwise requires-
 
-"appropriate authority" means the President;
+"appropriate authority" means the President;
 
-"chairman" means the chairman of the Commission;
+"chairman" means the chairman of the Commission;
 
-"Commission" means the National Commission for Rehabilitation as established by this Act;
+"Commission" means the National Commission for Rehabilitation as established by this Act;
 
-"State" means a State of the Federation.
+"State" means a State of the Federation.
 
 12. Short title
 

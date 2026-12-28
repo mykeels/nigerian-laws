@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -52,7 +52,7 @@ NATIONAL JUDICIAL INSTITUTE ACT
 
 An Act to establish the National Judicial Institute.
 
-[Commencement.]     [27th June, 1991]
+[Commencement.] [27th June, 1991]
 
 Establishment of National Judicial Institute
 
@@ -84,9 +84,9 @@ There is hereby established a body to be known as the National Judicial Institut
 
 (e) the Chief Judge of each State of the Federation and of the Federal Capital Territory , Abuja;
 
-(f) two Grand Khadis of a Sharia Court of Appeal appointed annually, in rotation, by the Chief Justice of Nigeria from the  States having Sharia Courts of Appeal and the Federal Capital Territory , Abuja;
+(f) two Grand Khadis of a Sharia Court of Appeal appointed annually, in rotation, by the Chief Justice of Nigeria from the States having Sharia Courts of Appeal and the Federal Capital Territory , Abuja;
 
-(g) two Presidents of a Customary Court of Appeal  appointed annually, in rotation, by the Chief Justice of Nigeria from the  States having Customary Courts of Appeal and the Federal Capital Territory, Abuja; and
+(g) two Presidents of a Customary Court of Appeal appointed annually, in rotation, by the Chief Justice of Nigeria from the States having Customary Courts of Appeal and the Federal Capital Territory, Abuja; and
 
 (h) four other persons of unquestionable character to be appointed by the Chief Justice of Nigeria.
 
@@ -106,11 +106,11 @@ There is hereby established a body to be known as the National Judicial Institut
 
 (d) disseminate by way of publication of books, journals, records, reports or other means of information about any part of its activities, to the extent deemed justified by the Board and generally as a contribution towards knowledge; and
 
-(e) promote or undertake any other activity which  in the opinion of the Board is calculated to help achieve the purpose for which the Institute was established.
+(e) promote or undertake any other activity which in the opinion of the Board is calculated to help achieve the purpose for which the Institute was established.
 
 4. Provision of library facilities
 
-The Institute shall establish and maintain a library comprising such books, records, law reports, other reports and publications as may be directed by the Board for the advancement of knowledge in the areas of activities undertaken by it, for research purposes and for other purposes connected with the  functions conferred on the Institute by or pursuant to this Act.
+The Institute shall establish and maintain a library comprising such books, records, law reports, other reports and publications as may be directed by the Board for the advancement of knowledge in the areas of activities undertaken by it, for research purposes and for other purposes connected with the functions conferred on the Institute by or pursuant to this Act.
 
 Staff of the Institute
 
@@ -146,7 +146,7 @@ Staff of the Institute
 
 7. Service in the Institute to be pensionable
 
-(1) Notwithstanding the provisions of the Pensions Act, service in the Institute shall be approved service for the purposes of that Act and, accordingly, officers and other persons employed in the Institute shall in respect  of their service in the Institute be entitled to pensions, gratuities and other retirement benefits as are enjoyed by persons holding equivalent grades in the civil service of the Federation, so however that nothing in this Act shall prevent the appointment of a person to any office on terms which preclude the grant of pension and gratuity in respect of that office.
+(1) Notwithstanding the provisions of the Pensions Act, service in the Institute shall be approved service for the purposes of that Act and, accordingly, officers and other persons employed in the Institute shall in respect of their service in the Institute be entitled to pensions, gratuities and other retirement benefits as are enjoyed by persons holding equivalent grades in the civil service of the Federation, so however that nothing in this Act shall prevent the appointment of a person to any office on terms which preclude the grant of pension and gratuity in respect of that office.
 
 (2) For the purposes of the application of the provisions of the Pensions Act, any power exercisable thereunder by a Minister or other authority of the Government of the Federation, other than the power to make regulations under section 23 thereof, is hereby vested in and shall be exercisable by the Institute and not by any other person or authority.
 
@@ -214,7 +214,7 @@ The Board shall, not later than 30 September in each year, submit to the Preside
 
 16. Staff regulations
 
-(1) Subject to the provisions of this Act, the Board may make staff regulations relating generally to the conditions of service of  the employees of the Institute and without prejudice to the generality of the foregoing such regulations may provide for—
+(1) Subject to the provisions of this Act, the Board may make staff regulations relating generally to the conditions of service of the employees of the Institute and without prejudice to the generality of the foregoing such regulations may provide for—
 
 (a) the appointment, promotion and disciplinary control (including dismissal) of employees of the Institute; and
 
@@ -234,7 +234,7 @@ In this Act, unless the context otherwise requires—
 
 “Institute” means the National Judicial Institute established by section 1 of this Act;
 
-“Judicial officer” means a holder of the office of Chief Justice of Nigeria, a Justice of the Supreme Court, the President or Justice of the Court of Appeal, the Chief Judge or Judge of the Federal High Court, the Chief Judge or Judge of a High Court of a State and of the Federal Capital Territory, Abuja the Grand Khadi or Khadi of a Sharia Court of Appeal of a State and of the Federal Capital Territory, Abuja, the President or Judge of a Customary Court of Appeal of a State  and of the Federal Capital Territory, Abuja and includes the holder of a similar office in any inferior court whatsoever;
+“Judicial officer” means a holder of the office of Chief Justice of Nigeria, a Justice of the Supreme Court, the President or Justice of the Court of Appeal, the Chief Judge or Judge of the Federal High Court, the Chief Judge or Judge of a High Court of a State and of the Federal Capital Territory, Abuja the Grand Khadi or Khadi of a Sharia Court of Appeal of a State and of the Federal Capital Territory, Abuja, the President or Judge of a Customary Court of Appeal of a State and of the Federal Capital Territory, Abuja and includes the holder of a similar office in any inferior court whatsoever;
 
 “Member” includes the chairman of the Board;
 
@@ -254,7 +254,7 @@ PROCEEDING OF THE BOARD [Section 2 (4).]
 
 (2) The quorum of the Board shall be the chairman and ten other members and the quorum of any committee of the Board shall be determined by the Board.
 
-2. (1) The Board shall meet not less than two times in each year and subject thereto, the Board shall meet whenever it is summoned by the chairman; and if the chairman is required to do so by notice given to him by not  less than five other members, he shall summon a meeting of the Board to be held within fourteen days from the date on which the notice is given.
+2. (1) The Board shall meet not less than two times in each year and subject thereto, the Board shall meet whenever it is summoned by the chairman; and if the chairman is required to do so by notice given to him by not less than five other members, he shall summon a meeting of the Board to be held within fourteen days from the date on which the notice is given.
 
 (2) At any meeting of the Board the chairman shall preside but if he is absent, the members present at the meeting shall appoint one of their members to preside at the meeting.
 
@@ -274,9 +274,9 @@ Committees
 
 (3) Any document purporting to be a document duly executed under the seal of the Institute shall be received in evidence and shall, unless and until the contrary is proved, be presumed to be so executed.
 
-5. The validity of any proceedings of the Board or of committee thereof shall not be affected by any vacancy in the membership of the Board or of a committee, or by any defect in the appointment of a member of the Board  or of a committee, or by reason that a person not entitled to do so took part in the proceedings of the Board or committee.
+5. The validity of any proceedings of the Board or of committee thereof shall not be affected by any vacancy in the membership of the Board or of a committee, or by any defect in the appointment of a member of the Board or of a committee, or by reason that a person not entitled to do so took part in the proceedings of the Board or committee.
 
-6. Any member of the Board and any person holding office on a committee of the Board, who has a personal interest in any contract  or arrangement entered into or proposed to be considered by the Board or a committee thereof shall forthwith disclose his interest to the Board and shall not vote on any question relating to the contract or arrangement.
+6. Any member of the Board and any person holding office on a committee of the Board, who has a personal interest in any contract or arrangement entered into or proposed to be considered by the Board or a committee thereof shall forthwith disclose his interest to the Board and shall not vote on any question relating to the contract or arrangement.
 
 NATIONAL JUDICIAL INSTITUTE ACT
 

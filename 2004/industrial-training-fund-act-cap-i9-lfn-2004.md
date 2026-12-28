@@ -1,4 +1,4 @@
-# 
+#
 
 [Amended by the Industrial Training Fund (Amendment) Act, 2011]
 
@@ -48,7 +48,7 @@ An Act to set up an Industrial Training Fund comprising sums provided by the Fed
 
 [1971 No. 47.]
 
-[8th October, 1971]                                                             [Commencement.]
+[8th October, 1971] [Commencement.]
 
 1. Establishment of Industrial Training Fund
 
@@ -130,7 +130,7 @@ The Fund shall be utilised to promote and encourage the acquisition of skills in
 
 (a) in respect of the year one thousand nine hundred and seventy-one, means a date not later than three months from the commencement of this Act; and
 
-(b) in respect of every subsequent year, means a date not later than 1 April of the following    year.
+(b) in respect of every subsequent year, means a date not later than 1 April of the following year.
 
 (3) The Minister may, with the approval of the President by order published in the Federal Gazette, vary the rate of contribution prescribed in subsection (1) of this section.
 
@@ -182,7 +182,7 @@ The Fund shall be utilised to promote and encourage the acquisition of skills in
 
 12. Certificate as evidence
 
-A copy of an entry in the accounts of the Fund or other extract from the records of the Fund shall, when certified by the Director-General be received in all courts as prima facie  evidence of the truth of the contents thereof and, as the case may be, of the debt to the Fund by any person.
+A copy of an entry in the accounts of the Fund or other extract from the records of the Fund shall, when certified by the Director-General be received in all courts as prima facie evidence of the truth of the contents thereof and, as the case may be, of the debt to the Fund by any person.
 
 [1976 No. 14.]
 
@@ -214,7 +214,7 @@ The Director-General may require any employer to furnish such returns and other 
 
 (a) in the case of a body corporate to a fine of N5,000 for a first offence and N10,000 for each subsequent offence; and
 
-(b) in the case of the Chief Executive, Secretary or other principal officer of the company to a fine of N1,000 or two years imprisonment for a first offence and three years imprisonment without option of fine for each subsequent offence.
+(b) in the case of the Chief Executive, Secretary or other principal officer of the company to a fine of N1,000 or two years imprisonment for a first offence and three years imprisonment without option of fine for each subsequent offence.
 
 [1990 No. 44.]
 

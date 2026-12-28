@@ -1,4 +1,4 @@
-# 
+#
 
 Arrangement of Sections
 
@@ -294,7 +294,7 @@ Pensions
 
 10. (1) It is hereby declared that service in the Commission is a scheduled service and shall be deemed to be pensionable under the Pensions Act and, accordingly, employees of the Commission shall in respect of their service in the Commission, be entitled to pensions, gratuities and other retirement benefits as are prescribed there-under.
 
-(2    Notwithstandingthe provisions of subsection (1) of this section, nothing in this Act shall prevent the appointment of a person to any office on terms which preclude the grant of a pension or gratuity in respect of that office.
+(2 Notwithstandingthe provisions of subsection (1) of this section, nothing in this Act shall prevent the appointment of a person to any office on terms which preclude the grant of a pension or gratuity in respect of that office.
 
 Departments of the Commission
 
@@ -452,7 +452,7 @@ Interpretation
 
 “Commission” means the Nigerian Investment Promotion Commission established under section 1 of this Act;
 
-“Council” means the Governing Council established for the Commission under section 2 (1) of this Act;
+“Council” means the Governing Council established for the Commission under section 2 (1) of this Act;
 
 “Enterprise” means an industry, project, undertaking or business to which this Act applies or an expansion of that industry, undertaking, project or business or any part of that industry, undertaking, project or business and, where there is foreign participation, means such an enterprise duly registered with the Commission;
 
@@ -476,7 +476,7 @@ Interpretation
 
 “Own” in relation to an enterprise, includes the holding of any proprietary interest in the enterprise;
 
-“Portfolio investment”          means an investment in shares or other securities traded on the Nigerian Stock Exchange.
+“Portfolio investment” means an investment in shares or other securities traded on the Nigerian Stock Exchange.
 
 Short title
 
@@ -512,7 +512,7 @@ Miscellaneous
 
 (2) Any contract or instrument which, if made or executed by a person not being a body corporate, would not be required to be under seal may be made or executed on behalf of the Commission by the chairman or any person specially authorised to act for that purpose by the Council.
 
-(3    Anydocument purporting to be a document duly executed under the seal of the Commission shall be received in evidence and shall, unless and until the contrary is proved, be presumed to be so executed.
+(3 Anydocument purporting to be a document duly executed under the seal of the Commission shall be received in evidence and shall, unless and until the contrary is proved, be presumed to be so executed.
 
 5. Thevalidity of any proceeding of the Council or of a committee thereof shall not be adversely affected by any vacancy in the membership of the Council or committee, or by any defect in the appointment of a member of the Council or of a committee, or by reason that a person not entitled to do so took part in the proceedings of the Council or committee.
 

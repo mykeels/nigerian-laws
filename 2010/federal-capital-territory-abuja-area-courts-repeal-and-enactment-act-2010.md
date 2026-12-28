@@ -1,4 +1,4 @@
-# 
+#
 
 EXPLANATORY MEMORANDUM
 
@@ -182,7 +182,7 @@ Sessions.
 
 Indemnity of members of Area Courts.
 
-5. AnArea Court Judge shall not be personally liable for any act done by him or ordered by him to be   done in the discharge of his judicial duty, whether or not within the limits of his jurisdiction:
+5. AnArea Court Judge shall not be personally liable for any act done by him or ordered by him to be done in the discharge of his judicial duty, whether or not within the limits of his jurisdiction:
 
 Provided that he, at the time in good faith, believed himself to have jurisdiction to do or order to be done the act in question.
 

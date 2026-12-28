@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -18,7 +18,7 @@ INCOME TAX (AUTHORISED COMMUNICATIONS) ACT
 
 An Act to make provision for authorised communications on income tax matters.
 
-[23rd April, 1966]        [Commencement.]
+[23rd April, 1966] [Commencement.]
 
 1. Authorised communication as to income tax matters, etc.
 
@@ -84,7 +84,7 @@ Direction to produce information and documents
 
 (under the Income Tax (Authorised Communications) Act)
 
-To ...................................................................................................... (here insert name of tax authority according as to whether it is the Federal Board of Inland Revenue or other appropriate tax authority)
+To ...................................................................................................... (here insert name of tax authority according as to whether it is the Federal Board of Inland Revenue or other appropriate tax authority)
 
 You are hereby directed and required under the provisions of section 2 of the Income Tax (Authorised Communications) Act, to produce on or before the …………..day of ………….. 20...................................... to any officer of police not below the rank of Chief Superintendent on production of his identity and authority, any information he may require in your possession or control relating to
 
@@ -98,7 +98,7 @@ and any relevant books records, lists, returns or other document:
 
 AND the receipt therefore by any such officer of police shall be your sufficient acquittance and indemnity.
 
-DATED at ...... this ............................................. day of ............. 20           .
+DATED at ...... this ............................................. day of ............. 20 .
 
 ...................................................
 

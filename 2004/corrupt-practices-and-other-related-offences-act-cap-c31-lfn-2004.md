@@ -122,9 +122,9 @@ CORRUPT PRACTICES AND OTHER RELATED OFFENCES ACT, 2003
 
 An Act to prohibit and prescribe punishment for corrupt practices and other related offences and to establish Anti-Corruption Commission
 
-[COMMENCEMENT                                                 18th May 2003]
+[COMMENCEMENT 18th May 2003]
 
-ENACTED by the  NATIONAL ASSEMBLY of the Federal Republic of Nigeria
+ENACTED by the NATIONAL ASSEMBLY of the Federal Republic of Nigeria
 
 1. This Act may be cited as Corrupt Practices and Other Related Offences Act, 2003
 
@@ -208,7 +208,7 @@ ENACTED by the  NATIONAL ASSEMBLY of the Federal Republic of Nigeria
 
 Establishment of Commission, Appointments and Powers
 
-3. (1) Thereis established a body to be known as  the Anti-Corruption Commission (hereinafter in this Act referred to as "the Commission").
+3. (1) Thereis established a body to be known as the Anti-Corruption Commission (hereinafter in this Act referred to as "the Commission").
 
 (2) The Commission shall be a body corporate with perpetual succession and a common seal and may sue and be sued in its corporate name.
 
@@ -244,7 +244,7 @@ Establishment of Commission, Appointments and Powers
 
 (11) The Members shall hold office for a period of four (4) years and may be reappointed for another four (4) years but shall not be eligible for reappointment thereafter.
 
-(12) Notwithstanding the provisions of sections 3 (10) and (11) of this Act, the Chairman and any member of the Commission may at any time be removed office by the Chief Justice of Nigeria upon the advise of the National Judicial  subject to approval of the Senate.
+(12) Notwithstanding the provisions of sections 3 (10) and (11) of this Act, the Chairman and any member of the Commission may at any time be removed office by the Chief Justice of Nigeria upon the advise of the National Judicial subject to approval of the Senate.
 
 (13) The Chairman or any member of the Commission may resign his appointment by notice in writing under his hand addressed to the Chief Justice of Nigeria and the Chairman or that member shall on the date of the receipt of the notice of resignation by the Chief Justice of Nigeria cease to be a member of the Commission.
 
@@ -272,7 +272,7 @@ Establishment of Commission, Appointments and Powers
 
 (2) If, in the course of any investigations in respect of the Commission of an offence under this Act by any person, there is disclosed an offence under any other written law, not being an offence under this Act, irrespective of whether the offence was committed by the same person or any other person, the officer of the Commission responsible for the investigation or proceedings, as the case may be, shall notify the Director of Public Prosecutions or any other officer charged with responsibility for the prosecution of criminal cases, who may issue such direction as shall meet the justice of the case.
 
-10. The Commission  shall
+10. The Commission shall
 
 (a) where reasonable grounds exist for suspecting that any person has conspired to commit or has attempted to commit or has committed an offence under this Act or any other law prohibiting corruption, to receive and investigate any report of the conspiracy to commit, attempt to commit or the commission of such offence and, in appropriate cases, make its recommendation for prosecution or otherwise to the office of the Attorney-General of the Federation or of the State.
 
@@ -296,7 +296,7 @@ Establishment of Commission, Appointments and Powers
 
 (a) asks for, receives or obtains any property or benefit of any kind for himself or for any other person; or
 
-(b) agree or attempts to receive or obtain any property or   benefit of any kind for himself or for any other person, on account of-
+(b) agree or attempts to receive or obtain any property or benefit of any kind for himself or for any other person, on account of-
 
 (i) anything already done or omitted to be done, or for any favour or disfavour already shown to any person by himself in the discharge of his official duties or in relation to any matter connected with the functions, affairs or business of a Government department, or corporate body or other organisation or institution in which he is serving as an official; or
 
@@ -328,7 +328,7 @@ is guilty of an offence of official corruption and on conviction be liable to im
 
 14. Any person who–
 
-(a) asks for, receives or obtains any property or benefit of any kind for himself or for any other person; or  agrees or attempts to receive or obtain any property or benefit of any kind for himself or for any other person, on account of-
+(a) asks for, receives or obtains any property or benefit of any kind for himself or for any other person; or agrees or attempts to receive or obtain any property or benefit of any kind for himself or for any other person, on account of-
 
 (i) anything already done or omitted to be done, or for any favour or disfavour already shown to any person by a public officer in the discharge of his official duties or in relation to any matter connected with the functions, affairs or business of a Government department, public body or other organisation or institution in which the public officer is serving as such or
 
@@ -426,7 +426,7 @@ is guilty of an offence of official corruption and on conviction be liable to im
 
 (d) commits any offence under this Act;
 
-is guilty of an offence and  on conviction, be liable to the punishment provided for such offences.
+is guilty of an offence and on conviction, be liable to the punishment provided for such offences.
 
 30. Prosecution for an offence under this Act shall be initiated in the name of Attorney-General of the Federation or of a State as the case may be, and where such offence is provided for under any other Act prohibiting bribery, corruption, fraud or any other related offences, the procedure and penalty under such Act shall be adopted.
 
@@ -450,7 +450,7 @@ is guilty of an offence and  on conviction, be liable to the punishment provide
 
 38. A person required to sign a receipt on the back of the duplicate summons to the effect that he has received the summons who refuses to do so may be arrested by the person serving the summons and is guilty of an offence and upon conviction be liable to one month imprisonment or five thousand naira option of fine.
 
-39. (1) Every offence under this Act shall be bailable offence for the purpose of the Criminal Procedure Act,  Criminal Code Act,  Criminal Procedure Code or Penal Code Act.
+39. (1) Every offence under this Act shall be bailable offence for the purpose of the Criminal Procedure Act, Criminal Code Act, Criminal Procedure Code or Penal Code Act.
 
 (2) Every person arrested under subsection (1) may be released from custody on his executing a bond. with sureties, as an officer of the Commission may require.
 

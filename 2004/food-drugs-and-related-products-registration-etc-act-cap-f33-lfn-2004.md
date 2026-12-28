@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -34,7 +34,7 @@ FOOD, DRUGS AND RELATED PRODUCTS (REGISTRATION, ETC.) ACT
 
 An Act to regulate the manufacture, importation, exportation, advertisement, sale or distribution of processed food, drugs and related products and registration thereof.
 
-[27th January, 1993]   [Commencement.]
+[27th January, 1993] [Commencement.]
 
 1. Prohibition of the manufacture, etc., of unregistered processed food, drugs, etc.
 

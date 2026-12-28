@@ -140,7 +140,7 @@ Without prejudice to section 1 of this Act, the Minister, if he is of the opinio
 
 (a) the specific grounds of the objection; and
 
-(b) the omissions, additions or modifications asked for, and the Minister shall consider any such objection made by or on behalf of any person appearing to him to be affected, being an objection sent to him  within the time specified in the notice, but shall not be bound to consider any other objections.
+(b) the omissions, additions or modifications asked for, and the Minister shall consider any such objection made by or on behalf of any person appearing to him to be affected, being an objection sent to him within the time specified in the notice, but shall not be bound to consider any other objections.
 
 (5) After considering all the objections which, under this section, he is required to consider, the Minister may—
 
@@ -220,13 +220,13 @@ No order made under section 10 of this Act shall have effect so as to prejudice 
 
 12. Employers’ obligations in respect of orders fixing statutory minimum wages or other conditions
 
-(1) Where any statutory minimum wages have become effective under section 10 of this Act, an employer shall, in cases to which the statutory minimum wages are applicable, pay to the worker wages not less than the statutory minimum wages, clear of all deductions (except any deductions required by law or deductions in respect of contributions to provident or pension funds or schemes agreed to by the workers and approved by the Governor of the appropriate State);and, if the employer fails to do so, he shall be guilty of an offence and on conviction  shall be liable to a fine not exceeding N200 and in the case of a continuing offence to a fine not exceeding N50 for each day or period during which the offence continues.
+(1) Where any statutory minimum wages have become effective under section 10 of this Act, an employer shall, in cases to which the statutory minimum wages are applicable, pay to the worker wages not less than the statutory minimum wages, clear of all deductions (except any deductions required by law or deductions in respect of contributions to provident or pension funds or schemes agreed to by the workers and approved by the Governor of the appropriate State);and, if the employer fails to do so, he shall be guilty of an offence and on conviction shall be liable to a fine not exceeding N200 and in the case of a continuing offence to a fine not exceeding N50 for each day or period during which the offence continues.
 
 (2) On the conviction of an employer under this section for failing to pay to a worker wages less than the statutory minimum wages, the court may by the conviction adjudge the employer convicted to pay, in addition to any fine, such sum as appears to the court to be due to the worker on account of wages, the wages being calculated on the basis of the statutory minimum wages, but the power to order payment on account of wages under this provision shall not be in derogation of the right of the worker to recover wages due to him by any other proceedings in a court of competent jurisdiction.
 
-(3) Where any statutory minimum condition of employment, not being statutory minimum wages, has become effective under section 10 of this Act, an employer shall, in cases to which the statutory minimum condition is applicable, apply to the worker a condition not less favourable to the worker than the statutory minimum condition; and, if the employer fails to do so, he shall be guilty  of an offence and on conviction shall be liable to a fine not exceeding N200 and in the case of a continuing offence to a fine not exceeding N50 for each day or period during which the offence continues.
+(3) Where any statutory minimum condition of employment, not being statutory minimum wages, has become effective under section 10 of this Act, an employer shall, in cases to which the statutory minimum condition is applicable, apply to the worker a condition not less favourable to the worker than the statutory minimum condition; and, if the employer fails to do so, he shall be guilty of an offence and on conviction shall be liable to a fine not exceeding N200 and in the case of a continuing offence to a fine not exceeding N50 for each day or period during which the offence continues.
 
-(4) On the conviction of an employer under this section for failing to apply to a worker any condition of employment not less favourable to the worker than the statutory minimum condition, the court may by the conviction adjudge the employer convicted to pay, in addition to any fine, such sum by way of compensation as may appear to the court to be due to the worker by reason of the failure, but the power to order the payment of that sum under this provision  shall not be in derogation of any right of the worker to recover any such sum as may  be due to him by any other proceedings in a court of competent jurisdiction.
+(4) On the conviction of an employer under this section for failing to apply to a worker any condition of employment not less favourable to the worker than the statutory minimum condition, the court may by the conviction adjudge the employer convicted to pay, in addition to any fine, such sum by way of compensation as may appear to the court to be due to the worker by reason of the failure, but the power to order the payment of that sum under this provision shall not be in derogation of any right of the worker to recover any such sum as may be due to him by any other proceedings in a court of competent jurisdiction.
 
 (5) Where the immediate employer of any worker to whom any statutory minimum wages or any other statutory condition of employment applies is himself in the employment of some other person and the worker is employed on the premises of that other person, that other person shall, for the purposes of this section, be deemed to be the employer of the worker jointly with the immediate employer.
 
@@ -272,7 +272,7 @@ National Wages Board and Area Minimum Wages Committees
 
 (3) The Board shall have all such powers as are reasonably necessary for the proper exercise of its functions; and in particular, without prejudice to the generality of the foregoing, it may—
 
-(a) carry out specific investigations on matters referred to it, and submit to the Minister reports on the investigations and any  other information it may consider desirable for the effective exercise of its functions; and
+(a) carry out specific investigations on matters referred to it, and submit to the Minister reports on the investigations and any other information it may consider desirable for the effective exercise of its functions; and
 
 (b) call for oral or written information which it considers necessary for the effective exercise of its functions from any source whatsoever, so however that if any person objects to answering any question or producing any document on the ground that it will tend to incriminate him or on any other lawful ground, that person shall not be required to answer the question or produce the document or be liable to any penalty for refusing to do so.
 
@@ -300,7 +300,7 @@ Joint Industrial Councils
 
 18. Establishment of joint Industrial Councils
 
-(1) Employers and workers in an industry may establish a joint industrial council (referred to in this section and section 19 of this Act as “a Council”) for the purpose of negotiating and reaching agreements relating to  such matters as are considered by those employers and workers to be matters for negotiating.
+(1) Employers and workers in an industry may establish a joint industrial council (referred to in this section and section 19 of this Act as “a Council”) for the purpose of negotiating and reaching agreements relating to such matters as are considered by those employers and workers to be matters for negotiating.
 
 (2) When a Council has been established, it shall register with the Minister its agreed constitution and functions and any changes therein which may be agreed upon from time to time.
 
@@ -310,9 +310,9 @@ Joint Industrial Councils
 
 (1) A Council may apply to the Minister to have the terms of any such agreement as is mentioned in section 18 (3) of this Act extended to cover other employers and workers within the industry to which the agreement relates.
 
-(2) The Minister, upon receipt of an application under subsection (1) of this section, shall satisfy himself that the organisations of employers and workers concerned represent a sufficient proportion of the employers  and workers in the industry in question, having regard to its individual circumstances, and on being so satisfied shall publish a notice in the Federal Gazette—
+(2) The Minister, upon receipt of an application under subsection (1) of this section, shall satisfy himself that the organisations of employers and workers concerned represent a sufficient proportion of the employers and workers in the industry in question, having regard to its individual circumstances, and on being so satisfied shall publish a notice in the Federal Gazette—
 
-(a) specifying the terms of the agreement and indicating his intention to make an order extending all or any of the terms of  the agreement to such employers and workers engaged in the industry (which shall be specified in the order) as are not parties to the agreement; and
+(a) specifying the terms of the agreement and indicating his intention to make an order extending all or any of the terms of the agreement to such employers and workers engaged in the industry (which shall be specified in the order) as are not parties to the agreement; and
 
 (b) specifying the time, being not more than forty days from the date of publication, within which any objection to his intention shall be made to him.
 
@@ -320,7 +320,7 @@ Joint Industrial Councils
 
 (a) the specific grounds of the objection; and
 
-(b) the omissions, additions and modifications asked for, and the Minister shall consider any objection made  by or on behalf of any person appearing to him to be affected, being an objection sent to him within the time specified in the notice specifying the terms of the agreement, but shall not be bound to consider any other objection.
+(b) the omissions, additions and modifications asked for, and the Minister shall consider any objection made by or on behalf of any person appearing to him to be affected, being an objection sent to him within the time specified in the notice specifying the terms of the agreement, but shall not be bound to consider any other objection.
 
 (4) After considering all the objections which under subsection (3) of this section he is required to consider, the Minister may—
 
@@ -360,11 +360,11 @@ Miscellaneous and supplemental
 
 (a) require the production by an employer of wages sheets or other records of wages and records of conditions of employment, and inspect and examine them and copy any part thereof;
 
-(b) at all reasonable times enter any premises at  which any employer to whom an order made under section 10 of this Act applies carries on his business (including any premises which the officer has reasonable cause to believe to be used by or by arrangement with the employer to provide living accommodation for workers);
+(b) at all reasonable times enter any premises at which any employer to whom an order made under section 10 of this Act applies carries on his business (including any premises which the officer has reasonable cause to believe to be used by or by arrangement with the employer to provide living accommodation for workers);
 
 (c) examine, either alone or in the presence of any other person, as he thinks fit, with respect to any matters under this Act, any person whom he has reasonable cause to believe to be or to have been a worker to whom an order made under section 10 of this Act applies or applied, or the employer of any person or a servant or agent of the employer, employed in the employer’s business, and require every such person to be so examined and to sign a declaration of the truth of the matters in respect of which he is so examined, so however that no person shall be required to give any information tending to incriminate himself;
 
-(d) order any person or body of persons found to have contravened any of the provisions of this Act to take remedial action  within a specified reasonable period of time; and
+(d) order any person or body of persons found to have contravened any of the provisions of this Act to take remedial action within a specified reasonable period of time; and
 
 (e) subject generally to the powers of any Attorney-General, institute proceedings for any offence under this Act and, with the consent of the Minister, appear and have all necessary power for the conduct of the proceedings; and
 
@@ -496,13 +496,13 @@ Industrial Wages Boards
 
 (b) such number as the Minister thinks fit of persons who in his opinion represent employers in relation to whom the board is to operate; and
 
-(c) a number of persons who in the opinion of the  Minister represent workers in relation to whom the board is to operate, being a number equal to the number of persons appointed under sub-paragraph (b)above.
+(c) a number of persons who in the opinion of the Minister represent workers in relation to whom the board is to operate, being a number equal to the number of persons appointed under sub-paragraph (b)above.
 
 2. Subject to paragraph 3 of this Schedule, the members of an industrial wages board shall be appointed by the Minister.
 
 3. Before appointing a person under paragraph 1 (b) or (c) above, the Minister shall consult the organisations, if any, appearing to him to represent the employers or workers directly concerned.
 
-4. The Minister shall appoint the chairman of an industrial wages board from among the members appointed under paragraph 1 (a) above,  and may appoint from among those persons a deputy Chairman to act in the absence of the Chairman, and shall appoint a secretary who shall be a labour officer.
+4. The Minister shall appoint the chairman of an industrial wages board from among the members appointed under paragraph 1 (a) above, and may appoint from among those persons a deputy Chairman to act in the absence of the Chairman, and shall appoint a secretary who shall be a labour officer.
 
 5. The members of an industrial wages board shall be paid such remuneration and allowances, if any, as may be approved by the Minister with the concurrence of the Federal Ministry of Finance and, subject to any regulations made under this Act shall otherwise hold office on such conditions as may be determined by the Minister.
 
@@ -520,7 +520,7 @@ Commissions of Inquiry
 
 8. Subject to paragraph 9 below, the members of a commission of inquiry shall be appointed by the Minister.
 
-9. The members appointed under paragraph 6 (b) and (c) above shall be appointed after consultation with such organisations representing employers and workers respectively as the Minister thinks fit, and shall  be persons who in the opinion of the Minister are not connected with or likely to be affected by the matters to be inquired into by the commission.
+9. The members appointed under paragraph 6 (b) and (c) above shall be appointed after consultation with such organisations representing employers and workers respectively as the Minister thinks fit, and shall be persons who in the opinion of the Minister are not connected with or likely to be affected by the matters to be inquired into by the commission.
 
 10. The Minister may appoint such number of persons as he thinks fit as assessors to be available to any commission of inquiry, being persons who in the opinion of the Minister have an expert knowledge of any of the matters with which the commission is concerned.
 

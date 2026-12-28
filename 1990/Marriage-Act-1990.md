@@ -11,7 +11,7 @@ Laws of the Federation of Nigeria 1990
 2. Interpretation.
 
 3. Marriage districts.
-  
+
 4. Appointment of registrars.
 
 5. Offices of registrars.
@@ -31,13 +31,13 @@ Laws of the Federation of Nigeria 1990
 11. (1) Registrar to issue certificate on proof of conditions by affidavit. (3) Explanations to be given.
 
 12. Marriage to take place within three months after date of notice.
-  
+
 13. Minister may' grant licence to marry.
 
 14. Caveat may be entered against issue of certificate.
 
 15. When caveat entered question to be referred to court.
-  
+
 16. Removal of caveat.
 
 17. Compensation and costs.
@@ -63,7 +63,7 @@ Laws of the Federation of Nigeria 1990
 25. Entries to be made in marriage certificate.
 
 26. Signature of certificate. Duplicate certificate to be sent to registrar.
-  
+
 27. Marriage in a registrar's office. Form to be observennd.
 
 28. Marriage certificate to be signennd.
@@ -99,19 +99,19 @@ Laws of the Federation of Nigeria 1990
 40. Making false declarations etc. for marriage.
 
 41. False pretence of impediment to marriage.
-  
+
 42. Unlawfully performing marriage ceremony.
 
 43. Wilful neglect of duty to fill up or transmit marriage in marriage.
 
 44. Personation in marriage.
-  
+
 45. Fictitious marriage.
 
 46. Contracting marriage under this Act when already married by native law.
 
 47. Contracting marriage by native law when already married by this Act.
-  
+
 48. Marrying minor without prescribed consent.
 
     **Foreign Marriages**
@@ -245,7 +245,7 @@ Provided that the marriage be celebrated with open doors between the hours of ei
 > Do I understand that you, A.B., and you, C.D., come here for the purpose of becoming man and wife?
 
 If the parties answer in the affirmative, he shall proceed thus-
-  
+
 > Know ye that, by the public taking of each other as man and wife in my presence and in the presence of the persons now here and by the subsequent attestation thereof by signing your names to that effect, you become legally married to each
 other, although no other rite of a civil or religious nature shall take place, and that this marriage cannot be dissolved during your lifetime, except by a valid judgment of divorce; and if either of you before the death of the other
 shall contract another marriage while this remain undissolved you will be thereby guilty of bigamy, and liable to punishment for that offence.
@@ -329,7 +329,7 @@ days" and "each month" respectively;
 (h) any fee chargeable shall be converted to the local currency at the official rate of exchange;
 (i) power to reduce, remit or refund fees under section 38 of this Act shall be vested in the marriage officer."
 
-54. The forms contained in the First Schedule may be used in the cases to which they are applicable, with such alterations as may be necessary. 
+54. The forms contained in the First Schedule may be used in the cases to which they are applicable, with such alterations as may be necessary.
 
 Repeals
 

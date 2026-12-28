@@ -1,8 +1,8 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
-### PART I:      Establishment of the Optometrists and Dispensing Opticians  Registration Board of Nigeria
+### PART I: Establishment of the Optometrists and Dispensing Opticians Registration Board of Nigeria
 
 1. Establishment of the Optometrists and Dispensing Opticians Registration Board of Nigeria.
 
@@ -18,7 +18,7 @@ ARRANGEMENT OF SECTIONS
 
 7. Registrar and other employees of the Board.
 
-### PART II:     Registration and related matters
+### PART II: Registration and related matters
 
 8. Preparation and maintenance of register.
 
@@ -28,7 +28,7 @@ ARRANGEMENT OF SECTIONS
 
 11. Temporary registration.
 
-### PART III:   Privileges of registered persons and offences by unregistered persons
+### PART III: Privileges of registered persons and offences by unregistered persons
 
 12. Certificate invalid if given by unregistered person.
 
@@ -42,7 +42,7 @@ ARRANGEMENT OF SECTIONS
 
 17. Burden of proof.
 
-### PART IV:    Training
+### PART IV: Training
 
 18. Approval of courses.
 
@@ -52,7 +52,7 @@ ARRANGEMENT OF SECTIONS
 
 21. Certificate of experience.
 
-### PART V:     Professional discipline
+### PART V: Professional discipline
 
 SECTION
 
@@ -80,25 +80,25 @@ SCHEDULES
 
 FIRST SCHEDULE
 
-Supplementary provisions relating to the Board
+Supplementary provisions relating to the Board
 
 SECOND SCHEDULE
 
-Supplementary provisions relatingto the Disciplinary Committee and the Investigating Panel
+Supplementary provisions relatingto the Disciplinary Committee and the Investigating Panel
 
 THIRD SCHEDULE
 
-Accepted minimum qualificationfor the purpose of registration on  the register establishedunder this Act
+Accepted minimum qualificationfor the purpose of registration on the register establishedunder this Act
 
 OPTOMETRISTS AND DISPENSING OPTICIANS (REGISTRATION, ETC.) ACT
 
 An Act to establish a Board for the control and practice of the profession of optometry and dispensing optics.
 
-[7th December, 1989]               [Commencement.]
+[7th December, 1989] [Commencement.]
 
-### PART I:      Establishment of the Optometristsand Dispensing Opticians  Registration Board of Nigeria
+### PART I: Establishment of the Optometristsand Dispensing Opticians Registration Board of Nigeria
 
-1. Establishment of the Optometrists and Dispensing Opticians Registration Board of Nigeria
+1. Establishment of the Optometrists and Dispensing Opticians Registration Board of Nigeria
 
 (1) There is hereby established for optometrists and dispensing opticians a body to be known as the Optometrists and Dispensing Opticians Registration Board of Nigeria (in this Act referred to as "the Board").
 
@@ -160,19 +160,19 @@ An Act to establish a Board for the control and practice of the profession of op
 
 (c) such reasonable travelling and subsistence allowances of members of the Board in respect of the time spent on the business of the Board as the Board may, with the approval of the Minister, determine.
 
-4. Powers of the Board
+4. Powers of the Board
 
 (1) Subject to subsection (2) of this section and to any direction of the Minister under this Act, the Board shall have power to do anything which in its opinion is calculated to facilitate the carrying on of its functions under this Act.
 
 (2) The Board shall not have power to borrow or to dispose of any property except with the prior consent of the Minister and shall not have power to pay remuneration (including pensions), allowances or expenses to any employee of the Board or any other person except in accordance with scales approved by the Minister.
 
-5. Annual estimates, accounts and audit
+5. Annual estimates, accounts and audit
 
 (1) It shall be the duty of the Board to prepare and submit to the Minister not later than the 30th September of the year in which this Act comes into force (so however that the Minister may, if he considers it necessary, extend the period) and of each subsequent year, an estimate of its income and expenditure for the next succeeding year.
 
 (2) The Board shall keep proper accounts in respect of each year and proper records in relation to those accounts and shall cause its accounts to be audited within six months after the end of each year to which the accounts relate by a firm of auditors appointed from the list of auditors and in accordance with the guidelines supplied by the Auditor-General for the Federation.
 
-6. Control of the Board by the Minister
+6. Control of the Board by the Minister
 
 The Minister may give to the Board directions of a general character or relating generally to particular matters (but not to any individual person or case) with regard to the exercise by the Board of its functions and it shall be the duty of the Board to comply with the directions.
 
@@ -190,7 +190,7 @@ The Minister may give to the Board directions of a general character or relating
 
 ### PART II
 
-Registration and related matters
+Registration and related matters
 
 8. Preparation and maintenance of register
 
@@ -208,7 +208,7 @@ Registration and related matters
 
 (e) specifying any other matter so required under the foregoing provisions of this section,
 
-but rules made for the purposes of paragraph (d) of this subsection shall not come into force until they have been approved by the Minister.
+but rules made for the purposes of paragraph (d) of this subsection shall not come into force until they have been approved by the Minister.
 
 (3) It shall be the duty of the Registrar-
 
@@ -232,7 +232,7 @@ the Registrar may remove the particulars relating to the person from the registe
 
 (a) to cause the register to be printed, published and put on sale to members of the public not later than two years from the beginning of the year in which this Act comes into force;
 
-(b) in each year after that in which a register is first published under paragraph (a) of this subsection, to cause to be printed, published and put on sale as aforesaid either a corrected edition of the register or a list of alterations made to the register since it was last printed; and
+(b) in each year after that in which a register is first published under paragraph (a) of this subsection, to cause to be printed, published and put on sale as aforesaid either a corrected edition of the register or a list of alterations made to the register since it was last printed; and
 
 (c) to cause a print of each edition of the register and of each list of corrections to be deposited at the principal office of the Board, and it shall be the duty of the Board to keep each register and lists so deposited open at all reasonable times for inspection by members of the public.
 
@@ -288,7 +288,7 @@ the Registrar may remove the particulars relating to the person from the registe
 
 (b) on the termination of the said employment before the end of that period, whichever first occurs.
 
-(3) Nothing in subsection (2) of this section shall preclude the Board from giving a  further direction under subsection (1) of this section in respect of a specified period, the commencement of which coincides with the termination of another such period.
+(3) Nothing in subsection (2) of this section shall preclude the Board from giving a further direction under subsection (1) of this section in respect of a specified period, the commencement of which coincides with the termination of another such period.
 
 (4) A person who is temporarily registered shall, in relation to his employment mentioned under subsection (1) (a) of this section, and to things done or omitted to be done in the course of that employment, be deemed to be fully registered, but in respect of other matters he shall be treated as not so registered.
 
@@ -298,13 +298,13 @@ the Registrar may remove the particulars relating to the person from the registe
 
 ### PART III
 
-Privileges of registeredpersons and offences by unregistered persons
+Privileges of registeredpersons and offences by unregistered persons
 
-12. Certificate invalid if given by unregistered person
+12. Certificate invalid if given by unregistered person
 
 A certificate required by any written law from any class of persons for whom a register is maintained under this Act shall not be valid unless the person signing it is registered in accordance with this Act.
 
-13. Appointment not to be held by unregistered persons
+13. Appointment not to be held by unregistered persons
 
 (1) Subject to the provisions of this Act, no person, not being registered on the appropriate register, shall be entitled to hold any appointment in the civil service of the Federation or of a State or in any public or private establishment, body or institution, if the holding of such appointment involves the performance by him in Nigeria of any act pertaining to the profession.
 
@@ -312,7 +312,7 @@ A certificate required by any written law from any class of persons for whom a r
 
 14. Prohibition of falsely professing to be a registered person
 
-Any person who, not being registered on any register established under section 8 of this Act, holds himself out to be so registered or uses any name, title, description or symbol calculated to lead any person to infer that he is so registered or is a member of the profession, shall be guilty of an offence and liable on conviction for a first offence to a fine of not less than N 10,000 and not more than N 5O,OOO or to imprisonment for a term of two years or to both such fine and imprisonment, and on conviction for a second or any subsequent offence to imprisonment for a term of not less than three years and not more than five years.
+Any person who, not being registered on any register established under section 8 of this Act, holds himself out to be so registered or uses any name, title, description or symbol calculated to lead any person to infer that he is so registered or is a member of the profession, shall be guilty of an offence and liable on conviction for a first offence to a fine of not less than N 10,000 and not more than N 5O,OOO or to imprisonment for a term of two years or to both such fine and imprisonment, and on conviction for a second or any subsequent offence to imprisonment for a term of not less than three years and not more than five years.
 
 15. Recovery of fees
 
@@ -332,7 +332,7 @@ is guilty of an offence.
 
 (2) If the Registrar or any other person employed by the Board wilfully makes any falsification in any matter relating to any register maintained under this Act he is guilty of an offence.
 
-(3) A person guilty of an offence under this section shall be liable on conviction in a High Court, to a fine not exceeding N 1,000 or to imprisonment for a term not exceeding two years, or to both such fine and imprisonment.
+(3) A person guilty of an offence under this section shall be liable on conviction in a High Court, to a fine not exceeding N 1,000 or to imprisonment for a term not exceeding two years, or to both such fine and imprisonment.
 
 (4) Where an offence under this Part of this Act which has been committed by a body corporate is proved to have been committed with the connivance of or is attributable to any neglect on the part of any director, manager, secretary or other similar officer of the body corporate or any person purporting to act in any such capacity, he as well as the body corporate, shall be deemed to be guilty of that offence and shall be liable to be proceeded against and punished accordingly.
 
@@ -354,7 +354,7 @@ Training
 
 (c) any qualification which, as a result of examinations taken in conjunction with the course of training approved by the Board under this section is granted to candidates reaching a standard at the examination indicating, in the opinion of the Board, that they have sufficient knowledge and skill to practise the profession to which the qualification relates.
 
-(2) The Board shall, from time to time, publish in the Federal Gazette a list of qualifications relating to the profession approved by it for the purposes of subsection (1) of this section.
+(2) The Board shall, from time to time, publish in the Federal Gazette a list of qualifications relating to the profession approved by it for the purposes of subsection (1) of this section.
 
 (3) The Board may, if it thinks fit, withdraw any approval given under this section in respect of any course, qualification or institution; but before withdrawing such an approval the Board shall-
 
@@ -362,13 +362,13 @@ Training
 
 (b) afford each such person an opportunity of making representation to the Board with regard to the proposal; and
 
-(c) take into consideration any representation made as respects the proposal in pursuance of paragraph (b) of this subsection.
+(c) take into consideration any representation made as respects the proposal in pursuance of paragraph (b) of this subsection.
 
 (4) As respects any period during which the approval of the Board under this section for a course, institution or qualification is withdrawn the course or qualification shall not be treated as approved under this section; but the withdrawal of such an approval shall not prejudice the registration or eligibility for registration of any person who by virtue of the approval was registered immediately before the approval was withdrawn.
 
 (5) The giving or withdrawal of an approval under this section shall have effect from such date, after the execution of the instrument signifying the giving or withdrawal of the approval, as the Board may specify in that instrument; and the Board shall-
 
-(a) as soon as may be, publish a copy of every such instrument in the Federal Gazette; and
+(a) as soon as may be, publish a copy of every such instrument in the Federal Gazette; and
 
 (b) not later than seven days before its publication as aforesaid, send a copy of the instrument to the Minister.
 
@@ -412,13 +412,13 @@ but no such person shall interfere with the giving of any instruction or the hol
 
 (c) the manner in which he carried out the duties of his employment and his conduct during the period of his employment shall have been satisfactory.
 
-(3) It shall be the duty of the employer being a registered optometrist or dispensing optician, as the case may be supervising the work of persons employed with a view to obtaining a certificate of experience, to ensure that the person is afforded proper opportunities of acquiring the practical experience required for the purposes of paragraph (b) of subsection (2) of this section.
+(3) It shall be the duty of the employer being a registered optometrist or dispensing optician, as the case may be supervising the work of persons employed with a view to obtaining a certificate of experience, to ensure that the person is afforded proper opportunities of acquiring the practical experience required for the purposes of paragraph (b) of subsection (2) of this section.
 
-(4) Where after having served his time as mentioned in paragraph (a) of subsection (2) of this section a person is refused a certificate of experience he shall be entitled-
+(4) Where after having served his time as mentioned in paragraph (a) of subsection (2) of this section a person is refused a certificate of experience he shall be entitled-
 
 (a) to receive from his employer particulars in writing of the grounds of the refusal; and
 
-(b) to appeal from the refusal to a committee of the Board in accordance with rules made by the Board in that behalf (including rules as to the time within which appeals are to be brought),  and on any such appeal the committee shall either dismiss the appeal or itself issue the certificate of experience in question or give such other directions in the matter as it considers just.
+(b) to appeal from the refusal to a committee of the Board in accordance with rules made by the Board in that behalf (including rules as to the time within which appeals are to be brought), and on any such appeal the committee shall either dismiss the appeal or itself issue the certificate of experience in question or give such other directions in the matter as it considers just.
 
 (5) Regulations may provide for the issue of certificate of experience in respect of employment and institutions outside Nigeria.
 
@@ -430,7 +430,7 @@ Professional discipline
 
 (1) There shall be established a body to be known as the Optometrists and Dispensing Opticians Disciplinary Committee (in this Act referred to as the "Disciplinary Committee") which shall be charged with the duty of considering and determining any case referred to it by the Investigating Panel established by the following provisions of this Act.
 
-(2) The Disciplinary Committee shall consist of the chairman of the Board and six other members of the Board, including members holding office by virtue of paragraphs (b), (c) and (d) of subsection (1) of section 2 of this Act.
+(2) The Disciplinary Committee shall consist of the chairman of the Board and six other members of the Board, including members holding office by virtue of paragraphs (b), (c) and (d) of subsection (1) of section 2 of this Act.
 
 (3) There shall be a body to be known as the Optometrists and Dispensing Opticians Investigating Panel (in this Act referred to as "the Investigating Pane)") which shall be charged with the duty of-
 
@@ -484,7 +484,7 @@ and any such direction may, where appropriate, include provision requiring the r
 
 shall be conclusive evidence of the fact found.
 
-(4) If after due inquiry, the Disciplinary Committee is satisfied that during the period of binding over under paragraph (e) of subsection (2) of this section a person has not complied with the conditions imposed thereunder, the Disciplinary Committee may, if it thinks fit, impose anyone or more of the penalties mentioned in subparagraph (a), (b), (c) or (d) ofthat subsection.
+(4) If after due inquiry, the Disciplinary Committee is satisfied that during the period of binding over under paragraph (e) of subsection (2) of this section a person has not complied with the conditions imposed thereunder, the Disciplinary Committee may, if it thinks fit, impose anyone or more of the penalties mentioned in subparagraph (a), (b), (c) or (d) ofthat subsection.
 
 (5) A certificate under the hand of the chairman that any costs have been ordered to be paid under this section shall be conclusive evidence thereof.
 
@@ -544,15 +544,15 @@ Any power to make regulations, rules or orders conferred by this Act shall inclu
 
 In this Act, unless the context otherwise requires-
 
-"accepted qualification" means a degree, diploma or other certificate prescribed under section 10 of this Act;
+"accepted qualification" means a degree, diploma or other certificate prescribed under section 10 of this Act;
 
-"Board" means the Optometrists and Dispensing Opticians Registration Board of Nigeria established under section 1 of this Act;
+"Board" means the Optometrists and Dispensing Opticians Registration Board of Nigeria established under section 1 of this Act;
 
-"dispensing optics" means the art and skill of fabricating, fitting and dispensing of optical aids and eye wear;
+"dispensing optics" means the art and skill of fabricating, fitting and dispensing of optical aids and eye wear;
 
-"Minister" means the Minister charged with responsibility for matters relating to health;
+"Minister" means the Minister charged with responsibility for matters relating to health;
 
-optometry" means a health-care profession specialising in the art and science of vision care and whose scope of practice includes-
+optometry" means a health-care profession specialising in the art and science of vision care and whose scope of practice includes-
 
 (a) eye examinations to determine refractive errors and other departures from the optimally healthy and visually efficient eye;
 
@@ -564,15 +564,15 @@ optometry" means a health-care profession specialising in the art and science o
 
 (e) occular first aid;
 
-"profession" means the profession of optometry or dispensing optics;
+"profession" means the profession of optometry or dispensing optics;
 
-"register" means a register maintained under this Act and "registered" shallbe construed accordingly;
+"register" means a register maintained under this Act and "registered" shallbe construed accordingly;
 
-"Registrar" means the Registrar appointed under section 7 of this Act;
+"Registrar" means the Registrar appointed under section 7 of this Act;
 
-"registration certificate" means a registration certificate issued under section 10 of this Act; and
+"registration certificate" means a registration certificate issued under section 10 of this Act; and
 
-"student" means a person receiving basic training in an approved training school for the purpose of the profession covered by this Act.
+"student" means a person receiving basic training in an approved training school for the purpose of the profession covered by this Act.
 
 30. Short title
 
@@ -584,11 +584,11 @@ FIRST SCHEDULE
 
 [Section 2 (3).]
 
-Supplementary provisions relating to the Board
+Supplementary provisions relating to the Board
 
-Qualification and tenure of office of members
+Qualification and tenure of office of members
 
-1. (1) A person other than a person appointed under section 2 (1) (e), (g), (h), (i) and (j) of this Act shall not be a member of any Board unless he is a citizen of Nigeria and is fully registered or in the case of the first members of the Board, is eligible for registration.
+1. (1) A person other than a person appointed under section 2 (1) (e), (g), (h), (i) and (j) of this Act shall not be a member of any Board unless he is a citizen of Nigeria and is fully registered or in the case of the first members of the Board, is eligible for registration.
 
 (2) Where a member of the Board ceases to hold office before the date when his term of office would have expired by effluxion of time, the body or person by whom he was appointed or elected shall as soon as may be appoint or, as the case may be, elect a person to fill the vacancy for the residue of the term aforesaid, so however that the foregoing provisions of this subparagraph shall not apply where a person holding office as a member of the Board ceases to hold office at the time when the residue of his term does not exceed one year.
 
@@ -602,7 +602,7 @@ that person may, while the appointment subsists, exercise the functions of a mem
 
 (6) The foregoing provisions of this section shall be without prejudice to the provisions of section 11 of the Interpretation Act, which relates to appointment.
 
-Proceedings of the Board
+Proceedings of the Board
 
 2. Subject to the provisions of this Act and of section 27 of the Interpretation Act (which provides for decisions of a body to be taken by a majority of the members of the body and for the chairman to have a second or casting vote), the Board may make standing orders regulating the proceedings of the Board or of any committee thereof and elect a temporary vice-chairman in the absence of the chairman for the conduct of the affairs of the Board.
 
@@ -634,9 +634,9 @@ Miscellaneous
 
 SECOND SCHEDULE [Section 22 (5).]
 
-Supplementary provisions relating to the Disciplinary Committee and the Investigating Panel
+Supplementary provisions relating to the Disciplinary Committee and the Investigating Panel
 
-The Disciplinary Committee
+The Disciplinary Committee
 
 1. (1) The Chief Justice of Nigeria shall make rules as to the procedure to be followed and the rules of evidence to be observed in proceedings before the Disciplinary Comrnittee-
 
@@ -654,7 +654,7 @@ The Disciplinary Committee
 
 (f) for requiring, in a case where it is alleged that the person who is the subject of the proceedings is guilty of infamous conduct in any professional respect, that where the Disciplinary Committee adjudges that the allegation has not been proved, it shall record a finding that the person is not guilty of such conduct, in respect of the matter to which the allegation relates;
 
-(g) for publishing in the Federal Gazette ofnotice of any direction of the Disciplinary Committee which has taken effect providing that a person's name shall be struck off a register.
+(g) for publishing in the Federal Gazette ofnotice of any direction of the Disciplinary Committee which has taken effect providing that a person's name shall be struck off a register.
 
 2. (1) For the purpose of advising the Disciplinary Committee on questions of law arising in proceedings before it, there shall in all such proceedings be an assessor to the Disciplinary Committee who shall be appointed by the Board on the recommendation of the Attomey-General of the Federation and shall be a legal practitioner of not less than seven years standing.
 
@@ -666,7 +666,7 @@ The Disciplinary Committee
 
 (3) An assessor may be appointed under this paragraph either generally or for any particular proceedings or class of proceedings, and shall hold and vacate office in accordance with the terms of the instrument by which he is appointed.
 
-The Investigating Panel
+The Investigating Panel
 
 3. The quorum of the panel shall be three.
 
@@ -688,7 +688,7 @@ General
 
 THIRD SCHEDULE [Sections 10 (1) and (4).]
 
-Accepted minimum qualification for the purpose of registration on the register established under this Act
+Accepted minimum qualification for the purpose of registration on the register established under this Act
 
 Profession
 
@@ -712,7 +712,7 @@ Dispensing Optics
 
 3. Any equivalent qualification from a recognized institution
 
-SUBSIDIARY LEGISLATION                                                                         No Subsidiary Legislation
+SUBSIDIARY LEGISLATION No Subsidiary Legislation
 
 ## Reference
 

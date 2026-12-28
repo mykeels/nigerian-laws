@@ -1,4 +1,4 @@
-# 
+#
 
 ### PART I
 
@@ -74,11 +74,11 @@ CHAPTER N26
 
 NATIONAL COUNCIL OF NIGERIAN VISION (ESTABLISHMENT, ETC.) ACT
 
-An Act to establish the National Council of Nigerian Vision for the purpose of  effective and consistent dissemination of ideas about the objectives and strategies of  all the components of the Vision 2010 Programmes and for the effective  implementationof the Vision Report.
+An Act to establish the National Council of Nigerian Vision for the purpose of effective and consistent dissemination of ideas about the objectives and strategies of all the components of the Vision 2010 Programmes and for the effective implementationof the Vision Report.
 
 [1999 No. 10.]
 
-[17th November, 1997]                                                                        [Commencement.]
+[17th November, 1997] [Commencement.]
 
 ### PART I
 
@@ -246,11 +246,11 @@ Subject to the provisions of this Act, the Council shall—
 
 8. Powers of the Council
 
-For the purpose of implementing the Vision Programme, the Council shall have  power to—
+For the purpose of implementing the Vision Programme, the Council shall have power to—
 
 (a) direct and supervise any authority, body or agency, notwithstanding the provisions of the law establishing the authority, body or agency in the performance or assisting the Council in its work;
 
-(b) request and obtain from any person, including  any government authority, agency, institution or individual, statistical or other information relevant to the functions of the Council;
+(b) request and obtain from any person, including any government authority, agency, institution or individual, statistical or other information relevant to the functions of the Council;
 
 (c) assign responsibilities to any government authority, agency, institution or individual in the public and private sectors;
 
@@ -264,11 +264,11 @@ For the purpose of implementing the Vision Programme, the Council shall have  p
 
 (f) prescribe action for any government authority, agency, institution or individual for the attainment of identified specific Vision 2010 programmes;
 
-(g) issue guidelines and circulars regarding plan  preparation, implementation and control to all relevant bodies and persons;
+(g) issue guidelines and circulars regarding plan preparation, implementation and control to all relevant bodies and persons;
 
-(h) establish monitoring offices in States, Local  Government Areas and Area Councils; and
+(h) establish monitoring offices in States, Local Government Areas and Area Councils; and
 
-(i) do such other things which, in the opinion of  the Council, are calculated to facilitate the effective carrying out of the functions of the Council under this Act.
+(i) do such other things which, in the opinion of the Council, are calculated to facilitate the effective carrying out of the functions of the Council under this Act.
 
 ### PART III
 
@@ -282,7 +282,7 @@ The Council shall appoint such number of standing technical committees for such 
 
 (1) A technical committee shall consist of a chairman and such other persons as the Council may, from time to time, determine who shall be appointed mainly from among members of the Vision 2010 Committee and serve on such terms and conditions as may be specified in their letters of appointment.
 
-(2) The members of a technical committee shall be  paid such remunerations, allowances and benefits as the Federal Government may, from time to time, determine.
+(2) The members of a technical committee shall be paid such remunerations, allowances and benefits as the Federal Government may, from time to time, determine.
 
 (3) A member of the Council may be appointed to serve on any technical committee of the Council.
 
@@ -292,11 +292,11 @@ A technical committee shall—
 
 (a) monitor and report to the Council, the overall implementation process in order to ensure that implementation agencies in the public and private sectors act in the spirit of the National Vision;
 
-(b) ensure that the overall implementation of the  Vision 2010 Report is on course and alert the Council on deviations;
+(b) ensure that the overall implementation of the Vision 2010 Report is on course and alert the Council on deviations;
 
-(c) continually draw the attention of the Council  to implementation lapses wherever;
+(c) continually draw the attention of the Council to implementation lapses wherever;
 
-(d) participate nationally and internationally in  mass mobilisation and support building activities;
+(d) participate nationally and internationally in mass mobilisation and support building activities;
 
 (e) provide the Council with periodic reports on all implementation activities;
 
@@ -326,7 +326,7 @@ Staff
 
 (d) perform such other functions as may, from time to time, be assigned to him by the Council.
 
-(3) The other staff of the Council shall be drawn  from the civil or public service of the Federation or of a State and from the private sector.
+(3) The other staff of the Council shall be drawn from the civil or public service of the Federation or of a State and from the private sector.
 
 ### PART V
 
@@ -338,7 +338,7 @@ There shall be established and maintained for the Council a fund into which shal
 
 (a) all subventions and budgetary allocation from the Federal Government;
 
-(b) all sums and contributions from States, local  governments and area councils;
+(b) all sums and contributions from States, local governments and area councils;
 
 (c) all sums accruing to the Council by way of gifts, endowment, bequests, grants or other contributions by persons and organisations;
 
@@ -356,7 +356,7 @@ The Council shall, from to time, apply the funds at its disposal to—
 
 (c) pay salaries, allowances and benefits of members of staff of the Council;
 
-(d) pay other overhead allowances, benefits and other administrative costs of the Council and such expenses as may, from time  to time, be necessary in running the affairs of the Council; and
+(d) pay other overhead allowances, benefits and other administrative costs of the Council and such expenses as may, from time to time, be necessary in running the affairs of the Council; and
 
 (e) undertake such activities as are connected with all or any of the functions of the Council under this Act;
 
@@ -364,7 +364,7 @@ The Council shall, from to time, apply the funds at its disposal to—
 
 (1) The Council may accept gifts of land, money or other property on such terms and conditions, if any, as may be specified by the person or organisation making the gift.
 
-(2) The Council shall not accept any gift if the conditions attached by the person or organisation making the gift are inconsistent with  the functions of the Council under this Act or the interest of the country.
+(2) The Council shall not accept any gift if the conditions attached by the person or organisation making the gift are inconsistent with the functions of the Council under this Act or the interest of the country.
 
 17. Annual estimates, accounts and audit
 

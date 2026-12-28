@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -6,13 +6,13 @@ ARRANGEMENT OF SECTIONS
 
 2. Interpretation.
 
-3. Incorporation of  Nigerian Red Cross Society.
+3. Incorporation of Nigerian Red Cross Society.
 
 4. Purposes of the Society.
 
 5. Recognition as Voluntary Aid Society.
 
-6. Government of  Society.
+6. Government of Society.
 
 7. Power to make rules.
 
@@ -28,19 +28,19 @@ NIGERIAN RED CROSS SOCIETY ACT
 
 An Act to incorporate the Nigerian Red Cross Society. [L.N. 205 of 1961. 1960 No. 52.]
 
-[1st January, 1961]              [Commencement.]
+[1st January, 1961] [Commencement.]
 
 1. Short title and application
 
 (1) This Act may be cited as the Nigerian Red Cross Society Act.
 
-(2) This Act shall apply throughout the Federation, so however that it shall not have effect in a State unless and until the Governor of the State by notice in the State Gazette declares it shall apply.
+(2) This Act shall apply throughout the Federation, so however that it shall not have effect in a State unless and until the Governor of the State by notice in the State Gazette declares it shall apply.
 
 2. Interpretation
 
 In this Act-
 
-"the Society" means the Nigerian Red Cross Society constituted by this Act.
+"the Society" means the Nigerian Red Cross Society constituted by this Act.
 
 3. Incorporation of Nigerian Red Cross Society
 
@@ -50,7 +50,7 @@ For the purpose of maintaining and carrying on the objects set out in section 4 
 
 (1) The general purposes of the Society shall be-
 
-(a) in time of war, to furnish volunteer aid to the sick and wounded both of armies and among non-belligerents, and to prisoners of  war and civilian sufferers from the effects of war, in accordance with the spirit and conditions of the conventions set out in the Schedule to this Act;
+(a) in time of war, to furnish volunteer aid to the sick and wounded both of armies and among non-belligerents, and to prisoners of war and civilian sufferers from the effects of war, in accordance with the spirit and conditions of the conventions set out in the Schedule to this Act;
 
 (b) to perform all the duties devolved upon a national society by each nation which has acceded to the said conventions;
 
@@ -66,7 +66,7 @@ Provided that nothing in such purposes shall be inconsistent with the provisions
 
 (1) The Society shall be recognised by the Government of the Federation as a Voluntary Aid Society, auxiliary to the public authorities, for the purposes of the said conventions and shall have the right to have and use in carrying out its purposes as an emblem and badge a red cross with vertical and horizontal arms of the same length on and completely surrounded by a white ground.
 
-(2) The Society is hereby authorised, with or without the co-operation of any other society, organisation or association which may have been accorded similar powers by an Act of the National Assembly, to act in matters of relief under the said conventions.
+(2) The Society is hereby authorised, with or without the co-operation of any other society, organisation or association which may have been accorded similar powers by an Act of the National Assembly, to act in matters of relief under the said conventions.
 
 6. Government of Society
 
@@ -92,19 +92,19 @@ Provided that nothing in such purposes shall be inconsistent with the provisions
 
 (d) the custody of the property of the Society and the keeping and auditing of accounts;
 
-(e) the use of the Red Cross emblem and badge by officers and members of the Society;
+(e) the use of the Red Cross emblem and badge by officers and members of the Society;
 
-(f) the making of appeals to the public for financial or other support for the Society;
+(f) the making of appeals to the public for financial or other support for the Society;
 
-(g) the terms on which the Society may accept grants or subventions from Governments or other public authorities;
+(g) the terms on which the Society may accept grants or subventions from Governments or other public authorities;
 
 (h) the terms on which the Society may associate with other voluntary organizations for any purpose which is included among the purposes of the Society;
 
-(i) the qualifications and functions of the members of the Society and their organisation in various classes according to their qualifications: Provided that the Society shall not withhold membership from any citizen of  Nigeria on grounds of race, sex, religion, or political opinions.
+(i) the qualifications and functions of the members of the Society and their organisation in various classes according to their qualifications: Provided that the Society shall not withhold membership from any citizen of Nigeria on grounds of race, sex, religion, or political opinions.
 
 (2) Rules made under this section shall be such as to ensure the impartiality and the political, religious and economic independence of the Society and its existence as a voluntary, public and self-governing organisation.
 
-(3) Notwithstanding anything contained in section 10 of the Interpretation Act, it shall not be necessary for any rules made by the Central Council under this section to be published in the Federal Gazette, buta copy of any such rules shall be furnished to the Minister responsible for defence.
+(3) Notwithstanding anything contained in section 10 of the Interpretation Act, it shall not be necessary for any rules made by the Central Council under this section to be published in the Federal Gazette, buta copy of any such rules shall be furnished to the Minister responsible for defence.
 
 8. Offences
 

@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -98,7 +98,7 @@ CITATION
 
 An Act to provide for the registration of the profession of architects by the Architects Registration Council of Nigeria, and for all other matters connected with that profession.
 
-COMMENCEMENT:      [3rd July, 1969]
+COMMENCEMENT: [3rd July, 1969]
 
 Architects Registration Council of Nigeria
 
@@ -466,7 +466,7 @@ Interpretation, etc.
 
 "approved" means for the time being approved by the Council under section 9 of this Act;
 
-"approved architectural qualification" means a qualification which is approved by the Council  this Act;
+"approved architectural qualification" means a qualification which is approved by the Council this Act;
 
 "architect" means any person professionally entitled to registration under this Act;
 
@@ -646,7 +646,7 @@ _________________________
 
 ARCHITECTS (DISCIPLINARY TRIBUNAL AND ASSESSORS) RULES: [L.N. 71 of 1972.] Under Paragraphs 2 and 4 (2) of the Second Schedule
 
-COMMENCEMENT:                        [14th November, 1972]
+COMMENCEMENT: [14th November, 1972]
 
 Composition of Tribunal
 
@@ -798,9 +798,9 @@ _____________________
 
 QUALIFICATIONS FOR REGISTRATION OF ARCHITECTS AND ARCHITECTURAL FIRMS REGULATION: [Paragraph 2 (1); First Schedule]
 
-COMMENCEMENT:     [24th April, 1997]
+COMMENCEMENT: [24th April, 1997]
 
-### PART I:         Qualifications for the Registration of Architects
+### PART I: Qualifications for the Registration of Architects
 
 Recognised qualifications
 
@@ -1018,13 +1018,13 @@ Information required
 
 (a) practise as principals and be issued with the Council's seal for their drawings;
 
-(b) design and hold professional responsibility for the execution of building projects of any magnitude or   complexity.
+(b) design and hold professional responsibility for the execution of building projects of any magnitude or complexity.
 
 (3) Architects working for the Federal, a State or Local Government or any public institution shall have the same level of responsibility as specified in paragraph (2) of this regulation.
 
 (4) Provisionally registered Architects shall not take responsibility for any building above two floors in height, until they have passed the Institute's Professional Practice Competence examination and have been fully registered.
 
-### PART II:        QUALIFICATION FOR THE REGISTRATION OF ARCHITECTURAL FIRMS
+### PART II: QUALIFICATION FOR THE REGISTRATION OF ARCHITECTURAL FIRMS
 
 Architectural Firms liable for registration
 
@@ -1040,7 +1040,7 @@ CATEGORY A:
 
 CATEGORY B:
 
-b. Architectural firms incorporated under the Companies and Allied Matters Act, as amended, limited liability companies in which all the directors and shareholders are  professional architects may be registered only if they possess the following, that is-
+b. Architectural firms incorporated under the Companies and Allied Matters Act, as amended, limited liability companies in which all the directors and shareholders are professional architects may be registered only if they possess the following, that is-
 
 (i) the fully registered Nigerian architects hold 60 per cent of the shares jointly or severally in the body corporate;
 
@@ -1128,9 +1128,9 @@ Procedure for registration
 
 (i) Application fee ………………………………… N800;
 
-(ii) Registration fee  ……………………………….N5,000;
+(ii) Registration fee ……………………………….N5,000;
 
-(iii) Certificate of Registration ………………  N2,000;
+(iii) Certificate of Registration ……………… N2,000;
 
 (iv) Annual renewal fee …………………………… N3,000;
 

@@ -154,7 +154,7 @@ FEDERAL HIGH COURT ACT
 
 An Act to establish the Federal High Court as a High Court with certain special powers and to provide for all other matters connected therewith.
 
-[COMMENCEMENT                             13th April 1973]
+[COMMENCEMENT 13th April 1973]
 
 ### Part I - The Constitution of the Federal High Court
 

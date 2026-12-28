@@ -30,7 +30,7 @@ TELECOMMUNICATIONSAND POSTAL OFFENCES (AMENDMENT) ACT, 2016
 
 AnAct to amend the Telecommunications and Postal Offences Act Cap. T4, Laws of the Federation of Nigeria, 2004 by reviewing the penalty provisions under the act; and for related matters
 
-{              }        Commencement
+{ } Commencement
 
 ENACTEDby the National Assembly of the Federal Republic of Nigeria-
 
@@ -98,7 +98,7 @@ Amendmentof section 37
 
 (i) substituting for the expression, “not less than N100,000”, in line 1, the expression, “N250,000.00”, and
 
-(b) paragraph  (b), by substituting for the expression, “N500,000”, the expression, “N2,000,000.00”.
+(b) paragraph (b), by substituting for the expression, “N500,000”, the expression, “N2,000,000.00”.
 
 Citation
 

@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENTOF SECTIONS
 
@@ -82,7 +82,7 @@ CITATION
 
 An Act to provide for the establishment of Community Banks and for matters connected therewith.
 
-COMMENCEMENT  [28th April, 1990]
+COMMENCEMENT [28th April, 1990]
 
 1. Establishment of a Community Bank, etc.
 

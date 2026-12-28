@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -90,7 +90,7 @@ INSTITUTE OF PERSONNEL MANAGEMENT OF NIGERIA ACT
 
 An Act to provide for the establishment of the Institute of Personnel Management of Nigeria and for matters connected therewith.
 
-[23rd November, 1992]                                                                       [Commencement.]
+[23rd November, 1992] [Commencement.]
 
 ### PART I
 
@@ -328,7 +328,7 @@ Registration
 
 (3) Any period during which the approval of the Council under this section for a course, qualification or institution is withdrawn, the course, qualification or institution shall not be treated as approved under this section; but the withdrawal of such an approval shall not prejudice the registration or eligibility for registration of any person who, by virtue of the approval, was registered or eligible for registration immediately before the approval was withdrawn.
 
-(4) The giving or withdrawal of an approval under this section shall have effect from such date, either before or after the execution of the instrument signifying the  giving or withdrawal of the approval, as the Council may specify in that instrument and the Council shall-
+(4) The giving or withdrawal of an approval under this section shall have effect from such date, either before or after the execution of the instrument signifying the giving or withdrawal of the approval, as the Council may specify in that instrument and the Council shall-
 
 (a) publish as soon as possible a copy of every such instrument in the print media; and
 
@@ -360,7 +360,7 @@ Professional discipline
 
 (1) There shall be a tribunal to be known as the Personnel Management Disciplinary Tribunal (in this Act hereafter referred to as "the Tribunal"), which shall be charged with the duty of considering and determining any case referred to it by the Panel established by the following provisions of this section, and any other case of which the Tribunal has cognisance under the following provisions of this Act.
 
-(2) The Tribunal shall consist of the chairman of the Council and six other members            appointed by the Council.
+(2) The Tribunal shall consist of the chairman of the Council and six other members appointed by the Council.
 
 (3) There shall be a body, to be known as Personnel Management Investigating Panel (in this Act referred to as "the Panel") which shall be charged with the duty of-
 
@@ -434,7 +434,7 @@ A person shall be deemed as a personnel management practitioner if, in considera
 
 (c) the fees to be paid by personnel management practitioners; and
 
-(d) restrictions on the right to practice when all prescribed conditions have not been            met.
+(d) restrictions on the right to practice when all prescribed conditions have not been met.
 
 (2) The Council may also make rules prescribing the amount and due date for payment of the annual subscription and for such purpose, different amounts may be prescribed by the rules according as the member of the Institute is a fellow, member, an associate, or an affiliate, or a registered graduate and student.
 

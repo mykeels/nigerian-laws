@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -80,13 +80,13 @@ Supplementary provisions relating to the Disciplinary Committee and the Investig
 
 THIRD SCHEDULE
 
-Accepted minimum qualification for the purpose of registration on  the register established under this Act
+Accepted minimum qualification for the purpose of registration on the register established under this Act
 
 MEDICAL REHABILITATION THERAPISTS (REGISTRATION, ETe.) ACT
 
 An Act to establish the Medical Rehabilitation Therapists Registration Board and to make incidental provisions therefore.
 
-[30th September, 1988]                                              [Commencement.]
+[30th September, 1988] [Commencement.]
 
 The Board
 

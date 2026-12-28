@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -20,7 +20,7 @@ An Act to enable Nigeria to become a member of the International Monetary Fund, 
 
 [1960 No. 47.]
 
-[30th September, 1960]                                                                       [Commencement.]
+[30th September, 1960] [Commencement.]
 
 1. Short title
 
@@ -60,7 +60,7 @@ Subject to the provisions of section 6 of this Act, the Minister is hereby autho
 
 (1) There shall be paid out of the Development Fund or the Consolidated Revenue Fund, on the warrant of the Minister, all sums required for the purposes of paying-
 
-(a) the subscription payable to the Fund in accordance with section 2 of Article II of the Fund Agreement and the Resolution of the Board of Governors of the  Fund relating to membership of the Federation in the Fund;
+(a) the subscription payable to the Fund in accordance with section 2 of Article II of the Fund Agreement and the Resolution of the Board of Governors of the Fund relating to membership of the Federation in the Fund;
 
 (b) any sums payable to the Fund under paragraph (b) or paragraph (d) of section 8 of Article IV of the Fund Agreement (which relates to changes in the par or foreign exchange values of currencies of members);
 
@@ -90,7 +90,7 @@ Subject to the provisions of section 6 of this Act, the Minister is hereby autho
 
 (1) The juridical personality of the Fund, the Bank, the Corporation and the Association is recognised by the Federation and in particular the capacity to contract, to acquire and dispose of immovable and movable property, and to institute legal proceedings; the provision regarding judicial process contained in section 3 of Article IX of the Fund Agreement, in section 3 of Article VIII of the Bank Agreement, in section 3 of Article VI of the Corporation Agreement and in section 3 of Article VI of the Corporation Agreement and in section 3 of Article VIII of the Association Agreement respectively, shall and in section 3 of Article VIII of the Association Agreement respectively, shall have the force of law in Nigeria.
 
-(2) Without prejudice to the powers conferred by section 3 of the Diplomatic Immunities and Privileges Act, the President shall by order make such provisions as are necessary for carrying into effect any of the provisions of the Fund Agreement, the Bank Agreement, the Corporation Agreement and the Association Agreement, relating to the status, immunities and privileges of the Fund, the Bank, the Corporation and the  Association and their respective governors, executive directors, directors, alternates, officers and employees, or any of the provisions of the Fund Agreement as to the unenforceability of exchange contracts.
+(2) Without prejudice to the powers conferred by section 3 of the Diplomatic Immunities and Privileges Act, the President shall by order make such provisions as are necessary for carrying into effect any of the provisions of the Fund Agreement, the Bank Agreement, the Corporation Agreement and the Association Agreement, relating to the status, immunities and privileges of the Fund, the Bank, the Corporation and the Association and their respective governors, executive directors, directors, alternates, officers and employees, or any of the provisions of the Fund Agreement as to the unenforceability of exchange contracts.
 
 6. Certain provisions not to take effect
 

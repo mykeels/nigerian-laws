@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENTOF SECTIONS
 
@@ -14,7 +14,7 @@ An Act to make other provision for the designation of Acts in Nigeria.
 
 [1967 No. 57.]
 
-[28th December, 1961]                           [Commencement.]
+[28th December, 1961] [Commencement.]
 
 DESIGNATIONOF ENACTMENTS ACT
 
@@ -34,7 +34,7 @@ DESIGNATIONOF ENACTMENTS ACT
 
 (b) to affect the Nigeria (Constitution) Order in Council, 1960; or
 
-(c) to confer extra-territorial operation on any Act, Ordinance, Law, regulation, order, plan, deed, instrument or other document in respect of any matter or thing made or done or omitted   to be made or done before the first day of October 1960, being the date of the coming into operation of the Nigeria (Constitution) Order in Council,1960.
+(c) to confer extra-territorial operation on any Act, Ordinance, Law, regulation, order, plan, deed, instrument or other document in respect of any matter or thing made or done or omitted to be made or done before the first day of October 1960, being the date of the coming into operation of the Nigeria (Constitution) Order in Council,1960.
 
 DESIGNATIONOF ENACTMENTS ACT
 

@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -10,7 +10,7 @@ INTERNAL LOANS ACT
 
 An Act to authorise the raising of development loans in Nigeria and for purposes connected therewith.
 
-[12th May, 1962]                                                                                   [Commencement.]
+[12th May, 1962] [Commencement.]
 
 1. Power to raise loans in Nigeria for development
 
@@ -20,7 +20,7 @@ An Act to authorise the raising of development loans in Nigeria and for purposes
 
 (a) the purposes of the development programme; and
 
-(b) for the making of loans to the governments of the States on such terms as may  be approved by the said Minister.
+(b) for the making of loans to the governments of the States on such terms as may be approved by the said Minister.
 
 (2) No loan shall be made to the government of a State by virtue of subsection (1) of this section unless there is in force a law made by the House of Assembly of the State authorising that government to raise loans from the Government of the Federation and providing that the loans shall not be used otherwise than for the purposes of a development plan approved by that House of Assembly.
 

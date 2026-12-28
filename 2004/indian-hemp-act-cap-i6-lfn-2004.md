@@ -48,7 +48,7 @@ INDIAN HEMP ACT
 
 An Act to make the planting, cultivation, importation, etc. of Indian hemp an of- fence and to make provisions for other related matters.
 
-[31st March, 1966]                                                                                 [Commencement.]
+[31st March, 1966] [Commencement.]
 
 ### PART I
 
@@ -194,15 +194,15 @@ Where, in any proceedings for any offence under this Act involving the doing of 
 
 [Cap. D1.]
 
-(a) Section 17               (Powers of inspection);
+(a) Section 17 (Powers of inspection);
 
 (b) Section 19 (4) (Attempt to commit offence, incitement etc.);
 
 (c) Section 19 (5) (Offences by companies);
 
-(d) Section 20               (Burden of proof);
+(d) Section 20 (Burden of proof);
 
-(e) Section 21               (Power of arrest),
+(e) Section 21 (Power of arrest),
 
 shall apply in relation to offences under this Act as they apply in relation to offences against the Dangerous Drugs Act.
 

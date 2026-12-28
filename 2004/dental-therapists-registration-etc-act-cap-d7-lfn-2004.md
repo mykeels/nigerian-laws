@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -52,7 +52,7 @@ Establishment of the Dental Therapists Registration Board of Nigeria, etc.
 
 20. Power of the Board to consider matters relating to training.
 
-### PART V -  Professional discipline
+### PART V - Professional discipline
 
 21. Establishment of Disciplinary Committee and Investigating Panel.
 
@@ -92,7 +92,7 @@ DENTAL THERAPISTS (REGISTRATION, ETC.) ACT
 
 An Act to establish the Dental Therapists Registration Board of Nigeria; to make provisions for determining the standard of knowledge and skill to be attained by persons seeking to become registered as dental therapists and for matters connected therewith.
 
-[25th August, 1993]                      [Commencement. ]
+[25th August, 1993] [Commencement. ]
 
 ### PART I - Establishment of the Dental Therapists Registration Board of Nigeria, etc.
 
@@ -436,7 +436,7 @@ but that person shall not interfere with the giving of any instruction or the ho
 
 (b) a registered person is judged by the Disciplinary Committee to be guilty of infamous conduct in a professional respect; or
 
-(c) the Disciplinary Committee is satisfied that the name of a person has been fraudulently registered,  the Disciplinary Committee may give any of directions mentioned in subsection (2) of this section.
+(c) the Disciplinary Committee is satisfied that the name of a person has been fraudulently registered, the Disciplinary Committee may give any of directions mentioned in subsection (2) of this section.
 
 (2) The Disciplinary Committee may give a direction under subsection (1) of this section-
 
@@ -650,9 +650,9 @@ Accepted minimum qualification for the purpose of registration on
 
 the register established under this Act
 
-1. D.N.I.D.TH  Diploma of the National Institute of Dental Therapists.
+1. D.N.I.D.TH Diploma of the National Institute of Dental Therapists.
 
-2. H.N.D.B.Sc  in Dental Therapy or equivalent qualification plus a proficiency certificate in the case of dental surgery assistants.
+2. H.N.D.B.Sc in Dental Therapy or equivalent qualification plus a proficiency certificate in the case of dental surgery assistants.
 
 ______________________________
 

@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -92,7 +92,7 @@ FEDERAL AIRPORTS AUTHORITY OF NIGERIA ACT
 
 An Act to establish the Federal Airports Authority of Nigeria.
 
-[31st August, 1995]                                              [Commencement.]
+[31st August, 1995] [Commencement.]
 
 ### PART I
 

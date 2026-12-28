@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -38,7 +38,7 @@ An Act to prescribe a National Drug Formulary and Essential Drugs List and to pr
 
 [1989 No. 43.]
 
-[13th December, 1989]                                                [Commencement.]
+[13th December, 1989] [Commencement.]
 
 1. National Drug Formulary and Essential Drugs List
 
@@ -60,7 +60,7 @@ No person shall import into, advertise, display for sale, sell or manufacture in
 
 (b) there is intolerance or lack of response to the common drugs listed;
 
-(c) a drug of greater activity than the one in the  List was not included in the List due to insufficient experience with it under local conditions, he may, on the recommendation of the appropriate body, permit the importation or manufacture of such drug and the inclusion of such drug in the List.
+(c) a drug of greater activity than the one in the List was not included in the List due to insufficient experience with it under local conditions, he may, on the recommendation of the appropriate body, permit the importation or manufacture of such drug and the inclusion of such drug in the List.
 
 4. Establishment of Review Committee and membership
 

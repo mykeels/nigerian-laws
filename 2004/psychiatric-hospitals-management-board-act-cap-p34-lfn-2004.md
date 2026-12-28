@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -52,7 +52,7 @@ Affiliations
 
 An Act to establish a Management Board for the running of psychiatric hospitals established by the Federal Government and to provide for their affiliation with teaching hospital mentioned in the Act.
 
-[28th September, 1979]                       [Commencement.]
+[28th September, 1979] [Commencement.]
 
 Establishment of the Board of Management, etc.
 
@@ -84,13 +84,13 @@ Establishment of the Board of Management, etc.
 
 (3) The chairman shall be appointed by the President on the recommendation of the Minister.
 
-(4) The members specified in paragraphs (a) to (c) and (f) and (g) ofsubsection (1) of this section are hereafter referred to as "ex-officio members".
+(4) The members specified in paragraphs (a) to (c) and (f) and (g) ofsubsection (1) of this section are hereafter referred to as "ex-officio members".
 
 (5) The provisions of the First Schedule to this Act shall have effect with respect to the constitution of the Board and other matters therein mentioned.
 
 3. Tenure of office of members
 
-(1) The chairman or any member of the Board other than an ex-officio member shall-
+(1) The chairman or any member of the Board other than an ex-officio member shall-
 
 (a) hold office for such period, not exceeding four years, and on such terms as may be specified in his letter of appointment;
 
@@ -168,7 +168,7 @@ Provided that nothing in this paragraph shall be construed as entitling any pers
 
 (g) two persons from the local government area where the hospital is situated, to be appointed by the Minister for their interest in medical care or social welfare.
 
-7. Use of State government medical institutions by the Board
+7. Use of State government medical institutions by the Board
 
 Subject to the provisions of this section, the Minister may at the request of the Board arrange with the person in charge of any State government medical institution for the person aforesaid to make available to the Board such facilities at that institution as the Board may request.
 
@@ -242,7 +242,7 @@ and if the Board, after considering the report of the investigating committee, i
 
 (2) The Medical Director may in a case of misconduct by a member of the staff which in the opinion of the Medical Director is prejudicial to the interest of a hospital, suspend any such member and any such suspension shall forthwith be reported to the Board.
 
-(3) For good cause, any member of the staff may be suspended from his duties or his appointment may be terminated by the Board; and for the purposes of this section, "good cause" means-
+(3) For good cause, any member of the staff may be suspended from his duties or his appointment may be terminated by the Board; and for the purposes of this section, "good cause" means-
 
 (a) a conviction for any offence which the Board considers to be such as to render the person concerned unfit for the discharge of the functions of his office; or
 
@@ -266,7 +266,7 @@ and if the Board, after considering the report of the investigating committee, i
 
 (6) Nothing in the foregoing provisions of this section shall prevent the Board from making regulations for the discipline of students and all other categories of employees of the hospitals as the Board may prescribe.
 
-(7) Regulations made under subsection (6) of this section need not be published in the Federal Gazette but the Board shall bring them to the notice of all affected persons in such manner as it may from time to time determine.
+(7) Regulations made under subsection (6) of this section need not be published in the Federal Gazette but the Board shall bring them to the notice of all affected persons in such manner as it may from time to time determine.
 
 14. Discipline of junior staff
 
@@ -318,25 +318,25 @@ The Board shall prepare and submit to the President, through the Minister, not l
 
 In this Act, unless the context otherwise requires-
 
-"Board" means the Psychiatric Hospitals Management Board;
+"Board" means the Psychiatric Hospitals Management Board;
 
-"chairman" means the chairman of the Board;
+"chairman" means the chairman of the Board;
 
-"functions" includes powers and duties;
+"functions" includes powers and duties;
 
-"hospitals" includes all institutions (however called) controlled by the Board;
+"hospitals" includes all institutions (however called) controlled by the Board;
 
-"junior staff' means staff of such grade as may be determined from time to time by the Board;
+"junior staff' means staff of such grade as may be determined from time to time by the Board;
 
-"medical student" means a student whose course of instruction is--
+"medical student" means a student whose course of instruction is--
 
 (a) designed (either alone or in conjunction with other courses) to enable him to qualify as a medical practitioner; or
 
 (b) designed for the further training of medical practitioners;
 
-"Minister" means the Minister responsible for health matters;
+"Minister" means the Minister responsible for health matters;
 
-"student" means a person enrolled at an institution controlled by the Board for the purpose of pursuing a course of instruction at the institution.
+"student" means a person enrolled at an institution controlled by the Board for the purpose of pursuing a course of instruction at the institution.
 
 20. Short title
 
@@ -352,7 +352,7 @@ Proceedings of the Board
 
 1. Subject to the provisions of this Act and section 27 of the Interpretation Act (which pro- vides for the decisions of a statutory body to be taken by a majority of the members of the body and for the person presiding to have a second or casting vote), the Board may make standing orders regulating the proceedings of the Board or any committee thereof.
 
-2. The quorum of the Board shall be five which shall include the chairman and at least one other member who is not an ex-officio member;and the quorum of any committee of the Board shall be determined by the Board.
+2. The quorum of the Board shall be five which shall include the chairman and at least one other member who is not an ex-officio member;and the quorum of any committee of the Board shall be determined by the Board.
 
 3. (1) The Board shall elect from among its number a member to be the deputy chairman of the Board for such period as the Board may determine, so however that a deputy chairman who ceases to be a member shall cease to be deputy chairman.
 
@@ -398,7 +398,7 @@ SECOND SCHEDULE [Section 1 (1 ).]
 
 Hospitals under the control and management of the Board
 
-1. The Psychiatric  Hospital, Yaba, Lagos.
+1. The Psychiatric Hospital, Yaba, Lagos.
 
 2. The Psychiatric Hospital, Aro, Abeokuta.
 
@@ -410,7 +410,7 @@ Affiliations
 
 Hospital
 
-Name of teaching hospital to which affiliated
+Name of teaching hospital to which affiliated
 
 1.
 

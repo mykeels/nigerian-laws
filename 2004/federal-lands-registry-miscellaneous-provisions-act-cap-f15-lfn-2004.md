@@ -28,7 +28,7 @@ FEDERAL LANDS REGISTRY (MISCELLANEOUS PROVISIONS) ACT
 
 An Act to provide for the establishment of the Federal Lands Registry to register all titles to Federal Government lands and for matters connected therewith.
 
-[14th February, 1992]                  [Commencement. ]
+[14th February, 1992] [Commencement. ]
 
 WHEREAS the Federal Government is desirous of effecting proper control over the records relating to Federal Government land holdings;
 
@@ -44,7 +44,7 @@ AND WHEREAS it is essential to ascertain the extent of Federal Government lands 
 
 (b) capable of suing and being sued in its corporate name; and
 
-(c) capable of acquiring, holding or disposing of any property, movable or immovable, for the  purpose of carrying out its functions.
+(c) capable of acquiring, holding or disposing of any property, movable or immovable, for the purpose of carrying out its functions.
 
 (3) The headquarters of the Registry shall be situated in Lagos and there shall be established a branch office of the Registry in each State of the Federation and the Federal Capital Territory, Abuja.
 
@@ -68,21 +68,21 @@ The functions of the Registry shall be-
 
 (c) the indexing of all registered documents;
 
-(d) the maintenance of a strong room for the safety of all documents lodged with the   Registry;
+(d) the maintenance of a strong room for the safety of all documents lodged with the Registry;
 
-(e) the attendance to enquiries as may arise, from time to time, on registration of   documents, which shall include searches and examination of documents;
+(e) the attendance to enquiries as may arise, from time to time, on registration of documents, which shall include searches and examination of documents;
 
-(f) the maintenance of links with the State Land Registries in order to protect the interests   of the Federal Government in land matters;
+(f) the maintenance of links with the State Land Registries in order to protect the interests of the Federal Government in land matters;
 
-(g) the preparation and maintenance of intelligence sheets for all Federal Government  allocations throughout Nigeria;
+(g) the preparation and maintenance of intelligence sheets for all Federal Government allocations throughout Nigeria;
 
 (h) the maintenance of the index cards for all sheets and allocations on them;
 
-(i) the preparation and maintenance of Cadastral Survey Ordinance sheets in the Registry's  branch offices in each State of the Federation and the Federal Capital Territory, Abuja and updating them from time to time;
+(i) the preparation and maintenance of Cadastral Survey Ordinance sheets in the Registry's branch offices in each State of the Federation and the Federal Capital Territory, Abuja and updating them from time to time;
 
-(j) acting as the custodian of all plans and sheets relating to instruments registered in the  Registry;
+(j) acting as the custodian of all plans and sheets relating to instruments registered in the Registry;
 
-(k) the production of films and blue prints of all plans of the control sheet relating to   registered instruments; and
+(k) the production of films and blue prints of all plans of the control sheet relating to registered instruments; and
 
 (l) the production of certified true copies of any instrument such as deeds, plans or sheets.
 
@@ -118,11 +118,11 @@ The Registry may, from time to time, apply the proceeds of the fund established 
 
 (a) to the cost of administration of the Registry;
 
-(b) to the payment of salaries, fees or other remuneration or allowances, pensions, superannuation allowances and gratuities payable to the employees of the Registry and of fees to agents, so however that no payment of any kind under this paragraph (except   such as may be expressly authorised) shall be made to any person who is in receipt of emoluments from the Federal Government or of aState;
+(b) to the payment of salaries, fees or other remuneration or allowances, pensions, superannuation allowances and gratuities payable to the employees of the Registry and of fees to agents, so however that no payment of any kind under this paragraph (except such as may be expressly authorised) shall be made to any person who is in receipt of emoluments from the Federal Government or of aState;
 
 (c) for the maintenance of any property acquired or vested in the Registry; and
 
-(d) for and in connection with all or any of the functions of the Registry under or pursuant   to this Act.
+(d) for and in connection with all or any of the functions of the Registry under or pursuant to this Act.
 
 8. Annual estimates, accounts and audit
 

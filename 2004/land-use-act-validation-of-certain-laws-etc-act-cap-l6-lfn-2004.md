@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -10,7 +10,7 @@ LAND USE ACT (VALIDATION OF CERTAIN LAWS, ETC.) ACT
 
 An Act to regularise the issuance of regulations by State Governments pursuant to the Land Use Act.
 
-[28th September, 1979]                                     [Commencement.]
+[28th September, 1979] [Commencement.]
 
 1. Validation of certain laws, etc.
 

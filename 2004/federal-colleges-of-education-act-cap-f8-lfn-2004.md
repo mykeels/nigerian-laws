@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -78,7 +78,7 @@ FEDERAL COLLEGES OF EDUCATION ACT
 
 An Act to establish the Federal Colleges of Education listed in the Act, whose function among other things shall be to provide full-time courses of teaching, instruction and training in technology, applied science, commerce, arts, social sciences, humanities and management and to carry out research in the development and adaptation of techniques; and also make provision for the appointment of a Provost and the officials of each College to carry out the administration and the discipline of students of the College.
 
-[14th March, 1986]                      [Commencement.]
+[14th March, 1986] [Commencement.]
 
 ### PART I
 
@@ -112,11 +112,11 @@ Establishment of Federal Colleges of Education
 
 (a) a representative of the Federal Ministry responsible for education;
 
-(b) a representative of the university, who in the case of degree awarding Colleges, shall  come from the university to which the Colleges are affiliated for the purpose of moderation;
+(b) a representative of the university, who in the case of degree awarding Colleges, shall come from the university to which the Colleges are affiliated for the purpose of moderation;
 
 (c) a representative of the alumni association of the College;
 
-(d) three persons appointed on individual merit on a nationwide basis who should have  wide experience of service in the public or private sector;
+(d) three persons appointed on individual merit on a nationwide basis who should have wide experience of service in the public or private sector;
 
 (e) two representatives of the Academic Board of the College;
 
@@ -152,9 +152,9 @@ Establishment of Federal Colleges of Education
 
 (2) The office of a member appointed under sections 3 (1) (d) and 3 (2) (d) of this Act shall become vacant if-
 
-(a) the member resigns his office by notice in writing under his hand, addressed to the  Minister; or
+(a) the member resigns his office by notice in writing under his hand, addressed to the Minister; or
 
-(b) the Minister is satisfied that it is not in the interest of the College for the person  appointed to continue in office and notifies the member in writing to that effect.
+(b) the Minister is satisfied that it is not in the interest of the College for the person appointed to continue in office and notifies the member in writing to that effect.
 
 5. Functions of each College
 
@@ -200,7 +200,7 @@ Thefunctions of each College shall be-
 
 (l) institute and award fellowships, medals, prizes and other titles;
 
-(m) mount exhibitions and displays designed to foster an appreciation of trends in and the scope and   requirements of education;
+(m) mount exhibitions and displays designed to foster an appreciation of trends in and the scope and requirements of education;
 
 (n) erect, provide, equip and maintain such educational, recreational and residential facilities as the College may require;
 
@@ -218,7 +218,7 @@ Thefunctions of each College shall be-
 
 (2) The Visitor shall, not less than once in every five years, conduct a visitation of the College or appoint a visitation panel consisting of not less than five experts to conduct the visitation-
 
-(a) for the purpose of evaluating the academic and administrative performance of the  College; or
+(a) for the purpose of evaluating the academic and administrative performance of the College; or
 
 (b) for such other purpose or in respect of any other affairs of the College as the Visitor may deem fit.
 
@@ -416,7 +416,7 @@ Financial provisions
 
 (2) There shall be paid and credited to the fund established under subsection (1) of this section-
 
-(a) such sums as may from time to time be granted to the Council by the Federal Government  through the National Commission for Colleges of Education;
+(a) such sums as may from time to time be granted to the Council by the Federal Government through the National Commission for Colleges of Education;
 
 (b) all moneys raised for the purposes of the Council by way of gifts, grants-in-aid or testamentary disposition; and
 
@@ -512,7 +512,7 @@ FIRST SCHEDULE
 
 List of Colleges of Education
 
-(a     Federal College of Education (Technical), Gombe, Bauchi State;
+(a Federal College of Education (Technical), Gombe, Bauchi State;
 
 (b) FederalCollege of Education (Technical), Akoka, Yaba, Lagos;
 

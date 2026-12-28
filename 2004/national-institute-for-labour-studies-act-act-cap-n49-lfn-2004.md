@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -48,7 +48,7 @@ NATIONAL INSTITUTE FOR LABOUR STUDIES ACT
 
 An Act to establish the National Institute for Labour Studies and its governing Council, set out its functions and provide for the appointment of a Director who shall be in charge of the day-to-day running of the Institute and other matters ancillary thereto.
 
-[Commencement.]   [27th September, 1984]
+[Commencement.] [27th September, 1984]
 
 Establishment, etc., of the National Institute for Labour Studies
 
@@ -62,9 +62,9 @@ Establishment, etc., of the National Institute for Labour Studies
 
 The objects of the Institute shall be-
 
-(a) to provide workers’ education generally, so as to enhance the role of trade unions in the social and economic development of the country and equip trade union officials and managers with skills normally required for collective bargaining and joint consultation, in fostering the growth of  better labour and management relations;
+(a) to provide workers’ education generally, so as to enhance the role of trade unions in the social and economic development of the country and equip trade union officials and managers with skills normally required for collective bargaining and joint consultation, in fostering the growth of better labour and management relations;
 
-(b) to provide opportunities for policy makers in  the field of labour and social policy in industry, in the trade unions and  in government, to acquire by personal experience a full understanding of the issues which confront them in their day-to-day work;
+(b) to provide opportunities for policy makers in the field of labour and social policy in industry, in the trade unions and in government, to acquire by personal experience a full understanding of the issues which confront them in their day-to-day work;
 
 (c) to provide and arrange comparative study and investigation of the principles and techniques of trade unionism and thereby assist Government in evolving a virile and well-organised trade union movement capable of giving full and responsible expression to the needs of workers and the aspirations of the country;
 
@@ -122,7 +122,7 @@ Without prejudice to the generality of the provisions of section 4 of this Act, 
 
 (b) to appoint such administrative and other members of the staff of the Institute as may appear necessary or expedient;
 
-(c) to exercise disciplinary control over members  of the staff of the Institute;
+(c) to exercise disciplinary control over members of the staff of the Institute;
 
 (d) to prescribe the terms and conditions of service including salaries, allowances, pensions and other remunerations, for all members of the staff of the Institute after consultation with the appropriate department in the Federal Civil Service Commission;
 
@@ -132,7 +132,7 @@ Without prejudice to the generality of the provisions of section 4 of this Act, 
 
 (g) to enter into such contracts as may be necessary or expedient for carrying into effect the provisions of this Act;
 
-(h) to acquire and hold such movable or immovable  property as may be necessary or expedient for carrying into effect the provisions of this Act and for the same purpose may sell, lease, mortgage or otherwise alienate or dispose of any property acquired, provided the Minister so consents; and
+(h) to acquire and hold such movable or immovable property as may be necessary or expedient for carrying into effect the provisions of this Act and for the same purpose may sell, lease, mortgage or otherwise alienate or dispose of any property acquired, provided the Minister so consents; and
 
 (i) to do anything which in its opinion is calculated to facilitate the carrying out of the objects of the Institute and to promote its best interest.
 
@@ -174,7 +174,7 @@ Staff of the Institute
 
 10. Pensions
 
-(1) It is hereby declared that service in the Institute shall be public service for the purposes of the Pensions Act and, accordingly, officers and other staff of the Institute shall in respect of their service in the Institute  be entitled to such pensions, gratuities and other retirement benefits as are prescribed thereunder, so however that nothing in this Act shall prevent the appointment of a person  to any office on terms which preclude the grant of a pension and gratuity in respect of that office.
+(1) It is hereby declared that service in the Institute shall be public service for the purposes of the Pensions Act and, accordingly, officers and other staff of the Institute shall in respect of their service in the Institute be entitled to such pensions, gratuities and other retirement benefits as are prescribed thereunder, so however that nothing in this Act shall prevent the appointment of a person to any office on terms which preclude the grant of a pension and gratuity in respect of that office.
 
 (2) For the purposes of the application of the provisions of the Pensions Act, any powers exercisable thereunder by a Minister or other authority of the Government of the Federation (not being the power to make regulations under section 23 thereof), are hereby vested in and shall be exercisable by the Institute and not by any other person or authority.
 
@@ -194,11 +194,11 @@ Miscellaneous
 
 (6) The Director shall, as soon as may be, after the end of the financial year to which the accounts relate, cause the accounts of the Institute to be audited by auditors appointed by the Institute from the list of auditors and in accordance with guidelines supplied by the Auditor-General for the Federation.
 
-(7) The Director shall on the completion of the audit of the accounts of the Institute for each financial year, prepare and submit to the  Council, not later than six months after the financial year to which the accounts relate, the reports of the audit setting out-
+(7) The Director shall on the completion of the audit of the accounts of the Institute for each financial year, prepare and submit to the Council, not later than six months after the financial year to which the accounts relate, the reports of the audit setting out-
 
 (a) general observations and recommendations of the auditors on the financial affairs of the Institute for the year and on any important financial matters which the auditors desire to bring to the notice of the Council; and
 
-(b) detailed observations and the recommendations  of the auditors on all aspects of the finances of the Institute for that year.
+(b) detailed observations and the recommendations of the auditors on all aspects of the finances of the Institute for that year.
 
 12. Power to accept gifts
 

@@ -1,4 +1,4 @@
-# 
+#
 
 Arrangement of Sections
 
@@ -134,7 +134,7 @@ Interpretation.
 
 Citation.
 
-NATIONAL HOSPITAL FOR WOMEN AND CHILDREN, ABUJA (ESTABLISHMENT, ETC.) DECREE NO 36 OF 1999
+NATIONAL HOSPITAL FOR WOMEN AND CHILDREN, ABUJA (ESTABLISHMENT, ETC.) DECREE NO 36 OF 1999
 
 10th May 1999
 
@@ -496,7 +496,7 @@ Supplementary Provisions Relating to the Board
 
 Proceedings of the Board
 
-1          (1) Subject to this Decree and section 27 of Interpretation Act, the Board may make standing orders regulating its proceedings or those of any of its committees.
+1 (1) Subject to this Decree and section 27 of Interpretation Act, the Board may make standing orders regulating its proceedings or those of any of its committees.
 
 (2) The quorum of the Board shall be the Chairman or person presiding at the meeting and 5 other member's of the Bo 2 of whom shall be ex-officio members, and the quorum of committee of the Board shall be as determined by the Board.
 

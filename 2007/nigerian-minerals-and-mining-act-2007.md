@@ -1,8 +1,8 @@
-# 
+#
 
 EXPLANATORY MEMORANDUM
 
-This Act repeals the Minerals and Mining Act, No. 34 of 1999 and re-enacts the Nigerian Minerals and Mining Act 2007 for the purposes of regulating all aspects of the exploration and exploitation of solid minerals in Nigeria; and for related purposes.
+This Act repeals the Minerals and Mining Act, No. 34 of 1999 and re-enacts the Nigerian Minerals and Mining Act 2007 for the purposes of regulating all aspects of the exploration and exploitation of solid minerals in Nigeria; and for related purposes.
 
 ARRANGEMENT OF SECTIONS
 
@@ -358,9 +358,9 @@ CHAPTER 6 - Miscellaneous Provisions
 
 NIGERIAN MINERALS AND MINING ACT
 
-An Act to repeal the Minerals and Mining Act, No. 34 of 1999 and re-enact the Nigerian Minerals and Mining Act 2007 for the purposes of regulating all aspects of the exploration and exploitation of solid minerals in Nigeria; and for related purposes.
+An Act to repeal the Minerals and Mining Act, No. 34 of 1999 and re-enact the Nigerian Minerals and Mining Act 2007 for the purposes of regulating all aspects of the exploration and exploitation of solid minerals in Nigeria; and for related purposes.
 
-[29th March, 2007]                              [Commencement.]
+[29th March, 2007] [Commencement.]
 
 ENACTED by the National Assembly of the Federal Republic of Nigeria.
 
@@ -370,7 +370,7 @@ CHAPTER 1 - Minerals, Exploration, Mining and Quarrying
 
 1. Control of property in minerals, water, etc. vested in the State
 
-(1) The entire property in and control of all mineral resources in, under or upon any land in Nigeria, its contiguous continental shelf and all rivers, streams and watercourses throughout Nigeria, any area covered by its territorial waters or constituency and the Exclusive Economic Zone is and shall be vested in the Government of the Federation for and on behalf of the people of Nigeria.
+(1) The entire property in and control of all mineral resources in, under or upon any land in Nigeria, its contiguous continental shelf and all rivers, streams and watercourses throughout Nigeria, any area covered by its territorial waters or constituency and the Exclusive Economic Zone is and shall be vested in the Government of the Federation for and on behalf of the people of Nigeria.
 
 (2) All lands in which minerals have been found in commercial quantities shall, from the commencement of this Act be acquired by the Government of the Federation in accordance with the provisions of the Land Use Act.
 
@@ -414,7 +414,7 @@ Subject to the provision of this Act, the Minister shall-
 
 (e) ensure that in the exploitation of the mineral resources, an equitable balance is maintained between foreign and indigenous interest;
 
-(f) create an enabling environment for the private investors, both foreign and domestic by providing adequate infrastructure for mining activities, and identify areas where  Government intervention is desirable in achieving policy goals and proper perspective in mineral resources development;
+(f) create an enabling environment for the private investors, both foreign and domestic by providing adequate infrastructure for mining activities, and identify areas where Government intervention is desirable in achieving policy goals and proper perspective in mineral resources development;
 
 (g) accelerate the development of technical and professional manpower required in the mineral sector;
 
@@ -440,7 +440,7 @@ Subject to the provision of this Act, the Minister shall-
 
 (r) facilitate the development of indigenous technical and professional manpower required in the mineral resources sector;
 
-(s) co-operate on behalf of the Federal Government with other Governments and international agencies in respect of matters relating to Nigeria's mineral  resources;
+(s) co-operate on behalf of the Federal Government with other Governments and international agencies in respect of matters relating to Nigeria's mineral resources;
 
 (t) do such other things as are reasonably necessary or expedient for the performance of his functions under this Act; and
 
@@ -660,7 +660,7 @@ The Mines Environmental Compliance Department shall in addition to any other fun
 
 20. Delegationof powers by the Minister
 
-(1) The Minister may, by notification in the Gazette, delegate to any department or officer of the Ministry the exercise or performance, subject to such conditions and restrictions as may be prescribed in the notification, of any function conferred on the Minister under this Act provided that it shall not apply to any function of the Minister to make Regulations.
+(1) The Minister may, by notification in the Gazette, delegate to any department or officer of the Ministry the exercise or performance, subject to such conditions and restrictions as may be prescribed in the notification, of any function conferred on the Minister under this Act provided that it shall not apply to any function of the Minister to make Regulations.
 
 (2) An officer authorised in writing by the officer in charge of the Mines Inspectorate Department may enter any mineral title area where mining operations are being carried out under this Act, or which is within the general area of the mineral title for the purposes of inspecting such operations and he shall be provided by the mineral titleholder with any information reasonably requested for the purpose of making a report.
 
@@ -766,7 +766,7 @@ An annual capital cost indexation, whereby the unclaimed balance of capital cost
 
 (3) The Minister may defer payment of royalty on any minerals for a specific period, on the approval of the Federal Executive Council.
 
-34. Establishmentof the Solid Minerals Development Fund
+34. Establishmentof the Solid Minerals Development Fund
 
 (1) There is hereby established a fund to be known as the Solid Minerals Development Fund (in this Chapter of this Act referred to as "the Fund").
 
@@ -782,7 +782,7 @@ An annual capital cost indexation, whereby the unclaimed balance of capital cost
 
 (e) provision of infrastructure in mines land.
 
-35. Managementboard of the Fund
+35. Managementboard of the Fund
 
 (1) The Fund shall be managed by a body to be known as the Solid Minerals Development Board (in this Chapter of the Act referred to as "the Board") which shall be a body corporate with perpetual succession and a common seal and may sue and be sued in its corporate name.
 
@@ -894,7 +894,7 @@ Money in the Fund which may at any time be surplus to the current needs of the F
 
 (4) The data required to be provided under subsection (1) of this section, shall be provided to the Nigerian Geological Survey Agency in such a manner as is sufficient for the identification of the core or sample and the location and geological horizon of its origin.
 
-(5) The data required to be submitted under subsection (1) of this section, shall be kept confidential and shall not be disclosed to the general public until the earlier of-
+(5) The data required to be submitted under subsection (1) of this section, shall be kept confidential and shall not be disclosed to the general public until the earlier of-
 
 (a) a period of 5 years after its submission; or
 
@@ -904,7 +904,7 @@ Money in the Fund which may at any time be surplus to the current needs of the F
 
 (6) When disclosure of the data is required by the general public, it shall be made available in accordance with the format stated in the Regulations.
 
-(7) Any person that undertakes or is involved in the search for or exploitation of mineral  resources in contravention of the provisions of subsection (1) of this section shall be guilty of an offence.
+(7) Any person that undertakes or is involved in the search for or exploitation of mineral resources in contravention of the provisions of subsection (1) of this section shall be guilty of an offence.
 
 44. Discoveryof radio-active minerals
 
@@ -920,7 +920,7 @@ Money in the Fund which may at any time be surplus to the current needs of the F
 
 (a) such officer acquired by virtue of his official capacity or former official capacity; and
 
-(b) it would be reasonable to expect a person in his official capacity or former official capacity not to disclose except for the proper performance of the functions attached to  that official capacity, shall not make improper use of such information to gain, directly or indirectly, an advantage for himself or for any other person.
+(b) it would be reasonable to expect a person in his official capacity or former official capacity not to disclose except for the proper performance of the functions attached to that official capacity, shall not make improper use of such information to gain, directly or indirectly, an advantage for himself or for any other person.
 
 (2) An officer appointed under this Act shall within thirty days of his appointment disclose any mineral title he may have or interest therein at the time of his appointment.
 
@@ -930,7 +930,7 @@ No officer shall directly or indirectly acquire any mineral title under this Act
 
 46. Grant of mineral titles
 
-(1) Subject to the provisions of this Act, the right to search for or exploit mineral resources  is obtained through one of the following mineral titles in the form of-
+(1) Subject to the provisions of this Act, the right to search for or exploit mineral resources is obtained through one of the following mineral titles in the form of-
 
 (a) a Reconnaissance Permit;
 
@@ -1056,7 +1056,7 @@ A Reconnaissance Permit shall be issued for a period of one year and is renewabl
 
 (1) A Reconnaissance Permit, confers on the holder the right to—
 
-(a) obtain access into, enter on or fly over any land within the territory of Nigeria available for mining purposes to search for mineral resources on a non-exclusive basis; and
+(a) obtain access into, enter on or fly over any land within the territory of Nigeria available for mining purposes to search for mineral resources on a non-exclusive basis; and
 
 (b) obtain and remove surface samples in small quantities.
 
@@ -1082,13 +1082,13 @@ A Reconnaissance Permit shall be issued for a period of one year and is renewabl
 
 (d) explore on an exclusive basis for all mineral resources and to carry out the operations and work necessary for the achievement of this objective;
 
-(e) take, remove and export specimens and samples not exceeding such limit as prescribed in the Regulations to be reasonably required for purposes of analysis;
+(e) take, remove and export specimens and samples not exceeding such limit as prescribed in the Regulations to be reasonably required for purposes of analysis;
 
-(f) conduct bulk sampling and trial processing of mineral resources not exceeding such limit as is reasonably required for determining mining potential;
+(f) conduct bulk sampling and trial processing of mineral resources not exceeding such limit as is reasonably required for determining mining potential;
 
 (g) sell specimens and samples obtained from exploration activities or from bulk sampling and trial processing; and
 
-(h) while engaged in exploration, take timber other than protected trees and use water from any lake, or watercourse not the subject of a Water Use Permit for domestic purposes, in accordance with Regulations; and sink or drill shafts or wells and dig holes and trenches.
+(h) while engaged in exploration, take timber other than protected trees and use water from any lake, or watercourse not the subject of a Water Use Permit for domestic purposes, in accordance with Regulations; and sink or drill shafts or wells and dig holes and trenches.
 
 (2) Who has fulfilled all the conditions attached and subject to the provisions of this Act, shall be entitled to the grant of a Mining Lease for any mineral for which he was authorised to explore (the authority not having been determined by a notice) under the provisions of this Act in respect of any portion of the area included in the licence
 
@@ -1098,19 +1098,19 @@ A Reconnaissance Permit shall be issued for a period of one year and is renewabl
 
 (a) conduct exploration activities in a safe, friendly, skilful, efficient and workmanlike manner in accordance with the Regulations
 
-(b) conduct exploration activities in an environmentally and socially responsible manner
+(b) conduct exploration activities in an environmentally and socially responsible manner
 
 (c) if intending to explore on land occupied subject to a right of occupancy, give notice to the Chairman of the affected Local Government Area concerned and to the holder of the right of occupancy or the user or occupier of the land before commencing exploration activities on the land; and where the mineral title area is within more than one Local Government Area, the mineral titleholder shall give notice to the respective chairmen of the Local Government Areas concerned and the holders of rights of occupancy or the users and occupiers of land affected accordingly;
 
-(d) maintain and restore, the land that is the subject of the licence to a safe state from any disturbance resulting from exploration activities, including, but not limited to filling up any shafts, wells, holes or trenches made by the titleholder, and in compliance with applicable environmental laws and regulations;
+(d) maintain and restore, the land that is the subject of the licence to a safe state from any disturbance resulting from exploration activities, including, but not limited to filling up any shafts, wells, holes or trenches made by the titleholder, and in compliance with applicable environmental laws and regulations;
 
-(e) not abstract, divert or discharge water or effluent from any watercourse except in compliance with a Water Use Permit and Regulations;
+(e) not abstract, divert or discharge water or effluent from any watercourse except in compliance with a Water Use Permit and Regulations;
 
-(f) not explore in any forest reserve except with the approval of the Minister and in consultation with other relevant authorities and subject to such conditions as may be specified in the Regulations;
+(f) not explore in any forest reserve except with the approval of the Minister and in consultation with other relevant authorities and subject to such conditions as may be specified in the Regulations;
 
 (g) compensate users or occupiers of land for damage to land and property resulting from activities in the exploration area;
 
-(h) allow geological surveys and mapping by Government agencies and scientific surveys by educational institutions as provided for in this Act, if such activities will not interfere with exploration operations;
+(h) allow geological surveys and mapping by Government agencies and scientific surveys by educational institutions as provided for in this Act, if such activities will not interfere with exploration operations;
 
 (i) submit information and such periodical reports as may be prescribed in the Regulations; and
 
@@ -1244,15 +1244,15 @@ and to produce such books upon request from duly authorised officers; and
 
 (d) the holder has duly notified, compensated, or offered compensation to all users of land within the Mining Lease Areas as provided for under this Act or in the event of a dispute, after the matter has been resolved by arbitration.
 
-(2) The holder of a Mining Lease, except a Mining Lease for Mineral Water Exploitation, is required to have resolved the matters specified in subsection (1) (a) and (b) of this section within three years from the issue of the Mining Lease, failing which the Mining Lease may be temporarily suspended without affecting the rental payments that shall continue and without prejudice to the transfer right of the titleholder under the provisions of this Act.
+(2) The holder of a Mining Lease, except a Mining Lease for Mineral Water Exploitation, is required to have resolved the matters specified in subsection (1) (a) and (b) of this section within three years from the issue of the Mining Lease, failing which the Mining Lease may be temporarily suspended without affecting the rental payments that shall continue and without prejudice to the transfer right of the titleholder under the provisions of this Act.
 
-(3) The holder of a Mining Lease for Mineral Water Exploitation is required to have complied with the conditions specified in subsection (1) (a) and (b) of this section within two years from the issue of the Mining Lease for Mineral Water, failing which the Mining Lease may be suspended.
+(3) The holder of a Mining Lease for Mineral Water Exploitation is required to have complied with the conditions specified in subsection (1) (a) and (b) of this section within two years from the issue of the Mining Lease for Mineral Water, failing which the Mining Lease may be suspended.
 
 72. Rights to graze livestock by occupier of land or holder of certificate of occupancy
 
 Subject to this Act and any other enactment, the lawful occupier of any land within an area subject to Mining Lease shall retain the right to graze livestock upon or to cultivate the surface of the land in so far as the grazing or cultivation does not interfere with the mining operations in the Mining Lease Area.
 
-73. Technicalsupervision of mining under a Mining Lease
+73. Technicalsupervision of mining under a Mining Lease
 
 (1) A Mining Lease shall not be granted by the Minister to any company unless the company has employed a person who possesses adequate professional qualification and experience in mining and the Minister is satisfied that the company shall, during the currency of the lease, have such qualified person in its employment.
 
@@ -1270,7 +1270,7 @@ Subject to this Act and any other enactment, the lawful occupier of any land wit
 
 (b) six months in the case of a lode lease; or
 
-(c) such further period, if any, as the Mines Inspectorate may allow, the plant, building  and property of the lessee on the land, the subject of the lease, shall become the property of the Federal Government and may be dealt with and disposed of in lieu of the rent, royalty or other payments, as the case may be.
+(c) such further period, if any, as the Mines Inspectorate may allow, the plant, building and property of the lessee on the land, the subject of the lease, shall become the property of the Federal Government and may be dealt with and disposed of in lieu of the rent, royalty or other payments, as the case may be.
 
 ### PART VI: Quarrying
 
@@ -1286,7 +1286,7 @@ This Part applies in relation to all naturally occurring quarriable minerals, su
 
 (3) Pursuant to section 1 (1) of this Act, except as provided in this Part, no person shall conduct any quarry operation on any land in Nigeria, its contiguous continental shelf and all rivers, streams and watercourses throughout Nigeria, any area covered by its territorial waters or constituency and the Exclusive Economic Zone, or divert or impound water for that purpose.
 
-(4) In this section, "industrial use" includes sale, bargain and usage for or in connection with any industry or trade and excludes sand dredging for the improvement of navigability of waterways, in so far as the sand dredged is not sold or used for commercial purposes.
+(4) In this section, "industrial use" includes sale, bargain and usage for or in connection with any industry or trade and excludes sand dredging for the improvement of navigability of waterways, in so far as the sand dredged is not sold or used for commercial purposes.
 
 77. Area and validity of quarry lease
 
@@ -1362,7 +1362,7 @@ No person shall, in the course of exploration or carrying out mining operations 
 
 (a) will cause appreciable damage to the road, tramway or railway; or
 
-(b) substantially increase the cost of its upkeep, may call on the user to contribute to the cost of upkeep.
+(b) substantially increase the cost of its upkeep, may call on the user to contribute to the cost of upkeep.
 
 (3) Where a person uses a road, tramway or railway constructed by another person in such a manner as to interfere materially with the free use and enjoyment of it, the person who constructed the road, tramway or railway may call on that user to limit his use of the road in order to stop the interference.
 
@@ -1374,9 +1374,9 @@ No person shall, in the course of exploration or carrying out mining operations 
 
 (7) A person who is constructing a road, tramway or railway shall display and keep displayed, adequate notice drawing attention to any bridges or culverts and to any precautions necessary, in the use of the road, tramway or railway and the user of a motor vehicle who neglects the precautions notified shall be liable to reimburse the person who constructed it, the cost of any damage occurring to a bridge or culvert by him.
 
-(8) For the purpose of this section "road, tramway or railway" includes a road, tramway or railway constructed by a local community or person and used in connection with exploration or mining operations.
+(8) For the purpose of this section "road, tramway or railway" includes a road, tramway or railway constructed by a local community or person and used in connection with exploration or mining operations.
 
-83. Obstructionof right of way prohibited
+83. Obstructionof right of way prohibited
 
 No person shall, except in relation to minerals designated by the Minister as strategic in accordance with the provisions of this Act in the course of exploration or carrying on mining operations under this Act impede or obstruct the right of way over any public road.
 
@@ -1436,7 +1436,7 @@ The panel of inquiry shall determine the cause of the accident including-
 
 89. Interpretationof this Part
 
-In this Part of this Act "serious injury" means-
+In this Part of this Act "serious injury" means-
 
 (a) a fractured skull, pelvis, arm, thigh, spine, forearm or leg; or
 
@@ -1456,7 +1456,7 @@ CHAPTER 2 - Small-scale Mining
 
 (2) All lease holders shall carry out effective rehabilitation of the mined out areas to the satisfaction of the Mines Environmental Compliance Department and also pay prescribed rehabilitation fee, proportionate to their profits as a way to defray further cost of rehabilitation and reclamation.
 
-(3) The Small-scale and Artisanal Mining Department shall ensure that      mining activities are restricted to the established zones of mineralisation.
+(3) The Small-scale and Artisanal Mining Department shall ensure that mining activities are restricted to the established zones of mineralisation.
 
 91. Extension services
 
@@ -1488,7 +1488,7 @@ CHAPTER 3 - Possession and Purchase of Minerals
 
 92. Exemption
 
-The provisions of this Part do not apply to bona fide specimens of mineralogical, geological, or educational interest or to the receipt by an employer of minerals from his tributers.
+The provisions of this Part do not apply to bona fide specimens of mineralogical, geological, or educational interest or to the receipt by an employer of minerals from his tributers.
 
 93. Possessionof minerals
 
@@ -1498,7 +1498,7 @@ No person, other than an officer of the Ministry authorised in that behalf by th
 
 (b) the person holds a permit to possess or purchase that mineral issued under the provisions of this Act; or
 
-(c) the person is in respect of that mineral within the meaning of regulations made under this Act, a duly authorised agent or employee of any person permitted by paragraphs (a) and (b) ofthis subsection to possess that mineral.
+(c) the person is in respect of that mineral within the meaning of regulations made under this Act, a duly authorised agent or employee of any person permitted by paragraphs (a) and (b) ofthis subsection to possess that mineral.
 
 94. Purchaseof minerals
 
@@ -1520,7 +1520,7 @@ CHAPTER 4 - Environmental Considerations and Rights of Host Communities
 
 (1) Nothing in this Act shall be construed as preventing any citizen of Nigeria from winning, subject to such conditions as may be prescribed by the Minister, salt, soda, potash or galena from any land (other than land within the area of mining lease or land) designated by the Minister as security land pursuant to section 1 (2) of this Act from which it has been the custom of the members of the community to which he belongs to win before the coming into force of this Act.
 
-(2) The Minister may by order published in the Gazette direct the provisions of subsection (1) of this section to apply, within such local limits as may be prescribed by the order, to any mineral which the Minister is satisfied has before the commencement of this Act been customarily won by any community.
+(2) The Minister may by order published in the Gazette direct the provisions of subsection (1) of this section to apply, within such local limits as may be prescribed by the order, to any mineral which the Minister is satisfied has before the commencement of this Act been customarily won by any community.
 
 (3) Where before the commencement of this Act, it was the custom of the members of any community to win any of the minerals to which subsections (1) and (2) of this section apply from any lands over which a mining lease is granted, the lease shall, during the continuance of the lease, pay to the members of that community as means to determine best a Government levied value.
 
@@ -1588,7 +1588,7 @@ Where, by reason of the grant or existence of a mining lease, the President, in 
 
 The acceptance of any rent by or on behalf of the State shall not be held to operate as waiver by the State of-
 
-(a) any forfeiture accruing by reason of  the breach of any of the provisions of this Act, or the Regulations made under it; or
+(a) any forfeiture accruing by reason of the breach of any of the provisions of this Act, or the Regulations made under it; or
 
 (b) any covenant or condition, express or implied, in any lease granted under any previous enactment or instrument.
 
@@ -1740,7 +1740,7 @@ Every holder of an Exploration Licence, Small-scale Mining Lease, Mining Lease, 
 
 (6) In the case of its approval, the Mines Environmental Compliance Department shall ensure the implementation of the Environmental Protection and Rehabilitation Program.
 
-121. Establishment of the Environmental Protection and Rehabilitation Fund
+121. Establishment of the Environmental Protection and Rehabilitation Fund
 
 (1) The Minister shall establish an Environmental Protection and Rehabilitation Fund for the purpose of guaranteeing the environmental obligations of holders of mineral titles as provided under this Act.
 
@@ -1784,11 +1784,11 @@ Every holder of an Exploration Licence, Small-scale Mining Lease, Mining Lease, 
 
 (b) suspend payment of any amount payable from the Environmental Protection and Rehabilitation Fund to the defaulting titleholder in accordance with the provisions of this Part, and the Mining Lease shall thereon become liable to suspension.
 
-123. Pollution of watercourse prohibited
+123. Pollution of watercourse prohibited
 
 No person shall, in the course of mining or exploration for minerals, pollute or cause to be polluted any water or watercourse in the area within the Mining Lease or beyond that area.
 
-124. Purification of water
+124. Purification of water
 
 Every person who uses water in connection with mining operation, whether for-
 
@@ -1808,7 +1808,7 @@ A licensee or lessee shall pay compensation to the owner or occupier-
 
 (b) who suffers damages as a result of pollution of any source of water, used for domestic and other purposes, as a consequence of the exploration or operations in any work connected with the property, for any such damage not otherwise made good.
 
-126. Deposit of tailings
+126. Deposit of tailings
 
 (1) The Minister may by regulations prescribe the quantity of tailing that may be deposited in any natural watercourse by a lessee under this Act.
 
@@ -1876,7 +1876,7 @@ A person who--
 
 133. Offences
 
-A mineral titleholder who is guilty of an offence under section 131 is liable to have his licence revoked and on conviction at the first instance, to a fine not less than N20,000,000; and imprisonment of not less five years, if the offence is a continuing one, whether or not it is a first offence, the person convicted shall, in addition, be liable to a fine of N 20,000 in respect of each day during which the offence continues.
+A mineral titleholder who is guilty of an offence under section 131 is liable to have his licence revoked and on conviction at the first instance, to a fine not less than N20,000,000; and imprisonment of not less five years, if the offence is a continuing one, whether or not it is a first offence, the person convicted shall, in addition, be liable to a fine of N 20,000 in respect of each day during which the offence continues.
 
 134. Salting
 
@@ -1890,7 +1890,7 @@ A person who-
 
 135. Use of false or fraudulent scales
 
-A person who keeps or uses any false or fraudulent scale or weight for weighing ores, metals or minerals, or uses any false or fraudulent assay scale or weight or enriched fluxes used for ascertaining the assay value of minerals, knowing them to be false or fraudulent commits an offence under this Act, and is liable on conviction to a fine of not less than N100,000.00 or more than N1,000,000.00 or to imprisonment for a term not less than 1 year or to both fine and imprisonment.
+A person who keeps or uses any false or fraudulent scale or weight for weighing ores, metals or minerals, or uses any false or fraudulent assay scale or weight or enriched fluxes used for ascertaining the assay value of minerals, knowing them to be false or fraudulent commits an offence under this Act, and is liable on conviction to a fine of not less than N100,000.00 or more than N1,000,000.00 or to imprisonment for a term not less than 1 year or to both fine and imprisonment.
 
 136. Misrepresentation
 
@@ -1914,11 +1914,11 @@ A person who without lawful authority wilfully breaks, defaces or removes or in 
 
 (2) A person who commits an offence under section 137 and subsection (1) of this section is liable on conviction-
 
-(a) at the first instance, to a fine not exceeding N500,000.00 or to imprisonment for a term not exceeding 2 years or to both the fine or imprisonment; and
+(a) at the first instance, to a fine not exceeding N500,000.00 or to imprisonment for a term not exceeding 2 years or to both the fine or imprisonment; and
 
 (b) at a second or subsequent offence, to imprisonment for a term not exceeding 5 years or below 2 years.
 
-(3) If the offence is a continuing one whether or not it is a first offence, the person convicted shall, in addition, be liable to a fine of N10,000.00 in respect of each day or part of a day during which the offence continues.
+(3) If the offence is a continuing one whether or not it is a first offence, the person convicted shall, in addition, be liable to a fine of N10,000.00 in respect of each day or part of a day during which the offence continues.
 
 139. Offence by a body of persons
 
@@ -1946,7 +1946,7 @@ A person who without lawful authority wilfully breaks, defaces or removes or in 
 
 (1) Any dispute arising between the holder of a mineral title and the Government in respect of the interpretation and application of this Act, its Regulations and the terms and conditions of mineral titles shall be resolved, in the first instance, on an amicable basis.
 
-(2) Where the dispute is in the nature of a bona fide investment dispute, and such dispute is not amicably settled as provided under subsection (1) of this section, it shall be resolved in accordance with the provisions of the Nigerian Investment Promotions Commission Act, Cap. N117, Laws of the Federation of Nigeria, 2004.
+(2) Where the dispute is in the nature of a bona fide investment dispute, and such dispute is not amicably settled as provided under subsection (1) of this section, it shall be resolved in accordance with the provisions of the Nigerian Investment Promotions Commission Act, Cap. N117, Laws of the Federation of Nigeria, 2004.
 
 (3) Any other dispute between the holder of a mineral title and the Government shall be resolved in the Federal High Court, if not settled in accordance with the provisions of subsection (1) or (2) of this section.
 
@@ -1964,13 +1964,13 @@ Miscellaneous Provisions
 
 (a) before the mineral is entered for export declared on the appropriate customs entry from the State from which the mineral was extracted; and
 
-(b) on demand made by the prescribed authority, furnish the information relating to any mineral which the exporter has exported under paragraph (a) of this subsection within the time and in the manner as may be required.
+(b) on demand made by the prescribed authority, furnish the information relating to any mineral which the exporter has exported under paragraph (a) of this subsection within the time and in the manner as may be required.
 
 (2) A person who does not comply with any of the provisions of subsection (1) of this section, commits an offence and is liable on conviction-
 
-(a) at the first instance, to a fine not exceeding N500,000.00 or to imprisonment for a term not exceeding 2 years or to both the fine or imprisonment; and
+(a) at the first instance, to a fine not exceeding N500,000.00 or to imprisonment for a term not exceeding 2 years or to both the fine or imprisonment; and
 
-(b) at a second or subsequent offence, to a fine not exceeding Nl million or to imprisonment for a term not exceeding 5 years or both.
+(b) at a second or subsequent offence, to a fine not exceeding Nl million or to imprisonment for a term not exceeding 5 years or both.
 
 (3) A proper officer of the Nigerian Customs Service may refuse to accept the entry of any mineral in respect of which he is satisfied that the provisions of subsection (1) of this section have not been complied with.
 
@@ -1978,7 +1978,7 @@ Miscellaneous Provisions
 
 (1) Whenever any mineral is exported solely for the purpose of analysis or experiment or as a scientific specimen, the certificate shall be forwarded to the Minister and the person exporting the sample shall obtain a certificate of the result of analysis of the sample and deliver, within six months of the exports of the sample, a true copy of the certificate to the Minister.
 
-(2) A person who fails to comply with the provisions of this section commits an offence and is liable on conviction to a fine of not more than N100,000.00 and not less than N50,000.00.
+(2) A person who fails to comply with the provisions of this section commits an offence and is liable on conviction to a fine of not more than N100,000.00 and not less than N50,000.00.
 
 145. Boundary
 
@@ -2018,7 +2018,7 @@ Every mineral title, temporary title or mining lease shall be bounded by vertica
 
 (7) In the event of the death of the mineral titleholder the laws of succession shall apply.
 
-(8) The transferor of a mineral title shall remain liable for the performance of any obligations arising out of acts or contracts made in respect of the Mineral Title Area, including environmental obligations, incurred prior to the date of the transfer as well as for any claims for damages or injuries by bona fide third parties.
+(8) The transferor of a mineral title shall remain liable for the performance of any obligations arising out of acts or contracts made in respect of the Mineral Title Area, including environmental obligations, incurred prior to the date of the transfer as well as for any claims for damages or injuries by bona fide third parties.
 
 (9) Where the transfer under this section is in the nature of a security interest, the holder of the mineral title shall remain liable for all obligations in respect of the mineral title until the later in time of redemption of the security or the expiration of the mineral title.
 
@@ -2060,7 +2060,7 @@ Where the holder of a mineral title applies during the pendency of his title for
 
 (d) the holder of the mineral title has surrendered the original title document.
 
-151. Revocation ofmineral title
+151. Revocation ofmineral title
 
 (1) Without prejudice to the power of the Minister to determine a mineral title in any other manner, the Minister may, revoke any mineral title if-
 
@@ -2082,7 +2082,7 @@ Where the holder of a mineral title applies during the pendency of his title for
 
 (2) A mineral title shall be revoked upon written advice of the Minister and after thirty days notice of the intention to revoke the mineral title containing in detail the grounds thereof is given to the holder and during the period fixed the holder has failed to remedy the breach or remove the grounds for revocation within the required period.
 
-(3) Any notice issued by the Minister and sent by registered mail to the last known address in Nigeria or given in person to an authorised representative of the mineral titleholder in Nigeria or published in the Gazette, shall for all purposes be sufficient notice of the revocation of the mineral title to the mineral titleholder.
+(3) Any notice issued by the Minister and sent by registered mail to the last known address in Nigeria or given in person to an authorised representative of the mineral titleholder in Nigeria or published in the Gazette, shall for all purposes be sufficient notice of the revocation of the mineral title to the mineral titleholder.
 
 152. Delivery of documents
 
@@ -2104,7 +2104,7 @@ The failure of the recipient of the notice under this section to deliver the sai
 
 155. Continuing obligations of mineral titleholder
 
-Notwithstanding the revocation of a mineral title in accordance with this Act the mineral title or permit holder, shall remain liable for the performance of any obligations arising out of the mineral title, including environmental obligations, incurred prior to the date of revocation as well as for any claims for damages or injuries by bona fide third parties.
+Notwithstanding the revocation of a mineral title in accordance with this Act the mineral title or permit holder, shall remain liable for the performance of any obligations arising out of the mineral title, including environmental obligations, incurred prior to the date of revocation as well as for any claims for damages or injuries by bona fide third parties.
 
 156. Appeal of revocation
 
@@ -2164,13 +2164,13 @@ The decision of the Mining Cadastre Office to revoke a mineral title shall be su
 
 (5) The compensation payable pursuant to subsection (4) of this section may in default of an agreement be claimed and determined by arbitration and shall, in case of any disturbance or damage caused by any employee of Government or by staff or student of the educational institution, be payable by the Government or the educational institution as the case may be.
 
-161. Repeal of the Minerals and Mining Act, 1999
+161. Repeal of the Minerals and Mining Act, 1999
 
 (1) The Minerals and Mining Decree No. 34 of 1999 is hereby repealed.
 
 (2) The repeal of the enactment specified in subsection (1) of this section shall not affect anything done or purported to be done under the repealed Act.
 
-162. Savings in respect of Office holders
+162. Savings in respect of Office holders
 
 Any person who, immediately before the commencement of this Act, was holding any Office to which appointments may be made under this Act shall continue in that Office and be deemed for the purposes of this Act to have been so appointed.
 
@@ -2232,127 +2232,127 @@ Any person who, immediately before the commencement of this Act, was holding any
 
 In this Act, unless the context otherwise requires-
 
-"access order" means an order issued by the Minister to the owner, occupier, or user of land to compel the user or occupier of land subject to the mineral title to give the holder of the mineral title access to the land for the exercise of his rights under such title or permit;
+"access order" means an order issued by the Minister to the owner, occupier, or user of land to compel the user or occupier of land subject to the mineral title to give the holder of the mineral title access to the land for the exercise of his rights under such title or permit;
 
-"alluvial" includes any form of mineral deposit, other than carbonaceous deposit, which does not fall within the definition of "lode";
+"alluvial" includes any form of mineral deposit, other than carbonaceous deposit, which does not fall within the definition of "lode";
 
-"application" means an application for the grant or surrender of a mineral title made in accordance with this Act;
+"application" means an application for the grant or surrender of a mineral title made in accordance with this Act;
 
-"arbitration" means arbitration in accordance with the Arbitration and Conciliation Act (Chapter 19 of the Laws of the Federation of Nigeria, 1990);
+"arbitration" means arbitration in accordance with the Arbitration and Conciliation Act (Chapter 19 of the Laws of the Federation of Nigeria, 1990);
 
-"artisanal mining" means mining operations limited to the utilisation of non-mechanised methods of reconnaissance, exploration, extraction and processing of mineral resources within a Small-scale Mining Lease Area;
+"artisanal mining" means mining operations limited to the utilisation of non-mechanised methods of reconnaissance, exploration, extraction and processing of mineral resources within a Small-scale Mining Lease Area;
 
-"beneficiation" means the crushing and separating of mineral ore into valuable substances or waste by any of a variety of techniques;
+"beneficiation" means the crushing and separating of mineral ore into valuable substances or waste by any of a variety of techniques;
 
-"Companies and Allied Matters Act" means the Companies and Allied Matters Act, Cap. C20 Laws of the Federation of Nigeria, 2004;
+"Companies and Allied Matters Act" means the Companies and Allied Matters Act, Cap. C20 Laws of the Federation of Nigeria, 2004;
 
-"committee" or "the Mineral Resources and Environmental Management Committee" means the Committee established under section 19 (1) of this Act;
+"committee" or "the Mineral Resources and Environmental Management Committee" means the Committee established under section 19 (1) of this Act;
 
-"court" means any duly constituted court, in the Federal Republic of Nigeria, other than a Customary Court or an Area Court;
+"court" means any duly constituted court, in the Federal Republic of Nigeria, other than a Customary Court or an Area Court;
 
-"days" means working days;
+"days" means working days;
 
-"Director-General" means the Director-General of the Mining Cadastre appointed under this Act;
+"Director-General" means the Director-General of the Mining Cadastre appointed under this Act;
 
-"Environmental Protection and Rehabilitation Fund" means the Environmental Protection and Rehabilitation Fund established under subsection (1) of section 121 of this Act;
+"Environmental Protection and Rehabilitation Fund" means the Environmental Protection and Rehabilitation Fund established under subsection (1) of section 121 of this Act;
 
-"Environmental Protection and Rehabilitation Program" means the Environmental Protection and Rehabilitation Program required to be provided under this Act;
+"Environmental Protection and Rehabilitation Program" means the Environmental Protection and Rehabilitation Program required to be provided under this Act;
 
-"Exclusive Economic Zone" means the Exclusive Economic Zone of Nigeria as defined in the Exclusive Economic Zone Act, Cap. E17 Laws of Federation of Nigeria, 2004;
+"Exclusive Economic Zone" means the Exclusive Economic Zone of Nigeria as defined in the Exclusive Economic Zone Act, Cap. E17 Laws of Federation of Nigeria, 2004;
 
-"explore" means the operations and works aimed at the discovery, the determination of characteristics and the evaluation of the economic value of mineral resources within an Exploration Licence Area;
+"explore" means the operations and works aimed at the discovery, the determination of characteristics and the evaluation of the economic value of mineral resources within an Exploration Licence Area;
 
 "Exploration Licence Area" means an area that is the subject of an Exploration Licence;
 
-"Exploration Licence" means Exploration Licence granted under the provisions of this Act;
+"Exploration Licence" means Exploration Licence granted under the provisions of this Act;
 
 "exploration operations" means the operations and works carried out in the course of exploration;
 
-"Federal Mines Officer" means the head of the Mines Inspectorate Division of the Federal Ministry of Solid Minerals within a State;
+"Federal Mines Officer" means the head of the Mines Inspectorate Division of the Federal Ministry of Solid Minerals within a State;
 
-"Gazette" means an Official Gazette of the Federal Republic or Nigeria;
+"Gazette" means an Official Gazette of the Federal Republic or Nigeria;
 
-"general register" means a register maintained by the Mining Cadastre Office in which is recorded applications for mineral titles which do not confer an exclusive right to relevant mineral resource;
+"general register" means a register maintained by the Mining Cadastre Office in which is recorded applications for mineral titles which do not confer an exclusive right to relevant mineral resource;
 
-"Government" means the Government of the Federal Republic of Nigeria;
+"Government" means the Government of the Federal Republic of Nigeria;
 
-"holder of a mineral title" means the person to whom such mineral title was granted and, where a mineral title has been validly transferred, includes a person in whom such mineral title or a part of the rights thereunder has become vested by assignment but does not include a mortgagee or charge or a holder of a security interest thereon;
+"holder of a mineral title" means the person to whom such mineral title was granted and, where a mineral title has been validly transferred, includes a person in whom such mineral title or a part of the rights thereunder has become vested by assignment but does not include a mortgagee or charge or a holder of a security interest thereon;
 
-"holder of a right of occupancy" means a person entitled to a right of occupancy granted or deemed to be granted by virtue of the Land Use Act, Cap. L5, Laws of the Federation of Nigeria, 2004 and includes any person to whom a right of occupancy has been validly assigned or has validly devolved on the death of a holder of a right of occupancy but does not include any person to whom a right of occupancy has been sold or transferred without a valid assignment, nor a 'mortgagee', 'sub-lessee' or 'sub-underlessee' thereof;
+"holder of a right of occupancy" means a person entitled to a right of occupancy granted or deemed to be granted by virtue of the Land Use Act, Cap. L5, Laws of the Federation of Nigeria, 2004 and includes any person to whom a right of occupancy has been validly assigned or has validly devolved on the death of a holder of a right of occupancy but does not include any person to whom a right of occupancy has been sold or transferred without a valid assignment, nor a 'mortgagee', 'sub-lessee' or 'sub-underlessee' thereof;
 
-"lapidary" means an operation established to engage in the cutting and processing of gemstones;
+"lapidary" means an operation established to engage in the cutting and processing of gemstones;
 
-"lawful occupier" in relation to any land means a person who is in actual occupation of the land or any part of it and where there is more than one person, means that one of them who is the owner, or who is responsible or would be so responsible if the land were let at a rent or otherwise occupied in circumstances in which consideration or damages for such occupation would be payable;
+"lawful occupier" in relation to any land means a person who is in actual occupation of the land or any part of it and where there is more than one person, means that one of them who is the owner, or who is responsible or would be so responsible if the land were let at a rent or otherwise occupied in circumstances in which consideration or damages for such occupation would be payable;
 
-"lode" includes any true mineralised fissure vein, contact vein, segregated vein, bedded vein, metalliferous blanket, stock word, such irregular deposits as conform generically, to the above classification, any igneous rock containing metalliferous or radio-active mineral when work for that mineral, and bed of any mineral, including bed of iron-stone;
+"lode" includes any true mineralised fissure vein, contact vein, segregated vein, bedded vein, metalliferous blanket, stock word, such irregular deposits as conform generically, to the above classification, any igneous rock containing metalliferous or radio-active mineral when work for that mineral, and bed of any mineral, including bed of iron-stone;
 
-"mine" when used as a noun, means any place, excavation or working in or on which any operation connected with mining is carried on together with all buildings, premises, erections, infrastructure, water reservoirs, tailings, ponds, waste, overburden and other dumps, and appliances belonging or appertaining thereto, above or below the ground for the purpose of mining, treating or preparing minerals, obtaining or extracting any mineral or metal by any mode or method or for the purpose of dressing mineral ores but does not include a smelter or a refinery;
+"mine" when used as a noun, means any place, excavation or working in or on which any operation connected with mining is carried on together with all buildings, premises, erections, infrastructure, water reservoirs, tailings, ponds, waste, overburden and other dumps, and appliances belonging or appertaining thereto, above or below the ground for the purpose of mining, treating or preparing minerals, obtaining or extracting any mineral or metal by any mode or method or for the purpose of dressing mineral ores but does not include a smelter or a refinery;
 
-"mine" when used as a verb, means to intentionally mine minerals, and includes any operations directly or indirectly necessary therefor or incidental thereto, including such processing of minerals as may be required to produce a first saleable product, and "mining" shallbe construed accordingly;
+"mine" when used as a verb, means to intentionally mine minerals, and includes any operations directly or indirectly necessary therefor or incidental thereto, including such processing of minerals as may be required to produce a first saleable product, and "mining" shallbe construed accordingly;
 
-"minerals" or "mineral resources" means any substance whether in solid, liquid or gaseous form occurring in or on the earth, formed by or subjected to geological processes including occurrences or deposits of rocks, coal, coal bed gases, bituminous shales, tar sands, any substances that may be extracted from coal, shale or tar sands, mineral water, and mineral components in tailings and waste piles, but with the exclusion of petroleum and waters without mineral content;
+"minerals" or "mineral resources" means any substance whether in solid, liquid or gaseous form occurring in or on the earth, formed by or subjected to geological processes including occurrences or deposits of rocks, coal, coal bed gases, bituminous shales, tar sands, any substances that may be extracted from coal, shale or tar sands, mineral water, and mineral components in tailings and waste piles, but with the exclusion of petroleum and waters without mineral content;
 
-"mineral exploitation" means operations and works related to the technical and economic utilisation of mineral resources, including mine development, extraction, treatment, processing and beneficiation of mineral resources as well as the activities necessary or related to the marketing of such mineral resources;
+"mineral exploitation" means operations and works related to the technical and economic utilisation of mineral resources, including mine development, extraction, treatment, processing and beneficiation of mineral resources as well as the activities necessary or related to the marketing of such mineral resources;
 
-"mineral title" means Reconnaissance Permit, Exploration Licence, Small-scale Mining Lease, Mining Lease, Water Use Permit, or Quarry Lease or anyone of these titles, consistent with the context in which the term "mineral title" is used;
+"mineral title" means Reconnaissance Permit, Exploration Licence, Small-scale Mining Lease, Mining Lease, Water Use Permit, or Quarry Lease or anyone of these titles, consistent with the context in which the term "mineral title" is used;
 
-"Mining Co-operative" means a group of artisanal miners registered as a co-operative under relevant Federal or State laws and Mining Co-operatives shall be construed accordingly;
+"Mining Co-operative" means a group of artisanal miners registered as a co-operative under relevant Federal or State laws and Mining Co-operatives shall be construed accordingly;
 
-"Mining Lease" means the Mining Lease granted under this Act;
+"Mining Lease" means the Mining Lease granted under this Act;
 
-"mining operations" means the operations and works carried out in the course of Mineral Exploitation, inclusive of the search for and exploration for Minerals, beneficiation, processing and contract mining;
+"mining operations" means the operations and works carried out in the course of Mineral Exploitation, inclusive of the search for and exploration for Minerals, beneficiation, processing and contract mining;
 
-"Mining Lease Area" means an area subject to a Mining Lease Area;
+"Mining Lease Area" means an area subject to a Mining Lease Area;
 
-"Minister" means the Minister responsible for Solid Minerals Development;
+"Minister" means the Minister responsible for Solid Minerals Development;
 
-"Ministry" means the Ministry responsible for regulating matters relating to the ex- ploration, development and exploitation of Mineral Resources;
+"Ministry" means the Ministry responsible for regulating matters relating to the ex- ploration, development and exploitation of Mineral Resources;
 
-"Mineral Title Area" means an area in Nigeria that is subject to a mineral title;
+"Mineral Title Area" means an area in Nigeria that is subject to a mineral title;
 
-"permit" means a permit granted under this Law;
+"permit" means a permit granted under this Law;
 
-"person" means an individual or a corporate entity, partnership, joint venture, co-operative, trust, or other entity that is recognised by the law as a distinct body with the right to enter into contracts and to own property;
+"person" means an individual or a corporate entity, partnership, joint venture, co-operative, trust, or other entity that is recognised by the law as a distinct body with the right to enter into contracts and to own property;
 
-"petroleum" means any naturally occurring hydrocarbons, or any naturally occurring mixture of hydrocarbons, or any naturally occurring mixture of one or more hydrocarbons, whether in a gaseous, liquid or solid state and any other substance, and including the substances already named, that has been returned to a natural reservoir, but does not include coal, bituminous shales, tar sands, any substance that may be extracted from coal, shale or tar sands or any other stratified deposits from which oil can be extracted by de- structive distillation;
+"petroleum" means any naturally occurring hydrocarbons, or any naturally occurring mixture of hydrocarbons, or any naturally occurring mixture of one or more hydrocarbons, whether in a gaseous, liquid or solid state and any other substance, and including the substances already named, that has been returned to a natural reservoir, but does not include coal, bituminous shales, tar sands, any substance that may be extracted from coal, shale or tar sands or any other stratified deposits from which oil can be extracted by de- structive distillation;
 
-"pollution" means any change in the environment caused by substances, radio-active or other waves, noise, odours, dust or heat emitted from any activity, including the storage or treatment of waste or substances, construction or the provision of services where that change has an adverse effect on human health or well-being or on the composition or resilience and productivity of natural or managed ecosystems or on materials useful to people, or will have such an effect in the future and "pollutes" shall be construed accordingly;
+"pollution" means any change in the environment caused by substances, radio-active or other waves, noise, odours, dust or heat emitted from any activity, including the storage or treatment of waste or substances, construction or the provision of services where that change has an adverse effect on human health or well-being or on the composition or resilience and productivity of natural or managed ecosystems or on materials useful to people, or will have such an effect in the future and "pollutes" shall be construed accordingly;
 
-"prescribed" means as prescribed by the Regulations;
+"prescribed" means as prescribed by the Regulations;
 
-"President" means the President of the Federal Republic of Nigeria;
+"President" means the President of the Federal Republic of Nigeria;
 
-"processing" means the operations and works carried out in the course of mineral exploration in order to obtain metals, alloys, or other mineral commodities requiring treatment from other mineral substances either as extracted or as previously subjected to treatment as provided for under this Act;
+"processing" means the operations and works carried out in the course of mineral exploration in order to obtain metals, alloys, or other mineral commodities requiring treatment from other mineral substances either as extracted or as previously subjected to treatment as provided for under this Act;
 
-"protected trees" means trees which are for the time-being declared to be protected trees under the Forestry Law of a State and includes all trees within a forest reserve or a National Park;
+"protected trees" means trees which are for the time-being declared to be protected trees under the Forestry Law of a State and includes all trees within a forest reserve or a National Park;
 
-"reconnaissance" means the operations and works to carry out the search for minerals through physical observation, rock sampling, geological surface analysis, geophysical surveys, geo-chemical surveys, photo-geological surveys by other non-obstructive surveys or studies of surface geology or by other remote sensing techniques, laboratory testing and assays;
+"reconnaissance" means the operations and works to carry out the search for minerals through physical observation, rock sampling, geological surface analysis, geophysical surveys, geo-chemical surveys, photo-geological surveys by other non-obstructive surveys or studies of surface geology or by other remote sensing techniques, laboratory testing and assays;
 
-"reconnaissance area" means an area of land that is the subject of a Reconnaissance Permit;
+"reconnaissance area" means an area of land that is the subject of a Reconnaissance Permit;
 
-"reconnaissance operations" means the activities conducted further to a Reconnaissance Permit;
+"reconnaissance operations" means the activities conducted further to a Reconnaissance Permit;
 
-"Reconnaissance Permit" means a Reconnaissance Permit issued under this Act;
+"Reconnaissance Permit" means a Reconnaissance Permit issued under this Act;
 
-"Regulations" means regulations made under this Act, which are from time to time, in force;
+"Regulations" means regulations made under this Act, which are from time to time, in force;
 
-"road", "tramway" or "railway" includes a road, tramway or railway constructed by a local community or person and used in connection with exploration or mining operations;
+"road", "tramway" or "railway" includes a road, tramway or railway constructed by a local community or person and used in connection with exploration or mining operations;
 
-"quarry" means a surface working or uncovered excavation used for the purpose of extracting mineral resources for construction;
+"quarry" means a surface working or uncovered excavation used for the purpose of extracting mineral resources for construction;
 
-"quarry operations" includes any form of activity for the extraction of mineral resources for construction, other than an activity conducted or to be conducted underground, and any activity preparatory or incidental to that activity thereto;
+"quarry operations" includes any form of activity for the extraction of mineral resources for construction, other than an activity conducted or to be conducted underground, and any activity preparatory or incidental to that activity thereto;
 
-"security minerals" means a radio-active mineral which contains by weight at least one-twentieth of one percent (0.05%) of uranium, thorium, or any combination thereof including but not limited to monazite, sand and other ores containing thorium, caronite,
+"security minerals" means a radio-active mineral which contains by weight at least one-twentieth of one percent (0.05%) of uranium, thorium, or any combination thereof including but not limited to monazite, sand and other ores containing thorium, caronite,
 
 pitch blend, and other ores containing uranium;
 
 "Small-scale Mining" means artisanal, alluvial and other forms of mining operations involving the use of low level technology or application of methods not requiring substantial expenditure for the conduct of mining operations within a small scale;
 
-"Small-scale Mining Lease" meansthe Small-scale Mining Lease granted for exploitation of mineral resources under this Act;
+"Small-scale Mining Lease" meansthe Small-scale Mining Lease granted for exploitation of mineral resources under this Act;
 
-"Small-scale Mining Lease Area" means an area that is the subject of a Small-scale Mining Lease;
+"Small-scale Mining Lease Area" means an area that is the subject of a Small-scale Mining Lease;
 
-"State Government" meansthe Government of a State within the Federal Republic of Nigeria and shall also include the Federal Capital Territory;
+"State Government" meansthe Government of a State within the Federal Republic of Nigeria and shall also include the Federal Capital Territory;
 
 "treatment" means operations having the objective of carrying out the concentration, beneficiation and purification of mineral resources as well as the separation of the respective mineral substances;
 
@@ -2360,11 +2360,11 @@ pitch blend, and other ores containing uranium;
 
 "Water Use Permit" means a Water Use Permit issued under this Act;
 
-"watercourse" means any channel or duct whether natural or artificial, which confines, restricts or directs the flow of water;
+"watercourse" means any channel or duct whether natural or artificial, which confines, restricts or directs the flow of water;
 
-"worker" means a workman as defined in section 1 of the Workmen's Compensation Act, Cap. W6, Laws of the Federation of Nigeria, 2004;
+"worker" means a workman as defined in section 1 of the Workmen's Compensation Act, Cap. W6, Laws of the Federation of Nigeria, 2004;
 
-"won" means the production or extraction of mineral resources.
+"won" means the production or extraction of mineral resources.
 
 165. Citation
 

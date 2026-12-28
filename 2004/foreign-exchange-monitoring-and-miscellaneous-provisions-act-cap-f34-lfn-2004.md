@@ -1,4 +1,4 @@
-# 
+#
 
 Arrangement of Sections
 
@@ -58,7 +58,7 @@ Repatriation of funds.
 
 14.
 
-Importation and  exportation of the naira.
+Importation and exportation of the naira.
 
 15.
 
@@ -514,13 +514,13 @@ shall be read with such modifications as to bring them into conformity with the 
 
 41. In this Act, unless the context otherwise requires—
 
-“Authorised Buyer”   means any bureau de change, hotel or other corporate body appointed as such by the Central Bank under the provisions of this Act;
+“Authorised Buyer” means any bureau de change, hotel or other corporate body appointed as such by the Central Bank under the provisions of this Act;
 
-“Authorised Dealer”   means any bank licensed under the Banks and Other Financial Institutions Act, and such other specialise bank and issued with licence to deal in foreign exchange;
+“Authorised Dealer” means any bank licensed under the Banks and Other Financial Institutions Act, and such other specialise bank and issued with licence to deal in foreign exchange;
 
-“Autonomous Foreign Exchange Market”  means a market in which the Authorised Dealers, Authorised Buyers, foreign exchange end-users and the Central Bank are participants and may include any other participant that the Government of the Federation may, from time to time, recognise;
+“Autonomous Foreign Exchange Market” means a market in which the Authorised Dealers, Authorised Buyers, foreign exchange end-users and the Central Bank are participants and may include any other participant that the Government of the Federation may, from time to time, recognise;
 
-“Bank” has the meaning assigned to it by section 55 of the Central Bank of Nigeria Act,
+“Bank” has the meaning assigned to it by section 55 of the Central Bank of Nigeria Act,
 
 “Capital” means all cash contributions, plant, machinery, equipment, building, spare parts, raw material and other business assets, other than goodwill;
 

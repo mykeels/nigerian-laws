@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -24,7 +24,7 @@ PROBATES (RE-SEALING) ACT
 
 An Act to make provisions for the re-sealing of pro bates and letters of administration issued and sealed in the High Court of a State by the High Court of another State and to make similar provisions relating to Commonwealth countries.
 
-[7th March, 1966]      [Commencement.]
+[7th March, 1966] [Commencement.]
 
 1. Re-sealing of probates and letters of administration granted in Commonwealth countries
 
@@ -60,11 +60,11 @@ A probate or letters of administration re-sealed by the High Court of any State 
 
 (2) Subject to any modifications and exceptions made by such rules, the enactments for the time being in force in relation to the payment of fees and probate duty shall apply as if the person who applies for re-sealing under this Act were a person applying for probate or letters of administration in Nigeria.
 
-8. Interpretation  In this Act-
+8. Interpretation In this Act-
 
-"Commonwealth country" means a country which is a member of the Commonwealth of Nations;
+"Commonwealth country" means a country which is a member of the Commonwealth of Nations;
 
-"State" includes the Federal Capital Territory, Abuja.
+"State" includes the Federal Capital Territory, Abuja.
 
 9. Short title
 

@@ -38,7 +38,7 @@ ARRANGEMENT OF CLAUSES
 
 15. Annual Estimates and Expenditure
 
-16     Quarterly Report
+16 Quarterly Report
 
 17. Annual Report
 
@@ -170,7 +170,7 @@ Powers of the Commission
 
 7. The Commission shall have power to-
 
-(a) pay the staff of the Commission such remuneration and allowances as are payable to persons of equivalent grades in the  Civil Service of the Federation;
+(a) pay the staff of the Commission such remuneration and allowances as are payable to persons of equivalent grades in the Civil Service of the Federation;
 
 (b) enter into such contracts as may be necessary or expedient for the discharge of its functions and ensure the efficient performance of the functions of the Commission; and
 
@@ -188,7 +188,7 @@ Powersof the delegation
 
 Departments
 
-9.-(1) There shall be establishment in the headquarters of the     Establishment of Commission the following Departments-
+9.-(1) There shall be establishment in the headquarters of the Establishment of Commission the following Departments-
 
 (a) the Department of Administration and Personnel Management;
 
@@ -268,7 +268,7 @@ Funds of the Commission
 
 Expenditure of the Commission
 
-13. The Commission shall apply the proceeds of the Fund established       pursuant to Section 12 of this Act to-
+13. The Commission shall apply the proceeds of the Fund established pursuant to Section 12 of this Act to-
 
 (a) the cost of administration of the Commission;
 
@@ -284,7 +284,7 @@ Expenditure of the Commission
 
 Gifts to the Commission
 
-14.-(1)The Commission may accept gifts of land, money or other property on        such terms and conditions, if any, as may be specified by the person or organization making the gift.
+14.-(1)The Commission may accept gifts of land, money or other property on such terms and conditions, if any, as may be specified by the person or organization making the gift.
 
 (2) The Commission shall not accept any gift if the conditions attached thereto are inconsistent with the functions of the Commission under this act.
 
@@ -336,19 +336,19 @@ Limitations of Suits against the Commission
 
 Serviceof Documents.
 
-21.-   A notice, summons or other document required or authorized to be served upon the Commission under the provisions of this Act or any other law or enactment may be served by delivering it to the Secretary or by sending it by registered post and addressed to the Secretary at the principal office of the Commission.
+21.- A notice, summons or other document required or authorized to be served upon the Commission under the provisions of this Act or any other law or enactment may be served by delivering it to the Secretary or by sending it by registered post and addressed to the Secretary at the principal office of the Commission.
 
 Restrictionon execution against property of the Commission
 
 22.-(1) In any action or suit against the Commission, no execution or attachment of process in the nature thereof shall be issued against the Commission.
 
-(2) Any sum of money which may by the judgement of any court be awarded against property of the Commission shall, subject to any direction given by court where notice of appeal   of the said judgement has been given, be paid from the general reserve fund of the Commission.
+(2) Any sum of money which may by the judgement of any court be awarded against property of the Commission shall, subject to any direction given by court where notice of appeal of the said judgement has been given, be paid from the general reserve fund of the Commission.
 
 Indemnityof Officers.
 
 23. A member of the Commission, the Secretary, any officer or employee of the Commission shall be indemnified out of the assets of the Commission against any proceeding, whether civil or criminal, in which judgement is given in his favour or in which is acquitted, if any such proceeding is brought against him in his capacity as a member of the Commission, the Secretary, officer or employee of the Commission.
 
-24. Any person who, immediately before the coming into force of this Act is the holder of     Transitional any office in the Nigeria Police Force shall on the commencement of this Act, continue in provisions office and be deemed to have  been appointed to his office by the Commission under this Act.
+24. Any person who, immediately before the coming into force of this Act is the holder of Transitional any office in the Nigeria Police Force shall on the commencement of this Act, continue in provisions office and be deemed to have been appointed to his office by the Commission under this Act.
 
 25. The Commission may, with the approval of the President make regulations, Regulations generally for the purposes of giving full effect to this Act.
 
@@ -396,7 +396,7 @@ MISCELLANEOUS
 
 4.-(1) The fixing of the seal of the Commission shall be authenticated by the signatures of the Chairman or any other member of the Commission generally or specifically authorized by the Commission to act for that purpose and the Secretary.
 
-(2) Any contract or instrument which, if made or executed by a person not being a body  corporate, would not be required to be under seal may be made or executed on behalf of the Commission by the Secretary or any person generally or specifically authorized by the Commission to act for that purpose.
+(2) Any contract or instrument which, if made or executed by a person not being a body corporate, would not be required to be under seal may be made or executed on behalf of the Commission by the Secretary or any person generally or specifically authorized by the Commission to act for that purpose.
 
 (3) A document purporting to be duly executed under the seal of the Commission shall be received in evidence and shall, unless and until the contrary is proved, be presumed to be so executed.
 

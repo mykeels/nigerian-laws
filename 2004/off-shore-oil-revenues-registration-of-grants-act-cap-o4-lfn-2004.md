@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -10,7 +10,7 @@ An Act to make provisions for all instruments relating to any lease, licence, pe
 
 [1972 No. 23.]
 
-[1st April, 1971]          [ Commencement.]
+[1st April, 1971] [ Commencement.]
 
 1. Registration of grants in the States
 

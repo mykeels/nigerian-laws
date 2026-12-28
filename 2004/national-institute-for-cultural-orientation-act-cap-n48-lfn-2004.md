@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -64,7 +64,7 @@ NATIONAL INSTITUTE FOR CULTURAL ORIENTATION ACT
 
 An Act to establish the National Institute for Cultural Orientation with the objective, among others, to serve as a focus for orientation in cultural matters for Nigerian Policy Makers.
 
-[23rd August, 1993]                                                        [Commencement.]
+[23rd August, 1993] [Commencement.]
 
 ### PART I
 
@@ -186,13 +186,13 @@ Staff of the Institute
 
 (3) The Executive Secretary shall hold office in the first instance for a period of five years and shall be eligible for re-appointment for such further period as the President may determine.
 
-(4) Subject to the provisions of this section, the Executive Secretary shall hold office on such terms as to emolument and otherwise as may  be specified in his letter of appointment.
+(4) Subject to the provisions of this section, the Executive Secretary shall hold office on such terms as to emolument and otherwise as may be specified in his letter of appointment.
 
 7. Appointment of other staff
 
 (1) There may be appointed from time to time by the Board, such other staff as may be required for the purposes of the efficient performance of the functions conferred on the Institute under or pursuant to this Act.
 
-(2) The Board may, subject to the provisions of this Act, make staff regulations relating generally to the conditions of service of  the employees of the Institute and without prejudice to the generality of the foregoing, such regulations may provide for-
+(2) The Board may, subject to the provisions of this Act, make staff regulations relating generally to the conditions of service of the employees of the Institute and without prejudice to the generality of the foregoing, such regulations may provide for-
 
 (a) the appointment, promotion and disciplinary control (including dismissal) of employees of the Institute; and
 
@@ -202,7 +202,7 @@ Staff of the Institute
 
 8. Pensions
 
-(1) Notwithstanding the provisions of the Pensions Act, it is hereby declared that service in the Institute shall be approved service  for the purposes of that Act and, accordingly, officers and other persons employed in the Institute shall, in respect of their service in the Institute, be entitled to pensions, gratuities and other retirement benefits as are enjoyed by persons holding equivalent grades in the public service of the Federation, so however that nothing in this Act shall prevent the appointment of a person to any office on terms which preclude the grant of a pension and gratuity in respect of that office.
+(1) Notwithstanding the provisions of the Pensions Act, it is hereby declared that service in the Institute shall be approved service for the purposes of that Act and, accordingly, officers and other persons employed in the Institute shall, in respect of their service in the Institute, be entitled to pensions, gratuities and other retirement benefits as are enjoyed by persons holding equivalent grades in the public service of the Federation, so however that nothing in this Act shall prevent the appointment of a person to any office on terms which preclude the grant of a pension and gratuity in respect of that office.
 
 (2) For the purposes of the application of the provisions of the Pensions Act, any power exercisable thereunder by a Minister or other authority of the Government of the Federation, other than the power to make regulations under section 23 thereof, is hereby vested in and shall be exercisable by the Board and not by any other authority.
 
@@ -242,7 +242,7 @@ Financial provisions
 
 (2) The Board shall cause to be kept proper accounts and proper records in relation thereto and when certified by the Board such accounts shall be audited as provided in subsection (3) of this section.
 
-(3) The accounts of the Institute shall be audited as soon as may be after the end of each year by auditors appointed from the list of auditors and in accordance with the guidelines supplied by the Auditor-General for the  Federation, and the fees of the auditors and the expenses of the audit generally shall be paid from the funds of the Institute.
+(3) The accounts of the Institute shall be audited as soon as may be after the end of each year by auditors appointed from the list of auditors and in accordance with the guidelines supplied by the Auditor-General for the Federation, and the fees of the auditors and the expenses of the audit generally shall be paid from the funds of the Institute.
 
 13. Annual report
 

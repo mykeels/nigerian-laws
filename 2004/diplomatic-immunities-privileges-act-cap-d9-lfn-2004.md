@@ -1,10 +1,10 @@
-# 
+#
 
 ARRANGEMENTOF SECTIONS
 
-### PART I - Diplomatic immunities and privileges
+### PART I - Diplomatic immunities and privileges
 
-Immunities of foreign envoys and consular officers
+Immunities of foreign envoys and consular officers
 
 1. Immunities of foreign envoys, etc.
 
@@ -28,7 +28,7 @@ Immunities of foreign envoys and consular officers
 
 ### PART II
 
-Immunities and privileges of international organisations and persons connected therewith
+Immunities and privileges of international organisations and persons connected therewith
 
 11. Immunities, etc., of certain international organisations, etc.
 
@@ -44,7 +44,7 @@ Immunities and privileges of international organisations and persons con
 
 ### PART III
 
-Miscellaneous an supplemental
+Miscellaneous an supplemental
 
 17. Provisions as to exemption from taxation.
 
@@ -64,23 +64,23 @@ SCHEDULES
 
 FIRST SCHEDULE
 
-Immunities and privileges of international organisations
+Immunities and privileges of international organisations
 
 SECOND SCHEDULE
 
-Immunities and privileges of representatives, members of committees, senior officers, and persons on missions
+Immunities and privileges of representatives, members of committees, senior officers, and persons on missions
 
 THIRD SCHEDULE
 
-Immunities and privileges of other officers and servants
+Immunities and privileges of other officers and servants
 
 FOURTH SCHEDULE
 
-Immunities and privileges of official staff and of senior officers' families
+Immunities and privileges of official staff and of senior officers' families
 
 FIFTH SCHEDULE
 
-Notice and orders in council continued in operation
+Notice and orders in council continued in operation
 
 SIXTH SCHEDULE
 
@@ -90,13 +90,13 @@ DIPLOMATICIMMUNITIES AND PRIVILEGES ACT
 
 An Act to consolidate and amend certain enactments relating to diplomatic immunities and privileges.
 
-[27th December,1962]   [Commencement.]
+[27th December,1962] [Commencement.]
 
 ### PART I
 
-Diplomatic immunities and privileges
+Diplomatic immunities and privileges
 
-Immunities of foreign envoys and consular officers
+Immunities of foreign envoys and consular officers
 
 1. Immunities of foreign envoys, etc.
 
@@ -130,7 +130,7 @@ Subject to the provisions of this Act, a person who is-
 
 5. Consular immunity may be conferred by regulations
 
-(1) Without limiting the power to make regulations conferred by section 20 of this Act,            regulations may from time to time be made under that section conferring on-
+(1) Without limiting the power to make regulations conferred by section 20 of this Act, regulations may from time to time be made under that section conferring on-
 
 (a) persons in the service of the government of any other Commonwealth country; or
 
@@ -218,7 +218,7 @@ Where it appears to the minister that any personal immunities conferred by law o
 
 (2) For the removal of doubt, privileges accorded to honorary consuls or trade Commissioners before the coming into operation of this Act shall not be deemed to be restricted or abrogated by this section; and with the approval in writing of the Minister the privileges may, after the commencement of this Act, continue to be enjoyed by any honorary consul or trade commissioner.
 
-### PART II -Immunities and privileges of international organisations and persons connected therewith
+### PART II -Immunities and privileges of international organisations and persons connected therewith
 
 11. Immunities, etc., of certain international organisations, etc.
 
@@ -270,7 +270,7 @@ Where-
 
 (a) a conference is held in Nigeria and is attended by representatives of the government or governments of one or more foreign sovereign powers; and
 
-(b) it appears to the Minister that doubts may arise as to the extent to which the representatives of those governments (other than the Federal or any State Government of Nigeria) and members of their official staffs are entitled to immunities and privileges,  the Minister may, by notice in the Federal Gazette, direct that every representative of any such government (other than the Federal or any State Government of Nigeria) shall, for the purpose of any enactment or rule of law or custom relating to the immunities and privileges of a foreign envoy, be treated as if he were a foreign envoy, and that such of the members of his official staff as the Minister may from time to time direct shall be treated for the purpose aforesaid as if they were members of the official staff of a foreign envoy.
+(b) it appears to the Minister that doubts may arise as to the extent to which the representatives of those governments (other than the Federal or any State Government of Nigeria) and members of their official staffs are entitled to immunities and privileges, the Minister may, by notice in the Federal Gazette, direct that every representative of any such government (other than the Federal or any State Government of Nigeria) shall, for the purpose of any enactment or rule of law or custom relating to the immunities and privileges of a foreign envoy, be treated as if he were a foreign envoy, and that such of the members of his official staff as the Minister may from time to time direct shall be treated for the purpose aforesaid as if they were members of the official staff of a foreign envoy.
 
 15. Organisations and persons may waive immunity
 
@@ -280,7 +280,7 @@ Any organisation or person may waive any immunity, inviolability or privileges c
 
 Nothing in this Part of this Act shall be construed to preclude the Minister from declining to accord immunities or privileges to, or from withdrawing immunities or privileges from nationals or representatives of any government or sovereign power on the ground that, that government or power is failing to accord corresponding immunities or privileges to Nigerian nationals or representatives.
 
-### PART III - Miscellaneous and supplemental
+### PART III - Miscellaneous and supplemental
 
 17. Provisions as to exemption from taxation
 
@@ -346,7 +346,7 @@ FIRST SCHEDULE
 
 [section 11 (2) (a).]
 
-Immunities and privileges of international organisations
+Immunities and privileges of international organisations
 
 1. Immunity from suit and legal process.
 
@@ -364,7 +364,7 @@ SECOND SCHEDULE
 
 [Section 11 (2) (b).]
 
-Immunities and privileges of representatives, members of committees, senior officers, and persons on missions
+Immunities and privileges of representatives, members of committees, senior officers, and persons on missions
 
 1. The like immunity from suit and legal process as is accorded to a foreign envoy.
 
@@ -376,7 +376,7 @@ THIRD SCHEDULE
 
 [Section 11 (2) (c).]
 
-Immunities and privileges of other officers and servants
+Immunities and privileges of other officers and servants
 
 1. Immunity from suit and legal process in respect of things done or omitted to be done in the course of the performance of official duties.
 
@@ -390,7 +390,7 @@ FOURTH SCHEDULE
 
 [Section 11 (2) (c).]
 
-Immunities and privileges of official staff and of senior officers' families
+Immunities and privileges of official staff and of senior officers' families
 
 1. Where any person is entitled to any such immunities and privileges as are mentioned in the Second Schedule to this Act as the representative on any organ of the organisation or a member of any committee of the organisation of an organ thereof, his official staff accompanying him as such a representative or member shall also be entitled to those immunities and privileges to the same extent as the members of the official staff of a foreign envoy are entitled to the immunities and privileges accorded to that envoy.
 
@@ -400,7 +400,7 @@ FIFTH SCHEDULE
 
 [Section 11 (4).]
 
-Notice and orders in council continued in operation
+Notice and orders in council continued in operation
 
 (a) the Diplomatic Privileges (United Nations) Declaration of Application Notice published as Public Notice 122 of 1948;
 
@@ -434,11 +434,11 @@ SIXTH SCHEDULE
 
 Enactments repealed
 
-Short Title
+Short Title
 
-52       The Diplomatic Immunities and Privileges (Commonwealth Countries Republic of Ireland) Act.
+52 The Diplomatic Immunities and Privileges (Commonwealth Countries Republic of Ireland) Act.
 
-53       The Diplomatic Privileges (Extension) Act.
+53 The Diplomatic Privileges (Extension) Act.
 
 DIPLOMATICIMMUNITIES AND PRIVILEGES ACT
 

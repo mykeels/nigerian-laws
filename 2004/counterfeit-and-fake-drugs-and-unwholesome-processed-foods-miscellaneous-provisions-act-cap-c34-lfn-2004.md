@@ -2,7 +2,7 @@
 
 ARRANGEMENTOF SECTIONS
 
-1. Prohibition of sale, etc., of counterfeit and fake drugs and unwholesome processed  foods.
+1. Prohibition of sale, etc., of counterfeit and fake drugs and unwholesome processed foods.
 
 2. Prohibition of sale, etc., of drugs or poisons in certain premises or places.
 
@@ -70,9 +70,9 @@ The Federal High Court shall have exclusive jurisdiction to try offences under t
 
 For the purposes of this Act, there shall be constituted by the Minister, at the Federal level, a Federal Task Force which shall consist of-
 
-(a) a Chairman who shall be an officer of the Agency not below the rank of a Deputy  Director, to be appointed by the Minister;
+(a) a Chairman who shall be an officer of the Agency not below the rank of a Deputy Director, to be appointed by the Minister;
 
-(b) two officers of the Nigeria Police Force not below the rank of Chief Superintendent of  Police, to be nominated by the Inspector-General of Police;
+(b) two officers of the Nigeria Police Force not below the rank of Chief Superintendent of Police, to be nominated by the Inspector-General of Police;
 
 (c) two inspectors not below the rank of Principal Pharmacist to be appointed by the Pharmacists Council of Nigeria;
 
@@ -90,13 +90,13 @@ For the purposes of this Act, there shall be constituted by the Minister, at the
 
 (c) paying unscheduled visits to all ports of entry and border posts;
 
-(d) powers to enter at any reasonable time, (if need be by force) any premises in  which there is reason to believe that the provisions of this Act are being contravened and examining any article found therein;
+(d) powers to enter at any reasonable time, (if need be by force) any premises in which there is reason to believe that the provisions of this Act are being contravened and examining any article found therein;
 
 (e) taking a sample or specimen of any article, and opening and examining, while on the premises, any container or package;
 
 (f) examining any book, document or record found on the premises, which are reasonably believed to contain any information relevant to the enforcement of this Act and causing copies to be made thereof or extracts made there from; and
 
-(g) seizing any counterfeit, adulterated, banned or fake drug or poison or unwholesome  processed food product.
+(g) seizing any counterfeit, adulterated, banned or fake drug or poison or unwholesome processed food product.
 
 (2) The Federal Task Force shall have power to seal up any premises used or being used in connection with any offence under this Act until such time as the drug or poison, as the case may be, in the premises has been removed by the Federal Task Force or until such reasonable time as the Minister may determine in the circumstances.
 
@@ -106,11 +106,11 @@ There shall also be constituted by the Minister, at State or group of States lev
 
 (a) a Chairman who shall be appointed by the Minister;
 
-(b) three officers, one of whom shall be a member of the Nigeria Police Force not below the rank of Chief Superintendent of Police, to be nominated by the Inspector-General of Police, and the two remaining officers to be appointed by the Minister;
+(b) three officers, one of whom shall be a member of the Nigeria Police Force not below the rank of Chief Superintendent of Police, to be nominated by the Inspector-General of Police, and the two remaining officers to be appointed by the Minister;
 
 (c) an inspector appointed by the Pharmacists Council of Nigeria; and
 
-(d) an inspecting officer, designated under the provisions of subsection (1) (c) of section 9  of the Food and Drugs Act, to be appointed by the Minister.
+(d) an inspecting officer, designated under the provisions of subsection (1) (c) of section 9 of the Food and Drugs Act, to be appointed by the Minister.
 
 8. Functions of the State Task Force
 
@@ -180,11 +180,11 @@ In this Act, unless the context otherwise requires-
 
 (a) any drug or drug product which is not what it purports to be; or
 
-(b) any drug or drug product which is so coloured, coated, powdered or polished that the  damage is concealed or which is made to appear to be better or of greater therapeutic  value than it really is, which is not labelled in the prescribed manner or which label or container or anything accompanying the drug bears any statement, design or device which makes a false claim for the drug or which is false or misleading; or
+(b) any drug or drug product which is so coloured, coated, powdered or polished that the damage is concealed or which is made to appear to be better or of greater therapeutic value than it really is, which is not labelled in the prescribed manner or which label or container or anything accompanying the drug bears any statement, design or device which makes a false claim for the drug or which is false or misleading; or
 
 (c) any drug or drug product the container of which is so made, formed or filled as to be misleading; or
 
-(d) any drug or drug product the label of which does not bear adequate directions for use  and such adequate warning against use in those pathological conditions or by children where its use may be dangerous to health or against unsafe dosage or methods or  duration of use; or
+(d) any drug or drug product the label of which does not bear adequate directions for use and such adequate warning against use in those pathological conditions or by children where its use may be dangerous to health or against unsafe dosage or methods or duration of use; or
 
 (e) any drug or drug product which is not registered by the Agency in accordance with the provisions of the Food, Drugs and Related Products (Registration, etc.) Act;
 
@@ -208,7 +208,7 @@ In this Act, unless the context otherwise requires-
 
 (c) is packed in a container composed in whole or in part of any injurious or deleterious substance which may render the content injurious to health; or
 
-(d) bears or contains for the purposes of colouring only a colour other than one which is  prescribed; or
+(d) bears or contains for the purposes of colouring only a colour other than one which is prescribed; or
 
 (e) contains any harmful or toxic substance which may render it injurious to health or has been mixed with some other substance so as to reduce its quality or strength.
 

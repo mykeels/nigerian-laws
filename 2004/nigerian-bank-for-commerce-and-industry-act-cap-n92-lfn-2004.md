@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -44,11 +44,11 @@ Provisions relating to the Board
 
 NIGERIAN BANK FOR COMMERCE AND INDUSTRY ACT
 
-An Act to establish the Nigerian Bank for Commerce and Industry to provide capital for medium and long-term investments to indigenous bodies and persons engaged in industry and commerce and for matters connected therewith.
+An Act to establish the Nigerian Bank for Commerce and Industry to provide capital for medium and long-term investments to indigenous bodies and persons engaged in industry and commerce and for matters connected therewith.
 
 [1973 No. 22.]
 
-[2nd April, 1973]                 [Commencement.]
+[2nd April, 1973] [Commencement.]
 
 1. Establishment of the Nigerian Bank for Commerce and Industry
 
@@ -96,7 +96,7 @@ An Act to establish the Nigerian Bank for Commerce and Industry to provide capi
 
 (3) The chairman of the Bank shall be appointed by the Minister upon such terms and conditions as the Minister may with the approval of the President determine.
 
-(4) A member of the Board appointed by virtue of this section (not being a member by virtue of paragraphs (a), (b), (c) and (d) of subsection (1) of this section, shall be appointed for such period as may be specified in his instrument of appointment and shall be entitled to be paid such fees and allowances in accordance with such rules as the Board may, subject to the approval of the Minister, prescribe.
+(4) A member of the Board appointed by virtue of this section (not being a member by virtue of paragraphs (a), (b), (c) and (d) of subsection (1) of this section, shall be appointed for such period as may be specified in his instrument of appointment and shall be entitled to be paid such fees and allowances in accordance with such rules as the Board may, subject to the approval of the Minister, prescribe.
 
 (5) The provisions of the Schedule to this Act shall have effect in relation to the membership, the procedure at meetings of the Board and such other matters as are specified thereunder.
 
@@ -222,23 +222,23 @@ Notwithstanding the foregoing provisions of this Act, the Board may, with the ap
 
 16. Restriction as to publication of instruments
 
-For the avoidance of doubt, it shall be necessary for any instrument made under this Act to be published in the Federal or any other Gazette, but where the provisions of any instrument may affect the interest of any person or group of persons, the Board shall bring any information contained thereunder to the notice of the persons affected in such manner (including publication thereof in the Federal or any State Gazette) as the Board may direct.
+For the avoidance of doubt, it shall be necessary for any instrument made under this Act to be published in the Federal or any other Gazette, but where the provisions of any instrument may affect the interest of any person or group of persons, the Board shall bring any information contained thereunder to the notice of the persons affected in such manner (including publication thereof in the Federal or any State Gazette) as the Board may direct.
 
 17. Interpretation
 
-In this Act, unless the context otherwise requires-
+In this Act, unless the context otherwise requires-
 
-"Bank" means the Nigerian Bank for Commerce and Industry established under section 1 of this Act;
+"Bank" means the Nigerian Bank for Commerce and Industry established under section 1 of this Act;
 
-"Board" means the board of directors as constituted under section 3 of this Act;
+"Board" means the board of directors as constituted under section 3 of this Act;
 
-"Central Bank" means the Central Bank of Nigeria established under the Central Bank of Nigeria Act;
+"Central Bank" means the Central Bank of Nigeria established under the Central Bank of Nigeria Act;
 
-''financial institutions" has the same meaning as in section 61 of the Banks and Other Financial Institutions Act;
+''financial institutions" has the same meaning as in section 61 of the Banks and Other Financial Institutions Act;
 
-"Government" means the Government of the Federation;
+"Government" means the Government of the Federation;
 
-"Minister" means the Minister of Finance.
+"Minister" means the Minister of Finance.
 
 18. Short title
 
@@ -246,7 +246,7 @@ This Act may be cited as the Nigerian Bank for Commerce and Industry Act.
 
 SCHEDULE [Section 3 (5).]
 
-Provisions relating to the Board
+Provisions relating to the Board
 
 1. Subject to this Act and section 27 of the Interpretation Act (which provides for decisions of a statutory body to be taken by a majority of its members and for the chairman to have a second or casting vote), the Board may make standing orders regulating the proceedings of the Board or any committee thereof, in particular, as respects-
 
@@ -278,7 +278,7 @@ Provisions relating to the Board
 
 SUBSIDIARY LEGISLATION
 
-No Subsidiary Legislation
+No Subsidiary Legislation
 
 ## Reference
 

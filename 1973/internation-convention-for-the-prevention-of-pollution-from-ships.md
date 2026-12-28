@@ -76,7 +76,7 @@ commercial service. However, each Party shall ensure by the adoption of appropri
 
 2. Any violation of the requirements of the present Convention within the jurisdiction of any Party to the Convention shall be prohibited and sanctions shall be established therefore under the law of that Party. Whenever and violation occurs, the Party shall either:
 
-a) cause proceedings to be taken in accordance with its law; 
+a) cause proceedings to be taken in accordance with its law;
 or
 
 b) furnish to the Administration of the ship such information and evidence as may be in its possession that a violation has occurred.
@@ -91,7 +91,7 @@ b) furnish to the Administration of the ship such information and evidence as ma
 
 1. Subject to the provisions of paragraph (2) of the present Article a certificate issued under the authority of a Party to the Convention in accordance with the provisions of the Regulations shall be accepted by the other Parties and regarded for all purposes covered by the present Convention as having the same validity as a certificate issued by them.
 
-2. A ship required to hold a certificate in accordance with the provisions of the Regulations is subject, while in the ports or off-shore terminals under the jurisdiction of a Party, to inspection by officers duly authorized by that Party. Any such inspection shall be limited to verfying that there is on board a valid certificate, unless there are clear grounds for believing that the condition of the ship or its equipment does not correspond substantially with the particulars of that certificate. In that case, or if the ship does not carry a valid certificate the Party carrying out the inspection shall take such steps as will ensure that the ship shall not sail until it can proceed to sea without presenting an unreasonable threat of harm to the marine environment. 
+2. A ship required to hold a certificate in accordance with the provisions of the Regulations is subject, while in the ports or off-shore terminals under the jurisdiction of a Party, to inspection by officers duly authorized by that Party. Any such inspection shall be limited to verfying that there is on board a valid certificate, unless there are clear grounds for believing that the condition of the ship or its equipment does not correspond substantially with the particulars of that certificate. In that case, or if the ship does not carry a valid certificate the Party carrying out the inspection shall take such steps as will ensure that the ship shall not sail until it can proceed to sea without presenting an unreasonable threat of harm to the marine environment.
 That Party may, however, grant such a ship permission to leave the port or off-shore terminal for the purpose of proceedings to the nearest appropriate repair yard available.
 
 3. If a Party denies a foreign ship entry to the ports or off-shore terminals under its jurisdiction or takes any action against such a ship for the reason that the ship does not comply with the provisions of the present Convention, the Party shall immediately inform the consul or diplomatic representative of the Party whose flag the ship is entitled to fly, or if this is not possible, the Administration of the ship concerned. Before denying entry or taking such action the Party may request consultation with the Administration of the ship concerned. Information shall also be given to the Administration when a ship does not carry a valid certificate in accordance with the provisions of the Regulations.
@@ -128,14 +128,14 @@ That Party may, however, grant such a ship permission to leave the port or off-s
 
 2. Each Party to the Convention shall:
 
-a) make all arrangements necessary for an appropriate officer or agency to receive and process all reports on incidents; 
+a) make all arrangements necessary for an appropriate officer or agency to receive and process all reports on incidents;
 and
 
 b) notify the Organization with complete details of such arrangements for circulation to other Parties and Member States of the Organization.
 
 3. Whenever a Party receives a report under the provisions of the present Article, the Party shall relay the report without delay to:
 
-a) the Administration of the ship involved; and 
+a) the Administration of the ship involved; and
 
 b) any other State which may be affected.
 
@@ -206,14 +206,14 @@ c) accession.
 
 ### OPTIONAL ANNEXES
 
-1. A State may at the time of signing, ratifying, accepting, approving or acceding to the present Convention declare that it does not accept any one or all of Annexes III, IV, and V 
+1. A State may at the time of signing, ratifying, accepting, approving or acceding to the present Convention declare that it does not accept any one or all of Annexes III, IV, and V
 (hereinafter referred to as "Optional Annexes") of the present Convention. Subject to the above, Parties to the Convention shall be bound by any Annex in its entirety.
 
 2. A State which has declared that it is not bound by an Optional Annex may at any time accept such Annex by depositing with the Organization an instrument of the kind referred to in Article 13 (2).
 
 3. A State which makes a declaration under paragraph (1) of the present Article in respect of an Optional Annex and which has not subsequently accepted that Annex in accordance with paragraph (2) of the present Article shall not be under any obligation nor entitled to claim any privileges under the present Convention in respect of matters related to such Annex and all reference to Parties in the present Convention shall include that State in so far as matters related to such Annex are concerned.
 
-4. The Organization shall inform the States which have signed or acceded to the present Convention of any declaration under the present Article as well as the receipt of any instrument deposited in accordance with the provisions of paragraph (2) 
+4. The Organization shall inform the States which have signed or acceded to the present Convention of any declaration under the present Article as well as the receipt of any instrument deposited in accordance with the provisions of paragraph (2)
 of the present Article.
 
 ## Article 15
@@ -258,10 +258,10 @@ f) an amendment shall be deemed to have been accepted in the following circumsta
 
 (iii) an amendment to an Appendix to an Annex to the Convention shall be deemed to have been accepted at the end of a period to be determined by the appropriate body at the time of its adoption, which period shall be not less than ten months, unless within that period an objection is communicated to the Organization by not less than one-third of the Parties or by the Parties the combined merchant fleets of which constitute not less than fifty per cent of the gross tonnage of the world's merchant fleet whichever condition is fulfilled;
 
- (iv) an amendment to Protocol I to the Convention shall be subject to the same procedures as for the amendments to the Annexes to the Convention, as provided for in sub-paragraphs 
+ (iv) an amendment to Protocol I to the Convention shall be subject to the same procedures as for the amendments to the Annexes to the Convention, as provided for in sub-paragraphs
 (f) (ii) or (f) (iii), above;
 
-(v) an amendment to Protocol II to the Convention shall be subject to the same procedures as for the amendments to an Article of the Convention, as provided for in sub-paragraph 
+(v) an amendment to Protocol II to the Convention shall be subject to the same procedures as for the amendments to an Article of the Convention, as provided for in sub-paragraph
 (f) (i) above;
 
 g) the amendment shall enter into force under the following conditions:
@@ -269,7 +269,7 @@ g) the amendment shall enter into force under the following conditions:
 (i) in the case of an amendment to an Article of the Convention, to Protocol II, or to Protocol I or to an Annex to the Convention not under the procedure specified in sub-
 paragraph (f) (iii), the amendment accepted in conformity with the foregoing provisions shall enter into force six months after the date of its acceptance with respect to the Parties which have declared that they have accepted it;
 
- (ii) in the case of an amendment to Protocol I, to an Appendix to an Annex or to an Annex to the Convention under the procedure specified in subparagraph (f) (iii), the amendment deemed to have been accepted in accordance with the foregoing conditions shall enter into force six months after its acceptance for all the Parties with the exception of those which, before that date, have made a declaration that they do not accept it or a declaration under sub-paragraph 
+ (ii) in the case of an amendment to Protocol I, to an Appendix to an Annex or to an Annex to the Convention under the procedure specified in subparagraph (f) (iii), the amendment deemed to have been accepted in accordance with the foregoing conditions shall enter into force six months after its acceptance for all the Parties with the exception of those which, before that date, have made a declaration that they do not accept it or a declaration under sub-paragraph
 (f) (ii), that their express approval is necessary.
 
 3. Amendment by a Conference.
@@ -344,7 +344,7 @@ Done at London this second day of November, one thousand nine hundred and sevent
 
 ### PROTOCOL I
 
-Provisions Concerning Reports on Incidents Involving Harmful Substances 
+Provisions Concerning Reports on Incidents Involving Harmful Substances
 (in accordance with Article 8 of the Convention)
 
 #### Article I
@@ -386,7 +386,7 @@ paragraphs (a), (b) or (c) of this Article.
 
 CONTENTS OF REPORT
 
-1. Each report shall contain in general: 
+1. Each report shall contain in general:
 
 a) the identity of the ship;
 
@@ -394,13 +394,13 @@ b) the time and date of the occurence of the incident;
 
 c) the geographic position of the ship when the incident occurred;
 
-d) the wind and sea conditions prevailing at the time of the incident; and 
+d) the wind and sea conditions prevailing at the time of the incident; and
 
 2. Each report shall contain, in particular:
 
 a) a clear indication or description of the harmful substances involved, including, if possible, the correct technical names of such substances (trade names should not be used in place of the correct technical names);
 
-b) a statement or estimate of quantities, concentrations and likely conditions of harmful substances discharged or likely to be discharged into the sea; 
+b) a statement or estimate of quantities, concentrations and likely conditions of harmful substances discharged or likely to be discharged into the sea;
 
 c) where relevant, a description of the packaging and identifying marks; and
 
@@ -412,11 +412,11 @@ d) if possible the name of the consignor, consignee or manufacturer.
 
 #### Article V
 
-SUPPLEMENTARY REPORT 
+SUPPLEMENTARY REPORT
 
-Any person who is obliged under the provisions of this Protocol to send a report shall. when possible: 
+Any person who is obliged under the provisions of this Protocol to send a report shall. when possible:
 
-a) supplement the initial report, as necessary, with information concerning further developments; and 
+a) supplement the initial report, as necessary, with information concerning further developments; and
 
 b) comply as fully as possible with requests from affected States for additional information concerning the incident.
 
@@ -480,7 +480,7 @@ b) enable the Tribunal to enter their territory, to hear witnesses or experts, a
 
 #### Article X
 
-1. The Tribunal shall render its award within a period of five months from the time it is established unless it decides, in the case of necessity, to extend the time limit for a further period but not exceeding three months. The award of the Tribunal shall be accompanied by a statement of reasons. It shall be final and without appeal and shall be communicated to the Secretary-General of the Organization. 
+1. The Tribunal shall render its award within a period of five months from the time it is established unless it decides, in the case of necessity, to extend the time limit for a further period but not exceeding three months. The award of the Tribunal shall be accompanied by a statement of reasons. It shall be final and without appeal and shall be communicated to the Secretary-General of the Organization.
 The Parties shall immediately comply with the award.
 
 2. Any controversy which may arise between the Parties as regards interpretation or execution of the award may be submitted by either Party for judgement to the Tribunal which made the award or, if it is not available to another Tribunal constituted for this purpose, in the same manner as the original Tribunal.
@@ -493,7 +493,7 @@ Chapter I Ñ General
 
 #### Regulation 1
 
-DEFINITIONS 
+DEFINITIONS
 
 For the purposes of this Annex:
 
@@ -505,7 +505,7 @@ For the purposes of this Annex:
 
 4. "Oil tanker" means a ship constructed or adapted primarily to carry oil in bulk in its cargo spaces and includes combination carriers and any "chemical tanker" as defined in Annex II of the present Convention when it is carrying a cargo or part cargo of oil in bulk.
 
-5. "Combination carrier" means a ship designed to carry either oil or solid cargoes in bulk. 
+5. "Combination carrier" means a ship designed to carry either oil or solid cargoes in bulk.
 
 6. "New ship" means a ship:
 
@@ -513,26 +513,26 @@ a) for which the building contract is placed after 31 December 1975; or
 
 b) in the absence of a building contract, the keel of which is laid or which is at a similar stage of construction after 30 June 1976; or
 
-c) the delivery of which is after 31 December 1979; or 
+c) the delivery of which is after 31 December 1979; or
 
 d) which has undergone a major conversion:
 
-(i) for which the contract is placed after 31 December 1975; 
+(i) for which the contract is placed after 31 December 1975;
 or
 
-(ii) in the absence of a contract, the construction work of which is begun after 30 June 1976; or 
+(ii) in the absence of a contract, the construction work of which is begun after 30 June 1976; or
 
-(iii) which is completed after 31 December 1979. 
+(iii) which is completed after 31 December 1979.
 
 7. "Existing ship" means a ship which is not a new ship.
 
 8. "Major conversion" means a conversion of an existing ship:
 
-a) which substantially alters the dimensions or carrying capacity of the ship; or 
+a) which substantially alters the dimensions or carrying capacity of the ship; or
 
 b) which changes the type of the ship; or
 
-c) the intent of which in the opinion of the Administration is substantially to prolong its life; or 
+c) the intent of which in the opinion of the Administration is substantially to prolong its life; or
 
 d) which otherwise so alters the ship that if it were a new ship, it would become subject to relevant provisions of the present Convention not applicable to it as an existing ship.
 
@@ -572,7 +572,7 @@ longitude 153 deg 00 min East, thence to a point on the coast of Australia in la
 
 20. "Amidships" is at the middle of the length (L).
 
-21. "Breadth" (B) means the maximum breadth of the ship, measured amidships to the moulded line of the frame in a ship with a metal shell and to the outer surface of the hull in a ship with a shell of any other material. The breadth (B) 
+21. "Breadth" (B) means the maximum breadth of the ship, measured amidships to the moulded line of the frame in a ship with a metal shell and to the outer surface of the hull in a ship with a shell of any other material. The breadth (B)
 shall be measured in meters.
 
 22. "Deadweight" (DW) means the difference in metric tons between the displacement of a ship in water of specific gravity of 1.025 at the load waterline corresponding to the assigned number freeboard and the lightweight of the ship.
@@ -589,7 +589,7 @@ APPLICATION
 
 1. Unless expressly provided otherwise, the provisions of this Annex shall apply to all ships.
 
-2. In ships other than oil tankers fitted with cargo spaces which are constructed and utilized to carry oil in bulk of an aggregate capacity of 200 cubic meters or more, the requirements of Regulations 9, 10, 14, 15 (1), (2) and (3), 
+2. In ships other than oil tankers fitted with cargo spaces which are constructed and utilized to carry oil in bulk of an aggregate capacity of 200 cubic meters or more, the requirements of Regulations 9, 10, 14, 15 (1), (2) and (3),
 18, 20 and 24 (4) of this Annex for oil tankers shall apply to the construction and operation of those spaces, except that where such aggregate capacity is less than 1,000 cubic metres the requirements of Regulation 15(4) of this Annex may apply in lieu of Regulation 15(1), (2) and (3).
 
 3. Where a cargo subject to the provisions of Annex II of the present Convention is carried in a cargo space of an oil tanker, the appropriate requirements of Annex II of the present Convention shall also apply.
@@ -618,8 +618,8 @@ a) An initial survey before the ship is put in service or before the Certificate
 
 b) Periodical surveys at intervals specified by the Administration, but not exceeding five years, which shall be such as to ensure that the structure, equipment, fittings, arrangements and material fully comply with the applicable requirements of this Annex. However, where the duration of the International Oil Pollution Certificate (1973) is extended as specified in Regulation 8 (3) or (4) of this Annex, the interval of the periodical survey may be extended correspondingly.
 
-c) Intermediate surveys at intervals specified by the Administration but not exceeding thirty months, which shall be such as to ensure that the equipment and associated pump and piping systems, including oil discharge monitoring and control systems, oily-water separating equipment and oil filtering systems, fully comply with the applicable requirements of this Annex and are in good working order. 
-Such intermediate surveys shall be endorsed on the International Oil Pollution Prevention Certificate (1973) 
+c) Intermediate surveys at intervals specified by the Administration but not exceeding thirty months, which shall be such as to ensure that the equipment and associated pump and piping systems, including oil discharge monitoring and control systems, oily-water separating equipment and oil filtering systems, fully comply with the applicable requirements of this Annex and are in good working order.
+Such intermediate surveys shall be endorsed on the International Oil Pollution Prevention Certificate (1973)
 issued under Regulation 5 of this Annex.
 
 2. The Administration shall establish appropriate measures for ships which are not subject to the provisions of paragraph (1) of this Regulation in order to ensure that the applicable provisions of this Annex are complied with.
@@ -646,22 +646,22 @@ ISSUE OF A CERTIFICATE BY ANOTHER GOVERNMENT
 
 3. A Certificate so issued shall contain a statement to the effect that it has been issued at the request of the Administration and it shall have the same force and receive the same force and receive the same recogimition as the Certificate issued under Regulation 5 of this Annex.
 
-4. No International Oil Pollution Prevention Certificate 
+4. No International Oil Pollution Prevention Certificate
 (1973) shall be issued to a ship which is entitled to fly the flag of a State which is not a Party.
 
 #### Regulation 7
 
 FORM OF CERTIFICATE
 
-The International Oil Pollution Prevention Certificate (1973) 
+The International Oil Pollution Prevention Certificate (1973)
 shall be drawn up in an official language of the issuing country in the form corresponding to the model given in Appendix II to this Annex. If the language used is neither English nor French, the text shall include a translation into one of these languages.
 
 #### Regulation 8
 
 DURATION OF CERTIFICATE
 
-1. An International Oil Pollution Prevention Certificate 
-(1973) shall be issued for a period specified by the Administration, which shall not exceed five years from the date of issue, except as provided in paragraphs (2), (3) and 
+1. An International Oil Pollution Prevention Certificate
+(1973) shall be issued for a period specified by the Administration, which shall not exceed five years from the date of issue, except as provided in paragraphs (2), (3) and
 (4) of this Regulation.
 
 2. If a ship at the time when the Certificate expires is not in a port or off-shore terminal under the jurisdiction of the Party to the Convention whose flag the ship is entitled to fly, the Certificate may be extended by the Administration, but such extension shall be granted only for the purpose of allowing the ship to complete its voyage to the State whose flag the ship is entitled to fly or in which it is to be surveyed and then only in cases where it appears proper and reasonable to do so.
@@ -686,7 +686,7 @@ CONTROL OF DISCHARGE OF OIL
 
 1. Subject to the provisions of Regulations 10 and 11 of this Annex and paragraph (2) of this Regulation, any discharge into the sea of oil or oily mixtures from ships to which this Annex applies shall be prohibited except when all the following conditions are satisfied:
 
-a) for an oil tanker, except as provided for in subparagraph 
+a) for an oil tanker, except as provided for in subparagraph
 (b) of this paragraph:
 
 (i) the tanker is not within a special area;
@@ -713,13 +713,12 @@ b) from a ship of 400 tons gross tonnage and above other than an oil tanker and 
 
 3. Whenever visible traces of oil are observed on or below the surface of the water in the immediate vicinity of a ship or its wake, Governments of Parties to the Convention should, to the extent they are reasonably able to do so, promptly investigate the facts bearing on the issue of whether there has been a violation of the provisions of this Regulation or Regulation 10 of this Annex. The investigation should include, in particular, the wind and sea conditions, the track and speed of the ship, other possible sources of visible traces in the vicinity, and any relevant oil discharge records.
 
-4. The provisions of paragraph (1) of this Regulation shall not apply to the discharge of clean or segregated ballast. 
+4. The provisions of paragraph (1) of this Regulation shall not apply to the discharge of clean or segregated ballast.
 The provisions of subparagraph (1)(b) of this Regulation shall not apply to the discharge of oily mixture which without dilution has an oil content not exceeding 15 parts per million.
 
 5. No discharge into the sea shall contain chemicals or other substances in quantities or concentrations which are hazardous to the marine environment or chemicals or other substances introduced for the purpose of circumventing the conditions of discharge specified in this Regulation.
 
 6. The oil residues which cannot be discharged into the sea in compliance with paragraphs (1), (2) and (4) of this Regulation shall be retained on board or discharged to reception facilities.
-
 
 Regulation 10
 
@@ -733,7 +732,7 @@ b) The Baltic Sea area means the Baltic Sea proper with the Gulf of Bothnia, the
 
 c) The Black Sea area means the Black Sea proper with the boundary between the Mediterranean and the Black Sea constituted by the parallel 41 deg N.
 
-d) The Red Sea area means the Red Sea proper including the Gulfs of Suez and Aqaba bounded at the South by the rhumb line between Ras si Ane (12 deg 8.5 min N, 43 deg 19.6 min E) 
+d) The Red Sea area means the Red Sea proper including the Gulfs of Suez and Aqaba bounded at the South by the rhumb line between Ras si Ane (12 deg 8.5 min N, 43 deg 19.6 min E)
 and Husn Murad (12 deg 40.4 min N, 43 deg 30.2 min E).
 
 e) The Gulfs area means the sea area located north west of the rhumb line between Ras al Hadd (22 deg 30 min N, 59 deg 48 min E) and RAs Al Fasteh (25 deg 04 min N, 61 deg 25 min E).
@@ -758,7 +757,7 @@ c) The oil residues which cannot be discharged into the sea in compliance with s
 
 5. Nothing in this Regulation shall prohibit a ship on a voyage only part of which is in a special area from discharging outside the special area in accordance with Regulation 9 of this Annex.
 
-6. Whenever visible traces of oil are observed on or below the surface of the water in the immediate vicinity of a ship or its wake, the Governments of Parties to the Convention should, to the extent they are reasonably able to do so, promptly investigate the facts bearing on the issue of whether there has been a violation of the provisions of this Regulation or Regulation 9 of this Annex. The investigation should include, in particular, the wind and sea conditions, the track and speed of the ship, other possible sources of the visible traces in the vicinity,and any relevant oil discharge records. 
+6. Whenever visible traces of oil are observed on or below the surface of the water in the immediate vicinity of a ship or its wake, the Governments of Parties to the Convention should, to the extent they are reasonably able to do so, promptly investigate the facts bearing on the issue of whether there has been a violation of the provisions of this Regulation or Regulation 9 of this Annex. The investigation should include, in particular, the wind and sea conditions, the track and speed of the ship, other possible sources of the visible traces in the vicinity,and any relevant oil discharge records.
 
 7. Reception facilities within special areas:
 
@@ -782,7 +781,7 @@ b) Red Sea area and Gulfs area:
 
 (ii) The Government of each Party having under its jurisdiction entrances to seawater courses with low depth contour which might require a reduction of draught by the discharge of ballast in sub-paragraphs (a)(i) of this paragraph but with the proviso that ships required to discharge slops or dirty ballast could be subject to some delay.
 
-(iii) Each Party concerned shall notify the Organization of the measures taken pursuant to provisions of sub-paragraph 
+(iii) Each Party concerned shall notify the Organization of the measures taken pursuant to provisions of sub-paragraph
 (b)(i) and (ii) of this paragraph. Upon receipt of sufficient notifications the Organization shall establish a date from which the requirements of this Regulation in respect of the area in question shall take effect. The Organization shall notify all Parties of the date so established no less than twelve months in advance of that date.
 
 (iv) During the period between the entry into force of the present Convention and the date so established, ships while navigating in the special area shall comply with the requirements of Regulation 9 of this Annex.
@@ -793,8 +792,7 @@ b) Red Sea area and Gulfs area:
 
 (vii) At least the reception facilities as prescribed in Regulation 12 of this Annex shall be provided by 1 January 1977 or one year after the date of entry into force of the present Convention whichever occurs later.
 
-
-Regulation 11 
+Regulation 11
 
 EXCEPTIONS
 
@@ -814,7 +812,7 @@ c) the discharge into the sea of substances containing oil, approved by the Admi
 
 RECEPTION FACILITIES
 
-1. Subject to the provisions of Regulation 10 of this Annex, the Government of each Party undertakes to ensure the provision at oil loading terminals, repair ports, and in other ports in which ships have oily residues to discharge, of facilities for the reception of such residues and oily mixtures as remain from oil tankers and other ships adequate to meet the needs of the ships using them without causing undue delay to ships. 
+1. Subject to the provisions of Regulation 10 of this Annex, the Government of each Party undertakes to ensure the provision at oil loading terminals, repair ports, and in other ports in which ships have oily residues to discharge, of facilities for the reception of such residues and oily mixtures as remain from oil tankers and other ships adequate to meet the needs of the ships using them without causing undue delay to ships.
 
 2. Reception facilities in accordance with paragraph (1) of this Regulation shall be provided in:
 
@@ -834,10 +832,10 @@ f) all loading ports for bulk cargoes in respect of oil residues from combinatio
 
 a) Crude oil loading terminals shall have sufficient reception facilities to receive oil and oily mixtures which cannot be discharged in accordance with the provisions of Regulation 9(1)(a) of this Annex from all oil tankers on voyages as described in paragraph (2) (a) of this Regulation.
 
-b) Loading ports and terminals referred to in paragraph 
+b) Loading ports and terminals referred to in paragraph
 (2)(b) of this Regulation shall have sufficient reception facilities to receive oil and oily mixtures which cannot be discharged in accordacne with the provisions of Regulation 9(1) (a) of this Annex from oil tankers which load oil other than crude oil in bulk.
 
-c) All ports having ship repair yards or tank cleaning facilities shall have sufficient reception facilities to receive all residues and oily mixtures which remain on board for disposal from ships prior to entering such yards or facilities. 
+c) All ports having ship repair yards or tank cleaning facilities shall have sufficient reception facilities to receive all residues and oily mixtures which remain on board for disposal from ships prior to entering such yards or facilities.
 
 d) All facilities provided in ports and terminals under paragraph (2)(d) of this Regulation shall be sufficient to receive all residues retained according to Regulation 17 of this Annex from all ships that may reasonably be expected to call at such ports and terminals.
 
@@ -845,7 +843,7 @@ e) All facilities provided in ports and terminals under this Regulation shall be
 
 f) The facilities provided in loading ports for bulk cargoes shall take into account the special problems of combination carriers as appropriate.
 
-4. The reception facilities prescribed in paragraphs (2) and 
+4. The reception facilities prescribed in paragraphs (2) and
 (3) of this Regulation shall be made available no later than one year from the date of entry into force of the present Convention or by 1 January 1977, whichever occurs later.
 
 5. Each Party shall notify the Organization for transmission to the Parties concerned of all cases where the facilities provided under this Regulation are alleged to be inadequate.
@@ -862,7 +860,7 @@ a) the moulded draught amidships (dm) in metres (without taking into account any
 
    dm = 2.0 + 0.02L;
 
-b) the draughts at the forward and after perpendiculars shall correspond to those determined by the draught amidships (dm), 
+b) the draughts at the forward and after perpendiculars shall correspond to those determined by the draught amidships (dm),
 as specified in sub-paragraph (a) of this paragraph, in association with the trim by the stern of not greater than 0.015L; and
 
 c) in any case the draught at the after perpendicular shall not be less than that which is necessary to obtain full immersion of the propeller(s).
@@ -871,7 +869,7 @@ c) in any case the draught at the after perpendicular shall not be less than tha
 
 4. Any oil tanker which is not required to be provided with segregated ballast tanks in accordance with paragraph (1) of this Regulation may, however, be qualified as a segregated ballast tanker, provided that in the case of an oil tanker of 150 metres in length and above it fully complies with the requirements of paragraphs (2) and (3) of this Regulation and in the case of an oil tanker of less than 150 metres in length the segregated ballast conditions shall be to the satisfaction of the Administration.
 
-#### Regulation 14 
+#### Regulation 14
 
 SEGREGATION OF OIL AND WATER BALLAST
 
@@ -897,7 +895,7 @@ d) Slop tanks shall be designed particularly in respect of the position of inlet
 
 3. a) An oil discharge monitoring and control system approved by the Administration shall be fitted. In considering the design of the oil content meter to be incorported in the system, the Administration shall have regard to the specification recommended by the Organization.*
 
-* Reference is made to "Clean Seas Guide for Oil Tankers", 
+* Reference is made to "Clean Seas Guide for Oil Tankers",
 published by the International Chamber of Shipping and the Oil Companies International Marine Forum.
 
 The system shall be fitted with a recording device to provide a continuous record of the discharge in litres per nautical mile and total quantity discharged, or the oil content and rate of discharge. This record shall be identifiable as to time and date and shall be kept for at least three years. The oil discharge monitor and control system shall come into operation when there is any discharge of effluent into the sea and shall be such as will ensure that any discharge of oily mixture is automatically stopped when the instantaneous rate of discharge of oil exceeds that permitted by Regulation 9(1)(a) of this Annex. Any failure of this monitoring and control system shall stop the discharge and be noted in the Oil Record Book. A manually operated alternative method shall be provided and may be used in the event of such failure, but the defective unit shall be made operable before the oil tanker commences its next ballast voyage unless it is proceeding to a repair port. Existing oil tankers shall comply with all of the provisions specified above except that the stopping of the discharge may be performed manually and the rate of discharge may be estimated from the pump characteristic.
@@ -927,19 +925,19 @@ OIL DISCHARGE MONITORING AND CONTROL SYSTEM AND OILY-WATER SEPARATING EQUIPMENT
 
 a) in addition to the requirements of paragraph (1) of this Regulation with an oil discharge monitoring and control system complying with paragraph (5) of this Regulation; or
 
-b) as an alternative to the requirements of paragraph (1) and sub-paragraph (2)(a) of this Regulation, with an oily-water separating equipment complying with paragraph (6) of this Regulation and an effective filtering system, complying with paragraph (7) of this Regulation. 
+b) as an alternative to the requirements of paragraph (1) and sub-paragraph (2)(a) of this Regulation, with an oily-water separating equipment complying with paragraph (6) of this Regulation and an effective filtering system, complying with paragraph (7) of this Regulation.
 
-3. The Administration shall ensure that ships of less 400 tons gross tonnage are equipped, as far as practicable, to retain on board oil or oily mixtures or discharge them in accordance with the requirements of Regulation 9(1)(b) of this Annex. 
+3. The Administration shall ensure that ships of less 400 tons gross tonnage are equipped, as far as practicable, to retain on board oil or oily mixtures or discharge them in accordance with the requirements of Regulation 9(1)(b) of this Annex.
 
-4. For existing ships the requirements of paragraphs (1),(2) 
+4. For existing ships the requirements of paragraphs (1),(2)
 and (3) of this Regulation shall apply three years after the date of entry into force of the present Convention.
 
-5. An oil discharge monitoring and control system shall be of a design approved by the Administration. In considering the design of the oil content meter to be incorporated into the system, the Administration shall have regard to the specification recommended by the Organization.* The system shall be fitted with a recording device to provide a continuous record of the oil content in parts per million. 
+5. An oil discharge monitoring and control system shall be of a design approved by the Administration. In considering the design of the oil content meter to be incorporated into the system, the Administration shall have regard to the specification recommended by the Organization.* The system shall be fitted with a recording device to provide a continuous record of the oil content in parts per million.
 This record shall be identifiable as to time and date and shall be kept for at least three years. The monitoring and control system shall come into operation when there is any discharge of effluent into the sea and shall be such as will ensure that any discharge of oily mixture is automatically stopped when the oil content of effluent exceeds that permitted by Regulation 9(1)(b) of this Annex. Any failure of this monitoring and control system shall stop the discharge and be noted in the Oil Record Book. The defective unit shall be made operable before the ship commences its next voyage unless it is proceeding to a repair port. Existing ships shall comply with all of the provisions specified above except that the stopping of the discharge may be performed manually.
 
 6. Only-water separating equipment or an oil filtering system shall be of a design approved by the Administration and shall be such as will ensure that any oily mixture discharged into the sea after passing through the separator or filtering systems shall have an oil content of not more than 100 parts per million. In considering the design of such equipment, the Administration shall have regard to the specification recommended by the Organization.*
 
-7. The oil filtering system referred to in paragraph (2)(b) 
+7. The oil filtering system referred to in paragraph (2)(b)
 of this Regulation shall be of a design approved by the Administration and shall be such that it will accept the discharge from the separating system and produce an effluent the oil content of which does not exceed 15 parts per million. It shall be provided with alarm arrangements to indicate when this level cannot be maintained.
 
 #### Regulation 17
@@ -956,7 +954,7 @@ PUMPING, PIPING AND DISCHARGE ARRANGEMENTS OF OIL TANKERS
 
 1. In every oil tanker, a discharge manifold for connexion to reception facilities for the discharge of dirty ballast water or oil contaminated water shall be located on the open deck on both sides of the ship.
 
-2. In every oil tanker, pipelines for the discharge to the sea of effluent which may be permitted under Regulation 9 of this Annex shall be led to the open deck or to the ship's side above the waterline in the deepest ballast condition. 
+2. In every oil tanker, pipelines for the discharge to the sea of effluent which may be permitted under Regulation 9 of this Annex shall be led to the open deck or to the ship's side above the waterline in the deepest ballast condition.
 Different piping arrangements to permit operation in the manner permitted in sub-paragraphs (4)(a) and (b) of this Regulation may be accepted.
 
 3. In new oil tankers means shall be provided for stopping the discharge of effluent into the sea from a position on upper deck or above located so that the manifold in use referred to in paragraph (1) of this Regulation and the effluent from the pipelines referred to in paragraph (2) of this Regulation may be visually observed. Means for stopping the discharge need not be provided at the observation position if a positive communication system such as telephone or radio system is provided between the observation position and the discharge control position.
@@ -975,19 +973,19 @@ To enable pipes of reception facilities to be connected with the ship's discharg
 
 Standard Dimensions of Flanges for Discharge Connections
 
-Description            Dimension
+Description Dimension
 
-Outside diameter           215 mm
+Outside diameter 215 mm
 
-Inner diameter             According to pipe outside diameter
+Inner diameter According to pipe outside diameter
 
-Bolt circle diameter       183 mm
+Bolt circle diameter 183 mm
 
-Slots in flange            6 holes 22 mm in diameter equidistantly placed on a bolt circle of the above diameter, slotted to the flange periphery. The slot width to be 22 mm
+Slots in flange 6 holes 22 mm in diameter equidistantly placed on a bolt circle of the above diameter, slotted to the flange periphery. The slot width to be 22 mm
 
-Flange thickness           20 mm
+Flange thickness 20 mm
 
-Bolts and nuts:            6, each of 20 mm in quantity, diameter         diameter and of suitable length
+Bolts and nuts: 6, each of 20 mm in quantity, diameter diameter and of suitable length
 
 The flange is designed to accept pipes up to a maximum internal diameter of 125 mm and shall be of steel or other equivalent material having a flat face. This flange, together with a gasket of oilproof material, shall be suitable for a service pressure of 6 kg/cm1.
 
@@ -1055,7 +1053,6 @@ b) they shall keep a record of all operations involving oil or oily mixture disc
 
 c) in any special area and subject to the provisions of Regulation 11 of this Annex, the discharge into the sea of oil or oily mixture shall be prohibited except when the oil content of the discharge without dilution does not exceed 15 parts per million.
 
-
 Chapter III
 
 REQUIREMENTS FOR MINIMIZING OIL POLLUTION FROM OIL TANKERS DUE TO SIDE AND BOTTOM DAMAGES
@@ -1068,11 +1065,11 @@ DAMAGE ASSUMPTIONS
 
 a) Side damage
 
-(i) Longitudinal  1/3 L 2/3 or 14.5 metres,
-     extent (lc);  whichever is less
+(i) Longitudinal 1/3 L 2/3 or 14.5 metres,
+     extent (lc); whichever is less
 
-(ii) Transverse	  B/5 or 11.5 metres,
-     extent (lc):   whichever is less
+(ii) Transverse B/5 or 11.5 metres,
+     extent (lc): whichever is less
 
    (inboard from the
    ship's side at right
@@ -1082,45 +1079,44 @@ a) Side damage
    ing to the assigned
    summer freeboard)
 
-(iii) Vertical       from the base line
-   extent (vc):      upwards without limit
+(iii) Vertical from the base line
+   extent (vc): upwards without limit
 
 b) Bottom damage
-             For 0.3L from     Any other part
-             the forward       of the ship
+             For 0.3L from Any other part
+             the forward of the ship
              perpendicular
              of the ship
 
- (i) Long-    L/10             L/10 or 5 metres,
-     itudinal                  whichever is less
+ (i) Long- L/10 L/10 or 5 metres,
+     itudinal whichever is less
      extent (ls)
 
-(ii) Trans-   B/6 or 10 metres, 5 metres
-     verse    whichever is less but not less
-     extent   than 5 metres
-     (ts) 
+(ii) Trans- B/6 or 10 metres, 5 metres
+     verse whichever is less but not less
+     extent than 5 metres
+     (ts)
 
-(iii) Vertical  B or 6 metres,
+(iii) Vertical B or 6 metres,
      extent
-     from the   whichever is less
+     from the whichever is less
      base  
      line (vs):
 
 2. Whenever the symbols given in this Regulation appear in this Chapter, they have the meaning as defined in this Regulation.
 
+Regulation 23
 
-Regulation 23 
+HYPOTHETICAL OUTFLOW OF OIL
 
-HYPOTHETICAL OUTFLOW OF OIL 
+1. The hypothetical outflow of oil in the case of side damage
+(Oc) and bottom damage (Os) shall be calculated by the following formulae with respect to compartments breached by damage to all conceivable locations along the length of the ship to the extent as defined in Regulation 22 of this Annex.
 
-1. The hypothetical outflow of oil in the case of side damage 
-(Oc) and bottom damage (Os) shall be calculated by the following formulae with respect to compartments breached by damage to all conceivable locations along the length of the ship to the extent as defined in Regulation 22 of this Annex. 
+a) for side damages:
 
-a) for side damages: 
+Oc = sigmaW1 + sigmaK1C1 (I)
 
-Oc = sigmaW1 + sigmaK1C1         (I)
-
-b) for bottom damages: 
+b) for bottom damages:
 
 Os = 1/3(sigmaZ1W1 + sigmaZ1C1) (II)
 
@@ -1130,7 +1126,7 @@ Wi = volume of a wing tank in cubic metres assumed to be breached by the damage 
 
 Ci = volume of a centre tank in cubic metres assumed to be breached by the damage as specified in Regulation 22 of this Annex; Ci for a segregated ballast tank may be taken equal to zero.
 
-Ki = 1 - bi/tc  when bi is equal to or greater than tc, Ki shall be taken equal to zero,
+Ki = 1 - bi/tc when bi is equal to or greater than tc, Ki shall be taken equal to zero,
 
 Zi = 1 - hi/vs when hi is equal to or greater than vs, Zi shall be taken equal to zero,
 
@@ -1140,7 +1136,7 @@ hi = minimum depth of the double bottom in metres under consideration; where no 
 
 Whenever symbols given in this paragraph appear in the Chapter, they have the meaning as defined in this Regulation.
 
-2. If a void space or segregated ballast tank of a length less than lc as defined in Regulation 22 of this Annex is located between wing oil tanks, Oc in formula 
+2. If a void space or segregated ballast tank of a length less than lc as defined in Regulation 22 of this Annex is located between wing oil tanks, Oc in formula
 (1) may be calculated on the basis of volume Wi being the actual volume of one such tank (where they are of equal capacity) or the smaller of the two tanks (if they differ in capacity) adjacent to such space, multiplied by Si as defined below and taking for all other wing tanks involved in such a collision the value of the actual full volume.
 
 Si = 1 - li/lc
@@ -1149,7 +1145,7 @@ where li = length in metres of void space or segregated ballast tank under consi
 
 3. a) Credit shall only be given in respect of double bottom tanks which are either empty or carrying clean water when cargo is carried in the tanks above.
 
-b) Where the double bottom does not extent for the full length and width of the tank involved, the double bottom is considered non-existent and the volume of the tanks above the area of the bottom damage shall be included in formula (II) 
+b) Where the double bottom does not extent for the full length and width of the tank involved, the double bottom is considered non-existent and the volume of the tanks above the area of the bottom damage shall be included in formula (II)
 even if the tank is not considered breached because of the installation of such a partial double bottom.
 
 c) Suction wells may be neglected in the determination of the value hi provided such wells are not excessive in area and extend below the tank for a minimum distance and in no case more than half the height of the double bottom. If the depth of such a well exceeds half the height of the double bottom, hi shall be taken equal to the double bottom height minus the well height.
@@ -1160,7 +1156,7 @@ c) Suction wells may be neglected in the determination of the value hi provided 
 
 Os = 1/4(sigmaZiWi + sigmaZiCi) (III)
 
-5. An Administration may credit as reducing oil outflow in case of bottom damage, an installed cargo transfer system having an emergency high suction in each cargo oil tank, capable of transferring from a breached tank or tanks to segregated ballast tanks or to available cargo tankage if it can be assured that such tanks will have sufficient ullage. 
+5. An Administration may credit as reducing oil outflow in case of bottom damage, an installed cargo transfer system having an emergency high suction in each cargo oil tank, capable of transferring from a breached tank or tanks to segregated ballast tanks or to available cargo tankage if it can be assured that such tanks will have sufficient ullage.
 Credit for such a system would be governed by ability to transfer in two hours of operation oil equal to one half of the largest of the breached tanks involved and by availability of equivalent receiving capacity in ballast or cargo tanks. The credit shall be confined to permitting calculation of Os according to formula (III). The pipes for such suctions shall be installed at least at a height not less than the vertical extent of the bottom damage vs. The Administration shall supply the Organization with the information concerning the arrangements accepted by it, for circulation to other Parties to the Convention.
 
 #### Regulation 24
@@ -1169,7 +1165,7 @@ LIMITATION OF SIZE AND ARRANGEMENT OF CARGO TANKS
 
 1. Every new oil tanker shall comply with the provision of this Regulation. Every existing oil tanker shall be required, within two years after the date of entry into force of the present Convention, to comply with the provisions of this Regulation if such a tanker falls into either of the following categories:
 
-a) a tanker, the delivery of which is after 1 January 1977; 
+a) a tanker, the delivery of which is after 1 January 1977;
 or
 
 b) a tanker to which both the following conditions apply:
@@ -1184,17 +1180,17 @@ b) a tanker to which both the following conditions apply:
 
 4. The length of each cargo tank shall not exceed 10 metres or one of the following values, whichever is the greater:
 a) where no longitudinal bulkhead is provided:
-  
+
    0.1L
 
 b) where a longitudinal bulkhead is provided at the centreline only:
-  
+
    0.15L
 
 c) where two or more longitudinal bulkheads are provided:
 
 (i) for wing tanks:
-    0.2L 
+    0.2L
 
 (ii) for centre tanks:
      (1) if bi Ñ B is equal to or greater than 1/5:
@@ -1204,14 +1200,14 @@ c) where two or more longitudinal bulkheads are provided:
      (2) if bi/B is less than 1/5:
 
 Ñ where no centreline longitudinal bulkhead is provided:
-       
+
     (0.5 bi/B + 0.1)L
 
 Ñwhere a centreline longitudinal bulkhead is provided:
-     
+
 (0.25 bi/B + 0.15)L
 
-5. In order not to exceed the volume limits established by paragraphs (2), (3) and (4) of this Regulation and irrespective of the accepted type of cargo transfer system installed, when such a system inter-connects two or more cargo tanks, valves or other similar closing devices shall be provided for separating the tanks from each other. These valves or devices shall be closed when the tanker is at sea. 
+5. In order not to exceed the volume limits established by paragraphs (2), (3) and (4) of this Regulation and irrespective of the accepted type of cargo transfer system installed, when such a system inter-connects two or more cargo tanks, valves or other similar closing devices shall be provided for separating the tanks from each other. These valves or devices shall be closed when the tanker is at sea.
 
 6. Lines of piping which run through cargo tanks in a position less than tc from the ship's side or less than vc from the ship's bottom shall be fitted with valves or similar closing devices at the point at which they open into any cargo tank. These valves shall be kept closed at sea at any time when the tanks contain cargo oil, except that they may be opened only for cargo transfer needed for the purpose of trimming of the ship.
 
@@ -1235,7 +1231,7 @@ a) The extent of side or bottom damage shall be as specified in Regulation 22 of
 
 b) Where the damage involving transverse bulkheads is envisaged as specified in subparagraphs (1)(a) and (b) of this Regulation, transverse watertight bulkheads shall be spaced at least at a distance equal to the longitudinal extent of assumed damage specified in sub-paragraph (a) of this paragraph in order to be considered effective. Where transverse bulkheads are spaced at a lesser distance, one or more of these bulkheads within such extent of damage shall be assumed as non-existent for the purpose of determining flooded compartments.
 
-c) Where the damage between adjacent transverse watertight bulkheads is envisaged as specified in sub-paragraph (1)(c) 
+c) Where the damage between adjacent transverse watertight bulkheads is envisaged as specified in sub-paragraph (1)(c)
 of this Regulation, no main transverse bulkhead or a transverse bulkhead bounding side tanks or double bottom tanks shall be assumed damaged, unless:
 
 (i) the spacing of the adjacent bulkheads is less than the longitudinal extent of assumed damage specified in sub-
@@ -1260,22 +1256,22 @@ a) Account shall be taken of any empty or partially filled tank, the specific gr
 
 b) The permeabilities are assumed as follows:
 
-Spaces	              Permeability
+Spaces Permeability
 
-Appropriated to	     0.60
+Appropriated to 0.60
  stores
 
-Occupied by	          0.95
+Occupied by 0.95
  accommodation
 
-Occupied by machinery   0.85
+Occupied by machinery 0.85
 
-Voids	               0.95
+Voids 0.95
 
-Intended for	          0 to 0.95*
+Intended for 0 to 0.95*
  consumable liquids
 
-Intended for	          0 to 0.95**
+Intended for 0 to 0.95**
  other liquids
 
 * Whichever results in the more severe requirements.
@@ -1330,7 +1326,6 @@ Petroleum Heartcut Distillate Oil
 
 Form of Certificate
 
-
 INTERNATIONAL OIL PREVENTION CERTIFICATE (1973)
 
 Issued under the Provisions of the International Convention for the Prevention of Pollution from Ships, 1973, under the Authority of the Government of
@@ -1341,7 +1336,7 @@ Issued under the Provisions of the International Convention for the Prevention o
 by ............................................... (full designation of the competent person or organization authorized under the provisions of the International Convention for the Prevention of Pollution from Ships, 1973)
 
 Name of Ship Number or Distinctive
-Letter Port of Registry	Gross Tonnage
+Letter Port of Registry Gross Tonnage
 
 Type of ship:
 
@@ -1362,15 +1357,14 @@ Date of building or major conversion contract..............
 Date on which keel was laid or ship was at a similar stage of construction or on which major conversion was commenced....................................................
 ..................
 
-Date of delivery or completion of major conversion........ 
+Date of delivery or completion of major conversion........
 ......................................................
-
 
 PART A
 
-ALL SHIPS 
+ALL SHIPS
 
-The ship is equipped with: 
+The ship is equipped with:
 
 for ships of 400 tons gross tonnage and above:
 
@@ -1380,12 +1374,12 @@ a) oily-water separating equipment* (capable of producing the effluent with an o
 
 b) an oil filtering system* (capable of producing the effluent with an oil content not exceeding 100 parts per million)
 
-for ships of 10,000 tons gross tonnage and above: 
+for ships of 10,000 tons gross tonnage and above:
 
-c) an oil discharge monitoring and control system* 
+c) an oil discharge monitoring and control system*
 (additional to (a) or(b) above) or
 
-d) oil-water separating equipment and an oil filtering system* (capable of producing the effluent with an oil content not exceeding 15 pars per million) in lieu of (a) or 
+d) oil-water separating equipment and an oil filtering system* (capable of producing the effluent with an oil content not exceeding 15 pars per million) in lieu of (a) or
 (b) above.
 
 Particulars of requirement from which exemption is granted under Regulation 2(2) and 2(4)(a) of Annex I of the Convention:
@@ -1409,7 +1403,7 @@ b) not required to be constructed according to
 
 c) nor required to be constructed according to, but complies with the requirements of Regulation 24 of Annex I of the Convention.
 
-The capacity of segregated ballast tanks is...................................cubic metres and complies with the requirements of Regulation 24 of Annex I of the Convention 
+The capacity of segregated ballast tanks is...................................cubic metres and complies with the requirements of Regulation 24 of Annex I of the Convention
 
 The segregated ballast is distributed as follows:
 
@@ -1459,7 +1453,6 @@ Date of endorsement
 
       (Seal or stamp of the Authority, as appropriate)
 
-
                  Intermediate survey
 
 This is to certify that at an intermediate survey required by Regulation 4(1)(c) of Annex I of the Convention, this ship and the condition thereof are found to comply with the relevant provisions of the Convention.
@@ -1472,7 +1465,6 @@ Date.................
 
 (Seal or stamp of the Authority, as appropriate)
 
-
  Signed.....................
 (Signature of duly authorized official)
 
@@ -1484,7 +1476,6 @@ Date.................
 Under the provisions of Regulation 8(2) and (4) of Annex I of the Convention the validity of this Certificate is extended until
 .................................................
 
-                             
 Signed......................
 (Signature of duly authorized official)
 
@@ -1492,8 +1483,6 @@ Place.................
 Date.................
 
 (Seal or stamp of the Authority, as appropriate)
-
-
 
 APPENDIX III
 
@@ -1505,20 +1494,20 @@ I Ñ FOR OIL TANKERS1
 
 1 This Part should be completed for oil tankers including combination carriers and asphalt carriers, and those entries which are applicable shall be completed for ships other than oil tankers which are constructed and utilized to carry oil in bulk of an aggregate capacity of 200 cubic metres or above. This Part need not be reproduced on an Oil Record Book issued to any ship other than those referred to above.
 
-Name of ship ......................... 
+Name of ship .........................
 
-Total cargo carrying capacity of ship in cubic metres 
-......................................................Voyage 
+Total cargo carrying capacity of ship in cubic metres
+......................................................Voyage
 ..........(date).....to ............. (date)
- 
-a) Loading of oil cargo 1. Date and place of loading			
-2. Types of oil loaded			
+
+a) Loading of oil cargo 1. Date and place of loading  
+2. Types of oil loaded  
 3. Identity of tank(s)
-loaded			
+loaded  
 4. Closing of applic-
 able cargo tank valves and applic-
 able line cut-off valves on completion
-of loading2			
+of loading2
 
 2 Applicable valves and similar devices are those referred to in Regulations 20(2)(a)(iii), 23 and 24 of Annex I of the Convention.
 
@@ -1530,13 +1519,13 @@ Date of entry.......... Officer in charge..............
 
 b) Internal transfer of oil cargo during voyage
 
-5. Date of internal transfer		
-6. Identity of tank(s) 
- (i) From	
-	(ii) To	
+5. Date of internal transfer  
+6. Identity of tank(s)
+ (i) From  
+    (ii) To  
 7. Was(were)
 tank(s) in 6(i)
-emptied?		
+emptied?
 
 The undersigned certifies that in addition to the above, all sea valves overboard discharge valves, cargo tank and pipeline connections and inter-connections, were secured on completion of internal transfer of oil cargo.
 
@@ -1549,7 +1538,7 @@ c) Unloading of oil cargo
 
 9. Identity of tank(s) unloaded
 
-10. Was(were) tank(s) emptied?  
+10. Was(were) tank(s) emptied?
 
 11. Opening of applicable cargo tank valves and applicable line cut-off valves on completion of unloading2
 
@@ -1559,8 +1548,8 @@ c) Unloading of oil cargo
 
 The tank certifies that in addition to the above, all sea valves, overboard discharge valves, cargo tank and pipeline connections and inter-connections, were secured on completion of unloading of oil cargo.
 
-Date of entry...........Officer in charge.............. 
-	                   Master .......................
+Date of entry...........Officer in charge..............
+                       Master .......................
 
 d) Ballasting of cargo tanks
 
@@ -1577,10 +1566,10 @@ Date of entry.............. Officer in charge................
                             Master ......................
 
 e) Cleaning of cargo tanks
- 
+
 16. Identity of tank(s) cleaned 17. Date and duration of cleaning 18. Methods of cleaning3
 
-3 Hand hosing, machine washing and/or chemical cleaning. 
+3 Hand hosing, machine washing and/or chemical cleaning.
 Where chemically cleaned, the chemical concerned and the amount used should be stated.
 
 Date of entry...............Officer in charge ............
@@ -1599,7 +1588,7 @@ f) Discharge of dirty ballast
 
 23. Quantity discharged to sea
 
-24. Quantity of polluted water transferred to slop tank(s) 
+24. Quantity of polluted water transferred to slop tank(s)
 (identify slop tank(s)
 
 25. Date and port of discharge into shore reception facilities (if applicable)
@@ -1609,7 +1598,6 @@ f) Discharge of dirty ballast
 27. Was a regular check kept on the effluent and the surface of the water in the locality of the discharge?
 
 28. Was any oil observed on the surface of the water in the locality of the discharge?
-
 
 Date of entry............. Officer in charge .............
 
@@ -1649,7 +1637,6 @@ Date of entry............. Officer in charge .............
 
                              Master.........................
 
-
 h) Disposal of residues
 
 43. Identity of tank(s)
@@ -1668,7 +1655,6 @@ h) Disposal of residues
 Date of entry............. Officer in charge .............
 
                              Master.........................
-
 
 i) Discharge of clean ballast contained in cargo tanks
 
@@ -1690,7 +1676,6 @@ Date of entry............. Officer in charge .............
 
                              Master.........................
 
-
 j) Discharge overboard of bilge water containing oil which has accumulated in machinery spaces whilst in port4
 
 4 Where the pump starts automatically and discharges through a separator at all times it will be sufficient to enter each day "Automatic discharge from bilges through a separator".
@@ -1708,7 +1693,6 @@ j) Discharge overboard of bilge water containing oil which has accumulated in ma
 Date of entry............. Officer in charge .............
 
                              Master.........................
-
 
 k) Accidental or other exceptional discharges of oil
 
@@ -1731,21 +1715,19 @@ Date of entry............. Officer in charge .............
 
                              Master.........................
 
-(m) Additional operational procedures and general remarks 
+(m) Additional operational procedures and general remarks
 .........................................
 
  For oil tankers of less than 150 tons gross tonnage operating in accordance with Regulation 15(4) of Annex I of the Convention, an appropriate oil record book should be developed by the Administration.
 
- For asphalt carriers, a separate oil record book may be developed by the Administration utilizing sections (a), (b), 
+ For asphalt carriers, a separate oil record book may be developed by the Administration utilizing sections (a), (b),
 (c), (e), (h), (j), (k) and (m) of this form of oil record book.
-
 
 II Ñ FOR SHIPS OTHER THAN OIL TANKERS
 
 Name of ship ............................
 
 Operations from.............(date), to ..........(date)
-
 
 a) Ballasting or cleaning of oil fuel tanks
 
@@ -1779,15 +1761,14 @@ Date of entry............. Officer in charge .............
 
                              Master.........................
 
-
 c) Disposal of residues
 
 11. Quantity of residue retained on board
 
-12. Methods of disposal of residue: 
-    (a) reception facilities 
-    (b) mixed with next bunkering 
-    (c) transferred to another (other) tank 
+12. Methods of disposal of residue:
+    (a) reception facilities
+    (b) mixed with next bunkering
+    (c) transferred to another (other) tank
     (d) other method (state which)
 
 13. Date and port of disposal of residue
@@ -1795,7 +1776,6 @@ c) Disposal of residues
 Date of entry............. Officer in charge .............
 
                              Master.........................
-
 
 d) Discharge overboard of bilge water containing oil which has accumulated in machinery spaces whilst in port5
 
@@ -1819,7 +1799,6 @@ Date of entry............. Officer in charge .............
 
                              Master.........................
 
-
 e) Accidental or other exceptional discharges of oil
 
 19. Date and time of occurrence
@@ -1834,26 +1813,23 @@ Date of entry............. Officer in charge .............
 
                              Master.........................
 
-
 f) Has the required oil monitoring and control system been out of operation at any time when discharging overboard? If so, state time and date of failure and time and date of restoration, and confirm that this was due to equipment failure, and state reason if known.
 
 Date of entry............. Officer in charge .............
 
                              Master.........................
 
-
 g) New ships of 4,000 tons gross tonnage and above has dirty ballast been carried in oil fuel tanks?
 
-                                    Yes/No.......... 
+                                    Yes/No..........
 
-If so, state which tanks were so ballasted and method of discharge of the dirty ballast 
+If so, state which tanks were so ballasted and method of discharge of the dirty ballast
 ......................................................
 ......................................................
 
 Date of entry............. Officer in charge .............
 
                              Master.........................
-
 
 h) Additional operational procedures and general remarks..............................................
 
@@ -1961,11 +1937,11 @@ b) the procedures and arrangements for discharge are approved by the Administrat
 
 c) the maximum quantity of cargo discharged from each tank and its associated piping system does not exceed the maximum quantity approved in accordance with the procedures referred to in sub-paragraph (b) of this paragraph, which shall in no case exceed the greater of 1 cubic metre or 1/3,000 of the tank capacity in cubic metres;
 
-d) the discharge is made below the waterline, taking into account the location of the seawater intakes; and 
+d) the discharge is made below the waterline, taking into account the location of the seawater intakes; and
 
 e) the discharge is made at a distance of not less than 12 nautical miles from the nearest land and in a depth of water of not less than 25 metres.
 
-3. The discharge into the sea of substances in Category C as defined in Regulation 3(1)(c) of this Annex or of those provisionally assessed as such, or ballast water, tank washings, or other residues or mixtures containing such substances shall be prohibited except when all the following conditions are satisfied: 
+3. The discharge into the sea of substances in Category C as defined in Regulation 3(1)(c) of this Annex or of those provisionally assessed as such, or ballast water, tank washings, or other residues or mixtures containing such substances shall be prohibited except when all the following conditions are satisfied:
 
 a) the ship is proceeding en route at a speed of at least 7 knots in the case of self-propelled ships or at least 4 knots in the case of ships which are not self-propelled;
 
@@ -1975,7 +1951,7 @@ c) the maximum quantity of cargo discharged from each tank and its associated pi
 
 d) the discharge is made below the waterline, taking into account the location of the seawater intakes, and
 
-e) the discharge is made at a distance of not less than 12 nautical miles from the nearest land and in a depth of water of not less than 25 meters. 
+e) the discharge is made at a distance of not less than 12 nautical miles from the nearest land and in a depth of water of not less than 25 meters.
 
 4. The discharge into the sea of substances in Category D as defined in Regulation 3(1)(d) of this Annex, or of those provisionally assessed as such, or ballast water, tank washings, or other residues or mixtures containing such substances shall be prohibited except when all the following conditions are satisfied:
 
@@ -1985,7 +1961,7 @@ b) such mixtures are of a concentration not greater than one part of the substan
 
 c) the discharge is made at a distance of not less than 12 nautical miles from the nearest land.
 
-5. Ventilation procedures approved by the Administration may be used to remove cargo residues from a tank. Such procedures shall be based upon standards developed by the Organization. 
+5. Ventilation procedures approved by the Administration may be used to remove cargo residues from a tank. Such procedures shall be based upon standards developed by the Organization.
 If subsequent washing of the tank is necessary, the discharge into the sea of the resulting tank washings shall be made in accordance with paragraph (1), (2), (3) or (4) of this Regulation, whichever is applicable.
 
 6. The discharge into the sea of substances which have not been categorized, provisionally assessed, or evaluated or referred to in Regulation 4(1) of this Annex, or of ballast water, tank washings, or other residues or mixtures containing such substances shall be prohibited.
@@ -2002,7 +1978,7 @@ b) the discharge is made below the waterline, taking into acount the location of
 
 c) the discharge is made at a distance of not less than 12 nautical miles from the nearest land and in a depth of water of not less than 25 meters.
 
-8. The discharge into the sea of substances in category B as defined in Regulation 3(1)(b) of this Annex or of those provisionally assessed as such, or ballast water ballast tank, washings, or other residues or mixtures containing such substances shall be prohibited except when all the following conditions are satisfied: 
+8. The discharge into the sea of substances in category B as defined in Regulation 3(1)(b) of this Annex or of those provisionally assessed as such, or ballast water ballast tank, washings, or other residues or mixtures containing such substances shall be prohibited except when all the following conditions are satisfied:
 
 a) the tank has been washed after unloading with a volume of water of not less than 0.5 per cent of the total volume of the tank, and resulting residues have been discharged to a reception facility until the tank is empty;
 
@@ -2011,7 +1987,7 @@ b) the ship is proceeding en route at a speed of at least 7 knots in the case of
 c) the procedures and arrangements for discharge and washings are approved by the Administration. Such procedures and arrangements shall be based upon standards developed by the Organization and shall ensure that the concentration and rate of discharge of the effluent is such that the concentration of the substance in the wake astern of the ship does not exceed 1 part per million;
 
 d) the discharge is made below the waterline, taking into account the location of the seawater intakes; and
- 
+
 e) the discharge is made at a distance of not less than 12 nautical miles from the nearest land and in a depth of water of not less than 25 metres.
 
 9. The discharge into the sea of substances in Category C as defined in Reulation 3(1)(c) of this Annex or of those provisionally assessed as such, or ballast water, tank washings, or other residues or mixtures containing such substances shall be prohibited except when all the following conditions are satisfied:
@@ -2025,15 +2001,15 @@ c) the maximum quantity of cargo discharged from each tank and its associated pi
 d) the discharge is made below the waterline, taking into account the location of the seawater intakes; and
 
 e) the discharge is made at a distance of not less than 12 nautical miles from the nearest land and in a depth of water of not less than 25 metres.
- 
-10. Ventilation procedures approved by the Administation may be used to remove cargo residues from a tank. Such procedures shall be based upon standards developed by the Organization. 
+
+10. Ventilation procedures approved by the Administation may be used to remove cargo residues from a tank. Such procedures shall be based upon standards developed by the Organization.
 If subsequent washing of the tank is necessary, the discharge into the sea of the resulting tank washings shall be made in accordance with paragraph (7), (8) or (9) of this Regulation, whichever is applicable.
 
 11. The discharge into the sea of substances which have not been categorized, provisionally assessed or evaluated as referred to in Regulation 4(1) of this Annex, or of ballast water, tank washings, or other residues or mixtures containing such substances shall be prohibited.
 
 12. Nothing in this Regulation shall prohibit a ship from retaining on board the residues from a Category B or C cargo and discharging such residues into the sea outside a special area in accordance with paragraph (2) or (3) of this Regulation, respectively.
 
-13. a) The Governments of Parties to the Convention, the coastlines of which border on any given special area, shall collectively agree and establish a date by which time the requirement of Regulation 7(1) of this Annex will be fulfilled and from which the requirements of paragraphs (7), 
+13. a) The Governments of Parties to the Convention, the coastlines of which border on any given special area, shall collectively agree and establish a date by which time the requirement of Regulation 7(1) of this Annex will be fulfilled and from which the requirements of paragraphs (7),
 (8), (9) and (10) of this Regulation in respect of that area shall take effect and notify the Organization of the date so established at least six months in advance of that date. The Organization shall then promptly notify all Parties of that date.
 
 b) If the date of entry into force of the present Convention is earlier than the date established in accordance with sub-
@@ -2081,17 +2057,17 @@ Category A Substances in all Areas
 
 b) Until that tank is cleaned every subsequent pumping or transfer operation carried out in connexion with that tank shall also be entered in the Cargo Record Book.
 
-3. If the tank is to be washed: 
+3. If the tank is to be washed:
 
 a) the effluent from the tank washing operations shall be discharged from the ship to a reception facility at least until the concentration of the substance in the discharge, as indicated by analyses of samples of the effluent taken by the surveyor, has fallen to the residual concentration specified for that substance in Appendix II to this Annex. When the required residual concentration has been achieved, remaining tank washings shall continue to be discharged to the reception facility until the tank is empty. Appropriate entries of these operations shall be made in the Cargo Record Book and certified by the surveyor; and
 
-b) after diluting the residue then remaining in the tank with at least 5 per cent of the tank capacity of water, this mixture may be discharged into the sea in accordance with the provisions of subparagraphs (l)(a) (b) and (c) or 7(a), (b) 
+b) after diluting the residue then remaining in the tank with at least 5 per cent of the tank capacity of water, this mixture may be discharged into the sea in accordance with the provisions of subparagraphs (l)(a) (b) and (c) or 7(a), (b)
 and (c), whichever is applicable, of regulation 5 of this Annex. Appropriate entries of these operations shall be made in the Cargo Record Book.
 
-4. Where the Government of the receiving Party is satisfied that it is impracticable to measure the concentration of the substance in the effluent without causing undue delay to the ship, that Party may accept an alternative procedure as being equivalent to sub-paragraph 
+4. Where the Government of the receiving Party is satisfied that it is impracticable to measure the concentration of the substance in the effluent without causing undue delay to the ship, that Party may accept an alternative procedure as being equivalent to sub-paragraph
 (3)(a) provided that:
 
-a) a precleaning procedure for that tank and that substance, based on standards developed by the Organization, is approved by the Administration and that Party is satisfied that such procedure will fulfil the requirements of paragraph (1) or 
+a) a precleaning procedure for that tank and that substance, based on standards developed by the Organization, is approved by the Administration and that Party is satisfied that such procedure will fulfil the requirements of paragraph (1) or
 (7), whichever is applicable, of Regulation 5 of this Annex with respect to the attainment of the prescribed residual concentrations;
 
 b) a surveyor duly authorized by that Party shall certify in the Cargo Record Book that:
@@ -2175,7 +2151,7 @@ Discharge from a Slop Tank
 
 8. Any residues retained on board in a slop tank, including those from pump room bilges, which contain a Category A substance, or within a special area either a Category A or a Category B substance, shall be discharged to a reception facility in accordance with the provisions of Regulation 5(1), (7) or (8) of this Annex, whichever is applicable. An appropriate entry shall be made in the Cargo Record Book.
 
-9. Any residues retained on board in a slop tank, including those from pump room bilges, which contain a quantity of a Category B substance outside a special area of a Category C substance in all areas in excess of the aggregate of the maximum quantities specified in Regulation 5(2)(c), (3)(c) or 
+9. Any residues retained on board in a slop tank, including those from pump room bilges, which contain a quantity of a Category B substance outside a special area of a Category C substance in all areas in excess of the aggregate of the maximum quantities specified in Regulation 5(2)(c), (3)(c) or
 (9)(c) of this Annex, whichever is applicable, shall be discharged to a reception facility. An appropriate entry shall be made in the Cargo Record Book.
 
 #### Regulation 9
@@ -2211,7 +2187,7 @@ tank basis, whenever any of the following operations with respect to a noxious l
 
 5. Each operation referred to in paragraph (2) and (3) of this Regulation shall be fully recorded without delay in the Cargo Record Book so that all the entries in the Book appropriate to that operation are completed. Each entry shall be signed by the officer or officers in charge of the operation concerned and, when the ship is manned, each page shall be signed by the Master of the ship. The entries in the Cargo Record Book shall be in an official language of the State whose flag the ship is entitled to fly, and, for ships holding an International Pollution Prevention Certificate for the carriage of Noxious Liquid Substances in Bulk (1973) in English or French. The entries in an official national language of the State whose flag the ship is entitled to fly shall prevail in case of a dispute or discrepancy.
 
-6. The Cargo Record Book shall be kept in such a place as to be readily available for inspection and, except in the case of unmanned ships under tow shall be kept on board the ship. 
+6. The Cargo Record Book shall be kept in such a place as to be readily available for inspection and, except in the case of unmanned ships under tow shall be kept on board the ship.
 It shall be retained for a period of two years after the last entry has been made.
 
 7. The competent authority of the Government of a Party may inspect the Cargo Record Book on board any ship to which this Annex applies while the ship is in its port, and may make a copy of any entry in that book and may require the Master of the ship to certify that the copy is a true copy of such entry. Any copy so made which has been certified by the Master of the ship as a true copy of an entry in the ship's Cargo Record Book shall be made admissible in any judicial proceedings as evidence of the facts stated in the entry. The inspection of a Cargo Record Book and the taking of a certified copy by the competent authority under this paragraph shall be performed as expeditiously as possible without causing the ship to be unduly delayed.
@@ -2224,7 +2200,7 @@ SURVEYS
 
 a) An initial survey before a ship is put into service or before the certificate required by Regulation 11 of this Annex is issued for the first time, which shall include a complete inspection of its structure, equipment, fittings, arrangements and material in so far as the ship is covered by this Annex. The survey shall be such as to ensure full compliance with the applicable requirements of this Annex.
 
-b) Periodical surveys at intervals specified by the Administration which shall not exceed five years and which shall be such as to ensure that the structure, equipment, fittings, arrangements and material fully comply with the applicable requirements of this Annex. However, where the duration of the International Pollution Prevention Certificate for the Carriage of Noxious Liquid Substances in Bulk (1973) is extended as specified in Regulation 12(2) or 
+b) Periodical surveys at intervals specified by the Administration which shall not exceed five years and which shall be such as to ensure that the structure, equipment, fittings, arrangements and material fully comply with the applicable requirements of this Annex. However, where the duration of the International Pollution Prevention Certificate for the Carriage of Noxious Liquid Substances in Bulk (1973) is extended as specified in Regulation 12(2) or
 (4) of this Annex, the interval of the periodical survey may be extended correspondingly.
 
 c) Intermediate surveys at intervals specified by the Administration which shall not exceed thirty months and which shall be such as to ensure that the equipment and associated pump and piping system, fully comply with the applicable requirements of this Annex and are in good working order. The survey shall be endorsed on the International Pollution Prevention Certificate for the Carriage of Noxious Liquid Substances in Bulk (1973) issued under Regulation 11 of this Annex.
@@ -2237,7 +2213,7 @@ c) Intermediate surveys at intervals specified by the Administration which shall
 
 ISSUE OF CERTIFICATE
 
-1. An International Pollution Prevention Certificate for the Carriage of Noxious Liquid Substances in Bulk (1973) shall be issued to any ship carrying noxious liquid substances which is engaged in voyages to ports or offshore terminals under the jurisdiction of other Parties to the Convention after survey of such ship in accordance with the provisions of Regulation 10 of this Annex. 
+1. An International Pollution Prevention Certificate for the Carriage of Noxious Liquid Substances in Bulk (1973) shall be issued to any ship carrying noxious liquid substances which is engaged in voyages to ports or offshore terminals under the jurisdiction of other Parties to the Convention after survey of such ship in accordance with the provisions of Regulation 10 of this Annex.
 
 2. Such Certificate shall be issued either by the Administration or by a person or organization duly authorized by it. In every case the Administration shall assume full responsibility for the Certificate.
 
@@ -2245,7 +2221,7 @@ ISSUE OF CERTIFICATE
 
 b) A copy of the Certificate and a copy of the survey report shall be transmitted as soon as possible to the requesting Administration.
 
-c) A Certificate so issued shall contain a statement to the effect that it has been issued at the request of the Administration and shall have the same force and receive the same recognition as a certificate issued under paragraph (1) 
+c) A Certificate so issued shall contain a statement to the effect that it has been issued at the request of the Administration and shall have the same force and receive the same recognition as a certificate issued under paragraph (1)
 of this Regulation
 
 d) No International Pollution Prevention Certificate for the Carriage of Noxious Liquid Substances in Bulk (1973) shall be issued to any ship which is entitled to fly the flag of a State which is not a Party.
@@ -2290,7 +2266,7 @@ Substances which are bioaccumulated and liable to produce a hazard to aquatic li
 
 Category B
 
-Substances which are bioaccumulated with a short retention of the order of one week or less; or which are liable to produce tainting of the sea food; or which are moderately toxic to aquatic life (as expressed by a Hazard Rating 3, defined by a TLm of 1 ppm or more, but less than 10 ppm); and additionally certain substances which are slightly toxic to aquatic life 
+Substances which are bioaccumulated with a short retention of the order of one week or less; or which are liable to produce tainting of the sea food; or which are moderately toxic to aquatic life (as expressed by a Hazard Rating 3, defined by a TLm of 1 ppm or more, but less than 10 ppm); and additionally certain substances which are slightly toxic to aquatic life
 (as expressed by a Hazard Rating 2, defined by a TLm of 10 ppm or more, but not less than 100 ppm) when particular weight is given to additional factors in the hazard profile or to special characteristics of the substance.
 
 Category C
@@ -2299,8 +2275,8 @@ Substances which are slightly toxic to aquatic life (as expressed by a Hazard Ra
 
 Category D
 
-Substances which are practically non-toxic to aquatic life, 
-(as expressed by a Hazard Rating 1, defined by a TLm of 100 ppm or more, but less than 1,000 ppm); or causing deposits blanketing the seafloor with a high biochemical oxygen demand 
+Substances which are practically non-toxic to aquatic life,
+(as expressed by a Hazard Rating 1, defined by a TLm of 100 ppm or more, but less than 1,000 ppm); or causing deposits blanketing the seafloor with a high biochemical oxygen demand
 (BOD); or highly hazardous to human health, with an LD50 of less than 5 mg/kg; or produce moderate reduction of amenities because of persistency, smell or poisonous or irritant characteristics, possibly interfering with use of beaches; or moderately hazardous to human health, with an LD50 of 5 mg/kg or more, but less than 50 mg/kg and produce slight reduction of amenities.
 
 Other Liquid Substances (for the purposes of Regulation 4 of this Annex)
@@ -2311,130 +2287,126 @@ Substances other than those categorized in Categories A, B, C and D above.
 
 LIST OF NOXIOUS LIQUID SUBSTANCES CARRIED IN BULK
 
-
-                                   Pollution  Residual
-                                   Category   Concentration
-                    UN Number   for oper-  (per cent by
-  Substance                        ational    weight)
+                                   Pollution Residual
+                                   Category Concentration
+                    UN Number for oper- (per cent by
+  Substance ational weight)
                                    discharge
                                                     Para-
-                                   (Para-           graph
-                                   graph B of       D(1)
-                                   Regulation       of
+                                   (Para- graph
+                                   graph B of D(1)
+                                   Regulation of
                                    5) Regula-
                                                     tion 5)
 
-                           I         II        III    IV
+                           I II III IV
                                                      Within
- the Baltic 
+ the Baltic
 Sea Area
 
-
-Acetaldehyde ... ........1089         C Acetic acid ............ 1842         C Acetic anhydride.........1715         C Acetone .................1090         D Acetone cyanohydrin .....1541         A       0.1     0.05 Acetyl chloride .........1717         C Acrolein ................1092         A       0.1     0.05 Acrylic acid*............ -           C
+Acetaldehyde ... ........1089 C Acetic acid ............ 1842 C Acetic anhydride.........1715 C Acetone .................1090 D Acetone cyanohydrin .....1541 A 0.1 0.05 Acetyl chloride .........1717 C Acrolein ................1092 A 0.1 0.05 Acrylic acid*............ - C
 
 * Asterisk indicates that the substance has been provisionally included in this list and that further data are necessary in order to complete the evaluation of its environmental hazards, particularly in relation to living resources.
 
-Acrylonitrile............1093         B Adiponitrile ............ -           D Alkylbenzene sulfonate...
- (straight chain) ....... -           C
- (branched chain) ....... -           B Allyl alcohol ...........1098         B Allyl chloride...........1100         C Alum (15% solution) ..... -           D Aminoethylethanolamine    -           D
+Acrylonitrile............1093 B Adiponitrile ............ - D Alkylbenzene sulfonate...
+ (straight chain) ....... - C
+ (branched chain) ....... - B Allyl alcohol ...........1098 B Allyl chloride...........1100 C Alum (15% solution) ..... - D Aminoethylethanolamine - D
  (Hydroxyethyl-ethylenediamine)*
 
 * Asterisk indicates that the substance has been provisionally included in this list and that further data are necessary in order to complete the evaluation of its environmental hazards, particularly in relation to living resources.
 
-Ammonia (28% aqueous) ...1005         B iso-Amyl acetate ........1104         C n-Amyl acetate...........1104         C n-Amyl alcohol........... -           D Aniline..................1547         C Benzene .................1114         C Benzyl alcohol .......... -           D Benzyl chloride .........1738         B n-Butyl acetate . .......1123         D
+Ammonia (28% aqueous) ...1005 B iso-Amyl acetate ........1104 C n-Amyl acetate...........1104 C n-Amyl alcohol........... - D Aniline..................1547 C Benzene .................1114 C Benzyl alcohol .......... - D Benzyl chloride .........1738 B n-Butyl acetate . .......1123 D
 
- Substance                 I         II        III    IV
+ Substance I II III IV
 
-sec-Butyl acetate .......1124         D n-Butyl acrylatc......... -           D Butyl butyrate*.......... -           B Butylene glycol(s)....... -           D Butyl methacrylate....... -           D n-Butyraldehyde .........1129         B Butyric acid............. -           B Calcium hydroxide 
- (solution) ............. -           D Camphor oil..............1130         B Carbon disulphide .......1131         A        0.1    0.005 Carbon tetrachloride ....1846         B Caustic potash 
-(Potassium hydroxide)....1814         C Cloroacetic acid ........1750         C Chloroform...............1888         B Chlorohydrins (crude)* .. -           D Chloroprene*.............1991         C
-
-* Asterisk indicates that the substance has been provisionally included in this list and that further data are necessary in order to complete the evaluation of its environmental hazards, particularly in relation to living resources.
-
-Chlorosulphonic acid.....1754         C para-Chlorotoluene ...... -           B Citric acid (10Ñ25%)..... -           D Creosote ................1334         A        0.1    0.05 Cresols .................2076         A        0.1    0.05 Cresylic acid ...........2022         A        0.1    0.05 Crotonaldehyde...........1143         B Cumene ..................1918         C Cyclohexane .............1145         C Cyclohexanol ............ -           D Cyclohexanone ...........1915         D Cyclohexylamine* ........ -           D para-Cymene (Isopro-
- pyltoluene)* ...........2046         D Decahydronaphthalene ....1147         D Decane* ................. -           D Diacetone alcohol*.......1148         D Dibenzyl ether*.......... -           C
+sec-Butyl acetate .......1124 D n-Butyl acrylatc......... - D Butyl butyrate*.......... - B Butylene glycol(s)....... - D Butyl methacrylate....... - D n-Butyraldehyde .........1129 B Butyric acid............. - B Calcium hydroxide
+ (solution) ............. - D Camphor oil..............1130 B Carbon disulphide .......1131 A 0.1 0.005 Carbon tetrachloride ....1846 B Caustic potash
+(Potassium hydroxide)....1814 C Cloroacetic acid ........1750 C Chloroform...............1888 B Chlorohydrins (crude)* .. - D Chloroprene*.............1991 C
 
 * Asterisk indicates that the substance has been provisionally included in this list and that further data are necessary in order to complete the evaluation of its environmental hazards, particularly in relation to living resources.
 
-Dichlorobenzenes ........1591         A        0.1    0.05 Dichloroethyl ether .....1916         B Dichloropropene Ñ Dichloro-
- propane mixture (D D. 
- Soil fumigant) .........2047         B Diethylamine ............1154         C Diethylbenzene (mixed 
- isomers)................2049         C Diethyl ether............1155         D Diethylene triamine* ....2079         C Diethylene glycol 
- monocthyl ether......... -           C Diethylketone (3-Penta-
- none)...................1156         D Diisobutylene* ..........2050         D Diisobutyl ketone .......1157         D Diisopropanolamine ...... -           C Diisopropylamine ........1158         C Diisopropyl ether*.......1159         D
+Chlorosulphonic acid.....1754 C para-Chlorotoluene ...... - B Citric acid (10Ñ25%)..... - D Creosote ................1334 A 0.1 0.05 Cresols .................2076 A 0.1 0.05 Cresylic acid ...........2022 A 0.1 0.05 Crotonaldehyde...........1143 B Cumene ..................1918 C Cyclohexane .............1145 C Cyclohexanol ............ - D Cyclohexanone ...........1915 D Cyclohexylamine* ........ - D para-Cymene (Isopro-
+ pyltoluene)* ...........2046 D Decahydronaphthalene ....1147 D Decane* ................. - D Diacetone alcohol*.......1148 D Dibenzyl ether*.......... - C
 
 * Asterisk indicates that the substance has been provisionally included in this list and that further data are necessary in order to complete the evaluation of its environmental hazards, particularly in relation to living resources.
 
- Substance                 I         II        III    IV
+Dichlorobenzenes ........1591 A 0.1 0.05 Dichloroethyl ether .....1916 B Dichloropropene Ñ Dichloro-
+ propane mixture (D D.
+ Soil fumigant) .........2047 B Diethylamine ............1154 C Diethylbenzene (mixed
+ isomers)................2049 C Diethyl ether............1155 D Diethylene triamine* ....2079 C Diethylene glycol
+ monocthyl ether......... - C Diethylketone (3-Penta-
+ none)...................1156 D Diisobutylene* ..........2050 D Diisobutyl ketone .......1157 D Diisopropanolamine ...... - C Diisopropylamine ........1158 C Diisopropyl ether*.......1159 D
 
-Dimethylamine (40% 
- aqueous) ................1160        C Dimethylethanolamine
+* Asterisk indicates that the substance has been provisionally included in this list and that further data are necessary in order to complete the evaluation of its environmental hazards, particularly in relation to living resources.
+
+ Substance I II III IV
+
+Dimethylamine (40%
+ aqueous) ................1160 C Dimethylethanolamine
  (2-Dimethylamino-
- ethanol)*................2051        C Dimethylformamide ........ -          D 1, 4-Dioxane* ............1165        C Diphenyl/Diphenyloxide 
- mixtures*................ -          D Dodecylbenzene ........... -          D Epichlorohydrin ..........2023        B 2-Ethoxyethyl acetate* ...1172        D Ethyl acetate ............1173        D Ethyl acrylate............1917        D Ethyl amyl ketone*........ -          C
+ ethanol)*................2051 C Dimethylformamide ........ - D 1, 4-Dioxane* ............1165 C Diphenyl/Diphenyloxide
+ mixtures*................ - D Dodecylbenzene ........... - D Epichlorohydrin ..........2023 B 2-Ethoxyethyl acetate* ...1172 D Ethyl acetate ............1173 D Ethyl acrylate............1917 D Ethyl amyl ketone*........ - C
 
 * Asterisk indicates that the substance has been provisionally included in this list and that further data are necessary in order to complete the evaluation of its environmental hazards, particularly in relation to living resources.
 
-
-Ethylbenzene .............1175        C Ethyl cyclohexane ........ -          D Ethylene chlorohydrin 
- (2-Chloro-ethanol) ......1135        D Ethylene cyanohydrin* .... -          D Ethylenediamine ..........1604        C Ethylene dibromide .......1605        B Ethylene dichloride ......1184        B Ethylene glycol monethyl 
+Ethylbenzene .............1175 C Ethyl cyclohexane ........ - D Ethylene chlorohydrin
+ (2-Chloro-ethanol) ......1135 D Ethylene cyanohydrin* .... - D Ethylenediamine ..........1604 C Ethylene dibromide .......1605 B Ethylene dichloride ......1184 B Ethylene glycol monethyl
  ether (Methyl cello-
- solve) ..................1171        D 2-Ethylhexyl acrylate* ... -          D 2-Ethylhexyl alcohol...... -          C Ethyl lactate* ...........1192        D 2-Ethyl 3-propylacrolein*. -          B Formaldehyde (37Ñ50% 
- solution) ...............1198        C Formic acid...............1779        D Furfuryl alcohol.......... -          C Heptanoic acid* :......... -          D Hexamethylenediamine* ....1783        C
+ solve) ..................1171 D 2-Ethylhexyl acrylate* ... - D 2-Ethylhexyl alcohol...... - C Ethyl lactate* ...........1192 D 2-Ethyl 3-propylacrolein*. - B Formaldehyde (37Ñ50%
+ solution) ...............1198 C Formic acid...............1779 D Furfuryl alcohol.......... - C Heptanoic acid* :......... - D Hexamethylenediamine* ....1783 C
 
 * Asterisk indicates that the substance has been provisionally included in this list and that further data are necessary in order to complete the evaluation of its environmental hazards, particularly in relation to living resources.
 
-Hydrochloric acid.........1789        D Hyrdofluoric acid (40% 
- aqueous) ................1790        B Hydrogen peroxide 
- (greater than 60%).......2015        C Isobutyl acrylate......... -          D Isobutyl alcohol .........1212        D Isobutyl methacrylate .... -          D Isobutyraldehyde .........2045        C Isooctane*................ -          D Isopentane ............... -          D Isophorone................ -          D Isoprophylamine ..........1221        C Isopropyl cyclohexane..... -          D Isoprene .................1218        D Lactic acid .............. -          D Nesityl oxide* ...........1229        C
+Hydrochloric acid.........1789 D Hyrdofluoric acid (40%
+ aqueous) ................1790 B Hydrogen peroxide
+ (greater than 60%).......2015 C Isobutyl acrylate......... - D Isobutyl alcohol .........1212 D Isobutyl methacrylate .... - D Isobutyraldehyde .........2045 C Isooctane*................ - D Isopentane ............... - D Isophorone................ - D Isoprophylamine ..........1221 C Isopropyl cyclohexane..... - D Isoprene .................1218 D Lactic acid .............. - D Nesityl oxide* ...........1229 C
 
 * Asterisk indicates that the substance has been provisionally included in this list and that further data are necessary in order to complete the evaluation of its environmental hazards, particularly in relation to living resources.
 
-Methyl acetate ...........1231        D Methyl acrylate ..........1919        C Methylamyl alcohol ....... -          D
+Methyl acetate ...........1231 D Methyl acrylate ..........1919 C Methylamyl alcohol ....... - D
 
- Substance                 I         II        III    IV
+ Substance I II III IV
 
-Methylene Chloride ........1593       B 2-Methyl-5-Ethylpyridine* . -         B Methyl methacrylate........1247       D 2-Methypentene* ........... -         D alpha-Methylstyrene* ...... -         D Monochlorobenzene .........1134       B Monoethanolamine .......... -         D Monoisopropanolamine ...... -         C Monomethyl ethanolamine ... -         C Mononitrobenzene .......... -         C Monoisopropylamine ........ -         C Morpholine* ...............2054       C Naphthalene (molten) ......1334       A        0.1    0.05 Naphthenic acids* ......... -         A        0.1    0.05
-
-* Asterisk indicates that the substance has been provisionally included in this list and that further data are necessary in order to complete the evaluation of its environmental hazards, particularly in relation to living resources. 
-
-Nitric acid (90%) .........2031/2032  C 2-Nitropropane ............ -         D ortho-Nitrotoluene ........1664       C Nonyl alcohol* ............ -         C Nonylphenol ............... -         C n-Octanol ................. -         C Oleum .....................1831       C Oxalic acid ((10Ñ25%) ..... -         D Pentachloroethane .........1669       B n-Pentane .................1265       C Perchlorocthylene 
- (Tetrachloroethylene).....1897       B Phenol ....................1671       B Phosphoric acid ...........1805       D Phosphorus (elemental) ....1338       A        0.1    0.005 Phthalic Anhydride 
- (molten) ................. -         C beta-Propiolactone* ....... -         B Propionaldehyde ...........1275       D Propionic acid.............1848       D Propionic anhydride. ...... -         D n-Propyl acetate* .........1276       C
-
-* Asterisk indicates that the substance has been provisionally included in this list and that further data are necessary in order to complete the evaluation of its environmental hazards, particularly in relation to living resources.
-    	
-n-Propyl alcohol...........1274       D n-Propylamine .............1277       C Pyridine ..................1282       B Silicon tetrachloride .....1818       D Sodium bichromate 
- (solution) ............... -         C Sodium hydroxide ..........1824       C Sodium pentachlorophenate 
- (solution) ............... -         A        0.1    0.05 Styrene monomer............2055       C Sulphuric acid.............1830/1831/ C
-                           1832 Tallow .................... -         D Tetraethyl Lead ...........1649       A        0.1    0.05 Tetrahydrofuran ...........2056       D Tetrahydronaphthalene .....1540       C
-
- Substance                 I         II        III    IV
-
-Tetramethylbenzene ........ -         D Tetramethyl Lead ..........1649       A        0.1    0.05 Titranium tetrachloride ...1838       D Toluene ...................1294       C Toluene diisocyanate* .....2078       B Trichloroethane ........... -         C Trichloroethylene .........1710       B Triethanolamine ........... -         D Triethylamine .............1296       C Trimethylbenzene* . ....... -         C Tritoly phosphate 
- (Tricresyl phosphate)* ... -         B Turpentine (wood) .........1299       B Vinyl acetate .............1301       C Vinylidene chloride* ......1303       B Xylenes (mixed isomers) ...1307       C
+Methylene Chloride ........1593 B 2-Methyl-5-Ethylpyridine* . - B Methyl methacrylate........1247 D 2-Methypentene* ........... - D alpha-Methylstyrene* ...... - D Monochlorobenzene .........1134 B Monoethanolamine .......... - D Monoisopropanolamine ...... - C Monomethyl ethanolamine ... - C Mononitrobenzene .......... - C Monoisopropylamine ........ - C Morpholine* ...............2054 C Naphthalene (molten) ......1334 A 0.1 0.05 Naphthenic acids* ......... - A 0.1 0.05
 
 * Asterisk indicates that the substance has been provisionally included in this list and that further data are necessary in order to complete the evaluation of its environmental hazards, particularly in relation to living resources.
 
+Nitric acid (90%) .........2031/2032 C 2-Nitropropane ............ - D ortho-Nitrotoluene ........1664 C Nonyl alcohol* ............ - C Nonylphenol ............... - C n-Octanol ................. - C Oleum .....................1831 C Oxalic acid ((10Ñ25%) ..... - D Pentachloroethane .........1669 B n-Pentane .................1265 C Perchlorocthylene
+ (Tetrachloroethylene).....1897 B Phenol ....................1671 B Phosphoric acid ...........1805 D Phosphorus (elemental) ....1338 A 0.1 0.005 Phthalic Anhydride
+ (molten) ................. - C beta-Propiolactone* ....... - B Propionaldehyde ...........1275 D Propionic acid.............1848 D Propionic anhydride. ...... - D n-Propyl acetate* .........1276 C
+
+* Asterisk indicates that the substance has been provisionally included in this list and that further data are necessary in order to complete the evaluation of its environmental hazards, particularly in relation to living resources.
+
+n-Propyl alcohol...........1274 D n-Propylamine .............1277 C Pyridine ..................1282 B Silicon tetrachloride .....1818 D Sodium bichromate
+ (solution) ............... - C Sodium hydroxide ..........1824 C Sodium pentachlorophenate
+ (solution) ............... - A 0.1 0.05 Styrene monomer............2055 C Sulphuric acid.............1830/1831/ C
+                           1832 Tallow .................... - D Tetraethyl Lead ...........1649 A 0.1 0.05 Tetrahydrofuran ...........2056 D Tetrahydronaphthalene .....1540 C
+
+ Substance I II III IV
+
+Tetramethylbenzene ........ - D Tetramethyl Lead ..........1649 A 0.1 0.05 Titranium tetrachloride ...1838 D Toluene ...................1294 C Toluene diisocyanate* .....2078 B Trichloroethane ........... - C Trichloroethylene .........1710 B Triethanolamine ........... - D Triethylamine .............1296 C Trimethylbenzene* . ....... - C Tritoly phosphate
+ (Tricresyl phosphate)* ... - B Turpentine (wood) .........1299 B Vinyl acetate .............1301 C Vinylidene chloride* ......1303 B Xylenes (mixed isomers) ...1307 C
+
+* Asterisk indicates that the substance has been provisionally included in this list and that further data are necessary in order to complete the evaluation of its environmental hazards, particularly in relation to living resources.
 
 APPENDIX III
 
 LIST OF OTHER LIQUID SUBSTANCES CARRIED IN BULK
 
-Acetonitrile (Methyl cyanide) 
-tert-Amyl alcohol n-Butyl alcohol Butyrolactone 
-Calcium chloride (solution) 
-Castor oil Citic juices Coconut oil Cod liver oil iso-Decyl alcohol n-Decyl alcohol Deycl octyl alcohol Dibutyl ether Diethanolamine 
-Diethylene glycol Dipentene 
-Dipropylene glycol Ethyl alcohol Ethylene glycol Fatty alcohols (C12ÑC20) 
-Glycerine n-Heptane Heptene (mixed isomers) 
-n-Hexane Ligroin 
-Methyl alcohol Methylamyl acetate Methyl ethyl ketone (2-butanone) 
-Milk Molasses 
-Olive Oil Polypropylene glycol iso-Propyl acetate iso-Propyl alcohol Propylene glycol Propylene oxide Propylene tetramer Propylene trimer Sorbitol 
-Sulphur (liquid) 
-Tridecanol Triethylene glycol Triethylenetetramine 
-Tripropylene glycol Water 
+Acetonitrile (Methyl cyanide)
+tert-Amyl alcohol n-Butyl alcohol Butyrolactone
+Calcium chloride (solution)
+Castor oil Citic juices Coconut oil Cod liver oil iso-Decyl alcohol n-Decyl alcohol Deycl octyl alcohol Dibutyl ether Diethanolamine
+Diethylene glycol Dipentene
+Dipropylene glycol Ethyl alcohol Ethylene glycol Fatty alcohols (C12ÑC20)
+Glycerine n-Heptane Heptene (mixed isomers)
+n-Hexane Ligroin
+Methyl alcohol Methylamyl acetate Methyl ethyl ketone (2-butanone)
+Milk Molasses
+Olive Oil Polypropylene glycol iso-Propyl acetate iso-Propyl alcohol Propylene glycol Propylene oxide Propylene tetramer Propylene trimer Sorbitol
+Sulphur (liquid)
+Tridecanol Triethylene glycol Triethylenetetramine
+Tripropylene glycol Water
 Wine
 
 ### APPENDIX IV
@@ -2443,7 +2415,7 @@ CARGO RECORD BOOK FOR SHIPS CARRYING NOXIOUS LIQUID SUBSTANCES IN BULK
 
 Name of ship.......................................
 
-Cargo carrying capacity of each tank in cubic metres 
+Cargo carrying capacity of each tank in cubic metres
 ............
 
 Voyage from ...................................
@@ -2459,10 +2431,10 @@ a) Loading of cargo
 b) Transfer of cargo
 
  4. Date of transfer
- 5. Identity of tank(s) (i) From 
+ 5. Identity of tank(s) (i) From
                       (ii) To
  6. Was(were) tank(s) in 5 (i) emptied?
- 7. If not, quantity remaining 
+ 7. If not, quantity remaining
 
 c) Unloading of cargo
 
@@ -2475,7 +2447,6 @@ c) Unloading of cargo
 d) Ballasting of cargo tanks
 
 15. Identity of tank(s) ballasted 16. Date and position of ship at start of ballasting
-
 
 .................Signature of Master
 
@@ -2492,16 +2463,16 @@ Category B, C and D substances
 f) Transfer of dirty ballast water
 
 30. Identity of tank(s)
-31. Date and position of ship at start of discharge into sea 32. Date and position of ship at finish of discharge into sea 33. Ship's speed(s) during discharge 34. Quantity discharged into sea 35. Quantity of polluted water transferred to slop tank(s) 
+31. Date and position of ship at start of discharge into sea 32. Date and position of ship at finish of discharge into sea 33. Ship's speed(s) during discharge 34. Quantity discharged into sea 35. Quantity of polluted water transferred to slop tank(s)
 (identify slop tank(s))
-36. date and port of discharge to shore reception facilities 
+36. date and port of discharge to shore reception facilities
 (if applicable)
 
 ..................... Signature of Master
 
 g) Transfer from slop tank/disposal of residue
 
-37. Identity of slop tank(s) 
+37. Identity of slop tank(s)
 38. Quantity disposed from each tank 39. Method of disposal of residue:
 
 a) Reception facilities b) Mixed with cargo c) Transferred to another(other) tank(s) (identify tank(s))
@@ -2531,15 +2502,15 @@ Issued under the provisions of the International Convention for the Prevention o
 by .................................................
 (full official designation of the competent person or organization authorized under the provisions of the International Convention for the Prevention of Pollution from Ships, 1973)
 
-Name of Ship   Distinctive    Port of     Gross
-                Number or     Registry    Tonnage
+Name of Ship Distinctive Port of Gross
+                Number or Registry Tonnage
                  Letter
 
 THIS IS TO CERTIFY:
 
 1. That the ship has been surveyed in accordance with the provisions of Regulation 10 of Annex II of the Convention.
 
-2. That the survey showed that the design, construction and equipment of the ship are such as to minimize the uncontrolled discharge into the sea of noxious liquid substances. 
+2. That the survey showed that the design, construction and equipment of the ship are such as to minimize the uncontrolled discharge into the sea of noxious liquid substances.
 
 3. That the following arrangements and procedures have been approved by the Administration in connexion with the implementation of Regulation 5 of Annex II of the Convention.
 
@@ -2550,15 +2521,14 @@ THIS IS TO CERTIFY:
 ....................................................
 
 This certificate is valid, until ................
-subject to intermediate survey(s) at intervals of 
+subject to intermediate survey(s) at intervals of
 ...................................
 
 Issued at.................................
 (place of issue of Certificate)
 
-
 .................19 .... ........................
-(Signature of duly authorized official issuing the Certifi- 
+(Signature of duly authorized official issuing the Certifi-
 cate)
 
 (Seal or stamp of the issuing Authority, as appropriate)
@@ -2579,7 +2549,7 @@ Date .......................
 Under the provisions of Regulation 12 (2) and (4) of Annex II of the Convention the validity of this Certificate is extended until
 
 ...................................................
-                              
+
 Signed......................
 (Signature of duly authorized Officer)
 
@@ -2661,7 +2631,7 @@ REGULATIONS FOR THE PREVENTION OF POLLUTION BY SEWAGE FROM SHIPS
 
 DEFINITIONS
 
-For the purposes of the present Annex: 
+For the purposes of the present Annex:
 
 1. "New ship" means a ship:
 
@@ -2669,7 +2639,7 @@ a) for which the building contract is placed, or in the absence of a building co
 
 b) the delivery of which is three years or more after the date of entry into force of this Annex.
 
-2. "Existing ship" means a ship which is not a new ship. 
+2. "Existing ship" means a ship which is not a new ship.
 
 3. "Sewage" means:
 
@@ -2758,14 +2728,14 @@ ISSUE OF CERTIFICATE
 
 ISSUE OF A CERTIFICATE BY ANOTHER GOVERNMENT
 
-1. The Government of a Party to the Convention may, at the request of the Administration, cause a ship to be surveyed and if satisfied that the provisions of this Annex are complied with, shall issue or authorize the issue of an International Sewage Pollution Prevention Certificate (1973) 
+1. The Government of a Party to the Convention may, at the request of the Administration, cause a ship to be surveyed and if satisfied that the provisions of this Annex are complied with, shall issue or authorize the issue of an International Sewage Pollution Prevention Certificate (1973)
 to the ship in accordance with this Annex.
 
 2. A copy of the Certificate and a copy of the survey report shall be transmitted as early as possible to the Administration requesting the survey.
 
 3. A Certificate so issued shall contain a statement to the effect that it has been issued at the request of the Administration and it shall have the same force and receive the same recognition as the Certificate issued under Regulation 4 of this Annex.
 
-4. No International Sewage Pollution Prevention Certificate 
+4. No International Sewage Pollution Prevention Certificate
 (1973) shall be issued to a ship which is entitled to fly the flag of a State, which is not a Party.
 
 #### Regulation 6
@@ -2798,12 +2768,12 @@ DISCHARGE OF SEWAGE
 
 1. Subject to the provisions of Regulation 9 of this Annex, the discharge of sewage into the sea is prohibited, except when:
 
-a) the ship is discharged comminuted and disinfected sewage using a system approved by the Administration in accordance with Regulation 3(1)(a) at a distance of more than four nautical miles from the nearest land, or sewage which is not comminuted or disinfected at a distance of more than 12 nautical miles from the nearest land, provided that in any case, the sewage that has been stored in holding tanks shall not be discharged instantaneouly but at a moderate rate when the ship is en route and proceeding at not less than 4 knots; 
+a) the ship is discharged comminuted and disinfected sewage using a system approved by the Administration in accordance with Regulation 3(1)(a) at a distance of more than four nautical miles from the nearest land, or sewage which is not comminuted or disinfected at a distance of more than 12 nautical miles from the nearest land, provided that in any case, the sewage that has been stored in holding tanks shall not be discharged instantaneouly but at a moderate rate when the ship is en route and proceeding at not less than 4 knots;
 the rate of discharge shall be approved by the Administration based upon standards developed by the Organization; or
 
 b) the ship has in operation an approved sewage treatment plant which has been certified by the Administration to meet the operational requirements referred to in Regulation 3(1)(a)(i) of this Annex, and
 
- (i) the text results of the plant are laid down in the ship's International Sewage Pollution Prevention Certificate 
+ (i) the text results of the plant are laid down in the ship's International Sewage Pollution Prevention Certificate
 (1973);
 
 (ii) additionally, the effluent shall not produce visible floating solids in, nor cause the discolouration of the surrounding water; or
@@ -2836,20 +2806,19 @@ To enable pipes of reception facilities to be connected with the ship's discharg
 
 Standard Dimensions of Flanges for Discharge Connections
 
-Dimension Description Outside diameter	210 mm
+Dimension Description Outside diameter 210 mm
 
 Inner diameter
-	According to pipe outside diameter
+    According to pipe outside diameter
 Bolt circle diameter
-	170 mm Slots in flange	4 holes 18 mm diameter equidistantly placed on a bolt circle of the above diameter, slotted to the flange periphery. The slot width to be 18 mm.
-Flange thickness	16 mm
+    170 mm Slots in flange 4 holes 18 mm diameter equidistantly placed on a bolt circle of the above diameter, slotted to the flange periphery. The slot width to be 18 mm.
+Flange thickness 16 mm
 
-Bolts and nuts: quantity and diameter	4, each of 16 mm in diameter and of suitable length
+Bolts and nuts: quantity and diameter 4, each of 16 mm in diameter and of suitable length
 
 The flange is designed to accept pipes up to a maximum internal diameter of 100 mm and shall be of steel or other equivalent material having a flat face. This flange, together with a suitable gasket, shall be suitable for a service pressure of 6 kg/cm2.
- 
-For ships having a moulded depth of 5 metres and less, the inner diameter of the discharge connection may be 38 millimetres.
 
+For ships having a moulded depth of 5 metres and less, the inner diameter of the discharge connection may be 38 millimetres.
 
 ### APPENDIX
 
@@ -2864,9 +2833,8 @@ Issued under the Provisions of the International Convention for the Prevention o
 
 by.................................................... (full designation of the competent person or organization authorized under the provisions of the International Convention for the Prevention of Pollution from Ships, 1973)
 
-         Distinctive                      Number of persons Name of  Number or	 Port of	 Gross     which the ship is ship	    Letters	 Registry	 Tonnage   certified to carry
+         Distinctive Number of persons Name of Number or Port of Gross which the ship is ship Letters Registry Tonnage certified to carry
 
-	
 New/existing ship*
 Date of building contract ................................
 
@@ -2875,7 +2843,6 @@ Date of building contract ................................
 Date on which keel was laid or ship was at a similar stage of construction ..............................................
 
 Date of delivery ..........................................
-
 
 THIS IS TO CERTIFY THAT:
 
@@ -2889,7 +2856,7 @@ Type of sewage treatment plant............................
 
 Name of manufacturer .................................
 
-The sewage treatment plant is certified by the Administration to meet the following effluent standards:** 
+The sewage treatment plant is certified by the Administration to meet the following effluent standards:**
 .............................................................
 ..........................................
 
@@ -2928,7 +2895,6 @@ Issued at..................................................
 Under the provisions of Regulation 7(2) and (4) of Annex IV of the Convention the validity of this Certificate is extended until  
 ...................................................
 
-
 _________________________________
 
 Signed ...............................
@@ -2946,7 +2912,7 @@ REGULATIONS FOR THE PREVENTION OF POLLUTION BY GARBAGE FROM SHIPS
 
 #### Regulation 1
 
-DEFINITIONS 
+DEFINITIONS
 
 For the purposes of this Annex:
 
@@ -2984,7 +2950,7 @@ The provisions of this Annex shall apply to all ships.
 
 DISPOSAL OF GARBAGE OUTSIDE SPECIAL AREAS
 
-1. Subject to the provisions of Regulations 4, 5 and 6 of this Annex: 
+1. Subject to the provisions of Regulations 4, 5 and 6 of this Annex:
 
 a) the disposal into the sea of all plastics, including but not limited to synthetic ropes, synthetic fishing nets and plastic garbage bags is prohibited;
 
@@ -3015,11 +2981,11 @@ DISPOSAL OF GARBAGE WITHIN SPECIAL AREAS
 
 a) The Mediterranean Sea area means the Mediterranean Sea proper including the gulfs and seas therein with the boundary between the Mediterranean and the Black Sea constituted by the 41 deg N parallel and bounded to the west by the Gibraltar at the meridian of 5 deg 36 min W.
 
-b) The Baltic Sea area means the Baltic Sea proper with the Gulf of Bothnia and the Gulf of Finland and the entrance to the Baltic Sea bounded by the parallel of the Skaw in the Skagerrak at 57 deg 44.8 min N. 
+b) The Baltic Sea area means the Baltic Sea proper with the Gulf of Bothnia and the Gulf of Finland and the entrance to the Baltic Sea bounded by the parallel of the Skaw in the Skagerrak at 57 deg 44.8 min N.
 
 c) The Black Sea area means the Black Sea proper with the boundary between the Mediterranean and the Black Sea constituted by the parallel 41 deg N.
 
-d) The Read Sea area means the Red Sea proper including the Gulfs of Suez and Aqaba bounded at the south of the rhumb line between Ras si Ane (12 deg 8.5 min N, 43 deg 19.6 min E) 
+d) The Read Sea area means the Red Sea proper including the Gulfs of Suez and Aqaba bounded at the south of the rhumb line between Ras si Ane (12 deg 8.5 min N, 43 deg 19.6 min E)
 and Husn Murad (12 deg 40.4 min N, 43 deg 30.2 min E).
 
 e) The "Gulfs area" means the sea area located north west of the rhumb line between Ras al Hadd (22 deg 30 min N, 59 deg 48 min E) and Ras el Fasteh (25¡ 04minN, 61 deg 25minE).
@@ -3032,15 +2998,15 @@ a) disposal into the sea of the following is prohibited:
 
 (ii) all other garbage, including paper products, rags, glass, metal, bottles, crockery, dunnage, lining and packing materials;
 
-b) disposal into the sea of food wastes shall be made as far as practicable from land, but in any case not less than 12 nautical miles from the nearest land. 
+b) disposal into the sea of food wastes shall be made as far as practicable from land, but in any case not less than 12 nautical miles from the nearest land.
 
-3. When the garbage is mixed with other discharges having different disposal or discharge requirements the more stringent requirements shall apply. 
+3. When the garbage is mixed with other discharges having different disposal or discharge requirements the more stringent requirements shall apply.
 
 4. Reception facilities within special areas:
 
 a) The Government of each Party to the Convention. the coastline of which borders a special area undertakes to ensure that as soon as possible in all ports within a special area, adequate reception facilities are provided in accordance with Regulation 7 of this Annex, taking into account the special needs of ships operating in these areas.
 
-b) The Government of each Party concerned shall notify the Organization of the measures taken pursuant to sub-paragraph 
+b) The Government of each Party concerned shall notify the Organization of the measures taken pursuant to sub-paragraph
 (a) of this Regulation. Upon receipt of sufficient notifications the Organization shall establish a date from which the requirements of this Regulation in respect of the area in question shall take effect. The Organization shall notify the Parties of the date so established no less than twelve months in advance of that date.
 
 c) After the date so established, ships calling also at ports in these special areas where such facilities are not yet available, shall fully comply with the requirements of this Regulation.
@@ -3101,13 +3067,13 @@ b) the International Convention for the Prevention of Pollution from Ships, 1973
 
 IMPLEMENTATION OF ANNEX II OF THE CONVENTION
 
-1. Notwithstanding the provisions of Article 14(1) of the Convention, the Parties to the present Protocol agree that they shall not be bound by the provisions of Annex II of the Convention for a period of three years from the date of entry into force of the present Protocol or for such longer period as may be decided by a two-thirds majority of the Parties to the present Protocol in the Marine Environment Protection Committee (hereinafter referred to as "the Committee") of the Inter-Governmental Maritime Consultative Organization 
-(hereinafter referred to as "the Organization"). 
+1. Notwithstanding the provisions of Article 14(1) of the Convention, the Parties to the present Protocol agree that they shall not be bound by the provisions of Annex II of the Convention for a period of three years from the date of entry into force of the present Protocol or for such longer period as may be decided by a two-thirds majority of the Parties to the present Protocol in the Marine Environment Protection Committee (hereinafter referred to as "the Committee") of the Inter-Governmental Maritime Consultative Organization
+(hereinafter referred to as "the Organization").
 
 2. During the period specified in paragraph 1 of this Article, the Parties to the present Protocol shall not be under any obligations nor entitled to claim any privileges under the Convention in respect of matters relating to Annex II of the Convention and all reference to Parties in the Convention shall not include the Parties to the present Protocol in so far as matters relating to that Annex are concerned.
 
 ### Article III
- 
+
 COMMUNICATION OF INFORMATION
 
 The text of Article 11(1)(b) of the Convention is replaced by the following:
@@ -3122,7 +3088,7 @@ SIGNATURE, RATIFICATION, ACCEPTANCE, APPROVAL AND ACCESSION
 
 a) signature without reservation as to ratification, acceptance or approval; or
 
-b) signature, subject to ratification, acceptance or approval, followed by ratification, acceptance or approval; 
+b) signature, subject to ratification, acceptance or approval, followed by ratification, acceptance or approval;
 or
 
 c) accession.
@@ -3231,7 +3197,7 @@ a) for which the building contract is placed after 1 June 1979; or
 
 b) in the absence of a building contract, the keel of which is laid, or which is at a similar stage of construction after 1 January 1979; or
 
-c) the delivery of which is after 1 June 1982; or 
+c) the delivery of which is after 1 June 1982; or
 
 d) which has undergone a major conversion:
 
@@ -3265,14 +3231,14 @@ a) An initial survey before the ship is put in service or before the Certificate
 
 b) Periodical surveys at intervals specified by the Administration, but not exceeding five years, which shall be such as to ensure that the structure, equipment, systems, fittings, arrangements and material fully comply with the requirements of this Annex.
 
-c) A minimum of one intermediate survey during the period of validity of the Certificate which shall be such as to ensure that the equipment and associated pump and piping systems, including oil discharge monitoring and control systems, crude oil washing systems, oily-water separating equipment and oil filtering systems, fully comply with the applicable requirements of this Annex and are in good working order. In cases where only one such intermediate sur-vey is carried out in any one Certificate validity period, it shall be held not before six months prior to, nor later than six months after the half-way date of the Certificate's period of validity. 
+c) A minimum of one intermediate survey during the period of validity of the Certificate which shall be such as to ensure that the equipment and associated pump and piping systems, including oil discharge monitoring and control systems, crude oil washing systems, oily-water separating equipment and oil filtering systems, fully comply with the applicable requirements of this Annex and are in good working order. In cases where only one such intermediate sur-vey is carried out in any one Certificate validity period, it shall be held not before six months prior to, nor later than six months after the half-way date of the Certificate's period of validity.
 Such intermediate surveys shall be endorsed on the Certificate issued under Registration 5 of this Annex.
 
 2. The Adminsitration shall establish appropriate measures for ships which are not subject to the provisions of paragraph (1) of this Regulation in order to ensure that the applicable provisions of this Annex are complied with.
 
 3. a) Surveys of ships as regards the enforcement of the provisions of this Annex shall be carried out by officers of the Administration. The Administration may, however, entrust the surveys either to surveyors nominated for the purpose or to organizations recognized by it.
 
-b) The Administration shall institute arrangments for unscheduled inspections to be carried out during the period of validity of the Certificate. Such inspections shall ensure that the ship and its equipment remain in all respects satisfactory for the services for which the ship is intended. 
+b) The Administration shall institute arrangments for unscheduled inspections to be carried out during the period of validity of the Certificate. Such inspections shall ensure that the ship and its equipment remain in all respects satisfactory for the services for which the ship is intended.
 These inspections may be carried out by their own inspection services, or by nominated surveyors or by recognized organizations, or by other Parties upon request of the Administration. Where the Administration, under the provisions of paragraph (1) of this Regulation, establishes mandatory annual surveys, the above unscheduled inspections shall not be obligatory.
 
 c) An Administration nominating surveyors or recognizing orgnizations to conduct surveys and inspections as set forth in sub-paragraphs (a) and (b) of this paragraph, shall as a minimum empower any nominated surveyor or recognized organization to:
@@ -3291,13 +3257,12 @@ e) In every case, the Administration concerned shall fully guarantee the complet
 
 b) After any survey of the ship under paragraph (1) of this Regulation has been completed, no change shall be made in the structure, equipment, fittings, arrangements or material covered by the survey, without the sanction of the Adminsitration, except the direct replacement of such equipment and fittings.
 
-c) Whenever an accident occurs to a ship or a defect is discovered which substantially affects the integrity of the ship or the efficiency or completeness of its equipment covered by this Annex the master or owner of the ship shall report at the earliest opportunity to the Administration the recognized organization of the nominated surveyor responsible for issuing the relevant Certificate, who shall cause investigations to be initiated to determine whether a survey as required by paragraph (i) of this Regulation is necessary. 
+c) Whenever an accident occurs to a ship or a defect is discovered which substantially affects the integrity of the ship or the efficiency or completeness of its equipment covered by this Annex the master or owner of the ship shall report at the earliest opportunity to the Administration the recognized organization of the nominated surveyor responsible for issuing the relevant Certificate, who shall cause investigations to be initiated to determine whether a survey as required by paragraph (i) of this Regulation is necessary.
 If the ship is in port of another Party, the master or owner shall also report immediately to the appropriate authorities of the Port State and the nominated surveyor or recognized organization shall ascertain that such report has been made.
 
 Regulations 5, 6 and 7
 
 In the existing text of these Regulations, delete all reference to "(1973)" in relation to the International Oil Pollution Prevention Certificate.
-
 
 Regulation 8
 
@@ -3309,13 +3274,12 @@ The existing text of Regulation 8 is replaced by the following:
 
 2. A Certificate shall cease to be valid if significant alterations have taken place in the construction, equipment, systems, fittings, arrangements or material required without the sanction of the Administration, except the direct replacement of such equipment or fittings, or of intermediate surveys as specified by the Adminsitration under Regulation 4(1)(c) of this Annex are not carried out.
 
-3. A Certificate issued to a ship shall also cease to be valid upon transfer of the ship to the flag of another State. 
+3. A Certificate issued to a ship shall also cease to be valid upon transfer of the ship to the flag of another State.
 A new Certificateshall only be issued when the Governments issuing the new Certificate is fully satisfied that the ship is in full compliance with the requirements of Regulation 4(4)(a) and (b) of this Annex. In the case of a transfer between Parties, if requested within three months after the transfer has taken place, the Government of the Party whose flag the ship was formerly entitled to fly shall transmit as soon as possible to the Administration a copy of the Certificate carried by the ship before the transfer and, if available, a copy of the relevant survey report.
 
 Regulations 9 to 12 Ñ No change
 
 the existing text to Regulation 13 is replaced by the following Regulations:
-
 
 Regulation 13
 
@@ -3325,16 +3289,16 @@ SEGREGATED BALLAST TANKS, DEDICATED CLEAN BALLAST TANKS AND CRUDE OIL WASHING
 
 New oil tankers 20,000 tons deadweight and above
 
-1. Every new crude oil tanker of 20,000 tons deadweight and above and every new product carrier of 30,000 tons deadweight and above shall be provided with segregated ballast tanks and shall comply with paragraphs (2), (3) and (4), or paragraph 
+1. Every new crude oil tanker of 20,000 tons deadweight and above and every new product carrier of 30,000 tons deadweight and above shall be provided with segregated ballast tanks and shall comply with paragraphs (2), (3) and (4), or paragraph
 (5) as appropriate, of this Regulation.
 
-2. The capacity of the segregated ballast tanks shall be so determined that the ship may operate safely on ballast voyages without recourse to the use of cargo tanks for water ballast except as provided for in paragraph (3) or (4) of this Regulation. In all cases, however, the capacity of segregated ballast tanks shall be at least such that, in any ballast condition at any part of the voyage, including conditions consisting of lightweight plus segregated ballast only, the ship's draughts and trim can meet each of the following requirements: 
+2. The capacity of the segregated ballast tanks shall be so determined that the ship may operate safely on ballast voyages without recourse to the use of cargo tanks for water ballast except as provided for in paragraph (3) or (4) of this Regulation. In all cases, however, the capacity of segregated ballast tanks shall be at least such that, in any ballast condition at any part of the voyage, including conditions consisting of lightweight plus segregated ballast only, the ship's draughts and trim can meet each of the following requirements:
 
 a) the moulded draught amidships (dm) in meters (without taking into account any ship's deformation) shall not be less than:
 
         dm = 2.0 + 0.02L;
 
-b) the draughts at the forward and after perpendiculars shall correspond to those determined by the draught aimdships (dm) 
+b) the draughts at the forward and after perpendiculars shall correspond to those determined by the draught aimdships (dm)
 as specified in sub-paragraphs (a) of this paragraph, in association with the trim by the stern of not greater than 0.015L; and
 
 c) in any case the draught at the after perpendicular shall not be less than that which is necessary to obtain full immersion of the propeller(s).
@@ -3353,7 +3317,7 @@ Existing crude oil tankers of 40,000 tons deadweight and above
 
 8. Existing crude oil tankers referred to in paragraph (7) of this Regulation may, in lieu of being provided with segregated ballast tanks, operate with a cargo tank cleaning procedure using crude oil washing in accordance with Regulation 13B of this Annex unless the crude oil tanker is intended to carry crude oil which is not suitable for crude oil washing.
 
-9. Existing crude oil tankers referred to in paragraphs (7) 
+9. Existing crude oil tankers referred to in paragraphs (7)
 and (8) of this Regulation may, in lieu of being provided with segregated ballast tanks or operating with a cargo tank cleaning procedure using crude oil washing, operate with dedicated clean ballast tanks in accordance with the provisions of Regulation 13A of this Annex for the following period:
 
 a) for crude oil tankers of 70,000 tons deadweight and above, until two years after the date of entry into force of the present Protocol; and
@@ -3366,16 +3330,15 @@ Existing product carriers of 40,000 tons deadweight and above
 
 An oil tanker qualified as a segregated ballast oil tanker
 
-(11) Any oil tanker which is not required to be provided with segregated ballast tanks in accordance with paragraph (1), 
-(7) or (10) of this Regulation may, however, be qualified as a segregated ballast tanker, provided that it complies with the requirements of paragraphs (2) and (3), or paragraph (5) 
+(11) Any oil tanker which is not required to be provided with segregated ballast tanks in accordance with paragraph (1),
+(7) or (10) of this Regulation may, however, be qualified as a segregated ballast tanker, provided that it complies with the requirements of paragraphs (2) and (3), or paragraph (5)
 as appropriate, of this Regulation.
-
 
 Regulation 13A
 
 REQUIREMENTS FOR OIL TANKERS WITH DEDICATED CLEAN BALLAST TANKS
 
-1. An oil tanker operating with dedicated clean ballast tanks in accordance with the provisions of Regulation 13(9) 
+1. An oil tanker operating with dedicated clean ballast tanks in accordance with the provisions of Regulation 13(9)
 or (10) of this Annex, shall have adequate tank capacity, dedicated solely to the carriage of clean ballast as defined in Regulation 1(16) of this Annex, to meet the requirements of Regulations 13(2) and (3) of this Annex.
 
 2. The arrangements and operational procedures for dedicated clean ballast tanks shall comply with the requirements established by the Administration. Such requirements shall contain at least all the provisions of the Specifications for Oil Tankers with Dedicated Clean Ballast Tanks adopted by the International Conference on Tanker Safety and Pollution Prevention, 1978, in Resolution 14 and as may be revised by the Organization.
@@ -3389,7 +3352,6 @@ or (10) of this Annex, shall have adequate tank capacity, dedicated solely to th
 a) a Dedicated Clean Ballast Tank Operations Manual detailing the system and specifying operational procedures. Such a Manual shall be to the satisfaction of the Administration and shall contain all the information set out in the Specifications referred to in paragraph (2) of this Regulation. If an alteration affecting the dedicated clean ballast tank system is made, the Operation Manual shall be revised accordingly: and
 
 b) a Supplement to the Oil Record Book referred to in Regulation 20 of this Annex as set out in Supplement 1 to Appendix III of this Annex. The Supplement shall be permanently attached to the Oil Record Book.
-
 
 Regulation 13B
 
@@ -3409,7 +3371,6 @@ a) an Operations and Equipment Manual detailing the system and equipment and spe
 
 b) a Supplement to the Oil Record Book referred to in Regulation 20 of this Annex as set out in Supplement 2 of Appendix III of this Annex. The Supplement shall be permanently attached to the Oil Record Book.
 
-
 Regulation 13C
 
 EXISTING TANKERS ENGAGED IN SPECIFIC TRADES.
@@ -3426,7 +3387,7 @@ b) ports or terminals of States Parties to the present Protocol, where:
 
 2. The provisions of paragraph (1) of this Regulation shall only apply when the ports or terminals where cargo is loaded on such voyages are provided with reception facilities adequate for the reception and treatment of all the ballast and tank washing water from oil tankers using them and all the following conditions are complied with:
 
-a) subject to the exceptions provided for in Regulation 11 of this Annex, all ballast water, including clean ballast water, and tank washing residues are retained on board and transferred to the reception facilities and the entry in the appropriate Sections of the Supplement to the Oil Record Book referred to in paragraph (3) of this Regulation is endorsed by the competent Port State authority; 
+a) subject to the exceptions provided for in Regulation 11 of this Annex, all ballast water, including clean ballast water, and tank washing residues are retained on board and transferred to the reception facilities and the entry in the appropriate Sections of the Supplement to the Oil Record Book referred to in paragraph (3) of this Regulation is endorsed by the competent Port State authority;
 
 b) agreement has been reached between the Administration and the Governments of the Port States referred to in sub-paragraph (1)(a) or (b) of this Regulation concerning the use of an existing oil tanker for a specific trade;
 
@@ -3435,7 +3396,6 @@ c) the adequacy of the reception facilities in accordance with the relevant prov
 d) The International oil pollution prevention certificate is endorsed to the effect that the oil tanker is solely engaged in such specific trade,
 
 3. Every oil tanker engaged in a specific trade shall be provided with a Supplement to the Oil Record Book referred to in Regulation 20 of this Annex as set out in Supplement 3 to Appendix III of this Annex. The Supplement shall be permanently attached to the Oil Record Book.
-
 
 Regulation 13D
 
@@ -3451,8 +3411,7 @@ c) the International Oil Pollution Prevention Certificate is endorsed to the eff
 
 2. In no case shall ballast water be carried in oil tanks except on those rare voyages when weather conditions are so severe that, in the opinion of the master, it is necessary to carry additional ballast water in cargo tanks for the safety of the ship.Such additional ballast water shall be processed and discharged in compliance with Regulation 9 of this Annex and in accordance with the requirements of Regulation 15 of this Annex, and entry shall be made in the Oil Record Book referred to in Regulation 20 of this Annex.
 
-3. An Administration which has endorsed a Certificate in accordance with sub-paragraph (1)(c) of this Regulation shall communicate to the Organization the particulars thereof for circulation to the Parties to the present Protocol. 
-
+3. An Administration which has endorsed a Certificate in accordance with sub-paragraph (1)(c) of this Regulation shall communicate to the Organization the particulars thereof for circulation to the Parties to the present Protocol.
 
 Regulation 13E
 
@@ -3466,7 +3425,7 @@ PAc + PAs J[LT + 2D)]
 
 where:
 
- PAc  = the side shell area in square metres for each segregated ballast tank or space other than an oil tank based on projected moulded dimensions,
+ PAc = the side shell area in square metres for each segregated ballast tank or space other than an oil tank based on projected moulded dimensions,
 
  PAs = the bottom shell area in square metres for each such tank or space based on projected moulded dimensions,
 
@@ -3484,8 +3443,8 @@ Whenever symbols given in this paragraph appear in this Regulation, they have th
 
 3. For tankers of 200,000 tons deadweight and above the value of J may be reduced as follows:
 
-J reduced = [J Ñ (a Ñ Oc + Os)] or 0.2 
-                     4 OA 
+J reduced = [J Ñ (a Ñ Oc + Os)] or 0.2
+                     4 OA
                         whichever is greater where:
 a = 0.25 for oil tankers of 200,000 tons deadweight
 
@@ -3503,27 +3462,26 @@ Oa = the allowable oil outflow as required by Regulation 24(2) of this Annex.
 
 4. In the determination of PAc and PAs for segregated ballast tanks and spaces and other than oil tanks the following shall apply:
 
-a) the mainimum width of each wing tank or space either of which extends for the full depth of the ship's side or from the deck to the top of the double bottom shall be not less than 2 metres. The width shall be measured inboard from the ship's side at right angles to the centre line. Where a lesser width is provided the wing tank or space shall not be taken into account when calculating the protecting area PAc; 
+a) the mainimum width of each wing tank or space either of which extends for the full depth of the ship's side or from the deck to the top of the double bottom shall be not less than 2 metres. The width shall be measured inboard from the ship's side at right angles to the centre line. Where a lesser width is provided the wing tank or space shall not be taken into account when calculating the protecting area PAc;
 and
 
-b) the minimum vertical depth of each double bottom tank or space shall be B/15 or 2 metres, whichever is the lesser. 
+b) the minimum vertical depth of each double bottom tank or space shall be B/15 or 2 metres, whichever is the lesser.
 Where a lesser depth is provided the bottom tank or space shall not be taken into account when calculating the protecting area PAs.
 
 The minimum width and depth of wing tanks and double bottom tanks shall be measured clear of the bilge area and, in the case of minimum width, shall be measured clear of any rounded gunwale area.
 
 Regulation 14 Ñ No change
 
-
 Regulation 15
 
-In the existing text of this Regulation, delete reference to 
+In the existing text of this Regulation, delete reference to
 "(1973)" in relation to the International Oil Pollution Prevention Certificate.
 
 Regulation 16 and 17 Ñ No change
 
 Regulation 18
 
-PUMPING, PIPING AND DISCHARGE ARRANGEMENTS OF OIL TANKERS 
+PUMPING, PIPING AND DISCHARGE ARRANGEMENTS OF OIL TANKERS
 
 Paragraphs (1) to (4) Ñ No change
 
@@ -3531,7 +3489,7 @@ The following paragraphs are added to the existing text:
 
 5. Every new oil tanker required to be provided with segregated ballast tanks, or fitted with a crude oil washing system shall comply with the following requirements:
 
-a) it shall be equipped with oil piping so designed and installed such that oil retention in the lines is minimized; 
+a) it shall be equipped with oil piping so designed and installed such that oil retention in the lines is minimized;
 and
 
 b) means shall be provided to drain all cargo pumps and all oil lines at the completion of cargo discharge, where necessary by connexion to a striping device. The line and pump drainings shall be capable of being discharged both ashore and to a cargo tank or a slop tank. For discharge ashore a special small diameter line shall be provided for that purpose and connected outboard of the ship's manifold valves.
@@ -3540,21 +3498,18 @@ b) means shall be provided to drain all cargo pumps and all oil lines at the com
 
 Regulation 19 Ñ No change
 
-
 Regulation 20
 
-In the existing text of this Regulation, delete reference to 
+In the existing text of this Regulation, delete reference to
 "(1973)" in relation to the International Oil Pollution Prevention Certificate.
 
 Regulation 21 to 25 Ñ No change
-
 
 APPENDIX I Ñ List of Oils
 
 No change
 
-
-          APPENDIX II Ñ FORM OF CERTIFICATE 
+          APPENDIX II Ñ FORM OF CERTIFICATE
 
 The existing form of Certificate is replaced by the following form:
 
@@ -3565,12 +3520,10 @@ Issued under the provision of the Protocol of 1978 Relating to the International
 ...........................................................
         (full designation of the country)
 
-by . ............................................... 
+by . ...............................................
 (full designation of the competent person or organization authorized under the provision of the Protocol of 1978 Relating to the International Convention for the Prevention of Pollution from Ships, 1973)
 
-Name of Ship	Distinctive Number or Letters	Port of Registry	Gross Tonnage
-			
-
+Name of Ship Distinctive Number or Letters Port of Registry Gross Tonnage
 
 Type of ship:
  Crude oil tanker*
@@ -3581,32 +3534,31 @@ Ship other than an oil tanker with cargo tanks coming under Regulation 2 (2) of 
 
 * Delete as appropriate
 
-Date of building or major conversion contract ........... 
+Date of building or major conversion contract ...........
 Date on which keel was laid or ship was at a similar stage of construction or on which major conversion was commenced  
 ............................
 
-
-Date of delivery or completion of major conversion 
+Date of delivery or completion of major conversion
 ..............................
 
 PART A ALL SHIPS
 
-The ship is equipped with: 
+The ship is equipped with:
 
-for ships of 400 tons gross tonnage and above: 
+for ships of 400 tons gross tonnage and above:
 
-a) oily-water separating equipment* (capable of producing effluent with an oil content not exceeding 100 parts per million) 
+a) oily-water separating equipment* (capable of producing effluent with an oil content not exceeding 100 parts per million)
 
-b) an oil filtering system* (capable of producing effluent with an oil content not exceeding 100 parts per million) 
+b) an oil filtering system* (capable of producing effluent with an oil content not exceeding 100 parts per million)
 
 * Delete as appropriate
 
-for ships of 10,000 tons gross tonnage and above: 
+for ships of 10,000 tons gross tonnage and above:
 
 c) an oil discharge monitoring and control system*  
-(additional) to (a) or (b) above) or 
+(additional) to (a) or (b) above) or
 
-d) oily-water separating equipment and an oil filtering system* (capable of producing effluent with an content not exceeding 15 parts per million) in lieu of (a) or (b) above. 
+d) oily-water separating equipment and an oil filtering system* (capable of producing effluent with an content not exceeding 15 parts per million) in lieu of (a) or (b) above.
 
 Particulars of requirements from which exemption is granted under Regulations 2 (2) and 2 (4) of Annex I of the Protocol:
 
@@ -3616,18 +3568,16 @@ Particulars of requirements from which exemption is granted under Regulations 2 
 
 Remarks:
 
-
 Endorsement for existing ships (1)
 
 (1) This entry need not be reproduced on a Certificate other than the first Certificate issued to any ship.
 
- This is to certify that this ship has now been so equipped as to comply with the requirements of the Protocol of 1978 Relating to the International Convention for the Prevention of Pollution from Ships, 1973, as relating to existing ships 
+ This is to certify that this ship has now been so equipped as to comply with the requirements of the Protocol of 1978 Relating to the International Convention for the Prevention of Pollution from Ships, 1973, as relating to existing ships
 (2)
 
 (2) The period after the entry into force of the Protocol within which oily-water separating equipment, oil discharge control systems, oil filtering systems and/or slop tank arrangements must be provided is set out in Regulations 13A(3), 15(1) and 16(4) of Annex I of the Protocol.
 
-                             
-Signed ....................... 
+Signed .......................
 (Signature of duly authorized official)
 
 Place .......................
@@ -3635,21 +3585,18 @@ Place .......................
 Date ........................
 (Seal or stamp of the Authority, as appropriate)
 
-
-
 PART B OIL TANKERS(3)
 
 (3) This Part should be completed for oil tankers including combination carriers, and those entries which are applicable should be completed for ships other than oil tankers which are constructed and utilized to carry oil in bulk of an aggregate capacity of 200 cubic metres or above.
 
 Carrying Capacity of Ship (m2) Deadweight of Ship
 (metric tons) Length of ship (m)
-		
 
 It is certified that this ship is constructed and equipped, and must operate, in accordance with the following:
 
-1. This ship is: 
+1. This ship is:
 
-a) required to be constructed to and complies with (4) 
+a) required to be constructed to and complies with (4)
 
 (4) Delete as appropriate.
 
@@ -3657,35 +3604,35 @@ b) not required to be constructed according to (4)
 
 c) not required to be constructed according to, but complies with (4) the requirements of Regulation 24 of Annex I of the Protocol
 
-2. The ship is: 
+2. The ship is:
 
-a) required to be constructed according to and complies with 
-(4) 
+a) required to be constructed according to and complies with
+(4)
 
 b) not required to be constructed according to (4) the requirements of Regulation 13E of Annex I of the Protocol.
 
-3. This ship is: 
+3. This ship is:
 
 a) required to be provided with segregated ballast tanks according to, and complies with (4)
 
-b) not required to be provided with segregated ballast tanks according to4 
+b) not required to be provided with segregated ballast tanks according to4
 
-c) not required to be provided with segregated ballast tanks according to, but complies with4 ) 
+c) not required to be provided with segregated ballast tanks according to, but complies with4 )
 
-d) in accordance with Regulation 13C or 13D of Annex I of the Protocol, and as specified in Part C of this Certificate, exempted from (4) 
-the requirements of Regulation 13 of Annex I of the Protocol. 
+d) in accordance with Regulation 13C or 13D of Annex I of the Protocol, and as specified in Part C of this Certificate, exempted from (4)
+the requirements of Regulation 13 of Annex I of the Protocol.
 
-e) fitted with a cargo tank cleaning system using crude oil washing in accordance with the provisions of Regulation 13B of Annex I of the Protocol, in lieu of being provided with segregated ballast tanks (4) 
+e) fitted with a cargo tank cleaning system using crude oil washing in accordance with the provisions of Regulation 13B of Annex I of the Protocol, in lieu of being provided with segregated ballast tanks (4)
 
 f) provided with dedicated clean ballast tanks in accordance with the provisions of Regulation 13A of Annex I of the Protocol, in lieu of being either provided with segregated ballast tanks or fitted with a cargo tank cleaning system using crude oil washing (4)
 
 (4) Delete as appropriate.
 
 4. This ship is:
- 
+
 a) required to be fitted with a cargo tank cleaning system using crude oil washing according to, and complies with*
 
-* Delete as appropriate 
+* Delete as appropriate
 
 b) not required to be fitted with a cargo tank cleaning system using crude oil washing according to* the requirements of Regulation 13(6) of Annex I of the Protocol.
 
@@ -3695,22 +3642,19 @@ Segregated ballast tanks**
 
 The segregated ballast tanks are distributed as follows:
 
-Tank	Volume (m2) Tank	Volume (m2)
-			
+Tank Volume (m2) Tank Volume (m2)
 
-		
 Dedicated Clean Ballast Tanks**
 
 This ship is operating with dedicated clean ballast tanks until ........................................
                          (date)
 in accordance with the requirements of Regulation 13A of Annex I of the Protocol. The dedicated clean ballast tanks are designated as follows:
 
-Tank	Volume (m2) Tank	Volume (m2)
-			
+Tank Volume (m2) Tank Volume (m2)
 
 Manual**
 
-This is to certify that this ship has been supplied with: 
+This is to certify that this ship has been supplied with:
 
 a) a valid Dedicated Clean Ballast Tank Operation Manual in accordance with Regulation 13A of Annex I of the Protocol*
 
@@ -3719,8 +3663,8 @@ a) a valid Dedicated Clean Ballast Tank Operation Manual in accordance with Regu
 b) a valid Operations and Equipment Manual for Crude Oil Washing in accordance with Regulation 13B of Annex I of the Protocol*
 
 Identification of the valid Manual........................
- 
-Signed ....................... 
+
+Signed .......................
 (Signature of duly authorized official)
 
 Place .......................
@@ -3730,8 +3674,8 @@ Date ........................
 (Seal or stamp of the Authority, as appropriate)
 
 Identification of the valid Manual........................
- 
-Signed ....................... 
+
+Signed .......................
 (Signature of duly authorized official)
 
 Place .......................
@@ -3740,14 +3684,13 @@ Date ........................
 
 (Seal or stamp of the Authority, as appropriate)
 
-
 PART C EXEMPTIONS*
 
 * Delete if not applicable
 
 This is to certify that this ship is:
 
-a) solely engaged in trade between ..........and .......... 
+a) solely engaged in trade between ..........and ..........
 ......
 
 in accordance with Regulation of 13C of Annex I of the Protocol**; or
@@ -3757,46 +3700,40 @@ in accordance with Regulation of 13C of Annex I of the Protocol**; or
 b) operating with special ballast arrangements in accordance with Regulation 13D of Annex I of the Protocol**
 and is therefor exempted from the requirements of Regulation 13 of Annex I of the Protocol.
 
-
-Signed ....................... 
+Signed .......................
 (Signature of duly authorized official)
 
 Place .......................
 
 Date ........................
 
-
 (Seal or stamp of the Authority, as appropriate)
-
 
 THIS IS TO CERTIFY:
 
-That the ship has been surveyed in accordance with Regulation 4 of Annex I of the Protocol of 1978 Relating to the International Convention for the Prevention of Pollution from Ships, 1973, concerning the prevention of pollution by oil; 
+That the ship has been surveyed in accordance with Regulation 4 of Annex I of the Protocol of 1978 Relating to the International Convention for the Prevention of Pollution from Ships, 1973, concerning the prevention of pollution by oil;
 and
 
 that the survey shows that the structure, equipment, systems, fittings, arrangement and material of the ship and the condition thereof are in all respects satisfactory and that the ship complies with the applicable requirements of Annex I of that Protocol.
 
-This Certificate is valid until 
+This Certificate is valid until
 ....................................................
 
 subject to intermediate survey(s) at intervals of....................................................
 
-Issued at............................................. 
+Issued at.............................................
 (Place of issue of Certificate)
 
 ...............19..... ...........................
 (signature of duly authorized official)
 
-
     (Seal or stamp of the Authority, as appropriate)
-
 
 Intermediate Survey
 
 This is to certify that at an intermediate survey required by Regulation 4(1)(c) of Annex I of the Protocol 1978 Relating to the International Convention for the Prevention of Pollution from Ships, 1973, this ship and the condition thereof were found to comply with the relevant provisions of that Protocol.
 
-
-  Signed ..................... 
+  Signed .....................
       (Signature of duly authorized official)
 
 Place ......................
@@ -3808,7 +3745,7 @@ Next intermediate survey due
 
 (Seal or stamp of the Authority, as appropriate)
 
-  Signed ..................... 
+  Signed .....................
       (Signature of duly authorized official)
 
 Place ......................
@@ -3820,7 +3757,7 @@ Next intermediate survey due
 
 (Seal or stamp of the Authority, as appropriate)
 
-  Signed ..................... 
+  Signed .....................
       (Signature of duly authorized official)
 
 Place ......................
@@ -3832,7 +3769,7 @@ Next intermediate survey due
 
 (Seal or stamp of the Authority, as appropriate)
 
-  Signed ..................... 
+  Signed .....................
       (Signature of duly authorized official)
 
 Place ......................
@@ -3843,8 +3780,6 @@ Next intermediate survey due
 ............................
 
 (Seal or stamp of the Authority, as appropriate)
-
-
 
 APPENDIX III
 
@@ -3858,24 +3793,20 @@ FORM OF SUPPLEMENT TO OIL RECORD BOOK FOR OIL TANKERS OPERATED WITH DEDICATED CL
 
 * This Supplement should be attached to the Oil Record Book for oil tankers operating with dedicated clean ballast tanks in accordance with Regulation 13A of Annex I of the Protocol of 1978 Relating to the International Convention for the Prevention of Pollution from Ships, 1973. Other information as required should be entered in the Oil Record Book.
 
-
 Name of ship .....................................
 
-Distinctive number or letters 
+Distinctive number or letters
 ..................................................
 
-Total cargo carrying capacity ...............cubic metres 
+Total cargo carrying capacity ...............cubic metres
 
-Total dedicated clean ballast capacity 
+Total dedicated clean ballast capacity
 ..........................................cubic metres
 
 The following tanks are designated as dedicated clean ballast tanks:
-Tank	Volume (m2) Tank	Volume (m2)
-			
-
+Tank Volume (m2) Tank Volume (m2)
 
 NOTE: The periods covered by the Supplement should be consistent with the periods covered by the Oil Record Book.
-
 
 (A) Ballasting of dedicated clean ballast tanks
 
@@ -3893,10 +3824,9 @@ NOTE: The periods covered by the Supplement should be consistent with the period
 
 The undersigned certifies that, in addition to the above, all sea valves, cargo tanks and pipeline connexions and connexions between tanks or inter-tank connexions, were secured on the completion of ballasting tanks.
 
-Date of entry  ........... Officer in charge ..............
+Date of entry ........... Officer in charge ..............
 
                            Master .........................
-
 
 (B) Discharge of clean ballast
 
@@ -3918,7 +3848,7 @@ Date of entry  ........... Officer in charge ..............
 
 115. Date, time and position of ship when (a) valves to slop tank, (b) valves to cargo tanks, (c) other valves affecting the clean ballast system were closed
 
-116. Quantity of polluted water transferred to slop tank(s). 
+116. Quantity of polluted water transferred to slop tank(s).
 (Identity slop tank(s))
 
 The undersigned certifies that, in addition to the above, all sea valves overboard discharge valves, cargo tank and pipeline connexions and connexions between tanks or inter-
@@ -3934,7 +3864,6 @@ FORM OF SUPPLEMENT TO OIL RECORD BOOK FOR CRUDE OIL TANKERS OPERATING WITH A CAR
 
 * This Supplement should be attached to the Oil Record Book for crude oil tankers operating with a cargo tank cleaning procedure using crude oil washing in accordance with Regulation 13B of Annex I of the Protocol of 1978 Relating to the International Convention for the Prevention of Pollution from Ships, 1973, and is intended to replace Section (e) of the Oil Record Book. Details of ballasting and deballasting and other information required should be entered in the Oil Record Book.
 
-
 Name of ship ........................................
 
 Distinctive number of letters .......................
@@ -3944,11 +3873,11 @@ Total cargo carrying capacity ................... cubic metres
 Voyage from ..................... to ........................
             (Port(s)) (date) (Port(s)) (date)
 
-NOTES: 
-The periods covered by the supplement should be consistent with the periods covered by the Oil Record Book. 
+NOTES:
+The periods covered by the supplement should be consistent with the periods covered by the Oil Record Book.
 
 The cargo tanks crude oil washed should be those laid down in the Operations and Equipment Manual required by Regulation 13B (5) (a) of the Protocol.
- 
+
 A separate column should be used for each tank washed or water rinsed.
 
 (A) Crude oil washing
@@ -3959,16 +3888,16 @@ A separate column should be used for each tank washed or water rinsed.
 
 203. Number of machines in use
 
-204. Commenced washing 
-     (a) date and time 
+204. Commenced washing
+     (a) date and time
      (b) ullage
 
 205. Washing pattern employed (see Note 2)
 
 206. Washing line pressure
 
-207. Completed or stopped washing 
-     (a) date and time 
+207. Completed or stopped washing
+     (a) date and time
      (b) ullage
 
 208. Remarks
@@ -4001,7 +3930,6 @@ Date of entry ............. Officer in charge............
 
                               Master ......................
 
-
 Supplement 3
 
 FORM OF SUPPLEMENT TO OIL RECORD BOOK FOR OIL TANKERS ENGAGED IN SPECIFIC TRADES*
@@ -4010,13 +3938,13 @@ FORM OF SUPPLEMENT TO OIL RECORD BOOK FOR OIL TANKERS ENGAGED IN SPECIFIC TRADES
 
 Name of ship ........................................
 
-Distinctive number or letters  ......................
+Distinctive number or letters ......................
 
 Total cargo carrying capacity ........................cubic metres
 
 Total ballast water capacity required for compliance with Regulation 13(2) and (3) of Annex I of the Protocol ......................cubic metres
 
-Voyages from .................... to ............ 
+Voyages from .................... to ............
               (Port(s)) (Port(s))
 
 NOTE: The periods covered by the Supplement should be consistent with the periods covered by the Oil Record Book.
@@ -4037,7 +3965,6 @@ NOTE: The periods covered by the Supplement should be consistent with the period
 
 307. Date and signature of Master
 
-
 (B) Re-allocation of ballast water within the ship
 
 308. Reason for re-allocation
@@ -4045,7 +3972,6 @@ NOTE: The periods covered by the Supplement should be consistent with the period
 309. Date and signature of officer in charge
 
 310. Date and signature of Master
-
 
 (C) Ballast water discharge to reception facility
 
@@ -4055,11 +3981,11 @@ NOTE: The periods covered by the Supplement should be consistent with the period
 
 313. Total quantity of ballast water discharged in cubic metres
 
-314. Method of calculating ballasting quantity 
+314. Method of calculating ballasting quantity
 
-315. Date and signature of officer in charge 
+315. Date and signature of officer in charge
 
-316. Date and signature of Master 
+316. Date and signature of Master
 
 317. Date, signature and stamp of port authority official
 

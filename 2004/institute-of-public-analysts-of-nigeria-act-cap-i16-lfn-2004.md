@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -314,7 +314,7 @@ Provided that the Council may for any reason which seems to it sufficient, direc
 
 10. Supervision of instruction, etc.
 
-(1) The Council shall, subject to the provisions of section 11 of this Act,    keep itself informed of the nature of—
+(1) The Council shall, subject to the provisions of section 11 of this Act, keep itself informed of the nature of—
 
 (a) the instruction given at approved institutions to persons attending approved courses of training; and
 
@@ -322,7 +322,7 @@ Provided that the Council may for any reason which seems to it sufficient, direc
 
 (2) It shall be the duty of the person appointed under subsection (1) of this section to report to the Council on—
 
-(a) the sufficiency or otherwise of the instruction given to persons  attending approved courses of training at institutions visited by him;
+(a) the sufficiency or otherwise of the instruction given to persons attending approved courses of training at institutions visited by him;
 
 (b) the adequacy or otherwise of the examinations conducted at any institution inspected by him; and
 
@@ -338,7 +338,7 @@ Provided that the Council may for any reason which seems to it sufficient, direc
 
 (3) There shall be a body to be known as the Institute of Public Analysts of Nigeria Investigating Panel (in this Act referred to as “the Panel”) which shall be charged with the duty of—
 
-(a)`  conducting a preliminary investigation into any case where it is alleged that a member of the profession has misbehaved in his capacity as such a member or should for any other reason be the subject of proceedings before the Tribunal;
+(a)` conducting a preliminary investigation into any case where it is alleged that a member of the profession has misbehaved in his capacity as such a member or should for any other reason be the subject of proceedings before the Tribunal;
 
 (b) deciding whether the case should be referred to the Tribunal; and
 
@@ -596,7 +596,7 @@ Supplementary provisions related to the Disciplinary Tribunal and Investigating 
 
 (f) for requiring in a case where it is alleged that the person who is subject of the proceedings is guilty of infamous conduct in any professional respect, that where the Tribunal adjudges that the allegation has not been proved it shall record a finding that the person is not guilty of such conduct in respect of the matters to which the allegation relates;
 
-(g) for publication in the Gazette notice of the direction of the Tribunal  which has taken effect providing that a person’s name shall be struck off a register.
+(g) for publication in the Gazette notice of the direction of the Tribunal which has taken effect providing that a person’s name shall be struck off a register.
 
 3. For the purposes of any proceedings before the Tribunal, any member of the tribunal may administer oaths and any party to the proceedings may issue out of the registry of the Court of Appeal writs of subpoena ad testificandum and duces tecum; but no person appearing before the Tribunal shall be compelled—
 

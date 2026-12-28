@@ -22,9 +22,9 @@
 
 FLAGS AND COAT OF ARMS ACT
 
-An Act to regulate the display and use of the National Flag, certain other flags and  the National Coat of Arms.
+An Act to regulate the display and use of the National Flag, certain other flags and the National Coat of Arms.
 
-[1st October, 1960]                    [Commencement.]
+[1st October, 1960] [Commencement.]
 
 1. Short title
 

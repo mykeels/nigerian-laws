@@ -32,7 +32,7 @@ An Act to introduce a register for the certification, registration and release o
 
 [1987 No. 33.]
 
-[14th October, 1987]                                                                 [Commencement.]
+[14th October, 1987] [Commencement.]
 
 1. Establishmentof the National Crop Varieties and Livestock Breeds Register
 
@@ -60,7 +60,7 @@ There is hereby established for the purposes of this Act a register to be known 
 
 (2) The National Register shall be kept in such a way as the Registrar may from time to time direct.
 
-5. Establishmentof the National Crop Varieties Livestock Breeds Registration and  Release Committee
+5. Establishmentof the National Crop Varieties Livestock Breeds Registration and Release Committee
 
 (1) There is hereby established a committee to be known as the National Crop Varieties and Livestock Breeds Registration and Release Committee (in this Act referred to as “the Committee”) which shall operate under the Genetic Resources Unit of the Department of Agricultural Science of the Federal Ministry of Science and Technology and shall be charged with the general responsibility for crop varieties and livestock breed validation, registration, naming and release in Nigeria.
 
@@ -76,7 +76,7 @@ There is hereby established for the purposes of this Act a register to be known 
 
 (e) the Director, National Seed Service;
 
-(f) the chairman, Committee of Deans of Faculties  of Agriculture in Nigerian Universities;
+(f) the chairman, Committee of Deans of Faculties of Agriculture in Nigerian Universities;
 
 (g) the President, Genetic Society of Nigeria;
 
@@ -88,7 +88,7 @@ There is hereby established for the purposes of this Act a register to be known 
 
 (k) two general managers representing two River Basin Development Authorities from different ecological areas in rotation appointed by the Minister.
 
-(3) Subject to this Act, the Committee shall have  power to regulate its own proceedings.
+(3) Subject to this Act, the Committee shall have power to regulate its own proceedings.
 
 (4) The validity of the proceedings of the Committee shall not be affected by reason of—
 
@@ -136,9 +136,9 @@ Any document or certificate signed by the Registrar or any officer authorised in
 
 (a) wilfully obstructs the Registrar or any officer so authorised in the due execution of his duties; or
 
-(b) names or releases a crop variety or livestock  breed in Nigeria without the written authority of the Registrar to do so; or
+(b) names or releases a crop variety or livestock breed in Nigeria without the written authority of the Registrar to do so; or
 
-(c) in giving any information for the purposes of  this Act, knowingly or recklessly makes any statement which is false in any material particular, shall be guilty of an offence under this Act.
+(c) in giving any information for the purposes of this Act, knowingly or recklessly makes any statement which is false in any material particular, shall be guilty of an offence under this Act.
 
 (2) Any person found guilty of an offence under this Act shall be liable on conviction to a fine of N200 or to imprisonment for a term not exceeding six months or to both such fine and imprisonment.
 
@@ -190,13 +190,13 @@ Schedule
 
 (a) providing guidelines for the determination of superiority, homogeneity, distinctiveness and stability of materials to be released;
 
-(b) determining guidelines for the testing of new  crop varieties and for describing them;
+(b) determining guidelines for the testing of new crop varieties and for describing them;
 
 (c) evolving a variety naming system and recommending names for new varieties to the National Crop Varieties and Livestock Breeds Registration and Release Committee;
 
 (d) recommending new varieties for release by the National Crop Varieties and Livestock Breeds Registration and Release Committee for general cultivation in Nigeria; and
 
-(e) nominating into the National Accelerated Food  Production Project and Research Institute for field testing in order to develop production package for the variety.
+(e) nominating into the National Accelerated Food Production Project and Research Institute for field testing in order to develop production package for the variety.
 
 NATIONAL CROP VARIETIES AND LIVESTOCK BREEDS (REGISTRATION, ETC.) ACT
 

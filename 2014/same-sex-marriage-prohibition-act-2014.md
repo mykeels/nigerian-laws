@@ -1,4 +1,4 @@
-# 
+#
 
 EXPLANATORY MEMORANDUM
 
@@ -26,7 +26,7 @@ SAME SEX MARRIAGE (PROHIBITION) ACT 2014
 
 An Act to prohibit a marriage contract or civil union entered into between persons of same sex, solemnization of same; and for related matters.
 
-[Commencement]        7th Day of January, 2014]
+[Commencement] 7th Day of January, 2014]
 
 Enacted by the National Assembly of the Federal Republic of Nigeria:
 
@@ -48,7 +48,7 @@ Solemnizationof same sex marriage in places of worship
 
 RecognizedMarriage in Nigeria
 
-3      Only a marriage contracted between a man and a woman shall be recognized as valid in Nigeria.
+3 Only a marriage contracted between a man and a woman shall be recognized as valid in Nigeria.
 
 Registrationof homosexual clubs and societies
 

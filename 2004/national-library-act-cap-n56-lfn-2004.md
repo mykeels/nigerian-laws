@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -38,7 +38,7 @@ NATIONAL LIBRARY ACT
 
 An Act to set up the National Library Board, charged with the responsibility of establishing and maintaining the National Library of Nigeria and to provide such services as in the opinion of the Board are usually provided by national libraries of the highest standing.
 
-[Commencement.]    [1st June, 1970]
+[Commencement.] [1st June, 1970]
 
 1. Establishment of the National Library Board
 
@@ -52,13 +52,13 @@ An Act to set up the National Library Board, charged with the responsibility of 
 
 (1) The functions of the Board shall be—
 
-(a) to establish and maintain, in accordance with  this Act, the National Library of Nigeria; and
+(a) to establish and maintain, in accordance with this Act, the National Library of Nigeria; and
 
 (b) to provide in accordance with this Act such services as in the opinion of the Board are usually provided by national libraries of the highest standing.
 
 (2) For the purpose of carrying out the general functions imposed on the Board by subsection (1) of this section, it shall be the duty of the Board, so far as its resources permit—
 
-(a) to assemble, maintain and extend a collection  of books, periodicals, pamphlets, newspapers, maps, musical scores, films  and recordings and such other matter as the Board considers appropriate for a library of the highest standing;
+(a) to assemble, maintain and extend a collection of books, periodicals, pamphlets, newspapers, maps, musical scores, films and recordings and such other matter as the Board considers appropriate for a library of the highest standing;
 
 (b) to establish and maintain a branch of the National Library in each State;
 
@@ -92,7 +92,7 @@ An Act to set up the National Library Board, charged with the responsibility of 
 
 (ii) let on lease or otherwise dispose of any property which appears to the Board to be unnecessary for the time being for the purposes of the Board;
 
-(c) do anything for the purpose of advancing the skill of persons employed by the Board or the efficiency of the equipment of  the Board or of the manner in which that equipment is operated (including the provision by the Board, and the assistance of the provision by others, of facilities for training, education and research);
+(c) do anything for the purpose of advancing the skill of persons employed by the Board or the efficiency of the equipment of the Board or of the manner in which that equipment is operated (including the provision by the Board, and the assistance of the provision by others, of facilities for training, education and research);
 
 (d) provide houses, hostels and other like accommodation for persons employed by the Board—
 
@@ -100,7 +100,7 @@ An Act to set up the National Library Board, charged with the responsibility of 
 
 (ii) otherwise for the purpose of exercising the functions of the Board;
 
-(e) make loans to any person employed by the Board for the purpose of building a house, purchase a plot of land on which  a house for such a person may be built or purchase a house for the residential use of any such person or his family; and
+(e) make loans to any person employed by the Board for the purpose of building a house, purchase a plot of land on which a house for such a person may be built or purchase a house for the residential use of any such person or his family; and
 
 (f) otherwise promote the welfare of persons employed by the Board.
 
@@ -158,7 +158,7 @@ An Act to set up the National Library Board, charged with the responsibility of 
 
 (1) The Board is hereby empowered—
 
-(a) to receive all funds which may, from time to time, be granted to it by the Federal Government and to apply and administer  those funds in accordance with such terms and conditions as may be attached to the grant and in accordance with this Act; and
+(a) to receive all funds which may, from time to time, be granted to it by the Federal Government and to apply and administer those funds in accordance with such terms and conditions as may be attached to the grant and in accordance with this Act; and
 
 (b) to receive all other monies otherwise obtained by the Board and to apply and administer those monies in furtherance of the purpose of this Act and in accordance with any terms and conditions upon which those monies may have been obtained.
 
@@ -182,7 +182,7 @@ An Act to set up the National Library Board, charged with the responsibility of 
 
 (h) grants for purposes conducive to the welfare of persons employed by the Board;
 
-(i) such contributions to such charitable objects  as the Board, with the approval of the Minister, may determine;
+(i) such contributions to such charitable objects as the Board, with the approval of the Minister, may determine;
 
 (j) the purchase of books, equipment and other related material; and
 
@@ -200,7 +200,7 @@ Provided that no part of the monies comprised in the general reserve shall be ap
 
 7. Power to borrow and invest
 
-(1) The Board may, with the consent of or in accordance with any general authority given by the President, borrow by way of loan from  the Federal Government, or by way of temporary overdraft approved by the Minister, sums required by the Board for meeting its obligations and discharging its functions under this Act.
+(1) The Board may, with the consent of or in accordance with any general authority given by the President, borrow by way of loan from the Federal Government, or by way of temporary overdraft approved by the Minister, sums required by the Board for meeting its obligations and discharging its functions under this Act.
 
 (2) The Board may invest all or any of its funds in such manner as may be approved by the Minister.
 
@@ -220,7 +220,7 @@ Provided that no part of the monies comprised in the general reserve shall be ap
 
 (2) The Minister shall cause a copy of each report made to him under this section to be laid before the Federal Government.
 
-(3) The Minister may, by notice in writing served  on the Director, require the Board to furnish the Minister with all information within its power relating to such matters connected with any activity of the Board as may be specified in the notice; and it shall be the duty of the Board to comply with the requirements of the notice.
+(3) The Minister may, by notice in writing served on the Director, require the Board to furnish the Minister with all information within its power relating to such matters connected with any activity of the Board as may be specified in the notice; and it shall be the duty of the Board to comply with the requirements of the notice.
 
 10. Legal proceedings, service of documents, etc.
 
@@ -264,7 +264,7 @@ Provided that no part of the monies comprised in the general reserve shall be ap
 
 (4) Where a declaration has been made under subsection (1) of this section in respect of any customary land and—
 
-(a) the rights relating thereto have been revoked  pursuant to subsection (2)
+(a) the rights relating thereto have been revoked pursuant to subsection (2)
 
 (b) of this section; or
 
@@ -284,7 +284,7 @@ Provided that no part of the monies comprised in the general reserve shall be ap
 
 (a) the President; or
 
-(b) in the case of customary land, the Governor of the State in which the land is situated, alienate, mortgage, charge or demise any immovable  property which has been vested in the Board under this section or in respect of which a right of occupancy has been so granted to the Board.
+(b) in the case of customary land, the Governor of the State in which the land is situated, alienate, mortgage, charge or demise any immovable property which has been vested in the Board under this section or in respect of which a right of occupancy has been so granted to the Board.
 
 (8) In this section “customary land” has the same meaning as in the Land Use Act.
 
@@ -292,7 +292,7 @@ Provided that no part of the monies comprised in the general reserve shall be ap
 
 (1) The National Library Act 1964 is hereby repealed, and the National Library Board established by that Act, is hereby dissolved.
 
-(2) The transitional and saving provisions in the  Second Schedule to this Act, shall have effect notwithstanding any other provision of this Act.
+(2) The transitional and saving provisions in the Second Schedule to this Act, shall have effect notwithstanding any other provision of this Act.
 
 13. Interpretation
 
@@ -350,7 +350,7 @@ Membership
 
 (b) one person appearing to the Minister to represent the interest of the Nigeria Library Association or any other body or association of librarians established in Nigeria and approved by the Minister;
 
-(c) three persons (additional to those appointed under sub-paragraph (a) of this paragraph), appearing to the Minister to have  wide experience in at least one of the fields mentioned in that paragraph, one of whom shall be a person appearing to the Minister to have wide experience in the handling of financial matters;
+(c) three persons (additional to those appointed under sub-paragraph (a) of this paragraph), appearing to the Minister to have wide experience in at least one of the fields mentioned in that paragraph, one of whom shall be a person appearing to the Minister to have wide experience in the handling of financial matters;
 
 (d) the Permanent Secretary, Federal Ministry of Education or his representative;
 
@@ -440,19 +440,19 @@ The Director, officers and servants
 
 (i) the appointment, dismissal, discipline, pay and leave of, and the security to be given by, its servants;
 
-(ii) appeals by its servants against dismissal or  other disciplinary measures;
+(ii) appeals by its servants against dismissal or other disciplinary measures;
 
-(iii) the grant of pensions, gratuities and other  retiring allowances to its servants and their dependants, and the grant of gratuities to the estates or dependants of deceased servants of the Board; and
+(iii) the grant of pensions, gratuities and other retiring allowances to its servants and their dependants, and the grant of gratuities to the estates or dependants of deceased servants of the Board; and
 
-(iv) the establishment and maintenance of medical  benefit funds, superannuation funds and provident funds, and the contributions payable thereto and the benefits receivable therefrom.
+(iv) the establishment and maintenance of medical benefit funds, superannuation funds and provident funds, and the contributions payable thereto and the benefits receivable therefrom.
 
-22. In connection with any scheme for the payment of pensions or gratuities under paragraph 25 (b) of this Schedule or under any regulations made under paragraph 25 (c) of this Schedule, the Minister may, by order in the Federal Gazette, declare service as the Director or as an officer or servant of the Board (including service regarded as service under the Board by virtue of an order made  under paragraph 5 of the Second Schedule to this Act) to be public service for the purposes of the Pensions Act.
+22. In connection with any scheme for the payment of pensions or gratuities under paragraph 25 (b) of this Schedule or under any regulations made under paragraph 25 (c) of this Schedule, the Minister may, by order in the Federal Gazette, declare service as the Director or as an officer or servant of the Board (including service regarded as service under the Board by virtue of an order made under paragraph 5 of the Second Schedule to this Act) to be public service for the purposes of the Pensions Act.
 
 Miscellaneous
 
 24. The fixing of the seal of the Board shall be authenticated by the signature of the chairman or of some other member of the Board authorised generally or specially by the Board to act for that purpose.
 
-25. Any contract or instrument which, if made or  executed by a person not being a body corporate, would not be required to be under seal, may be made or executed on behalf of the Board by any person generally or specially authorised to act for that purpose by the Board.
+25. Any contract or instrument which, if made or executed by a person not being a body corporate, would not be required to be under seal, may be made or executed on behalf of the Board by any person generally or specially authorised to act for that purpose by the Board.
 
 26. Any document purporting to be a document duly executed under the seal of the Board shall be received in evidence and shall, unless the contrary is proved, be presumed to be so executed.
 
@@ -462,7 +462,7 @@ Miscellaneous
 
 (b) by any defect in the appointment of a member of the Board; or
 
-(c) by reason that a person not entitled to do so  took part in the proceedings.
+(c) by reason that a person not entitled to do so took part in the proceedings.
 
 28. Any member of the Board who has a personal interest in any contract or arrangement entered into or proposed to be considered by the Board or a committee thereof shall forthwith disclose his interest to the Board and shall not vote on any question relating to the contract or arrangement.
 

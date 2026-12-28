@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -68,7 +68,7 @@ FEDERAL CHARACTER COMMISSION (ESTABLISHMENT, ETC.) ACT
 
 An Act to establish the Federal Character Commission with responsibility to promote, monitor and enforce compliance with the principles of the proportional sharing of all bureaucratic, economic, media and political posts at all levels of government.
 
-[Commencement. ]                    [27th December, 1995]
+[Commencement. ] [27th December, 1995]
 
 ### PART I
 
@@ -392,9 +392,9 @@ List of Subsidiary Legislation
 
 ____________________________
 
-GUIDING PRINCIPLES AND FORMULAE FOR THE  DISTRIBUTION OF ALL CADRES OF POSTS [under section 4 (1) (a)]
+GUIDING PRINCIPLES AND FORMULAE FOR THE DISTRIBUTION OF ALL CADRES OF POSTS [under section 4 (1) (a)]
 
-[2nd October, 1997]                    [Commencement. ]
+[2nd October, 1997] [Commencement. ]
 
 ### PART I
 

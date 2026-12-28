@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENTOF SECTIONS
 
@@ -26,7 +26,7 @@ ARRANGEMENTOF SECTIONS
 
 9. Publication of register and list of corrections.
 
-### PART IV:  Registration
+### PART IV: Registration
 
 10. Registration of members.
 
@@ -72,7 +72,7 @@ CITATION
 
 An Act to establish the Chartered Institute of Taxation of Nigeria, to regulate members of the profession and provide for matters connected therewith.
 
-COMMENCEMENT                                     [30th November, 1992]
+COMMENCEMENT [30th November, 1992]
 
 ### PART I: Establishment, etc., of the Chartered Institute of Taxation of Nigeria
 
@@ -494,7 +494,7 @@ This Act may be cited as the Chartered Institute of Taxation of Nigeria Act.
 
 SCHEDULES
 
-FIRST SCHEDULE [Section 4 (3).]:  Supplementaryprovisions relating to the Council
+FIRST SCHEDULE [Section 4 (3).]: Supplementaryprovisions relating to the Council
 
 Qualificationsand tenure of office of members of the Council
 
@@ -676,7 +676,7 @@ List of Subsidiary Legislation
 
 CHARTEREDINSTITUTE OF TAXATION OF NIGERIA (DISCIPLINARY TRIBUNAL) RULES UNDER SCHEDULE 2; PARAGRAPH 2 (I) [S.1. 17 of 1999.]
 
-COMMENCEMENT                                                  [19th October,1999]
+COMMENCEMENT [19th October,1999]
 
 RULES
 
@@ -730,7 +730,7 @@ CHARTEREDINSTITUTE OF TAXATION OF NIGERIA (DISCIPLINARY TRIBUNAL) RULES
 
 (under Schedule 2; paragraph 2 (i) [S.1. 17 of 1999.]
 
-COMMENCEMENT                                                       [19th October, 1999]
+COMMENCEMENT [19th October, 1999]
 
 1. Reference to the Tribunal
 

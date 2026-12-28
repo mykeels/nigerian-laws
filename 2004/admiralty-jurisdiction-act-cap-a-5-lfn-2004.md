@@ -58,7 +58,7 @@ ARRANGEMENT OF SECTION
 
 An Act to provide for the extent ofthe jurisdiction of the Federal High Court inadmiralty matters and other matters connectedtherewith.
 
-[Commencement]                             [30thDecember,1991]
+[Commencement] [30thDecember,1991]
 
 1. Extent of the admiralty jurisdiction ofthe Federal High Court
 
@@ -82,7 +82,7 @@ An Act to provide for the extent ofthe jurisdiction of the Federal High Court in
 
 (i) any cause or matter arising from theconstitution and powers of all ports authorities,airport authority and the National MaritimeAuthority;
 
-(j) any criminal cause and matter arisingout of or concerned with any of the matters inrespect of which jurisdiction is conferred byparagraphs (a) to (i) ofthissubsection.
+(j) any criminal cause and matter arisingout of or concerned with any of the matters inrespect of which jurisdiction is conferred byparagraphs (a) to (i) ofthissubsection.
 
 (2) The admiralty jurisdiction of the Court inrespect of carriage and delivery of goods extendsfrom the time the goods are placed on board a shipfor the purpose of shipping to the time the goodsare delivered to the consignee or whoever is toreceive them, whether the goods were transportedon land during the process or not.
 
@@ -106,9 +106,9 @@ An Act to provide for the extent ofthe jurisdiction of the Federal High Court in
 
 (b) a claim between co-owners of a shiprelating to the possession, ownership, operationor earning of a ship;
 
-(c) a claim for the satisfaction orenforcement of a judgment given by the Court orany court (including a court of a foreign country)against a ship or other property in an admiraltyproceeding in rem;
+(c) a claim for the satisfaction orenforcement of a judgment given by the Court orany court (including a court of a foreign country)against a ship or other property in an admiraltyproceeding in rem;
 
-(d) a claim for interest in respect of aclaim referred to in paragraphs (a), (b) or (c) ofthis subsection.
+(d) a claim for interest in respect of aclaim referred to in paragraphs (a), (b) or (c) ofthis subsection.
 
 (3) A reference in this Act to a generalmaritime claim is a reference to-
 
@@ -128,7 +128,7 @@ An Act to provide for the extent ofthe jurisdiction of the Federal High Court in
 
 (e) a claim for loss of or damage togoods carried by a ship;
 
-(f) a claim out of an agreement relating to thecarriage of goods or persons by a ship or to theuse or   hire of a ship, whether bycharter-party or otherwise;
+(f) a claim out of an agreement relating to thecarriage of goods or persons by a ship or to theuse or hire of a ship, whether bycharter-party or otherwise;
 
 (g) a claim relating to salvage(including life salvage of cargo or wreck found onland);
 
@@ -162,7 +162,7 @@ An Act to provide for the extent ofthe jurisdiction of the Federal High Court in
 
 (t) a claim for the enforcement of or a claimarising out of an arbitral award (including aforeign award within the meaning of theArbitration and Conciliation Act made in respectof a proprietary maritime claim or a claimreferred to in any of the preceding paragraphs;
 
-(u) aclaim for interest in respect of a claim referredto in any of the paragraphs (a) to(r) of this subsection.
+(u) aclaim for interest in respect of a claim referredto in any of the paragraphs (a) to(r) of this subsection.
 
 (4) A claim shall not be made under subsection(3) (d) of this section unlessthe act or omission is an act or omission relatingto the management of the ship including an act oromission in connection with-
 
@@ -172,7 +172,7 @@ An Act to provide for the extent ofthe jurisdiction of the Federal High Court in
 
 (c) the carriage of goods or persons on aship.
 
-(5) A claim under paragraphs (a) to (c) ofsubsection(4) may be made against the owner, agent orcharterer of a ship.
+(5) A claim under paragraphs (a) to (c) ofsubsection(4) may be made against the owner, agent orcharterer of a ship.
 
 (3) Application of jurisdiction to ships,etc.
 
@@ -188,11 +188,11 @@ Any reference in this Act to a claimin respect of an aircraft includes a claim t
 
 5. Mode of exercise of admiraltyjurisdiction
 
-(1) Subject to section 6 of this Act, anaction in personam may be broughtin the Court in all cases within the admiraltyjurisdiction of the Court.
+(1) Subject to section 6 of this Act, anaction in personam may be broughtin the Court in all cases within the admiraltyjurisdiction of the Court.
 
-(2) In the case of a claim as is mentioned insection 2 (2) (a) or section 2(3) (u), or a question as ismentioned in section 2 (2) (b) ofthis Act, an action in rem may bebrought in the Court against the ship or propertyin connection with which the claim or questionarises.
+(2) In the case of a claim as is mentioned insection 2 (2) (a) or section 2(3) (u), or a question as ismentioned in section 2 (2) (b) ofthis Act, an action in rem may bebrought in the Court against the ship or propertyin connection with which the claim or questionarises.
 
-(3) In any case in which there is a maritimelien or other charge on any ship, aircraft orother property for the amount claimed, anaction in rem may be brought inthe Court against that ship, aircraft or property;and for the purpose of this subsection, "maritimelien" means a lien for-
+(3) In any case in which there is a maritimelien or other charge on any ship, aircraft orother property for the amount claimed, anaction in rem may be brought inthe Court against that ship, aircraft or property;and for the purpose of this subsection, "maritimelien" means a lien for-
 
 (a) salvage; or
 
@@ -202,19 +202,19 @@ Any reference in this Act to a claimin respect of an aircraft includes a claim t
 
 (d) master's disbursements.
 
-(4) In any other claim under section 2 of thisAct, where the claim arises in connection with aship and the person who would be liable on theclaim in an action in personam (inthis Act referred to as "the relevant person")was, when the cause of action arose, the owner orcharterer of or in possession or in control of theship, an action in rem may(whether or not the claim gives rise to a maritimelien on that ship) be brought against-
+(4) In any other claim under section 2 of thisAct, where the claim arises in connection with aship and the person who would be liable on theclaim in an action in personam (inthis Act referred to as "the relevant person")was, when the cause of action arose, the owner orcharterer of or in possession or in control of theship, an action in rem may(whether or not the claim gives rise to a maritimelien on that ship) be brought against-
 
 (a) that ship, if at the time the actionis brought the relevant person is either thebeneficial owner of that ship in respect of allthe shares in it or the charterer of the shipunder a charter by demise; or
 
 (b) any other ship of which, at the timewhen the action is brought, the relevant person isthe beneficial owner in respect of all the sharesin the ship.
 
-(5) In the case of a claim in the nature oftowage in respect of an aircraft, an action inrem may be brought in the Court againstthat aircraft if, at the time when the action isbrought, it is beneficially owned by the personwho would be liable on the claim in anaction in personam.
+(5) In the case of a claim in the nature oftowage in respect of an aircraft, an action inrem may be brought in the Court againstthat aircraft if, at the time when the action isbrought, it is beneficially owned by the personwho would be liable on the claim in anaction in personam.
 
 (6) Where, in the exercise of its admiraltyjurisdiction, the Court orders any ship, aircraftor other property to be sold, the Court shall havejurisdiction to hear and determine any questionarising as to the title to the proceeds of sale.
 
-(7) In determining, for the purposes ofsubsection (4) and (5) of this section, whether aperson would be liable on a claim in anaction in personam, it shall beassumed that the person has his habitual residenceor place of business within Nigeria.
+(7) In determining, for the purposes ofsubsection (4) and (5) of this section, whether aperson would be liable on a claim in anaction in personam, it shall beassumed that the person has his habitual residenceor place of business within Nigeria.
 
-(8) Where a ship has been served with a writ orarrested in an action in rem broughtto enforce a claim, no other ship shall (subjectto subsection (9) of this section) be served witha writ or arrested in that or any otheraction in rem brought to enforcethat claim; but this subsection shall not preventthe issue, in respect of anyone such claim, of awrit naming more than one ship (for example wherethe claim relates to repairs to two or more shipsin the same ownership) or of two or more writseach naming a different ship.
+(8) Where a ship has been served with a writ orarrested in an action in rem broughtto enforce a claim, no other ship shall (subjectto subsection (9) of this section) be served witha writ or arrested in that or any otheraction in rem brought to enforcethat claim; but this subsection shall not preventthe issue, in respect of anyone such claim, of awrit naming more than one ship (for example wherethe claim relates to repairs to two or more shipsin the same ownership) or of two or more writseach naming a different ship.
 
 (9) Where a ship has been arrested, no othership shall be arrested in the proceeding unlessthe first-mentioned ship-
 
@@ -238,13 +238,13 @@ in respect of a ship and hascommenced proceedings against a sister ship,subsecti
 
 7. Service and arrest within jurisdiction
 
-(1) A writ in a proceeding commenced as anaction in rem in the Court may beserved on a ship or other property.
+(1) A writ in a proceeding commenced as anaction in rem in the Court may beserved on a ship or other property.
 
 (2) A ship or other property may, in anyproceeding under subsection (1) of this section,be arrested at any place within the limits of theterritorial waters of Nigeria.
 
 8. Proceeds of sale
 
-Where, but for the sale of a ship orother property under this Act, a proceeding couldhave been commenced as an action inrem against the ship or property, theproceeding may be commenced as an action inrem against the proceeds of sale thathave been paid into a Court under this Act.
+Where, but for the sale of a ship orother property under this Act, a proceeding couldhave been commenced as an action inrem against the ship or property, theproceeding may be commenced as an action inrem against the proceeds of sale thathave been paid into a Court under this Act.
 
 9. Limitation of liability proceedings
 
@@ -294,7 +294,7 @@ then in addition to any otherproceeding that may be taken by the party toenforce
 
 11. Liability not limited to value of ship orproperty
 
-Where judgment is given for theplaintiff in any proceeding on a maritime claimcommenced as an action in rem againsta ship or other property, the extent to which adefendant in the proceeding, who has entered anappearance and is a relevant person in relation tothe claim, is personally liable to the judgmentshall not be limited by the valueof the ship or other property.
+Where judgment is given for theplaintiff in any proceeding on a maritime claimcommenced as an action in rem againsta ship or other property, the extent to which adefendant in the proceeding, who has entered anappearance and is a relevant person in relation tothe claim, is personally liable to the judgmentshall not be limited by the valueof the ship or other property.
 
 12. Ownership disputes
 
@@ -326,7 +326,7 @@ the party or person shall be liablein damages to a party to the proceeding, bein
 
 Notwithstanding the provisions of anyother law, where-
 
-(a) a proceeding in respect of a generalmaritime claim concerning a ship has beencommenced under this Act    againsta sister ship; or
+(a) a proceeding in respect of a generalmaritime claim concerning a ship has beencommenced under this Act againsta sister ship; or
 
 (b) in relation to a proceeding commencedunder this Act concerning a ship, a sister shiphas been arrested,the order in which general maritime claims againstboth ships shall be paid out of the proceeds ofthe sale of a sister ship shall be determined, asif all the claims were general maritime claimsagainst the sister ship.
 
@@ -340,7 +340,7 @@ Notwithstanding the provisions of anyother law, where-
 
 (2) If a ship that has been detained under sucha power as is mentioned in subsection (1) of thissection, is arrested under this Act, then, byforce of this subsection the detention shall besuspended for so long as the ship is under arrest.
 
-(3) If a ship that has been detained pursuantto a civil claim or would, but for paragraph (a) ofsubsection (1) of this section, be liable to bedetained under such a power, is arrested and soldunder this Act, then, the civil claim shall,unless the Court otherwise directs, be payable inpriority to any claim against the ship other thanthe claim of the Admiralty Marshal for expenses.
+(3) If a ship that has been detained pursuantto a civil claim or would, but for paragraph (a) ofsubsection (1) of this section, be liable to bedetained under such a power, is arrested and soldunder this Act, then, the civil claim shall,unless the Court otherwise directs, be payable inpriority to any claim against the ship other thanthe claim of the Admiralty Marshal for expenses.
 
 16. Liability for principal and agent
 
@@ -388,7 +388,7 @@ Any agreement by any person or partyto any cause, matter or action which seeks t
 
 (c) the payment under the agreement(implied or express) is made or is to be made inNigeria; or
 
-(d) in any admiralty action or in thecase of a maritime lien, the plaintiff submits tothe jurisdiction of the Court  and makes adeclaration to that effect or the rem iswithin Nigerian jurisdiction; or
+(d) in any admiralty action or in thecase of a maritime lien, the plaintiff submits tothe jurisdiction of the Court and makes adeclaration to that effect or the rem iswithin Nigerian jurisdiction; or
 
 (e) it is a case in which the FederalGovernment or the Government of a State of theFederation is involved and the Federal Governmentor Government of the State submits to thejurisdiction of the Court; or
 
@@ -416,13 +416,13 @@ Appeals from any decision or order ofthe Court in admiralty matters shall be as 
 
 (2) This Act does not authorise-
 
-(a) a proceeding to be commenced as anaction in rem against aGovernment ship or Government property; or
+(a) a proceeding to be commenced as anaction in rem against aGovernment ship or Government property; or
 
 (b) the arrest, detention or sale of aGovernment ship or Government property.
 
-(3) Where a proceeding has been commenced as anaction in rem against aGovernment ship or Government property, the Courtmay, if it is satisfied that the proceeding was socommenced on the reasonable belief that the shipwas not a Government ship or the property was notGovernment property-
+(3) Where a proceeding has been commenced as anaction in rem against aGovernment ship or Government property, the Courtmay, if it is satisfied that the proceeding was socommenced on the reasonable belief that the shipwas not a Government ship or the property was notGovernment property-
 
-(a) order that the proceeding be treatedas though it were a proceeding commenced as anaction in personam on the claimagainst the person specified as defendant in theorder; and
+(a) order that the proceeding be treatedas though it were a proceeding commenced as anaction in personam on the claimagainst the person specified as defendant in theorder; and
 
 (b) make such consequential orders as arenecessary.
 
@@ -436,25 +436,25 @@ Appeals from any decision or order ofthe Court in admiralty matters shall be as 
 
 (1) In this Act, unless the context otherwiserequires-
 
-"Chief Judge" means the Chief Judge of theFederal High Court;
+"Chief Judge" means the Chief Judge of theFederal High Court;
 
-"Court" means the Federal High Court;
+"Court" means the Federal High Court;
 
-"foreign ship" means a ship that is notregistered under the Merchant Shipping Act;
+"foreign ship" means a ship that is notregistered under the Merchant Shipping Act;
 
-"freight" includes passage money andhire;
+"freight" includes passage money andhire;
 
-"hovercraft" means a vessel that is an aircushion vehicle or a similar vehicle, used whollyor principally in navigation by water;
+"hovercraft" means a vessel that is an aircushion vehicle or a similar vehicle, used whollyor principally in navigation by water;
 
-"initiating process" includes a third party notice;
+"initiating process" includes a third party notice;
 
-"inland waters" means waters within Nigeriaother than waters of the sea;
+"inland waters" means waters within Nigeriaother than waters of the sea;
 
-"inland waterways vessel" means a vessel that is used orintended to be used wholly on inland waters;
+"inland waterways vessel" means a vessel that is used orintended to be used wholly on inland waters;
 
-"master" in relation to a ship, means aperson who has command or charge of the ship;
+"master" in relation to a ship, means aperson who has command or charge of the ship;
 
-"member of the crew" in relation to a ship, means aperson employed or engaged in any capacity onboard the ship on the business of the ship otherthan-
+"member of the crew" in relation to a ship, means aperson employed or engaged in any capacity onboard the ship on the business of the ship otherthan-
 
 (a) the master of the ship; or
 
@@ -462,13 +462,13 @@ Appeals from any decision or order ofthe Court in admiralty matters shall be as 
 
 (c) a person temporarily employed on theship in port;
 
-"mortgage" in relation to a ship or ashare in a ship, includes a hypothecation orpledge of and a charge on the ship or share,whether at law or in equity and whether arisingunder the law in force in a part of Nigeria orelsewhere;
+"mortgage" in relation to a ship or ashare in a ship, includes a hypothecation orpledge of and a charge on the ship or share,whether at law or in equity and whether arisingunder the law in force in a part of Nigeria orelsewhere;
 
-"relevant person" in relation to a maritimeclaim, means a person who would be liable on theclaim in a proceeding commenced on an action inpersonam;
+"relevant person" in relation to a maritimeclaim, means a person who would be liable on theclaim in a proceeding commenced on an action inpersonam;
 
-"sea" includes all waters within theebb and flow of the tide;
+"sea" includes all waters within theebb and flow of the tide;
 
-"ship" means a vessel of any kind usedor constructed for use in navigation by water,however it is propelled or moved and includes-
+"ship" means a vessel of any kind usedor constructed for use in navigation by water,however it is propelled or moved and includes-
 
 (a) a barge, lighter or other floatingvessel, including a drilling rig;
 
@@ -490,9 +490,9 @@ List of SubsidiaryLegislation
 
 1. Admiralty Jurisdiction Procedure Rules.
 
-ADMIRALTY JURISDICTION PROCEDURERULES  - under section 21 of the Act
+ADMIRALTY JURISDICTION PROCEDURERULES - under section 21 of the Act
 
-[Commencement]                             [2ndAugust,1993]
+[Commencement] [2ndAugust,1993]
 
 ORDER I - Citation, Application,etc.
 
@@ -532,7 +532,7 @@ ORDER III - Preliminary Acts
 
 ORDER IV - Parties
 
-1. Actions in rem.
+1. Actions in rem.
 
 2. Action against ship or other property.
 
@@ -716,7 +716,7 @@ ADMIRALTY JURISDICTION PROCEDURERULES
 
 under section 21 of the Act
 
-[Commencement]                                             [2ndAugust,1993]
+[Commencement] [2ndAugust,1993]
 
 ORDER I - Citation, Application,etc.
 
@@ -732,25 +732,25 @@ These Rules shall apply to everyadmiralty cause or matter brought in the Court.
 
 In these Rules, unless the contextotherwise requires-
 
-"admiralty" shall bear the same meaning asin the Admiralty Jurisdiction Act 1991;
+"admiralty" shall bear the same meaning asin the Admiralty Jurisdiction Act 1991;
 
-"amount” claimed" includes an amount inrespect of interest or cost;
+"amount” claimed" includes an amount inrespect of interest or cost;
 
-"arrest warrant" means a warrant for the arrestof a ship or other property;
+"arrest warrant" means a warrant for the arrestof a ship or other property;
 
-"caveat" means an undertaking filed inthe Registry by the owner of, or person interestedin, a ship or property, to appear to anyaction in rem riled against thatship or property and provide bail even though theship or property is not arrested;
+"caveat" means an undertaking filed inthe Registry by the owner of, or person interestedin, a ship or property, to appear to anyaction in rem riled against thatship or property and provide bail even though theship or property is not arrested;
 
-"caveator" or means the person by whom oron whose behalf the caveat was filed;
+"caveator" or means the person by whom oron whose behalf the caveat was filed;
 
-"Court" means the Federal High Court;
+"Court" means the Federal High Court;
 
-"interested person" in relation to a proceeding orin relation to a ship or other property that isunder arrest, includes an underwriter or insurerof the ship or property or of a liability inrelation to the ship or property or intervener;
+"interested person" in relation to a proceeding orin relation to a ship or other property that isunder arrest, includes an underwriter or insurerof the ship or property or of a liability inrelation to the ship or property or intervener;
 
-"Marshal" means the Admiralty Marshal;
+"Marshal" means the Admiralty Marshal;
 
-"Registrar" means an officer of the Courtauthorised by the Rules of Court to exercise thepower or function or to perform the duty ofRegistrar;
+"Registrar" means an officer of the Courtauthorised by the Rules of Court to exercise thepower or function or to perform the duty ofRegistrar;
 
-"ship" includes any description ofvessel used in navigation.
+"ship" includes any description ofvessel used in navigation.
 
 ORDER II - Form and Commencementof Suits
 
@@ -762,17 +762,17 @@ ORDER II - Form and Commencementof Suits
 
 2. Particulars of Claim
 
-(1) Every writ of summons in an action inrem shall be accompanied by a Statementof Claim.
+(1) Every writ of summons in an action inrem shall be accompanied by a Statementof Claim.
 
-(2) In an action in personam, itshallbe sufficient for the Plaintiff to state his claimin his application in writing for the writ ofsummons briefly in a general form, or he maydeliver to the Registrar at the time of making theapplication for the writ of summons, particularsof his claim in any form which shall give theDefendant reasonably sufficient information as tothe details thereof and such statement shall beaffixed to Form "A" specified in the Schedule tothese Rules.
+(2) In an action in personam, itshallbe sufficient for the Plaintiff to state his claimin his application in writing for the writ ofsummons briefly in a general form, or he maydeliver to the Registrar at the time of making theapplication for the writ of summons, particularsof his claim in any form which shall give theDefendant reasonably sufficient information as tothe details thereof and such statement shall beaffixed to Form "A" specified in the Schedule tothese Rules.
 
 3. Headings
 
 (1) A document filed in or issued out of theCourt in an admiralty proceeding shall include aspart of the heading of the document, the words "INADMIRALTY".
 
-(2) Where the action is an action inrem, a document filed shall contain theheading "ADMIRALTY ACTION IN REM"
+(2) Where the action is an action inrem, a document filed shall contain theheading "ADMIRALTY ACTION IN REM"
 
-(3) A proceeding commenced as an action inpersonam shall not be commenced by thesame initiating process by which a proceeding iscommenced as an action in rem.
+(3) A proceeding commenced as an action inpersonam shall not be commenced by thesame initiating process by which a proceeding iscommenced as an action in rem.
 
 4. Validity of writ
 
@@ -780,7 +780,7 @@ A writ shall be effective for servicefor a period of 12 months after it is issue
 
 5. Limitation proceedings
 
-(1) A limitation proceeding shall be commencedas an action in personam.
+(1) A limitation proceeding shall be commencedas an action in personam.
 
 (2) At least one of the Respondents shall benamed as respondent in the writ.
 
@@ -828,7 +828,7 @@ The preliminary act shall contain thefollowing particulars-
 
 (k) what other lights or combination oflights (if any) of the other ship weresubsequently seen before the collision and when;
 
-(l) what alternations (if any) were madeto the course and speed of the ship after theearlier of the two times referred to insub-paragraph (k) of this rule upto the time of the collision any other thanalteration, and when, and what measures (if any)other than alternation of course or speed, weretaken to avoidthe collision, and when;
+(l) what alternations (if any) were madeto the course and speed of the ship after theearlier of the two times referred to insub-paragraph (k) of this rule upto the time of the collision any other thanalteration, and when, and what measures (if any)other than alternation of course or speed, weretaken to avoidthe collision, and when;
 
 (m) the heading of the ship, the parts ofeach ship which first came into contact and theapproximate angle between the two ship at themoment of contact;
 
@@ -858,13 +858,13 @@ The Court may at the stage of theproceeding after pleadings have been closed, on
 
 ORDER IV - Parties
 
-1. Actions in rem
+1. Actions in rem
 
-The writ in a proceeding commenced asan action in rem shall specify arelevant per-son in relation to the maritime claimconcerned as a defendant and shall be in Form B inthe Schedule to these Rules.
+The writ in a proceeding commenced asan action in rem shall specify arelevant per-son in relation to the maritime claimconcerned as a defendant and shall be in Form B inthe Schedule to these Rules.
 
 2. Action against a ship or otherproperty
 
-The writ in a proceeding commenced asan action in rem against a shipor other property shall identify the ship orproperty.
+The writ in a proceeding commenced asan action in rem against a shipor other property shall identify the ship orproperty.
 
 3. Sister ships
 
@@ -888,11 +888,11 @@ ORDER V - Service of Process
 
 1. Service on ships or other property on aship
 
-The writ in a proceeding commenced asan action in rem against a shipor other property that is at the time of serviceon board a ship, shall be served by securelyaffixing a sealed copy of the process to a mast orsome other conspicuous part of the ship, ordelivering the same to the master of the ship.
+The writ in a proceeding commenced asan action in rem against a shipor other property that is at the time of serviceon board a ship, shall be served by securelyaffixing a sealed copy of the process to a mast orsome other conspicuous part of the ship, ordelivering the same to the master of the ship.
 
 2. Service on property not on ship
 
-The writ in a proceeding commenced asan action in rem against anyproperty that is not, at the time of service, onboard a ship, shall be served by securely affixinga sealed copy of the process to the property or toa package or container containing the property.
+The writ in a proceeding commenced asan action in rem against anyproperty that is not, at the time of service, onboard a ship, shall be served by securely affixinga sealed copy of the process to the property or toa package or container containing the property.
 
 3. Service where access impossible
 
@@ -904,35 +904,35 @@ If access to the ship or propertycannot reasonably be obtained, the process may 
 
 4. In the case of every arrest of a ship orother property, the appropriate officer of theNigerian Ports PLC shall be served with a copy ofthe court order.
 
-5. The writ, in a proceeding commencedas an action in rem againstthe proceeds of sale of a ship or other propertythat has been paid into court, shall be served byfiling a sealed copy of the process in the courtin which the proceeds are held.
+5. The writ, in a proceeding commencedas an action in rem againstthe proceeds of sale of a ship or other propertythat has been paid into court, shall be served byfiling a sealed copy of the process in the courtin which the proceeds are held.
 
 6. Where-
 
-(a) a proceeding is commenced as anaction in rem against a ship orother property ;and
+(a) a proceeding is commenced as anaction in rem against a ship orother property ;and
 
 (b) a caveatagainst the arrest of the ship or property is inforce or, after the proceeding is commenced, isfiled, a sealed copy of the writ shall be servedon the caveator as soon as practicable after theperson on whose behalf it was issued becomes awareof the existence of the caveat.
 
 7. The Admiralty Marshal shall effectthe service of a writ in a proceeding commenced asan action in rem against a ship or other property.
 
-8. In a proceeding commenced as anaction in rem, a court shall notorder substituted service of the writ that is tobe served on a ship or other property.
+8. In a proceeding commenced as anaction in rem, a court shall notorder substituted service of the writ that is tobe served on a ship or other property.
 
-9. Initiating process in a proceedingcommenced as an action in rem maybe served on any day.
+9. Initiating process in a proceedingcommenced as an action in rem maybe served on any day.
 
-10. Where a writ in a proceedingcommenced as an action in rem hasbeen amended, the amended writ shall, unless theCourt otherwise orders, be served on each personon whom, and on each ship or on the property, onwhich the writ was served.
+10. Where a writ in a proceedingcommenced as an action in rem hasbeen amended, the amended writ shall, unless theCourt otherwise orders, be served on each personon whom, and on each ship or on the property, onwhich the writ was served.
 
-11. Where, in a proceeding commenced asan action in rem against a shipor other property, a solicitor acting for adefendant in the proceeding or the owner of theship or property undertakes in writing to acceptservice, of the writ, or any other instrument, inrelation to the proceeding, the process orinstrument may be served on the solicitor inanyway in which other process of the court may beserved on the solicitor or instead of being servedas elsewhere provided in these Rules or as thecase may be.
+11. Where, in a proceeding commenced asan action in rem against a shipor other property, a solicitor acting for adefendant in the proceeding or the owner of theship or property undertakes in writing to acceptservice, of the writ, or any other instrument, inrelation to the proceeding, the process orinstrument may be served on the solicitor inanyway in which other process of the court may beserved on the solicitor or instead of being servedas elsewhere provided in these Rules or as thecase may be.
 
 12. Where-
 
-(a) an action in rem iscommenced against a ship or other property whichhas been abandoned in Nigeria; or
+(a) an action in rem iscommenced against a ship or other property whichhas been abandoned in Nigeria; or
 
-(b) an action in personam isfiled against a defendant who does not reside inor carry on business in Nigeria through an agent,the Court may order service on such defendant orthe owner of such ship or property at the addressof his last known place of business by a reputablecourier company operating a courier servicebetween Nigeria and the country of the place ofbusiness.
+(b) an action in personam isfiled against a defendant who does not reside inor carry on business in Nigeria through an agent,the Court may order service on such defendant orthe owner of such ship or property at the addressof his last known place of business by a reputablecourier company operating a courier servicebetween Nigeria and the country of the place ofbusiness.
 
 Order VI – Caveats
 
 1. A caveat against the arrest of a shipor other property may be filed in the Registry inForm C in the Schedule to these Rules.
 
-2. The caveat shall not be filed unlessthe Registrar is satisfied (whether because of anundertaking in writing given by the caveator or bya solicitor, or for other sufficient reason) thatthe caveator shall in any proceeding of the kindspecified in the caveat that is commenced as anaction in rem against the ship orproperty-
+2. The caveat shall not be filed unlessthe Registrar is satisfied (whether because of anundertaking in writing given by the caveator or bya solicitor, or for other sufficient reason) thatthe caveator shall in any proceeding of the kindspecified in the caveat that is commenced as anaction in rem against the ship orproperty-
 
 (a) appear to the suit ; and
 
@@ -948,7 +948,7 @@ Order VI – Caveats
 
 4. (1) Thefiling of a caveat shall constitute an undertakingby the caveator
 
-(a) to appear in any proceeding of a kindspecified in the caveat that is commenced as anaction in rem against the ship orother property specified in the caveat; and
+(a) to appear in any proceeding of a kindspecified in the caveat that is commenced as anaction in rem against the ship orother property specified in the caveat; and
 
 (b) to provide bail.
 
@@ -1008,7 +1008,7 @@ Order VII - Arrestof Ships and other Property
 
 (i) the proceeding is a proceeding of a kindspecified in the caveat;
 
-(ii) the caveat specifies an amount not lessthan the amount claimed     by the applicant; and
+(ii) the caveat specifies an amount not lessthan the amount claimed by the applicant; and
 
 (iii) the caveat has not expired;
 
@@ -1158,7 +1158,7 @@ the Court may release from arrest theship or property.
 
 Order X - Security for Costs
 
-1. (1) Inevery action in rem the Court mayon the application of an interested person, if itsees fit, require any plaintiff at whoseinstigation a ship or other property has beenarrested, either at the commencement of the suitor at anytime during the progress thereof, to givesecurity for costs.
+1. (1) Inevery action in rem the Court mayon the application of an interested person, if itsees fit, require any plaintiff at whoseinstigation a ship or other property has beenarrested, either at the commencement of the suitor at anytime during the progress thereof, to givesecurity for costs.
 
 (2) Where theplaintiff's claim is in excess of one millionnaira or its or its foreign currency equivalent orwhere the plaintiff has no assets in Nigeria, andthe Court is so satisfied, security for costsshall be ordered by the Court provided that inassessing the quantum of such security, the Courtstate shall have regard to the interest rate, ifany, payable by the defendant to a bank or otherinstitution providing the security.
 
@@ -1178,13 +1178,13 @@ Order X - Security for Costs
 
 6. The master, or a member of the crew,of a ship who is a plaintiff in a proceeding forhis wages or for loss of goods or clothes in acollision between two or more ships, shall not berequired to give security for costs.
 
-7-     Where, in relation to maritime claimsarising out of a collision of two or more ships-
+7- Where, in relation to maritime claimsarising out of a collision of two or more ships-
 
-(a) aproceeding has been commenced as an action inrem and
+(a) aproceeding has been commenced as an action inrem and
 
 (i) a counter-claim has been made; or
 
-(ii) across-action has been commenced, whether as anaction in personam or anaction in rem
+(ii) across-action has been commenced, whether as anaction in personam or anaction in rem
 
 (b) a ship has been arrested, or security hasbeen given to avoid arrest, by one of the parties;and
 
@@ -1286,7 +1286,7 @@ Order XIV - Valuation and Sale
 
 (2) Aperson who is an interested person in relation tothe proceeds of the sale may apply to the Courtfor taxation of the fees and expenses of theAdmiralty Marshal.
 
-Order XV - Priorities
+Order XV - Priorities
 
 1. (1)Where a ship or otherproperty has been arrested in a proceeding, aperson who has obtained a judgment in any Court(including a judgment in a foreign country)against the ship or property, being a judgmentthat is enforceable in the court, may apply to theCourt for determination of the order of priorityof claims against the ship or property.
 
@@ -1390,7 +1390,7 @@ The owners of the Ship "A" or as maybe describing the plaintiff (orname) -------
 
 And
 
-The Owners of the Ship "X" or as maybe describing the property against which theaction is brought ---------Defendants
+The Owners of the Ship "X" or as maybe describing the property against which theaction is brought ---------Defendants
 
 To the Defendants and other personsinterested in the Ship "X" (detailing registrationof ship if known).
 
@@ -1414,9 +1414,9 @@ PRAECIPE FOR CAVEAT AGAINST ARREST
 
 (Description of Property of givingname, if a ship)
 
-We of ………………………(solicitors for……………………….) request a caveat against the arrest of(description of property giving name, if a ship)and hereby undertake to acknowledge issue orservice of the writ in any action that may bebegun in the Federal High Court against the saidand within 14 days after receiving notice thatsuch an action begun, to give bail in the actionin the sum not exceeding N………………..more or to pay that sum into Court.
+We of ………………………(solicitors for……………………….) request a caveat against the arrest of(description of property giving name, if a ship)and hereby undertake to acknowledge issue orservice of the writ in any action that may bebegun in the Federal High Court against the saidand within 14 days after receiving notice thatsuch an action begun, to give bail in the actionin the sum not exceeding N………………..more or to pay that sum into Court.
 
-We consent that the writ ofsummons and any other document in the action maybe left for us at  …………………………..
+We consent that the writ ofsummons and any other document in the action maybe left for us at …………………………..
 
 Dated the ……………………day of …………………. 20……….
 
@@ -1434,7 +1434,7 @@ BAIL BOND
 
 Whereas this Admiralty action in remagainst the above-mentioned property is pending inthe Federal High Court and the parties to the saidaction are the above-mentioned plaintiffs anddefendants:
 
-Now, therefore, We "A. B." of "C. D."of ………………………………… hereby jointly severally submitourselves to the jurisdiction of the said Courtand consent that and if they, the above-mentioneddefendants (or plaintiffs in the case of acounterclaim) do not pay what may be adjudgedagainst them in this action, with costs or do notpay any sum due to be paid by them in consequenceof any admission of liability therein or under anyagreement by which this action in the said Court,execution may issue against us, our executors oradministrators, goods, chattel, for the amountunpaid, or an amountof  .................... Nairawhichever is the less.
+Now, therefore, We "A. B." of "C. D."of ………………………………… hereby jointly severally submitourselves to the jurisdiction of the said Courtand consent that and if they, the above-mentioneddefendants (or plaintiffs in the case of acounterclaim) do not pay what may be adjudgedagainst them in this action, with costs or do notpay any sum due to be paid by them in consequenceof any admission of liability therein or under anyagreement by which this action in the said Court,execution may issue against us, our executors oradministrators, goods, chattel, for the amountunpaid, or an amountof .................... Nairawhichever is the less.
 
 ………………………
 
@@ -1458,7 +1458,7 @@ WARRANT OF ARREST
 
 To the Admiralty Marshal of ourFederal High Court and to all singular, hissubstitutes, Greeting.
 
-We hereby command you to arrest theship berthed at ............................... Port on in ourterritorial waters, (together with the cargo ladentherein) and to keep the same under safe arrestuntil you shall receive further orders from us.
+We hereby command you to arrest theship berthed at ............................... Port on in ourterritorial waters, (together with the cargo ladentherein) and to keep the same under safe arrestuntil you shall receive further orders from us.
 
 Witnessed by the Presiding judge.
 
@@ -1476,7 +1476,7 @@ Now we do hereby command you torelease the said …………..from the arrest ef
 
 Witness (as in Form "E")
 
-Made at Lagos this day 2nd of August 1993
+Made at Lagos this day 2nd of August 1993
 
 Mahmud Babatunde Belgore
 

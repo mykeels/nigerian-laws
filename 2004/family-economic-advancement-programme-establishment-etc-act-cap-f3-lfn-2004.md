@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -114,7 +114,7 @@ FAMILY ECONOMIC ADVANCEMENT PROGRAMME (ESTABLISHMENT, ETC.) ACT
 
 An Act to establish the Family Economic Advancement Programme as an empowerment programme designed specifically for local based producers of goods and services and potential entrepreneurs.
 
-[12th August, 1997]                                                                              [Commencement.]
+[12th August, 1997] [Commencement.]
 
 ### PART I
 
@@ -252,7 +252,7 @@ The Board shall have power-
 
 (e) to plan, monitor and evaluate the Programme;
 
-(f) to provide appropriate application forms for registration of cooperative societies under   the Programme;
+(f) to provide appropriate application forms for registration of cooperative societies under the Programme;
 
 (g) to issue credit guidelines on the recommendation of the National Technical Advisory Committee established by section 9 of this Act;
 
@@ -360,7 +360,7 @@ Staff of the Programme
 
 (c) for-
 
-(i) the administration of the secretariat of the Programme, the Board and the National Technical  Advisory Committee; and
+(i) the administration of the secretariat of the Programme, the Board and the National Technical Advisory Committee; and
 
 (ii) the general direction and control of all other employees of the Programme subject to the directives of the Board and the chairman.
 
@@ -478,7 +478,7 @@ There is hereby established for the Federal Capital Territory a Co-ordinating Co
 
 (a) a chairman; and
 
-(b) eight other persons to cover a fair representation of a cross section of the Federal  Capital Territory interests.
+(b) eight other persons to cover a fair representation of a cross section of the Federal Capital Territory interests.
 
 (2) The members of the Federal Capital Territory Co-ordinating Committee shall-
 
@@ -516,9 +516,9 @@ The Local Government and Area Council Co-ordinating Committee shall each be char
 
 (a) collecting, collating and assessing all applications for loans under the Programme received from the Ward Co-ordinating Committee;
 
-(b) making appropriate recommendations to the Board through the State Co-ordinating  Committees; and
+(b) making appropriate recommendations to the Board through the State Co-ordinating Committees; and
 
-(c) publicity, monitoring, evaluating and training of beneficiaries at the Local Government  and the Area Council levels.
+(c) publicity, monitoring, evaluating and training of beneficiaries at the Local Government and the Area Council levels.
 
 25. Establishment, membership and function of the Ward Co-ordinating Committee
 
@@ -604,7 +604,7 @@ A participating bank shall be charged with the responsibility of-
 
 (a) be registered with the Board;
 
-(b) have an operational account with any of the branches of the participating bank nearest  to it;
+(b) have an operational account with any of the branches of the participating bank nearest to it;
 
 (c) show evidence of the commitment of its own funds and resources to the proposed project to the value of at least ten per centum of the required capital for the project.
 

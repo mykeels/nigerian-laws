@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -16,7 +16,7 @@ SOCIAL DEVELOPMENT ACT
 
 An Act to establish a Social Development division of the Ministry of Employment Labour and Productivity and to define its duties.
 
-[28th February, 1974] [Commencement.]
+[28th February, 1974] [Commencement.]
 
 1. Establishment of Social Development division
 
@@ -76,11 +76,11 @@ The division shall, subject to this Act, be charged with responsibility for the 
 
 (g) one representative of the Nigerian Legion;
 
-(h) two representatives of higher institutions of learning; and            (i) two other persons with experience or qualification in social development matters.
+(h) two representatives of higher institutions of learning; and (i) two other persons with experience or qualification in social development matters.
 
-(3) All appointments under paragraphs (c) to (i) of subsection (2) of this section shall be made by the Minister.
+(3) All appointments under paragraphs (c) to (i) of subsection (2) of this section shall be made by the Minister.
 
-(4) Members of the advisory committee other than those appointed under paragraphs (a) and (b) ofsubsection (2) of this section shall hold office for such period, not being less than twelve months, as the instrument of appointment may provide.
+(4) Members of the advisory committee other than those appointed under paragraphs (a) and (b) ofsubsection (2) of this section shall hold office for such period, not being less than twelve months, as the instrument of appointment may provide.
 
 (5) The advisory committee shall meet at such times and places as the Minister may direct, but in any case not less than once a year.
 
@@ -90,11 +90,11 @@ The division shall, subject to this Act, be charged with responsibility for the 
 
 In this Act, unless the context otherwise requires-
 
-"the advisory committee" means the National Advisory Committee for Social Development established by section 3 of this Act;
+"the advisory committee" means the National Advisory Committee for Social Development established by section 3 of this Act;
 
-"the division" means the Social Development Division established by section 1 of this Act;
+"the division" means the Social Development Division established by section 1 of this Act;
 
-"Minister" means the Minister charged with responsibility for Employment Labour and Productivity.
+"Minister" means the Minister charged with responsibility for Employment Labour and Productivity.
 
 5. Short title
 

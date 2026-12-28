@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -18,7 +18,7 @@ NNAMDI AZIKIWE UNIVERSITY TEACHING HOSPITAL ACT
 
 An Act to rename the Anambra State University of Technology Teaching Hospital Management Board as the Nnamdi Azikiwe University Hospital.
 
-[10th September, 1992]       [Commencement.]
+[10th September, 1992] [Commencement.]
 
 1. Change of name of Anambra State University of Technology Teaching Hospital
 
@@ -34,9 +34,9 @@ There shall be established for the management of the Hospital a Board of managem
 
 The composition, functions and powers of the Board established under section 2 of this Act shall be as provided for in the University Teaching Hospitals (Reconstitution of Boards, etc.) Act.
 
-4. Repeal of Edict No. 10 of 1988
+4. Repeal of Edict No. 10 of 1988
 
-The Anambra State University of  Technology Teaching Hospital Management Board Edict 1988 is hereby consequentially repealed and the Management Board constituted for the Teaching Hospital under that Edict is hereby dissolved.
+The Anambra State University of Technology Teaching Hospital Management Board Edict 1988 is hereby consequentially repealed and the Management Board constituted for the Teaching Hospital under that Edict is hereby dissolved.
 
 5. Vesting of rights, etc.
 

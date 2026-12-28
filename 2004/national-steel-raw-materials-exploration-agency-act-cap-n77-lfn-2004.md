@@ -1,10 +1,10 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
 ### PART I
 
-Establishment of the National Steel Raw Materials Exploration Agency  and its Governing Board
+Establishment of the National Steel Raw Materials Exploration Agency and its Governing Board
 
 1. Establishment of the National Steel Raw Materials Exploration Agency.
 
@@ -12,7 +12,7 @@ Establishment of the National Steel Raw Materials Exploration Agency  and 
 
 ### PART II
 
-Functions and powers
+Functions and powers
 
 3. Functions of the Agency.
 
@@ -24,7 +24,7 @@ Functions and powers
 
 ### PART III
 
-Establishment of zones
+Establishment of zones
 
 7. Establishment of zonal offices.
 
@@ -38,7 +38,7 @@ Staff of the Agency
 
 ### PARTV
 
-Funds of the Agency and other financial provisions
+Funds of the Agency and other financial provisions
 
 ### PARTVI
 
@@ -48,7 +48,7 @@ SECTION
 
 SCHEDULE
 
-Supplementary provisions relating to the Board, etc.
+Supplementary provisions relating to the Board, etc.
 
 NATIONAL STEEL RAW MATERIALS EXPLORATION AGENCY ACT
 
@@ -56,7 +56,7 @@ An Act to provide for the establishment of the National Steel Raw Materials Expl
 
 [1992 No. 49.]
 
-[14th September, 1992]       [Commencement.]
+[14th September, 1992] [Commencement.]
 
 ### PART I
 
@@ -394,11 +394,11 @@ Tenure of office of membe rs of the Board
 
 4. A member of the Board shall be paid such reasonable allowance as may be determined by the Board with the approval of the Minister.
 
-Proceedings of the Board
+Proceedings of the Board
 
 5. Subject to the provisions of this Schedule, and section 27 of the Interpretation Act, the Board may make standing orders for regulating its proceedings or the proceedings of any of its committees.
 
-6. The quorum at any meeting of the Board shall be the chairman or one ex officio member and three other members and the quorum of any committee set up by the Board shall be as determined by the Board.
+6. The quorum at any meeting of the Board shall be the chairman or one ex officio member and three other members and the quorum of any committee set up by the Board shall be as determined by the Board.
 
 7. The chairman shall preside at every meeting at which he is present and, in his absence, the members may elect one of their number present at the meeting to preside at the meeting.
 
@@ -412,7 +412,7 @@ Proceedings of the Board
 
 Committees
 
-11. (1) The Board may appoint such number of committees, whether standing or ad hoc to perform such of its functions as the Board may direct.
+11. (1) The Board may appoint such number of committees, whether standing or ad hoc to perform such of its functions as the Board may direct.
 
 (2) No decision of any committee of the Board shall take effect until it is confirmed by the Board.
 
@@ -430,7 +430,7 @@ Miscellaneous
 
 SUBSIDIARY LEGISLATION
 
-No Subsidiary Legislation
+No Subsidiary Legislation
 
 ## Reference
 

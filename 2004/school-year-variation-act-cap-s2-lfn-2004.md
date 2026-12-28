@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -16,7 +16,7 @@ SCHOOL YEAR (VARIATION) ACT
 
 An Act to stipulate the school year for all schools and colleges other than a higher institution established by an enactment.
 
-[27th June, 1991]            [Commencement.]
+[27th June, 1991] [Commencement.]
 
 1. School year period for schools and colleges
 
@@ -26,7 +26,7 @@ An Act to stipulate the school year for all schools and colleges other than a hi
 
 2. Power of Minister to extend application of the provisions of this Act
 
-The Minister may, by an order published in the Gazette, extend the provisions of section I of this Act to any institution of learning if he is of the opinion that it is necessary to do so.
+The Minister may, by an order published in the Gazette, extend the provisions of section I of this Act to any institution of learning if he is of the opinion that it is necessary to do so.
 
 3. Power of Minister to give directions
 

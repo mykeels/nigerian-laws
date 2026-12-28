@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -10,7 +10,7 @@ PUBLIC OFFICERS PROTECTION ACT
 
 An Act to provide for the protection against actions of persons acting in the execution of public duties.
 
-[21st September, 1916]               [Commencement. I
+[21st September, 1916] [Commencement. I
 
 1. Short title
 

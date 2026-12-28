@@ -70,7 +70,7 @@ INSTITUTE OF CHARTERED ACCOUNTANTS OF NIGERIA ACT
 
 An Act to regulate the profession of accountancy and for matters connected there- with;
 
-[1st September, 1965]                                                               [Commencement.]
+[1st September, 1965] [Commencement.]
 
 The Institute of Chartered Accountants of Nigeria
 
@@ -154,7 +154,7 @@ The Institute of Chartered Accountants of Nigeria
 
 (1) On the appointed day-
 
-(a) all property held immediately before that day by or on behalf of the Association shall, by virtue of this subsection and without further assurance, vest in the Institute and be held by it for the purposes of the Institute; and
+(a) all property held immediately before that day by or on behalf of the Association shall, by virtue of this subsection and without further assurance, vest in the Institute and be held by it for the purposes of the Institute; and
 
 (b) the Association shall cease to exist; and
 
@@ -300,7 +300,7 @@ Registration
 
 (a) a member is judged by the Tribunal to be guilty of infamous conduct in any professional respect; or
 
-(b) a member is convicted, by any court in Nigeria or elsewhere having power to  award imprisonment, for an offence (whether or not punishable. With imprisonment) which in the opinion of the Tribunal is compatible with the status an accountant; or
+(b) a member is convicted, by any court in Nigeria or elsewhere having power to award imprisonment, for an offence (whether or not punishable. With imprisonment) which in the opinion of the Tribunal is compatible with the status an accountant; or
 
 (c) the Tribunal is satisfied that the name of any person has been fraudulently registered, the Tribunal may, if it thinks fit, give a direction reprimanding that person or order the register to strike his name off the relevant part of the register.
 
@@ -358,7 +358,7 @@ Any person not being a member of the Association who, but for this Act, would ha
 
 (2) The Council may also make rules-
 
-(a) prescribing the amount and due date for payment of the annual subscription and for such purpose different amounts may be prescribed by the rules according as the member of the Institute is a fellow, an associate or a registered accountant and according as the fellow or the associate is in practice  as an accountant or not;
+(a) prescribing the amount and due date for payment of the annual subscription and for such purpose different amounts may be prescribed by the rules according as the member of the Institute is a fellow, an associate or a registered accountant and according as the fellow or the associate is in practice as an accountant or not;
 
 (b) prescribing the form of licence to practise to be issued annually or, if the Council thinks fit, by endorsement on an existing licence;
 
@@ -646,7 +646,7 @@ Miscellaneous
 
 10. Any expenses of the Tribunal or the Panel shall be defrayed by the Institute.
 
-INSTITUTE OF CHARTERED ACCOUNTANTS OF NIGERIA   ACT
+INSTITUTE OF CHARTERED ACCOUNTANTS OF NIGERIA ACT
 
 SUBSIDIARY LEGISLATION
 

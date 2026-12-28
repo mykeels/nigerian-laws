@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -78,7 +78,7 @@ An Act to establish the National Programme on Immunisation.
 
 [1997 No. 12.]
 
-[12th August, 1997]                                                       [Commencement.]
+[12th August, 1997] [Commencement.]
 
 ### PART I
 
@@ -110,7 +110,7 @@ Establishment, etc., of the National Programme on Immunisation
 
 (d) two persons to represent the Federal Ministry of Health;
 
-(e) two persons to represent the Federal Ministry  of Women Affairs and Youth Development;
+(e) two persons to represent the Federal Ministry of Women Affairs and Youth Development;
 
 (f) one person to represent the Federal Ministry of Information and National Orientation;
 
@@ -182,13 +182,13 @@ The objective of the Programme is to effectively control, through immunisation a
 
 For the purpose of carrying out its objective under section 6 of this Act, the Programme shall—
 
-(a) support States and local governments in their  immunisation programmes by supplying them with vaccines, needles, syringes, cold chain equipment and such other things and logistics as may be required for those programmes;
+(a) support States and local governments in their immunisation programmes by supplying them with vaccines, needles, syringes, cold chain equipment and such other things and logistics as may be required for those programmes;
 
 (b) monitor and evaluate the execution of immunisation programmes nationwide;
 
-(c) provide training facilities to the States and  local governments for persons involved in their immunisation programmes;
+(c) provide training facilities to the States and local governments for persons involved in their immunisation programmes;
 
-(d) mobilise support from the United Nations Organisation, World Health Organisation, United Nations Children’s Fund, non-governmental organisations, voluntary organisations and other concerned groups  and individuals, towards the realisation of its objective;
+(d) mobilise support from the United Nations Organisation, World Health Organisation, United Nations Children’s Fund, non-governmental organisations, voluntary organisations and other concerned groups and individuals, towards the realisation of its objective;
 
 (e) advise the Federal, State and local governments, the private sector and other interested bodies regarding the quality, safety and regulatory provisions on issues relating to immunisation;
 
@@ -202,11 +202,11 @@ For the purpose of carrying out its objective under section 6 of this Act, the P
 
 (a) determine the overall policies of the Programme, including its financial and operative procedures and ensure the effective implementation of those policies and procedures;
 
-(b) assess, from time to time, the research, consultancy and training programmes relative to the immunisation programmes  conducted by the various associated institutions with a view to—
+(b) assess, from time to time, the research, consultancy and training programmes relative to the immunisation programmes conducted by the various associated institutions with a view to—
 
 (i) ascertaining their suitability; and
 
-(ii) offering those institutions such assistance,  either alone or in co-operation with other related bodies, including the  United Nations Organisation, the United Nations Children’s Fund, the World Health Organisation and other international humanitarian bodies, the non-governmental organisations, and other concerned groups, as may improve the quality and content of immunisation in Nigeria.
+(ii) offering those institutions such assistance, either alone or in co-operation with other related bodies, including the United Nations Organisation, the United Nations Children’s Fund, the World Health Organisation and other international humanitarian bodies, the non-governmental organisations, and other concerned groups, as may improve the quality and content of immunisation in Nigeria.
 
 (2) The Board may, subject to such conditions as it may impose, delegate any of its functions and powers under this Act to any of its committees or to the National co-ordinator of the Programme.
 
@@ -276,7 +276,7 @@ The Programme shall, from time to time, apply the funds at its disposal to—
 
 (a) publicise and promote the activities of the Programme;
 
-(b) establish and maintain the head office of the  Programme at the Federal Capital Territory , Abuja and its other offices in the States and local government areas in Nigeria;
+(b) establish and maintain the head office of the Programme at the Federal Capital Territory , Abuja and its other offices in the States and local government areas in Nigeria;
 
 (c) pay allowances, expenses and other benefits of members of the Board and committees of the Board;
 
@@ -288,13 +288,13 @@ The Programme shall, from time to time, apply the funds at its disposal to—
 
 (g) provide scholarship and awards for specialised training of its members of staff;
 
-(h) support national and international scientific  and professional organisations and pay annual dues and other contributions to those organisations; and
+(h) support national and international scientific and professional organisations and pay annual dues and other contributions to those organisations; and
 
 (i) undertake such other activities as are connected with all or any of the functions of the Programme under this Act.
 
 14. Power to accept gifts
 
-(1) The Programme may accept gifts of land, money or other property on such terms and conditions, if any, as may be specified by the  person or organisation making the gift.
+(1) The Programme may accept gifts of land, money or other property on such terms and conditions, if any, as may be specified by the person or organisation making the gift.
 
 (2) The Programme shall not accept any gift if the conditions attached by the person or organisation making the gift are inconsistent with the functions of the Programme under this Act.
 

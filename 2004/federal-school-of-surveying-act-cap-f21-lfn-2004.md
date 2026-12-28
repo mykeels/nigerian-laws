@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -76,7 +76,7 @@ An Act to establish the Federal School of Surveying to provide courses of instru
 
 [1990 No. 19.]
 
-[25th June, 1990]                                                                                    [Commencement.]
+[25th June, 1990] [Commencement.]
 
 ### PART I
 

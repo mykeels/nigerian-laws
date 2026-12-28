@@ -340,7 +340,7 @@ The incorporation number of a company, to which the provisions of section 8 appl
 
 "foreign loan", in relation to any foreign company, means any loan granted by that company with moneys brought into Nigeria from any territory or country outside Nigeria, or any loan granted by that company in any territory or country outside Nigeria, in a currency other than Nigerian currency.
 
-(5) Interest payable on any loan granted by a bank on or after 1 April, 1980 for the purpose of manufacturing goods for export, shall be exempted from tax on the presentation of a certificate issued by the Nigerian Export Promotion Council stating that the level of export specified has been achieved by the company. A company shall be deemed to be engaged in manufacturing for export if the Nigerian Export Promotion Council certifies that no less than one half of its manufactured goods disposed of in its  year of account is sold outside Nigeria and is not re‐exported to Nigeria.
+(5) Interest payable on any loan granted by a bank on or after 1 April, 1980 for the purpose of manufacturing goods for export, shall be exempted from tax on the presentation of a certificate issued by the Nigerian Export Promotion Council stating that the level of export specified has been achieved by the company. A company shall be deemed to be engaged in manufacturing for export if the Nigerian Export Promotion Council certifies that no less than one half of its manufactured goods disposed of in its year of account is sold outside Nigeria and is not re‐exported to Nigeria.
 
 12. Full disclosure or agreement to be made
 
@@ -424,7 +424,7 @@ Where a company other than a Nigerian company carries on the business of transmi
 
 (a) an amount which makes a general reserve and fund equal to the net liabilities on policies in force at the time of an actuarial valuation;
 
-(b) an amount which is equal to 1 percent of gross premium or 10 percent of profits          (whichever is greater) to a special reserve fund and accommodation until it becomes the amount of the statutory minimum paid‐up capital;
+(b) an amount which is equal to 1 percent of gross premium or 10 percent of profits (whichever is greater) to a special reserve fund and accommodation until it becomes the amount of the statutory minimum paid‐up capital;
 
 (c) all normal allowable business outgoing, except that after allowing for all the outgoing and allowance under the Second Schedule to this Act as may be restricted under the provisions of this Act for any year of assessment, not less than an amount equal to 20 percent of the gross incomes shall be available as 'total profit' of the company for tax purposes.
 
@@ -672,7 +672,7 @@ Provided that no fund, body or institution shall be added to that Schedule, in e
 
 (2) Without prejudice to section 21 (2) and (3) of this Act, any donation made by a company pursuant to subsection (1) of this section shall be allowed as deductable by the company out of the profits of that period notwithstanding that the donation is of a revenue or capital nature.
 
-(3) Except as the minister with the approval of the Federal Executive Council may, by order in the Federal Gazette otherwise direct, any deduction to be allowed to any company under section (1) of this  section shall not exceed an amount which is equal to 15 percent of the total profits or 25 percent of the tax payable in the year of the donation whichever is higher.
+(3) Except as the minister with the approval of the Federal Executive Council may, by order in the Federal Gazette otherwise direct, any deduction to be allowed to any company under section (1) of this section shall not exceed an amount which is equal to 15 percent of the total profits or 25 percent of the tax payable in the year of the donation whichever is higher.
 
 26. Deduction for research and development
 
@@ -680,7 +680,7 @@ Provided that no fund, body or institution shall be added to that Schedule, in e
 
 (2) The deduction to be allowed to any company under subsection (1) of this section for any year of assessment shall not exceed an amount which is equal to ten per cent of the total profits of that company for that year as ascertained before any deduction is made under this section and section 25 of this Act.
 
-(3) Companies and other organisations engaged in research and development activities for          commercialisation shall be allowed 20% investment tax credit on their qualifying expenditure for that purpose.
+(3) Companies and other organisations engaged in research and development activities for commercialisation shall be allowed 20% investment tax credit on their qualifying expenditure for that purpose.
 
 27. Deductions not allowed
 
@@ -2200,7 +2200,7 @@ i) the relevant interest therein is sold; or
 
 For the purposes of this sub‐paragraph, all the assets which are purchased or disposed of in pursuance of one bargain shall be deemed to be purchased or disposed of together, notwithstanding that separate prices are or purport to be agreed for each of those assets or that there are or purport to be separate purchases or disposals of those assets.
 
-(2) The provisions of sub‐paragraph (1) of this paragraph shall apply, with         any necessary modifications, to the sale or purchase of the relevant interest in any asset together with any other asset or relevant interest in any other asset.
+(2) The provisions of sub‐paragraph (1) of this paragraph shall apply, with any necessary modifications, to the sale or purchase of the relevant interest in any asset together with any other asset or relevant interest in any other asset.
 
 15. Part of an asset
 
@@ -2308,7 +2308,7 @@ TABLE 1
 
 Initial allowances
 
-Qualifying Expenditure in respect of:                                        Rate per cent
+Qualifying Expenditure in respect of: Rate per cent
 
 Building Expenditure...................................................................15
 
@@ -2342,7 +2342,7 @@ TABLE 11
 
 Annual allowances
 
-Qualifying Expenditure in respect of:                                        Rate per cent
+Qualifying Expenditure in respect of: Rate per cent
 
 Qualifying Agricultural Production....................................................nil
 
@@ -2368,7 +2368,7 @@ Expenditure................................................ ....................
 
 Qualifying Motor Vehicles ‐ Other........................................................25
 
-`        Qualifying Research and Development.................................................nil
+` Qualifying Research and Development.................................................nil
 
 THIRD SCHEDULE
 
@@ -2380,17 +2380,17 @@ TABLE
 
 Table of tax exemption all interest all foreign loans
 
-Repayment period                     Grace period                  Tax exemption
+Repayment period Grace period Tax exemption
 
 including Moratorium
 
-Above 7 years .......................Not less than 2 years         100%
+Above 7 years .......................Not less than 2 years 100%
 
-5‐7 years ............................Not less than 18 months      70%
+5‐7 years ............................Not less than 18 months 70%
 
-2‐4 years ............................Not less than 12 months      40%
+2‐4 years ............................Not less than 12 months 40%
 
-Below 2 years                           Nil
+Below 2 years Nil
 
 FOURTH SCHEDULE
 
@@ -2408,9 +2408,9 @@ And for the purpose of levying such distress you are hereby authorised if necess
 
 2. The particulars of the said arrears of tax are as follows
 
-Year of assessment         No. of Notice of               Amount of tax due
+Year of assessment No. of Notice of Amount of tax due
 
-assessment                              N: k
+assessment N: k
 
 (i) ........................... .......................... .....................
 
@@ -2954,7 +2954,7 @@ ARTICLE 23
 
 Elimination of double taxation
 
-1. Subjected to the provisions of the law of Nigeria regarding the allowance as a credit against Nigerian tax of tax  payable in a territory outside Nigeria (which shall not affect the general principle thereof)‐
+1. Subjected to the provisions of the law of Nigeria regarding the allowance as a credit against Nigerian tax of tax payable in a territory outside Nigeria (which shall not affect the general principle thereof)‐
 
 (a) Belgian tax payable under the laws of Belgium and in accordance with this Agreement, whether directly or by deduction, on profits, income or chargeable gains from sources within Belgium (excluding in the case of a dividend, tax payable in respect of the profits out of which the dividend is paid) shall be allowed as a credit against any Nigerian tax computed by reference to the same profits, income or chargeable gains by reference to which Belgian tax is computed;
 
@@ -3226,7 +3226,7 @@ Permanent establishment
 
 (e) the maintenance of a fixed place of business solely for the purpose of carrying on for the enterprise, any other activities of a preparatory or auxiliary character.
 
-4. The term "permanent establishment" shall include a fixed place of business used as a   sales outlet notwithstanding the fact that such fixed place of business is otherwise maintained for any of the activities mentioned in paragraph 3 of this Article.
+4. The term "permanent establishment" shall include a fixed place of business used as a sales outlet notwithstanding the fact that such fixed place of business is otherwise maintained for any of the activities mentioned in paragraph 3 of this Article.
 
 5. An enterprise of a Contracting State shall not be deemed to have a permanent establishment in one of the Contracting States merely because it carries on business in that Contracting State through a broker; general commission agent or any other agent of an independent status, provided that such persons are acting in the ordinary course of their business.
 
@@ -3504,7 +3504,7 @@ Exchange of information
 
 (a) to carry out administrative measures at variance with the laws and administrative practice of that or of the other State;
 
-(b) to supply information which is not obtainable under the laws or in the normal course of the administration of  that or of the other Contracting State;
+(b) to supply information which is not obtainable under the laws or in the normal course of the administration of that or of the other Contracting State;
 
 (c) to supply information which would disclose any trade, business, industrial, commercial, or professional secret or trade process, or information, the disclosure of which would be contrary to public policy (order public).
 
@@ -3586,7 +3586,7 @@ under section 45 (1) Cap. C21. section 38 (1) Cap. PS. section 61 (1) Cap. P 13.
 
 WHEREAS it is provided by section 34 (1) of the Companies Income Tax Act, section
 
-30      (1) or the Personal Income Tax Act and section 56 (1) of the Petroleum Profits Tax Act that if the Minister of Finance by Order declares that arrangements specified in the Order have been made with the government of any country outside Nigeria with a view to affording relief from double taxation in relation to taxes imposed under the provisions of the Companies Income Tax Act, the Personal Income Tax Act and the Petroleum Profits Tax Act, and any tax of a similar character imposed by the laws of that country and that it is expedient that those arrangements shall have effect notwithstanding anything in those enactrnents:
+30 (1) or the Personal Income Tax Act and section 56 (1) of the Petroleum Profits Tax Act that if the Minister of Finance by Order declares that arrangements specified in the Order have been made with the government of any country outside Nigeria with a view to affording relief from double taxation in relation to taxes imposed under the provisions of the Companies Income Tax Act, the Personal Income Tax Act and the Petroleum Profits Tax Act, and any tax of a similar character imposed by the laws of that country and that it is expedient that those arrangements shall have effect notwithstanding anything in those enactrnents:
 
 [Cap. C21. Cap. P8. Cap. P13]
 
@@ -3774,7 +3774,7 @@ Business profits
 
 (c) other business activities carried on in that other State of the same kind as those effected through that permanent establishment.
 
-2. Subject to the provisions of paragraph 3 of this Article, where an enterprise of a Contracting State carries on business in the other Contracting State through a permanent establishment  situated therein, there shall in each Contracting State be attributed to that permanent establishment the profits which it might be expected to make if it were a distinct and separate enterprise engaged in the same or similar activities under the same or similar conditions and dealing wholly independently with the enterprise of which it is a permanent establishment.
+2. Subject to the provisions of paragraph 3 of this Article, where an enterprise of a Contracting State carries on business in the other Contracting State through a permanent establishment situated therein, there shall in each Contracting State be attributed to that permanent establishment the profits which it might be expected to make if it were a distinct and separate enterprise engaged in the same or similar activities under the same or similar conditions and dealing wholly independently with the enterprise of which it is a permanent establishment.
 
 3. In the determination of the profits of a permanent establishment, there shall be allowed as deductions those deductible expenses shown to have been incurred for the purposes of the business of the permanent establishment, including executive and general administrative expenses so incurred, whether in the Contracting State in which the permanent establishment is situated or elsewhere. However, no such deduction shall be allowed in respect of amounts, if any, paid (otherwise than towards reimbursement of actual expenses) by the permanent establishment to the head office of the enterprise or any of its other offices, by way of royalties, fees or other similar payments in return for the use of patents or other rights, or by way commission, for specific services performed or for management, or except in the case of a banking enterprise, by way of interest on moneys lent to the permanent establishment. Likewise, no account shall be taken, in the determination of the profits of a permanent establishment, for amounts charged (otherwise than towards reimbursement of actual expenses) by the permanent establishment to the office of the enterprise or any of its other offices, by way of royalties, fees or other similar payments in return for the use of patents or other rights, or by way of commission for specific services performed or for management, or, except in the case of a banking enterprise, by way of interest on moneys lent to the head office of the enterprise or any of its other offices.
 
@@ -4138,7 +4138,7 @@ DOUBLE TAXATION RELIEF (BETWEEN THE FEDERAL REPUBLIC OF NIGERIA AND THE GOVERNME
 
 under section 45 (1) Cap. C21; section 38 (1) Cap. P8; section 61 (1) Cap. P 13.
 
-[1st January, 1993]                            [ Commencement.]
+[1st January, 1993] [ Commencement.]
 
 WHEREAS it is provided by section 45 (1) of the Companies Income tax Act, section 38 (1) of the Personal Income Tax Act and section 61 (1) of the Petroleum Profits Tax Act that if the Minister of Finance by Order declares that arrangements specified in the Order have been made with the Government of any country outside Nigeria with a view to affording relief from double taxation in relation to taxes imposed under the provisions of the Companies Income Tax Act, the Personal Income Tax Act and the Petroleum Profits Tax Act, and any tax of a similar character imposed by the laws of that country and that it is expedient that those arrangements shall have effect notwithstanding anything in those enactments:
 
@@ -4624,7 +4624,7 @@ To Article 7
 
 It is hereby understood that Romania shall reserve its rights to tax commission arising in Romania and payable to a resident of Nigeria in accordance with its domestic law.
 
-IN WITNESS whereof, the undersigned, duly authorised thereto, by their respective  Governments have signed this Protocol.
+IN WITNESS whereof, the undersigned, duly authorised thereto, by their respective Governments have signed this Protocol.
 
 DONE at Abuja, this 21st day of July, 1997.
 
@@ -4644,7 +4644,7 @@ DOUBLE TAXATION RELIEF (BETWEEN THE FEDERAL REPUBLIC OF NIGERIA AND THE GOVERNME
 
 [under section 45 (1) Cap. C21, section 38 (1) Cap. P8, section 61 (1) Cap. P 13]
 
-[1st January, 1994]                 [Commencement.)
+[1st January, 1994] [Commencement.)
 
 WHEREAS it is provided by section 45 (1) of the Companies Income tax Act, section 38 (1) of the Personal Income Tax Act and section 61 (1) of the Petroleum Profits Tax Act that if the Minister of Finance by Order declares that arrangements specified in the Order have been made with the Government of any country outside Nigeria with a view to affording relief from double taxation in relation to taxes imposed under the provisions of the Companies Income Tax Act, the Personal Income Tax Act and the Petroleum Profits Tax Act, and any tax of a similar character imposed by the laws of that country and that it is expedient that those arrangements shall have effect notwithstanding anything in those enactments:
 
@@ -4804,7 +4804,7 @@ Permanent establishment
 
 (a) the use of facilities solely for the purpose of storage, display or delivery of goods or merchandise belonging to the enterprise;
 
-(b) the maintenance of stock of goods or merchandise belonging to the enterprise solely for the purpose of  storage, display or delivery;
+(b) the maintenance of stock of goods or merchandise belonging to the enterprise solely for the purpose of storage, display or delivery;
 
 (c) the maintenance of stock of goods or merchandise belonging to the enterprise solely for the purpose of processing by another enterprise;
 
@@ -5250,7 +5250,7 @@ COMPANIES INCOME TAX (RATES, ETC., OF TAX DEDUCTED AT SOURCE (WITHHOLDING TAX)) 
 
 [under section 63]
 
-[1st January, 1995]        [Commencement.)
+[1st January, 1995] [Commencement.)
 
 1. Rate of tax to be deducted at source
 

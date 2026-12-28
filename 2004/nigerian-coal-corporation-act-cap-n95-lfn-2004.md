@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -8,7 +8,7 @@ Preliminary provisions
 
 2. Interpretation.
 
-The Nigerian Coal Corporation
+The Nigerian Coal Corporation
 
 3. Establishment and constitution of the Nigerian Coal Corporation.
 
@@ -18,7 +18,7 @@ The Nigerian Coal Corporation
 
 6. Powers of the Minister in relation to the Corporation.
 
-Transfer of assets, etc., to the Corporation
+Transfer of assets, etc., to the Corporation
 
 7. Transfer of assets.
 
@@ -68,7 +68,7 @@ Accounts and reports
 
 27. Annual report and periodical returns.
 
-Provisions relating to staff
+Provisions relating to staff
 
 28. Employment of servants and agents.
 
@@ -78,7 +78,7 @@ Provisions relating to staff
 
 31. Transitory provisions relating to government officers,
 
-Miscellaneous provisions
+Miscellaneous provisions
 
 32. Provisions relating to taxes, etc.
 
@@ -88,27 +88,27 @@ SCHEDULES
 
 FIRST SCHEDULE
 
-Supplementary provisions as to the Corporation
+Supplementary provisions as to the Corporation
 
 SECOND SCHEDULE
 
-Assets to be transferredto the Corporation
+Assets to be transferredto the Corporation
 
 THIRD SCHEDULE
 
-Transfer to the Corporation of rights and liabilities under contracts
+Transfer to the Corporation of rights and liabilities under contracts
 
 FOURTH SCHEDULE
 
-Provisions of the Minerals and Mining Act and regulations made thereunder which are not to apply to the Corporation
+Provisions of the Minerals and Mining Act and regulations made thereunder which are not to apply to the Corporation
 
 NIGERIAN COAL CORPORATION ACT
 
-An Act to provide for the establishment of a corporation to be known as the Nigerian Coal Corporation, for the transfer to the Corporation of all colliery undertakings of the Government, and for purposes connected with the matters afore said.
+An Act to provide for the establishment of a corporation to be known as the Nigerian Coal Corporation, for the transfer to the Corporation of all colliery undertakings of the Government, and for purposes connected with the matters afore said.
 
-[27th October, 1950]    [Commencement.]
+[27th October, 1950] [Commencement.]
 
-Preliminary provisions
+Preliminary provisions
 
 1. Short title
 
@@ -136,7 +136,7 @@ In this Act, unless the context otherwise requires-
 
 "to prospect", with its grammatical variations and cognate expressions, means to search for minerals and includes such working as is reasonably necessary to enable the prospector to test the mineral-bearing qualities of land, but does not include the removal of overburden from ground which can reasonably be sampled by pits not exceeding seven feet square or by boreholes;
 
-"welfare activities" mean activities undertaken by the Corporation in fulfilment of the policy which the Corporation is charged to carry out by paragraph (a) of subsection (3) of section 4 of this Act.
+"welfare activities" mean activities undertaken by the Corporation in fulfilment of the policy which the Corporation is charged to carry out by paragraph (a) of subsection (3) of section 4 of this Act.
 
 The Nigerian Coal Corporation
 
@@ -228,7 +228,7 @@ Provided that-
 
 (3) The Corporation shall afford to the Minister facilities for obtaining information with respect to the property and functions of the Corporation, and shall furnish him with returns, copies of minutes of meetings, accounts and other information with respect thereto and afford to him facilities for the verification of information furnished, in such manner and at such times as he may require.
 
-Transfer of assets, etc., to the Corporation
+Transfer of assets, etc., to the Corporation
 
 7. Transfer of assets
 
@@ -260,7 +260,7 @@ Any proceeding or cause of action pending or existing immediately before the ves
 
 (4) The Corporation shall not alienate, demise, mortgage or charge any land vested in the Corporation under the provisions of this section without the prior approval of the Minister.
 
-Prospecting and mining by the Corporation
+Prospecting and mining by the Corporation
 
 13. Certain provisions of the Minerals and Mining Act not to apply to the Corporation
 
@@ -274,7 +274,7 @@ Notwithstanding any of the provisions of the Minerals and Mining Act, on and aft
 
 15. Prospecting and mining by the Corporation under license from the President
 
-Notwithstanding any of the provisions of the Minerals and Mining Act, it shall be lawful for the Corporation to prospect for or mine coal under the terms and conditions of a licence issued in that behalf by the President who is hereby empowered to issue, from time to time, such licences as are in his opinion requisite for the proper discharge by the Corporation of its duties under paragraph (b) of subsection (I) of section 4 of this Act.
+Notwithstanding any of the provisions of the Minerals and Mining Act, it shall be lawful for the Corporation to prospect for or mine coal under the terms and conditions of a licence issued in that behalf by the President who is hereby empowered to issue, from time to time, such licences as are in his opinion requisite for the proper discharge by the Corporation of its duties under paragraph (b) of subsection (I) of section 4 of this Act.
 
 16. Prospecting
 
@@ -380,7 +380,7 @@ The Corporation may, with the consent of or in accordance with any general autho
 
 The Corporation may invest all or any portion of the monies of the Corporation in such manner as may be approved by the Minister.
 
-Accounts and reports
+Accounts and reports
 
 26. Accounts and audit
 
@@ -400,7 +400,7 @@ Accounts and reports
 
 (3) The Corporation shall furnish to the Minister such financial and statistical returns as he may, from time to time, require.
 
-Provisions relating to staff
+Provisions relating to staff
 
 28. Employment of servants and agents
 
@@ -456,11 +456,11 @@ Supplementary provisions as to the Corporation
 
 (3) If the chairman is absent from Nigeria or is for any other cause prevented from or incapable of discharging the functions of his office, another person may be appointed to that office in accordance with the provisions of section 3 of this Act, and for the purpose of the exercise of any function conferred upon the holder of that office the person last appointed shall be deemed from the date that the appointment is effective to be sole holder of the office.
 
-Eligibility for reappointment
+Eligibility for reappointment
 
 2. A member of the Corporation who has ceased to be a member shall be eligible for reappointment.
 
-Vacation of office
+Vacation of office
 
 3. If the Minister is satisfied that a member of the Corporation-
 
@@ -476,7 +476,7 @@ Vacancies
 
 4. The Corporation shall not be disqualified for the transaction of business by reason only of any vacancy among the members.
 
-Temporary incapacity or absence from Nigeria
+Temporary incapacity or absence from Nigeria
 
 5. Where a member is temporarily incapacitated by illness or is temporarily absent from Nigeria, the Minister may appoint any person to be temporarily a member of the Corporation in his stead during such incapacity or absence.
 
@@ -484,23 +484,23 @@ Meetings
 
 6. Ordinary meetings of the Corporation shall be convened by the chairman but where not less than four members of the Corporation request the chairman by notice in writing signed by them to convene an extraordinary meeting of the Corporation for the purposes specified in such notice, the chairman shall, upon receipt of such notice, convene an extraordinary meeting for such purpose at the earliest convenient date.
 
-Quorum  7. The quorum of the Corporation shall be four.
+Quorum 7. The quorum of the Corporation shall be four.
 
 Person to preside
 
 8. At all meetings of the Corporation the chairman or, in his absence, such member as the members present shall select, shall preside.
 
-Determination of questions
+Determination of questions
 
 9. (1) All questions at a meeting of the Corporation shall be determine by the majority of the votes of the members present and voting.
 
 (2) The member presiding shall have an original vote and also, if upon any question the votes are equally divided, a casting vote.
 
-Disclosure, etc., of interest by members
+Disclosure, etc., of interest by members
 
 10. If a member of the Corporation is directly or indirectly interested in any contract, proposed contract, or other matter and is present at a meeting of the Corporation at which the contract or other matter is the subject of consideration, he shall, at the meeting and as soon as practicable after the commencement thereof, disclose the fact, and shall not take part in the consideration or discussion of, or vote on, any question with respect to that contract or other matter.
 
-Standing orders
+Standing orders
 
 11. Subject as aforesaid, the Corporation shall, with the approval of the Minister, make standing orders with respect to the holding of meetings of the Corporation, the notices to be given of such meetings, the proceedings thereat, the keeping of minutes of such proceedings and the custody and production for inspection of such minutes.
 
@@ -508,23 +508,23 @@ Procedure
 
 12. Subject to the provisions of this Act and of any standing orders made under paragraph 11 of this Schedule, the procedure of the Corporation shall be such as the Corporation may determine.
 
-The seal
+The seal
 
 13. The affixing of the seal of the Corporation shall be authenticated by the signatures of the chairman or some other member of the Corporation authorised, either generally or specially, by the Corporation to act in his stead for that purpose, and of some other person authorised, either generally or specially, by the Corporation to act for that purpose.
 
-Contracts and instruments
+Contracts and instruments
 
 14. Any contract or instrument which, if entered into or executed by a person not being a body corporate, would not require to be under seal, may be entered into or executed on behalf of the Corporation by any person generally or specially authorised by it for that purpose.
 
-Presumption as to execution of documents
+Presumption as to execution of documents
 
 15. Any document purporting to be a document duly executed or issued under the seal of the Corporation or on behalf of the Corporation shall, until the contrary is proved, be deemed to be a document so executed or issued as the case may be.
 
-Nigerian Coal Corporation Act
+Nigerian Coal Corporation Act
 
 SECOND SCHEDULE [Section 7.]
 
-Assets to be transferred to the Corporation
+Assets to be transferred to the Corporation
 
 1. The interests of the State in fixed and movable property used for colliery activities or in connection therewith.
 
@@ -542,7 +542,7 @@ Assets to be transferred to the Corporation
 
 THIRD SCHEDULE [Section ID.]
 
-Transfer to the Corporation of rightsand liabilities under contracts
+Transfer to the Corporation of rightsand liabilities under contracts
 
 1. The provisions of any contract to which the Government is a party so far as they are provisions entered into in the course or for the purposes of any colliery activities or for the purposes of the utilisation or disposal of things owned or used for any such activities.
 
@@ -554,7 +554,7 @@ FOURTH SCHEDULE [Section 13.]
 
 [As amended by 23 of 1956.]
 
-Provisions of the Minerals and Mining Act and regulations made thereunder  which are not to apply to the Corporation
+Provisions of the Minerals and Mining Act and regulations made thereunder which are not to apply to the Corporation
 
 1. The provisions of section 4, subsection (I) of section 6, sections 8, 26, 43 and section 95 of the Minerals and Mining Act.
 

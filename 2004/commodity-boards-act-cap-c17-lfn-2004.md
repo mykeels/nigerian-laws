@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -74,7 +74,7 @@ THIRD SCHEDULE: Transitional provisions relating to the transfer of certain asse
 
 An Act to dissolve the Nigerian Produce Marketing Company Limited and all the States Marketing Boards and in their place set up six new Commodity Boards to which certain staff and assets of the dissolved company and boards are to be transferred.
 
-COMMENCEMENT                     [1st April, 1977]
+COMMENCEMENT [1st April, 1977]
 
 ### PART I: Establishment of Commodity Boards
 
@@ -148,7 +148,7 @@ V) Minna, in respect of the Nigerian Grains Board.
 
 (4) A person under subsection (2) of this section may elect to be transferred to the staff of the Board concerned in which case any previous service in the civil service shall count as service for the purposes of pensions subsequently payable by the Board.
 
-5          General functions of each Board
+5 General functions of each Board
 
 (1) It shall be the duty of each Commodity Board-
 
@@ -178,7 +178,7 @@ and for the avoidance of doubt, no Commodity Board shall have any exclusive righ
 
 (f) to appoint licensed buying agents, ginning and other agents;
 
-(g) to fix and control the allowances to be paid to licensed agents for the  relevant commodity;
+(g) to fix and control the allowances to be paid to licensed agents for the relevant commodity;
 
 (h) to grant, renew and withhold licenses to licensed agents, to impose conditions upon the granting or renewal of such licenses and to cancel or suspend them for good cause;
 
@@ -274,7 +274,7 @@ Each Commodity Board may, with the approval of the President, write off bad debt
 
 ### PART III: Price Fixing Authority, etc.
 
-13        Application of this Part
+13 Application of this Part
 
 This Part shall apply to such of the commodities contained in the Second Schedule to this Act as may be determined by the Price Fixing Authority.
 
@@ -472,7 +472,7 @@ In this Act, unless the context otherwise requires-
 
 This Act may be cited as the Commodity Boards Act.
 
-FIRST SCHEDULE                     [Section 2 (3).]
+FIRST SCHEDULE [Section 2 (3).]
 
 Supplementaryprovisions relating to the Commodity Boards
 

@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENTOF SECTIONS
 
@@ -68,7 +68,7 @@ STANDARDSORGANISATION OF NIGERIA ACT
 
 An Act to establish the Standards Organisation of Nigeria to standardize methods and products in Nigerian industries and to provide for other matters connected thereto.
 
-[1stJanuary, 1970]                 [Commencement.]
+[1stJanuary, 1970] [Commencement.]
 
 StandardsOrganisation of Nigeria
 
@@ -270,7 +270,7 @@ shallbe guilty of an offence under this Act and shall be liable on conviction-
 
 (7) Forthe purposes of the trial of any person charged with an offence under this section, any item of manufacture bearing the name or mark of that person shall, unless the contrary is proved, be presumed to have been manufactured by that person and the item shall be presumed to have been produced by him in the form in which it was found offered for sale.
 
-(8) Whereany person is convicted of an offence under this section, the court may make such order as to the forfeiture or destruction of the item of manufacture in question as it  may think appropriate in the circumstances.
+(8) Whereany person is convicted of an offence under this section, the court may make such order as to the forfeiture or destruction of the item of manufacture in question as it may think appropriate in the circumstances.
 
 17. Powers of Director-General in relation to hazardous products
 
@@ -288,7 +288,7 @@ Offences: General
 
 18. Power to enter premises and obtain information
 
-(1) Forthe purposes of carrying out the functions of the Organisation  under this Act, the Director-General and any other officer or servant of the Organisation authorised by the Director in writing-
+(1) Forthe purposes of carrying out the functions of the Organisation under this Act, the Director-General and any other officer or servant of the Organisation authorised by the Director in writing-
 
 (a) shallhave a right of access at all times to any building or other premises where an industrial or commercial undertaking is being carried on; and
 
@@ -474,7 +474,7 @@ MANDATORY INDUSTRIAL STANDARDS ORDER
 
 under section 16
 
-[ 18th April, 1978]   [ Commencement.]
+[ 18th April, 1978] [ Commencement.]
 
 1.Declaration of mandatory Industrial Standards
 
@@ -786,7 +786,7 @@ NIS 470: 2003
 
 Standard for instant noodles
 
-NIS  471:2003
+NIS 471:2003
 
 21
 
@@ -842,7 +842,7 @@ NIS 491: 2005
 
 Standard for fresh onions
 
-NIS  508: 2006
+NIS 508: 2006
 
 6
 
@@ -1178,7 +1178,7 @@ NIS 387:2000
 
 Standard for groundnut oil
 
-NIS  388: 2000
+NIS 388: 2000
 
 7
 
@@ -1690,7 +1690,7 @@ NIS /IEC 60335-1:2004
 
 Household and similar electrical appliance safefy-pt1-particular requirements for floor treatment machine and net treatment machines.
 
-NIS/IEC  60335-2-10:20044
+NIS/IEC 60335-2-10:20044
 
 KITCHEN EQUIPMENT
 
@@ -1698,13 +1698,13 @@ KITCHEN EQUIPMENT
 
 Standard for kitchen cabinets and filaments
 
-NIS  496: 2004
+NIS 496: 2004
 
 2.
 
 Standards for plastic tableware
 
-NIS  540: 2006
+NIS 540: 2006
 
 3.
 
@@ -1722,73 +1722,73 @@ NIS 062: 1980
 
 Household micro wave ovens- methods for measuring performance.
 
-NIS/IEC  60705: 2006
+NIS/IEC 60705: 2006
 
 6.
 
 Household and similar electrical appliance safety-pt 2-6-particular requirement for stationary cooking ranges, hobs ovens and similar appliances.
 
-NIS/IEC  60335-2-6: 2005
+NIS/IEC 60335-2-6: 2005
 
 7.
 
 Household and similar electrical appliance safety-pt 2-9-particular requirements for grills, toasters and similar portable cooking appliances.
 
-NIS/IEC  60335-2-9  2006
+NIS/IEC 60335-2-9 2006
 
 8.
 
 Household and similar electrical appliance safety-pt-2-25-particular requirements for microwave ovens, including combination microwave ovens.
 
-NIS/IEC  60335-2-25:2005
+NIS/IEC 60335-2-25:2005
 
 9.
 
 Electric cooking ranges, bobs ovens and grills for household use-methods for measuring performance.
 
-NIS/IEC  60335:2006
+NIS/IEC 60335:2006
 
 10
 
 Standards for particular requirements for refrigerators and food freezers
 
-ICS  361:1997
+ICS 361:1997
 
 11.
 
 Household and similar electrical appliance safety-pt-2-24-particular requirements for refrigerating appliances, ice cream appliances and ice makers.
 
-NIS/IEC  60335-2-24:2005
+NIS/IEC 60335-2-24:2005
 
 12.
 
 Specification for galvanized steel bucket for general use.
 
-NIS  029:1973
+NIS 029:1973
 
 13.
 
-Specification for matchets  for general use.
+Specification for matchets for general use.
 
-NIS  242; 1988
+NIS 242; 1988
 
 13
 
 Household and similar electrical appliance safety-pt 2-12-particular requirements for warming plates and similar.
 
-NIS/IEC  60335-2-12:2002
+NIS/IEC 60335-2-12:2002
 
 14.
 
 Household and similar electrical appliance safety-pt 2-13-particular requirements for kitchen machines.
 
-NIS/IEC  60335-2-13:2004
+NIS/IEC 60335-2-13:2004
 
 15.
 
 Household and similar electrical appliance safety-pt-2-14-particular requirements for kitchen machines.
 
-NIS/IEC  60335-2-14:2002
+NIS/IEC 60335-2-14:2002
 
 LAUNDRY APPLIANCES
 
@@ -1796,25 +1796,25 @@ LAUNDRY APPLIANCES
 
 Standard for electric iron.
 
-NIS  103: 1978
+NIS 103: 1978
 
 2.
 
 Household and similar electrical appliance safety-pt 2-3-particular requirements for electric irons.
 
-NIS/IEC  60335-2-3;2005
+NIS/IEC 60335-2-3;2005
 
 3
 
 Electric irons for household or similar use method for measuring performance
 
-NIS/IEC  60311:2006
+NIS/IEC 60311:2006
 
 4.
 
 Household And similar electrical appliance safety-pt 2-7-particular requirements for washing machines.
 
-NIS/IEC  60335-2-7: 2004
+NIS/IEC 60335-2-7: 2004
 
 CLEANING APPLIANCES
 
@@ -1822,13 +1822,13 @@ CLEANING APPLIANCES
 
 Standard for safety of household and similar electrical appliances-particular requirements for vacuum cleaners.
 
-NIS  353:1997
+NIS 353:1997
 
 2.
 
 Household and similar electrical appliance safety-pt 2-2-particular requirement or vacuum cleaners and water suction cleaning appliances.
 
-NIS/IEC  60335-2-2:2004
+NIS/IEC 60335-2-2:2004
 
 DOMESTIC, COMMERCIAL AND INSUSTRIAL HEATING APPLIANCES
 
@@ -1836,13 +1836,13 @@ DOMESTIC, COMMERCIAL AND INSUSTRIAL HEATING APPLIANCES
 
 Standard for particular requirements for appliances for heating liquids.
 
-NIS/IEC  60335-2-15:2005
+NIS/IEC 60335-2-15:2005
 
 2.
 
 Household and similar electrical appliance satety-pt-2-15-particular requirements for appliances for heating liquids.
 
-NIS/IEC  60335-2-15:2005
+NIS/IEC 60335-2-15:2005
 
 FURNITURE
 
@@ -1850,7 +1850,7 @@ FURNITURE
 
 Specification for furniture-synthetic plastic chairs.
 
-NIS  464:2004
+NIS 464:2004
 
 2.
 
@@ -1874,7 +1874,7 @@ NIS 082: 1980
 
 Specifications for woven blanket
 
-NIS  563: 2007
+NIS 563: 2007
 
 BODY CARE EQUIPMENT
 
@@ -1882,25 +1882,25 @@ BODY CARE EQUIPMENT
 
 Standard for nylon tooth brushes.
 
-NIS  009:1973
+NIS 009:1973
 
 2.
 
 Specification for nylon monofilaments used for tooth brushes.
 
-NIS  010: 1973
+NIS 010: 1973
 
 3.
 
 Standard for sanitary pads.
 
-NIS  291:1992
+NIS 291:1992
 
 4.
 
 Household and similar electrical appliance safety-pt 2-8-particular requirements for shavers, hair clippers and similar appliances
 
-NIS/IEC  6O335-2-8:2005
+NIS/IEC 6O335-2-8:2005
 
 MISCELLANEOUS DOMESTIC AND COMMERCIAL EQUIPMENT
 
@@ -1908,49 +1908,49 @@ MISCELLANEOUS DOMESTIC AND COMMERCIAL EQUIPMENT
 
 Standards for safety matches.
 
-NIS  01:1992
+NIS 01:1992
 
 2.
 
 Standard for ball point pens.
 
-NIS  024:1979
+NIS 024:1979
 
 3.
 
 Standard for ball point pens.
 
-NIS  037:1974
+NIS 037:1974
 
 4.
 
 Standards for ball point pen fills.
 
-NIS  038:1974
+NIS 038:1974
 
 5.
 
 Standard for ball point pen ink.
 
-NIS  039:1974
+NIS 039:1974
 
 6.
 
 Standard for glass globes for hurricane lantern
 
-NIS  107: 1978
+NIS 107: 1978
 
 7.
 
 Standard for mosquito coils.
 
-NIS  286: 1992
+NIS 286: 1992
 
 8.
 
 Specification for hurricane lantern.
 
-NIS  412:2000
+NIS 412:2000
 
 CONSTRUCTION MATERIALS AND BUILDING
 
@@ -2018,7 +2018,7 @@ CONSTRUCTION MATERIALS
 
 Portland blast furnace cement.
 
-NIS  015:1980
+NIS 015:1980
 
 2.
 
@@ -2048,11 +2048,11 @@ NCP 10:2003
 
 Code of care labeling of textiles using symbols (NIS 443:2003)
 
-NCP  11:2003
+NCP 11:2003
 
 7.
 
-Cement:-Pt. 1:  Composition, specifications and conformity criteria for common cements.
+Cement:-Pt. 1: Composition, specifications and conformity criteria for common cements.
 
 NIS 444-1:2003
 
@@ -2096,115 +2096,115 @@ NIS 449: 2003
 
 Standard for precast concrete paving blocks
 
-NIS  451: 2003
+NIS 451: 2003
 
 15.
 
-Standard for pavements constructed with concrete paving blocks. Pt. 1:  Guide for the structural design of lightly trafficked pavement.
+Standard for pavements constructed with concrete paving blocks. Pt. 1: Guide for the structural design of lightly trafficked pavement.
 
-NIS  451-1:2003
+NIS 451-1:2003
 
 16.
 
 Methods of testing fly ash-Determination of Calcium oxide content.
 
-NIS  452: 2003
+NIS 452: 2003
 
 17.
 
 Methods of testing cement-pozzolanity test for pozzolanic cement.
 
-NIS  453:2003
+NIS 453:2003
 
 18.
 
 Test for geometric properties of aggregate-Assessment of fineness- Methylene blue test.
 
-NIS  454: 2003
+NIS 454: 2003
 
 19.
 
 Methods of testing cement- Taking or preparing samples of cement.
 
-NIS  455:2003
+NIS 455:2003
 
 20.
 
 Methods for the sampling and the testing of minerals aggregate, sand and filler.
 
-NIS  014: 1974
+NIS 014: 1974
 
 21.
 
 Schedule of unit weight of building blocks.
 
-NIS  017: 1974
+NIS 017: 1974
 
 22.
 
 Specification for clay bricks and blocks.
 
-NIS  018: 1974
+NIS 018: 1974
 
 23.
 
 Standard for asbestos cement products corrugated sheet and fitting for roofing and cladding.
 
-NIS  262: 1989
+NIS 262: 1989
 
 24.
 
 Specification for PVC vinyl asbestos floor tiles.
 
-NIS  035:1989
+NIS 035:1989
 
 25.
 
 Standard for asbestos cement flat sheets.
 
-NIS  363: 1997
+NIS 363: 1997
 
 26.
 
 Standard for fibre reinforced roofing sheets.
 
-NIS  366: 11997
+NIS 366: 11997
 
 27.
 
 Standard for stabilized earth bricks.
 
-NIS  369: 1997
+NIS 369: 1997
 
 28.
 
-Specification for burnt  building units.
+Specification for burnt building units.
 
-NIS  074: 1975
+NIS 074: 1975
 
 29.
 
 Standard for sand crete blocks.
 
-NIS  087: 2000
+NIS 087: 2000
 
 30.
 
 Concrete roofing tiles and fittings for roof covering and wall claddings-test method NIS 552: 2006
 
-NIS  BS  EN  490:2004
+NIS BS EN 490:2004
 
 31.
 
 Concrete roofing tiles and fittings for roof covering and wall claddings-specification NIS 553:2006
 
-NIS  BS EN 491:2004
+NIS BS EN 491:2004
 
 32.
 
 Specification for aggregates from natural sources for concrete.
 
-NIS  013: 1974
+NIS 013: 1974
 
 33.
 
@@ -2214,27 +2214,27 @@ NCP 001-1:1973
 
 34.
 
-Fibre cement flat sheet (NIS  549:2006)
+Fibre cement flat sheet (NIS 549:2006)
 
-NIS  ISO 8336: 2006)
+NIS ISO 8336: 2006)
 
 35.
 
 Fibre cement fascia board (NIS 550: 2006)
 
-NIS  ISO 8336:2006
+NIS ISO 8336:2006
 
 36.
 
-Product in fibre reinforcement cement- long corrugated or a symmetrical sectional sheet and fittings for roofing and claddings. (NIS  551: 2006)
+Product in fibre reinforcement cement- long corrugated or a symmetrical sectional sheet and fittings for roofing and claddings. (NIS 551: 2006)
 
-NIS  ISO  390: 2006
+NIS ISO 390: 2006
 
 37.
 
 Specification for bending dimensions and scheduling of bars for the reinforcement of concrete.
 
-(NIS  551; 2006)
+(NIS 551; 2006)
 
 PROTECTION OF AND IN BUILDINGS
 
@@ -2242,7 +2242,7 @@ PROTECTION OF AND IN BUILDINGS
 
 Fire tests on building materials and structures.
 
-NIS  30: 1973
+NIS 30: 1973
 
 INSTALLATIONS IN BUILDING
 
@@ -2250,7 +2250,7 @@ INSTALLATIONS IN BUILDING
 
 Standard for China wash down WC pans with horizontal outlet.
 
-NIS  304: 2004
+NIS 304: 2004
 
 Standards Title
 
@@ -2362,7 +2362,7 @@ NIS 357: 1997
 
 10.
 
-Standard for Insulation Resistance  Tester
+Standard for Insulation Resistance Tester
 
 NIS 358: 1997
 
@@ -2410,7 +2410,7 @@ NIS/IEC 60317-0-2: 2005
 
 18.
 
-Specification for Particular Types of Winding Wires – Pt.-1-General  Requirement Enameled Rectangular Copper Wire
+Specification for Particular Types of Winding Wires – Pt.-1-General Requirement Enameled Rectangular Copper Wire
 
 NIS/IEC 60317-0-: 2005
 
@@ -2622,7 +2622,7 @@ NIS/IEC 60884-2-6:1997
 
 52.
 
-IEC System of plugs and socket-outlets for Household and Similar Purposes-Pt-3: SELV Plugs and  Sockets. 16A, 6V, 12V, 24V, 48V AC and DC.
+IEC System of plugs and socket-outlets for Household and Similar Purposes-Pt-3: SELV Plugs and Sockets. 16A, 6V, 12V, 24V, 48V AC and DC.
 
 NIS/IEC 60906-3: 1997
 
@@ -2716,7 +2716,7 @@ GALVANISED CELLS AND BATTERIES
 
 66.
 
-Primary batteries – Pt –1 -  General Requirement
+Primary batteries – Pt –1 - General Requirement
 
 NIS/IEC 60086-1: 2000
 
@@ -3058,7 +3058,7 @@ NIS ISO/IEC Guide 7: 1994
 
 General Criteria for Suppliers Declaration of Conformity
 
-NIS ISO/IEC  Guide 23: 1982
+NIS ISO/IEC Guide 23: 1982
 
 24.
 
@@ -3470,7 +3470,7 @@ NIS 178: 1983
 
 13.
 
-Metallic and Non-Metallic Coating Definition of terms and  Thickness Tests
+Metallic and Non-Metallic Coating Definition of terms and Thickness Tests
 
 NIS 179: 1983
 
@@ -3756,7 +3756,7 @@ NIS 295:1993
 
 Methods of testing flexible polyurethane foam.
 
-NIS  053:1975
+NIS 053:1975
 
 17.
 
@@ -4140,7 +4140,7 @@ NIS 214: 1984
 
 2.
 
-Road Vehicles Registration for Government Approval Inspection  Station
+Road Vehicles Registration for Government Approval Inspection Station
 
 NIS 224: 1987
 
@@ -4236,7 +4236,7 @@ COMMERCIAL VEHICLES
 
 17.
 
-Road Vehicles Inspections and Testing  Procedures for Motor Vehicles and Semi Trailer
+Road Vehicles Inspections and Testing Procedures for Motor Vehicles and Semi Trailer
 
 NIS 148: 1982
 
@@ -4346,7 +4346,7 @@ NIS/IEC 60670-1: 2002
 
 9.
 
-Boxes and Enclosures for Electrical Accessories for Household and Similar Fixed  Electrical Installations – Pt – 23: Particular Requirements for Floor Boxes and Enclosures
+Boxes and Enclosures for Electrical Accessories for Household and Similar Fixed Electrical Installations – Pt – 23: Particular Requirements for Floor Boxes and Enclosures
 
 NIS/IEC 60670-23: 2006
 
@@ -5062,7 +5062,7 @@ NIS 546:2006
 
 Standard for Shoe upper leather
 
-NIS  565:2007
+NIS 565:2007
 
 56.
 

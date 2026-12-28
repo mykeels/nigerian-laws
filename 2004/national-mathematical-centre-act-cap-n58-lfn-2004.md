@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -66,7 +66,7 @@ An Act to establish the National Mathematical Centre to, amongst other, train an
 
 [1989 No. 40.]
 
-[1st January, 1988]                                                        [Commencement.]
+[1st January, 1988] [Commencement.]
 
 ### PART I
 
@@ -146,11 +146,11 @@ The Centre shall—
 
 (f) prepare Nigeria for a leading role in mathematical sciences;
 
-(g) attract good mathematical scientists from all  over the world into the service of Nigeria;
+(g) attract good mathematical scientists from all over the world into the service of Nigeria;
 
 (h) encourage and support activities leading to the improvement of the teaching and learning of mathematical sciences at all levels;
 
-(i) provide facilities for scientific conferences  and the publication of the proceedings arising therefrom;
+(i) provide facilities for scientific conferences and the publication of the proceedings arising therefrom;
 
 (j) tackle national set goals in the development of mathematical sciences;
 
@@ -162,7 +162,7 @@ The Centre shall—
 
 (n) establish and execute a visiting programme for mathematical scientists, under which mathematical scientists can visit the Centre for short periods, to work on their individual research problems using the library, computing and other facilities of the Centre; and
 
-(o) perform such other functions that are related  to those set out in this section and do such other things as are, in the opinion of the Council, necessary or expedient for carrying out the functions of the Centre under this Act.
+(o) perform such other functions that are related to those set out in this section and do such other things as are, in the opinion of the Council, necessary or expedient for carrying out the functions of the Centre under this Act.
 
 6. Powers of the Centre
 
@@ -200,7 +200,7 @@ Staff of the Centre
 
 8. Staff regulations
 
-(1) The Council may, subject to the provisions of  this Act, make staff regulations relating generally to the conditions of service of  the employees of the Centre and, without prejudice to the generality of the foregoing, such regulations may provide for—
+(1) The Council may, subject to the provisions of this Act, make staff regulations relating generally to the conditions of service of the employees of the Centre and, without prejudice to the generality of the foregoing, such regulations may provide for—
 
 (a) the appointment, promotion and discipline (including dismissal) of employees of the Centre; and
 
@@ -274,7 +274,7 @@ Financial provisions
 
 13. Annual report
 
-The Council shall, not later than 31 December in each year, submit to the President a report in such form as the Minister may, from time  to time, direct, on the activities of the Centre during the preceding year and shall include in such report the audited accounts of the Centre.
+The Council shall, not later than 31 December in each year, submit to the President a report in such form as the Minister may, from time to time, direct, on the activities of the Centre during the preceding year and shall include in such report the audited accounts of the Centre.
 
 ### PART VI
 
@@ -342,7 +342,7 @@ Miscellaneous
 
 (5) The validity of any proceeding of the Council or of a committee thereof, shall not be affected by any vacancy in the membership of the Council or a committee or by any defect in the appointment of any member of the Council or a committee, or by reason that a person not entitled to do so, took part in the proceedings.
 
-(6) Any member of the Council or any person holding office on a committee of the Council who has a personal interest in any contractor arrangement entered into or proposed to be considered by the Council or a committee thereof, shall forthwith disclose his interest to the Council and shall not  vote on any question relating to the contract or arrangement.
+(6) Any member of the Council or any person holding office on a committee of the Council who has a personal interest in any contractor arrangement entered into or proposed to be considered by the Council or a committee thereof, shall forthwith disclose his interest to the Council and shall not vote on any question relating to the contract or arrangement.
 
 NATIONAL MATHEMATICAL CENTRE ACT
 

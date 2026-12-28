@@ -1,4 +1,4 @@
-# 
+#
 
 EXPLANATORY MEMORANDUM
 
@@ -20,7 +20,7 @@ CHARTERED INSTITUTE OF STOCKBROKERS (AMENDMENT) ACT, 2016
 
 An Act amends the Chartered Institute of Stockbrokers Act Cap. C9, Laws of the Federation of Nigeria, 2004 to increase the penalties prescribed; and for related matters.
 
-[20TH DECEMBER, 2017]                    Commencement.
+[20TH DECEMBER, 2017] Commencement.
 
 ENACTED by the National Assembly of the Federal Republic of Nigeria—
 

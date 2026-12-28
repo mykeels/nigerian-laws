@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENTOF SECTIONS
 
@@ -58,7 +58,7 @@ An Act to establish the Chartered Institute of Stockbrokers to regulate the acti
 
 [1992 No. 105.]
 
-[Commencement.]                    [2nd August, 1992]
+[Commencement.] [2nd August, 1992]
 
 1. Establishment of the Chartered Institute of Stockbrokers
 
@@ -342,7 +342,7 @@ Providedthat the Council may, for any reason which seems to it sufficient, direc
 
 (6) When the Tribunal gives a direction under subsection (1) of this section, the Tribunal shall cause notice of the direction to be served on the person to whom it relates.
 
-(7)`     The person to whom such a direction relates may, at any time within twenty-eight days from the date of service on him of the direction, appeal against the direction to the Federal High Court and the Tribunal may appear as respondent to the appeal and, for the purpose of enabling directions to be given as to the costs of the appeal and of proceedings before the Tribunal, the Tribunal shall be deemed to be a party thereto whether or not it appears on the hearing of the appeal.
+(7)` The person to whom such a direction relates may, at any time within twenty-eight days from the date of service on him of the direction, appeal against the direction to the Federal High Court and the Tribunal may appear as respondent to the appeal and, for the purpose of enabling directions to be given as to the costs of the appeal and of proceedings before the Tribunal, the Tribunal shall be deemed to be a party thereto whether or not it appears on the hearing of the appeal.
 
 (8) A direction of the Tribunal given under subsection (1) of this section shall take effect where-
 

@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -74,7 +74,7 @@ REVENUE MOBILIZATION, UTILIZATION AND FISCAL COMMISSION ACT..
 
 An Act to establish the Revenue Mobilisation, Allocation and Fiscal Commission with the functions, amongst others, of monitoring the accruals to and disbursement of revenue from the Federal Account and reviewing, from time to time, the revenue allocation formulae to ensure conformity with changing realities.
 
-[29th December, 1989]                 [Commencement.]
+[29th December, 1989] [Commencement.]
 
 ### PART I
 
@@ -94,7 +94,7 @@ The Commission shall consist of a chairman and one member from each State of the
 
 Provided that where that person has been duly appointed he shall, on his appointment, be deemed to have resigned or where appropriate, withdrawn or retired from his former office as from the date of the appointment.
 
-(2) No person shall be qualified for further appointment to the Commission if, having previously been appointed as a member otherwise than as an ex-officio member of the Commission, he has been re-appointed for a further term as a member of the Commission.
+(2) No person shall be qualified for further appointment to the Commission if, having previously been appointed as a member otherwise than as an ex-officio member of the Commission, he has been re-appointed for a further term as a member of the Commission.
 
 4. Tenure of office
 
@@ -188,7 +188,7 @@ There shall be appointed by the President, a secretary who shall carry out such 
 
 (2) The Commission may, if it deems it necessary to do so and with approval of the President, appoint persons not in the public service of the Federation to perform such duties as the Commission may direct.
 
-11. Service in the Commission to be pensionable
+11. Service in the Commission to be pensionable
 
 (1) Service in the Commission is hereby declared as public service for the purpose of the Pensions Act.
 
@@ -200,7 +200,7 @@ There shall be appointed by the President, a secretary who shall carry out such 
 
 Financial provisions and reports
 
-12. Establishment of fund by the Commission
+12. Establishment of fund by the Commission
 
 (1) The Commission shall establish and maintain a fund consisting of such moneys as may in each financial year be appropriated by the government of the Federation for the purposes of the Commission.
 
@@ -238,9 +238,9 @@ Interpretation
 
 In this Act, unless the context otherwise requires-
 
-"chairman" means the chairman of the Commission appointed under section 2 of this Act;
+"chairman" means the chairman of the Commission appointed under section 2 of this Act;
 
-"Commission" means the Commission established under section 153 (1) of the Constitution of the Federal Republic of Nigeria and section 1 of this Act;
+"Commission" means the Commission established under section 153 (1) of the Constitution of the Federal Republic of Nigeria and section 1 of this Act;
 
 "functions" includes powers and duties;
 
@@ -248,7 +248,7 @@ In this Act, unless the context otherwise requires-
 
 meanings assigned to them respectively in subsection (1) of section 318 of the Constitution of the Federal Republic of Nigeria 1999; and
 
-"secretary" means the secretary of the Commission appointed under section 9 of this Act.
+"secretary" means the secretary of the Commission appointed under section 9 of this Act.
 
 16. Short title
 

@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -12,7 +12,7 @@ ARRANGEMENT OF SECTIONS
 
 An Act to provide for the establishment of a teaching hospital and for a Board of Management for the hospital.
 
-[Commencement]                         [16th October, 1952]
+[Commencement] [16th October, 1952]
 
 1. Short title.
 

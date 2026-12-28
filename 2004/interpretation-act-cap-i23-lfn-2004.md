@@ -98,7 +98,7 @@ INTERPRETATION ACT
 
 An Act to provide for the construction and interpretation of Acts of the National Assembly and certain other instruments; and for purposes connected therewith. [1964 No. 1.]
 
-[20th January, 1964]                                                                 [Commencement.]
+[20th January, 1964] [Commencement.]
 
 Preliminary
 
@@ -114,7 +114,7 @@ Operation of enactments
 
 (2) Where no other provision is made as to the time when a particular enactment is to come into force, it shall, subject to the following subsection, come into force-
 
-(a) in the case of an enactment contained in an Act of the National Assembly, on  the day when the Act is passed;
+(a) in the case of an enactment contained in an Act of the National Assembly, on the day when the Act is passed;
 
 (b) in any other case, on the day when the enactment is made.
 
@@ -158,7 +158,7 @@ Operation of enactments
 
 (d) affect any penalty, forfeiture or punishment incurred in respect of any offence committed under the enactment;
 
-(e) affect any investigation, legal proceeding or remedy in respect of any such right, privilege, obligation, liability, penalty, forfeiture or punishment, and any such investigation, legal proceeding or remedy may be instituted, continued or enforced, and any such penalty, forfeiture or punishment may be imposed, as if the enactment had not been repealed.
+(e) affect any investigation, legal proceeding or remedy in respect of any such right, privilege, obligation, liability, penalty, forfeiture or punishment, and any such investigation, legal proceeding or remedy may be instituted, continued or enforced, and any such penalty, forfeiture or punishment may be imposed, as if the enactment had not been repealed.
 
 (2) When an enactment expires, lapses or otherwise ceases to have effect, the provisions of subsection (1) of this section shall apply as if the enactment had then been repealed.
 

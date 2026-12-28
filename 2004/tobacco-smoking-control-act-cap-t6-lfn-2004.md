@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -20,9 +20,9 @@ SCHEDULES
 
 TOBACCO SMOKING (CONTROL) ACT
 
-An Act to provide for the control of smoking in certain places and advertisement of tobacco in Nigeria.
+An Act to provide for the control of smoking in certain places and advertisement of tobacco in Nigeria.
 
-[1st October, 1990]       [Commencement]
+[1st October, 1990] [Commencement]
 
 1. Control of tobacco smoking
 
@@ -46,7 +46,7 @@ No person shall, as horn the commencement of this Act, smoke tobacco in the plac
 
 4. Penalties for smoking, etc., in prohibited areas
 
-Any person who smokes tobacco contrary to the provisions of this Act shall be guilty of an offence under this Act and shall be liable on conviction to a fine of not less than N200 and not exceeding N 1,000 or to imprisonment to a term of not less than one month and not exceeding two years or to both such fine and imprisonment.
+Any person who smokes tobacco contrary to the provisions of this Act shall be guilty of an offence under this Act and shall be liable on conviction to a fine of not less than N200 and not exceeding N 1,000 or to imprisonment to a term of not less than one month and not exceeding two years or to both such fine and imprisonment.
 
 5. Penalty for advertising, selling, etc., of tobacco
 
@@ -62,13 +62,13 @@ Any person who smokes tobacco contrary to the provisions of this Act shall be gu
 
 (d) every person who was purporting to act in any such capacity as aforesaid,
 
-shall be guilty of an offence and shall be liable on conviction to a fine not exceeding N 5,OOO or to imprisonment for a term not exceeding three years or to both such fine and imprisonment as if he had himself committed the offence, unless he proves that the act or omission constituting the offence took place without his knowledge, consent or connivance.
+shall be guilty of an offence and shall be liable on conviction to a fine not exceeding N 5,OOO or to imprisonment for a term not exceeding three years or to both such fine and imprisonment as if he had himself committed the offence, unless he proves that the act or omission constituting the offence took place without his knowledge, consent or connivance.
 
 6. Interpretation
 
 In this Act, unless the context otherwise requires-
 
-"tobacco" includes manufactured and unmanufactured tobacco of every description which is processed and used for smoking in pipes, cigars and cigarettes.
+"tobacco" includes manufactured and unmanufactured tobacco of every description which is processed and used for smoking in pipes, cigars and cigarettes.
 
 SCHEDULES
 

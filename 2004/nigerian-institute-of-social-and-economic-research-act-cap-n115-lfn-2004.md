@@ -14,7 +14,7 @@
 
 7. Offices and premises.
 
-8. Application of  Pensions Act, etc.
+8. Application of Pensions Act, etc.
 
 9. Financial provisions.
 
@@ -42,7 +42,7 @@ NIGERIAN INSTITUTE OF SOCIAL AND ECONOMIC RESEARCH ACT
 
 An Act to establish the Nigerian Institute of Social and Economic Research as an autonomous institution under a governing council and to confer on it, amongst other things, the functions of providing consultancy services to the Federal and State Governments in the field of economic and social development and to conduct research into the social and economic problems of Nigeria.
 
-[14th December, 1997]               [Commencement.]
+[14th December, 1997] [Commencement.]
 
 1. Establishment of the Nigerian Institute of Social and Economic Research
 
@@ -126,7 +126,7 @@ Subject to section 3 of this Act, the Institute shall have the following functio
 
 8. Application of Pensions Act, etc.
 
-(1) The Federal Civil Service Commission may by order published in the Federal Gazette declarethe office of the Director or of any person employed by the Council to be a pensionable office for the purposes of the Pensions Act.
+(1) The Federal Civil Service Commission may by order published in the Federal Gazette declarethe office of the Director or of any person employed by the Council to be a pensionable office for the purposes of the Pensions Act.
 
 (2) Subject to subsections (3) and (4) of this section, the Pensions Act shall, in its application by virtue of the foregoing subsection to any office, have effect as if the office were in the public service of the Federation within the meaning of the Constitution of the Federal Republic of Nigeria 1999.
 
@@ -172,13 +172,13 @@ The transitional provisions in the Second Schedule to this Act shall have effect
 
 In this Act, unless the context otherwise requires-
 
-"Council" means the Council established by section 1 (2) of this Act;
+"Council" means the Council established by section 1 (2) of this Act;
 
-"Director" means the Director appointed pursuant to section 5 of this Act;
+"Director" means the Director appointed pursuant to section 5 of this Act;
 
-"Institute" means the Nigerian Institute of Social and Economic Research established by section 1(1) of this Act;
+"Institute" means the Nigerian Institute of Social and Economic Research established by section 1(1) of this Act;
 
-"Minister" means the Minister responsible for economic development.
+"Minister" means the Minister responsible for economic development.
 
 15. Short title
 
@@ -190,7 +190,7 @@ Supplementary provisions relating to the Council, etc.
 
 Terms of service
 
-1. (1) A member of the Council holding office by virtue of section 2 (g) and (h) of this Act shall hold office for a term of three years and subject to the provisions of sub-paragraph (2) of this paragraph shall be eligible for reappointment.
+1. (1) A member of the Council holding office by virtue of section 2 (g) and (h) of this Act shall hold office for a term of three years and subject to the provisions of sub-paragraph (2) of this paragraph shall be eligible for reappointment.
 
 (2) The office of a member of the Council mentioned in sub-paragraph (1) of this paragraph shall become vacant if-
 
@@ -198,7 +198,7 @@ Terms of service
 
 (b) the Minister is satisfied that it is not in the interest of the Institute for the person appointed to continue in office and notifies the member in writing to that effect.
 
-2. Members of the Council not being ex-officio members may be paid such travelling and other allowances as may, from time to time, be approved by the Minister.
+2. Members of the Council not being ex-officio members may be paid such travelling and other allowances as may, from time to time, be approved by the Minister.
 
 3. The Council may act notwithstanding any vacancy in its membership or any defect in the appointment of a member or the absence of a member.
 
@@ -212,7 +212,7 @@ Committees
 
 (b) not more than five persons (who may not all be members of the Council), so however that any non-member of the Council co-opted to serve on any committee shall enjoy all the rights and privileges of a member except the right to vote and to count towards a quorum.
 
-(3) In this paragraph "chairman" means the chairman of a committee.
+(3) In this paragraph "chairman" means the chairman of a committee.
 
 Proceedings of the Council
 
@@ -224,7 +224,7 @@ Proceedings of the Council
 
 6. (1) Every question put before the Council at a meeting shall be decided by a majority of the votes of the members present and voting.
 
-(2) The quorum for meetings of the Council shall be six of whom at least two shall be persons appointed under section 2 (b), (c) and (d) ofthis Act.
+(2) The quorum for meetings of the Council shall be six of whom at least two shall be persons appointed under section 2 (b), (c) and (d) ofthis Act.
 
 (3) The chairman shall at any meeting, have a vote and in the case of an equality of votes, may exercise a casting vote.
 
@@ -240,7 +240,7 @@ Proceedings of the Council
 
 (c) by reason of the fact that any person not entitled to do so took part in the proceedings.
 
-9. Subject to the provisions of this Act, the Council may make standing orders with respect to the holding of meetings, the nature of notice to be given, the proceedings thereat, the keeping of minutes of such proceedings and the custody and production for inspection of such minutes.
+9. Subject to the provisions of this Act, the Council may make standing orders with respect to the holding of meetings, the nature of notice to be given, the proceedings thereat, the keeping of minutes of such proceedings and the custody and production for inspection of such minutes.
 
 Miscellaneous
 
@@ -264,9 +264,9 @@ Nigerian Institute of Social and Economic Research, Ibadan
 
 2. As from the date of commencement of this Act-
 
-(a) all rights, interests, obligations and liabilities of the old Institute existing immediately before the commencement of this Act under any contract or instrument, or at law or in equity apart from any contract or instrument shall, by virtue of this Act, be assigned and vested in the Council;
+(a) all rights, interests, obligations and liabilities of the old Institute existing immediately before the commencement of this Act under any contract or instrument, or at law or in equity apart from any contract or instrument shall, by virtue of this Act, be assigned and vested in the Council;
 
-(b) any such contract or instrument as mentioned in sub-paragraph (a) of this paragraph shall be of the same force and effect against or in favour of the Council and shall be enforceable as fully and effectively as if instead of the old Institute, the Council had been named therein or had been a party thereto; and
+(b) any such contract or instrument as mentioned in sub-paragraph (a) of this paragraph shall be of the same force and effect against or in favour of the Council and shall be enforceable as fully and effectively as if instead of the old Institute, the Council had been named therein or had been a party thereto; and
 
 (c) the Council shall be subject to all obligations and liabilities to which the old Institute was subject immediately before the date of commencement of this Act, and all other persons shall as from the date of commencement of this Act have the same rights, powers and remedies against the Council as they had against the old Institute immediately before the date of commencement of this Act.
 
@@ -274,7 +274,7 @@ Nigerian Institute of Social and Economic Research, Ibadan
 
 4. Notwithstanding the provisions of the University of lbadan Act or of any statutes made thereunder or any provision of this Act but subject to such directions as may be issued by the Council, any person who immediately before the date of commencement of this Act held office under the old Institute shall be deemed to have been transferred to the new Institute established under this Act on terms and conditions not less favourable than those obtaining immediately before the commencement of this Act; and service under the old Institute shall be deemed to be service under the new Institute established under this Act for pensions purposes.
 
-5. Within the twelve months next after the commencement of this Act, the Minister, if he thinks fit, may by order in the Federal Gazette make additional transitional or saving provisions for the better carrying out of the objectives of this Schedule.
+5. Within the twelve months next after the commencement of this Act, the Minister, if he thinks fit, may by order in the Federal Gazette make additional transitional or saving provisions for the better carrying out of the objectives of this Schedule.
 
 NIGERIAN INSTITUTE OF SOCIAL AND ECONOMIC RESEARCH ACT
 

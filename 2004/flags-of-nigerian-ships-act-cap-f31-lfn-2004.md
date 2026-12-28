@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -20,7 +20,7 @@ An Act to make provision for flags to be worn by Nigerian ships other than those
 
 [1968 No. 29.]
 
-[14th May, 1968]                                                                                    [Commencement. ]
+[14th May, 1968] [Commencement. ]
 
 1. Ensigns for use on Nigerian ships
 

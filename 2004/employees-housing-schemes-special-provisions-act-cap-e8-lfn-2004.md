@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENTOF SECTIONS
 
@@ -38,7 +38,7 @@ EMPLOYEESHOUSING SCHEMES (SPECIAL PROVISIONS) ACT
 
 An Act to make it obligatory for every employer of labour so designated by order to establish, execute and maintain a housing scheme for its employees in every State or part thereof where its establishment is not less than 500 employees and to provide for matters connected therewith.
 
-[20th August, 1979]                     [Commencement.]
+[20th August, 1979] [Commencement.]
 
 1. Provision of housing scheme for employees made obligatory in certain cases
 
@@ -48,7 +48,7 @@ An Act to make it obligatory for every employer of labour so designated by order
 
 (a) on or after the commencement of this Act has not less than 500 persons in his employment in any State in the Federation or any part thereof; or
 
-(b) is designated as such by the Minister, with the approval of the President,  either by reference to the number of employees (whether or not more than 500) or the turn-over of profits of the trade or business of the employer concerned or otherwise howsoever, and the name and other relevant particulars of every such designated employer shall be published by the Minister by order in the Federal Gazette.
+(b) is designated as such by the Minister, with the approval of the President, either by reference to the number of employees (whether or not more than 500) or the turn-over of profits of the trade or business of the employer concerned or otherwise howsoever, and the name and other relevant particulars of every such designated employer shall be published by the Minister by order in the Federal Gazette.
 
 (3) For the purposes of this Act, "provision of housing scheme" includes provision, on a rental basis, of separate dwellings or of blocks of flats for employees.
 
@@ -68,7 +68,7 @@ An Act to make it obligatory for every employer of labour so designated by order
 
 (a) convey his approval therefore with or without modifications and specify the time within which it shall be implemented; or
 
-(b) convey his intention to reject the proposals, so however that where,  subsequent to such notice to reject, the designated employer concerned makes the necessary adjustments, the Minister may convey approval for the scheme as provided in paragraph (a) of subsection (1) of this section.
+(b) convey his intention to reject the proposals, so however that where, subsequent to such notice to reject, the designated employer concerned makes the necessary adjustments, the Minister may convey approval for the scheme as provided in paragraph (a) of subsection (1) of this section.
 
 (2) Where a proposal is rejected in its entirety, the Minister shall set out the reasons for such rejection and the designated employer concerned shall, not later than three months after such rejection is notified to him, submit fresh proposals which conform in all respects to prescribed standards to the Minister and the provisions of subsection (1) of this section shall apply accordingly.
 
@@ -136,7 +136,7 @@ Notwithstandingany other provision of this Act, the Minister, with the prior app
 
 (c) a representative of any housing corporation established by law in the State;
 
-(d) one person to be appointed by the Commissioner aforesaid to represent the interest of   local governments in the State;
+(d) one person to be appointed by the Commissioner aforesaid to represent the interest of local governments in the State;
 
 (e) a representative of the Chambers of Commerce and Industry in the State;
 
@@ -200,13 +200,13 @@ Subject to the provisions of any other enactment or law in that behalf, the Pres
 
 (c) subsidies (if any) to be provided by the Federal Government or any other public authority;
 
-(d) the provision of medical facilities, schools, open spaces, playgrounds,  common laundry facilities and any other social facilities;
+(d) the provision of medical facilities, schools, open spaces, playgrounds, common laundry facilities and any other social facilities;
 
 (e) the determination of rents payable;
 
 (f) maintenance and upkeep of buildings and surroundings;
 
-(g) the appointment of a supervisory authority to ensure that infrastructural, super-structural and other facilities conform with the prescribed standards;  and
+(g) the appointment of a supervisory authority to ensure that infrastructural, super-structural and other facilities conform with the prescribed standards; and
 
 (h) such other matters as are required to be prescribed by this Act.
 

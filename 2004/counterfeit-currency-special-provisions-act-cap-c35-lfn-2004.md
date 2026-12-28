@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENTOF SECTIONS
 
@@ -40,7 +40,7 @@ COUNTERFEIT CURRENCY (SPECIAL PROVISIONS) ACT
 
 An Act to repeal and re-enact the Counterfeit Currency (Special Provisions) Act 1974 and to provide for the penalties of counterfeiting in currency and other ancillary matters.
 
-[31st December, 1983]                            [Commencement. ]
+[31st December, 1983] [Commencement. ]
 
 Penaltiesfor aggravated currency offences
 
@@ -62,15 +62,15 @@ Any person who, without lawful authority or excuse (the proof whereof shall lie 
 
 (a) imports or receives into Nigeria any false or counterfeit bank note or current coin resembling any bank note or current coin, knowing it to be false or counterfeit; or
 
-(b) exports from Nigeria, or puts on board any ship, vessel, boat, aircraft or other vehicle,  for the purpose of being so exported, any false or counterfeit bank note or current coin resembling any bank note or current coin, knowing it to be false or counterfeit, is guilty of an offence under this Act and on conviction thereof shall, whether the bank note or coin is legal tender in Nigeria or any other country, be sentenced to life imprisonment.
+(b) exports from Nigeria, or puts on board any ship, vessel, boat, aircraft or other vehicle, for the purpose of being so exported, any false or counterfeit bank note or current coin resembling any bank note or current coin, knowing it to be false or counterfeit, is guilty of an offence under this Act and on conviction thereof shall, whether the bank note or coin is legal tender in Nigeria or any other country, be sentenced to life imprisonment.
 
 (2) Any person who, without lawful authority or excuse (the proof whereof shall lie on the person accused), imports into Nigeria any puncheon, counter-puncheon, matrix, stamp, dye, pattern or mould in or upon which there is made or impressed or which will make or impress, or which is adapted and intended to make or impress, the figure, stamp, or apparent resemblance of both or either of the sides of any bank note or current coin or any part of both or either of the sides of any bank note or current coin or any part of both or either of those sides or any machinery, implement, utensil or material used or intended to be used for the forgery of a bank note or for falsely making a current coin, whether or not the bank note or current coin be legal tender in Nigeria, is guilty of an offence under this Act and on conviction thereof shall be sentenced to life imprisonment.
 
 (3) Any person who, without lawful authority or excuse (the proof whereof shall lie on the person accused) imports into Nigeria-
 
-(a) any edges, edging or other tool, collar, instrument or engine adapted or intended for the marking of coins round the edges with letters, graining or other marks or figures  apparently resembling those on the edges of any current coin which is legal tender in Nigeria, knowing it to be adapted or intended as aforesaid; or
+(a) any edges, edging or other tool, collar, instrument or engine adapted or intended for the marking of coins round the edges with letters, graining or other marks or figures apparently resembling those on the edges of any current coin which is legal tender in Nigeria, knowing it to be adapted or intended as aforesaid; or
 
-(b) any press for coinage, or any cutting engine or machine for cutting by force of a screw or  any other contrivance round blanks out of any metal or mixture of metals, knowing the press to be a press for coinage or knowing the engine or machine to have been used or  to be intended to be used for the false making or counterfeiting of any current coin, whether or not the current coin be legal tender in Nigeria, is guilty of an offence under this Act and shall on conviction thereof be sentenced to life imprisonment.
+(b) any press for coinage, or any cutting engine or machine for cutting by force of a screw or any other contrivance round blanks out of any metal or mixture of metals, knowing the press to be a press for coinage or knowing the engine or machine to have been used or to be intended to be used for the false making or counterfeiting of any current coin, whether or not the current coin be legal tender in Nigeria, is guilty of an offence under this Act and shall on conviction thereof be sentenced to life imprisonment.
 
 (4) Any person who, without lawful authority or excuse (the proof whereof shall lie on the person accused), orally or in writing makes any enquiry of any other person, whether such last mentioned person be in Nigeria or outside Nigeria-
 
@@ -92,7 +92,7 @@ Any person who, without lawful authority or excuse (the proof whereof shall lie 
 
 (b) has in his possession any counterfeit bank note or current coin, knowing it to be counterfeit; or
 
-(c) accepts from any other person in payment of a debt, in exchange for genuine bank notes or current coins or for any other purpose whatsoever any counterfeit bank note or current coin, knowing it to be counterfeit, Is guilty of an offence under this Act and upon conviction thereof shall be liable to imprisonment for a term not exceeding twenty-one years.
+(c) accepts from any other person in payment of a debt, in exchange for genuine bank notes or current coins or for any other purpose whatsoever any counterfeit bank note or current coin, knowing it to be counterfeit, Is guilty of an offence under this Act and upon conviction thereof shall be liable to imprisonment for a term not exceeding twenty-one years.
 
 (2) Any person who is found to be in possession of not more than fifty counterfeit bank notes or fifty counterfeit current coins is guilty of an offence under this Act and on conviction thereof, shall be sentenced to imprisonment for a term not exceeding ten years without the option of a fine.
 
@@ -124,11 +124,11 @@ Provisions as to arrest, discovery and seizure
 
 (a) any false or counterfeit bank note or current coin resembling any lawful bank note or current coin; or
 
-(b) any instrument, tool, engine, machinery, implement, utensil or material whatsoever  adapted and intended for the counterfeiting of any such bank note or coin, he shall seize the counterfeit bank note or coin or counterfeiting instrument or material and carry it forthwith before a police officer.
+(b) any instrument, tool, engine, machinery, implement, utensil or material whatsoever adapted and intended for the counterfeiting of any such bank note or coin, he shall seize the counterfeit bank note or coin or counterfeiting instrument or material and carry it forthwith before a police officer.
 
 (3) Where it is made to appear by information on oath before a Judge of the Federal High Court or any Magistrate that there is reasonable cause to suspect that any person has been concerned in counterfeiting any bank note or current coin, or has in his possession any counterfeit bank note or current coin or any counterfeiting instrument or any other machine used or intended to be used for making or counterfeiting any bank note or current coin or any counterfeiting material, it shall be lawful for the judge of the Federal High Court or any magistrate by warrant under his hand-
 
-(a) to cause any place whatsoever belonging to or in the occupation or under the control of  that person to be searched, either in the day or in the night; and
+(a) to cause any place whatsoever belonging to or in the occupation or under the control of that person to be searched, either in the day or in the night; and
 
 (b) to cause to be seized and carried forthwith before a superior police officer any counterfeit bank note or coin or counterfeiting instrument, machine or material found in any place so searched.
 

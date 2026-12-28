@@ -1,4 +1,4 @@
-# 
+#
 
 Arrangement of Sections
 
@@ -444,7 +444,7 @@ Bills of Exchange Act
 
 An Act to codify the law relating to bills of exchange, cheques and promissory notes
 
-[Commencement]            9th day of August 1917
+[Commencement] 9th day of August 1917
 
 ### Part I Preliminary
 
@@ -456,9 +456,9 @@ An Act to codify the law relating to bills of exchange, cheques and promissory n
 
 "action" includes a counter-claim and set-off;
 
-"banker" includes a body of persons whether incorporated or not who carry on the business of       banking;
+"banker" includes a body of persons whether incorporated or not who carry on the business of banking;
 
-"bankrupt" includes any person whose estate is vested in a trustee or assignee under the law     for the time being in force relating to bankruptcy;
+"bankrupt" includes any person whose estate is vested in a trustee or assignee under the law for the time being in force relating to bankruptcy;
 
 "bearer" means the person in possession of a bill or note which is payable to bearer;
 
@@ -468,9 +468,9 @@ An Act to codify the law relating to bills of exchange, cheques and promissory n
 
 "endorsement" means an endorsement completed by delivery;
 
-"holder" means the payee or endorsee of a bill or note who is in possession of it, or the               bearer thereof;
+"holder" means the payee or endorsee of a bill or note who is in possession of it, or the bearer thereof;
 
-"issue" means the first delivery of a bill or note, complete in form to a person who takes it as       a holder;
+"issue" means the first delivery of a bill or note, complete in form to a person who takes it as a holder;
 
 "note" means promissory note;
 
@@ -634,7 +634,7 @@ Provided that –
 
 (e) the acceptance of some one or more of the drawees, but not of all.
 
-20. (1) Where a simple signature on a blank stamped paper is delivered by the signer in order that it may be converted into a bill, it operates as a prima facie authority to fill it up as a complete bill for any amount the stamp will cover, using the signature for that of the drawer, or the acceptor, or an endorser; and, in like manner, when a bill is wanting in any material particular, the person in possession of it has a prima facie authority to fill up the omission in any way he thinks fit.
+20. (1) Where a simple signature on a blank stamped paper is delivered by the signer in order that it may be converted into a bill, it operates as a prima facie authority to fill it up as a complete bill for any amount the stamp will cover, using the signature for that of the drawer, or the acceptor, or an endorser; and, in like manner, when a bill is wanting in any material particular, the person in possession of it has a prima facie authority to fill up the omission in any way he thinks fit.
 
 (2) In order that any such instrument when completed may be enforceable against any person who became a party thereto prior to its completion, it must be filled up within a reasonable time, and strictly in accordance with the authority given; and reasonable time for this purpose is a question of fact:
 
@@ -718,7 +718,7 @@ Provided that nothing in this section shall affect the ratification of an author
 
 (a) It must be written on the bill itself and be signed by the endorser and the simple signature of the endorser on the bill, without any additional words, is sufficient;
 
-(b) An endorsement written on an allonge,or on a "copy" of a bill issued or negotiated in a country where "copies" are recognized is deemed to be written on the bill itself;
+(b) An endorsement written on an allonge,or on a "copy" of a bill issued or negotiated in a country where "copies" are recognized is deemed to be written on the bill itself;
 
 (c) It must be an endorsement of the entire bill, that is to say, an endorsement which purports to transfer to the endorsee a part only of the amount payable, or which purports to transfer the bill to two or more endorsees severally does not operate as a negotiation of the bill;
 
@@ -838,7 +838,7 @@ The provisions of this subsection do not apply to a partial acceptance, whereof 
 
 (b) where the bill is payable on demand, then, subject to the provisions of this Act, presentment must be made within a reasonable time after its issue, in order to render the drawer liable, and within a reasonable time after its endorsement, in order to render the endorser liable; and in determining what is a reasonable time, regard shall be had to the nature of the bill, the usage of trade with regard to similar bills, and the facts of the particular case;
 
-no person authorised to pay or refuse payment can be found there, no further presentment to the             drawee or acceptor is required;
+no person authorised to pay or refuse payment can be found there, no further presentment to the drawee or acceptor is required;
 
 (f) where a bill is drawn upon, or accepted by two or more persons who are not partners, and no place of payments specified, presentment must be made to them all;
 
@@ -1088,7 +1088,7 @@ Provided that, where a bill has been materially altered, but the alteration is n
 
 (2) The acceptor for honour is liable to the holder and to all the parties to bill subsequent to the party for whose honour he has accepted.
 
-67. (1) Where a dishonoured bill has been accepted for honour supra protest or contains a reference in case of presented for non-payment before it is presented for payment to the acceptor for honour, or referee in case of need.
+67. (1) Where a dishonoured bill has been accepted for honour supra protest or contains a reference in case of presented for non-payment before it is presented for payment to the acceptor for honour, or referee in case of need.
 
 (2) Where the address of the acceptor for honour is in the same place where the bill is protested for non-payment, the bill must be presented to him not later than the day following its maturity; and where the address of the acceptor for honour is in some place other than the place where it was protested for non-payment, the bill be forwarded not later than the day following its maturity for presentment to him.
 
@@ -1170,7 +1170,7 @@ Cheques on a Banker
 
 (b) notice of the customer's death.
 
-76. (1) Where a banker, in good faith and in the ordinary course of business, pays a prescribed instrument drawn on him to a banker, he does not in doing so incur any liability by reason only of the absence of, or irregularity in, endorsement of the instrument and
+76. (1) Where a banker, in good faith and in the ordinary course of business, pays a prescribed instrument drawn on him to a banker, he does not in doing so incur any liability by reason only of the absence of, or irregularity in, endorsement of the instrument and
 
 (a) in the case of a cheque, he is deemed to have paid it in due course;
 
@@ -1322,7 +1322,7 @@ Schedule
 
 Form of Protest which may be used when the services of a Notary cannot be obtained
 
-Know all men that I, A.B. (householder), of ........................... in Nigeria, at the request of C.D., there being no notary public available, did on the ...... day of ............., 19........, at ........ demand payment (or acceptance) of the title of exchange hereunder written from E.F. to which demand he made answer (state answer, if any), wherefore I now, in the presence of G.H. and J.K. o protest the said bill of exchange
+Know all men that I, A.B. (householder), of ........................... in Nigeria, at the request of C.D., there being no notary public available, did on the ...... day of ............., 19........, at ........ demand payment (or acceptance) of the title of exchange hereunder written from E.F. to which demand he made answer (state answer, if any), wherefore I now, in the presence of G.H. and J.K. o protest the said bill of exchange
 
 (Signed) A.B. G.H. J.K. (Witnesses)
 

@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -28,7 +28,7 @@ TRANSFERRED OFFICERS AND PENSIONS LIABILITY, ETC., ACT
 
 An Act to empower the Federal Civil Service Commission to transfer, subject to certain terms and conditions, any officer from the public service of a State to the public service of the Federation and to provide for the pension rights of transferred officers and other matters ancillary thereto.
 
-[27th May, 1967]                         [Commencement.]
+[27th May, 1967] [Commencement.]
 
 1. Provisions as to transfer of officers to the public service of the Federation
 
@@ -76,15 +76,15 @@ Provided that new terms and conditions of service subsequently brought into forc
 
 (1) Where-
 
-(a) before the appointed day, the holder of a pensionable office in the public service of a former Region (in this section referred to as "the office holder") had been assigned, by any authority having power to do so, to perform the duties of any  service or employment (other than public service or service with an Agency to which section 4 of this Act applies) for a period or periods; and
+(a) before the appointed day, the holder of a pensionable office in the public service of a former Region (in this section referred to as "the office holder") had been assigned, by any authority having power to do so, to perform the duties of any service or employment (other than public service or service with an Agency to which section 4 of this Act applies) for a period or periods; and
 
 (b) the service or employment to which the office holder had been so assigned is not treated under any enactment relating to pensions, in force in that former Region, as employment in the public service of that Region, then, the following provisions of this section shall have effect.
 
-(2) If, on the appointed day, the office holder is still the holder of a pensionable office as mentioned in subsection (1) of this section and the Commission on or after that date, approves the assignment aforesaid, the Commission may, with the consent of the office holder and with effect from such date as the Commission may determine (not earlier in any event  than the date on which the office holder was first assigned to perform those duties), transfer the office holder to the service or employment to which the office holder had been so assigned; and upon the transfer pursuant to this subsection, the service or employment to which the office holder is so transferred shall, for the purposes of the Pensions Act, be deemed to be an "approved service" and be treated as employment in public service.
+(2) If, on the appointed day, the office holder is still the holder of a pensionable office as mentioned in subsection (1) of this section and the Commission on or after that date, approves the assignment aforesaid, the Commission may, with the consent of the office holder and with effect from such date as the Commission may determine (not earlier in any event than the date on which the office holder was first assigned to perform those duties), transfer the office holder to the service or employment to which the office holder had been so assigned; and upon the transfer pursuant to this subsection, the service or employment to which the office holder is so transferred shall, for the purposes of the Pensions Act, be deemed to be an "approved service" and be treated as employment in public service.
 
 6. Apportionment of certain pensions
 
-(1) The following provisions of this section shall have effect in relation to any pension,  gratuity or other like benefit (in this section referred to as "the pension") properly payable to any officer to whom this section applies or to the widow, widower, children, dependants or personal representatives of any such officer, under or pursuant to any enactment (other than this Act) relating to pensions, in respect of service of that officer in any public service in the Federation.
+(1) The following provisions of this section shall have effect in relation to any pension, gratuity or other like benefit (in this section referred to as "the pension") properly payable to any officer to whom this section applies or to the widow, widower, children, dependants or personal representatives of any such officer, under or pursuant to any enactment (other than this Act) relating to pensions, in respect of service of that officer in any public service in the Federation.
 
 (2) The cost of the pension payable in respect of the public service of any officer to whom this section applies shall be shared by the Federation and any State to which the officer is transferred or, as the case may be, by the Federation and each State in the public service of which the officer has served, so that the Federation shall pay such amount of the pension as is proportionate to the aggregate amount of the pensionable emoluments received by the officer in respect of his service in the public service of the Federation within the meaning of this section, and the State to which the officer is transferred or, as the case may be, the State in which he has served, shall pay such amount of the pension as is proportionate to the aggregate amount of the pensionable emoluments received by that officer in respect of his service in the public service of that State.
 
@@ -92,7 +92,7 @@ Provided that new terms and conditions of service subsequently brought into forc
 
 (a) any officer in the public service of a former Region who becomes an officer in the public service of the Federation under section 1 or 2 of this Act;
 
-(b) any officer in the public service of a former Region (not being an officer to whom paragraph (a) of this subsection applies), who, on or after the appointed day, is transferred to the public service of any State;
+(b) any officer in the public service of a former Region (not being an officer to whom paragraph (a) of this subsection applies), who, on or after the appointed day, is transferred to the public service of any State;
 
 (c) an officer who, under section 4 (2) of this Act, is deemed to have retired from the public service of the Federation in consequence of the abolition of his office.
 
@@ -120,7 +120,7 @@ Any sum that is required by Part I Section C of Chapter VI of the Constitution o
 
 10. General modification of pensions law
 
-Without prejudice to the provisions of this Act, any pensions law in force in any part of the Federation immediately before the appointed day shall, from the appointed day, be read and construed with such adaptations and modifications as may be necessary or expedient for bringing the provisions of that enactment into accord with the provisions of this Act.
+Without prejudice to the provisions of this Act, any pensions law in force in any part of the Federation immediately before the appointed day shall, from the appointed day, be read and construed with such adaptations and modifications as may be necessary or expedient for bringing the provisions of that enactment into accord with the provisions of this Act.
 
 11. Short title and interpretation
 
@@ -132,13 +132,13 @@ Without prejudice to the provisions of this Act, any pensions law in force in an
 
 "Commission" means the Federal Civil Service Commission;
 
-"duties" includes any other functions of an office;
+"duties" includes any other functions of an office;
 
 "enactment" includes any Act, or Law;
 
-"State" means a State of the Federation.
+"State" means a State of the Federation.
 
-(3) References in this Act to a former Region are references to the former Northern Nigeria, Eastern Nigeria, Western Nigeria or Mid-Western Nigeria.
+(3) References in this Act to a former Region are references to the former Northern Nigeria, Eastern Nigeria, Western Nigeria or Mid-Western Nigeria.
 
 SUBSIDIARY LEGISLATION
 

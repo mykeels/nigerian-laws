@@ -1,4 +1,4 @@
-# 
+#
 
 Arrangement of Sections
 
@@ -110,7 +110,7 @@ Supplementary provisions relating to the Disciplinary Committee and Investigatin
 
 This is an Act to establish the Librarians (Registration, etc.) Council of Nigeria for the registration of librarians and to make provisions for the practice of the profession and for matters connected therewith.
 
-[15th day of June 1995]                               [COMMENCEMENT]
+[15th day of June 1995] [COMMENCEMENT]
 
 1. (1) There is hereby established a body to be known as the Librarians (Registration, etc.) Council of Nigeria (in this Act referred to as “the Council”).
 
@@ -150,7 +150,7 @@ This is an Act to establish the Librarians (Registration, etc.) Council of Niger
 
 (2) The chairman shall hold office for a period of three years and shall be eligible for re-appointment for one further period of three years and thereafter he shall no longer be eligible for re-appointment.
 
-(3) Subject to the following provisions of this section, a person who is a member of the Council other than as an  ex-officio member shall hold office for a period of three years.
+(3) Subject to the following provisions of this section, a person who is a member of the Council other than as an ex-officio member shall hold office for a period of three years.
 
 (4) The office of a member of the Council shall become vacant if—
 
@@ -160,7 +160,7 @@ This is an Act to establish the Librarians (Registration, etc.) Council of Niger
 
 (c) he is convicted of an offence involving dishonesty, fraud or moral turpitude.
 
-(5) Any member of the Council holding office other than by virtue of section 3 (1) (c) of this Act may, by notice addressed to the Minister, resign his office.
+(5) Any member of the Council holding office other than by virtue of section 3 (1) (c) of this Act may, by notice addressed to the Minister, resign his office.
 
 (6) A person who has ceased to be a member of the Council (except in the manner provided in subsection (3) of this section) shall be eligible for re-appointment.
 
@@ -214,7 +214,7 @@ The Register
 
 (b) to make, from time to time, any necessary alterations to the registered particulars of registered persons; and
 
-(c) to remove from the relevant part of the register, the name of any registered person who has died or, as the      case may be, has ceased to be entitled to be registered.
+(c) to remove from the relevant part of the register, the name of any registered person who has died or, as the case may be, has ceased to be entitled to be registered.
 
 (8) If theregistrar
 
@@ -296,7 +296,7 @@ Registration
 
 (a) he shall have served his time for the prescribed period in Nigeria in an approved library with a view to obtaining a certificate ofexperience;
 
-(b) he shall, during his service in the approved library, have acquired practical experience under the personal supervision and guidance of at least one or more registered librarians for such  period as may be prescribed; and
+(b) he shall, during his service in the approved library, have acquired practical experience under the personal supervision and guidance of at least one or more registered librarians for such period as may be prescribed; and
 
 (c) the manner in which he carried out the duties in the approved office and his conduct shall have been satisfactory.
 
@@ -316,7 +316,7 @@ Professional Discipline
 
 16. (1) There shall be established a committee to be known as the Librarians Disciplinary Committee (in this Act referred to as “the Disciplinary Committee”) which shall be charged with the duty of considering and determining any case referred to it by the Panel established by the following provisions of this section and any other case of which the Disciplinary Committee has cognisance under the following provisions of this Act.
 
-(2) The Disciplinary Committee shall consist of the chairman of the Council and ten other members of the Council appointed by the Council of whom not less than four shall be members of the Council holding office by virtue of paragraph (c) of section 3 (1) of this Act or where the number of those members is for the time being less than four of all those members.
+(2) The Disciplinary Committee shall consist of the chairman of the Council and ten other members of the Council appointed by the Council of whom not less than four shall be members of the Council holding office by virtue of paragraph (c) of section 3 (1) of this Act or where the number of those members is for the time being less than four of all those members.
 
 (3) There shall be a body to be known as the Librarians Investigating Panel (in this Act referred to as “the Investigating Panel”) which shall be charged with the duty of
 
@@ -396,7 +396,7 @@ Miscellaneous
 
 21. (1) In this Act, unless the context otherwise requires—
 
-“Approved qualification”  means any qualification which is for the time being approved by the Council;
+“Approved qualification” means any qualification which is for the time being approved by the Council;
 
 “Council” means the Librarians (Registration, etc.) Council of Nigeria established under section 1 of this Act;
 
@@ -406,7 +406,7 @@ Miscellaneous
 
 “Minister” means the Minister for the time being charged with responsibility for matters relating to library services and “Ministry” shall be construed accordingly;
 
-“Profession” means the profession of librarianship;
+“Profession” means the profession of librarianship;
 
 “Register” means the register maintained under section 7 of this Act and “registered” shall be construed accordingly;
 
@@ -428,7 +428,7 @@ Proceedings of the Council
 
 3. (1) Subject to the provisions of any standing orders of the Council, the Council shall meet whenever it is summoned by the chairman of the Council and in any case not less than four times in any year and if the chairman is required so to do by notice given to him by not less than six other members, he shall summon a meeting of the Council to be held within fourteen days from the date on which the notice is given.
 
-(2) At any meeting of the Council, the chairman shall preside, but in his absence, the members present at the       meeting shall appoint one of their number to preside at that meeting.
+(2) At any meeting of the Council, the chairman shall preside, but in his absence, the members present at the meeting shall appoint one of their number to preside at that meeting.
 
 (3) Where the Council desires to obtain the advice of any person on a particular matter, the Council may co-opt him as a member for such period as it thinks fit, but a person who is a member by virtue of this sub-paragraph shall not be entitled to vote at any meeting of the Council and shall not count towards a quorum.
 
@@ -476,7 +476,7 @@ The Disciplinary Committee
 
 (d) for enabling any party to the proceedings to be represented by a legalpractitioner;
 
-(e) subject to the provisions of section 17 (5) of this Act, as to the costs of proceedings before the DisciplinaryCommittee;
+(e) subject to the provisions of section 17 (5) of this Act, as to the costs of proceedings before the DisciplinaryCommittee;
 
 (f) for requiring, in a case where it is alleged that the person who is the subject of the proceedings is guilty of infamous conduct in any professional respect, that where the Disciplinary Committee adjudges that the allegation has not been proved, it shall record a finding that the person is not guilty of such conduct in respect of the matter to which the allegation relates; and
 

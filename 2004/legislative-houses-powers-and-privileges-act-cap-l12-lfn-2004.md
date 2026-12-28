@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -90,7 +90,7 @@ An Act to declare and define certain powers, privileges and immunities of the Le
 
 [16 of 1953. 30 of 1957.)
 
-[30th April, 1953]                                                                                  [Commencement.)
+[30th April, 1953] [Commencement.)
 
 1. Short title
 
@@ -182,7 +182,7 @@ An answer by a person to a question put by a committee of a Legislative House sh
 
 10. False evidence
 
-Any person who before a committee of a Legislative House knowingly gives a false            answer to any question material to the subject of the inquiry of the committee which may be put to him during the course of his examination shall-
+Any person who before a committee of a Legislative House knowingly gives a false answer to any question material to the subject of the inquiry of the committee which may be put to him during the course of his examination shall-
 
 (a) if the answer was given on oath, be deemed to be guilty of an offence against section 117 of the Criminal Code and shall be liable on conviction to the punishment therefore prescribed by that Code;
 
@@ -214,7 +214,7 @@ Conduct of strangers
 
 14. Entry to Chamber or precincts of Legislative Houses
 
-(1) No stranger in respect of a Legislative House shall be entitled to enter or remain within the Chamber or precincts of the Legislative House without the authority of the      President or Speaker, as the case may be, of the House.
+(1) No stranger in respect of a Legislative House shall be entitled to enter or remain within the Chamber or precincts of the Legislative House without the authority of the President or Speaker, as the case may be, of the House.
 
 (2) Notwithstanding the provisions of subsection (1) of this section, where two or more Legislative Houses sit in session for the transaction of business in the same place, then while anyone of those Legislative Houses is sitting, no person who is not a member or officer of that House shall be entitled to enter or remain within the Chamber or precincts of the House without the authority of the President or Speaker, as the case may be, of the House.
 

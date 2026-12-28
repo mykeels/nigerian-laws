@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -76,7 +76,7 @@ FAILED BANKS (RECOVERY OF DEBTS) AND FINANCIAL MALPRACTICES IN BANKS ACT
 
 An Act to provide for the recovery of debts owed to failed banks and for the Trial of Offences relating to Financial Malpractices in Banks and other Financial Institutions.
 
-[9thNovember, 1994]                          [Commencement. ]
+[9thNovember, 1994] [Commencement. ]
 
 ### PART I
 
@@ -104,7 +104,7 @@ Powers of the Federal High Court under this Act
 
 (i) guilty of an offence under this Act; or
 
-(ii) liable, jointly or severally, for the debts owed by the corporate body  to a failed bank;
+(ii) liable, jointly or severally, for the debts owed by the corporate body to a failed bank;
 
 (c) subject to this Act, adopt its own procedure, where expedient, to ensure speedy determination of cases before it.
 
@@ -544,7 +544,7 @@ Every application shall be heard in open Court.
 
 (1) Subject to the provisions of sub‐paragraph (2) of this paragraph, the time and place of the hearing of an application shall be fixed by the Court and notice of the time and place of the hearing (which may be in Form E in the Appendix to this Schedule) shall be given by the registrar at least 3 days before the day fixed for the hearing‐
 
-(a) by posting or causing to be posted, the notice on the court notice       board;
+(a) by posting or causing to be posted, the notice on the court notice board;
 
 (b) by sending a copy of the notice by registered post or messenger to the Receiver's or Liquidator's address for service;
 
@@ -692,7 +692,7 @@ Occupier ……………………………………………………………�
 
 The name of my (or our) solicitor is……………………………………………………………..or I (or we) am (or are) acting for myself (or ourselves.)
 
-Signed                                       ………………………………………………………….A.B .
+Signed ………………………………………………………….A.B .
 
 ..................................................C.D.
 

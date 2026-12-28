@@ -1,8 +1,8 @@
-# 
+#
 
 An Act to establish the Nigerian Educational Research and Development Council to, amongst other things, encourage, promote and co-ordinate educational research programmes in Nigeria, identify educational problems and determine the priority to be given to them, and to undertake book, language and curriculum development and other ancillary matters.
 
-[1st March, 1987]                                [Commencement.]
+[1st March, 1987] [Commencement.]
 
 ARRANGEMENT OF SECTIONS
 

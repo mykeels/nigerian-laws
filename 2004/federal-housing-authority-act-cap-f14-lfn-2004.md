@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -38,7 +38,7 @@ FEDERAL HOUSING AUTHORITY ACT
 
 An Act to establish the Federal Housing Authority as a Statutory Corporation and to vest the Authority with responsibility for preparation of a National housing programme and to execute such of the programme as may be approved from time to time by the Federal Government.
 
-[1st October, 1973]                                                                         [Commencement. ]
+[1st October, 1973] [Commencement. ]
 
 1. Establishment, etc., of Federal Housing Authority
 
@@ -64,9 +64,9 @@ An Act to establish the Federal Housing Authority as a Statutory Corporation and
 
 The functions of the Authority shall be as follows-
 
-(a) the preparation and submission from time to time to the Government of proposals for  national housing programmes;
+(a) the preparation and submission from time to time to the Government of proposals for national housing programmes;
 
-(b) the making of recommendations to the Government on such aspects of urban and regional planning, transportation, communications, electric power, sewerage, and water supply development as may be relevant to the successful execution of housing programmes  approved by the Government; and
+(b) the making of recommendations to the Government on such aspects of urban and regional planning, transportation, communications, electric power, sewerage, and water supply development as may be relevant to the successful execution of housing programmes approved by the Government; and
 
 (c) the execution of such housing programmes as may be approved by the Government.
 
@@ -78,19 +78,19 @@ The functions of the Authority shall be as follows-
 
 (b) acquire, hold and manage movable or immovable property;
 
-(c) acquire, construct and maintain dwelling houses, schools, communal and commercial  buildings, and other structures;
+(c) acquire, construct and maintain dwelling houses, schools, communal and commercial buildings, and other structures;
 
-(d) enter into contracts for the construction, maintenance, management or rep airs of any  property;
+(d) enter into contracts for the construction, maintenance, management or rep airs of any property;
 
-(e) purchase or otherwise acquire any assets, business or other property where, in the opinion of the Authority, such purchase or acquisition is necessary for the proper  discharge of its functions under this Act;
+(e) purchase or otherwise acquire any assets, business or other property where, in the opinion of the Authority, such purchase or acquisition is necessary for the proper discharge of its functions under this Act;
 
 (f) sell, let, lease or otherwise dispose of any property vested in the Authority;
 
-(g) borrow money for the operations of the Authority but where the amount of any particular loan is not less than N200,000 that amount may only be borrowed with the  prior approval of the President;
+(g) borrow money for the operations of the Authority but where the amount of any particular loan is not less than N200,000 that amount may only be borrowed with the prior approval of the President;
 
-(h) undertake or sponsor the undertaking of such research as may be necessary for the  performance of its functions;
+(h) undertake or sponsor the undertaking of such research as may be necessary for the performance of its functions;
 
-(i) train managerial, technical and other staff for the purpose of running the Authority's  operation.
+(i) train managerial, technical and other staff for the purpose of running the Authority's operation.
 
 (2) For the avoidance of doubt, it is hereby declared that the provisions of subsection (1) of this section relate only to the capacity of the Authority as a statutory corporation, and nothing in those provisions shall be construed as authorising the disregard by it of any enactment or rule of law.
 
@@ -120,7 +120,7 @@ The functions of the Authority shall be as follows-
 
 (5) Where a person who is a member of the public service of the Federation is transferred to the service of the Authority, then, if the Federal Civil Service Commission so directs-
 
-(a) that person's former service in the public service of the Federation shall be taken into  account in applying the provisions of the Pensions Act; and
+(a) that person's former service in the public service of the Federation shall be taken into account in applying the provisions of the Pensions Act; and
 
 (b) that Act shall have effect as if that person's subsequent service with the Authority were service in that public service.
 
@@ -152,9 +152,9 @@ The Authority shall submit to the President not later than 30 June in each finan
 
 (2) Where a declaration is made under subsection (1) of this section, the land to which the declaration relates shall be deemed to be land required for a public purpose of the Federation within the meaning of the Land Use Act, and the Federal Government-
 
-(a) may cause action to be taken under the Act for acquiring the land for the Federal  Government; or
+(a) may cause action to be taken under the Act for acquiring the land for the Federal Government; or
 
-(b) if the land is Customary land, may issue a requisition under the appropriate law for the  revocation of any rights relating to the land.
+(b) if the land is Customary land, may issue a requisition under the appropriate law for the revocation of any rights relating to the land.
 
 (3) Where a declaration has been made under subsection (1) of this section in respect of any land other than Customary land and-
 
@@ -232,9 +232,9 @@ Supplementary provisions relating to the powers, proceedings, etc., of the Board
 
 (1) The Board shall be responsible for the determination of the overall policy of the Authority and in particular for the financial, economic and operational programme of the Authority and for ensuring the implementation of such policies and programmes.
 
-(2) A member of the Board who is not a public officer shall, unless he previously vacates his office-
+(2) A member of the Board who is not a public officer shall, unless he previously vacates his office-
 
-(a) hold office for three years on such terms as may be specified in his instrument of  appointment; and
+(a) hold office for three years on such terms as may be specified in his instrument of appointment; and
 
 (b) be eligible for reappointment.
 

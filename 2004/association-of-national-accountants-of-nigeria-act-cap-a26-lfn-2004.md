@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF PARTS AND SECTIONS
 
@@ -46,7 +46,7 @@ CITATION
 
 An Act to establish the Association of National Accountants of Nigeria charged among other things with the responsibility of determining the skill required of persons seeking to become members of the Association.
 
-COMMENCEMENT                                [25th august, 1993]
+COMMENCEMENT [25th august, 1993]
 
 ### PART 1
 

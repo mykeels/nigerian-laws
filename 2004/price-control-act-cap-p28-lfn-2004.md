@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -64,7 +64,7 @@ PRICE CONTROL ACT
 
 An Act to re-enact the Price Control Act, prescribe stiffer penalties and to make better provisions for the implementation of the scheme.
 
-[1st January, 1977]              [Commencement.]
+[1st January, 1977] [Commencement.]
 
 Constitution, etc., of Price Control Board and Committees
 
@@ -86,7 +86,7 @@ Constitution, etc., of Price Control Board and Committees
 
 (g) two representatives from outside the civil services of the Federation or of the States.
 
-(2) The members of the Board under paragraphs (f) and (g) of subsection (1) of this section shall be appointed by the Minister with the approval of the President and shall hold office on such terms and on such conditions as the Minister may with the like approval determine.
+(2) The members of the Board under paragraphs (f) and (g) of subsection (1) of this section shall be appointed by the Minister with the approval of the President and shall hold office on such terms and on such conditions as the Minister may with the like approval determine.
 
 (3) There shall be an Executive Secretary to the Board who shall be a public officer in the Federal Ministry of Commerce.
 
@@ -100,7 +100,7 @@ Constitution, etc., of Price Control Board and Committees
 
 (b) the Commissioner of Police for the State, or his representative;
 
-(c) the Permanent Secretary, Ministry of  Information of the State, or his representative; and
+(c) the Permanent Secretary, Ministry of Information of the State, or his representative; and
 
 (d) two other persons to be appointed by the State Commissioner for Trade and Industries.
 
@@ -134,7 +134,7 @@ Imposition of price control, offences, etc.
 
 5. Fixing of controlled price
 
-(1) The Board may by notice published in the Federal Gazette-
+(1) The Board may by notice published in the Federal Gazette-
 
 (a) fix a basic price for any controlled commodity in accordance with subsection (2) of this section; and
 
@@ -156,9 +156,9 @@ Imposition of price control, offences, etc.
 
 (a) he shall be guilty of an offence and shall-
 
-(i) in the case of a retailer, be liable to a fine of not less than N200 and not more than N2,000 or to imprisonment for not less than six months, or to both such fine and imprisonment; and
+(i) in the case of a retailer, be liable to a fine of not less than N200 and not more than N2,000 or to imprisonment for not less than six months, or to both such fine and imprisonment; and
 
-(ii) in the case of a manufacturer, wholesaler or major distributor, be liable to a fine of not less than N 1,000 and not more than N10,000, or to imprisonment for not less than twelve months, or to both such fine and imprisonment; and
+(ii) in the case of a manufacturer, wholesaler or major distributor, be liable to a fine of not less than N 1,000 and not more than N10,000, or to imprisonment for not less than twelve months, or to both such fine and imprisonment; and
 
 (b) the stock of the controlled commodity shall be liable to forfeiture.
 
@@ -186,7 +186,7 @@ Imposition of price control, offences, etc.
 
 (2) It shall be a defence for a person charged with an offence under subsection (1) of this section in respect of any controlled commodity to prove that the sale of the commodity, or the sale of the commodity without the fulfillment of a condition proposed by him or his employee, would, having regard to the quantity of the commodity which he or his employee was requested to sell or any other consideration, involve a breach of some written and duly stamped contractual obligation lawfully binding on him, which obligation must be to an approved institution.
 
-(3) For the purposes of subsection (2) of this section, an "approved institution" means a hospital, school, educational institution, statutory corporation or any department or agency of the Government of the Federation or of a State.
+(3) For the purposes of subsection (2) of this section, an "approved institution" means a hospital, school, educational institution, statutory corporation or any department or agency of the Government of the Federation or of a State.
 
 (4) Where a person is convicted of an offence under subsection (1) of this section in respect of any controlled commodity of any description-
 
@@ -194,7 +194,7 @@ Imposition of price control, offences, etc.
 
 (i) in the case of an individual, be sentenced to imprisonment for not less than six months without the option of a fine; and
 
-(ii) in the case of a body corporate be sentenced to a fine of not less than N 5,000; and
+(ii) in the case of a body corporate be sentenced to a fine of not less than N 5,000; and
 
 (b) the stock of controlled commodities shall be liable to forfeiture.
 
@@ -218,9 +218,9 @@ Imposition of price control, offences, etc.
 
 (a) he shall be guilty of an offence and shall-
 
-(i) in the case of a retailer, be liable to a fine of not less than N200 and not more than N 2,000 or to imprisonment for not less than six months, or to both such fine and imprisonment; and
+(i) in the case of a retailer, be liable to a fine of not less than N200 and not more than N 2,000 or to imprisonment for not less than six months, or to both such fine and imprisonment; and
 
-(ii) in the case of a wholesaler, be liable to a fine of not less than N1 ,000 and not more than N100,000, or to imprisonment for not less than twelve months, or to both such fine and imprisonment; and
+(ii) in the case of a wholesaler, be liable to a fine of not less than N1 ,000 and not more than N100,000, or to imprisonment for not less than twelve months, or to both such fine and imprisonment; and
 
 (b) the stock of the commodity shall be liable to forfeiture.
 
@@ -238,7 +238,7 @@ Imposition of price control, offences, etc.
 
 (2) Subject to subsection (3) of this section, public officers may be appointed by the Minister to be inspectors for the purposes of this Act and when so appointed shall be designated in such manner as may from time to time be approved by the Board.
 
-(3) Every Secretary of a local government shall be ex officio an inspector (designated in such manner as may from time to time be approved by the Board) for the area in respect of which he was appointed.
+(3) Every Secretary of a local government shall be ex officio an inspector (designated in such manner as may from time to time be approved by the Board) for the area in respect of which he was appointed.
 
 (4) Every inspector shall be under the direction and control of the State Price Controller who in turn shall be responsible to the Chief Price Controller and, without prejudice to any other power conferred by this Act, the Chief Price Controller, the State Price Controller or an inspector may-
 
@@ -252,7 +252,7 @@ Imposition of price control, offences, etc.
 
 (e) do any other thing necessary or expedient for the proper discharge of his functions.
 
-(5) Any person who knowingly obstructs the Chief Price Controller, the State Price Controller or an inspector in the exercise of his functions shall be guilty of an offence and liable on conviction to a fine of not less than N200 and not more than N2,OOO or to imprisonment for not less then six months, or to both such fine and imprisonment.
+(5) Any person who knowingly obstructs the Chief Price Controller, the State Price Controller or an inspector in the exercise of his functions shall be guilty of an offence and liable on conviction to a fine of not less than N200 and not more than N2,OOO or to imprisonment for not less then six months, or to both such fine and imprisonment.
 
 (6) The powers conferred by subsection (4) of this section are additional to and not in derogation of any powers conferred on any person by any other enactment, and accordingly (without prejudice to the generality of the foregoing) nothing in that subsection or any other provision of this Act shall prevent-
 
@@ -274,7 +274,7 @@ Board may specify, and may by that instrument specify the time, manner and form 
 
 (b) in respect of the request makes any statement which he knows to be false or which he has no reason to believe to be true,
 
-shall be guilty of an offence and shall on conviction be liable to a fine of not less than N 200 or imprisonment for not less than six months.
+shall be guilty of an offence and shall on conviction be liable to a fine of not less than N 200 or imprisonment for not less than six months.
 
 11. Seizure of goods suspected of being liable to forfeiture
 
@@ -312,13 +312,13 @@ Provided that any controlled commodity which is to be sold under the foregoing p
 
 (b) the remaining twenty per cent shall be paid into the consolidated Revenue Fund of the Federation.
 
-(5) Any person who knowingly and without reasonable excuse breaks a seal affixed under subsection (1) of this section shall be guilty of an offence and on conviction shall be liable to a fine of not less than N5,000 or to imprisonment for not less than two years.
+(5) Any person who knowingly and without reasonable excuse breaks a seal affixed under subsection (1) of this section shall be guilty of an offence and on conviction shall be liable to a fine of not less than N5,000 or to imprisonment for not less than two years.
 
 13. Court order preventing habitual offender from carrying on business concerning controlled commodity
 
 (1) On the second or any subsequent occasion on which any person carrying on the business of manufacturer, importer, wholesaler or retailer of any controlled commodity is convicted of any offence under this Act the court on an application made by the Board shall make an order preventing, for such period not less than two years as the court may specify in the order, that person from carrying on or being directly or indirectly concerned in that business and cancelling any licence or permit (however described) whereby that person is authorised to do so.
 
-(2) If any person contravenes any provision of an order made under subsection (1) of this section he shall be guilty of an offence and on conviction shall be liable to a fine of not less than N2000 or to imprisonment for not less than three years or to both such fine and imprisonment.
+(2) If any person contravenes any provision of an order made under subsection (1) of this section he shall be guilty of an offence and on conviction shall be liable to a fine of not less than N2000 or to imprisonment for not less than three years or to both such fine and imprisonment.
 
 14. Offences by bodies corporate
 
@@ -354,27 +354,27 @@ The Minister may with the approval of the President make such regulations as may
 
 (1) In this Act, unless the context otherwise requires-
 
-"Board" means the Price Control Board established by this Act;
+"Board" means the Price Control Board established by this Act;
 
 "Committee" means a Price Control Committee established by this Act in relation to a State;
 
-"controlled commodity" means any goods specified in the First Schedule to this Act or any class of any such goods;
+"controlled commodity" means any goods specified in the First Schedule to this Act or any class of any such goods;
 
 "controlled price" in relation to a controlled commodity, means the controlled price, wholesale or retail, fixed in accordance with section 5 of this Act;
 
-"court" means a special division of the High Court of a State constituted pursuant to section 15 of this Act;
+"court" means a special division of the High Court of a State constituted pursuant to section 15 of this Act;
 
-"inspector" means any inspector, however designated, who is an inspector by virtue of section 9 of this Act and includes the Chief Price Controller and a State Price Controller but does not include any person appointed to any grade below that of assistant price inspector;
+"inspector" means any inspector, however designated, who is an inspector by virtue of section 9 of this Act and includes the Chief Price Controller and a State Price Controller but does not include any person appointed to any grade below that of assistant price inspector;
 
 "Minister" means the Minister responsible for commerce;
 
-"premises" includes premises which consist of part of larger premises.
+"premises" includes premises which consist of part of larger premises.
 
 (2) In this Act, the reference, in relation to any commodity, to-
 
 (a) a major distributor of that commodity is a reference to a seller of that commodity who obtains his stock of the commodity directly from the manufacturer or importer of that commodity;
 
-(b     a wholesaler of that commodity is a reference to any seller of that commodity engaged whether exclusively or not, in the selling of that commodity in quantities other than those in which the commodity is ultimately normally sold to the consumer or user of the commodity; and
+(b a wholesaler of that commodity is a reference to any seller of that commodity engaged whether exclusively or not, in the selling of that commodity in quantities other than those in which the commodity is ultimately normally sold to the consumer or user of the commodity; and
 
 (c) a retailer of that commodity is a reference to the seller of that commodity who is neither a major distributor nor a wholesaler.
 
@@ -436,7 +436,7 @@ Disposal of seized commodities
 
 (b) the claim shall be disposed of by the court as nearly as may be as if it were an action of detinue or its equivalent brought by the claimant against the Board, power being hereby conferred on the court to give any special procedural directions which may be necessary or expedient to ensure the proper disposal of the claim on that basis.
 
-7. If  no claim is made under paragraph 5 of this Schedule, or if any such claim is dismissed by the court under paragraph 6 above, then, subject to paragraph 8 below, the commodity shall be deemed to be forfeited and shall be disposed of by the Board as it thinks fit, any proceeds of the disposal being paid into the Consolidated Revenue Fund of the Federation.
+7. If no claim is made under paragraph 5 of this Schedule, or if any such claim is dismissed by the court under paragraph 6 above, then, subject to paragraph 8 below, the commodity shall be deemed to be forfeited and shall be disposed of by the Board as it thinks fit, any proceeds of the disposal being paid into the Consolidated Revenue Fund of the Federation.
 
 8. If criminal proceedings under this Act are instituted in respect of the commodity, then, notwithstanding anything in this Schedule, the commodity shall be disposed of as ordered in those proceedings, and any proceedings started under paragraph 6 of this Schedule shall forthwith abate and be discharged.
 
@@ -450,7 +450,7 @@ Notice of seizure
 
 Take notice that under the powers conferred by section 11 of the Price Control Act the goods listed
 
-below were seized on   ..................................................................(date)
+below were seized on ..................................................................(date)
 
 at..............................................................................................(place)
 
@@ -466,9 +466,9 @@ List of Goods
 
 ............................................ .....................................................
 
-Signature                                                          Date                                                                                 .
+Signature Date .
 
-Notice of claim to seized goods              [Paragraph 5.]
+Notice of claim to seized goods [Paragraph 5.]
 
 To.............................................................................
 
@@ -476,9 +476,9 @@ of..............................................................................
 
 Take notice that it is hereby claimedthat.....................................................................................................
 
-of .......................................................................................................
+of .......................................................................................................
 
-is the owner of the goods listed  below which were seized on .............date)
+is the owner of the goods listed below which were seized on .............date)
 
 at............................................................................................(place)
 
@@ -494,7 +494,7 @@ List of Goods
 
 ................................................ .................................................
 
-Signature                                                           Date.
+Signature Date.
 
 To: The Secretary,
 
@@ -508,9 +508,9 @@ List of Subsidiary Legislation
 
 1. Price Control (Resale Price Maintenance Arrangement) Order.
 
-PRICE CONTROL (RESALE PRICE MAINTENANCE ARRANGEMENT) ORDER          [under section 8 (1)]
+PRICE CONTROL (RESALE PRICE MAINTENANCE ARRANGEMENT) ORDER [under section 8 (1)]
 
-[ 1st April, 1978]                     [Commencement.]
+[ 1st April, 1978] [Commencement.]
 
 1. Approval of resale price arrangement, etc.
 

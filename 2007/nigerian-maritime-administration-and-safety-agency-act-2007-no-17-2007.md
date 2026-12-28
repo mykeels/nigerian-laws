@@ -1,4 +1,4 @@
-# 
+#
 
 EXPLANATORY MEMORANDUM
 
@@ -62,7 +62,7 @@ ARRANGEMENTOF SECTIONS
 
 24. Consultation.
 
-### PART V-     DIRECTIVES BY THE MINISTER
+### PART V- DIRECTIVES BY THE MINISTER
 
 25. Directives by Minister.
 
@@ -168,7 +168,7 @@ NIGERIANMARITIME ADMINISTRATION AND SAFETY AGENCY
 
 An Act to provide for the promotion of maritime safety and security, protection in the maritime environment, shipping registration and commercial shipping, maritime labour, the establishment of Nigerian Maritime Administration and Safety agency; and for related matters.
 
-[25th Day of May, 2007]                                                              [Commencement.]
+[25th Day of May, 2007] [Commencement.]
 
 ENACTED by the National Assembly of the Federal Republic of Nigeria:
 
@@ -206,7 +206,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria:
 
 (a) enter into contracts and incur obligations;
 
-(b) acquire, hold, mortgage, purchase, sell, lease and deal howsoever with property, whether movable or immovable, real or personal for the purp    ose of this Act;
+(b) acquire, hold, mortgage, purchase, sell, lease and deal howsoever with property, whether movable or immovable, real or personal for the purp ose of this Act;
 
 (c) do and suffer all acts and things which a body corporate may by law do suffer and which are necessary or convenient for the purpose of this Act.
 
@@ -388,7 +388,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria:
 
 (b) 0.5 per cent of stevedoring charges collected by employers of dock labour;
 
-(c) all fees for ship registration, licenses, surveys, examination certification and permits  issued by the Agency, fines and levies paid to the agency;
+(c) all fees for ship registration, licenses, surveys, examination certification and permits issued by the Agency, fines and levies paid to the agency;
 
 (d) all other financial assets that may from time to time be vested in or accrue to the Agency in the course of performing its functions under this Act or pursuant to this Act;
 
@@ -434,7 +434,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria:
 
 (2) The Agency shall do all things necessary to ensure that all payments out of its money are correctly made and properly authorized and that adequate control is maintained over the assets of, or in that Agency and over the expenditure incurred by that Agency.
 
-(3) The accounts of the Agency shall be audited annually by a firm of auditors        appointed from the list of chartered accountants approved from time to time by the Board of the Agency.
+(3) The accounts of the Agency shall be audited annually by a firm of auditors appointed from the list of chartered accountants approved from time to time by the Board of the Agency.
 
 (4) A firm shall not be qualified for appointment as Auditors under subsection (3)of this section unless it is an approved company auditor under the companies and Allied Matters Act and any other applicable laws.
 
@@ -850,7 +850,7 @@ it is now unsafe that human life is endangered, he shall be guilty of an offence
 
 (5) Each ship carrying harmful substances shall have:
 
-(a) a special list or manifest setting forth the harmful substances on board and the location  thereof;
+(a) a special list or manifest setting forth the harmful substances on board and the location thereof;
 
 (b) a detailed stowage plan setting out the location of all harmful substances on board in lieu of the special list or manifest referred to in paragraph (a) of this subsection; and
 
@@ -1168,7 +1168,7 @@ Conflict of Interest
 
 (4) All newly appointed Directors and members of staff of the Agency, after the commencement of this Act, shall be entitled to a maximum of 3 months from their respective dates of appointments within which to divest themselves of their direct or indirect financial interests or investments in any shipping, stevedoring, Or any similar engagement, if any.
 
-(5) Each Director or staff of the Agency shall declare, on appointment or at the commencement of employment and annually thereafter for as long as he serves        the Agency, any interest or investment that he:
+(5) Each Director or staff of the Agency shall declare, on appointment or at the commencement of employment and annually thereafter for as long as he serves the Agency, any interest or investment that he:
 
 (a) knowingly has; or
 

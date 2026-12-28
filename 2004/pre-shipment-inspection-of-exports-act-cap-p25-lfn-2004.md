@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -46,15 +46,15 @@ Miscellaneous
 
 PRESHIPMENT INSPECTION OF EXPORTS ACT
 
-An Act to make provision for the inspection of goods in Nigeria prior to their shipment to a place outside Nigeria.
+An Act to make provision for the inspection of goods in Nigeria prior to their shipment to a place outside Nigeria.
 
-[19th April, 1966]        [Commencement.]
+[19th April, 1966] [Commencement.]
 
 ### PART I
 
 Pre-shipment inspection of exports, etc.
 
-1. Pre-shipment inspection of goods
+1. Pre-shipment inspection of goods
 
 (1) As from the commencement of this Act, no goods to which this Act applies shall be exported from Nigeria unless an inspecting agent appointed pursuant to section 12 of this Act has issued in respect of the goods a Clean Certificate of Inspection to the overseas buyers of the goods.
 
@@ -70,7 +70,7 @@ Pre-shipment inspection of exports, etc.
 
 (a) the inspecting agent is given not less than ten days' notice prior to the proposed date of the pre-shipment inspection;
 
-(b) the inspecting agent is provided with a copy of the proforma invoice, indent, purchase order, price list, letter of credit, contract agreement and any other document relevant to the transaction and which the inspecting agent may consider necessary for the proper carrying out of the pre-shipment inspection;
+(b) the inspecting agent is provided with a copy of the proforma invoice, indent, purchase order, price list, letter of credit, contract agreement and any other document relevant to the transaction and which the inspecting agent may consider necessary for the proper carrying out of the pre-shipment inspection;
 
 (c) the inspecting agent is provided with all necessary facilities to enable the inspecting agent to carry out quality and quantity inspections, price comparison and other processes as may be required in the circumstances;
 
@@ -84,7 +84,7 @@ Pre-shipment inspection of exports, etc.
 
 (6) For the purposes of this section and the other provisions of this Act-
 
-"pre-shipment inspection" means inspection of goods in Nigeria prior to the shipment of those goods outside Nigeria.
+"pre-shipment inspection" means inspection of goods in Nigeria prior to the shipment of those goods outside Nigeria.
 
 2. Goods liable to pre-shipment inspection
 
@@ -118,7 +118,7 @@ Where the inspecting agent inspects second-hand goods, the conclusion drawn rega
 
 (2) In this section-
 
-"special chemical" means any chemical product not included under cosmetics, dye-stuffs, paints, insecticides, and which-
+"special chemical" means any chemical product not included under cosmetics, dye-stuffs, paints, insecticides, and which-
 
 (a) is not used in any pharmaceutical or medical preparations;
 
@@ -156,7 +156,7 @@ Issuance of Certificate of Inspection
 
 (a) satisfied that the requirements as to quality, quantity and price of the goods have been complied with, issue to the exporter a document to be known as a Clean Certificate of Inspection;
 
-(b) not satisfied that the requirements specified in paragraph (a) of this subsection have been complied with, issue to the exporter a document to be known as a Non-negotiable Certificate of Inspection, in respect of the goods.
+(b) not satisfied that the requirements specified in paragraph (a) of this subsection have been complied with, issue to the exporter a document to be known as a Non-negotiable Certificate of Inspection, in respect of the goods.
 
 (2) Where the exporter subsequent to the issuance of a Non-negotiable Certificate of Inspection makes the necessary adjustments as to the quality, quantity or price of the goods, as the case may be, the inspecting agent may issue a Clean Certificate of Inspection in respect of the goods concerned.
 
@@ -294,11 +294,11 @@ Miscellaneous
 
 (2) Any person found guilty of an offence under this Act is liable on conviction-
 
-(a) in the case of an individual, to a fine of N50,000 or the value of the goods, whichever is higher, or to imprisonment for a term of not more than twelve months or to both such fine and imprisonment; and
+(a) in the case of an individual, to a fine of N50,000 or the value of the goods, whichever is higher, or to imprisonment for a term of not more than twelve months or to both such fine and imprisonment; and
 
-(b) in the case of a body corporate, to a tine of N l00,000 or twice the value of goods, whichever is higher.
+(b) in the case of a body corporate, to a tine of N l00,000 or twice the value of goods, whichever is higher.
 
-(3) Where an offence under this section is proved to have been committed with the consent or connivance of, or to be attributable to any neglect on the part of any director, manager, secretary or other similar officer, servant or agent of the body corporate (or any person purporting to act in such capacity), that person as well as the body corporate shall be deemed to be guilty of the offence and may be proceeded against and punished in the same manner as an individual under paragraph (a) of subsection (1) of this section.
+(3) Where an offence under this section is proved to have been committed with the consent or connivance of, or to be attributable to any neglect on the part of any director, manager, secretary or other similar officer, servant or agent of the body corporate (or any person purporting to act in such capacity), that person as well as the body corporate shall be deemed to be guilty of the offence and may be proceeded against and punished in the same manner as an individual under paragraph (a) of subsection (1) of this section.
 
 (4) For the purposes of subsection (2) of this section, "value" means the amount stated on the face of the document or documents relating to the transaction in question and, where this is not expressed in Nigerian currency, its equivalent in Nigerian currency, so however, that nothing in this subsection shall be construed as precluding proof of value by any other method or means permitted by any other enactment or law (including rules of law).
 
@@ -352,23 +352,23 @@ Nothing in this Act shall be construed as relieving any exporter of his contract
 
 (1) In this Act, unless the context otherwise requires-
 
-"Central Bank" means the Central Bank of Nigeria established under the Central Bank of Nigeria Act;
+"Central Bank" means the Central Bank of Nigeria established under the Central Bank of Nigeria Act;
 
-"inspecting agent" means an inspecting agent appointed under section 12 of this Act;
+"inspecting agent" means an inspecting agent appointed under section 12 of this Act;
 
-"Minister" means the Minister charged with the responsibility for matters relating to finance;
+"Minister" means the Minister charged with the responsibility for matters relating to finance;
 
-"exporter" includes any supplier or seller of goods in Nigeria;
+"exporter" includes any supplier or seller of goods in Nigeria;
 
-"oil exports" includes crude oil and petroleum products;
+"oil exports" includes crude oil and petroleum products;
 
-"prescribed" means prescribed by the Minister by order published in the Federal Gazette;
+"prescribed" means prescribed by the Minister by order published in the Federal Gazette;
 
-"pre-shipment inspection" means inspection of goods in Nigeria prior to shipment of those goods outside Nigeria as provided in this Act;
+"pre-shipment inspection" means inspection of goods in Nigeria prior to shipment of those goods outside Nigeria as provided in this Act;
 
-"Technical Committee" means the Technical Committee refened to in section 15 of this Act; and
+"Technical Committee" means the Technical Committee refened to in section 15 of this Act; and
 
-"shipment" means transfer of goods by sea, air, road, rail or any other means whatsoever and "shipped" shall be construed accordingly.
+"shipment" means transfer of goods by sea, air, road, rail or any other means whatsoever and "shipped" shall be construed accordingly.
 
 26. Short title
 

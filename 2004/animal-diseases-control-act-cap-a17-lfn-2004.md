@@ -278,7 +278,7 @@ Control of trade animals
 
 (e) the height between two decks shall be at least 0.86m - 1.14m (2'.10" - 3' .9"); (f) vehicles with three decks shall have a permanent roof.
 
-(9) Where trade animals are carried on a vehicle, loading or unloading ramps                   shall be installed to reduce the incidence of fractures and bruises.
+(9) Where trade animals are carried on a vehicle, loading or unloading ramps shall be installed to reduce the incidence of fractures and bruises.
 
 (10) The person in charge of any trade animal shall, before removing them from any control post, obtain from the authorised officer, a veterinary movement loading permit in the form set out in the Ninth Schedule to this Act (in this Act referred to as "movement permit") in which shall be set out the route to be followed and the control posts through which all the animals shall pass.
 

@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -14,9 +14,9 @@ ARRANGEMENT OF SECTIONS
 
 OSO CONDENSATE PROJECT ACT
 
-An Act to authorise the Nigerian National Petroleum Corporation to borrow money in any currency for the carrying out of the Oso Condensate Project and for other matters connected therewith.
+An Act to authorise the Nigerian National Petroleum Corporation to borrow money in any currency for the carrying out of the Oso Condensate Project and for other matters connected therewith.
 
-[25th May, 1990]                  [Commencement.]
+[25th May, 1990] [Commencement.]
 
 1. Power to borrow in any currency, etc.
 
@@ -42,11 +42,11 @@ The Corporation may enter into any arrangement or agreement with any person (cor
 
 (1) In this Act, unless the context otherwise requires-
 
-"Corporation" means the Nigerian National Petroleum Corporation established by the Nigerian National Petroleum Corporation Act;
+"Corporation" means the Nigerian National Petroleum Corporation established by the Nigerian National Petroleum Corporation Act;
 
 [Cap. N123.]
 
-"Project" means the Oso Condensate Project which constitutes the development ofOso field located in the area of Oil Mining Lease 70 in Offshore Eastern Nigeria, jointly held in undivided shares by the Corporation and Mobil Oil Producing (Nigeria) Ltd.
+"Project" means the Oso Condensate Project which constitutes the development ofOso field located in the area of Oil Mining Lease 70 in Offshore Eastern Nigeria, jointly held in undivided shares by the Corporation and Mobil Oil Producing (Nigeria) Ltd.
 
 5. Short title
 

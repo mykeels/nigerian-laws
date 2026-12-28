@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -40,7 +40,7 @@ An Act to make provision for making returns of motor spirit imported into Nigeri
 
 [1952 No. 5. L.N 131 of 1954. 1 of 1955.76 of 1955. 107 of 1955.]
 
-[27th March, 1952]                                                                                [Commencement.]
+[27th March, 1952] [Commencement.]
 
 1. Short title
 

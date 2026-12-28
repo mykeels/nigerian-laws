@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -56,7 +56,7 @@ An Act to enable effect to be given in the Federal Republic of Nigeria to certai
 
 [1960 No. 54.]
 
-[30th September, 1960]                       [Commencement.]
+[30th September, 1960] [Commencement.]
 
 1. Short title and application
 

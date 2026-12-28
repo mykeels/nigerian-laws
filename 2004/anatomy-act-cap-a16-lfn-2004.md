@@ -24,7 +24,7 @@ ANATOMY ACT
 
 An Act to regulate Schools of Anatomy.
 
-[Commencement.]                                 [30th March, 1933]   1. Short title
+[Commencement.] [30th March, 1933] 1. Short title
 
 This Act may be cited as the Anatomy Act.
 

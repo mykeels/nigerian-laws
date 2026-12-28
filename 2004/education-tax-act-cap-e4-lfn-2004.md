@@ -52,7 +52,7 @@ An Act to impose an education tax on companies registered in Nigeria and to esta
 
 [1993 No.7.]
 
-[1st January, 1993]                                      [Commencement.]
+[1st January, 1993] [Commencement.]
 
 1. Impositionof education tax
 
@@ -278,7 +278,7 @@ The Board of Trustees shall have responsibility to-
 
 (a) if a tax due under section 2 of this Act is not paid within the time specified in that section, the Board shall serve on the company a demand note for the unpaid tax plus a sum which is equal to five per cent of the tax; and
 
-(b) if a sum demanded under paragraph (a) of this subsection is not paid within two      months of the demand, the company is guilty of an offence under this Act.
+(b) if a sum demanded under paragraph (a) of this subsection is not paid within two months of the demand, the company is guilty of an offence under this Act.
 
 (3) The Board shall, with the approval of the Board of Trustees, remit in whole or in part a sum added to the unpaid tax under subsection (2) (a) of this section.
 

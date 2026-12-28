@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -8,7 +8,7 @@ ARRANGEMENT OF SECTIONS
 
 SCHEDULE
 
-Agreement between the Governmentof the Federal Republic of Nigeria and the Government of the United Kingdom of Great Britain and Northern Ireland concerning public officers' pensions
+Agreement between the Governmentof the Federal Republic of Nigeria and the Government of the United Kingdom of Great Britain and Northern Ireland concerning public officers' pensions
 
 ARTICLE 1
 
@@ -16,31 +16,31 @@ Interpretation
 
 ARTICLE 2
 
-Assumption ofresponsibility by the Government of the United Kingdom
+Assumption ofresponsibility by the Government of the United Kingdom
 
 ARTICLE 3
 
-Obligations of the Government of the United Kingdom
+Obligations of the Government of the United Kingdom
 
 ARTICLE 4
 
-Obligations of the Government of Nigeria
+Obligations of the Government of Nigeria
 
 ARTICLES
 
-Supply of information
+Supply of information
 
 ARTICLE 6
 
-Modification of previous agreement
+Modification of previous agreement
 
 ARTICLE 7
 
-Modification of this agreement
+Modification of this agreement
 
 ARTICLE 8
 
-Entry into force
+Entry into force
 
 ARTICLE 9
 
@@ -48,9 +48,9 @@ Citation
 
 PENSIONS (TRANSFER OF RESPONSIBILITY) (UNITED KINGDOM AGREEMENT) ACT
 
-An Act to implement the agreement concluded between the Government of the Federal Republic of Nigeria and the Government of the United Kingdom transferring from Governments in Nigeria to the British Government responsibility for the administration and payment of pensions to certain British subjects who had retired from the public service of the Federation or of a State before 1 July 1979 and those retiring after that date.
+An Act to implement the agreement concluded between the Government of the Federal Republic of Nigeria and the Government of the United Kingdom transferring from Governments in Nigeria to the British Government responsibility for the administration and payment of pensions to certain British subjects who had retired from the public service of the Federation or of a State before 1 July 1979 and those retiring after that date.
 
-[1st July, 1979]                [Commencement]
+[1st July, 1979] [Commencement]
 
 1. Transfer of responsibility concerning pensions of certain expatriate officers, etc.
 
@@ -64,7 +64,7 @@ This Act may be cited as the Pensions (Transfer of Responsibility) (United Kingd
 
 SCHEDULE [Section 1 (1).]
 
-Agreement between the Government of the Federal Republic of Nigeria and the Government of theUnited Kingdom of Great Britain and Northern Ireland concerning public officers' pensions
+Agreement between the Government of the Federal Republic of Nigeria and the Government of theUnited Kingdom of Great Britain and Northern Ireland concerning public officers' pensions
 
 ARTICLE 1
 
@@ -72,9 +72,9 @@ Interpretation
 
 (1) In this Agreement, except where the context otherwise requires-
 
-(a) "actuary" means a Fellow of the Institute of Actuaries or of the Faculty in Scotland;
+(a) "actuary" means a Fellow of the Institute of Actuaries or of the Faculty in Scotland;
 
-(b) "the appointed day" means the day mutually arranged between the Government of the United Kingdom and the Government of Nigeria;
+(b) "the appointed day" means the day mutually arranged between the Government of the United Kingdom and the Government of Nigeria;
 
 (c) "the British element" in relation to a pension means-
 
@@ -90,9 +90,9 @@ Interpretation
 
 (iii) for the purposes of sub-paragraph (i) (d) of this paragraph the proportion of a pension which accrues from service before the operative date is that proportion which the total pensionable emoluments enjoyed by the officer from his public service under the Government of Nigeria or of a Region prior to the operative date bears to his total pensionable emoluments enjoyed throughout his public service under such a Government taken into account in determining the amount of such pension;
 
-(d) "the Nigeria element" in relation to a pension means the full cost of the pension other than the British element;
+(d) "the Nigeria element" in relation to a pension means the full cost of the pension other than the British element;
 
-(e) "officer" means-
+(e) "officer" means-
 
 (i) an officer so defined in-
 
@@ -102,7 +102,7 @@ Interpretation
 
 (c) the Public Officers (Western Nigeria) Agreement 1962 between Her Majesty's Government in the United Kingdom and the Government of Western Nigeria signed at Ibadan on 7 November 1962; hereinafter referred to as "the Public Officers Agreement"; or
 
-(ii) an office who was the substantive holder of a pensionable office in the former public service of Nigeria prior to the Federation or who before 1st October 1960, was the substantive holder of a pensionable office in the public service of the Federation of Nigeria and includes a person who was before that date the substantive holder of a pensionable office in the public service of a Region, being a person-
+(ii) an office who was the substantive holder of a pensionable office in the former public service of Nigeria prior to the Federation or who before 1st October 1960, was the substantive holder of a pensionable office in the public service of the Federation of Nigeria and includes a person who was before that date the substantive holder of a pensionable office in the public service of a Region, being a person-
 
 (a) who was selected for or offered appointment to an office in such former public service of Nigeria or the public service of the Federation of Nigeria or the public service of a Region by a Secretary of State;or
 
@@ -110,11 +110,11 @@ Interpretation
 
 (c) who had entered into an agreement with the Crown Agents for Overseas Governments and Administrations to serve in any such office; or
 
-(d) who although not a person falling within subparagraphs (a), (b) or (c) of this paragraph is or has been a member of Her Majesty's Overseas Civil Service or Her Majesty's Overseas Judiciary; or
+(d) who although not a person falling within subparagraphs (a), (b) or (c) of this paragraph is or has been a member of Her Majesty's Overseas Civil Service or Her Majesty's Overseas Judiciary; or
 
 (iii) an officer who served in a West African Inter-Territorial Research Organisation who would have been an officer to whom sub-paragraphs (i) or (ii) of this paragraph applied if his office had been a pensionable office in the public service of Eastern or Western Nigeria before 8 August 1957, or in the public service of Northern Nigeria before 15 March, 1959 or in the public service of the Federation of Nigeria before I October 1960; and who was not a citizen of Nigeria on 1 April 1971 or having retired from the public service or having died in public service after that date, is not or was not a citizen of Nigeria at the time of his retirement or death as the case may be;
 
-(f) "the operative date" means-
+(f) "the operative date" means-
 
 (i) in respect of public service under the Government of Eastern Nigeria or the Government of Western Nigeria, I April 1958;
 
@@ -122,17 +122,17 @@ Interpretation
 
 (iii) in respect of public service under the Government of the Federation of Nigeria, 1 October 1960;
 
-(g) "other public service" means public service not under the Government of Nigeria or of a Region;
+(g) "other public service" means public service not under the Government of Nigeria or of a Region;
 
-(h) "pension" means pension, gratuity, compensation or any retiring allowance or other like benefit, or any increase of pension, or any contributions repayable to, or interest on contributions payable to any officer, payable under the pensions laws by the Government of Nigeria or a Region or by the Government of the United Kingdom to or in respect of any officer, or to the widow or child of any officer or to his legal personal representative;
+(h) "pension" means pension, gratuity, compensation or any retiring allowance or other like benefit, or any increase of pension, or any contributions repayable to, or interest on contributions payable to any officer, payable under the pensions laws by the Government of Nigeria or a Region or by the Government of the United Kingdom to or in respect of any officer, or to the widow or child of any officer or to his legal personal representative;
 
-(i) "pensionable emoluments" means-
+(i) "pensionable emoluments" means-
 
 (i) in respect of public service under the Government of Nigeria or of a Region, emoluments which count for pension under the pensions law;
 
 (ii) in respect of other public service, emoluments which count for pension in accordance with the law or regulations in force in such service;
 
-(j) "pensions laws" means-
+(j) "pensions laws" means-
 
 (i) in relation to pensions other than widows' and orphans' pensions, any law, regulation or administrative direction providing for the payment of pensions to officers in respect of public service and in force in Nigeria at any time prior to the appointed day and enacted prior to that date, including the Nigeria (Retirement Benefits) Order in Council 1960;
 
@@ -140,7 +140,7 @@ Interpretation
 
 (iii) in relation to both widows' and orphans' and other pensions, includes the Special List Agreements;
 
-(k) "public service" means-
+(k) "public service" means-
 
 (i) service in a civil capacity under the Government of Nigeria or of a Region or any other country or territory in the Commonwealth;
 
@@ -166,7 +166,7 @@ Interpretation
 
 (vii) service in the service of the Interim Commissioner for the West lndies;
 
-(l) "Special List Agreements" means-
+(l) "Special List Agreements" means-
 
 (i) the Special List A Agreements made in 1957 between the Government of the United Kingdom and respectively the Government of the Federation of Nigeria, the Government of the Eastern Region of Nigeria, the Government of the Northern Region of Nigeria and the Government of the Western Region of Nigeria; or
 
@@ -174,7 +174,7 @@ Interpretation
 
 (iii) the Special Lists A and B Agreements which were accepted by the Government of Mid-Western Nigeria;
 
-(m) "widows' and orphans' pensions" means pensions payable under Chapter 220.
+(m) "widows' and orphans' pensions" means pensions payable under Chapter 220.
 
 (2) References to the Federal Military Government of the Federal Republic of Nigeria, the Government of the Federation of Nigeria or the Government of a Region shall be construed as including references to any predecessor Government or successor Government as appropriate, and reference to public service under any such Government shall be construed as including public service on secondment to such Government under a Special List Agreement.
 
@@ -200,7 +200,7 @@ Provided that if a beneficiary or potential beneficiary elects to have any provi
 
 ARTICLE 4
 
-Obligations of the Government of Nigeria
+Obligations of the Government of Nigeria
 
 (1) The Government of Nigeria undertake-
 
@@ -214,7 +214,7 @@ Obligations of the Government of Nigeria
 
 (ii) in respect of any pension (other than a widows' and orphans' pension) awarded on or after the appointed day to or in respect of an officer-
 
-(b     a sum representing forty per cent of the pensionable emoluments earned by an officer during any part of his public service under the Government of Nigeria or of a Region which occurs on or after the appointed day;
+(b a sum representing forty per cent of the pensionable emoluments earned by an officer during any part of his public service under the Government of Nigeria or of a Region which occurs on or after the appointed day;
 
 (iii) in respect of a widows' and orphans' pension awarded on or after the appointed day, a sum representing the cost, if any, of the Nigeria element of such pension.
 
@@ -222,13 +222,13 @@ Obligations of the Government of Nigeria
 
 ARTICLES
 
-Supply of information
+Supply of information
 
 Each of the Parties to this Agreement shall, whenever requested to do so by other Party, supply to that Party such information in connection with the operation of the arrangements contained in this Agreement as may be specified in such request.
 
 ARTICLE 6
 
-Modification of previous agreement
+Modification of previous agreement
 
 (1) On and after the appointed day the provisions of any arrangement relating to the reimbursement of the Government of Nigeria by the Government of the United Kingdom of a proportion of the cost of a pension shall cease to apply to any pension payable to or in respect of an officer to whom this Agreement applies in respect of any pension beginning on the appointed day.
 
@@ -240,13 +240,13 @@ Modification of previous agreement
 
 ARTICLE 7
 
-Modification of this agreement
+Modification of this agreement
 
 If the Government of the United Kingdom and the Government of Nigeria mutually decide that this Agreement should be modified in any particular case or class of cases, the foregoing provisions of this Agreement shall be applied to such case or cases with such modifications, additions or exceptions as may be necessary to give effect to such mutual decision.
 
 ARTICLE 8
 
-Entry into force
+Entry into force
 
 Each of the Parties to this Agreement shall notify the other Party in writing as soon as it has completed the domestic legislation and other arrangements necessary to enable it to carry out this Agreement, and this Agreement shall enter into force on the date of the latter of these two notifications.
 
@@ -258,7 +258,7 @@ This Agreement may be cited as the Public Officers' Pensions (Nigeria) Agreement
 
 SUBSIDIARY LEGISLATION
 
-No Subsidiary Legislation
+No Subsidiary Legislation
 
 ## Reference
 

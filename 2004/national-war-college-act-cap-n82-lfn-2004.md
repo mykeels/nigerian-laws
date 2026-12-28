@@ -1,10 +1,10 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
 ### PART I
 
-Establishment of the National War College
+Establishment of the National War College
 
 1. Establishment of the National War College.
 
@@ -36,15 +36,15 @@ Staff of the College
 
 ### PART III
 
-Financial provisions
+Financial provisions
 
 ### PART IV
 
-Miscellaneous and supplementary provisions
+Miscellaneous and supplementary provisions
 
 SCHEDULE
 
-Proceedings of the Board
+Proceedings of the Board
 
 NATIONAL WAR COLLEGE ACT
 
@@ -52,11 +52,11 @@ An Act to establish the National War College to serve as a high level centre for
 
 [1997 No. 21.]
 
-[15th December, 1997]        [Commencement.]
+[15th December, 1997] [Commencement.]
 
 ### PART I
 
-Establishment of the National War College, etc.
+Establishment of the National War College, etc.
 
 1. Establishment of the National War College
 
@@ -124,7 +124,7 @@ The Board shall consist of-
 
 (e) develop and mount programmes and all such other activities which shall promote excellence in the College;
 
-(f) conduct other action oriented programmes whether on a continuing or ad hoc  basis for one star general and above with a view to promoting understanding and exchange of views, ideas and experience among them, on defence and military matters;
+(f) conduct other action oriented programmes whether on a continuing or ad hoc basis for one star general and above with a view to promoting understanding and exchange of views, ideas and experience among them, on defence and military matters;
 
 (g) disseminate, by way of publication of books, records, reports or otherwise, information about any part of its activities, to the extent deemed justified by the Board in the interest of Nigeria and generally as a contribution towards knowledge and for better national and international understanding; and
 
@@ -172,7 +172,7 @@ The College shall establish and maintain a library comprising such books, record
 
 ### PART II
 
-Staff of the College, etc.
+Staff of the College, etc.
 
 9. Appointment of the Commandant
 
@@ -214,7 +214,7 @@ Provided that nothing in this Act shall be deemed to preclude the Armed Forces f
 
 (6) The post of the Commandant shall be rotated among the three services of the Armed Forces.
 
-10. Appointment of Deputy Commandant and College Secretary of the College
+10. Appointment of Deputy Commandant and College Secretary of the College
 
 (1) There shall be appointed for the College, by the Chief of Defence Staff, the following officers of the College, a Deputy Commandant and a Director of Studies whose appointment and removal from office shall be in accordance with military posting.
 
@@ -274,7 +274,7 @@ Provided that nothing in this Act shall be deemed to preclude the Armed Forces f
 
 (1) Notwithstanding the provisions of Pensions Act it is hereby declared that the service in the College or the Centre established by section 5 of this Act shall be approved service for the purpose of that Act and, accordingly, officers and other persons employed in the College or the Centre shall in respect of their service in the College or the Centre be entitled to pensions, gratuities and other retirement benefits as are enjoyed by persons holding equivalent grades in the public service of the Federation, so however that nothing in this Act shall prevent the appointment of a person to any office on terms which preclude the grant of a pension and gratuity in respect of that office.
 
-(2) For the purpose of the application of the provisions of the Pensions Act        in accordance with this Act, any power exercisable thereunder by a Minister or any other authority of the Government of the Federation (other than the power to make regulations under section 23 thereof) is hereby vested in and shall be exercisable by the Board and not by any other authority.
+(2) For the purpose of the application of the provisions of the Pensions Act in accordance with this Act, any power exercisable thereunder by a Minister or any other authority of the Government of the Federation (other than the power to make regulations under section 23 thereof) is hereby vested in and shall be exercisable by the Board and not by any other authority.
 
 ### PART Ill
 
@@ -316,9 +316,9 @@ Financial provisions
 
 ### PART IV
 
-Miscellaneous and supplementary provisions
+Miscellaneous and supplementary provisions
 
-17. Employment of staff, etc.
+17. Employment of staff, etc.
 
 (1) The Board may, subject to the provisions of this Act, employ such number and category of officers and other employees as may be expedient and necessary for the proper and efficient conduct of the functions of the College and the Centre.
 
@@ -338,9 +338,9 @@ Provided that nothing in this Act shall preclude the application of the Armed Fo
 
 In this Act, unless the context otherwise requires-
 
-"Board" means the Board of Governors of the College constituted under section 2 of this Act;
+"Board" means the Board of Governors of the College constituted under section 2 of this Act;
 
-"chairman" means the chairman of the Board;
+"chairman" means the chairman of the Board;
 
 "Centre" means the Centre for Peace Research and Conflict Resolution established by section 5 of this Act;
 
@@ -380,7 +380,7 @@ Proceedings of the Board
 
 SUBSIDIARY LEGISLATION
 
-No Subsidiary Legislation
+No Subsidiary Legislation
 
 ## Reference
 

@@ -1,4 +1,4 @@
-# 
+#
 
 EXPLANATORY MEMORADUM
 
@@ -20,7 +20,7 @@ OATHS (AMENDMENT) ACT, 2016
 
 An Act amends the Oaths Act Cap. 01, Laws of the Federation of Nigeria, 2004 to expressly mention in the Act all superior courts o records established after the Act came into force in 1963 among the list of courts authorized by the Act to administer Oats or Affirmation; and for related matters
 
-[3RD FEBRUARY, 2017]             Commencement
+[3RD FEBRUARY, 2017] Commencement
 
 ENACTED by the National Assembly of the Federal Republic of Nigeria—
 
@@ -40,7 +40,7 @@ Amendment of second schedule
 
 (b) in Third Column titled, “person to tender Oath”, by substituting for last item, a new item—
 
-“A Commissioner for Oaths or a Registrar of the Supreme Court or of the Court of Appeal or of Federal High Court or of National Industrial Court or of the High Court of the Federal Capital Territory, Abuja, or of a State High Court or of the Sharia Court of Appeal of the Federal Capital territory, Abuja, the Customary Court of Appeal of the Federal Capital Territory, Abuja or a Sharia Court of Appeal of a State or of Customary Court of Appeal of a State authorized in that behalf by Chief Judge, the Grand Kadi or the President  of the Court concerned.”
+“A Commissioner for Oaths or a Registrar of the Supreme Court or of the Court of Appeal or of Federal High Court or of National Industrial Court or of the High Court of the Federal Capital Territory, Abuja, or of a State High Court or of the Sharia Court of Appeal of the Federal Capital territory, Abuja, the Customary Court of Appeal of the Federal Capital Territory, Abuja or a Sharia Court of Appeal of a State or of Customary Court of Appeal of a State authorized in that behalf by Chief Judge, the Grand Kadi or the President of the Court concerned.”
 
 Citation
 

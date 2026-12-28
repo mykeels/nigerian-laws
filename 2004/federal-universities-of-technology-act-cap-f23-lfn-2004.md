@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -82,7 +82,7 @@ FEDERAL UNIVERSITIES OF TECHNOLOGY ACT
 
 An Act to provide for the establishment of three Universities of Technology and for matters of administration and discipline of students connected therewith.
 
-[11th July, 1986]                                                                                    [Commencement.]
+[11th July, 1986] [Commencement.]
 
 Establishment, constitution and functions of Federal Universities of Technology
 
@@ -434,7 +434,7 @@ Supervision and discipline
 
 (3) The fact that an appeal from a direction is brought in pursuance of subsection (2) of this section shall not affect the operation of the direction while the appeal is pending.
 
-(4) The Vice-Chancellor may delegate his powers under this section to a disciplinary            board consisting of such members of the University as he may nominate.
+(4) The Vice-Chancellor may delegate his powers under this section to a disciplinary board consisting of such members of the University as he may nominate.
 
 (5) Nothing in this section shall be construed as preventing the restriction or termination of a student's activities at the University otherwise than on the ground of misconduct.
 
@@ -618,7 +618,7 @@ The Vice-Chancellor
 
 (7) For the avoidance of doubt, the provisions of subparagraph (6) of this paragraph shall-
 
-(a) only be applicable to those appointed to the office of Vice-Chancellor after  1 January, 1993;
+(a) only be applicable to those appointed to the office of Vice-Chancellor after 1 January, 1993;
 
 (b) not confer on a person serving a first term of office as Vice-Chancellor before 1 January, 1993 any right to renewal of the appointment for a further term of four years.
 
@@ -800,7 +800,7 @@ The Finance and General Purposes Committee
 
 (b) the Vice-Chancellor and Deputy Vice-Chancellors;
 
-(c) six other members of the Council appointed by the Council, two of whom shall be  selected from among the three members of the Council appointed by the Senate and one member appointed to the Council by Congregation;
+(c) six other members of the Council appointed by the Council, two of whom shall be selected from among the three members of the Council appointed by the Senate and one member appointed to the Council by Congregation;
 
 (d) the Permanent Secretary of the Federal Ministry of Education, or, in his absence, such member of his Ministry as he may designate to represent him; and
 
@@ -840,7 +840,7 @@ The Senate
 
 (5) Subject to paragraph (7) of this article, there shall be elections for the selection of elected members which shall be held in the prescribed manner on such day in the month of Mayor June in each year as the Vice-Chancellor may from time to time determine.
 
-(6) An elected member shall hold office for the period of two years beginning with 1    August in the year of his election, and may be a candidate at any election held in pursuance of paragraph (5) of this article in the year in which his period of office expires, so however that no person shall be such a candidate if at the end of his current period of office he will have held office as an elected member for a continuous period of six years or would have so held office if he had not resigned it.
+(6) An elected member shall hold office for the period of two years beginning with 1 August in the year of his election, and may be a candidate at any election held in pursuance of paragraph (5) of this article in the year in which his period of office expires, so however that no person shall be such a candidate if at the end of his current period of office he will have held office as an elected member for a continuous period of six years or would have so held office if he had not resigned it.
 
 (7) No election shall be held in pursuance of this article in any year if the number specified in the certificate given in pursuance of paragraph (10) of this article does not exceed by more than one the figure which is thrice the number of those elected members holding office on the date of the certificate who do not vacate office during that year in pursuance of paragraph (6) of this article.
 

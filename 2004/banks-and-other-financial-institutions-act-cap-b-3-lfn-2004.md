@@ -1,4 +1,4 @@
-# 
+#
 
 EXPLANATORY MEMORANDUM
 
@@ -126,7 +126,7 @@ General and Supplemental
 
 55. Power to make regulations.
 
-### Part II  - Other Financial Institution
+### Part II - Other Financial Institution
 
 56. Prohibition of unlicensed financial institutions.
 
@@ -148,7 +148,7 @@ BANKS AND OTHER FINANCIAL INSTITUTIONS ACT, 1991, LAWS OF THE FEDERATION OF NIGE
 
 The Federal Military Government hereby Acts as follows: -
 
-### Part 1: Banks - Establishment of  Banks, Etc.
+### Part 1: Banks - Establishment of Banks, Etc.
 
 Functions, powers and duties of the Central Bank of Nigeria
 
@@ -442,7 +442,7 @@ Restriction on certain banking activities.
 
 20. (1) A bank shall not, without the prior approval in writing of the Bank, grant-
 
-(a) to any person any advance, loan or credit facility or give any financial guarantee or incur any other liability on behalf of any person so that the total value of the advance, loan credit facility, financial guarantee or any other liability in respect of the person is at any time more than twenty per cent of the shareholders fund unimpaired by losses or in the case of a merchant bank not more than fifty per cent of its shareholders fund  unimpaired by losses; and for the purpose of this paragraph all advances, loans or credit facilities extended to any person shall be aggregated and shall include all advances, loans or credit facilities extended to any subsidiaries or associates of a body corporate:
+(a) to any person any advance, loan or credit facility or give any financial guarantee or incur any other liability on behalf of any person so that the total value of the advance, loan credit facility, financial guarantee or any other liability in respect of the person is at any time more than twenty per cent of the shareholders fund unimpaired by losses or in the case of a merchant bank not more than fifty per cent of its shareholders fund unimpaired by losses; and for the purpose of this paragraph all advances, loans or credit facilities extended to any person shall be aggregated and shall include all advances, loans or credit facilities extended to any subsidiaries or associates of a body corporate:
 
 Provided that the provisions of this paragraph shall not apply to transactions between banks or between branches of a bank or to the purchase of clean or documentary bills of exchange, telegraphic transfers or documents of title to goods the holder of which is entitled to payment of exports from Nigeria to advance made against such bills, transfers or documents;
 
@@ -496,7 +496,7 @@ Acquisition of shares in small and medium-scale industries, agricultural enterpr
 
 (b) the shareholding by the bank is in small or medium-scale industries and agricultural enterprises as defined by the Bank;
 
-(c) the shareholding by the bank  in any medium scale industry, agricultural enterprise or venture capital company or any other business approved by the Bank shall not be more than ten per cent of the bank's shareholders fund unimpaired by losses and shall not exceed forty per cent of the paid-up share capital of the company, the shares of which are acquired or held;
+(c) the shareholding by the bank in any medium scale industry, agricultural enterprise or venture capital company or any other business approved by the Bank shall not be more than ten per cent of the bank's shareholders fund unimpaired by losses and shall not exceed forty per cent of the paid-up share capital of the company, the shares of which are acquired or held;
 
 (d) the aggregate value of the equity participation of the bank in all enterprises pursuant to this section does not, at any time, exceed in the case of a commercial bank, twenty per cent of its shareholders fund unimpaired by losses or in the case of a merchant bank, not more than fifty per cent of its shareholders fund unimpaired by losses:
 
@@ -516,7 +516,7 @@ Restriction on operations of merchant banks.
 
 (b) accept any deposit below an amount which shall be prescribed, from time to time, by the Bank;
 
-(c) hold for more than six months any equity  interest acquired in a company while managing an equity issue except as stipulated in section 21 of this Act.
+(c) hold for more than six months any equity interest acquired in a company while managing an equity issue except as stipulated in section 21 of this Act.
 
 (2) Any merchant bank which acts in contravention of or fails to comply with any of the provisions of this section is guilty of an offence and liable on conviction to a fine of N10,000 for each day during which the offence continues.
 
@@ -638,7 +638,7 @@ shall cease to be such auditor.
 
 (5) Every auditor of a bank shall have a right of access at all times to the books, accounts and vouchers of the bank and shall be entitled to require from directors, managers and officers of the bank such information and explanation as he thinks necessary for the performance of his duties under this Act.
 
-(6) The report of the approved auditor shall be read together with the report of the board of directors at the annual general meeting of the shareholders of the bank and two copies of each report together with the auditor's  analysis of bad and doubtful advances in a form specified, from time to time, by the Bank shall be sent to the Bank.
+(6) The report of the approved auditor shall be read together with the report of the board of directors at the annual general meeting of the shareholders of the bank and two copies of each report together with the auditor's analysis of bad and doubtful advances in a form specified, from time to time, by the Bank shall be sent to the Bank.
 
 (7) If any auditor appointed under this section, in the course of his duties as an auditor of a bank, is satisfied that -
 
@@ -844,7 +844,7 @@ Power of the President to proscribe trade union.
 
 (6) In this section-
 
-"officer" in relation to a union, means any person holding official  position  in that trade union and, accordingly, includes in particular, any president, secretary or treasurer thereof and every member of the committee of management however described;
+"officer" in relation to a union, means any person holding official position in that trade union and, accordingly, includes in particular, any president, secretary or treasurer thereof and every member of the committee of management however described;
 
 "Registrar" means the Registrar of Trade Unions appointed under section 45 of the Trade Unions Act.
 

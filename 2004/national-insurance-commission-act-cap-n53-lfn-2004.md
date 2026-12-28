@@ -1,4 +1,4 @@
-# 
+#
 
 Arrangement of Sections
 
@@ -292,7 +292,7 @@ ________________________________________
 
 National Insurance Commission Act
 
-[COMMENCEMENT]                      [10th January, 1997]
+[COMMENCEMENT] [10th January, 1997]
 
 The Federal Military Government hereby decrees as follows:-
 
@@ -374,7 +374,7 @@ Object, Functions and Powers
 
 (i) publish, for sale and distribution to the public, annual reports and statistics on the insurance industry;
 
-(j) liaise with and advise Federal Ministries, Extra Ministerial Departments, statutory bodies and other Government   agencies on all matters relating to insurance contained in any technical agreements to which Nigeria is a signatory;
+(j) liaise with and advise Federal Ministries, Extra Ministerial Departments, statutory bodies and other Government agencies on all matters relating to insurance contained in any technical agreements to which Nigeria is a signatory;
 
 (k) contributeto the educational programmes of the Chartered Insurance Institute of Nigeria and the West African Insurance Institute; and
 

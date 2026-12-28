@@ -1,4 +1,4 @@
-# 
+#
 
 EXPLANATORY MEMORANDUM
 
@@ -1596,7 +1596,7 @@ ARTICLE 13
 
 3. ThisConvention shall enter into force thirty days following the date of the deposit of instruments of ratification by ten States signatory to this Convention which participated in The Hague Conference.
 
-4. Forother States, this Convention shall enter into force on the date of entry into force of this Convention in accordance with paragraph 3 of this Article, or thirty days following the date of deposit of       their instruments of ratification or accession, whichever is later.
+4. Forother States, this Convention shall enter into force on the date of entry into force of this Convention in accordance with paragraph 3 of this Article, or thirty days following the date of deposit of their instruments of ratification or accession, whichever is later.
 
 5. TheDepository Governments shall promptly inform all signatory and acceding States of the date of each signature, the date of deposit of each instrument of ratification or accession, the date of entry into force of this Convention, and other notices.
 
@@ -2182,7 +2182,7 @@ Damageto Baggage
 
 1. Thecarrier is liable for damage sustained in case of death or bodily injury of a passenger upon condition only that the accident which caused the death or injury took place on board the aircraft or in the course of any of the operations of embarking, disembarking. The carrier is liable for damage sustained in case of destruction or loss of, (damage to checked baggage upon condition only that the event which caused the destruction, or loss or damage took place on board the aircraft or during any period within which the checked baggage was in the charge of the carrier. However, the carrier is not liable if and to the extent that the damage resulted from the inherent defect quality or vice of the baggage. In the case of unchecked baggage, including personal items, the carrier is liable if the damage resulted from its fault or that of its servants or agents. If the carrier admits the loss of the checked baggage, or if the checked baggage has not arrived at the expiration of seven day (after the date on which it ought to have arrived, the passenger is entitled to enforce against the carrier the rights which flow from the contract of carriage. Unless otherwise specified, in this Convention the term “baggage” means both checked baggage and unchecked baggage.
 
-ARTICLE 18 -  Damage of Cargo
+ARTICLE 18 - Damage of Cargo
 
 The carrier is liable for damage sustained in the event of the destruction or loss of, or damage to, cargo upon condition only that the event which caused the damage so sustained took place during the carriage by air.
 
@@ -2572,7 +2572,7 @@ This Convention shall be deposited in the archives of the International Civil Av
 
 ________________________
 
-FIFTH SCHEDULE -  [Section 73 (2)]
+FIFTH SCHEDULE - [Section 73 (2)]
 
 A ‐ Convention on International Interests in Mobile Equipment
 
@@ -2978,7 +2978,7 @@ ARTICLE 25 - Discharge of Registration
 
 4. Wherea registration ought not to have been made or is incorrect, the person in whose favour the registration was made shall, without undue delay, procure its discharge or amendment after written demand by the debtor delivered to or received at its address stated in the registration.
 
-ARTICLE 26 -  Accessto the International Registration Facilities
+ARTICLE 26 - Accessto the International Registration Facilities
 
 No person shall be denied access to the registration and search facilities of the International Registry on any ground other than its failure to comply with the procedures prescribed by this Chapter.
 
@@ -8790,7 +8790,7 @@ Provided that if‐
 
 (1) The Minister may designate as an air route a defined airspace identified, to the extent necessary, for the application of flight rules and forming a route between two points.
 
-(2) The Minister may designate as an airway a defined airspace which consists of or is within a control area, forms a path identified by an area of specified width on the surface of the earth and is equipped  with radio navigational aids.
+(2) The Minister may designate as an airway a defined airspace which consists of or is within a control area, forms a path identified by an area of specified width on the surface of the earth and is equipped with radio navigational aids.
 
 (3) The Minister may determine the conditions of use of any air route or airway so designated by him.
 
@@ -9274,7 +9274,7 @@ II. Size of marks.
 
 The letters constituting each group of marks shall be of equal height. The height of the letters shall be at least 30 inches.
 
-III     Width and spacing of marks.
+III Width and spacing of marks.
 
 (a) The width of each letter (except the letter I) and the length of the hyphen between the nationality mark and registration mark shall be two thirds of the height of a letter.
 
@@ -9480,7 +9480,7 @@ G F (i)
 
 (c) when carrying out aerobatic manoeuvres ................ A B D only
 
-M  F (i)
+M F (i)
 
 (d) on all other flights ................................................... A B D only
 
@@ -9658,7 +9658,7 @@ Flying machine is flying at an altitude exceeding 15,000 feet and is not so capa
 
 Flying machine is flying at an altitude exceeding 15,000 feet but not exceeding 35,000 feet
 
-Flying machine is capable of descending and continuing to destination as specified  at Y hereunder.
+Flying machine is capable of descending and continuing to destination as specified at Y hereunder.
 
 30 minutes or the period specified at A hereunder whichever is the greater
 
@@ -10184,7 +10184,7 @@ Provided that‐
 
 (ii) co‐pilot of any flying machine of a type specified in Part 1 or of such aircraft rating when the flying machine is engaged in a flight for the purpose of public transport or aerial work.
 
-In respect of the privileges of a Private Pilot's Licence the maximum period of validity shall be as given  for that licence.
+In respect of the privileges of a Private Pilot's Licence the maximum period of validity shall be as given for that licence.
 
 3. Balloon and airships pilots
 
@@ -10562,7 +10562,7 @@ Provided that, in respect of aerodromes to be used only on a flight which is not
 
 (b) the composition of its crew;
 
-(c) the physical characteristics of the relevant aerodrome and its  surroundings;
+(c) the physical characteristics of the relevant aerodrome and its surroundings;
 
 (d) the dimensions of the runways which may be selected for use;
 

@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -16,7 +16,7 @@ STATUTORY CORPORATIONS PENSIONABLE OFFICERS (RETIRING AGE LIMIT) ACT
 
 An Act to provide for the retiring age of officers of statutory corporations subject to extension from year to year by the relevant authority.
 
-[24th May, 19727]     [Commencement.]
+[24th May, 19727] [Commencement.]
 
 1. Age limit for all statutory corporations pensionable officers, etc.
 
@@ -42,11 +42,11 @@ An Act to provide for the retiring age of officers of statutory corporations sub
 
 In this Act, unless the context otherwise requires-
 
-"statutory corporation" means a corporation established by or under any enactment;
+"statutory corporation" means a corporation established by or under any enactment;
 
-"pensionable officer" means any person employed as a member of the staff of a statutory corporation who under the conditions of service of the corporation or within the terms of his employment is entitled to a grant of pensions, gratuities, compensation, allowances, or other superannuation benefits by virtue of his employment; and
+"pensionable officer" means any person employed as a member of the staff of a statutory corporation who under the conditions of service of the corporation or within the terms of his employment is entitled to a grant of pensions, gratuities, compensation, allowances, or other superannuation benefits by virtue of his employment; and
 
-"relevant authority" means the board or authority of the statutory corporation (howsoever named) empowered under any enactment or law or as the case may be, authorized in that behalf to deal with matters concerning the conditions of service of the staff of the corporation.
+"relevant authority" means the board or authority of the statutory corporation (howsoever named) empowered under any enactment or law or as the case may be, authorized in that behalf to deal with matters concerning the conditions of service of the staff of the corporation.
 
 4. Application
 

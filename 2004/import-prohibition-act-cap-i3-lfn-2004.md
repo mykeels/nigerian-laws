@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -16,7 +16,7 @@ An Act to provide for the prohibition of importation into Nigeria of certain foo
 
 [1989 No. 36.]
 
-[7th December, 1989]                           [Commencement.]
+[7th December, 1989] [Commencement.]
 
 1. Prohibition of importation of certain goods
 

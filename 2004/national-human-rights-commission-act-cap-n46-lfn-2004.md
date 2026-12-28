@@ -60,7 +60,7 @@ NATIONAL HUMAN RIGHTS COMMISSION ACT
 
 An Act to establish the National Human Rights Commission, for the protection of human rights, dignity and freedoms.
 
-[Commencement.]       [27th September, 1995]
+[Commencement.] [27th September, 1995]
 
 PREAMBLE
 
@@ -70,7 +70,7 @@ And whereas to facilitate Nigeria’s implementation of its various treaty oblig
 
 And whereas the Federal Government is desirous of creating an enabling environment for extra-judicial recognition, promotion and enforcement of all rights recognised and enshrined in the Constitution of the Federal Republic of Nigeria 1999 and under other laws of the land:
 
-And whereas in furtherance of the above objectives and in its determination to provide a forum for public enlightenment and dialogue on and to limit controversy and confrontation over allegations of human rights violation by public officers and agencies and to reaffirm the sacred and inviolable  nature of human and other fundamental rights.
+And whereas in furtherance of the above objectives and in its determination to provide a forum for public enlightenment and dialogue on and to limit controversy and confrontation over allegations of human rights violation by public officers and agencies and to reaffirm the sacred and inviolable nature of human and other fundamental rights.
 
 ### PART I Establishment of the National Human Rights Commission, etc.
 
@@ -100,7 +100,7 @@ And whereas in furtherance of the above objectives and in its determination to p
 
 (d) two legal practitioners who shall not have less than ten years post qualification experience;
 
-(e) three representatives of the media, at least,  two of whom shall be from the private sector;
+(e) three representatives of the media, at least, two of whom shall be from the private sector;
 
 (f) three other persons to represent a variety of interests; and
 
@@ -194,7 +194,7 @@ The Commission shall have power to—
 
 9. Staff regulations
 
-The Commission may, subject to the provisions of this Act, make staff regulations relating generally to the conditions of service of  the employees of the Commission and without prejudice to the generality of the foregoing, such regulations may provide for—
+The Commission may, subject to the provisions of this Act, make staff regulations relating generally to the conditions of service of the employees of the Commission and without prejudice to the generality of the foregoing, such regulations may provide for—
 
 (a) the appointment, promotion and disciplinary control (including dismissal) of employees of the Commission; and
 
@@ -210,7 +210,7 @@ The Commission shall, with the approval of the Attorney-General of the Federatio
 
 (2) Notwithstandingthe provisions of subsection (1) of this section, nothing in this Act shall prevent the appointment of a person to any office on terms which preclude the grant of a pension or gratuity in respect of that office.
 
-### PART IV  Financial provisions
+### PART IV Financial provisions
 
 12. Fund of the Commission
 
@@ -226,7 +226,7 @@ The Commission shall, with the approval of the Attorney-General of the Federatio
 
 13. Power to accept gifts
 
-(1) The Commission may accept gifts of land, money or other property on such terms and conditions, if any, as may be specified by the  person or organisation making the gift.
+(1) The Commission may accept gifts of land, money or other property on such terms and conditions, if any, as may be specified by the person or organisation making the gift.
 
 (2) The Commission shall not accept any gift if the conditions attached by the person or organisation making the gift are inconsistent with the functions of the Commission.
 
@@ -242,7 +242,7 @@ The Commission shall, with the approval of the Attorney-General of the Federatio
 
 15. Annual estimates, accounts and audit
 
-(1) The Council shall cause to be prepared, not later than 30th September in each year, an estimate of the expenditure and income of  the commission during the next succeeding year and when prepared they shall be submitted, through the Attorney-General of the Federation, to the Federal Executive Council for approval.
+(1) The Council shall cause to be prepared, not later than 30th September in each year, an estimate of the expenditure and income of the commission during the next succeeding year and when prepared they shall be submitted, through the Attorney-General of the Federation, to the Federal Executive Council for approval.
 
 (2) The Council shall cause to be kept proper accounts and proper records in relation thereto and when certified by the Council such account shall be audited as provided in subsection (3) of this section.
 
@@ -250,7 +250,7 @@ The Commission shall, with the approval of the Attorney-General of the Federatio
 
 16. Annual reports
 
-The Council shall, not later than six months after the end of each year, submit, through the Attorney-General of the Federation, to  the President a report on the activities of the Commission and its administration during the immediately preceding year and shall include in the report the audited accounts of the Commission and the auditor’s comments thereon.
+The Council shall, not later than six months after the end of each year, submit, through the Attorney-General of the Federation, to the President a report on the activities of the Commission and its administration during the immediately preceding year and shall include in the report the audited accounts of the Commission and the auditor’s comments thereon.
 
 ### PART V Miscellaneous
 

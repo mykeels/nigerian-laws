@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -68,7 +68,7 @@ MORTGAGE INSTITUTIONS ACT
 
 An Act to make provisions for establishment and licensing of mortgage institutions to grant loans and advance to individuals for the purchase or construction of a dwelling house; improvement or extension of an existing dwelling house; and to accept savings and deposits from members of the public and to pay interest thereon.
 
-[29th December, 1989]       [Commencement]
+[29th December, 1989] [Commencement]
 
 Licensing of mortgage institutions
 
@@ -168,7 +168,7 @@ A mortgage institution shall not-
 
 (a) grant a loan or advance for the building, improvement or extension of a dwelling house unless adequate security has been taken on an existing property or the property in respect of which the loan or advance is being granted;
 
-(b) grant to any person any loan, advance or credit facility or give any financial   guarantee or incur any other liability on behalf of such person so that the total of the loan, advance, credit facility or guarantee is at any time more than twenty per centum of the sum of the paid-up capital and statutory reserves of the mortgage institution;
+(b) grant to any person any loan, advance or credit facility or give any financial guarantee or incur any other liability on behalf of such person so that the total of the loan, advance, credit facility or guarantee is at any time more than twenty per centum of the sum of the paid-up capital and statutory reserves of the mortgage institution;
 
 (c) grant any loan, advance or credit facility on the security of its own shares; and
 

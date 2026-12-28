@@ -1,4 +1,4 @@
-# 
+#
 
 EXPLANATORY MEMORANDUM
 
@@ -394,7 +394,7 @@ A— GENERAL
 
 173. Powers of the Commission after an investigation.
 
-174    Cancellation or suspension of registration of a manager.
+174 Cancellation or suspension of registration of a manager.
 
 175. Commissionmay object to publication or distribution of misleading, objectionable, etc. documents.
 
@@ -698,7 +698,7 @@ INVESTMENT AND SECURITIES ACT 2007
 
 An Act to repeal the Investments And Securities Act 1999 and to establish the SecuritiesAnd Exchange Commission as the apex Regulatory Authority for the NigerianCapital Market as well as Regulation of the Market to ensure the protection of investors,maintain fair, efficient and transparent market and reduction of systemicrisk; and for related matters,
 
-Commencement    [25th Day of June, 2007]
+Commencement [25th Day of June, 2007]
 
 ENACTED by the National Assembly of the Federal Republic of Nigeria-
 
@@ -742,7 +742,7 @@ Composition of the board of the Commission.
 
 Duties of the board.
 
-4  (1). The Board shall be responsible for the general administration of the Commission and, in particular, shall-
+4 (1). The Board shall be responsible for the general administration of the Commission and, in particular, shall-
 
 (a) formulate general policies for the regulation and development of the capital market and the achievement and exercise of the functions of the Commission;
 
@@ -800,7 +800,7 @@ Provided no full time member of the Board of the Commission shall be removed fro
 
 Remuneration and allowances of members of the board.
 
-9  (1). The Director-General and the three full time Commissioners shall be paid such remuneration and allowances as may be determined by the Board of the Commission.
+9 (1). The Director-General and the three full time Commissioners shall be paid such remuneration and allowances as may be determined by the Board of the Commission.
 
 (2) Theallowances for the part-time members shall be in accordance with the prevailing guidelines on remuneration for part-time members of public bodies issued by the appropriate agency of the Federal Government.
 
@@ -922,7 +922,7 @@ Appointment of the Secretary and other staff of the Commission.
 
 Remuneration of the Secretary and other staff of the Commission.
 
-16     The remuneration (including allowances) and the terms and conditions of service of the Secretary and other staff of the Commission shall be determined by the Board of the Commission.
+16 The remuneration (including allowances) and the terms and conditions of service of the Secretary and other staff of the Commission shall be determined by the Board of the Commission.
 
 Duties of the Secretary.
 
@@ -996,7 +996,7 @@ Penalties, fees, etc. to be retained and utilized by the Commission.
 
 Borrowing by the Commission.
 
-24     The Commission may, subject to the approval of the Board, borrow by way of loan a specified amount of money as it may require for meeting its obligations and discharging its functions under this Act.
+24 The Commission may, subject to the approval of the Board, borrow by way of loan a specified amount of money as it may require for meeting its obligations and discharging its functions under this Act.
 
 Investment by the Commission.
 
@@ -1162,7 +1162,7 @@ Accounts to be kept by capital market operator.
 
 (a) are kept in sufficient detail to show particulars of-
 
-(i) all monies received or paid by the capital market operator, including   monies paid to or disbursed from a trust account,
+(i) all monies received or paid by the capital market operator, including monies paid to or disbursed from a trust account,
 
 (ii) all purchases and sales of securities made by the capital market operator, the charges and credits arising from them, and the names of the buyers and sellers, respectively of each of those securities,
 
@@ -1560,7 +1560,7 @@ Meaning of invitation to the public.
 
 (b) made to or circulated among any persons whether selected as members or as debenture holders of the company concerned or as clients of the persons making or circulating the invitation or in any other manner;
 
-(c) made to anyone or more persons upon the terms that the person or persons to  whom it is made may renounce or assign the benefit of the offer or invitation or any of the securities to be obtained under it in favour of any other person or persons;
+(c) made to anyone or more persons upon the terms that the person or persons to whom it is made may renounce or assign the benefit of the offer or invitation or any of the securities to be obtained under it in favour of any other person or persons;
 
 (d) made to any one or more persons to acquire any securities dealt in by a securities exchange or capital trade point or in respect of which the invitation states that an application has been or shall be made for permission to deal in those securities on a securities exchange or capital trade point.
 
@@ -2082,7 +2082,7 @@ Dealing as principal.
 
 (a) dealing or entering into a transaction on behalf of a person associated with him;
 
-(b) dealing in securities on behalf of a body corporate in which he has a  controlling interest; or
+(b) dealing in securities on behalf of a body corporate in which he has a controlling interest; or
 
 (c) where he carries on business as a dealer for a body corporate in which his interest and the interests of his directors together constitute a controlling interest.
 
@@ -2188,7 +2188,7 @@ Fraudulently inducing persons to deal in securities.
 
 (2) Itis a defence to any liability under subsection (1) of this section if it is established that, at the time when the person so recorded or stored the information, he had no reasonable grounds for expecting that the information would be available to any other person.
 
-Dissemination  of illegal information.
+Dissemination of illegal information.
 
 109. A person shall not circulate or disseminate, or authorise or be concerned in the circulation or dissemination of any statement or illegal information to the effect that the price of any securities of a body corporate will or is likely to rise or fall or be maintained by reason of any transaction entered into or other act or thing done in relation to securities of that body corporate, or of a body corporate which is related to that body corporate if —
 
@@ -2242,11 +2242,11 @@ Abuse of information obtained in official capacity.
 
 (2) Thissection applies to a public officer holding information to which this section applies and to a person who knowingly obtained any such information (directly or indirectly) from a public officer or former public officer who that person knows or has reasonable cause to believe held the information by virtue of his position or former position as a public officer.
 
-(3) Subjectto section 113 of this Act a person to whom this section applies shall  not-
+(3) Subjectto section 113 of this Act a person to whom this section applies shall not-
 
 (a) deal in any relevant securities;
 
-(b) counsel or procure any other person to deal in any such securities, knowingly  or having reasonable cause to believe that other person, would deal in those securities; or
+(b) counsel or procure any other person to deal in any such securities, knowingly or having reasonable cause to believe that other person, would deal in those securities; or
 
 (c) communicate to any other person the information held or (as the case may be) obtained as mentioned in subsection (2) of this section if he knows or has reasonable cause to believe that he or some other person shall make use of the information for the purpose of dealing or of counselling or procuring any other person to deal on a securities exchange or capital trade point in any such securities.
 
@@ -2428,7 +2428,7 @@ Small merger notification and implementation.
 
 122 (1) A party to a small merger-
 
-(a) is not required to notify the Commission of that merger unless the  Commissionrequires it to do so; and
+(a) is not required to notify the Commission of that merger unless the Commissionrequires it to do so; and
 
 (b) may implement the merger without approval unless required to notify the Commission.
 
@@ -2836,7 +2836,7 @@ Provisions applicable to every bid.
 
 (c) the period of time within which shares may be deposited pursuant to a bid shall be at least twenty-one days after the date of the take-over bid;
 
-(d) if the terms of the bid are amended by increasing the consideration offered for the  shares, the offeror shall pay the increased consideration to each shareholder whose shares are taken up pursuant to the bid, whether or not the shares have been taken up before the amendment;
+(d) if the terms of the bid are amended by increasing the consideration offered for the shares, the offeror shall pay the increased consideration to each shareholder whose shares are taken up pursuant to the bid, whether or not the shares have been taken up before the amendment;
 
 (e) if the offeror intends to purchase shares in the offeree company in the market during the period of time within which shares may be deposited pursuant to the bid, the offeror shall so state in the bid; and
 
@@ -3844,7 +3844,7 @@ protection fund.
 
 (3) TheAuditor appointed pursuant to subsection (2) of this section shall regularly and fully audit the accounts of the investor protection fund and shall complete the audit not later than one month following the period referred to in subsection (1) of this section to enable the audited accounts to be submitted by the board of trustees to the Commission not later than two months following the period referred to in subsection (1) of this section.
 
-Power of the board of trustees to delegate functions to its  management subcommittee.
+Power of the board of trustees to delegate functions to its management subcommittee.
 
 206 (1) The board of trustees may for the purpose of management of the investor protection fund appoint a management subcommittee of not less than 3 and not more than 5 persons.
 
@@ -4024,7 +4024,7 @@ Restriction on raising of funds from the capital market.
 
 (iii) an irrevocable letter of authority issued by the Accountant-General of the State on behalf of the local government, guaranteeing the deduction at source from the statutory allocation due to the local government, in the event of default by or failure of the local government to meet its payment obligations; and
 
-(c) in the case of a Federal or State Government agency or a company wholly   owned by the Federal or State Government -
+(c) in the case of a Federal or State Government agency or a company wholly owned by the Federal or State Government -
 
 (i) a copy of the law or instrument establishing the agency or company authorizing the agency or company to issue the bond; and
 
@@ -4286,7 +4286,7 @@ Right of registrar to compel application to issue renewal of promissory notes.
 
 Consolidation and subdivision of bonds and securities.
 
-259. Subject to such condition as the Minister, Commissioner, Chairman or an appropriate  officer of a body may specify, the registrar may-
+259. Subject to such condition as the Minister, Commissioner, Chairman or an appropriate officer of a body may specify, the registrar may-
 
 (a) on the application of a person claiming to be entitled to any bond or securities; or
 
@@ -4522,7 +4522,7 @@ Other staff of the Tribunal, etc.
 
 284 (1) The Tribunal shall, to the exclusion of any other court of law or body in Nigeria, exercise jurisdiction to hear and determine any question of law or dispute involving-
 
-(a) a decision or determination of the Commission in the operation and  applicationof this Act, and in particular, relating to any dispute-
+(a) a decision or determination of the Commission in the operation and applicationof this Act, and in particular, relating to any dispute-
 
 (i) between capital market operators;
 
@@ -5080,7 +5080,7 @@ Provided that the term investment adviser shall not include-
 
 "share certificate" means an instrument of a body corporate certifying that the person named is entitled to a certain number of shares and is prima facie evidence of his ownership whether electronically expressed or otherwise as may be approved by the Commission and kept, lodged or stored with a licensed depository or custodian company in accordance with the provisions of this Act;
 
-"stockbroker" means a member of the Chartered Institute of Stockbrokers recognized by an  Act, or any other enactment, registered by the Commission as a market operator or a dealing member of a securities exchange or capital trade point, or any other recognized mode of securities transaction and engaged in the business of effecting transactions in securities;
+"stockbroker" means a member of the Chartered Institute of Stockbrokers recognized by an Act, or any other enactment, registered by the Commission as a market operator or a dealing member of a securities exchange or capital trade point, or any other recognized mode of securities transaction and engaged in the business of effecting transactions in securities;
 
 "stock market" or other place or facility at which or on which securities are traded;
 
@@ -5440,7 +5440,7 @@ Provisions Interpreting Preceding Paragraphs and Modifying them in Certain Cases
 
 20. The expression financial year, in this part means the year in respect of which the accounts of the company or of the business (as the case may be) are made up; and where by reason of any alteration of the date on which the financial year of the company or business terminates the accounts have been made up for a period greater or less than one year, that greater or lesser period is for purposes of this part deemed to be a year.
 
-21     Any report required by this part shall either indicate by way of note any adjustments as respects the figures of any profits or losses or assets and liabilities dealt with by the report which appear to the persons making the report necessary, or shall make those adjustments and indicate that adjustments have been made.
+21 Any report required by this part shall either indicate by way of note any adjustments as respects the figures of any profits or losses or assets and liabilities dealt with by the report which appear to the persons making the report necessary, or shall make those adjustments and indicate that adjustments have been made.
 
 22 (1) A report required by paragraph 17 or 18 of this Schedule shall be made by accountants qualified under this Act for appointments as auditors of a company.
 

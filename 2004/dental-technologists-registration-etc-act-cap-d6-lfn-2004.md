@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENTOF SECTIONS
 
@@ -80,11 +80,11 @@ Supplementaryprovisions relating to the Board
 
 SECOND SCHEDULE
 
-Supplementaryprovisions relating to the Disciplinary Committee  and the Investigating Panel
+Supplementaryprovisions relating to the Disciplinary Committee and the Investigating Panel
 
 THIRD SCHEDULE
 
-Acceptedminimum qualification for the purpose of registration on the register established under this Act
+Acceptedminimum qualification for the purpose of registration on the register established under this Act
 
 DENTAL TECHNOLOGISTS (REGISTRATION, ETC.) ACT
 
@@ -188,7 +188,7 @@ Registration
 
 (2) Subject to the provisions of this section, the Board shall make rules with respect to the form of keeping of the register and the making of entries therein, and in particular-
 
-(a) regulating the making of applications for registration and providing for the evidence to            be produced in support of applications;
+(a) regulating the making of applications for registration and providing for the evidence to be produced in support of applications;
 
 (b) providing for the notification to the Registrar by the person to whom any registered particulars relate, of any change in those particulars;
 
@@ -646,7 +646,7 @@ THIRD SCHEDULE
 
 [Section 10 (1) (c).]
 
-Acceptedminimum qualification for the purpose of registration on the register established under this Act
+Acceptedminimum qualification for the purpose of registration on the register established under this Act
 
 1. Licentiate Diploma of the British Institute of Surgical Technologists in Dental Technology.
 

@@ -92,7 +92,7 @@ An Act to establish the Border Communities Development Agency; and for related m
 
 [2003 No. 23, 2006 No. 38.]
 
-[10th July, 2003]       [Commencement.]
+[10th July, 2003] [Commencement.]
 
 ## PART I - Establishment of the Border Communities Development Agency, etc.
 
@@ -100,7 +100,7 @@ An Act to establish the Border Communities Development Agency; and for related m
 
 (1) There is established an agency to be known as the Border Communities Development Agency (in this Act referred to as "the Agency").
 
-(2) The Agency­­−
+(2) The Agency−
 
 (a) shall be a body corporate with perpetual succession, and a common seal; and
 
@@ -124,33 +124,33 @@ An Act to establish the Border Communities Development Agency; and for related m
 
 (ii) theFederal Ministry of Works and Housing;
 
-(iii)    the Federal Ministry of Internal Affairs;
+(iii) the Federal Ministry of Internal Affairs;
 
-(iv)  the Federal Ministry of Finance;
+(iv) the Federal Ministry of Finance;
 
-(v )   the Federal Ministry of Defence;
+(v ) the Federal Ministry of Defence;
 
-(vi)  the Federal Ministry of Water Resources;
+(vi) the Federal Ministry of Water Resources;
 
-(vii)  the Federal Ministry of Health and Human Resources; and
+(vii) the Federal Ministry of Health and Human Resources; and
 
 (viii) the Federal Ministry of Education;
 
-(ix)  the Federal Ministry of Power and Steel;
+(ix) the Federal Ministry of Power and Steel;
 
 [2006 No. 38, s.2 (a).]
 
-(xi)   the Federal Ministry of Science and Technology;
+(xi) the Federal Ministry of Science and Technology;
 
 [2006 No.38,s.2 (a).]
 
-(xi)   the Federal Ministry of Environment;
+(xi) the Federal Ministry of Environment;
 
 (xii) the Federal Ministry of Agriculture and Rural Development; and
 
 [2006 No.38, s. 2 (a).]
 
-(xiii)  the Ministry of Police Affairs;
+(xiii) the Ministry of Police Affairs;
 
 [2006 No. 38, s. 2(a).]
 
@@ -176,13 +176,13 @@ An Act to establish the Border Communities Development Agency; and for related m
 
 (3) Members of the Board other than ex officio members−
 
-(a)         shall hold office on such terms and conditions as may be specified in their letters of appointment;
+(a) shall hold office on such terms and conditions as may be specified in their letters of appointment;
 
-(b)         shall hold office for a term of four years in the first instance and may be re-appointed thereafter for a further term of four years and no more.
+(b) shall hold office for a term of four years in the first instance and may be re-appointed thereafter for a further term of four years and no more.
 
 [2006 No. 38, s. 2(c).]
 
-(4)   With the exception of the Executive Secretary, all members of the Board including ex officio members shall serve on a part-time basis.
+(4) With the exception of the Executive Secretary, all members of the Board including ex officio members shall serve on a part-time basis.
 
 [2006 No. 38, s. 2 (c)]
 
@@ -204,7 +204,7 @@ a. he becomes bankrupt, suspends payment or compounds with his creditors; or
 
 b. he is convicted of a felony or any offence involving dishonesty or fraud; or
 
-c.      he becomes of unsound mind, or incapable of carrying out his duties; or
+c. he becomes of unsound mind, or incapable of carrying out his duties; or
 
 d. he is guilty of a serious misconduct in relation to his duties; or
 
@@ -218,7 +218,7 @@ e. in the case of a person in possession of professional qualifications, having 
 
 [2006 No. 38, s. 2 (c). Second Schedule.
 
-## PART II  - Functions and Powers of the Agency
+## PART II - Functions and Powers of the Agency
 
 3. Functions and powers of the Agency
 
@@ -304,7 +304,7 @@ Removal of Executive Secretary from office by the President
 
 (1) Service in the Agency shall be approved service for the purpose of the Pension Act and accordingly, employees of the Agency shall be entitled to pensions, gratuities and other retirement benefits as are prescribed under the Pensions Act.
 
-(2)   Notwithstanding the provisions of subsection (1) of this section, nothing in this Act shall prevent the appointment of a person to any office on terms, which preclude the grant of a pension, gratuity or other retirement benefit in respect of that office.
+(2) Notwithstanding the provisions of subsection (1) of this section, nothing in this Act shall prevent the appointment of a person to any office on terms, which preclude the grant of a pension, gratuity or other retirement benefit in respect of that office.
 
 (3) For the purpose of the application of the provisions of the Pensions Act, any power exercisable by a Minister or other authority of the Federal Government other than the power to make regulations under section 23 of the Pensions Act is vested in and shall be exercisable by the Board and not by any other person or authority.
 
@@ -316,7 +316,7 @@ Removal of Executive Secretary from office by the President
 
 (a) a take-off grant from the Federal Government;
 
-(b)  annual subvention from the Federal Government;
+(b) annual subvention from the Federal Government;
 
 (c) such counter-part funding as may be provided, from time to time, by a State or Local Government;
 
@@ -364,13 +364,13 @@ The Agency may, from time to time, apply the proceeds of the Agency-
 
 ## PART V - Legal Proceedings
 
-14.   Limitation of suits against officers of the Agency
+14. Limitation of suits against officers of the Agency
 
 The provisions of the Public Officers Protection Act shall apply in relation to any suit instituted against any officer or employee of the Agency.
 
 Cap. P41.]
 
-15.   Services of documents
+15. Services of documents
 
 A notice, summons or other documents required or authorised to be served upon the Agency under the provisions of this Act or any other law or enactment may be served by delivering it to the Executive Secretary or by sending it by registered post addressed to the Executive Secretary at the principal office of the Agency.
 
@@ -446,7 +446,7 @@ ____________________________________________________________________
 
 SCHEDULES
 
-FIRST EDULESCH  - [Section 1 (3).]
+FIRST EDULESCH - [Section 1 (3).]
 
 Offices of the Agency
 

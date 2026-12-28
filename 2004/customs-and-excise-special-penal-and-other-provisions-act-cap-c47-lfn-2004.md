@@ -16,7 +16,7 @@ CUSTOMS AND EXCISE (SPECIAL PENAL AND OTHER PROVISIONS) ACT
 
 An Act to make special provisions with respect to the disposal of goods forfeited under customs and excise laws.
 
-COMMENCEMENT                                                           [5th May, 1977]
+COMMENCEMENT [5th May, 1977]
 
 1. Forfeitedgoods to be destroyed
 
@@ -50,9 +50,9 @@ COMMENCEMENT                                  
 
 (2) This section applies, to any goods, not being goods manufactured or otherwise produced in Nigeria-
 
-(a) the importation of which is prohibited under the Customs and Excise Management Act  or any   other enactment; or
+(a) the importation of which is prohibited under the Customs and Excise Management Act or any other enactment; or
 
-(b) which have been imported into Nigeria without the duty chargeable thereon having  been paid.
+(b) which have been imported into Nigeria without the duty chargeable thereon having been paid.
 
 (3) A person guilty of an offence under this section shall on conviction be sentenced to imprisonment for one year without the option of a fine.
 

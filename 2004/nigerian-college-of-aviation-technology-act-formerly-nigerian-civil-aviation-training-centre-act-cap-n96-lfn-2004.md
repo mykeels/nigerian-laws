@@ -30,17 +30,17 @@ SCHEDULES
 
 FIRST SCHEDULE
 
-Supplementary provisions relating to the Board
+Supplementary provisions relating to the Board
 
 SECOND SCHEDULE
 
-Transitionalprovisions as to property, etc.
+Transitionalprovisions as to property, etc.
 
 NIGERIAN COLLEGE OF AVIATION TECHNOLOGY ACT
 
-An Act to make provision for a training organisation to be known as the Nigerian College of Aviation Technology, to provide for its organisation, control and operation, and for connected purposes.
+An Act to make provision for a training organisation to be known as the Nigerian College of Aviation Technology, to provide for its organisation, control and operation, and for connected purposes.
 
-[1st December, 1965]                 [Commencement. ]
+[1st December, 1965] [Commencement. ]
 
 1. Establishment of the Nigerian College of Aviation Technology
 
@@ -90,7 +90,7 @@ The Minster shall appoint a fit person as head of the College and its principal;
 
 (d) provide for the appointment, promotion, dismissal and transfer of members of the staff at the College and for their salaries;
 
-(e     make provision for pension schemes for members of the staff at the College;
+(e make provision for pension schemes for members of the staff at the College;
 
 (f) approve annual accounts and estimates;
 
@@ -144,13 +144,13 @@ Members of the Board shall be paid such travelling and other allowances at such 
 
 Pensions in special cases
 
-The Federal Civil Service Commission may by order published in the Federal Gazette declarethat service with the College shall be approved service for the purposes of the Pensions Act.
+The Federal Civil Service Commission may by order published in the Federal Gazette declarethat service with the College shall be approved service for the purposes of the Pensions Act.
 
 9. Regulations
 
 (1) Where any act, matter or thing falls to be prescribed under this Act, any such act, matter or thing may be prescribed by regulations made on behalf of the College by the board.
 
-(2) Regulations made under this section shall, when approved by the Minister, be published in the Federal Gazette.
+(2) Regulations made under this section shall, when approved by the Minister, be published in the Federal Gazette.
 
 10. Validation of past acts, etc.
 
@@ -194,9 +194,9 @@ SCHEDULES
 
 FIRST SCHEDULE [Section 3 (5).]
 
-Supplementary provisions relatingto the Board
+Supplementary provisions relatingto the Board
 
-Qualifications and tenure of office of members
+Qualifications and tenure of office of members
 
 1. (1) Subject to the provisions of this paragraph, a member of the Board shall hold office for such period not exceeding three years as may be set out in the instrument of appointment, or if he is a member by office or in a representative capacity the shall be a member while he continues to hold the particular office or be the representative, as the case may be.
 
@@ -212,11 +212,11 @@ Qualifications and tenure of office of members
 
 (b) in any other case the vacancy shall be filled by appointment as the circumstances may require.
 
-Powers of Board
+Powers of Board
 
 2. Unless otherwise precluded by this Act, the Board shall have power to do anything which in the opinion of the members is calculated to facilitate the carrying on of activities of the College.
 
-Proceedings of the Board
+Proceedings of the Board
 
 3. (1) Subject to the provisions of this Act, the Board may in the name of the College make standing orders regulating the proceedings of the College or of the Board, and in the exercise of its powers under this Act, may set out committees in the general interest of the College, and make standing orders therefor.
 
@@ -256,7 +256,7 @@ Miscellaneous
 
 SECOND SCHEDULE [Section 10 (3).]
 
-Transitional provisions as to property, etc.
+Transitional provisions as to property, etc.
 
 1. (1) Every agreement to which the executing agency or the special fund under this Act was a part immediately before the appointed transfer day, whether in writing or not and whether or not of such a nature that the rights, liabilities and obligations thereunder could be assigned by the said executing agency shall, unless its terms or subject matter make it impossible that it should have effect as modified in the manner provided by this sub-paragraph, have effect from the appointed transfer day, so far as it relates to in property transferred by this Act to the College as if--
 

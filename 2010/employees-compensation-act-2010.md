@@ -1,4 +1,4 @@
-# 
+#
 
 EXPLANATORY MEMORANDUM
 
@@ -206,7 +206,7 @@ Scope and application, etc.
 
 Objectives of the Act, Scope and application. etc.
 
-3. Without prejudice to the generality of the provisions of section 2 of this Act,  this Act shall not apply to any member of the armed forces of the Federal Republic of Nigeria other than a person employed in a civilian capacity.
+3. Without prejudice to the generality of the provisions of section 2 of this Act, this Act shall not apply to any member of the armed forces of the Federal Republic of Nigeria other than a person employed in a civilian capacity.
 
 ### PART 11- PROCEDURES FOR MAKING CLAIMS
 
@@ -612,7 +612,7 @@ Period of payment for permanent total or partial disability
 
 Temporary total disability
 
-24. (1) Subject to section 28(4) of this Act, if a temporary total disability results from an employee's injury, the Board may pay the employee compensation of a lump sum in accordance with Second Schedule to  this Act or any regulation made pursuant to section 22(3) of this Act.
+24. (1) Subject to section 28(4) of this Act, if a temporary total disability results from an employee's injury, the Board may pay the employee compensation of a lump sum in accordance with Second Schedule to this Act or any regulation made pursuant to section 22(3) of this Act.
 
 (2) The payment referred to in sub-section (1) of this section shall not be in respect of any disability that lasts for a period of more than 12 months.
 
@@ -666,7 +666,7 @@ Duty of accredited medical practitioner and other specialists
 
 (b) accredited medical practitioner or person providing the medical service was first aware that the Board may be liable for his services, whichever first occurs.
 
-(4) An accredited medical practitioner or other person authorized to render health care under this Act shall confine his or her treatment to injuries to the parts of the body he or she is authorized to treat under the Medical and Dental Practitioners Act under which he or she is permitted  to practises, and any unauthorized treatment shall not be paid for by the Board.
+(4) An accredited medical practitioner or other person authorized to render health care under this Act shall confine his or her treatment to injuries to the parts of the body he or she is authorized to treat under the Medical and Dental Practitioners Act under which he or she is permitted to practises, and any unauthorized treatment shall not be paid for by the Board.
 
 (5) An accredited medical practitioner or other person who fails to submit prompt, adequate and accurate reports and accounts as required by this Act or the Board, commits an offence under this Act, and the accreditation to render health care pursuant to this Act may be cancelled by the Board or suspended for a period to be determined by the Board.
 
@@ -1312,7 +1312,7 @@ List of Occupational Diseases
 
 1.1.32 Diseases caused by any other chemical agents not mentioned in the preceding items 1.1.1. to 1.1.31. where a link between the exposure of an employee to these chemical agents ancl the diseases suffered is established.
 
-1.2   Diseases caused by physical agents
+1.2 Diseases caused by physical agents
 
 1.2.1. Hearing impairment caused by noise
 

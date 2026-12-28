@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -30,7 +30,7 @@ An Act to provide, among other things, for the remuneration and perquisites of o
 
 [1999 No. 32.]
 
-[1st January, 1999]        [Commencement.]
+[1st January, 1999] [Commencement.]
 
 1. Remuneration of former Presidents and Heads of State, etc.
 
@@ -38,7 +38,7 @@ As from the commencement of this Act all former-
 
 (a) Presidents and Heads of State of the Federal Republic of Nigeria (in this Act referred to as "former Heads of State") shall be-
 
-(i) paid the sum of N350,000 per month as up-keep allowance; and
+(i) paid the sum of N350,000 per month as up-keep allowance; and
 
 (ii) entitled to the perquisites of office specified in Part I of the Schedule to this Act; and
 
@@ -54,9 +54,9 @@ As from the commencement of this Act all former-
 
 (1) The members of families of-
 
-(a) deceased former Heads of State shall be entitled to the payment of the sum of N 1 ,000,000 per annum payable in the sum of N 250,000 per quarter; and
+(a) deceased former Heads of State shall be entitled to the payment of the sum of N 1 ,000,000 per annum payable in the sum of N 250,000 per quarter; and
 
-(b) deceased former Vice-Presidents shall be entitled to the payment of the sum of N 750,000 per annum payable in the sum of N 187, 500 per quarter.
+(b) deceased former Vice-Presidents shall be entitled to the payment of the sum of N 750,000 per annum payable in the sum of N 187, 500 per quarter.
 
 (2) The allowances specified in subsection (l) of this section shall be applied for the up-keep of the spouse and education of the children of deceased former Heads of State and deceased former Vice-Presidents up to the university level.
 
@@ -76,7 +76,7 @@ In this Act, unless the context otherwise requires-
 
 "former Heads of State" includes former Prime Ministers of the Federal Republic of Nigeria;
 
-"former Vice-Presidents" includes former Chiefs of General Staff of the Federal Republic of Nigeria.
+"former Vice-Presidents" includes former Chiefs of General Staff of the Federal Republic of Nigeria.
 
 6. Short title
 
@@ -84,7 +84,7 @@ This Act may be cited as the Remuneration of Former Presidents and Heads of Stat
 
 SCHEDULE
 
-[Section 1 (a) (i) and (b) (ii).]
+[Section 1 (a) (i) and (b) (ii).]
 
 ### PARTI
 
@@ -102,7 +102,7 @@ Civilian Head of State
 
 2. (1) Three to four armed policemen.
 
-(2) One State Security Service Officer not below Grade Level 10 as an Aide de Camp to be attached for life and paid by the State Security Agencies.
+(2) One State Security Service Officer not below Grade Level 10 as an Aide de Camp to be attached for life and paid by the State Security Agencies.
 
 Vehicles
 
@@ -168,7 +168,7 @@ Civilian Vice-President
 
 2. (1) Two to three armed policemen.
 
-(2) One State Security Service Officer not below Grade Level 8 as an Aide de Camp to be attached for life and paid by the State Security Agencies.
+(2) One State Security Service Officer not below Grade Level 8 as an Aide de Camp to be attached for life and paid by the State Security Agencies.
 
 Vehicles
 

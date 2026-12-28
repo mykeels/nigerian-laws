@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -34,7 +34,7 @@ ARRANGEMENT OF SECTIONS
 
 An Act to establish the Public Accounts Implementation Tribunal among other things to recover from public officers, contractors or companies, government funds or property found by the Public Accounts Committee to have been misappropriated or to be due to the government of the Federation.
 
-[10th October, 1990]                   [Commencement.]
+[10th October, 1990] [Commencement.]
 
 1. Establishment of the Public Accounts Implementation Tribunal
 
@@ -76,7 +76,7 @@ The Tribunal shall have the following functions, that is----
 
 5. Power of Tribunal to confirm or vary decision of Public Accounts Committee
 
-(1) After examining the reports of the Public Accounts Committee as stated in section 4 (a) of this Act, the Tribunal shall have the power to consider the recommendations of the Public Accounts Committee and make any such order which the Tribunal considers appropriate in the circumstances.
+(1) After examining the reports of the Public Accounts Committee as stated in section 4 (a) of this Act, the Tribunal shall have the power to consider the recommendations of the Public Accounts Committee and make any such order which the Tribunal considers appropriate in the circumstances.
 
 (2) Where the Tribunal decides to alter the decision of the Public Accounts Committee, and where such variation or alteration may affect the proprietary interest of any company or person who has been found liable by the Public Accounts Committee, then, and in such case, the company or the person concerned, shall be given a fair hearing by the Tribunal.
 
@@ -88,7 +88,7 @@ At a hearing under subsection (2) of section 5 of this Act, the Tribunal may exe
 
 (b) summon before it any person affected by such order and hear him or receive necessary representations from such person or his counsel, as the Tribunal may deem necessary or desirable;
 
-(c) in pursuance of paragraph (b) ofthis section, admit any evidence, whether written or oral, which would assist the Tribunal to come to a just decision in the matter before it;
+(c) in pursuance of paragraph (b) ofthis section, admit any evidence, whether written or oral, which would assist the Tribunal to come to a just decision in the matter before it;
 
 (d) do such other things as are necessary and expedient for the full discharge of its functions under this Act.
 
@@ -104,7 +104,7 @@ Without prejudice to section 7 (2) of this Act, any decision of the Tribunal for
 
 9. Power of Chairman to issue summons, etc.
 
-All summonses, subpoenae and other processes, as may be deemed necessary and expedient for the proper and efficient performance of any of the Tribunal's functions, shall be signed by the Chairman.
+All summonses, subpoenae and other processes, as may be deemed necessary and expedient for the proper and efficient performance of any of the Tribunal's functions, shall be signed by the Chairman.
 
 10. Penalty for failing to give evidence
 
@@ -116,7 +116,7 @@ Any person who, after service on him of a summons from the Tribunal-
 
 (c) fails, refuses or neglects to answer any question put to him by or with the concurrence of the Tribunal,
 
-shall be guilty of an offence and liable on summary conviction to a fine of N500 or to imprisonment for a term of one month.
+shall be guilty of an offence and liable on summary conviction to a fine of N500 or to imprisonment for a term of one month.
 
 11. Order in relation to any property or matter considered by the Tribunal
 
@@ -136,19 +136,19 @@ No members of the Tribunal shall be liable to any action or suit for any thing d
 
 In this Act, unless the context otherwise requires--
 
-"accounts of the Federation" has the meaning assigned to it in the Constitution of the Federal Republic of Nigeria 1999;
+"accounts of the Federation" has the meaning assigned to it in the Constitution of the Federal Republic of Nigeria 1999;
 
 [Cap. C23.]
 
-"enforcement officers" includes the Nigeria Police and other security agents or any other organisation of the Government of the Federation as the President, may, from time to time, designate as such;
+"enforcement officers" includes the Nigeria Police and other security agents or any other organisation of the Government of the Federation as the President, may, from time to time, designate as such;
 
-"member" includes the Chairman of the Tribunal;
+"member" includes the Chairman of the Tribunal;
 
-"Public Accounts Committee" means the committee established under the Public Accounts Committee Act;
+"Public Accounts Committee" means the committee established under the Public Accounts Committee Act;
 
 "superior court of record in Nigeria" has the meaning assigned thereto in the Constitution of the Federal Republic of Nigeria 1999;
 
-"Tribunal" means the Public Accounts Implementation Tribunal established by section 1 of this Act.
+"Tribunal" means the Public Accounts Implementation Tribunal established by section 1 of this Act.
 
 15. Short title
 

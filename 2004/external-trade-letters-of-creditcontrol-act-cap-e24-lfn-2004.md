@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENTOF SECTIONS
 
@@ -10,7 +10,7 @@ EXTERNALTRADE LETTERS OF CREDIT (CONTROL) ACT
 
 An Act to make better provision for the control of certain commercial documents.
 
-[1st June, 1961]     [Commencement.]
+[1st June, 1961] [Commencement.]
 
 1. Short title
 
@@ -26,11 +26,11 @@ This Act may be cited as the External Trade Letters of Credit (Control) Act.
 
 (3) The failure to comply with the requirements of subsection (1) of this section shall be an offence punishable on conviction-
 
-(a) in the case of body corporate, by a fine for a first offence of N1,000 and for any  subsequent offence by a fine of N2,000;
+(a) in the case of body corporate, by a fine for a first offence of N1,000 and for any subsequent offence by a fine of N2,000;
 
-(b) in the case of a letter of credit issued or negotiated by a firm, for a first offence by a   fine of N400 to be imposed on the partner apparently having and exercising authority relative to the letter of credit, and for any subsequent offence by a fine of N2,000 or imprisonment for a term of two years, or by both such fine and imprisonment;
+(b) in the case of a letter of credit issued or negotiated by a firm, for a first offence by a fine of N400 to be imposed on the partner apparently having and exercising authority relative to the letter of credit, and for any subsequent offence by a fine of N2,000 or imprisonment for a term of two years, or by both such fine and imprisonment;
 
-(c) in the case of any other person concerned and however acting, by a fine for a first   offence of N 100 and for any subsequent offence, by a fine of N200 or imprisonment for a term of six months, or by both such fine and imprisonment.
+(c) in the case of any other person concerned and however acting, by a fine for a first offence of N 100 and for any subsequent offence, by a fine of N200 or imprisonment for a term of six months, or by both such fine and imprisonment.
 
 (4) For the purposes of this section, "letter of credit" means any undertaking or authority in writing (whether or not against production of any document or documents) given to finance payment in respect of overseas goods or services on account of any person resident in Nigeria.
 
@@ -42,9 +42,9 @@ List of Subsidiary Legislation
 
 1. External Trade Letters of Credit (Control) (Exemption) Notice.
 
-EXTERNALTRADE LETTERS OF CREDIT (CONTROL) (EXEMPTION) NOTICE  Under Section 2 (2)
+EXTERNALTRADE LETTERS OF CREDIT (CONTROL) (EXEMPTION) NOTICE Under Section 2 (2)
 
-[14th September, 1961]     [Commencement. ]
+[14th September, 1961] [Commencement. ]
 
 1. Short title
 

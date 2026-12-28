@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -52,7 +52,7 @@ An Act to promote the optimum planning, development and use of the Nigeria’s w
 
 [1993 No. 101.]
 
-[23rd August, 1993]                                               [Commencement.]
+[23rd August, 1993] [Commencement.]
 
 1. Vesting of rights and control of water in the Federal Government
 
@@ -62,7 +62,7 @@ An Act to promote the optimum planning, development and use of the Nigeria’s w
 
 (a) promoting the optimum planning, development and use of Nigeria’s water resources;
 
-(b) ensuring the co-ordination of such activities  as are likely to influence the quality, quantity, distribution, use and management of water;
+(b) ensuring the co-ordination of such activities as are likely to influence the quality, quantity, distribution, use and management of water;
 
 (c) ensuring the application of appropriate standards and techniques for the investigation, use, control, protection, management and administration of water resources; and
 
@@ -92,13 +92,13 @@ Any person or any public authority may acquire a right to use or take water from
 
 Notwithstanding the provisions of section 2 of this Act, the Minister shall have power to—
 
-(a) define the places from which or the manner in  which and the times at which such water may be taken or used;
+(a) define the places from which or the manner in which and the times at which such water may be taken or used;
 
 (b) fix, in times of actual or anticipated shortage of water, the amount which may be taken by any person for such purposes;
 
-(c) prohibit temporarily or permanently, the taking or use of water from any source for such purposes, when in his opinion,  the taking or use of such water would be hazardous to health;
+(c) prohibit temporarily or permanently, the taking or use of water from any source for such purposes, when in his opinion, the taking or use of such water would be hazardous to health;
 
-(d) revoke a right to use or take water when such  a right is likely to override the public interest;
+(d) revoke a right to use or take water when such a right is likely to override the public interest;
 
 (e) require to be examined or licensed, any person undertaking the work of drilling for water;
 
@@ -152,11 +152,11 @@ In the discharge of his duties under this Act, the Minister shall have power to�
 
 (c) require information, relating to water-samples or core-samples by any person who constructs, uses, alters, operates, maintains or repairs any bore-hole or any hydraulic works, or who has a statutory or customary right of occupancy to any area of land on which such borehole or hydraulic work is situated or who is in actual occupation of such land and in such form and at such times as the Minister may require;
 
-(d) prohibit or regulate the carrying out of any activities on land or water which are likely to interfere with the quantity or  quality of any water in any watercourse or groundwater;
+(d) prohibit or regulate the carrying out of any activities on land or water which are likely to interfere with the quantity or quality of any water in any watercourse or groundwater;
 
 (e) require any person who has a statutory or customary right of occupancy to, or is in actual occupation of any land, to construct and maintain on such land such works for the conservation of land or water resources as are specified by the Minister;
 
-(f) authorise, control or undertake construction,  operation, maintenance, repair or alteration of such hydraulic works as maybe specified by the Minister;
+(f) authorise, control or undertake construction, operation, maintenance, repair or alteration of such hydraulic works as maybe specified by the Minister;
 
 (g) supply or sell raw water to any person or public authority on such terms or conditions as the Minister may determine.
 
@@ -176,9 +176,9 @@ The Minister shall, before issuing a licence, consider the allocation of usable 
 
 (a) refuse to issue a licence for carrying out of any activity on water which in his opinion is likely to interfere with the quantity or quality of water in a watercourse or groundwater; or
 
-(b) cancel or modify any licence for the diversion and use of water for the purpose of accommodating the needs of another user  of water to which that licence relates; or
+(b) cancel or modify any licence for the diversion and use of water for the purpose of accommodating the needs of another user of water to which that licence relates; or
 
-(c) modify, suspend or cancel any licence granted  under this Act on account of non-use of a licence for such terms as he may determine.
+(c) modify, suspend or cancel any licence granted under this Act on account of non-use of a licence for such terms as he may determine.
 
 12. Power to order removal of hydraulic work
 
@@ -188,7 +188,7 @@ The Minister may require any person who has a statutory or customary right of oc
 
 The Minister shall have power to impose a fee at such rates as may be determined on the issue of a licence to—
 
-(a) divert, store, pump, use or impound raw water  for any purposes other than the purposes referred to in section 2 of this Act; or
+(a) divert, store, pump, use or impound raw water for any purposes other than the purposes referred to in section 2 of this Act; or
 
 (b) any person or public authority seeking to construct, operate, maintain, repair or alter any hydraulic works in or adjacent to any water source.
 
@@ -318,7 +318,7 @@ The Benue River from the border between the Federal Republic of Nigeria and the 
 
 SOURCE 4
 
-The River Niger from the confluence thereof and of the Benue River, including the Delta of the River Niger and all water tributaries  or influent thereto or diffluent therefrom, including—
+The River Niger from the confluence thereof and of the Benue River, including the Delta of the River Niger and all water tributaries or influent thereto or diffluent therefrom, including—
 
 (a) the Anambra River;
 

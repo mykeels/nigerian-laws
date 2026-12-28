@@ -1,4 +1,4 @@
-# 
+#
 
 Arrangement of Sections
 
@@ -98,7 +98,7 @@ TRIBUNALS OF INQUIRY ACT
 
 An Act to empower the President to constitute Tribunals of Inquiry and other matters ancillary thereto.
 
-[Commencement]                        [2nd June, 1966]
+[Commencement] [2nd June, 1966]
 
 ______________________________
 

@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF PARTS AND SECTIONS
 
@@ -38,7 +38,7 @@ CITATION
 
 An Act to establish the Agricultural Research Council of Nigeria and to provide for the establishment of research institutes by the Council.
 
-COMMENCEMENT: 26th May, 1999
+COMMENCEMENT: 26th May, 1999
 
 ### PART I: Establishment, etc., of the Agricultural Research Council of Nigeria
 
@@ -162,7 +162,7 @@ Application of Pensions Act
 
 (4) For the purposes of the application of the provisions of the Pensions Act, any power exercisable there under by a Minister or other authority of the Government of the Federation, other than the power to make regulations under section 23 of the Act, is hereby vested in and shall be exercisable by the Council and not by any other person or authority.
 
-### PART  IV: Financial and related Provisions
+### PART IV: Financial and related Provisions
 
 Establishment of the National Agricultural Research and Extension Endowment Fund
 
@@ -286,7 +286,7 @@ Short title
 
 SCHEDULES
 
-FIRST SCHEDULE  [Section 2 (2).]
+FIRST SCHEDULE [Section 2 (2).]
 
 Supplementary Provisions relating to the Board, etc.
 

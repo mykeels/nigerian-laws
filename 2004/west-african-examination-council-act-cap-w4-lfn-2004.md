@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -78,11 +78,11 @@ Schedule Supplementary provisions relating to the Council, etc.
 
 WEST AFRICAN EXAMINATIONS COUNCIL ACT
 
-An Act to replace former legislation on the establishment of the West African Examinations Council in Nigeria, to give effect to  changes resulting from the reconstitution of the Council and to introduce various penalties in connection with examination leakages and impersonation at examinations.
+An Act to replace former legislation on the establishment of the West African Examinations Council in Nigeria, to give effect to changes resulting from the reconstitution of the Council and to introduce various penalties in connection with examination leakages and impersonation at examinations.
 
 [1973 No. 27.]
 
-[22nd June, 1973]     [Commencement.]
+[22nd June, 1973] [Commencement.]
 
 ### PART I
 
@@ -108,7 +108,7 @@ The functions of the Council shall be to—
 
 (a) review and consider annually the examinations to be held in West Africa in the public interest;
 
-(b) conduct such examinations as the Council may think appropriate pursuant to this Act and to award certificates and  diplomas on the results of examinations so conducted;
+(b) conduct such examinations as the Council may think appropriate pursuant to this Act and to award certificates and diplomas on the results of examinations so conducted;
 
 (c) consider the advisability of inviting and if thought fit to invite any other examining body to conduct examinations in West Africa and to—
 
@@ -226,7 +226,7 @@ The Council may borrow on such terms or conditions such sums of money as the Cou
 
 (e) for the maintenance of any property acquired by or vested in the Council; and
 
-(f) for and in connection with all or any of the functions of the Council under this Act or any  other written law.
+(f) for and in connection with all or any of the functions of the Council under this Act or any other written law.
 
 (2) The Council may from time to time invest money standing to its credit in such manner and to such extent as the Council may think necessary or expedient.
 
@@ -272,7 +272,7 @@ Associate membership
 
 (1) The Council shall have power to admit as an Associated Country any West African country, other than those mentioned in section 14 (1) of this Act, which wishes to be associated to a limited extent with the work of the Council.
 
-(2) The power to admit an Associated Country shall be exercised by a resolution of the Council passed by a simple majority of members  present at an annual general meeting of the Council but only after application for admission has been received from the country concerned and in such manner as the Council may approve.
+(2) The power to admit an Associated Country shall be exercised by a resolution of the Council passed by a simple majority of members present at an annual general meeting of the Council but only after application for admission has been received from the country concerned and in such manner as the Council may approve.
 
 17. Powers and privileges of Associated Countries
 
@@ -286,7 +286,7 @@ Associate membership
 
 (ii) all working parties engaged on revision of any examination syllabus;
 
-(iii) unless the Registrar directs otherwise, all  National Sub-Committees of International Committees (except the Appointments Committee) of member countries.
+(iii) unless the Registrar directs otherwise, all National Sub-Committees of International Committees (except the Appointments Committee) of member countries.
 
 (2) An Associated Country shall be served with copies of the minutes and all other relevant documents of the proceedings of any meeting which it is entitled to attend under subsection (1) of this section, but the delegates of an Associated Country shall not be entitled to vote at any such meeting nor count towards a quorum.
 
@@ -322,7 +322,7 @@ Offences in relation to examinations
 
 (a) may be imposed whether or not a prosecution for an offence under section 20 or 21 of this Act has been brought or is being conducted or is contemplated; and
 
-(b) shall be in addition to such other penalties as a court may impose upon conviction for an offence under the aforesaid section 20 or 21, and the power to impose any of the penalties under  this section shall be exercised by the Council or by any person authorised in that behalf by the Council.
+(b) shall be in addition to such other penalties as a court may impose upon conviction for an offence under the aforesaid section 20 or 21, and the power to impose any of the penalties under this section shall be exercised by the Council or by any person authorised in that behalf by the Council.
 
 20. Leakage of examination papers, etc.
 
@@ -420,7 +420,7 @@ Membership
 
 (f) two persons appointed by the Chancellors of the Universities of Cambridge and London, each Chancellor nominating one person;
 
-(g) not more than seventeen persons to be elected  by the National Committees in accordance with the provisions of this Act, the exact number from each National Committee to be determined by the Council:
+(g) not more than seventeen persons to be elected by the National Committees in accordance with the provisions of this Act, the exact number from each National Committee to be determined by the Council:
 
 Provided that not more than nine members of the Council shall be appointed by any one National Committee.
 

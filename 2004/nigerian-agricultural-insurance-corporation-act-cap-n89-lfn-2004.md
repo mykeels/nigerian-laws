@@ -1,4 +1,4 @@
-# 
+#
 
 Arrangement of Sections
 
@@ -472,7 +472,7 @@ Schedule
 
 Made at Abuja this 1st day of June 1993.
 
-General  I. B. Babangida
+General I. B. Babangida
 
 President, Commander-in-Chief of the Armed Forces
 

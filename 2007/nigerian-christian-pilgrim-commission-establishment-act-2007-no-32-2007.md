@@ -1,4 +1,4 @@
-# 
+#
 
 ______________________________________________
 
@@ -32,7 +32,7 @@ ARRANGEMENTOF SECTIONS
 
 11. Financial Provisions.
 
-12     Registration of Pilgrim Travel Agencies
+12 Registration of Pilgrim Travel Agencies
 
 13. Register of pilgrims travel agencies.
 
@@ -56,7 +56,7 @@ ARRANGEMENTOF SECTIONS
 
 CITATION
 
-AnAct to re-organize the role of the Federal Government in the co-ordination of Christian Pilgrim matters, the consequential repeal of the Nigerian Pilgrims Act, 1989 and to establish  a National Pilgrim Commission that will licence, regulate, perform oversight and supervisory functions over other bodies and agencies and for related matters.
+AnAct to re-organize the role of the Federal Government in the co-ordination of Christian Pilgrim matters, the consequential repeal of the Nigerian Pilgrims Act, 1989 and to establish a National Pilgrim Commission that will licence, regulate, perform oversight and supervisory functions over other bodies and agencies and for related matters.
 
 COMMENCEMENT [28th of May 2007]
 

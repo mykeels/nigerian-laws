@@ -14,7 +14,7 @@ MINISTERS' STATUTORY POWERS AND DUTIES (MISCELLANEOUS PROVISIONS) ACT
 
 An Act to provide for the transfer of statutory powers and duties to Ministers, and to make miscellaneous provisions for the manner of exercise and signification of such functions.
 
-[17th April, 1958]                              [Commencement.]
+[17th April, 1958] [Commencement.]
 
 1. Short title
 

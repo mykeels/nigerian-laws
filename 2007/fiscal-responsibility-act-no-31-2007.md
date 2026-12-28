@@ -1,4 +1,4 @@
-# 
+#
 
 EXPLANATORY MEMORANDUM
 
@@ -6,15 +6,15 @@ This Act was enacted to provide for prudent management of Nigeria’s Resources,
 
 ARRANGEMENTOF SECTIONS
 
-### PART 1–     ESTABLISHMENT, FUNCTIONS AND POWERS OF THE FISCAL RESPONSIBILITY COMMISSION
+### PART 1– ESTABLISHMENT, FUNCTIONS AND POWERS OF THE FISCAL RESPONSIBILITY COMMISSION
 
-### PART II –   THE MEDIUM TERM EXPENDITURE FRAMEWORK
+### PART II – THE MEDIUM TERM EXPENDITURE FRAMEWORK
 
-### PART III –  THE ANNUAL BUDGET
+### PART III – THE ANNUAL BUDGET
 
-### PARTIV –  BUDGETARY PLANNING OF CORPORATIONS AND OTHER RELATED AGENCIES
+### PARTIV – BUDGETARY PLANNING OF CORPORATIONS AND OTHER RELATED AGENCIES
 
-### PART V –    BUDGETARY EXECUTION AND ACHIEVEMENT OF TARGETS
+### PART V – BUDGETARY EXECUTION AND ACHIEVEMENT OF TARGETS
 
 ### PART VI – PUBLIC REVENUE
 
@@ -22,17 +22,17 @@ ARRANGEMENTOF SECTIONS
 
 ### PART VIII - PUBLIC EXPENDITURES
 
-### PART IX –  DEBT AND INDEBTEDNESS
+### PART IX – DEBT AND INDEBTEDNESS
 
-### PART X –    BORROWING
+### PART X – BORROWING
 
-### PART XI –  TRANSPARENCY AND ACCOUNTABILITY
+### PART XI – TRANSPARENCY AND ACCOUNTABILITY
 
 ### PART XII – ENFORCEMENT
 
-### PART XIII –        MISCELLANEOUS PROVISIONS
+### PART XIII – MISCELLANEOUS PROVISIONS
 
-### PART XIV – INTERPRETATION        AND CITATION
+### PART XIV – INTERPRETATION AND CITATION
 
 SCHEDULE
 
@@ -42,7 +42,7 @@ FISCALRESPONSIBILITY ACT, 2007
 
 An Act to provide for prudent management of the Nation’s Resources, ensure Long- Term Macro-Economic stability of the National Economy, secure greater accountability and transparency in Fiscal operations within the Medium Term Fiscal Policy Framework, and the establishment if the Fiscal Responsibility Commission to ensure the promotion and enforcement of the Nation’s Economic objectives; and for related matters.
 
-COMMENCEMENT                         30th Day of July 2007
+COMMENCEMENT 30th Day of July 2007
 
 ENACTED by the National Assembly of the Federal Republic of Nigeria:
 
@@ -80,7 +80,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria:
 
 (2) The Commission shall be independent in the performance of its functions.
 
-(3) The provisions of Public Protection Act shall apply to the members of the Commission in  discharge of their functions under this Act.
+(3) The provisions of Public Protection Act shall apply to the members of the Commission in discharge of their functions under this Act.
 
 4. Establishment of a Fund for the Commission
 
@@ -202,7 +202,7 @@ Providedthat, the estimates and expenditures provided under paragraph (D) of thi
 
 (i) Based on reliable and consistent data certified in accordance with section 13 (2) (b) of this Act;
 
-(ii) Targeted at achieving the macro-economic projection set out in subsection (2) (a) of this  section;
+(ii) Targeted at achieving the macro-economic projection set out in subsection (2) (a) of this section;
 
 (iii) Consistent with and derive from the underlying assumptions contained in the Macro-economic framework, the objectives, policies, strategic priorities and explanations in the Fiscal Strategy paper;
 
@@ -260,7 +260,7 @@ Providedthat such consultations shall be open to the public, the press and any c
 
 16. Adjustments to the Medium-Term Expenditure Framework
 
-(1) Subject to subsection (2) of this section, the President may cause adjustments to be  made to a medium term expenditure framework,
+(1) Subject to subsection (2) of this section, the President may cause adjustments to be made to a medium term expenditure framework,
 
 (2) Any adjustment to Medium term expenditure framework shall be limited to:
 

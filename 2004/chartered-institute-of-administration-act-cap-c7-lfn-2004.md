@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -94,7 +94,7 @@ An Act to establish the Chartered Institute of Administration and for matters co
 
 [1992 No. 103.]
 
-[Commencement.]                    [30th December, 1992]
+[Commencement.] [30th December, 1992]
 
 ### PART I
 
@@ -432,7 +432,7 @@ Professional discipline
 
 (3) There shall be a body, to be known as the Chartered Institute of Administration Investigating Panel (in this Act referred to as "the Panel") which shall be charged with the duty of-
 
-(a) conducting a preliminary investigation into any case where it is alleged that a        member of the profession has misbehaved in his capacity as an administrator or should for any other reason be the subject of proceedings before the Tribunal; and
+(a) conducting a preliminary investigation into any case where it is alleged that a member of the profession has misbehaved in his capacity as an administrator or should for any other reason be the subject of proceedings before the Tribunal; and
 
 (b) decidingwhether the case should be referred to the Tribunal.
 
@@ -470,7 +470,7 @@ the Tribunal may, if it thinks fit, give a direction reprimanding that person or
 
 (a) no appeal under this section is brought against the direction within the time limited for such an appeal, on the expiration of that time; or
 
-(b) such an appeal is brought and is withdrawn or struck out for want of prosecution,       on the withdrawal or striking out of the appeal;
+(b) such an appeal is brought and is withdrawn or struck out for want of prosecution, on the withdrawal or striking out of the appeal;
 
 (c) such an appeal is brought and is not withdrawn or struck out as aforesaid, if and when the appeal is dismissed,
 
@@ -962,7 +962,7 @@ CHARTERED INSTITUTE OF ADMINISTRATION REGULATIONS
 
 under section22
 
-[Commencement. ]                                                                       [24th April, 1997]
+[Commencement. ] [24th April, 1997]
 
 ORDER I
 
@@ -1192,7 +1192,7 @@ Common seal
 
 (j) the year book of the Institute, journals, publication of papers or books or such other papers as may be conducive to the welfare and advancement of the objectives of the Institute;
 
-(k) thepostal ballot for the purpose of nominating members of the Council and the        procedure in connection therewith:
+(k) thepostal ballot for the purpose of nominating members of the Council and the procedure in connection therewith:
 
 Provided that no rules shall be made pursuant to this regulation which would amount to an addition to or an alteration of these Regulations which may only lawfully be made at a special resolution of the Institute.
 

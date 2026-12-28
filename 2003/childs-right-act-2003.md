@@ -932,7 +932,7 @@ A person‐
 
 (2) A person who tattoos or makes a skin mark on a child commits an offence under this Act and is liable on conviction to a fine not exceeding five thousand naira or imprisonment for a term not exceeding one month or to both such fine and imprisonment.
 
-25.    Exposure to use, production and trafficking of narcotic drugs, etc.
+25. Exposure to use, production and trafficking of narcotic drugs, etc.
 
 (1) No person shall‐
 
@@ -1010,7 +1010,7 @@ Buying, Selling, etc., for the Purpose of Begging And Prostitution, etc.
 
 (f) procured or offered for any activity in the production or trafficking of illegal drugs and any other activity relating to illicit drugs as specified in the National Drug Law Enforcement Agency Act.
 
-(3)   A person who contravenes the provisions of subsection (1) of this section commits an offence and is liable on conviction to imprisonment for a term of ten years.
+(3) A person who contravenes the provisions of subsection (1) of this section commits an offence and is liable on conviction to imprisonment for a term of ten years.
 
 Unlawful Sexual Intercourse, etc.
 
@@ -1576,7 +1576,7 @@ Children in Need of Care and Protection
 
 (l) is a child in relation to whom an offence against morality has been committed or attempted;
 
-(m)   is otherwise exposed to moral or physical danger;
+(m) is otherwise exposed to moral or physical danger;
 
 (n) isotherwise in need of care, protection or control; or
 
@@ -1808,7 +1808,7 @@ Care And Supervision
 
 (b) a period of less than six months has elapsed since the refusal, the person who made the application shall not make a further application for such an order with respect to the same child, unless he has obtained the leave of the Court.
 
-(22) On disposing of an application for an order under this Act, the Court may, whether or not it makes any other order in response to the application, order that no application for an order under this  Act of any specified kind may be made with respect to the child concerned by any person named in the order without leave of the Court.
+(22) On disposing of an application for an order under this Act, the Court may, whether or not it makes any other order in response to the application, order that no application for an order under this Act of any specified kind may be made with respect to the child concerned by any person named in the order without leave of the Court.
 
 56. Parentalcontacts, etc., with children in care
 
@@ -2528,7 +2528,7 @@ A child who may be fostered under this Act includes a child who‐
 
 (ii) voluntarilypresented by his relatives for fostering, or
 
-(Iii)   voluntarily presents himself for fostering, where no relatives of his can be found; or
+(Iii) voluntarily presents himself for fostering, where no relatives of his can be found; or
 
 (c) has been abused, neglected or ill‐treated by the person having care and custody of him ; or
 
@@ -2644,7 +2644,7 @@ An appeal shall lie to the Court at High Court level from the Court at the Magis
 
 (3) Where a husband and wife are joint foster parents, they shall, in respect of the custody, maintenance and education of the child, and for the purpose of the jurisdiction of any court to make orders as to the custody and maintenance of a right of access to the child, stand to each other and to the child in the same relationship as they would have stood if the child were a child born to them in lawful marriage.
 
-111.  Effect of fostering on maintenance order Where at the time a fostering order is made in respect of a child, an order requiring a person to contribute towards the maintenance of that child under this Act is in force, the fostering order shall prevail.
+111. Effect of fostering on maintenance order Where at the time a fostering order is made in respect of a child, an order requiring a person to contribute towards the maintenance of that child under this Act is in force, the fostering order shall prevail.
 
 112. Fostered Children Register
 
@@ -2684,7 +2684,7 @@ An appeal shall lie to the Court at High Court level from the Court at the Magis
 
 (2) During a visit under this section. the officer conducting the visit may require the production of the fostered child or that information be given regarding the condition of the child.
 
-114.  Revocation of a foster order on grounds of the interest of the child
+114. Revocation of a foster order on grounds of the interest of the child
 
 Where it is proved to the satisfaction of a court that a foster parent has abandoned. Neglected or persistently. ill‐treated or assaulted a fostered child, the Court shall‐
 
@@ -2976,7 +2976,7 @@ The following persons may apply for an adoption order‐
 
 (b) a married person if he has obtained consent of his spouse, as required under section
 
-132   of this Act; or
+132 of this Act; or
 
 (c) a single person, if he has attained the age of thirty‐fiveyears, provided that the child to be adopted is of the same sex as the person adopting; or
 
@@ -3126,7 +3126,7 @@ Subject to rules of the Court made under section 137 of this Act, the Court shal
 
 (2) An adoption order shall contain a direction to the Chief Registrar and the National Population Commission (in this Part of this Act referred to as the Commission)to make in the Adopted Children Register entry in the form specified in the Fifth Schedule to this Act.
 
-(3)   If on any application to the Court for an adoption, there is proved to the satisfaction of the Court that‐
+(3) If on any application to the Court for an adoption, there is proved to the satisfaction of the Court that‐
 
 (a) the date of the birth of the child; and
 
@@ -3442,7 +3442,7 @@ Child Minding and Day Care of Young Children
 
 (10) A State Government may refuse to register an applicant under subsection (1) (b) of this section if it is satisfied that a person looking after, or likely to look after, children on the premises to which the application relates is not fit to look after children under the age of six years.
 
-(11)  A State Government may also refuse to register an applicant under subsection (1) (b) of this section, if it is satisfied that a person‐
+(11) A State Government may also refuse to register an applicant under subsection (1) (b) of this section, if it is satisfied that a person‐
 
 (a) living, or likely to be living; or
 
@@ -3646,7 +3646,7 @@ steps‐
 
 (c) refusing consent under paragraph 3 of the Sixth Schedule to this Act; or
 
-(d)   imposing, removing or varying any condition under Section 168 or 169 of this Act;
+(d) imposing, removing or varying any condition under Section 168 or 169 of this Act;
 
 (e) refusing to grant any application for the variation or removal of any condition, send to the applicant, or, as the case may be, a registered person, notice in writing of its intention to take the step in question
 
@@ -3796,7 +3796,7 @@ State Government Support for Children and Families
 
 (a) the provisions made for day care within the ate made for children under the age of six years by the appropriate authority and by persons required to register under section
 
-163   (1) (b) of this Act;
+163 (1) (b) of this Act;
 
 (b) the extent to which the services of child minders are available within the State with respect to children under the age of six years.
 
@@ -3942,7 +3942,7 @@ a) having regard to the age and understanding of the child, to such wishes and f
 
 (iii) a registered children home, or
 
-(iv)   a home provided by the Minister under Subsection (5) of this section, on such terms as the Minister may ,from time to time, determine; or
+(iv) a home provided by the Minister under Subsection (5) of this section, on such terms as the Minister may ,from time to time, determine; or
 
 (c) making such other arrangements which ‐
 
@@ -4098,7 +4098,7 @@ a) having regard to the age and understanding of the child, to such wishes and f
 
 (8) This section is subject to section 178 (6) of this Act.
 
-181.  Review of cases and inquiries into representatives
+181. Review of cases and inquiries into representatives
 
 (1) The Minister may make regulations requiring the case of each child who is being looked after by a State Government to be reviewed in accordance with the provisions of the regulations.
 
@@ -4118,7 +4118,7 @@ a) having regard to the age and understanding of the child, to such wishes and f
 
 (iii) a person who though not a parent of a child, has parental responsibility for the child; and
 
-(iv)   any other person it considers relevant, including, in particular, the views of those persons in relation to any particular matter which is to be considered in the course of the review;
+(iv) any other person it considers relevant, including, in particular, the views of those persons in relation to any particular matter which is to be considered in the course of the review;
 
 (e) requiring the State Government to consider, in the case of a child who is in its care, whether an application should be the care order;
 
@@ -4132,7 +4132,7 @@ a) having regard to the age and understanding of the child, to such wishes and f
 
 (iii) a person who, though not a parent of a child has parental responsibility for the child; and
 
-(iv)   any other pen it considers relevant, of any steps he may take under this Act;
+(iv) any other pen it considers relevant, of any steps he may take under this Act;
 
 (h) requiring the State Government to make arrangements, including arrangements with such other bodies providing services as it considers appropriate, to implement any decision which it proposes to take in the course, or as a result of the reviews;
 
@@ -4146,7 +4146,7 @@ a) having regard to the age and understanding of the child, to such wishes and f
 
 (iii) a person who, though not a parent of a child has parental responsibility for the child; and
 
-(iv)   any other person whom it considers ought to be notified.
+(iv) any other person whom it considers ought to be notified.
 
 (3) Every State Government shall establish a procedure for considering a representation including a complaint, made to it by‐
 
@@ -4182,7 +4182,7 @@ a) having regard to the age and understanding of the child, to such wishes and f
 
 (iii) theparents of the child; or
 
-(iv)   such other persons, if any, as appear to the State Government to be likely to be affected, of that State Government's decision in the matter and its reasons for taking that decision and of any action which has taken or proposes to take.
+(iv) such other persons, if any, as appear to the State Government to be likely to be affected, of that State Government's decision in the matter and its reasons for taking that decision and of any action which has taken or proposes to take.
 
 (8) Every State Government shall give such publicity to its procedure for considering representations under this section as it considers appropriate.
 
@@ -4330,7 +4330,7 @@ Community Homes
 
 (4) This section applies notwithstanding that the matter in dispute may be one which, under or by virtue of Part II of the Eighth Schedule to this Act, is reserved for the decision, or is the responsibility, of‐
 
-(a)   the State Government specified in the instrument of management of the community home; or
+(a) the State Government specified in the instrument of management of the community home; or
 
 (b) the voluntary organisation which provided the community home, as the case may be.
 
@@ -4414,7 +4414,7 @@ Voluntary Homes and Voluntary Organisations
 
 (iii) a registered children's home; or
 
-(iv)   a home provided by the Minister under section 201 (4) of this Act, on such terms as the Minister may, from time to time, determine; or
+(iv) a home provided by the Minister under section 201 (4) of this Act, on such terms as the Minister may, from time to time, determine; or
 
 (c) making such other arrangements, subject to subsection (2) (b) of this section as seem appropriate to it.
 
@@ -4484,7 +4484,7 @@ Voluntary Homes and Voluntary Organisations
 
 (c) require any person to furnish him with such records of a kind required to be kept by regulations, made under paragraph 7 of the Ninth Schedule to this Act, in whatever form they are held, or allow him to inspect such records, as the Minister may, from time to time, direct.
 
-(6)   A person exercising the power conferred by subsection (5) of this section shall, if asked to do so, produce some duly authenticated documents showing his authority to do so.
+(6) A person exercising the power conferred by subsection (5) of this section shall, if asked to do so, produce some duly authenticated documents showing his authority to do so.
 
 (7) A person authorised to exercise the power conferred by subsection (5) of this section to inspect records‐
 
@@ -4560,7 +4560,7 @@ Registered Children's Homes
 
 (a) Tenth Schedule to this Act shall have effect with respect to children's homes; and
 
-(b)   Part I of the Fourth Schedule to this Act sets out the circumstances in which a person may foster more than three children without being treated as managing a children's home.
+(b) Part I of the Fourth Schedule to this Act sets out the circumstances in which a person may foster more than three children without being treated as managing a children's home.
 
 196. Welfare, etc., of children in homes
 
@@ -5470,11 +5470,11 @@ Approved Institutions consist of approved children institutions and Special Moth
 
 (iii) a Children Residential Centre;
 
-(iv)   a Children Correctional Centre;
+(iv) a Children Correctional Centre;
 
 (v) a Special Children Correction Centre; and
 
-(vi)   such other institutions as the Minister may, from time to time, establish; and
+(vi) such other institutions as the Minister may, from time to time, establish; and
 
 (b) make rules for the management, upkeep and inspection of the approved children institutions
 
@@ -5600,7 +5600,7 @@ The Minister shall cause to be provided in approved institutions facilities for 
 
 General to the Minister or Commissioner, as the case may be, shall be made earlier than six months following the date of the order committing the child concerned to the Children Correctional Centre.
 
-257.  Release from approved institutions, etc.
+257. Release from approved institutions, etc.
 
 (1) A child detained in a Children Attendance Centre or a Children Correctional Centre shall on attaining the age of eighteen years, be released, unless he is considered to quire further training and
 
@@ -5670,23 +5670,23 @@ Development, as Chairman;
 
 (iii) Informationand National Orientation;
 
-(iv)   Health;
+(iv) Health;
 
 (v) Justice;
 
-(vi)   Labour and Productivity;
+(vi) Labour and Productivity;
 
-(vii)   Foreign Affairs;
+(vii) Foreign Affairs;
 
 (viii) National Planning Commission;
 
-(ix)   NigerianLaw Reform Commission;
+(ix) NigerianLaw Reform Commission;
 
 (x) NigeriaPolice Force;
 
-(xi)   NigeriaPrisons Service;
+(xi) NigeriaPrisons Service;
 
-(xii)   NigerianImmigration Service;
+(xii) NigerianImmigration Service;
 
 (xiii) National Broadcasting Commission;
 
@@ -5708,7 +5708,7 @@ Development, as Chairman;
 
 (iii) InternationalLabour Organisation, as an observer agency; and
 
-(iv)   WorldHealth Organisation, as an observer agency;
+(iv) WorldHealth Organisation, as an observer agency;
 
 (h) such other persons or bodies, as the Minister may, from time to time, appoint.
 
@@ -5724,11 +5724,11 @@ Development, as Chairman;
 
 (iii) the Organisation of African Unity Charter on the Rights and Welfare of the child;
 
-(iv)   the Declaration of the World Summit for Children;
+(iv) the Declaration of the World Summit for Children;
 
 (v) the Dakar Consensus on National Programme of Action;
 
-(vi)   such other international Convention, Charters and Declarations relating to children to which Nigeria is or becomes a signatory;
+(vi) such other international Convention, Charters and Declarations relating to children to which Nigeria is or becomes a signatory;
 
 (b) continually keep under review, the state of implementation of the rights of a child;
 
@@ -5774,23 +5774,23 @@ State Child Rights Implementation Committee
 
 (iii) Information;
 
-(iv)   Health;
+(iv) Health;
 
 (v) Justice;
 
-(vi)   Youth and sports;
+(vi) Youth and sports;
 
-(vii)   Labour and Productivity;
+(vii) Labour and Productivity;
 
 (viii) State Commissioner for women;
 
-(ix)   NigerianImmigration Service;
+(ix) NigerianImmigration Service;
 
 (x) NigeriaPolice Force;
 
-(xi)   NigeriaPrisons Service;
+(xi) NigeriaPrisons Service;
 
-(xii)   StateAgency for mass literacy;
+(xii) StateAgency for mass literacy;
 
 (xiii) Family Court Judges at the High Court level;
 
@@ -5816,7 +5816,7 @@ State Child Rights Implementation Committee
 
 (l) one person to represent Market Women Associations; .
 
-(m)   one person to represent the Parents/Teachers Association in the State;
+(m) one person to represent the Parents/Teachers Association in the State;
 
 (n) two persons to represent organisations involved in the protection 'of the rights of a child in the State; and
 
@@ -5834,11 +5834,11 @@ State Child Rights Implementation Committee
 
 (iii) the Organisation of African Unity Charter on the Rights and Welfare of the child;
 
-(iv)   the Declaration of the World Summit for Children;
+(iv) the Declaration of the World Summit for Children;
 
 (v) the Dakar Consensus on National Programme of Action;
 
-(vi)   such other international Convention, Charters and Declarations relating to children to which Nigeria is or becomes a signatory;
+(vi) such other international Convention, Charters and Declarations relating to children to which Nigeria is or becomes a signatory;
 
 (b) continuously keep under review, the state of implementation of the rights of a child;
 
@@ -5898,11 +5898,11 @@ Local Government Child Rights Implementation Committee
 
 (l) one person to represent the opinion leaders in the Local‐Government Area;
 
-(m)   two persons to represent two community based organisations;
+(m) two persons to represent two community based organisations;
 
 (i) one persons to represent the opinion leaders in the Local Government Area;
 
-(m)   two persons to represent two community based organisations;
+(m) two persons to represent two community based organisations;
 
 (n) one person to represent the National Council of Women Societies in the Local Government Area;
 
@@ -5918,11 +5918,11 @@ Local Government Child Rights Implementation Committee
 
 (iii) the Organisation of African Unity Charter on the Rights and Welfare of the child;
 
-(iv)   the Declaration of the World Summit for Children;
+(iv) the Declaration of the World Summit for Children;
 
 (v) the Dakar Consensus on National Programme of Action; and
 
-(vi)   such other international Convention, Charters and Declarations relating to children to which Nigeria is or becomes a signatory;
+(vi) such other international Convention, Charters and Declarations relating to children to which Nigeria is or becomes a signatory;
 
 (b) continuously keep under review, the state of implementation of the rights of a child;
 
@@ -6174,7 +6174,7 @@ Act;
 
 (iii) a registered children's home as provided for in Part XVIII of Schedule to to this Act,
 
-(iv)   an educational institution to which a child is committed by an order under Part VI or XV of this Act, and
+(iv) an educational institution to which a child is committed by an order under Part VI or XV of this Act, and
 
 (v) any other form of accommodation which a State Government may provide for children within its boundaries under Part XV of this Act.
 
@@ -6304,7 +6304,7 @@ authority or a voluntary organisation;
 
 (iii) the variation or discharge, or refusal of an application to vary or discharge, an order of a kind mentioned m subparagraph (i) or (ii) of this Subsection,
 
-(iv)   the refusal of an application under section 62 of this Act, or
+(iv) the refusal of an application under section 62 of this Act, or
 
 (v) the making of or refusal to make an order under Part VIII of this Act which are specified for the time being, for the purposes of this section, by Rules of Court;
 
@@ -6670,7 +6670,7 @@ State Government contribution to child maintenance
 
 Interpretation
 
-16. (1)   In this Schedule‐
+16. (1) In this Schedule‐
 
 (a) "child" includes, in any case where ail application is made under paragraph 2 or 6 of this Schedule in relation to a person who has attained the age of eighteen years;
 
@@ -6912,7 +6912,7 @@ Effect where child also subject to supervision order
 
 Duration of orders
 
-15.(1)   An education supervision order shall have effect for a period of one year, beginning with the date on which it is made.
+15.(1) An education supervision order shall have effect for a period of one year, beginning with the date on which it is made.
 
 (2) An education supervision order shall not expire if, before it would otherwise have expired, the Court has (on the application of the State Government in whose favour the order was made) extended the period during which it is in force.
 
@@ -7380,7 +7380,7 @@ Additional Provisions relating to Private Arrangements for Fostering General Wel
 
 (l) whether the child's parents, or any other person are exercising parental responsibility for the child; and
 
-(m)   the ascertainable wishes and feelings of the child regarding the fostering arrangements.
+(m) the ascertainable wishes and feelings of the child regarding the fostering arrangements.
 
 Visits to children
 
@@ -7854,7 +7854,7 @@ Provision to reduce need for care proceedings, etc.
 
 (iii) any family or other proceedings with respect to the children which might lead to them being placed in the care of the State Government, or ;
 
-(iv)   proceedingsin the Court with respect to children:
+(iv) proceedingsin the Court with respect to children:
 
 (b) to encourage children within the state not to commit criminal offences: and
 
@@ -8114,7 +8114,7 @@ Arrangements to assist children to live abroad
 
 (c) the child has consented to living in that State; and
 
-(d)   every person who has parental responsibility for the child has consented to his living in that State.
+(d) every person who has parental responsibility for the child has consented to his living in that State.
 
 (4) Where the Court is satisfied that the child does not have sufficient understanding to give or withhold his consent, it may disregard subparagraph (3) (c) of this paragraph and give its approval if the child is to live in the country concerned with a parent; guardian, or other suitable person.
 
@@ -8272,7 +8272,7 @@ Contribution orders
 
 (9) In proceedings for the variation of a contribution order, the State Government shall specify‐
 
-(a) the weekly sum which, having regard to paragraph 22 of this Schedule, it proposes that  the contributor should contribute under the order as varied; and
+(a) the weekly sum which, having regard to paragraph 22 of this Schedule, it proposes that the contributor should contribute under the order as varied; and
 
 (b) theproposed arrangements for payment.
 
@@ -8286,7 +8286,7 @@ Contribution orders
 
 Enforcement of contributions orders, etc.
 
-24.(1)   A contribution order made by the Court at the Magisterial level shall be enforceable as a magistrates' Court maintenance order.
+24.(1) A contribution order made by the Court at the Magisterial level shall be enforceable as a magistrates' Court maintenance order.
 
 (2) Where a contributor has agreed, or has been ordered, to make contributions to a State Government, any other State Government within whose State the contributor is for the time being living may‐
 
@@ -8586,7 +8586,7 @@ Right to make Representations
 
 3.(1) A notice under paragraph 2 of this Schedule shall state that within 14 days of service of the notice any person on whom it is served may (in writing) require the Minister to give him an opportunity to make representations to the Minister concerning the matters.
 
-(2).   Where a notice has been served under paragraph 2 of this Schedule the Minister shall not determine the matter until‐
+(2). Where a notice has been served under paragraph 2 of this Schedule the Minister shall not determine the matter until‐
 
 (a) person on whom the notice was served has made representations to him concerning the matter; or
 
@@ -8740,7 +8740,7 @@ Application for Registration
 
 (4) Before deciding whether or not to grant an application, a State Government shall comply with any prescribed requirement.
 
-(5).   Regulations made for the purposes of subparagraph (5) of this paragraph may, in particular, make provision as to the inspection of the home in question.
+(5). Regulations made for the purposes of subparagraph (5) of this paragraph may, in particular, make provision as to the inspection of the home in question.
 
 (6) Where an application is granted, the State Government shall notify the applicant that the home has been registered under this Act as from such date as may be specified in the notice.
 

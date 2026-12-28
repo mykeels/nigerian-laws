@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -56,7 +56,7 @@ MARITIME ACADEMY OF NIGERIA ACT
 
 An Act, amongst other things, to establish the Maritime Academy of Nigeria to provide courses of instruction and training, inter alia, in marine technology, applied research in maritime technology and other relevant fields of applied maritime sciences.
 
-[20th April, 1988]                       [Commencement.)
+[20th April, 1988] [Commencement.)
 
 Establishment of the Maritime Academy of Nigeria
 

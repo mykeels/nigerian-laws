@@ -144,7 +144,7 @@ Mandatorystudy activities
 
 ENVIRONEMNTAL IMPACT ASSESSMENT ACT 1992
 
-[COMMENCEMENT     10th December1992]
+[COMMENCEMENT 10th December1992]
 
 The Federal Military Government hereby decrees as follow: -
 
@@ -298,7 +298,7 @@ General Principles of Environmental Impact Assessment
 
 (2) For greater certainty, the Agency shall not take a course of action pursuant to section16 (1) or 34(1) unless it is satisfied that any duty or function delegated pursuant to subsection (1) thereof has been carried out in accordance with provisions of this Decree or any relevant enactment.
 
-19. (1) Where the Agency is of the opinion that a project is not described in the     mandatory study list or any exclusion list, the Agency shall ensure that –
+19. (1) Where the Agency is of the opinion that a project is not described in the mandatory study list or any exclusion list, the Agency shall ensure that –
 
 (a) a screening of the project is conducted; and
 
@@ -528,7 +528,7 @@ theAgency may exercise any power or perform any duty or function that would perm
 
 46. (1) Where the referral of a project to a review panel is required or permitted by this Decree and the Council is of the opinion that a process for assessing the environmental effects of projects that is followed by a Federal authority under a Decree or an Act of Parliament other than this Decree or by a body referred to in section 37(1)(d) of this Decree would be appropriate substitute, the Council may approve the substitution of that process for an environmental assessment by a review panel under this Decree.
 
-(2  An approval of the Council pursuant to subsection (1) of this section shall be in writing and may be given in respect of a project or a class of projects.
+(2 An approval of the Council pursuant to subsection (1) of this section shall be in writing and may be given in respect of a project or a class of projects.
 
 47. The Council shall not approve a substitution pursuant to subsection 46(1) of this Degree unless the Council is satisfied that –
 
@@ -678,7 +678,7 @@ Miscellaneous
 
 (f) establishcriteria for the appointment of mediators and members of review panels; and
 
-(g  establishcriteria for the approval of a substitution pursuant to section 40 of this Decree.
+(g establishcriteria for the approval of a substitution pursuant to section 40 of this Decree.
 
 61. The Agency, with the approval of the President, Commander-in Chief of the Armed Forces may make regulations, published in the Gazette-
 

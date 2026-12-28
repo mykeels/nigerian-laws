@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -134,7 +134,7 @@ NATIONAL DRUG LAW ENFORCEMENT AGENCY ACT
 
 An Act to establish the National Drug Law Enforcement Agency to enforce laws against the cultivation, processing, sale, trafficking and use of hard drugs and to empower the Agency to investigate persons suspected to have dealings in drugs and other related matters.
 
-[29th December, 1989]                                [Commencement]
+[29th December, 1989] [Commencement]
 
 ### PART 1. – Establishment of the National Drug Law Enforcement Agency, etc.
 

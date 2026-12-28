@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -22,7 +22,7 @@ ARRANGEMENT OF SECTIONS
 
 An Act to establish the Public Accounts Committee to examine the audited accounts of all offices and courts of the Federation and the Auditor-General's report thereon and other detailed matters.
 
-[3rd April, 1987) [Commencement.]
+[3rd April, 1987) [Commencement.]
 
 1. Establishment of the Public Accounts Committee
 
@@ -38,13 +38,13 @@ An Act to establish the Public Accounts Committee to examine the audited account
 
 (2) The chairman and members of the Committee shall be appointed by the President.
 
-(3) The members of the Committee, other than ex-officio members, shall be paid such remuneration and allowances as may be determined from time to time by the President.
+(3) The members of the Committee, other than ex-officio members, shall be paid such remuneration and allowances as may be determined from time to time by the President.
 
 3. Tenure of office
 
 (1) A member of the Committee shall hold office for two years and shall be eligible for re-appointment for another term of two years.
 
-(2) The office of a member of the Committee, other than an ex-officio member, shall become vacant if—
+(2) The office of a member of the Committee, other than an ex-officio member, shall become vacant if—
 
 (a) the member resigns his office by notice in writing under his hand addressed to the President; or
 
@@ -96,9 +96,9 @@ The Committee shall-
 
 In this Act, unless the context otherwise requires-
 
-"Committee" means the Public Accounts Committee established under section 1 or this Act;
+"Committee" means the Public Accounts Committee established under section 1 or this Act;
 
-"member" means a member of the Committee and includes the chairman.
+"member" means a member of the Committee and includes the chairman.
 
 9. Short title
 

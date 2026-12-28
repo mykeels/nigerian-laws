@@ -78,7 +78,7 @@ An Act to establish the National Secondary Education Commission with the respons
 
 [1999 No. 47.]
 
-[26th May, 1999]                                                                                    [Commencement.]
+[26th May, 1999] [Commencement.]
 
 ### PART I
 
@@ -108,9 +108,9 @@ Establishment, etc., of the National Secondary Education Commission, etc.
 
 (g) one person to represent the Nigerian Union of Teachers;
 
-(h) two other persons appointed on personal merit  to represent public interest; and
+(h) two other persons appointed on personal merit to represent public interest; and
 
-(i) the executive secretary of the Commission who  shall be an ex officio member of the governing board.
+(i) the executive secretary of the Commission who shall be an ex officio member of the governing board.
 
 (2) The Chairman and other members of the governing board shall be appointed by the President on the recommendation of the Minister.
 
@@ -294,7 +294,7 @@ The Education Board shall be responsible for—
 
 (3) The secretary shall—
 
-(a) be the chief executive and accounting officer  of the Education Board and be responsible for the day-to-day administration of the Education Board;
+(a) be the chief executive and accounting officer of the Education Board and be responsible for the day-to-day administration of the Education Board;
 
 (b) hold office—
 
@@ -328,7 +328,7 @@ Financial provisions of the Commission
 
 (a) such payments as may be made to it by the Federal Government for the running expenses of the Commission; and
 
-(b) all other assets accruing, from time to time,  to the Commission otherwise than in pursuance of section 10 of this Act.
+(b) all other assets accruing, from time to time, to the Commission otherwise than in pursuance of section 10 of this Act.
 
 16. Expenditure of the Commission
 
@@ -336,9 +336,9 @@ The Commission may, from time to time, apply the proceeds of the fund establishe
 
 (a) to the cost of administration of the Commission;
 
-(b) for reimbursing members of the governing board or of any committee set up by the governing board for such expenses as  may be expressly authorised by the Commission in accordance with the rates approved by the President;
+(b) for reimbursing members of the governing board or of any committee set up by the governing board for such expenses as may be expressly authorised by the Commission in accordance with the rates approved by the President;
 
-(c) to the payment of the salaries, fees or other remuneration or allowances, gratuities and pensions, and gratuities payable to  the officers and other employees of the Commission, so however that no payment of any kind under this paragraph (except such as may be expressly authorised) shall  be made to any person who is in receipt of emoluments from the Federal or State Government;
+(c) to the payment of the salaries, fees or other remuneration or allowances, gratuities and pensions, and gratuities payable to the officers and other employees of the Commission, so however that no payment of any kind under this paragraph (except such as may be expressly authorised) shall be made to any person who is in receipt of emoluments from the Federal or State Government;
 
 (d) for the maintenance of any property vested in the Commission; and
 
@@ -362,7 +362,7 @@ Miscellaneous provisions
 
 (1) For the purpose of carrying out the functions conferred on the Commission under this Act, the executive secretary or any other officer of the Commission authorised in that behalf—
 
-(a) shall have right of access to all the records  of any institution or authority to which this Act applies for the specific purpose of discharging his duties under this Act;
+(a) shall have right of access to all the records of any institution or authority to which this Act applies for the specific purpose of discharging his duties under this Act;
 
 (b) may, by notice in writing served on any person in charge of any institution or authority, require that person or authority to furnish information on such matters as may be specified in the notice.
 
@@ -434,7 +434,7 @@ Miscellaneous
 
 5. The validity of any proceedings of the governing board or of a committee thereof shall not be affected by any vacancy in the membership of the governing board or of a committee, or by reason that a person not entitled to do so took part in the proceedings.
 
-6. A member of the governing board or of a committee thereof who has a personal interest in any contract or arrangement entered into or proposed to be considered by the governing board or the committee shall forthwith disclose his interest to the governing board or committee and shall not vote on  any question relating to the contract or arrangement.
+6. A member of the governing board or of a committee thereof who has a personal interest in any contract or arrangement entered into or proposed to be considered by the governing board or the committee shall forthwith disclose his interest to the governing board or committee and shall not vote on any question relating to the contract or arrangement.
 
 NATIONAL SECONDARY EDUCATION COMMISSION, ETC., ACT
 

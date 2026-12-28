@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -18,7 +18,7 @@ MISCELLANEOUS OFFENCES ACT
 
 An Act to create a number of miscellaneous offences with stiff penalties and for the trial of such offenders.
 
-Commencement:  31st December, 1983
+Commencement: 31st December, 1983
 
 Offences and Penalties
 

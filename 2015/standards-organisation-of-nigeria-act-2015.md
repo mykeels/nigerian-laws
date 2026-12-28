@@ -96,7 +96,7 @@ SECTIONS
 
 44. Reports
 
-## PART IX - MISCELLANEOUS  PROVISIONS
+## PART IX - MISCELLANEOUS PROVISIONS
 
 45. Power to make test purchases.
 
@@ -120,7 +120,7 @@ An Act to repealthe Standards Organisation of Nigeria Act, cap S9 Laws of the Fe
 
 [26th Day of May, 2015) Commencement.
 
-ENACTED by the National Assembly of the Federal Republic of Nigeria­
+ENACTED by the National Assembly of the Federal Republic of Nigeria
 
 ## PART 1 - STANDARDS ORGANISATION OF NIGERIA
 
@@ -130,7 +130,7 @@ Establishment of the Standards Organisation of Nigeria.
 
 (2) The Organisation-
 
-(a) Shall be a body corporatewith perpetual succession and a        common seal;
+(a) Shall be a body corporatewith perpetual succession and a common seal;
 
 (b) May sue and be sued in its corporate name ;and
 
@@ -150,7 +150,7 @@ The Standards Council of Nigeria.
 
 (a) A Chairman;
 
-(b) One representative, each from the Federal Ministry of­
+(b) One representative, each from the Federal Ministry of
 
 (i) Agriculture andRural Development,
 
@@ -166,7 +166,7 @@ The Standards Council of Nigeria.
 
 (vii) Science and Technology,
 
-(c) Onerepresentative from each of the following fields of activity, recommended by the Minister after consultation with the appropriate body, if  any-
+(c) Onerepresentative from each of the following fields of activity, recommended by the Minister after consultation with the appropriate body, if any-
 
 (i) Universityeducation and research,
 
@@ -214,7 +214,7 @@ Schedule.
 
 (9) The provision of the Schedule to this Act shall have effect with Respect to the meetings and proceedings of the Council and other matters therein mentioned.
 
-Functions of   the Council, etc
+Functions of the Council, etc
 
 4-(1) Thefunctions of the CounciI sha11 to-
 
@@ -362,7 +362,7 @@ Interpretation.
 
 51. (1) In this Act ---
 
-“Chairman” means the Chairman of the Council appointed under  section 3 (1) (a) of this Act;
+“Chairman” means the Chairman of the Council appointed under section 3 (1) (a) of this Act;
 
 “Council” means the Standards Council of Nigeria established under section 3 (1) of this Act;
 

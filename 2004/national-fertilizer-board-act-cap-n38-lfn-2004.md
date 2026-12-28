@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -32,7 +32,7 @@ An Act to establish the National Fertilizer Board as a body corporate to be char
 
 [1977 No. 8.]
 
-[21st January, 1977]                                                      [Commencement.]
+[21st January, 1977] [Commencement.]
 
 1. Establishment of the National Fertilizer Board
 
@@ -40,13 +40,13 @@ An Act to establish the National Fertilizer Board as a body corporate to be char
 
 (2) The Board shall be a body corporate with perpetual succession and a common seal.
 
-(3) The Board shall have power to sue and be sued in its own name and for the purpose of its functions, acquire, hold or dispose  of property (whether movable or immovable).
+(3) The Board shall have power to sue and be sued in its own name and for the purpose of its functions, acquire, hold or dispose of property (whether movable or immovable).
 
 2. Functions of the Board and directions by the Minister
 
 (1) The functions of the Board shall be—
 
-(a) to undertake the bulk purchase of fertilizer,  for distribution to State Governments at such subsidised prices as may be determined, from time to time, by the Federal Government;
+(a) to undertake the bulk purchase of fertilizer, for distribution to State Governments at such subsidised prices as may be determined, from time to time, by the Federal Government;
 
 (b) to transport such fertilizer to central warehouses in the States as may be mutually agreed to between the Board and the State Governments concerned;
 
@@ -56,7 +56,7 @@ An Act to establish the National Fertilizer Board as a body corporate to be char
 
 (2) Notwithstanding subsection (1) (a) of this section, any contract for the purchase of fertilizer of a value of not less than N1 million, shall be referred to the President for approval through the Minister before any award of such contract is made.
 
-(3) The Minister may give to the Board directions of a general character or relating generally to particular matters, with regard to the exercise by the Board of its functions under this Act, and it shall be the duty  of the Board to comply with such directions.
+(3) The Minister may give to the Board directions of a general character or relating generally to particular matters, with regard to the exercise by the Board of its functions under this Act, and it shall be the duty of the Board to comply with such directions.
 
 3. Membership
 
@@ -82,7 +82,7 @@ The Board shall consist of the following members—
 
 4. Proceedings of the Board
 
-(1) Subject to the provisions of this Act, the Board may regulate its own proceedings and the chairman may at any time, and shall at the  request in writing of the Minister or of not less than five members, summon a meeting; and if the chairman fails to do so, the Minister may himself summon a meeting.
+(1) Subject to the provisions of this Act, the Board may regulate its own proceedings and the chairman may at any time, and shall at the request in writing of the Minister or of not less than five members, summon a meeting; and if the chairman fails to do so, the Minister may himself summon a meeting.
 
 (2) The Board shall meet at least two times in every year for the due performance of its functions under this Act.
 
@@ -124,9 +124,9 @@ The Board shall consist of the following members—
 
 (b) such sums as may, from time to time, be lent to the Board by any person; and
 
-(c) such other sums as may accrue to the Board in  the execution of its functions under this Act.
+(c) such other sums as may accrue to the Board in the execution of its functions under this Act.
 
-(2) The Board shall not later than 1 August in each year or so soon thereafter as the Minister may in a proper case allow, submit to the Minister for approval its estimates of revenue and expenditure in respect of the year,  beginning with 1 April in the following year.
+(2) The Board shall not later than 1 August in each year or so soon thereafter as the Minister may in a proper case allow, submit to the Minister for approval its estimates of revenue and expenditure in respect of the year, beginning with 1 April in the following year.
 
 9. Accounts and audit
 
@@ -134,7 +134,7 @@ The Board shall keep proper accounts, in a form which conforms with accepted com
 
 10. Annual report
 
-(1) The Board shall on or before 1 October each year prepare and present to the Minister a report of its proceedings and operations during the period of twelve months ending 31 March in that year, and the report shall  be accompanied by a copy of the audited accounts of the Board for that period.
+(1) The Board shall on or before 1 October each year prepare and present to the Minister a report of its proceedings and operations during the period of twelve months ending 31 March in that year, and the report shall be accompanied by a copy of the audited accounts of the Board for that period.
 
 (2) The Minister shall cause, as soon as may be after receipt thereof, a copy of every report, together with the audited accounts, to be submitted to the President.
 

@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -50,9 +50,9 @@ SCHEDULE
 
 PRE-SHIPMENT INSPECTION OF IMPORTS ACT
 
-An Act to provide for pre-shipment inspection of imports and for matters connected therewith.
+An Act to provide for pre-shipment inspection of imports and for matters connected therewith.
 
-[19th April, 1996]                [Commencement.]
+[19th April, 1996] [Commencement.]
 
 ### PART I
 
@@ -74,7 +74,7 @@ shall be imported into Nigeria unless accompanied by a Clean Report of Findings 
 
 (a) that the seller shall give between seven to ten days' notice to the inspecting agent prior to the proposed date of the pre-shipment inspection;
 
-(b) with respect to the carrying out of the pre-shipment inspection, that the seller shall provide the inspecting agent with copies of the required Form "M", pro forma invoice, indent, purchase order, price list, letter of credit, contract agreement and any other document relevant to the transaction which the inspecting agent may consider necessary for the proper carrying out of the inspection;
+(b) with respect to the carrying out of the pre-shipment inspection, that the seller shall provide the inspecting agent with copies of the required Form "M", pro forma invoice, indent, purchase order, price list, letter of credit, contract agreement and any other document relevant to the transaction which the inspecting agent may consider necessary for the proper carrying out of the inspection;
 
 (c) that the seller shall provide all necessary facilities to the inspecting agent to enable it to carry out a quality and quantity inspection and price comparison and to conduct all such tests, analysis and other processes as may be required in the circumstances;
 
@@ -84,7 +84,7 @@ shall be imported into Nigeria unless accompanied by a Clean Report of Findings 
 
 (f) that the seller shall comply with such other conditions as may be prescribed.
 
-(4) The goods which shall be liable to inspection outside Nigeria by the inspecting agent before shipment of such goods to Nigeria and the type of inspection to which any such goods or categories thereof shall be subject are as specified in the following provisions of this section and the expression, "pre-shipment inspection" wherever used in this Act, shall be construed accordingly.
+(4) The goods which shall be liable to inspection outside Nigeria by the inspecting agent before shipment of such goods to Nigeria and the type of inspection to which any such goods or categories thereof shall be subject are as specified in the following provisions of this section and the expression, "pre-shipment inspection" wherever used in this Act, shall be construed accordingly.
 
 (5) Goods liable to pre-shipment inspection with respect to quality and quantity and price comparison thereof are all goods other than goods of the following descriptions, that is-
 
@@ -94,7 +94,7 @@ shall be imported into Nigeria unless accompanied by a Clean Report of Findings 
 
 (c) such other goods as may be prescribed by the Federal Government of Nigeria from time to time.
 
-(6) The expenses incurred by the inspecting agent pursuant to paragraph (d) of sub-section (3) of this section shall be borne by the overseas seller of the goods concerned.
+(6) The expenses incurred by the inspecting agent pursuant to paragraph (d) of sub-section (3) of this section shall be borne by the overseas seller of the goods concerned.
 
 2. Issuance of Clean Report of Findings and Import Duty Report
 
@@ -106,7 +106,7 @@ shall be imported into Nigeria unless accompanied by a Clean Report of Findings 
 
 3. Fees and duties payable by importers
 
-(1) All importers shall pay into a special account designated for that purpose in the Central Bank, fees calculated as I per cent ad valorem of the FOB value of all imports assessed by the inspecting agent or such per centum of the FOB value of goods inspected as may be prescribed by the Federal Government of Nigeria from time to time, based on the exchange rate prevailing at the previous week of inspection as determined by the Central Bank.
+(1) All importers shall pay into a special account designated for that purpose in the Central Bank, fees calculated as I per cent ad valorem of the FOB value of all imports assessed by the inspecting agent or such per centum of the FOB value of goods inspected as may be prescribed by the Federal Government of Nigeria from time to time, based on the exchange rate prevailing at the previous week of inspection as determined by the Central Bank.
 
 (2) All duties assessed as payable by the importers in respect of goods inspected by the inspecting agent shall be payable by the importers in accordance with procedures contained in the applicable guidelines as may be issued by the Federal Government of Nigeria as required and shall be based on the average autonomous rate of exchange of the previous week as determined by the Central Bank.
 
@@ -162,13 +162,13 @@ Miscellaneous and supplementary
 
 (3) Any person guilty of an offence under this Act shall be liable upon conviction –
 
-(a) in the case of an individual, to a fine of N50,000 or the value of the goods, whichever is higher, or to imprisonment for a term not more than twelve months or to both such fine and imprisonment; and
+(a) in the case of an individual, to a fine of N50,000 or the value of the goods, whichever is higher, or to imprisonment for a term not more than twelve months or to both such fine and imprisonment; and
 
-(b) in the case of a body corporate, to a fine of N 100,000 or twice the value of goods, whichever is higher.
+(b) in the case of a body corporate, to a fine of N 100,000 or twice the value of goods, whichever is higher.
 
 (4) In addition to the penalties prescribed in subsection (3) of this section, the goods in respect of which the offence was committed shall be forfeited to the Federal Government of Nigeria.
 
-(S) Where an offence under this section is proved to have been committed with the consent or connivance of, or to be attributable to any neglect on the part of any director, manager, secretary or other similar officer, servant or agent of the body corporate (or any person purporting to act in such capacity), he as well as the body corporate shall be deemed to be guilty of the offence and may be proceeded against and punished in the same manner as an individual under paragraph (a) of subsection (3) of this section.
+(S) Where an offence under this section is proved to have been committed with the consent or connivance of, or to be attributable to any neglect on the part of any director, manager, secretary or other similar officer, servant or agent of the body corporate (or any person purporting to act in such capacity), he as well as the body corporate shall be deemed to be guilty of the offence and may be proceeded against and punished in the same manner as an individual under paragraph (a) of subsection (3) of this section.
 
 (6) For the purposes of subsection (2) of this section, "value" means the amount stated on the face of the document or documents relating to the transaction in question and, where this is not expressed in Nigerian currency, its equivalent in Nigerian currency:
 
@@ -232,27 +232,27 @@ All goods inspected, whether containerised or not and for which Import Duty Repo
 
 (4) Where any offence, being an offence for the continuance of which a penalty was provided, has been committed under the enactment repealed by this Act, proceedings may be taken under this Act in respect of the continuance of the offence after the commence- ment of this Act, in the same manner as if the offence had been committed under the corresponding provisions of this Act.
 
-(5) The Minister, if he deems fit, may, within twelve months after the commencement of this Act, by order published in the Gazette, make additional transitional or savings provisions for the beuer carrying out of the objectives of this section.
+(5) The Minister, if he deems fit, may, within twelve months after the commencement of this Act, by order published in the Gazette, make additional transitional or savings provisions for the beuer carrying out of the objectives of this section.
 
 15. Interpretation
 
 (1) In this Act, unless the context otherwise requires--
 
-"Central Bank" means the Central Bank of Nigeria established under the Central Bank of Nigeria Act;
+"Central Bank" means the Central Bank of Nigeria established under the Central Bank of Nigeria Act;
 
-"inspecting agent" has the meaning assigned thereto by section 4 of this Act;
+"inspecting agent" has the meaning assigned thereto by section 4 of this Act;
 
-"Minister" means the Minister charged with responsibility for matters relating to finance;
+"Minister" means the Minister charged with responsibility for matters relating to finance;
 
 "overseas seller" or "seller" includes any supplier of goods abroad or exporter;
 
-"prescribed" means prescribed by the Minister by order published in the Federal Gazette;
+"prescribed" means prescribed by the Minister by order published in the Federal Gazette;
 
-"pre-shipment inspection" means inspection of goods in foreign countries prior to shipment thereof to Nigeria as provided in this Act;
+"pre-shipment inspection" means inspection of goods in foreign countries prior to shipment thereof to Nigeria as provided in this Act;
 
-"shipment" means transfer of goods by sea, air, road, rail or any other means whatsoever and "shipper" shallbe construed accordingly;
+"shipment" means transfer of goods by sea, air, road, rail or any other means whatsoever and "shipper" shallbe construed accordingly;
 
-"Technical Committee" means the Technical Committee established by section 6 of this Act.
+"Technical Committee" means the Technical Committee established by section 6 of this Act.
 
 (2) Nothing in this Act shall be construed as relieving any overseas seller of his contractual obligations to the importer of any goods liable to pre-shiprnent inspection or of any other goods.
 
@@ -304,7 +304,7 @@ SCHEDULE [Section 1 (2).]
 
 (a) S.I.T.c. code...................................................................................
 
-(b) Means of shipment (sea/air/road/rail/parcel post, etc.)....................... . (c) Ultimate destination of goods ........................................................... . (d) Import licence no. (where applicable)...............................................
+(b) Means of shipment (sea/air/road/rail/parcel post, etc.)....................... . (c) Ultimate destination of goods ........................................................... . (d) Import licence no. (where applicable)...............................................
 
 (e) Country of origin............................................................................
 
@@ -314,7 +314,7 @@ SCHEDULE [Section 1 (2).]
 
 (h) Validity.........................................................................................
 
-(i) Registration dates of orders (where applicable)....................................
+(i) Registration dates of orders (where applicable)....................................
 
 7. Declaration as to the accuracy of statements made under the foregoing paragraphs
 

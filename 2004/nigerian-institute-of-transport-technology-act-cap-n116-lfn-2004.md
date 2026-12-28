@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -14,7 +14,7 @@ Establishment of the Nigerian Institute of Transport Technology
 
 5. Objectives and functions of the Institute.
 
-6. Provisions of library facilities.
+6. Provisions of library facilities.
 
 Staff of the Institute
 
@@ -42,9 +42,9 @@ Supplementary provisions relating to the Council
 
 NIGERIAN INSTITUTE OF TRANSPORT TECHNOLOGY ACT
 
-An Act to establish the Nigerian Institute of Transport Technology to, amongst other things, provide  for full or part-time courses of instruction and training of  middle cadre managers, technicians and technologists engaged in the operations, management and general development of the transport sector of the Nigerian economy.
+An Act to establish the Nigerian Institute of Transport Technology to, amongst other things, provide for full or part-time courses of instruction and training of middle cadre managers, technicians and technologists engaged in the operations, management and general development of the transport sector of the Nigerian economy.
 
-[14th March, 1986]                      [Commencement]
+[14th March, 1986] [Commencement]
 
 Establishment of the Nigerian Institute of Transport Technology
 
@@ -104,7 +104,7 @@ Establishment of the Nigerian Institute of Transport Technology
 
 (l) such other persons as the President may from time to time appoint.
 
-(2) Subject to subsection (3) of this section, a person appointed as a member of the Council (not being an ex-officio member) shall hold office for four years and shall be eligible for re-appointment for only one further period of four years.
+(2) Subject to subsection (3) of this section, a person appointed as a member of the Council (not being an ex-officio member) shall hold office for four years and shall be eligible for re-appointment for only one further period of four years.
 
 (3) The President may terminate the appointment of a member of the Council if it is satisfied that it is no longer in the interest of the Institute that the person concerned should continue in office.
 
@@ -116,7 +116,7 @@ Establishment of the Nigerian Institute of Transport Technology
 
 (a) determine the general policy of the Institute;
 
-(b) prescribe the fees to be charged for courses of instruction and other services offered by the Institute;
+(b) prescribe the fees to be charged for courses of instruction and other services offered by the Institute;
 
 (c) prescribe, monitor and regulate the organisation and management of the Institute;
 
@@ -142,17 +142,17 @@ The objectives of the Institute shall be-
 
 (a) to provide middle cadre managers, technicians and technologists suited for employment in the operations, management, accounting and allied services in the transportation sector of the economy, including transportation by rail, road, air, sea and inland waterways;
 
-(b) to provide basic standard and specialised courses of instruction leading to the award of qualifications, certificates and diplomas in the techniques of transport engineering, operations and management with a view to developing a store of technically competent, highly skilful and efficient operators for the transport sector of the economy;
+(b) to provide basic standard and specialised courses of instruction leading to the award of qualifications, certificates and diplomas in the techniques of transport engineering, operations and management with a view to developing a store of technically competent, highly skilful and efficient operators for the transport sector of the economy;
 
-(c) to provide approved and adequate training in the design, installation, maintenance, operation and modernisation of technical equipment relevant in all forms of the transportation sector;
+(c) to provide approved and adequate training in the design, installation, maintenance, operation and modernisation of technical equipment relevant in all forms of the transportation sector;
 
 (d) to provide courses of instruction on the co-ordination of all aspects of the transportation industry and the regulation and management techniques suited to the transport industry both in the public and private sectors of the economy after consultation with the Ministry or department charged with responsibility for matters relating to establishment and training;
 
 (e) to provide facilities for the training of persons in the installation, operation and maintenance of technical equipment and in the formulation and administration of rules, procedures and practices calculated to increase the margin of operational safety of transportservices;
 
-(f) to provide equipment and facilities for the encouragement, promotion and conduct of research in all fields of transportation, ensure the periodic evaluation of transport plans and programmes and the formulation of such policies on transportation as may from time to time be authorised by the Minister;
+(f) to provide equipment and facilities for the encouragement, promotion and conduct of research in all fields of transportation, ensure the periodic evaluation of transport plans and programmes and the formulation of such policies on transportation as may from time to time be authorised by the Minister;
 
-(g) to serve as an information cell for the planning and co-ordination of such transportation policies and programmes as the Minister may from time to time direct;
+(g) to serve as an information cell for the planning and co-ordination of such transportation policies and programmes as the Minister may from time to time direct;
 
 (h) to serve as-
 
@@ -162,7 +162,7 @@ The objectives of the Institute shall be-
 
 (iii) a data bank for the collection, collation and analysis of all economic and technological data relating to all aspects of transportation;
 
-(i) to award certificates of attendance to those who participate and attain a sufficiently satisfactory standard in any of the courses organised by the Institute;
+(i) to award certificates of attendance to those who participate and attain a sufficiently satisfactory standard in any of the courses organised by the Institute;
 
 (j) to organise course of instruction and provide necessary facilities for the pursuit and acquisition of diplomas, certificates and other qualifications of such other professions allied to transport as the Council may determine; and
 
@@ -264,13 +264,13 @@ The Council shall, not later than six months after the end of each financial yea
 
 (b) appeals by such employees against dismissal or other disciplinary measures, and until such regulations are made, any instrument relating to the conditions of service of officers in the civil service of the Federation shall be applicable, with such modifications as may be necessary, to the employees of the Institute.
 
-(2) Staff regulations made under subsection (1) of this section shall not have effect until approved by the Minister, and when so approved they need not be published in theFederal Gazette but the Council shall cause them to be brought to the notice of all affected  persons in such manner as it may from time to time determine.
+(2) Staff regulations made under subsection (1) of this section shall not have effect until approved by the Minister, and when so approved they need not be published in theFederal Gazette but the Council shall cause them to be brought to the notice of all affected persons in such manner as it may from time to time determine.
 
 16. Discipline of students
 
 (1) Subject to the provisions of this section, where it appears to the Director that any student of the Institute has been guilty of misconduct, the Director may, without prejudice to any other disciplinary powers conferred on him by rules, direct-
 
-(a) that the student shall not, during such period as may be specified in the direction,  participate in such activities of the Institute as may be so specified; or
+(a) that the student shall not, during such period as may be specified in the direction, participate in such activities of the Institute as may be so specified; or
 
 (b) that the activities of the student shall, during such period as may be specified in the direction, be restricted in such manner as may be so specified; or
 
@@ -278,7 +278,7 @@ The Council shall, not later than six months after the end of each financial yea
 
 (d) that the student be expelled from the Institute.
 
-(2) Where a direction is given under subsection (1) of this section in respect of any student, the student may within the prescribed period and in the prescribed manner, appeal from the direction to the Council, and where such an appeal is brought, the Council shall, after causing such inquiry to be made in the matter as the Council considers just, either confirm or set aside the direction or modify it in such manner as the Council thinks fit.
+(2) Where a direction is given under subsection (1) of this section in respect of any student, the student may within the prescribed period and in the prescribed manner, appeal from the direction to the Council, and where such an appeal is brought, the Council shall, after causing such inquiry to be made in the matter as the Council considers just, either confirm or set aside the direction or modify it in such manner as the Council thinks fit.
 
 (3) The fact that an appeal from a direction is brought in pursuance of the last foregoing subsection shall not affect the operation of the direction while the appeal is pending.
 
@@ -286,17 +286,17 @@ The Council shall, not later than six months after the end of each financial yea
 
 In this Act, unless the context otherwise requires-
 
-"Council" means the Governing Council of the Institute constituted under section 2 of this Act;
+"Council" means the Governing Council of the Institute constituted under section 2 of this Act;
 
-"chairman" means the chairman of the Council;
+"chairman" means the chairman of the Council;
 
-"Director" means the Director of the Institute;
+"Director" means the Director of the Institute;
 
-"Institute" means the Nigerian Institute of Transport Technology established by section 1 of this Act;
+"Institute" means the Nigerian Institute of Transport Technology established by section 1 of this Act;
 
-"member" includes the chairman of the Council;
+"member" includes the chairman of the Council;
 
-"Minister" means the Minister charged with responsibility for matters relating to the Institute and "Ministry" shallbe construed accordingly.
+"Minister" means the Minister charged with responsibility for matters relating to the Institute and "Ministry" shallbe construed accordingly.
 
 18. Short title
 
@@ -314,7 +314,7 @@ Proceedings of the Council
 
 (2) The quorum at any meeting of the Council shall be seven and the quorum of any committee of the Council shall be determined by the Council.
 
-2. (1) The Council shall meet not less than four times in each year and, subject thereto, the Council shall meet whenever it is summoned by the chairman; and if the chairman is required to do so by notice given to him by not less than five other members, he shall summon a meeting of the Council to be held within fourteen days from the date on which the notice is given.
+2. (1) The Council shall meet not less than four times in each year and, subject thereto, the Council shall meet whenever it is summoned by the chairman; and if the chairman is required to do so by notice given to him by not less than five other members, he shall summon a meeting of the Council to be held within fourteen days from the date on which the notice is given.
 
 (2) At any meeting of the Council the chairman shall preside but if he is absent, the members present at the meeting shall appoint one of their number to preside at that meeting.
 
@@ -326,11 +326,11 @@ Proceedings of the Council
 
 Committees
 
-3. (1) TheCouncil may appoint one or more committees to carry out, on behalf of the Council,  such of its functions as the Council may determine.
+3. (1) TheCouncil may appoint one or more committees to carry out, on behalf of the Council, such of its functions as the Council may determine.
 
 (2) A committee appointed under this paragraph shall consist of such number of persons (not necessarily all members of the Council) as may be determined by the Council and a person other than a member of the Council shall hold office on the committee in accordance with the terms of his appointment.
 
-(3) A decision of a committee of the Council shall be of no effect until it is confirmed by the Council.
+(3) A decision of a committee of the Council shall be of no effect until it is confirmed by the Council.
 
 Miscellaneous
 

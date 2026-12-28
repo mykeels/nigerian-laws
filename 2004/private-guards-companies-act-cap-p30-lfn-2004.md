@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -90,21 +90,21 @@ Forms
 
 PRIVATE GUARD COMPANIES ACT
 
-An Act to regulate and provide for the licensing of private guard companies which  must be wholly owned by Nigerians and other matters ancillary thereto.
+An Act to regulate and provide for the licensing of private guard companies which must be wholly owned by Nigerians and other matters ancillary thereto.
 
-[15th December,  1986]       [Commencement.]
+[15th December, 1986] [Commencement.]
 
-### PART I:  Licensing of Private Guard Companies
+### PART I: Licensing of Private Guard Companies
 
 1. Private guard companies to be licensed
 
-(1) As from the commencement of this Act, no organisation shall perform the service  of watching, guarding, patrolling or carrying of money for the purpose of providing protection against crime unless the organisation concerned -
+(1) As from the commencement of this Act, no organisation shall perform the service of watching, guarding, patrolling or carrying of money for the purpose of providing protection against crime unless the organisation concerned -
 
-(a) is registered as a company under or pursuant to the Companies and Allied  Matters Act; and
+(a) is registered as a company under or pursuant to the Companies and Allied Matters Act; and
 
 (b) has applied for and has been granted a licence by the Minister in accordance with the provisions of this Act.
 
-(2) Notwithstanding subsection (1) of this section, where on the coming into operation of this Act any company is carrying on private guard business in Nigeria, such company may apply within six months thereafter to be licensed but shall cease to carry on private guard business of any description in Nigeria after the expiration of twelve months from the coming into operation of this Act unless, prior to the expiration of the said period such company, being a registered company, is licensed to continue the particular class or classes of private guard business in respect of which application had been made  by the company concerned.
+(2) Notwithstanding subsection (1) of this section, where on the coming into operation of this Act any company is carrying on private guard business in Nigeria, such company may apply within six months thereafter to be licensed but shall cease to carry on private guard business of any description in Nigeria after the expiration of twelve months from the coming into operation of this Act unless, prior to the expiration of the said period such company, being a registered company, is licensed to continue the particular class or classes of private guard business in respect of which application had been made by the company concerned.
 
 2. Application for licence
 
@@ -114,7 +114,7 @@ An Act to regulate and provide for the licensing of private guard companies whic
 
 (a) further evidence, as the Minister may specify, concerning the good character, competence and integrity of any director or other person responsible for or in charge of the operation of the company concerned;
 
-(b) where Alsatian or other guard dogs are to be employed in the services of the  company, sufficient evidence that all existing regulations relating to animal health and certification have been complied with; and
+(b) where Alsatian or other guard dogs are to be employed in the services of the company, sufficient evidence that all existing regulations relating to animal health and certification have been complied with; and
 
 (c) such further information as the Minister may specify.
 
@@ -396,7 +396,7 @@ The Minister may make regulations generally for the purpose of giving effect to 
 
 (c) any person whose duties when employed by a private guard company consist of no more than clerical or secretarial work, the giving of information over the telephone on request on matters obtained from existing records of the company or the receipt in the office of the company of moneys payable to that company in the ordinary course of his business.
 
-(4) the Minister may by order published in the Federal Gazette exclude to the extent prescribed therein any person or class of persons whether corporate or unincorporate from  the operation of this Act.
+(4) the Minister may by order published in the Federal Gazette exclude to the extent prescribed therein any person or class of persons whether corporate or unincorporate from the operation of this Act.
 
 37. This Act may be cited as the Private Guard Companies Act.
 

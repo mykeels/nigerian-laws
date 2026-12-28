@@ -1,4 +1,4 @@
-# 
+#
 
 EXPLANATORY MEMORANDUM
 
@@ -56,7 +56,7 @@ ARRANGEMENT OF SECTIONS
 
 20. Interest and investment fluctuation to accrue to certain funds.
 
-21. Interest and investment fluctuation to accrue to Consolidated Revenue Fund in certain cases.
+21. Interest and investment fluctuation to accrue to Consolidated Revenue Fund in certain cases.
 
 22. Fluctuation in value of investments.
 
@@ -80,7 +80,7 @@ FINANCE (CONTROL AND MANAGEMENT) ACT
 
 An Act to provide for the control and management of the public finances of the Federation and for matters connected therewith.
 
-[31st July, 1958]                                                        [Commencement.]
+[31st July, 1958] [Commencement.]
 
 1. Short title
 
@@ -230,7 +230,7 @@ Subject to any express provision of an Appropriation Act or supplementary Approp
 
 [First Schedule. Part I.]
 
-(2) Whenever moneys are allocated by law to establish a fund or whenever it shall  appear to the Minister that any public fund which is the property of the Federation or which comes into the possession of the Federation or of any public officer on behalf of the Federation, but which is not specified in the First Schedule to this Act, is by the provisions of law regulating such fund allocated for a specific purpose, and that for that reason such fund should not form part of the Consolidated Revenue Fund, the Minister shall by order amend Part II of the First Schedule to this Act by the addition of the title of such fund and a reference to the specific purpose to which it is allocated.
+(2) Whenever moneys are allocated by law to establish a fund or whenever it shall appear to the Minister that any public fund which is the property of the Federation or which comes into the possession of the Federation or of any public officer on behalf of the Federation, but which is not specified in the First Schedule to this Act, is by the provisions of law regulating such fund allocated for a specific purpose, and that for that reason such fund should not form part of the Consolidated Revenue Fund, the Minister shall by order amend Part II of the First Schedule to this Act by the addition of the title of such fund and a reference to the specific purpose to which it is allocated.
 
 [First Schedule. Part II.]
 
@@ -250,7 +250,7 @@ Subject to the provisions of any law regulating any public fund, the balance rem
 
 Unless by the provisions of law regulating any fund specified in the First Schedule to this Act it is provided that interest earned by that fund shall accrue to the Consolidated Revenue Fund, that interest, and all receipts, earnings and other items accruing in respect of such fund, shall be credited to the fund itself, and any appreciation or depreciation in the value of any investments of such fund arrived at in accordance with section 22 of this Act shall similarly be taken to the account of that fund.
 
-21. Interest and investment fluctuation to accrue to Consolidated Revenue Fund in  certain cases-
+21. Interest and investment fluctuation to accrue to Consolidated Revenue Fund in certain cases-
 
 (1) Whereby the provisions of law regulating any fund specified in the First Schedule to this Act it is provided that interest earned by that fund shall accrue to the Consolidated Revenue Fund, any depreciation in the value of investments of that fund and any losses on the sale or redemption of such investments shall be borne by the Consolidated Revenue Fund and any appreciation in the value of investments of such fund, and any profit on the sale or redemption of such investments, shall similarly accrue to the Consolidated Revenue Fund, save that any appreciation or depreciation in the value of investments and profit or loss on the sale or redemption of investment forming a part of the Reserve Fund referred to in that Schedule shall be taken to the account to the Reserve Fund itself.
 
@@ -396,7 +396,7 @@ The Fund established by section 1 of the Armed Forces Comfort Fund Act for the p
 
 (9) cabotage Vessel Financing Fund (Inserted by the Coastal and Inland Shipping (Cabotage) Act, 2003
 
-The fund established by section 45 of the coastal and Inland Shipping (Cabotage) Act, 2003”
+The fund established by section 45 of the coastal and Inland Shipping (Cabotage) Act, 2003”
 
 ### PART III - Treasury funds deemed to be public funds
 

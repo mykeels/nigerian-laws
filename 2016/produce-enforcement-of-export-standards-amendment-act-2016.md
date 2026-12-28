@@ -1,4 +1,4 @@
-# PRODUCE (ENFORCEMENT  OF EXPORT STANDARDS) (AMENDMENT) ACT, 2016
+# PRODUCE (ENFORCEMENT OF EXPORT STANDARDS) (AMENDMENT) ACT, 2016
 
 EXPLANATORY MEMORANDUM
 
@@ -22,7 +22,7 @@ Section:
 
 7. Citation.
 
-PRODUCE (ENFORCEMENT  OF EXPORT STANDARDS) (AMENDMENT) ACT, 2016
+PRODUCE (ENFORCEMENT OF EXPORT STANDARDS) (AMENDMENT) ACT, 2016
 
 An Act to amend the Produce (Enforcement of Export Standards)Act Cap. P32, Laws of the Federation of Nigeria 2004 by reviewing the penalties imposed under the Act; and for related matters.
 

@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -26,13 +26,13 @@ TREASURY CERTIFICATES ACT
 
 An Act to authorise the Central Bank to issue Treasury Certificates and matters ancillary thereto.
 
-[6th August,1968]                        [Commencement.]
+[6th August,1968] [Commencement.]
 
 1. Authority for Central Bank to issue Treasury Certificates
 
 (1) The Minister is hereby authorised to borrow by the issue in Nigeria of Federal Government Treasury Certificates, and the Central Bank of Nigeria, when authorised in writing by the Minister, may for the purpose issue in Nigeria, within the terms of the authority and subject to any direction given by him, such Federal Government Treasury Certificates together with such further Treasury Certificates as shall be required to pay off at maturity Treasury Certificates already lawfully issued.
 
-(2) The principal sums represented by any Treasury Certificates outstanding at any one time under the provisions of this section shall not exceed fifty per cent of the estimated  revenue of the Federal Government during the year then current.
+(2) The principal sums represented by any Treasury Certificates outstanding at any one time under the provisions of this section shall not exceed fifty per cent of the estimated revenue of the Federal Government during the year then current.
 
 Charge
 
@@ -64,7 +64,7 @@ The Minister, after consultation with the Central Bank, may prescribe regulation
 
 (a) the preparation, form, mode of issue, mode of payment and cancellation of Treasury Certificates;
 
-(b      the issue of a new certificate in lieu of one defaced, lost or destroyed;
+(b the issue of a new certificate in lieu of one defaced, lost or destroyed;
 
 (c) such other matter as may seem to him necessary for the purpose of carrying this Act into effect.
 

@@ -118,7 +118,7 @@ Amendment of Section 5
 
 (a) in subsection (1) by substituting therefor the following new subsection:
 
-“ (1) There shall be for the Agency, an Executive Secretary who shall be a Member and Secretary to the Board and shall be appointed  by the President of the Federal Republic of Nigeria;”
+“ (1) There shall be for the Agency, an Executive Secretary who shall be a Member and Secretary to the Board and shall be appointed by the President of the Federal Republic of Nigeria;”
 
 (b) by inserting immediately after the existing subsection (3) thereof the following new subsections (4) and (5):
 

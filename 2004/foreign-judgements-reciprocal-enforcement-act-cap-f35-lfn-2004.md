@@ -1,4 +1,4 @@
-# 
+#
 
 Arrangement of Sections
 
@@ -62,7 +62,7 @@ Foreign Judgments (Reciprocal Enforcement) Act
 
 An Act to make provision for the enforcement of judgments in Nigeria given in foreign countries, which accord reciprocal treatment to judgments given in Nigeria. It is for facilitating the enforcement in foreign countries of judgments given in Nigeria, and for other purposes in connection with the matters aforementioned.
 
-[1st day of February 1961]                           [Commencement]
+[1st day of February 1961] [Commencement]
 
 1. This Act may be cited as the Foreign Judgments (Reciprocal Enforcement) Act.
 
@@ -80,7 +80,7 @@ An Act to make provision for the enforcement of judgments in Nigeria given in fo
 
 “Judgments given in the superior courts in Nigeria” means judgments given in a High Court, Court of Appeal or the Supreme Court and includes as the case may require given in any courts on appeals against any judgments so given;
 
-“Minister of Justice”  means the Minister of the Federation charged with the responsibility for justice;
+“Minister of Justice” means the Minister of the Federation charged with the responsibility for justice;
 
 “Original court” in relation to any judgment means the court by which the judgment was given;
 

@@ -1,4 +1,4 @@
-# 
+#
 
 Arrangement of Sections
 
@@ -1594,7 +1594,7 @@ COSTS
 
 Article 17
 
-(1) Upon termination of the conciliation proceedings, the conciliator fixes the cost of the conciliation and gives written notice thereof to the  parties.
+(1) Upon termination of the conciliation proceedings, the conciliator fixes the cost of the conciliation and gives written notice thereof to the parties.
 
 The term "costs" include only
 

@@ -36,7 +36,7 @@ INFRASTRUCTURES ACT
 
 An Act to establish the Directorate of Food, Roads and Rural Infrastructures for the mobilisation of rural communities and the development of the rural areas in Nigeria; and to charge the Directorate with diverse functions directed towards the improvement of the quality of the life in the rural areas.
 
-[6th February, 1986     [Commencement. ]
+[6th February, 1986 [Commencement. ]
 
 1. Establishment of the Directorate of Food, Roads and Rural Infrastructures
 
@@ -78,13 +78,13 @@ Subject to this Act, the Directorate shall be charged with the following functio
 
 (f) to encourage contribution of labour, time and materials by local communities to be complemented by a system of matching grants from the Directorate, local and State Governments;
 
-(g) to support the development of information gathering, maintenance and evaluation of  culture in rural development programming, with emphasis on utilisation of existing agencies with demonstrated competence in the area of management information  systems in agriculture and rural development, rural infrastructures, agronomy, agricultural extension, including the continuous generation of basic data on rural  infrastructures in each of the local government areas in Nigeria;
+(g) to support the development of information gathering, maintenance and evaluation of culture in rural development programming, with emphasis on utilisation of existing agencies with demonstrated competence in the area of management information systems in agriculture and rural development, rural infrastructures, agronomy, agricultural extension, including the continuous generation of basic data on rural infrastructures in each of the local government areas in Nigeria;
 
 (h) to commission and support studies and research projects that will facilitate the execution of the functions of the Directorate;
 
 (i) to determine within each local government area the community basis of rural productive organisation as a means of mobilising food and other products for more effective service delivery, infra structural development and enhanced productivity;
 
-(j) to identify and involve local community leaders and organisations in the effective  mobilisation of the rural population for sustained development activities, bearing in mind the need for promoting greater social participation and economic self-reliance in the community;
+(j) to identify and involve local community leaders and organisations in the effective mobilisation of the rural population for sustained development activities, bearing in mind the need for promoting greater social participation and economic self-reliance in the community;
 
 (k) to liaise with Federal Government Ministries and agencies in the design and implementation of programmes and projects in the field of food production and processing, rural water supply, road construction and maintenance and the provision of rural infrastructures, and any other rural development activities;
 
@@ -98,7 +98,7 @@ Subject to this Act, the Directorate shall be charged with the following functio
 
 (p) to supervise and monitor on a continuous or regular basis the entire range of rural development activities, carried out or supported by the Directorate pursuant to this Act;
 
-(q) to develop a system of statistical and non-statistical reporting relative to local communities in order to measure the achievements of the Directorate in the areas of food production, rural water supply, road construction and repair, rural infrastructural  development and other rural development activities; and
+(q) to develop a system of statistical and non-statistical reporting relative to local communities in order to measure the achievements of the Directorate in the areas of food production, rural water supply, road construction and repair, rural infrastructural development and other rural development activities; and
 
 (r) to do all such other things as will enable the Directorate more effectively to perform its functions under this Act.
 
@@ -120,7 +120,7 @@ Subject to this Act, the Directorate shall be charged with the following functio
 
 (b) encourage increased agricultural and any other activities in the rural areas to provide agricultural and industrial raw materials;
 
-(c) undertake the construction and repair of roads to facilitate communication and  distribution of agricultural products;
+(c) undertake the construction and repair of roads to facilitate communication and distribution of agricultural products;
 
 (d) liaise with the appropriate Federal, State and local Governments for the provision of water, health facilities, electricity, means of communication and such other things as the Directorate may determine within the rural areas;
 

@@ -4,9 +4,9 @@
 
 Establishment of the Nigerian Postal Service and its governing Board etc.
 
-1. Establishment of the Nigerian Postal Service, etc.
+1. Establishment of the Nigerian Postal Service, etc.
 
-2. Establishment of  the Governing Board.
+2. Establishment of the Governing Board.
 
 3. Tenure of office and removal from office of the chairman, etc., of the Board.
 
@@ -30,7 +30,7 @@ Staff of the Postal Service
 
 9. Staff regulations as to conditions of service of employees.
 
-10. Application of  Pensions Act.
+10. Application of Pensions Act.
 
 ### PART V
 
@@ -58,9 +58,9 @@ Matters relating to the carrying, receiving, collecting, etc., of letters and ot
 
 21. Inspection and disposal of postal articles suspected or found to be of a fraudulent nature.
 
-22. Inspection and disposal of postal articles suspected or found to contain application, etc., for advertisement of a fraudulent nature.
+22. Inspection and disposal of postal articles suspected or found to contain application, etc., for advertisement of a fraudulent nature.
 
-23. Power to deal with postal articles containing goods in respect of which an offence is being committed.
+23. Power to deal with postal articles containing goods in respect of which an offence is being committed.
 
 24. Detention of postal articles with fictitious stamp.
 
@@ -100,7 +100,7 @@ Postage, postage stamp and franking of correspondence
 
 40. Recovery of postage due.
 
-41. Prima facie evidence.
+41. Prima facie evidence.
 
 42. Official mark.
 
@@ -150,7 +150,7 @@ Miscellaneous provisions
 
 59. Immunities of servants of the Postal Service.
 
-60. Execution or attachment of  property.
+60. Execution or attachment of property.
 
 61. Post Office Guide.
 
@@ -178,7 +178,7 @@ An Act to provide for the Nigerian Postal Service and for matters connected ther
 
 [1992 No. 41.]
 
-[1st July, 1992]                   [Commencement.]
+[1st July, 1992] [Commencement.]
 
 ### PART I
 
@@ -196,7 +196,7 @@ Establishment of the Nigerian Postal Service and its governing Board, etc.
 
 (3) The exclusive privileges conferred on the Postal Service by subsection (2) of this section, shall not extend to-
 
-(a) letters sent between individuals on private journey or travel, without reward so that the letters may be delivered to the party to whom they are directed;
+(a) letters sent between individuals on private journey or travel, without reward so that the letters may be delivered to the party to whom they are directed;
 
 (b) letters sent through a messenger on purposes concerning the private affairs or business of the sender or receiver thereof;
 
@@ -204,21 +204,21 @@ Establishment of the Nigerian Postal Service and its governing Board, etc.
 
 (d) letters of merchants, owners of vessels of merchandise or the cargo or loading therein, sent by the vessels of merchandise, or by any person employed by the owners for the carriage of the letters, according to their respective directions and delivered to the respective persons to whom are directed, without paying or receiving hire, reward, advantage or profit for the same in any way;
 
-(e) letters concerning goods or merchandise sent by common carriers, to be delivered with the goods which letters concern without hire or  reward or other such profit or advantage for receiving or delivering letters; and
+(e) letters concerning goods or merchandise sent by common carriers, to be delivered with the goods which letters concern without hire or reward or other such profit or advantage for receiving or delivering letters; and
 
-(f) letters sent through courier service companies licensed under section 45 of this Act.
+(f) letters sent through courier service companies licensed under section 45 of this Act.
 
 2. Establishment of the Governing Board
 
 (1) There is hereby established for the Postal Service a Board which shall be known as the Nigerian Postal Service Governing Board (in this Act referred to as "the Board") which shall have responsibility for-
 
-(a) formulating policies and adopting strategies to promote the development and maintenance of efficient, co-ordinated and economic postal services for the Federation;
+(a) formulating policies and adopting strategies to promote the development and maintenance of efficient, co-ordinated and economic postal services for the Federation;
 
 (b) carrying out the functions of the Postal Services; and
 
-(c) promoting the development of such other ancillary services as the Board may deem fit.
+(c) promoting the development of such other ancillary services as the Board may deem fit.
 
-(2) The Board shall consist of a chairman to be appointed by the President and the following other members, that is-
+(2) The Board shall consist of a chairman to be appointed by the President and the following other members, that is-
 
 (a) the Permanent Secretary of the Ministry who shall act as the alternate Chairman;
 
@@ -232,17 +232,17 @@ Establishment of the Nigerian Postal Service and its governing Board, etc.
 
 (d) the Postmaster-General; and
 
-(e) two persons who in the opinion of the President have by reason of      their business or professional attainments, special contribution to make to the work of the Postal Service.
+(e) two persons who in the opinion of the President have by reason of their business or professional attainments, special contribution to make to the work of the Postal Service.
 
-(3) The supplementary provisions contained in the First Schedule to this Act shall have effect with respect to the proceedings of the Board and the other matters therein mentioned.
+(3) The supplementary provisions contained in the First Schedule to this Act shall have effect with respect to the proceedings of the Board and the other matters therein mentioned.
 
 3. Tenure of office and removal from office of the chairman, etc., of the Board
 
-(1) The chairman shall hold office for a period of four years and shall be eligible for re-appointment for a further period of  four years.
+(1) The chairman shall hold office for a period of four years and shall be eligible for re-appointment for a further period of four years.
 
-(2) Subject to the provisions of subsection (3) of this section, a member of the Board other than an ex-officio member, shall hold office for a period of three years from the date of his appointment as a member and shall be eligible for reappointment for a further period of three years.
+(2) Subject to the provisions of subsection (3) of this section, a member of the Board other than an ex-officio member, shall hold office for a period of three years from the date of his appointment as a member and shall be eligible for reappointment for a further period of three years.
 
-(3) The Minister may, with the approval of the President, at any time remove any member of the Board from office if the Minister is of the opinion that it is not in the  interest of the Board or the Postal Service for the member to continue in office and shall notify the member in writing to that effect.
+(3) The Minister may, with the approval of the President, at any time remove any member of the Board from office if the Minister is of the opinion that it is not in the interest of the Board or the Postal Service for the member to continue in office and shall notify the member in writing to that effect.
 
 (4) Where the Board is satisfied that the continued presence on the Board of any member is not in the national interest or the interest of the Board or the Postal Service, it may recommend to the Minister that the member concerned be removed from office; and if the Minister, after making such inquiries as he considers necessary, approves of the recommendation, he may in writing with the approval of the President declare the office of the member vacant.
 
@@ -250,17 +250,17 @@ Establishment of the Nigerian Postal Service and its governing Board, etc.
 
 Functions and powers
 
-4. Functions of the Postal Service
+4. Functions of the Postal Service
 
 The functions of the Postal Service shall include to-
 
-(a) develop, promote and provide adequate and efficiently coordinated  and economic postal services at fair and reasonable rates and fees;
+(a) develop, promote and provide adequate and efficiently coordinated and economic postal services at fair and reasonable rates and fees;
 
 (b) maintain an efficient system of collection, sorting and delivery of mail nationwide;
 
-(c) provide various types of mail services to meet the need of different categories of mail users;
+(c) provide various types of mail services to meet the need of different categories of mail users;
 
-(d) establish and maintain postal facilities of such character and in such location consistent with reasonable economics as will enable the generality of  the public to have ready access to essential postal services.
+(d) establish and maintain postal facilities of such character and in such location consistent with reasonable economics as will enable the generality of the public to have ready access to essential postal services.
 
 5. Power of the Postal Service
 
@@ -268,7 +268,7 @@ In the exercise of its functions under this Act, the Postal Services shall have 
 
 (a) to provide for the collection, handling, transportation, delivery, forwarding, returning and holding of mail and for the disposal of undeliverable mail;
 
-(b) to determine the need for post offices, postal facilities and equipment and to provide such offices, facilities and equipment as it may determine;
+(b) to determine the need for post offices, postal facilities and equipment and to provide such offices, facilities and equipment as it may determine;
 
 (c) to prescribe the amount of postage stamps and the manner in which it is to be paid;
 
@@ -298,11 +298,11 @@ Staff of the Postal Service
 
 (1) There shall be appointed for the Postal Service by the President, on the recommendation of the Minister, a Postmaster-General.
 
-(2) The Postmaster-General shall be the chief executive of the Postal Service and shall be responsible for the execution of the policy of the Board relating to the Postal Service and its day-to-day administration.
+(2) The Postmaster-General shall be the chief executive of the Postal Service and shall be responsible for the execution of the policy of the Board relating to the Postal Service and its day-to-day administration.
 
 (3) The Postmaster-General shall hold office in the first instance for a period of five years and shall be eligible for re-appointment for such further term as the President may determine.
 
-(4) Subject to this section, the Postmaster-General shall hold office on such term as to emolument and otherwise as may be specified in his letter of appointment.
+(4) Subject to this section, the Postmaster-General shall hold office on such term as to emolument and otherwise as may be specified in his letter of appointment.
 
 7. Duties of the Postmaster-General
 
@@ -310,9 +310,9 @@ Staff of the Postal Service
 
 (2) The Postmaster-General may-
 
-(a) establish post offices at such places as he may deem fit and may abolish any such post office;
+(a) establish post offices at such places as he may deem fit and may abolish any such post office;
 
-(b) establish and operate facilities for the collection, despatch, delivery and distribution of domestic and international mail;
+(b) establish and operate facilities for the collection, despatch, delivery and distribution of domestic and international mail;
 
 (c) provide and operate philatelic services within and outside Nigeria;
 
@@ -322,13 +322,13 @@ Staff of the Postal Service
 
 (f) provide on agency basis such miscellaneous services as may be required of him by the Federal Government;
 
-(g) carryon all such other activities as are necessary or expedient for the discharge of his responsibilities under this Act.
+(g) carryon all such other activities as are necessary or expedient for the discharge of his responsibilities under this Act.
 
 8. Appointment of secretary to the Postal Service
 
 (1) There shall be appointment by the Board, a secretary, who shall keep record, conduct correspondences and perform such other duties as may be required of him, by the Board or the Postmaster-General.
 
-(2) The Board shall appoint for the Postal Service such other persons as may be  required to assist the Postmaster-General and the secretary in the performance of their functions under this Act.
+(2) The Board shall appoint for the Postal Service such other persons as may be required to assist the Postmaster-General and the secretary in the performance of their functions under this Act.
 
 9. Staff regulations as to conditions of service of employees
 
@@ -338,7 +338,7 @@ Staff of the Postal Service
 
 (b) appeals by such employees against dismissal or other disciplinary measures, and until such regulations are made, any instrument relating to the conditions of service of employees or any body dissolved or affected by this Act, shall continue in force and have the same effect as if made under this Act.
 
-(2) Regulations made under subsection (1) of this section, need not be published in the Gazette butthe Board shall bring them to the notice of all affected persons in such manner as it may, from time to time, determine.
+(2) Regulations made under subsection (1) of this section, need not be published in the Gazette butthe Board shall bring them to the notice of all affected persons in such manner as it may, from time to time, determine.
 
 10. Application of Pensions Act
 
@@ -360,11 +360,11 @@ Except with the written permission of the Postmaster-General, the following pers
 
 (a) common carriers, except letters concerning goods which they are conveying;
 
-(b) officers of the Postal Service, except in the discharge of their duties;
+(b) officers of the Postal Service, except in the discharge of their duties;
 
 (c) owners, masters or commanders of vessels, sailing or passing coastwise or otherwise between posts or places in Nigeria, except in respect of letters belonging to the owners of such vessels, or letters carried for the Postal Service;
 
-(d) passengers of, or members of the crew or others on board a vessel, passing or re-passing on a river, lagoon, or navigable canal in Nigeria, except with respect to places in Nigeria with which postal communications have not been  established, or with respect to letters carried for the Postal Service.
+(d) passengers of, or members of the crew or others on board a vessel, passing or re-passing on a river, lagoon, or navigable canal in Nigeria, except with respect to places in Nigeria with which postal communications have not been established, or with respect to letters carried for the Postal Service.
 
 12. Offence and penalty
 
@@ -372,7 +372,7 @@ A person not authorised by or pursuant to this Act who-
 
 (a) sends or causes to be sent, or tenders or delivers in order to be sent, or conveys or performs any service incidental to conveying otherwise than by post, a letter not exempted from the exclusive privilege of the Postal Service; or
 
-(b) makes a collection of those exempted letters, for the purpose of conveying or sending them either by post or otherwise,commits an offence under this Act and is liable on conviction to a fine of N5,000 or imprisonment for a term of six months or to both such fine and imprisonment.
+(b) makes a collection of those exempted letters, for the purpose of conveying or sending them either by post or otherwise,commits an offence under this Act and is liable on conviction to a fine of N5,000 or imprisonment for a term of six months or to both such fine and imprisonment.
 
 13. Restriction on conveyance of letters except by post
 
@@ -380,9 +380,9 @@ A person not authorised by or pursuant to this Act who-
 
 (2) A person who contravenes the provisions of subsection (1) of this section, commits an offence under this Act and is liable on conviction-
 
-(a) in the case of an individual, to a fine of not less than N5,000;
+(a) in the case of an individual, to a fine of not less than N5,000;
 
-(b) in the case of a body corporate, to a fine of not less than N20,000.
+(b) in the case of a body corporate, to a fine of not less than N20,000.
 
 14. Cases in which compensation may be paid
 
@@ -398,7 +398,7 @@ A person not authorised by or pursuant to this Act who-
 
 (4) No compensation shall be paid in any circumstance for the loss of a postal packet, unless the name of the payee and of the office at which payment is to be made have been filled in.
 
-(5) No claim for compensation for the loss of any of the contents of a packet shall be entertained if delivery of the packet has been accepted without comments.
+(5) No claim for compensation for the loss of any of the contents of a packet shall be entertained if delivery of the packet has been accepted without comments.
 
 15. Compensation payable for loss or damage of insured article
 
@@ -410,7 +410,7 @@ A person not authorised by or pursuant to this Act who-
 
 (c) arising from tempest, shipwreck, earthquake, war, or other cause beyond control shall be admitted if made not more than a year after the packet was posted.
 
-(2) No legal liability to give compensation in respect of any packet for which an insurance fee has been paid shall attach to the Postmaster-General either personally or in his official capacity.
+(2) No legal liability to give compensation in respect of any packet for which an insurance fee has been paid shall attach to the Postmaster-General either personally or in his official capacity.
 
 (3) Compensation may be paid for the loss or damage of an uninsured letter or parcel at the rates stipulated in the Post Office Guide, published by the Postmaster-General, in the following circumstances-
 
@@ -418,11 +418,11 @@ A person not authorised by or pursuant to this Act who-
 
 (b) if the loss or damage occurred while the parcel was in the custody of the Post-master-General;
 
-(c) if the loss or damage occurred through no fault of the sender; for instance, insufficient packaging, parcel not secured in such a manner that the contents could not be withdrawn without the cover showing obvious signs of violation or insufficient address.
+(c) if the loss or damage occurred through no fault of the sender; for instance, insufficient packaging, parcel not secured in such a manner that the contents could not be withdrawn without the cover showing obvious signs of violation or insufficient address.
 
-(4) Provided that Compensation shall not be paid for the loss or damage of an uninsured  parcel in any circumstances under which it would be refused in the case of a registered or insured letter or insured parcel.
+(4) Provided that Compensation shall not be paid for the loss or damage of an uninsured parcel in any circumstances under which it would be refused in the case of a registered or insured letter or insured parcel.
 
-(5) The final decision on all questions of compensation shall rest with the postal administration of  the country in which the loss has taken place.
+(5) The final decision on all questions of compensation shall rest with the postal administration of the country in which the loss has taken place.
 
 16. Instances where compensation is not payable
 
@@ -442,17 +442,17 @@ The sender of a parcel may waive his claim for compensation in favour of the add
 
 (1) A mail bag may be detained or reopened under the authority of the Postmaster-General.
 
-(2) After a postal article has been delivered to the post office, no person employed by or under the Postmaster-General shall, except as otherwise prescribed, open or return the article to any person or procure or suffer the article to be opened or returned unless he is authorised to do so in writing by the Postmaster-General.
+(2) After a postal article has been delivered to the post office, no person employed by or under the Postmaster-General shall, except as otherwise prescribed, open or return the article to any person or procure or suffer the article to be opened or returned unless he is authorised to do so in writing by the Postmaster-General.
 
-(3) A person who contravenes the provisions of subsection (2) of this section commits an  offence under this Act and is on conviction liable to imprisonment for a term of twenty-one years.
+(3) A person who contravenes the provisions of subsection (2) of this section commits an offence under this Act and is on conviction liable to imprisonment for a term of twenty-one years.
 
 (4) The Postmaster-General may, in the interest of justice or in any individual circumstance which appears to him to warrant such a course, grant authority for opening or returning any specified postal article.
 
 19. Interception of postal articles in emergencies
 
-(1) On the occurrence of public emergency or in the interest of public safety or tranquillity, the Minister may, by order in writing, direct that a postal article or class or description of postal article be intercepted or detained or be delivered to an officer of the Government mentioned in the order or be disposed of in such manner as the Minister may direct.
+(1) On the occurrence of public emergency or in the interest of public safety or tranquillity, the Minister may, by order in writing, direct that a postal article or class or description of postal article be intercepted or detained or be delivered to an officer of the Government mentioned in the order or be disposed of in such manner as the Minister may direct.
 
-(2) If any doubt arises as to the existence of a public emergency or as to whether an act done under subsection (1) of this section was in the interest of public safety or tranquillity, a certificate signed by the Minister charged with responsibility for matters  relating to public safety and public order shall be conclusive proof of the point.
+(2) If any doubt arises as to the existence of a public emergency or as to whether an act done under subsection (1) of this section was in the interest of public safety or tranquillity, a certificate signed by the Minister charged with responsibility for matters relating to public safety and public order shall be conclusive proof of the point.
 
 20. Power to deal with postal articles improperly posted
 
@@ -460,9 +460,9 @@ A Postmaster or an officer in charge of a post office may detain a postal articl
 
 21. Inspection and disposal of postal articles suspected or found to be of a fraudulent nature
 
-(1) An officer of the Postal Service not below the rank of head postmaster, may if he suspects that a postal article is calculated or likely to cause the addressee or any other person to be deluded or defrauded or contains false pretence made with a view to obtaining  money from the addressee, detain the postal article and submit it to the Postmaster- General or to such other officer of the Postal Service above the rank of head postmaster as the Postmaster-General may so appoint for the purpose; and the Postmaster-General or other officer so appointed may thereupon open the postal article for the purpose of inspection.
+(1) An officer of the Postal Service not below the rank of head postmaster, may if he suspects that a postal article is calculated or likely to cause the addressee or any other person to be deluded or defrauded or contains false pretence made with a view to obtaining money from the addressee, detain the postal article and submit it to the Postmaster- General or to such other officer of the Postal Service above the rank of head postmaster as the Postmaster-General may so appoint for the purpose; and the Postmaster-General or other officer so appointed may thereupon open the postal article for the purpose of inspection.
 
-(2) If on an inspection under subsection (1) of this section, it appears to the Post-master-General or any other officer so appointed under subsection (1) of this section that the postal article consists wholly or partly of a matter calculated or likely to cause the addressee, or any other person to be deluded or defrauded or contains false pretence made with a view to obtaining money from the addressee, he may destroy all or any part of the postal article or otherwise dispose of the article in such manner as to him in his absolute discretion may seem expedient.
+(2) If on an inspection under subsection (1) of this section, it appears to the Post-master-General or any other officer so appointed under subsection (1) of this section that the postal article consists wholly or partly of a matter calculated or likely to cause the addressee, or any other person to be deluded or defrauded or contains false pretence made with a view to obtaining money from the addressee, he may destroy all or any part of the postal article or otherwise dispose of the article in such manner as to him in his absolute discretion may seem expedient.
 
 22. Inspection and disposal of postal articles suspected or found to contain application, etc., for advertisement of a fraudulent nature
 
@@ -472,7 +472,7 @@ A Postmaster or an officer in charge of a post office may detain a postal articl
 
 (b) if he suspects that a postal article consists of or contains any such application, detain the article and submit it to the Postmaster-General or to such other officer of the Postal Service above the rank of head postmaster as the Postmaster-General may so appoint for the purpose, and the Postmaster-General or other officer so appointed ma thereupon open the postal article for the purposes of inspection.
 
-(2) If on an inspection under subsection (1) of this section, it appears to the Post-master-General or any other officer so appointed under that subsection, that the postal article consists wholly or partly of an application for, or a reply to, an advertisement, which if sent through the post office, would be liable to be dealt with under subsections (1) and (2) of section 23 of this Act, or of a reply to any such application, he may destroy all or any part of such postal article or otherwise dispose of the same in such manner as he may deem expedient in the circumstance.
+(2) If on an inspection under subsection (1) of this section, it appears to the Post-master-General or any other officer so appointed under that subsection, that the postal article consists wholly or partly of an application for, or a reply to, an advertisement, which if sent through the post office, would be liable to be dealt with under subsections (1) and (2) of section 23 of this Act, or of a reply to any such application, he may destroy all or any part of such postal article or otherwise dispose of the same in such manner as he may deem expedient in the circumstance.
 
 (3) A money order, postal order, or other remittance comprised in a postal article to which this section relates, shall be returned to the sender thereof unless the sender is the person who issued the advertisement, in which case, the money order, postal order, or other remittance shall be forwarded to the addressee.
 
@@ -492,19 +492,19 @@ A Postmaster or an officer in charge of a post office may detain a postal articl
 
 (1) The Postmaster-General may detain and withhold from delivery, any postal article being or containing any fictitious postal stamp or bearing any postage stamp the surface of which is smeared or coated with mucilage or any other substance or purporting to be prepaid with any postage stamp, which has been previously used to prepay the postage in any other postal article or for the payment of any revenue, duty or tax.
 
-(2) A postal article detained under this section shall be dealt with as the Postmaster-General may direct, but shall not be delivered to the addressee until such addressee shall have given such information with regard to the name and address of the sender, and such other particulars as the Postmaster-General shall require.
+(2) A postal article detained under this section shall be dealt with as the Postmaster-General may direct, but shall not be delivered to the addressee until such addressee shall have given such information with regard to the name and address of the sender, and such other particulars as the Postmaster-General shall require.
 
 25. Delivery of mails by vessels
 
 (1) Every master of a vessel arriving at any port or place in Nigeria, shall without delay cause every postal article or mail bag on board, which is within the exclusive privilege conferred on the Postal Service by section 1 of this Act, to be delivered to the post office or to such officer of the Postal Service as is authorised to receive the Postal article or mail bag and shall make such declaration as may be required by the Postmaster- General before an officer of the Postal Service.
 
-(2) A person who fails to comply with the provisions of subsection (1) of this section, commits an offence under this Act and shall on conviction be liable to a fine of N10,000.
+(2) A person who fails to comply with the provisions of subsection (1) of this section, commits an offence under this Act and shall on conviction be liable to a fine of N10,000.
 
 26. Notice of intending despatch
 
-(1) The master, owner, or agent of a vessel, proposing to despatch the vessel from a port or place in Nigeria to any other port or place within or without Nigeria shall give reasonable notice in writing to the officer in charge of the post office at the port or place of departure of the day and hour of the intended departure of the vessel and also of the ports or places at which the vessel is to call, and shall give immediate notice in writing to the officer of any alteration in the day or hour of departure or of the ports or places of call, in order that the officer may notify the public the day and hour of closing the mails, if any to be made up for the vessel.
+(1) The master, owner, or agent of a vessel, proposing to despatch the vessel from a port or place in Nigeria to any other port or place within or without Nigeria shall give reasonable notice in writing to the officer in charge of the post office at the port or place of departure of the day and hour of the intended departure of the vessel and also of the ports or places at which the vessel is to call, and shall give immediate notice in writing to the officer of any alteration in the day or hour of departure or of the ports or places of call, in order that the officer may notify the public the day and hour of closing the mails, if any to be made up for the vessel.
 
-(2) A person who fails to comply with provisions of subsection (1) of this section, commits an offence under this Act and on conviction shall be liable to a fine of N10,000.
+(2) A person who fails to comply with provisions of subsection (1) of this section, commits an offence under this Act and on conviction shall be liable to a fine of N10,000.
 
 27. Duty to receive and deliver mailbag
 
@@ -518,7 +518,7 @@ A master of a vessel who unlawfully-
 
 (a) opens or suffers to be opened a sealed mail bag with which he is entrusted for conveyance; or
 
-(b) takes out or suffers to be taken out of a mail bag with which he is entrusted for conveyance of any postal article, commits an offence under this Act and on conviction is liable  to imprisonment for a term of twenty-one years.
+(b) takes out or suffers to be taken out of a mail bag with which he is entrusted for conveyance of any postal article, commits an offence under this Act and on conviction is liable to imprisonment for a term of twenty-one years.
 
 29. Unauthorised opening
 
@@ -526,13 +526,13 @@ A person under a contract for the conveyance of mail bags of postal articles or 
 
 (a) opens or suffers to be opened a sealed conveyance; or
 
-(b) takes out or suffers to be taken out of a mail bag with which he is entrusted for conveyance of any postal article, commits an offence under this Act and on conviction is liable  to imprisonment for a term of twenty-one years.
+(b) takes out or suffers to be taken out of a mail bag with which he is entrusted for conveyance of any postal article, commits an offence under this Act and on conviction is liable to imprisonment for a term of twenty-one years.
 
 30. International postage arrangements
 
 (1) The Postal Service may, with the approval of the President, negotiate and conclude postal treaties or conventions and may establish rates of postage or other charges on mail matter, with other countries.
 
-(2) The Postal Service may make arrangement with other governments with which postal conventions are in force for the exchange of sums of money by means of postal orders.
+(2) The Postal Service may make arrangement with other governments with which postal conventions are in force for the exchange of sums of money by means of postal orders.
 
 31. Rewards
 
@@ -544,9 +544,9 @@ The Postmaster-General may offer and pay rewards for information and services in
 
 (a) the due performance of the duties of the revenue of the post office; and
 
-(b) the safekeeping of all monies and other property of the post office coming into the custody of the post office.
+(b) the safekeeping of all monies and other property of the post office coming into the custody of the post office.
 
-(2) A postmaster shall keep all monies collected at a post office or which may come into the custody of a post office without-
+(2) A postmaster shall keep all monies collected at a post office or which may come into the custody of a post office without-
 
 (a) loaning;
 
@@ -558,7 +558,7 @@ The Postmaster-General may offer and pay rewards for information and services in
 
 until it is required by order or regulation of the Postmaster-General.
 
-(3) A postmaster at an office in a town or village where there is no designated  depository may make temporary deposits in his official capacity of money in his custody in a bank within the nearest distance of his post office.
+(3) A postmaster at an office in a town or village where there is no designated depository may make temporary deposits in his official capacity of money in his custody in a bank within the nearest distance of his post office.
 
 33. Establishment and discontinuance of post office
 
@@ -572,7 +572,7 @@ until it is required by order or regulation of the Postmaster-General.
 
 (a) the effect of such closing on the community served by the post office;
 
-(b) the effect of such closing on employees of the Postal Service employed at the post office;
+(b) the effect of such closing on employees of the Postal Service employed at the post office;
 
 (c) `whether such closing is consistent with the policy of the Federal Government;
 
@@ -586,15 +586,15 @@ Postage, postage stamp and franking of correspondence
 
 34. Issue of stamped envelopes
 
-(1) The Postmaster-General may cause to be issued, stamps, stamped envelopes,  envelopes for registered postal matters and postal cards of all kinds.
+(1) The Postmaster-General may cause to be issued, stamps, stamped envelopes, envelopes for registered postal matters and postal cards of all kinds.
 
 (2) The Postmaster-General may appoint persons to retail stamps, stamped envelopes, envelopes for registered postal matters and postal cards under such conditions, as regards remuneration, or otherwise, as he may prescribe.
 
-(3) A person appointed under subsection (2) of this section, who sells any stamp,  envelope or postal card at a price other than that fixed by the Postmaster-General, commits an offence under this Act and on conviction, is liable-
+(3) A person appointed under subsection (2) of this section, who sells any stamp, envelope or postal card at a price other than that fixed by the Postmaster-General, commits an offence under this Act and on conviction, is liable-
 
-(a) in the case of an individual, to a fine of N5,000 or imprisonment for a term of twelve months or to both such fine and imprisonment;
+(a) in the case of an individual, to a fine of N5,000 or imprisonment for a term of twelve months or to both such fine and imprisonment;
 
-(b) in the case of a body corporate, to a fine of not less than N100,000.
+(b) in the case of a body corporate, to a fine of not less than N100,000.
 
 35. Franking of correspondence
 
@@ -602,13 +602,13 @@ Postage, postage stamp and franking of correspondence
 
 (2) Appropriate financial deposits shall be made in advance to cover any franked posting authorised under subsection (1) of this section, at all times.
 
-(3) Any establishment, corporation or institution using franking machines shall bring the franking machines for setting by the officer duly authorised by the Postmaster-General, whenever the deposited money is exhausted.
+(3) Any establishment, corporation or institution using franking machines shall bring the franking machines for setting by the officer duly authorised by the Postmaster-General, whenever the deposited money is exhausted.
 
 (4) All franked posting shall be presented with appropriate completed forms for cross-checking and acceptance by the Postmaster-General.
 
 36. Power to exempt from payment of postage
 
-(1) The Federal Government may, by notice in the Gazette, exempt a person or class or body of persons from the payment of postage for the transmission within Nigeria by the Postmaster-General of any postal article or class of postal articles.
+(1) The Federal Government may, by notice in the Gazette, exempt a person or class or body of persons from the payment of postage for the transmission within Nigeria by the Postmaster-General of any postal article or class of postal articles.
 
 (2) An exemption granted under the provisions of subsection (l) of this section shall be subject to such conditions or limitation as the Federal Government may think fit to impose and may be for a specified period.
 
@@ -628,17 +628,17 @@ When an article is delivered to the Postmaster-General and has thereby become li
 
 All postage imposed by or under this Act may be sued for and recovered with full costs of suit before a Magistrate, on the complaint of an officer of the Postal Service in charge of a post office.
 
-41. Prima facie evidence
+41. Prima facie evidence
 
 In every proceeding for the recovery of any postage or other sum alleged to be due to the Postal Service under this Act, in respect of a postal article-
 
-(a) the production of a postal article having thereon the official mark of the Postal Service denoting that the article has been refused or unclaimed or that the  addressee is dead or cannot be found, shall be prima facie evidence of the fact so denoted; and
+(a) the production of a postal article having thereon the official mark of the Postal Service denoting that the article has been refused or unclaimed or that the addressee is dead or cannot be found, shall be prima facie evidence of the fact so denoted; and
 
 (b) the person from whom the postal article purports to have come shall, until the contrary is proved be deemed to be the sender thereof.
 
 42. Official mark
 
-The official mark on a postal article denoting that any postage or other sum is due in respect thereof to the Postal Service or to the postal administration of any foreign country shall be prima facie evidence that the sum denoted aforesaid is due.
+The official mark on a postal article denoting that any postage or other sum is due in respect thereof to the Postal Service or to the postal administration of any foreign country shall be prima facie evidence that the sum denoted aforesaid is due.
 
 ### PART VII
 
@@ -646,15 +646,15 @@ Courier service companies
 
 43. Courier service companies to be licensed
 
-(1) Subject to subsection (2) of this section, no person shall operate a courier service in Nigeria, unless the person-
+(1) Subject to subsection (2) of this section, no person shall operate a courier service in Nigeria, unless the person-
 
-(a) is registered as a company under or pursuant to the Companies and Allied Matters Act; and
+(a) is registered as a company under or pursuant to the Companies and Allied Matters Act; and
 
-(b) is licensed as a courier service operator under the provisions of this Part of this Act.
+(b) is licensed as a courier service operator under the provisions of this Part of this Act.
 
 (2) Notwithstanding subsection (1) of this section, a company operating a courier service may apply to the Minister within six months of the commencement of this Act to be licensed under the provisions of this Part of this Act.
 
-(3) A person not licensed under subsection (2) of this section, shall cease to operate a courier service in any part of  Nigeria.
+(3) A person not licensed under subsection (2) of this section, shall cease to operate a courier service in any part of Nigeria.
 
 44. Application for licence
 
@@ -694,33 +694,33 @@ A courier service company shall not be entitled to sue for or recover any fees, 
 
 (a) has reason to suspect that an article, entrusted for conveyance to a company licensed under section 45 of this Act, contains anything in respect of which an offence is being committed or attempted; or
 
-(b) is notified by a company under subsection (1) of this section, that an article with which it is entrusted for conveyance, contains anything in respect of which an offence is being committed or attempted to be committed, a police officer not below the rank of a superintendent of police shall by notice in writing, require the attendance, at the office of the company where the article was received for conveyance, of the addressee and of the person, if any, who notified the police; and thereafter the article shall be opened by the addressee or his agent in the presence of an officer of the company and any other person named or referred to in the notice who attends.
+(b) is notified by a company under subsection (1) of this section, that an article with which it is entrusted for conveyance, contains anything in respect of which an offence is being committed or attempted to be committed, a police officer not below the rank of a superintendent of police shall by notice in writing, require the attendance, at the office of the company where the article was received for conveyance, of the addressee and of the person, if any, who notified the police; and thereafter the article shall be opened by the addressee or his agent in the presence of an officer of the company and any other person named or referred to in the notice who attends.
 
 (3) If the addressee of an article or his agent fails or refuses to attend in pursuance of the notice given under subsection (2) of this section or refuses to open the article, the article shall be opened by the police officer in the presence of an officer of the company and of any other person named or referred to in the notice who attends.
 
 (4) In all cases where an article is opened under this section, it shall be given to the addressee, unless it is required for the purpose of any proceedings under this Act or any other enactment for the time being in force.
 
-(5) In this section, "article" includes any letter, postcard, newspaper, book, document, pamphlet, pattern or sample packet, parcel or package or other article, whatsoever that may be conveyed by a company licensed under section 45 of this Act.
+(5) In this section, "article" includes any letter, postcard, newspaper, book, document, pamphlet, pattern or sample packet, parcel or package or other article, whatsoever that may be conveyed by a company licensed under section 45 of this Act.
 
 50. Offences and penalties
 
-(1) A person who operates a courier service without being licensed under section 45 of this Act, commits an offence and on conviction shall be liable to a fine of N50,000.
+(1) A person who operates a courier service without being licensed under section 45 of this Act, commits an offence and on conviction shall be liable to a fine of N50,000.
 
 (2) A person who for the purpose of securing a licence under section 45 of this Act, makes a statement or provides information which he knows to be false or does not have reason to believe to be true, commits an offence and on conviction is liable to a fine of N5,000.
 
-(3) A company which unlawfully opens or suffers to be opened, a sealed article with which it is entrusted for conveyance, commits an offence under this Act and on conviction is liable to a fine of Nl0,000,
+(3) A company which unlawfully opens or suffers to be opened, a sealed article with which it is entrusted for conveyance, commits an offence under this Act and on conviction is liable to a fine of Nl0,000,
 
-(4) A person employed by a courier service company who unlawfully opens or suffers to be opened  a sealed article with which the courier service company is entrusted for conveyance, commits an offence under this Act and on conviction is liable to imprisonment for a term of twenty-one years.
+(4) A person employed by a courier service company who unlawfully opens or suffers to be opened a sealed article with which the courier service company is entrusted for conveyance, commits an offence under this Act and on conviction is liable to imprisonment for a term of twenty-one years.
 
 51. Offence by body corporate, etc.
 
 Where an offence under this Part of this Act is committed by a body corporate, firm or other association of individuals-
 
-(a) every director, manager, secretary or other similar officer of the corporate body;
+(a) every director, manager, secretary or other similar officer of the corporate body;
 
 (b) every partner or officer of the firm;
 
-(c) every person concerned in the management of the affairs of the association; or
+(c) every person concerned in the management of the affairs of the association; or
 
 (d) every person who was purporting to act in any such capacity as aforesaid, shall severally be guilty of that offence and liable to be prosecuted and punished for the offence in like manner as if he had himself committed the offence in an individual capacity, unless he proves that the act or omission constituting the offence took place without his knowledge, consent or connivance.
 
@@ -730,13 +730,13 @@ Financial provisions
 
 52. Fund
 
-(1) There shall be established for the Postal Service a fund from which shall be defrayed all expenditure incurred for the purposes of the Postal Service.
+(1) There shall be established for the Postal Service a fund from which shall be defrayed all expenditure incurred for the purposes of the Postal Service.
 
-(2) The fund established pursuant to subsection (1) of this section shall consist of-
+(2) The fund established pursuant to subsection (1) of this section shall consist of-
 
 (a) such sum of money as may be allocated to the Postal Service by the Federal Government;
 
-(b) such revenues from postal and non-postal services rendered by the Postal Service.
+(b) such revenues from postal and non-postal services rendered by the Postal Service.
 
 53. Application of the fund
 
@@ -746,7 +746,7 @@ The Board may apply the fund established under section 52 of this Act-
 
 (b) to remuneration, fees and allowances of the members of the Board of the Postal Service;
 
-(c) to the payment of the salaries, fees and other remuneration, allowances,  pensions and gratuities payable to members or employees of the Postal Service.
+(c) to the payment of the salaries, fees and other remuneration, allowances, pensions and gratuities payable to members or employees of the Postal Service.
 
 54. Power to accept gifts
 
@@ -756,7 +756,7 @@ The Board may apply the fund established under section 52 of this Act-
 
 55. Power to borrow
 
-The Board may, with the consent of the Minister, borrow on such terms and conditions as the Board may determine, such sums of money as the Board may require in the exercise of the functions conferred on the Postal Service under this Act.
+The Board may, with the consent of the Minister, borrow on such terms and conditions as the Board may determine, such sums of money as the Board may require in the exercise of the functions conferred on the Postal Service under this Act.
 
 56. Award of contracts
 
@@ -798,11 +798,11 @@ In any action or suit against the Postal Service no execution or attachment or p
 
 The Postmaster-General may from time to time revise and issue Post Office Guide containing all or any of the following, that is-
 
-(a) a declaration of the adoption of the regulations agreed upon by the Universal Postal Union for or respecting or' in relation to the transmission of postal matter and that the same or any part or modification thereof shall be in force within Nigeria;
+(a) a declaration of the adoption of the regulations agreed upon by the Universal Postal Union for or respecting or' in relation to the transmission of postal matter and that the same or any part or modification thereof shall be in force within Nigeria;
 
 (b) rules for the guidance and control of the public dealing with the Postal Service;
 
-(c) a statement of the rates of postage that may, from time to time, be fixed by the Board, under section 5 (c) of this Act;
+(c) a statement of the rates of postage that may, from time to time, be fixed by the Board, under section 5 (c) of this Act;
 
 (d) a declaration of what articles may, and what articles may not be transmitted as postal articles;
 
@@ -822,13 +822,13 @@ The Postmaster-General may from time to time revise and issue Post Office Guide 
 
 (l) the statement of the hours during which post offices shall be open for the transaction of various classes of public business;
 
-(m) the statement of the hours for the posting of postal articles and the late fee charges for postal articles;
+(m) the statement of the hours for the posting of postal articles and the late fee charges for postal articles;
 
 (n) the list of officers who may frank postal articles sent by a public department;
 
 (o) the rules regulating the business of the Postal Service;
 
-(p) the statement of the manner in which amendments of the Post Office Guide will be published; and
+(p) the statement of the manner in which amendments of the Post Office Guide will be published; and
 
 (q) such other information as the Postmaster-General may think fit to include.
 
@@ -852,37 +852,37 @@ The Minister may make regulations-
 
 (1) In this Act, unless the context otherwise requires-
 
-"Board" means the Nigerian Postal Service Governing Board, established under section 2 of this Act;
+"Board" means the Nigerian Postal Service Governing Board, established under section 2 of this Act;
 
-"contract vessel" means a vessel for the conveyance of mails pursuant to a contract or continuing arrangement;
+"contract vessel" means a vessel for the conveyance of mails pursuant to a contract or continuing arrangement;
 
-"Department" means the Nigerian Postal Service Department;
+"Department" means the Nigerian Postal Service Department;
 
-"fictitious postage stamp" means any facsimile or imitation or representation, whether on paper or otherwise, of any stamp or stamped impression, for denoting any rate of postage including any stamp or stamped impression, for denoting a rate of postage in any part of the Federation of Nigeria or of any foreign country;
+"fictitious postage stamp" means any facsimile or imitation or representation, whether on paper or otherwise, of any stamp or stamped impression, for denoting any rate of postage including any stamp or stamped impression, for denoting a rate of postage in any part of the Federation of Nigeria or of any foreign country;
 
-"letter" means a communication in writing, which is directed to a specific person or address or relates to the personal, private or business affairs of an individual or any employer and not being a correspondence which is not to be transmitted by means of a telecommunication system and includes a packet containing such communication;
+"letter" means a communication in writing, which is directed to a specific person or address or relates to the personal, private or business affairs of an individual or any employer and not being a correspondence which is not to be transmitted by means of a telecommunication system and includes a packet containing such communication;
 
-"mail bag" means any bag, box, basket, parcel or other envelope or covering, in which postal articles in the course of transmission by post are conveyed, whether it does or does not contain any such article;
+"mail bag" means any bag, box, basket, parcel or other envelope or covering, in which postal articles in the course of transmission by post are conveyed, whether it does or does not contain any such article;
 
-"master of vessel" means a person in charge of a vessel excepting a sea pilot;
+"master of vessel" means a person in charge of a vessel excepting a sea pilot;
 
-"Minister" means Minister charged with responsibility for postal matters and  "Ministry" shall be construed accordingly;
+"Minister" means Minister charged with responsibility for postal matters and "Ministry" shall be construed accordingly;
 
-"officer of the Postal Service" includes any person employed in any business of the Nigerian Postal Service or on behalf of the same;
+"officer of the Postal Service" includes any person employed in any business of the Nigerian Postal Service or on behalf of the same;
 
-"port" means a place declared to be a port under the Customs, Excise Tariff, etc., (Consolidation) Act;
+"port" means a place declared to be a port under the Customs, Excise Tariff, etc., (Consolidation) Act;
 
 [Cap. C49.]
 
-"post office" includes a house, building, room, vehicle, vessel carriage or place used for the purpose of the Postal Service and every letter box provided by the Postal Service for the receipt of postal articles;
+"post office" includes a house, building, room, vehicle, vessel carriage or place used for the purpose of the Postal Service and every letter box provided by the Postal Service for the receipt of postal articles;
 
-"postal articles" include any letter, postcard, newspaper, book, document, pamphlet, pattern or sample packet, parcel or package or other article whatsoever transmissible by post;
+"postal articles" include any letter, postcard, newspaper, book, document, pamphlet, pattern or sample packet, parcel or package or other article whatsoever transmissible by post;
 
-"Postal Service" means the Nigerian Postal Service established by section 1 of this Act;
+"Postal Service" means the Nigerian Postal Service established by section 1 of this Act;
 
-"postage stamp" means any label, stamp or stamped impression for denoting any rate of postage payable in respect of postal articles and includes adhesive postage stamps and stamps printed, embossed, impressed or otherwise indicated on any envelope, wrapper postcard or other article, whether such postage stamp is issued under this Act or by the Government of any foreign country;
+"postage stamp" means any label, stamp or stamped impression for denoting any rate of postage payable in respect of postal articles and includes adhesive postage stamps and stamps printed, embossed, impressed or otherwise indicated on any envelope, wrapper postcard or other article, whether such postage stamp is issued under this Act or by the Government of any foreign country;
 
-"transit" in relation to postal articles, means transit through and between post offices within or outside Nigeria.
+"transit" in relation to postal articles, means transit through and between post offices within or outside Nigeria.
 
 (2) For the purpose of this Act, postal article shall be deemed-
 
@@ -894,7 +894,7 @@ The Minister may make regulations-
 
 (a) of an article in any receiving box for the deposit of postal articles, or the delivery of an article to an officer of the Postal Service in the course of his duties; or
 
-(b) the delivery of a postal article at the house or office, private mail bag, and  private letter box of the addressee or to the addressee (or to his servant or agent or other person considered to be authorised to receive the article according to the usual manner of delivering postal articles to the addressee) and where the addressee is a guest or is resident at a hotel, delivery to the proprietor or manager therefore or to his agent, shall be deemed to be delivery to the addressee.
+(b) the delivery of a postal article at the house or office, private mail bag, and private letter box of the addressee or to the addressee (or to his servant or agent or other person considered to be authorised to receive the article according to the usual manner of delivering postal articles to the addressee) and where the addressee is a guest or is resident at a hotel, delivery to the proprietor or manager therefore or to his agent, shall be deemed to be delivery to the addressee.
 
 65. Short title
 
@@ -920,7 +920,7 @@ Proceedings of the Board
 
 (7) The chairman shall at any meeting, have a vote and in the case of an equality of votes, may exercise a casting vote.
 
-(8) Subject to the provisions of this Act, the Board may make standing orders with respect to the holding of meetings, the nature of notice to be given, the proceedings thereto, the keeping of minutes of such proceedings and the custody and production for inspection of such minutes.
+(8) Subject to the provisions of this Act, the Board may make standing orders with respect to the holding of meetings, the nature of notice to be given, the proceedings thereto, the keeping of minutes of such proceedings and the custody and production for inspection of such minutes.
 
 Committees
 
@@ -932,7 +932,7 @@ Committees
 
 (b) not more than five persons (who may or may not be members of the Board), so however that any non-member of the Board co-opted to serve on any committee shall enjoy all the rights and privileges of a member except the right to vote and be counted towards a quorum.
 
-(3) In this paragraph, "chairman" meansthe chairman of a committee.
+(3) In this paragraph, "chairman" meansthe chairman of a committee.
 
 Miscellaneous
 
@@ -956,15 +956,15 @@ Supplementary provisions relating to the employees, assets and liabilities, etc.
 
 Staff
 
-1. The Postal Service shall, subject to the provisions of this Schedule, employ such persons being persons on the established staff of the Nigerian Postal Service Department dissolved by this Act (referred to in this Schedule as the dissolved Department) and serving in the said  Department immediately before the commencement of this Act.
+1. The Postal Service shall, subject to the provisions of this Schedule, employ such persons being persons on the established staff of the Nigerian Postal Service Department dissolved by this Act (referred to in this Schedule as the dissolved Department) and serving in the said Department immediately before the commencement of this Act.
 
 2. Notwithstanding paragraph 3 of this Schedule, the Postal Service shall not employ any person on such terms and conditions as are less favourable than those enjoyed by that person at the date of such offer.
 
-3. For the purposes of this paragraph, the terms and conditions relating to any employment shall not be construed as being less favourable merely because they are not in all respect identical with or superior to the terms and conditions enjoyed by the person concerned at the date of such employment, if the first mentioned terms and conditions taken as a whole offer substantially equivalent or greater benefits.
+3. For the purposes of this paragraph, the terms and conditions relating to any employment shall not be construed as being less favourable merely because they are not in all respect identical with or superior to the terms and conditions enjoyed by the person concerned at the date of such employment, if the first mentioned terms and conditions taken as a whole offer substantially equivalent or greater benefits.
 
 4. If a person refuses an offer of employment made to him pursuant to the foregoing paragraph, the obligation imposed on the Postal Service by paragraph 1 of this Schedule to employ that person shall thereupon determine.
 
-5. When a person accepts employment made pursuant to the foregoing paragraphs, his  service with the Postal Service shall be deemed to have commenced.
+5. When a person accepts employment made pursuant to the foregoing paragraphs, his service with the Postal Service shall be deemed to have commenced.
 
 Transfer of contracts, etc.
 
@@ -974,13 +974,13 @@ Transfer of contracts, etc.
 
 (3) Accordingly-
 
-(a) the rights, interest, obligations and liabilities of the Department existing under any contract or instrument, or at law or in equity, apart from any contract or instrument, shall by virtue of this Act be assigned to and vested in the Postal Service;
+(a) the rights, interest, obligations and liabilities of the Department existing under any contract or instrument, or at law or in equity, apart from any contract or instrument, shall by virtue of this Act be assigned to and vested in the Postal Service;
 
-(b) any proceeding, contract or instrument as is mentioned in sub-paragraph (a) of this paragraph shall be enforced and effected against or in favour of the Postal Service and shall be enforceable as fully and effectively as if instead of the Department, the Postal Service had been named therein or had been a party thereto; and
+(b) any proceeding, contract or instrument as is mentioned in sub-paragraph (a) of this paragraph shall be enforced and effected against or in favour of the Postal Service and shall be enforceable as fully and effectively as if instead of the Department, the Postal Service had been named therein or had been a party thereto; and
 
 (c) any proceeding or cause of action pending or existing, or which could have been taken by or against the Postal Service in respect of any right, interest, obligation or liability of the Department, may be continued or enforced or taken by or against the Postal Service as if this Act had not been made.
 
-SUBSIDIARY LEGISLATlON
+SUBSIDIARY LEGISLATlON
 
 ## Reference
 

@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -12,9 +12,9 @@ ARRANGEMENT OF SECTIONS
 
 PETROLEUM TECHNOLOGY DEVELOPMENT FUND ACT
 
-An Act to repeal the Gulf Oil Company Training Fund (Administration)Act 1964;and to establish the Petroleum Technology Development Fund for the purposes of training and education of Nigerians in the petroleum industry.
+An Act to repeal the Gulf Oil Company Training Fund (Administration)Act 1964;and to establish the Petroleum Technology Development Fund for the purposes of training and education of Nigerians in the petroleum industry.
 
-[4th June, 1973]              [Commencement.]
+[4th June, 1973] [Commencement.]
 
 1. Establishment of the Petroleum Technology Development Fund
 
@@ -34,11 +34,11 @@ The Fund shall be available for the purposes of training Nigerians to qualify as
 
 (a) to provide scholarships and bursaries, wholly or partially in universities, colleges, institutions and in petroleum undertakings in Nigeria or abroad;
 
-(b) to maintain, supplement, or subsidise such training or education as specified in paragraph (a) of this section;
+(b) to maintain, supplement, or subsidise such training or education as specified in paragraph (a) of this section;
 
 (c) to make suitable endowments to faculties in Nigerian universities, colleges, or institutions approved by the Minister;
 
-(d) to make available suitable books and training equipment in the institutions specified in paragraph (c) of this section;
+(d) to make available suitable books and training equipment in the institutions specified in paragraph (c) of this section;
 
 (e) for sponsoring regular or as necessary visits to oilfields, refineries, petro-chemical plants, and for arranging any necessary attachments of personnel to establishments connected with the development of the petroleum industry; and
 
@@ -52,13 +52,13 @@ Short title, interpretation and repeal
 
 (1) This Act may be cited as the Petroleum Technology Development Fund Act. (2)
 
-(2) In this Act, "the Government" means the government of the Federation.
+(2) In this Act, "the Government" means the government of the Federation.
 
 (3) The Gulf Oil Company Training Fund (Administration) Act 1964 is hereby repealed.
 
 SUBSIDIARY LEGISLATION
 
-No Subsidiary Legislation
+No Subsidiary Legislation
 
 ## Reference
 

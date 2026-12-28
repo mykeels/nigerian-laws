@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -24,11 +24,11 @@ Persons already declared as national heroes
 
 NIGERIAN NATIONAL HEROES REGISTER ACT
 
-An Act to provide for the establishment of the Nigerian National Heroes Register in which shall be permanently inscribed the names of Nigerians, both living and dead, who deserve a place of honour in our national history.
+An Act to provide for the establishment of the Nigerian National Heroes Register in which shall be permanently inscribed the names of Nigerians, both living and dead, who deserve a place of honour in our national history.
 
 [1979 No. 47.]
 
-[10th August, 1979]                     [Commencement.]
+[10th August, 1979] [Commencement.]
 
 1. Nigerian National Heroes Register
 
@@ -74,7 +74,7 @@ Provided that where a person who ceased to hold office for such period or longer
 
 5. Power to direct registration, etc.
 
-(1) Where the Council of State upon receipt of a nomination is of opinion that the circumstances are such as to render it expedient that the name of the person concerned should be inscribed in the Register, the Council of State shall advise the President accordingly, and the President may thereafter give such directions relative thereto, as he may, in his discretion, think fit: Provided that the President shall not direct the inclusion of the name of a living person in the Register if there are already not less than five names of other living persons in the relevant part of the Register.
+(1) Where the Council of State upon receipt of a nomination is of opinion that the circumstances are such as to render it expedient that the name of the person concerned should be inscribed in the Register, the Council of State shall advise the President accordingly, and the President may thereafter give such directions relative thereto, as he may, in his discretion, think fit: Provided that the President shall not direct the inclusion of the name of a living person in the Register if there are already not less than five names of other living persons in the relevant part of the Register.
 
 6. The Register and power to inscribe therein names of the first national heroes
 
@@ -82,11 +82,11 @@ Provided that where a person who ceased to hold office for such period or longer
 
 (a) the first part for persons who are dead; and
 
-(b) the second part for living persons and which shall not, at anyone time, contain more than five names.
+(b) the second part for living persons and which shall not, at anyone time, contain more than five names.
 
 (2) Notwithstanding any other provisions of this Act, the persons mentioned in the Schedule to this Act are hereby declared as national heroes and, accordingly, their names shall, as soon as may be after the commencement of this Act, be inscribed in the first part of the Register, without further assurance but for this Act.
 
-(3) The President shall, as occasion may demand, by order published in the Federal Gazette, add to the list in the said Schedule the names of other persons who may, from time to time, be declared as national heroes and whose names have been duly inscribed in the Register.
+(3) The President shall, as occasion may demand, by order published in the Federal Gazette, add to the list in the said Schedule the names of other persons who may, from time to time, be declared as national heroes and whose names have been duly inscribed in the Register.
 
 7. Regulations
 
@@ -102,7 +102,7 @@ Persons already declared as national heroes
 
 Mr Alvan Ikoku
 
-Alhaji Abubakar Tafawa Balewa          Mr Herbert Macaulay
+Alhaji Abubakar Tafawa Balewa Mr Herbert Macaulay
 
 General Murtala Ramat Muhammed
 

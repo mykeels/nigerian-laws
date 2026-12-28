@@ -86,9 +86,9 @@ Operating zones
 
 NATIONAL AGRICULTURAL SEEDS ACT
 
-An Act to establish the National Agricultural Seeds Council and for matters connected therewith.
+An Act to establish the National Agricultural Seeds Council and for matters connected therewith.
 
-[23rd November, 1992]                        [Commencement.]
+[23rd November, 1992] [Commencement.]
 
 ### PART I
 
@@ -134,9 +134,9 @@ Establishment, etc., of the National Agricultural Seeds Council
 
 (k) a representative of the Department of Plant Breeding and Seed Technology in a Nigerian university.
 
-(2) All appointments under paragraphs (d), (e), (f), and (h) of subsection (1) of this section shall be made by the Minister.
+(2) All appointments under paragraphs (d), (e), (f), and (h) of subsection (1) of this section shall be made by the Minister.
 
-(3) Members of the Council, other than those appointed under paragraphs (b), (c), (d), (g), (i) and (j) of subsection (1) of this section, shall each hold office for such period not being less than three years as the Minister, may from time to time, determine.
+(3) Members of the Council, other than those appointed under paragraphs (b), (c), (d), (g), (i) and (j) of subsection (1) of this section, shall each hold office for such period not being less than three years as the Minister, may from time to time, determine.
 
 (4) The supplementary provisions set out in the First Schedule to this Act shall have effect with respect to the proceedings of the Council and the other matters specified therein.
 
@@ -170,7 +170,7 @@ The functions of the Council shall be-
 
 4. Incentives to seed companies
 
-As from the commencement of this Act, every company incorporated in Nigeria for the purposes specified in paragraph (g) of section 3 of this Act, shall enjoy such incentives as are granted by the Federal Government to an agricultural enterprise.
+As from the commencement of this Act, every company incorporated in Nigeria for the purposes specified in paragraph (g) of section 3 of this Act, shall enjoy such incentives as are granted by the Federal Government to an agricultural enterprise.
 
 ### PART II
 
@@ -220,7 +220,7 @@ and such other departments or bodies as the Council may, from time to time, deem
 
 (a) the registration and release of any given crop variety;
 
-(b) the declaration of a crop variety as a notified kind and for the purposes of this Act, different kinds or varieties of seed may be notified for different States of  the Federation or different areas thereof.
+(b) the declaration of a crop variety as a notified kind and for the purposes of this Act, different kinds or varieties of seed may be notified for different States of the Federation or different areas thereof.
 
 (2) A crop kind variety intended to be registered under this section may be required to undergo a minimum of two years of test to determine its adaptability to a particular geographical area.
 
@@ -278,7 +278,7 @@ Provided that the appellate authority may entertain an appeal after the expiry o
 
 15. Recognition of seed certification agencies of foreign countries
 
-The Minister may by notification in the Gazette recognise any seed certification agency established in any foreign country for the purposes of this Act.
+The Minister may by notification in the Gazette recognise any seed certification agency established in any foreign country for the purposes of this Act.
 
 16. Importation or exportation of seeds
 
@@ -304,7 +304,7 @@ The Minister may by notification in the Gazette recognise any seed certificati
 
 (b) not be responsible for the accuracy of the statement appearing on the mark or label or for the accuracy of the germination statement beyond the date of validity indicated on the mark or label if the seed is removed from the original unopened container.
 
-18. Contents of the mark or label and description of seeds  (1) There shall be specified on every mark or label-
+18. Contents of the mark or label and description of seeds (1) There shall be specified on every mark or label-
 
 (a) the minimum limits of germination and purity of any seed kind or variety;
 
@@ -358,7 +358,7 @@ There shall be maintained a register of persons and organisations licensed to en
 
 23. Central Seed Laboratory
 
-(1) The Minister may by notification in the Gazette designate any laboratory as a central seed testing laboratory (in this Act referred to as "a seed laboratory") for the purpose of carrying out the functions entrusted to a seed laboratory by or under this Act.
+(1) The Minister may by notification in the Gazette designate any laboratory as a central seed testing laboratory (in this Act referred to as "a seed laboratory") for the purpose of carrying out the functions entrusted to a seed laboratory by or under this Act.
 
 (2) A seed analyst shall, at a seed laboratory, carry out in the prescribed manner an analysis of seeds of a notified kind or variety.
 
@@ -372,7 +372,7 @@ Appointment of seed inspector, etc.
 
 25. Seed inspector
 
-The Council may, by notification in the Gazette, appoint such persons as it thinks fit, having the prescribe qualifications, to be seed inspectors and define the areas within which they shall exercise jurisdiction.
+The Council may, by notification in the Gazette, appoint such persons as it thinks fit, having the prescribe qualifications, to be seed inspectors and define the areas within which they shall exercise jurisdiction.
 
 26. Powers of seed inspector (1) A seed inspector may-
 
@@ -388,7 +388,7 @@ The Council may, by notification in the Gazette, appoint such persons as it th
 
 (c) enter and search at all reasonable times, with such assistance, if any, as he considers necessary, any place in which he has reason to believe that an offence under this Act has been or is being committed and order in writing the person in possession of any seed in respect of which the offence has been or is being committed, not to dispose of any stock of such seed for a specific period not exceeding thirty days;
 
-(d) examine any record, register, document or any other material object found in any place mentioned in paragraph (c) of this subsection and seize the same if he has reason to believe that it may furnish evidence of the commission of an offence punishable under this Act; and
+(d) examine any record, register, document or any other material object found in any place mentioned in paragraph (c) of this subsection and seize the same if he has reason to believe that it may furnish evidence of the commission of an offence punishable under this Act; and
 
 (e) exercise such other powers as may be necessary for carrying out the purposes of this Act or any regulations made thereunder.
 
@@ -396,7 +396,7 @@ The Council may, by notification in the Gazette, appoint such persons as it th
 
 Provided that the power to break-open the door shall be exercised only after the owner or any other person in occupation of the premises, if he is present therein, refuses to open the door on being called upon to do so.
 
-(3) Where a seed inspector takes any action under paragraph (a) of subsection (1) of this section, he shall, as far as possible, call not less than two persons to be present at the time when such action is taken and take their signatures on a memorandum to be prepared in the prescribed form and manner.
+(3) Where a seed inspector takes any action under paragraph (a) of subsection (1) of this section, he shall, as far as possible, call not less than two persons to be present at the time when such action is taken and take their signatures on a memorandum to be prepared in the prescribed form and manner.
 
 27. Offences and penalties
 
@@ -498,7 +498,7 @@ Miscellaneous
 
 37. Regulations
 
-(1) The Minister may, by notification in the Gazette, make regulations to carry out the purposes of this Act.
+(1) The Minister may, by notification in the Gazette, make regulations to carry out the purposes of this Act.
 
 (2) In particular and without prejudice to the generality of the foregoing power, such regulations may provide for-
 
@@ -524,41 +524,41 @@ Miscellaneous
 
 In this Act, unless the context otherwise requires-
 
-"agricultural seeds" includes cereals, legumes, oil, grass, forage, fibre, root, tuber or any other kind of crop, seed or seedling commonly recognised within Nigeria as agricultural seed; lawn seed, vegetable seed, forestry seed and seedlings, horticultural seeds and seedlings, ornamental seeds, seed mixtures and all planting materials as the Minister may designate from time to time;
+"agricultural seeds" includes cereals, legumes, oil, grass, forage, fibre, root, tuber or any other kind of crop, seed or seedling commonly recognised within Nigeria as agricultural seed; lawn seed, vegetable seed, forestry seed and seedlings, horticultural seeds and seedlings, ornamental seeds, seed mixtures and all planting materials as the Minister may designate from time to time;
 
-"seed laboratory" means a central seed laboratory designated as such under section 23 of this Act;
+"seed laboratory" means a central seed laboratory designated as such under section 23 of this Act;
 
-"certified seed" means any prescribed seed which is certified under the provisions of this Act;
+"certified seed" means any prescribed seed which is certified under the provisions of this Act;
 
-"container" means a box, casket, tin, barrel, tank, receptacle, sack, bag, wrapper or other thing in which any article or thing is placed or packed;
+"container" means a box, casket, tin, barrel, tank, receptacle, sack, bag, wrapper or other thing in which any article or thing is placed or packed;
 
-"Council" means the National Agricultural Seed Council established by section 1 of this Act;
+"Council" means the National Agricultural Seed Council established by section 1 of this Act;
 
-"labelling" means any label or other written, printed or graphical representation, in any form, accompanying and pertaining to seed whether in bulk or in container;
+"labelling" means any label or other written, printed or graphical representation, in any form, accompanying and pertaining to seed whether in bulk or in container;
 
-"Minister" means the Minister charged with responsibility for agriculture and "Ministry" shall be construed accordingly;
+"Minister" means the Minister charged with responsibility for agriculture and "Ministry" shall be construed accordingly;
 
-"export" means taking out of Nigeria to a place outside Nigeria;
+"export" means taking out of Nigeria to a place outside Nigeria;
 
-“import" means bringing into Nigeria from a place outside Nigeria;
+“import" means bringing into Nigeria from a place outside Nigeria;
 
-"notified kind of variety" in relation to any seed means any kind of seed or variety thereof notified under this Act;
+"notified kind of variety" in relation to any seed means any kind of seed or variety thereof notified under this Act;
 
-"seed importer" means any person who, either exclusively or in conjunction with any other trade or business, imports seeds into Nigeria for resale;
+"seed importer" means any person who, either exclusively or in conjunction with any other trade or business, imports seeds into Nigeria for resale;
 
-"seed inspector" means the person appointed as seed inspector pursuant to section 25 of this Act;
+"seed inspector" means the person appointed as seed inspector pursuant to section 25 of this Act;
 
-"seed producer" means any person who either exclusively or in conjunction with any other trade or business, produces seeds for sale;
+"seed producer" means any person who either exclusively or in conjunction with any other trade or business, produces seeds for sale;
 
-"seed seller" means any person who, either exclusively or in conjunction with any other person, trade or business, sells seeds for growing to Nigerian farmers;
+"seed seller" means any person who, either exclusively or in conjunction with any other person, trade or business, sells seeds for growing to Nigerian farmers;
 
-"sell" includes to exchange or to offer, advertise, keep, expose, transmit, conveyor deliver in pursuance of a sale, exchange or barter;
+"sell" includes to exchange or to offer, advertise, keep, expose, transmit, conveyor deliver in pursuance of a sale, exchange or barter;
 
-"unit" means the National Seed Service Unit established by section 5 of this Act;
+"unit" means the National Seed Service Unit established by section 5 of this Act;
 
-"variety" means a sub-division of any crop specie which can be differentiated from other sub-division of that kind of growth, plant, fruit or other characteristics and any uniform group which can be a first generation hybrid (Fl) or a plant population reconstituted on each occasion by crossing two or more breeding stock maintained by inbreeding or population maintained;
+"variety" means a sub-division of any crop specie which can be differentiated from other sub-division of that kind of growth, plant, fruit or other characteristics and any uniform group which can be a first generation hybrid (Fl) or a plant population reconstituted on each occasion by crossing two or more breeding stock maintained by inbreeding or population maintained;
 
-"weed seed" includes the seed of all plants included as weeds or listed as weeds in the seed regulations or commonly recognised as weeds in Nigeria.
+"weed seed" includes the seed of all plants included as weeds or listed as weeds in the seed regulations or commonly recognised as weeds in Nigeria.
 
 39. Short title
 

@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -54,7 +54,7 @@ Transitional provisions as to assets and liabilities
 
 THIRD SCHEDULE
 
-Supplementary provisions relating to the Disciplinary      Tribunal and Investigating Panel of the Tribunal
+Supplementary provisions relating to the Disciplinary Tribunal and Investigating Panel of the Tribunal
 
 INSTITUTE OF CHARTERED SECRETARIES AND ADMINISTRATORS OF NIGERIA ACT
 
@@ -62,7 +62,7 @@ An Act to establish the Institute of Chartered Secretaries and Administrators of
 
 [1991 No. 19.]
 
-[30th May, 1991]                                                                                    [Commencement. ]
+[30th May, 1991] [Commencement. ]
 
 Establishment of the Institute of Chartered Secretaries and Administrators of Nigeria
 
@@ -612,7 +612,7 @@ Supplementary provisions relating to the Disciplinary Tribunal and Investigating
 
 (f) for requiring in a case where it is alleged that the person who is subject of the proceedings is guilty of infamous conduct in any professional respect, that where the Tribunal adjudges that the allegation has not been proved it shall record a finding that the person is not guilty of such conduct in respect of the matters to which the allegation relates;
 
-(g) for publication in the Gazette notice of any direction of the tribunal which has   taken effect providing that a person's name shall be struck off a register.
+(g) for publication in the Gazette notice of any direction of the tribunal which has taken effect providing that a person's name shall be struck off a register.
 
 3. For the purposes of any proceedings before the Tribunal, any member of the Tribunal may administer oaths and any party to the proceedings may issue out of the registry of the Court of Appeal writs of subpoena ad testificandum and duces tecum; but no person appearing before the Tribunal shall be compelled-
 
@@ -650,7 +650,7 @@ Miscellaneous
 
 10. Any expenses of the Tribunal or the Panel shall be defrayed by the Institute.
 
-INSTITUTE OF CHARTERED SECRETARIES AND ADMINISTRATORS OF NIGERIA ACT
+INSTITUTE OF CHARTERED SECRETARIES AND ADMINISTRATORS OF NIGERIA ACT
 
 SUBSIDIARY LEGISLATION
 

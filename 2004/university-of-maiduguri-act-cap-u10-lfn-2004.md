@@ -78,7 +78,7 @@ An Act to provide for the establishment and incorporation of the University of M
 
 [1979 No. 83.]
 
-[28th September, 1979]                                                                       [Commencement.]
+[28th September, 1979] [Commencement.]
 
 Constitution and Functions of the University and its constituent bodies, etc.
 
@@ -98,7 +98,7 @@ Constitution and Functions of the University and its constituent bodies, etc.
 
 (d) to relate its activities to the social, cultural and economic needs of the people of Nigeria; and
 
-(e) to undertake any other activities appropriate  for a university of the highest standard.
+(e) to undertake any other activities appropriate for a university of the highest standard.
 
 2. Constitution and Principal Officers of the University
 
@@ -148,7 +148,7 @@ Congregation and Convocation.
 
 (f) to grant honorary degrees, fellowships or academic titles;
 
-(g) to demand and receive from any student or any  other persons attending the University for the purpose of instruction such  fees as the University may from time to time determine subject to the overall directives of the Minister;
+(g) to demand and receive from any student or any other persons attending the University for the purpose of instruction such fees as the University may from time to time determine subject to the overall directives of the Minister;
 
 (h) subject to section 20 of this Act, to acquire, hold, grant, charge or otherwise deal with or dispose of movable and immovable property wherever situate;
 
@@ -170,9 +170,9 @@ Congregation and Convocation.
 
 (q) to do anything which it is authorised or required by this Act or by statute to do; and
 
-(r) to do all such acts or things, whether or not  incidental to the foregoing powers, as may advance the objects of the University.
+(r) to do all such acts or things, whether or not incidental to the foregoing powers, as may advance the objects of the University.
 
-(2) Subject to the provisions of this Act and of the statutes, and without prejudice to section 8 (2) of this Act, the powers conferred on  the University by subsection (1) of this section shall be exercisable on behalf of the  University by the Council or by the senate or in any other manner which may be authorised by statute.
+(2) Subject to the provisions of this Act and of the statutes, and without prejudice to section 8 (2) of this Act, the powers conferred on the University by subsection (1) of this section shall be exercisable on behalf of the University by the Council or by the senate or in any other manner which may be authorised by statute.
 
 (3) The power of the University to establish further campuses and colleges within the University shall be exercisable by statute and not otherwise.
 
@@ -216,7 +216,7 @@ The Council of the University shall consist of—
 
 (5) Subject to this Act and the statutes, the Council and the Finance and General Purposes Committee may each make rules for the purpose of exercising any of their respective functions or of regulating their own procedure.
 
-(6) Rules made under subsection (5) of this section by the Finance and General Purposes Committee shall not come into force unless approved by the Council; and in so far and to the extent that any rules so made by  that Committee conflict with any directions given by the Council (whether before or  after the coming into force of the rules in question), the directions of the Council shall prevail.
+(6) Rules made under subsection (5) of this section by the Finance and General Purposes Committee shall not come into force unless approved by the Council; and in so far and to the extent that any rules so made by that Committee conflict with any directions given by the Council (whether before or after the coming into force of the rules in question), the directions of the Council shall prevail.
 
 (7) There shall be paid to the members respectively of the Council, of the Finance and General Purposes Committee and of any other committee set up by the Council allowances in respect of travelling and other reasonable expenses, at such rates as may from time to time be fixed by the Council.
 
@@ -240,7 +240,7 @@ The Council of the University shall consist of—
 
 (e) the establishment, organisation and control of halls of residence and similar institution at the University;
 
-(f) the supervision of the welfare of students at  the University and the regulation of their conduct;
+(f) the supervision of the welfare of students at the University and the regulation of their conduct;
 
 (g) the granting of fellowships, scholarships, prizes and similar awards in so far as the award are within the control of the University; and
 
@@ -250,7 +250,7 @@ The Council of the University shall consist of—
 
 (4) Subject to this Act and the statutes, the Senate may make regulations for the purpose of exercising any functions conferred on it either by the foregoing provisions of this section or otherwise or for the purpose of making provisions for any matter for which provisions by regulations is authorised or required by this Act or by statute.
 
-(5) Regulations shall provide that at least one of the persons appointed as the examiners at each final or professional examination held in conjunction with any course of study at the University is not a teacher  at the University but is a teacher of the branch of learning to which the course relates  at some other university of high repute.
+(5) Regulations shall provide that at least one of the persons appointed as the examiners at each final or professional examination held in conjunction with any course of study at the University is not a teacher at the University but is a teacher of the branch of learning to which the course relates at some other university of high repute.
 
 (6) Subject to a right of appeal to the Council from a decision of the senate under this subsection, the senate may deprive any person of any degree, diploma or other award of the University which has been conferred upon him if after the enquiry he is shown to have been guilty of dishonourable or scandalous conduct in gaining admission into the University or obtaining that award.
 
@@ -282,7 +282,7 @@ Statutes of the University
 
 (c) regulating the admission of students where it is done by the University, and their discipline and welfare;
 
-(d) determining whether any particular matter is to be treated as an academic or a non-academic matter for the purposes  of this Act and of any statute, regulation or other instrument made thereunder; or
+(d) determining whether any particular matter is to be treated as an academic or a non-academic matter for the purposes of this Act and of any statute, regulation or other instrument made thereunder; or
 
 (e) making provision for any other matter for which provision by statute is authorised or required by this Act.
 
@@ -312,11 +312,11 @@ Statutes of the University
 
 (4) A statute which—
 
-(a) makes provision for or alters the composition  or constitution of the Council, the senate or any other authority of the University; or
+(a) makes provision for or alters the composition or constitution of the Council, the senate or any other authority of the University; or
 
 (b) provides for the establishment of a new campus or college or for the amendment or revocation of any statute whereby a campus or college is established, shall not come into operation unless it has been approved by the President.
 
-(5) For the purposes of section 2 (2) of the Interpretation Act, a statute shall be treated as being made on the date on which it is duly approved by the Council after having been duly approved by the senate, or on the date on which it is duly approved by the senate after having been duly approved by the Council, as the case may be or, in the case of a statute falling within subsection  (4) of this section, on the date on which it is approved by the President.
+(5) For the purposes of section 2 (2) of the Interpretation Act, a statute shall be treated as being made on the date on which it is duly approved by the Council after having been duly approved by the senate, or on the date on which it is duly approved by the senate after having been duly approved by the Council, as the case may be or, in the case of a statute falling within subsection (4) of this section, on the date on which it is approved by the President.
 
 [Cap. I23.]
 
@@ -326,7 +326,7 @@ A statute may be proved in any court by the production of a copy thereof bearing
 
 13. Power of Visitor to decide meaning of statutes
 
-(1) In the event of any doubt or dispute arising at any time as to the meaning of any provision of a statute, the matter may be referred  to the Visitor who shall take such advice and make sure decision thereon as be shall think fit.
+(1) In the event of any doubt or dispute arising at any time as to the meaning of any provision of a statute, the matter may be referred to the Visitor who shall take such advice and make sure decision thereon as be shall think fit.
 
 (2) The decision of the Visitor on any matter referred to him under this section shall be binding upon the authorities, staff and students of the University, and where any question as to the meaning of any provision of a statute has been decided by the Visitor under this section, no question as to the meaning of that provision shall be entertained by any court of law in Nigeria:
 
@@ -342,13 +342,13 @@ Supervision and discipline
 
 (1) The President shall be the Visitor of the University.
 
-(2) The Visitor shall as often as the circumstances may require, not being less than once every five years, conduct a visitation of the  University or direct that such a visitation be conducted by such persons as the Visitor may deem fit and in respect of any of the affairs of the University.
+(2) The Visitor shall as often as the circumstances may require, not being less than once every five years, conduct a visitation of the University or direct that such a visitation be conducted by such persons as the Visitor may deem fit and in respect of any of the affairs of the University.
 
 (3) It shall be the duty of the bodies and person comprising the University—
 
 (a) to make available to the Visitor, and to any other persons conducting a visitation in pursuance of this section, such facilities and assistance as he or they may reasonably require for the purposes of a visitation; and
 
-(b) to give effect to any instructions consistent  with the provisions of this Act which may be given by the Visitor in consequence of a visitation.
+(b) to give effect to any instructions consistent with the provisions of this Act which may be given by the Visitor in consequence of a visitation.
 
 15. Removal of certain members of Council
 
@@ -390,13 +390,13 @@ Supervision and discipline
 
 (c) whether to terminate the appointment of the person concerned, in which case such a person concerned shall not be entitled to the proportion of his emoluments withheld during the period of suspension; or
 
-(d) whether to take such lesser disciplinary action against such person (including the restoration of such proportion of his emoluments that might have been withheld) as the Council may determine, and in any case where the Council, pursuant to this section, decides to continue a person’s suspension or decides to take further disciplinary action against a person, the Council shall before the expiration of a period of three months from such decision come to a final  determination in respect of the case concerning any such person.
+(d) whether to take such lesser disciplinary action against such person (including the restoration of such proportion of his emoluments that might have been withheld) as the Council may determine, and in any case where the Council, pursuant to this section, decides to continue a person’s suspension or decides to take further disciplinary action against a person, the Council shall before the expiration of a period of three months from such decision come to a final determination in respect of the case concerning any such person.
 
 (6) Nothing in the foregoing provisions of this section shall prevent the Council from making regulations for the discipline of the other categories of staff and workers of the University as may be prescribed.
 
 17. Removal of examiners
 
-(1) If, on the recommendation of the Senate, it appears to the Vice-Chancellor that a person appointed as an examiner for any examination of the University ought to be removed from his office or appointment, then, except in such cases as may be prescribed, he may, after affording the examiner an opportunity of making representations in person on the matter to the Vice-Chancellor, remove the examiner from the appointment by an instrument in writing signed by the Vice-Chancellor and, subject to the provisions of regulations made in pursuance of section 7 (5) of this Act, the Vice-Chancellor may, on the recommendation of the Senate, appoint an appropriate person as examiner in the place of the  examiner removed in pursuance of this subsection.
+(1) If, on the recommendation of the Senate, it appears to the Vice-Chancellor that a person appointed as an examiner for any examination of the University ought to be removed from his office or appointment, then, except in such cases as may be prescribed, he may, after affording the examiner an opportunity of making representations in person on the matter to the Vice-Chancellor, remove the examiner from the appointment by an instrument in writing signed by the Vice-Chancellor and, subject to the provisions of regulations made in pursuance of section 7 (5) of this Act, the Vice-Chancellor may, on the recommendation of the Senate, appoint an appropriate person as examiner in the place of the examiner removed in pursuance of this subsection.
 
 (2) It shall be the duty of the Vice-Chancellor, on signing an instrument of removal in pursuance of this section, to use his best endeavours to cause a copy of the instrument to be served as soon as reasonably practicable on the person to whom it relates.
 
@@ -464,7 +464,7 @@ Except as may be otherwise provided by statute or by regulations, the quorum and
 
 (a) enabling statutes to be made otherwise than in accordance with section 10 of this Act; or
 
-(b) enabling the Senate to empower any other body  to make regulations or to award degrees or other qualification.
+(b) enabling the Senate to empower any other body to make regulations or to award degrees or other qualification.
 
 (5) The Pro-Chancellor and the Vice-Chancellor shall be members of every committee of which the members are wholly or partly appointed by the Council (other than a committee appointed to inquire into the conduct of the officer in question); and the Vice-Chancellor shall be a member of every committee of which the members are wholly or partly appointed by the Senate.
 
@@ -484,7 +484,7 @@ A person who retires as a professor having served—
 
 (a) a minimum period of fifteen years as a professor in the University or continuously in the service of a university in Nigeria up to the retiring age; and
 
-(b) who during the period of service was absent from the University only on approved national or University assignments, shall be entitled to pension at a rate equivalent to his last annual salary and such allowances, as the Council may, from time to time,  determine as qualifying for pension and gratuity, in addition to any other retirement benefits to which he may be entitled.
+(b) who during the period of service was absent from the University only on approved national or University assignments, shall be entitled to pension at a rate equivalent to his last annual salary and such allowances, as the Council may, from time to time, determine as qualifying for pension and gratuity, in addition to any other retirement benefits to which he may be entitled.
 
 26. Miscellaneous administrative provisions
 
@@ -498,7 +498,7 @@ A person who retires as a professor having served—
 
 (5) Any member of any such body who has a personal interest in any matter proposed to be considered by that body shall forthwith disclose his interest to the body and shall not vote on any question relating to that matter.
 
-(6) Nothing in section 12 of the Interpretation Act (which provides for the application, in relation to subordinate legislation, of certain  incidentalprovisions) shall apply to statutes or regulations made in pursuance of this Act; but the power conferred by this Act to make statutes or regulations shall include power to revoke or vary any statute (including the Statute contained in the Third Schedule to this Act) or any regulations by a subsequent statute or, as the case may be, by a subsequent regulation, and statute and regulations may make different provision in relation to different circumstances.
+(6) Nothing in section 12 of the Interpretation Act (which provides for the application, in relation to subordinate legislation, of certain incidentalprovisions) shall apply to statutes or regulations made in pursuance of this Act; but the power conferred by this Act to make statutes or regulations shall include power to revoke or vary any statute (including the Statute contained in the Third Schedule to this Act) or any regulations by a subsequent statute or, as the case may be, by a subsequent regulation, and statute and regulations may make different provision in relation to different circumstances.
 
 [Cap. I23. Third Schedule.]
 
@@ -606,7 +606,7 @@ The Vice-Chancellor
 
 (b) two members of the Council, not being members of the Senate;
 
-(c) two members of the Senate who are professors,  but who were not members of the Search Team, shall consider the candidates and persons on the short list drawn up under subparagraph (2) of this paragraph through an examination of their curriculum vitae and interaction with them, and recommend to the Council suitable candidates for further consideration.
+(c) two members of the Senate who are professors, but who were not members of the Search Team, shall consider the candidates and persons on the short list drawn up under subparagraph (2) of this paragraph through an examination of their curriculum vitae and interaction with them, and recommend to the Council suitable candidates for further consideration.
 
 (4) The Council shall select three candidates from among the candidates recommended to it under subparagraph (3) of this paragraph and may indicate its order of preference stating the reasons therefore and forward the names to the President.
 
@@ -616,7 +616,7 @@ The Vice-Chancellor
 
 (6) The Vice-Chancellor shall hold office for a single term of five years only on such terms and conditions as may be specified in his letter of appointment.
 
-(7) For the avoidance of doubt, the provisions of  subparagraph (6) of this paragraph shall—
+(7) For the avoidance of doubt, the provisions of subparagraph (6) of this paragraph shall—
 
 [1996 No. 25.]
 
@@ -642,7 +642,7 @@ Deputy Vice-Chancellors
 
 (a) assist the Vice-Chancellor in the performance of his functions;
 
-(b) act in the place of the Vice-Chancellor when the post of the Vice-Chancellor is vacant or if the Vice-Chancellor is,  for any reason, absent or unable to perform his functions as Vice-Chancellor; and
+(b) act in the place of the Vice-Chancellor when the post of the Vice-Chancellor is vacant or if the Vice-Chancellor is, for any reason, absent or unable to perform his functions as Vice-Chancellor; and
 
 (c) perform such other functions as the Vice-Chancellor or the Council may, from time to time, assign to him.
 
@@ -682,7 +682,7 @@ Other Principal Officers of the University
 
 Selection Board for other principal officers
 
-8. (1) There shall be, for the University, a Selection Board for the appointment of principal officers, other than the Vice-Chancellor  or Deputy Vice-Chancellor, which shall consist of—
+8. (1) There shall be, for the University, a Selection Board for the appointment of principal officers, other than the Vice-Chancellor or Deputy Vice-Chancellor, which shall consist of—
 
 [1993 No. 11.]
 
@@ -810,7 +810,7 @@ The Finance and General Purposes Committee
 
 (b) the Vice-Chancellor and the Deputy Vice-Chancellors;
 
-(c) six other members of the Council appointed by  the Council, two of whom shall be selected from among the four members  of the Council appointed by the senate and one member appointed to Council by the Congregation;
+(c) six other members of the Council appointed by the Council, two of whom shall be selected from among the four members of the Council appointed by the senate and one member appointed to Council by the Congregation;
 
 (d) the Permanent Secretary, Federal Ministry of Finance or, in his absence, such member of his Ministry shall as may be designated to represent him.
 
@@ -846,7 +846,7 @@ The Senate
 
 (6) An elected member shall hold office for a period of two years beginning with 1 August in the year of his election, and may be a candidate at any election held in pursuance of paragraph (5) of this article in the year in which his period of office expires, so however that no person shall be such a candidate if at the end of his current period of office he will have held office as an elected member for a continuous period of six years or would have so held office if he had not resigned it.
 
-(7) No election shall be held in pursuance of this article in any year if the number specified in the certificate given in pursuance of paragraph (9) of this article does not exceed by more than one the figure, which is thrice the number of those elected members holding office on the date of the certificate who do not vacate office during that year in pursuance of paragraph (6) of this article; but for the avoidance of doubt, it is hereby declared that no person shall be precluded from continuing in or taking office as an elected member by reason only of a reduction in the total of non-elected members occurring on or after 30 April in any year  in which he is to continue in or take office as an elected member.
+(7) No election shall be held in pursuance of this article in any year if the number specified in the certificate given in pursuance of paragraph (9) of this article does not exceed by more than one the figure, which is thrice the number of those elected members holding office on the date of the certificate who do not vacate office during that year in pursuance of paragraph (6) of this article; but for the avoidance of doubt, it is hereby declared that no person shall be precluded from continuing in or taking office as an elected member by reason only of a reduction in the total of non-elected members occurring on or after 30 April in any year in which he is to continue in or take office as an elected member.
 
 (8) If so requested in writing by any ten members of the Senate, the Vice-Chancellor, or in his absence a person duly appointed by him, shall convene a meeting of the Senate to be held not later than the tenth day following that on which the request was received.
 
@@ -874,7 +874,7 @@ Congregation
 
 (a) the total number of members of Congregation for the purposes of any particular meeting or meetings of Congregation; or
 
-(b) the names of the persons who are members of Congregation during a particular period, shall be conclusive evidence of that number or, as  the case may be, of the names of those persons.
+(b) the names of the persons who are members of Congregation during a particular period, shall be conclusive evidence of that number or, as the case may be, of the names of those persons.
 
 (5) Subject to the foregoing provisions of this article, Congregation may regulate its own procedure.
 

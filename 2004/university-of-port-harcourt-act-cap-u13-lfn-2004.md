@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -74,13 +74,13 @@ Third Schedule: University of Port Harcourt Statute No.1
 
 UNIVERSITY OF PORT HARCOURT ACT
 
-An Act to establish and incorporate the University  of Port Harcourt and to make
+An Act to establish and incorporate the University of Port Harcourt and to make
 
 comprehensive provisions for its powers, functions and due administration.
 
 [1979 No. 84.]
 
-[28th September, 1979]                                                                       [Commencement.]
+[28th September, 1979] [Commencement.]
 
 Constitution and Functions of the University and its constituent bodies, etc.
 
@@ -96,9 +96,9 @@ Constitution and Functions of the University and its constituent bodies, etc.
 
 (b) provide courses of instruction and other facilities for the pursuit of learning in all its branches, and to make those facilities available on proper terms to such persons as are equipped to benefit from them;
 
-(c) encourage and promote scholarship and conduct  research in all fields of learning and human endeavour;
+(c) encourage and promote scholarship and conduct research in all fields of learning and human endeavour;
 
-(d) relate its activities to the social, cultural  and economic needs of the people of Nigeria; and
+(d) relate its activities to the social, cultural and economic needs of the people of Nigeria; and
 
 (e) undertake any other activities appropriate for a university of the highest standard.
 
@@ -150,7 +150,7 @@ Constitution and Functions of the University and its constituent bodies, etc.
 
 (f) to grant honorary degrees, fellowships or academic titles;
 
-(g) to demand and receive from any student or any  other person attending the University for the purpose of instruction such  fees as the University may from time to time determine, subject to the overall directives of the Minister;
+(g) to demand and receive from any student or any other person attending the University for the purpose of instruction such fees as the University may from time to time determine, subject to the overall directives of the Minister;
 
 (h) subject to section 20 of this Act, to acquire, hold, grant, charge or otherwise deal with or dispose of movable and immovable property wherever situate;
 
@@ -172,7 +172,7 @@ Constitution and Functions of the University and its constituent bodies, etc.
 
 (q) to do anything which it is authorised or required by this Act or by statute to do; and
 
-(r) to do all such acts or things, whether or not  incidental to the foregoing powers, as may advance the objects of the University.
+(r) to do all such acts or things, whether or not incidental to the foregoing powers, as may advance the objects of the University.
 
 (2) Subject to the provisions of this Act and of the statutes, and without prejudice to section 8 (2) of this Act, the powers conferred on the University by subsection (1) of this section shall be exercisable on behalf of the University by the Council or by the Senate or in any other manner which may be authorised by statute.
 
@@ -242,7 +242,7 @@ The Council of the University shall consist of—
 
 (e) the establishment, organisation and control of halls of residence and similar institutions at the University;
 
-(f) the supervision of the welfare of students at  the University and the regulations of their conduct;
+(f) the supervision of the welfare of students at the University and the regulations of their conduct;
 
 (g) the granting of fellowships, scholarships, prizes and similar awards in so far as the awards are within the control of the University; and
 
@@ -312,7 +312,7 @@ Statutes of the University
 
 (4) A statute which—
 
-(a) makes provision for or alters the composition  or constitution of the Council, the Senate or any other authority of the University; or
+(a) makes provision for or alters the composition or constitution of the Council, the Senate or any other authority of the University; or
 
 (b) provides for the establishment of a new campus or college or for the amendment or revocation of any statute whereby a campus or college is established, shall not come into operation unless it has been approved by the President.
 
@@ -342,13 +342,13 @@ Supervision and discipline
 
 (1) The President shall be the Visitor of the University.
 
-(2) The Visitor shall as often as the circumstances may require, not being less than once every five years, conduct a visitation of the  University or direct that such a visitation be conducted by such persons as the Visitor may deem fit and in respect of any of the affairs of the University.
+(2) The Visitor shall as often as the circumstances may require, not being less than once every five years, conduct a visitation of the University or direct that such a visitation be conducted by such persons as the Visitor may deem fit and in respect of any of the affairs of the University.
 
 (3) It shall be the duty of the bodies and persons comprising the University—
 
 (a) to make available to the Visitor, and to any other persons conducting a visitation in pursuance of this section, such facilities and assistance as he or they may reasonably require for the purposes of a visitation; and
 
-(b) to give effect to any instructions consistent  with the provisions of this Act which may be given by the Visitor in consequence of a visitation.
+(b) to give effect to any instructions consistent with the provisions of this Act which may be given by the Visitor in consequence of a visitation.
 
 15. Removal of certain members of Council
 
@@ -398,7 +398,7 @@ Supervision and discipline
 
 17. Removal of examiners
 
-(1) If, on the recommendation of the Senate, it appears to the Vice-Chancellor that a person appointed as an examiner for any examination of the University ought to be removed from his office or appointment, then except in such cases as may be prescribed, he may, after affording the examiner an opportunity of making representation in person on the matter to the Vice-Chancellor, remove the examiner from the appointment by an instrument in writing signed by the Vice-Chancellor and, subject to the provisions of regulations made in pursuance of section 7 (5) of this Act, the Vice-Chancellor may, on the recommendation of the Senate, appoint an appropriate person as examiner in the place of the  examiner removed in pursuance of this subsection.
+(1) If, on the recommendation of the Senate, it appears to the Vice-Chancellor that a person appointed as an examiner for any examination of the University ought to be removed from his office or appointment, then except in such cases as may be prescribed, he may, after affording the examiner an opportunity of making representation in person on the matter to the Vice-Chancellor, remove the examiner from the appointment by an instrument in writing signed by the Vice-Chancellor and, subject to the provisions of regulations made in pursuance of section 7 (5) of this Act, the Vice-Chancellor may, on the recommendation of the Senate, appoint an appropriate person as examiner in the place of the examiner removed in pursuance of this subsection.
 
 (2) It shall be the duty of the Vice-Chancellor, on signing an instrument of removal in pursuance of this section, to use his best endeavours to cause a copy of the instrument to be served as soon as reasonably practicable on the person to whom it relates.
 
@@ -450,7 +450,7 @@ Except as may be otherwise provided by statute or by regulations, the quorum and
 
 (a) to exercise, on its behalf, such of its functions as it may determine; and
 
-(b) to co-opt members, and may direct whether or not co-opted members (if  any) shall be entitled to vote in that committee.
+(b) to co-opt members, and may direct whether or not co-opted members (if any) shall be entitled to vote in that committee.
 
 (2) Any two or more such bodies may arrange for the holding of joint meetings of those bodies, or for the appointment of committees consisting of members of those bodies, for the purpose of considering any matter within the competence of those bodies or any of them, and either of dealing with it or of reporting on it to those bodies or any of them.
 
@@ -460,7 +460,7 @@ Except as may be otherwise provided by statute or by regulations, the quorum and
 
 (a) enabling statutes to be made otherwise than in accordance with section 11 of this Act; or
 
-(b) enabling the Senate to empower any other body  to make regulations or to award degrees or other qualifications.
+(b) enabling the Senate to empower any other body to make regulations or to award degrees or other qualifications.
 
 (5) The Pro-Chancellor and the Vice-Chancellor shall be members of every committee of which the members are wholly or partly appointed by the Council (other than a committee appointed to inquire into the conduct of the officer in question); and the Vice-Chancellor shall be a member of every committee of which the members are wholly or partly appointed by the Senate.
 
@@ -496,7 +496,7 @@ A person who retires as a professor having served—
 
 (5) Any member of any such body who has a personal interest in any matter proposed to be considered by that body shall forthwith disclose his interest to the body and shall not vote on any question relating to that matter.
 
-(6) Nothing in section12 of the Interpretation Act (which provides for the application, in relation to subordinate legislation, of certain incidental provisions) shall apply to statutes or regulations made in pursuance of this Act; but the power conferred by this Act to make statutes or regulations shall include power to revoke or vary any statute (including the Statute contained in the Third Schedule of this Act) or any regulation by a subsequent statute or, as the case may be, by  a subsequent regulation, and statutes and regulations may make different provision in relation to different circumstances.
+(6) Nothing in section12 of the Interpretation Act (which provides for the application, in relation to subordinate legislation, of certain incidental provisions) shall apply to statutes or regulations made in pursuance of this Act; but the power conferred by this Act to make statutes or regulations shall include power to revoke or vary any statute (including the Statute contained in the Third Schedule of this Act) or any regulation by a subsequent statute or, as the case may be, by a subsequent regulation, and statutes and regulations may make different provision in relation to different circumstances.
 
 [Third Schedule.]
 
@@ -600,7 +600,7 @@ The Vice-Chancellor
 
 (b) two members of the Council, not being members of the Senate;
 
-(c) two members of the Senate who are professors,  but who were not members of the Search Team, shall consider the candidates and persons on the short list drawn up under subparagraph (2) of this paragraph through an examination of their curriculum vitae and interaction with them, and recommend to the Council suitable candidates for further consideration.
+(c) two members of the Senate who are professors, but who were not members of the Search Team, shall consider the candidates and persons on the short list drawn up under subparagraph (2) of this paragraph through an examination of their curriculum vitae and interaction with them, and recommend to the Council suitable candidates for further consideration.
 
 (4) The Council shall select three candidates from among the candidates recommended to it under subparagraph (3) of this paragraph and may indicate its order of preference stating the reasons therefore and forward the names to the President.
 
@@ -616,7 +616,7 @@ The Vice-Chancellor
 
 (a) only be applicable to those appointed to the office of Vice-Chancellor after 1 January, 1993;
 
-(b) not confer on a person serving a first term of office as Vice-Chancellor before 1 January, 1993 any right to renewal of the  appointment for a further term of four years.
+(b) not confer on a person serving a first term of office as Vice-Chancellor before 1 January, 1993 any right to renewal of the appointment for a further term of four years.
 
 (8) The Vice-Chancellor may be removed from office by the Visitor after due consultation with the Council and the Senate acting through the Minister of Education.
 
@@ -634,7 +634,7 @@ Deputy Vice-Chancellors
 
 (a) assist the Vice-Chancellor in the performance of his functions;
 
-(b) act in the place of the Vice-Chancellor when the post of the Vice-Chancellor is vacant or if the Vice-Chancellor is,  for any reason, absent or unable to perform his functions as Vice-Chancellor; and
+(b) act in the place of the Vice-Chancellor when the post of the Vice-Chancellor is vacant or if the Vice-Chancellor is, for any reason, absent or unable to perform his functions as Vice-Chancellor; and
 
 (c) perform such other functions as the Vice-Chancellor or the Council may, from time to time, assign to him.
 
@@ -800,7 +800,7 @@ The Finance and General Purposes Committee
 
 (b) the Vice-Chancellor and the Deputy Vice-Chancellors;
 
-(c) six other members of the Council appointed by  the Council, two of whom shall be selected from among the four members  of the Council appointed by the Senate and one member appointed to Council by the congregation;
+(c) six other members of the Council appointed by the Council, two of whom shall be selected from among the four members of the Council appointed by the Senate and one member appointed to Council by the congregation;
 
 (d) the Permanent Secretary, Federal Ministry of Finance or, in his absence, such member of his Ministry shall as may be designated to represent him.
 
@@ -838,11 +838,11 @@ The Senate
 
 (6) An elected member shall hold office for a period of two years beginning with 1 August in the year of his election, and may be a candidate at any election held in pursuance of paragraph (5) above in the year in which his period of office expires, so however that no person shall be such a candidate ifat the end of his current period of office he would have held office as an elected member for a continuous period of six years or would have so held office if he had not resigned it.
 
-(7) No election shall be held in pursuance of this article in any year if the number specified in the certificate given in pursuance of paragraph (9) of this article does not exceed by more than one the figure which is thrice the number of those elected members holding office on the date of the certificate who do not vacate office during that year in pursuance of paragraph (6) of this article; but for the avoidance of doubt it is hereby declared that no person shall be precluded from continuing in or taking office as an elected member by reason only of a reduction in the total of non-elected members occurring on or after 30 April in any year  in which he is to continue in or take office as an elected member.
+(7) No election shall be held in pursuance of this article in any year if the number specified in the certificate given in pursuance of paragraph (9) of this article does not exceed by more than one the figure which is thrice the number of those elected members holding office on the date of the certificate who do not vacate office during that year in pursuance of paragraph (6) of this article; but for the avoidance of doubt it is hereby declared that no person shall be precluded from continuing in or taking office as an elected member by reason only of a reduction in the total of non-elected members occurring on or after 30 April in any year in which he is to continue in or take office as an elected member.
 
 (8) If so requested in writing by any ten members of the Senate, the Vice-Chancellor, or in his absence a person duly appointed by him, shall convene a meeting of the Senate to be held not later than the tenth day following that on which the request was received.
 
-(9) In this article, “total of non-elected members” means, as respects any year, such number as may be certified by the Vice-Chancellor on the 30th April of that year to be the number of persons holding office as members of  the Senate on that day otherwise than as elected members.
+(9) In this article, “total of non-elected members” means, as respects any year, such number as may be certified by the Vice-Chancellor on the 30th April of that year to be the number of persons holding office as members of the Senate on that day otherwise than as elected members.
 
 Congregation
 
@@ -866,7 +866,7 @@ Congregation
 
 (a) the total number of members of Congregation for the purposes of any particular meeting or meetings of Congregation; or
 
-(b) the names of the persons who are members of Congregation during a particular period, shall be conclusive evidence of that number or, as  the case may be, of the names of those persons.
+(b) the names of the persons who are members of Congregation during a particular period, shall be conclusive evidence of that number or, as the case may be, of the names of those persons.
 
 (5) Subject to the foregoing provisions of this article, Congregation may regulate its own procedure.
 
@@ -908,7 +908,7 @@ Organisation of faculties and branches thereof
 
 Faculty boards
 
-7. (1) There shall be established in respect of  each faculty a faculty board, which, subject to the provisions of this Statute, and subject to the directions of the Vice-Chancellor, shall—
+7. (1) There shall be established in respect of each faculty a faculty board, which, subject to the provisions of this Statute, and subject to the directions of the Vice-Chancellor, shall—
 
 (a) regulate the teaching and study of, and the conduct of examinations connected with, the subjects assigned to the faculty;
 

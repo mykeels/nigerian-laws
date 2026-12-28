@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -14,7 +14,7 @@ CITATION
 
 An Act to make provision for the use of the eyes of a deceased person for therapeutic purposes.
 
-COMMENCEMENT                                                 [5th May, 1973]
+COMMENCEMENT [5th May, 1973]
 
 1. Removal of eyes of deceased persons
 

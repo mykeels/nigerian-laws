@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -38,7 +38,7 @@ An Act to establish the National Economic Intelligence Committee with responsibi
 
 [1994 No. 17.]
 
-[15th February, 1994]                                                              [Commencement.]
+[15th February, 1994] [Commencement.]
 
 1. Establishment of the National Economic Intelligence Committee, etc.
 
@@ -80,7 +80,7 @@ Notwithstanding the provisions of subsection (2) of section 1 of this Act, the C
 
 (b) work out details on the method of enforcing implementation of the annual budget;
 
-(c) analyse the monetary guidelines issued by the  Central Bank of Nigeria (in this Act referred to as “the Bank”) and monitor the implementation of all the measures enumerated therein;
+(c) analyse the monetary guidelines issued by the Central Bank of Nigeria (in this Act referred to as “the Bank”) and monitor the implementation of all the measures enumerated therein;
 
 (d) monitor and identify factors inhibiting the realisation of set revenue targets such as tax evasion by individuals or association of individuals, and bodies corporate in the private and public sectors of the economy;
 
@@ -88,7 +88,7 @@ Notwithstanding the provisions of subsection (2) of section 1 of this Act, the C
 
 (f) assess the report on any project being carried out by the Federal Government and confirm that funds released for Federal Government projects are judiciously utilised;
 
-(g) monitor and report to the Federal Government,  on quarterly basis, the inflationary rate, the consumer price index and such other growth indices on output, liquidity and cost of funds, transportation costs, fuel prices and other related tariffs;
+(g) monitor and report to the Federal Government, on quarterly basis, the inflationary rate, the consumer price index and such other growth indices on output, liquidity and cost of funds, transportation costs, fuel prices and other related tariffs;
 
 (h) recommend any increase or decrease of price on manufactured goods;
 
@@ -96,7 +96,7 @@ Notwithstanding the provisions of subsection (2) of section 1 of this Act, the C
 
 (j) consider any issue appropriate and relevant to the subject of revenue collection;
 
-(k) give a situation report of all its activities  on quarterly basis to the Federal Government;
+(k) give a situation report of all its activities on quarterly basis to the Federal Government;
 
 (l) ensure that any defaulter of any of the issues mentioned above or any other matter related thereto is brought before the Federal High Court; and
 
@@ -116,7 +116,7 @@ The Committee shall have power to-
 
 (e) enforce foreign exchange regulations and cause offenders to be prosecuted; and
 
-(f) enter and inspect premises, project sites and  such other places as may be necessary for the purposes of carrying out its functions under this Act.
+(f) enter and inspect premises, project sites and such other places as may be necessary for the purposes of carrying out its functions under this Act.
 
 6. Directives by the President
 
@@ -124,7 +124,7 @@ The Committee shall have power to-
 
 (2) It shall be the duty of the Committee to comply with any directives given pursuant to subsection (1) of this section.
 
-(3) Any decision reached by the President in accordance with this Act, shall be final and binding and notwithstanding the provisions of the Constitution of the Federal Republic of Nigeria 1979, as amended, no suit or legal action in any court of law or tribunal shall be filed against any person for any  act done or intended to be done in pursuance of any decision of the President.
+(3) Any decision reached by the President in accordance with this Act, shall be final and binding and notwithstanding the provisions of the Constitution of the Federal Republic of Nigeria 1979, as amended, no suit or legal action in any court of law or tribunal shall be filed against any person for any act done or intended to be done in pursuance of any decision of the President.
 
 7. Proceedings, etc., of the Committee
 
@@ -132,7 +132,7 @@ The Committee shall have power to-
 
 (2) The chairman shall preside at all meetings of the Committee but if he is absent from any meeting of the Committee the members present shall elect one of their members to preside at that meeting.
 
-(3) During the chairman’s absence or if the chairman is otherwise not available or is unable to perform his functions, the President may  appoint any member of the Committee to act as chairman for any specified period.
+(3) During the chairman’s absence or if the chairman is otherwise not available or is unable to perform his functions, the President may appoint any member of the Committee to act as chairman for any specified period.
 
 (4) The quorum for meetings of the Committee shall be seven.
 
@@ -140,7 +140,7 @@ The Committee shall have power to-
 
 (6) The chairman shall in the case of an equality of votes have a casting vote in addition to his deliberative vote.
 
-(7) Subject to this section, the Committee shall have power to regulate its proceedings and may make standing orders with respect to the holding of meetings, the notice to be given, the procedure thereat, the  keeping of minutes of such proceedings and the custody and production for inspection of such minutes.
+(7) Subject to this section, the Committee shall have power to regulate its proceedings and may make standing orders with respect to the holding of meetings, the notice to be given, the procedure thereat, the keeping of minutes of such proceedings and the custody and production for inspection of such minutes.
 
 (8) The validity of any proceedings of the Committee shall not be affected by any vacancy in its membership or any defect in the appointment of a member or by reason that a person not entitled to do so took part in the proceedings.
 
@@ -172,11 +172,11 @@ The Committee shall have power to appoint either directly or on secondment from 
 
 (1) It shall be an offence for any person, association of individuals or body corporate (whether public or private) to-
 
-(a) engage in foreign exchange transactions other  than through the official foreign exchange market; or
+(a) engage in foreign exchange transactions other than through the official foreign exchange market; or
 
 (b) engage in foreign exchange transactions at a rate higher than that approved by the Bank; or
 
-(c) publish or cause to be published exchange and  interest rates other than the rates determined by the Bank from time to time ;or
+(c) publish or cause to be published exchange and interest rates other than the rates determined by the Bank from time to time ;or
 
 (d) charge or pay interest rates higher than those approved from time to time by the Bank; or
 
@@ -198,7 +198,7 @@ The Committee shall have power to appoint either directly or on secondment from 
 
 13. Inconsistencies
 
-Subject to the provisions of section 37 (1) of the  Foreign Exchange (Monitoring and Miscellaneous Provisions) Act where the provisions of this Act are inconsistent with the provisions of any other law or enactment, the provisions of this Act shall to the extent of that inconsistency prevail and apply.
+Subject to the provisions of section 37 (1) of the Foreign Exchange (Monitoring and Miscellaneous Provisions) Act where the provisions of this Act are inconsistent with the provisions of any other law or enactment, the provisions of this Act shall to the extent of that inconsistency prevail and apply.
 
 14. Interpretation
 

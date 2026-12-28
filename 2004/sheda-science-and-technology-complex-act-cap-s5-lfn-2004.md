@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -56,7 +56,7 @@ SCHEDULE
 
 An Act to establish the Sheda Science and Technology Complex to carry out research and development activities in the field of technology and the operation of a nuclear research facility.
 
-[23rd August, 1993]  [Commencement.]
+[23rd August, 1993] [Commencement.]
 
 1. Establishment of the Sheda Science and Technology Complex
 
@@ -210,7 +210,7 @@ The Complex shall have responsibility for-
 
 There is hereby established a Technical Advisory Committee (in this Act referred to as "the Committee"). The Committee shall consist of the following members, that is-
 
-(a) the Director-General of the Complex who shall be the chairman;  one person to represent the Directors of the constituent facilities of the Complex;
+(a) the Director-General of the Complex who shall be the chairman; one person to represent the Directors of the constituent facilities of the Complex;
 
 (b) five eminent Nigerian scientists to be appointed by the Adviser;
 
@@ -342,7 +342,7 @@ The Complex may, with the consent of the Board, borrow money on such terms and c
 
 (2) There shall be paid and credited to the fund established pursuant to subsection (1) of this section-
 
-(a) such money as may, from time to time, be lent or granted to the Council b  y the Government of the Federation or of a State;
+(a) such money as may, from time to time, be lent or granted to the Council b y the Government of the Federation or of a State;
 
 (b) all money raised for the purposes of the Complex by way of gift, grant-in-aid, testamentary disposition or otherwise;
 

@@ -1,4 +1,4 @@
-# 
+#
 
 EXPLANATORY MEMORANDUM
 
@@ -154,7 +154,7 @@ An Act to make Provisions with respect to the formation, registration and organi
 
 L.N. 62 of 1973
 
-Commencement                                  (1st November, 1973)
+Commencement (1st November, 1973)
 
 ### PART I — TRADE UNIONS
 
@@ -196,7 +196,7 @@ Provided that nothing in this subsection shall prevent a trade union from taking
 
 3. Application for registration of trade union
 
-(1) An application for the  registration of a trade union shall be made to the Registrar in the prescribed from and shall be signed-
+(1) An application for the registration of a trade union shall be made to the Registrar in the prescribed from and shall be signed-
 
 (a) in the case of a trade union of workers, by at least fifty members of the union; and
 
@@ -206,11 +206,11 @@ Provided that nothing in this subsection shall prevent a trade union from taking
 
 (3) No staff recognised as a projection of management within the management structure of any organisation shall be a member of or hold office in a trade union (whether or not the member of that trade union are workers of a rank junior, equal or higher than his own) if such membership or of the holding of such office in the trade union will lead to a conflict of his loyalties to either the union or to the management.
 
-(4) For the purposes of subsection (3) of this section, a person may be recognised as a projection of management within a management structure if his status, authority, powers duties and accountability which are reflected in his conditions of service are such as normally inhere in a person  exercising executive authority (whether or not delegated) within the organisation concerned.
+(4) For the purposes of subsection (3) of this section, a person may be recognised as a projection of management within a management structure if his status, authority, powers duties and accountability which are reflected in his conditions of service are such as normally inhere in a person exercising executive authority (whether or not delegated) within the organisation concerned.
 
-(5) Every application must pursuant to subsection (1) above shall state the name under which it is proposed that the trade union to which it relates shall be registered and the address of the  office which, if the union is registered, is to be the registered office.
+(5) Every application must pursuant to subsection (1) above shall state the name under which it is proposed that the trade union to which it relates shall be registered and the address of the office which, if the union is registered, is to be the registered office.
 
-(6) Every such application shall  be accompanied by two copies of the union, and by a list showing-
+(6) Every such application shall be accompanied by two copies of the union, and by a list showing-
 
 (a) the name, address, age and occupation of each of the persons by whom the application is signed; and
 
@@ -244,11 +244,11 @@ Provided that if the application appears to the Registrar to be defective in any
 
 shall, subject to subsection (2) of this section, and to section 6 of this Act, register the trade union and its rules.
 
-(4) The Registrar shall not register the trade union it appears to him that  any existing trade union is sufficiently representative of the interests of the class of persons whose interest the union is intended to represent.
+(4) The Registrar shall not register the trade union it appears to him that any existing trade union is sufficiently representative of the interests of the class of persons whose interest the union is intended to represent.
 
 (5) If the Registrar refuses to register the union-
 
-(a) he shall forthwith end to the applicants a notice in the prescribed form to that effect, stating  the grounds of refusal and specifying the date from which the time for appealing against the refusal is to run, and shall publish a notice to the like effect in the Federal Gazette; and                                    1999 No.1
+(a) he shall forthwith end to the applicants a notice in the prescribed form to that effect, stating the grounds of refusal and specifying the date from which the time for appealing against the refusal is to run, and shall publish a notice to the like effect in the Federal Gazette; and 1999 No.1
 
 (b) any official or member of the union may, within the period of thirty days beginning with the date so specified, appeal to the appropriate court against the refusal.
 
@@ -270,7 +270,7 @@ shall, subject to subsection (2) of this section, and to section 6 of this Act, 
 
 (a) any proposed alteration of the name of the trade union; and
 
-(b) any proposal to form a new trade union by the amalgamation of two or      more existing trade unions,
+(b) any proposal to form a new trade union by the amalgamation of two or more existing trade unions,
 
 as they apply in relation to the original registration of a trade union.
 
@@ -312,7 +312,7 @@ any official or member of the trade union may, within the period of thirty days 
 
 (6) On cancelling the registration of a trade union under this section, the Registrar shall sent to the address at which, immediately before the cancellation, the registered office of the union was situated, a notice in the prescribed form stating the date on which the registration was cancelled and the grounds for the cancellation, and shall also cause a notice to the like effect to be published in the Federal Gazette; and the original certificate of registration of the union shall be delivered to the Registrar not more than thirty days after the date of the cancellation.
 
-(7) If a certificate which is required by subsection-(6) of this to be delivered to the Registrar is not  delivered to the Registrar within the time of prescribed by that subsection, every person who on the date of the cancellation was an official or member of the union shall be guilty of an offence against this Act.
+(7) If a certificate which is required by subsection-(6) of this to be delivered to the Registrar is not delivered to the Registrar within the time of prescribed by that subsection, every person who on the date of the cancellation was an official or member of the union shall be guilty of an offence against this Act.
 
 (8) The foregoing provisions of this section shall, with the necessary modifications, apply in relation to the registration of federations of trade unions and the Central Labour Organisation as they apply in relation to trade unions.
 
@@ -332,7 +332,7 @@ any official or member of the trade union may, within the period of thirty days 
 
 (1) Where-
 
-(a) an application  for the registration of a trade union is finally refused; or
+(a) an application for the registration of a trade union is finally refused; or
 
 (b) the registration of a trade union is cancelled under section 7 of this Act,
 
@@ -438,7 +438,7 @@ the expiration of the period of five years beginning with the date of his convic
 
 without such an appeal having been brought; or
 
-(b) such an appeal has been brought and abandoned or has been finally determined by the upholding of the conviction, and the reference in  subsection (4) of this section to the date of his conviction of the offence shall be construed accordingly.
+(b) such an appeal has been brought and abandoned or has been finally determined by the upholding of the conviction, and the reference in subsection (4) of this section to the date of his conviction of the offence shall be construed accordingly.
 
 (6) Subject to subsection (7) of this section, where any person holding office as an official of a trade union becomes disqualified under this section, he shall forthwith vacate that office; and any person who, at any time after the commencement of this Act, purports to act as an official of a trade union at any time while he is so disqualified shall be guilty of an offence against this Act and be liable on summary conviction to a fine of N100.
 
@@ -1236,7 +1236,7 @@ heshall be guilty of an offence against this section.
 
 (b) “member” or “prospective member”, in relation to a registered body
 
-being a or Federation of Trade Unions, includes an individual acting on  behalf of a member or prospective member of that body.
+being a or Federation of Trade Unions, includes an individual acting on behalf of a member or prospective member of that body.
 
 (3) If any person with intent to mislead or defraud supplies or lends a copy of any rules to any person on the false pretence that they are the rules of a registered body, he shall be guilty of an offence against this section.
 
@@ -1764,7 +1764,7 @@ Steel and Engineering Workers Union of Nigeria
 
 Workers engaged in manufacture, assembly, sale and service of electronic, precision and electrical equipment and appliances, measuring, controlling, laboratory and scientific instruments, surgical, medical and dental instruments, optical and photographic goods, watches, clocks and horological equipment, musical instruments, security equipments; Manufacture of basic metal form into finished products such as tin cans and other tin ware, hand tools, cutlery and hardware, hollow ware, metal stampings, lighting fixtures, fabricated wire products, metal shipping containers, safes and vaults, steel springs, bolts, nuts, washers, rivets, collapsible tubes, ordinance including small and arms and accessories; Fabrication of steel works including the erection of steel works such as welding for bridges, industrial ware houses, tanks and motor lorry bodies.
 
-Industries engaged in enamelling, japanning and lacquering, galvanising, plating and polishing metal products, blacksmithing and welding; The  manufacture of basic iron and steel products; The manufacture of basic non-ferrous metal products, consisting of all processes from smelting, alloying, refining, rolling, drawing, foundry and casting; The manufacture and Assembly of complete motor vehicles such as passenger automobiles, commercial cars and buses, trucks and truck trailers universal carriers,
+Industries engaged in enamelling, japanning and lacquering, galvanising, plating and polishing metal products, blacksmithing and welding; The manufacture of basic iron and steel products; The manufacture of basic non-ferrous metal products, consisting of all processes from smelting, alloying, refining, rolling, drawing, foundry and casting; The manufacture and Assembly of complete motor vehicles such as passenger automobiles, commercial cars and buses, trucks and truck trailers universal carriers,
 
 and special purpose motor vehicles such as (ambulances, taxi cabs, etc.) Manufacture of motor vehicle parts and accessories such as engines, brakes, clutches axles gears, transmissions, wheel and frame but excluding tires and tubes. Repair of motor vehicles, manufacture of motorcycles, scooters, bicycles, tricycles, pedicabs and parts including animal drawn and hand drawn vehicles. Shipyards and boatyards engaged in building and repair work. Specialised marine and ship parts manufacture and assembly; Ship braking yards. Manufacture and assembly of other types of transport equipment; Sales and servicing of vehicles.
 
@@ -1934,7 +1934,7 @@ Tradeunions (prohibition) (federal fire service) order
 
 undersection 11 (1)
 
-[21stMay, 1976]     [Commencement.]
+[21stMay, 1976] [Commencement.]
 
 1. Employees of the Federal Fire Service prohibited from forming or joining trade union The Federal Fire Service is hereby specified as an establishment to which section 11
 

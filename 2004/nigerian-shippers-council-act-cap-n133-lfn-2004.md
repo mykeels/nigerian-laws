@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -30,11 +30,11 @@ Supplementary provisions relating to the Council
 
 NIGERIAN SHIPPERS' COUNCIL ACT
 
-An Act to establish the Nigerian Shippers' Council to provide a forum for the protection of the interest of shippers in matters affecting the shipment of imports and exports to and from Nigeria and to advise the Federal Government on sundry matters related thereto.
+An Act to establish the Nigerian Shippers' Council to provide a forum for the protection of the interest of shippers in matters affecting the shipment of imports and exports to and from Nigeria and to advise the Federal Government on sundry matters related thereto.
 
 [1978 No. 13.)
 
-[1st January, 1977]              [Commencement.]
+[1st January, 1977] [Commencement.]
 
 1. Establishment of the Nigerian Shippers' Council
 
@@ -50,11 +50,11 @@ The Council shall consist of a chairman who shall be appointed by the President 
 
 (b) one representative of the Ministry charged with responsibility for matters relating to the Council;
 
-(c) one representative each of each Commodity Board established pursuant to the Commodity Boards Act;
+(c) one representative each of each Commodity Board established pursuant to the Commodity Boards Act;
 
 (d) one representative of the Nigerian National Petroleum Corporation;
 
-(e) one representative of each of the following bodies to be appointed by the President, that is-
+(e) one representative of each of the following bodies to be appointed by the President, that is-
 
 (i) the Nigerian Chambers of Commerce, Industry, Mines and Agriculture;
 
@@ -72,7 +72,7 @@ The functions of the Council shall be to-
 
 (c) encourage the formation of shippers' associations all over Nigeria;
 
-(d) liaise with the appropriate arms of the Government of the Federation and other organisations  in assessing the stability and adequacy of existing services and make appropriate recommendations in that behalf;
+(d) liaise with the appropriate arms of the Government of the Federation and other organisations in assessing the stability and adequacy of existing services and make appropriate recommendations in that behalf;
 
 (e) advise the Government of the Federation through the Minister on matters relating to the structure of freight rates, availability and adequacy of shipping space, frequency of sailings, terms of shipment, class and quality of vessels, port charges and facilities and other related matters;
 
@@ -92,7 +92,7 @@ Subject to this Act, the Minister may give the Council directions of a general c
 
 5. Executive secretary and other members of the staff of the Council
 
-(1) There shall be appointed by the Minister, on the nomination of the Council, an executive secretary of  the Council.
+(1) There shall be appointed by the Minister, on the nomination of the Council, an executive secretary of the Council.
 
 (2) The executive secretary shall be the chief executive of the Council and shall be responsible for the execution of the policy of the Council and the day-to-day running of the affairs of the Council.
 
@@ -102,11 +102,11 @@ Subject to this Act, the Minister may give the Council directions of a general c
 
 6. Application of the Pensions Act, etc.
 
-(1) The Federal Civil Service Commission may by order published in the Federal Gazette declarethe office of the executive secretary or that of any person employed by the Council  to be a pensionable office for the purposes of  the Pensions Act.
+(1) The Federal Civil Service Commission may by order published in the Federal Gazette declarethe office of the executive secretary or that of any person employed by the Council to be a pensionable office for the purposes of the Pensions Act.
 
-(2) Subject to subsections (3) and (4) of this section, the Pensions Act shall, in its application by virtue of subsection (1) of this section to any office, have effect as if the office were in the civil service of the Federation within the meaning of the Constitution of the Federal Republic of Nigeria.
+(2) Subject to subsections (3) and (4) of this section, the Pensions Act shall, in its application by virtue of subsection (1) of this section to any office, have effect as if the office were in the civil service of the Federation within the meaning of the Constitution of the Federal Republic of Nigeria.
 
-(3) For the purposes of the application of the provisions of the Pensions Act in accordance with subsection (2) of this section, any power exercisable thereunder by a Minister or other authority of the Government of the Federation, other than the power to make regulations under section 23 thereof, is hereby vested in and shall be exercisable by the Council and not by any other person or authority.
+(3) For the purposes of the application of the provisions of the Pensions Act in accordance with subsection (2) of this section, any power exercisable thereunder by a Minister or other authority of the Government of the Federation, other than the power to make regulations under section 23 thereof, is hereby vested in and shall be exercisable by the Council and not by any other person or authority.
 
 (4) Nothing in the foregoing provisions shall prevent the appointment of a person to any office on terms which preclude the grant of a pension or gratuity in respect of service in that office.
 
@@ -124,7 +124,7 @@ Subject to this Act, the Minister may give the Council directions of a general c
 
 (d) all other sums accruing to the Council from any other source.
 
-(3) The accounts of the Council for each year shall be audited as soon as possible after the end of the year to which they relate by auditors appointed by the Council, with the approval of the Minister of Finance, from the list of auditors and in accordance with the guidelines supplied by the Auditor-General for the Federation and the fees of the auditors and the expenses of the audit generally shall be paid by the Council.
+(3) The accounts of the Council for each year shall be audited as soon as possible after the end of the year to which they relate by auditors appointed by the Council, with the approval of the Minister of Finance, from the list of auditors and in accordance with the guidelines supplied by the Auditor-General for the Federation and the fees of the auditors and the expenses of the audit generally shall be paid by the Council.
 
 8. Annual reports
 
@@ -142,15 +142,15 @@ In this Act, unless the context otherwise requires-
 
 "executive secretary" means the person appointed as the executive secretary of the Council in pursuance of section 5 (1) of this Act;
 
-"member" means a member of the Council and includes the chairman;
+"member" means a member of the Council and includes the chairman;
 
 "Minister" means the Minister responsible for matters relating to shipping;
 
-"shipper" means an individual or body of persons (corporate or unincoporate) having direct interest in cargo and who is the original consignor or the actual owner or future owner of the cargo but does not include a clearing and forwarding agent, insurer or bank which has an interest in such cargo by virtue only of being such a clearing and forwarding agent, insurer or bank
+"shipper" means an individual or body of persons (corporate or unincoporate) having direct interest in cargo and who is the original consignor or the actual owner or future owner of the cargo but does not include a clearing and forwarding agent, insurer or bank which has an interest in such cargo by virtue only of being such a clearing and forwarding agent, insurer or bank
 
-"ship-owner" means the owner, lessee or chatterer of a ship or vessel engaged in the carriage of goods
+"ship-owner" means the owner, lessee or chatterer of a ship or vessel engaged in the carriage of goods
 
-11. Short title
+11. Short title
 
 This Act may be cited as the Nigerian Shippers' Council Act.
 
@@ -160,43 +160,43 @@ Supplementary provisions relating to the Council
 
 Proceedings of the Council
 
-1. Subject to this Act and to section 27 of the Interpretation Act (which provides for decisions  of a statutory body to be taken by a majority of its members and for the person presiding to have a second or casting vote), the Council may make standing orders regulating the proceedings of the Council or any committee thereof.
+1. Subject to this Act and to section 27 of the Interpretation Act (which provides for decisions of a statutory body to be taken by a majority of its members and for the person presiding to have a second or casting vote), the Council may make standing orders regulating the proceedings of the Council or any committee thereof.
 
-2. The quorum at a meeting of the Council shall consist of the chairman (or, in an appropriate case, the person presiding at the meeting pursuant to paragraph 3 or 4 of this Schedule) and six other members of whom at least two shall be members appointed pursuant to paragraph (d) of section 2 of this Act.
+2. The quorum at a meeting of the Council shall consist of the chairman (or, in an appropriate case, the person presiding at the meeting pursuant to paragraph 3 or 4 of this Schedule) and six other members of whom at least two shall be members appointed pursuant to paragraph (d) of section 2 of this Act.
 
 3. Subject to paragraph 4 of this Schedule, the chairman shall preside at all meetings of the Council, but if he is absent from any meeting of the Council, the members present shall elect one of their number to preside at that meeting.
 
-4. Notwithstanding paragraph 3 of this Schedule, the Council may appoint from among its members a vice-chairman to act as chairman during a long absence or during the temporary incapacity from illness or other sufficient cause of the chairman and at other times to exercise such powers as the chairman may delegate to him.
+4. Notwithstanding paragraph 3 of this Schedule, the Council may appoint from among its members a vice-chairman to act as chairman during a long absence or during the temporary incapacity from illness or other sufficient cause of the chairman and at other times to exercise such powers as the chairman may delegate to him.
 
 Terms of service of members of the Council
 
 5. (1) The chairman of the Council shall be appointed for a period of three years from the date of his appointment on such terms as may be specified in his letter of appointment.
 
-(2) Any member appointed under section 2 (d) of this Act shall hold office for three years and shall be eligible for re-appointment.
+(2) Any member appointed under section 2 (d) of this Act shall hold office for three years and shall be eligible for re-appointment.
 
-6. Any member, not being an ex-officio member,may resign his appointment by a letter addressed to the Minister and that member's resignation shall have effect from the date of the receipt of the letter by the Minister.
+6. Any member, not being an ex-officio member,may resign his appointment by a letter addressed to the Minister and that member's resignation shall have effect from the date of the receipt of the letter by the Minister.
 
 Committees
 
-7. (1) The Council may appoint one or more committees to which it may delegate any of its functions.
+7. (1) The Council may appoint one or more committees to which it may delegate any of its functions.
 
 (2) Without prejudice to the generality of sub-paragraph (1) of this paragraph, the Council shall appoint the following committees, that is-
 
-(a) the Port Operations Committee which shall be charged with the duty of considering any matter relating to port charges, port facilities, port problems, customs and other related matters referred to it by the Council;
+(a) the Port Operations Committee which shall be charged with the duty of considering any matter relating to port charges, port facilities, port problems, customs and other related matters referred to it by the Council;
 
-(b) the Freight Committee which shall be charged with the duty of advising the Council on any matter relating to the structure of freight rates, surcharges, demurrage, terms of payment, cargo sharing and  other related matters as may be referred to it by the Council; and
+(b) the Freight Committee which shall be charged with the duty of advising the Council on any matter relating to the structure of freight rates, surcharges, demurrage, terms of payment, cargo sharing and other related matters as may be referred to it by the Council; and
 
-(c) the Commodities Committee which shall be charged with the duty of ensuring the adequacy of shipping space, frequency of sailings, shipping range, pooling arrangements and other related matters as the Council may from time to time direct
+(c) the Commodities Committee which shall be charged with the duty of ensuring the adequacy of shipping space, frequency of sailings, shipping range, pooling arrangements and other related matters as the Council may from time to time direct
 
 8. Every committee appointed under paragraph 7 of this Schedule shall be presided over by a member of the Council and shall be made up of such number of persons (not being necessarily members of the Council) as the Council may determine in each case.
 
 Miscellaneous
 
-9. The fixing of the seal of the Council shall be authenticated by the signature of the chairman of the Council or by that of the executive secretary if authorised in that behalf  by the Council.
+9. The fixing of the seal of the Council shall be authenticated by the signature of the chairman of the Council or by that of the executive secretary if authorised in that behalf by the Council.
 
-10. Any contract or instrument which, if made or executed by a person not being a body corporate,  would not be required to be under seal may be made or executed on behalf of the Council by any person specially or generally authorised to act for that purpose by the Council.
+10. Any contract or instrument which, if made or executed by a person not being a body corporate, would not be required to be under seal may be made or executed on behalf of the Council by any person specially or generally authorised to act for that purpose by the Council.
 
-11. Any document purporting to be a document duly executed under the seal of the Council shall be received in evidence and shall, unless the contrary is proved, be presumed to be so executed.
+11. Any document purporting to be a document duly executed under the seal of the Council shall be received in evidence and shall, unless the contrary is proved, be presumed to be so executed.
 
 12. The validity of any proceedings of the Council or of its committees shall not be affected-
 
@@ -206,7 +206,7 @@ Miscellaneous
 
 (c) by reason that a person not entitled to do so took part in the proceedings.
 
-13. Any member of the Council or any committee thereof who has a personal interest in any contract or arrangement entered into or proposed to be considered by the Council or any committee thereof shall forthwith disclose his interest to the Council and shall not vote on any question relating to the contract or arrangement.
+13. Any member of the Council or any committee thereof who has a personal interest in any contract or arrangement entered into or proposed to be considered by the Council or any committee thereof shall forthwith disclose his interest to the Council and shall not vote on any question relating to the contract or arrangement.
 
 SUBSIDIARY LEGISLATION
 

@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -230,7 +230,7 @@ FACTORIES ACT
 
 An Act to provide for the registration, etc., of factories; to provide for factory workers and a wider spectrum of workers and other professionals exposed to occupational hazards, but for whom no adequate provisions had been formerly made; to make adequate provisions regarding the safety of workers to which the Act applies and to impose penalties for any breach of its provisions.
 
-[11th June, 1987]                [Commencement.]
+[11th June, 1987] [Commencement.]
 
 ### PART I
 

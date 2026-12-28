@@ -1,4 +1,4 @@
-# 
+#
 
 EXPLANATORY MEMORANDUM
 
@@ -188,7 +188,7 @@ FINANCIAL REPORTING COUNCIL OF NIGERIA ACT, 2011 ACT No. 6
 
 An Act to repeal the Nigerian Accounting Standards Board Act, No.22 Of 2003 and enact the Financial Reporting Council Of Nigeria charged with the Responsibility for, among other things, developing and publishing accounting and financial reporting standards to be observed in the preparation of financial statement of public entities in Nigeria; and for related matters.
 
-Commencement:         [3rd Day of June, 2011]
+Commencement: [3rd Day of June, 2011]
 
 ENACTED by the National Assembly of the Federal Republic of Nigeria—
 
@@ -802,7 +802,7 @@ Audits and Annual Reports of the Council.
 
 38.—(1) The financial year-end of the Council shall be 31st December.
 
-(2) The accounts of the Council shall be audited not later than 60  days after the end of each financial year by external auditors appointed by the Board and fees of the auditors shall be paid from the funds of the Council.
+(2) The accounts of the Council shall be audited not later than 60 days after the end of each financial year by external auditors appointed by the Board and fees of the auditors shall be paid from the funds of the Council.
 
 (3) The Council shall publish an annual report on its affairs and functions during a financial year, not later than 30th April after the end of that financial year, and such report shall include:
 
@@ -1176,7 +1176,7 @@ Interpretations.
 
 “Director” has the same meaning given to it under the Companies and Allied Matters Act, 2004;
 
-“Entity” means any person or body of persons, whether incorporated  or unincorporated;
+“Entity” means any person or body of persons, whether incorporated or unincorporated;
 
 “Financial reporting standards” mean accounting, auditing, actuarial and valuation standards issued by the Council under this Act;
 

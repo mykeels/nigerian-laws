@@ -47,7 +47,7 @@ judicial officer in relation to the period of fifteen years.
 
 ### 3. Incapacitated judicial officer
 
-(1).  A judicial officer, incapacitated in the course of his duty who is not otherwise
+(1). A judicial officer, incapacitated in the course of his duty who is not otherwise
 qualified for pension under section 1 or subsection (1) of section 2 of this Act, shall be
 entitled to pension for life at a rate equivalent to his last annual salary in addition to any
 other benefits to which he may be entitled under subsection (3) (a) of section 2 of this

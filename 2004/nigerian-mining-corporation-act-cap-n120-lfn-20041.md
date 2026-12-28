@@ -1,8 +1,8 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
-1. Establishment of the Nigerian Mining Corporation.
+1. Establishment of the Nigerian Mining Corporation.
 
 2. Membership.
 
@@ -22,7 +22,7 @@ ARRANGEMENT OF SECTIONS
 
 10. Expenditure of the Corporation, etc.
 
-11. Accounts and audit.
+11. Accounts and audit.
 
 12. Annual report.
 
@@ -52,9 +52,9 @@ Modification of certain enactments
 
 NIGERIAN MINING CORPORATION ACT
 
-An Act to establish the Nigerian Mining Corporation as a statutory corporation  empowered to engage in prospecting for mining and refining minerals of various kinds occurring in Nigeria apart from coal and petroleum.
+An Act to establish the Nigerian Mining Corporation as a statutory corporation empowered to engage in prospecting for mining and refining minerals of various kinds occurring in Nigeria apart from coal and petroleum.
 
-[24th October, 1972]                           [Commencement.]
+[24th October, 1972] [Commencement.]
 
 1. Establishment of the Nigerian Mining Corporation
 
@@ -74,9 +74,9 @@ An Act to establish the Nigerian Mining Corporation as a statutory corporation 
 
 (d) the general manager of the Corporation; and
 
-(e) five other persons to be appointed by the President who, by reason of any necessary ability, experience, specialised knowledge of the mining industry or their business or professional attainment, have a special contribution to make to the work of the Corporation.
+(e) five other persons to be appointed by the President who, by reason of any necessary ability, experience, specialised knowledge of the mining industry or their business or professional attainment, have a special contribution to make to the work of the Corporation.
 
-(2) The President may, by order published in the Federal Gazette, increase or reduce or otherwise vary the composition of membership of the Corporation.
+(2) The President may, by order published in the Federal Gazette, increase or reduce or otherwise vary the composition of membership of the Corporation.
 
 3. Tenure of office, etc.
 
@@ -90,11 +90,11 @@ An Act to establish the Nigerian Mining Corporation as a statutory corporation 
 
 (a) shall cease to hold office if he resigns his office by a notice in writing signed by him and served on the Minister;
 
-(b) may be removed from office by notice in writing served on him by the Minister for reasons stated in that notice.
+(b) may be removed from office by notice in writing served on him by the Minister for reasons stated in that notice.
 
 4. Functions of the Corporation
 
-Subject to the provisions of this Act, and without prejudice to the operation of section 2 of the Nigerian Steel Development Authority Act, the Corporation shall be charged with the general duty of-
+Subject to the provisions of this Act, and without prejudice to the operation of section 2 of the Nigerian Steel Development Authority Act, the Corporation shall be charged with the general duty of-
 
 (a) exploring and prospecting for, working, mining or otherwise acquiring, processing and disposing of minerals of various kinds occurring in Nigeria other than petroleum or coal;
 
@@ -114,7 +114,7 @@ Subject to the other provisions of this Act, the Corporation shall have power to
 
 (b) hold and manage movable and immovable property;
 
-(c) construct and maintain such roads, railways, sidings, tramways, bridges, reservoirs, watercourses, buildings, plant and machinery and such other works as may be necessary for, or conducive to, the discharge of the functions conferred on it by or under this Act;
+(c) construct and maintain such roads, railways, sidings, tramways, bridges, reservoirs, watercourses, buildings, plant and machinery and such other works as may be necessary for, or conducive to, the discharge of the functions conferred on it by or under this Act;
 
 (d) purchase or otherwise acquire or take over any asset, business, property, privilege, contract, right, obligation and liability of any company, firm or person in furtherance of the business engaged in by the Corporation;
 
@@ -128,7 +128,7 @@ Subject to the other provisions of this Act, the Corporation shall have power to
 
 6. General manager and secretary of the Corporation
 
-(1) There shall be an officer of the Corporation to be known as the general       manager of the Corporation who shall be appointed by the President on the recommendation of the Minister.
+(1) There shall be an officer of the Corporation to be known as the general manager of the Corporation who shall be appointed by the President on the recommendation of the Minister.
 
 (2) The general manager shall be the chief executive of the Corporation and shall be responsible for the general administration of the Corporation, the execution of the policy of the Corporation and the transaction of its day-to-day business.
 
@@ -138,7 +138,7 @@ Subject to the other provisions of this Act, the Corporation shall have power to
 
 (1) Subject to this Act the Corporation may appoint such persons as members of its staff as it considers necessary and may approve conditions of service including provision for the payment of pensions:
 
-Provided that no pensions scheme shall be put into operation without the prior approval in writing of the Federal Civil Service Commission.
+Provided that no pensions scheme shall be put into operation without the prior approval in writing of the Federal Civil Service Commission.
 
 (2) If the Minister thinks it expedient that any vacancy in the staff of the Corporation should be filled by a person holding office in any of the civil services of the Federation, he shall inform the Federal Civil Service Commission and thereafter the Federal Civil Service Commission may fill the vacancy by way of secondment or transfer.
 
@@ -188,7 +188,7 @@ Provided that no pensions scheme shall be put into operation without the prior 
 
 (d) for and in connection with all or any of its functions under this Act or any other written law.
 
-(2) With the approval of the President the Minister may issue to the Corporation directives as to the disposal of surplus funds and, subject to such directives, the Corporation may invest its funds and maintain a general financial reserve.
+(2) With the approval of the President the Minister may issue to the Corporation directives as to the disposal of surplus funds and, subject to such directives, the Corporation may invest its funds and maintain a general financial reserve.
 
 11. Accountsand audit
 
@@ -218,7 +218,7 @@ Provided that no pensions scheme shall be put into operation without the prior 
 
 (a) the land has been acquired pursuant to subsection (2) of this section; or
 
-(b) the President is satisfied that there are no rights subsisting in respect of the land, the President may vest the land in the Corporation by means of a certificate under the hand and seal of the Registrar of Deeds.
+(b) the President is satisfied that there are no rights subsisting in respect of the land, the President may vest the land in the Corporation by means of a certificate under the hand and seal of the Registrar of Deeds.
 
 (4) The compensation (if any) payable under the Land Use Act for the acquisition of any land under this section of this Act shall in the first instance be paid by the Federal Government but the Corporation shall refund to that Government any compensation so paid and all incidental expenses incurred by the Government.
 
@@ -244,7 +244,7 @@ Land vested in the Corporation shall not be liable to be acquired compulsorily u
 
 (b) the holder of a quarrying lease or a quarrying licence is subject under the Minerals and Mining Act.
 
-(2) Accordingly, the provisions of the enactments mentioned in subsection (1) of this section shall apply in relation to the Corporation as they apply in relation to any person under those enactments, so however that in the application thereof-
+(2) Accordingly, the provisions of the enactments mentioned in subsection (1) of this section shall apply in relation to the Corporation as they apply in relation to any person under those enactments, so however that in the application thereof-
 
 (a) the provisions of the said enactments specified in Part A of the Second Schedule to this Act shall be excluded; and
 
@@ -262,13 +262,13 @@ Where in the exercise of any function under this Act certain rights are affected
 
 17. Prospectingrights, etc., under the Minerals and Mining Act
 
-For the avoidance of doubt and notwithstanding the provisions of this Act, the Minister  may grant any of the rights, licences and leases under the Minerals and Mining Act to any person, other than the Corporation, for the prospecting and mining of the minerals referred to in this Act.
+For the avoidance of doubt and notwithstanding the provisions of this Act, the Minister may grant any of the rights, licences and leases under the Minerals and Mining Act to any person, other than the Corporation, for the prospecting and mining of the minerals referred to in this Act.
 
 18. Power to make bye-laws
 
 (1) The Corporation may, with the approval of the Minister, make bye-laws, not inconsistent with this Act, for the general and efficient conduct of the functions conferred on it under this Act.
 
-(2) Bye-laws made under subsection (1) of this section need not be published in the Federal Gazette but the Corporation shall bring them to the notice of such affected or interested persons (including officers and servants of the Corporation) in such manner as it may, from time to time, determine.
+(2) Bye-laws made under subsection (1) of this section need not be published in the Federal Gazette but the Corporation shall bring them to the notice of such affected or interested persons (including officers and servants of the Corporation) in such manner as it may, from time to time, determine.
 
 19. Interpretation
 
@@ -276,11 +276,11 @@ For the avoidance of doubt and notwithstanding the provisions of this Act, the M
 
 "Corporation" means the Nigerian Mining Corporation established pursuant to section 1 of this Act;
 
-"functions" include powers and duties;
+"functions" include powers and duties;
 
-"Minister" means the Minister charged with responsibility for mines;
+"Minister" means the Minister charged with responsibility for mines;
 
-"prospecting" has the meaning assigned thereto by section 259 of the Minerals and Mining Act.
+"prospecting" has the meaning assigned thereto by section 259 of the Minerals and Mining Act.
 
 (2) In this Act, the reference to minerals includes all the minerals as defined under section 259 of the Minerals and Mining Act but for the avoidance of doubt does not include-
 
@@ -292,17 +292,17 @@ For the avoidance of doubt and notwithstanding the provisions of this Act, the M
 
 This Act may be cited as the Nigerian Mining Corporation Act.
 
-FIRST SCHEDULE  [Section 1 (2).]
+FIRST SCHEDULE [Section 1 (2).]
 
 Supplementary provisions relating to the Corporation, etc.
 
 Proceedings
 
-1. Subject to this Act and section 27 of the Interpretation Act (which provides for decisions of a statutory body to be taken by majority of its members and for the chairman to have a second or casting vote),  the Corporation may make standing orders regulating the proceedings of the Corporation or any committee thereof.
+1. Subject to this Act and section 27 of the Interpretation Act (which provides for decisions of a statutory body to be taken by majority of its members and for the chairman to have a second or casting vote), the Corporation may make standing orders regulating the proceedings of the Corporation or any committee thereof.
 
 2. Every meeting of the Corporation shall be presided over by the chairman or, if the chair- man is unable to attend a particular meeting, the members present at the meeting shall elect one of their number to preside at the meeting.
 
-3. The quorum at a meeting of the Corporation shall consist of the chairman  (or, in an appropriate case, the person presiding at the meeting pursuant to paragraph 2 of this Schedule) and four other members.
+3. The quorum at a meeting of the Corporation shall consist of the chairman (or, in an appropriate case, the person presiding at the meeting pursuant to paragraph 2 of this Schedule) and four other members.
 
 4. Except as provided in section 2 (1) (c) ofthis Act, no member of the Corporation shall be entitled to appoint a person to represent him at a meeting.
 
@@ -340,9 +340,9 @@ Section 35 (1) and (4) (which relates to the renewal of an exclusive prospecting
 
 Section 48 (3) and (6) (which relates to the grant of a mining lease);
 
-Section 51 (1) and (2) (which relates to the duration and consequential renewal of a mining lease);
+Section 51 (1) and (2) (which relates to the duration and consequential renewal of a mining lease);
 
-Section 196 (which relates to the extent of area of land of, and validity of a quarrying lease);
+Section 196 (which relates to the extent of area of land of, and validity of a quarrying lease);
 
 Section 198 (4) (which relates to the duration of a quarrying licence);
 
@@ -352,15 +352,15 @@ Section 199 (which relates to consequential renewal of quarrying licences and le
 
 First Schedule to the Minerals and Mining Act
 
-Form A         (Prospecting Right)
+Form A (Prospecting Right)
 
-Form B         (Exclusive Prospecting Licence) Form E          (Mining Lease)
+Form B (Exclusive Prospecting Licence) Form E (Mining Lease)
 
 Fifth Schedule to the Minerals and Mining Act
 
-Form A         (Quarrying Lease)
+Form A (Quarrying Lease)
 
-Form C          (Quarrying Licence)
+Form C (Quarrying Licence)
 
 SUBSIDIARY LEGISLATION
 

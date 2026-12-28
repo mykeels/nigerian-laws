@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -76,7 +76,7 @@ DEFENCE SPACE ADMINISTRATION ACT, 2016
 
 Act to establish the Defence Space Administration, develop satellite technology, ensure security of the nations cyber activities and for related matters.
 
-[ 3RD FEBRUARY, 2017]            Commencement
+[ 3RD FEBRUARY, 2017] Commencement
 
 ENACTED by the National Assembly of the Federal Republic of Nigeria:
 
@@ -522,7 +522,7 @@ Citation.
 
 27. This Act be cited as the Defence Space Administration Act, 2016.
 
-SCHEDULE                      (Section 12)
+SCHEDULE (Section 12)
 
 Other Principal Officers of the Administration
 

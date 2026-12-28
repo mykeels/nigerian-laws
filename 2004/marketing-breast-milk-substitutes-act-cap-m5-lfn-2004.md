@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -38,7 +38,7 @@ An Act to provide for the control of the importation, sale, advertisement, distr
 
 [1990 No. 41.]
 
-[30th December, 1990]                           [Commencement.]
+[30th December, 1990] [Commencement.]
 
 1. Prohibition of importation, sale, etc., of breast-milk substitutes
 
@@ -116,7 +116,7 @@ For the purposes of this Act, a person authorised in writing by the Minister, ma
 
 (i) any breast-milk substitute or infant formula manufactured or kept for commercial purposes; or
 
-(ii) any books, documents or papers relating to the manufacturing of milk substitute or infant formula;
+(ii) any books, documents or papers relating to the manufacturing of milk substitute or infant formula;
 
 (b) search for any breast-milk substitute or infant formula or any such books, documents or papers in any such building or place;
 

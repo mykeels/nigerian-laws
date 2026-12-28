@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -14,7 +14,7 @@ ARRANGEMENT OF SECTIONS
 
 IRRUA SPECIALIST TEACHING HOSPITAL ACT An Act to rename the Specialist Hospital, Irrua as the Irrua Specialist Teaching Hospital and to establish a management board for the hospital.
 
-[23rd August, 1993]                                                                              [Commencement.]
+[23rd August, 1993] [Commencement.]
 
 1. Change of name of Specialist Hospital, Irrua
 

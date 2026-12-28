@@ -1,4 +1,4 @@
-# 
+#
 
 Arrangement of Sections
 
@@ -36,7 +36,7 @@ Frequency of Board attendance
 
 8.
 
-General functions of   the Authority
+General functions of the Authority
 
 9.
 
@@ -60,7 +60,7 @@ Right to land use for navigable purposes including right of way
 
 Right to land within right of way.
 
-### Part IV: Staff of the Authority
+### Part IV: Staff of the Authority
 
 14.
 
@@ -82,7 +82,7 @@ Application of Pensions Act.
 
 18.
 
-Fund of the Authority.
+Fund of the Authority.
 
 19.
 
@@ -148,7 +148,7 @@ NATIONAL INLAND WATERWAYS ACT
 
 This is an Act to establish the National Inland Waterways Authority with responsibility, among other things, to improve and develop inland waterways for Navigation.
 
-[Commencement]                                [1st January 1996]
+[Commencement] [1st January 1996]
 
 ### Part I: Establishment of the National Inland Waterways Authority
 
@@ -164,7 +164,7 @@ This is an Act to establish the National Inland Waterways Authority with respons
 
 (c) execute the objectives of the national transport policy as they concern inland waterways.
 
-3. (1) There is hereby established for the Authority, a Governing Board (in this Act re­ferred to as "the Board") which shall conduct the affairs of the Authority.
+3. (1) There is hereby established for the Authority, a Governing Board (in this Act referred to as "the Board") which shall conduct the affairs of the Authority.
 
 (2) The Board shall consist of—
 
@@ -178,7 +178,7 @@ This is an Act to establish the National Inland Waterways Authority with respons
 
 (e) one representative of the Federal Ministry of Water Resources; and
 
-(f) one representative of each of the following bodies to he appointed by the Min­ister
+(f) one representative of each of the following bodies to he appointed by the Minister
 
 (i) the Council for the Regulation of Engineering Profession in Nigeria:
 
@@ -196,17 +196,17 @@ This is an Act to establish the National Inland Waterways Authority with respons
 
 4. (1) Subject to the provisions of this Act, a person appointed to he a member of the Board, not being a public officer, shall hold office for a period of three years from the date of his appointment and shall he eligible for re-appointment for one further period of three years.
 
-(2) Any member, not being a public officer, may resign his appointment by a resigna­tion letter addressed to the Minister.
+(2) Any member, not being a public officer, may resign his appointment by a resignation letter addressed to the Minister.
 
-5. Members of the Board shall be paid such remuneration and allowances, with the ap­proval of the
+5. Members of the Board shall be paid such remuneration and allowances, with the approval of the
 
 Minister, as are in line with similar Government statutory bodies.
 
 6. Where
 
-(a) it appears to the Minister that a member of the Board should he removed from office on grounds of misconduct or inability to perform the functions of his of­fice;
+(a) it appears to the Minister that a member of the Board should he removed from office on grounds of misconduct or inability to perform the functions of his office;
 
-(b) the Minister is satisfied that the continued presence on the Board of any mem­ber is not in the national interest or interest of the Authority,
+(b) the Minister is satisfied that the continued presence on the Board of any member is not in the national interest or interest of the Authority,
 
 the Minister shall make a recommendation to that effect to the President which if approved shall empower the Minister to declare, in writing, the office of that member vacant.
 
@@ -220,7 +220,7 @@ the Minister shall make a recommendation to that effect to the President which i
 
 (a) provide regulations for inland navigation;
 
-(b) ensure the development of infrastructural facilities for a national inland water­ways network connecting the creeks and the rivers with the economic centres using the river-ports as nodal points for inter-model exchange; and
+(b) ensure the development of infrastructural facilities for a national inland waterways network connecting the creeks and the rivers with the economic centres using the river-ports as nodal points for inter-model exchange; and
 
 (c) ensure the development of indigenous technical and managerial skill to meet the challenges of modern inland waterways transportation.
 
@@ -232,7 +232,7 @@ the Minister shall make a recommendation to that effect to the President which i
 
 (c) design ferry routes:
 
-(d) survey, remove, and receive derelicts, wrecks and other obstructions from in land waterways;
+(d) survey, remove, and receive derelicts, wrecks and other obstructions from in land waterways;
 
 (e) operate ferry services within the inland waterways system;
 
@@ -268,7 +268,7 @@ the Minister shall make a recommendation to that effect to the President which i
 
 (s) represent the Government of Nigeria at national and international commissions that deal with navigation and inland water transportation;
 
-(t) subject to the provisions of the Environmental Impact Assessment Act, carry out environmental impact assessment of navigation and other dredging activi­ties within the inland water and its right-of-ways;
+(t) subject to the provisions of the Environmental Impact Assessment Act, carry out environmental impact assessment of navigation and other dredging activities within the inland water and its right-of-ways;
 
 (u) undertake erection and maintenance of gauges, kilometre boards, horizontal and vertical control marks;
 
@@ -282,9 +282,9 @@ the Minister shall make a recommendation to that effect to the President which i
 
 (z) clear water hyacinth and other aquatic weeds.
 
-### Part III: Declaration of Navigable Waterways
+### Part III: Declaration of Navigable Waterways
 
-10. The rivers and their tributaries, distributaries, creeks, lakes, lagoons and intra-coastal waterways specified in the Second Schedule to this Act are hereby declared Federal navig­able waterways.
+10. The rivers and their tributaries, distributaries, creeks, lakes, lagoons and intra-coastal waterways specified in the Second Schedule to this Act are hereby declared Federal navigable waterways.
 
 11. All navigable waterways, inland waterways, river-ports and internal waters of Nigeria, excluding all direct approaches to the ports listed in the Third Schedule to this Act and all other waters declared to be approaches to ports under or pursuant to the Nigerian Ports Authority Act, up to 250 metres beyond the upstream edge of the quay of such ports, shall be under the exclusive management, direction and control of the Authority.
 
@@ -298,11 +298,11 @@ the Minister shall make a recommendation to that effect to the President which i
 
 (a) obstruct a declared waterway, take sand, gravel or stone from any declared waterway; or
 
-(b) erect permanent structures within the right-of-way or divert water from a de­clared waterway;
+(b) erect permanent structures within the right-of-way or divert water from a declared waterway;
 
-(c) carry out any of the activities as specified in section  9 of this Act without the written consent, approval or permission of the Authority.
+(c) carry out any of the activities as specified in section 9 of this Act without the written consent, approval or permission of the Authority.
 
-### Part IV:  Staff of the Authority
+### Part IV: Staff of the Authority
 
 14. (1) There shall be for the Authority a Managing Director who shall be
 
@@ -316,9 +316,9 @@ the Minister shall make a recommendation to that effect to the President which i
 
 (b) the day-to-day running of the affairs of the Authority.
 
-(3) Subject to the provisions of this Act. a person appointed to be the Managing Di­rector of the Authority, shall hold office for a period of four years from the date of his appointment and may be eligible for re-appointment for a further four -year period.
+(3) Subject to the provisions of this Act. a person appointed to be the Managing Director of the Authority, shall hold office for a period of four years from the date of his appointment and may be eligible for re-appointment for a further four -year period.
 
-(4) The Managing Director may be removed by the President on grounds of miscon­duct or inability to perform the functions of his office.
+(4) The Managing Director may be removed by the President on grounds of misconduct or inability to perform the functions of his office.
 
 15. (1) The Authority shall appoint a secretary to the Authority who
 
@@ -328,7 +328,7 @@ the Minister shall make a recommendation to that effect to the President which i
 
 (2) The Authority may appoint such other staff and agents as it deems necessary for the efficient performance of its duties under this Act.
 
-16. (1) TheAuthority may with the approval of the Minister, make rules relating gener­ally to the conditions of service of the officers and other employees of the Authority, and without prejudice to the generality of the foregoing, the rules may provide for
+16. (1) TheAuthority may with the approval of the Minister, make rules relating generally to the conditions of service of the officers and other employees of the Authority, and without prejudice to the generality of the foregoing, the rules may provide for
 
 (a) the appointment and disciplinary control of all employers of the Authority, and
 
@@ -340,7 +340,7 @@ the Minister shall make a recommendation to that effect to the President which i
 
 (2) Notwithstanding the provisions of subsection (1) of this section, nothing in this Act shall prevent the appointment of a person to any office on terms which preclude the grant of a pension and gratuity in respect of that office.
 
-(3) For the purposes of the application of the Pensions Act, any power exercisable there-under by the Minister or authority other than the Federal Government (not being the power to make regulations under section 23 thereof) is hereby vested in and shall be exer­cisable by the Authority and not by any other person or authority.
+(3) For the purposes of the application of the Pensions Act, any power exercisable there-under by the Minister or authority other than the Federal Government (not being the power to make regulations under section 23 thereof) is hereby vested in and shall be exercisable by the Authority and not by any other person or authority.
 
 (4) Subject to subsection (2) of this section, the Pensions Act shall, in its application by virtue of subsection (3) of this section to any office, have effect as if the office were in the public service of the Federation within the meaning of the Constitution of the Federal Republic of Nigeria 1999.
 
@@ -352,7 +352,7 @@ the Minister shall make a recommendation to that effect to the President which i
 
 (b) such sums as may be collected or received by the Authority by way of dues, rates and taxes; and
 
-(c) such sums as may be collected or received by the Authority from other sources either in respect of any property vested in the Authority or otherwise howso­ever.
+(c) such sums as may be collected or received by the Authority from other sources either in respect of any property vested in the Authority or otherwise howsoever.
 
 19. The Authority shall have the power to invest its funds, and maintain a general reserve.
 
@@ -368,7 +368,7 @@ the Minister shall make a recommendation to that effect to the President which i
 
 (4) The auditors shall on completion of the audit of the accounts of the Authority for each year prepare and submit to the Authority the following two reports that is to say
 
-(a) a general report setting out the observations and recommendations of the audi­tors on the financial affairs of the Authority generally for that year and on any important matters which the auditors may consider necessary to bring to the notice of the Authority: and
+(a) a general report setting out the observations and recommendations of the auditors on the financial affairs of the Authority generally for that year and on any important matters which the auditors may consider necessary to bring to the notice of the Authority: and
 
 (b) a detailed report containing the observations and recommendations of the auditors on all aspects of the operations of the Authority for the year.
 
@@ -386,7 +386,7 @@ the Minister shall make a recommendation to that effect to the President which i
 
 (d) erects or operates permanent structures of any kind such as gauges, jetties, piers, wharves, slipway, floating or mobile dry-docks within the waterways:
 
-(e) diverts water from the waterways either through suction or canalisation meth­ods;
+(e) diverts water from the waterways either through suction or canalisation methods;
 
 (f) performs hydrographical surveys, seismic surveys, drilling, blasting, underwater engineering works within the waterways;
 
@@ -408,9 +408,9 @@ the Minister shall make a recommendation to that effect to the President which i
 
 (2) The Authority shall not accept any gift if the conditions attached by the person or organization making the gift are inconsistent with the objectives and functions of the Authority.
 
-26. (1) Notwithstandinganything in any other enactment, no suit against the Authority, a member or any staff of the Authority for any act done in pursuance or execution of any enactment or law or any public duty or authority, or in respect of any alleged neglect or default in the execution of such enactment or law, duty or authority, shall lie or be insti­tuted in any court unless it is commenced within three months next after the act, neglect or default complained of or, in the case of a continuance of damage or injury, within three months next after the ceasing thereof.
+26. (1) Notwithstandinganything in any other enactment, no suit against the Authority, a member or any staff of the Authority for any act done in pursuance or execution of any enactment or law or any public duty or authority, or in respect of any alleged neglect or default in the execution of such enactment or law, duty or authority, shall lie or be instituted in any court unless it is commenced within three months next after the act, neglect or default complained of or, in the case of a continuance of damage or injury, within three months next after the ceasing thereof.
 
-(2) Every member, agent, auditor or staff for the time being of the Authority shall be indemnified out of the assets of the Authority against any liability incurred by him in de­fending any proceeding whether civil or criminal, in which judgment is given in his favour or in which he is acquitted, if any such proceeding is brought against him in his capacity as such member, agent, auditor or staff as aforesaid.
+(2) Every member, agent, auditor or staff for the time being of the Authority shall be indemnified out of the assets of the Authority against any liability incurred by him in defending any proceeding whether civil or criminal, in which judgment is given in his favour or in which he is acquitted, if any such proceeding is brought against him in his capacity as such member, agent, auditor or staff as aforesaid.
 
 (3) In any action or suit against the Authority no execution or attachment or process in the nature thereof shall be issued against the Authority, but any sums of money which may by the judgment of the court be awarded against the Authority shall, subject to any directions given by the court where notice of appeal has been given by the Authority in respect of the said judgment be paid by the Authority from the funds of the Authority.
 
@@ -420,7 +420,7 @@ the Minister shall make a recommendation to that effect to the President which i
 
 (3) As from the commencement of this Act
 
-(a) all rights, interests, obligations and liabilities of the Department existing im­mediately before the commencement of this Act under any contract or instru­ment or at law or in equity shall by virtue of this Act he assigned to and he vested in the Authority;
+(a) all rights, interests, obligations and liabilities of the Department existing immediately before the commencement of this Act under any contract or instrument or at law or in equity shall by virtue of this Act he assigned to and he vested in the Authority;
 
 (b) in addition to the assets, rights and interests vested in the Authority under this paragraph, the assets described in the Fourth Schedule to this Act shall be vested in the Authority by virtue of this Act and without further assurance;
 
@@ -482,7 +482,7 @@ the Minister shall make a recommendation to that effect to the President which i
 
 29. In this Act, unless the context otherwise requires
 
-"Authority"  means the National Inland Waterways Authority established under sec­tion 1 of this Act;
+"Authority" means the National Inland Waterways Authority established under section 1 of this Act;
 
 "Baseline" means the low water mark along the coast of Nigeria;
 
@@ -490,29 +490,29 @@ the Minister shall make a recommendation to that effect to the President which i
 
 "Dues" include river craft dues and harbour dues;
 
-"Internal water" means all waters on the landward side of the baseline of the territo­rial sea;
+"Internal water" means all waters on the landward side of the baseline of the territorial sea;
 
-"Inland waterways" includes all waterways, river, creeks, lakes, tidelands. lagoons below the low water baseline;
+"Inland waterways" includes all waterways, river, creeks, lakes, tidelands. lagoons below the low water baseline;
 
-"Jetty" means a jetty, pier, wharf of whatever description, including a jetty used as a floating dock, stationary or mobile dock, wharf or pier erected or extending beyond high water mark or ordinary spring tide, and pontoon moored within the inland water system used as a jetty, wharf or pier as well as those extended into water of any navigable chan­nel:
+"Jetty" means a jetty, pier, wharf of whatever description, including a jetty used as a floating dock, stationary or mobile dock, wharf or pier erected or extending beyond high water mark or ordinary spring tide, and pontoon moored within the inland water system used as a jetty, wharf or pier as well as those extended into water of any navigable channel:
 
-"Minister" means the Minister charged with responsibility for matters relating to transport;
+"Minister" means the Minister charged with responsibility for matters relating to transport;
 
-"Misconduct" means an act which is against set rules and regulations:
+"Misconduct" means an act which is against set rules and regulations:
 
 "Navigation Channel" means any channel where navigation is possible:
 
-"Navigational Aids" means a floating light, mark or sign used as an aid to navigation and includes a lighthouse:
+"Navigational Aids" means a floating light, mark or sign used as an aid to navigation and includes a lighthouse:
 
-"Rates" means rates or charges levied by the Authority by virtue of this Act;
+"Rates" means rates or charges levied by the Authority by virtue of this Act;
 
-"Return period" means the highest level of flood expected to occur once in a hundred years:
+"Return period" means the highest level of flood expected to occur once in a hundred years:
 
-"River craft" includes any vessel, barge or lighter, canoe, boat or tug of any kind whatsoever towed or self-propelled by any type of motor or otherwise.
+"River craft" includes any vessel, barge or lighter, canoe, boat or tug of any kind whatsoever towed or self-propelled by any type of motor or otherwise.
 
 "River guide" means a person providing pilotage to navigation In river craft who has conduct thereof;
 
-"Warehouse" includes any building, place, container, river craft when used by the Authority for the purpose of warehousing or depositing or safe keeping of goods.
+"Warehouse" includes any building, place, container, river craft when used by the Authority for the purpose of warehousing or depositing or safe keeping of goods.
 
 30. This Act may be cited as the National Inland Waterways Authority Act.
 
@@ -528,11 +528,11 @@ Proceedings of the Board
 
 1. Subjectto this Act and section 27 of the Interpretation Act (which provides for decisions of a statutory body to he taken by a majority of its members and for the person presidium at any meeting when a vote is ordered to have a second or casting vote), the Board may make standing orders regulating its proceedings or that of any of its committee thereof. First
 
-2. Everymeeting of the Board shall be presided over by the chairman or. if the chairman is unable to attend a particular meeting, the members present at the meeting shall elect one per­son amongst them to preside at the meeting.
+2. Everymeeting of the Board shall be presided over by the chairman or. if the chairman is unable to attend a particular meeting, the members present at the meeting shall elect one person amongst them to preside at the meeting.
 
 3. The quorum at a meeting of the Board shall consist of the chairman (or, in an appropriate case, the person presiding at the meeting pursuant to paragraph 2 of this Schedule) and five other members.
 
-4. Where in any special occasion the Board desires to obtain the advice of any person on any particular matter, it may co-opt that person to be a member for as many meetings as may be necessary, and that person while so co-opted shall have all the rights and privileges of a mem­ber except that he shall not be entitled to vote.
+4. Where in any special occasion the Board desires to obtain the advice of any person on any particular matter, it may co-opt that person to be a member for as many meetings as may be necessary, and that person while so co-opted shall have all the rights and privileges of a member except that he shall not be entitled to vote.
 
 Committees
 
@@ -542,7 +542,7 @@ Committees
 
 (3) The quorum of any committee set up by the Board shall be as may be determined by the Board.
 
-6. (1) Where standing orders made pursuant to paragraph 1 of this Schedule provide for a committee of the Board to consist of persons who are not members of the Board, the com­mittee may advise the Board on any matter referred to it by the Board.
+6. (1) Where standing orders made pursuant to paragraph 1 of this Schedule provide for a committee of the Board to consist of persons who are not members of the Board, the committee may advise the Board on any matter referred to it by the Board.
 
 (2) The decision of a committee shall be of no effect until-it is confirmed by the Board.
 
@@ -550,7 +550,7 @@ Miscellaneous
 
 7. Thefixing of the seal of the Authority shall be authenticated by the signature of the chairman of the Board or that of the Managing Director.
 
-8. Any contract or instrument which, if made by a person not being a body corporate, would not he required to be under seal may be made or executed on behalf of the Authority by the Managing Director or by any other person generally or specially authorised to act for that pur­pose by the Board.
+8. Any contract or instrument which, if made by a person not being a body corporate, would not he required to be under seal may be made or executed on behalf of the Authority by the Managing Director or by any other person generally or specially authorised to act for that purpose by the Board.
 
 9. Any document purporting to he a contract, instrument or other document duly signed or sealed on behalf of the Authority shall he received in evidence and shall, unless the contrary is proved, he presumed without further proof to have been so signed or sealed.
 
@@ -692,7 +692,7 @@ Assets of the Department vested in the Authority
 
 (26) M/F New Bussa.
 
-(27) M/F Onitsha.
+(27) M/F Onitsha.
 
 (28) M/F Donga.
 

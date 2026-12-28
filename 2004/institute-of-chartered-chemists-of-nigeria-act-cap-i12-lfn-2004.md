@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -60,7 +60,7 @@ An Act to establish the Institute of Chartered Chemists of Nigeria and make prov
 
 [1993 No. 91.]
 
-[23rd August, 1993]                                                                              [Commencement.]
+[23rd August, 1993] [Commencement.]
 
 1. Establishment of the Institute of Chartered Chemists of Nigeria
 
@@ -280,9 +280,9 @@ Provided that the Council may, for any reason which seems to it sufficient, dire
 
 (3) As respects any period during which the approval of the Council under this section for a course, qualification or institution is withdrawn, the course, qualification or institution shall not be treated as approved under this section; but the withdrawal of such an approval shall not prejudice the registration or eligibility for registration of any person who, by virtue of the approval, was registered or eligible for registration immediately before the approval was withdrawn.
 
-(4) The giving or withdrawal of an approval  under this section shall have effect from such date, either before or after the execution of the instrument signifying the giving or withdrawal of the approval, as the Council may specify in the instrument and the Council shall-
+(4) The giving or withdrawal of an approval under this section shall have effect from such date, either before or after the execution of the instrument signifying the giving or withdrawal of the approval, as the Council may specify in the instrument and the Council shall-
 
-(a) as soon as may be, publish a copy of every such instrument in the  Gazette; and
+(a) as soon as may be, publish a copy of every such instrument in the Gazette; and
 
 (b) not later than seven days before its publication, send a copy of the instrument to the Minister of Health.
 
@@ -320,7 +320,7 @@ Provided that the Council may, for any reason which seems to it sufficient, dire
 
 (4) The Panel shall be appointed by the Council and shall consist of two members of the Council and one member of the profession who is not a member of the Council.
 
-(5) The provisions of the Second Schedule to this Act shall, so far  as they are applicable to the Tribunal and Panel respectively, have effect with respect to those bodies.
+(5) The provisions of the Second Schedule to this Act shall, so far as they are applicable to the Tribunal and Panel respectively, have effect with respect to those bodies.
 
 [Second Schedule.]
 
@@ -334,7 +334,7 @@ Provided that the Council may, for any reason which seems to it sufficient, dire
 
 (b) a person registered under this Act is convicted, by any court in Nigeria or elsewhere having power to award punishment for an offence (whether or not such offence is punishable with imprisonment) which in the opinion of the Tribunal is incompatible with the status of a member of the profession; or
 
-(c) the Tribunal is satisfied that the name of any person has been fraudulently registered, the Tribunal may, if it thinks fit, give a direction  reprimanding that person or ordering the Registrar to strike his name off the relevant part of the register.
+(c) the Tribunal is satisfied that the name of any person has been fraudulently registered, the Tribunal may, if it thinks fit, give a direction reprimanding that person or ordering the Registrar to strike his name off the relevant part of the register.
 
 (2) The Tribunal may, if it thinks fit, defer its decision as to the giving of a direction under subsection (1) of this section until a subsequent meeting of the Tribunal.
 

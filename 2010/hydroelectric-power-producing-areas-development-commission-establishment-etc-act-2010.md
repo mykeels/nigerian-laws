@@ -198,7 +198,7 @@ Cessation of office, etc.
 
 (b) Be appointed by the President as provided in this Act.
 
-### Part II  - Functions and Powers of the Commission
+### Part II - Functions and Powers of the Commission
 
 Functions of the Commission:
 

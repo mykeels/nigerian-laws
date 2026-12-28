@@ -34,7 +34,7 @@ ENDANGERED SPECIES (CONTROL OF INTERNATIONAL TRADE AND TRAFFIC) ACT
 
 An Act to provide for the conservation and management of Nigeria's wild life and the protection of some of her endangered species in danger of extinction as a result of over‐exploitation, as required under certain international treaties to which Nigeria is a signatory.
 
-[20th April, 1985]                        [Commencement.]
+[20th April, 1985] [Commencement.]
 
 1. Prohibition of hunting of or trading in wild animals
 

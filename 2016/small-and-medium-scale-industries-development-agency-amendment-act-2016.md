@@ -16,7 +16,7 @@ SMALLAND MEDIUM SCALE INDUSTRIES DEVELOPMENT AGENCY (AMENDMENT) ACT, 2016
 
 Anact to amend the provisions of the Small and Medium Scale Industries Development Agency Act No. 16, 2003 to increase the prescribed penalties; and for related matters
 
-{20TH DECEMBER, 2016}                                      commencement
+{20TH DECEMBER, 2016} commencement
 
 ENACTEDby the National Assembly of the Federal Republic of Nigeria-
 

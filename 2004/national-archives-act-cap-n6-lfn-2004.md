@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -114,7 +114,7 @@ NATIONAL ARCHIVES ACT
 
 An Act to provide for the establishment of a National Archives for the permanent custody, care and control of all archives of the Federal Government and for matters connected therewith.
 
-[8th July, 1992]                           [Commencement.]
+[8th July, 1992] [Commencement.]
 
 ### PART I
 
@@ -392,7 +392,7 @@ A private body or an individual who, by whatever title, owns, holds or possesses
 
 (a) preserve his archives in an adequate manner and with all due care and repair and bind them as may be necessary;
 
-(b     arrange, classify, list and describe the archives;
+(b arrange, classify, list and describe the archives;
 
 (c) transmit a copy of such lists or descriptions to the Director;
 
@@ -486,7 +486,7 @@ Miscellaneous
 
 (1) There shall be appointed by the Minister, with the approval of the President, a body to be called the National Archives Advisory Council (in this Act referred to as "the Council") which shall consist of-
 
-(a) a judge of the Supreme Court nominated by the Chief Justice of the Nigeria,   who shall be chairman;
+(a) a judge of the Supreme Court nominated by the Chief Justice of the Nigeria, who shall be chairman;
 
 (b) the Director of National Archives;
 
@@ -522,7 +522,7 @@ Miscellaneous
 
 (i) three persons, who are Directors or heads of State archival establishments in Nigeria on rotational basis.
 
-(2) A member of the Council who is not an ex-officio member shall be appointed by the Minister on the recommendation of the body he represents, if any.
+(2) A member of the Council who is not an ex-officio member shall be appointed by the Minister on the recommendation of the body he represents, if any.
 
 (3) A member of the Council who is not a public officer shall hold office for a period of three years from the date of his appointment and shall be eligible for re-appointment for one further period of three years; thereafter he shall no longer be eligible for appointment.
 
@@ -544,7 +544,7 @@ Power of the Minister to make regulations
 
 The Minister may make regulations for the following matters-
 
-(a) the admission of the public to the National Archives, and their access to and  use of the public archives;
+(a) the admission of the public to the National Archives, and their access to and use of the public archives;
 
 (b) the transfer of any public records to the National Archives and the Federal records centres;
 
@@ -564,7 +564,7 @@ Offences and penalties
 
 (2) It shall be the duty of the Director to issue the export licence mentioned under subsection (1) of this section.
 
-(3) A person who contravenes the provisions of subsection (1) of this section is guilty of an offence and liable on conviction to a fine not exceeding N200.
+(3) A person who contravenes the provisions of subsection (1) of this section is guilty of an offence and liable on conviction to a fine not exceeding N200.
 
 51. Removal and destruction of archives prohibited
 
@@ -572,7 +572,7 @@ Offences and penalties
 
 (2) No person shall wilfully damage or destroy archives in the National Archives.
 
-(3) A person who contravenes the provisions of this section or of any provision in any section of this Act for which no special penalty is specified by this Act or any written law is guilty of an offence and liable on conviction, in the case of an individual, to a fine not exceeding  N400 or to imprisonment for a term not exceeding twelve months or to both such fine and imprisonment, and in the case of body corporate to a fine not exceeding N2,000.
+(3) A person who contravenes the provisions of this section or of any provision in any section of this Act for which no special penalty is specified by this Act or any written law is guilty of an offence and liable on conviction, in the case of an individual, to a fine not exceeding N400 or to imprisonment for a term not exceeding twelve months or to both such fine and imprisonment, and in the case of body corporate to a fine not exceeding N2,000.
 
 Interpretation and citation
 
@@ -580,33 +580,33 @@ Interpretation and citation
 
 (l) In this Act, unless the context otherwise requires-
 
-"archives" means records which have value for permanent preservation or have been selected for transfer or have been transferred to a archival establishment;
+"archives" means records which have value for permanent preservation or have been selected for transfer or have been transferred to a archival establishment;
 
-"business houses or companies" means companies registered under the Companies and Allied Matters Act, excluding private companies as defined in the Act and Government owned companies;
+"business houses or companies" means companies registered under the Companies and Allied Matters Act, excluding private companies as defined in the Act and Government owned companies;
 
-"Council" means the National Archives Advisory Council established by this Act;
+"Council" means the National Archives Advisory Council established by this Act;
 
-"Director" means the Director of National Archives appointed in accordance with this Act;
+"Director" means the Director of National Archives appointed in accordance with this Act;
 
-"functions" includes powers and duties;
+"functions" includes powers and duties;
 
-"general schedules" means retention and disposal schedules of keeping records, that is, of records common to most, or to a number of, public offices;
+"general schedules" means retention and disposal schedules of keeping records, that is, of records common to most, or to a number of, public offices;
 
-"Minister" means the Minister charged with responsibility for National Archives;
+"Minister" means the Minister charged with responsibility for National Archives;
 
-"National Archives" means the public office established by virtue of section 1 of this Act;
+"National Archives" means the public office established by virtue of section 1 of this Act;
 
-"non-current records" means records that have ceased to be in current use and includes closed volumes of files, registered or other assemblies of records;
+"non-current records" means records that have ceased to be in current use and includes closed volumes of files, registered or other assemblies of records;
 
-"private body" includes a non-governmental association, society or other grouping of persons, a family or private company established under the Companies and Allied Matters Act, excluding business house or public company dealt with in sections 45 and 46 of this Act;
+"private body" includes a non-governmental association, society or other grouping of persons, a family or private company established under the Companies and Allied Matters Act, excluding business house or public company dealt with in sections 45 and 46 of this Act;
 
-"public office" means any Ministry, department, bureau, commission, board, corporation, council, agency, company or any other office of the Federal Government and includes the Federal High Court, the Court of Appeal, the Supreme Court of Nigeria and the National Assembly;
+"public office" means any Ministry, department, bureau, commission, board, corporation, council, agency, company or any other office of the Federal Government and includes the Federal High Court, the Court of Appeal, the Supreme Court of Nigeria and the National Assembly;
 
-"records" means all papers, registers, printed matters, books, maps, plans, photographs, microfilms, cinematographic films, sound recordings, or other documentary material regardless of physical form or characteristics made or received by public or State offices, or by business houses or companies, private bodies or individuals in pursuance of their legal obligations or in connection with the transaction of their proper business, but does not include library or museum material made or acquired solely for reference or exhibition purposes, extra copies of records kept only for convenience of reference or stocks of publications;
+"records" means all papers, registers, printed matters, books, maps, plans, photographs, microfilms, cinematographic films, sound recordings, or other documentary material regardless of physical form or characteristics made or received by public or State offices, or by business houses or companies, private bodies or individuals in pursuance of their legal obligations or in connection with the transaction of their proper business, but does not include library or museum material made or acquired solely for reference or exhibition purposes, extra copies of records kept only for convenience of reference or stocks of publications;
 
-"retention and disposal schedules" are lists showing which records are to be transferred to an archival establishment or disposed of and when;
+"retention and disposal schedules" are lists showing which records are to be transferred to an archival establishment or disposed of and when;
 
-"State office" means any Ministry, department, bureau, commission, board, corporation, council, agency, company or any other office of the Government of a State in Nigeria and includes the High Court of a State and the House of Assembly of a State.
+"State office" means any Ministry, department, bureau, commission, board, corporation, council, agency, company or any other office of the Government of a State in Nigeria and includes the High Court of a State and the House of Assembly of a State.
 
 (2) Where records created at different dates are, for administrative purposes, kept together in one file or other assembly all the records in that file or assembly shall be treated for the purposes of this Act as having been created when the latest of those records was created.
 

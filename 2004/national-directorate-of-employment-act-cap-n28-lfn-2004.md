@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -56,7 +56,7 @@ An Act to establish the National Directorate of Employment and to charge it with
 
 [1989 No. 24.]
 
-[19th October, 1989]                                                                 [Commencement.]
+[19th October, 1989] [Commencement.]
 
 1. Establishment of the National Directorate of Employment
 
@@ -70,7 +70,7 @@ The objectives of the Directorate shall be to—
 
 (b) articulate policies aimed at developing work programmes with labour intensive potential;
 
-(c) obtain and maintain a data bank on employment  and vacancies in the country, with a view to acting as a clearing house  to link job seekers with vacancies, in collaboration with other government agencies; and
+(c) obtain and maintain a data bank on employment and vacancies in the country, with a view to acting as a clearing house to link job seekers with vacancies, in collaboration with other government agencies; and
 
 (d) implement any other policy as may be laid down, from time to time, by the Board established under section 3 of this Act.
 
@@ -180,9 +180,9 @@ The objectives of the Directorate shall be to—
 
 (2) Each State Advisory Committee shall consist of members to be appointed by the Minister as follows, that is—
 
-(a) three members to be nominated by the Governor  of that State one of whom shall be the chairman of the State Advisory Committee or act as chairman in the absence of the chairman; and
+(a) three members to be nominated by the Governor of that State one of whom shall be the chairman of the State Advisory Committee or act as chairman in the absence of the chairman; and
 
-(b) seven other members to be appointed by the Minister, one of whom shall be the officer in charge of the State office  of the Federal Ministry of Employment, Labour and Productivity and another who shall be the chief project officer of the Directorate in the State and who shall also act as the secretary of the State Advisory Committee.
+(b) seven other members to be appointed by the Minister, one of whom shall be the officer in charge of the State office of the Federal Ministry of Employment, Labour and Productivity and another who shall be the chief project officer of the Directorate in the State and who shall also act as the secretary of the State Advisory Committee.
 
 (3) The Minister shall have the power to remove any member of the State Advisory Committees.
 
@@ -262,7 +262,7 @@ The Directorate may, with the prior approval of the Minister, invest in any mann
 
 (1) The Board shall cause to be prepared and submitted to the Minister not later than 30 September in each year or such other time as maybe directed by the Minister, an estimate of the expenditure and revenue of the Directorate during the next succeeding financial year.
 
-(2) The Directorate shall cause to be kept proper  accounts and proper records in relation thereto and when certified by the Board, such accounts shall be audited by an auditor appointed from the list and in accordance with the guidelines supplied by the Auditor-General for the Federation.
+(2) The Directorate shall cause to be kept proper accounts and proper records in relation thereto and when certified by the Board, such accounts shall be audited by an auditor appointed from the list and in accordance with the guidelines supplied by the Auditor-General for the Federation.
 
 14. Annual reports
 
@@ -362,7 +362,7 @@ Proceedings of the Council
 
 6. (1) Any member who is absent from two consecutive ordinary meetings of the Council shall explain the reason for such absence in writing to the Director-General for consideration by the Council, which shall thereafter either accept same or recommend to the Minister that the member be removed from office, and on approval of such recommendation by the Minister, the member shall stand removed.
 
-(2) If it appears to the Council that a member of the Council should be removed from office on the ground of misconduct or inability to  perform the functions of his office, the Council shall make a recommendation to that effect to the Minister, and if the Minister approves the recommendation, he shall in writing declare the office of that member vacant.
+(2) If it appears to the Council that a member of the Council should be removed from office on the ground of misconduct or inability to perform the functions of his office, the Council shall make a recommendation to that effect to the Minister, and if the Minister approves the recommendation, he shall in writing declare the office of that member vacant.
 
 7. (1) The Council shall meet, not less than twice in a year at such time, place and day, as the chairman may appoint.
 

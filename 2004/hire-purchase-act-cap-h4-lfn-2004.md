@@ -62,7 +62,7 @@ HIRE‐PURCHASE ACT
 
 An Act to make provision with respect to hire‐purchase and credit‐saletransactions and advertisements relating thereto; and for purposes connected with the matters aforesaid.
 
-[1st October, 1968]             [Commencement.]
+[1st October, 1968] [Commencement.]
 
 Preliminary
 
@@ -630,7 +630,7 @@ HIRE‐PURCHASE REGULATIONS [L.N. 91 of 1968.]
 
 under sections 2 (2), 5 and 18
 
-[1st October, 1968]             [Commencement.]
+[1st October, 1968] [Commencement.]
 
 1. Short title and application
 
@@ -654,7 +654,7 @@ under sections 2 (2), 5 and 18
 
 (1) A person shall not dispose of any goods to which these Regulations apply in pursuance of a hire‐purchase or a credit‐sale agreement entered into on or after the specified date unless the requirements specified in Part I of the Second Schedule to these Regulations are or have been complied with in relation to that agreement.
 
-(2) In any proceedings for an alleged contravention of the provisions of these Regulations, in which it is alleged that, by virtue of the provisions of Part I of the Second Schedule to these Regulations, the requirements specified in paragraph 2 of Part  _ of that Schedule was not complied with, it shall, in respect of that allegation be a defence if the defendant proves that at the time of the alleged offence‐
+(2) In any proceedings for an alleged contravention of the provisions of these Regulations, in which it is alleged that, by virtue of the provisions of Part I of the Second Schedule to these Regulations, the requirements specified in paragraph 2 of Part _ of that Schedule was not complied with, it shall, in respect of that allegation be a defence if the defendant proves that at the time of the alleged offence‐
 
 (a) he had no reasonable cause to believe that money had been borrowed or otherwise acquired or agreed to be borrowed or otherwise be acquired for the purpose and the circumstances mentioned in Part II of that Schedule; and
 
@@ -664,13 +664,13 @@ under sections 2 (2), 5 and 18
 
 A person shall not, by virtue of a hire‐purchase or credit‐sale agreement entered into on or after the specified date, be in possession of any goods to which these Regulations apply unless‐
 
-(a) that agreement complies with the requirements specified in paragraph 1 of Part  _ of the Second Schedule to these Regulations; and
+(a) that agreement complies with the requirements specified in paragraph 1 of Part _ of the Second Schedule to these Regulations; and
 
-(b) a payment complying at the date when the payment was made with the requirements specified in paragraph 2 of Part  _ of the Second Schedule to these Regulations, was made by him before he entered into the agreement under which he held those goods; and
+(b) a payment complying at the date when the payment was made with the requirements specified in paragraph 2 of Part _ of the Second Schedule to these Regulations, was made by him before he entered into the agreement under which he held those goods; and
 
 (c) that agreement provides for the payment of the balance due in respect of each description of goods comprised therein either‐
 
-(i) by approximately equal instalments at equal intervals spread over a period, commencing with the date of the agreement under which he held those goods, not exceeding the period specified in column 3 of Part  _ of the First Schedule in relation to that description of goods:
+(i) by approximately equal instalments at equal intervals spread over a period, commencing with the date of the agreement under which he held those goods, not exceeding the period specified in column 3 of Part _ of the First Schedule in relation to that description of goods:
 
 Provided that where a hire‐purchase or credit‐sale agreement has been varied by the lengthening or shortening of the period over which the balance due thereunder is pay‐ able, this sub‐paragraph shall be deemed to be complied with in respect of the remainder of that period if the balance remaining at the date of the variation is payable by approximately equal instalments at equal intervals spread over the remainder of that period; or
 
@@ -700,7 +700,7 @@ In any proceedings for an alleged contravention, in relation to any agreement, o
 
 (2) Theamount to be paid by a person by virtue of paragraph (1) of this regulation in respect of any such goods shall be the percentage, specified in column 2 of Part I of the First Schedule to these Regulations in relation to the description of goods to which those goods belong, of the price at which, at the date when the goods were disposed of to him he could have purchased them for cash.
 
-(3) The provisions of Part  __ of the Second Schedule to these Regulations shall with the requisite modifications, apply for the purpose of determining whether this regulation has been complied with as they apply for the purpose of determining whether the requirement specified in paragraph 2 of Part  _ of that Schedule has been complied with.
+(3) The provisions of Part __ of the Second Schedule to these Regulations shall with the requisite modifications, apply for the purpose of determining whether this regulation has been complied with as they apply for the purpose of determining whether the requirement specified in paragraph 2 of Part _ of that Schedule has been complied with.
 
 (4) Anypayment made by virtue of this regulation shall not be repaid in whole or in part unless and until the goods in respect of which the payment was made have been re‐ turned to the person to whom it was made.
 
@@ -742,7 +742,7 @@ these Regulations shall have effect as if‐
 
 (i) any payment made in accordance with the provisions of these Regulations in respect of those goods by the deceased or by the transferor, as the case may be, had been made by that spouse or that body corporate respectively; and
 
-(ii) themaximum period prescribed by these Regulations for the payment of the balance due in respect of those goods were the period specified in column 3 of Part  _ of the First Schedule to these Regulations in relation to the goods of the appropriate description less the period commencing with the date of the making of the first agreement under which the deceased or the transferor, as the case may be, was in possession of those goods, and terminating respectively with the date of death or transfer.
+(ii) themaximum period prescribed by these Regulations for the payment of the balance due in respect of those goods were the period specified in column 3 of Part _ of the First Schedule to these Regulations in relation to the goods of the appropriate description less the period commencing with the date of the making of the first agreement under which the deceased or the transferor, as the case may be, was in possession of those goods, and terminating respectively with the date of death or transfer.
 
 11. Penalties
 
@@ -758,11 +758,11 @@ Nothing in these Regulations shall apply in relation to a credit‐sale agreemen
 
 (1) The goods to which these Regulations apply are‐
 
-(a) goods (whether new or second hand) of any of the descriptions specified in items 1 to 22 inclusive in Part  _ of the First Schedule to these Regulations not being goods of a description specified in Part  __ of that Schedule;
+(a) goods (whether new or second hand) of any of the descriptions specified in items 1 to 22 inclusive in Part _ of the First Schedule to these Regulations not being goods of a description specified in Part __ of that Schedule;
 
-(b) anyother goods (including goods of the description specified in Part  __ of the First Schedule to these Regulations) comprised in a hire‐purchase or credit‐ sale agreement with goods to which these Regulations apply by virtue of sub‐ paragraph (a) of this paragraph.
+(b) anyother goods (including goods of the description specified in Part __ of the First Schedule to these Regulations) comprised in a hire‐purchase or credit‐ sale agreement with goods to which these Regulations apply by virtue of sub‐ paragraph (a) of this paragraph.
 
-(2) The provisions of Part  __ of the Second Schedule to these Regulations shall apply for the purpose of determining whether the requirements specified in paragraph 2 of Part  _ ofthat Schedule have been complied with.
+(2) The provisions of Part __ of the Second Schedule to these Regulations shall apply for the purpose of determining whether the requirements specified in paragraph 2 of Part _ ofthat Schedule have been complied with.
 
 14. Methodof calculating true rate of interest
 
@@ -824,23 +824,23 @@ Requirements relating to hire‐purchase and credit‐sale agreements
 
 1. Theagreement contains in respect of each description of goods a statement of the cash price of the goods of that description comprised in the agreement and of any amount payable by instalments under the agreement for the installation or maintenance of those goods.
 
-2. (1) Beforethe agreement was entered into actual payment was made in respect of each description of goods comprised in the agreement of not less than an amount equal to the percentage specified in column 2 of Part  _ of the First Schedule in relation to that description of goods of the aggregate of‐
+2. (1) Beforethe agreement was entered into actual payment was made in respect of each description of goods comprised in the agreement of not less than an amount equal to the percentage specified in column 2 of Part _ of the First Schedule in relation to that description of goods of the aggregate of‐
 
 (a) the cash price of the goods of that description comprised in the agreement; and (b) any amount payable by instalments under the agreement for the installation or maintenance of the goods of that description comprised in the agreement.
 
 (2) Incomputing for the purposes of sub‐paragraph(1) of this paragraph the total amount to be paid before any agreement is entered into, account may be taken of any allowance for any goods taken in part exchange for goods comprised in that agreement, being an allowance which is reasonable in relation to the value of the goods so taken in part exchange:
 
-Provided that this sub‐paragraph shall not apply in respect of a hire‐purchase or credit‐ sale agreement, entered into after the specified date, which comprises wholly or partly any of the goods described in item 1 in Part  _ of the First Schedule or a radio‐gramophone.
+Provided that this sub‐paragraph shall not apply in respect of a hire‐purchase or credit‐ sale agreement, entered into after the specified date, which comprises wholly or partly any of the goods described in item 1 in Part _ of the First Schedule or a radio‐gramophone.
 
 3. Theagreement provides for the payment of the balance due in respect of each description of goods comprised therein either‐
 
-(a) by approximately equal instalments at equal intervals spread over a period commencing with the date of the agreement not exceeding that specified in column 3 of Part  _ of the First Schedule in relation to that description of goods; or
+(a) by approximately equal instalments at equal intervals spread over a period commencing with the date of the agreement not exceeding that specified in column 3 of Part _ of the First Schedule in relation to that description of goods; or
 
 (b) in the case of a hire‐purchase agreement, by one payment to be made within three months.
 
-### PART  __
+### PART __
 
-1. Therequirement specified in paragraph 2 of Part  _ of this Schedule shall be deemed not to be complied with in relation to a hire‐purchase or credit‐sale agreement if, for the purpose of facilitating the making of the payment mentioned in that paragraph or any part of that payment, money has been borrowed or otherwise acquired or agreed or arranged to be borrowed or otherwise to be acquired (whether by the person making the payment or by some other per‐ son) under or as a result of an agreement or arrangement to which one or more of the following persons are parties, that is to say‐
+1. Therequirement specified in paragraph 2 of Part _ of this Schedule shall be deemed not to be complied with in relation to a hire‐purchase or credit‐sale agreement if, for the purpose of facilitating the making of the payment mentioned in that paragraph or any part of that payment, money has been borrowed or otherwise acquired or agreed or arranged to be borrowed or otherwise to be acquired (whether by the person making the payment or by some other per‐ son) under or as a result of an agreement or arrangement to which one or more of the following persons are parties, that is to say‐
 
 (a) the person disposing of the goods under the hire‐purchase or credit‐sale agreement;
 
@@ -884,7 +884,7 @@ Formula for calculating true rate of interest or charge The true rate of interes
 
 "m" i(i) is the number by which the period in respect of which each instalment is payable must be multiplied in order to be equal to a period of 12 months;
 
-(ii) (   (ii) "d" is the difference between the hire‐purchase price and the cash price of the goods;
+(ii) ( (ii) "d" is the difference between the hire‐purchase price and the cash price of the goods;
 
 (iii) (iii) "p" is the difference between the cash price and the deposit paid; and
 
@@ -914,7 +914,7 @@ RETURN OF REPOSSESSION AND SURRENDERS OF GOODS COVERED BY HIRE-PURCHASE AND CRED
 
 Column 1
 
-Name of  Hirer/Buyer
+Name of Hirer/Buyer
 
 Column 2
 

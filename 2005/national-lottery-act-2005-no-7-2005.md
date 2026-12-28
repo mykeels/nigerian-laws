@@ -692,13 +692,13 @@ General Provisions on National Lottery
 
 54. The President may give to the Commission or the Trust Fund, the Director-General of the Commission or the Secretary of the Trust Fund such directives of a general nature or relating generally to matters of policy with regard to rue exercise of its or his functions under this Act as he may consider necessary and the Commission or the Trust Fund, the Director-General of the Commission or the Secretary of the Trust Fund shall comply with the directives or cause them to be complied with.
 
-55(1) The Board may, with the approval of the President, make such regulations as in its  opinion are necessary or expedient for giving full effect to the provisions of this Act and for the due administration of its provisions relating to the Commission.
+55(1) The Board may, with the approval of the President, make such regulations as in its opinion are necessary or expedient for giving full effect to the provisions of this Act and for the due administration of its provisions relating to the Commission.
 
 (2) The Board of Trustees of the Trust Fund may, with the approval of the President make such regulations as in its opinion are necessary or expedient for giving full effect to the provisions of this Act and for the due administration of its provisions relating to tile Trust Fund.
 
 (3) Without prejudice to the generality of subsection (1) of this section, the Board or the Board of Trustees may issue guidelines to give full effect to the respective relevant provisions of this Act.
 
-56(1) A member of the Board or the Board of Trustees, tile Director-General or the Secretary  or any other officer or employee of the Commission or the Trust Fund shall -
+56(1) A member of the Board or the Board of Trustees, tile Director-General or the Secretary or any other officer or employee of the Commission or the Trust Fund shall -
 
 (a) not, for his personal gain, make use of any information which has come to his knowledge in the exercise of his powers or is obtained by him in the ordinary course of his duty as a member of the Board or as the Director-General. Secretary, officer or employee of the Commission or the Trust Fund;
 

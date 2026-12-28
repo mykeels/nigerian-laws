@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -16,7 +16,7 @@ ARRANGEMENT OF SECTIONS
 
 An Act to prohibit the tinting or treating in any other way any glass fitted in a motor vehicle so as to render persons in the vehicle obscure or invisible.
 
-[8th February, 1991]            [Commencement.]
+[8th February, 1991] [Commencement.]
 
 1. Permission to tint glass on motor vehicles
 
@@ -76,7 +76,7 @@ The Federal High Court shall have jurisdiction to try offenders under this Act.
 
 This Act may be cited as the Motor Vehicles (Prohibition of Tinted Glass) Act.
 
-SUBSIDIARY LEGISLATION   No Subsidiary Legislation
+SUBSIDIARY LEGISLATION No Subsidiary Legislation
 
 ## Reference
 

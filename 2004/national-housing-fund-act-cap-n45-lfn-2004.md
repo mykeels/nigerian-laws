@@ -62,7 +62,7 @@ An Act to provide for the establishment of the National Housing Fund and for mat
 
 [1992 No. 3.]
 
-[31st January, 1992]                                                                              [Commencement.]
+[31st January, 1992] [Commencement.]
 
 1. Establishment of the National Housing Fund
 
@@ -94,7 +94,7 @@ The resources of the Fund shall consist of the following, that is—
 
 (b) investment in the Fund by commercial and merchant banks;
 
-(c) investment in the Fund by insurance companies  registered under the Insurance Act;
+(c) investment in the Fund by insurance companies registered under the Insurance Act;
 
 (d) financial contributions by the Federal Government for long-term housing loans.
 
@@ -144,7 +144,7 @@ All self-employed persons shall deduct from their monthly incomes the amount sti
 
 11. Duty of the Central Bank of Nigeria to collect contribution from banks
 
-(1) The Central Bank of Nigeria shall collect from commercial and merchant banks at the end of every year and not later than one month  thereafter, the percentage of their contribution to the Fund as specified in section 5 (1) of this Act.
+(1) The Central Bank of Nigeria shall collect from commercial and merchant banks at the end of every year and not later than one month thereafter, the percentage of their contribution to the Fund as specified in section 5 (1) of this Act.
 
 (2) The Central Bank of Nigeria shall within two months of making the collection under subsection (1) of this Act pay the money to the bank for investment in the Fund.
 
@@ -200,7 +200,7 @@ The bank shall have a right of access at all reasonable times to offices, books 
 
 19. Rendering of accounts
 
-(1) The bank shall render periodic account on the  Fund to the Central Bank of Nigeria, in such form as the Minister may direct.
+(1) The bank shall render periodic account on the Fund to the Central Bank of Nigeria, in such form as the Minister may direct.
 
 (2) The bank shall render annual returns to all contributors showing, amongst other things, total contributions, accrued interests and balance to date.
 

@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -42,7 +42,7 @@ Financial provisions
 
 ### PART V
 
-Supplemental  20. Associate membership of the Centre, etc.
+Supplemental 20. Associate membership of the Centre, etc.
 
 SECTION
 
@@ -68,7 +68,7 @@ An Act to establish the National Centre for Women Development for the general pu
 
 [1995 No. I I.)
 
-[15th June, 1995]                [Commencement.]
+[15th June, 1995] [Commencement.]
 
 ### PART I
 
@@ -112,7 +112,7 @@ Establishment and composition, etc., of the National Centre for Women Developmen
 
 (2) The members of the Council shall be paid such remuneration and allowances as the President may, from time to time, determine.
 
-(3) A member of the Council other than an ex-officio member,may resign his appointment by a notice in writing under his hand, addressed to the President and which resignation shall take effect only upon acknowledgement by the President.
+(3) A member of the Council other than an ex-officio member,may resign his appointment by a notice in writing under his hand, addressed to the President and which resignation shall take effect only upon acknowledgement by the President.
 
 4. Cessation of membership
 
@@ -144,7 +144,7 @@ Functions of the Centre, etc.
 
 (b) serve as a data bank on women and development in Nigeria;
 
-(c) facilitate the formulation of policies affecting women primarily in areas such  as education, employment, health and finance;
+(c) facilitate the formulation of policies affecting women primarily in areas such as education, employment, health and finance;
 
 (d) provide training in skill development, income generation activities and serve as a training ground for managers and leaders;
 
@@ -214,7 +214,7 @@ Staff of the Centre
 
 and until such regulations are made, any instrument relating to the conditions of service of officers in the civil service of the Federation shall be applicable, with such modifications as may be necessary, to the employees of the Centre.
 
-(2) Staff regulations made under subsection (1) of this section shall not have effect until approved by the President and when so approved they need not be published in the Gazette but the Council shall cause them to be brought to the notice of all affected persons in such manner as it may, from time to time, determine.
+(2) Staff regulations made under subsection (1) of this section shall not have effect until approved by the President and when so approved they need not be published in the Gazette but the Council shall cause them to be brought to the notice of all affected persons in such manner as it may, from time to time, determine.
 
 10. Pensions
 
@@ -260,7 +260,7 @@ All expenses incurred in the administration of the Centre shall be paid by the C
 
 14. Award of contracts
 
-The Council shall have power to award contracts up to an amount of N50,000,000, but shall be required to obtain the approval of the President for any contract in excess of that amount.
+The Council shall have power to award contracts up to an amount of N50,000,000, but shall be required to obtain the approval of the President for any contract in excess of that amount.
 
 15. Power to accept gifts
 
@@ -326,13 +326,13 @@ The President may make such regulations as he deems to be necessary or expedient
 
 In this Act, unless the context otherwise requires-
 
-"Centre" means the National Centre for Women Development established by section 1 of this Act;
+"Centre" means the National Centre for Women Development established by section 1 of this Act;
 
-"Council" means the National Centre for Women Development Council established by section 2 of this Act;
+"Council" means the National Centre for Women Development Council established by section 2 of this Act;
 
-"Executive Director" means the Executive Director appointed under section 7 of this Act;
+"Executive Director" means the Executive Director appointed under section 7 of this Act;
 
-"Secretary" means the secretary to the Council appointed under section 8 of this Act.
+"Secretary" means the secretary to the Council appointed under section 8 of this Act.
 
 26. Short title
 

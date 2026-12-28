@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -52,7 +52,7 @@ FEDERALSAVINGS BANK ACT
 
 AnAct to establish the Federal Savings Bank to provide a ready means for the deposit of savings and so to encourage thrift.
 
-[1st September, 1972]            [Commencement.]
+[1st September, 1972] [Commencement.]
 
 1. Establishment of Federal Savings Bank
 

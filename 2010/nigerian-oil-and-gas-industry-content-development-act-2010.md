@@ -1,4 +1,4 @@
-# 
+#
 
 __________________________________________
 
@@ -302,7 +302,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria-
 
 (c) the Invitation To Tender (ITT) issuance date, ITT closure date and award date; and
 
-(d) any other information requested by the Board for the purposes of implementing the provisions  of this Act.
+(d) any other information requested by the Board for the purposes of implementing the provisions of this Act.
 
 19. Subject to section 17 of this Act, the Board shall advise the operator, by the first day of each quarter, which contracts and sub-contracts have been designated by the Board for review and shall advise the operator of the outcome of such contract review.
 
@@ -352,7 +352,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria-
 
 (iii) estimates of Nigerian content associated with the bid of each bidder calculated in accordance with the definition of Nigerian content to be provided by the Board, and
 
-(iv) other information relevant to the evaluation of bidders including where applicable, a summary  of the technical, commercial and Nigerian content aspects of the bid evaluations.
+(iv) other information relevant to the evaluation of bidders including where applicable, a summary of the technical, commercial and Nigerian content aspects of the bid evaluations.
 
 23. Upon assessment of the documentation received in compliance with section 19 of this Designation and Act, the Board shall advise the operator, within 10 days, which contracts, subcontracts and review of purchase orders have been designated by the Board for review, and the designated contracts, contracts, subcontracts and purchase orders shall be reviewed to the satisfaction of the Board.
 
@@ -532,7 +532,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria-
 
 (c) the annual legal services budget for the past one year in Naira and foreign currencies.
 
-52.(1) All operators, contractors and any other entity engaged in any operation, business  or transaction in the Nigerian oil and gas industry requiring financial services shall retain only the services of Nigerian financial institutions or organizations, except where, to the satisfaction of the Board, this is impracticable.
+52.(1) All operators, contractors and any other entity engaged in any operation, business or transaction in the Nigerian oil and gas industry requiring financial services shall retain only the services of Nigerian financial institutions or organizations, except where, to the satisfaction of the Board, this is impracticable.
 
 (2) All operators shall submit to the Board every six months it's Financial Services Plan (FSP).
 
@@ -670,7 +670,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria-
 
 (i) make procedures to guide the implementation of this Act and ensure compliance with all the provisions of this Act;
 
-(j) monitor and coordinate the Nigerian content performance of all operators in accordance with  the provisions of this Act;
+(j) monitor and coordinate the Nigerian content performance of all operators in accordance with the provisions of this Act;
 
 (k) make auditing procedures and conduct regular audits for the purposes of monitoring and implementing compliances with the provisions of this Act;
 
@@ -808,7 +808,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria-
 
 (a) all subventions and budgetary allocations provided by the Federal Government;
 
-(b) sums accruing to the Board by way of donations, gifts, grants, endowment, bequest or  otherwise;
+(b) sums accruing to the Board by way of donations, gifts, grants, endowment, bequest or otherwise;
 
 (c) interest and revenue accruing from savings and investments made by the Board;
 

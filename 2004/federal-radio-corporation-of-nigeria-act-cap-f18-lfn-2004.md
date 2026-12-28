@@ -156,7 +156,7 @@ Establishment of the Corporation
 
 (a) any member who is absent from two consecutive ordinary meetings of the Corporation shall file his explanation in writing with the Secretary for consideration by the Corporation and if the explanation is not accepted by the Corporation; or
 
-(b) where the Corporation is satisfied that the continued presence on the Corporation of  any member is not in the national interest or the interest of the Corporation, the Corporation may recommend to the Minister that the member be removed and the Minister may declare, in writing, the office of that member vacant.
+(b) where the Corporation is satisfied that the continued presence on the Corporation of any member is not in the national interest or the interest of the Corporation, the Corporation may recommend to the Minister that the member be removed and the Minister may declare, in writing, the office of that member vacant.
 
 4. Appointment, etc., of the Director-General and other employees of the Corporation
 
@@ -186,29 +186,29 @@ Without prejudice to the Second Schedule to this Act, the functions of the Corpo
 
 (b) to install and operate wired radio distribution services;
 
-(c) to enter into arrangements with the Federal or a State Government or any other public   body for the purpose of obtaining licences, rights, privileges and concessions;
+(c) to enter into arrangements with the Federal or a State Government or any other public body for the purpose of obtaining licences, rights, privileges and concessions;
 
-(d) to plan, regulate and co-ordinate the activities of all the stations and the entire Federal  radio broadcasting system;
+(d) to plan, regulate and co-ordinate the activities of all the stations and the entire Federal radio broadcasting system;
 
-(e) to ensure the establishment and maintenance of high standards and promote the  efficient operation of the entire federal radio broadcasting system in accordance with                                     national policy;
+(e) to ensure the establishment and maintenance of high standards and promote the efficient operation of the entire federal radio broadcasting system in accordance with national policy;
 
 (f) to establish and operate a formula for sharing funds amongst all its stations;
 
-(g) to organise, provide and subsidise, for the purpose of broadcasting, educational  activities and public entertainment;
+(g) to organise, provide and subsidise, for the purpose of broadcasting, educational activities and public entertainment;
 
-(h) to collect from any part of the world and in any manner that may be thought fit, news  and information and, subject to the News Agency of Nigeria Act, to subscribe to news   agencies;
+(h) to collect from any part of the world and in any manner that may be thought fit, news and information and, subject to the News Agency of Nigeria Act, to subscribe to news agencies;
 
-(i) subject to the News Agency of Nigeria Act, to provide and to receive from other persons  matters to be broadcast;
+(i) subject to the News Agency of Nigeria Act, to provide and to receive from other persons matters to be broadcast;
 
 (j) to acquire copyrights;
 
-(k) to publish, print and reproduce any matter that may be conducive to the performance  of any of its functions and offer for sale or other commercial purposes any matter so published, printed or reproduced;
+(k) to publish, print and reproduce any matter that may be conducive to the performance of any of its functions and offer for sale or other commercial purposes any matter so published, printed or reproduced;
 
-(l) to produce, manufacture, purchase or otherwise acquire gramophone and other  mechanical records and tapes and to use them in conjunction with broadcasting services or any commercial venture whatsoever;
+(l) to produce, manufacture, purchase or otherwise acquire gramophone and other mechanical records and tapes and to use them in conjunction with broadcasting services or any commercial venture whatsoever;
 
-(m) to provide facilities for training and advancing the skill of persons employed in its services and for enhancing the efficiency of the equipment used in its services including provision by the Corporation or by others on its behalf of facilities for training,   education and research; and
+(m) to provide facilities for training and advancing the skill of persons employed in its services and for enhancing the efficiency of the equipment used in its services including provision by the Corporation or by others on its behalf of facilities for training, education and research; and
 
-(n) to carry out such other activities as are necessary or expedient for the full discharge of  all or any of the functions conferred on it under or pursuant to this Act.
+(n) to carry out such other activities as are necessary or expedient for the full discharge of all or any of the functions conferred on it under or pursuant to this Act.
 
 7. Duty of the Corporation as to programmes and publications
 
@@ -216,17 +216,17 @@ Without prejudice to the Second Schedule to this Act, the functions of the Corpo
 
 (a) that nothing is included in the programmes which is likely to offend against good taste or decency or is likely to encourage or incite to crime or to lead to disorder or to be offensive to public feeling or to contain an offensive reference to any person, alive or dead;
 
-(b) that the programmes maintain a proper balance in their subject matter and a generally  high standard of quality;
+(b) that the programmes maintain a proper balance in their subject matter and a generally high standard of quality;
 
-(c) that any news given in the programmes is presented with accuracy, impartiality and   objectivity;
+(c) that any news given in the programmes is presented with accuracy, impartiality and objectivity;
 
-(d) that due impartiality is preserved in respect of matters of political or industrial  controversy or relating to current public policy; and
+(d) that due impartiality is preserved in respect of matters of political or industrial controversy or relating to current public policy; and
 
-(e) that subject to subsection (2) of this section, no matter designed to serve the interest of  any particular political party is included in the programmes; and for the purpose of thissubsection, the Corporation may set up a committee, which shall consist of the Director-  General as the Chairman and all the Managing Directors, to draw up guidelines and advise the Corporation on such other matters connected with the foregoing as the Corporation may, from time to time, refer to the committee.
+(e) that subject to subsection (2) of this section, no matter designed to serve the interest of any particular political party is included in the programmes; and for the purpose of thissubsection, the Corporation may set up a committee, which shall consist of the Director- General as the Chairman and all the Managing Directors, to draw up guidelines and advise the Corporation on such other matters connected with the foregoing as the Corporation may, from time to time, refer to the committee.
 
 (2) Nothing in paragraph (e) of subsection (1) of this section, shall prevent-
 
-(a) the inclusion in the programmes of properly balanced discussions or debates in which   the persons taking part express opinions and put forward arguments of a political character; and
+(a) the inclusion in the programmes of properly balanced discussions or debates in which the persons taking part express opinions and put forward arguments of a political character; and
 
 (b) the inclusion in the programmes of party political broadcasts which seek to explain the views and policies of the various political parties in accordance with the scheme of such broadcasts which apportions the facilities and time allowed between the representatives of the political parties in such a manner as appears to the Corporation equitably to represent their respective claims to the interest of the public.
 
@@ -244,7 +244,7 @@ Without prejudice to the generality of section 5 of this Act, the Corporation sh
 
 (1) The Corporation shall, whenever so requested by an authorised public officer, broadcast a Government programme, at the Corporation's own expense, which such officer may request the Corporation to broadcast and shall also, whenever so requested by any such officer in whose opinion an emergency has arisen or continues, at the like expense, broadcast as aforesaid any other matter which the officer may request the Corporation to broadcast and the Corporation may in its discretion announce or refrain from announcing that such a notice has been given or has been varied or revoked.
 
-(2) In this section, "authorised public officer" means any officer in any of the public services in the Federation declared to be such by the President.
+(2) In this section, "authorised public officer" means any officer in any of the public services in the Federation declared to be such by the President.
 
 10. Commercial broadcasting
 
@@ -272,7 +272,7 @@ Without prejudice to the generality of section 5 of this Act, the Corporation sh
 
 (a) speeches made by the Government;
 
-(b) other matters of national interest or importance which the Corporation requires to be  relayed.
+(b) other matters of national interest or importance which the Corporation requires to be relayed.
 
 12. Matters to be broadcast in external services
 
@@ -280,7 +280,7 @@ Without prejudice to the generality of section 5 of this Act, the Corporation sh
 
 (2) With respect to the external services of the Corporation, the following provisions shall have effect, that is-
 
-(a) the Corporation shall broadcast programmes in the External Services to such countries,  in such languages and at such times as the President may prescribe from time to time;
+(a) the Corporation shall broadcast programmes in the External Services to such countries, in such languages and at such times as the President may prescribe from time to time;
 
 (b) the Corporation shall consult and collaborate with such ministries, departments and agencies of the Government of the Federation as may be specified by the President and shall obtain and accept from them such information regarding conditions in, and the policy of the Government of the Federation towards, the countries so prescribed and other countries as will enable the Corporation to plan and prepare its programmes in the External Services in the interest of the Federation.
 
@@ -322,11 +322,11 @@ Provisions as to entry on Land
 
 (a) to enter on any lands for the purpose of erecting, maintaining and inspecting any installations belonging to the Corporation or of repairing, altering or removing any such installations and to remain there for such reasonable time and execute and do all such works as may be necessary for the purpose of this Act; and
 
-(b) to cut and remove on each side of any proposed or existing installation all such trees  and underwood as may interfere or be likely to interfere with the construction or proper working of any installation.
+(b) to cut and remove on each side of any proposed or existing installation all such trees and underwood as may interfere or be likely to interfere with the construction or proper working of any installation.
 
 (2) Except for the purpose of removing danger to life or property, nothing in this section shall be construed as authorising the Corporation-
 
-(a) to enter on any land which is occupied by any burial ground or cemetery or which contains any grave, grotto, area, or tree or thing held to be sacred or the object of  veneration; or
+(a) to enter on any land which is occupied by any burial ground or cemetery or which contains any grave, grotto, area, or tree or thing held to be sacred or the object of veneration; or
 
 (b) to cut any tree or underwood held to be sacred or the object of veneration, unless the owners or occupiers or the persons in charge thereof have given their prior assent.
 
@@ -354,7 +354,7 @@ Financial Provisions
 
 The Corporation shall establish a fund which shall consist of-
 
-(a) such sums as may be provided to it by the Government of the Federation for the  running expenses of the Corporation and all other assets, from time to time, accruing to the Corporation;
+(a) such sums as may be provided to it by the Government of the Federation for the running expenses of the Corporation and all other assets, from time to time, accruing to the Corporation;
 
 (b) such sums as may, from time to time, be lent to the Corporation by any person; and
 
@@ -366,7 +366,7 @@ The Corporation may, from time to time, apply the proceeds of the fund establish
 
 (a) to the cost of administration of the Corporation;
 
-(b) for reimbursing members of the Corporation or of any committees set up by the  Corporation for such expenses as may be authorised by the Corporation in accordance with the rates approved by the President;
+(b) for reimbursing members of the Corporation or of any committees set up by the Corporation for such expenses as may be authorised by the Corporation in accordance with the rates approved by the President;
 
 (c) to the payment of salaries, fees or other remuneration or allowances and pensions, gratuities and other retiring benefits payable to the employees of the Corporation, so however that no payment of any kind under this paragraph (except such as may be expressly authorised by the Corporation) shall be made to any person who is in receipt of emoluments from any Government in the Federation;
 
@@ -392,7 +392,7 @@ The Corporation may, from time to time, apply the proceeds of the fund establish
 
 (4) The auditors shall on completion of the audit of the Corporation for each financial year prepare and submit to the Corporation the following two reports, that is-
 
-(a) a general report setting out the observations and the recommendations of the auditors on the financial affairs of the Corporation generally for that year and on any important matters which the auditor may consider necessary to bring to the notice  of the Corporation; and
+(a) a general report setting out the observations and the recommendations of the auditors on the financial affairs of the Corporation generally for that year and on any important matters which the auditor may consider necessary to bring to the notice of the Corporation; and
 
 (b) a detailed report containing the observations and recommendations of the auditors on all aspects of the operations of the Corporation for that year.
 
@@ -436,11 +436,11 @@ Miscellaneous and Supplementary
 
 (1) The Corporation may, with the approval of the Minster, make staff regulations relating generally to the conditions of service of the employees of the Corporation; and without prejudice to the generality of the foregoing, such regulations may provide for-
 
-(a) the appointment, promotion and disciplinary control of all employees of the  Corporation; and
+(a) the appointment, promotion and disciplinary control of all employees of the Corporation; and
 
 (b) appeals by such employees against dismissal or other disciplinary measures, and until such regulations are made, any instrument relating to the conditions of service of employees of any body dissolved or affected by this Act immediately before the making of this Act shall continue in force and have the same effect as if made under this Act.
 
-(2) Regulations made under subsection (1) of this section, need not to be published in the Federal Gazette butthe Corporation shall bring them to the notice of all affected persons in such manner as it may, from time to time, determine.
+(2) Regulations made under subsection (1) of this section, need not to be published in the Federal Gazette butthe Corporation shall bring them to the notice of all affected persons in such manner as it may, from time to time, determine.
 
 31. Annual reports
 
@@ -454,17 +454,17 @@ The President may make regulations generally for the proper carrying into effect
 
 In this Act, unless the context otherwise requires-
 
-"broadcasting services" or "radio broadcasting" means services by which matter is sent by wireless telegraphy for general reception or is distributed through radio distribution services in sound, but does not include television broadcasting within the meaning of the Nigerian Television Authority Act;
+"broadcasting services" or "radio broadcasting" means services by which matter is sent by wireless telegraphy for general reception or is distributed through radio distribution services in sound, but does not include television broadcasting within the meaning of the Nigerian Television Authority Act;
 
-"Chairman" means the person appointed for the time being as Chairman of the Corporation pursuant to section 2 of this Act;
+"Chairman" means the person appointed for the time being as Chairman of the Corporation pursuant to section 2 of this Act;
 
-"Corporation" means the Federal Radio Corporation of Nigeria established under section 1 of this Act and includes the national stations;
+"Corporation" means the Federal Radio Corporation of Nigeria established under section 1 of this Act and includes the national stations;
 
-"Director-General" means the Director-General of the Corporation appointed pursuant to section 4 of this Act;
+"Director-General" means the Director-General of the Corporation appointed pursuant to section 4 of this Act;
 
-"member" means a member of the Corporation and includes the Chairman;
+"member" means a member of the Corporation and includes the Chairman;
 
-"Minister" means the Minister charged with responsibility for radio broadcasting.
+"Minister" means the Minister charged with responsibility for radio broadcasting.
 
 34. Short title
 
@@ -524,7 +524,7 @@ SECOND SCHEDULE
 
 The National Stations and their Responsibilities
 
-Names of National Stations Linguistic and other Coverage
+Names of National Stations Linguistic and other Coverage
 
 1. F.R.C.N. Lagos (Located in Lagos) English and three Nigerian languages.
 
@@ -534,7 +534,7 @@ Names of National Stations Linguistic and other Coverage
 
 4. F.R.C.N. Enugu (Located in Enugu) English, Igbo, Izon. Efik, Idoma and Tiv.
 
-5. F.R.C.N. Abuja (Located in Abuja) English and other local languages as may be                                                                                                                                     approved by the Corporation from time to time.
+5. F.R.C.N. Abuja (Located in Abuja) English and other local languages as may be approved by the Corporation from time to time.
 
 THIRD SCHEDULE
 
@@ -550,11 +550,11 @@ Nigerian Broadcasting Corporation
 
 2. As from the appointed day-
 
-(a) the rights, interests, obligations and liabilities of the old Corporation existing   immediately before the appointed day under any contract or instrument, or at law or in equity apart from any contract or instrument, shall by virtue of this Act be assigned to  and vested in the new Corporation;
+(a) the rights, interests, obligations and liabilities of the old Corporation existing immediately before the appointed day under any contract or instrument, or at law or in equity apart from any contract or instrument, shall by virtue of this Act be assigned to and vested in the new Corporation;
 
-(b) any such contract or instrument as is mentioned in sub-paragraph (a) above shall be of  the same force and effect against or in favour of the new Corporation and shall be enforceable as fully and effectively as if instead of the old Corporation, the new  Corporation has been named therein or had been a party thereto; and
+(b) any such contract or instrument as is mentioned in sub-paragraph (a) above shall be of the same force and effect against or in favour of the new Corporation and shall be enforceable as fully and effectively as if instead of the old Corporation, the new Corporation has been named therein or had been a party thereto; and
 
-(c) the new Corporation shall be subject to all the obligations and liabilities to which the old   Corporation was subject immediately before the appointed day, and all other persons shall, as from the appointed day, have the same rights, powers and remedies against the  new Corporation as they had against the old Corporation immediately before the appointed day.
+(c) the new Corporation shall be subject to all the obligations and liabilities to which the old Corporation was subject immediately before the appointed day, and all other persons shall, as from the appointed day, have the same rights, powers and remedies against the new Corporation as they had against the old Corporation immediately before the appointed day.
 
 3. Any proceeding or cause of action pending or existing immediately before the appointed day by or against the old Corporation in respect of any right, interest, obligation or liability of the old Corporation may be continued or, as the case may be, commenced and any determination of a court of law, tribunal or other authority or person may be enforced, by or against the new Corporation to the same extent that any such proceeding, cause of action or determination might have been continued, commenced or enforced by or against the old Corporation if this Act had not been made.
 
@@ -566,11 +566,11 @@ Broadcasting Company of Northern Nigeria Limited
 
 5. As from the appointed day-
 
-(a) the rights, interests, obligations and liabilities of the Company existing immediately before the appointed day under any contract or instrument, or at law or in equity apart from any contract or instrument shall be virtue of this Act be deemed to have been  assigned to and vested in the new Corporation;
+(a) the rights, interests, obligations and liabilities of the Company existing immediately before the appointed day under any contract or instrument, or at law or in equity apart from any contract or instrument shall be virtue of this Act be deemed to have been assigned to and vested in the new Corporation;
 
-(b) any such contract or instrument as is mentioned in sub-paragraph (a) above shall be of   the same force and effect against or in favour of the new Corporation and shall be enforceable as fully and effectively as if instead of the Company, the new  Corporation had been named therein or had been a party thereto; and
+(b) any such contract or instrument as is mentioned in sub-paragraph (a) above shall be of the same force and effect against or in favour of the new Corporation and shall be enforceable as fully and effectively as if instead of the Company, the new Corporation had been named therein or had been a party thereto; and
 
-(c) the new Corporation shall be subject to all the obligations and liabilities to which the   Company was subject immediately before the appointed day and all other persons shall, as from the appointed day, have the same rights, powers and remedies against the new Corporation as they had against the Company immediately before the appointed day.
+(c) the new Corporation shall be subject to all the obligations and liabilities to which the Company was subject immediately before the appointed day and all other persons shall, as from the appointed day, have the same rights, powers and remedies against the new Corporation as they had against the Company immediately before the appointed day.
 
 6. Any proceeding or cause of action pending or existing immediately before the appointed day by or against the Company in respect of any right, interest, obligation or liability of the Company may be continued, or as the case may be, commenced and any determination of a court of law, tribunal or other authority or person may be enforced, by or against the new Corporation to the same extent that any such proceeding, cause of action or determination might have been continued, commenced or enforced by or against the Company if this Act had not been made.
 
@@ -582,7 +582,7 @@ Certain States Broadcasting Organisations
 
 8.(1) By virtue of this Act, there shall be deemed to have been vested, on the appointed day, by the new Corporation in any broadcasting organisation (corporate or unincorporated) owned or controlled by any State Government mentioned in the first column of the Table to this Schedule, the State broadcasting station located at the place or places mentioned in the second column thereof which, immediately before the appointed day, was vested in the old Corporation.
 
-(2) For the purposes of this paragraph, "State broadcasting station" means the broadcasting complex comprising the studios, transmitting stations, buildings, structures and ancillary works and all equipment and other assets (movable or immovable) used for the purpose of radio broadcasting by the station concerned.
+(2) For the purposes of this paragraph, "State broadcasting station" means the broadcasting complex comprising the studios, transmitting stations, buildings, structures and ancillary works and all equipment and other assets (movable or immovable) used for the purpose of radio broadcasting by the station concerned.
 
 9. The provisions of paragraph 2 and 3 of this Schedule shall apply mutatis mutandis between the new Corporation and any affected organisation under paragraph 7 of this Schedule or, as the case may require, between the new Corporation and any broadcasting organisation under paragraph 8 of this Schedule as they apply between the old Corporation and the new Corporation.
 
@@ -618,19 +618,19 @@ Miscellaneous and Supplementary
 
 17. In this Schedule-
 
-"the appointed day" means the day of coming into operation of this Act;
+"the appointed day" means the day of coming into operation of this Act;
 
-"the Company" has the meaning assigned thereto by paragraph 4 of this Schedule;
+"the Company" has the meaning assigned thereto by paragraph 4 of this Schedule;
 
-"the new Corporation" has the meaning assigned thereto by paragraph 1 of this Schedule;
+"the new Corporation" has the meaning assigned thereto by paragraph 1 of this Schedule;
 
-"the old Corporation" has the meaning assigned thereto by paragraph 1 of this Schedule.
+"the old Corporation" has the meaning assigned thereto by paragraph 1 of this Schedule.
 
 [Paragraph 8.]
 
 TABLE
 
-Location or location  of  State Broadcasting Station of the States dissolved Nigeria BroadcastingCorporation
+Location or location of State Broadcasting Station of the States dissolved Nigeria BroadcastingCorporation
 
 (1) Bauchi ……………………………………………. Bauchi
 
@@ -666,7 +666,7 @@ Location or location  of  State Broadcasting Station of the States dissolved 
 
 (17) Sokoto …………………………………………………………… Sokoto
 
-(18) Yobe………………………………………………………………   Yola
+(18) Yobe……………………………………………………………… Yola
 
 FEDERAL RADIO CORPORATION OF NIGERIA ACT
 

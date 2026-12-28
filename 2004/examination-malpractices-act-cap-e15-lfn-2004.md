@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -56,7 +56,7 @@ An Act to create offences relating to examination malpractices and to prescribe 
 
 [1999 No. 33.]
 
-[10th May, 1999]     [Commencement. ]
+[10th May, 1999] [Commencement. ]
 
 ### PART I
 
@@ -66,11 +66,11 @@ Offences
 
 (1) A person who, in anticipation of, before or at any examination-
 
-(a) by any fraudulent trick or device or in abuse of his office or with intent to unjustly enrich himself or any other person procures any question paper produced or intended for use at any examination of persons, whether or not the question paper concerned is proved to be false, not genuine or not related to the examination in question; or
+(a) by any fraudulent trick or device or in abuse of his office or with intent to unjustly enrich himself or any other person procures any question paper produced or intended for use at any examination of persons, whether or not the question paper concerned is proved to be false, not genuine or not related to the examination in question; or
 
 (b) by any false pretence or with intent to cheat or secure any unfair advantage for himself or any other person, procures from or induces any other person to deliver to himself or another person any question paper intended for use at any examination; or
 
-(c) by any false pretence or with intent to cheat or unjustly enrich himself or any other person buys, sells, procures or otherwise deals with any question paper intended for use or   represented as a genuine question paper in respect of any particular examination; or
+(c) by any false pretence or with intent to cheat or unjustly enrich himself or any other person buys, sells, procures or otherwise deals with any question paper intended for use or represented as a genuine question paper in respect of any particular examination; or
 
 (d) fraudulently or with intent to cheat or secure any unfair advantage for himself or any other person or in abuse of his office, procures, sells, buys or otherwise deals with any question paper intended for the examination of persons at any examination, commits an offence.
 
@@ -80,7 +80,7 @@ Offences
 
 (b) in the case of a principal, teacher, an invigilator, a supervisor, an examiner, or an agent or employee of the examination body concerned with the conduct of an examination, to imprisonment for a term of four years without the option of a fine; and
 
-(c) in any other case, to imprisonment for a term of three years  without the option of a fine.
+(c) in any other case, to imprisonment for a term of three years without the option of a fine.
 
 (3) Where the person accused of the offence is an employee of an examination body concerned with the conduct of examinations or a head teacher, teacher or other person entrusted with the safety and security of question papers, he shall be proceeded against and punished as provided in this section, notwithstanding that the question paper concerned is proved not to be live, genuine or does not relate to the examination concerned.
 
@@ -94,19 +94,19 @@ A candidate who, at any examination, by any fraudulent trick or device or with i
 
 (a) falsely represents himself to be a candidate sitting for the examination; or
 
-(b) writes or attempts to write a paper in the name of some other person whether that name is the     name of a person living or dead, commits an offence.
+(b) writes or attempts to write a paper in the name of some other person whether that name is the name of a person living or dead, commits an offence.
 
 (2) A person guilty of an offence under subsection (1) of this section is liable on conviction-
 
-(a) in the case of a person under the age of 18 years, to a fine of N100,000 or imprisonment for a  term not exceeding three years or to both such fine and imprisonment;
+(a) in the case of a person under the age of 18 years, to a fine of N100,000 or imprisonment for a term not exceeding three years or to both such fine and imprisonment;
 
-(b) in the case of a principal, teacher, an invigilator, a supervisor, an examiner, or an agent or employee of the examination body concerned with the conduct of an examination, to            imprisonment for a term of 4 years without the option of a fine; and
+(b) in the case of a principal, teacher, an invigilator, a supervisor, an examiner, or an agent or employee of the examination body concerned with the conduct of an examination, to imprisonment for a term of 4 years without the option of a fine; and
 
 (c) in any other case, to imprisonment for a term of three years without the option of a fine.
 
 (3) A person who alters or in any other way tampers with a document which has been issued to a candidate in relation to an examination, so that the person is taken to be the candidate, commits an offence and is liable on conviction-
 
-(a) in the case of a person under the age of eighteen years, to a fine of N100,000 or imprisonment  for a term not exceeding three years or to both such fine and imprisonment;
+(a) in the case of a person under the age of eighteen years, to a fine of N100,000 or imprisonment for a term not exceeding three years or to both such fine and imprisonment;
 
 (b) in the case of a principal, teacher, an invigilator, a supervisor, an examiner, or an agent or employee of the examination body concerned with the conduct of the examination, to imprisonment for a term of four years without the option of a fine; and
 
@@ -114,17 +114,17 @@ A candidate who, at any examination, by any fraudulent trick or device or with i
 
 4. Orderliness at examinations
 
-(1        A candidate at an examination who leaves the examination hall or any other place appointed for the examination, and mixes up with any other person with intent to cheat or secure any unfair advantage for himself or any other person in the examination, commits an offence and is liable on conviction to a fine not exceeding N50,000 or imprisonment for a term not exceeding three years or to both such fine and imprisonment and, in addition, the candidate shall not be allowed to re-enter the examination hall or any other place to continue with that examination.
+(1 A candidate at an examination who leaves the examination hall or any other place appointed for the examination, and mixes up with any other person with intent to cheat or secure any unfair advantage for himself or any other person in the examination, commits an offence and is liable on conviction to a fine not exceeding N50,000 or imprisonment for a term not exceeding three years or to both such fine and imprisonment and, in addition, the candidate shall not be allowed to re-enter the examination hall or any other place to continue with that examination.
 
 (2) A person who-
 
-(a) without lawful excuse, with intent to aid a candidate to cheat or secure any unfair advantage   for himself or any other person at the examination, communicates or attempts to communicate to the candidate any information relating to any question paper in the examination; or
+(a) without lawful excuse, with intent to aid a candidate to cheat or secure any unfair advantage for himself or any other person at the examination, communicates or attempts to communicate to the candidate any information relating to any question paper in the examination; or
 
-(b) not being involved in the conduct of the examination, is found in or near the examination hall  or any other place appointed for the examination with intent to aid a candidate to cheat or   secure an unfair advantage for a candidate at the examination, commits an offence.
+(b) not being involved in the conduct of the examination, is found in or near the examination hall or any other place appointed for the examination with intent to aid a candidate to cheat or secure an unfair advantage for a candidate at the examination, commits an offence.
 
 (3) A person guilty of an offence under subsection (2) of this section is liable on conviction-
 
-(a) in the case of a person under the age of eighteen years, to a fine of N100,000 or imprisonment    for a term not exceeding three years or to both such fine and imprisonment;
+(a) in the case of a person under the age of eighteen years, to a fine of N100,000 or imprisonment for a term not exceeding three years or to both such fine and imprisonment;
 
 (b) in the case of a principal, teacher, an invigilator, a supervisor, an examiner, or an agent or employee of the examination body concerned with the conduct of an examination, to imprisonment for a term of four years without the option of a fine; and
 
@@ -134,7 +134,7 @@ A candidate who, at any examination, by any fraudulent trick or device or with i
 
 (1) A person who, at or near an examination hall or any other place appointed for an examination-
 
-(a) has in his possession any offensive weapon or other material or uses any offensive weapon or  other material on any other person; or
+(a) has in his possession any offensive weapon or other material or uses any offensive weapon or other material on any other person; or
 
 (b) acts or incites any other person to act in a disorderly manner,
 
@@ -142,19 +142,19 @@ for the purpose of disrupting the conduct of an examination or of harming, intim
 
 (2) A person guilty of an offence under subsection (1) of this section is liable on conviction-
 
-(a) in the case of a person under the age of eighteen years, to a fine of N100,000 or imprisonment for a term not exceeding three years or to both such fine and                               imprisonment;
+(a) in the case of a person under the age of eighteen years, to a fine of N100,000 or imprisonment for a term not exceeding three years or to both such fine and imprisonment;
 
 (b) in the case of a principal, teacher, an invigilator, a supervisor, an examiner, or an agent or employee of the examination body concerned with the conduct of an examination, to imprisonment for a term of five years without the option of a fine; and
 
-(c) in any other case, to imprisonment for a term of four years without the option of a   fine.
+(c) in any other case, to imprisonment for a term of four years without the option of a fine.
 
 6. Conduct at examinations
 
 (1) A candidate who-
 
-(a) misconducts himself in an examination hall or any other place appointed for an examination;  or
+(a) misconducts himself in an examination hall or any other place appointed for an examination; or
 
-(b) fails to obey any lawful order of the supervisor, invigilator or agent of the examination     body concerned with the conduct of the examination, commits an offence and is liable on conviction to a fine not exceeding N50,000 or imprisonment for a term not exceeding three years or to both such fine and imprisonment.
+(b) fails to obey any lawful order of the supervisor, invigilator or agent of the examination body concerned with the conduct of the examination, commits an offence and is liable on conviction to a fine not exceeding N50,000 or imprisonment for a term not exceeding three years or to both such fine and imprisonment.
 
 (2) A person who contravenes the provisions of subsection (1) of this section may be removed from the examination hall or other place appointed for the examination by a police officer, the supervisor, invigilator or an agent of the examination body concerned with the conduct of the examination.
 
@@ -162,9 +162,9 @@ for the purpose of disrupting the conduct of an examination or of harming, intim
 
 A person who wilfully obstructs a supervisor, an invigilator or agent of the examination body concerned with the conduct of the examination or any other person in the performance of his duty at the examination, commits an offence and is liable on conviction-
 
-(a) in the case of a person under the age of eighteen years, to a fine of N100,000 or imprisonment   for a term not exceeding three years or to both such fine and imprisonment;
+(a) in the case of a person under the age of eighteen years, to a fine of N100,000 or imprisonment for a term not exceeding three years or to both such fine and imprisonment;
 
-(b) in the case of a principal, teacher, an invigilator, a supervisor, an examiner, or an agent   or   employee of the examination body concerned with the conduct of an examination, to  imprisonment for a term of five years without the option of a fine; and
+(b) in the case of a principal, teacher, an invigilator, a supervisor, an examiner, or an agent or employee of the examination body concerned with the conduct of an examination, to imprisonment for a term of five years without the option of a fine; and
 
 (c) inany other case, to imprisonment for a term of four years without the option of a fine.
 
@@ -176,13 +176,13 @@ A person who wilfully obstructs a supervisor, an invigilator or agent of the exa
 
 (b) fraudulently or without lawful order, alters or in any other way tampers with,
 
-the scores of a candidate as contained on a result slip or certificate duly issued by an  examination body, commits an offence.
+the scores of a candidate as contained on a result slip or certificate duly issued by an examination body, commits an offence.
 
 (2) A person guilty of an offence under subsection (1) of this section is liable on conviction-
 
-(a) in the case of a person under the age of eighteen years, to a fine of N100,000 or imprisonment   for a term not exceeding three years or to both such fine and imprisonment;
+(a) in the case of a person under the age of eighteen years, to a fine of N100,000 or imprisonment for a term not exceeding three years or to both such fine and imprisonment;
 
-(b) in the case of a principal, teacher, an invigilator, a supervisor, an examiner, or an agent or   employee of the examination body concerned with the conduct of an examination, to imprisonment for a term of five years without the option of a fine; and
+(b) in the case of a principal, teacher, an invigilator, a supervisor, an examiner, or an agent or employee of the examination body concerned with the conduct of an examination, to imprisonment for a term of five years without the option of a fine; and
 
 (c) in any other case, to imprisonment for a term of four years without the option of a fine.
 
@@ -200,9 +200,9 @@ commits an offence and is liable on conviction to a fine not exceeding N50,000 o
 
 (2) A person-
 
-(a) employed to mark examination papers, who, without lawful excuse, alters or   otherwise tampers or attempts to alter or tamper with the scores of a candidate as recorded by another person; or
+(a) employed to mark examination papers, who, without lawful excuse, alters or otherwise tampers or attempts to alter or tamper with the scores of a candidate as recorded by another person; or
 
-(b) employed by an examination body, who before, during or after an examination,  fraudulently or without lawful authority, alters or otherwise tampers with the scores  of a  candidate or aids or abets any candidate to cheat at an examination,
+(b) employed by an examination body, who before, during or after an examination, fraudulently or without lawful authority, alters or otherwise tampers with the scores of a candidate or aids or abets any candidate to cheat at an examination,
 
 commits an offence and is liable on conviction to imprisonment for a term of four years without the option of a fine.
 
@@ -216,7 +216,7 @@ A person who-
 
 (b) attempts to commit an offence or is an accessory before or after the fact to an act or omission which constitutes an offence; or
 
-(c) incites, procures or induces any other person by any means whatsoever to commit an              offence,
+(c) incites, procures or induces any other person by any means whatsoever to commit an offence,
 
 under this Act, commits the offence and is liable on conviction to the same punishment as is prescribed for that offence under this Act.
 
@@ -234,7 +234,7 @@ Where an offence under this Act which has been committed by a body corporate is 
 
 (b) be attributable to any neglect on the part of,
 
-a director, manager, secretary or other similar officer of the body corporate, or any person  purporting to act in any such capacity, he, as well as the body corporate, where practicable, shall be deemed to have committed that offence and shall be liable to be proceeded against    and punished accordingly.
+a director, manager, secretary or other similar officer of the body corporate, or any person purporting to act in any such capacity, he, as well as the body corporate, where practicable, shall be deemed to have committed that offence and shall be liable to be proceeded against and punished accordingly.
 
 ### PART II
 
@@ -250,7 +250,7 @@ Subject to section 13 of this Act, the Federal High Court (in this Act referred 
 
 (a) jurisdiction to try offenders under this Act;
 
-(b) power, notwithstanding anything to the contrary in any other enactment, to impose the              penalties provided for offences in this Act.
+(b) power, notwithstanding anything to the contrary in any other enactment, to impose the penalties provided for offences in this Act.
 
 15. Pending proceedings, etc.
 
@@ -264,11 +264,11 @@ Subject to section 13 of this Act, the Federal High Court (in this Act referred 
 
 (1) Notwithstanding the provisions of this Act, an examination body shall have the power to-
 
-(a) withhold, suspend or cancel the results of a candidate or ban or blacklist a   candidate from  taking its examinations if it is satisfied that the candidate has engaged  in any  form of   examination malpractice;
+(a) withhold, suspend or cancel the results of a candidate or ban or blacklist a candidate from taking its examinations if it is satisfied that the candidate has engaged in any form of examination malpractice;
 
-(b) withdraw recognition, suspend, ban or blacklist or place on probation a school or an examination centre if it is satisfied that the school or examination centre is involved in any form  of examination malpractice;
+(b) withdraw recognition, suspend, ban or blacklist or place on probation a school or an examination centre if it is satisfied that the school or examination centre is involved in any form of examination malpractice;
 
-(c) remove the name of, or withhold payment to a supervisor or an invigilator or any other official  employed in the conduct of an examination if it is satisfied that the supervisor or invigilator or official has contributed to an examination malpractice.
+(c) remove the name of, or withhold payment to a supervisor or an invigilator or any other official employed in the conduct of an examination if it is satisfied that the supervisor or invigilator or official has contributed to an examination malpractice.
 
 (2) An examination body may, in exercise of its powers under this section, circulate the name of an offending candidate, supervisor, invigilator, official, school or examination centre to other examination bodies which may impose similar punishment.
 
@@ -276,9 +276,9 @@ Subject to section 13 of this Act, the Federal High Court (in this Act referred 
 
 Notwithstanding the provisions of any other enactment conferring power to search, if the Court is satisfied that there is a reasonable ground to suspect that there may be found in any building or other place whatsoever, any question paper, examination paper, score sheet or information in any other form whatsoever which, in its opinion, is or may be material to the subject-matter of any trial under this Act, it may issue a warrant authorising any police officer or any member of the armed forces or of any of the security agencies to-
 
-(a) enter, if necessary by force, the building or other place and every part of the building   or place; and
+(a) enter, if necessary by force, the building or other place and every part of the building or place; and
 
-(b) search for, seize and remove any question paper, examination paper, score sheet or  information found in the building or place.
+(b) search for, seize and remove any question paper, examination paper, score sheet or information found in the building or place.
 
 18. Repeal of section 3 (16)
 

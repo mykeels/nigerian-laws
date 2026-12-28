@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -12,7 +12,7 @@ Constitution and Functions of the University and its constituent Bodies, etc.
 
 4. Functions of the Chancellor and Pro-Chancellor.
 
-5. Composition of the Council.
+5. Composition of the Council.
 
 6. Functions of the Council and its Finance and General Purposes Committee.
 
@@ -24,7 +24,7 @@ Transfer of property, etc., to the University
 
 9. Transfer of property, functions, etc.
 
-Statutes of the University  10. Power of University to make statutes.
+Statutes of the University 10. Power of University to make statutes.
 
 1 I. Mode of exercising power to make statutes.
 
@@ -80,15 +80,15 @@ University of Jos Statute No.1
 
 UNIVERSITY OF JOS ACT
 
-An Act to provide for the establishment and incorporation of the University of Jos and to make comprehensive provisions for its due administration.
+An Act to provide for the establishment and incorporation of the University of Jos and to make comprehensive provisions for its due administration.
 
 [1979 No. 82.]
 
-[28th September, 1979]     [Commencement.]
+[28th September, 1979] [Commencement.]
 
 Constitution and Functions of the University and its constituent bodies, etc.
 
-1. Incorporation and objects of the University of Jos
+1. Incorporation and objects of the University of Jos
 
 (1) There is hereby established a University to be known as the University of Jos (in this Act referred to as "the University") which shall be a body corporate with perpetual succession and a common seal.
 
@@ -124,7 +124,7 @@ Constitution and Functions of the University and its constituent bodies, etc.
 
 (g) the faculties, schools, institutes and other teaching and research units of the University;
 
-(h) the persons holding the offices constituted by the First Schedule to this Act other than those mentioned in paragraphs (a) to (c) ofthis subsection;
+(h) the persons holding the offices constituted by the First Schedule to this Act other than those mentioned in paragraphs (a) to (c) ofthis subsection;
 
 (i) all graduates and undergraduates; and
 
@@ -138,7 +138,7 @@ Constitution and Functions of the University and its constituent bodies, etc.
 
 (1) For the carrying out of its objects as specified in section 1 of this Act, the University shall have power-
 
-(a    to establish such campuses, colleges, faculties, institutes, schools, extra-mural departments and other teaching and research units within the University as may from time to time seem necessary or desirable subject to the approval of the National Universities Commission;
+(a to establish such campuses, colleges, faculties, institutes, schools, extra-mural departments and other teaching and research units within the University as may from time to time seem necessary or desirable subject to the approval of the National Universities Commission;
 
 (b) to institute professorships, readerships, lectureships and other posts and offices and to make appointments thereto;
 
@@ -146,11 +146,11 @@ Constitution and Functions of the University and its constituent bodies, etc.
 
 (d) to provide for the discipline and welfare of members of the University;
 
-(e) to hold examinations and grant degrees, diplomas, certificates and other distinctions  to persons who have pursued a course of study approved by the University and have satisfied such other requirements as the University may lay down;
+(e) to hold examinations and grant degrees, diplomas, certificates and other distinctions to persons who have pursued a course of study approved by the University and have satisfied such other requirements as the University may lay down;
 
 (f) to grant honorary degrees, fellowships or academic titles;
 
-(g) to demand and receive from any student or any other person attending the University  for the purposes of instruction such fees as the University may from time to time determine subject to the overall directives of the Minister;
+(g) to demand and receive from any student or any other person attending the University for the purposes of instruction such fees as the University may from time to time determine subject to the overall directives of the Minister;
 
 (h) subject to section 20 of this Act, to acquire, hold, grant, charge or otherwise deal with or dispose of movable and immovable property wherever situate;
 
@@ -162,7 +162,7 @@ Constitution and Functions of the University and its constituent bodies, etc.
 
 (l) to hold public lectures and to undertake printing, publishing and book selling;
 
-(m) subject to any limitations or conditions imposed by statute, to invest any moneys  appertaining to the University by way of endowment, whether for general or special purposes, and such other moneys as may not be immediately required for current expenditure, in any investments or securities or in the purchase or  improvement of land, with power from time to time to vary any such investments, and to deposit any moneys for the time being uninvested with any bank on deposit or current account;
+(m) subject to any limitations or conditions imposed by statute, to invest any moneys appertaining to the University by way of endowment, whether for general or special purposes, and such other moneys as may not be immediately required for current expenditure, in any investments or securities or in the purchase or improvement of land, with power from time to time to vary any such investments, and to deposit any moneys for the time being uninvested with any bank on deposit or current account;
 
 (n) to borrow, whether on interest or not and if need be upon the security of any or all the property, movable or immovable, of the University, such moneys as the Council may from time to time in its discretion find it necessary or expedient to borrow or to guarantee, any loan, advances or credit facilities;
 
@@ -208,19 +208,19 @@ The Council of the University shall consist of-
 
 (1) Subject to the provisions of this Act relating to the Visitor, the Council shall be the governing body of the University and shall be charged with the general control and superintendence of the policy, finances and property of the University, including its public relations.
 
-(2) There shall be a committee of the Council, to be known as the Finance and General  Purposes Committee, which shall, subject to the directions of the Council, exercise control over the property and expenditure of the University and perform such other functions of the Council as the Council may from time to time delegate to it.
+(2) There shall be a committee of the Council, to be known as the Finance and General Purposes Committee, which shall, subject to the directions of the Council, exercise control over the property and expenditure of the University and perform such other functions of the Council as the Council may from time to time delegate to it.
 
 (3) Provision shall be made by statute with respect to the constitution of the Finance and General Purposes Committee.
 
 (4) The Council shall ensure that proper accounts of the University are kept and that the accounts of the University are audited annually by auditors appointed by the Council from the list and in accordance with guidelines supplied by the Auditor-General for the Federation; and that an annual report is published by the University together with certified copies of the said accounts as audited.
 
-(5) Subject to this Act and the statutes, the Council and the Finance and General Purposes Committee may each make rules for the purpose of exercising any of their respective functions or of regulating their own procedure.
+(5) Subject to this Act and the statutes, the Council and the Finance and General Purposes Committee may each make rules for the purpose of exercising any of their respective functions or of regulating their own procedure.
 
 (6) Rules made under subsection (5) of this section by the Finance and General Purposes Committee shall not come into force unless approved by the Council; and in so far and to the extent that any rules so made by that committee conflict with any directions given by the Council (whether before or after the coming into force of the rules in question), the directions of the Council shall prevail.
 
 (7) There shall be paid to the members respectively of the Council, of the Finance and General Purposes Committee and of any other committee set up by the Council, allowances in respect of travelling and other reasonable expenses, at such rates as may from time to time be fixed by the Council.
 
-(8) The Council shall meet as and when necessary for the performance of its functions under  this Act, and shall meet at least three times in every year.
+(8) The Council shall meet as and when necessary for the performance of its functions under this Act, and shall meet at least three times in every year.
 
 (9) If requested in writing by any five members of the Council, the chairman shall within 28 days after the receipt of such request call a meeting of the Council. The request shall specify the business to be considered at the meeting and no business not so specified shall be transacted at that meeting.
 
@@ -232,7 +232,7 @@ The Council of the University shall consist of-
 
 (a) the establishment, organisation and control of campuses, colleges, faculties, departments, schools, institutes and other teaching and research units of the University, and the allocation of responsibility for different branches of learning;
 
-(b    the organisation and control of courses of study at the University and of the examinations held in conjunction with those courses, including the appointment of examiners, both internal and external;
+(b the organisation and control of courses of study at the University and of the examinations held in conjunction with those courses, including the appointment of examiners, both internal and external;
 
 (c) the award of degrees, and such other qualifications as may be prescribed, in connection with examinations held as aforesaid;
 
@@ -250,7 +250,7 @@ The Council of the University shall consist of-
 
 (4) Subject to this Act and the statutes, the Senate may make regulations for the purpose of exercising any function conferred on it either by the foregoing provisions of this section or otherwise or for the purpose of making provision for any matter for which provision by regulations is authorised or required by this Act or by statute.
 
-(5) Regulations shall provide that at least one of the persons appointed as the examiners  at each final or professional examination held in conjunction with any course of study at the University is not a teacher at the University but is a teacher of the branch of learning to which the course relates at some other university of high repute.
+(5) Regulations shall provide that at least one of the persons appointed as the examiners at each final or professional examination held in conjunction with any course of study at the University is not a teacher at the University but is a teacher of the branch of learning to which the course relates at some other university of high repute.
 
 (6) Subject to a right of appeal to the Council from a decision of the Senate under this subsection, the Senate may deprive any person of any degree, diploma or other award of the University which has been conferred upon him if after due enquiry he is shown to have been guilty of dishonourable or scandalous conduct in gaining admission into the University or obtaining that award.
 
@@ -258,7 +258,7 @@ The Council of the University shall consist of-
 
 (1) The Vice-Chancellor shall, in relation to the University, take precedence before all other members of the University except the Chancellor and, subject to section 4 of this Act, except the Pro-Chancellor and any other person for the time being acting as chairman of the Council.
 
-(2) Subject to sections 6, 7 and 14 of this Act, the Vice-Chancellor shall have the general function, in addition to any other functions conferred on him by this Act or otherwise, of directing the activities of the University, and shall to the exclusion of any other person or authority be the Chief Executive and Academic Officer of the University and ex-officio Chairman of the Senate.
+(2) Subject to sections 6, 7 and 14 of this Act, the Vice-Chancellor shall have the general function, in addition to any other functions conferred on him by this Act or otherwise, of directing the activities of the University, and shall to the exclusion of any other person or authority be the Chief Executive and Academic Officer of the University and ex-officio Chairman of the Senate.
 
 Transfer of property, etc., to the University
 
@@ -312,7 +312,7 @@ Statutes of the University
 
 12. Proof of statutes
 
-A statute may be proved in any court by the production of a copy thereof bearing or having affixed to it a certificate purporting to be signed by the Vice-Chancellor or the Registrar to the effect that the copy is a true copy of a statute of the University.
+A statute may be proved in any court by the production of a copy thereof bearing or having affixed to it a certificate purporting to be signed by the Vice-Chancellor or the Registrar to the effect that the copy is a true copy of a statute of the University.
 
 13. Power of Visitor to decide meaning of statues
 
@@ -320,7 +320,7 @@ A statute may be proved in any court by the production of a copy thereof bearing
 
 (2) The decision of the Visitor on any matter referred to him under this section shall be binding upon the authorities, staff and students of the University, and where any question as to the meaning of any provision of a statute has been decided by the Visitor under this section, no question as to the meaning of that provision shall be entertained by any court of law in Nigeria:
 
-Provided that nothing in this subsection shall affect any power of a court of competent jurisdiction to determine whether any provision of a statute is wholly or partly void as being ultra vires or as being inconsistent with the Constitution of the Federal Republic of Nigeria, 1999.
+Provided that nothing in this subsection shall affect any power of a court of competent jurisdiction to determine whether any provision of a statute is wholly or partly void as being ultra vires or as being inconsistent with the Constitution of the Federal Republic of Nigeria, 1999.
 
 (3) Subsections (1) and (2) of this section shall apply in relation to any doubt or dispute as to whether any matter is for the purposes of this Act an academic or a non-academic matter as they apply in relation to any such doubt or dispute as is mentioned insubsection (1) of this section; and accordingly the references in subsection (2) of thissection to any question as to the meaning of any provision of a statute shall include references to any question as to whether any matter is for the said purposes an academic or a non-academic matter.
 
@@ -328,7 +328,7 @@ Provided that nothing in this subsection shall affect any power of a court of co
 
 It shall be the duty of the bodies and persons comprising the University-
 
-(a) to make available to the Visitor, and to any other persons conducting a visitation  in pursuance of this section, such facilities and assistance as he or they may reasonably require for the purposes of a visitation; and
+(a) to make available to the Visitor, and to any other persons conducting a visitation in pursuance of this section, such facilities and assistance as he or they may reasonably require for the purposes of a visitation; and
 
 (b) to give effect to any instructions consistent with the provisions of this Act which may be given by the Visitor in consequence of a visitation.
 
@@ -346,33 +346,33 @@ It shall be the duty of the bodies and persons comprising the University-
 
 (b) afford him an opportunity of making representations in person on the matter to the Council; and
 
-(c) if he or any three members of the Council so request within the period of one  month beginning with the date of the notice, make arrangements-
+(c) if he or any three members of the Council so request within the period of one month beginning with the date of the notice, make arrangements-
 
 (i) for a joint committee of the Council and the Senate to investigate the matter and to report on it to the Council; and
 
 (ii) for the person in question to be afforded an opportunity of appearing before and being heard by the investigating committee with respect to the matter, and if the Council, after considering the report of the investigating committee, is satisfied that the person in question should be removed as aforesaid, the Council may so remove him by an instrument in writing signed on the directions of the Council.
 
-(2) The Vice-Chancellor may, in a case of misconduct by a member of the staff which in the opinion of the Vice-Chancellor is prejudicial to the interests of the University, suspend such member and any such suspension shall forthwith be reported to the Council.
+(2) The Vice-Chancellor may, in a case of misconduct by a member of the staff which in the opinion of the Vice-Chancellor is prejudicial to the interests of the University, suspend such member and any such suspension shall forthwith be reported to the Council.
 
-(3) For good cause, any member of staff may be suspended from his duties or his appointment may be terminated by Council; and for the purposes of this subsection "good cause" means-
+(3) For good cause, any member of staff may be suspended from his duties or his appointment may be terminated by Council; and for the purposes of this subsection "good cause" means-
 
 (a) conviction for any offence which the Council considers to be such as to render the person concerned unfit for the discharge of the functions of his office; or
 
 (b) any physical or mental incapacity which the Council, after obtaining medical advice, considers to be such as to render the person concerned unfit to continue to hold his office; or
 
-(c) conduct of a scandalous or other disgraceful nature which the Council considers to be such as to render the person concerned unfit to continue to hold his office; or
+(c) conduct of a scandalous or other disgraceful nature which the Council considers to be such as to render the person concerned unfit to continue to hold his office; or
 
-(d) conduct which the Council considers to be such as to constitute failure or inability  of the person concerned to discharge the functions of his office or to comply with the terms and conditions of his service.
+(d) conduct which the Council considers to be such as to constitute failure or inability of the person concerned to discharge the functions of his office or to comply with the terms and conditions of his service.
 
 (4) Any person suspended pursuant to subsection (2) or (3) of this section shall be on half pay and the Council shall, before the expiration of a period of three months after the date of such suspension, consider the case against that person and come to a decision as to-
 
-(a) whether to continue such person's suspension and if so, on what terms (including  the proportion of his emoluments to be paid to him);
+(a) whether to continue such person's suspension and if so, on what terms (including the proportion of his emoluments to be paid to him);
 
 (b) whether to reinstate such person, in which case the Council shall restore his full emoluments to him with effect from the date of suspension; or
 
 (c) whether to terminate the appointment of the person concerned, in which case such a person will be entitled to the proportion of his emoluments withheld during the period of suspension; or
 
-(d) whether to take such lesser disciplinary action against such person (including the restoration of such proportion of his emoluments that might have been withheld) as the Council may determine, and in any case where the Council, pursuant to this section, decides to continue a person's suspension or decides to take further disciplinary action against a person, the Council shall before the expiration of a period of three months from such decision come to a final determination in respect of the case concerning any such person.
+(d) whether to take such lesser disciplinary action against such person (including the restoration of such proportion of his emoluments that might have been withheld) as the Council may determine, and in any case where the Council, pursuant to this section, decides to continue a person's suspension or decides to take further disciplinary action against a person, the Council shall before the expiration of a period of three months from such decision come to a final determination in respect of the case concerning any such person.
 
 (5) It shall be the duty of the person by whom an instrument of removal is signed in pursuance of subsection (1) of this section to use his best endeavours to cause a copy of the instrument to be served as soon as reasonably practicable on the person to whom it relates.
 
@@ -388,7 +388,7 @@ It shall be the duty of the bodies and persons comprising the University-
 
 (1) Subject to the provisions of this section, where it appears to the Vice-Chancellor that any student of the University has been guilty of misconduct, the Vice-Chancellor may, without prejudice to any other disciplinary powers conferred on him by statute or regulations, direct-
 
-(a) that the student shall not, during such period as may be specified in the  direction, participate in such activities of the University, or make use of such facilities of the  University, as may be so specified; or
+(a) that the student shall not, during such period as may be specified in the direction, participate in such activities of the University, or make use of such facilities of the University, as may be so specified; or
 
 (b) that the activities of the student shall, during such period as may be specified in the direction, be restricted in such manner as may be so specified; or
 
@@ -396,9 +396,9 @@ It shall be the duty of the bodies and persons comprising the University-
 
 (d) that the student be expelled from the University.
 
-(2) Where a direction is given under subsection (1) (c) or (d) ofthis section in respect of any student, the student may, within the prescribed period and in the prescribed manner, appeal from the direction to the Council; and where such an appeal is brought, the Council shall, after causing such inquiry to be made in the matter as the Council considers just, either confirm or set aside the direction or modify it in such manner as the Council thinks fit.
+(2) Where a direction is given under subsection (1) (c) or (d) ofthis section in respect of any student, the student may, within the prescribed period and in the prescribed manner, appeal from the direction to the Council; and where such an appeal is brought, the Council shall, after causing such inquiry to be made in the matter as the Council considers just, either confirm or set aside the direction or modify it in such manner as the Council thinks fit.
 
-(3) The fact that an appeal from a direction is brought in pursuance of the last fore- going subsection shall not affect the question of the direction while the appeal is pending.
+(3) The fact that an appeal from a direction is brought in pursuance of the last fore- going subsection shall not affect the question of the direction while the appeal is pending.
 
 (4) The Vice-Chancellor may delegate his powers under this section to a disciplinary board consisting of such members of the University as he may nominate.
 
@@ -410,13 +410,13 @@ Miscellaneous and general
 
 19. Exclusion of discrimination on account of race, religion, etc.
 
-No person shall be required to satisfy requirements as to any of the following matters, that is to say, race (including ethnic grouping), sex, place of birth or of family origin, or religious or political persuasion, as a condition of becoming or continuing to be a student at the University, the holder of any degree of the University or of any appointment or employment at the University, or a member of anybody established by virtue of this Act; and no person shall be subjected to any disadvantage or accorded any advantage in relation of the University, by reference to any of those matters:
+No person shall be required to satisfy requirements as to any of the following matters, that is to say, race (including ethnic grouping), sex, place of birth or of family origin, or religious or political persuasion, as a condition of becoming or continuing to be a student at the University, the holder of any degree of the University or of any appointment or employment at the University, or a member of anybody established by virtue of this Act; and no person shall be subjected to any disadvantage or accorded any advantage in relation of the University, by reference to any of those matters:
 
-Provided that nothing in this section shall be construed as preventing the University from  imposing any disability or restriction on any of the aforementioned persons where such person wilfully refuses or fails on grounds of religious belief to undertake any duty generally and uniformly imposed on all such persons or any group of them which duty, having regard to its nature and the special circumstances pertaining thereto, is in the opinion of the University reasonably justifiable in the national interest.
+Provided that nothing in this section shall be construed as preventing the University from imposing any disability or restriction on any of the aforementioned persons where such person wilfully refuses or fails on grounds of religious belief to undertake any duty generally and uniformly imposed on all such persons or any group of them which duty, having regard to its nature and the special circumstances pertaining thereto, is in the opinion of the University reasonably justifiable in the national interest.
 
 20. Restriction on disposal of land by University
 
-Without prejudice to the provisions of the Land Use Act, the University shall not dispose of  or charge any land or an interest in any land (including any land transferred to the University by this Act) except with the prior written consent, either general or special of the President:
+Without prejudice to the provisions of the Land Use Act, the University shall not dispose of or charge any land or an interest in any land (including any land transferred to the University by this Act) except with the prior written consent, either general or special of the President:
 
 Provided that such consent shall not be required in the case of any lease or tenancy at a rack-rent for a term not exceeding 21 years of any lease or tenancy to a member of the University for residential purposes.
 
@@ -426,7 +426,7 @@ Except as may be otherwise provided by statute or by regulations, the quorum and
 
 22. Appointment of committees, etc.
 
-(1) Any body of persons established by this Act shall, without prejudice to the generality of the powers of that body, have power to appoint committees, which need not consist exclusively of members of that body, and to authorise a committee established by it-
+(1) Any body of persons established by this Act shall, without prejudice to the generality of the powers of that body, have power to appoint committees, which need not consist exclusively of members of that body, and to authorise a committee established by it-
 
 (a) to exercise, on its behalf, such of its functions as it may determine;
 
@@ -434,7 +434,7 @@ Except as may be otherwise provided by statute or by regulations, the quorum and
 
 and may direct whether or not co-opted members (if any) shall be entitled to vote in that committee.
 
-(2) Any two or more such bodies may arrange for the holding of joint meetings of those bodies, or for the appointment of committees consisting of members of those bodies, for the purpose of considering any matter within the competence of those bodies or any of them, and either of dealing with it or of reporting on it to those bodies or any of them.
+(2) Any two or more such bodies may arrange for the holding of joint meetings of those bodies, or for the appointment of committees consisting of members of those bodies, for the purpose of considering any matter within the competence of those bodies or any of them, and either of dealing with it or of reporting on it to those bodies or any of them.
 
 (3) Except as may be otherwise provided by statute or by regulations, the quorum and procedure of a committee established or meeting held in pursuance of this section shall be such as may be determined by the body or bodies which have decided to establish the committee or hold the meeting.
 
@@ -444,7 +444,7 @@ and may direct whether or not co-opted members (if any) shall be entitled to vot
 
 (b) enabling the Senate to empower any other body to make regulations or to award degrees or other qualifications.
 
-(5) The Pro-Chancellor and the Vice-Chancellor shall be members of every committee of which the members are wholly or partly appointed by the Council (other than a committee appointed to inquire into the conduct of the officer in question); and the Vice-Chancellor shall be a member of every committee of which the members are wholly or partly appointed by the Senate.
+(5) The Pro-Chancellor and the Vice-Chancellor shall be members of every committee of which the members are wholly or partly appointed by the Council (other than a committee appointed to inquire into the conduct of the officer in question); and the Vice-Chancellor shall be a member of every committee of which the members are wholly or partly appointed by the Senate.
 
 23. Retiring age of academic staff of the University
 
@@ -452,11 +452,11 @@ and may direct whether or not co-opted members (if any) shall be entitled to vot
 
 (2) A law or rule requiring a person to retire from the public service after serving for 35 years, shall not apply to an academic staff of the University.
 
-24. Special provisions relating to pension of professors      A person who retires as a professor having served-                                                                [1993 No. 11.]
+24. Special provisions relating to pension of professors A person who retires as a professor having served- [1993 No. 11.]
 
-(a) a minimum period of fifteen years as a professor in the University or continuously  in the service of a University in Nigeria up to the retiring age; and
+(a) a minimum period of fifteen years as a professor in the University or continuously in the service of a University in Nigeria up to the retiring age; and
 
-(b) who during the period of service was absent from the University only on approved  national or University assignments,shall be entitled to pension at a rate equivalent to his last annual salary and such allowances, as the Council may, from time to time, determine as qualifying for pension and gratuity, in addition to any other retirement benefits to which he may be entitled.
+(b) who during the period of service was absent from the University only on approved national or University assignments,shall be entitled to pension at a rate equivalent to his last annual salary and such allowances, as the Council may, from time to time, determine as qualifying for pension and gratuity, in addition to any other retirement benefits to which he may be entitled.
 
 25. Miscellaneous administrative provisions
 
@@ -470,59 +470,59 @@ and may direct whether or not co-opted members (if any) shall be entitled to vot
 
 (5) Any member of any such body who has a personal interest in any matter proposed to be considered by that body shall forthwith disclose his interest to the body and shall not vote on any question relating to that matter.
 
-(6) Nothing in section 12 of the Interpretation Act (which provides for the application, in relation to subordinate legislation, of certain incidental provisions) shall apply to statutes or regulations made in pursuance of this Act; but the power conferred by this Act to make statutes or regulations shall include power to revoke or vary any statute (including the Statute contained in the Third Schedule of this Act) or any regulation by a subsequent statute or, as the case may be, by a subsequent regulation, and statute and regulations may make different provision in relation to different circumstances.
+(6) Nothing in section 12 of the Interpretation Act (which provides for the application, in relation to subordinate legislation, of certain incidental provisions) shall apply to statutes or regulations made in pursuance of this Act; but the power conferred by this Act to make statutes or regulations shall include power to revoke or vary any statute (including the Statute contained in the Third Schedule of this Act) or any regulation by a subsequent statute or, as the case may be, by a subsequent regulation, and statute and regulations may make different provision in relation to different circumstances.
 
 [Cap. 123. Third Schedule.]
 
 (7) No stamp or other duty shall be payable in respect of any transfer of property to the University by virtue of sections 9 and 20 of this Act or the Second Schedule to this Act.
 
-(8) Any notice or other instrument authorised to be served by virtue of this Act may, without prejudice to any other mode of service, by post.
+(8) Any notice or other instrument authorised to be served by virtue of this Act may, without prejudice to any other mode of service, by post.
 
 26. Interpretation
 
 (1) In this Act, unless the context otherwise requires-
 
-"campus" means any campus which may be established by the University;
+"campus" means any campus which may be established by the University;
 
-"college" means any college which may be established by the University;
+"college" means any college which may be established by the University;
 
-"Council" means the Council established by this Act for the University;
+"Council" means the Council established by this Act for the University;
 
-"graduate" means a person on whom a degree (other than an honorary degree) has been conferred by the University;
+"graduate" means a person on whom a degree (other than an honorary degree) has been conferred by the University;
 
-"Minister" means the Minister charged with responsibility for higher education;
+"Minister" means the Minister charged with responsibility for higher education;
 
-"notice" means notice in writing;
+"notice" means notice in writing;
 
-"officer" does not include the Visitor;
+"officer" does not include the Visitor;
 
-"prescribed" means prescribed by statute or regulations;
+"prescribed" means prescribed by statute or regulations;
 
-"professor" means a person designated as a professor of the University in accordance with provision made in that behalf by statute or by regulations;
+"professor" means a person designated as a professor of the University in accordance with provision made in that behalf by statute or by regulations;
 
-"property" includes rights, liabilities and obligations;
+"property" includes rights, liabilities and obligations;
 
-"provisional council" means the provisional council appointed for the University by the Federal Executive Council with effect from I June 1976;
+"provisional council" means the provisional council appointed for the University by the Federal Executive Council with effect from I June 1976;
 
-"regulations" means the regulations made by the Senate or the Council;
+"regulations" means the regulations made by the Senate or the Council;
 
-"Senate" means the Senate of the University established pursuant to section 2 (1) (c) ofthis Act;
+"Senate" means the Senate of the University established pursuant to section 2 (1) (c) ofthis Act;
 
-"statute" means a statute made by the University under section 10 of this Act and in accordance with the provisions of section 11 of this Act; and
+"statute" means a statute made by the University under section 10 of this Act and in accordance with the provisions of section 11 of this Act; and
 
-"statutes" means all such statutes as are in force from time to time;
+"statutes" means all such statutes as are in force from time to time;
 
-"teacher" means a person holding a full time appointment as a member of the teaching or research staff of the University;
+"teacher" means a person holding a full time appointment as a member of the teaching or research staff of the University;
 
-"undergraduate" means a person in statu pupillari at the University, other than-
+"undergraduate" means a person in statu pupillari at the University, other than-
 
 (a) a graduate; and
 
 (b) a person of such description as may be prescribed for the purposes of this definition;
 
-"University" means the University of Jos as incorporated and constituted by this Act.
+"University" means the University of Jos as incorporated and constituted by this Act.
 
-(2) It is hereby declared that where in any provision of this Act it is laid down that proposals are to be submitted or a recommendation is to be made by one authority to  another through one or more intermediate authorities, it shall be the duty of every such intermediate authority to forward any proposals or recommendations received by it in pursuance of that provision to the appropriate authority; but any such intermediate authority may, if it thinks fit, forward therewith its own comments thereon.
+(2) It is hereby declared that where in any provision of this Act it is laid down that proposals are to be submitted or a recommendation is to be made by one authority to another through one or more intermediate authorities, it shall be the duty of every such intermediate authority to forward any proposals or recommendations received by it in pursuance of that provision to the appropriate authority; but any such intermediate authority may, if it thinks fit, forward therewith its own comments thereon.
 
 27. Short title
 
@@ -540,7 +540,7 @@ The Chancellor
 
 2. (1) The Chancellor shall hold office for a period of five years.
 
-(2) If it appears to the Visitor that the Chancellor should be removed from his office on the ground of misconduct or of inability to perform the functions of his office, the visitor may by notice in the Federal Gazette remove the Chancellor from office.
+(2) If it appears to the Visitor that the Chancellor should be removed from his office on the ground of misconduct or of inability to perform the functions of his office, the visitor may by notice in the Federal Gazette remove the Chancellor from office.
 
 The Pro-Chancellor
 
@@ -574,7 +574,7 @@ The Vice-Chancellor
 
 (b) two members of the Council, not being members of the Senate;
 
-(c) two members of the Senate who are professors, but who were not members of the Search Team, shall consider the candidates and persons on the short list drawn up under subparagraph (2) of this paragraph through an examination of their curriculum vitae and interaction with them, and recommend to the Council suitable candidates for further consideration.
+(c) two members of the Senate who are professors, but who were not members of the Search Team, shall consider the candidates and persons on the short list drawn up under subparagraph (2) of this paragraph through an examination of their curriculum vitae and interaction with them, and recommend to the Council suitable candidates for further consideration.
 
 (4) The Council shall select three candidates from among the candidates recommended to it under subparagraph (3) of this paragraph and may indicate its order of preference stating the reasons therefore and forward the names to the President.
 
@@ -588,7 +588,7 @@ The Vice-Chancellor
 
 (b) not confer on a person serving a first term of office as Vice-Chancellor before 1 January, 1993 any right to renewal of the appointment for a further term of four years.
 
-(8) The Vice-Chancellor may be removed from office by the Visitor after due consultation with the Council  and the Senate acting through the Minister of Education.
+(8) The Vice-Chancellor may be removed from office by the Visitor after due consultation with the Council and the Senate acting through the Minister of Education.
 
 Deputy Vice-Chancellors
 
@@ -616,9 +616,9 @@ Office of the Registrar
 
 6. (1) There shall be a Registrar, who shall be the Chief Administrative Officer of the University and shall be responsible to the Vice-Chancellor for the day-to-day administrative work of the University except as regards matters for which the Bursar is responsible in accordance with paragraph 7 (2) of this Schedule.
 
-(2) The person holding the office of the Registrar shall by virtue of that office be Secretary to the Council, the Senate, Congregation and Convocation.
+(2) The person holding the office of the Registrar shall by virtue of that office be Secretary to the Council, the Senate, Congregation and Convocation.
 
-(3) The Registrar shall hold office for such period and on such terms as to the emoluments of his office  and otherwise as may be specified.
+(3) The Registrar shall hold office for such period and on such terms as to the emoluments of his office and otherwise as may be specified.
 
 Other Principal Officers of the University
 
@@ -630,7 +630,7 @@ Other Principal Officers of the University
 
 (2) The Bursar shall be the Chief Financial Officer of the University and be responsible to the Vice-Chancellor for the day-to-day administration and control of the financial affairs of the University.
 
-(3) The University Librarian shall be responsible to the Vice-Chancellor for the administration of the University Library and the co-ordination of the library services in the University and its campuses, colleges, faculties, schools, departments, institutes and other teaching or research units.
+(3) The University Librarian shall be responsible to the Vice-Chancellor for the administration of the University Library and the co-ordination of the library services in the University and its campuses, colleges, faculties, schools, departments, institutes and other teaching or research units.
 
 (4) The Bursar and Librarian shall hold office for such period and on such terms as to the emoluments of their offices and otherwise as may be specified.
 
@@ -648,7 +648,7 @@ Selection Board for other principal officers
 
 (d) two members of the Senate.
 
-(2) The functions, procedure and other matters relating to the Selection Board constituted under subparagraph (1) of this paragraph shall be as the Council may, from time to time, determine.
+(2) The functions, procedure and other matters relating to the Selection Board constituted under subparagraph (1) of this paragraph shall be as the Council may, from time to time, determine.
 
 Resignation and re-appointment
 
@@ -740,15 +740,15 @@ The Council
 
 1. (1) The composition of the Council shall be as provided in section 5 of this Act.
 
-(2) Any member of the Council holding office otherwise than in pursuance of section 5 (a), (b), (c) or (d) of this Act may, by notice to the Council, resign his office.
+(2) Any member of the Council holding office otherwise than in pursuance of section 5 (a), (b), (c) or (d) of this Act may, by notice to the Council, resign his office.
 
-(3) A member of the Council holding office otherwise than in pursuance of section 5 (a), (b), (c) or (d) of this Act shall, unless he previously vacates it, vacate that office on the expiration of the period of four years beginning with effect from the I st of August in the year in which he was appointed.
+(3) A member of the Council holding office otherwise than in pursuance of section 5 (a), (b), (c) or (d) of this Act shall, unless he previously vacates it, vacate that office on the expiration of the period of four years beginning with effect from the I st of August in the year in which he was appointed.
 
-(4) Where a member of the Council holding office otherwise than in pursuance of section 5 (a), (b), (c) or (d) of this Act vacates office before the expiration of the period aforesaid, the body or person by whom he was appointed may appoint a successor to hold office for the residue of the term of his predecessor.
+(4) Where a member of the Council holding office otherwise than in pursuance of section 5 (a), (b), (c) or (d) of this Act vacates office before the expiration of the period aforesaid, the body or person by whom he was appointed may appoint a successor to hold office for the residue of the term of his predecessor.
 
 (5) A person ceasing to hold office as a member of the Council otherwise than by the removal for misconduct shall be eligible for re-appointment for only one further period of four years.
 
-(6) The quorum of the Council shall be seven, at least one of whom shall be a member appointed pursuant to section 5 (d), (e) or (h) of this Act.
+(6) The quorum of the Council shall be seven, at least one of whom shall be a member appointed pursuant to section 5 (d), (e) or (h) of this Act.
 
 (7) If the Pro-Chancellor is not present at a meeting of the Council such other member of the Council present at the meeting as the Council may appoint as respects that meeting shall be the chairman at that meeting, and subject to section 4 of the Act and the foregoing provisions of this paragraph, the Council may regulate its own procedure.
 
@@ -802,7 +802,7 @@ The Senate
 
 (8) If so requested in writing by any ten members of the Senate, the Vice-Chancellor, or in his absence a person duly appointed by him, shall convene a meeting of the Senate to be held not later than the tenth day following that on which the request was received.
 
-(9) In this article, "total of non-elected members" means, as respects any year, such number as may be certified by the Vice-Chancellor on the 30th April of that year to be the number of persons holding office as members of the Senate on that day otherwise than as elected members.
+(9) In this article, "total of non-elected members" means, as respects any year, such number as may be certified by the Vice-Chancellor on the 30th April of that year to be the number of persons holding office as members of the Senate on that day otherwise than as elected members.
 
 Congregation
 
@@ -842,13 +842,13 @@ Convocation
 
 (c) all other persons whose names are registered in accordance with paragraph (2) of this Article.
 
-(2) A person shall be entitled to have his name registered as a member of Convocation  if
+(2) A person shall be entitled to have his name registered as a member of Convocation if
 
 (a) he is either a graduate of the University or a person satisfying such requirements as may be prescribed for the purposes of this paragraph; and
 
-(b) he applies for the registration of his name in the prescribed manner and pays the prescribed fees, and regulations shall provide for the establishment and maintenance of a register for the purposes of this paragraph and, subject to paragraph (3) of this article, may provide for the payment from time to time of further fees by persons whose names are on the register and for the removal from the register of the name of any person who fails to pay those fees.
+(b) he applies for the registration of his name in the prescribed manner and pays the prescribed fees, and regulations shall provide for the establishment and maintenance of a register for the purposes of this paragraph and, subject to paragraph (3) of this article, may provide for the payment from time to time of further fees by persons whose names are on the register and for the removal from the register of the name of any person who fails to pay those fees.
 
-(3) The person responsible for maintaining the register shall, without the payment of any fees, ensure that the names of all persons who are for the time being members of convocation by virtue of paragraph (1) (a) or (b) ofthis Article are entered and retained on the register.
+(3) The person responsible for maintaining the register shall, without the payment of any fees, ensure that the names of all persons who are for the time being members of convocation by virtue of paragraph (1) (a) or (b) ofthis Article are entered and retained on the register.
 
 (4) A person who reasonably claims that he is entitled to have his name on the register shall be entitled on demand to inspect the register, or a copy of the register at the principal offices of the University at all reasonable times.
 
@@ -882,7 +882,7 @@ Faculty boards
 
 (d) such persons whether or not members of the University as the board may determine with the general or special approval of the Senate.
 
-(3) The quorum of the board shall be eight members or one quarter (whichever is greater) of the members for the time being of the board; and subject to the provisions of  this statute and to any provision made by regulations in that behalf, the board may regulate its own procedure.
+(3) The quorum of the board shall be eight members or one quarter (whichever is greater) of the members for the time being of the board; and subject to the provisions of this statute and to any provision made by regulations in that behalf, the board may regulate its own procedure.
 
 The Dean of the faculty
 
@@ -892,13 +892,13 @@ The Dean of the faculty
 
 (3) The Dean shall be the chairman at all meetings of the faculty board when he is present and he shall be a member of all committees and other board appointed by the faculty.
 
-(4) The Dean of a faculty shall exercise general superintendence over the academic and administrative affairs of the faculty. It shall be the function of the Dean to present to Convocation for the conferment of degrees persons who have qualified for the degrees of the University at examinations held in the branches of learning for which responsibility is allocated to that faculty.
+(4) The Dean of a faculty shall exercise general superintendence over the academic and administrative affairs of the faculty. It shall be the function of the Dean to present to Convocation for the conferment of degrees persons who have qualified for the degrees of the University at examinations held in the branches of learning for which responsibility is allocated to that faculty.
 
 (5) There shall be a committee to be known as the Committee of Deans consisting of all the Deans of the several faculties and that Committee shall advise the Vice-Chancellor on all academic matters and on particular matters referred to the University Council by Senate.
 
 (6) The Dean of a faculty may be removed from office for good cause by the faculty board after a vote would have been taken at a meeting of the board, and in the event of a vacancy occurring following the removal of a Dean, an Acting Dean may be appointed by the Vice-Chancellor provided that at the next faculty board meeting an election shall be held for a new Dean.
 
-(7) In this article, "good cause" has the same meaning as in section 15 (3) of the Act.
+(7) In this article, "good cause" has the same meaning as in section 15 (3) of the Act.
 
 Selection of Director of Works
 

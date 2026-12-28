@@ -86,7 +86,7 @@ An Act to establish the Court of Appeal as an intermediate Court between the Hig
 
 [NOTE: (Court of Appeal Amendment Act, 1993 – changed number of justices from forty one to fifty while the Court of Appeal Amendment Act, 2005 further increased it to seventy)]
 
-[Commencement                                 1st day of October 1976]
+[Commencement 1st day of October 1976]
 
 ### Part I: General
 

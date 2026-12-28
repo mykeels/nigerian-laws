@@ -24,7 +24,7 @@ An Act to make provisions with respect to the carriage of goods by sea.
 
 [1926 No. 1.]
 
-[Commencement. ]        [18th March, 1926]
+[Commencement. ] [18th March, 1926]
 
 PREAMBLE
 
@@ -144,7 +144,7 @@ Whenever loss or damage has resulted from unseaworthiness, the burden of proving
 
 2. Neither the carrier nor the ship shall be responsible for loss or damage arising or resulting from-
 
-(a) act, neglect, or default of the master, mariner, pilot, or the servants of the carrier in the  navigation or in the management of the ship;
+(a) act, neglect, or default of the master, mariner, pilot, or the servants of the carrier in the navigation or in the management of the ship;
 
 (b) fire,unless caused by the actual fault or privity of the carrier;
 

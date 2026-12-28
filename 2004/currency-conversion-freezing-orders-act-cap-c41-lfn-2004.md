@@ -34,13 +34,13 @@ CURRENCY CONVERSION (FREEZING ORDERS) ACT LAWS
 
 An Act to enable the Governor of the Central Bank of Nigeria to order the stoppage of any account of any person in circumstances where there exists any irregularity in payment, etc. calculated or likely to prejudice any currency conversion exercise.
 
-[Commencement.]            [27th March, 1971]
+[Commencement.] [27th March, 1971]
 
 1. Power to stop operation of irregular accounts, etc.
 
 (1) Where, in connection with any currency conversion operation in Nigeria-
 
-(a) there appears any irregularity in any payments, operations or transactions as respects            any account of any person with any bank; and
+(a) there appears any irregularity in any payments, operations or transactions as respects any account of any person with any bank; and
 
 (b) the Governor of the Central Bank of Nigeria (in this Act referred to as "the Governor") is satisfied that the irregularity occurs in circumstances such as are calculated to, or may likely, prejudice the said currency conversion operation in Nigeria, he may issue, or instruct a bank examiner to issue, an order addressed to the manager of the bank where the account is or believed by him to be or the head office of the bank, and by that order or subsequent order direct the bank to supply any information and produce books and documents relating to the account and to stop all outward payments, operations or transactions (including any bill of exchange) in respect of such account.
 
@@ -54,7 +54,7 @@ All orders issued or made by the Governor or any other officer of the Central Ba
 
 If any question shall arise as to whether or not-
 
-(a) such order (to which section 1 or 2 of this Act relates) was issued or made or purported  to be issued or made; or
+(a) such order (to which section 1 or 2 of this Act relates) was issued or made or purported to be issued or made; or
 
 (b) any act, matter or thing was done, or purported to be done, pursuant to such order, a certificate issued by the Secretary to the Federal Government shall be conclusive evidence of the matter so certified.
 
@@ -74,9 +74,9 @@ Where the Minister has reasonable cause to suspect the legitimacy or otherwise o
 
 (a) to call for books and accounts of such person or authority or of any record relating thereto on such form as he may think proper;
 
-(b) to enter into and inspect the person or private premises of such person or authority if in the opinion of the Panel such entry would assist it to arrive at a reasonable conclusion                                          on the issue; and
+(b) to enter into and inspect the person or private premises of such person or authority if in the opinion of the Panel such entry would assist it to arrive at a reasonable conclusion on the issue; and
 
-(c) to make recommendations and findings and to forward such recommendations and  findings to the Minister through the Governor.
+(c) to make recommendations and findings and to forward such recommendations and findings to the Minister through the Governor.
 
 (2) The Investigating Panel shall have power to regulate its own proceedings, but no representation by a legal counsel shall be allowed in respect of any matter brought before the Panel, except that the Panel may allow agents or other representatives of the person or authority affected to appear before it for the sole purpose of making explanations in respect of matters of fact.
 
@@ -86,7 +86,7 @@ On the receipt of the recommendations and findings of any investigating panel, t
 
 (a) direct the Governor to issue an order in accordance with section 1 of this Act to stop al payments, operations or transactions in respect of the account to which the recommendations and findings relate;
 
-(b) make recommendations to the President for the exercise by him of the power under  section 9 of this Act to give a direction for the forfeiture of the account or property to  which the recommendations relate,
+(b) make recommendations to the President for the exercise by him of the power under section 9 of this Act to give a direction for the forfeiture of the account or property to which the recommendations relate,
 
 and the said sections 1 and 9 and other provisions of this Act shall apply and, as the case may require, effect shall be given thereto subject as herein otherwise prescribed.
 

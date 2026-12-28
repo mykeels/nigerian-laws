@@ -1,4 +1,4 @@
-# 
+#
 
 [NOTE: This Act has been amended by National Broadcasting Commission (Amendment) Act No. 55 of 1999]
 
@@ -104,7 +104,7 @@ Schedules
 
 National Broadcasting Commission Decree
 
-[COMMENCEMENT                     24th August 1992]
+[COMMENCEMENT 24th August 1992]
 
 The Federal Military Government hereby decrees as follows:-
 
@@ -324,9 +324,9 @@ Schedules
 
 First Schedule: Proceedings of the Commission
 
-1      The commission shall meet for the conduct of its business at such times as the chairman may determine.
+1 The commission shall meet for the conduct of its business at such times as the chairman may determine.
 
-2      The commission shall have power to regulate its proceedings and may make standing orders for that purpose and subject to any such standing orders and to paragraph 3 of this Schedule, may function notwithstanding –
+2 The commission shall have power to regulate its proceedings and may make standing orders for that purpose and subject to any such standing orders and to paragraph 3 of this Schedule, may function notwithstanding –
 
 (a) anyvacancy in its membership or he absence of any member;
 

@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -54,7 +54,7 @@ TEACHERS REGISTRATION COUNCIL OF NIGERIA ACT
 
 An Act to establish the Teachers Registration Council of Nigeria charged with the duty of determining the standards of knowledge and skill to be attained by persons seeking to become registered as teachers and for matters connected therewith.
 
-[4th May, 1993] [Commencement.]
+[4th May, 1993] [Commencement.]
 
 1. Establishment of the Teachers Registration Council of Nigeria
 
@@ -140,9 +140,9 @@ An Act to establish the Teachers Registration Council of Nigeria charged with th
 
 (8) The auditor, appointed for the purpose of this section, shall not be a member of the Council.
 
-5. (1  There shall be appointed by the President for the Council a registrar.
+5. (1 There shall be appointed by the President for the Council a registrar.
 
-(2     The registrar shall be the chief executive and secretary to the Council and be responsible for the day to day administration of the Council.
+(2 The registrar shall be the chief executive and secretary to the Council and be responsible for the day to day administration of the Council.
 
 (3) The registrar shall hold office for a term of five years in the first instance and shall be eligible for re-appointment for one further term of five years and no more.
 
@@ -162,7 +162,7 @@ An Act to establish the Teachers Registration Council of Nigeria charged with th
 
 (e) specifying anything falling to be specified under the foregoing provisions of this section:
 
-Provided that rules for the purposes of paragraph (d) ofthis subsection shall not come into force until they are confirmed at a special meeting of the Council convened for the purpose thereafter or at the next general meeting of the registered members as the case may be.
+Provided that rules for the purposes of paragraph (d) ofthis subsection shall not come into force until they are confirmed at a special meeting of the Council convened for the purpose thereafter or at the next general meeting of the registered members as the case may be.
 
 (7) It shall be the duty of the registrar to-
 
@@ -186,7 +186,7 @@ the registrar may remove the particulars relating to the person in question from
 
 (a) to cause the register to be printed, published and put on sale to members of the public not later than two years from the appointed day; and
 
-(b     thereafter in each year after that in which the register is first published under paragraph (a) of this subsection, to cause to be printed, published and put on sale as aforesaid, either a corrected edition of the register or list of corrections made to the register since it was last printed; and
+(b thereafter in each year after that in which the register is first published under paragraph (a) of this subsection, to cause to be printed, published and put on sale as aforesaid, either a corrected edition of the register or list of corrections made to the register since it was last printed; and
 
 (c) to cause a print of each edition of the register and of each list of corrections to be deposited at the principal office of the Council,
 
@@ -210,7 +210,7 @@ and it shall be the duty of the Council to keep the register and lists so deposi
 
 (c) he has not been convicted in Nigeria or elsewhere of an offence involving fraud or dishonesty.
 
-(3) The Council shall, from time to time, publish in the Federal Gazette particulars of qualifications for the time being accepted by the Council for purposes of registration.
+(3) The Council shall, from time to time, publish in the Federal Gazette particulars of qualifications for the time being accepted by the Council for purposes of registration.
 
 (1) The Council may approve an institution for the purposes of this Act, and may for those purposes approve-
 
@@ -224,7 +224,7 @@ and it shall be the duty of the Council to keep the register and lists so deposi
 
 (b) give each such person an opportunity of making representation to the Council with regard to the proposal; and
 
-(c) take into consideration any representation made in respect of the proposal in pursuance of paragraph (b) ofthis subsection.
+(c) take into consideration any representation made in respect of the proposal in pursuance of paragraph (b) ofthis subsection.
 
 (3) Any period during which the approval of the Council under this section for a course, qualification or institution is withdrawn, the course, qualification or institution shall not be treated as approved under this section; but the withdrawal of such an approval shall not prejudice the registration or eligibility for registration of any person who by virtue of the approval was registered or eligible for registration immediately before the approval was withdrawn.
 
@@ -382,15 +382,15 @@ Provided that, in the case of a person falling within section 10 of this Act-
 
 In this Act, unless the context otherwise requires-
 
-"Committee" means the Teachers Disciplinary Committee established by section 9 of this Act;
+"Committee" means the Teachers Disciplinary Committee established by section 9 of this Act;
 
-"Council" means the Teachers Registration Council of Nigeria established by section 1 of this Act;
+"Council" means the Teachers Registration Council of Nigeria established by section 1 of this Act;
 
-"fees" includes annual subscriptions;
+"fees" includes annual subscriptions;
 
-"member" means a member of the Council and includes the chairman;
+"member" means a member of the Council and includes the chairman;
 
-"Panel" means the Teachers Investigating Panel established by section 9 of this Act;
+"Panel" means the Teachers Investigating Panel established by section 9 of this Act;
 
 "register" means the register maintained in pursuance of section 4 of this Act;
 
@@ -488,7 +488,7 @@ l. The quorum of the Committee shall be four of whom at least two shall be regis
 
 (g) for publishing in the newspapers notice of any direction of the Committee which has taken effect providing that a person's name shall be struck off a register.
 
-3. For the purposes of any proceedings before the Committee, any member of the Committee may administer oaths and any party to the proceedings may sue out of the registry of the High Court writs of subpoena ad testificandum and duces tecum; but no person appearing before the Committee shall be compelled-
+3. For the purposes of any proceedings before the Committee, any member of the Committee may administer oaths and any party to the proceedings may sue out of the registry of the High Court writs of subpoena ad testificandum and duces tecum; but no person appearing before the Committee shall be compelled-
 
 (a) to make any statement before the Committee tending to incriminate himself; or
 

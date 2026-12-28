@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -18,13 +18,13 @@ Sections 22-24
 
 Sections 25-29
 
-### PART V  Miscellaneous
+### PART V Miscellaneous
 
 Sections 30-33
 
 SCHEDULE
 
-[COMMENCEMENT                                23rd day of November 1992]
+[COMMENCEMENT 23rd day of November 1992]
 
 The Federal Military Government hereby decrees as follows:
 

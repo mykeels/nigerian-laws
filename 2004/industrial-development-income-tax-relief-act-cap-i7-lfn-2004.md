@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -66,7 +66,7 @@ An Act to repeal and re-enact, with major changes, the Industrial Development (I
 
 [1971 No. 22.]
 
-[1st April, 1970]                                                                          [Commencement.]
+[1st April, 1970] [Commencement.]
 
 Pioneer conditions
 
@@ -190,7 +190,7 @@ Subject to the provisions of section 6 of this Act, where a pioneer certificate 
 
 (10) Where a certificate issued by the Director under subsection (4) of this section certifies that the date of the production day of a pioneer company is more than one year later than the estimate thereof given in the company's application for a pioneer certificate, the Minister shall report that fact to the President and the President shall cancel the pioneer certificate of that company unless he is satisfied that the delay is due to causes outside the control of the company or to other good and sufficient causes.
 
-(11) Where a certificate issued by the Board under subsection (5) of this section certifies that    thepioneer company has on or before production day incurred qualifying capital            expenditure of an amount which-
+(11) Where a certificate issued by the Board under subsection (5) of this section certifies that thepioneer company has on or before production day incurred qualifying capital expenditure of an amount which-
 
 (a) in the case of an indigenous-controlled company, is less than N50,000; or
 
@@ -286,7 +286,7 @@ Where a trade or business of a pioneer company is carried on by the company befo
 
 (b) in respect of that trade or business, the pioneer company shall be deemed to have set up and commenced a new trade or business on the day next following the end of its tax relief period;
 
-(c) the pioneer company shall make up accounts of its old trade or business for  the following periods, that is to say-
+(c) the pioneer company shall make up accounts of its old trade or business for the following periods, that is to say-
 
 (i) a period not exceeding one year commencing on its production day;
 
@@ -316,7 +316,7 @@ Where a trade or business of a pioneer company is carried on by the company befo
 
 (a) remuneration to directors of the company;
 
-(b) interest, service, agency or other similar charges made by a person who is a shareholder  of the company or by a person controlled by such shareholder.
+(b) interest, service, agency or other similar charges made by a person who is a shareholder of the company or by a person controlled by such shareholder.
 
 14. Capital allowances and losses
 
@@ -356,7 +356,7 @@ The provisions of Part VIII of the principal Act shall apply in all respects to 
 
 (6) Notwithstanding the provisions of section 16 of this Act and of this section, where it appears to the relevant tax authority that any amount of exempted profits of a pioneer company, or any dividend exempted in the hands of a shareholder, ought not to have been exempted by reason of-
 
-(a) a direction under section 13 of this Act having been made with respect to a  pioneer company, after any profit of that company has been exempted under the provisions of section 16 of this Act; or
+(a) a direction under section 13 of this Act having been made with respect to a pioneer company, after any profit of that company has been exempted under the provisions of section 16 of this Act; or
 
 (b) the cancellation of a pioneer certificate, the relevant tax authority may at any time within six years of the direction or cancellation make such additional assessment upon the pioneer company or shareholder as may appear to the relevant tax authority necessary in order to counteract any benefit obtained from the amount which ought not to have been exempted.
 
@@ -368,7 +368,7 @@ The provisions of Part VIII of the principal Act shall apply in all respects to 
 
 During its tax relief period, a pioneer company shall not-
 
-(a) make any distribution to its shareholders, by way of dividend or bonus, in ex- cess of the amount by which the account, to be kept by the company under  section 17 of this Act, is in credit at the date of any such distribution; or
+(a) make any distribution to its shareholders, by way of dividend or bonus, in ex- cess of the amount by which the account, to be kept by the company under section 17 of this Act, is in credit at the date of any such distribution; or
 
 (b) grant any loan without first obtaining the consent of the Minister, whose con- sent shall only be given if he is satisfied that the pioneer company is obtaining adequate security and a reasonable rate of interest for any such loan.
 
@@ -452,7 +452,7 @@ the initial tax relief period shall be construed as if that period were three ye
 
 "Accounting period" means a period for which accounts have been made up in accordance with paragraph (c) of section 11 of this Act;
 
-"Board" means the Federal Board of Inland Revenue established under section 1 of  the principal Act;
+"Board" means the Federal Board of Inland Revenue established under section 1 of the principal Act;
 
 "Company" means a company (other than a private company) limited by shares and incorporated and registered in Nigeria and resident in Nigeria;
 
@@ -466,7 +466,7 @@ the initial tax relief period shall be construed as if that period were three ye
 
 "New trade or business" means the trade or business of a pioneer company deemed under the provisions of section 11 of this Act to have been set up and commenced on the day following the end of its tax relief period;
 
-"Old trade or business" means the trade or business of a pioneer company carried on by it during its tax relief period in accordance with the provisions of section II of this Act and  which either ceases within that period or is deemed, under those provisions, to cease at the end of that period;
+"Old trade or business" means the trade or business of a pioneer company carried on by it during its tax relief period in accordance with the provisions of section II of this Act and which either ceases within that period or is deemed, under those provisions, to cease at the end of that period;
 
 "Permissible by-product" means any goods or services so described in any certificate given under section 1 of this Act being goods or services necessarily or ordinarily produced in the course of producing a pioneer product;
 

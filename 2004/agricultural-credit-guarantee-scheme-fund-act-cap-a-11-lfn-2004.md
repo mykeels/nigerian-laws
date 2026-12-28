@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -318,7 +318,7 @@ Interpretation
 
 22. In this Act, unless the context otherwise requires-
 
-"Bank" has the same meaning as in the Bank and Other Financial Institutions Act;                                                     "Board" means the Agricultural Credit Guarantee Scheme Fund Board established by section 2 of this Act;
+"Bank" has the same meaning as in the Bank and Other Financial Institutions Act; "Board" means the Agricultural Credit Guarantee Scheme Fund Board established by section 2 of this Act;
 
 "Central Bank" means the Central Bank of Nigeria established by the Central Bank of Nigeria Act;
 
@@ -334,7 +334,7 @@ Short title
 
 23. This Act may be cited as the Agricultural Credit Guarantee Scheme Fund Act.
 
-SCHEDULE  [Section 1 (3).]
+SCHEDULE [Section 1 (3).]
 
 Agricultural purposes
 

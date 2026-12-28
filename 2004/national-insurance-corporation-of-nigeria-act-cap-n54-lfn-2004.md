@@ -1,4 +1,4 @@
-# 
+#
 
 EXPLANATORY MEMORANDUM
 
@@ -98,7 +98,7 @@ NATIONAL INSURANCE CORPORATION OF NIGERIA ACT
 
 An Act to establish the National Insurance Corporation of Nigeria, set out its functions, regulates its management and provide for other matters ancillary thereto.
 
-[COMMENCEMENT               1st July 1969]
+[COMMENCEMENT 1st July 1969]
 
 Constitution and Functions of the Corporation
 
@@ -440,7 +440,7 @@ Tenure and Vacation of Office of Member of the Board
 
 (4) Beforeappointing a person to be a member of the Board under section 3(l)(a) of this Act, the Minister shall satisfy himself that the person shall have no such financial or other interest as is likely to affect pre- judicially the discharge by him of his functions as a member of the Board, and the Minister shall also satisfy himself from time to time with respect to every member of the Board that the member has no such interest; and any person who is, or whom the Minister proposes to appoint to be, a member of the Board shall, whenever requested by the Minister so to do, furnish to him such information as the Minister considers necessary for the performances by the Minister of his duties under this sub-paragraph.
 
-(5) A person who is a member of any other statutory corporation shall not be eligible for appointment as the       Managing Director or as a member of the Board under section 3(l)(a) of this Act.
+(5) A person who is a member of any other statutory corporation shall not be eligible for appointment as the Managing Director or as a member of the Board under section 3(l)(a) of this Act.
 
 (6) Nothingin sub-paragraph (5) of this paragraph, shall be construed as preventing any Director-General who is a member of the Board from being a member of any other statutory corporation.
 
@@ -564,7 +564,7 @@ List of Subsidiary Legislation
 
 Exemption of Certain Classes of Insurance Business Order - under section 8(4)
 
-[Commencement:]      [2nd January, 1971]
+[Commencement:] [2nd January, 1971]
 
 1. The following classes of insurance business are hereby exempted from the provisions of section 8(l) of the National Insurance Corporation of Nigeria Act, that is to say-
 

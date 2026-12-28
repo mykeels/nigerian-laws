@@ -1,4 +1,4 @@
-# 
+#
 
 EXPLANATORY MEMORANDUM
 
@@ -30,11 +30,11 @@ ARRANGEMENT OF SECTIONS
 
 8. Appointment of the Director-General of the Agency.
 
-9. Other employees of the Agency.
+9. Other employees of the Agency.
 
 10. Pensions Reform Act, No.2 of 2004.
 
-### PART V - Financial Provisions
+### PART V - Financial Provisions
 
 11. Fund of the Agency.
 
@@ -92,7 +92,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria.
 
 ### PART I - Establishment of the National Oil Spill Detection and Response Agency
 
-1. Establishment of the National Oil Spill Detection and Response Agency
+1. Establishment of the National Oil Spill Detection and Response Agency
 
 (1) There is established an Agency to be known as the National Oil Spill Detection and Response Agency (in this Act referred to as "the Agency") with responsibility for preparedness, detection and response to all oil spillages in Nigeria as set out in section 5 of this Act.
 
@@ -108,13 +108,13 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria.
 
 2. Establishment of the Governing Board of the Agency
 
-(1) There is established for the Agency a governing board to be known as the National Oil Spill Response Governing Board (in this Act referred to as "the Governing Board") which shall be responsible for the formulation of policy for the Agency and act in Governing Board capacity to the Agency in the exercise of any of the functions conferred on  the Agency and the Director-General by this Act.
+(1) There is established for the Agency a governing board to be known as the National Oil Spill Response Governing Board (in this Act referred to as "the Governing Board") which shall be responsible for the formulation of policy for the Agency and act in Governing Board capacity to the Agency in the exercise of any of the functions conferred on the Agency and the Director-General by this Act.
 
 (2) The Governing Board shall consist of-
 
 (a) a Chairman;
 
-(b) one representative each of the following Federal Ministries not below the rank of Director:
+(b) one representative each of the following Federal Ministries not below the rank of Director:
 
 (i) Environment;
 
@@ -132,7 +132,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria.
 
 (viii) Works;
 
-(ix) Information and National Orientation;
+(ix) Information and National Orientation;
 
 (x) Housing and Urban Development;
 
@@ -154,13 +154,13 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria.
 
 3. Tenure of Office
 
-(1) The Chairman and members of the Governing Board shall each hold Office for a period of four years in the first instance and may be re-appointed for a further term of four years and no more.
+(1) The Chairman and members of the Governing Board shall each hold Office for a period of four years in the first instance and may be re-appointed for a further term of four years and no more.
 
 (2) A member of the Governing Board may resign his membership by notice in writing addressed to the President through the Minister and that member shall, on the date of the receipt of the notice by the President, cease to be a member.
 
 4. Cessation of membership
 
-(1) A member of the Governing Board may at any time be removed by the      President for inability to discharge the functions of his Office (whether arising from infirmity of mind or body or any other cause) or for misconduct or if the President is satisfied that it is not in the interest of the Agency or the interest of the public that the member should continue in Office.
+(1) A member of the Governing Board may at any time be removed by the President for inability to discharge the functions of his Office (whether arising from infirmity of mind or body or any other cause) or for misconduct or if the President is satisfied that it is not in the interest of the Agency or the interest of the public that the member should continue in Office.
 
 (2) Where a vacancy occurs in the membership of the Governing Board, it shall be filled by the appointment of a successor to hold Office for the remainder of the term of Office of his predecessor, so however that the successor shall represent the same interest as his predecessor and be appointed by the President on the recommendation of the Minister.
 
@@ -186,9 +186,9 @@ The objectives of the Agency shall be to co-ordinate and implement the National 
 
 (h) provide support for research and development (R & D) in the local development of methods, materials and equipment for oil spill detection and response;
 
-(i) co-operate with the International Maritime Organisation and other national, regional and international organisations in the promotion and exchange of results of research and development programme relating to the enhancement of the state of the art of the oil pollution preparedness and response, including technologies, techniques for surveillance, containment, recovery, disposal and clean up to the best practical extent;
+(i) co-operate with the International Maritime Organisation and other national, regional and international organisations in the promotion and exchange of results of research and development programme relating to the enhancement of the state of the art of the oil pollution preparedness and response, including technologies, techniques for surveillance, containment, recovery, disposal and clean up to the best practical extent;
 
-(j) establish agreements with neighbouring countries regarding the rapid movement of equipment,  personnel and supplies into and out of the countries for emergency oil spill response activities;
+(j) establish agreements with neighbouring countries regarding the rapid movement of equipment, personnel and supplies into and out of the countries for emergency oil spill response activities;
 
 (k) determine and preposition vital combat equipment at most strategic areas for rapid response;
 
@@ -214,7 +214,7 @@ The objectives of the Agency shall be to co-ordinate and implement the National 
 
 Penalties
 
-(2) An oil spiller is by this Act to report an oil spill to the Agency in writing not later than 24 hours after the occurrence of an oil spill, in default of which the failure to report shall attract a penalty in the sum of five hundred thousand naira (N500,000.00) for each day of failure to report the occurrence.
+(2) An oil spiller is by this Act to report an oil spill to the Agency in writing not later than 24 hours after the occurrence of an oil spill, in default of which the failure to report shall attract a penalty in the sum of five hundred thousand naira (N500,000.00) for each day of failure to report the occurrence.
 
 (3) The failure to clean up the impacted site, to all practical extent including remediation, shall attract a further fine of one million naira.
 
@@ -224,29 +224,29 @@ Penalties
 
 The Agency shall-
 
-(a) ensure the co-ordination and implementation of the Plan within Nigeria including within 200 nautical miles from the baseline from which the breath of the territorial waters of Nigeria is measured;
+(a) ensure the co-ordination and implementation of the Plan within Nigeria including within 200 nautical miles from the baseline from which the breath of the territorial waters of Nigeria is measured;
 
 (b) undertake surveillance, reporting, alerting and other response activities as they relate to oil spillages;
 
 (c) encourage regional co-operation among member States of West African sub-region and in the Gulf of Guinea for combating oil spillage and pollution in our contiguous waters;
 
-(d) strengthen the national capacity and regional action to prevent, control, combat and mitigate marine pollution;
+(d) strengthen the national capacity and regional action to prevent, control, combat and mitigate marine pollution;
 
 (e) promote technical co-operation between Nigeria and member States of the West African sub-region;
 
 (f) facilitate-
 
-(i) the arrival and utilisation in and departure from Nigeria of ships, aircrafts and other modes of transport engaged in responding to oil pollution incidents  or transporting personnel, cargo, materials and equipment required to deal with such an incident; and
+(i) the arrival and utilisation in and departure from Nigeria of ships, aircrafts and other modes of transport engaged in responding to oil pollution incidents or transporting personnel, cargo, materials and equipment required to deal with such an incident; and
 
 (ii) the expeditious movement into, through and out of Nigeria of personnel, cargoes, materials and equipment;
 
-(g) (i) the National Control and Response Centre shall for the purposes of a Tier 3 oil spill response,  undertake such functions as specified under section 20 of this Act;
+(g) (i) the National Control and Response Centre shall for the purposes of a Tier 3 oil spill response, undertake such functions as specified under section 20 of this Act;
 
 (ii) the Director-General shall have the power to co-opt all the Government Ministries and Agencies mentioned under the Second Schedule to this Act, in the management of a Tier 3 or a major Tier 2 oil spill.
 
-### PART IV - Director-General andother Staff of the Agency, etc.
+### PART IV - Director-General andother Staff of the Agency, etc.
 
-8. Appointment of the Director-General of the Agency
+8. Appointment of the Director-General of the Agency
 
 (1) There shall be for the Agency, a Director-General who shall be appointed by the President on the recommendation of the Minister.
 
@@ -284,7 +284,7 @@ The Agency shall establish and maintain a fund into which shall be paid and cred
 
 (b) annual subvention from the Federal Government consolidated revenue;
 
-(c) such counterpart funding as may be provided, from time to time by a State or Local Government;
+(c) such counterpart funding as may be provided, from time to time by a State or Local Government;
 
 (d) loans and grants-in-aid from national, bilateral and multilateral agencies;
 
@@ -300,7 +300,7 @@ The Agency may, from time to time, apply the proceeds of the funds established i
 
 (b) to the paying of the emoluments, allowances and benefits of members of the Governing Board and for reimbursing members of the Governing Board or of any committee set up by the Governing Board for such expenses as may be expressed or authorised by the Governing Board;
 
-(c) to the payment of the salaries, fees or other remuneration or allowances, gratuities and pensions, and other benefits payable to the officers and other employees of the Agency, so however  that no payment of any kind under this paragraph(except such as may be expressly authorised by the Agency) shall be made to any person who is in receipt of emoluments from the Federal or a State Government;
+(c) to the payment of the salaries, fees or other remuneration or allowances, gratuities and pensions, and other benefits payable to the officers and other employees of the Agency, so however that no payment of any kind under this paragraph(except such as may be expressly authorised by the Agency) shall be made to any person who is in receipt of emoluments from the Federal or a State Government;
 
 (d) for the development and maintenance of any property vested in or owned by the Agency; and
 
@@ -310,17 +310,17 @@ The Agency may, from time to time, apply the proceeds of the funds established i
 
 (1) The Agency shall, not later than 30th September in each year, submit through the Minister to the President an estimate of its expenditure and income (including payments to the Agency) for the next succeeding year.
 
-(2) The Agency shall keep proper accounts in respect of each year and proper records in  relation to those accounts and shall cause its accounts to be audited within six months' after the end of each year by auditors appointed from the list and in accordance with the guidelines supplied by the Auditor-General for the Federation.
+(2) The Agency shall keep proper accounts in respect of each year and proper records in relation to those accounts and shall cause its accounts to be audited within six months' after the end of each year by auditors appointed from the list and in accordance with the guidelines supplied by the Auditor-General for the Federation.
 
 14. Annual reports
 
-The Agency shall prepare and submit through the Minister to the Federal Executive Council, not later than six months after the end of each year, a report in such form as he may direct on the activities of the Agency during the immediate preceding year, and shall include in such report a copy of the audited accounts of the Agency for that year and the auditor's report on the accounts.
+The Agency shall prepare and submit through the Minister to the Federal Executive Council, not later than six months after the end of each year, a report in such form as he may direct on the activities of the Agency during the immediate preceding year, and shall include in such report a copy of the audited accounts of the Agency for that year and the auditor's report on the accounts.
 
 15. Power to accept gift
 
 (1) The Agency may accept any gift of land, money or other property on such terms and conditions, if any, as may be specified by the person or organisation making the gift.
 
-(2) The Agency shall accept any gift if the conditions attached by the person or organisation making the gift are not inconsistent with the functions of the Agency.
+(2) The Agency shall accept any gift if the conditions attached by the person or organisation making the gift are not inconsistent with the functions of the Agency.
 
 16. Power to borrow
 
@@ -332,7 +332,7 @@ The Agency shall prepare and submit through the Minister to the Federal Executi
 
 17. Investment
 
-The Agency may, subject to the provisions of this Act and the conditions of any trust created in respect of any property, invest all or any of its funds in any security prescribed by the Trustee Investment Act or in such other securities as may, from time to time, be approved by the Minister.
+The Agency may, subject to the provisions of this Act and the conditions of any trust created in respect of any property, invest all or any of its funds in any security prescribed by the Trustee Investment Act or in such other securities as may, from time to time, be approved by the Minister.
 
 [Cap.T22.]
 
@@ -346,9 +346,9 @@ The Agency may, subject to the provisions of this Act and the conditions of any 
 
 (b) receive all reports of oil spillages from the zonal offices and control units of the Agency;
 
-(c) serve as the command and control centre for compliance monitoring of all existing  legislation on environmental control, surveillance for oil spill detection and monitoring and co-ordinating responses required in plan activations.
+(c) serve as the command and control centre for compliance monitoring of all existing legislation on environmental control, surveillance for oil spill detection and monitoring and co-ordinating responses required in plan activations.
 
-(2) The Centre shall be headed by such officer of the Agency as may be designated from time to time.
+(2) The Centre shall be headed by such officer of the Agency as may be designated from time to time.
 
 (3) The officer so designated under subsection (2) of this section shall report to the Director-General of the Agency on all activities of the Centre.
 
@@ -358,7 +358,7 @@ The Agency may, subject to the provisions of this Act and the conditions of any 
 
 (1) The Agency shall-
 
-(a) in the event of a major or disastrous oil spill, in collaboration with other Agencies  co-opt, undertake and supervise, all those provisions as set out in the Second Schedule to this Act;
+(a) in the event of a major or disastrous oil spill, in collaboration with other Agencies co-opt, undertake and supervise, all those provisions as set out in the Second Schedule to this Act;
 
 (b) assess the extent of damage to the ecology by matching conditions following the spill against what existed before (reference baseline data and ESI maps);
 
@@ -366,19 +366,19 @@ The Agency may, subject to the provisions of this Act and the conditions of any 
 
 (d) advise the Federal and State Governments on possible effects on the health of the people and ensure that appropriate remedial action is taken for the restoration and compensation of the environment;
 
-(e) assist in mediating between affected communities and the oil spiller;
+(e) assist in mediating between affected communities and the oil spiller;
 
-(f) monitor the response effort during an emergency, with a view to ensuring full compliance with existing legislation on such matters;
+(f) monitor the response effort during an emergency, with a view to ensuring full compliance with existing legislation on such matters;
 
 (g) assess any damage caused by an oil spillage;
 
-(h) expeditiously process and grant approval for any request made to it by an oil spiller for the use of approved dispersant or the application of any other technology considered  vital in ameliorating the effect of an oil spill;
+(h) expeditiously process and grant approval for any request made to it by an oil spiller for the use of approved dispersant or the application of any other technology considered vital in ameliorating the effect of an oil spill;
 
 (i) advise and guide the response efforts as to ensure the protection of highly sensitive areas, habitats and the salvation of endangered or threatened wild life; and
 
-(j) monitor the clean-up operations to ensure full rehabilitation of the affected areas
+(j) monitor the clean-up operations to ensure full rehabilitation of the affected areas
 
-(2) The Agency shall act as the Lead Agency for all matters relating to oil spills response management and liaise with the other Agencies for the implementation of the plan, as contained in the Second Schedule.
+(2) The Agency shall act as the Lead Agency for all matters relating to oil spills response management and liaise with the other Agencies for the implementation of the plan, as contained in the Second Schedule.
 
 (3) The Agency shall-
 
@@ -394,7 +394,7 @@ The Agency may, subject to the provisions of this Act and the conditions of any 
 
 ### PART VIII - Legal Proceedings
 
-20. Limitationsof suits against the Agency, etc.
+20. Limitationsof suits against the Agency, etc.
 
 (1) Subject to the provisions of this Act, the provisions of the Public Officers Protection Act shall apply in relation to any suit instituted against an officer or employee of the Agency.
 
@@ -428,13 +428,13 @@ A member of the Governing Board or the Director-General or any officer or employ
 
 (b) treat as confidential any information which has come to his knowledge in the exercise of his powers or is obtained by him in the performance of his duties under this Act;
 
-(c) not disclose any information referred to under paragraph (b) of this subsection, except when required to do so by a court or in such other circumstances as may be prescribed by the Governing Board, from time to time.
+(c) not disclose any information referred to under paragraph (b) of this subsection, except when required to do so by a court or in such other circumstances as may be prescribed by the Governing Board, from time to time.
 
 (2) Any person who contravenes the provisions of subsection (1) of this section commits an offence and is liable on conviction to a fine of not less than N50,000 or to imprisonment for a term not exceeding six months or to both such fine and imprisonment.
 
 25. Directivesby the Minister, etc.
 
-The Minister may give to the Governing Board or the Director-General such directives of a general nature or relating generally to matters of policy with regard to the exercise of its or his functions as he may consider necessary and it shall be the duty of the Governing Board or the Director-General to comply with the directives or cause them to be complied with.
+The Minister may give to the Governing Board or the Director-General such directives of a general nature or relating generally to matters of policy with regard to the exercise of its or his functions as he may consider necessary and it shall be the duty of the Governing Board or the Director-General to comply with the directives or cause them to be complied with.
 
 26. Regulations
 
@@ -444,17 +444,17 @@ The Agency may, with the approval of the Governing Board make such regulations a
 
 In this Act-
 
-"Governing Board" means the National Oil Spill Detection Response Governing Board of the Agency established under section 2 of this Act;
+"Governing Board" means the National Oil Spill Detection Response Governing Board of the Agency established under section 2 of this Act;
 
 "Agency" means the National Oil Spill Detection Response Agency established under section 1 of this Act;
 
-"Chairman" means the Chairman of the Governing Board of the Agency;
+"Chairman" means the Chairman of the Governing Board of the Agency;
 
-"Centre" means the National Control and Response Centre established under section 19 of this Act;
+"Centre" means the National Control and Response Centre established under section 19 of this Act;
 
-"member" means a member of the Governing Board of the Agency and includes the Chairman;
+"member" means a member of the Governing Board of the Agency and includes the Chairman;
 
-"Minister" means the Minister charged with responsibilities for matters relating to Environment; and "Ministry" shall be construed accordingly.
+"Minister" means the Minister charged with responsibilities for matters relating to Environment; and "Ministry" shall be construed accordingly.
 
 28. Short title
 
@@ -480,7 +480,7 @@ Proceedings of the Governing Board
 
 Committees
 
-6. (1) Subject to its standing orders, the Governing Board may appoint such number of standing and ad hoc committees as it thinks fit to consider and report on any matter with which the Agency is concerned.
+6. (1) Subject to its standing orders, the Governing Board may appoint such number of standing and ad hoc committees as it thinks fit to consider and report on any matter with which the Agency is concerned.
 
 (2) A committee appointed under this paragraph shall-
 
@@ -518,7 +518,7 @@ The Agency shall in the event of a major Tier 2 or Tier 3 oil spill co-opt and c
 
 1. The Nigerian Institute of Oceanography and Marine Research shall;
 
-(a) assist with data on oil spill trajectyfor spillages in brackish and ocean waters;
+(a) assist with data on oil spill trajectyfor spillages in brackish and ocean waters;
 
 (b) monitor the extent of impact in the coastal and marine environment;
 
@@ -548,7 +548,7 @@ The Agency shall in the event of a major Tier 2 or Tier 3 oil spill co-opt and c
 
 (c) monitor the effect of an oil spill on the general health of a community;
 
-(d) observe for possible outbreak of new health conditions that might be attributable to  the incidence of an oil spill especially health impacts on potable water supplies; and
+(d) observe for possible outbreak of new health conditions that might be attributable to the incidence of an oil spill especially health impacts on potable water supplies; and
 
 (e) mobilise requirements in hospitals to respond to the emergency.
 
@@ -566,7 +566,7 @@ The Agency shall in the event of a major Tier 2 or Tier 3 oil spill co-opt and c
 
 (a) provide up-to-date information about an oil spill and give an unbiased view of the response effort to avail the affected communities and the general public with a clear and true picture of Federal Government's efforts; and
 
-(b) monitor the response activities work in co-operation with outside media organisations  to provide accurate reporting of any oil spillage.
+(b) monitor the response activities work in co-operation with outside media organisations to provide accurate reporting of any oil spillage.
 
 6. The Federal Ministry of Water Resources and the Federal Ministry of Agriculture and Rural Development shall-
 
@@ -578,7 +578,7 @@ The Agency shall in the event of a major Tier 2 or Tier 3 oil spill co-opt and c
 
 7. The Ministry of Communications shall-
 
-(a) assist in the setting up of communications centres around the scene of any oil spillage;
+(a) assist in the setting up of communications centres around the scene of any oil spillage;
 
 (b) assist with international contacts with foreign based resource centres for assistance; and
 
@@ -602,7 +602,7 @@ The Agency shall in the event of a major Tier 2 or Tier 3 oil spill co-opt and c
 
 (b) co-operate fully in all the activities during a response exercise;
 
-(c) assist in raising and training an ad hoc intervention team from within its area of jurisdiction;
+(c) assist in raising and training an ad hoc intervention team from within its area of jurisdiction;
 
 (d) include contingency planning for responses, consistent with its plan and zonal plans, in all related emergency and disaster planning;
 
@@ -630,7 +630,7 @@ The Agency shall in the event of a major Tier 2 or Tier 3 oil spill co-opt and c
 
 (a) initiate and sustain research and development, into the development of local methods, materials and equipment for oil spill detection and response;
 
-(b) disseminate the results of such R&D for adoption at the levels of the oil communities,  companies and relevant government agencies; and
+(b) disseminate the results of such R&D for adoption at the levels of the oil communities, companies and relevant government agencies; and
 
 (c) enter into collaborative R&D with international organisations that are involved in oil spill detection and response.
 

@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -76,7 +76,7 @@ NATIONAL COMMISSION FOR MASS LITERACY
 
 An Act to establish the National Commission for Mass Literacy, Adult and Non-Formal Education and to provide for matters connected therewith.
 
-[25th June, 1990]               [Commencement. J
+[25th June, 1990] [Commencement. J
 
 ### PART I
 
@@ -146,9 +146,9 @@ Functions of the Commission
 
 (d) monitor and co-ordinate the implementation of all activities for the eradication of illiteracy in Africa and ensure the collection and dissemination of information on the implementation;
 
-(e     organise in-service professional training courses for senior staff and operate training seminars for various levels of staff from government and non governmental organisations;
+(e organise in-service professional training courses for senior staff and operate training seminars for various levels of staff from government and non governmental organisations;
 
-(f) develop and disseminate teaching materials in distant education programmes aimed at primary school leavers as well as mass literacy, adult and non-formal  education personnel;
+(f) develop and disseminate teaching materials in distant education programmes aimed at primary school leavers as well as mass literacy, adult and non-formal education personnel;
 
 (g) request and receive from all Ministries of Education, in the States of the Federation and other mass literacy adult education organisations throughout Nigeria, annual reports and data on their adult education programmes;
 
@@ -162,13 +162,13 @@ Functions of the Commission
 
 (l) organise conferences, workshops, symposia, lectures and seminars on topical issues related to mass literacy, adult and non-formal education on a regular basis;
 
-(m) serve as a general means of exchange of personnel information experience and  materials on mass literacy, adult and non-formal education;
+(m) serve as a general means of exchange of personnel information experience and materials on mass literacy, adult and non-formal education;
 
 (n) prescribe the manner and methods for integrating mass literacy, adult and non formal system of education and for this purpose grant such necessary accreditation to courses of studies;
 
 (0) lay down equivalent standards and negotiate with relevant institutions the acceptance of the standard accreditation and integration;
 
-(p) commission special research programmes and pilot projects in mass literacy, adult and non-formal education in Nigeria;
+(p) commission special research programmes and pilot projects in mass literacy, adult and non-formal education in Nigeria;
 
 (q) receive regular progress reports on the general situation on mass literacy, adult and non-formal education in Nigeria in relation to each national development plan;
 
@@ -274,7 +274,7 @@ Financial Provisions
 
 Establishment of the National Centre for Mass Literacy, Adult and Non-Formal Education, etc.
 
-12. Establishment of the National Centre for Mass Literacy, Adult and Non-Formal Education
+12. Establishment of the National Centre for Mass Literacy, Adult and Non-Formal Education
 
 There shall, in addition to the centre already in existence in Kano, be established, from time to time, on the basis of proven need, centres each to be known as National Centre for Mass Literacy, Adult and Non-Formal Education (in this Act referred to as "the Centre") which shall be part of the Commission and be subject to its control.
 
@@ -340,7 +340,7 @@ The objectives of each Centre shall, subject to section 3 of this Act, be to-
 
 (j) five persons, to represent the States in rotation for two years to be nominated by the Governors of the States concerned;
 
-(k) two other persons to be appointed by the Minister on their individual merit;  and
+(k) two other persons to be appointed by the Minister on their individual merit; and
 
 (l) the secretary of the Centre.
 
@@ -366,11 +366,11 @@ The objectives of each Centre shall, subject to section 3 of this Act, be to-
 
 In this Part of this Act, unless the context otherwise provides-
 
-"Board" means the Governing Board of each Centre;
+"Board" means the Governing Board of each Centre;
 
-"chairman" means the chairman of the Board of each Centre;
+"chairman" means the chairman of the Board of each Centre;
 
-"member" means a member of the Board of each Centre and includes the chairman.
+"member" means a member of the Board of each Centre and includes the chairman.
 
 ### PART VI
 
@@ -398,15 +398,15 @@ The Board of the Commission may, with the approval of the Minister, make regulat
 
 In this Act, unless the context otherwise requires-
 
-"Board" means the Governing Board of the Commission established by section 2 (1) of this Act;
+"Board" means the Governing Board of the Commission established by section 2 (1) of this Act;
 
-"Centre" means a National Centre for Mass Literacy, Adult and Non-Formal Education established pursuant to section 12 of this Act;
+"Centre" means a National Centre for Mass Literacy, Adult and Non-Formal Education established pursuant to section 12 of this Act;
 
-"Commission" means the National Commission for Mass Literacy, Adult and Non-Formal Education established by section I of this Act;
+"Commission" means the National Commission for Mass Literacy, Adult and Non-Formal Education established by section I of this Act;
 
 ''functions'' include duties and powers; and
 
-"Minister" means the Minister charged with responsibility for matters relating to education.
+"Minister" means the Minister charged with responsibility for matters relating to education.
 
 22. Short title
 
@@ -418,9 +418,9 @@ Supplementary provisions relating to the Board
 
 Tenure of office of members
 
-1. (1) A member of the Board, other than an ex-officio member, shall, subject to the following provisions of this paragraph, hold office for a period of four years beginning with the date of his appointment as a member and shall be eligible for re-appointment for one further period of four years.
+1. (1) A member of the Board, other than an ex-officio member, shall, subject to the following provisions of this paragraph, hold office for a period of four years beginning with the date of his appointment as a member and shall be eligible for re-appointment for one further period of four years.
 
-(2) Any member of the Board, other than an ex-officio member, may by notice to the Board, resign his office.
+(2) Any member of the Board, other than an ex-officio member, may by notice to the Board, resign his office.
 
 Proceedings of the Board
 

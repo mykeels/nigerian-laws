@@ -40,7 +40,7 @@ Section:
 
 15. Description of collateral.
 
-16      Error in a financing statement.
+16 Error in a financing statement.
 
 17. Consequences of other errors in the registration.
 
@@ -94,7 +94,7 @@ Section:
 
 40. Repossession of collateral.
 
-41      Establishment of the mediation and dispute resolution panel.
+41 Establishment of the mediation and dispute resolution panel.
 
 42. Creditor may render collateral inoperative.
 
@@ -112,7 +112,7 @@ Section:
 
 49. Right to redeem the collateral.
 
-50      Reinstatement  of security agreement.
+50 Reinstatement of security agreement.
 
 ### PART VIII – APPLIABLE LAW AND CONFLICT OF LAW
 
@@ -150,7 +150,7 @@ SECURED TRANSACTIONS IN MOVABLE ASSETS ACT, 2017
 
 An Act to provide for secured transactions, registration and regulation of security interests in movable assets; and for related matters.
 
-[30TH MAY 2017]            Commencement.
+[30TH MAY 2017] Commencement.
 
 ENACTED by the National Assembly of the Federal Republic of Nigeria.
 
@@ -186,7 +186,7 @@ Scope
 
 (b) the creation or transfer of an interest in land other than account receivables; and
 
-(c) any interest created by a transfer, assignment or mortgage in movable  property governed by a law for which a registry has been established with regards to ships and aircrafts.
+(c) any interest created by a transfer, assignment or mortgage in movable property governed by a law for which a registry has been established with regards to ships and aircrafts.
 
 Cap. C20. LFN 21
 
@@ -308,7 +308,7 @@ Consent to register a financing statement.
 
 (a) adds a description of new collateral; or
 
-(b) adds a new grantor unless the new grantor  is a transferee of the collateral already described in the registration.
+(b) adds a new grantor unless the new grantor is a transferee of the collateral already described in the registration.
 
 Contents of a financing statement.
 
@@ -330,13 +330,13 @@ Contents of a financing statement.
 
 (h) such other information as the Registrar may consider necessary.
 
-(2) A financing statement may inn addition also identify a borrower according to the preceding sub section even if  that person has not created a security interest.
+(2) A financing statement may inn addition also identify a borrower according to the preceding sub section even if that person has not created a security interest.
 
 (3) If there is more than one grantor or creditor, the required information must be entered in the designated field separately for each grantor or creditor.
 
 (4) If the grantor is an individual who is neither a citizen nor a resident of Nigeria, the secured creditor shall enter the debtor’s name and unique identification number that appear on the Grantor’s passport issued by a foreign government or any other document as the Central Bank of Nigeria may prescribe.
 
-(5) A confirmation that parties have agreed to submit themselves to the mediation and arbitration mechanism  empowered under this Act, as first recourse, in a situation that any civil dispute arises.
+(5) A confirmation that parties have agreed to submit themselves to the mediation and arbitration mechanism empowered under this Act, as first recourse, in a situation that any civil dispute arises.
 
 Description of collateral
 
@@ -684,7 +684,7 @@ Notice of sale of collateral.
 
 (b) the Creditor believes on reasonable grounds that the Collateral will decline substantially in value if it is not disposed of immediately;
 
-(c) the cost of care and storage of the Collateral is disproportionately large in  relation to its value; or
+(c) the cost of care and storage of the Collateral is disproportionately large in relation to its value; or
 
 (d) the Collateral consists of inventory or farm products.
 
@@ -704,7 +704,7 @@ Creditor to give statement of account.
 
 Distribution of proceeds of sale.
 
-48. (1) A creditor who has sold a collateral, shall, before applying the amount realized from the sale towards the satisfaction of the  debt or other obligation secured by the Security Interest, apply the proceeds of the sale towards the reasonable costs and expenses of the sale, and to the extent provided for in an agreement other reasonable expense.
+48. (1) A creditor who has sold a collateral, shall, before applying the amount realized from the sale towards the satisfaction of the debt or other obligation secured by the Security Interest, apply the proceeds of the sale towards the reasonable costs and expenses of the sale, and to the extent provided for in an agreement other reasonable expense.
 
 (2) The Creditor shall pay the following persons any surplus accrued from the sale in the following order.
 
@@ -726,7 +726,7 @@ Right to redeem the collateral.
 
 (2) A grantor’s right to redeem the collateral shall have priority over any other person’s right of redemption.
 
-Reinstatement  of security agreement.
+Reinstatement of security agreement.
 
 50. (1) At any time before a creditor sells the collateral, a borrower may reinstate the Security Agreement by:
 
@@ -776,7 +776,7 @@ General.
 
 Jurisdiction.
 
-56. Any action or  proceeding as between parties arising out of a transaction governed by this Act shall be actionable in a court within an State of the Federation vested with jurisdiction to entertain commercial borrower and lender claims.
+56. Any action or proceeding as between parties arising out of a transaction governed by this Act shall be actionable in a court within an State of the Federation vested with jurisdiction to entertain commercial borrower and lender claims.
 
 ### PART IX – MISCELLANEOUS
 
@@ -820,7 +820,7 @@ Transitional provisions.
 
 62. (1) Security interests in movable assets created before the coming into effect of this Act shall continue to remain valid and effective on the terms and conditions agreed to by the Grantor and Creditor.
 
-(2) Security interests in movable assets created by a grantor under the Central Bank  of Nigeria (Registration of Security Interests in Movable Property by Banks and other Financial Institutions in Nigeria) (Regulations, No. 1, 2015) shall continue to remain valid and effective and be deemed to have been entered into under this Act if the transaction is still current and subsisting upon the coming into effect of this Act.
+(2) Security interests in movable assets created by a grantor under the Central Bank of Nigeria (Registration of Security Interests in Movable Property by Banks and other Financial Institutions in Nigeria) (Regulations, No. 1, 2015) shall continue to remain valid and effective and be deemed to have been entered into under this Act if the transaction is still current and subsisting upon the coming into effect of this Act.
 
 (3) Transactions creating security interests referred to in subsections (2), shall be valid only for a period of 180 days after the commencement of this Act, unless financing statements in respect of those transactions are registered and brought into compliance with the provisions of this Act before the expiration of the period.
 

@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -86,7 +86,7 @@ CHARTERED INSURANCE INSTITUTE OF NIGERIA ACT
 
 An Act to establish the Chartered Insurance Institute of Nigeria charged with the duty, among other things, of determining the standards of knowledge and skills to be attained by persons seeking to become members of the Institute.
 
-[Commencement.]                  [26th February, 1993]
+[Commencement.] [26th February, 1993]
 
 ### PART I
 

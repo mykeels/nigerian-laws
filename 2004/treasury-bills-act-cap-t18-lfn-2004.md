@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -26,7 +26,7 @@ TREASURY BILLS ACT
 
 An Act to authorise the borrowing of money for the purposes of the Federation by the issue of treasury bills in Nigeria.
 
-[19th March, 1959]    [Commencement.]
+[19th March, 1959] [Commencement.]
 
 1. Short title
 
@@ -34,7 +34,7 @@ This Act may be cited as the Treasury Bills Act.
 
 2. Interpretation
 
-In this Act, "Minister" means the Minister charged with responsibility for matters relating to finance.
+In this Act, "Minister" means the Minister charged with responsibility for matters relating to finance.
 
 3. Authority for Central Bank to issue treasury bills
 
@@ -44,7 +44,7 @@ In this Act, "Minister" means the Minister charged with responsibility for matt
 
 4. Authority for Minister to issue certain bills
 
-Notwithstanding the provisions of subsection (2) of section 3 of this Act, the Minister may authorise the Central Bank of Nigeria to issue additional Federal Government treasury  bills for such amounts as may be required to finance the cost of manufacture, shipment,  transportation and insurance of Nigeria currency notes and coins in accordance with the Central Bank of Nigeria Act.
+Notwithstanding the provisions of subsection (2) of section 3 of this Act, the Minister may authorise the Central Bank of Nigeria to issue additional Federal Government treasury bills for such amounts as may be required to finance the cost of manufacture, shipment, transportation and insurance of Nigeria currency notes and coins in accordance with the Central Bank of Nigeria Act.
 
 5. Charge
 
@@ -64,13 +64,13 @@ The expenses necessarily incurred in connection with the issue of treasury bills
 
 9. Amounts and currency of bills
 
-(1) Every treasury bill issued in accordance with section 3 of this Act shall be expressed to be in respect of a sum of N2,000 or a multiple thereof and shall be payable at par at a date not more than twelve months from the date thereof.
+(1) Every treasury bill issued in accordance with section 3 of this Act shall be expressed to be in respect of a sum of N2,000 or a multiple thereof and shall be payable at par at a date not more than twelve months from the date thereof.
 
-(2) Treasury bills shall be denominated in naira after the coming into operation of sections 15 and 17 of the Central Bank of Nigeria Act, and until that date shall be  denominated in currency issued by the West African Currency Board.
+(2) Treasury bills shall be denominated in naira after the coming into operation of sections 15 and 17 of the Central Bank of Nigeria Act, and until that date shall be denominated in currency issued by the West African Currency Board.
 
 10. Authority
 
-The issue of treasury bills by the Central Bank of Nigeria in the form prescribed by regulations made under section 10 of this Act shall be sufficient evidence on behalf of any holder thereof that the authority of the Minister has been given for such issue in  accordance with section 3 of this Act, and that such issue has been made in accordance with this Act.
+The issue of treasury bills by the Central Bank of Nigeria in the form prescribed by regulations made under section 10 of this Act shall be sufficient evidence on behalf of any holder thereof that the authority of the Minister has been given for such issue in accordance with section 3 of this Act, and that such issue has been made in accordance with this Act.
 
 11. Regulations
 

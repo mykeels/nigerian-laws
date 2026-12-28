@@ -1,10 +1,10 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
 ### PART I
 
-Establishment and composition, etc., of the Nigeria Social Insurance Trust Fund and Management Board
+Establishment and composition, etc., of the Nigeria Social Insurance Trust Fund and Management Board
 
 1. Establishment of the Nigerian Social Insurance Trust Fund.
 
@@ -68,7 +68,7 @@ SECTION
 
 ### PART VII
 
-Penalties and legal proceedings
+Penalties and legal proceedings
 
 20. Penalties
 
@@ -88,7 +88,7 @@ Financial provisions
 
 ### PART IX
 
-Miscellaneous provisions
+Miscellaneous provisions
 
 SCHEDULE
 
@@ -98,11 +98,11 @@ An Act to establish the Nigerian Social Insurance Trust Fund and a Management Bo
 
 [1993 No. 73.]
 
-[1st January, 1992]      [Commencement.]
+[1st January, 1992] [Commencement.]
 
 ### PART I
 
-Establishment and composition,etc., of the Nigeria Social Insurance  Trust Fund and Management Board
+Establishment and composition,etc., of the Nigeria Social Insurance Trust Fund and Management Board
 
 1. Establishment of the Nigerian Social Insurance Trust Fund
 
@@ -160,7 +160,7 @@ There is hereby established a fund to be known as the Nigeria Social Insurance T
 
 (1) The members of the Board shall hold office for a term of three years and shall be eligible for re-appointment for one further term of three years and no more.
 
-(2) Subject to the provisions of this Act, a member of the Board appointed under section 4 (1) (b) and (e) of this Act, other than an ex-officio member, shall hold office for a term of three years from the date of his appointment and shall be eligible for reappointment for a further period of three years.
+(2) Subject to the provisions of this Act, a member of the Board appointed under section 4 (1) (b) and (e) of this Act, other than an ex-officio member, shall hold office for a term of three years from the date of his appointment and shall be eligible for reappointment for a further period of three years.
 
 (3) The members of the Board shall be paid such remuneration and allowances as the Minister of Labour may, from time to time, determine.
 
@@ -180,7 +180,7 @@ A member of the Board shall cease to hold office if-
 
 ### PART II
 
-Management of the Fund and staff of the Board
+Management of the Fund and staff of the Board
 
 7. Appointment of the Managing Director and Executive Directors
 
@@ -258,7 +258,7 @@ Subject to the provisions of this Act, an employee referred to in section 10 of 
 
 14. Penalty
 
-(1) If any contribution is not paid within the time prescribed in section 13 of this Act, a sum equal to 5 per centum of the amount unpaid, shall be added for each month or part of the month after the date when payment should have been made and any amount added shall be recoverable as a debt owing to the Board by the employer.
+(1) If any contribution is not paid within the time prescribed in section 13 of this Act, a sum equal to 5 per centum of the amount unpaid, shall be added for each month or part of the month after the date when payment should have been made and any amount added shall be recoverable as a debt owing to the Board by the employer.
 
 (2) The Board may remit, wholly or partly, the penalty imposed under subsection (1) of this section.
 
@@ -296,11 +296,11 @@ Subject to regulations made in that behalf, a contributor may-
 
 (b) apply to have his contributions converted into credits towards the purchase of or acquisition of equity holding in the company which employs the contributor.
 
-(2) The Board shall not approve the conversion of any contribution into credits for the purchase of or acquisition of equity holding in a company pursuant to paragraph (b) of subsection (I) of this section, unless at least two thirds of the employees in the company concerned have collectively elected to exercise the right to purchase or acquire the equity holding in the event of the equity being available for sale.
+(2) The Board shall not approve the conversion of any contribution into credits for the purchase of or acquisition of equity holding in a company pursuant to paragraph (b) of subsection (I) of this section, unless at least two thirds of the employees in the company concerned have collectively elected to exercise the right to purchase or acquire the equity holding in the event of the equity being available for sale.
 
 ### PART VI
 
-Inspectors and powers of entry, etc.
+Inspectors and powers of entry, etc.
 
 18. Power of Board to designate its employees as inspectors
 
@@ -312,7 +312,7 @@ The Board may, from time to time, designate as inspectors, such of its employees
 
 (a) at any reasonable time enter any premises or place where he has reasonable cause to believe persons are being employed in respect of whom or by whom contributions are payable under this Act to make any inquiry or examination which the inspector considers necessary to satisfy himself that the provisions of this Act are being complied with;
 
-(b) at any reasonable time enter any such premises as are referred to in paragraph (a) of this subsection and on such occasion may-
+(b) at any reasonable time enter any such premises as are referred to in paragraph (a) of this subsection and on such occasion may-
 
 (i) search the premises or any receptacle therein for books, records, documents, papers or things which may afford evidence as to the violation of the provisions of this Act or regulations made thereunder;
 
@@ -350,9 +350,9 @@ commits an offence and shall on conviction be liable to a fine of N1O,OOO or to 
 
 (b) deducts from the employee's wages and withholds the deduction or refuses or neglects to remit the deduction to the Board, commits an offence and is liable on conviction-
 
-(i) in the case of a first offence to a fine of N1O,OOO or 500 per centum of the amount of the contribution involved together with accrued interest thereon, whichever is higher; or
+(i) in the case of a first offence to a fine of N1O,OOO or 500 per centum of the amount of the contribution involved together with accrued interest thereon, whichever is higher; or
 
-(ii) in the case of a second or subsequent offence to a fine of N1O,OOO or 500 per centum ofthe amount of the contribution involved together with accrued interest thereon, whichever is higher.
+(ii) in the case of a second or subsequent offence to a fine of N1O,OOO or 500 per centum ofthe amount of the contribution involved together with accrued interest thereon, whichever is higher.
 
 21. Offences by body of persons
 
@@ -484,7 +484,7 @@ The Minister may enter into a reciprocal agreement with the government of any ot
 
 (h) the prescription of the procedure for assessment of contribution by or on behalf of the Board.
 
-(2) Regulations make under this section shall not come into operation until they are published in the Federal Gazette.
+(2) Regulations make under this section shall not come into operation until they are published in the Federal Gazette.
 
 41. Trustee Investments Act not to apply
 
@@ -562,7 +562,7 @@ Proceedings
 
 2. The Board shall meet at least four times in a year and at such other times as the chairman may, from time to time, determine and in any case, shall not meet more than six times in a year.
 
-3      Every meeting of the Board shall be presided over by the chairman of the Board and if the chairman is unable to attend any particular meeting, a member may be appointed by the members present to act as chairman for that particular meeting.
+3 Every meeting of the Board shall be presided over by the chairman of the Board and if the chairman is unable to attend any particular meeting, a member may be appointed by the members present to act as chairman for that particular meeting.
 
 4. The quorum at any meeting of the Board shall be five members.
 
@@ -570,7 +570,7 @@ Proceedings
 
 Committees
 
-6. Subject to its standing orders, the Board may appoint such number of standing and ad hoc committees as it thinks fit to consider and report on any matter with which the Board is concerned.
+6. Subject to its standing orders, the Board may appoint such number of standing and ad hoc committees as it thinks fit to consider and report on any matter with which the Board is concerned.
 
 7. Every committee appointed under paragraph 6 of this Schedule shall be presided over by a member of the Board and shall be made up of such number of persons, not necessarily members of the Board, as the Board may determine in each case.
 

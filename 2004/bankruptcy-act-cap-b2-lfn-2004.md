@@ -1,4 +1,4 @@
-# 
+#
 
 [This Act incorporates the Bankruptcy (Amendment) Act No 109 of 1992]
 
@@ -634,7 +634,7 @@ Bankruptcy Act
 
 An Act to make provisions for declaring as bankrupt any person who cannot pay his debts of a specified amount and to disqualify him from holding certain elective and other public offices or from practicing any regulated profession (except as an employee).
 
-[20th day of April 1979]                        [Commencement]
+[20th day of April 1979] [Commencement]
 
 ### Part I: Proceedings from act of bankruptcy to discharge
 
@@ -680,7 +680,7 @@ Provided that a bankruptcy notice-
 
 3. Subject to the conditions hereinafter specified, if a debtor commits an act of bankruptcy the court may, on a bankruptcy petition being presented either by a creditor or by the debtor, make an order, in this Act called a receiving order, for the protection of the estate.
 
-4. (1) Subject to the provisions of section 7, a creditor shall not be entitled to present a   bankruptcy petition against a debtor unless -
+4. (1) Subject to the provisions of section 7, a creditor shall not be entitled to present a bankruptcy petition against a debtor unless -
 
 (a) the debt owing by the debtor to the petitioning creditor, or if two or more creditors join in the petition, the aggregate amount of debts owing to the several petitioning creditors, is not less than N2,000;
 
@@ -756,7 +756,7 @@ Provided that it shall be lawful for the court in its discretion to refuse the o
 
 10. (1) On the making of a receiving order the Official Receiver shall be thereby constituted receiver of the property of the debtor, and thereafter, except as directed by this Act, no creditor to whom the debtor is indebted in respect of any debt provable in bankruptcy shall have any remedy against the property or person of the debtor in respect of the debt, or shall commence any action or other legal proceedings, unless with the leave of the court and on such terms as the court may impose.
 
-(2) This section shall not affect the power of any secured creditor to realize or otherwise                           deal with his security.
+(2) This section shall not affect the power of any secured creditor to realize or otherwise deal with his security.
 
 11. The court may, if it is shown to be necessary for the protection of the estate, at any time after the presentation of a bankruptcy petition and before a receiving order is made, appoint the Official Receiver to be interim receiver of the property of the debtor or of any part thereof, and direct him to take immediate possession thereof or of any part thereof.
 
@@ -1570,7 +1570,7 @@ Disobedience to order of court
 
 Provided that the power given by this section shall be deemed to be in addition to and not in substitution for any other right, remedy or liability in respect of such default.
 
-Application of  Act
+Application of Act
 
 108. A receiving order shall not be made against any corporation or against any association or company incorporated under the Companies and Allied Matters Act.
 

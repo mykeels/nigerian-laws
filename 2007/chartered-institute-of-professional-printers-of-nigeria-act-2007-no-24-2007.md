@@ -1,4 +1,4 @@
-# 
+#
 
 EXPLANATORY MEMORANDUM
 
@@ -94,7 +94,7 @@ CHARTERED INSTITUTE OF PROFESSIONAL PRINTERS OF NIGERIA ACT
 
 An Act to establish the Chartered Institute of Professional Printers of Nigeria (Registration, etc.), to be charged with the duty of regulating, controlling, managing and administration of Printers in Nigeria; and for related purposes
 
-[30th July, 2007]                 [Commencement.]
+[30th July, 2007] [Commencement.]
 
 ENACTED by the National Assembly of the Federal Republic of Nigeria:
 
@@ -114,9 +114,9 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria:
 
 (a) a President and three Vice-President;
 
-(b) five persons registered as either as fellows, member of associate of the Institute  appointed by the Minister to represent both the Federal and State Government  Printers; and
+(b) five persons registered as either as fellows, member of associate of the Institute appointed by the Minister to represent both the Federal and State Government Printers; and
 
-(c) fifteen persons elected by the Institute biannually of whom not more than eight shall be  person in active practice as printing professionals;
+(c) fifteen persons elected by the Institute biannually of whom not more than eight shall be person in active practice as printing professionals;
 
 (3) Regulations made by the Council with the approval of the Minister may provide for increasing or reducing the membership of the Council and may make such amendments;
 
@@ -156,9 +156,9 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria:
 
 (b) supervise the management of the affairs of the Institute;
 
-(c) subject to the provisions of this Act, make, alter and revoke rules and regulations for carrying on  the functions of the Institute; and
+(c) subject to the provisions of this Act, make, alter and revoke rules and regulations for carrying on the functions of the Institute; and
 
-(d) do such other  things which in the opinion of the Council are necessary to ensure the  efficient performance of the functions of  the Institute.
+(d) do such other things which in the opinion of the Council are necessary to ensure the efficient performance of the functions of the Institute.
 
 6. Election of President and Vice-President of the Council
 
@@ -174,17 +174,17 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria:
 
 (1) The Institute shall-
 
-(a) determine the qualifications and skills to be attained by persons seeking to become   registered members of the printing profession and reviewing those standards, from time to time, as circumstances may permit;
+(a) determine the qualifications and skills to be attained by persons seeking to become registered members of the printing profession and reviewing those standards, from time to time, as circumstances may permit;
 
-(b) secure, in accordance with the provisions of this Act, the establishment and maintenance of register of fellows, members and associates of  the profession and of  printing practitioners and the publication, from time to time, list of those persons;
+(b) secure, in accordance with the provisions of this Act, the establishment and maintenance of register of fellows, members and associates of the profession and of printing practitioners and the publication, from time to time, list of those persons;
 
 (c) promote the advancement of education in the sciences and arts of printing, bookbinding, graphic design and graphic communication in all forms;
 
 (d) promote education in the science and arts of printing, bookbinding, graphic design and graphic communication (in all forms) and to encourage students to pursue their studies and practical training to the highest standard attainable;
 
-(e) provide examination and appoint examiners and assessors to co-operate with any other  examining body and to award or recognise certificates, diplomas or other awards made to those who passed approved examinations;
+(e) provide examination and appoint examiners and assessors to co-operate with any other examining body and to award or recognise certificates, diplomas or other awards made to those who passed approved examinations;
 
-(f) promote and encourage original work and research, or development leading to  innovation in the science and art of printing, bookbinding, graphic design and graphic communication and to publish all useful results of such research;
+(f) promote and encourage original work and research, or development leading to innovation in the science and art of printing, bookbinding, graphic design and graphic communication and to publish all useful results of such research;
 
 (g) offer advice to the Federal and State Governments on printing activities;
 
@@ -220,11 +220,11 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria:
 
 (a) a fellow if-
 
-(i) he is at least forty-five years of age and he has satisfied the Council that for the period   of ten years immediately preceding the date of application in that  behalf he has been eligible and holder of approves academic qualification;or
+(i) he is at least forty-five years of age and he has satisfied the Council that for the period of ten years immediately preceding the date of application in that behalf he has been eligible and holder of approves academic qualification;or
 
-(ii) in continuous active practice on his own as printing professional or in  partnership with other printing practitioners;
+(ii) in continuous active practice on his own as printing professional or in partnership with other printing practitioners;
 
-(b) a member if he is at least thirty-five years of age and has for the period of not less than  ten years immediately preceding the date of application been enrolled as associate, whether inactive practice as professional or not and is otherwise eligible.
+(b) a member if he is at least thirty-five years of age and has for the period of not less than ten years immediately preceding the date of application been enrolled as associate, whether inactive practice as professional or not and is otherwise eligible.
 
 (c) an associate if-
 
@@ -244,9 +244,9 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria:
 
 (ii) he is undergoing an approved course acceptable to the Council for enrollment
 
-(f) an affiliate member if he is at least twenty-five years of age, has had suitable experience  in or connected with printing and showing interest, to the conviction of the Institute, in the advancement of the science and art of printing; and
+(f) an affiliate member if he is at least twenty-five years of age, has had suitable experience in or connected with printing and showing interest, to the conviction of the Institute, in the advancement of the science and art of printing; and
 
-(g) an honorary fellow if, in the opinion of the Council, has rendered some outstanding  service to advance the science and art printing or to the Institute and has been found  worthy to be invited by the Council to become such a member.
+(g) an honorary fellow if, in the opinion of the Council, has rendered some outstanding service to advance the science and art printing or to the Institute and has been found worthy to be invited by the Council to become such a member.
 
 (3) The designatory letters of the-
 
@@ -280,7 +280,7 @@ shall not be entitled to use any designation of his membership of Institute.
 
 (i) register and categorize printing houses,
 
-(ii) on the basis of area of specialization as it relates to the type of job that a printer  or printing house should handle and the equipment possessed by such individual or corporate body.
+(ii) on the basis of area of specialization as it relates to the type of job that a printer or printing house should handle and the equipment possessed by such individual or corporate body.
 
 10. Establishment and Management of Fund
 
@@ -332,7 +332,7 @@ Any sum of money which may be judgment of any court be awarded against the Insti
 
 (b) the existing Association opting for this Charter shall cease to exist;
 
-(c) subject to the next succeeding subsection; any act, matter or thing made or done by the  associations shall cease to have effect.
+(c) subject to the next succeeding subsection; any act, matter or thing made or done by the associations shall cease to have effect.
 
 (2) The provisions of Second Schedule to this Act shall have effect with respect to, and matters arising from the transfer by this section to the Institute of the property of the associations and with respect to other matters mentioned in that schedule.
 
@@ -360,9 +360,9 @@ Any sum of money which may be judgment of any court be awarded against the Insti
 
 (b) providing for the notification to the Registrar, by the person to whom any registered particulars relate, of any change in those particulars;
 
-(c) authorising an enrolled or registered person to have any qualification approved or  accepted for the purposes of this Act entered in relation to his name in addition to or, as he may elect, in substitution for any other qualifications so registered.
+(c) authorising an enrolled or registered person to have any qualification approved or accepted for the purposes of this Act entered in relation to his name in addition to or, as he may elect, in substitution for any other qualifications so registered.
 
-(d) specifying the fees, including any annual subscription, to be paid to the Institute in   respect of the entry of names on the register, and authorising the Registrar to refuse to enter a name on the register until any fee specified for the entry has been paid; and
+(d) specifying the fees, including any annual subscription, to be paid to the Institute in respect of the entry of names on the register, and authorising the Registrar to refuse to enter a name on the register until any fee specified for the entry has been paid; and
 
 (e) specifying anything under this section provided that rules made for the purpose of this section, shall not come into force until they are ratified at a meeting of the Institute.
 
@@ -376,7 +376,7 @@ The Registrar shall-
 
 (a) correct in accordance with the Council’s directions any entry in the register, which the Council directs him to correct as being in the Council’s opinion an entry which was incorrectly made;
 
-(b) make from time to time any necessary alterations to the registered particulars of  registered person;
+(b) make from time to time any necessary alterations to the registered particulars of registered person;
 
 (c) remove from the relevant part of the register the name of any registered person who has died, or as the case may be ceased to be entitle to be registered; and
 
@@ -420,7 +420,7 @@ Provided that the Board may for any reason which seems to it to be sufficient di
 
 (b) has attained the age of twenty-one years; and
 
-(c) has not been convicted in Nigeria or elsewhere of an offence involving fraud or  dishonesty.
+(c) has not been convicted in Nigeria or elsewhere of an offence involving fraud or dishonesty.
 
 (4) The Council may, in its direction, provisionally accept a qualification produced in respect of an application for registration, or direct that the application be renewed within such period as may be specified in the direction.
 
@@ -434,9 +434,9 @@ Provided that the Board may for any reason which seems to it to be sufficient di
 
 (1) In regulating the registration of printing practitioners:
 
-(a) the Council shall register and cause to be published annually all organisations performing printing consultancy service;
+(a) the Council shall register and cause to be published annually all organisations performing printing consultancy service;
 
-(b) the Council ensure that no firm or partnership shall practice as printers in Nigeria unless  it is registered by the Council; and
+(b) the Council ensure that no firm or partnership shall practice as printers in Nigeria unless it is registered by the Council; and
 
 (c) the Council may, from time to time, regulate the practice of printing, including regulations as to full-time or part-time use of persons registered with the Council.
 
@@ -448,7 +448,7 @@ Provided that the Board may for any reason which seems to it to be sufficient di
 
 (2) The Council may, withdraw any approval given under this section in respect of any course, qualification or institution but before withdrawing such an approval the Council shall-
 
-(a) give notice that propose to do in Nigeria appearing to the Council to be persons by  whom the course is conducted or the qualification is granted or the institution is controlled, as the case may be;
+(a) give notice that propose to do in Nigeria appearing to the Council to be persons by whom the course is conducted or the qualification is granted or the institution is controlled, as the case may be;
 
 (b) afford each such person an opportunity of making to the Council representations with regard to the proposal; and
 
@@ -468,13 +468,13 @@ Provided that the Board may for any reason which seems to it to be sufficient di
 
 (1) Members of the Council to keep themselves informed of the nature of-
 
-(a) the instructions given at approved institutions to persons attending approved courses of  training; and
+(a) the instructions given at approved institutions to persons attending approved courses of training; and
 
-(b) the examination as a result of which approved qualification are granted and for the purpose of performing that duty, the Council may appoint, either from among its own members or otherwise, persons to visit approved institutions or attend such  examinations.
+(b) the examination as a result of which approved qualification are granted and for the purpose of performing that duty, the Council may appoint, either from among its own members or otherwise, persons to visit approved institutions or attend such examinations.
 
 (2) The person appointed under subsection (1) of this section to report to the Council on-
 
-(a) the adequacy of the instructions given to persons attending approved courses of  training at institutions visited by him;
+(a) the adequacy of the instructions given to persons attending approved courses of training at institutions visited by him;
 
 (b) the adequacy of the examination attended by him;
 
@@ -490,7 +490,7 @@ Provided that the Board may for any reason which seems to it to be sufficient di
 
 (3) There shall be a body to be known as Chartered Institute of Professional Printers Investigating Panel (in this Act referred to as “the Panel”), which shall be charged with the duty of-
 
-(a) conducting a preliminary investigation into any case where it is alleged that a person  registered has misbehaved in his capacity as a professional printer, or should for any reason be the subject of proceedings before the Tribunal; and
+(a) conducting a preliminary investigation into any case where it is alleged that a person registered has misbehaved in his capacity as a professional printer, or should for any reason be the subject of proceedings before the Tribunal; and
 
 (b) deciding whether the case should be referred to the Tribunal.
 
@@ -506,17 +506,17 @@ Provided that the Board may for any reason which seems to it to be sufficient di
 
 (1) Where-
 
-(a) a person registered or professionally registered under this Act is judged by the Tribunal   o be guilty of infamous conduct in any professional respect; or
+(a) a person registered or professionally registered under this Act is judged by the Tribunal o be guilty of infamous conduct in any professional respect; or
 
-(b) a person or corporate body is convicted by any court or tribunal in Nigeria or elsewhere for an offence (whether or not punishable with imprisonment) which in the opinion of   the Disciplinary Tribunal is incompatible with the status of a practitioner; or
+(b) a person or corporate body is convicted by any court or tribunal in Nigeria or elsewhere for an offence (whether or not punishable with imprisonment) which in the opinion of the Disciplinary Tribunal is incompatible with the status of a practitioner; or
 
-(c) the Tribunal is satisfied that the name of any person has been fraudulently registered;  the Tribunal may, if it thinks fit, give a directive reprimanding that person or ordering   the registrar to strike his name off the relevant part of the Register.
+(c) the Tribunal is satisfied that the name of any person has been fraudulently registered; the Tribunal may, if it thinks fit, give a directive reprimanding that person or ordering the registrar to strike his name off the relevant part of the Register.
 
 (2) The Tribunal may, if thinks fit, defer or further defer its decision as to the giving of a directive under subsection (1) of this section until a subsequent meeting of the Tribunal; but-
 
-(a) no decision shall be deferred  under this subsection for this periods exceeding two years  in the aggregate, and
+(a) no decision shall be deferred under this subsection for this periods exceeding two years in the aggregate, and
 
-(b) no person shall be a member of the Tribunal for the purpose of reaching a decision, which has been deferred or further deferred unless he was present as a member of the Tribunal when the decision was deferred or further deferred.
+(b) no person shall be a member of the Tribunal for the purpose of reaching a decision, which has been deferred or further deferred unless he was present as a member of the Tribunal when the decision was deferred or further deferred.
 
 (3) For the purpose of subsection (1) of this section, a person shall not be treated as convicted unless the conviction stands at a time when no appeal or further appeal is pending or may (without extension of time) be brought in connection with the conviction.
 
@@ -528,7 +528,7 @@ Provided that the Board may for any reason which seems to it to be sufficient di
 
 (a) where no appeal under this section is brought against the direction within the time limited for the appeal, on the expiration of that time;
 
-(b) where an appeal is brought and is withdrawn or struck out for want of prosecution, on    the withdrawal or striking out of the appeal;
+(b) where an appeal is brought and is withdrawn or struck out for want of prosecution, on the withdrawal or striking out of the appeal;
 
 (c) when the appeal is filed and is not withdrawn or struck out as aforesaid, if and when the appeal is dismissed;
 
@@ -542,9 +542,9 @@ and shall not take effect except in accordance with the foregoing provisions of 
 
 (1) Where a person satisfies the Council:
 
-(a) that he has been selected for employment for a specified period in a capacity in which a person registered as a printing professional under this Act is qualified to be employed and that he is or intends to be in Nigeria temporarily for the purpose of serving for that period in the employment in question; and
+(a) that he has been selected for employment for a specified period in a capacity in which a person registered as a printing professional under this Act is qualified to be employed and that he is or intends to be in Nigeria temporarily for the purpose of serving for that period in the employment in question; and
 
-(b) that he has passed examination necessary for obtaining some qualification granted outside Nigeria which is for the time being accepted by the Council as in respects to the capacity in which if employed he is to serve the Council may, if it thinks fit, give a  direction that he shall be temporarily registered as a Printing Professional.
+(b) that he has passed examination necessary for obtaining some qualification granted outside Nigeria which is for the time being accepted by the Council as in respects to the capacity in which if employed he is to serve the Council may, if it thinks fit, give a direction that he shall be temporarily registered as a Printing Professional.
 
 (2) The temporary registration of a person shall continue only while he is in such employment be it private or government as is mentioned in subsection (1) (a) of this section and shall cease at the end of the period of the employment specified to the Council under that subsection or on the prior determination of the employment, whichever first occurs. Provided that nothing in this subsection shall preclude the Council from giving a further direction under subsection (1) of this section in respect of a specified period of another such employment.
 
@@ -604,7 +604,7 @@ encourage research into printing, printing methods and allied subjects to the ex
 
 (a) for or in expectation of reward practices or hold himself out to practices as such; or
 
-(b) without reasonable excuse takes or uses any  name, title, addition or description implying that he is authorised by law to practice as a Professional Licensed Printer, commits an offence.
+(b) without reasonable excuse takes or uses any name, title, addition or description implying that he is authorised by law to practice as a Professional Licensed Printer, commits an offence.
 
 (2) if any person, for the purpose of procuring the registration of many name qualification or other matter-
 

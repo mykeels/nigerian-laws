@@ -74,7 +74,7 @@ CITATION
 
 An Act to establish the Computer Professionals (Registration Council of Nigeria) and make provisions for determining the standards of knowledge and skill to be attained by persons seeking to become members of the profession and for matters connected therewith.
 
-COMMENCEMENT                      [10th June, 1993]
+COMMENCEMENT [10th June, 1993]
 
 ### PART I: Establishment, etc., of the Computer Professionals (Registration Council of Nigeria)
 
@@ -140,7 +140,7 @@ Provided that the Council shall have power, from time to time, in its discretion
 
 (c) anassociate if-
 
-(i) he is at least 21 years of age and has had not less than three years' relevant professional working experience, and he is the holder of a certificate of an examination  recognized by the Council;
+(i) he is at least 21 years of age and has had not less than three years' relevant professional working experience, and he is the holder of a certificate of an examination recognized by the Council;
 
 (ii) he is otherwise considered by the Council to be a fit and proper person to be so registered;
 
@@ -178,7 +178,7 @@ Provided that the Council shall have power, from time to time, in its discretion
 
 (d) five persons to be appointed by the Minister;
 
-(e) three persons to be appointed from the Computer Association of Nigeria (in this Act referred to as "the Association") and such other association of computer professionals as may be   incorporated, from time to time, to represent institutions involved in training members of the profession in rotation for two years at a time;
+(e) three persons to be appointed from the Computer Association of Nigeria (in this Act referred to as "the Association") and such other association of computer professionals as may be incorporated, from time to time, to represent institutions involved in training members of the profession in rotation for two years at a time;
 
 (f) twelve persons to be elected by the Association in the manner for the time being provided in its constitution;
 
@@ -262,7 +262,7 @@ Provided that the Council shall have power, from time to time, in its discretion
 
 (b) providing for the notification to the Registrar, by the person to whom any registered particulars relate, of any change in those particulars;
 
-(c) specifying the fees, including any annual subscription, to be paid to the Council in respect of the entry of names on the register, and authorising the Registrar to refuse to enter a name on the   register until any fee specified for the entry has been paid; and
+(c) specifying the fees, including any annual subscription, to be paid to the Council in respect of the entry of names on the register, and authorising the Registrar to refuse to enter a name on the register until any fee specified for the entry has been paid; and
 
 (d) specifying anything failing to be specified under the foregoing provisions of this section.
 
@@ -288,7 +288,7 @@ Provided that the Council shall have power, from time to time, in its discretion
 
 (a) to cause the register to be printed, published and put out on sale to members of the public not later than two years from the coming into force of this Act;
 
-(b) thereafter, in each year after that in which a register is first published under paragraph (a) of  this subsection, to cause to be printed, published and put on sale as aforesaid, either a corrected edition of the register or a list of corrections made to the register since it was last printed;
+(b) thereafter, in each year after that in which a register is first published under paragraph (a) of this subsection, to cause to be printed, published and put on sale as aforesaid, either a corrected edition of the register or a list of corrections made to the register since it was last printed;
 
 (c) to cause a print of each edition of the register and of each list of corrections to be deposited at the principal office of the Council; and
 
@@ -304,7 +304,7 @@ Provided that the Council shall have power, from time to time, in its discretion
 
 (1) Subject to rules made under section 7 of this Act, a person shall be entitled to be registered as a member of the profession if-
 
-(a) he passes the qualifying examination for registration recognised or conducted by the Council    under this Act and completes the practical training prescribed; or
+(a) he passes the qualifying examination for registration recognised or conducted by the Council under this Act and completes the practical training prescribed; or
 
 (b) he holds a qualification granted and for the time being accepted by the Council and satisfies the Council that he has had sufficient practical experience in the use of computational machinery and the techniques related thereto; or
 
@@ -328,9 +328,9 @@ Provided that the Council shall have power, from time to time, in its discretion
 
 (1) The Council may approve for the purposes of section 9 of this Act-
 
-(a) any course of training at any approved institution which is intended for persons seeking to become or are already engaged in computing and which the Council considers is designed to    confer on persons completing it sufficient knowledge and skill for admission into the profession;
+(a) any course of training at any approved institution which is intended for persons seeking to become or are already engaged in computing and which the Council considers is designed to confer on persons completing it sufficient knowledge and skill for admission into the profession;
 
-(b) any qualification which, as a result of an examination taken in conjunction with a course of training approved by the Council under this section, is granted to candidates reaching a standard   at the examination, indicating in the opinion of the Council that the candidates have sufficient knowledge and skill to practice the profession.
+(b) any qualification which, as a result of an examination taken in conjunction with a course of training approved by the Council under this section, is granted to candidates reaching a standard at the examination, indicating in the opinion of the Council that the candidates have sufficient knowledge and skill to practice the profession.
 
 (2) The Council may, if it thinks fit, withdraw any approval given under this section in respect of any course, qualification or institution but before withdrawing such an approval the Council shall-
 
@@ -468,7 +468,7 @@ The Council may make rules for-
 
 (a) prescribingthe amount and date for payment of the annual subscription and for such purpose, different amounts may be prescribed by the rules according to whether the registered member is a fellow, member, associate, student or affiliate member;
 
-(b) prescribingthe form of license to practice to be issued annually or, if the Council thinks fit, by   endorsement on an existing license;
+(b) prescribingthe form of license to practice to be issued annually or, if the Council thinks fit, by endorsement on an existing license;
 
 (c) restrictingthe right to practice as a registered member of the profession in default of payment of the amount of the annual subscription where the default continues for longer than such period as may be prescribed by the rules;
 
@@ -504,7 +504,7 @@ The Council may make rules for-
 
 (a) on summary conviction, to a fine not exceeding N1,000; or
 
-(b) on conviction or indictment, to a fine not exceeding N5,000 or to imprisonment for a term not   exceeding two years, or to both such fine and imprisonment.
+(b) on conviction or indictment, to a fine not exceeding N5,000 or to imprisonment for a term not exceeding two years, or to both such fine and imprisonment.
 
 (6) Where an offence under this section which has been committed by a body corporate is proved to have been committed with the consent or connivance of or to be attributable to any neglect on the part of any director, manager, secretary or other similar officer of the body corporate or any person purporting to act in any such capacity, he, as well as the body corporate, shall be deemed to have committed that offence and shall be liable to be proceeded against and punished accordingly.
 
@@ -538,7 +538,7 @@ This Act may be cited as the Computer Professionals (Registration Council of Nig
 
 SCHEDULES
 
-FIRST SCHEDULE   [Section 4 (2).]
+FIRST SCHEDULE [Section 4 (2).]
 
 Supplementary provisions relating to the Council, qualifications and tenure of office of members
 

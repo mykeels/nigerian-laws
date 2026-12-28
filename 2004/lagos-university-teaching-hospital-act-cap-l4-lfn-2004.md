@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -12,7 +12,7 @@ LAGOS UNIVERSITY TEACHING HOSPITAL ACT
 
 An Act to provide for the establishment of a teaching hospital for the University of Lagos and of a management board for the hospital.
 
-[28th December, 1961]                                                              [Commencement.]
+[28th December, 1961] [Commencement.]
 
 1. Short title
 

@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -42,13 +42,13 @@ ARRANGEMENT OF SECTIONS
 
 SCHEDULE
 
-Supplementary provisions relating to the Board
+Supplementary provisions relating to the Board
 
 PEOPLE’S BANK OF NIGERIA ACT
 
 An Act to establish the People's Bank of Nigeria to provide basic credit to underprivileged Nigerians and to make provision for related matters.
 
-[ 1st October, 1990]                  [Commencement]
+[ 1st October, 1990] [Commencement]
 
 1. Establishment of the People's Bank of Nigeria
 
@@ -178,7 +178,7 @@ The funds given to the Bank for disbursement as loans under this Act shall be us
 
 (1) The Board of the Bank shall submit quarterly reports on its activities.
 
-(2) It shall be the duty of the Bank to prepare and submit to the President, not later than three months after the end of each year, a report of activities of the Bank during the immediate preceding year.
+(2) It shall be the duty of the Bank to prepare and submit to the President, not later than three months after the end of each year, a report of activities of the Bank during the immediate preceding year.
 
 16. Audit
 
@@ -212,7 +212,7 @@ This Act may be cited as the People's Bank of Nigeria Act.
 
 SCHEDULE [Section 3 (3).]
 
-Supplementary provisions relating to the Board
+Supplementary provisions relating to the Board
 
 Proceedings
 
@@ -226,7 +226,7 @@ Proceedings
 
 Committees
 
-5. Subject to its standing orders, the Board may appoint such number of standing and ad-hoc  committees as it thinks fit to consider and report on any matter with which the Board is concerned.
+5. Subject to its standing orders, the Board may appoint such number of standing and ad-hoc committees as it thinks fit to consider and report on any matter with which the Board is concerned.
 
 6. Every committee appointed under the foregoing provisions of this paragraph shall be made up of such number of persons not necessarily members of the Board, as the Board may determine in each case.
 

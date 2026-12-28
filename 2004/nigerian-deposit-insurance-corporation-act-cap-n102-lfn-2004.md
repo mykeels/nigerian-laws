@@ -1,4 +1,4 @@
-# 
+#
 
 EXPLANATORY MEMORANDUM
 
@@ -222,7 +222,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria -
 
 (8) Thesupplementary provisions contained in the Schedule to this Act shall have effect with respect to the matters therein mentioned.
 
-6. (1) Notwithstanding the provisions of this Act, a person shall cease to hold  office as a member of the Board if –
+6. (1) Notwithstanding the provisions of this Act, a person shall cease to hold office as a member of the Board if –
 
 (a) hebecomes bankrupt, suspends payment or compounds with his creditors;
 
@@ -374,7 +374,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria -
 
 (c) such other deposits as may be specified from time to time by the Board.
 
-17. (1) Every insured institution being a licensed bank or deposit taking financial Assessment of institution to which this Act relates, shall be obliged to pay to tile Corporation, a premium which shall not exceed  fifteen-sixteenth (15/16) of one per cent per annum for licensed banks and  eight-sixteenth (8/16) of one per cent per annum for other deposit-taking financial institutions of the total deposit liabilities standing in its books as at 31st December of the preceding year In the following manner -
+17. (1) Every insured institution being a licensed bank or deposit taking financial Assessment of institution to which this Act relates, shall be obliged to pay to tile Corporation, a premium which shall not exceed fifteen-sixteenth (15/16) of one per cent per annum for licensed banks and eight-sixteenth (8/16) of one per cent per annum for other deposit-taking financial institutions of the total deposit liabilities standing in its books as at 31st December of the preceding year In the following manner -
 
 (a) thedeposit liabilities shall be as certified by the approved auditor of the licensed bank or such other deposit-taking financial institution;
 
@@ -406,7 +406,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria -
 
 (4) Thepayment of the insured sum as provided for under this section shall be without prejudice to the liquidation dividends to be paid to the depositor once the assets of the failed insured institution has been realized.
 
-21. (1) Where the license of a failed insured institution is revoked, payment of the  insured deposit in such institution shall be made by the Corporation within 90 deposit days either by-
+21. (1) Where the license of a failed insured institution is revoked, payment of the insured deposit in such institution shall be made by the Corporation within 90 deposit days either by-
 
 (a) cash, negotiable instrument, or
 
@@ -438,7 +438,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria -
 
 ### PART V - NOTICE OF TERMINATION OF INSURED STATUS
 
-23. (1) Whenever it appears to the Corporation that an insured institution or its directors or officers have committed a grievous violation of its obligation under this Act or have  continued to conduct the business of the insured institution-
+23. (1) Whenever it appears to the Corporation that an insured institution or its directors or officers have committed a grievous violation of its obligation under this Act or have continued to conduct the business of the insured institution-
 
 (a) in an unsound manner;
 
@@ -594,7 +594,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria -
 
 (b) persistently suffers liquidity deficiency; or
 
-(c) has accumulated losses which have nearly or completely eroded  the shareholders fund.
+(c) has accumulated losses which have nearly or completely eroded the shareholders fund.
 
 (2) The Corporation may take one or a combination of any of the following actions to assist a failing insured institution -
 
@@ -692,7 +692,7 @@ Provided that interest rates applicable to facilities extended to the failing in
 
 45. (1) Any person who being a director, an officer or staff of an insured institution offences and who –
 
-(a) fails to take all reasonable care to secure compliance with the              provisions of this Act; or
+(a) fails to take all reasonable care to secure compliance with the provisions of this Act; or
 
 (b) failsto take all reasonable care to secure the authenticity of any statement submitted pursuant to the provisions of this Act, commits an offence and is liable on conviction to an imprisonment for a term not exceeding two years or a fine not more than N200,000 or to both such fine and imprisonment.
 
@@ -724,7 +724,7 @@ Provided that interest rates applicable to facilities extended to the failing in
 
 (4) Theaccounts of the Corporation shall be audited by auditors appointed from time to time on such terms as may be determined by the Board, subject to the provision of section 85 of the Constitution of the Federal Republic of Nigeria.
 
-49. TheManagement of the Corporation shall prepare and submit to the Board,  not later than three months after the end of each financial year, a report which shall be in such form as the Board may direct and shall relate to the activities of the Corporation during the Immediately preceding financial year and thereafter a copy each, shall be submitted to the Governor of the Central Bank of Nigeria, the Auditor-General of the Federation and the Minister of Finance.
+49. TheManagement of the Corporation shall prepare and submit to the Board, not later than three months after the end of each financial year, a report which shall be in such form as the Board may direct and shall relate to the activities of the Corporation during the Immediately preceding financial year and thereafter a copy each, shall be submitted to the Governor of the Central Bank of Nigeria, the Auditor-General of the Federation and the Minister of Finance.
 
 ### PART XII - GENERAL PROVISIONS
 
@@ -780,7 +780,7 @@ Provided that interest rates applicable to facilities extended to the failing in
 
 57. TheCorporation shall not be placed in liquidation except pursuant to the provisions of a law or enactment in that behalf and then in such manner as that law or enactment may specify.
 
-58. (1) The Nigeria Deposit Insurance Corporation Act 1988 as  amended is repealed.
+58. (1) The Nigeria Deposit Insurance Corporation Act 1988 as amended is repealed.
 
 (2) Withoutprejudice to Section 6 of the Interpretation Act, the repeal of the Act referred to in subsection (1) of this section shall not affect anything done under or pursuant to that Act.
 
@@ -830,7 +830,7 @@ Provided that interest rates applicable to facilities extended to the failing in
 
 "Supervisory Authorities" means the Corporation, the Central Bank of Nigeria and any other government body charged with regulation or supervision of banks and other financial institutions.
 
-60. This Act may be cited as the Nigeria Deposit Insurance Corporation         Act, 2006.
+60. This Act may be cited as the Nigeria Deposit Insurance Corporation Act, 2006.
 
 SCHEDULE Section 5 (7)
 

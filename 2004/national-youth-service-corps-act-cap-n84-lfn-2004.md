@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -90,7 +90,7 @@ An Act to establish the National Youth Service Corps, specify the objectives of 
 
 (d) that the Nigerian youths are exposed to the modes of living of the people in different parts of Nigeria;
 
-(e) that the Nigerian youths are encouraged to eschew religious      intolerance by accommodating religious differences;
+(e) that the Nigerian youths are encouraged to eschew religious intolerance by accommodating religious differences;
 
 (f) that members of the service corps are encouraged to seek at the end of their one year national service, career employment all over Nigeria, thus, promoting the free movement of labour;
 
@@ -420,7 +420,7 @@ Any person who, not being a person serving in the service corps or duly authoris
 
 (b) setting out the programmes and schedules for the training of the members of the service corps;
 
-(c) specifying the procedure for call-up and the manner in which  notification of call-up shall be made to members and prospective members thereof;
+(c) specifying the procedure for call-up and the manner in which notification of call-up shall be made to members and prospective members thereof;
 
 (d) for providing funds for the use of the Directorate;
 
@@ -574,7 +574,7 @@ The motto of the National Youth Service Corps (hereinafter referred to as the �
 
 Every member of the service corps (hereinafter referred to as “member”) shall, as soon as possible after registration, subscribe to and signify a copy of the pledge set out in the First Schedule to these Bye-laws.
 
-3      Code of conduct and penalty for breaches thereof
+3 Code of conduct and penalty for breaches thereof
 
 (1) After registration every member shall observe the following code of conduct during the relevant period to which the code relates, that is to say—
 

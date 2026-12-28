@@ -8,19 +8,19 @@ Preliminary
 
 2. Interpretation.
 
-### PART I -Raw opium, coca leaves and Indian hemp
+### PART I -Raw opium, coca leaves and Indian hemp
 
 3. Power to make regulations controlling drugs to which this Part applies.
 
 4. Drugs to which Part I applies.
 
-### PART II - Prepared opium
+### PART II - Prepared opium
 
 5. Prohibition of exportation or importation of prepared opium.
 
 6. Penalty for dealing in prepared opium.
 
-### PART III -Cocaine, morphine and other drugs to which this Part applies
+### PART III -Cocaine, morphine and other drugs to which this Part applies
 
 7. Power to make regulations controlling the handling of cocaine and certain other drugs.
 
@@ -30,7 +30,7 @@ Preliminary
 
 9. Prohibition of trade in new drugs, and power to apply Part III, with or without modifications, to certain drugs.
 
-### PART V -Control of external trade in dangerous drugs
+### PART V -Control of external trade in dangerous drugs
 
 10. Definitions for purpose of Part V.
 
@@ -64,11 +64,11 @@ DANGEROUS DRUGS ACT
 
 An Act to regulate the importation, exportation, manufacture, sale and use of opium and other dangerous drugs.
 
-[1st July, 1935]                   [Commencement.]
+[1st July, 1935] [Commencement.]
 
 Preliminary
 
-1. Short title
+1. Short title
 
 This Act may be cited as the Dangerous Drugs Act.
 
@@ -76,11 +76,11 @@ This Act may be cited as the Dangerous Drugs Act.
 
 In this Act, unless the context otherwise requires-
 
-"Coca leaves"means the leaves of any plant of the family erythroxylaceae from which cocaine can be extracted either directly or by chemical transformation;
+"Coca leaves"means the leaves of any plant of the family erythroxylaceae from which cocaine can be extracted either directly or by chemical transformation;
 
 "Cocaine" means methyl-benzoyl-laevo-ecgonine ([a] D20° = - 16°4) in 20 per cent solution of chloroform having the formula C17H21N04;
 
-"Corresponding law"means any law stated in a certificate purporting to be issued by or on behalf of the Government of any country outside Nigeria to be a law providing for the control and regulation in that country of the manufacture, sale, use, export, import and transit of drugs in accordance with the provisions of the Hague Convention or of the Geneva Convention (No.1) or of the Geneva Convention (No.2), and any statement in any such certificate as to the effect of the law mentioned in the certificate, or any statement in any such certificate that any facts constitute an offence against that law, shall be conclusive;
+"Corresponding law"means any law stated in a certificate purporting to be issued by or on behalf of the Government of any country outside Nigeria to be a law providing for the control and regulation in that country of the manufacture, sale, use, export, import and transit of drugs in accordance with the provisions of the Hague Convention or of the Geneva Convention (No.1) or of the Geneva Convention (No.2), and any statement in any such certificate as to the effect of the law mentioned in the certificate, or any statement in any such certificate that any facts constitute an offence against that law, shall be conclusive;
 
 "Diacetylmorphine"means diamorphine or heroin having the chemical formula C21H23NO5;
 
@@ -90,7 +90,7 @@ In this Act, unless the context otherwise requires-
 
 "Import", with its grammatical variations and cognate expressions in relation to Nigeria, means to bring or cause to be brought into Nigeria by land, air, or water, otherwise than in transit;
 
-"Indian hemp"means-
+"Indian hemp"means-
 
 (a) any plant or part of a plant of the genus cannabis; or
 
@@ -98,41 +98,41 @@ In this Act, unless the context otherwise requires-
 
 (c) any preparation containing any such resin, by whatever name that plant, part, resin, preparation may be called;
 
-"In transit"means taken or sent from any country and brought into Nigeria by land, air, or water (whether or not landed or trans-shipped in Nigeria) for the sole purpose of being carried to another country either by the same or another conveyance and "transit" has a corresponding meaning;
+"In transit"means taken or sent from any country and brought into Nigeria by land, air, or water (whether or not landed or trans-shipped in Nigeria) for the sole purpose of being carried to another country either by the same or another conveyance and "transit" has a corresponding meaning;
 
-"Medicinal opium"means raw opium which has undergone the processes necessary to adapt it for medicinal use in accordance with the requirements of the British pharmacopoeia, whether it is in the form of powder or is granulated or is in any other form, and whether it is or is not mixed with neutral substances;
+"Medicinal opium"means raw opium which has undergone the processes necessary to adapt it for medicinal use in accordance with the requirements of the British pharmacopoeia, whether it is in the form of powder or is granulated or is in any other form, and whether it is or is not mixed with neutral substances;
 
 "Morphine" means the principal alkaloid of opium, having the chemical formula C17H19N03;
 
-"Prepared opium"means opium prepared for smoking and includes dross and any other residues remaining after opium has been smoked;
+"Prepared opium"means opium prepared for smoking and includes dross and any other residues remaining after opium has been smoked;
 
-"Raw opium"means the spontaneously coagulated juice obtained from the capsules of the Papaver somniforum L. which has only been submitted to the necessary manipulations for packing an transport, whatever its contents of morphine, and includes powdered or granulated opium, but does not include medical opium;
+"Raw opium"means the spontaneously coagulated juice obtained from the capsules of the Papaver somniforum L. which has only been submitted to the necessary manipulations for packing an transport, whatever its contents of morphine, and includes powdered or granulated opium, but does not include medical opium;
 
-"The Geneva Convention (No.1)"means the Convention signed on behalf of the Federal Republic of Nigeria on the 19th day of February, 1925, at a conference held at Geneva for the purpose of completing and strengthening the provisions of the Hague Conference;
+"The Geneva Convention (No.1)"means the Convention signed on behalf of the Federal Republic of Nigeria on the 19th day of February, 1925, at a conference held at Geneva for the purpose of completing and strengthening the provisions of the Hague Conference;
 
-"The Geneva Convention (No.2)"means the Convention signed on behalf of the Federal Republic of Nigeria on the 13th day of July, 1931, for the purposes of limiting the manufacture and regulating the distribution of narcotic drugs;
+"The Geneva Convention (No.2)"means the Convention signed on behalf of the Federal Republic of Nigeria on the 13th day of July, 1931, for the purposes of limiting the manufacture and regulating the distribution of narcotic drugs;
 
-"The Hague Convention" meansthe International Opium Convention signed at the Hague on the 23rd day of January, 1912.
+"The Hague Convention" meansthe International Opium Convention signed at the Hague on the 23rd day of January, 1912.
 
 ### PART I
 
-Raw opium, coca leaves and Indian hemp
+Raw opium, coca leaves and Indian hemp
 
-3. Power to make regulations controlling drugs to which this Part applies
+3. Power to make regulations controlling drugs to which this Part applies
 
 The President may make regulations for controlling or restricting the importation, exportation, transit, production, possession, sale and distribution of drugs to which this Part applies, and in particular, but without prejudice to the generality of the foregoing power, for prohibiting the production, possession, sale or distribution of such drugs except by persons licensed or otherwise authorised in that behalf.
 
-4. Drugs to which Part I applies
+4. Drugs to which Part I applies
 
 The drugs to which this applies are raw opium, coca leaves and Indian hemp.
 
-### PART II - Prepared opium
+### PART II - Prepared opium
 
-5. Prohibition of exportation or importation of prepared opium
+5. Prohibition of exportation or importation of prepared opium
 
 It shall not be lawful for any person to import or bring into, or to export from Nigeria, any prepared opium.
 
-6. Penalty for dealing in prepared opium
+6. Penalty for dealing in prepared opium
 
 If any person-
 
@@ -148,9 +148,9 @@ If any person-
 
 (f) smokes or otherwise uses prepared opium, or frequents any place used for the purpose of opium smoking, he shall be guilty of an offence under this Act.
 
-### PART III -Cocaine, morphine and other drugs to which this Part applies
+### PART III -Cocaine, morphine and other drugs to which this Part applies
 
-7. Power to make regulations controlling the handling of cocaine and certain other drugs
+7. Power to make regulations controlling the handling of cocaine and certain other drugs
 
 (1) For the purpose of preventing the improper use of the drugs to which this Part applies, the President may make regulations for controlling the importation, exportation, transit, manufacture, sale, possession and distribution of those drugs and in particular, but without prejudice to the generality of the foregoing power, for-
 
@@ -166,13 +166,13 @@ If any person-
 
 (a) to manufacture at the shop in the ordinary course of his retail business any preparation, admixture, or extract of any drug to which this Part applies; or
 
-(b) to carry on at the shop the business of retailing, dispensing, or compounding any such drug,  subject to the power of the Minister of Health to withdraw the authorisation in the case of a person who has been convicted of an offence against this Act, and who cannot, in the opinion of the Minister of Health, properly be allowed to carry on the business of manufacturing or selling or distributing, as the case may be, any such drug.
+(b) to carry on at the shop the business of retailing, dispensing, or compounding any such drug, subject to the power of the Minister of Health to withdraw the authorisation in the case of a person who has been convicted of an offence against this Act, and who cannot, in the opinion of the Minister of Health, properly be allowed to carry on the business of manufacturing or selling or distributing, as the case may be, any such drug.
 
 (3) Nothing in any regulations made under this section shall be taken to authorise the mixing, compounding, preparing, dispensing or selling of poisons by any person who is not qualified in that behalf under, or otherwise in accordance with, the provisions of the Pharmacists Council of Nigeria Act or be in derogation of the provisions of that Act, for prohibiting, restricting or regulating the mixing, compounding, preparing, dispensing and selling of poisons.
 
 (4) Without prejudice to the provisions of the Indian Hemp Act relating respectively to medical preparations of Indian hemp and to Indian hemp in transit and its diversion, nothing in any regulations made under this section shall render lawful anything which is an offence under the Indian Hemp Act.
 
-8. Drugs to which Part III applies
+8. Drugs to which Part III applies
 
 (1) The drugs to which this Part of this Act applies are-
 
@@ -200,7 +200,7 @@ If any person-
 
 (b) percentages in the case of liquid penetrations shall, unless other provisions in that behalf is made by regulations, be calculated on the basis that a preparation containing one per cent of any substance means a preparation in which one gramme of the substance, if a solid, or one millilitre of the substance, if a liquid, is contained in every one hundred millilitres of the preparation, and so in proportion for any greater or less percentage;
 
-(c) "Ecgonine" meanslaevo-ecgonine and includes any derivatives of ecgonine from which it may be recovered industrially.
+(c) "Ecgonine" meanslaevo-ecgonine and includes any derivatives of ecgonine from which it may be recovered industrially.
 
 (3) If it appears to the President that any new derivative or morphine or cocaine or of any salts of morphine or cocaine or any other alkaloid of opium or any other drug of whatever kind is or is likely to be productive, if improperly used, or is capable of being converted into a substance which is or is likely to be productive, if improperly used, of ill effects, substantially of the same character or nature as or analogous to those produced by morphine or cocaine, the President may, by order, declare that this Part shall apply to that new derivative or alkaloid or other drug in the same manner as it applies to the drugs mentioned in subsection (1) of this section, and make any verbal alterations in the lists of drugs specified in subsection (1) incidental to the declaration contained in such order.
 
@@ -208,9 +208,9 @@ If any person-
 
 ### PART IV -
 
-Prohibition of trade in new drugs, and power to apply Part Ill, with or without modifications, to certain  drugs
+Prohibition of trade in new drugs, and power to apply Part Ill, with or without modifications, to certain drugs
 
-9. Prohibition of trade in new drugs, and power to apply Part III, with or without modifications,  to certain drugs
+9. Prohibition of trade in new drugs, and power to apply Part III, with or without modifications, to certain drugs
 
 (1) It shall not be lawful for any person in Nigeria to trade in or manufacture for the purpose of trade any products obtained from any of the phenanthrene alkalids of opium or from the ecgonine alkaloids of the coca leaf, not being a product which was on the 13th day of July, 1931, being used for medical or scientific purposes:
 
@@ -224,17 +224,17 @@ Provided that if the President is at any time satisfied as respects any such pro
 
 ### PART V
 
-Control of external trade in dangerous drugs
+Control of external trade in dangerous drugs
 
-10. Definitions for purpose of Part V
+10. Definitions for purpose of Part V
 
 For the purposes of this Part-
 
 "Convention" in relation to any international procedure in respect of any drug means the Geneva Convention (No.1) and the Geneva Convention (No.2) or such one of these Conventions as allows of such procedure being reciprocally adopted in respect of such drug by the parties to the Convention;
 
-"Conveyance" includesship, motor, aircraft, train, and any other means of transport by which goods may be brought into or taken from Nigeria;
+"Conveyance" includesship, motor, aircraft, train, and any other means of transport by which goods may be brought into or taken from Nigeria;
 
-"Dangerous drug"means-
+"Dangerous drug"means-
 
 (a) raw opium, cocoa leaves, and Indian hemp;
 
@@ -244,15 +244,15 @@ Provided that the expression shall not be deemed to include any drug mentioned i
 
 (a) where such inclusion would involve a conflict between any provision of this Part and any provision of the Indian Hemp Act;
 
-"Diversion certificate" meansa certificate issued by the competent authority of a country through which a dangerous drug passes in transit, authorising the diversion of such drug to a country other than that specified as the country of ultimate destination in the export authorisation, and containing all the particulars required to be included in an export authorisation, together with the name of the country from which the consignment was originally exported;
+"Diversion certificate" meansa certificate issued by the competent authority of a country through which a dangerous drug passes in transit, authorising the diversion of such drug to a country other than that specified as the country of ultimate destination in the export authorisation, and containing all the particulars required to be included in an export authorisation, together with the name of the country from which the consignment was originally exported;
 
-"Export authorisation" meansan authorisation issued by a competent authority in a country from which a dangerous drug is exported, containing full particulars of such drug, and the quantity is authorised to be exported, together with the names and addresses of the exporter and the person to whom it is to be sent, and stating the country to which, and the period within, it is to be exported;
+"Export authorisation" meansan authorisation issued by a competent authority in a country from which a dangerous drug is exported, containing full particulars of such drug, and the quantity is authorised to be exported, together with the names and addresses of the exporter and the person to whom it is to be sent, and stating the country to which, and the period within, it is to be exported;
 
-"Import authorisation" meansa licence, issued by a competent authority, authorising the importation of a specified quantity of a dangerous drug and containing full particulars of the drug, together with the name and address of the person authorised to import the drug, the name and address of the person from whom the drug is to be obtained, and specifying the period within which the importation must be effected;
+"Import authorisation" meansa licence, issued by a competent authority, authorising the importation of a specified quantity of a dangerous drug and containing full particulars of the drug, together with the name and address of the person authorised to import the drug, the name and address of the person from whom the drug is to be obtained, and specifying the period within which the importation must be effected;
 
-"Import certificate"means a certificate substantially as in Form A in the Schedule to this Act, issued by a competent authority in a country into which it is intended to import dangerous drugs.
+"Import certificate"means a certificate substantially as in Form A in the Schedule to this Act, issued by a competent authority in a country into which it is intended to import dangerous drugs.
 
-11. Export of dangerous drugs
+11. Export of dangerous drugs
 
 (1) Upon the production of an import certificate duly issued by the competent authority in any country, it shall be lawful for the Comptroller-General of the Customs Services to issue an export authorisation as in Form B in the Schedule to this Act, in respect of any drug referred to in the import certificate, to any person who is named as the exporter in such certificate, and is, under the provisions of this Act, otherwise lawfully entitled to export such drug from Nigeria.
 
@@ -266,7 +266,7 @@ Provided that the expression shall not be deemed to include any drug mentioned i
 
 (6) No person shall export, cause to be exported, or take any steps preparatory to exporting any dangerous drug from Nigeria except in pursuance of and in accordance with provisions of this Act.
 
-12. Import of dangerous drugs
+12. Import of dangerous drugs
 
 (1) An import authorisation as in Form C in the Schedule to this Act permitting the importation into Nigeria of any dangerous drug specified therein, may be granted by the Minister of Health, subject to such conditions as he shall deem fit, to any person who may lawfully import such drug and in all cases it shall be within the absolute discretion of the Minister of Health to issue or refuse an import authorisation, as he may see fit.
 
@@ -278,7 +278,7 @@ Provided that the expression shall not be deemed to include any drug mentioned i
 
 (5) No person shall import, cause to be imported, or take any steps preparatory to importing, any dangerous drug into Nigeria except in pursuance of and in accordance with the provisions of this Act.
 
-13. Dangerous drugs in transit
+13. Dangerous drugs in transit
 
 (1) No person shall bring any dangerous drug to Nigeria in transit unless-
 
@@ -294,7 +294,7 @@ Provided that the expression shall not be deemed to include any drug mentioned i
 
 (5) Nothing in this section contained shall be deemed to apply to any dangerous drug in transit by post or in transit by air if the aircraft passes over Nigeria without landing, or to such quantities of dangerous drugs as may, bonafide, reasonably form part of the medical stores of any ship or aircraft.
 
-14. Removal licences
+14. Removal licences
 
 (1) No person shall-
 
@@ -306,25 +306,25 @@ Provided that the expression shall not be deemed to include any drug mentioned i
 
 (3) The provisions of this section shall not apply to dangerous drugs in transit by post.
 
-15. Drugs not to be tampered with
+15. Drugs not to be tampered with
 
 It shall be unlawful for any person to cause any dangerous drug in transit to be subjected to any process, which would alter its nature, or wilfully to open or break any package containing a dangerous drug in transit except upon the instructions of the Comptroller-General of the Customs Services and in such manner as he may direct.
 
-16. Diversion of dangerous drugs
+16. Diversion of dangerous drugs
 
 (1) No person shall, except under the authority of a diversion certificate as in Form E in the Schedule to this Act, cause or procure any dangerous drug brought into Nigeria in transit to be diverted to any destination other than that to which it was originally consigned and in the case of any drug in transit accompanied by an export authorisation or a diversion certificate issued by a competent authority of some other country, the country to which the drug was originally consigned shall be deemed to be the country stated in such export authorisation or diversion certificate to be the country of destination.
 
 (2) The Comptroller-General of the Customs Services may in his absolute discretion issue a diversion certificate in respect of any dangerous drug in transit upon production to him of a valid and subsisting import certificate issued by a competent authority in the country to which it is proposed to divert the drug, or if that country is not a party to the Convention upon such evidence as may satisfy him that the drug is to be sent in a lawful manner and for a proper purpose.
 
-(3) A diversion certificate shall be issued in duplicate; one copy thereof shall accompany the drug when it is exported from Nigeria and another copy shall be dispatched by the Comptroller-General of the Customs Services direct to the proper authority in the country to which the consignment has been  diverted.
+(3) A diversion certificate shall be issued in duplicate; one copy thereof shall accompany the drug when it is exported from Nigeria and another copy shall be dispatched by the Comptroller-General of the Customs Services direct to the proper authority in the country to which the consignment has been diverted.
 
-(4) Upon the issue of a diversion certificate, the export authorisation or diversion certificate (if any) accompanying the drug on its arrival in Nigeria, shall be detained by the Comptroller-General of the  CustomsServices and returned to the authority issuing such authorisation or diversion certificate, together with a notification of the name of the country to which such drug has been diverted.
+(4) Upon the issue of a diversion certificate, the export authorisation or diversion certificate (if any) accompanying the drug on its arrival in Nigeria, shall be detained by the Comptroller-General of the CustomsServices and returned to the authority issuing such authorisation or diversion certificate, together with a notification of the name of the country to which such drug has been diverted.
 
 ### PART VI
 
 General
 
-17. Powers of inspection
+17. Powers of inspection
 
 (1) Any police officer or other person authorised in that behalf by any general or special order of the Minister of Health of the Federal Government of Nigeria shall, for the purposes of the execution of this Act, have power to enter the premises of any person carrying on the business of a producer, manufacturer, seller or distributor of any drugs to which any Part of this Act applies, and to demand the production of and to inspect any book or documents relating to dealings in any such drugs and to inspect any stocks of any such drugs.
 
@@ -332,11 +332,11 @@ General
 
 (3) If any person wilfully delays or obstructs any person in the exercise of his powers under this section or fails to produce or conceals or attempts to conceal any such books, stocks, drugs or documents as aforesaid, he shall be guilty of an offence under this Act.
 
-18. Fees for licences and authorities
+18. Fees for licences and authorities
 
 For any licence or other authority issued under this Act by the Minister of Health or the Comptroller-General of the Customs Services there shall be paid such fee, if any, as the regulations relating to such licence, certificate or other authority may prescribe or, subject to such regulations, if any, as the Minister of Health or the Comptroller-General of the Customs Services, as the case may be, shall deem proper.
 
-19. Offences and penalties
+19. Offences and penalties
 
 (1) Any person-
 
@@ -352,7 +352,7 @@ Nigeria of any offence punishable under the provisions of any corresponding law 
 
 (2) Every person guilty of an offence under this Act, shall, in respect of each offence, be liable to a fine of two thousand naira, or to imprisonment for a term of ten years, or to both; and shall, in every case on conviction for the offence, forfeit all articles in respect of which the offence was committed, and the court before which the offender was convicted may order any forfeited articles to be destroyed or otherwise disposed of as the court deems fit.
 
-(3) No person shall, on conviction for any offence of contravening or failing to comply with any regulation under this Act relating to the keeping of books or the issuing or dispensing of prescriptions  containing drugs to which this Act applies, be sentenced to imprisonment without the option of a fine or to pay a fine exceeding one hundred naira, if the court dealing with the case is satisfied that the offence was committed through inadvertence and was not preparatory to, or committed in the course of, or in connection with, the commission or intended commission of any other offence under this Act.
+(3) No person shall, on conviction for any offence of contravening or failing to comply with any regulation under this Act relating to the keeping of books or the issuing or dispensing of prescriptions containing drugs to which this Act applies, be sentenced to imprisonment without the option of a fine or to pay a fine exceeding one hundred naira, if the court dealing with the case is satisfied that the offence was committed through inadvertence and was not preparatory to, or committed in the course of, or in connection with, the commission or intended commission of any other offence under this Act.
 
 (4) If any person attempts to commit an offence against this Act, or solicits or incites another person to commit such an offence, he shall, without prejudice to any other liability, be liable to the same punishment and forfeiture as if he had committed an offence under this Act.
 
@@ -360,11 +360,11 @@ Nigeria of any offence punishable under the provisions of any corresponding law 
 
 (6) Every magistrate, whether in Federal Capital Territory, Abuja or in any State, shall, notwithstanding anything contained in any enactment, have jurisdiction for the summary trial of any offence under this Act and may impose the punishment provided by this section for that offence.
 
-20. Burden of proof
+20. Burden of proof
 
 In any proceedings against any person for an offence under this Act, it shall not be necessary to negative by evidence any licence, authority or other matter of exception or defence, and the burden of proving any such matter shall lie on the person seeking to avail himself thereof.
 
-21. Power of arrest
+21. Power of arrest
 
 Any police officer may arrest without warrant any person who has committed, or attempted to commit, or is reasonably suspected by the police officer of having committed or attempted to commit an offence under this Act.
 
@@ -374,7 +374,7 @@ FORM A
 
 [Section 10.]
 
-IMPORT CERTIFICATE issued  by the Government of Nigeria.
+IMPORT CERTIFICATE issued by the Government of Nigeria.
 
 Serial No…………..
 
@@ -382,9 +382,9 @@ File No ………….
 
 INTERNATIONAL OPIUM CONVENTIONS
 
-Certificate of official approval of import
+Certificate of official approval of import
 
-I hereby certify that I, being the person charged with the administration of the law relating to the dangerous drugs to which the International Opium Conventions apply, have approved the  importation by
+I hereby certify that I, being the person charged with the administration of the law relating to the dangerous drugs to which the International Opium Conventions apply, have approved the importation by
 
 ……………………………………………………………………………………………………………………………………………………………………..……..
 
@@ -400,9 +400,9 @@ I hereby certify that I, being the person charged with the administration of the
 
 (d)……………………………………………………………………………………………………………………………………and am satisfied that the consignment proposed to be imported is required:
 
-(1) *For legitimate purposes (in the case of raw opium, the coca leaf or preparations of which resins from Indian hemp form the base);or
+(1) *For legitimate purposes (in the case of raw opium, the coca leaf or preparations of which resins from Indian hemp form the base);or
 
-(2) *Solely for medicinal or scientific purposes(in the case of drugs to which Chapter III of the International Opium Convention, 1925, applies).
+(2) *Solely for medicinal or scientific purposes(in the case of drugs to which Chapter III of the International Opium Convention, 1925, applies).
 
 (Signature) ………………………………
 
@@ -422,7 +422,7 @@ Applicant's
 
 Serial No…………
 
-Export authorisation
+Export authorisation
 
 In pursuance of the Dangerous Drugs Act, the Comptroller-General of the Customs Services hereby authorises …………………………………………………………………………………………………. (hereinafter called "the exporter") to export from……………………………………………………………………………………………………………………………………………………..
 
@@ -442,7 +442,7 @@ the following drugs:-
 
 ……………………………………………………………………………………………………………………………………………………………………………..
 
-This authorisation (see note (1) below) is issued subject to the following conditions-
+This authorisation (see note (1) below) is issued subject to the following conditions-
 
 1. This authorisation is not a licence to obtain or be in possession of the drugs named herein.
 
@@ -450,9 +450,9 @@ This authorisation (see note (1) below) is issued subject to the following con
 
 3. This authorisation does not relieve the exporter from compliance with any Customs Regulations in force for the time being relating to the exportation of goods from Nigeria nor from any provision of the Nigerian Postal Services Act or of any Nigerian Postal Service Department Regulations for the time being in force, nor from any rules or regulations respecting the transmission of articles by post which may for the time being be in force, whether within Nigeria or elsewhere.
 
-4. If the drugs are authorised to be exported by ship the duplicate copy, which is attached, shall accompany the consignment to the place of destination, and for this purpose the exporter shall cause it to be delivered to the master of the vessel by which the consignment is despatched. (See note (2) below.)
+4. If the drugs are authorised to be exported by ship the duplicate copy, which is attached, shall accompany the consignment to the place of destination, and for this purpose the exporter shall cause it to be delivered to the master of the vessel by which the consignment is despatched. (See note (2) below.)
 
-5. If the drugs are authorised to be exported by post the attached duplicate copy shall be placed inside the outer wrapper of the parcel containing the drugs. If the drugs are contained in more than one parcel, the duplicate copy shall be placed inside the outer wrapper of one of them; the parcels shall be consecutively numbered on the outer wrapper, and on each parcel there shall be legibly stated the number of the parcel in which the duplicate copy is to be found. (See note (3) below.) 6. The exporter, if so required by the Comptroller-General of the Customs Services, shall produce to him within such time as he may allow, proof to his satisfaction that the said drugs were duly delivered at the destination named in this authorisation, and in the event of non-compliance with this condition the authorisation shall be deemed void and of no effect.
+5. If the drugs are authorised to be exported by post the attached duplicate copy shall be placed inside the outer wrapper of the parcel containing the drugs. If the drugs are contained in more than one parcel, the duplicate copy shall be placed inside the outer wrapper of one of them; the parcels shall be consecutively numbered on the outer wrapper, and on each parcel there shall be legibly stated the number of the parcel in which the duplicate copy is to be found. (See note (3) below.) 6. The exporter, if so required by the Comptroller-General of the Customs Services, shall produce to him within such time as he may allow, proof to his satisfaction that the said drugs were duly delivered at the destination named in this authorisation, and in the event of non-compliance with this condition the authorisation shall be deemed void and of no effect.
 
 7. The exporter shall furnish to the Comptroller-General of the Customs Services such returns of the goods exported by him in pursuance of this authorisation as may from time to time be required.
 
@@ -472,7 +472,7 @@ If not used, it shall be surrendered to the Comptroller-General of the Customs S
 
 …………………………………………….
 
-(Signature and stamp of Comptroller‐ General of the Customs Services)
+(Signature and stamp of Comptroller‐ General of the Customs Services)
 
 (Date) ……….. ………………………………….
 
@@ -490,21 +490,21 @@ FORM C
 
 INTERNATIONAL OPIUM CONVENTIONS
 
-Import authorisation and certificate of official approval of import
+Import authorisation and certificate of official approval of import
 
-*Here insert name and full postal address of importer.
+*Here insert name and full postal address of importer.
 
 I, being the person charged with the administration of the law relating to the dangerous drugs to which the International Opium Conventions apply, hereby certify that I have authorised*
 
 ....................................................................................................(hereinafter called "the importer") to import the drugs specified in the Schedule hereto, which I am satisfied are required-
 
-(1) *for legitimate purposes (in the case of raw opium, the coca leaf or preparations of which resins from Indian hemp form the base);or
+(1) *for legitimate purposes (in the case of raw opium, the coca leaf or preparations of which resins from Indian hemp form the base);or
 
-(2) *Solely for medical or scientific purposes(in the case of drugs to which Chapter III of the International Opium Convention, 1925, applies)
+(2) *Solely for medical or scientific purposes(in the case of drugs to which Chapter III of the International Opium Convention, 1925, applies)
 
 from:……………………………………………………………………………….………………………………………………………………………………….
 
-(Here insert name and full postal address of exporter)
+(Here insert name and full postal address of exporter)
 
 This authorisation is issued subject to the following conditions-
 
@@ -536,7 +536,7 @@ One copy of this authorisation is to be retained by the importer and is not to l
 
 The duplicate copy is solely for production to the Government of the country from which the drug is proposed to be obtained.
 
-Endorsement by customs officer at the time of importation
+Endorsement by customs officer at the time of importation
 
 I hereby certify that the person named overleaf has today imported the consignment thereon specified………………………………………………………………………. under Customs Entry No. ……………………………….
 
@@ -562,13 +562,13 @@ FORM D
 
 [Section 14.]
 
-Licence for the removal of dangerous drugs in transit
+Licence for the removal of dangerous drugs in transit
 
 ........................................................is hereby authorised to move the dangerous drugs described
 
 hereunderfrom………………………………………………… to…………………………………………………………………………..
 
-Nature and quantity of dangerous drugs……………………….Particulars of export authorisation (or diversion  certificate), if any, relating thereto ……………………..Name of ship on which the drugs were brought into  Nigeria…………………………………………………………………………
+Nature and quantity of dangerous drugs……………………….Particulars of export authorisation (or diversion certificate), if any, relating thereto ……………………..Name of ship on which the drugs were brought into Nigeria…………………………………………………………………………
 
 Date of arrival…………………………………………………………………………………………………..
 
@@ -596,9 +596,9 @@ This licence is issued subject to the following conditions-
 
 ……………………………………………………………..
 
-(Signature and stamp of Comptroller‐
+(Signature and stamp of Comptroller‐
 
-General of the Customs Services)
+General of the Customs Services)
 
 (Date)...................................................
 
@@ -608,7 +608,7 @@ FORM E
 
 INTERNATIONAL OPIUM CONVENTIONS
 
-Diversion certificate
+Diversion certificate
 
 I, being the person charged with the administration of the law relating to the dangerous drugs to which the International Opium conventions apply, hereby certify that I have authorised the diversion of the consignment of drugs, of which particulars are given below, to the destination stated below:
 

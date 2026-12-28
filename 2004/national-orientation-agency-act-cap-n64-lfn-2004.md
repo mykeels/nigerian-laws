@@ -1,10 +1,10 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
 ### PART I
 
-Establishment of the National Orientation Agency, etc.
+Establishment of the National Orientation Agency, etc.
 
 1. Establishment of the National Orientation Agency.
 
@@ -18,7 +18,7 @@ Establishment of the National Orientation Agency, etc.
 
 ### PART II
 
-Staff of the Agency
+Staff of the Agency
 
 6. Appointment of the Director-General.
 
@@ -30,7 +30,7 @@ Staff of the Agency
 
 ### PART Ill
 
-Relationship with other bodies
+Relationship with other bodies
 
 10. Power of the Agency to establish National Orientation camps and brigade.
 
@@ -38,11 +38,11 @@ Relationship with other bodies
 
 ### PART lV
 
-Establishment of State Directorates of the Agency, etc.
+Establishment of State Directorates of the Agency, etc.
 
 ### PART V
 
-Financial provisions
+Financial provisions
 
 SECTION
 
@@ -54,7 +54,7 @@ Miscellaneous
 
 SCHEDULE
 
-Proceedings of the Board
+Proceedings of the Board
 
 NATIONAL ORIENTATION AGENCY ACT
 
@@ -62,11 +62,11 @@ An Act to establish the National Orientation Agency to, among other things, re-o
 
 [1993 No. 100.]
 
-[23rd August, 1993]                     [Commencement.]
+[23rd August, 1993] [Commencement.]
 
 ### PART I
 
-Establishment of the National Orientation Agency, etc.
+Establishment of the National Orientation Agency, etc.
 
 1. Establishment of the National Orientation Agency
 
@@ -80,7 +80,7 @@ Establishment of the National Orientation Agency, etc.
 
 (3) The Agency shall be organised as a parastatal under the Federal Ministry of Information and National Orientation.
 
-2. Membership of the Board of the Agency
+2. Membership of the Board of the Agency
 
 (1) The Agency shall have a governing board (in this Act referred to as "the Board") which shall comprise the following-
 
@@ -120,7 +120,7 @@ Establishment of the National Orientation Agency, etc.
 
 (3) The supplementary provisions contained in the Schedule to this Act shall have effect with respect to the proceedings of the Board and other matters contained therein.
 
-3. Functions of the Agency
+3. Functions of the Agency
 
 (1) The Agency shall-
 
@@ -146,7 +146,7 @@ Establishment of the National Orientation Agency, etc.
 
 (l) sensitise, induct and equip all Nigerians to fight against all forms of internal and external domination of resources by a few individuals or groups.
 
-4. Objectives of the Agency
+4. Objectives of the Agency
 
 It shall be the objectives of the Agency to—
 
@@ -176,11 +176,11 @@ It shall be the objectives of the Agency to—
 
 (m) foster respect for constituted authority.
 
-5. Tenure of office of members, etc.
+5. Tenure of office of members, etc.
 
 (1) The chairman and members of the Board shall be part-time members and shall each hold office for a period of three years renewable for a further period of three years only.
 
-(2) A member of the Board, who is not an ex-officio member, may resign his appointment at any time by notice in writing under his hand addressed to the President.
+(2) A member of the Board, who is not an ex-officio member, may resign his appointment at any time by notice in writing under his hand addressed to the President.
 
 (3) The office of a member of the Board shall become vacant if-
 
@@ -194,7 +194,7 @@ It shall be the objectives of the Agency to—
 
 ### PART II
 
-Staff of the Agency
+Staff of the Agency
 
 6. Appointment of the Director-General
 
@@ -206,7 +206,7 @@ Staff of the Agency
 
 (4) Subject to this section, the Director-General shall hold office on such terms as to emolument and otherwise as may be specified in his letter of appointment and as may, from time to time, be approved by the President.
 
-7. Appointment of the staff of the Agency
+7. Appointment of the staff of the Agency
 
 (1) The Board may, subject to subsection (2) of this section, appoint a secretary to the Board, who shall be a member of the Board, keep proper record of the Board, conduct the correspondence of the Board and perform such other duties of a similar nature as the Board or the Director-General may, from time to time, direct.
 
@@ -224,7 +224,7 @@ The Board shall develop and submit to the President appropriate conditions of se
 
 ### PART III
 
-Relationship with other bodies
+Relationship with other bodies
 
 10. Power to establish National Orientation camps and brigade
 
@@ -240,13 +240,13 @@ Subject to the provisions of this Act, the Minister may give the Board directive
 
 ### PART IV
 
-Establishment of State Directorates of the Agency, etc.
+Establishment of State Directorates of the Agency, etc.
 
-12. Establishment of State Directorates, etc.
+12. Establishment of State Directorates, etc.
 
 There is hereby established in each State of the Federation and the Federal Capital Territory, Abuja, a State Directorate of the Agency (in this Act referred to as "the State Directorate") which shall be headed by a State Director who shall be appointed by the Board on the recommendation of the Director-General and after due consultation and approval of the Minister.
 
-13. Functions of State Directorates
+13. Functions of State Directorates
 
 Subject to this Act, the State Directorates shall be responsible for-
 
@@ -292,13 +292,13 @@ Subject to this Act, the Local Government Formation shall be responsible for-
 
 (d) assisting the programme officers from the State Directorate to obtain valuable data and information on all matters which affect or infringe on orientation programmes at urban and rural level; and
 
-(e) the provision of advice on major issues affecting or relevant to the     implementation of the Agency's programmes at the grassroots level.
+(e) the provision of advice on major issues affecting or relevant to the implementation of the Agency's programmes at the grassroots level.
 
 ### PART V
 
 Financial provisions
 
-16. Fund ofthe Agency
+16. Fund ofthe Agency
 
 (1) The Board shall establish and maintain a fund from which shall be defrayed all expenditure incurred by the Agency.
 
@@ -322,7 +322,7 @@ The Board may, from time to time, apply the proceeds of the fund established pur
 
 (e) for and in connection with all or any of the functions of the Agency under this Act.
 
-18. Power to accept gifts
+18. Power to accept gifts
 
 (1) The Board may accept any gift, grant or donation from any person upon such terms and conditions, if any, as may be specified by the person making the gift, grant or donation.
 
@@ -332,13 +332,13 @@ The Board may, from time to time, apply the proceeds of the fund established pur
 
 The Board may, with the consent of the Minister, borrow on such terms and conditions as the Board may determine, such sums of money as the Board may require in the exercise of the functions conferred on it by this Act.
 
-20. Annual estimates, accounts and audit
+20. Annual estimates, accounts and audit
 
 (1) The Board shall not later than 31 October in each year submit to the Minister an estimate of its expenditure and income during the next succeeding year.
 
 (2) The Board shall keep proper accounts in respect of each year and proper records in relation thereto and shall cause its accounts to be audited not less than six months after the end of each year by auditors appointed by the Board from the list and in accordance with the guidelines supplied by the Auditor-General for the Federation.
 
-21. Annual report
+21. Annual report
 
 The Board shall prepare and submit to the Minister not later than 30 June in each year, a report in such form as he may direct on the activities of the Agency during the immediate preceding year, and shall include in such report a copy of the audited accounts of the Agency for that year and the Auditor-General's report thereon.
 
@@ -364,7 +364,7 @@ The Directorate for Social Mobilisation Act is hereby repealed. [Cap. 101 L.F.N.
 
 (6) Any person who immediately before the coming into effect of this Act is the holder of any office in the Directorate and Divisions existing before commencement of this Act shall, on the commencement of this Act, continue in office and be deemed to have been appointed to his office by the Agency established by this Act unless the authority by which the person was appointed terminates the appointment.
 
-(7) The Minister may, if he thinks fit, within twelve months after the commencement of this Act by order published in the Federal Gazette make additional transitional or savings provisions for better carrying out of the objectives of this section.
+(7) The Minister may, if he thinks fit, within twelve months after the commencement of this Act by order published in the Federal Gazette make additional transitional or savings provisions for better carrying out of the objectives of this section.
 
 24. Staff regulations
 
@@ -376,7 +376,7 @@ The Directorate for Social Mobilisation Act is hereby repealed. [Cap. 101 L.F.N.
 
 and until such regulations are made, any instrument relating to the conditions of service of employees of the Directorate and Divisions dissolved or affected by this Act immediately before the making of this Act, shall continue in force and have the same effect as if made under this Act.
 
-(2) Regulations made under subsection (1) of this section need not be published in the Federal Gazette but the Agency shall bring them to the notice of all affected persons in such manner as it may, from time to time, determine.
+(2) Regulations made under subsection (1) of this section need not be published in the Federal Gazette but the Agency shall bring them to the notice of all affected persons in such manner as it may, from time to time, determine.
 
 25. Interpretation
 
@@ -402,7 +402,7 @@ This Act may be cited as the National Orientation Agency Act.
 
 SCHEDULE [Section 2 (3).]
 
-Proceedings of the Board
+Proceedings of the Board
 
 1. (1) Subject to this Act and to section 27 of the Interpretation Act, the Board may make standing orders regulating its own proceedings or those of any of its committees. (2) The quorum of the Board shall be the chairman and five other members and the quorum of any committee of the Board shall be determined by the Board.
 
@@ -432,7 +432,7 @@ Committees
 
 SUBSIDIARY LEGISLATION
 
-No Subsidiary Legislation
+No Subsidiary Legislation
 
 ## Reference
 

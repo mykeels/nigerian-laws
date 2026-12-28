@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -22,7 +22,7 @@ Responsibilities of State Government.
 
 4.
 
-Responsibilities of  local government.
+Responsibilities of local government.
 
 C. Execution
 
@@ -156,7 +156,7 @@ Enforcement of rights and duties attached to a development permit.
 
 36.
 
-Conditions for grant of development permit to conform with condition of issue of certificate of occupancy.
+Conditions for grant of development permit to conform with condition of issue of certificate of occupancy.
 
 37.
 
@@ -286,7 +286,7 @@ Deposit of list.
 
 68.
 
-Publication in the Gazette.
+Publication in the Gazette.
 
 69.
 
@@ -328,9 +328,9 @@ Facilitation and execution of approved plan, etc.
 
 78.
 
-Recovery of  betterment from owners of  land or property increased in value.
+Recovery of betterment from owners of land or property increased in value.
 
-### PART V: Improvement areas - rehabilitation, renewal and upgrading
+### PART V: Improvement areas - rehabilitation, renewal and upgrading
 
 79.
 
@@ -392,11 +392,11 @@ Citation.
 
 NIGERIAN URBAN AND REGIONAL PLANNING ACT [1992 No. 88.]
 
-(15th December, 1992.]                       [Commencement.]
+(15th December, 1992.] [Commencement.]
 
 ### PART I: Plan preparation and administration
 
-A:     Types and levels of Physical Development Plans
+A: Types and levels of Physical Development Plans
 
 1. Types of plans
 
@@ -434,7 +434,7 @@ A:     Types and levels of Physical Development Plans
 
 (d) a subject plan.
 
-B:     Administration
+B: Administration
 
 2. Responsibilities of the Federal Government
 
@@ -448,11 +448,11 @@ The Federal Government shall have responsibility for-
 
 (d) the promotion and fostering of the education and training of town planners and support staff;
 
-(e) the promotion of co-operation and co-ordination among States and local  governments in the preparation and implementation of urban and regional plans;
+(e) the promotion of co-operation and co-ordination among States and local governments in the preparation and implementation of urban and regional plans;
 
 (f) the promotion and conduct of research in urban and regional planning;
 
-(g) the making of recommendation and dissemination of research results for adoption by user organisations;
+(g) the making of recommendation and dissemination of research results for adoption by user organisations;
 
 (h) the supervision and monitoring of the execution of projects in urban and regional planning;
 
@@ -462,7 +462,7 @@ The Federal Government shall have responsibility for-
 
 3. Responsibilities of State Government
 
-(1) A State Government shall exercise its physical planning responsibilities within the framework of the National physical development plan to ensure consistency in physical development at all levels of planning in Nigeria.
+(1) A State Government shall exercise its physical planning responsibilities within the framework of the National physical development plan to ensure consistency in physical development at all levels of planning in Nigeria.
 
 (2) Subject to the provisions of section 2 of this Act, a State Government shall exercise the following functions, that is-
 
@@ -474,7 +474,7 @@ The Federal Government shall have responsibility for-
 
 (d) the dissemination of research results for adoption by user organisations; and
 
-(e) the provision of technical assistance to local governments in the preparation                    and implementation of local, rural and subject plans.
+(e) the provision of technical assistance to local governments in the preparation and implementation of local, rural and subject plans.
 
 4. Responsibilities of local government
 
@@ -488,9 +488,9 @@ Without prejudice to provisions of sections 2 and 3 of this Act, a local governm
 
 (d) a subject plan; and
 
-(e) the control of development within its area of jurisdiction other than over Federal or State lands.
+(e) the control of development within its area of jurisdiction other than over Federal or State lands.
 
-C:     Execution
+C: Execution
 
 5. Establishment of certain bodies
 
@@ -500,11 +500,11 @@ For the purposes of the initiation, preparation and implementation of the Nation
 
 (b) a State Urban and Regional Planning Board (hereafter in the Act referred to as "the Board") in each of the States of the Federation and the Federal Capital Territory, Abuja; and
 
-(c) a Local Planning Authority (hereafter in this Act referred to as "the Authority") in each of the  local government areas and the area councils of the Federation.
+(c) a Local Planning Authority (hereafter in this Act referred to as "the Authority") in each of the local government areas and the area councils of the Federation.
 
 6. Composition of the Commission
 
-(1     The Commission shall comprise the following members-
+(1 The Commission shall comprise the following members-
 
 (a) a chairman;
 
@@ -572,7 +572,7 @@ The Commission shall perform the following functions, that is-
 
 (e) the promotion of co-ordination among State and local governments in the preparation and implementation of urban and regional plans;
 
-(f) the supervision and monitoring of the implementation of  National Physical Development Plan and development control;
+(f) the supervision and monitoring of the implementation of National Physical Development Plan and development control;
 
 (g) the provision of technical and financial assistance to States in the preparation and implementation of physical development plans; and
 
@@ -590,7 +590,7 @@ The Commission shall perform the following functions, that is-
 
 (ii) Architecture;
 
-(iii) Civil engineering;    (iv) Land surveying;
+(iii) Civil engineering; (iv) Land surveying;
 
 (v) Law; and
 
@@ -662,9 +662,9 @@ The Board shall perform the following functions-
 
 (v) Town planning;
 
-(d) the works supervisor of  the local government;
+(d) the works supervisor of the local government;
 
-(e) the education supervisor of  the local government; and
+(e) the education supervisor of the local government; and
 
 (f) a secretary appointed by the Authority who shall be the chief executive of the Authority.
 
@@ -678,7 +678,7 @@ The Board shall perform the following functions-
 
 11. Functions of Authority
 
-(1) The Authority shall be charged with the responsibilities for preparing town, rural, local and subject plans.
+(1) The Authority shall be charged with the responsibilities for preparing town, rural, local and subject plans.
 
 (2) The Authority shall prepare and submit to the Board an annual report on the implementation of the National Physical Development Plan and State Regional Plan.
 
@@ -690,7 +690,7 @@ The Board shall perform the following functions-
 
 (2) Notwithstanding the provisions of subsection (1) of this section, the Commission, the Board or the Authority, may perform any duty assigned under subsection (1) of this section.
 
-D:     Procedures
+D: Procedures
 
 13. Procedures for preparation of National Physical Development Plans
 
@@ -718,7 +718,7 @@ D:     Procedures
 
 16. Commission to prepare summary of objections and comments
 
-(1) The Commission shall prepare schedules of summaries of  the objections and comments submitted to it.
+(1) The Commission shall prepare schedules of summaries of the objections and comments submitted to it.
 
 (2) The secretary of the Commission shall submit such schedules within a period of two months after the final day of exhibiting the draft National Physical Development Plan to the technical committee which shall review the objections and comments and prepare a revised draft Plan which takes account of these objections and comments.
 
@@ -740,11 +740,11 @@ After the consideration of all objections and comments on the revised plan the C
 
 (c) refer it to the Commission for further consideration and amendment of the whole or part thereof.
 
-(2) A plan approved under subsection (1) of this section shall be referred to as an "Operative National Physical Development Plan" and a notice to this effect shall be published in the Gazette and in at least two widely read National daily newspapers.
+(2) A plan approved under subsection (1) of this section shall be referred to as an "Operative National Physical Development Plan" and a notice to this effect shall be published in the Gazette and in at least two widely read National daily newspapers.
 
 20. Deposit of the Operative National Physical Development Plan
 
-(1) Copies of the Operative National Physical Development Plan, certified by the appropriate officer of the legislative body, shall be deposited with the Commission, the State and local governments counterpart for the purpose of safe keeping.
+(1) Copies of the Operative National Physical Development Plan, certified by the appropriate officer of the legislative body, shall be deposited with the Commission, the State and local governments counterpart for the purpose of safe keeping.
 
 (2) Copies of the plan referred to in subsection (1) of this section shall be made available for sale to members of the public at a price to be determined by the Commission.
 
@@ -766,7 +766,7 @@ It shall be the duty of the Commission to review annual reports submitted by the
 
 The Commission shall make standing orders regulating its proceedings or any committee thereof.
 
-25. Procedures for making regional, sub-regional plans, rural plan, etc.
+25. Procedures for making regional, sub-regional plans, rural plan, etc.
 
 (1) The procedure for making the National Physical Plan shall be adopted with necessary modifications in the making of the regional, sub-regional plan and urban/master plan.
 
@@ -798,7 +798,7 @@ Powers and functions of the Development Control Department
 
 (1) Approval of the relevant Development Control Department shall be required for any land development.
 
-(2) A developer shall submit a development plan for the approval of  the Development Control Department.
+(2) A developer shall submit a development plan for the approval of the Development Control Department.
 
 29. Government agency to obtain approval of the Control Department
 
@@ -862,7 +862,7 @@ Delay of approval of an application subject to conditions
 
 (c) the developer pays such fee or other charges imposed by the Control Department; and
 
-(d) the developer shall comply with any other condition stipulated by regulation made under this Act.
+(d) the developer shall comply with any other condition stipulated by regulation made under this Act.
 
 (3) In reaching its decision under sections (1) and (2) of this section the Control Department shall comply with-
 
@@ -874,7 +874,7 @@ Delay of approval of an application subject to conditions
 
 Time limit for delaying approval
 
-(4) Subject to such directives as may be given by the Federal, State or local governments, a Control Department may delay the approval of an application for development permission for a period of time not exceeding 3 months.
+(4) Subject to such directives as may be given by the Federal, State or local governments, a Control Department may delay the approval of an application for development permission for a period of time not exceeding 3 months.
 
 Decision of the Control Department shall be in writing
 
@@ -894,7 +894,7 @@ Legal right shall attach to an application after it is communicated
 
 35. Enforcement of rights and duties attached to a development permit
 
-(1) The Control Department shall enforce all the rights and duties attached to a development permit against a developer: Provided that where a developer transfers or assigns his interest, the Control Department shall enforce all the rights and duties attached to a development permit against a holder or occupier for the time being.
+(1) The Control Department shall enforce all the rights and duties attached to a development permit against a developer: Provided that where a developer transfers or assigns his interest, the Control Department shall enforce all the rights and duties attached to a development permit against a holder or occupier for the time being.
 
 Development permit valid for two years
 
@@ -904,7 +904,7 @@ Development permit valid for two years
 
 Failure to commence development within 2 years of approval of a application
 
-(b) where a developer fails to commence development within two years the development permit shall be subject to re-validation by the Control Department which issued the original permit.
+(b) where a developer fails to commence development within two years the development permit shall be subject to re-validation by the Control Department which issued the original permit.
 
 36. Conditions for grant of development permit to conform with condition of issue of certificate of occupancy
 
@@ -916,7 +916,7 @@ The conditions attached to the grant of a development permit by a Control Depart
 
 (2) The notice required to be served by subsection (1) of this section shall state the reasons for the proposed action of the Development Control Department.
 
-(3) The Control Department shall consider any representation made to it by the developer or the holder for the time being of a development permit.
+(3) The Control Department shall consider any representation made to it by the developer or the holder for the time being of a development permit.
 
 (4) The Control Department's decision on subsection (1) of this section shall be communicated in writing to a developer or a holder for the time being of a development permit.
 
@@ -936,7 +936,7 @@ A dissatisfied developer or holder for the time being of a development permit ma
 
 (1) A dissatisfied developer or holder for the time being or a development permit may appeal against the decision of the Control Department in the first instance to the Minister or Commissioner charged with responsibilities for matters relating to planning.
 
-(2) An appeal against the decision of the Minister or Commissioner shall be to a  tribunal set up to hear appeals within 28 days of service of a notice under this section by a Control Department.
+(2) An appeal against the decision of the Minister or Commissioner shall be to a tribunal set up to hear appeals within 28 days of service of a notice under this section by a Control Department.
 
 41. Conditions for revoking a development permit
 
@@ -982,7 +982,7 @@ Enforcement
 
 47. Service of enforcement notice
 
-(1) The Control Department may serve an enforcement notice on the owner of a  private residential, commercial, industrial or any other land wherever any development is commenced without its approval.
+(1) The Control Department may serve an enforcement notice on the owner of a private residential, commercial, industrial or any other land wherever any development is commenced without its approval.
 
 (2) An enforcement notice may be issued pursuant to subsection (1) of this section notwithstanding that the unauthorised development took place before the commencement of this Act.
 
@@ -998,7 +998,7 @@ Enforcement
 
 (b) have regard to the likely environmental degradation or impact of a development carried out or being carried out;
 
-(c) consider the over-riding public interest without prejudice to paragraph (b) of this section.
+(c) consider the over-riding public interest without prejudice to paragraph (b) of this section.
 
 49. Re-location of a developer
 
@@ -1030,9 +1030,9 @@ Where it appears to the Control Department that-
 
 (a) an unauthorised development is being carried out; or
 
-(b) where a development does not comply with a development permit issued by the Control Department, the Control Department shall issue a stop-work order pending the service of an enforcement notice on the owner, occupier or holder as specified in section 50 of this Act:
+(b) where a development does not comply with a development permit issued by the Control Department, the Control Department shall issue a stop-work order pending the service of an enforcement notice on the owner, occupier or holder as specified in section 50 of this Act:
 
-Provided that where the development or use is a minor development or use, the Control Department shall have the power to order the developer to alter, remove or discontinue the development or use without reference of the matter to a court of Law.
+Provided that where the development or use is a minor development or use, the Control Department shall have the power to order the developer to alter, remove or discontinue the development or use without reference of the matter to a court of Law.
 
 54. Stop-work order to take effect on service
 
@@ -1048,7 +1048,7 @@ A stop-work order shall comply with the provisions of section 53 of this Act and
 
 56. Reasonable time to be given to a developer to comply with a stop-work order
 
-The Control Department shall give a reasonable time not exceeding 21 days within which the developer shall be required to comply with the provisions of section 53 of this Act.
+The Control Department shall give a reasonable time not exceeding 21 days within which the developer shall be required to comply with the provisions of section 53 of this Act.
 
 57. Effect of failure to serve enforcement notice within 21 days of service of a stop-work notice
 
@@ -1092,11 +1092,11 @@ A developer shall reimburse the Control Department for all expenses reasonably i
 
 64. Compiling a list of buildings of special architectural or historical interest, etc.
 
-(a) In the performance of its functions under this Act in relation to control of advertisements, wasteland, trees and buildings of special architectural or historical interest, the Control Department shall compile a list of such buildings of special architectural or historical interest.
+(a) In the performance of its functions under this Act in relation to control of advertisements, wasteland, trees and buildings of special architectural or historical interest, the Control Department shall compile a list of such buildings of special architectural or historical interest.
 
-(b) In carrying out its functions under paragraph (a) of this section, the Control Department may also obtain a list of buildings of special architectural and historical interest from individuals and corporate bodies for compilation.
+(b) In carrying out its functions under paragraph (a) of this section, the Control Department may also obtain a list of buildings of special architectural and historical interest from individuals and corporate bodies for compilation.
 
-65. Conditions for including a building in the Development Control Department's list
+65. Conditions for including a building in the Development Control Department's list
 
 A building may be included in the Control Department's list if-
 
@@ -1114,13 +1114,13 @@ The Control Department may before compiling of a list consult such persons as ma
 
 The Control Department shall deposit a list of buildings of special architectural or historic interest with the appropriate State or local government.
 
-68. Publication in the Gazette
+68. Publication in the Gazette
 
-The Control Department shall publish in the Gazette a list of buildings of special architectural or historic interest within its jurisdiction.
+The Control Department shall publish in the Gazette a list of buildings of special architectural or historic interest within its jurisdiction.
 
 69. Demolition, alteration, etc., of a listed building
 
-(1) A listed building may be demolished, altered or extended if the Control Department  gives a written consent for the execution of works on the listed building:
+(1) A listed building may be demolished, altered or extended if the Control Department gives a written consent for the execution of works on the listed building:
 
 Provided however that the National Commission for Museums and Monuments' consent shall be obtained before the demolition, alteration or extension.
 
@@ -1138,13 +1138,13 @@ A person shall be guilty of an offence if he-
 
 A person guilty of an offence under section 60 of this Act shall-
 
-(a) on summary conviction be liable to imprisonment for a term not exceeding three months or to a fine not exceeding N1,000 or to both such imprisonment and fine;
+(a) on summary conviction be liable to imprisonment for a term not exceeding three months or to a fine not exceeding N1,000 or to both such imprisonment and fine;
 
-(b) on conviction on indictment be liable to imprisonment for a term not exceeding twelve months or to a fine not exceeding N2,000 or to both such imprisonment and fine;
+(b) on conviction on indictment be liable to imprisonment for a term not exceeding twelve months or to a fine not exceeding N2,000 or to both such imprisonment and fine;
 
-(c) in the case of a body corporate, to a fine of N5,000;
+(c) in the case of a body corporate, to a fine of N5,000;
 
-(d) be liable to a fine not exceeding N200 for every day the offence continues or to imprisonment for a term not exceeding one month.
+(d) be liable to a fine not exceeding N200 for every day the offence continues or to imprisonment for a term not exceeding one month.
 
 72. Control permission to include appropriate provision for preservation and planting of trees
 
@@ -1204,23 +1204,23 @@ as a result of the land being lawfully developed or which after lawful activity 
 
 (2) For the purpose of this provision, the Control Department may make rules or regulations.
 
-(3) A claim in respect of an increase in the value of any land or property shall be made by the Control Department by serving upon the person from whom the amount is recoverable, a notice in writing stating the basis of the  claim and the amount.
+(3) A claim in respect of an increase in the value of any land or property shall be made by the Control Department by serving upon the person from whom the amount is recoverable, a notice in writing stating the basis of the claim and the amount.
 
 (4) Any sum recoverable under this section may be set off against any claim for compensation payable under this Act.
 
 (5) Where any provision of an existing scheme is revoked or modified by a subsequent scheme, no claim for betterment shall accrue to the Control Department in respect of any land or any property whose value is being increased:
 
-Provided that any outstanding claim due to the Control Department from any person whose land or property is affected by previous scheme before the revocation or modification order shall not thereby be discharged but the payment of  the amount recoverable shall remain enforceable as a debt due and payable to the Control Department under this Act.
+Provided that any outstanding claim due to the Control Department from any person whose land or property is affected by previous scheme before the revocation or modification order shall not thereby be discharged but the payment of the amount recoverable shall remain enforceable as a debt due and payable to the Control Department under this Act.
 
-### PART V: Improvement areas - rehabilitation, renewal and upgrading
+### PART V: Improvement areas - rehabilitation, renewal and upgrading
 
 79. Exercise of powers under this Part
 
-Where a local plan prepared by the appropriate authority for the reasons set out in section 11 of this Act has been approved under section 19 of this Act, the authority may exercise the power set out in this Part of this Act for the purposes of assisting in the implementation of that local plan.
+Where a local plan prepared by the appropriate authority for the reasons set out in section 11 of this Act has been approved under section 19 of this Act, the authority may exercise the power set out in this Part of this Act for the purposes of assisting in the implementation of that local plan.
 
 80. Improvement areas
 
-(1) A local plan to which section 11 of this Act applies may designate and the appropriate authority may, after the plan has been approved, by order published in the Gazette,  declare, any part of the area for which such plan has been made to be an improvement area for the purpose of rehabilitating, renovating and upgrading the physical environment, social facilities and infrastructure of the area.
+(1) A local plan to which section 11 of this Act applies may designate and the appropriate authority may, after the plan has been approved, by order published in the Gazette, declare, any part of the area for which such plan has been made to be an improvement area for the purpose of rehabilitating, renovating and upgrading the physical environment, social facilities and infrastructure of the area.
 
 (2) The rehabilitation, renovation and upgrading may be brought about through the combined efforts of the residents of the area concerned, the Control Department and any other statutory bodies as may be relevant and complimentary to the rehabilitation, renovation or upgrading of the area.
 
@@ -1242,17 +1242,17 @@ Where a local plan prepared by the appropriate authority for the reasons set out
 
 (i) ascertain the views of the residents on the proposed improvement area and the exercise of powers relating thereto;
 
-(ii) set up liaison or consultative committees between the authority and representatives of the residents to monitor the progress of  the rehabilitation, renovation or upgrading in the area;
+(ii) set up liaison or consultative committees between the authority and representatives of the residents to monitor the progress of the rehabilitation, renovation or upgrading in the area;
 
-(c) inform other relevant statutory authorities of  the proposed improvement area and invite their views and comments thereon;
+(c) inform other relevant statutory authorities of the proposed improvement area and invite their views and comments thereon;
 
-(d) take into account the views and comments made under paragraphs (b) and (c) of this subsection and from other interested parties on the proposed improvement area.
+(d) take into account the views and comments made under paragraphs (b) and (c) of this subsection and from other interested parties on the proposed improvement area.
 
 (2) The appropriate authority shall, after declaring an area to be an improvement area-
 
 (a) hold regular meetings with the committees established under subsection (1) (b) (ii) of this section;
 
-(b) assist or join other persons and authorities in assisting a resident or group of residents within the area to draw up and implement plans for the improvement of  the neighbourhood;
+(b) assist or join other persons and authorities in assisting a resident or group of residents within the area to draw up and implement plans for the improvement of the neighbourhood;
 
 (c) generally advise and assist the residents of the area to take full advantage of the improvement concerned.
 
@@ -1260,13 +1260,13 @@ Where a local plan prepared by the appropriate authority for the reasons set out
 
 The appropriate authority shall, in an improvement area, have power to-
 
-(a) prepare an improvement area plan showing what ways and over what period of time the area is to be improved and may, where necessary, include a plan for the re-distribution of rights of occupancy of plots of  land within the area or part thereof; or
+(a) prepare an improvement area plan showing what ways and over what period of time the area is to be improved and may, where necessary, include a plan for the re-distribution of rights of occupancy of plots of land within the area or part thereof; or
 
-(b) grant, guarantee or otherwise facilitate the granting of  loans to persons or groups of  persons-
+(b) grant, guarantee or otherwise facilitate the granting of loans to persons or groups of persons-
 
-(i) to assist in the improvement, repair or renovation of  houses within the area as may be directed by the appropriate authority; or
+(i) to assist in the improvement, repair or renovation of houses within the area as may be directed by the appropriate authority; or
 
-(ii) to provide, improve, repair or renovate social and community facilities within the area; or
+(ii) to provide, improve, repair or renovate social and community facilities within the area; or
 
 (c) subject to section 51 of this Act, demolish or order the demolition of a building or part thereof and, where appropriate, recover the cost of the demolition from the owner of the building or part thereof; or
 
@@ -1278,15 +1278,15 @@ The appropriate authority shall, in an improvement area, have power to-
 
 The power of an authority to demolish or order the demolition of a building or part thereof under this Part of this Act shall not be exercised unless-
 
-(a) the building falls so far below the standard of other buildings used for habitation in the area that it is or is likely to become a danger to the health of its occupiers or occupiers of adjacent buildings;
+(a) the building falls so far below the standard of other buildings used for habitation in the area that it is or is likely to become a danger to the health of its occupiers or occupiers of adjacent buildings;
 
-(b) the building is in such a state of disrepair that it is or is likely to become a  danger to public safety and cannot at a reasonable cost be repaired;
+(b) the building is in such a state of disrepair that it is or is likely to become a danger to public safety and cannot at a reasonable cost be repaired;
 
 (c) two or more contiguous buildings are badly laid out and so congested that without the demolition of one or more of them that part of the improvement area cannot be improved;
 
 (d) it is in connection with the provision of infrastructural facilities of the area.
 
-84. Exercise of power of repair, demolition and renovation
+84. Exercise of power of repair, demolition and renovation
 
 (1) The appropriate authority shall, before ordering the repair, demolition or renovation of a building or part thereof-
 
@@ -1306,7 +1306,7 @@ The power of an authority to demolish or order the demolition of a building or p
 
 (e) where the proposed order is for the demolition of a building or part thereof, prepare an estimate of the compensation payable to the owner occupier of the building.
 
-(2) Where the authority, after consideration of the report of the committee appointed under paragraph (d) of subsection (1) of this section, confirms the proposed order, with or without modifications or alterations, it shall serve a notice of the order and the reasons therefor in such forms as may be prescribed by regulations on-
+(2) Where the authority, after consideration of the report of the committee appointed under paragraph (d) of subsection (1) of this section, confirms the proposed order, with or without modifications or alterations, it shall serve a notice of the order and the reasons therefor in such forms as may be prescribed by regulations on-
 
 (a) the owner or occupier of the building;
 
@@ -1342,11 +1342,11 @@ The power of an authority to demolish or order the demolition of a building or p
 
 (iii) assistance in moving to and settling in the alternative accommodation; or
 
-(iv) financial assistance by way of a grant, loan or guarantee either directly or through other authorities, on such terms and condition as the authority- shall deem fit; and
+(iv) financial assistance by way of a grant, loan or guarantee either directly or through other authorities, on such terms and condition as the authority- shall deem fit; and
 
 (b) allow the person to move to and settle in the alternative accommodation before effecting demolition.
 
-(2) For the purposes of this Part of this Act, the word "authority" means the Commission, the Board and the Authority.
+(2) For the purposes of this Part of this Act, the word "authority" means the Commission, the Board and the Authority.
 
 ### PART VI: Appeals
 
@@ -1378,7 +1378,7 @@ There is hereby established, in each State of the Federation and the Federal Cap
 
 88. Tenure of office
 
-(1) The chairman and members of the Tribunal shall hold office for three years and shall be eligible for re-appointment  for such further terms as the Minister or Governor may, from time to time, determine.
+(1) The chairman and members of the Tribunal shall hold office for three years and shall be eligible for re-appointment for such further terms as the Minister or Governor may, from time to time, determine.
 
 (2) The office of chairman or a member of the Tribunal shall become vacant if-
 
@@ -1396,7 +1396,7 @@ There is hereby established, in each State of the Federation and the Federal Cap
 
 (g) he dies.
 
-(3) For purposes of subsection (2) (c) ofthis section, "good cause" means-
+(3) For purposes of subsection (2) (c) ofthis section, "good cause" means-
 
 (a) illness certified as such by a qualified medical practitioner;
 
@@ -1418,15 +1418,15 @@ The Attorney-General of the Federation shall have power to make rules of procedu
 
 91. Interpretation
 
-In this Act, unless the context otherwise requires-
+In this Act, unless the context otherwise requires-
 
-"Authority" means the Local Planning Authority established by section 5 (c) of this Act;
+"Authority" means the Local Planning Authority established by section 5 (c) of this Act;
 
-"Board" means the State Urban and Regional Planning Board established by section 5 (b) of this Act;
+"Board" means the State Urban and Regional Planning Board established by section 5 (b) of this Act;
 
-"building" means any structure (whether of a temporary nature or not), erected or made on, in, over or under any land;
+"building" means any structure (whether of a temporary nature or not), erected or made on, in, over or under any land;
 
-"commercial development" means any development or use of land or any building on the land for any of the following purposes-
+"commercial development" means any development or use of land or any building on the land for any of the following purposes-
 
 (a) a shop;
 
@@ -1442,21 +1442,21 @@ In this Act, unless the context otherwise requires-
 
 (g) any development or use of land or building on the land for any purpose incidental to any of the above purposes;
 
-"Commission" means the National Urban and Regional Planning Commission established by section 5 (a) of this Act;
+"Commission" means the National Urban and Regional Planning Commission established by section 5 (a) of this Act;
 
-"Control Department" means any agency performing the duties of urban and regional planning and development control at the Federal, State and local government level;
+"Control Department" means any agency performing the duties of urban and regional planning and development control at the Federal, State and local government level;
 
-"development" means the carrying out of any building, engineering, mining or other operations in, on, over or under any land, or the making of any environmentally significant change in the use of any land or demolition of buildings including the felling of trees and the placing of free-standing erections used for the display of advertisements on the land and the expression "develop" with its grammatical variations shall be construed accordingly;
+"development" means the carrying out of any building, engineering, mining or other operations in, on, over or under any land, or the making of any environmentally significant change in the use of any land or demolition of buildings including the felling of trees and the placing of free-standing erections used for the display of advertisements on the land and the expression "develop" with its grammatical variations shall be construed accordingly;
 
-"development permit" means a permission to develop any land or buildings granted by the authority empowered to give such permission under this Act;
+"development permit" means a permission to develop any land or buildings granted by the authority empowered to give such permission under this Act;
 
-"development plan" means a plan indicating the manner in which an area of land should be developed;
+"development plan" means a plan indicating the manner in which an area of land should be developed;
 
-"dwelling-house" means a building erected or converted for use primarily to provide living accommodation for one or more persons;
+"dwelling-house" means a building erected or converted for use primarily to provide living accommodation for one or more persons;
 
 "enforcement notice" includes stop notice, contravention notice and a demolition notice;
 
-"industrial development" means any development or use of land or any building on land for the purpose of-
+"industrial development" means any development or use of land or any building on land for the purpose of-
 
 (a) processing any mineral;
 
@@ -1464,7 +1464,7 @@ In this Act, unless the context otherwise requires-
 
 (c) repair and working on any mechanised equipment;
 
-"Institutional development" means any development on the land for any of the following purposes-
+"Institutional development" means any development on the land for any of the following purposes-
 
 (a) social welfare and community development, i.e. education, health care, religion and charity etc.;
 
@@ -1478,35 +1478,35 @@ In this Act, unless the context otherwise requires-
 
 (f) any development or use of land for any purposes incidental to any of the above purposes;
 
-"land" includes any building and any other thing attached to the earth or permanently fastened to any thing so attached, but does not include minerals;
+"land" includes any building and any other thing attached to the earth or permanently fastened to any thing so attached, but does not include minerals;
 
-"local plan" includes plan formulating in detail, within the context of the structure plan, the ways in which the policy and general proposals are to be implemented and  includes any or a combination of the following-
+"local plan" includes plan formulating in detail, within the context of the structure plan, the ways in which the policy and general proposals are to be implemented and includes any or a combination of the following-
 
-(a) district plans which are plans designed for areas where factors in local  planning need to be set out comprehensively; and
+(a) district plans which are plans designed for areas where factors in local planning need to be set out comprehensively; and
 
 (b) action area plans which are plans for areas indicated (or identified) for action by structure plans i.e. where changes by development, redevelopment, or improvement need to be affected;
 
-"metropolitan plan" means general policy and proposals for the physical, spatial and environmental development of a very large town or metropolitan area which may or  may not extend over more than one planning authority's jurisdiction;
+"metropolitan plan" means general policy and proposals for the physical, spatial and environmental development of a very large town or metropolitan area which may or may not extend over more than one planning authority's jurisdiction;
 
 "Minister" means the Minister charged with responsibility for matters relating to urban and regional planning;
 
 "physical development plan" means any of the plans set out in section 1 of this Act and includes any schemes, plans or master plans approved under authority of any legislation repealed by this Act or made under any other authority of any legislation approved under this Act;
 
-"plan" means land use proposal expressed in words and graphics;
+"plan" means land use proposal expressed in words and graphics;
 
 "plan area" means the area of land designated by the planning authority with power to designate as the area for which a physical development plan is to be or has been made;
 
-"region" means an area of land less than the country but more than a town area, having  distinctive characteristics that distinguish it from other areas;
+"region" means an area of land less than the country but more than a town area, having distinctive characteristics that distinguish it from other areas;
 
-"regional plan" means statement of general policy and proposals for the development plan designed to channel the growth of such a region in desirable directions;
+"regional plan" means statement of general policy and proposals for the development plan designed to channel the growth of such a region in desirable directions;
 
-"rural area" means any part of the country which is not declared an urban area;
+"rural area" means any part of the country which is not declared an urban area;
 
-"structure" means any permanent or semi-permanent construction in which persons may reside, work or carry on other activities;
+"structure" means any permanent or semi-permanent construction in which persons may reside, work or carry on other activities;
 
-"Tribunal" means the Urban and Regional Planning Tribunal established under section 86 of this Act;
+"Tribunal" means the Urban and Regional Planning Tribunal established under section 86 of this Act;
 
-''urban area" means any area designated in accordance with section 3 of the Land Use Act.
+''urban area" means any area designated in accordance with section 3 of the Land Use Act.
 
 92. Citation
 
@@ -1526,11 +1526,11 @@ URBAN AND REGIONAL PLANNING TRIBUNAL (FEDERAL CAPITAL TERRITORY, ABUJA) (PROCEDU
 
 under section 89
 
-[16th June, 1997.]                       [Commencement.]
+[16th June, 1997.] [Commencement.]
 
 1. Reference to Tribunal
 
-In any case where the secretary of the Tribunal is of the opinion that a prima facie case is shown against-
+In any case where the secretary of the Tribunal is of the opinion that a prima facie case is shown against-
 
 (a) a developer; or
 
@@ -1564,7 +1564,7 @@ The Tribunal shall consist of-
 
 (1) The parties to the proceedings before the Tribunal shall be-
 
-(a) a  representative of the Control Department;
+(a) a representative of the Control Department;
 
 (b) the owner or occupier whose conduct is the subject matter of the proceedings; and
 
@@ -1586,11 +1586,11 @@ The Tribunal shall consist of-
 
 7. Hearing of witnesses and reception of documents
 
-The Tribunal may, in the course of its proceedings, hear such witnesses and receive such documentary evidence as in its opinion may assist it in arriving at a conclusion as to  the truth or otherwise of the allegations of misconduct referred to it by the Control Department.
+The Tribunal may, in the course of its proceedings, hear such witnesses and receive such documentary evidence as in its opinion may assist it in arriving at a conclusion as to the truth or otherwise of the allegations of misconduct referred to it by the Control Department.
 
 8. Amendment of charges before the Tribunal
 
-If in the course of the proceedings it appears to the Tribunal that the charges  forwarded to it by the Control Department require to be amended or added to, the Tribunal may permit such amendments or additions, as it shall think fit.
+If in the course of the proceedings it appears to the Tribunal that the charges forwarded to it by the Control Department require to be amended or added to, the Tribunal may permit such amendments or additions, as it shall think fit.
 
 10. Holding of proceedings in public
 
@@ -1612,7 +1612,7 @@ If, after the hearing, the Tribunal adjudges that an offence has been committed 
 
 The Tribunal shall, in pursuance to sections, 59, 60, 70 and 71 of the Act, have power to order a party to the proceedings who has been found guilty to comply with the provisions set out thereunder.
 
-14. Visit to locus inquo
+14. Visit to locus inquo
 
 The Tribunal may during the hearing of a matter before it and before its final order visit the premises or development site which is the subject matter of the dispute before it for adjudication.
 
@@ -1634,7 +1634,7 @@ In furtherance of the provisions of section 46 of the Act, an appeal shall lie a
 
 19. Publication of directions of Tribunal
 
-Subject to the provisions of the Act any direction given by the Tribunal shall be published in the Gazette as soon as such direction takes effect.
+Subject to the provisions of the Act any direction given by the Tribunal shall be published in the Gazette as soon as such direction takes effect.
 
 20. Record of proceedings
 
@@ -1660,7 +1660,7 @@ The Tribunal may order that any books or other exhibits, produced or used at a h
 
 In this Rules, unless the context otherwise requires-
 
-"Act" means the Nigerian Urban and Regional Planning Act 1992;
+"Act" means the Nigerian Urban and Regional Planning Act 1992;
 
 "secretary" means a person appointed to act as the secretary of the Urban and Regional Tribunal Federal Capital Territory, Abuja.
 

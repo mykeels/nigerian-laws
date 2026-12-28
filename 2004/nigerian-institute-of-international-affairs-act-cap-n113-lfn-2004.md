@@ -1,10 +1,10 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
 Establishment, objects and functions of the Institute
 
-1. Establishment of the Nigerian Institute of International Affairs.
+1. Establishment of the Nigerian Institute of International Affairs.
 
 2. Objects
 
@@ -28,7 +28,7 @@ Financial provisions, etc.
 
 11. Expenditure of the Council.
 
-12. Borrowing power, etc.
+12. Borrowing power, etc.
 
 13. Annual report.
 
@@ -60,21 +60,21 @@ Transitional provisions as to property
 
 NIGERIAN INSTITUTE OF INTERNATIONAL AFFAIRS ACT
 
-An Act to establish the Nigerian Institute of International Affairs as a corporate body to encourage and facilitate the understanding of international affairs, circumstances, conditions and attitudes of people of other countries and for matters connected therewith and other related matters.
+An Act to establish the Nigerian Institute of International Affairs as a corporate body to encourage and facilitate the understanding of international affairs, circumstances, conditions and attitudes of people of other countries and for matters connected therewith and other related matters.
 
 [1971 No. 35.]
 
-[18th August, 1971]             [Commencement.]
+[18th August, 1971] [Commencement.]
 
 Establishment, objects and functions of the Institute
 
 1. Establishment of the Nigerian Institute of International Affairs
 
-(1) There is hereby established a body to be known as the Nigerian Institute of International Affairs (in this Act referred to as "the Institute") which shall have the functions assigned to it by this Act.
+(1) There is hereby established a body to be known as the Nigerian Institute of International Affairs (in this Act referred to as "the Institute") which shall have the functions assigned to it by this Act.
 
-(2) The Institute shall be a body corporate with perpetual succession and a common seal.
+(2) The Institute shall be a body corporate with perpetual succession and a common seal.
 
-(3) Subject to paragraph 13 of the First Schedule to this Act the government of the Institute and the management of its affairs shall vest in the Council of the Institute (in this Act referred to as "the Council").
+(3) Subject to paragraph 13 of the First Schedule to this Act the government of the Institute and the management of its affairs shall vest in the Council of the Institute (in this Act referred to as "the Council").
 
 (4) The provisions of the First Schedule to this Act relating to-
 
@@ -92,7 +92,7 @@ The objects of the Institute shall be to—
 
 (a) encourage and facilitate the understanding of international affairs and of the circumstances, conditions and attitudes of foreign countries and their peoples;
 
-(b) provide and maintain means of information upon international questions and promote the study and investigation of international question by means of conferences, lectures and discussions, and by the preparation and publication of books, records, reports, or otherwise as may seem desirable so as to develop a body of informed opinions on world affairs;
+(b) provide and maintain means of information upon international questions and promote the study and investigation of international question by means of conferences, lectures and discussions, and by the preparation and publication of books, records, reports, or otherwise as may seem desirable so as to develop a body of informed opinions on world affairs;
 
 (c) establish contacts with other organisations with similar objects.
 
@@ -102,19 +102,19 @@ Subject to the provisions of this Act, the Institute is hereby charged with the 
 
 (a) provide such information to the Government of the Federation and members of the public as respects matters concerning international relations;
 
-(b) provide facilities for the training of Nigerian diplomats and personnel and those of other countries whose vocations relate to international  affairs;
+(b) provide facilities for the training of Nigerian diplomats and personnel and those of other countries whose vocations relate to international affairs;
 
 (c) promote and encourage the study of and research into all aspects of international affairs;
 
 (d) from time to time arrange international seminars and conferences on any matter relating to its objects;
 
-(e) promote and undertake such other things and carry out such other activities as may in the opinion of the Institute be deemed necessary                           for   the attainmentof the objects of the Institute.
+(e) promote and undertake such other things and carry out such other activities as may in the opinion of the Institute be deemed necessary for the attainmentof the objects of the Institute.
 
 4. Officers and servants of the Institute
 
 (1) Subject to sections 5 and 6 of this Act, there shall be in the employment of the Institute, such number of officers and servants as may appear expedient and necessary to the Council, for the proper and efficient conduct of the functions of the Council.
 
-(2) Unless otherwise precluded by this Act, the Institute may exercise any of the powers and perform any of the functions and duties conferred and imposed on the Institute by this Act through or by any of its officers and servants duly authorised by the Council in that behalf.
+(2) Unless otherwise precluded by this Act, the Institute may exercise any of the powers and perform any of the functions and duties conferred and imposed on the Institute by this Act through or by any of its officers and servants duly authorised by the Council in that behalf.
 
 (3) Appointment of officers and servants of the Institute, other than those referred to in sections 5 and 6 of this Act, shall be made by an Appointments and Promotion Committee, which shall be set up by the Council after consultation with the Director-General.
 
@@ -168,7 +168,7 @@ Provided that any officer or servant who is aggrieved by the decision of the App
 
 8. Membership of the Institute
 
-(1) Membership of the Institute shall be open only to persons who are citizens of Nigeria and to non-Nigerians on the recommendations of the Council and approval of the President and it shall be the duty of members of the Institute generally, to promote and undertake such things as may be deemed necessary for the attainment of the objects of the Institute.
+(1) Membership of the Institute shall be open only to persons who are citizens of Nigeria and to non-Nigerians on the recommendations of the Council and approval of the President and it shall be the duty of members of the Institute generally, to promote and undertake such things as may be deemed necessary for the attainment of the objects of the Institute.
 
 (2) Subject to any regulations made under section 15 of this Act, any person who immediately before the appointed day was a member of the Institute shall on that day become a member of the Institute under this Act.
 
@@ -192,15 +192,15 @@ Financial provisions, etc.
 
 (a) specifying the manner in which the assets of the fund are to be held, and regulating the making of payments into and out of the fund;
 
-(b) requiring the keeping of proper accounts and records for the purposes of the fund in such form as may be specified in the rules;
+(b) requiring the keeping of proper accounts and records for the purposes of the fund in such form as may be specified in the rules;
 
-(c) for ensuring that the accounts are audited periodically by auditors appointed from the list and in accordance with the guidelines supplied by the Auditor-General for the Federation; and
+(c) for ensuring that the accounts are audited periodically by auditors appointed from the list and in accordance with the guidelines supplied by the Auditor-General for the Federation; and
 
 (d) requiring copies of the accounts and of the auditor's report on them to be furnished to the President through the Ministry of Foreign Affairs.
 
 10. Power to accept gifts
 
-(1) Subject to subsection (2) of this section, the Institute may accept gifts of land, money or other property, upon such terms and conditions, if any, as may be specified by the person making the gifts and the Institute shall not pay tax on any such gift or donation; and corporate  bodies who give gifts or donations shall be exempted from tax on the gift or donations.
+(1) Subject to subsection (2) of this section, the Institute may accept gifts of land, money or other property, upon such terms and conditions, if any, as may be specified by the person making the gifts and the Institute shall not pay tax on any such gift or donation; and corporate bodies who give gifts or donations shall be exempted from tax on the gift or donations.
 
 (2) The Institute shall not accept any gift if the conditions attached to such gift by the person proposing to make the gift are inconsistent with the functions of the Institute.
 
@@ -256,27 +256,27 @@ Supplemental
 
 (ii) annual subscriptions;
 
-(iii) annualgeneral meetings and extraordinary general meetings of the members of the Institute, the regulations of the conduct of the meetings, and  matters which may be dealt with at such meetings; and
+(iii) annualgeneral meetings and extraordinary general meetings of the members of the Institute, the regulations of the conduct of the meetings, and matters which may be dealt with at such meetings; and
 
-(iv) appointment to the offices of Patron and Vice Patrons of the Institute; and
+(iv) appointment to the offices of Patron and Vice Patrons of the Institute; and
 
 (d) such other matters as the Minister may approve.
 
 (2) Notwithstanding anything in the foregoing provisions of this section, the first meeting of the Council shall be summoned by the Minister, on such day after the appointed day, as he may think fit.
 
-(3) Regulations made under subsection (1) of this section shall not have effect until they are approved by the President, and when so approved they shall be published in the Federal Gazette.
+(3) Regulations made under subsection (1) of this section shall not have effect until they are approved by the President, and when so approved they shall be published in the Federal Gazette.
 
 16. Consequential provisions
 
-(1) The trustees appointed by the Institute who for the purposes of the Companies and Allied Matters Act became an incorporated body under that Act with powers to accept, acquire  and hold in trust all land belonging to the Institute shall, as from the appointed day, cease to be an incorporated body and to have or to exercise such power, and accordingly-
+(1) The trustees appointed by the Institute who for the purposes of the Companies and Allied Matters Act became an incorporated body under that Act with powers to accept, acquire and hold in trust all land belonging to the Institute shall, as from the appointed day, cease to be an incorporated body and to have or to exercise such power, and accordingly-
 
 (a) the certificate of registration of the said trustees granted under that Act shall as from that appointed day become null and void;
 
-(b) the constitution and bye-laws and other instruments which may be in operation immediately before the appointed day and which, among   other things, relate to the aims and objects of the Institute and deal with the appointment and powers of the trustees, membership of the   Institute and the proceedings of its annual general meetings shall no longer have effect; and
+(b) the constitution and bye-laws and other instruments which may be in operation immediately before the appointed day and which, among other things, relate to the aims and objects of the Institute and deal with the appointment and powers of the trustees, membership of the Institute and the proceedings of its annual general meetings shall no longer have effect; and
 
 (c) any holder of an office of the Institute who was or became by virtue of the said constitution and bye-laws, an officer of the Institute before the appointed day shall, as from that appointed day, vacate his office which shall thereupon become vacant.
 
-(2) Nothing in this section shall affect the appointment under this Act of any servant or other member of the staff of the Institute or his tenure of office.
+(2) Nothing in this section shall affect the appointment under this Act of any servant or other member of the staff of the Institute or his tenure of office.
 
 17. Transitional provisions
 
@@ -290,15 +290,15 @@ Nothing in this Act shall be construed as permitting the Institute to express an
 
 19. Interpretation
 
-In this Act, unless the context otherwise requires-"appointed day" means the 18th day of August 1971;
+In this Act, unless the context otherwise requires-"appointed day" means the 18th day of August 1971;
 
-"Council" has the meaning given to it in section 1 of this Act;
+"Council" has the meaning given to it in section 1 of this Act;
 
-"Institute" means the Nigerian Institute of International Affairs established by this Act;
+"Institute" means the Nigerian Institute of International Affairs established by this Act;
 
-"Minister" means the Minister of Foreign Affairs; and
+"Minister" means the Minister of Foreign Affairs; and
 
-"trustees" means the former trustees of the Institute incorporated before the appointed day under the Companies and Allied Matters Act.
+"trustees" means the former trustees of the Institute incorporated before the appointed day under the Companies and Allied Matters Act.
 
 20. Short title
 
@@ -324,7 +324,7 @@ Membership of the Council
 
 2. The Council may appoint one of their number to act in the place of the chairman during a long absence or during a temporary incapacity from long illness of the chairman, and that person while so acting, shall exercise all the functions of the chairman of the Council under this Act.
 
-3. The President may by order published in the Federal Gazette, increase the membership of the Council.
+3. The President may by order published in the Federal Gazette, increase the membership of the Council.
 
 Proceedings of the Council
 
@@ -348,7 +348,7 @@ Committees of the Council
 
 11. The Council may appoint such other standing and ad hoc committees as the Council thinks fit to consider and report on any matter with which the Council is concerned.
 
-12. Every committee appointed under the provisions of paragraph  of this Schedule shall be presided over by a member of the Council and shall be made up of such number of persons, not being necessarily members of the Institute, as the Council may determine in each case.
+12. Every committee appointed under the provisions of paragraph of this Schedule shall be presided over by a member of the Council and shall be made up of such number of persons, not being necessarily members of the Institute, as the Council may determine in each case.
 
 13. Every committee shall have the power to co-opt more than one-third of its number and such co-opted members shall have full voting rights.
 
@@ -392,13 +392,13 @@ Transitional provisions as to property
 
 Transfer of property
 
-1. Every agreement which had been entered into by the Institute immediately before the appointed day, whether in writing or not and whether or not of such a nature, that the rights, liabilities and obligations thereunder could be assigned, shall, unless its terms or subject matters make it  impossible that it should have effect as modified in the manner provided hereunder, have effect from the appointed day, so far as it relates to property transferred by this Act to the Institute as if-
+1. Every agreement which had been entered into by the Institute immediately before the appointed day, whether in writing or not and whether or not of such a nature, that the rights, liabilities and obligations thereunder could be assigned, shall, unless its terms or subject matters make it impossible that it should have effect as modified in the manner provided hereunder, have effect from the appointed day, so far as it relates to property transferred by this Act to the Institute as if-
 
 (a) the Institute has been a party to the agreement;
 
 (b) for any reference (however worded and whether express or implied) to the trustees there were substituted, as respects anything failing to be done on or after the appointed day, a reference to the Institute; and
 
-(c) for any reference (however worded and whether express or implied) to a member of the Institute or an officer thereof there were substituted, as respects anything failing to be done on or after the appointed day, a reference to a member or an officer of the Institute, as may be to the member or officer in question of the Institute, as established by this Act.
+(c) for any reference (however worded and whether express or implied) to a member of the Institute or an officer thereof there were substituted, as respects anything failing to be done on or after the appointed day, a reference to a member or an officer of the Institute, as may be to the member or officer in question of the Institute, as established by this Act.
 
 2. Other documents which refer, whether specially or generally, to the trustees or other persons, shall be construed in accordance with paragraph 1 of this Schedule, so far as applicable.
 

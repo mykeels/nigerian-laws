@@ -1,4 +1,4 @@
-# 
+#
 
 ___________________________________________________________
 
@@ -224,7 +224,7 @@ Substitution for section 10
 
 9. Section 10 of the Principal Act is substituted for a new section “10”
 
-“10”  The Council shall determine the conditions of service including salaries, pensions and gratuities as are appropriate for its employees”.
+“10” The Council shall determine the conditions of service including salaries, pensions and gratuities as are appropriate for its employees”.
 
 Substitution for section 12
 

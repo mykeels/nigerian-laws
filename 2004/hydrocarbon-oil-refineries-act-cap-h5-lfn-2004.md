@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -80,7 +80,7 @@ An Act to make provision for the licensing and control of the refining of hydroc
 
 [1965 No. 17.]
 
-[11th June, 1965]                                                                                    [Commencement.]
+[11th June, 1965] [Commencement.]
 
 1. Refiner's licence
 
@@ -486,13 +486,13 @@ SECOND SCHEDULE
 
 Form of warrant of distress
 
-To  .........................................................................................................................................................
+To .........................................................................................................................................................
 
-The Nigerian Customs Service Board, by virtue of the powers conferred on it by section 18 of the Hydrocarbon Oil Refineries Act (Cap. H5), hereby authorises you to collect and recover the sum of  ................................................................. due for excise duty from hydrocarbon oil refinery, having his premises at ............................................................................and, for the recovery thereof, further authorises that you with the aid (if necessary) of your assistants and calling to your assistance any police officer (if necessary), which assistance he is hereby required to give, do forthwith levy by distress the said sum together with the costs and charges of and incidental to the taking and keeping of such distress, on the goods, chattels or other distrainable things of the said hydrocarbon oil refiner wherever the same may be found and on all equipment, plant, tools, ships, aircraft, vehicles, animals, goods and effects used within Nigeria in the refining, sale or distribution of refined hydrocarbon oils which you may find in any premises or on any land in the use or possession of the said hydrocarbon oil refiner or of any person on his behalf or in trust for him.
+The Nigerian Customs Service Board, by virtue of the powers conferred on it by section 18 of the Hydrocarbon Oil Refineries Act (Cap. H5), hereby authorises you to collect and recover the sum of ................................................................. due for excise duty from hydrocarbon oil refinery, having his premises at ............................................................................and, for the recovery thereof, further authorises that you with the aid (if necessary) of your assistants and calling to your assistance any police officer (if necessary), which assistance he is hereby required to give, do forthwith levy by distress the said sum together with the costs and charges of and incidental to the taking and keeping of such distress, on the goods, chattels or other distrainable things of the said hydrocarbon oil refiner wherever the same may be found and on all equipment, plant, tools, ships, aircraft, vehicles, animals, goods and effects used within Nigeria in the refining, sale or distribution of refined hydrocarbon oils which you may find in any premises or on any land in the use or possession of the said hydrocarbon oil refiner or of any person on his behalf or in trust for him.
 
 And for the purpose of levying such distress you are hereby authorised, if necessary, with such assistance as aforesaid to break open any building or place in the daytime.
 
-Signed for and on behalf of the Nigerian Customs Service Board at ...………….this  ...........................................day of.................................................................................. 20  .......
+Signed for and on behalf of the Nigerian Customs Service Board at ...………….this ...........................................day of.................................................................................. 20 .......
 
 Collector (or as the case may be)
 

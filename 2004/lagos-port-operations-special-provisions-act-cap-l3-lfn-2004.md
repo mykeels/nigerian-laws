@@ -26,7 +26,7 @@ An Act to provide for the establishment of the Lagos Port Operations Committee t
 
 [1971 No. 15]
 
-[23rd January, 1971]                                                                [ Commencement.]
+[23rd January, 1971] [ Commencement.]
 
 1. Lagos Port Operations Committee
 

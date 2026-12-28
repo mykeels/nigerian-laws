@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -102,7 +102,7 @@ An Act to establish a Board for the control and practice of the profession of he
 
 [1989 No. 39.]
 
-[11th December, 1989]                                                                        [Commencement.]
+[11th December, 1989] [Commencement.]
 
 ### PART I
 
@@ -134,7 +134,7 @@ Establishment of the Health Records Officers Registration Board of Nigeria, etc.
 
 (d) one person to represent schools involved in training members of the profession in rotation for two years at a time;
 
-(e) one health records officer to represent schools involved in training members  of the profession in rotation for two years at a time;
+(e) one health records officer to represent schools involved in training members of the profession in rotation for two years at a time;
 
 (f) one person to represent the Federal Ministry of Health;
 
@@ -456,7 +456,7 @@ Professional discipline
 
 (2) Where any of the conditions stipulated in subsection (1) of this section occurs, the Disciplinary Committee may give a direction under this subsection-
 
-(a) ordering the Registrar to strike the person's name off the relevant part of the            register;
+(a) ordering the Registrar to strike the person's name off the relevant part of the register;
 
 (b) suspending that person from practice for such period as may be specified in the direction;
 
@@ -568,7 +568,7 @@ Qualification and tenure of office of members
 
 1. (1) A person other than a person appointed under section 2 (1) (a), (d), (f), (g), and (h) of this Act shall not be a member of the Board unless he is a citizen of Nigeria and is fully registered as provided under this Act and in the case of the first members of the Board, such a person shall be eligible for registration as a health records officer.
 
-(2) Where a member of the Board ceases to hold office before the date when his term of office would have expired by the effluxion of time, the body or person by whom he was appointed or elected shall as soon as may be appoint or, as the case may be, elect a person to fill     the vacancy for the residue of the term aforesaid, so however that the foregoing provisions of this sub-paragraph shall not apply where a person holding office as a member of the Board ceases to hold office at the time when the residue of his term does not exceed one year.
+(2) Where a member of the Board ceases to hold office before the date when his term of office would have expired by the effluxion of time, the body or person by whom he was appointed or elected shall as soon as may be appoint or, as the case may be, elect a person to fill the vacancy for the residue of the term aforesaid, so however that the foregoing provisions of this sub-paragraph shall not apply where a person holding office as a member of the Board ceases to hold office at the time when the residue of his term does not exceed one year.
 
 (3) Subject to the provisions of this paragraph, a member of the Board other than a public officer, shall hold office for a period of three years from the date of his appointment and shall be eligible for reappointment for a further period of three years; thereafter he shall no longer be eligible for reappointment.
 
@@ -616,7 +616,7 @@ Committees
 
 Miscellaneous
 
-5. (1) the fixing of the seal of the Board shall be authenticated by the signature of the   chairman or of some other member authorised generally or specially by the Board to act for that purpose.
+5. (1) the fixing of the seal of the Board shall be authenticated by the signature of the chairman or of some other member authorised generally or specially by the Board to act for that purpose.
 
 (2) Any contract or instrument which if made or executed by a person not being a body corporate, would not be required to be under seal may be made or executed by a person generally or specially authorised by the Board to act for that purpose.
 
@@ -624,15 +624,15 @@ SECOND SCHEDULE
 
 [Section 21 (5).]
 
-Supplementary provisions relating to the Disciplinary Committee and  the Investigatingpanel
+Supplementary provisions relating to the Disciplinary Committee and the Investigatingpanel
 
 The Disciplinary Committee
 
-1. (1) The Attorney-General of the Federation shall make rules as to the procedure to be followed and the rules of evidence to be observed in proceedings before the Disciplinary Committee.
+1. (1) The Attorney-General of the Federation shall make rules as to the procedure to be followed and the rules of evidence to be observed in proceedings before the Disciplinary Committee.
 
 2. The rules shall in particular provide-
 
-(a) for securing that notice of proceedings shall be given at such time, and in   such manner as may be specified by the rules, to the person who is the subject of the proceedings;
+(a) for securing that notice of proceedings shall be given at such time, and in such manner as may be specified by the rules, to the person who is the subject of the proceedings;
 
 (b) for determining who, in addition to the person aforesaid, shall be a party to the proceedings;
 
@@ -640,7 +640,7 @@ The Disciplinary Committee
 
 (d) for enabling any party to the proceedings to be represented by a legal practitioner;
 
-(e) subject to the provisions of section 23 (2) (d) of this Act, for the cost of            proceedings before the Disciplinary Committee;
+(e) subject to the provisions of section 23 (2) (d) of this Act, for the cost of proceedings before the Disciplinary Committee;
 
 (f) for requiring, in a case where it is alleged that the person who is the subject of the proceedings is guilty of infamous conduct in any professional respect that where the Disciplinary Committee adjudges that the allegation has not been proved, it shall record a finding that the person is not guilty of such conduct, in respect of the matter to which the allegation relates; and
 
@@ -654,7 +654,7 @@ The Disciplinary Committee
 
 (b) that every party or person as aforesaid shall be informed if in any case the Disciplinary Committee does not accept the advice of the assessor on such a question as aforesaid.
 
-(3) An assessor may be appointed under this paragraph either generally  or for any particular proceedings or class of proceedings, and shall hold and vacate office' in accordance with the terms of the instrument by which he is appointed.
+(3) An assessor may be appointed under this paragraph either generally or for any particular proceedings or class of proceedings, and shall hold and vacate office' in accordance with the terms of the instrument by which he is appointed.
 
 The Investigating Panel
 
@@ -694,7 +694,7 @@ Health Records Management
 
 2. Any equivalent qualification.
 
-3. Degree, Higher National Diploma or Diploma in Health Studies                    plus Diploma in Medical Records.
+3. Degree, Higher National Diploma or Diploma in Health Studies plus Diploma in Medical Records.
 
 4. United Kingdom Certificate in Medical Records plus Diploma in Health Statistics.
 

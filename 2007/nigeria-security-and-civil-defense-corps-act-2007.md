@@ -1,4 +1,4 @@
-# 
+#
 
 __________________
 
@@ -16,7 +16,7 @@ ARRANGEMENT OF SECTIONS
 
 3. Amendment of Section 8 sub-section(2)
 
-4. Insertion of the definition of  'act of terrorism'
+4. Insertion of the definition of 'act of terrorism'
 
 5. Citation
 
@@ -24,7 +24,7 @@ NIGERIAN SECURITY AND CIVIL DEFENCE CORPS (AMENDMENT) ACT
 
 An Act to amend the Nigeria Security and Civil Defence Corps, 2003 in order to enhance its capacity to provide protection, crisis resolution and security to public infrastructures and related matters.
 
-ENACTED by the National Assembly of the Federal Replublic of Nigeria.
+ENACTED by the National Assembly of the Federal Replublic of Nigeria.
 
 [28th Day of May, 2007] [commencement]
 
@@ -44,7 +44,7 @@ ENACTED by the National Assembly of the Federal Replublic of Nigeria.
 
 (e) Maintaintwenty-four hour surveillance over infrastructures, sites and projects for the Federal , State amd Local Government.
 
-(i) Enter and search any premises and seize any material suspected       to have  been used in vandalization or suspected proceed of vandalization.
+(i) Enter and search any premises and seize any material suspected to have been used in vandalization or suspected proceed of vandalization.
 
 (ii) Enter and search premises of any suspected illegal dealer in petroleum products or material used by Power Holding Company of Nigeria, Postal Services, Nigeria Telecommunication or for any other public utility or infrastructure;
 
@@ -72,7 +72,7 @@ ENACTED by the National Assembly of the Federal Replublic of Nigeria.
 
 (iii) Syndicate activity aimed at defrauding the Federal, State or Local Governement;
 
-(i) Monitor,investigate, and take every necessary step to forestall any act of  terrorism and report same to appropriate Federal Security Agency;
+(i) Monitor,investigate, and take every necessary step to forestall any act of terrorism and report same to appropriate Federal Security Agency;
 
 (j) Providenecessary warning for the civilian population in times of danger;
 
@@ -106,13 +106,13 @@ ENACTED by the National Assembly of the Federal Replublic of Nigeria.
 
 (iv) Industrial action and strike aimed at paralyzing Government activities;
 
-(v) Any other matter as may be directed by the Minister;  and
+(v) Any other matter as may be directed by the Minister; and
 
 (vi) Have power to arrange and mediate in the settlement of disputes among willing members of the public.
 
 (2) For the purpose of efficiently carrying out the functions set out in section 3 of the Principal Act, the Corps shall maintain an armed squad which shall be entitled to bear fire arms and deployed by the office of the Commandant General.
 
-2. Section 4 is amended in sub-section (1) by substituting for paragraph (b) of Section  4 the following new paragraph “(b)” -
+2. Section 4 is amended in sub-section (1) by substituting for paragraph (b) of Section 4 the following new paragraph “(b)” -
 
 “(b) the supervision of management and general adminstration of the Corps.
 
@@ -124,11 +124,11 @@ ENACTED by the National Assembly of the Federal Replublic of Nigeria.
 
 4. Insertion of defition
 
-Insert the Following definition of  act of terrorism-
+Insert the Following definition of act of terrorism-
 
 “Act of terrorism - means an act which
 
-(a) May seriously damage a country or an international organisation or is intended to or can resonably by regarded as having been intended to seriously intimidate a population
+(a) May seriously damage a country or an international organisation or is intended to or can resonably by regarded as having been intended to seriously intimidate a population
 
 (b) Involves or causes -
 

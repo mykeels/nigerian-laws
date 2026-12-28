@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -72,7 +72,7 @@ FEDERAL HIGHWAYS ACT
 
 An Act to vest the powers of management, direction and control of Federal highways throughout Nigeria in the Minister of Works and Housing, in respect of planning (including research and designing of Federal highways), the construction and maintenance, the supervision of users of such highways and the regulation of traffic thereon.
 
-[1st June, 1971]          [Commencement. ]
+[1st June, 1971] [Commencement. ]
 
 Control of Federal highways
 
@@ -498,7 +498,7 @@ FEDERAL HIGHWAYS (BUILDING LINES) REGULATIONS
 
 [under section 26]
 
-[26th November, 1971]        [Commencement.]
+[26th November, 1971] [Commencement.]
 
 1. Application
 
@@ -540,7 +540,7 @@ FEDERAL HIGHWAYS (DECLARATION) ORDER
 
 [under section 24]
 
-[17th December, 1971]                [Commencement.]
+[17th December, 1971] [Commencement.]
 
 1. Declaration of certain roads as federal highways
 
@@ -568,7 +568,7 @@ MAJOR NORTH‐SOUTHERLY ROUTES:
 
 A.1
 
-The road starting at the main entrance gate to Apapa Wharf and continuing thence via Iganmu‐ Western Avenue to Idi‐Oro Roundabout across to Ikorodu Road ‐ lkorodu ‐ Shagamu ‐ lbadan ‐ Oyo ‐ llorin ‐ Jebba ‐  Kontagora ‐  Yelwa‐ Koko‐Jega‐ Tambawal‐Sokoto‐Illela to the frontier with Niger Republic.
+The road starting at the main entrance gate to Apapa Wharf and continuing thence via Iganmu‐ Western Avenue to Idi‐Oro Roundabout across to Ikorodu Road ‐ lkorodu ‐ Shagamu ‐ lbadan ‐ Oyo ‐ llorin ‐ Jebba ‐ Kontagora ‐ Yelwa‐ Koko‐Jega‐ Tambawal‐Sokoto‐Illela to the frontier with Niger Republic.
 
 A.2
 
@@ -722,7 +722,7 @@ FEDERAL HIGHWAYS (PROHIBITION OF LIVESTOCK AND HANDCARTS) REGULATIONS
 
 [under section 27]
 
-[15th July, 1972]         [Commencement.]
+[15th July, 1972] [Commencement.]
 
 1. Prohibition of movement of animals and handcarts on specified Federal highways
 
@@ -756,7 +756,7 @@ FEDERAL HIGHWAYS (DECLARATION) (NO. 2) ORDER
 
 [under section 24]
 
-[1st October, 1974]             [Commencement.]
+[1st October, 1974] [Commencement.]
 
 1. Declaration of certain roads as Federal highways
 
@@ -850,7 +850,7 @@ The road starting from Irrua on Trunk Road A.2, continuing thence to Uromi‐Ubi
 
 F .117
 
-The road starting from Ilesha on A.122, continuing thence to Ado Ekiti‐Ikare‐Ishua‐Ibillo ‐  Auchi ‐ Agenebode ‐ Idah ‐ Nsukka Eha Amufu and terminating at Nkalagu on A.343 (including the Agenebode/Idah and the Idah/Adoro Ferries both on the River Niger).
+The road starting from Ilesha on A.122, continuing thence to Ado Ekiti‐Ikare‐Ishua‐Ibillo ‐ Auchi ‐ Agenebode ‐ Idah ‐ Nsukka Eha Amufu and terminating at Nkalagu on A.343 (including the Agenebode/Idah and the Idah/Adoro Ferries both on the River Niger).
 
 F.118
 
@@ -1238,7 +1238,7 @@ FEDERAL HIGHWAYS (CONTROL OF TRAFFIC ETC.)
 
 [made under section 27]
 
-[11th January,1982]            [Commencement.]
+[11th January,1982] [Commencement.]
 
 1. Control of traffic, etc., on Federal highway to be carried out only by authorised officers
 
@@ -1264,7 +1264,7 @@ FEDERAL HIGHWAYS (DECLARATION) (NO. 3) ORDER
 
 [under section 24]
 
-[23rd April, 1982]        [Commencement.]
+[23rd April, 1982] [Commencement.]
 
 1. Declaration of certain roads as Federal highways
 
@@ -1382,7 +1382,7 @@ WEIGH‐BRIDGES) REGULATIONS
 
 [undersection 26]
 
-[11thMarch, 1983]                      [Commencement.]
+[11thMarch, 1983] [Commencement.]
 
 1. Conditions relating to weight of vehicles on Federal highways
 
@@ -1526,7 +1526,7 @@ Vehicles with four or more axles, their weight shall not exceed 18 290 kilograms
 
 26
 
-(vi) Where the distance between the foremost and rearmost axle is at least  6 metres and the maximum axle weight is not more than 9660 kilograms
+(vi) Where the distance between the foremost and rearmost axle is at least 6 metres and the maximum axle weight is not more than 9660 kilograms
 
 26
 

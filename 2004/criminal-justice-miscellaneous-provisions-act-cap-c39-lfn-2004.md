@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -42,7 +42,7 @@ An Act to provide stiffer penalties for damages to telephone communication works
 
 (2) Any person found guilty of an offence under subsection (1) of this section shall, on conviction be liable-
 
-(a) in the case of an offence under paragraph (a) of subsection (1), to a fine of two times  the value of any such telecommunication works as might have been destroyed, damaged or removed by him or N2,000, whichever is higher, or to imprisonment for ten  years or to both such fine and imprisonment; or
+(a) in the case of an offence under paragraph (a) of subsection (1), to a fine of two times the value of any such telecommunication works as might have been destroyed, damaged or removed by him or N2,000, whichever is higher, or to imprisonment for ten years or to both such fine and imprisonment; or
 
 (b) in the case of an offence under paragraph (b) of subsection (1), to a fine of N500 or to imprisonment for three years or to both such fine and imprisonment.
 
@@ -52,7 +52,7 @@ An Act to provide stiffer penalties for damages to telephone communication works
 
 (a) destroys, damages or removes any electricity lines; or
 
-(b) destroys or damages any main transmission line or removes anything connected  therewith; or
+(b) destroys or damages any main transmission line or removes anything connected therewith; or
 
 (c) otherwise prevents or obstructs the transmission of electricity through any electricity or main transmission line,
 
@@ -70,7 +70,7 @@ shall be guilty of an offence under this Act.
 
 (a) destroys, damages or removes any oil pipelines or installation connected therewith; or
 
-(b) otherwise prevents or obstructs the flow of oil along any such oil pipelines or interferes  with any installation connected therewith,
+(b) otherwise prevents or obstructs the flow of oil along any such oil pipelines or interferes with any installation connected therewith,
 
 shall be guilty of an offence under this Act.
 
@@ -94,7 +94,7 @@ For the purposes of this Act, the certificate of any of the following persons sh
 
 Any person who-
 
-(a) aides, counsel, abets or procures any person to commit an offence under section 1,2 or  3 of this Act; or
+(a) aides, counsel, abets or procures any person to commit an offence under section 1,2 or 3 of this Act; or
 
 (b) conspires with any person to commit an offence under section 1, 2 or 3 of this Act,
 

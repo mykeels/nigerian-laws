@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -54,7 +54,7 @@ An Act to provide for the establishment of the National Primary Health Care Deve
 
 [1992 No. 29.]
 
-[26th June, 1992]                                [Commencement.]
+[26th June, 1992] [Commencement.]
 
 ### PART I
 
@@ -122,7 +122,7 @@ Establishment of the National Primary Health Care Development Agency and its Gov
 
 ### PART II
 
-Functions of the Agency
+Functions of the Agency
 
 3. The functions of the Agency shall be-
 
@@ -148,11 +148,11 @@ Functions of the Agency
 
 (vi) providing strategic technical support to the implementation of selected primary health care components as may be required to enhance orderly development and improve upon or introduce new skills required for health services or to integrate new components into them;
 
-(c) to mobilise resources, nationally and internationally, for the development of primary health care in support of the programmes of the Agency and to conduct or commission studies on resource mobilisation for health and     on   issues of cost and financing on equitable basis;
+(c) to mobilise resources, nationally and internationally, for the development of primary health care in support of the programmes of the Agency and to conduct or commission studies on resource mobilisation for health and on issues of cost and financing on equitable basis;
 
 (d) to provide support to the monitoring and evaluation of the National Health Policy by-
 
-(i) monitoring the development of the primary health care programmes to ensure that it keeps as much as possible within the guidelines set out  in the National Health Policy;
+(i) monitoring the development of the primary health care programmes to ensure that it keeps as much as possible within the guidelines set out in the National Health Policy;
 
 (ii) developing guidelines and designing frameworks for periodic evaluation of primary health care at the various levels; and
 
@@ -202,7 +202,7 @@ Functions of the Agency
 
 (ii) re-orientating other health professional towards primary health care by means of conferences, seminars and other meetings;
 
-(iii) supporting the documentation of primary health care through commissioning of case-studies, reviews, books, articles, newsletters and other media productions, as appropriate;
+(iii) supporting the documentation of primary health care through commissioning of case-studies, reviews, books, articles, newsletters and other media productions, as appropriate;
 
 (iv) establishing resource centres to serve as national and zonal depositories of information on primary health care implementation;
 
@@ -214,7 +214,7 @@ Functions of the Agency
 
 ### PART III
 
-Staff of the Agency
+Staff of the Agency
 
 4. Appointment of the Executive Director and other staff of the Agency
 
@@ -240,7 +240,7 @@ Staff of the Agency
 
 ### PART IV
 
-Establishment of Primary Health Care Zones
+Establishment of Primary Health Care Zones
 
 6. Primary Health Care Zones
 
@@ -328,7 +328,7 @@ This Act may be cited as the National Primary Health Care Development Agency Act
 
 SCHEDULE [Section 2 (5).]
 
-Supplementary provisions relating tothe Board and the Agency  Proceedings of the Board
+Supplementary provisions relating tothe Board and the Agency Proceedings of the Board
 
 1. Subject to this Act and section 27 of the Interpretation Act, the Board may make standing orders regulating the proceedings of the Board and any committee thereof.
 
@@ -340,7 +340,7 @@ Supplementary provisions relating tothe Board and the Agency  Proceedings 
 
 Committees
 
-5. (1) Subject to its standing orders, the Board may appoint such number of standing and ad hoc committeesas it thinks fit to consider and report on any matter with which the Agency is concerned.
+5. (1) Subject to its standing orders, the Board may appoint such number of standing and ad hoc committeesas it thinks fit to consider and report on any matter with which the Agency is concerned.
 
 (2) Every committee appointed under the provisions of sub-paragraph (I) of this paragraph shall be presided over by a member of the Board and shall be made up of such number of persons, not necessarily members of the Board, as the Board may determine in each case.
 

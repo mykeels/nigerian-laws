@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -36,13 +36,13 @@ ARRANGEMENT OF SECTIONS
 
 SCHEDULE
 
-Supplementary provisions relating tothe Governing Board, the Senate, etc.
+Supplementary provisions relating tothe Governing Board, the Senate, etc.
 
 NATIONAL MEDICAL COLLEGE ACT
 
 An Act to establish a National Medical College to be charged with the responsibility of conducting examinations in the various specialised branches of medicine, surgery, obstetrics and gynaecology and dental surgery and other related matters.
 
-[24th September, 1979]               [Commencement.]
+[24th September, 1979] [Commencement.]
 
 1. Establishment of National Medical College
 
@@ -50,7 +50,7 @@ There is hereby established a National Medical College (in this Act referred to 
 
 2. Functions of the College
 
-The College shall have responsibility for the conduct of professional post-graduate examination of candidates in the various specialised branches of medicine, surgery, obstetrics and gynaecology and dental surgery and making awards in relation thereto accordingly.
+The College shall have responsibility for the conduct of professional post-graduate examination of candidates in the various specialised branches of medicine, surgery, obstetrics and gynaecology and dental surgery and making awards in relation thereto accordingly.
 
 3. Constitution of the College
 
@@ -112,7 +112,7 @@ The Senate shall have responsibility for the running of the academic affairs of 
 
 (2) In the event of the death or incapacity of the President or if for any reason other than the effluxion of time the office of President is vacant, the Governing Board shall appoint another person as President for the residue of term of the President.
 
-(3) Members of the Governing Board appointed under paragraph (b) of section 4 of this Act and members of the Senate appointed under paragraphs (b) and (c) ofsection 6 of this Act shall each hold office for two years.
+(3) Members of the Governing Board appointed under paragraph (b) of section 4 of this Act and members of the Senate appointed under paragraphs (b) and (c) ofsection 6 of this Act shall each hold office for two years.
 
 (4) Any of the members of the Governing Board or the Senate referred to in subsection (3) of this section, may by notice to the Governing Board or, as the case may be, to the Senate, resign his appointment and where any such member ceases to hold office before his term of office would have expired by the effluxion of time, the body by whom he was appointed or elected shall, as soon as may be, appoint or as the case may be, elect a person to fill the vacancy for the residue of the term aforesaid.
 
@@ -176,7 +176,7 @@ Where the College awards its diploma under this Act, the holder shall be entitle
 
 13. Publication of approved standards and institutions
 
-The College shall, from time to time, publish in the Federal Gazette and elsewhere as it may think fit-
+The College shall, from time to time, publish in the Federal Gazette and elsewhere as it may think fit-
 
 (a) particulars of the standards which are to be treated as sufficient for the purposes of examinations conducted by the College pursuant to this Act; and
 
@@ -214,23 +214,23 @@ This Act may be cited as the National Medical College Act.
 
 SCHEDULE [Section 3 (2).]
 
-Supplementaryprovisions relating to the Governing Board, the Senate, etc.
+Supplementaryprovisions relating to the Governing Board, the Senate, etc.
 
-Composition of the first senate and Faculty Boards and election of the
+Composition of the first senate and Faculty Boards and election of the
 
-first President of the College
+first President of the College
 
 1. (1) Notwithstanding anything to the contrary in this Act the persons who immediately before the commencement of this Act were members of any Faculty Boards appointed by the Council, shall on the commencement of this Act become members of the corresponding Faculty Boards for the purposes of this Act and shall be deemed to have been appointed pursuant to section 9 of this Act.
 
 (2) Half of the members of Faculty Boards to whom sub-paragraph (I) of this paragraph relates, shall remain in office for a period of one year and the other half for a period of two years. Thereafter appointments of members of Faculty Boards shall be made in accordance with the provisions of section 9 of this Act.
 
-(3) The persons who were chairman and secretary of any Faculty Board referred to in sub-paragraph (I) of this paragraph shall be deemed to have been duly elected as chairman and secretary for the purposes of subsection (2) of section 9 of this Act. Each Faculty Board shall also elect the first representative of the corresponding faculty on the Senate as specified in section 6 (c) of this Act.
+(3) The persons who were chairman and secretary of any Faculty Board referred to in sub-paragraph (I) of this paragraph shall be deemed to have been duly elected as chairman and secretary for the purposes of subsection (2) of section 9 of this Act. Each Faculty Board shall also elect the first representative of the corresponding faculty on the Senate as specified in section 6 (c) of this Act.
 
-(4) The first meeting of the Senate shall be summoned by the President of the Council and shall be presided over by him. At this meeting, the Senate shall elect the person to be recommended to the Governing Board for appointment as the first President of the College as well as the first twelve representatives of the Senate on the Governing Board, as specified in section 4 (c) of this Act.
+(4) The first meeting of the Senate shall be summoned by the President of the Council and shall be presided over by him. At this meeting, the Senate shall elect the person to be recommended to the Governing Board for appointment as the first President of the College as well as the first twelve representatives of the Senate on the Governing Board, as specified in section 4 (c) of this Act.
 
 (5) The first meeting of the Governing Board shall be called by the President of the Council and shall be presided over by him, until the President of the College is appointed in the manner prescribed in section 8 (I) of this Act.
 
-Proceedings of the Governing Board, Senate, etc.
+Proceedings of the Governing Board, Senate, etc.
 
 2. (1) The Governing Board may make standing orders regulating its proceedings or of any committee of the Board.
 
@@ -246,7 +246,7 @@ Proceedings of the Governing Board, Senate, etc.
 
 4. At any meeting of the Governing Board or the Senate the President shall preside and if the President is absent the members present shall elect one of their number to preside at that meeting.
 
-Committees of the Governing Board and Senate
+Committees of the Governing Board and Senate
 
 5. (1) The Governing Board may appoint one or more committees to carry out on behalf of the Board such of its functions as the Board may determine but a decision of a committee shall be of no effect until it is confirmed by the Board.
 

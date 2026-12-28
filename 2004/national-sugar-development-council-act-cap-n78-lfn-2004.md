@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -46,7 +46,7 @@ An Act to establish the National Sugar Development Council to provide guidance o
 
 [1993 No. 88.]
 
-[25th August, 1993]                                                                               [Commencement.]
+[25th August, 1993] [Commencement.]
 
 1. Establishment of the National Sugar Development Council
 
@@ -70,7 +70,7 @@ An Act to establish the National Sugar Development Council to provide guidance o
 
 (f) one representative of the Federal Ministry of Industry and Technology;
 
-(g) one representative of the Federal Ministry of  Agriculture, Water Resources and Rural Development;
+(g) one representative of the Federal Ministry of Agriculture, Water Resources and Rural Development;
 
 (h) one representative of the Federal Ministry of Finance; and
 
@@ -84,7 +84,7 @@ The functions of the Council shall be to—
 
 (a) draw policy guidelines and action programmes on sugar development;
 
-(b) provide guidelines on the development of sugar estates and the organisation of the sugar cane outgrower scheme to  enhance the viability of sugar plants;
+(b) provide guidelines on the development of sugar estates and the organisation of the sugar cane outgrower scheme to enhance the viability of sugar plants;
 
 (c) facilitate the availability of credit for sugar cane outgrowers for land preparation and farm inputs in liaison with Federal, State and local government institutions and bodies corporate, whose objectives relate to the objectives of the sugar cane outgrower scheme;
 
@@ -96,9 +96,9 @@ The functions of the Council shall be to—
 
 (g) set and regulate quality standards for local sugar producers and imported sugar;
 
-(h) advise, based on improvements in local sugar production, the Government of the Federation on the rate of tariff  to be charged on imported sugar; and
+(h) advise, based on improvements in local sugar production, the Government of the Federation on the rate of tariff to be charged on imported sugar; and
 
-(i) consider and advise on any other matter which  is aimed at enhancing the objectives of the Council.
+(i) consider and advise on any other matter which is aimed at enhancing the objectives of the Council.
 
 4. Tenure of office of the chairman and members of the Council
 
@@ -156,13 +156,13 @@ The Council shall, not later than 30 June in each year, submit to the Minister a
 
 11. Staff regulations
 
-(1) The Council may, subject to the provisions of  this Act, make staff regulations relating generally to the conditions of service of  the staff of the Council and without prejudice to the generality of the foregoing, such regulations may provide for—
+(1) The Council may, subject to the provisions of this Act, make staff regulations relating generally to the conditions of service of the staff of the Council and without prejudice to the generality of the foregoing, such regulations may provide for—
 
 (a) the appointment, promotion, termination, dismissal and disciplinary control of the staff of the Council; and
 
 (b) appeals by such staff against dismissal or other disciplinary measures, and until such regulations are made, any instrument relating to the condition of service of the office in the civil service of the Federation shall be applicable with such modifications as may be necessary to the staff of the Council.
 
-(2) Staff regulations made under subsection (1) of this section shall not have effect until approved by the Minister, and when so approved the same shall not be published in the Federal Gazette but the Council shall cause  them to be brought to the notice of all affected persons in such manner as it may, from time to time, determine.
+(2) Staff regulations made under subsection (1) of this section shall not have effect until approved by the Minister, and when so approved the same shall not be published in the Federal Gazette but the Council shall cause them to be brought to the notice of all affected persons in such manner as it may, from time to time, determine.
 
 12. Procedure in respect of suit, against the Council
 
@@ -238,7 +238,7 @@ Committees
 
 (2) Any member of the Council or a committee thereof, who has a personal interest in any contract or arrangement entered into or proposed to be considered by the Council or a committee thereof, shall forthwith disclose his interest to the Council or the committee, as the case may be, and shall not vote on any question relating to such contract or arrangement.
 
-7. (1) The common seal of the Council shall not be used or affixed to any document except in pursuance of a resolution duly passed at  a properly constituted meeting of the Council and recorded in the minutes of the meeting.
+7. (1) The common seal of the Council shall not be used or affixed to any document except in pursuance of a resolution duly passed at a properly constituted meeting of the Council and recorded in the minutes of the meeting.
 
 (2) The fixing of the seal of the Council shall be authenticated by the signature of the Chairman or some other member authorised generally or specifically by the Council to act for that purpose.
 

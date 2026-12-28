@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -42,7 +42,7 @@ CITATION
 
 An Act to compel every company producing oil and gas in Nigeria to submit preliminary programmes for gas re-injection and detailed plans for implementation of gas re-injection.
 
-COMMENCEMENT                       [28th September, 1979
+COMMENCEMENT [28th September, 1979
 
 Duty to submit preliminary programme for gas re-injection
 
@@ -106,7 +106,7 @@ List of Subsidiary Legislation
 
 1. ASSOCIATED GAS RE-INJECTION (CONTINUED FLARING OF GAS) REGULATIONS
 
-COMMENCEMENT                                              [1stJanuary, 1985]
+COMMENCEMENT [1stJanuary, 1985]
 
 1. Conditions for issuance of certificate for continued flaring of gas
 

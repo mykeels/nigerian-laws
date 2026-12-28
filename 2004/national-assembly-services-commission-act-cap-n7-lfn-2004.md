@@ -1,4 +1,4 @@
-# 
+#
 
 [REPEALED BY THE NATIONAL ASSEMBLY SERVICE COMMISSION, 2014]
 
@@ -86,7 +86,7 @@ CITATION
 
 An Act to Repeal the National Assembly Service Commission Act Cap, 236 Laws of the Federation of Nigeria 1990, to Provide for a New Commission to Reflect the Current Structure of the National Assembly; and for Connected Purposes
 
-[COMMENCEMENT]      [30th day of October 2000]
+[COMMENCEMENT] [30th day of October 2000]
 
 Enacted by the National Assembly of the Federal Republic of Nigeria –
 
@@ -280,7 +280,7 @@ Supplementary
 
 "The Secretary" means the Secretary to the Commission appointed pursuant to section 6 of this Act.
 
-19     This Act may be cited as the National Assembly Service Commission Act, 2000.
+19 This Act may be cited as the National Assembly Service Commission Act, 2000.
 
 First Schedule
 

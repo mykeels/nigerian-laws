@@ -298,7 +298,7 @@ Indemnity for members etc
 
 Acquisition of property by the Institute Cap L10 LFN 2004
 
-23     The Institute may, subject to the provision of the Land Use Act and any other applicable law, lease, rent or acquire an interest in land and other properties, build and maintain offices and premises for its activities.
+23 The Institute may, subject to the provision of the Land Use Act and any other applicable law, lease, rent or acquire an interest in land and other properties, build and maintain offices and premises for its activities.
 
 Interpretation
 

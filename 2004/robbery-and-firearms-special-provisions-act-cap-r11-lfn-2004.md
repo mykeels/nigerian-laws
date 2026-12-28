@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -32,7 +32,7 @@ An Act to make comprehensive provisions for matters relating to armed robbery.
 
 [1984 No. 5. 1986 No. 28.]
 
-[29th March, 1984]   [Commencement]
+[29th March, 1984] [Commencement]
 
 1. Punishment for robbery
 
@@ -110,7 +110,7 @@ Any person who-
 
 (2) The foregoing provisions of this section shall have effect-
 
-(a) without prejudice to any other power conferred by any law on members of the Nigeria Police Force or members of the armed forces; and
+(a) without prejudice to any other power conferred by any law on members of the Nigeria Police Force or members of the armed forces; and
 
 (b) notwithstanding anything to the contrary in any law.
 
@@ -132,17 +132,17 @@ The provisions of this Act shall apply to the Federal Capital Territory, Abuja a
 
 (1) In this Act, unless the context otherwise requires-
 
-"assault" means striking, touching moving or otherwise applying force, including heat, light, electrical force, gas, odour, or any other substance or thing whatever, if applied in such a degree as to cause injury or personal discomfort to the person of another, either directly or indirectly without his consent, or with his consent if the consent is obtained by fraud, or any bodily act or gesture, amounting to an attempt or threat to apply force of any kind as aforesaid to the person of another without his consent, in such circumstance that the person making the attempt or threat has in fact or apparently a present ability to effect the purpose;
+"assault" means striking, touching moving or otherwise applying force, including heat, light, electrical force, gas, odour, or any other substance or thing whatever, if applied in such a degree as to cause injury or personal discomfort to the person of another, either directly or indirectly without his consent, or with his consent if the consent is obtained by fraud, or any bodily act or gesture, amounting to an attempt or threat to apply force of any kind as aforesaid to the person of another without his consent, in such circumstance that the person making the attempt or threat has in fact or apparently a present ability to effect the purpose;
 
-"firearms" includes any canon, gun, rifle, carbine, machine-gun, cap-gun, flint-lock gun, revolver, pistol, explosive or ammunition or other firearm, whether whole or in detached pieces;
+"firearms" includes any canon, gun, rifle, carbine, machine-gun, cap-gun, flint-lock gun, revolver, pistol, explosive or ammunition or other firearm, whether whole or in detached pieces;
 
 "Governor" means the Governor of any State in the Federation and includes the Minister of the Federal Capital Territory, Abuja;
 
 "offensive weapon" means any article (apart from a firearm) made or adapted for use for causing injury to the person or intended by the person having it for such use by him and it includes an air gun, air pistol, bow and aITOW, spear, cutlass, marcher, dagger, cudgel, or any piece of wood, metal, glass or stone capable of being used as an offensive weapon;
 
-"robbery" means stealing anything and, at or immediately before or after the time of stealing it, using or threatening to use actual violence to any person or property in order to obtain or retain the thing stolen or to prevent or overcome resistance to its being stolen or retained;
+"robbery" means stealing anything and, at or immediately before or after the time of stealing it, using or threatening to use actual violence to any person or property in order to obtain or retain the thing stolen or to prevent or overcome resistance to its being stolen or retained;
 
-"steal" means to take or convert to one's use or the use of any other person anything other than immovable property, with any of the following intents-
+"steal" means to take or convert to one's use or the use of any other person anything other than immovable property, with any of the following intents-
 
 (a) an intent permanently to deprive the owner of the thing of it;
 

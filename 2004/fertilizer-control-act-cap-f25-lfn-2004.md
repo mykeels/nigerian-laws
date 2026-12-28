@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -28,7 +28,7 @@ FERTILIZER (CONTROL) ACT
 
 An Act to provide for the control of the sale and distribution of fertilizer and for matters connected therewith.
 
-[15th December, 1992]                                               [Commencement.)
+[15th December, 1992] [Commencement.)
 
 1. Unauthorised sale of fertilizer
 

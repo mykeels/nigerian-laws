@@ -360,7 +360,7 @@ Effects of registration and non registration
 
 7. Nothing in this Act shall entitle the proprietor or a registered user of a registered trade mark to interfere with or restrain the use by any person of a trade mark identical with or nearly resembling it in relation to goods in relation to which that person or a predecessor in title of his has continuously used that trade mark from a date previous to -
 
-(a) the use of the first mentioned trade mark in relation to those goods by the proprietor or a predecessor in `     title of his; or
+(a) the use of the first mentioned trade mark in relation to those goods by the proprietor or a predecessor in ` title of his; or
 
 (b) the registration of the first mentioned trade mark in respect of those goods in the name of the proprietor or a predecessor in title of his, whichever first occurred, or (where such use is proved) to object to that person being put on the register for that identical or nearly resembling trade mark in respect of those goods under section 13(2) of this Act.
 
@@ -618,7 +618,7 @@ Provided that where on any such application it is shown as aforesaid, the tribun
 
 (3) A trade mark registered as a defensive trade mark and that trade mark as otherwise registered in the name of the same proprietor shall, notwithstanding that the respective registrations are in respect of different goods, be deemed to be, and shall be registered as, associated trade marks, and section 28 of this Act shall apply to them accordingly.
 
-(4) On application by any person concerned to the court or, at the option of the applicant and subject to section 56 of this Act, to the        Registrar, the registration of a trade mark as a defensive trade mark -
+(4) On application by any person concerned to the court or, at the option of the applicant and subject to section 56 of this Act, to the Registrar, the registration of a trade mark as a defensive trade mark -
 
 (a) may be cancelled on the ground that the requirements of subsection (1) of this section, are no longer satisfied in respect of any goods in respect of which the trade mark is registered in the name of the same proprietor otherwise than as a defensive trade mark; or
 
@@ -804,7 +804,7 @@ Provided that a mark shall not be so registrable in the name of a person who car
 
 (9) A certification trade mark shall not be assignable or transmissible otherwise than with the consent of the Minister.
 
-(10) The provisions of he First Schedule of this Act shall have effect with respect to the registration of a mark under this section and to        marks so registered.
+(10) The provisions of he First Schedule of this Act shall have effect with respect to the registration of a mark under this section and to marks so registered.
 
 International arrangements
 
@@ -824,7 +824,7 @@ Provided that -
 
 (a) in accordance with the terms of a treaty subsisting between any two or more Convention countries, is equivalent to an application duly made in any one of those convention countries; or
 
-(b) in accordance with the law of any Convention country, is equivalent to an application duly made in that Convention country, he shall be deemed for the purposes of this section to have applied in that Convention country.
+(b) in accordance with the law of any Convention country, is equivalent to an application duly made in that Convention country, he shall be deemed for the purposes of this section to have applied in that Convention country.
 
 (5) In this Act, "Convention country" means a country in the case of which there is for the time being in force a declaration made by the President, with a view to the fulfillment of a treaty, convention, arrangement or engagement, declaring that that country is a Convention country:
 

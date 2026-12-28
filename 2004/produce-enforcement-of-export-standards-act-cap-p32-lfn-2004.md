@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -68,7 +68,7 @@ Constitution and proceedings of Board
 
 An Act to make provision for the inspection of commodities for export from Nigeria at ports of shipment, for the purpose of enforcement of grades and standards of quality in respect of such commodities, and for matters incidental to the execution of the powers conferred by this Act.
 
-[1st December, 1959]              [Commencement.]
+[1st December, 1959] [Commencement.]
 
 1. Short title
 
@@ -78,51 +78,51 @@ This Act may be cited as the Produce (Enforcement of Export Standards) Act.
 
 (1) In this Act, unless the context otherwise requires-
 
-"assistant produce officer" means an officer of that rank in the Produce Inspection Service of the Government, whether of the Government of the Federation or of a State;
+"assistant produce officer" means an officer of that rank in the Produce Inspection Service of the Government, whether of the Government of the Federation or of a State;
 
-"Board" means the Produce Inspection Board established under section 4;
+"Board" means the Produce Inspection Board established under section 4;
 
-"buy" includes exchange or barter, whether for goods or services, and any agreement or contract to buy, exchange or barter;
+"buy" includes exchange or barter, whether for goods or services, and any agreement or contract to buy, exchange or barter;
 
 "buyer" means the person who himself conducts the transaction of buying, whether for himself or for another;
 
-"chief produce inspector", subject to the provisions of subsection (2) of this section, means an officer of that rank in the Produce Inspection Service of the Federation;
+"chief produce inspector", subject to the provisions of subsection (2) of this section, means an officer of that rank in the Produce Inspection Service of the Federation;
 
-"clean" means to free produce from any foreign, superfluous or inferior matter by picking, boiling or other means and includes the extraction of excessive moisture from produce;
+"clean" means to free produce from any foreign, superfluous or inferior matter by picking, boiling or other means and includes the extraction of excessive moisture from produce;
 
-"export", with its grammatical variations and cognate expressions, means to take or cause to be taken out of Nigeria;
+"export", with its grammatical variations and cognate expressions, means to take or cause to be taken out of Nigeria;
 
-"exportable standard" means a standard which is not lower than that prescribed for produce intended for export, under the provisions of the Export of Nigerian Produce Act or any other law;
+"exportable standard" means a standard which is not lower than that prescribed for produce intended for export, under the provisions of the Export of Nigerian Produce Act or any other law;
 
 [Cap. E20.]
 
-"expose for sale" includes to place any produce on premises on which produce is habitually bought by, or for eventual delivery to, any exporter of produce or licensed buying
+"expose for sale" includes to place any produce on premises on which produce is habitually bought by, or for eventual delivery to, any exporter of produce or licensed buying
 
 agent, whether the person so placing such produce states that he intends to offer it for sale or not;
 
-"Government" means the Government of the Federation or of a State;
+"Government" means the Government of the Federation or of a State;
 
-"inspector", subject to the provisions of subsection (2) of this section, means a produce inspector of the Produce Inspection Service of the Federation, and includes any person appointed as an inspector or examiner for the purposes of this Act;
+"inspector", subject to the provisions of subsection (2) of this section, means a produce inspector of the Produce Inspection Service of the Federation, and includes any person appointed as an inspector or examiner for the purposes of this Act;
 
-"licence" means a licence issued in accordance with the provisions of this Act;
+"licence" means a licence issued in accordance with the provisions of this Act;
 
-"licensed buying agent" means a person or firm or a servant of such person or firm holding a licence in that behalf issued by the Commodity Boards under the provisions of the Commodity Boards Act;
+"licensed buying agent" means a person or firm or a servant of such person or firm holding a licence in that behalf issued by the Commodity Boards under the provisions of the Commodity Boards Act;
 
 [Cap. CI7.]
 
 "licensing authority" means an authority empowered under this Act to grant a licence;
 
-"Minister" means the Minister for the time being charged with responsibility for matters relating to external trade;
+"Minister" means the Minister for the time being charged with responsibility for matters relating to external trade;
 
-"pest" means any vermin, insect, parasite, fungus, bacterium or disease harmful to produce;
+"pest" means any vermin, insect, parasite, fungus, bacterium or disease harmful to produce;
 
-"port of shipment" means the place from which produce is exported by any means and for such purpose the whole of Lagos shall be deemed a port of shipment;
+"port of shipment" means the place from which produce is exported by any means and for such purpose the whole of Lagos shall be deemed a port of shipment;
 
-"produce officer", subject to the provisions of subsection (2) of this section, means any officer of the Produce Inspection Service of the Federation of or above the rank of produce officer or pest infestation control officer;
+"produce officer", subject to the provisions of subsection (2) of this section, means any officer of the Produce Inspection Service of the Federation of or above the rank of produce officer or pest infestation control officer;
 
-"possess for sale" include constructive possession of produce which is exposed for sale, or of produce which is found upon the premises of any store in respect of which there is in force a certificate of registration issued in accordance with the provisions of any regulations made under this Act;
+"possess for sale" include constructive possession of produce which is exposed for sale, or of produce which is found upon the premises of any store in respect of which there is in force a certificate of registration issued in accordance with the provisions of any regulations made under this Act;
 
-"sell" includes exchange of barter, whether for goods or services, and any agreement or contract to sell, exchange or barter;
+"sell" includes exchange of barter, whether for goods or services, and any agreement or contract to sell, exchange or barter;
 
 "senior produce inspector" subject to the provisions of subsection (2), of this section, means an officer of that rank in the Produce Inspection Service of the Federation.
 
@@ -132,11 +132,11 @@ agent, whether the person so placing such produce states that he intends to offe
 
 (b) shall have and may exercise in respect of Lagos all the powers and duties conferred upon them in Ekiti, Ogun, Ondo, Oshun and Oyo States under any law in force in those States dealing with the inspection and grading of produce for export, with the exception of powers and duties relating to the final re-examination of produce at the time of shipment.
 
-(3) Subsection (2) of this section shall not come into operation until the Minister shall have notified in the Gazette of the Federation the consent of the Governors of Ekiti, Ogun, Ondo, Oshun and Oyo States thereto.
+(3) Subsection (2) of this section shall not come into operation until the Minister shall have notified in the Gazette of the Federation the consent of the Governors of Ekiti, Ogun, Ondo, Oshun and Oyo States thereto.
 
 3. Produce to which Act applies
 
-(1) This Act shall apply to the produce described in the First Schedule to this Act, being produce intended for export, and the word "produce" inthis Act shall be construed accordingly.
+(1) This Act shall apply to the produce described in the First Schedule to this Act, being produce intended for export, and the word "produce" inthis Act shall be construed accordingly.
 
 (2) The Minister may by order add to or delete from the First Schedule any description of produce.
 
@@ -180,11 +180,11 @@ The functions of the Board shall be as follows-
 
 (g) the type of marking appliances to be used by an inspector and the designs or letters to be placed on such marking appliances and, for Lagos only, the types of seals, presses or punch dies to be used by any officer of the Produce Inspection Services and the designs or numbers to be placed on such seals, presses or dies;
 
-(h) the form and place in which registers shall be kept by the person in charge of any store or building licensed under paragraph (c) hereof for storage of specified produce, and for the inspection of such registers by specified officers;
+(h) the form and place in which registers shall be kept by the person in charge of any store or building licensed under paragraph (c) hereof for storage of specified produce, and for the inspection of such registers by specified officers;
 
 (i) what shall be deemed to constitute adulteration for the purposes of this Act, in respect of any description of produce;
 
-(j) penalties for offences against any regulation made hereunder not exceeding a fine of N200 or imprisonment for six months or both;
+(j) penalties for offences against any regulation made hereunder not exceeding a fine of N200 or imprisonment for six months or both;
 
 (k) powers and duties of produce officers, assistant produce officers or inspectors, to permit or require the cleaning of any produce, and the removal and destruction of any extraneous matter or siftings separated from produce, and empowering pest infestation control officers to require the fumigation or treatment of produce, stores, buildings or platforms used or partly used for the storage of produce, for the purpose of decontamination;
 
@@ -204,11 +204,11 @@ The functions of the Board shall be as follows-
 
 (3) Any such regulations shall be laid before the National Assembly at the next meeting thereafter and the National Assembly may approve or revoke such regulations but any revocation shall be without prejudice to anything lawfully done thereunder or to the making of further regulations.
 
-8. Emergency orders for pest control in Lagos
+8. Emergency orders for pest control in Lagos
 
-(1) In the event of an outbreak of serious pest infestation, the minister may by order notified in the Federal Gazette provide for the immediate steps which in his opinion are necessary in Lagos to combat such infestation and to prevent its spread, and, without prejudice to the generality of this provision, may provide by such order for the prohibition of the movement or for the destruction of any produce.
+(1) In the event of an outbreak of serious pest infestation, the minister may by order notified in the Federal Gazette provide for the immediate steps which in his opinion are necessary in Lagos to combat such infestation and to prevent its spread, and, without prejudice to the generality of this provision, may provide by such order for the prohibition of the movement or for the destruction of any produce.
 
-(2) An order made under this section may prescribe penalties for offences against any provision of such order not exceeding a tine of N200 or imprisonment for six months or both.
+(2) An order made under this section may prescribe penalties for offences against any provision of such order not exceeding a tine of N200 or imprisonment for six months or both.
 
 (3) When an order has been made under this section, the Minister shall convene a meeting of the Board within thirty days of the making of such order and shall seek the advice of the Board and if so advised shall by regulation under section 7 of this Act make such provision as may be necessary in the circumstances, and upon such provision being made by the Minister the order made under this section shall without prejudice to anything lawfully done thereunder expire unless it shall previously have expired under the provisions of the order itself.
 
@@ -236,7 +236,7 @@ Any person who-
 
 (b) is found in possession of any such article or of any article so closely resembling the same as reasonably to be mistaken therefor without lawful excuse (the onus of proving such lawful excuse being upon the person charged),
 
-shall be guilty of an offence, and shall be liable to a fine of N400 or to imprisonment for one year, or to both such fine and imprisonment.
+shall be guilty of an offence, and shall be liable to a fine of N400 or to imprisonment for one year, or to both such fine and imprisonment.
 
 12. Pest infestation
 
@@ -254,17 +254,17 @@ Where any produce is found within Lagos to be infested or suspected to be infest
 
 (b) to stop any person carrying or believed to be carrying any such produce and to examine such produce, and to stop and search any vehicle, boat, canoe or animal carrying or believed to be carrying such produce and to call upon the person in charge of such vehicle, boat, canoe or animal or, if he cannot be ascertained, the person appearing to be in charge of such vehicle, boat, canoe or animal, and the person or persons in charge of such produce to unload any such produce for examination;
 
-(c) to direct the person in charge of the vehicle, boat, canoe or animal, and the person or persons in charge of any produce seized under the provisions of paragraph (d) of this subsection, to proceed in or with the particular conveyance employed to the nearest suitable place for the purpose of depositing therein the seized produce and containers thereof;
+(c) to direct the person in charge of the vehicle, boat, canoe or animal, and the person or persons in charge of any produce seized under the provisions of paragraph (d) of this subsection, to proceed in or with the particular conveyance employed to the nearest suitable place for the purpose of depositing therein the seized produce and containers thereof;
 
 (d) to seize and detain any produce which he reasonably suspects to have been adulterated, or in respect of which an offence against this Act appears to him to have been committed, together with any receptacle in which such produce is contained, and to seize and detain any article, register or document believed to be connected with the offence;
 
-(e) in cases where he is satisfied that the owner of any produce which has been seized and detained under the provisions of paragraph (d) of this subsection did not know that the produce was adulterated, to permit the owner to clean the produce, and, when it has been cleaned to release the produce and any receptacle in which the produce was contained; and
+(e) in cases where he is satisfied that the owner of any produce which has been seized and detained under the provisions of paragraph (d) of this subsection did not know that the produce was adulterated, to permit the owner to clean the produce, and, when it has been cleaned to release the produce and any receptacle in which the produce was contained; and
 
 (f) to call upon any person to furnish him with any information he may reasonably require for the purpose of investigating any offence against this Act.
 
 (2) No person who obtains any information by virtue of the foregoing paragraph shall, otherwise than in the execution of his duties under this Act, disclose that information except with the permission of the Minister.
 
-(3) Except as provided in paragraph (e) of subsection (1) of this section, any person who seizes and detains any produce or receptacle under the provisions of subsection (1) of this section shall forthwith report the fact to the nearest magistrate.
+(3) Except as provided in paragraph (e) of subsection (1) of this section, any person who seizes and detains any produce or receptacle under the provisions of subsection (1) of this section shall forthwith report the fact to the nearest magistrate.
 
 14. Treatment of detained produce
 
@@ -328,11 +328,11 @@ Provided that where seals have to be removed such seals shall be removed only by
 
 (h) without lawful excuse, ships or exports or attempts to ship or export or deliver or causes to be delivered for shipment or export any produce which is not of exportable standard,
 
-shall be guilty of an offence, and shall be liable to a fine of N400 or to imprisonment for one year, or to both such fine and imprisonment.
+shall be guilty of an offence, and shall be liable to a fine of N400 or to imprisonment for one year, or to both such fine and imprisonment.
 
 (2) In any prosecution for an offence against this section, the onus of proving the existence of a lawful excuse shall lie on the persons charged.
 
-(3) No person shall be convicted of an offence under paragraph (g) of subsection (1) if he proves to the satisfaction of the court-
+(3) No person shall be convicted of an offence under paragraph (g) of subsection (1) if he proves to the satisfaction of the court-
 
 (a) that he did not know and could not with reasonable diligence have known that the produce or containers thereof had been tampered with or suffered substitution as aforesaid;
 
@@ -344,11 +344,11 @@ shall be guilty of an offence, and shall be liable to a fine of N400 or to impr
 
 17. Offence in relation to samples
 
-Any person authorised to take samples of produce under the provisions of this Act, who employs or disposes of such samples or any part thereof for his own gain or use or for any purpose other than that for which provision is made under any written law, shall be guilty of an offence and liable to a fine of N400 or to imprisonment for one year, or to both such fine and imprisonment.
+Any person authorised to take samples of produce under the provisions of this Act, who employs or disposes of such samples or any part thereof for his own gain or use or for any purpose other than that for which provision is made under any written law, shall be guilty of an offence and liable to a fine of N400 or to imprisonment for one year, or to both such fine and imprisonment.
 
 18. Offences in relation to inspection, grading, etc.
 
-(1) Any produce officer, assistant produce officer, chief produce inspector, senior produce inspector or inspector, who without lawful excuse, proof of which shall lie upon him, delays, detains, or refuses to inspect, pass or grade produce for export shall be guilty of an offence and liable to a fine of N400 or to imprisonment for one year or to both such fine and imprisonment.
+(1) Any produce officer, assistant produce officer, chief produce inspector, senior produce inspector or inspector, who without lawful excuse, proof of which shall lie upon him, delays, detains, or refuses to inspect, pass or grade produce for export shall be guilty of an offence and liable to a fine of N400 or to imprisonment for one year or to both such fine and imprisonment.
 
 (2) The provisions of subsection (1) of section 22 of this Act shall not apply to a prosecution brought for an offence against this section.
 
@@ -374,7 +374,7 @@ Where a produce officer, assistant produce officer, chief produce inspector, sen
 
 21. Produce experts
 
-(1) The Minister may by notice in the Federal Gazette declare suitably experienced persons to be produce experts in respect of any kind of produce.
+(1) The Minister may by notice in the Federal Gazette declare suitably experienced persons to be produce experts in respect of any kind of produce.
 
 (2) In any proceedings for an offence against the provisions of this Act, in which the quality or condition of any produce is a fact in issue, the court may, if it thinks fit, direct any produce expert to examine such produce, or samples thereof, and to report to the Court on its quality or condition, and the written report of such produce expert shall be sufficient evidence of the facts stated therein unless the person charged requires the produce expert to be called as a witness.
 
@@ -382,7 +382,7 @@ Where a produce officer, assistant produce officer, chief produce inspector, sen
 
 (1) No prosecution (other than a prosecution by or on behalf of a law officer of the Federation or of a State) for any offence against this Act (other than an offence under section 18 of this Act) shall be commenced except with the consent of an officer not below the rank of produce officer.
 
-(2) A prosecution for an offence against this Act may be brought in the name of the head of the Produce Inspection Service of the Federation or of a State and may be conducted by him or by a produce officer or assistant produce officer or chief produce inspector or senior produce inspector, and any prosecutions so instituted shall be deemed prima  facie to have been commenced with due consent.
+(2) A prosecution for an offence against this Act may be brought in the name of the head of the Produce Inspection Service of the Federation or of a State and may be conducted by him or by a produce officer or assistant produce officer or chief produce inspector or senior produce inspector, and any prosecutions so instituted shall be deemed prima facie to have been commenced with due consent.
 
 23. Power to sue for fees
 
@@ -402,9 +402,9 @@ In any proceedings against any person for an offence against this Act, it shall 
 
 (1) Where any proceedings, whether civil or criminal, are brought against any public officer in respect of any act done in pursuance of any of the provisions of this Act, it shall be a good defence to show that there was reasonable and probable cause for the act in respect of which such proceedings are brought.
 
-(2) No act or thing done by any public officer, if it was done bona  fide for the purpose of executing this Act, shall subject him personally to any action, liability, claim or demand whatsoever:
+(2) No act or thing done by any public officer, if it was done bona fide for the purpose of executing this Act, shall subject him personally to any action, liability, claim or demand whatsoever:
 
-Provided that nothing herein contained shall exempt any person from any proceeding by way of mandamus, injunction, prohibition or similar order.
+Provided that nothing herein contained shall exempt any person from any proceeding by way of mandamus, injunction, prohibition or similar order.
 
 26. Effect of inspection, passing or grading
 
@@ -510,7 +510,7 @@ Check-test of copra at Ports
 
 ### PART III
 
-Provisions for pest control in copra  14. Treatment of copra by fumigation.
+Provisions for pest control in copra 14. Treatment of copra by fumigation.
 
 IS. Warning notice.
 
@@ -522,7 +522,7 @@ General
 
 COPRA (INSPECTION FOR EXPORT) REGULATIONS [under section 7]
 
-[6th March, 1979]                       [Commencement.]
+[6th March, 1979] [Commencement.]
 
 ### PART I
 
@@ -598,7 +598,7 @@ Any person who-
 
 (e) contravenes, or defaults in complying with, any provision of these Regulations,
 
-shall be guilty of an offence and shall be liable on summary conviction to a fine of N 100 or to imprisonment for six months, or to both such fine and imprisonment.
+shall be guilty of an offence and shall be liable on summary conviction to a fine of N 100 or to imprisonment for six months, or to both such fine and imprisonment.
 
 ### PART II
 
@@ -636,7 +636,7 @@ Check-tests of copra at Ports
 
 12. Rejection of copra for shipment
 
-(1) If upon final check-test, a lot or parcel of copra already inspected, graded, sealed and marked for export by the Produce Inspection Service of a State, is found to be not of exportable quality, or if evidence exists that it has been tampered with, the copra  shall not be passed for export but shall be rejected for shipment.
+(1) If upon final check-test, a lot or parcel of copra already inspected, graded, sealed and marked for export by the Produce Inspection Service of a State, is found to be not of exportable quality, or if evidence exists that it has been tampered with, the copra shall not be passed for export but shall be rejected for shipment.
 
 (2) A written report of this finding shall be made by the Federal Produce Officer to the Head of the Federal Inspection Service located in the State concerned.
 
@@ -650,7 +650,7 @@ Check-tests of copra at Ports
 
 Provisions for pest control in copra
 
-14. Treatment of copra by fumigation
+14. Treatment of copra by fumigation
 
 Whenever in the opinion of an Inspector it is desirable that a parcel of copra be subjected to treatment in order to render it pest-free, he shall proceed to treat the parcel by the process of fumigation.
 
@@ -658,7 +658,7 @@ Whenever in the opinion of an Inspector it is desirable that a parcel of copra b
 
 During the process of fumigation, notice shall be duly put up warning any unauthorised persons to keep off the area.
 
-16. Interference by unauthorised person
+16. Interference by unauthorised person
 
 (1) If in defiance of an express warning given under regulation 15 of these Regulations any unauthorised person-
 
@@ -666,9 +666,9 @@ During the process of fumigation, notice shall be duly put up warning any unauth
 
 (b) interferes in any way with such operation,
 
-he shall be forthwith ordered by a Produce officer or an Assistant Produce Officer or any other officer authorised in that behalf by the Produce Officer to withdraw from such area  forthwith.
+he shall be forthwith ordered by a Produce officer or an Assistant Produce Officer or any other officer authorised in that behalf by the Produce Officer to withdraw from such area forthwith.
 
-(2) Where such an unauthorised person has been ordered to withdraw from the vicinity of the fumigation and he refuses to comply with the order he shall be guilty of an offence and shall on summary conviction be liable to a fine of N50 or to three months imprisonment or to both such fine and imprisonment.
+(2) Where such an unauthorised person has been ordered to withdraw from the vicinity of the fumigation and he refuses to comply with the order he shall be guilty of an offence and shall on summary conviction be liable to a fine of N50 or to three months imprisonment or to both such fine and imprisonment.
 
 ### PART IV
 
@@ -678,19 +678,19 @@ General
 
 In these Regulations, unless the context otherwise requires-
 
-"attacked by insect" means copra nut which has been damaged by insects;
+"attacked by insect" means copra nut which has been damaged by insects;
 
 "broken shell" means copra nut that is cracked or broken into pieces;
 
-"discoloured" means copra nut which is pale in colour, or burnt by fire and smells like smoke;
+"discoloured" means copra nut which is pale in colour, or burnt by fire and smells like smoke;
 
-"extraneous substances" means anything that is not copra found in a parcel of copra;
+"extraneous substances" means anything that is not copra found in a parcel of copra;
 
-"immature nut" means copra nut which is not thoroughly ripe;
+"immature nut" means copra nut which is not thoroughly ripe;
 
-"mouldy" means copra nut which has developed mould and has consequently be- come pale or dullish in colour with a bad smell;
+"mouldy" means copra nut which has developed mould and has consequently be- come pale or dullish in colour with a bad smell;
 
-"parcel of copra" means a quantity of copra of not more than fifty bags.
+"parcel of copra" means a quantity of copra of not more than fifty bags.
 
 18. Short title
 
@@ -740,9 +740,9 @@ Provisions for pest control in coffee
 
 General
 
-COFFEE (INSPECTION FOR EXPORT) REGULATIONS  [under section 7]
+COFFEE (INSPECTION FOR EXPORT) REGULATIONS [under section 7]
 
-[6th March, 1979]   [Commencement. ]
+[6th March, 1979] [Commencement. ]
 
 ### PART I
 
@@ -800,9 +800,9 @@ The storekeeper shall ensure that the bags of coffee which have been sealed and 
 
 shall be guilty of an offence.
 
-(2) Any person who commits an offence under paragraph (1) (a) or (b) ofthis regulation shall on summary conviction be liable to a fine of NI 00 or to imprisonment for six months or to both such fine and imprisonment.
+(2) Any person who commits an offence under paragraph (1) (a) or (b) ofthis regulation shall on summary conviction be liable to a fine of NI 00 or to imprisonment for six months or to both such fine and imprisonment.
 
-(3) Any person who commits an offence under paragraph (1) (c) above shall on summary conviction be liable to a fine of N400 or to imprisonment for six months or to both such fine and imprisonment.
+(3) Any person who commits an offence under paragraph (1) (c) above shall on summary conviction be liable to a fine of N400 or to imprisonment for six months or to both such fine and imprisonment.
 
 ### PART II
 
@@ -848,13 +848,13 @@ Surplus coffee after check-tests by the Federal Produce Inspectors shall be weig
 
 Provisions for pest control in coffee
 
-11. Treatment by fumigation
+11. Treatment by fumigation
 
 (1) Whenever in the opinion of an Inspector it is desirable that a parcel of coffee be subjected to treatment in order to render it pest-free, he shall proceed to treat the parcel by the process of fumigation.
 
 (2) During the process of fumigation, notice shall be duly put up to warn unauthorised persons to keep off the area.
 
-12. Interference by unauthorised person
+12. Interference by unauthorised person
 
 (1) If in defiance of an express warning given under regulation 11 (2) of these Regulations any unauthorised person-
 
@@ -876,15 +876,15 @@ General
 
 In these Regulations, unless the context otherwise requires-
 
-"broken bean" means coffee which is not a whole bean;
+"broken bean" means coffee which is not a whole bean;
 
-"extraneous matter" means any other substance or matter which is not coffee of the type to be tested;
+"extraneous matter" means any other substance or matter which is not coffee of the type to be tested;
 
-"insect-damaged" means coffee which has been attacked by insects;
+"insect-damaged" means coffee which has been attacked by insects;
 
-"suitable mesh" means sieves 1/10 for Robusta coffee, Arabica coffee and 1/16 for Liberica coffee;
+"suitable mesh" means sieves 1/10 for Robusta coffee, Arabica coffee and 1/16 for Liberica coffee;
 
-"thoroughly dry coffee" means coffee which when held in hand and squeezed moves freely over one another with crisp sound.
+"thoroughly dry coffee" means coffee which when held in hand and squeezed moves freely over one another with crisp sound.
 
 14. Citation
 

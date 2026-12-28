@@ -1,6 +1,6 @@
-# 
+#
 
-(Editor’s Note: What is known as the Criminal Code is contained in the Schedule to this law  establishing the Criminal Code of criminal law in Nigeria)
+(Editor’s Note: What is known as the Criminal Code is contained in the Schedule to this law establishing the Criminal Code of criminal law in Nigeria)
 
 ARRANGEMENT OF SECTIONS
 
@@ -38,7 +38,7 @@ CRIMINAL CODE ACT
 
 An Act to establish a code of criminal law
 
-[ 1st day of June 1916 ]                                [Commencement]
+[ 1st day of June 1916 ] [Commencement]
 
 1A. The provisions of this Act shall take effect subject to the provisions of the Penal Code (Northern States) Federal Provisions Act.
 
@@ -64,7 +64,7 @@ CONSTRUCTION OF ACTS, LAWS, RULES, REGULATIONS AND OTHER INSTRUMENTS
 
 PROVISIONS OF CODE EXCLUSIVE WITH CERTAIN EXCEPTIONS
 
-4. No person shall be liable to be tried or punished in any court in Nigeria for an offence, except under the express provisions   of the code or of some Act or Law which is in force in, or forms part of the law of Nigeria:
+4. No person shall be liable to be tried or punished in any court in Nigeria for an offence, except under the express provisions of the code or of some Act or Law which is in force in, or forms part of the law of Nigeria:
 
 Providedthat in the case of an offence committed before the commencement of this Act the offender may be tried and punished either under the law in force when the offence was committed or under the code, provided that the offender shall not be punished to any greater extent than was authorised by the former law.
 
@@ -94,7 +94,7 @@ Chapter 1: Interpretation
 
 "Christian marriage" means a marriage which is recognised by the law of the place where it is contracted as the voluntary union for life of one man and one woman to the exclusion of all others;
 
-"clerk" and "servant" include any person employed for any purpose as or in the capacity of a clerk, or servant, or as a collector of  money, although temporarily only, or although employed also by other persons than the person alleged to be his employer, or although employed to pay as well as receive money, and any person employed as or in the capacity of a commission agent for the collection or disbursement of money or in any similar capacity, although he has no authority from his employer to receive money or other property on his account;
+"clerk" and "servant" include any person employed for any purpose as or in the capacity of a clerk, or servant, or as a collector of money, although temporarily only, or although employed also by other persons than the person alleged to be his employer, or although employed to pay as well as receive money, and any person employed as or in the capacity of a commission agent for the collection or disbursement of money or in any similar capacity, although he has no authority from his employer to receive money or other property on his account;
 
 "company" means an incorporated company;
 
@@ -320,7 +320,7 @@ Withregard to such offences which are of such a nature that they comprise severa
 
 (2) if that act or omission occurs elsewhere than in Nigeria, and the person who does that act or makes that omission afterwards comes into Nigeria, he is by such coming into Nigeria guilty of an offence of the same kind, and is liable to the same punishment, as if that act or omission had occurred in Nigeria and he had been in Nigeria when it occurred.
 
-Butin any such case it is a defence to the charge to prove that the accused person did not intend that the act or omission   should have effect in Nigeria. This section does not extend to a case in which the only material event that occurs in Nigeria is the death in Nigeria of a person whose death is caused by an act, done or omitted to be done, at a place not in Nigeria and at a time when he was not in Nigeria.
+Butin any such case it is a defence to the charge to prove that the accused person did not intend that the act or omission should have effect in Nigeria. This section does not extend to a case in which the only material event that occurs in Nigeria is the death in Nigeria of a person whose death is caused by an act, done or omitted to be done, at a place not in Nigeria and at a time when he was not in Nigeria.
 
 12A. (1) Where by the provisions of any law of a State the doing of any act or the making of any omission is constituted an offence, those provisions shall apply to every person who is in the State at the time of his doing the act or making the omission.
 
@@ -414,7 +414,7 @@ Amale person under the age of twelve years is presumed to be incapable of having
 
 (3) when the act is reasonably necessary in order to resist actual and unlawful violence threatened to him, or to another person in his presence;
 
-(4) when he does or omits to do the act in order to save himself from immediate death or grievous        harm threatened to be inflicted upon him by some person actually present and in a position to execute the threats, and believing himself to he unable otherwise to escape the carrying of the threats into execution:
+(4) when he does or omits to do the act in order to save himself from immediate death or grievous harm threatened to be inflicted upon him by some person actually present and in a position to execute the threats, and believing himself to he unable otherwise to escape the carrying of the threats into execution:
 
 but this protection does not extend to an act or omission which would constitute an offence punishable with death, or an offence of which grievous to the person of another, or an intention to cause such harm, is an element, nor to a person who has by entering into an unlawful association or conspiracy rendered himself liable to have such threats made to him.
 
@@ -458,7 +458,7 @@ Provided that nothing in this section shall prevent any act from being treason w
 
 (1) becomes an accessory after the fact to treason; or
 
-(2) knowing that any person intends to commit treason, does not give information thereof with all reasonable despatch to  the President or the Governor of the State or a peace officer, or use other reasonable endeavours to prevent the commission of the offence;
+(2) knowing that any person intends to commit treason, does not give information thereof with all reasonable despatch to the President or the Governor of the State or a peace officer, or use other reasonable endeavours to prevent the commission of the offence;
 
 is guilty of a felony, and is liable to imprisonment for life.
 
@@ -516,7 +516,7 @@ any warrant or other officer below commissioned rank and others inferior in rank
 
 or does any act calculated to induce any person serving as aforesaid to hold his services or to commit breaches of discipline, shall be guilty of an offence and shall be liable on conviction to imprisonment for a term not exceeding three years or to a fine not exceeding six hundred naira or to both such imprisonment and fine and, if a police officer or prison officer, shall forfeit all pension rights and be disqualified for being a police officer or prison officer as the case may be.
 
-(2) In this section, the expression "prison officer" has the same meaning as in subsection (1) of section 10 of the Prisons   Act.
+(2) In this section, the expression "prison officer" has the same meaning as in subsection (1) of section 10 of the Prisons Act.
 
 47. A person who has been tried, and convicted or acquitted, on a charge of any of the offences defined in sections 44 and 45 of this Code, cannot be afterwards prosecuted for any other offence defined in this Chapter in respect of the same facts.
 
@@ -636,7 +636,7 @@ not to reveal or discover any unlawful association, society, or confederacy, or 
 
 (a) without the permission of the President or of the Governor of the State concerned trains or drills any other person to the use of arms or the practice of military exercises, movements, or evolutions; or
 
-(b) ispresent at any meeting or assembly of persons, held without the permission of the President or of   the Governor of the State concerned, for the purpose of training or drilling any other persons to the use of arms or the, practice of military exercises, movements, or evolutions; is guilty of a felony, and is liable to imprisonment for seven years.
+(b) ispresent at any meeting or assembly of persons, held without the permission of the President or of the Governor of the State concerned, for the purpose of training or drilling any other persons to the use of arms or the, practice of military exercises, movements, or evolutions; is guilty of a felony, and is liable to imprisonment for seven years.
 
 (2) Any person who at any meeting or assembly held without the permission of the President or of the Governor of the State concerned is trained or drilled to the use of arms or the practice of military exercises, movements, or evolutions or who is present at any such meeting or assembly for the purpose of being so trained or drilled, is guilty of a misdemeanour and is liable to imprisonment for two years.
 
@@ -686,13 +686,13 @@ The offender may be arrested without warrant.
 
 Chapter 8: Offencesagainst the Executive and Legislative Power
 
-61. Any person who advisedly does any unlawful act calculated to interfere with the free exercise by the President or a Governor of the duties or authority of his office or with the free exercise by a member of the National Council of Ministers, or a State Executive Council of his duties as such member is guilty of a felony, and is liable to imprisonment for three years.
+61. Any person who advisedly does any unlawful act calculated to interfere with the free exercise by the President or a Governor of the duties or authority of his office or with the free exercise by a member of the National Council of Ministers, or a State Executive Council of his duties as such member is guilty of a felony, and is liable to imprisonment for three years.
 
 The offender cannot be arrested without warrant.
 
 A prosecution for an offence under this section shall not be instituted except by or with the consent of a law officer.
 
-Chapter 9:  Unlawful Societies
+Chapter 9: Unlawful Societies
 
 62. (1) A society includes any combination of ten or more persons whether the society be known by any name or not.
 
@@ -842,7 +842,7 @@ Any persons who, being so assembled, continue together to the number of three or
 
 (b) publishesor circulates publications either in the form of newspapers, or leaflets, periodicals, pamphlets or posters, if such publications are likely to provoke or bring into disaffection any section of the community; or
 
-(c) singssongs, plays any instrument or recording of sounds, or sells, lends, or lets on hire any record       of sounds, the words of which are likely to provoke any section of the Community,
+(c) singssongs, plays any instrument or recording of sounds, or sells, lends, or lets on hire any record of sounds, the words of which are likely to provoke any section of the Community,
 
 shall be guilty of an offence for which he may he arrested without warrant by any police officer or member of the armed forces in uniform, and upon conviction shall be liable to a fine of one hundred naira or to imprisonment for a term of three months, or to both; and the court convicting may order confiscation of any material (including records) used for purposes contemplated by this section, and of any instrument used in connection therewith.
 
@@ -864,7 +864,7 @@ shall be guilty of an offence for which he may he arrested without warrant by an
 
 Chapter 11: Disclosure of 0fficial Secrets and Abstracting Document
 
-89  to  96  inclusive. (Deleted by No. 31 of 1941.)
+89 to 96 inclusive. (Deleted by No. 31 of 1941.)
 
 97. (1) Any person who, being employed in the public service, publishes or communicates any fact which comes to his knowledge by virtue of his office, and which it is his duty to keep secret, or any document which comes to his possession by virtue of his office and which it is his duty to keep secret, except to some person to whom he is bound to publish or communicate it, is guilty of a misdemeanour, and is liable to imprisonment for two years.
 
@@ -878,7 +878,7 @@ Chapter 12: Corruption and Abuse of Office
 
 (a) corruptly asks for, receives or obtains any property or benefit of any kind for himself or any other person; or bribes, etc.,
 
-(b) corruptly agrees or attempts to receive or obtain any property or benefit of any kind for himself or       any other person, on account of-
+(b) corruptly agrees or attempts to receive or obtain any property or benefit of any kind for himself or any other person, on account of-
 
 (i) anything already, done or omitted, or any favour or disfavour already shown to any person, by himself in the discharge of his official duties or in relation to any matter connected with the functions, affairs or business of a Government department, public body or other organisation or institution in which he is serving as a public official, or
 
@@ -1042,7 +1042,7 @@ Chapter 14: Offences relating to the Administration of Justice
 
 113. In this chapter, the term "judicial proceeding" includes any proceeding had or taken in or before any court, tribunal, commission of inquiry, or person, in which evidence may or may not be taken on oath.
 
-114-116   inclusive. (Deleted by 1966 No. 84.)
+114-116 inclusive. (Deleted by 1966 No. 84.)
 
 117. Any person who, in any judicial proceeding, or for the purpose of instituting any judicial proceeding, knowingly gives false testimony touching any matter which is material to any question then depending in that proceeding, or intended to be raised in that proceeding, is guilty of an offence, which is called perjury.
 
@@ -1468,7 +1468,7 @@ Providedalways that nothing herein before set forth shall authorized any of the 
 
 (i) the words "post office"; or
 
-(ii) thewords "letter box", accompanied with words, letters or marks which signify or imply, or may reasonably lead the public to believe, that it is a receptacle provided by the authority of the Postmaster-General for the  reception of postal matter; or
+(ii) thewords "letter box", accompanied with words, letters or marks which signify or imply, or may reasonably lead the public to believe, that it is a receptacle provided by the authority of the Postmaster-General for the reception of postal matter; or
 
 (iii) anywords, letters or marks which signify or imply, or may reasonably lead the public to believe, that any place is a post office, or that any such receptacle is provided by the authority of the Postmaster-General as aforesaid; or
 
@@ -2438,7 +2438,7 @@ Chapter 29: Assaults
 
 (5) assaults any person on account of any act done by him in the execution of any duty imposed on him by law; or
 
-(6) assaults any person in pursuance of any unlawful conspiracy respecting any manufacture, trade, business, or  occupation, or respecting any person or persons concerned or employed in any manufacture, trade, business, or occupation, or the wages of any such person or persons;
+(6) assaults any person in pursuance of any unlawful conspiracy respecting any manufacture, trade, business, or occupation, or respecting any person or persons concerned or employed in any manufacture, trade, business, or occupation, or the wages of any such person or persons;
 
 is guilty of a felony, and is liable to imprisonment for three years.
 
@@ -3374,7 +3374,7 @@ the offender is liable to imprisonment for fourteen years.
 
 (g) a copy or certificate of any record of any such court as last aforesaid;
 
-(h) aninstrument, whether written or printed, or partly written and partly printed, which is made evidence by any Act,  Law, Statute, or Order, in force in Nigeria;
+(h) aninstrument, whether written or printed, or partly written and partly printed, which is made evidence by any Act, Law, Statute, or Order, in force in Nigeria;
 
 (i) adocument which a judicial officer is required or authorised by law to make, attest, or issue, and purporting to be made, attested, or issued, by a judicial officer;
 
@@ -3524,7 +3524,7 @@ Chapter 46: Personation
 
 489. Anyperson who, being a person to whom any such document as is mentioned in the preceding section has been given, gives, sells or lends such document to another person with the intent that that other person may utter such document for the purpose of obtaining any employment is guilty of a misdemeanour, and is liable to imprisonment for three years.
 
-Division 4:                Offences Connected with Trade and Bread of Contract
+Division 4: Offences Connected with Trade and Bread of Contract
 
 Chapter 47: Fraudulent Debtors
 

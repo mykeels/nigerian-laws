@@ -4,7 +4,7 @@ ARRANGEMENT OF SECTIONS
 
 SECTION
 
-1.`       Enforcement of provisions of African Charter on Human and Peoples' rights.
+1.` Enforcement of provisions of African Charter on Human and Peoples' rights.
 
 2. Short title.
 
@@ -14,7 +14,7 @@ Text of African Charter on Human and Peoples' Rights
 
 An Act to enable effect to be given in the Federal Republic of Nigeria to the African Charter on Human and Peoples' Rights made in Banjul on the 19th day of January, 1981 and for purposes connected therewith.
 
-[Commencement.]                             [17th March, 1983]
+[Commencement.] [17th March, 1983]
 
 ### Part I
 
@@ -172,7 +172,7 @@ Article 23
 
 2. For the purpose of strengthening peace, solidarity and friendly relations, States Parties to the present Charter shall ensure that:
 
-(a) Any individual enjoying the right of asylum under Article 12 of the present Charter   shallnot engage in subversive activities against his country of origin or any other State Party to the present Charter;
+(a) Any individual enjoying the right of asylum under Article 12 of the present Charter shallnot engage in subversive activities against his country of origin or any other State Party to the present Charter;
 
 (b) Their territories shall not be used as bases for subversive or terrorist activities against the people of any other State Party to the present Charter.
 

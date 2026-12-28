@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -18,7 +18,7 @@ LOAN (STATE DEVELOPMENT) ACT
 
 An Act to authorise the borrowing of a sum not exceeding three million pounds from Her Majesty's Government for purposes in connection with the Development Programmes of State Governments, and to repeal the Loan (State Development) Act 1960.
 
-[8th September, 1960]                                                               [Commencement.]
+[8th September, 1960] [Commencement.]
 
 1. Short title
 

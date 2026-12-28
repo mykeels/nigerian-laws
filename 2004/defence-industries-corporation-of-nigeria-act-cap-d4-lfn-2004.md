@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -38,7 +38,7 @@ DEFENCE INDUSTRIES CORPORATION OF NIGERIA ACT
 
 An Act to establish a corporation to operate, maintain and control factories for the manufacture, storage and disposal of ordnance and ancillary stores and materiel; to provide for alteration in any such manufacture, storage and disposal at any time; and for related matters.
 
-[1st August, 1964]                                    [Commencement. ]
+[1st August, 1964] [Commencement. ]
 
 1. Defence Industry Corporation of Nigeria
 
@@ -178,7 +178,7 @@ In this Act, unless the context otherwise requires-
 
 "Building" includes fixtures, and any plant, machinery and office furniture supplied or to be supplied under any contract, and whether or not affixed or intended to be affixed to the land;
 
-"The Corporation" means the Defence Industries Corporation of Nigeria established under this Act;
+"The Corporation" means the Defence Industries Corporation of Nigeria established under this Act;
 
 "Materiel" includes any armament, ammunition and equipment;
 
@@ -214,7 +214,7 @@ Constitution, etc., of the Corporation
 
 (g) one person from the air force on the recommendation of the Air Council;
 
-(h) one person from the Nigeria Police Force on the recommendation of the Inspector - General of Police;
+(h) one person from the Nigeria Police Force on the recommendation of the Inspector - General of Police;
 
 (i) thePermanent Secretary of the Federal Ministry of Finance.
 
@@ -250,7 +250,7 @@ DEFENCE INDUSTRIES (DANGER ZONE AREA) REGULATIONS
 
 [under section 12]
 
-[5th October, 1969 ]                     [Commencement]
+[5th October, 1969 ] [Commencement]
 
 1. Declaration of danger zone
 

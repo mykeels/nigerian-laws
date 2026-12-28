@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -22,7 +22,7 @@ EXCLUSIVE ECONOMIC ZONE ACT
 
 An Act to delimit the Exclusive Economic Zone of Nigeria being an area extending up to 200 nautical miles seawards from the coasts of Nigeria. Within this Zone, and subject to universally recognized rights of other States (including land-locked States), Nigeria would exercise certain sovereign rights especially in relation to the conservation or exploitation of the natural resources (minerals, living species, etc.) of the sea bed, its subsoil and superjacent waters and the right to regulate by law the establishment of artificial structures and installations and marine scientific research, amongst other things.
 
-[2nd October, 1978]               [Commencement. ]
+[2nd October, 1978] [Commencement. ]
 
 1. Delimitation of Exclusive Economic Zone of Nigeria
 
@@ -54,9 +54,9 @@ An Act to delimit the Exclusive Economic Zone of Nigeria being an area extending
 
 (1) Any act or omission which-
 
-(a) takes place on, under or above an installation in a designated area or any waters         within 200 meters of such an installation; and
+(a) takes place on, under or above an installation in a designated area or any waters within 200 meters of such an installation; and
 
-(b) would, if taking place in any part of Nigeria, constitute an offence under the       enactment in force in that part,
+(b) would, if taking place in any part of Nigeria, constitute an offence under the enactment in force in that part,
 
 shall be treated for the purposes of that law as taking place in Nigeria.
 

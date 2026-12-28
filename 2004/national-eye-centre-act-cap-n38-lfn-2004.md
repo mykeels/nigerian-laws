@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -64,7 +64,7 @@ An Act to establish the National Eye Centre at Kaduna for the prevention and cur
 
 [1979 No. 52.]
 
-[20th August, 1979]                                                                               [Commencement.]
+[20th August, 1979] [Commencement.]
 
 Establishment, etc. of the National Eye Centre
 
@@ -96,9 +96,9 @@ Establishment, etc. of the National Eye Centre
 
 (a) arrange periodic conferences, seminars, study groups and like activities in ophthalmology;
 
-(b) advise the Government of the Federation or of  a State on all matters relating to defects and diseases of the eye and the prevention of blindness;
+(b) advise the Government of the Federation or of a State on all matters relating to defects and diseases of the eye and the prevention of blindness;
 
-(c) offer such assistance to ophthalmic hospitals  or units in various parts of the Federation, as the Board may deem necessary;
+(c) offer such assistance to ophthalmic hospitals or units in various parts of the Federation, as the Board may deem necessary;
 
 (d) do anything in connection with or incidental to the functions conferred on it by this Act.
 
@@ -126,7 +126,7 @@ The Centre shall be constituted as follows, that is to say—
 
 (c) four persons, broadly representative of the whole Federation and representing a variety of interest, who shall be appointed by the President;
 
-(d) two persons appointed by the consultant staff  of the hospital from among their number;
+(d) two persons appointed by the consultant staff of the hospital from among their number;
 
 (e) the Permanent Secretary, Federal Ministry of Health, or his representative;
 
@@ -154,7 +154,7 @@ Provided that members of the Board appointed under paragraph (d) of section 4 (1
 
 (4) The office of a member of the Board shall become vacant if—
 
-(a) he previously resigns his office by notice in  writing given to the Minister;
+(a) he previously resigns his office by notice in writing given to the Minister;
 
 (b) the period of his appointment has expired; or
 
@@ -176,7 +176,7 @@ Provided that members of the Board appointed under paragraph (d) of section 4 (1
 
 (2) Without prejudice to the generality of the foregoing, it shall be the duty of the Board—
 
-(a) to construct, equip, maintain and operate the  hospital, which is to provide comprehensive services, teaching and clinical research in ophthalmology;
+(a) to construct, equip, maintain and operate the hospital, which is to provide comprehensive services, teaching and clinical research in ophthalmology;
 
 (b) to construct, equip, maintain and operate such training schools and similar institutions as the Board considers necessary, for providing the Centre at all times with adequate and sufficiently qualified staff, including ophthalmologists, ophthalmic technicians, nurses and members of other allied professions and calling, relevant to the practice of ophthalmology;
 
@@ -306,7 +306,7 @@ The Board may, with the approval of the Minister, prescribe the scale of fees ch
 
 (c) if the person in question so requests within the period of one month beginning with the date of the notice, make arrangements—
 
-(i) for a committee to investigate the matter and  to report on it to the Board; and
+(i) for a committee to investigate the matter and to report on it to the Board; and
 
 (ii) for the person in question to be afforded an opportunity of appearing before and being heard by the investigating committee with respect to the matter, and if the Board, after considering the report of the investigating committee, is satisfied that the person in question should be removed as aforesaid, the Board may so remove him by a letter signed on the direction of the Board.
 
@@ -330,7 +330,7 @@ The Board may, with the approval of the Minister, prescribe the scale of fees ch
 
 (b) whether to reinstate such person, in which case the Board shall restore his full emoluments to him with effect from the date of suspension; or
 
-(c) whether to terminate the appointment of the person concerned, in which case such person will not be entitled to the  proportion of his emoluments withheld during the period of suspension; or
+(c) whether to terminate the appointment of the person concerned, in which case such person will not be entitled to the proportion of his emoluments withheld during the period of suspension; or
 
 (d) whether to take such lesser disciplinary action against such person (including the restoration of his emoluments that might have been withheld), as the Board may determine, and in any case where the Board, pursuant to this section, decides to continue a person’s suspension or decides to take further disciplinary action against a person, the Board shall, before the expiration of a period of three months from such decision, come to a final determination in respect of the case concerning any such person.
 
@@ -348,7 +348,7 @@ The Board may, with the approval of the Minister, prescribe the scale of fees ch
 
 (a) to consider the case; and
 
-(b) to make recommendations as to the appropriate  action to be taken by the Director.
+(b) to make recommendations as to the appropriate action to be taken by the Director.
 
 (2) In all cases under this section the officer shall be informed of the charge against him and shall be given reasonable opportunity to defend himself.
 
@@ -432,7 +432,7 @@ Employees of the Centre
 
 (a) to pay the employees of the Centre such remuneration and allowances as the Board may with the approval of the Minister determine;
 
-(b) to pay any person appointed to a committee of  the Board such remuneration (whether by way of fees or otherwise),in respect of the performance of his functions under this Act and such travelling and subsistence allowances while on the business of the Board, as the Board may determine;
+(b) to pay any person appointed to a committee of the Board such remuneration (whether by way of fees or otherwise),in respect of the performance of his functions under this Act and such travelling and subsistence allowances while on the business of the Board, as the Board may determine;
 
 (c) to establish for the employees of the Centre such superannuation scheme (whether contributory or not), as the Board may determine; and
 
@@ -446,7 +446,7 @@ Miscellaneous
 
 (3) Any document purporting to be a document duly executed under the seal of the Centre shall be received in evidence and shall, unless the contrary is proved, be presumed to be so executed.
 
-7. The validity of any proceedings of the Board or a committee thereof, shall not be affected by any vacancy in the membership of the Board or committee, or by any defect in the appointment of a member of the Board  or of any other person on the committee.
+7. The validity of any proceedings of the Board or a committee thereof, shall not be affected by any vacancy in the membership of the Board or committee, or by any defect in the appointment of a member of the Board or of any other person on the committee.
 
 8. Any member, and any person holding office on a committee of the Board, who has a personal interest in any contract or arrangement entered into or proposed to be considered by the Board, shall forthwith disclose his interest to the Board and shall not vote on any question relating to the contract or arrangement.
 

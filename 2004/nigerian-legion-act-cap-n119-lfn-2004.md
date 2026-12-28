@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -46,9 +46,9 @@ Constitution, etc., of Councils
 
 NIGERIAN LEGION ACT
 
-An Act to establish the Nigerian Legion to cater for the welfare of ex-servicemen and persons who have distinguished themselves in the wars in which Nigeria has participated.
+An Act to establish the Nigerian Legion to cater for the welfare of ex-servicemen and persons who have distinguished themselves in the wars in which Nigeria has participated.
 
-[30th September, 1988]               [Commencement.]
+[30th September, 1988] [Commencement.]
 
 ### PART I
 
@@ -56,13 +56,13 @@ Establishment and functions of the Nigerian Legion
 
 1. Establishment of the Nigerian Legion
 
-(1) There shall be established an association to be known as the Nigerian Legion, (hereinafter in this Act referred to as "the Legion").
+(1) There shall be established an association to be known as the Nigerian Legion, (hereinafter in this Act referred to as "the Legion").
 
 (2) The Legion shall be the successor of the Nigerian Legion established under the Nigerian Legion Act as affected by the Nigerian Legion Interim Management Act.
 
-(3) The Legion shall be a body corporate with perpetual succession and a common seal and may sue and be sued in its corporate name.
+(3) The Legion shall be a body corporate with perpetual succession and a common seal and may sue and be sued in its corporate name.
 
-(4) Every ex-serviceman shall be entitled to be a member of the Legion.
+(4) Every ex-serviceman shall be entitled to be a member of the Legion.
 
 2. Functions of the Legion
 
@@ -78,7 +78,7 @@ Establishment and functions of the Nigerian Legion
 
 (d) establish and operate intra and inter-state commercial transport services;
 
-(e) operate and carry on commercial ventures including the setting up of super-markets, cold stores, cafes, lodging houses and refreshment bars;
+(e) operate and carry on commercial ventures including the setting up of super-markets, cold stores, cafes, lodging houses and refreshment bars;
 
 (f) incorporate and operate limited liability companies with a view to carrying out profit-making ventures.
 
@@ -86,9 +86,9 @@ Establishment and functions of the Nigerian Legion
 
 3. Powers of the Legion
 
-In order to carry out the functions conferred upon it by section 2 of this Act, the Legion  shall have such powers, and take such steps as it considers to be appropriate with a view to acquiring the necessary resources, including power to –
+In order to carry out the functions conferred upon it by section 2 of this Act, the Legion shall have such powers, and take such steps as it considers to be appropriate with a view to acquiring the necessary resources, including power to –
 
-(a) borrow money either from government institutions, commercial banks or any other financial institution;
+(a) borrow money either from government institutions, commercial banks or any other financial institution;
 
 (b) buy shares in companies;
 
@@ -100,11 +100,11 @@ In order to carry out the functions conferred upon it by section 2 of this Act,
 
 (f) construct and alter any offices, houses or other buildings or works which may, from time to time, be required for the purposes of the Legion or for effectuating any of its functions under this Act;
 
-(g) invest monies belonging to the Legion not for the time being required for any of its objectives in any investments allowed by law for the investment of trust funds;
+(g) invest monies belonging to the Legion not for the time being required for any of its objectives in any investments allowed by law for the investment of trust funds;
 
 (h) manage, sell, lease, mortgage, dispose of or otherwise deal with all or any property of the Legion, subject to the Land Use Act, in respect of land vested in the Legion;
 
-(i) enter into any arrangement with any Government in Nigeria with reference to the conduct of the business or operation of the Legion and to apply to any Government in Nigeria to accept any rights, privileges and other assistance which may be conducive to the functions and objectives of the Legion under this Act;
+(i) enter into any arrangement with any Government in Nigeria with reference to the conduct of the business or operation of the Legion and to apply to any Government in Nigeria to accept any rights, privileges and other assistance which may be conducive to the functions and objectives of the Legion under this Act;
 
 (j) employ any person whose services will be of benefit to the Legion; and
 
@@ -136,17 +136,17 @@ The objectives of the Legion shall be to-
 
 (a) constitute in a democratic and non-sectarian manner, an association of persons who have served in the Nigerian Army, Nigerian Navy, Nigerian Air Force or any auxiliary force and ensure that the association shall not be affiliated to or connected directly or indirectly with any political party or other political organisation;
 
-(b) bring about the unity of all those who have served in the Nigerian Army, Nigerian Navy, Nigerian Air Force or any auxiliary force;
+(b) bring about the unity of all those who have served in the Nigerian Army, Nigerian Navy, Nigerian Air Force or any auxiliary force;
 
 (c) further the spirit of comradeship, mutual help, close and friendly ties among members of the Legion;
 
-(d) assist, whether financially or in any other form as may be deemed necessary, in the burial of deceased members;
+(d) assist, whether financially or in any other form as may be deemed necessary, in the burial of deceased members;
 
-(e) assist, as much as possible, in the maintenance of the family and dependants of deceased members;
+(e) assist, as much as possible, in the maintenance of the family and dependants of deceased members;
 
-(g) engage in suitable undertakings for the training, employment and settlement of ex-servicemen and the education of their children;
+(g) engage in suitable undertakings for the training, employment and settlement of ex-servicemen and the education of their children;
 
-(h) ensure that the Federal Government, State Government, local government councils and other employers of labour give preference to ex-servicemen in employment matters;
+(h) ensure that the Federal Government, State Government, local government councils and other employers of labour give preference to ex-servicemen in employment matters;
 
 (i) maintain membership of International World War Veteran Organisations striving for world peace, disarmament and detente and other non-Governmental organisations with similar aims and objects;
 
@@ -154,7 +154,7 @@ The objectives of the Legion shall be to-
 
 promote and care for memorials to the valour and sacrifice of the fallen, by providing suitable burial, keeping annual memorial day, preserving the records and memories of their services and seeing to it that such services are not forgotten by the nation;
 
-(k) ensure that proper attention shall be paid to the welfare of all persons who have served the nation and the welfare of their dependants and see to the maintenance and comfort of those who require special treatment, particularly the disabled, sick, aged and needy, and to promote the welfare of their dependants;
+(k) ensure that proper attention shall be paid to the welfare of all persons who have served the nation and the welfare of their dependants and see to the maintenance and comfort of those who require special treatment, particularly the disabled, sick, aged and needy, and to promote the welfare of their dependants;
 
 (l) assist ex-servicemen to secure employment on recognised standard wages;
 
@@ -166,9 +166,9 @@ promote and care for memorials to the valour and sacrifice of the fallen, by pro
 
 Establishment of National Council, etc.
 
-7. Establishment of the National Council of the Legion, etc.
+7. Establishment of the National Council of the Legion, etc.
 
-(1) There shall be established, for the purposes of the Legion, a National Council in respect of the Federation, a State Council in respect of each State of the Federation, and an Area Council as respects each local government area in a State and the provisions of the Schedule to this Act shall have effect with respect to the constitution of those Councils  and the other matters mentioned therein.
+(1) There shall be established, for the purposes of the Legion, a National Council in respect of the Federation, a State Council in respect of each State of the Federation, and an Area Council as respects each local government area in a State and the provisions of the Schedule to this Act shall have effect with respect to the constitution of those Councils and the other matters mentioned therein.
 
 (2) Subject to the provisions of subsections (3) and (4) of this section, the affairs of the Legion shall be managed by the National Council, and reference to the Legion in this Act shall be construed accordingly and without prejudice to the generality of the foregoing provisions of this subsection-
 
@@ -180,7 +180,7 @@ Establishment of National Council, etc.
 
 (4) Subject to any directives given by the Minister, a State Council may charge any Area Council into which the relevant State is divided in pursuance of the Schedule to this Act with the performance, in accordance with such conditions as the State Council may specify, of any of the functions of the State Council falling to be performed within the area in question.
 
-(5) If it appears to the Minister that the Council established by this Act has failed to carry out its functions in a proper manner, he may by order provide that all the functions of that Council, or such of the functions as may be specified by the order, shall be exercisable by the Minister or by such other person as may be specified by the order, to the exclusion of that Council, during such period as may be so specified in the order.
+(5) If it appears to the Minister that the Council established by this Act has failed to carry out its functions in a proper manner, he may by order provide that all the functions of that Council, or such of the functions as may be specified by the order, shall be exercisable by the Minister or by such other person as may be specified by the order, to the exclusion of that Council, during such period as may be so specified in the order.
 
 (6) Any order under subsection (5) of this section may require the making of payment to the Minister or the other person aforesaid, out of the fund established in pursuance of this Act, of such amounts specified by the order as the Minister considers appropriate for the purpose of the function to which the order relates.
 
@@ -230,13 +230,13 @@ A member of the Legion shall pay an annual fee as may be prescribed, from time t
 
 (3) Life membership shall comprise-
 
-(a) such persons being ordinary members of the Legion admitted to life  membership by the National Council, State Council or Area Council; and
+(a) such persons being ordinary members of the Legion admitted to life membership by the National Council, State Council or Area Council; and
 
 (b) such persons being ordinary members of the Legion as the National Council shall admit to life membership in recognition of meritorious services to the Legion.
 
 (4) Honorary membership shall comprise-
 
-(a) all men, having attained the age of eighteen years other than those eligible for ordinary, life or associate membership or admitted to women's auxiliary  membership, who accept and support the policy, aims and objects of the Legion and who apply and are admitted to honorary membership;
+(a) all men, having attained the age of eighteen years other than those eligible for ordinary, life or associate membership or admitted to women's auxiliary membership, who accept and support the policy, aims and objects of the Legion and who apply and are admitted to honorary membership;
 
 (b) men of the Mercantile Marine, who have served afloat during hostilities; and
 
@@ -278,13 +278,13 @@ Financial provisions
 
 (c) requiring copies of the accounts and of the auditor's report on them to be furnished to the Minister within four months after the end of the year to which the accounts relate; and
 
-(d) requiring the Minister to submit to the Federal Government copies of all accounts and reports received by him in pursuance of paragraph (c) of this sub-section.
+(d) requiring the Minister to submit to the Federal Government copies of all accounts and reports received by him in pursuance of paragraph (c) of this sub-section.
 
 12. Remuneration of the National chairman, State chairmen and Area Council chairmen
 
 (1) The National chairman, the State chairmen and the Area Council chairmen shall be entitled to draw salaries in accordance with their ability to generate revenue in their respective area of jurisdiction.
 
-(2) The magnitude of such salaries shall, however, be determined by the National Council, State Council or Area Council, as the case may be, from time to time, in their bye-laws.
+(2) The magnitude of such salaries shall, however, be determined by the National Council, State Council or Area Council, as the case may be, from time to time, in their bye-laws.
 
 ### PART VII
 
@@ -300,31 +300,31 @@ Miscellaneous
 
 In this Act, unless the context otherwise requires-
 
-"Area Council" means an assembly of an elected chairman and ex-servicemen who are registered and resident in a local government area;
+"Area Council" means an assembly of an elected chairman and ex-servicemen who are registered and resident in a local government area;
 
-"comradeship" includes promotion of social and cultural heritage of Nigeria;
+"comradeship" includes promotion of social and cultural heritage of Nigeria;
 
-"dependants" means the blood off-springs of a deceased member;
+"dependants" means the blood off-springs of a deceased member;
 
-"ex-serviceman" means a Nigerian who has served and retired or been discharged or demobilised from the services of the Nigerian Army, Nigerian Navy or Nigerian Air force either as a commissioned officer or as a soldier, rating or air man;
+"ex-serviceman" means a Nigerian who has served and retired or been discharged or demobilised from the services of the Nigerian Army, Nigerian Navy or Nigerian Air force either as a commissioned officer or as a soldier, rating or air man;
 
-"honorary membership" has the meaning assigned thereto in section 10(4) of this Act, but shall not have the right to vote and cannot be voted for;
+"honorary membership" has the meaning assigned thereto in section 10(4) of this Act, but shall not have the right to vote and cannot be voted for;
 
-"member" means a person who has been duly admitted to any of the classes of membership provided for in this Act;
+"member" means a person who has been duly admitted to any of the classes of membership provided for in this Act;
 
-"Minister" means the Minister of Defence;
+"Minister" means the Minister of Defence;
 
-"National Council" means an assembly of the National chairman, the National vice- chairman, the Secretary-General of the Legion and the chairmen of the State Councils;
+"National Council" means an assembly of the National chairman, the National vice- chairman, the Secretary-General of the Legion and the chairmen of the State Councils;
 
-"prescribed" means prescribed by regulations;
+"prescribed" means prescribed by regulations;
 
-"regulations" means regulations made by the Minister or the National Council;
+"regulations" means regulations made by the Minister or the National Council;
 
-"revenue" includes money derived from subventions, donations, grants, monetary gifts and any other money accruing to the Legion from any commercial activities;
+"revenue" includes money derived from subventions, donations, grants, monetary gifts and any other money accruing to the Legion from any commercial activities;
 
-"State Council" means elected chairmen of Area Councils assembled in a meeting at a time and place specified by the Council;
+"State Council" means elected chairmen of Area Councils assembled in a meeting at a time and place specified by the Council;
 
-"welfare" includes the Legion being responsible for hospitalisation, transportation of corpses and ceremonial burial of any of its members whenever the need arises.
+"welfare" includes the Legion being responsible for hospitalisation, transportation of corpses and ceremonial burial of any of its members whenever the need arises.
 
 15. Short title
 
@@ -336,7 +336,7 @@ Constitution, etc., of Councils
 
 Area Councils
 
-1. Subject to paragraph 2 of this Schedule, the Minister may by order make provision for dividing each State into areas for the purposes of this Act.
+1. Subject to paragraph 2 of this Schedule, the Minister may by order make provision for dividing each State into areas for the purposes of this Act.
 
 2. (1) There shall be established in respect of each local government area at least one Council consisting of a chairman and such number of other members as the Minister may by order specify for that area which, subject to the provisions of this Schedule, shall be elected by ex-servicemen resident in the area from among their own members.
 
@@ -356,7 +356,7 @@ The National Council
 
 (b) the chairmen of the State Councils.
 
-(2) The Minister shall designate one of the two members appointed by him as the chair- man, and the other as the vice-chairman of the Council.
+(2) The Minister shall designate one of the two members appointed by him as the chair- man, and the other as the vice-chairman of the Council.
 
 (3) For the purposes of fostering unity amongst the ex-servicemen as reflected in the Legion's objects, the Minister may have regard to the meritorious services or the two ex- servicemen to be appointed and subsequently made chairman and vice-chairman of the National Council; and in making these appointments, the Federal character of the nation should be put into consideration.
 
@@ -388,7 +388,7 @@ Provided that nothing in this sub-paragraph shall be construed as entitling any 
 
 (3) If it appears to the Minister, after an enquiry as he thinks fit, that a member of a Council is incapable by reason of illness of performing the duties of his office or has conducted himself in such a manner as to be unfit to continue as a member of the Council, he may declare the office of that member to be vacant.
 
-(4) In the event of any position of a Council member becoming vacant either in the National Council, State Council or Area Council of the Legion during the tenure of office of that Council, then the normal process of electing members into that particular Council shall be carried out with a view to electing a new member to fill that position that has become vacant.
+(4) In the event of any position of a Council member becoming vacant either in the National Council, State Council or Area Council of the Legion during the tenure of office of that Council, then the normal process of electing members into that particular Council shall be carried out with a view to electing a new member to fill that position that has become vacant.
 
 (5) The National chairman, State chairmen and Area Council chairmen who have served for two consecutive terms of office shall be made life members of the National Council, the State Council or the Area Council in advisory capacity and shall be paid hardship allowances.
 
@@ -406,15 +406,15 @@ Proceedings
 
 8. The quorum of the National Council shall be fourteen, and the quorum of any other Council shall be equal to one third of the members of the Council (any vacancy being treated as filled and any fraction being disregarded).
 
-9. (1) Subjectto the provisions of any standing orders of the Council, a Council shall meet whenever it is summoned by its chairman; and if the chairman is required so to do by notice given to him by a number of members of the Council who constitute a quorum, he shall summon a meeting of the Council to be held within twenty days from the date in which the notice is given.
+9. (1) Subjectto the provisions of any standing orders of the Council, a Council shall meet whenever it is summoned by its chairman; and if the chairman is required so to do by notice given to him by a number of members of the Council who constitute a quorum, he shall summon a meeting of the Council to be held within twenty days from the date in which the notice is given.
 
-(2) At any meeting of a Council its chairman shall preside if he is present, but if he is absent, the members of the Council present at the meeting shall select one of their members to preside at that meeting during his absence, so however that the vice- chairman of the National Council, State Council or Area Council shall, if he is present at a meeting of the Council when its chairman is absent, preside at that meeting.
+(2) At any meeting of a Council its chairman shall preside if he is present, but if he is absent, the members of the Council present at the meeting shall select one of their members to preside at that meeting during his absence, so however that the vice- chairman of the National Council, State Council or Area Council shall, if he is present at a meeting of the Council when its chairman is absent, preside at that meeting.
 
 (3) Notwithstanding anything in the last two foregoing paragraphs or the foregoing pro- visions of this paragraph, the first meeting of each Council shall be summoned in accordance with such directives as may be issued by the Minister.
 
 10. (1) Atevery meeting of a Council there shall be recorded in the prescribed form minutes of the proceedings at the meeting.
 
-(2) Copies of the minutes of a meeting of the National Council or a State Council shall, before the expiration of the period of fifteen days beginning with the date of the meeting, be furnished by the Council in question to the Minister and additionally in the case of a meeting  requires, "Council" means any
+(2) Copies of the minutes of a meeting of the National Council or a State Council shall, before the expiration of the period of fifteen days beginning with the date of the meeting, be furnished by the Council in question to the Minister and additionally in the case of a meeting requires, "Council" means any
 
 Council established by this Act.
 

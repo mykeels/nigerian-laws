@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -30,7 +30,7 @@ An Act to prescribe the basis for distribution of revenue accruing to the Federa
 
 [1982 No.1.]
 
-[Commencement]              [22nd January, 1982]
+[Commencement] [22nd January, 1982]
 
 1. Distribution of the Federation Accounts, etc.
 
@@ -96,11 +96,11 @@ Development of Natural Resources
 
 (i) for each State -
 
-(PAS)= Areal size of State x 100               Total areal size of Nigeria
+(PAS)= Areal size of State x 100 Total areal size of Nigeria
 
 (ii) for each Local Government-
 
-(PAS) = Areal size of Local Government Area x 100                  Total areal size of Nigeria
+(PAS) = Areal size of Local Government Area x 100 Total areal size of Nigeria
 
 (b) The allocation due to terrain is made on the basis of the proportional areal size of the three identified major terrain types present in the State or Local Government area respectively, which are-
 

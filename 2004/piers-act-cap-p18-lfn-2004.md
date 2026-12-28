@@ -32,11 +32,11 @@ ARRANGEMENT OF SECTIONS
 
 PIERS ACT
 
-An Act to regularise the legal position of existing piers and control the erection of new piers.
+An Act to regularise the legal position of existing piers and control the erection of new piers.
 
 [3 of 1917. 24 of 1922. 521 of 1926. 27 of 1954. 122 and 6th Schedule. L.N. 1 of 1955. 47 of 1955.]
 
-[24th February, 1917]               [Commencement.]
+[24th February, 1917] [Commencement.]
 
 1. Short title
 
@@ -46,17 +46,17 @@ This Act may be cited as the Piers Act.
 
 In this Act, unless the context otherwise requires-
 
-"Minister" means the Minister charged with responsibility for transport;
+"Minister" means the Minister charged with responsibility for transport;
 
-"owner", in relation to a pier, includes the occupiers;
+"owner", in relation to a pier, includes the occupiers;
 
-"pier" includes every pier or wharf of whatever description erected on or extending beyond the foreshore of the sea or of any tidal waters or extending into the water of any navigable inland waters and any pontoon moored in any such waters and used as a pier or wharf.
+"pier" includes every pier or wharf of whatever description erected on or extending beyond the foreshore of the sea or of any tidal waters or extending into the water of any navigable inland waters and any pontoon moored in any such waters and used as a pier or wharf.
 
 3. Limitation on application of Act
 
 This Act shall not apply in respect of any pier in a port within the meaning of the Nigerian Ports Authority Act or in the approaches to any such port within the meaning of that Act.
 
-4. Piers not to be erected or altered without licence
+4. Piers not to be erected or altered without licence
 
 (1) No person shall erect or re-erect, alter or extend, any pier except under a licence issued under this Act.
 
@@ -104,7 +104,7 @@ If the owner of a pier existing at the commencement of this Act applies for a li
 
 (b) grant him a licence to use and maintain the pier for such period and on such terms and conditions as to the Minister may seem proper.
 
-9. Disputes as to rights to be determined by the court
+9. Disputes as to rights to be determined by the court
 
 If any dispute shall arise between the Minister and an applicant for a licence for the continuance of a pier as to whether the applicant has established a right to such licence or as to the terms and conditions which should be inserted in the licence to preserve the rights acquired by the owner with regard to the pier, such dispute shall be settled by the High Court within whose area of jurisdiction the pier is situate upon a summons taken out by the Attorney-General of the Federation or by the applicant for the licence and in the like manner or as nearly as conveniently may be as disputes are determined by the court under the law for the time being regulating the acquisition of land for public purposes.
 
@@ -116,7 +116,7 @@ The Minister may grant a licence for the erection of a new pier, or for the re-e
 
 The Minister may cancel any licence issued under this Act if the owner of the pier fails to comply with any of the conditions of the licence.
 
-12. Cancellation of licence in public interest
+12. Cancellation of licence in public interest
 
 (1) The Minister may cancel a licence issued under this Act whenever he may think proper in the public interest, but in such a case the owner of the pier shall be entitled to compensation unless express provision to the contrary is contained in the licence.
 
@@ -156,15 +156,15 @@ The Minister may make regulations for all or any of the following-
 
 16. Piers in State waterways
 
-In the application of this Act to a pier in an inland waterway, other than an inland waterway declared by the National Assembly to be an international waterway or an inter-State waterway, the functions under this Act of the Minister shall be vested in the Governor of the State concerned, and a reference to the Attorney-General of the Federation shall be construed as a reference to the Attorney-General of the State.
+In the application of this Act to a pier in an inland waterway, other than an inland waterway declared by the National Assembly to be an international waterway or an inter-State waterway, the functions under this Act of the Minister shall be vested in the Governor of the State concerned, and a reference to the Attorney-General of the Federation shall be construed as a reference to the Attorney-General of the State.
 
 [L.N. I of 1955. L.N. 112 of 1964.]
 
 SUBSIDIARY LEGISLATION
 
-List of Subsidiary Legislation
+List of Subsidiary Legislation
 
-1. Piers Regulations.
+1. Piers Regulations.
 
 PIERS REGULATIONS'
 
@@ -172,13 +172,13 @@ PIERS REGULATIONS'
 
 [Regulations 7 of 1917 (22nd Mar). 15 of 1917. 18 of 1919. 20 of 1924. 31 of 1926. 1 of 1931. 22 of 1941. L.N.67 of I955. 15 of I917. 20 of I924. 1 of 1931. L.N. 47 of 1955.]
 
-[22nd March, 1917]            [Commencement.]
+[22nd March, 1917] [Commencement.]
 
-*    The measurements used in these Regulations are English measurements and they can be converted into metric measurements as and when they are required.
+* The measurements used in these Regulations are English measurements and they can be converted into metric measurements as and when they are required.
 
 1. (1) All applications for a licence to erect, re-erect, alter or extend a pier shall be made to the Government Inspector of Shipping and all such applications shall be accompanied by plans and statements showing the nature and dimensions of the proposed structure, the materials to be used, and the depth to which the piles will be driven or screwed below the bed of the harbour, lagoon or river, as the case may be.
 
-(2) In the case of an application for a licence to erect a new pier, the position of the proposed pier shall be shown on the Admiralty chart of the port, harbour or river and where no such chart exists the position shall be shown on any approved plan on which the depth of water at and in the vicinity of the proposed pier is indicated.
+(2) In the case of an application for a licence to erect a new pier, the position of the proposed pier shall be shown on the Admiralty chart of the port, harbour or river and where no such chart exists the position shall be shown on any approved plan on which the depth of water at and in the vicinity of the proposed pier is indicated.
 
 (3) If in the opinion of the Government Inspector of Shipping it would be advisable in connection with any application that a survey should be made at or in the vicinity of the site of a proposed or existing pier, the survey will be made by the Ministry of Transport at the expense of the applicant, and the applicant shall on demand pay to the Government Inspector of Shipping such expense as assessed by the Government Inspector of Shipping.
 
@@ -190,7 +190,7 @@ PIERS REGULATIONS'
 
 (b) similar lights erected within six feet of the outer ends of every pier the T –piece of which is three hundred feet or more in length.
 
-(2) In the cases mentioned in sub-paragraphs (a) and (b) ofparagraph (1) of this regulation, the lower of the lights shall not be less than ten or more than fifteen feet above the level of the upper surface of the pier; and all the lights shall be green in colour except in the case of piers on Apapa or Iddo Island where the lights shall be red.
+(2) In the cases mentioned in sub-paragraphs (a) and (b) ofparagraph (1) of this regulation, the lower of the lights shall not be less than ten or more than fifteen feet above the level of the upper surface of the pier; and all the lights shall be green in colour except in the case of piers on Apapa or Iddo Island where the lights shall be red.
 
 (3) This regulation shall not apply to piers which do not project beyond the line of the shore.
 

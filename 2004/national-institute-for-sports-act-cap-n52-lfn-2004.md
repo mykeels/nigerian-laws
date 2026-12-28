@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -48,7 +48,7 @@ An Act to provide for the establishment of the National Institute for Sports and
 
 [1992 No. 31.]
 
-[8th July, 1992]                                                   [Commencement.]
+[8th July, 1992] [Commencement.]
 
 1. Establishment of the National Institute for Sports
 
@@ -126,7 +126,7 @@ An Act to provide for the establishment of the National Institute for Sports and
 
 (h) arrange for the general welfare of members of the staff;
 
-(i) erect, provide, equip and maintain libraries,  laboratories, lecture halls, halls of residence, refectories, sports grounds, playing fields and other buildings or structures necessary for the Institute; and
+(i) erect, provide, equip and maintain libraries, laboratories, lecture halls, halls of residence, refectories, sports grounds, playing fields and other buildings or structures necessary for the Institute; and
 
 (j) carry out such other activities as are necessary and expedient for the full discharge of any of its functions under or pursuant to this Act.
 
@@ -148,7 +148,7 @@ The objectives of the Institute shall be to-
 
 (f) disseminate by way of learned publications the academic activities of the Institute;
 
-(g) engage in extra-curricular activities towards  the full development of the mind and body of sportsmen;
+(g) engage in extra-curricular activities towards the full development of the mind and body of sportsmen;
 
 (h) award certificates of attendance to those who participate in and attain a sufficiently satisfactory standard in any of the courses organised by the Institute;
 
@@ -196,11 +196,11 @@ Staff of the Institute
 
 (6) The librarian shall be responsible to the director for the administration of the Institute’s library.
 
-(7) There may be appointed, from time to time, by  the Council such other staff as may be required for the purpose of the efficient performance of the functions conferred on the Institute under this Act.
+(7) There may be appointed, from time to time, by the Council such other staff as may be required for the purpose of the efficient performance of the functions conferred on the Institute under this Act.
 
 9. Pensions
 
-(1) It is hereby declared that service in the Institute shall be public service for the purposes of the Pensions Act and, accordingly, officers and other persons employed in the Institute shall in respect of their service in  the Institute be entitled to pensions, gratuities and other retirement benefits as are prescribed thereunder, so however that nothing in this Act shall prevent the appointment of a person to any office on terms which preclude the grant of a pension or gratuity in respect of that office.
+(1) It is hereby declared that service in the Institute shall be public service for the purposes of the Pensions Act and, accordingly, officers and other persons employed in the Institute shall in respect of their service in the Institute be entitled to pensions, gratuities and other retirement benefits as are prescribed thereunder, so however that nothing in this Act shall prevent the appointment of a person to any office on terms which preclude the grant of a pension or gratuity in respect of that office.
 
 [Cap. P4.]
 
@@ -244,7 +244,7 @@ Financial provisions
 
 12. Power to accept gifts
 
-(1) The Institute may accept gifts of land, money  or other property upon such terms and conditions, if any, as may be specified by the  person or organisation making the gift.
+(1) The Institute may accept gifts of land, money or other property upon such terms and conditions, if any, as may be specified by the person or organisation making the gift.
 
 (2) The Institute shall not accept any gift if the conditions attached by the person or organisation making the gift to the acceptance thereof are inconsistent with the functions of the Institute.
 
@@ -260,7 +260,7 @@ Financial provisions
 
 14. Annual estimates, accounts and audit
 
-(1) The Council shall cause to be prepared, not later than six months before the end of each year or such other time as the Minister may direct, an estimate of the expenditure and income of the Institute during the  next succeeding year, and when prepared they shall be submitted through the Minister for approval by the President.
+(1) The Council shall cause to be prepared, not later than six months before the end of each year or such other time as the Minister may direct, an estimate of the expenditure and income of the Institute during the next succeeding year, and when prepared they shall be submitted through the Minister for approval by the President.
 
 (2) The Council shall cause to be kept proper accounts and proper records in relation thereto and when certified by the Council such accounts shall be audited as provided in subsection (3) of this section.
 
@@ -322,7 +322,7 @@ SUPPLEMENTARY PROVISIONS RELATING TO THE COUNCIL
 
 Proceedings of the Council
 
-1. (1) Subject to this Act and to section 27 of the Interpretation Act (which provides for the decisions of a statutory body to be taken by a majority of the members of the body and for the person presiding to have a second  or casting vote), the Council may make standing orders regulating its proceedings or of any committee thereof.
+1. (1) Subject to this Act and to section 27 of the Interpretation Act (which provides for the decisions of a statutory body to be taken by a majority of the members of the body and for the person presiding to have a second or casting vote), the Council may make standing orders regulating its proceedings or of any committee thereof.
 
 [Cap. I23.]
 

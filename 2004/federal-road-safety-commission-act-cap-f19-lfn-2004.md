@@ -1,4 +1,4 @@
-# 
+#
 
 EXPLANATORY MEMORANDUM
 
@@ -66,7 +66,7 @@ FEDERAL ROAD SAFETY COMMISSION ACT
 
 An Act to establish the Federal Road Safety Commission with responsibility for preventing and minimising accidents on the highways and clearing obstructions on any part of the highways and for educating drivers, motorists and other members of the public generally on the proper use of highways, and to provide for other matters connected therewith.
 
-[Commencement.]     (See section 22)
+[Commencement.] (See section 22)
 
 ### PART I
 
@@ -1048,7 +1048,7 @@ MDV
 
 1
 
-NOTE: Custody fee on impounded Motor vehicle and Motorcycle/Tricycle is N200.00 per day payable after initial 24 hours of grace
+NOTE: Custody fee on impounded Motor vehicle and Motorcycle/Tricycle is N200.00 per day payable after initial 24 hours of grace
 
 SUBSIDIARY LEGISLATIONS
 
@@ -1088,11 +1088,11 @@ National Road Traffic Regulations.
 
 16. Refund of portion of fee paid.
 
-17,    Specialtrade licence.
+17, Specialtrade licence.
 
 18. Productionof licence.
 
-19,    Replacementof lost or defaced licence.
+19, Replacementof lost or defaced licence.
 
 20. Changeof licence.
 
@@ -1356,7 +1356,7 @@ NATIONAL ROAD TRAFFIC REGULATIONS
 
 [S.I. 3 of 1997.]
 
-[7th April, 1997]                                  [Commencement.]
+[7th April, 1997] [Commencement.]
 
 1. Establishment of State Directorates of Motor Vehicle Administration
 
@@ -2222,7 +2222,7 @@ No person shall, while travelling in or upon a stage carriage or omnibus -
 
 (j) employ as a conductor of a stage carriage or omnibus as person who is not registered by the Directorate of Motor Vehicle Administration; or
 
-(k) while in charge of a taxi, stage carriage or omnibus contravenes or permit any  contraventionof these Regulations.
+(k) while in charge of a taxi, stage carriage or omnibus contravenes or permit any contraventionof these Regulations.
 
 (8) Any person who contravenes regulation 54 or 55 of these Regulations is guilty of an offence and liable on conviction to a fine of N2,000 or to imprisonment for a term of 6 months.
 
@@ -3304,7 +3304,7 @@ maintenanceof motor vehicles, auto-electrician, panel-beater, etc.;
 
 (ii) where the rear axle is the only steering axle, through the centre point of the middle axles;
 
-(c) in the case of a motor vehicle (whether having two or three axles) where all the axles are steering axles, and in the case of a motor vehicle having four or more axles, through a point situated on the longitudinal axis of the vehicle and such that a line drawn from it at right angle to that axis will pass  through the centre of the minimum turning circle of the vehicle;
+(c) in the case of a motor vehicle (whether having two or three axles) where all the axles are steering axles, and in the case of a motor vehicle having four or more axles, through a point situated on the longitudinal axis of the vehicle and such that a line drawn from it at right angle to that axis will pass through the centre of the minimum turning circle of the vehicle;
 
 “pedestriancrossing” means a section of the highway clearly defined by conspicuous marking and declared to be a pedestrian crossing by the Commission, Director, Federal Highways or State Director of Engineering or any local government authority Supervisory Counsellor of Works;
 
@@ -3746,7 +3746,7 @@ Inexercise of the powers conferred on it by section 5 of the Federal Road Safety
 
 ### PART1 – REGISTRATION OF VEHICLE
 
-1  (1) Any person applying to register a vehicle shall submit to the Authority an application for registration duly completed as in Form MVA 1 specified in Schedule 1 of these Regulations and pay to the Authority the fees as may be prescribed and published by the Joint Tax Board from time to time.
+1 (1) Any person applying to register a vehicle shall submit to the Authority an application for registration duly completed as in Form MVA 1 specified in Schedule 1 of these Regulations and pay to the Authority the fees as may be prescribed and published by the Joint Tax Board from time to time.
 
 (2) An application to register a vehicle shall be accompanied by -
 
@@ -3926,7 +3926,7 @@ furnished in pursuance of these Regulations at the Central Motor Registry and sh
 
 Commits an offence and shall be liable on conviction to a fine of N1,000 or imprisonment for a term of 6 months or to both such fine and imprisonment.
 
-10     Any person who has been refused registration of a vehicle in accordance with these Regulations may appear to a Magistrate Court which may after hearing both parties give such directions as it may deem fit under the circumstances.
+10 Any person who has been refused registration of a vehicle in accordance with these Regulations may appear to a Magistrate Court which may after hearing both parties give such directions as it may deem fit under the circumstances.
 
 ### PARTII – LICENCES FOR VEHICLE
 
@@ -4300,7 +4300,7 @@ learner’s permit –
 
 (a) fails to take a driving test before the expiration of his third permit; or
 
-(c) takes a test and fails, He shall, upon obtaining another learner’s permit be entitled to be tested but not before  the expiration of one calendar month from the date of the previous test
+(c) takes a test and fails, He shall, upon obtaining another learner’s permit be entitled to be tested but not before the expiration of one calendar month from the date of the previous test
 
 28. When a person has passed a driving test, he shall be issued with a certificate stating the group of licence he is qualified to receive
 
@@ -5626,7 +5626,7 @@ MVA Form 01 and has been completed in respect of this request.
 
 ………………………………. …………………………………
 
-Name of Applicant                                       Signature & Date
+Name of Applicant Signature & Date
 
 FOR OFFICIAL USE ONLY
 
@@ -6618,31 +6618,31 @@ REGISTRATION CERTIFICATE NO……………………………………………�
 
 DATE OF INCORPORATION …………………………………………………………..
 
-NAMES OF DIRECTORS/PARTNERS                         SIGNATURES
+NAMES OF DIRECTORS/PARTNERS SIGNATURES
 
-1. …………………………………………                                  …………………………………
+1. ………………………………………… …………………………………
 
-2. …………………………………………                                  …………………………………
+2. ………………………………………… …………………………………
 
-3. …………………………………………                                  …………………………………
+3. ………………………………………… …………………………………
 
-4. …………………………………………                                  …………………………………
+4. ………………………………………… …………………………………
 
-5. …………………………………………                                  …………………………………
+5. ………………………………………… …………………………………
 
-6.…………………………………………                                  …………………………………
+6.………………………………………… …………………………………
 
-NAMESOF TECHNICAL STAFF                                QUALIFICATION
+NAMESOF TECHNICAL STAFF QUALIFICATION
 
-1.…………………………………………                                  …………………………………
+1.………………………………………… …………………………………
 
-2.…………………………………………                                  …………………………………
+2.………………………………………… …………………………………
 
-3.…………………………………………                                  …………………………………
+3.………………………………………… …………………………………
 
-4.…………………………………………                                  …………………………………
+4.………………………………………… …………………………………
 
-5.…………………………………………                                  …………………………………
+5.………………………………………… …………………………………
 
 .
 
@@ -7424,7 +7424,7 @@ _____________________________________________________________________
 
 MEDICAL EXAMINATION
 
-AUDITORY- HEARING ABILITY:     GOOD        FAIR          POOR
+AUDITORY- HEARING ABILITY: GOOD FAIR POOR
 
 MUSCULOSKELATAL- PHYSICAL APPEARANCE
 
@@ -7440,11 +7440,11 @@ _____________________________________________________________________
 
 MENTAL STATE
 
-FIT                                    UNFIT
+FIT UNFIT
 
-STABLE                              UNSTABLE
+STABLE UNSTABLE
 
-RATIONAL                          IRRATIONAL
+RATIONAL IRRATIONAL
 
 SUMMARY OF FINDING………………………………………...…………………………………………………………………………………………
 
@@ -7528,7 +7528,7 @@ controllers /and appropriate action on signs given by other road users
 
 14. Regulatespeed to suit varying road traffic conditions
 
-15     keep well to the right in normal driving
+15 keep well to the right in normal driving
 
 16. makeproper use of the front brake (motor-cyclists)
 
@@ -7656,7 +7656,7 @@ The National Driver’s Licence may in addition to the format shown above be pri
 
 CLASSOF LICENCE
 
-A      Motor-cycle; ..
+A Motor-cycle; ..
 
 B. Motor vehicle of less than 3 tonnes gross weight other than motor-cycle; taxi, stage carriage or omnibus;
 
@@ -8466,7 +8466,7 @@ OFFENDER TO BE DECLARED WANTED?
 
 YOU MAY WISH TO PAY YOUR FINE TO THE SPECIFIED BANK AND PRESENT THE ORIGINAL TELLER TO FRSC OFFICE BE PROSECUTED AFTER 15 DAYS OF ISSUANCE OF THIS NOTICE
 
-OPTION:    Yes                   No
+OPTION: Yes No
 
 (See details overleaf)
 
@@ -9102,7 +9102,7 @@ Federal Road Safety Corps (Ranks and Badges of Ranks) Regulations, 2004
 
 [S.1.19 of 2004.]
 
-[1stJune, 2004]                  [Commencement.]
+[1stJune, 2004] [Commencement.]
 
 1. Approved ranks and badges of ranks
 

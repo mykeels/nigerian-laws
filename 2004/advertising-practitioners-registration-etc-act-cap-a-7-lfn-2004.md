@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -114,7 +114,7 @@ Fund of the Council
 
 (i) the remuneration and allowances of the Registrar and other employees of the Council;
 
-(ii) such reasonable travelling and subsistence allowance of members of the Council in respect of the time spent on the business of the Council as    the Council, may, with the approval of the Minister, determine; and
+(ii) such reasonable travelling and subsistence allowance of members of the Council in respect of the time spent on the business of the Council as the Council, may, with the approval of the Minister, determine; and
 
 (iii) any other expenses incurred by the Council in the discharge of its functions under this Act.
 
@@ -248,7 +248,7 @@ Approval of courses
 
 (3) In respect of any period during which the approval of the Council under this section for a course, institution or qualification is withdrawn, the course, institution or qualification shall not be treated as approved under this section but the withdrawal of such an approval shall not prejudice the registration or eligibility for registration of any person who by virtue of the approval was registered or eligible for registration immediately before the approval was withdrawn.
 
-(4) The giving or withdrawal of an approval under this section shall have effect from such date, after the execution of the instrument signifying the giving or withdrawal of the approval, as the Council may specify in the instrument, and the Council shall-
+(4) The giving or withdrawal of an approval under this section shall have effect from such date, after the execution of the instrument signifying the giving or withdrawal of the approval, as the Council may specify in the instrument, and the Council shall-
 
 (a) as soon as may be, publish a copy of every instrument in the Federal Gazette; and
 
@@ -716,11 +716,11 @@ False evidence
 
 Findings and costs
 
-9. If after the hearing, the Committee adjudges that the charge of professional        misconduct has not been proved, the Committee-
+9. If after the hearing, the Committee adjudges that the charge of professional misconduct has not been proved, the Committee-
 
 (a) shall record a finding that the respondent is not guilty of such conduct in respect of the matters to which the charge relates;
 
-(b) may, nevertheless, order any party (except the complainant) to pay the costs of the proceedings if, having     regard to his conduct and to all the circumstances of the case, the Committee thinks fit so to order.
+(b) may, nevertheless, order any party (except the complainant) to pay the costs of the proceedings if, having regard to his conduct and to all the circumstances of the case, the Committee thinks fit so to order.
 
 Publication of Committee's findings
 

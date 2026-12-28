@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -112,7 +112,7 @@ Short title and interpretation.
 
 An Act to impose a tax on the net gaming revenue of casinos in the Lagos territory, and for related purposes.
 
-[Commencement.]                                                                                                       [1st April, 1965]
+[Commencement.] [1st April, 1965]
 
 1. Tax on net gaming revenue of companies licensed to operate casinos
 
@@ -120,7 +120,7 @@ An Act to impose a tax on the net gaming revenue of casinos in the Lagos territo
 
 (2) Subject to the provisions of this section, the tax shall be twelve-and-one-half per cent of such revenue, and a license to operate a casino shall be granted only to a company having such purpose as its main object, and duly incorporated in Nigeria under the Companies and Allied Matters Act.
 
-(3) Tax under this Act shall rank in priority to tax under the Companies Income Tax Act and be a debt recoverable by the Federal Board of Inland Revenue (hereafter referred to as "the Board"); but for the purposes of this Act, the Companies Income Tax Act shall have effect and the provisions thereof, subject to this Act, shall apply so however that, as the case may require-
+(3) Tax under this Act shall rank in priority to tax under the Companies Income Tax Act and be a debt recoverable by the Federal Board of Inland Revenue (hereafter referred to as "the Board"); but for the purposes of this Act, the Companies Income Tax Act shall have effect and the provisions thereof, subject to this Act, shall apply so however that, as the case may require-
 
 (a) reference to any person in the Casino Licensing Act 1964 shall be construed as references to a company so incorporated;
 
@@ -340,7 +340,7 @@ Any offence under this Act shall be deemed to occur at the place where the offen
 
 21. Official secrecy
 
-(1      All returns and other documents whatsoever relating to the operation of a casino and tax payable under this Act shall be classified as confidential and be so dealt with by all persons engaged in administering this Act.
+(1 All returns and other documents whatsoever relating to the operation of a casino and tax payable under this Act shall be classified as confidential and be so dealt with by all persons engaged in administering this Act.
 
 (2) Any matter so classified may in any particular case, if the Minister thinks fit, be treated as classified matter under the Official Secrets Act, the disclosure of which would be prejudicial to the security of Nigeria, and that Act shall have effect accordingly.
 
@@ -384,7 +384,7 @@ The Minister may make Regulations generally for the purpose of this Act.
 
 "Licensee" means any company within the meaning of section 1 of this Act operating a casino in the Lagos territory, and liable to tax under this Act;
 
-“Minister” means the Minister  of the Government of the Federation charged with responsibility for finance;
+“Minister” means the Minister of the Government of the Federation charged with responsibility for finance;
 
 “Net gaming revenue” has the meaning assigned by section 1(3) of this Act.
 

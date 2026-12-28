@@ -80,7 +80,7 @@ CITATION
 
 An Act to provide for the establishment of borstal institutions and remand centres and for regulating the government thereof.
 
-COMMENCEMENT:   [1st April, 1962]
+COMMENCEMENT: [1st April, 1962]
 
 ### PART I: Preliminary
 
@@ -558,7 +558,7 @@ SCHEDULES
 
 First Schedule
 
-### PART I:      Ordinary diet
+### PART I: Ordinary diet
 
 ### PART II: Restricted diet
 
@@ -1160,7 +1160,7 @@ Quarters
 
 (2) Onthe termination of an officer's service, he shall give up the quarters he has occupied as soon as he is required to do so; and on the death of an officer, his family shall give up the quarters when required to do so.
 
-(3) Every officer shall at once communicate to the Superintendent any abuses or                        impropriety which may come to his knowledge.
+(3) Every officer shall at once communicate to the Superintendent any abuses or impropriety which may come to his knowledge.
 
 Third and Fourth Schedules
 
@@ -1254,7 +1254,7 @@ Letters and other facilities
 
 (3) A confidential written communication prepared as instructions for the legal adviser of an appellant may be delivered personally to such legal adviser, without being examined by an officer, unless the Superintendent has reason to suppose that it contains matter not relating to such instructions, but all other written communications shall be treated as letters, and shall not be sent out without being previously inspected by the Superintendent.
 
-(x     Ex-officio visitors, visiting committees and voluntary visitors
+(x Ex-officio visitors, visiting committees and voluntary visitors
 
 Term of office
 
@@ -1394,7 +1394,7 @@ Supply of food, books, etc., to detainees
 
 (a) noticeof such requirement shall have been given in the manner prescribed by the Superintendent;
 
-(b) a detainee shall not be entitled to receive any allowance from the remand centre for           food supplied at his own expense;
+(b) a detainee shall not be entitled to receive any allowance from the remand centre for food supplied at his own expense;
 
 (c) spirituous liquor shall not be supplied;
 
@@ -1434,167 +1434,167 @@ FIRST SCHEDULE
 
 MONDAY
 
-Yams                                    907.2 grams
+Yams 907.2 grams
 
 Farina (Garri) 453.6 grams
 
-Egusi                                    7.087375 grams
+Egusi 7.087375 grams
 
-Meat                                    113.399 grams
+Meat 113.399 grams
 
-Oranges                             2 single
+Oranges 2 single
 
-Mango                                 1 single (inseason)
+Mango 1 single (inseason)
 
-Pepper                                14.17475 grams
+Pepper 14.17475 grams
 
-Salt                                       14.17475 grams
+Salt 14.17475 grams
 
-Palm Oil                              28.3495 grams
+Palm Oil 28.3495 grams
 
 TUESDAY
 
-Beans                                   56.699 grams
+Beans 56.699 grams
 
-Palm Oil                              56.699 grams
+Palm Oil 56.699 grams
 
-Yams                                    1587.6 grams
+Yams 1587.6 grams
 
-Meat                                    113.398 grams
+Meat 113.398 grams
 
-Banana                                1 single
+Banana 1 single
 
-Groundnuts                      28.3495 grams
+Groundnuts 28.3495 grams
 
-Pepper                                14.17475 grams
+Pepper 14.17475 grams
 
-Salt                                        14.17475 grams
+Salt 14.17475 grams
 
-Mango                                 1 single (in season)
+Mango 1 single (in season)
 
 WEDNESDAY
 
-Pepper                                7.087375 grams
+Pepper 7.087375 grams
 
-Salt                                        7.087375 grams
+Salt 7.087375 grams
 
-Yams                                    907.2 grams
+Yams 907.2 grams
 
-Greens                                226.796 grams
+Greens 226.796 grams
 
-Pineapple                           113.399 grams
+Pineapple 113.399 grams
 
-Rice                                       226.796 grams
+Rice 226.796 grams
 
-Orange                                                1 single
+Orange 1 single
 
-Mango                                 1 single (in season)
+Mango 1 single (in season)
 
-Palm Oil                               28.3495 grams
+Palm Oil 28.3495 grams
 
-Fish                                       170.097 grams
+Fish 170.097 grams
 
 THURSDAY
 
-Pepper                                14.17475 grams
+Pepper 14.17475 grams
 
-Palm Oil                               28.3495 grams
+Palm Oil 28.3495 grams
 
-Beans                                   28.3495 grams
+Beans 28.3495 grams
 
 Farina (Garri) 453.6 grams
 
-Egusi                                     14.17475 grams
+Egusi 14.17475 grams
 
-Meat                                    113.399 grams
+Meat 113.399 grams
 
-Groundnuts                      28.3495 grams
+Groundnuts 28.3495 grams
 
-Yams                                    907.2 grams
+Yams 907.2 grams
 
-Mango                                 1 single (in season)
+Mango 1 single (in season)
 
-Salt                                        14.17475 grams
+Salt 14.17475 grams
 
 FRIDAY
 
-Yams                                    907.2grams
+Yams 907.2grams
 
-Fish                                       170.097 grams
+Fish 170.097 grams
 
-Groundnuts                      28.3495 grams
+Groundnuts 28.3495 grams
 
-Banana                                                1 single
+Banana 1 single
 
-Rice                                       226.796 grams
+Rice 226.796 grams
 
-Meat                                    113.399 grams
+Meat 113.399 grams
 
-Pepper                                14.17475 grams
+Pepper 14.17475 grams
 
-Salt                                        14.17475 grams
+Salt 14.17475 grams
 
-Egusi                                     7.087375 grams
+Egusi 7.087375 grams
 
-Mango                                 1 single (in season)
+Mango 1 single (in season)
 
-Palm Oil                               28.3495 grams
+Palm Oil 28.3495 grams
 
 SATURDAY
 
-Yams                                    907.2 grams
+Yams 907.2 grams
 
 Farina (Garri) 453.6 grams
 
-Meat                                    113.399 grams
+Meat 113.399 grams
 
-Egusi                                     14.17475 grams
+Egusi 14.17475 grams
 
-Pepper                                14.17475 grams
+Pepper 14.17475 grams
 
-Salt                                        14.17475 grams
+Salt 14.17475 grams
 
-Pineapple                           113.399 grams
+Pineapple 113.399 grams
 
-Mango                                 1 single (in season)
+Mango 1 single (in season)
 
-Okro                                     85.0485 grams
+Okro 85.0485 grams
 
-Palm Oil                               28.3495 grams
+Palm Oil 28.3495 grams
 
 SUNDAY
 
-Meat                                    226.796 grams
+Meat 226.796 grams
 
-Yams                                    907.2 grams
+Yams 907.2 grams
 
-Orange                               1 single
+Orange 1 single
 
-Rice                                       226.796 grams
+Rice 226.796 grams
 
-Egusi                                     14.17475 grams
+Egusi 14.17475 grams
 
-Pepper                                14.17475 grams
+Pepper 14.17475 grams
 
-Salt                                        14.17475 grams
+Salt 14.17475 grams
 
-Mango                                 1 single (in season)
+Mango 1 single (in season)
 
-Palm Oil                               28.3495 grams
+Palm Oil 28.3495 grams
 
-Okro                                     85.0485 grams
+Okro 85.0485 grams
 
 DAILY BREAKFASTRATION
 
-Akara                                   56.699 grams
+Akara 56.699 grams
 
-Ekomimu                            113.399 grams
+Ekomimu 113.399 grams
 
 OR
 
-Beans                                   28.3495 grams
+Beans 28.3495 grams
 
-Palm Oil                               28.3495 grams
+Palm Oil 28.3495 grams
 
 Farina(Garri) 113.399grams
 
@@ -1658,7 +1658,7 @@ THIRD SCHEDULE: Offences
 
 9. Malingering.
 
-10    Using personal violence to any inmate save in the case of repeated refusal to obey a lawful order, self-defense or defense of any other officer, person or inmate.
+10 Using personal violence to any inmate save in the case of repeated refusal to obey a lawful order, self-defense or defense of any other officer, person or inmate.
 
 11. Instigating or permitting any inmate to commit any crime or offence against borstal discipline.
 

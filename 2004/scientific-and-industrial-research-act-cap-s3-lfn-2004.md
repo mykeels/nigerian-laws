@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -84,7 +84,7 @@ SCIENTIFIC AND INDUSTRIAL RESEARCH ACT
 
 An Act to provide for the establishment of scientific and industrial research institutes and to make provision generally for the conduct of scientific and industrial research.
 
-[15th October, 1959]          [Commencement.]
+[15th October, 1959] [Commencement.]
 
 ### PART I
 

@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -14,7 +14,7 @@ An Act to provide for the proof by certificate in certain cases of actions and d
 
 [1965 No. 32.]
 
-[Commencement. ]                                                                           [10th November, 1965]
+[Commencement. ] [10th November, 1965]
 
 1. Evidence of actions and decisions taken by Council of Ministers
 
@@ -22,7 +22,7 @@ An Act to provide for the proof by certificate in certain cases of actions and d
 
 (a) confers any power or imposes any duty on the Council of Ministers; or
 
-(b) authorises or requires anything to be done subject to the approval or consent of the Council of Ministers, or in any other way makes the validity of anything dependent on   the taking of some action or decision by the Council of Ministers,
+(b) authorises or requires anything to be done subject to the approval or consent of the Council of Ministers, or in any other way makes the validity of anything dependent on the taking of some action or decision by the Council of Ministers,
 
 a certificate of the Secretary or Deputy Secretary to the Government giving particulars of anything done or decided by the Council of Ministers under or for the purposes of that enactment shall be conclusive evidence of the matters stated in the certificate.
 

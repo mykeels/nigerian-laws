@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -20,7 +20,7 @@ CITATION
 
 An Act to provide a new name for the Bight of Biafra.
 
-COMMENCEMENT:       [17thJanuary, 1975]
+COMMENCEMENT: [17thJanuary, 1975]
 
 New name for Bight of Biafra
 

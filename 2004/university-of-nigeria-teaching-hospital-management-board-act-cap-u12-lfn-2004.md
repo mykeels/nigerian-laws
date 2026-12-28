@@ -10,9 +10,9 @@ ________________________________________________
 
 UNIVERSITY OF NIGERIA TEACHING HOSPITAL MANAGEMENT BOARD ACT
 
-An Act to provide for the establishment of the University of Nigeria Teaching  Hospital and a Management Board for the Teaching Hospital.
+An Act to provide for the establishment of the University of Nigeria Teaching Hospital and a Management Board for the Teaching Hospital.
 
-[1st April, 1976]                                                                               [Commencement.]
+[1st April, 1976] [Commencement.]
 
 1. Establishment of the Teaching Hospital and Management Board
 

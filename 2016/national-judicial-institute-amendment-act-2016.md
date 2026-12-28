@@ -16,7 +16,7 @@ NATIONAL JUDICIAL INSTITUTE (AMENDMENT) ACT, 2016
 
 AN Act to amend the National Judicial Institute Act, Cap. N55, Laws of the Federation of Nigeria, 2004, to specify the tenure of the office of the Administrator; and for related matters.
 
-[  ]              Commencement
+[ ] Commencement
 
 ENACTED by the National Assembly of the Federal Republic of Nigeria-
 

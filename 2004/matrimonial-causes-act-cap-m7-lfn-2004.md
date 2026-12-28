@@ -1,4 +1,4 @@
-# 
+#
 
 ### Part I: Jurisdiction
 
@@ -98,7 +98,7 @@ Aggregation of concurrent sentences in reckoning imprisonment.
 
 23.
 
-Restriction on finding of  non-maintenance.
+Restriction on finding of non-maintenance.
 
 24.
 
@@ -728,7 +728,7 @@ Dissolution of marriage
 
 (b) a decree made pursuant to the petition shall be in the form of a decree of dissolution of marriage by reason of presumption of death.
 
-17. (1) Where the petitioner alleges that the respondent has behaved in such a way that the petitioner cannot reasonably be  expected to live with him but the parties to the marriage have lived with each other for a period or periods after the date of the occurrence of the final incident relied on by the petitioner and held by the court to support his allegation, that fact shall be disregarded in determining for the purposes of section 15(2)(c) of this Act whether the petitioner cannot reasonably be expected to live with the respondent if the length of that period or of those periods together was six months or less.
+17. (1) Where the petitioner alleges that the respondent has behaved in such a way that the petitioner cannot reasonably be expected to live with him but the parties to the marriage have lived with each other for a period or periods after the date of the occurrence of the final incident relied on by the petitioner and held by the court to support his allegation, that fact shall be disregarded in determining for the purposes of section 15(2)(c) of this Act whether the petitioner cannot reasonably be expected to live with the respondent if the length of that period or of those periods together was six months or less.
 
 (2) Inconsidering for the purposes of section 15(2) of this Act whether the period for which the respondent has deserted the petitioner or the period for which the parties to a marriage have lived apart has been continuous, no account shall be taken of any one period (not exceeding six months) or of any two or more periods (not exceeding six months in all) during which the parties resumed living with each other, but no period during which the parties lived with each other shall count as part of the period of desertion or of the period for which the parties to the marriage lived apart, as the case may be.
 

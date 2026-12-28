@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -280,7 +280,7 @@ In this Act, unless the context otherwise requires—
 
 22. Short title
 
-This Act may be cited as the Lagos International Trade Fair Complex        Management Board Act.
+This Act may be cited as the Lagos International Trade Fair Complex Management Board Act.
 
 Schedules
 

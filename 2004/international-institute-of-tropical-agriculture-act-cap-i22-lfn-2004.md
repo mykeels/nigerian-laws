@@ -1,8 +1,8 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
-1        Establishment of the Institute.
+1 Establishment of the Institute.
 
 2. Functions of the Institute.
 
@@ -46,7 +46,7 @@ An Act to establish an International Institute of Tropical Agriculture for the p
 
 [1967 o. 32. 1990 No. 45.]
 
-[24th July, 1967]                                                                                     [Commencement.]
+[24th July, 1967] [Commencement.]
 
 1. Establishment of the Institute
 
@@ -276,13 +276,13 @@ On the basis of the foregoing proposals, the membership of the Board might, for 
 
 Number of members
 
-Nigeria   ................................................................................................................ 3
+Nigeria ................................................................................................................ 3
 
 Rockefeller and Ford Foundations (1 each)................................................... 2
 
 Director of the Institute (ex-officio) ..................................................................... . 1
 
-Other Tropical African areas  ............................................................................. 3
+Other Tropical African areas ............................................................................. 3
 
 South and Southeast Asia .................................................................................. 2
 
@@ -290,7 +290,7 @@ Latin America and Caribbean ……………………………………………�
 
 At Large (Eminent Tropical Agriculture Specialists) ……………................... 2
 
-Total                         15
+Total 15
 
 It is contemplated that the numbers in the first three categories shown above would re- main constant unless it were mutually agreed to amend the articles of incorporation, bye-laws, or other basic documents. Numbers in the remaining four categories might vary from time to time depending upon the judgement of the Board as to which individuals among those who are available are likely to make the greatest contribution to the work of the Institute. An effort would be made, however, to have on the Board at all times at least one member in each of the last four categories.
 

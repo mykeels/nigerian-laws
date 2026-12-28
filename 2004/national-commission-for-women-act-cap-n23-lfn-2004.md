@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -86,7 +86,7 @@ An Act to provide for the establishment of the National Commission for Women and
 
 [1992 No. 42.]
 
-[7th December, 1989]                                                               [Commencement.]
+[7th December, 1989] [Commencement.]
 
 ### PART I
 
@@ -118,9 +118,9 @@ The objectives of the National Commission shall be to—
 
 (vi) inculcating the spirit of self-development, particularly in the fields of education, business, the arts, crafts and agriculture;
 
-(c) promote the welfare of the child and initiate  actions for the development of the child within the meaning of the  International Convention on the Rights of the Child and the National Policy on the Rights of the Child;
+(c) promote the welfare of the child and initiate actions for the development of the child within the meaning of the International Convention on the Rights of the Child and the National Policy on the Rights of the Child;
 
-(d) promote the full utilisation of women in the development of human resources and bring about their acceptance as full  participants in every phase of national development, with equal rights and corresponding obligations;
+(d) promote the full utilisation of women in the development of human resources and bring about their acceptance as full participants in every phase of national development, with equal rights and corresponding obligations;
 
 (e) promote responsible motherhood and the maternal health of women;
 
@@ -146,7 +146,7 @@ The objectives of the National Commission shall be to—
 
 (3) For the attainment of the objectives set out in section 2 of this Act, the National Advisory Council may, subject to the provisions of paragraph 6 of the Schedule to this Act, whenever it is expedient so to do, co-opt persons from Federal Ministries, Departments and other bodies to serve on the National Advisory Council.
 
-(4) The National Advisory Council shall be charged with the responsibility of advising, guiding and monitoring the activities of  the National Commission on National policies and programmes pertaining to the  objectives and functions of the National Commission and the Better Life Programme for Rural Women.
+(4) The National Advisory Council shall be charged with the responsibility of advising, guiding and monitoring the activities of the National Commission on National policies and programmes pertaining to the objectives and functions of the National Commission and the Better Life Programme for Rural Women.
 
 (5) The supplementary provisions set out in the Schedule to this Act shall have effect with respect to the proceedings of the National Advisory Council and the other matters contained therein.
 
@@ -174,7 +174,7 @@ Functions
 
 Without prejudice to the provisions of section 2 of this Act, the functions of the National Commission shall be to—
 
-(a) formulate policies and programmes, within the framework of National Development Plans, aimed at enhancing the position  and development of women in the social, economic and political context;
+(a) formulate policies and programmes, within the framework of National Development Plans, aimed at enhancing the position and development of women in the social, economic and political context;
 
 (b) promote, develop and implement income generation and employment schemes through the grant of loans, establishment of home and cottage industries and, in particular, the acquisition of skills for the improvement of arts, crafts, food processing and such other vocational training of women within the context of their assessed needs and potentials;
 
@@ -190,9 +190,9 @@ Without prejudice to the provisions of section 2 of this Act, the functions of t
 
 (e) devise ways and means of encouraging self-reliance in women;
 
-(f) co-ordinate, structure and monitor the activities of women voluntary organisations, grant appropriate aid to such women  voluntary organisations and evaluate their performance;
+(f) co-ordinate, structure and monitor the activities of women voluntary organisations, grant appropriate aid to such women voluntary organisations and evaluate their performance;
 
-(g) conduct research and formulate plans aimed at  improving the status of women and the attainment of policy objectives generally in relation to women; and
+(g) conduct research and formulate plans aimed at improving the status of women and the attainment of policy objectives generally in relation to women; and
 
 (h) carry out all other functions as are conducive to the objectives of the National Commission as stipulated in section 2 of this Act.
 
@@ -206,7 +206,7 @@ Staff of the National Commission
 
 (2) The executive chairman shall—
 
-(a) be the chief executive and accounting officer  of the National Commission; and
+(a) be the chief executive and accounting officer of the National Commission; and
 
 (b) be responsible for the day-to-day administration of the National Commission and develop ways and means of putting into effect the decisions and directions of the National Advisory Council.
 
@@ -228,7 +228,7 @@ Staff of the National Commission
 
 (3) The National Commission shall have power—
 
-(a) to employ either directly or on secondment from any public service in the Federation such number of employees as may, in  the opinion of the National Commission, be required to assist the National Commission in the discharge of any of its functions under this Act; and
+(a) to employ either directly or on secondment from any public service in the Federation such number of employees as may, in the opinion of the National Commission, be required to assist the National Commission in the discharge of any of its functions under this Act; and
 
 (b) to pay to persons so employed such remuneration (including allowances) as the National Commission may, after consultation with the Federal Civil Service Commission, determine.
 
@@ -254,13 +254,13 @@ Financial provisions
 
 (2) There shall be paid or credited to the fund established in pursuance of subsection (1) of this section—
 
-(a) such moneys as may be granted in each year to  the National Commission by the Government of the Federation;
+(a) such moneys as may be granted in each year to the National Commission by the Government of the Federation;
 
 (b) all other moneys accruing to the National Commission from any other source approved by the Federal Government and which shall be reported and accounted for.
 
 (3) The executive chairman shall prepare, not later than 30 September in each year, an estimate of the income and expenditure of the National Commission during the next succeeding year and when so prepared shall be submitted to the President.
 
-(4) The accounts of the National Commission shall be audited by an auditor appointed by the National Commission from the list  and in accordance with guidelines supplied by the Auditor-General for the Federation.
+(4) The accounts of the National Commission shall be audited by an auditor appointed by the National Commission from the list and in accordance with guidelines supplied by the Auditor-General for the Federation.
 
 11. Annual report
 
@@ -324,7 +324,7 @@ There is hereby established for each State of the Federation and the Federal Cap
 
 (1) There shall be appointed by the Governor of the State for the State Commission a Director-General who shall—
 
-(a) be the chief executive and accounting officer  of the State Commission; and
+(a) be the chief executive and accounting officer of the State Commission; and
 
 (b) have such qualifications and experience as are appropriate for a person required to perform the functions of that office under this Act.
 
@@ -352,7 +352,7 @@ There is hereby established for each State of the Federation and the Federal Cap
 
 (a) the spouse of the Minister of the Federal Capital Territory, Abuja as the chairperson; and
 
-(b) eight other persons to be appointed by the Minister of the Federal Capital Territory to cover a fair representation  of a cross-section of the Federal Capital Territory interests.
+(b) eight other persons to be appointed by the Minister of the Federal Capital Territory to cover a fair representation of a cross-section of the Federal Capital Territory interests.
 
 (3) The persons appointed under paragraph (b) of subsection (1) of this section shall hold office for a term of three years and may be re-appointed for a further term of three years.
 
@@ -366,7 +366,7 @@ There is hereby established for each State of the Federation and the Federal Cap
 
 (a) be responsible for keeping the books and proper records of the proceedings of the Federal Capital Territory Advisory Council; and
 
-(b) be the head of the secretariat of the Federal  Capital Territory Commission for Women and be responsible—
+(b) be the head of the secretariat of the Federal Capital Territory Commission for Women and be responsible—
 
 (i) for the administration thereof; and
 
@@ -374,7 +374,7 @@ There is hereby established for each State of the Federation and the Federal Cap
 
 (3) The Minister shall have power—
 
-(a) to employ either directly or on secondment from any public service in the Federation such number of employees as may, in  the opinion of the Minister, be required to assist the Federal Capital Territory Commission for Women in the discharge of any of its functions under this Act; and
+(a) to employ either directly or on secondment from any public service in the Federation such number of employees as may, in the opinion of the Minister, be required to assist the Federal Capital Territory Commission for Women in the discharge of any of its functions under this Act; and
 
 (b) to pay to persons so employed such remuneration (including allowances) as the Minister may, after consultation with the Federal Civil Service Commission, determine.
 
@@ -410,7 +410,7 @@ General
 
 20. Power of the President to give directives
 
-The President may give to the National Commission directives of a general nature with respect to any of the functions of the National Commission and it shall be duty the of the National Commission to comply with such  directives or cause them to be complied with.
+The President may give to the National Commission directives of a general nature with respect to any of the functions of the National Commission and it shall be duty the of the National Commission to comply with such directives or cause them to be complied with.
 
 21. Power of Governor, Minister, etc., to give directives
 

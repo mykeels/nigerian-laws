@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -20,7 +20,7 @@ An Act to provide among other things, for the vesting of the title of all land w
 
 [1993 No. 52.]
 
-[1st January, 1975]                                                                                [Commencement.]
+[1st January, 1975] [Commencement.]
 
 1. Vesting of ownership of lands in the Federal Government of Nigeria
 

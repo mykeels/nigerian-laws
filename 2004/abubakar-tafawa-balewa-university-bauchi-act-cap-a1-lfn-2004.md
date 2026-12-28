@@ -80,7 +80,7 @@ Third Schedule Abubakar Tafawa Balewa University, Bauchi Statute No. 1
 
 An Act to establish the Abubakar Tafawa Balewa University, Bauchi and for matters connected there with.
 
-[Commencement.]                           [1st January, 1988]
+[Commencement.] [1st January, 1988]
 
 1. Incorporation and objects of the Abubakar Tafawa Balewa University, Bauchi
 
@@ -124,7 +124,7 @@ An Act to establish the Abubakar Tafawa Balewa University, Bauchi and for matter
 
 (g) the Schools, Institutes and otherteaching and research units of the University;
 
-(h) the persons holding the officesconstituted by the First Schedule to this Actother than those mentioned  in paragraphs (a)to (c) of this subsection;
+(h) the persons holding the officesconstituted by the First Schedule to this Actother than those mentioned in paragraphs (a)to (c) of this subsection;
 
 (i) all graduates and undergraduates of theUniversity; and
 
@@ -264,7 +264,7 @@ The Council of the University shallconsist of-
 
 9. Functions of the Vice-Chancellor
 
-(1) The Vice-Chancellor shall, in relation tothe University, take precedence before all othermembers of the      University, except the Pro-Chancellor, andany other person for the time being acting asChairman of the Council.
+(1) The Vice-Chancellor shall, in relation tothe University, take precedence before all othermembers of the University, except the Pro-Chancellor, andany other person for the time being acting asChairman of the Council.
 
 (2) Subject to sections 7, 8, and 13 of thisAct, the Vice-Chancellor shall have the generalfunction, in addition to any other functionsconferred on him by this Act or otherwise, ofdirecting the activities of the University andshall be the Chief Executive and Academic Officerof the University and ex officio Chairmanof the Senate.
 
@@ -380,7 +380,7 @@ and if the Council, after consideringthe report of the investigating committee, 
 
 (4) Any person suspended pursuant to subsection(2) or (3) of this section shall be on half payand the Council shall before the expiration of aperiod of three months after the date of suchsuspension consider the case against that personand come to a decision as to-
 
-(a) whether to continue such person'ssuspension and if so, on what terms (including the proportion of his emolumentsto be paid to him); or
+(a) whether to continue such person'ssuspension and if so, on what terms (including the proportion of his emolumentsto be paid to him); or
 
 (b) whether to re-instate such person, inwhich case the Council shall restore his fullemoluments to him with effect from the date ofsuspension; or
 
@@ -436,7 +436,7 @@ Procedure for Staff Discipline
 
 (c) that the student be rusticated forsuch period as may be specified in the direction;or
 
-(d) that the student be expelled fromthe  University.
+(d) that the student be expelled fromthe University.
 
 (2) Where a direction is given under subsection(1) (c) or (d) of this sectionin respect of any student, that student may,within the prescribed period and in the prescribedmanner, appeal to the Council; and where such anappeal is brought, the Council shall, aftercausing such inquiry to be made in the matter asthe Council considers just, either confirm or setaside the direction or modify it in such manner asthe Council thinks fit.
 
@@ -506,7 +506,7 @@ A person who retires as a professorhaving served-
 
 (a) a minimum period of fifteen years asa professor in the University or continuously inthe service of a University in Nigeria up to theretiring age; and
 
-(b) who during the period of service wasabsent from the University only on approvedNational or University  assignments,
+(b) who during the period of service wasabsent from the University only on approvedNational or University assignments,
 
 shall be entitled to pension at arate equivalent to his last annual salary and suchallowances as the Council may, from time to time,determine as qualifying for pension and gratuity,in addition to any other retirement benefits towhich he may be entitled.
 
@@ -552,7 +552,7 @@ shall be entitled to pension at arate equivalent to his last annual salary and s
 
 "President" means the President of the FederalRepublic of Nigeria;
 
-"professor" means a person designated as aprofessor of the University in accordance withprovisions made in that behalfby       Statute orby regulations;
+"professor" means a person designated as aprofessor of the University in accordance withprovisions made in that behalfby Statute orby regulations;
 
 "property" includes rights, liabilities andobligations;
 
@@ -574,7 +574,7 @@ shall be entitled to pension at arate equivalent to his last annual salary and s
 
 "University" means the Abubakar Tafawa BalewaUniversity, Bauchi established under section 1 ofthis Act.
 
-(2) It is hereby declared that where in anyprovision of this Act it is laid down thatproposals are to be submitted or arecommendation  is to be made by oneauthority to another through one or moreintermediate authorities, it shall be the duty ofevery such intermediate authority to forward anyproposal or recommendation received by it inpursuance of that provision to the appropriateauthority; but any such intermediate authoritymay, if it thinks fit, forward therewith its owncomments thereon.
+(2) It is hereby declared that where in anyprovision of this Act it is laid down thatproposals are to be submitted or arecommendation is to be made by oneauthority to another through one or moreintermediate authorities, it shall be the duty ofevery such intermediate authority to forward anyproposal or recommendation received by it inpursuance of that provision to the appropriateauthority; but any such intermediate authoritymay, if it thinks fit, forward therewith its owncomments thereon.
 
 26. Short title
 
@@ -602,7 +602,7 @@ The Chancellor shall be appointed byand hold office at the pleasure of the Presi
 
 (2) Where a vacancy occurs in the post of aVice-chancellor, the Council shall—
 
-(a) advertise the vacancy  in a reputablejournal or a widely read newspaper in Nigeria,specifying-
+(a) advertise the vacancy in a reputablejournal or a widely read newspaper in Nigeria,specifying-
 
 (i) the qualities of the persons who may applyfor the post, and
 
@@ -610,7 +610,7 @@ The Chancellor shall be appointed byand hold office at the pleasure of the Presi
 
 and thereafter draw up a short listof suitable candidates for the post forconsideration;
 
-(b) constitute a Search Team consisting of-
+(b) constitute a Search Team consisting of-
 
 (i) a member of the council, who is not amember of the Senate, as Chairman;
 
@@ -618,7 +618,7 @@ and thereafter draw up a short listof suitable candidates for the post forconsid
 
 (iii) two members of Congregation who are notmembers of the council, one of whom shall be aprofessor,
 
-to identify and nominate forconsideration, suitable persons who are not likelyto apply for the post on their         ownvolition because they feel that it is not properto do so.
+to identify and nominate forconsideration, suitable persons who are not likelyto apply for the post on their ownvolition because they feel that it is not properto do so.
 
 (3) A joint Council and Senate Selection Boardconsisting of-
 
@@ -742,7 +742,7 @@ Without prejudice to the generalityof subsection (1) of section 10 of this Act-
 
 4. Transfers of functions, etc.
 
-(1) The first meeting of the Council shall beconvened by the Pro-Chancellor on such date and insuch manner as  he may determine.
+(1) The first meeting of the Council shall beconvened by the Pro-Chancellor on such date and insuch manner as he may determine.
 
 (2) The persons who were members of theProvisional Council shall be deemed to constitutethe Council until the date which the Council, asset up under the Third Schedule to this Act, shallhave been duly constituted.
 
@@ -866,7 +866,7 @@ ARTICLES
 
 (7) No election held in pursuance of thisarticle in any year if the number specified in thecertificate given in pursuance of paragraph (10)of this article does not exceed by more than onethe figure which is thrice the number of thoseelected members holding office on the date of thecertificate who do not vacate office during thatyear in pursuance of paragraph (6) of thisarticle.
 
-(8) For the avoidance of doubt, it is herebydeclared that no persons shall be precluded fromcontinuing in or taking office as an electedmember by reason only of a reduction in the totalof non-elected members occurring on  orbefore 30 April in the year in which he is tocontinue in or take office as an elected member.
+(8) For the avoidance of doubt, it is herebydeclared that no persons shall be precluded fromcontinuing in or taking office as an electedmember by reason only of a reduction in the totalof non-elected members occurring on orbefore 30 April in the year in which he is tocontinue in or take office as an elected member.
 
 (9) If so requested in writing by any fifteenmembers of the senate, the Vice-Chancellor, or inhis absence, any of the Deputy Vice-Chancellorsduly appointed by him, shall convene a meeting ofthe Senate to be held not later than tenth dayfollowing that on which the request was received.
 
@@ -896,7 +896,7 @@ ARTICLES
 
 (3) The quorum of Congregation shall beone-third (or the whole number nearest toone-third) of the total number of members ofCongregation of fifty, whichever is less.
 
-(4) A certificate signed  by theVice-Chancellor specifying-
+(4) A certificate signed by theVice-Chancellor specifying-
 
 (a) the totalnumber of members of Congregation for the purposesof any particular meeting or meetings ofCongregation; or
 
@@ -960,7 +960,7 @@ Each school shall be divided intosuch number of branches as may be prescribed.
 
 (d) the persons severally in charge ofthe departments of the school;
 
-(e) such of the teachers assigned to theschool and having the prescribed qualifications asthe Board may     determine; and
+(e) such of the teachers assigned to theschool and having the prescribed qualifications asthe Board may determine; and
 
 (f) such persons, whether or not membersof the University, as the Board may determine withthe general or special approval of the Senate.
 
@@ -1038,11 +1038,11 @@ Recommendations for the creation ofposts other than those mentioned in article I
 
 (5) Allappointments to senior library posts shall be madein the same way as equivalent appointments in theacademic cadre and for all such posts other thanthat of the librarian, the librarian shall be amember of the Selection Board.
 
-(6) Boards ofSelection may interview candidates directly orconsider the reports of specialist interviewingpanels and shall    in addition, inthe case of professorships, associateprofessorships, readership or equivalent posts,consider the reports of external assessorsrelevant to the area in which the appointment isbeing considered.
+(6) Boards ofSelection may interview candidates directly orconsider the reports of specialist interviewingpanels and shall in addition, inthe case of professorships, associateprofessorships, readership or equivalent posts,consider the reports of external assessorsrelevant to the area in which the appointment isbeing considered.
 
 14. Appointment of Administrative andProfessional staff
 
-(1) The administrative and  professional staff other than principal officers,shall be appointed by the Council or on its behalfby the Vice – Chancellor or the Registrar inaccordance with the delegation of any powers madeby the Council in that behalf.
+(1) The administrative and professional staff other than principal officers,shall be appointed by the Council or on its behalfby the Vice – Chancellor or the Registrar inaccordance with the delegation of any powers madeby the Council in that behalf.
 
 (2) In the case of administrative staff whohave close and important contacts with academicstaff, there shall be Senate participation in theprocess of selection.
 

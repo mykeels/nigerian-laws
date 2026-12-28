@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -12,9 +12,9 @@ INTERNATIONAL CENTRE FOR SETTLEMENT OF INVESTMENT
 
 DISPUTES (ENFORCEMENT OF AWARDS) ACT
 
-An  Act  to  provide  for  the  enforcement  in  Nigeria  of  an  award  by  the  International  Centre for  Settlement  of  Investment  Disputes.
+An Act to provide for the enforcement in Nigeria of an award by the International Centre for Settlement of Investment Disputes.
 
-[29th November, 1967]                [Commencement.]
+[29th November, 1967] [Commencement.]
 
 1. Award of I.C.S.I. disputes to have effect as award in final judgment of Supreme Court
 
@@ -28,7 +28,7 @@ This Act may be cited as the International Centre for Settlement of Investment D
 
 ________________
 
-INTERNATIONAL CENTRE FOR SETTLEMENT OF  INVESTMENT
+INTERNATIONAL CENTRE FOR SETTLEMENT OF INVESTMENT
 
 DISPUTES (ENFORCEMENT OF AWARDS) ACT
 

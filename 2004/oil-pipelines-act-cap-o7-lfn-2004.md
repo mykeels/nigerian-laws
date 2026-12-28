@@ -1,4 +1,4 @@
-# 
+#
 
 Arrangement of Sections
 
@@ -196,7 +196,7 @@ Permit to Survey
 
 (4) If the Minister refuses to grant the permit to survey he shall notify the applicant in writing of such refusal and the reasons therefore.
 
-5. (1  A permit to survey shall entitle the holder, subject to the section 6 of this Act, to enter together with his officers, agents, workmen and other servants and with any necessary equipment or vehicles, on any land upon the route specified in the permit or reasonably close to such route for the following purposes -
+5. (1 A permit to survey shall entitle the holder, subject to the section 6 of this Act, to enter together with his officers, agents, workmen and other servants and with any necessary equipment or vehicles, on any land upon the route specified in the permit or reasonably close to such route for the following purposes -
 
 (a) tosurvey and take levels of the land;
 

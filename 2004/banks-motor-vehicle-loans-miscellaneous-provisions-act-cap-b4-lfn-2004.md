@@ -30,7 +30,7 @@ CITATION
 
 An Act to prohibit the sale, disposal or parting with possession of a motor vehicle on which a bank loan is still outstanding and to require the licensing authority to enter all particulars on the loan in the register.
 
-COMMENCEMENT:  4thApril, 1979
+COMMENCEMENT: 4thApril, 1979
 
 Offences and penalty for unauthorized sale of a motor vehicle on which a loan is outstanding
 

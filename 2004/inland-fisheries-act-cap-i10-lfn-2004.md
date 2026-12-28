@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -40,7 +40,7 @@ INLAND FISHERIES ACT
 
 An Act to provide for the licensing of fishing craft and the regulation of fishing on the inland waters of Nigeria and for matters connected therewith.
 
-[28th December, 1992]                                                               [Commencement.]
+[28th December, 1992] [Commencement.]
 
 1. Licensing of fishing craft
 

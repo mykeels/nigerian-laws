@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -16,7 +16,7 @@ ARMED FORCES COPMFORT FUND
 
 An Act to establish the Armed Forces Comfort Fund primarily for the provisions of comfort and relief to the members of the Armed Forces.
 
-[Commencement.]                      [29th December, 1971]
+[Commencement.] [29th December, 1971]
 
 1. Establishment of the Armed Forces Comfort Fund
 

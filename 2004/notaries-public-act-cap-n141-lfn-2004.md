@@ -34,7 +34,7 @@ ARRANGEMENT OF SECTIONS
 
 16. Offences.
 
-17. Notaries ex officio.
+17. Notaries ex officio.
 
 18. Jurat to state where oath is taken.
 
@@ -58,7 +58,7 @@ NOTARIES PUBLIC ACT
 
 An Act to provide for the appointment of notaries public, and their registration and to regulate the duties of the office of Notary Public.
 
-[1st October, 1936]             [Commencement.]
+[1st October, 1936] [Commencement.]
 
 1. Short title
 
@@ -66,7 +66,7 @@ This Act may be cited as the Notaries Public Act.
 
 2. Appointment of notaries
 
-(1) The Chief Justice of  Nigeria may appoint any fit and proper person being a legal practitioner to be a notary public for Nigeria (in this Act referred to as a "notary" or as a "notary public").
+(1) The Chief Justice of Nigeria may appoint any fit and proper person being a legal practitioner to be a notary public for Nigeria (in this Act referred to as a "notary" or as a "notary public").
 
 (2) A notary appointed by the Chief Justice of Nigeria shall perform the same duties and exercise the same functions as a notary in England.
 
@@ -78,7 +78,7 @@ A notary before being admitted to and entering on the duties of his office shall
 
 (1) The Chief Registrar of the Supreme Court shall keep a register in which he shall enter the name and address of every person who shall be appointed to the office of notary and the date of his appointment and admission.
 
-(2) Every person appointed by the Chief Justice of  Nigeria as a notary and whose name is entered in the register shall be entitled to a certificate to the effect that he has been registered as a notary public for Nigeria.
+(2) Every person appointed by the Chief Justice of Nigeria as a notary and whose name is entered in the register shall be entitled to a certificate to the effect that he has been registered as a notary public for Nigeria.
 
 (3) It shall be the duty of all notaries to inform the Chief Registrar of any changes in their address.
 
@@ -88,7 +88,7 @@ A notary before being admitted to and entering on the duties of his office shall
 
 (2) Any such fees received by a Government officer for the discharge of notarial duties shall form part of the Consolidated Revenue Fund of the Federation and be paid by that officer into the Treasury.
 
-(3) The Chief Justice of  Nigeria may by order, alter or revoke the fees prescribed in the Second Schedule to this Act and may specify the fee which may be charged in respect of any notarial act not specifically mentioned in the said Schedule.
+(3) The Chief Justice of Nigeria may by order, alter or revoke the fees prescribed in the Second Schedule to this Act and may specify the fee which may be charged in respect of any notarial act not specifically mentioned in the said Schedule.
 
 6. Notaries to be officers of the Supreme Court
 
@@ -118,9 +118,9 @@ The names and particulars of all persons who are enrolled on the roll of court k
 
 12. Register to be revised
 
-(1) Where the Chief Registrar of the Supreme Court has reason to believe that a notary, whose name is on the register kept under this Act, has left Nigeria and is not returning to Nigeria or is dead, he shall publish in the Federal Gazette a notice to the effect that unless the said notary shall show cause to the contrary his name will be removed from the register on a date to be specified in the notice, not being less than three months from the date of the notice, and on the specified date, if cause has not been shown to the contrary the Chief Registrar shall remove the name of the said notary from the register.
+(1) Where the Chief Registrar of the Supreme Court has reason to believe that a notary, whose name is on the register kept under this Act, has left Nigeria and is not returning to Nigeria or is dead, he shall publish in the Federal Gazette a notice to the effect that unless the said notary shall show cause to the contrary his name will be removed from the register on a date to be specified in the notice, not being less than three months from the date of the notice, and on the specified date, if cause has not been shown to the contrary the Chief Registrar shall remove the name of the said notary from the register.
 
-(2) After a name has been removed from the register the Chief Registrar of the Supreme Court shall, if possible, inform the notary by notice sent to the address of the notary, that his name has been removed from the register and the date of such removal.
+(2) After a name has been removed from the register the Chief Registrar of the Supreme Court shall, if possible, inform the notary by notice sent to the address of the notary, that his name has been removed from the register and the date of such removal.
 
 13. Where notary refuses to act
 
@@ -132,7 +132,7 @@ Provided that before applying for such order such person shall cause reasonable 
 
 (3) Upon receipt of any such application, the Judge to whom the application is being made may require the notary public refusing to act either to record in writing his reasons for so refusing to act or to attend in person and give his reasons and any other person who is interested shall be entitled to be heard by the Judge.
 
-(4) The High Court to which an application may be made under this section shall be the High Court having jurisdiction in that part of the Federation where the refusal in respect of which the application is made took place.
+(4) The High Court to which an application may be made under this section shall be the High Court having jurisdiction in that part of the Federation where the refusal in respect of which the application is made took place.
 
 (5) The Chief Judge of a State or of the Federal Capital Territory, Abuja may make rules for regulating the practice in respect of appeals under this section.
 
@@ -148,13 +148,13 @@ Any notary public or other person who wilfully certifies or propounds any false 
 
 Any person who is suspended from practicing as a notary or whose name is not on the register as a notary who makes, does, exercises or performs any act, matter or thing appertaining or belonging to the office, function or practice of a notary public or who being suspended from practicing as a notary purports to act in any capacity as a notary public is guilty of an offence and liable on summary conviction to a fine of N100 or to imprisonment for a term of four months.
 
-17. Notaries ex officio
+17. Notaries ex officio
 
-(1) All magistrates and also the collectors of customs and excise at the ports in Nigeria shall ex officio be notaries public:
+(1) All magistrates and also the collectors of customs and excise at the ports in Nigeria shall ex officio be notaries public:
 
 Provided that a collector of customs and excise shall only exercise the duties of a notary in respect of minuting or noting or extending ships' protests and such collectors shall not exercise any of these duties at any part at which a notary appointed by the Chief Justice of Nigeria is available.
 
-(2) All ex-officio notaries shall use a seal bearing thereon the name of their offices and in addition the words "Notary ex officio".
+(2) All ex-officio notaries shall use a seal bearing thereon the name of their offices and in addition the words "Notary ex officio".
 
 18. Jurat to state where oath is taken
 
@@ -166,17 +166,17 @@ No notary shall exercise any of his powers as a notary in any proceedings or mat
 
 20. Special exemption of notaries appointed by the Master of Faculties
 
-(1) Any person who by virtue of a faculty granted by the Master of Faculties in England is authorised to act as a notary public in Nigeria may act as a notary public in any part of Nigeria and sections 2 to 12 and 16 to 19 inclusive of this Act shall not apply to any such person.
+(1) Any person who by virtue of a faculty granted by the Master of Faculties in England is authorised to act as a notary public in Nigeria may act as a notary public in any part of Nigeria and sections 2 to 12 and 16 to 19 inclusive of this Act shall not apply to any such person.
 
 (2) The Chief Registrar of the Supreme Court shall enter in a separate part of the register kept by him in accordance with section 4 of this Act, the name of any person who by virtue of a faculty granted by the Master of Faculties in England is authorised to act as a notary public in Nigeria or any part thereof and who has complied with the provisions of subsection (3) of this section.
 
 (3) Any person who desires to be enrolled under this section of this Act shall make application in writing to the Chief Registrar and shall produce to him his notarial faculty duly registered and subscribed by the Clerk of the Crown in Chancery.
 
-(4) The Chief Registrar shall remove from the register aforesaid the name of any notary whose name has been struck off the roll of notaries public by the Court of Faculties.
+(4) The Chief Registrar shall remove from the register aforesaid the name of any notary whose name has been struck off the roll of notaries public by the Court of Faculties.
 
 21. Transitional provisions
 
-As from the 1st of January, 1956, all notaries who immediately before that date were entered in the register of notaries kept by the Chief Registrar of the Supreme Court established under the Supreme Court Act shall be deemed to have been entered in the register to be kept by the Chief Registrar of the Supreme Court under section 4 of this Act.
+As from the 1st of January, 1956, all notaries who immediately before that date were entered in the register of notaries kept by the Chief Registrar of the Supreme Court established under the Supreme Court Act shall be deemed to have been entered in the register to be kept by the Chief Registrar of the Supreme Court under section 4 of this Act.
 
 [L.N. 107 of 1955. Cap. 211 of 1948 Edition.]
 
@@ -186,7 +186,7 @@ FIRST SCHEDULE [Section 3.]
 
 Oath of Office
 
-I, A.B., do swear, that I will faithfully exercise the office of a notary public;  I will faithfully make contracts or instruments for or between any party or parties requiring the same, and 1 will not add or diminish anything without the knowledge and consent of such party or parties that may alter the substance of the fact; I will not make or attest any act, contract or instrument in which I shall know there is violence or fraud; and in all things 1 will act uprightly and justly in the business of notary public according to the best of my skill and ability.
+I, A.B., do swear, that I will faithfully exercise the office of a notary public; I will faithfully make contracts or instruments for or between any party or parties requiring the same, and 1 will not add or diminish anything without the knowledge and consent of such party or parties that may alter the substance of the fact; I will not make or attest any act, contract or instrument in which I shall know there is violence or fraud; and in all things 1 will act uprightly and justly in the business of notary public according to the best of my skill and ability.
 
 So help me God.
 

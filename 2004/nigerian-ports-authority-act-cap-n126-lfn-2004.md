@@ -1,8 +1,8 @@
-# 
+#
 
 Arrangement of Sections
 
-### Part I: Establishment, etc. of the Nigerian Ports Authority and its Governing Board
+### Part I: Establishment, etc. of the Nigerian Ports Authority and its Governing Board
 
 1.
 
@@ -42,7 +42,7 @@ Powers of the Authority.
 
 Power to act through officer or agent, etc.
 
-### Part III: Staff
+### Part III: Staff
 
 10.
 
@@ -56,7 +56,7 @@ Other staff of the Authority, etc.
 
 Service in the Authority to be pensionable.
 
-### Part IV: Financial Provisions
+### Part IV: Financial Provisions
 
 13.
 
@@ -134,7 +134,7 @@ Compensation for damages.
 
 Power to declare places, etc. as ports, their limits and approaches.
 
-### Part  VII: Regulation of Ports
+### Part VII: Regulation of Ports
 
 31.
 
@@ -144,7 +144,7 @@ Power to appoint harbour master.
 
 Power of Authority to make port regulations.
 
-### Part VIII:  Regulation of Piers in Ports
+### Part VIII: Regulation of Piers in Ports
 
 33.
 
@@ -180,7 +180,7 @@ Authority to set apart customs area.
 
 Power of the Authority to make bye-laws for control, etc. of wharves.
 
-### Part  X: Pilotage
+### Part X: Pilotage
 
 41.
 
@@ -242,7 +242,7 @@ Liability of the master or owner in the case of a ship under pilotage.
 
 Limitation of pilot's liability when bond is given.
 
-### Part  XI: Dues and Rate
+### Part XI: Dues and Rate
 
 56.
 
@@ -302,7 +302,7 @@ Power of authority to sell if rates not paid or lien not discharged.
 
 70.
 
-Application of proceeds of sale.
+Application of proceeds of sale.
 
 71.
 
@@ -318,7 +318,7 @@ Weight and measuring of goods in case of dispute.
 
 74.
 
-Payment of expenses of weighting and measuring.
+Payment of expenses of weighting and measuring.
 
 75.
 
@@ -330,7 +330,7 @@ Clearance to e withheld until dues or rates are paid.
 
 77.
 
-Authority may recover dues, rates, etc., by suit.
+Authority may recover dues, rates, etc., by suit.
 
 78.
 
@@ -344,7 +344,7 @@ Exemptions from provisions of this Part.
 
 Application of this Part to Government goods.
 
-### Part XII: Liability of the Authority
+### Part XII: Liability of the Authority
 
 81.
 
@@ -412,7 +412,7 @@ Stay of arrest. in certain cases.
 
 Representation of Authority at hearing of Suit.
 
-### Part  XIV: Offences
+### Part XIV: Offences
 
 97.
 
@@ -470,7 +470,7 @@ Application of sections 98, 99 and 100 of Code.
 
 Behaviour of employees of the Authority.
 
-### Part  XV: Miscellaneous Provisions
+### Part XV: Miscellaneous Provisions
 
 111.
 
@@ -566,11 +566,11 @@ COMMENCEMENT
 
 10th May 1999
 
-The Federal Military Government hereby decrees as follows:-
+The Federal Military Government hereby decrees as follows:-
 
-### Part I: Establishment, etc. of the Nigerian Ports Authority and its Governing Board
+### Part I: Establishment, etc. of the Nigerian Ports Authority and its Governing Board
 
-l. (1) There is hereby established an authority to be known as the Nigerian Ports Authority (in this Decree referred to as "the  Authority").
+l. (1) There is hereby established an authority to be known as the Nigerian Ports Authority (in this Decree referred to as "the Authority").
 
 (2) TheAuthority -
 
@@ -614,7 +614,7 @@ l. (1) There is hereby established an authority to be known as the Nigerian Port
 
 6. (1) A member of the Board who is directly or indirectly interested in any matter being deliberated on by the Board or is interested in any contract made or proposed to be made by Authority shall, as soon as possible after the relevant facts have come to his knowledge, disclose the nature of his interest at a meeting of the Board.
 
-(2   A disclosure under subsection (1) of this section shall be recorded in the minutes of meetings of the Board and the member shall -
+(2 A disclosure under subsection (1) of this section shall be recorded in the minutes of meetings of the Board and the member shall -
 
 (a) not,after the disclosure, take part in any deliberation or decision of the Board; and
 
@@ -622,7 +622,7 @@ l. (1) There is hereby established an authority to be known as the Nigerian Port
 
 with regard to the subject matter in respect of which his interest is so disclosed
 
-### Part II: Functions and Powers
+### Part II: Functions and Powers
 
 7. The functions of the Authority shall be to –
 
@@ -712,7 +712,7 @@ with regard to the subject matter in respect of which his interest is so disclos
 
 9. The Authority may perform or exercise any of its functions or powers under this Decree, other than the power to regulations, through an officer or agent of the Authority or any other person authorised by the Authority in that behalf.
 
-### Part III: Staff
+### Part III: Staff
 
 10. (l) There shall be, for the Authority, a Managing Director to be appointed by the Head of State, Commander-in- Chief of the Armed 'Forces.
 
@@ -760,7 +760,7 @@ with regard to the subject matter in respect of which his interest is so disclos
 
 (4) Subject to subsection (2) of this section, the Pensions Act shall in its application by virtue of this section to any have effect as if the office were in the civil service of Federation within the meaning of the Constitution of the Federal Republic of Nigeria.
 
-### Part IV: Financial Provisions
+### Part IV: Financial Provisions
 
 13. The Authority shall maintain a fund which shall consist of –
 
@@ -822,7 +822,7 @@ with regard to the subject matter in respect of which his interest is so disclos
 
 (2) TheAuthority shall not accept any gift if the conditions attached by the person or organisation making the gift are inconsistent with the functions of the Authority under this Decree.
 
-### Part V: Provisions Relating to Land
+### Part V: Provisions Relating to Land
 
 24. (1) When there is any hindrance to the acquisition by the Authority of any land or building required for carrying into effect any of the provisions of this Decree, the Head of state, Commander-in-Chief of the Armed Forces may –
 
@@ -900,7 +900,7 @@ with regard to the subject matter in respect of which his interest is so disclos
 
 (g) regulatingthe use of fires and lights and the signals to be used, and measures to be taken, by day and by night, in case of fire in a port;
 
-(h   enforcingand regulating the use of navigating lights or signals and of signal lights by ships;
+(h enforcingand regulating the use of navigating lights or signals and of signal lights by ships;
 
 (i) regulating the flags and signals to be used by ships arriving at, lying in and departing from a port;
 
@@ -910,11 +910,11 @@ with regard to the subject matter in respect of which his interest is so disclos
 
 (1) prohibitingchipping, scaling or noisy repairs on ships, except at such anchorage, or places and at such times as may be prescribed or as the harbour master may appoint;
 
-(m  prohibitingor regulating the erection, maintenance and working of fishing stakes, prescribing the nature of the nets or stakes which may be used, and providing for the licensing of persons authorised to erect and maintain fishing stakes and nets, and prescribing the fees which shall be paid for the licence;
+(m prohibitingor regulating the erection, maintenance and working of fishing stakes, prescribing the nature of the nets or stakes which may be used, and providing for the licensing of persons authorised to erect and maintain fishing stakes and nets, and prescribing the fees which shall be paid for the licence;
 
 (n) regulating,whether by way of prohibition or otherwise, the floating of timber, casks or other objects in any port or in the approach to any port and the casting or depositing of any dead body, ballast, rubbish, or other thing into any port or in the approach to any port in contravention of this Decree and for the redemption on payment of expenses and a penalty, within a time limit to be fixed, of anything forfeited;
 
-(o   providingfor the forfeiture of anything found in port or in the approach to any port in contravention of Decree;
+(o providingfor the forfeiture of anything found in port or in the approach to any port in contravention of Decree;
 
 (p) prescribingthe duties of masters of ships carrying gunpowder or other explosive or dangerous cargo, and of persons engaged in or supervising the shipping, unshipping, landing and transporting of the cargo;
 
@@ -984,7 +984,7 @@ with regard to the subject matter in respect of which his interest is so disclos
 
 (h) generallyfor giving effect to the provisions and purposes of this Part of this Decree.
 
-(2   For the breach of any regulation made under this section, the Authority may prescribe, as a penalty, a fine not exceeding N5000 and, in the case of continuous breach, a further fine not exceeding N 500 a day for every day after the first day which the breach continues or a term of imprisonment not exceeding 12 months or both such fine and imprisonment.
+(2 For the breach of any regulation made under this section, the Authority may prescribe, as a penalty, a fine not exceeding N5000 and, in the case of continuous breach, a further fine not exceeding N 500 a day for every day after the first day which the breach continues or a term of imprisonment not exceeding 12 months or both such fine and imprisonment.
 
 38. The provisions of this Part of this Decree, excluding the provision of sections 34(1) and 37(2) of this Decree, shall bind the State.
 
@@ -1008,7 +1008,7 @@ with regard to the subject matter in respect of which his interest is so disclos
 
 (d) the exclusion and removal from the premises of the -Authority of idle and disorderly or other persons and trespassers;
 
-(e   regulatingthe conduct of persons employed wharves and premises vested in or in the possession of the Authority;
+(e regulatingthe conduct of persons employed wharves and premises vested in or in the possession of the Authority;
 
 (f) regulatingany ferry service maintained by the Authority;
 
@@ -1018,9 +1018,9 @@ with regard to the subject matter in respect of which his interest is so disclos
 
 (2) For the breach of any regulation made under subsection (1) of this section, the Authority may prescribe, as a penalty, a fine not exceeding N5000 and, where the breach is a continuous breach, a further fine not exceeding N500 for every day after the first day during which the breach continues or imprisonment for a term not exceeding 6 months or both such fine and imprisonment.
 
-(3   The Authority shall keep at its office in each port a copy of the bye-laws made under this section which are for the time being in force and shall allow any person to inspect it, without the payment of a fee, at all reasonable times.
+(3 The Authority shall keep at its office in each port a copy of the bye-laws made under this section which are for the time being in force and shall allow any person to inspect it, without the payment of a fee, at all reasonable times.
 
-### Part  X: Pilotage
+### Part X: Pilotage
 
 41. (1) The Minister may, by order in the Gazette, establish a pilotage district -
 
@@ -1504,7 +1504,7 @@ remain unpaid, the Authority may cause the ship or tackle, approach and furnitur
 
 (a) by the failure of a ship, vehicle or train to start on a journey; or
 
-(b     by the late starting or late arrival of a ship, vehicle, or train,
+(b by the late starting or late arrival of a ship, vehicle, or train,
 
 arising from any cause whatsoever.
 
@@ -1616,7 +1616,7 @@ be liable to damages beyond the amount of N10,000 multiplied by the number of Au
 
 (a) determinethe amount of the liability of the Authority and distribute that amount rateably among the several claimants;
 
-(b   stay any proceeding pending in any other court in relation to the same matter; and
+(b stay any proceeding pending in any other court in relation to the same matter; and
 
 (c) proceedin such manner and subject to such direction as to-
 
@@ -1756,7 +1756,7 @@ is guilty of an offence and liable on conviction to a fine of N 10,000.
 
 (e) Offences by employees of the Authority
 
-108   An employee of the Authority who, with intent to defraud, demands or receives from any person liable to pay any dues or rates imposed under the provisions of this Decree, in respect of any matter, any greater or lesser amount than is authorised to be levied by the regulations for the time being in force in respect of that matter, is guilty of an offence and liable on conviction to a fine of N10,000 or imprisonment for a term not exceeding 12 months or to both such fine and imprisonment.
+108 An employee of the Authority who, with intent to defraud, demands or receives from any person liable to pay any dues or rates imposed under the provisions of this Decree, in respect of any matter, any greater or lesser amount than is authorised to be levied by the regulations for the time being in force in respect of that matter, is guilty of an offence and liable on conviction to a fine of N10,000 or imprisonment for a term not exceeding 12 months or to both such fine and imprisonment.
 
 109. Employees of the Authority shall be deemed to be persons employed in the public service of the Federation for the purpose of sections 98, 99 and 100 of the Criminal Code.
 
@@ -1766,7 +1766,7 @@ is guilty of an offence and liable on conviction to a fine of N 10,000.
 
 (b) in any other case, to a fine not exceeding N10,000.
 
-### Part XV: Miscellaneous Provisions
+### Part XV: Miscellaneous Provisions
 
 111. The provisions of -
 
@@ -1780,7 +1780,7 @@ shall not apply to any land for the time being vested in, leased out by or in th
 
 112. Notwithstanding the provisions of any enactment or law, a wharf vested in or in the possession of the Authority shall not be regarded as hereditament or tenement to be valued for rating purposes, and the Authority shall not pay any rates under any enactment or law in respect of the wharf or any property situated thereon.
 
-113   Nothing in this Decree shall be deemed to derogate from the powers conferred on any person under the customs laws as defined in the Customs and Excise Management Act.
+113 Nothing in this Decree shall be deemed to derogate from the powers conferred on any person under the customs laws as defined in the Customs and Excise Management Act.
 
 114. The owner of every ship intending to enter any port in Nigeria for any purpose whatsoever shall, not later than 30 days before the departure of the ship for Nigeria, furnish to the Authority a statement in writing setting, out the following matters, that is-
 
@@ -1802,7 +1802,7 @@ shall not apply to any land for the time being vested in, leased out by or in th
 
 116. Except with the prior approval of the Authority, no ship shall enter a port or an approach to a port in Nigeria except as may be permitted by and in accordance with the terms of an entry issued by the Authority in respect of that ship.
 
-117   Notwithstanding anything contained in this Decree, the Authority may, if satisfied that the circumstances of the case so require, at any time alter the date allocated for the entry of any ship into any port or any approach to a port in Nigeria and shall by such means as it may deem convenient notify the owner or agent of the owner of the ship of the alteration.
+117 Notwithstanding anything contained in this Decree, the Authority may, if satisfied that the circumstances of the case so require, at any time alter the date allocated for the entry of any ship into any port or any approach to a port in Nigeria and shall by such means as it may deem convenient notify the owner or agent of the owner of the ship of the alteration.
 
 118. The Authority shall, from time to time, publish in the Gazette and in such other manner as it may deem necessary the estimated date of arrival of any ship in Nigeria, the port allocated for that ship and the berth at which the ship may discharge cargo.
 
@@ -1956,7 +1956,7 @@ Miscellaneous
 
 6. The fixing of the seal of the Authority shall be authentically by the signature of the Chairman or any other person generally or specifically authorised by the Board to act for that purpose and that of the Managing Director.
 
-7      Any contract or instrument which, if made by a person not being a body corporate, would not be required to be under seal may be made or executed on behalf of the Authority by the Managing Director or by any other person generally or specially authorised by the Board to act for that purpose.
+7 Any contract or instrument which, if made by a person not being a body corporate, would not be required to be under seal may be made or executed on behalf of the Authority by the Managing Director or by any other person generally or specially authorised by the Board to act for that purpose.
 
 8. Any document purporting to be a contract, instrument or other document duly signed or sealed on behalf of the Authority shall be received in evidence and shall, unless the contrary is proved, be presumed without further proof to have been so signed or sealed.
 
@@ -2242,7 +2242,7 @@ Plan No. NLDC 420
 
 (67) No. 7A Child Avenue, Apapa.
 
-(68    No. 7B Child Avenue, Apapa.
+(68 No. 7B Child Avenue, Apapa.
 
 Barthurst Road.
 
@@ -2428,7 +2428,7 @@ Additional Land for Lighter Terminal, Onne
 
 Address of Property
 
-Purchase Instrument
+Purchase Instrument
 
 (7)
 

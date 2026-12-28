@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENTOF SECTUIONS
 
@@ -842,7 +842,7 @@ RULES
 
 underparagraph 2 of the Second Schedule
 
-[19thMarch, 1993]                              [Commencement]
+[19thMarch, 1993] [Commencement]
 
 1. Reference to the Tribunal
 

@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -28,13 +28,13 @@ ARRANGEMENT OF SECTIONS
 
 10. Secretary and other staff of the Mortgage Bank.
 
-### PART IV -  Capital of the Bank, etc.
+### PART IV - Capital of the Bank, etc.
 
 11. Capital.
 
 12. General reserve fund.
 
-### PART V -  FinancialProvisions
+### PART V - FinancialProvisions
 
 13. Borrowing powers.
 
@@ -70,7 +70,7 @@ FEDERAL MORTGAGE BANK OF NIGERIA ACT
 
 An Act to establish the Federal Mortgage Bank of Nigeria to provide long-term credit facilities to mortgage institutions in Nigeria and encourage and promote the development of mortgage institutions at the rural, local, State and Federal levels.
 
-August, 1993]                                             [Commencement. ]
+August, 1993] [Commencement. ]
 
 ### PART I
 
@@ -118,7 +118,7 @@ Establishment of the Federal Mortgage Bank of Nigeria and its Board of Directors
 
 (a) he resigns as a member by notice in writing under his hand addressed to the Minister; or
 
-(b) he becomes bankrupt, suspends payment of his debts or compounds with his creditors;            or
+(b) he becomes bankrupt, suspends payment of his debts or compounds with his creditors; or
 
 (c) he is convicted of an offence involving dishonesty or fraud; or
 
@@ -144,7 +144,7 @@ Functions and Powers
 
 The functions of the Mortgage Bank shall be to-
 
-(a) provide long-term credit facilities to mortgage institutions in Nigeria at such rates and  such terms as may be determined by the Board in accordance with the policy directed by the Federal Government, being rates and terms designed to enable the mortgage institutions to grant comparable facilities to Nigerian individuals desiring to acquire houses of their own;
+(a) provide long-term credit facilities to mortgage institutions in Nigeria at such rates and such terms as may be determined by the Board in accordance with the policy directed by the Federal Government, being rates and terms designed to enable the mortgage institutions to grant comparable facilities to Nigerian individuals desiring to acquire houses of their own;
 
 (b) license and encourage the emergence and growth of the required number of viable secondary mortgage institutions to service the need of housing delivery in all parts of Nigeria;
 
@@ -152,27 +152,27 @@ The functions of the Mortgage Bank shall be to-
 
 (d) supervise and control the activities of mortgage institutions in Nigeria;
 
-(e) collect, manage and administer the National Housing Fund in accordance with the  provisions of the National Housing Fund Act;
+(e) collect, manage and administer the National Housing Fund in accordance with the provisions of the National Housing Fund Act;
 
-(f) do anything and enter into any transaction which in the opinion of the Board is necessary to  ensure the proper performance of its functions under this Act.
+(f) do anything and enter into any transaction which in the opinion of the Board is necessary to ensure the proper performance of its functions under this Act.
 
 6. Powers of the Mortgage Bank
 
 (1) Without prejudice to the generality of section 5 of this Act, the Mortgage Bank shall have power to-
 
-(a) accept deposits and savings from mortgage institutions and other institutional   depositors;
+(a) accept deposits and savings from mortgage institutions and other institutional depositors;
 
-(b) issue its own securities, including debentures and bonds under Federal Government  guarantees and issue promissory notes and other bills of exchange for the purpose of raising funds from financial institutions;
+(b) issue its own securities, including debentures and bonds under Federal Government guarantees and issue promissory notes and other bills of exchange for the purpose of raising funds from financial institutions;
 
-(c) establish a sinking fund for the redemption of securities by the Mortgage Bank and  provide for contributions by it to the sinking fund;
+(c) establish a sinking fund for the redemption of securities by the Mortgage Bank and provide for contributions by it to the sinking fund;
 
-(d) carry out research aimed at improving housing patterns and standards in both urban  and rural areas of Nigeria;
+(d) carry out research aimed at improving housing patterns and standards in both urban and rural areas of Nigeria;
 
-(e) carry out research on mortgage finance activities and the building construction industry  in Nigeria;
+(e) carry out research on mortgage finance activities and the building construction industry in Nigeria;
 
 (f) organise and operate, in collaboration with reputable insurance companies, a mortgage protection system designed to guarantee liquidity to mortgage institutions as well as afford them the opportunity of having liberal premium terms; and
 
-(g) do anything and enter into any transaction which in its opinion is necessary to ensure   the proper performance of its functions under this Act.
+(g) do anything and enter into any transaction which in its opinion is necessary to ensure the proper performance of its functions under this Act.
 
 (2) The liability of the Mortgage Bank, which may be incurred in connection with the exercise of the Mortgage Bank's powers under subsection (1) of this section, shall be re-discountable with the Central Bank of Nigeria.
 
@@ -194,7 +194,7 @@ The Board shall, subject to the general direction of the Minister, be responsibl
 
 (g) appointing and approving fees for external auditors; and
 
-(h) carrying out such other activities connected with or incidental to the other functions of  the Board.
+(h) carrying out such other activities connected with or incidental to the other functions of the Board.
 
 8. Powers of the Board
 
@@ -202,9 +202,9 @@ The Board shall have power-
 
 (a) to acquire offices and other premises for the use of the Mortgage Bank;
 
-(b) to fix terms and conditions of service including remuneration of the employees of the  Mortgage Bank;
+(b) to fix terms and conditions of service including remuneration of the employees of the Mortgage Bank;
 
-(c) establish such zonal and other branches of the Mortgage Bank as it may deem necessary  for the proper performance of its functions; and
+(c) establish such zonal and other branches of the Mortgage Bank as it may deem necessary for the proper performance of its functions; and
 
 (d) to do such other things as are necessary for the successful performance of its functions under this Act.
 
@@ -282,7 +282,7 @@ Financial Provisions
 
 (1) Without prejudice to section 13 of this Act, the Mortgage Bank shall maintain a fund which shall consist of-
 
-(a) such sums as may, from time to time, be provided by the Federal Government for the  purpose of this section by way of grant or loan or otherwise;
+(a) such sums as may, from time to time, be provided by the Federal Government for the purpose of this section by way of grant or loan or otherwise;
 
 (b) such sums as may be paid to the Mortgage Bank in the course of its operations;
 
@@ -300,15 +300,15 @@ The Mortgage Bank may, from time to time, apply the proceeds of the fund establi
 
 (a) to the cost of administration of the Mortgage Bank;
 
-(b) to paying or reimbursing members of the Board or of any committee set up by the  Board for expenses as may be expressly authorised by the Board;
+(b) to paying or reimbursing members of the Board or of any committee set up by the Board for expenses as may be expressly authorised by the Board;
 
-(c) to the payment of the salaries, fees or other remuneration, allowances, pensions and  gratuities payable to the officers and other employees of the Mortgage Bank;
+(c) to the payment of the salaries, fees or other remuneration, allowances, pensions and gratuities payable to the officers and other employees of the Mortgage Bank;
 
 (d) for the maintenance of any property vested in the Mortgage Bank;
 
 (e) to the payment of all expenses incurred on behalf of the Mortgage Bank; and
 
-(f) to and in connection with performing all or any of the functions of the Mortgage Bank  and the Board.
+(f) to and in connection with performing all or any of the functions of the Mortgage Bank and the Board.
 
 16. Annual accounts of the Mortgage Bank
 
@@ -418,7 +418,7 @@ Proceedings of the Board
 
 (b) noticesto be given of those meetings and the proceedings thereat;
 
-(c) the keeping of minutes, and the custody, production and inspection of those minutes;  and
+(c) the keeping of minutes, and the custody, production and inspection of those minutes; and
 
 (d) the opening, keeping, closing and auditing of accounts.
 

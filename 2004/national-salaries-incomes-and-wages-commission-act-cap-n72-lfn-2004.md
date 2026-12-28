@@ -4,7 +4,7 @@ ARRANGEMENT OF SECTIONS
 
 ### PART I
 
-Establishment and membership of the National Salaries, Incomes  and Wages Commission
+Establishment and membership of the National Salaries, Incomes and Wages Commission
 
 1. Establishment of the National Salaries, Incomes and Wages Commission.
 
@@ -48,7 +48,7 @@ SECTION
 
 SCHEDULE
 
-Supplementary provisions relating to the Commission
+Supplementary provisions relating to the Commission
 
 NATIONAL SALARIES, INCOMES AND WAGES COMMISSION ACT
 
@@ -56,17 +56,17 @@ An Act to establish the National Salaries, Incomes and Wages Commission to, amon
 
 [1993 No. 99.]
 
-[23rd August, 1993]                     [Commencement.]
+[23rd August, 1993] [Commencement.]
 
 ### PARTl
 
-Establishment and membership of the National Salaries, Incomes and Wages Commission
+Establishment and membership of the National Salaries, Incomes and Wages Commission
 
 1. Establishment of the National Salaries, Incomes and Wages Commission
 
 (1) There is hereby established a body to be known as the National Salaries, Incomes and Wages Commission (in this Act referred to as "the Commission").
 
-(2) The Commission shall be a body corporate with perpetual succession and a common seal and may sue and be sued in its corporate name.
+(2) The Commission shall be a body corporate with perpetual succession and a common seal and may sue and be sued in its corporate name.
 
 2. Membership of the Commission
 
@@ -74,7 +74,7 @@ Establishment and membership of the National Salaries, Incomes and Wages Co
 
 (a) three full time Commissioners;
 
-(b) the Permanent-Secretary, Office of Establishments and Management Services of the Presidency;
+(b) the Permanent-Secretary, Office of Establishments and Management Services of the Presidency;
 
 (c) the Permanent-Secretary, Federal Ministry of Employment, Labour and Productivity;
 
@@ -82,11 +82,11 @@ Establishment and membership of the National Salaries, Incomes and Wages Co
 
 (e) onerepresentative of the Nigeria Labour Congress; and
 
-(f) four other persons of proven integrity and relevant expertise.
+(f) four other persons of proven integrity and relevant expertise.
 
 (2) The chairman and members of the Commission shall be appointed by the President.
 
-(3) A member of the Commission shall, subject to the provisions of this Act hold office  for a period of five years from the date of his appointment as a member and shall be eligible for re-appointment for a further term of five years and no more.
+(3) A member of the Commission shall, subject to the provisions of this Act hold office for a period of five years from the date of his appointment as a member and shall be eligible for re-appointment for a further term of five years and no more.
 
 (4) The supplementary provisions contained in the Schedule to this Act shall have effect with respect to the proceedings of the Commission and the other matters therein mentioned.
 
@@ -94,7 +94,7 @@ Establishment and membership of the National Salaries, Incomes and Wages Co
 
 Functions
 
-3. Functions of the Commission
+3. Functions of the Commission
 
 The functions of the Commission shall be to-
 
@@ -118,7 +118,7 @@ The functions of the Commission shall be to-
 
 (j) inform and educate the public on prices, wages and productivity, their relationships with one another and their inter-play in determining standards of living and real economic growth;
 
-(k) examine and advise on any matter referred to it by the Federal and State Governments concerning any of the functions conferred on it by or pursuant to this Act;
+(k) examine and advise on any matter referred to it by the Federal and State Governments concerning any of the functions conferred on it by or pursuant to this Act;
 
 (l) examine, streamline and recommend salary scales applicable to each post in the public service;
 
@@ -150,7 +150,7 @@ Staff of the Commission
 
 (i) in carrying out the day-to-day activities of the Commission; and
 
-(ii) in ensuring that all rules and regulations relating to management of    the human, material and financial resources of the Commission are adhered to in accordance with the objectives of the Federal Government; and
+(ii) in ensuring that all rules and regulations relating to management of the human, material and financial resources of the Commission are adhered to in accordance with the objectives of the Federal Government; and
 
 (c) carry out such other duties as may be required of him, from to time to time, by the chairman.
 
@@ -170,7 +170,7 @@ Staff of the Commission
 
 ### PART IV
 
-Units of the Commission
+Units of the Commission
 
 6. Operational arms of the Commission and their duties
 
@@ -190,7 +190,7 @@ Units of the Commission
 
 (a) collecting and analysing data on the cost of living, productivity, levels of pay in the private sector and such other data as would enable it determine the extent of adjustments (if any) to be made in wages structure in the public service;
 
-(b     carrying out such other duties as may be assigned to it, from time to time, by the Commission.
+(b carrying out such other duties as may be assigned to it, from time to time, by the Commission.
 
 (3) The Incomes Analysis Unit shall be responsible to the Commission for
 
@@ -274,7 +274,7 @@ Miscellaneous
 
 (2) A person guilty of an offence under subsection (I) of this section is liable on conviction to a fine of N I 0,000 or to imprisonment for a term of two years or to both such fine and imprisonment.
 
-12. Level of increase in salaries in trade disputes Notwithstanding anything contained in the Trade Disputes Act, where the Industrial Arbitration Panel is of the view after arbitration, that a case has been made for an increase in salaries, the Industrial Arbitration Panel shall then refer the decision as to the level of increase to the Commission for advice.
+12. Level of increase in salaries in trade disputes Notwithstanding anything contained in the Trade Disputes Act, where the Industrial Arbitration Panel is of the view after arbitration, that a case has been made for an increase in salaries, the Industrial Arbitration Panel shall then refer the decision as to the level of increase to the Commission for advice.
 
 13. Submission of collective agreements to the Commission
 
@@ -312,7 +312,7 @@ In the discharge of its duties of advising the Federal and State Governments on 
 
 (e) every person who was purporting to act in any such capacity as aforesaid, shall severally be guilty of that offence and liable to be proceeded against and punished for the offence in like manner as if he had himself committed the offence unless he proves that the act or omission constituting the offence took place without his knowledge, consent or connivance.
 
-(2) For the purposes of this section, "director" in relation to a body corporate established by or under any enactment or law for the purpose of carrying on under national ownership, an industry or undertaking or part of an industry or undertaking, being a body corporate whose affairs are managed by its members, means a member of that body corporate.
+(2) For the purposes of this section, "director" in relation to a body corporate established by or under any enactment or law for the purpose of carrying on under national ownership, an industry or undertaking or part of an industry or undertaking, being a body corporate whose affairs are managed by its members, means a member of that body corporate.
 
 18. Submission of annual report
 
@@ -370,7 +370,7 @@ This Act may be cited as the National Salaries, Incomes and Wages Commission Act
 
 SCHEDULE [Section 2 (4).]
 
-Supplementary provisions relating to the Commission Proceedings of the Commission
+Supplementary provisions relating to the Commission Proceedings of the Commission
 
 1. (1) The Commission shall meet for the conduct of its business at such time, place and on such day as the chairman may appoint but shall meet not less than twice in a year.
 

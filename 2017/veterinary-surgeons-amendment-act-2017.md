@@ -1,4 +1,4 @@
-# 
+#
 
 EXPLANATORY MEMORANDUM
 
@@ -20,7 +20,7 @@ VETERINARY SURGEONS (AMENDMENT) ACT, 2016
 
 An Act to amend the Veterinary Surgeons Act Cap. V3, Laws of the Federation of Nigeria, 2004 to reduce the membership of the Veterinary Council; and for related matter.
 
-[3RD FEBRUARY, 2017]             Commencement
+[3RD FEBRUARY, 2017] Commencement
 
 ENACTED by the National Assembly of the Federal Republic of Nigeria—
 

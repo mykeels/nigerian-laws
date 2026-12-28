@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -16,7 +16,7 @@ REVOLVING LOANS FUND FOR INDUSTRY ACT
 
 An Act to establish a fund to be known as the Revolving Loans Fund for Industry.
 
-[31st August, 1959]                    [ Commencement.]
+[31st August, 1959] [ Commencement.]
 
 1. Short title
 
@@ -28,7 +28,7 @@ This Act may be cited as the Revolving Loans Fund for Industry Act.
 
 (2) There shall be paid into the fund-
 
-(a) the sum of N400,000 being moneys made available for the purpose of establishing the fund from funds originally made available by the Government of the United States of America to the government of the United Kingdom for the purpose of promoting productivity in industry in the United Kingdom;
+(a) the sum of N400,000 being moneys made available for the purpose of establishing the fund from funds originally made available by the Government of the United States of America to the government of the United Kingdom for the purpose of promoting productivity in industry in the United Kingdom;
 
 (b) such further sums as may from time to time be made available as aforesaid for the purposes of the fund; and
 

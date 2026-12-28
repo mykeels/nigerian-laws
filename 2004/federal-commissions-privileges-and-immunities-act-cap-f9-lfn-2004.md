@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -14,7 +14,7 @@ FEDERAL COMMISSION (PRIVILEGES AND IMMUNITIES) ACT
 
 An Act to provide for the immunity from civil proceedings, of members of the Police Service Commission, the Federal Judicial Service Commission and the Federal Civil Service Commission and for the privilege of the documents of such Commissions.
 
-[Commencement. ]                                                             [20th May, 1963]
+[Commencement. ] [20th May, 1963]
 
 1. Protection of members of the Commission
 

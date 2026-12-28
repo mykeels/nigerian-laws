@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -24,7 +24,7 @@ RAILWAY LOAN (INTERNATIONAL BANK) ACT
 
 An Act to provide for the raising of a loan, from the International Bank for Reconstruction and Development by the Government of the Federation for the benefit of the Nigerian Railway Corporation and for matters incidental thereto.
 
-[17th April, 1958] [Commencement.]
+[17th April, 1958] [Commencement.]
 
 1. Short title
 
@@ -34,19 +34,19 @@ This Act may be cited as the Railway Loan (International Bank) Act.
 
 In this Act, unless inconsistent with the context-
 
-"International Bank" means the International Bank for Reconstruction and Development;
+"International Bank" means the International Bank for Reconstruction and Development;
 
-"Nigerian corporation" means a body incorporated by an Act enacted or deemed to have been enacted by the Federal legislature.
+"Nigerian corporation" means a body incorporated by an Act enacted or deemed to have been enacted by the Federal legislature.
 
 3. Borrowing from International Bank
 
-(1) Subject to the provisions of this Act, the President may, in such manner and on such terms and subject to such conditions as he thinks fit, and in the name of the Government of the Federation, borrow from the International Bank a sum not exceeding N30,000,000or its equivalent in other currencies.
+(1) Subject to the provisions of this Act, the President may, in such manner and on such terms and subject to such conditions as he thinks fit, and in the name of the Government of the Federation, borrow from the International Bank a sum not exceeding N30,000,000or its equivalent in other currencies.
 
 (2) For the purpose of subsection (1) of this section a loan which is authorised by and made in pursuance thereof-
 
 (a) shall be deemed to be made on the date that any agreement providing there for is signed, notwithstanding any other date on which the loan or any part thereof may be made available or may be drawn; and
 
-(b     shall be deemed to be in such amount of pounds sterling as is the equivalent, at the rate of exchange in force at the date of such signature, to the amount of the loan as expressed in the currency in which the loan is denominated in or for the purpose of such agreement.
+(b shall be deemed to be in such amount of pounds sterling as is the equivalent, at the rate of exchange in force at the date of such signature, to the amount of the loan as expressed in the currency in which the loan is denominated in or for the purpose of such agreement.
 
 (3) The money raised under the authority of this Act shall be appropriated and applied to the purposes specified in the Schedule:
 
@@ -84,11 +84,11 @@ Notwithstanding anything contained in any Act or Law, the President may issue su
 
 (1) Notwithstanding anything contained in any Act or Law, the President may exercise all such powers and authorities and do or cause to be done all such things as appear to him to be necessary for giving full and complete effect to any agreement which may be entered into with the International Bank in respect of the borrowing authorised by sub-section (1) of section 3.
 
-(2) A Nigerian corporation shall not, without the consent of the President, create any lien on any of its assets as security for any loan raised by it outside the Federation unless it is expressly provided that the lien will ipso facto equally and rateably secure that payment of the principal of and interest and other charges on any loan made by the International Bank and raised under the authority of this Act.
+(2) A Nigerian corporation shall not, without the consent of the President, create any lien on any of its assets as security for any loan raised by it outside the Federation unless it is expressly provided that the lien will ipso facto equally and rateably secure that payment of the principal of and interest and other charges on any loan made by the International Bank and raised under the authority of this Act.
 
 (3) In this section-
 
-"lien" includes mortgages, pledges, charges, privileges and priorities of any kind.
+"lien" includes mortgages, pledges, charges, privileges and priorities of any kind.
 
 SCHEDULE [Section 3 (3).]
 

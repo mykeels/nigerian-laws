@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -24,11 +24,11 @@ ARRANGEMENT OF SECTIONS
 
 OFFICIAL SECRETS ACT
 
-An Act to make further provision for securing public safety; and for purposes connected therewith.
+An Act to make further provision for securing public safety; and for purposes connected therewith.
 
-[13th September, 1962]          [Commencement.]
+[13th September, 1962] [Commencement.]
 
-1. Protection of official information, etc.
+1. Protection of official information, etc.
 
 (1) Subject to subsection (3) of this section, a person who-
 
@@ -60,7 +60,7 @@ is guilty of an offence.
 
 (2) A person charged with an offence under the foregoing subsection shall, unless the contrary is proved, be deemed to have acted for a purpose prejudicial to the security of Nigeria if from his character or general conduct and from all the circumstances of the case it appears that he acted for such a purpose; but nothing in this subsection shall be construed as precluding the giving in evidence of matters tending to show that the accused acted for such a purpose.
 
-3. Restrictions on photography, etc., during periods of emergency
+3. Restrictions on photography, etc., during periods of emergency
 
 (1) The President may, during any period of emergency within the meaning of section 305 of the Constitution of the Federal Republic of Nigeria, by order provide that during the continuance of that period no person shall, without permission in writing given by the President, photograph, sketch, or in any other manner whatsoever make a record of the description of, such things designed or adapted for use for defence purposes as may be specified by the order.
 
@@ -74,11 +74,11 @@ is guilty of an offence.
 
 (b) without prejudice to the generality of the foregoing paragraph, providing for the furnishing of information and the keeping of records by persons having or ceasing to have the conduct of such an organisation.
 
-(2) Regulations under this section may contain such incidental and supplementary provisions as the Minister considers expedient for the purposes of the regulations, including in particular provisions imposing penalties (not exceeding imprisonment for a term of three months or a fine of N 100 or both) for any failure to comply with the regulations; and the regulations may make different provisions for different circumstances.
+(2) Regulations under this section may contain such incidental and supplementary provisions as the Minister considers expedient for the purposes of the regulations, including in particular provisions imposing penalties (not exceeding imprisonment for a term of three months or a fine of N 100 or both) for any failure to comply with the regulations; and the regulations may make different provisions for different circumstances.
 
 (3) Regulations under this section shall not come into force until they are approved by resolution of each House of the National Assembly.
 
-5. Power to require information as to offences under this Act
+5. Power to require information as to offences under this Act
 
 (1) Where an officer of the Nigerian Police Force not below the rank of an Assistant Commissioner suspects that an offence under section 1, 2 or 3 of this Act has been committed and that a particular person is likely to be able to furnish information with respect to the suspected offence, he may, after obtaining the consent in writing of the Minister for the issue of a warrant under this subsection in respect of that person, issue a warrant to any superior police officer of that force authorising him-
 
@@ -98,31 +98,31 @@ he is guilty of an offence.
 
 6. Search warrants
 
-(1) Where an officer of the Nigerian Police Force not below the rank of an Assistant Commissioner has reasonable cause to believe that an offence under section  1, 2 or 3 of this Act has been committed and that matter relating to the offence is likely to be found on particular premises, he may issue a warrant to any superior police officer of that force authorising him, and such other police officers as may accompany him, to enter and search those premises and to seize and remove any matter found on the premises which the superior police officer considers is evidence of an offence under any of those sections.
+(1) Where an officer of the Nigerian Police Force not below the rank of an Assistant Commissioner has reasonable cause to believe that an offence under section 1, 2 or 3 of this Act has been committed and that matter relating to the offence is likely to be found on particular premises, he may issue a warrant to any superior police officer of that force authorising him, and such other police officers as may accompany him, to enter and search those premises and to seize and remove any matter found on the premises which the superior police officer considers is evidence of an offence under any of those sections.
 
 (2) A police officer may use such force as may be reasonably necessary for the purpose of executing a warrant issued under this section.
 
-7. Penalties, and legal proceedings
+7. Penalties, and legal proceedings
 
 (1) A person who commits an offence under section 1, 2 or 3 of this Act is liable-
 
 (a) on conviction on indictment, to imprisonment for a term not exceeding fourteen years;
 
-(b) on summary conviction, to imprisonment for a term not exceeding two years or a fine of an amount not exceeding N200 or to both such imprisonment and fine.
+(b) on summary conviction, to imprisonment for a term not exceeding two years or a fine of an amount not exceeding N200 or to both such imprisonment and fine.
 
-(2) A person who commits an offence under section 5 of this Act is liable on summary conviction to imprisonment for a term not exceeding three months or a fine of an amount not exceeding N 100 or to both such  imprisonment and fine.
+(2) A person who commits an offence under section 5 of this Act is liable on summary conviction to imprisonment for a term not exceeding three months or a fine of an amount not exceeding N 100 or to both such imprisonment and fine.
 
 (3) No proceedings in respect of an offence under sections I, 2 or 3 of this Act shall be begun except with the consent of the Attorney-General of the Federation or of a State or by or on the instructions or authority of the Director of Public Prosecutions of the Federation or of a State; and the instrument by which permission is signified for the beginning of any such proceedings shall state whether the proceedings shall be summary or on indictment.
 
 (4) Nothing in subsection (3) of this section shall be construed as preventing the detention of any person with a view to the taking of proceedings against him.
 
-8. Supplementary provisions as to offences
+8. Supplementary provisions as to offences
 
 (1) Without prejudice to any other provisions relating to the matters mentioned in the following paragraphs or cognate matters, a person who-
 
 (a) attempts to commit an offence under this Act or regulations made thereunder; or
 
-(b     aids, abets, counsels, incites, procures or commands the commission of such an offence; or
+(b aids, abets, counsels, incites, procures or commands the commission of such an offence; or
 
 (c) becomes an accessory before or after the fact to such an offence; or
 
@@ -136,23 +136,23 @@ is liable to be proceeded against and punished as a principal offender; and refe
 
 9. Interpretation, etc.
 
-(1) In this Act, unless the context otherwise requires, the following expressions have the meanings hereby assigned to them  respectively, that is to say-
+(1) In this Act, unless the context otherwise requires, the following expressions have the meanings hereby assigned to them respectively, that is to say-
 
-"classified matter" means any information or thing which, under any system of security classification, from time to time, in use by or by any branch of the government, is not to be disclosed to the public and of which the disclosure to the public would be prejudicial to the security of Nigeria;
+"classified matter" means any information or thing which, under any system of security classification, from time to time, in use by or by any branch of the government, is not to be disclosed to the public and of which the disclosure to the public would be prejudicial to the security of Nigeria;
 
-"Government" means the Government of the Federation;
+"Government" means the Government of the Federation;
 
-"Minister" means the Minister of the government responsible for security and public safety;
+"Minister" means the Minister of the government responsible for security and public safety;
 
-"protected place" means-
+"protected place" means-
 
 (a) any naval, military or air force establishment in Nigeria, any other place in Nigeria used for or in connection with the production, storage or testing, by or on behalf of the government, of equipment designed or adapted for use for defence purposes, and any other building, structure or work in Nigeria used by the government for defence purposes; and
 
 (b) any area in Nigeria or elsewhere for the time being designated by an order made by the Minister as being an area from which the public should be excluded in the interests of the security of Nigeria,
 
-and includes a part of a protected place within the meaning of paragraph (a) or (b) ofthis definition;
+and includes a part of a protected place within the meaning of paragraph (a) or (b) ofthis definition;
 
-"public officer" means a person who exercises or formerly exercised, for the purposes of the government, the functions of any office or employment under the State.
+"public officer" means a person who exercises or formerly exercised, for the purposes of the government, the functions of any office or employment under the State.
 
 (2) For the purposes of this Act, classified matter remains classified matter notwithstanding that it is properly transmitted to, or obtained from, or otherwise dealt with, by a person acting on behalf of the Government of a State.
 
@@ -170,7 +170,7 @@ and includes a part of a protected place within the meaning of paragraph (a) or
 
 SUBSIDIARY LEGISLATION
 
-No Subsidiary Legislation
+No Subsidiary Legislation
 
 ## Reference
 

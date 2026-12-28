@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -84,7 +84,7 @@ FOOD AND DRUGS ACT
 
 An Act to make provision for the regulation of the manufacture, sale and advertisement of food, drugs, cosmetics and devices and repeal the existing State laws on those matters.
 
-[10th February, 1976]                                                              [Commencement.]
+[10th February, 1976] [Commencement.]
 
 Food, drugs, cosmetics and devices
 
@@ -100,7 +100,7 @@ Food, drugs, cosmetics and devices
 
 (c) consists in whole or in part of any filthy, disgusting, rotten or diseased substance.
 
-(2) No person shall sell, import, manufacture or store any article of food or any drug  which is adulterated.
+(2) No person shall sell, import, manufacture or store any article of food or any drug which is adulterated.
 
 [1999 No. 21.]
 
@@ -228,7 +228,7 @@ No person shall under unsanitary conditions manufacture, prepare, preserve, pack
 
 (b) produces evidence of post-graduate training or qualification in the analysis of food and drugs; and
 
-(c) has had not less than five years' continuous post-graduate relevant experience             in the analysis of food and drugs in an approved laboratory.
+(c) has had not less than five years' continuous post-graduate relevant experience in the analysis of food and drugs in an approved laboratory.
 
 (3) A person shall not be designated a drug analyst unless he holds a professional qualification in pharmacy acceptable to the Minister and-
 
@@ -288,7 +288,7 @@ No person shall-
 
 13. Power of inspecting officers on importation of food, etc.
 
-(1) An inspecting officer shall have the right to examine any customs entries of any  food, drug or cosmetic imported for use in Nigeria and for the purposes of analysis or  examination thereof to take samples of any such food, drug, or cosmetic while still in any customs shed or government warehouse in Nigeria.
+(1) An inspecting officer shall have the right to examine any customs entries of any food, drug or cosmetic imported for use in Nigeria and for the purposes of analysis or examination thereof to take samples of any such food, drug, or cosmetic while still in any customs shed or government warehouse in Nigeria.
 
 (2) Where sample are taken by an inspecting officer pursuant to subsection (1) of this section, the food, drug or cosmetic from which they are taken shall not be released to the importer except on production of an analyst's certificate or report to the effect that the food, drug or cosmetic complies with the requirements of this Act and the regulations.
 
@@ -650,11 +650,11 @@ STP, DOM
 
 (2-amino-1-(2, 5-dimenthoxy-4-methyl) phenyl-propane) tetrahydrocannabinols, all isomers 1-hydroxy-3-pentyl-6a, 7, 10, 10a,-tetrahydro-6, 6, 9 tri- methyl-6-H-dibenzo (b,d) pyran
 
-AMPHETAMINE  (+ )-2-amino-1-phenylpropane)
+AMPHETAMINE (+ )-2-amino-1-phenylpropane)
 
-DEXAMPHETAMINE  (+ )-2-amino-1-phenylpropane)
+DEXAMPHETAMINE (+ )-2-amino-1-phenylpropane)
 
-METHAMPHETAMINE  (+ )-2-methylamino -1-phenyl propane
+METHAMPHETAMINE (+ )-2-methylamino -1-phenyl propane
 
 METHYLPHENIDATE (2-phenyl-2-(2-piperidylo acetic acid, methyl ester)
 
@@ -762,7 +762,7 @@ Publications referred to in section 5
 
 Pharmacopoeia Internationalis
 
-Any other pharmacopoeia published under the authority of a recognised medical or  pharmaceutical council of any country.
+Any other pharmacopoeia published under the authority of a recognised medical or pharmaceutical council of any country.
 
 FOURTH SCHEDULE
 

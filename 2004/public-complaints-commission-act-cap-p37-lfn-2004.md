@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -30,7 +30,7 @@ PUBLIC COMPLAINTS COMMISSION ACT
 
 An Act to establish the Public Complaints Commission with wide powers to inquire into complaints by members of the public concerning the administrative action of any public authority and companies or their officials, and other matters ancillary thereto.
 
-[16th October, 1975]                   [Commencement.]
+[16th October, 1975] [Commencement.]
 
 1. Establishment of Public Complaints Commission
 
@@ -62,7 +62,7 @@ An Act to establish the Public Complaints Commission with wide powers to inquire
 
 4. Application of Pensions Act
 
-(1) The Federal Civil service Commission may by order published in the Federal Gazette declarethe office of any person employed in the Commission to be a pensionable office for the purposes of the Pensions Act; and any order so made may be given retrospective effect but shall not be made to take effect on a date earlier than 16 October 1975.
+(1) The Federal Civil service Commission may by order published in the Federal Gazette declarethe office of any person employed in the Commission to be a pensionable office for the purposes of the Pensions Act; and any order so made may be given retrospective effect but shall not be made to take effect on a date earlier than 16 October 1975.
 
 (2) Subject to subsections (3) and (4) of this section, the Pensions Act shall, in its application by virtue of subsection (1) of this section to any office, have effect as if the office were in the public service of the Federation within the meaning of the Constitution of the Federal Republic of Nigeria, 1999.
 
@@ -90,7 +90,7 @@ An Act to establish the Public Complaints Commission with wide powers to inquire
 
 (3) For the purposes of this Act-
 
-(a     the Chief Commissioner may determine the manner by which complaints are to be lodged;
+(a the Chief Commissioner may determine the manner by which complaints are to be lodged;
 
 (b) any Commissioner may decide in his absolute discretion whether, and if so, in what manner, he should notify the public of his action or intended action in any particular case;
 
@@ -116,9 +116,9 @@ An Act to establish the Public Complaints Commission with wide powers to inquire
 
 (5) All Commissioners and all the staff of the Commission shall maintain secrecy in respect of matters so designated by reason of source or content, so however that a Commissioner may, in any report made by him, disclose such matters as in his opinion ought to be disclosed in order to establish grounds for his conclusions and recommendations.
 
-(6) In the exercise of the powers conferred upon a Commissioner by this section, the Commissioner shall not be subject to the direction or control of any other person or authority.
+(6) In the exercise of the powers conferred upon a Commissioner by this section, the Commissioner shall not be subject to the direction or control of any other person or authority.
 
-(7) It shall be the duty of any body or person required by a Commissioner to furnish information pursuant to subsection (3) (c) of this section to comply with such requirement not later than thirty days from receipt thereof.
+(7) It shall be the duty of any body or person required by a Commissioner to furnish information pursuant to subsection (3) (c) of this section to comply with such requirement not later than thirty days from receipt thereof.
 
 6. Restrictions
 
@@ -138,7 +138,7 @@ An Act to establish the Public Complaints Commission with wide powers to inquire
 
 (g) in which the complainant has no personal interest.
 
-(2) For the purposes of paragraph (b) of subsection (1) of this section, a notice signed by the Secretary to the Federal Government and addressed to the Commissioner, certifying that any matter is pending before any of the bodies mentioned in that paragraph, shall be conclusive as to the pendency of the matter.
+(2) For the purposes of paragraph (b) of subsection (1) of this section, a notice signed by the Secretary to the Federal Government and addressed to the Commissioner, certifying that any matter is pending before any of the bodies mentioned in that paragraph, shall be conclusive as to the pendency of the matter.
 
 (3) In every case where a Commissioner decides not to investigate a complaint he shall state the reason there for.
 
@@ -186,11 +186,11 @@ An Act to establish the Public Complaints Commission with wide powers to inquire
 
 In this Act, unless the context otherwise requires-
 
-"Commission" means the Public Complaints Commission established under section 1 of this Act;
+"Commission" means the Public Complaints Commission established under section 1 of this Act;
 
-"Commissioner" means any person appointed as such pursuant to section 2 of this Act and references to Commissioner or Commissioners include, where appropriate, references to the Chief Commissioner;
+"Commissioner" means any person appointed as such pursuant to section 2 of this Act and references to Commissioner or Commissioners include, where appropriate, references to the Chief Commissioner;
 
-"law" means any Act or Law, and includes any subsidiary legislation made under any of them.
+"law" means any Act or Law, and includes any subsidiary legislation made under any of them.
 
 12. Short title, etc.
 

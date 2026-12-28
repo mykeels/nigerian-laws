@@ -1,4 +1,4 @@
-# 
+#
 
 Arrangement of sections
 
@@ -160,7 +160,7 @@ SUPREME COURT ACT
 
 An Act to amend and consolidate the law relating to the Supreme Court.
 
-COMMENCEMENT                         [2nd day of June 1960]
+COMMENCEMENT [2nd day of June 1960]
 
 1. This Act may be cited as the Supreme Court Act.
 

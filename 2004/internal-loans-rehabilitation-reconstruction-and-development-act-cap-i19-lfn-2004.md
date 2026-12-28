@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -10,7 +10,7 @@ INTERNAL LOANS (REHABILITATION, RECONSTRUCTION AND DEVELOPMENT) ACT
 
 An Act to authorise the raising of development loans in Nigeria and for related purposes.
 
-[1st January, 1969]                                                                               [Commencement.]
+[1st January, 1969] [Commencement.]
 
 1. Power to raise loans in Nigeria for development, etc.
 

@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -12,7 +12,7 @@ POSTS AND TELECOMMUNICATIONS PROCEEDINGS ACT
 
 An Act to authorise an investigation officer in the Ministry of Communications to conduct criminal prosecutions and civil proceedings in respect of matters relating to posts and telecommunications whether under the Criminal Code or any other enactment in the High Court.
 
-[ 12th July, 1967]     [Commencement.]
+[ 12th July, 1967] [Commencement.]
 
 1. Conduct of proceedings by investigation officers, etc.
 
@@ -26,7 +26,7 @@ An Act to authorise an investigation officer in the Ministry of Communications t
 
 (1) This Act may be cited as the Posts and Telecommunications Proceedings Act.
 
-(2) In this Act "investigation officer" includes the Chief Investigation     Officer, the Deputy Chief Investigation Officer and any Senior Investigation Officer in the Ministry of Communications so appointed by the Federal Civil Service Commission.
+(2) In this Act "investigation officer" includes the Chief Investigation Officer, the Deputy Chief Investigation Officer and any Senior Investigation Officer in the Ministry of Communications so appointed by the Federal Civil Service Commission.
 
 SUBSIDIARY LEGISLATION
 

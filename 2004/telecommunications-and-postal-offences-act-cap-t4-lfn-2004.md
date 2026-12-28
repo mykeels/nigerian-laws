@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENTOF SECTIONS
 
@@ -106,7 +106,7 @@ TELECOMMUNICATIONSAND POSTAL OFFENCES ACT
 
 An Act to create offences and punishments for acts against telecommunications and postal services and to provide for other related matters connected therewith.
 
-[13thSeptember, 1995]    [Commencement.]
+[13thSeptember, 1995] [Commencement.]
 
 ### PART I
 

@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -46,7 +46,7 @@ Schedule.
 
 COMPULSORY, FREE UNIVERSAL BASIC EDUCATION ACT 2004
 
-[COMMENCEMENT                             -                  26th May, 2004]
+[COMMENCEMENT - 26th May, 2004]
 
 ENACTED by the National Assembly of the Federal Republic of Nigeria -
 

@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -30,13 +30,13 @@ ARRANGEMENT OF SECTIONS
 
 SCHEDULE
 
-Supplementary provisions relating to the proceedings of the Commission
+Supplementary provisions relating to the proceedings of the Commission
 
 NIGERIAN ATOMIC ENERGY COMMISSION ACT
 
 An Act to establish the Nigerian Atomic Energy Commission for the development of atomic energy and all matters relating to the peaceful use of atomic energy.
 
-[24th August, 1976]             [Commencement.]
+[24th August, 1976] [Commencement.]
 
 1. Establishment of the Nigerian Atomic Energy Commission
 
@@ -78,7 +78,7 @@ There is hereby established a body to be known as the Nigerian Atomic Energy Com
 
 4. Composition, etc., of the Commission
 
-(1) The Commission shall consist of a chairman and not less than five and not more than eight other  members all of whom shall be appointed by the President.
+(1) The Commission shall consist of a chairman and not less than five and not more than eight other members all of whom shall be appointed by the President.
 
 (2) A member who is not a public officer-
 
@@ -112,7 +112,7 @@ Provided that no pensions scheme shall be put into operation without the prior a
 
 The Commission shall prepare and submit to the President, not later than 30 June in each financial year, a report in such form as the President may direct on the activities of the Commission during the immediately preceding financial year and shall, unless the terms of any direction of the National Assembly given pursuant to subsection (4) of section 6 of this Act render it unnecessary or impossible for the Commission to do so, include in the report a copy of the audited accounts of the Commission for that year and of the auditors' report on the accounts.
 
-8. Compulsory acquisition of land
+8. Compulsory acquisition of land
 
 (1) Whenever there is any hindrance to the acquisition by the Commission of any land required for any purpose of the Commission under this Act, the President, on the application of the Commission and after such enquiry as he may think fit, may declare that the land is required for the service of the Commission.
 
@@ -162,7 +162,7 @@ It shall be the duty of the Commission to ensure that no nuclear damage results 
 
 (c) any waste discharged (in whatever form) on or from such premises:
 
-Provided that the liability of the Commission for nuclear damage under paragraph (b) of this section shall be subject to the terms of any agreement relating to the carriage referred to in that paragraph.
+Provided that the liability of the Commission for nuclear damage under paragraph (b) of this section shall be subject to the terms of any agreement relating to the carriage referred to in that paragraph.
 
 11. Regulations
 
@@ -218,7 +218,7 @@ This Act may be cited as the Nigerian Atomic Energy Commission Act.
 
 SCHEDULE [Section 4 (3).]
 
-Supplementary provisions relating to the proceedings of the Commission
+Supplementary provisions relating to the proceedings of the Commission
 
 Proceedings
 

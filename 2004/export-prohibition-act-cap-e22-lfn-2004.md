@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -14,7 +14,7 @@ EXPORT (PROHIBITION) ACT
 
 An Act to provide for the exportation of certain foodstuff from Nigeria and the trial of offenders by the Federal High Court.
 
-[16th February, 1989]                               [Commencement. ]
+[16th February, 1989] [Commencement. ]
 
 1. Prohibition of exportation of certain goods
 
@@ -28,7 +28,7 @@ Notwithstanding anything contained in the Customs Excise Tariff, etc. (Consolida
 
 (a) the goods, as well as any vehicle, vessel, aircraft or other thing whatsoever used in connection with the exportation; and
 
-(b) all the assets, movable or immovable, including motor vehicles, of any person  convicted of the offence,
+(b) all the assets, movable or immovable, including motor vehicles, of any person convicted of the offence,
 
 shall be forfeited to the Federal Government.
 

@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -30,7 +30,7 @@ NIGERIAN CHILDREN TRUST FUND
 
 An Act to establish the Nigerian Children's Trust Fund and to set up a board of trustees to manage and administer the Fund for the provision of relief to Nigerian children in need and for matters connected therewith.
 
-[10th October, 1990]           [Commencement.]
+[10th October, 1990] [Commencement.]
 
 WHEREAS the year 1979 was observed in Nigeria as the International Year of the Child;
 
@@ -150,11 +150,11 @@ Subject to the provisions of this Act, the executive chairman may give to the Bo
 
 (f) such other securities as may be prescribed by order made by the President.
 
-(3) The Board shall ensure that not less than 25 per cent of the total assets invested at any time pursuant to this section, is invested in the securities mentioned in paragraph (a) of subsection (2) of this section.
+(3) The Board shall ensure that not less than 25 per cent of the total assets invested at any time pursuant to this section, is invested in the securities mentioned in paragraph (a) of subsection (2) of this section.
 
 (4) Subject to the other provisions of this section, the Board may, from time to time, subject to the provisions of any relevant enactment by deed under its seal, sell or otherwise dispose of any property or security acquired by or vested in the Board upon such terms as it may deem fit.
 
-7. Penalty for unauthorised levy or contribution
+7. Penalty for unauthorised levy or contribution
 
 (1) Any person who, without lawful authority, levies or accepts any contribution from any other person, purporting such levy or contribution to be made for the purposes of this Act, shall be guilty of an offence and liable on conviction to a fine of #5,000 or to a sum equal to twice the value of the collections received, whichever is the greater, or to imprisonment for a term of two years or to both such fine and imprisonment.
 
@@ -172,7 +172,7 @@ Subject to the provisions of this Act, the executive chairman may give to the Bo
 
 shall severally be guilty of that offence and liable to be proceeded against and punished for the offence as if he has himself committed the offence unless he proves that the act or omission constituting the offence took place without his knowledge, consent or connivance.
 
-(4) In this section, "court" means Federal High Court.
+(4) In this section, "court" means Federal High Court.
 
 8. Exemption from tax
 
@@ -216,7 +216,7 @@ This Act may be cited as the Nigerian Children's Trust Fund Act.
 
 SUBSIDIARY LEGISLATION
 
-No Subsidiary Legislation
+No Subsidiary Legislation
 
 ## Reference
 

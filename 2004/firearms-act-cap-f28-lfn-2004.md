@@ -196,11 +196,11 @@ Firearms Act
 
 An Act to make provision for regulating the possession of and dealing in firearms and ammunition including muzzle-loading firearms, and for matters ancillary thereto.
 
-[1st day of February 1959]           [Commencement]
+[1st day of February 1959] [Commencement]
 
 ### Part I: Introductory
 
-1. This Act may be cited as the Firearms Act.
+1. This Act may be cited as the Firearms Act.
 
 2. In this Act, unless the context otherwise requires-
 
@@ -260,13 +260,13 @@ Provided that the Inspector-General of Police may, if he thinks fit, seize such 
 
 (b) lead shot for use only as a weight or weights;
 
-(c) blank cartridges (other than those for humane killers) not exceeding 2.54 centimetres in diameter.
+(c) blank cartridges (other than those for humane killers) not exceeding 2.54 centimetres in diameter.
 
 ### Part III: Sale and Transfer
 
 10. (1) No person shall by way of trade or business buy or sell or transfer or expose for sale or transfer or have in his possession for sale or transfer any firearm unless he is registered as a firearms dealer.
 
-(2) No person shall by way of trade or business buy or sell or transfer or expose for sale or transfer or have in his possession for sale or transfer any ammunition, other than the ammunition specified in paragraphs (a) to (c)of sub-section (2) of section 9 of this Act unless he is registered as a firearms dealer.
+(2) No person shall by way of trade or business buy or sell or transfer or expose for sale or transfer or have in his possession for sale or transfer any ammunition, other than the ammunition specified in paragraphs (a) to (c)of sub-section (2) of section 9 of this Act unless he is registered as a firearms dealer.
 
 (3) For the purpose of this section the Inspector-General of Police shall cause to be kept a register or registers of firearms dealers and shall upon due application enter therein the name of any person applying to be registered and each place where such person carries on business as such dealer:
 
@@ -296,7 +296,7 @@ Provided that regulations made in accordance with section 33 of this Act, may pe
 
 ### Part IV: Public Armouries
 
-14. The President may, by notice in the Federal Gazette, establish or recognise public armouries for the deposit of firearms and ammunition and prescribe the officers to be in charge thereof.
+14. The President may, by notice in the Federal Gazette, establish or recognise public armouries for the deposit of firearms and ammunition and prescribe the officers to be in charge thereof.
 
 15. Firearms and ammunition may be deposited in a public armoury in accordance with regulations made under section 33 of this Act and shall not be withdrawn therefrom save in accordance with such regulations.
 
@@ -306,7 +306,7 @@ Provided that regulations made in accordance with section 33 of this Act, may pe
 
 (3) Notwithstanding the provisions of subsections (1) and (2) of this section, the officer in charge of a public armoury may in his discretion in either such case permit deposit for a further period not exceeding twelve months if in his opinion the owner has the intention of removing or disposing of such firearm or ammunition lawfully and is likely to have an opportunity to do so.
 
-(4) After giving two months' notice in the Federal Gazette of his intention to do so, the officer in charge of a public armoury may, in such manner as may be directed by the Inspector- General of Police, dispose of any firearm or ammunition-
+(4) After giving two months' notice in the Federal Gazette of his intention to do so, the officer in charge of a public armoury may, in such manner as may be directed by the Inspector- General of Police, dispose of any firearm or ammunition-
 
 (a) which is deposited in contravention of subsection (1) or (2), as modified by subsection (3) of this section; or
 
@@ -334,7 +334,7 @@ Provided that the Inspector-General of Police may in his discretion require the 
 
 (c) he imports the same as part of his personal effects and is in transit to some country outside Nigeria and either surrenders the same to the customs or police authority while he is in Nigeria or obtains a permit for temporary possession during such period of transit; or
 
-(d) he is a registered firearms dealer, or a person referred to in paragraph (c), (d) or (e) of subsection (2) of section 38 of this Act, and imports the same in accordance with an import licence duly granted by the Inspector-General of Police who may grant or refuse the same in his discretion, subject to a like appeal as that provided for in section 7 of this Act, and who may impose such terms and conditions as he may think fit; or
+(d) he is a registered firearms dealer, or a person referred to in paragraph (c), (d) or (e) of subsection (2) of section 38 of this Act, and imports the same in accordance with an import licence duly granted by the Inspector-General of Police who may grant or refuse the same in his discretion, subject to a like appeal as that provided for in section 7 of this Act, and who may impose such terms and conditions as he may think fit; or
 
 (e) he gives an undertaking in writing that he will forth-with apply for a licence in accordance with section 4 of this Act and surrenders such firearm or ammunition for deposit in a public armoury pending a decision upon such application.
 
@@ -356,7 +356,7 @@ Provided that the Inspector-General of Police may in his discretion require the 
 
 ### Part VII: Enforcement of Act
 
-28. (1) Any person who contravenes any of the provisions 1966 No.31. of this Act specified in paragraphs (a), and (c) of this section, shall be guilty of an offence and shall be liable on conviction-
+28. (1) Any person who contravenes any of the provisions 1966 No.31. of this Act specified in paragraphs (a), and (c) of this section, shall be guilty of an offence and shall be liable on conviction-
 
 (a) as to any offences under any of the following-
 
@@ -404,9 +404,9 @@ to a fine of one thousand naira or imprisonment for a term of two years or to bo
 
 (3) In addition to the penalties prescribed in subsection (1) or (2) of this section, any court of law may order the forfeiture of any firearm or ammunition to which the offence relates and any such forfeited firearm or ammunition shall be disposed of in accordance with the instructions of the Inspector-General of Police.
 
-(4) A person charged with an offence under the provisions of subsection (1) (a), (b) or (c) of this section may be tried summarily in any part of Nigeria.
+(4) A person charged with an offence under the provisions of subsection (1) (a), (b) or (c) of this section may be tried summarily in any part of Nigeria.
 
-(5) Every magistrate shall, without prejudice to any enactment relating to the jurisdiction of any other court of law, have and exercise jurisdiction for the summary trial of any person charged with an offence under the provisions of subsection (1)(a),(b)or (c) of this section and may impose the penalties prescribed herein notwithstanding anything to the contrary contained in any other enactment.
+(5) Every magistrate shall, without prejudice to any enactment relating to the jurisdiction of any other court of law, have and exercise jurisdiction for the summary trial of any person charged with an offence under the provisions of subsection (1)(a),(b)or (c) of this section and may impose the penalties prescribed herein notwithstanding anything to the contrary contained in any other enactment.
 
 29. The holder of any licence or permit granted in accordance with the provisions of this Act shall produce the same, and if so required any firearm or ammunition to which such licence or permit relates, upon the request of a police officer, and in default shall be liable upon conviction to a fine of one hundred naira or imprisonment for six months.
 
@@ -436,7 +436,7 @@ to a fine of one thousand naira or imprisonment for a term of two years or to bo
 
 (g) the conditions or circumstances in which deposit shall be made or may be made in a public armoury and the conditions of and method for withdrawal therefrom;
 
-(h) the conditions under which the provisions of this Act may be modified in respect of rifle clubs in accordance with section 38 of this Act;
+(h) the conditions under which the provisions of this Act may be modified in respect of rifle clubs in accordance with section 38 of this Act;
 
 (i) the total or partial exemption from the provisions of this Act of any type of air-gun, air-rifle or air-pistol (and ammunition therefor) the use or possession of which is considered to involve no danger or little danger, and any conditions to be attached to such exemption;
 
@@ -452,7 +452,7 @@ to a fine of one thousand naira or imprisonment for a term of two years or to bo
 
 34. The President, after consultation with the National Council of Ministers, may by order amend any part of the Schedule. Schedule.
 
-35. The Inspector-General may by notice in the Federal Gazette delegate all or any of the powers or duties conferred upon him by this Act, other than this power of delegation, to any police officer or police officers, subject to such conditions, exceptions and qualifications and in respect of such parts of the Federation as may therein be prescribed, and during the period of such a delegation a reference in this Act to the inspector-General of Police shall be deemed to include a reference to any police officer or police officers to whom the relevant power or duty has been delegated.
+35. The Inspector-General may by notice in the Federal Gazette delegate all or any of the powers or duties conferred upon him by this Act, other than this power of delegation, to any police officer or police officers, subject to such conditions, exceptions and qualifications and in respect of such parts of the Federation as may therein be prescribed, and during the period of such a delegation a reference in this Act to the inspector-General of Police shall be deemed to include a reference to any police officer or police officers to whom the relevant power or duty has been delegated.
 
 36. (1) The President if he thinks fit may at any time by proclamation prohibit the possession of or dealing in any firearms or ammunition, either throughout the Federation or in any part thereof, and either absolutely or except subject to such restrictions or conditions as may be specified.
 
@@ -490,7 +490,7 @@ to a fine of one thousand naira or imprisonment for a term of two years or to bo
 
 Schedule
 
-(Sections 2, 3-5, 9, 24-26, 34)
+(Sections 2, 3-5, 9, 24-26, 34)
 
 ### Part I: Prohibited Firearms
 
@@ -816,7 +816,7 @@ Firearms Regulations
 
 under section 33
 
-1st day of February 1959
+1st day of February 1959
 
 ### Part I. Introductory
 
@@ -896,7 +896,7 @@ under section 33
 
 the door and fastenings of the armoury as soon as possible after sunrise, to ascertain that no unlawful entry has been made.
 
-16. A registered dealer shall keep up to date the following records
+16. A registered dealer shall keep up to date the following records
 
 (a) a file containing a record of licences for the import of arms and ammunition for which application has been made to the authorised police officer and the result of such applications;
 
@@ -930,7 +930,7 @@ the door and fastenings of the armoury as soon as possible after sunrise, to asc
 
 (e) a file of the documents relating to all dealings in firearms and ammunition between the registered dealer and individuals;
 
-(f) a register of all dealings in firearms and ammunition between the registered dealer and any individuals, which shall be maintained under the same headings as in paragraph (d) of this regulation.
+(f) a register of all dealings in firearms and ammunition between the registered dealer and any individuals, which shall be maintained under the same headings as in paragraph (d) of this regulation.
 
 17. (1) The person in charge of a registered dealer's armoury shall not permit any firearm or ammunition to be withdrawn from the armoury unless-
 
@@ -938,7 +938,7 @@ the door and fastenings of the armoury as soon as possible after sunrise, to asc
 
 (b) the person wishing to withdraw the firearm or ammunition has produced to him-
 
-(i) in the case of a firearm, a valid licence in respect thereof together with two copies of a valid permit to withdraw the firearm issued under regulation 5 of these Regulations;
+(i) in the case of a firearm, a valid licence in respect thereof together with two copies of a valid permit to withdraw the firearm issued under regulation 5 of these Regulations;
 
 (ii) in the case of ammunition, a valid permit to purchase or withdraw the ammunition issued under regulation 5 of these Regulations.
 
@@ -990,7 +990,7 @@ Provided that this regulation shall not apply to any firearms or ammunition impo
 
 22. (1) Every importer of firearms or ammunition completing a declaration in accordance with paragraph (b) of section 20 of the Act shall do so in the prescribed form.
 
-(2) The duration of any permit issued under paragraph (b) of section 20 of the Act for the temporary possession of any firearm or ammunition following a declaration as aforesaid shall not exceed thirty days.
+(2) The duration of any permit issued under paragraph (b) of section 20 of the Act for the temporary possession of any firearm or ammunition following a declaration as aforesaid shall not exceed thirty days.
 
 (3) The authorised police officer shall maintain a register in which shall be recorded-
 
@@ -1004,7 +1004,7 @@ Provided that this regulation shall not apply to any firearms or ammunition impo
 
 23. The importer of any firearm or ammunition required under section 20 of the Act to surrender such firearm or ammunition for transmission through official channels to a specified authority or public armoury, shall bear all costs in connection with such transmission, and shall pay such costs in advance.
 
-24. The duration of any permit issued under paragraph (c) of section 20 of the Act for the temporary possession of any firearm or ammunition during a period of transit shall not exceed three months.
+24. The duration of any permit issued under paragraph (c) of section 20 of the Act for the temporary possession of any firearm or ammunition during a period of transit shall not exceed three months.
 
 25. The Inspector-General of Police, if he is of the opinion that any consignment of firearms or ammunition in transit in Nigeria requires any special safeguards, may provide a police guard for such consignment at the cost of the owner, or the agent of the owner, of such consignment as a condition of any licence or permit.
 
@@ -1014,7 +1014,7 @@ Provided that this regulation shall not apply to any firearms or ammunition impo
 
 Manufacture and Repair of Firearms
 
-27. The requirements contained in regulations 28 to 35 of these Regulations inclusive shall, subject to the provisions of regulation 50, be conditions of every permit issued under section 24 or 25 of the Act.
+27. The requirements contained in regulations 28 to 35 of these Regulations inclusive shall, subject to the provisions of regulation 50, be conditions of every permit issued under section 24 or 25 of the Act.
 
 28. Every firearms repairer shall maintain an armoury which shall comply with the requirements for a registered dealer's armoury as set out in regulation 13 of these Regulations.
 
@@ -1058,7 +1058,7 @@ Manufacture and Repair of Firearms
 
 37. Detailed plans and specifications shall be submitted to the Chief Inspector appointed under section 64 of the Factories Act, in such detail as he may require, in addition to the form of application for registration provided for in that Act, before the construction of any new premises intended to be used as a manufactory of firearms is commenced.
 
-38. The requirements contained in regulations 39 to 43 of these Regulations inclusive shall, subject to the provisions of regulation 50, be conditions of every permit issued under section 25 of the Act in addition to the conditions required by regulation 27 of these Regulations.
+38. The requirements contained in regulations 39 to 43 of these Regulations inclusive shall, subject to the provisions of regulation 50, be conditions of every permit issued under section 25 of the Act in addition to the conditions required by regulation 27 of these Regulations.
 
 39. The armoury in any place for the manufacture of firearms shall be constructed having a minimum storage capacity of twice the estimated maximum monthly output of firearms of the manufactory.
 
@@ -1088,7 +1088,7 @@ Manufacture and Repair of Firearms
 
 (c) a file of all dealings in firearms between the manufacturer and any other firearms manufacturer or registered firearms dealer;
 
-(d) a register of dealings in firearms made between the aforesaid in which shall be entered the particulars required by paragraphs (d) (i), (ii), (iii) and (iv) of regulation 16 of these Regulations;
+(d) a register of dealings in firearms made between the aforesaid in which shall be entered the particulars required by paragraphs (d) (i), (ii), (iii) and (iv) of regulation 16 of these Regulations;
 
 (e) a file of all permits authorising withdrawals from the armoury.
 

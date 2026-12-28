@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -44,15 +44,15 @@ NATIONAL COMMISSION FOR COLLEGES OF EDUCATION ACT
 
 An Act to establish the National Commission for Colleges of Education to, amongst other things, advise the Federal Government on all aspects of teacher education falling outside the universities, and polytechnics and other matters ancillary thereto.
 
-[13th January, 1989]                                                                  [Commencement.]
+[13th January, 1989] [Commencement.]
 
 1. Establishment of National Commission for Colleges of Education
 
-There is hereby established, a body to be known as  the National Commission for Colleges of Education (in this Act referred to as “the Commission”), which shall be a body corporate with perpetual succession and a common seal and may sue and be sued in its corporate name.
+There is hereby established, a body to be known as the National Commission for Colleges of Education (in this Act referred to as “the Commission”), which shall be a body corporate with perpetual succession and a common seal and may sue and be sued in its corporate name.
 
 2. Governing Board of the Commission
 
-(1) There shall be established for the Commission  a governing Board which shall consist of a chairman, who shall be appointed by the President, and the following other members, that is—
+(1) There shall be established for the Commission a governing Board which shall consist of a chairman, who shall be appointed by the President, and the following other members, that is—
 
 (a) one person to represent the Ministry responsible for Education;
 
@@ -82,7 +82,7 @@ There is hereby established, a body to be known as  the National Commission for
 
 (2) Any member, not being a public officer, may resign his appointment by a notice in writing under his hand, addressed to the Minister.
 
-(3) Public officers shall be members of the Board  at the pleasure of the Minister, of the Ministry they represent.
+(3) Public officers shall be members of the Board at the pleasure of the Minister, of the Ministry they represent.
 
 (4) Members of the Board, not being public officers, shall be paid such remuneration and allowances as the Federal Government may, from time to time, determine.
 
@@ -100,11 +100,11 @@ The functions of the Commission shall be to—
 
 (b) make recommendations on the national policy necessary for the full development of teacher education and the training of teachers;
 
-(c) lay down minimum standards for all programmes  of teacher education and accredit their certificates and other academic awards after obtaining therefore prior approval of the Minister;
+(c) lay down minimum standards for all programmes of teacher education and accredit their certificates and other academic awards after obtaining therefore prior approval of the Minister;
 
 (d) approve guidelines setting out criteria for accreditation of all colleges of education in Nigeria;
 
-(e) determine, after consultation with the National Manpower Board and other bodies it considers appropriate, the qualified teachers’ needs of the country, for the purpose of planning training facilities and in  particular, prepare periodic master plans for the balanced and co-ordinated development of Colleges of Education and such plans shall include—
+(e) determine, after consultation with the National Manpower Board and other bodies it considers appropriate, the qualified teachers’ needs of the country, for the purpose of planning training facilities and in particular, prepare periodic master plans for the balanced and co-ordinated development of Colleges of Education and such plans shall include—
 
 (i) the general programmes to be pursued by colleges of education, in order to maximise the use of available facilities and avoid unnecessary duplication, while ensuring that they are adequate to the manpower needs of the country;
 
@@ -184,7 +184,7 @@ In its role of advising on all aspects of teacher education, the Commission shal
 
 (a) such sums as may be made available to the Commission for allocation to colleges of education in pursuance of paragraph (g) of section 5 of this Act; and
 
-(b) such other sums as may, from time to time, be  credited to the fund by way of payment of the principal and interest on and other charges in respect of any loan made out of the fund and also any interest from investments made from the fund.
+(b) such other sums as may, from time to time, be credited to the fund by way of payment of the principal and interest on and other charges in respect of any loan made out of the fund and also any interest from investments made from the fund.
 
 (3) The fund shall be managed in accordance with guidelines given by the Minister of Finance and without prejudice to the generality of the power to give guidelines under this subsection; the guidelines shall in particular contain provisions—
 
@@ -228,7 +228,7 @@ The Board shall prepare and submit to the President through the Minister, not la
 
 (a) shall have a right of access to all the records of any institution to which this Act applies; and
 
-(b) may by notice in writing served on any person  in charge of any such institution, require that person to furnish information on such matters as may be specified in that notice.
+(b) may by notice in writing served on any person in charge of any such institution, require that person to furnish information on such matters as may be specified in that notice.
 
 (2) It shall be the duty of any person required to furnish information pursuant to subsection (1) of this section, to comply with the notice within a reasonable period of time.
 
@@ -236,7 +236,7 @@ The Board shall prepare and submit to the President through the Minister, not la
 
 16. Power of Minister to give directives to the Commission
 
-Subject to the provisions of this Act, the Minister may give to the Commission directives of a general character or relating generally to matter of policy with regards to the exercise by the Commission of its functions  and it shall be the duty of the Commission to comply with such directives.
+Subject to the provisions of this Act, the Minister may give to the Commission directives of a general character or relating generally to matter of policy with regards to the exercise by the Commission of its functions and it shall be the duty of the Commission to comply with such directives.
 
 17. Interpretation
 
@@ -288,7 +288,7 @@ SUPPLEMENTARY PROVISIONS RELATING TO THE PROCEEDINGS OF THE BOARD
 
 (b) by any defect in the appointment of a member of the Board or committee; or
 
-(c) by reason that a person not entitled to do so  took part in the proceedings.
+(c) by reason that a person not entitled to do so took part in the proceedings.
 
 11. Any member of the Board or a committee thereof, who has a personal interest in any contract or arrangement entered into or proposal to be considered by the Board or committee, shall forthwith disclose his interest to the Board or committee and shall not vote on any question relating to the contract or arrangement.
 

@@ -16,7 +16,7 @@ QUANTITY SURVEYORS (REGISTRATION, ETC) (AMENDMENT) ACT, 2016
 
 An Act to amend the Quantity Surveyors (Registration, etc.) Act, Cap. Q1, Laws of the Federation of Nigeria 2004 to ensure that crime is committed based on knowledge not belief and to ensure compliance through enhance penalty; and for related matters.
 
-[20TH DECEMBER, 2016]                    Commencement.
+[20TH DECEMBER, 2016] Commencement.
 
 ENACTED by the National Assembly of the Federal Republic of Nigeria—
 

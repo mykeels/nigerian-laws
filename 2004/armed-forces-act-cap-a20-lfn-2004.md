@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -112,7 +112,7 @@ ARRANGEMENT OF SECTIONS
 
 44. Interpretation of, and power to make certain regulations for this Part.
 
-### PART XII - Offences
+### PART XII - Offences
 
 Misconduct in Action
 
@@ -758,7 +758,7 @@ CITATION
 
 An Act to provide for the command, maintenance and administration of the Armed Forces of the Federation.
 
-[Commencement. ]                       [6th July, 1994]
+[Commencement. ] [6th July, 1994]
 
 ### PART I
 
@@ -4468,7 +4468,7 @@ Wills and Distribution of Property
 
 (a) dies without having complied with the requirements of this Part of this Act as to the disclosure of next of kin; or
 
-(b) has not made a will valid under this or any other enactment relating to wills and for the time being in  force,
+(b) has not made a will valid under this or any other enactment relating to wills and for the time being in force,
 
 an officer of the Armed Forces or the Accountant-General or any public department having in his or its charge or control any pay, accumulation of pay, gratuity or other allowance or fund or personal property or money of the deceased may, with the concurrence of the commanding officer or an officer acting on behalf of the commanding officer, pay or deliver same to a claimant who proves to the satisfaction of the commanding officer or such officer, relationship as the widow of the deceased or the child or other near relative of the deceased, as the case may be, according to the rules of succession of the tribe to which the deceased belonged.
 
@@ -4780,7 +4780,7 @@ An offence under subsection (2) of section 52.
 
 Striking his superior officer.
 
-5. (a) Using violence to his superior officer other than by striking       him.
+5. (a) Using violence to his superior officer other than by striking him.
 
 (b) Offering violence to his superior officer.
 
@@ -4836,7 +4836,7 @@ An offence under subsection (2) of section 85.
 
 An offence under section 86 involving striking.
 
-(a) The corresponding offence involving the use of violence other   than striking.
+(a) The corresponding offence involving the use of violence other than striking.
 
 (b) The corresponding offence involving the offering of violence.
 

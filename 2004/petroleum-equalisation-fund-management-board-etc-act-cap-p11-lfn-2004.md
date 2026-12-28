@@ -32,27 +32,27 @@ ARRANGEMENT OF SECTIONS
 
 SCHEDULE
 
-Composition, etc., of the Petroleum Equalisation Fund Management Board
+Composition, etc., of the Petroleum Equalisation Fund Management Board
 
 PETROLEUM EQUALIZATION FUND (MANAGEMENT BOARD, ETC.) ACT
 
-An Act to establish the Petroleum Equalisation Fund which is to be applied for the reimbursement of petroleum marketing companies for any losses suffered by them arising from the sale of petroleum products at uniform prices throughout Nigeria and a Management Board to manage the affairs of the Fund.
+An Act to establish the Petroleum Equalisation Fund which is to be applied for the reimbursement of petroleum marketing companies for any losses suffered by them arising from the sale of petroleum products at uniform prices throughout Nigeria and a Management Board to manage the affairs of the Fund.
 
-[15th October, 1975]        [Commencement.]
+[15th October, 1975] [Commencement.]
 
 1. Establishment of the Fund
 
 There is hereby established a Fund to be known as the Petroleum Equalisation Fund (in this Act referred to as "the Fund") into which shall be paid-
 
-(a     any net surplus revenue recovered from oil marketing companies pursuant to this Act; and
+(a any net surplus revenue recovered from oil marketing companies pursuant to this Act; and
 
 (b) such sums as may be provided for that purpose by the Federal Government.
 
-2. Utilisation of the Fund
+2. Utilisation of the Fund
 
 The Fund shall be utilised for the reimbursement of oil marketing companies for any loss sustained by them solely and exclusively as a result of the sale by them of petroleum products at uniform prices throughout Nigeria being prices fixed by the Minister pursuant to section 6 (1) of the Petroleum Act.
 
-3. Establishment, etc., of Petroleum Equalisation Fund Management Board
+3. Establishment, etc., of Petroleum Equalisation Fund Management Board
 
 (1) There shall be, for the purpose of administering the Fund in accordance with the provisions of this Act, a body to be known as the Petroleum Equalisation Fund Management Board (in this Act referred to as "the Board").
 
@@ -62,7 +62,7 @@ The Fund shall be utilised for the reimbursement of oil marketing companies for 
 
 (a) sue and be sued in its corporate name;
 
-(b     hold and acquire property whether movable or immovable.
+(b hold and acquire property whether movable or immovable.
 
 (4) The provisions of the Schedule to this Act shall have effect with respect to the composition of the Board and the other matters contained therein.
 
@@ -92,7 +92,7 @@ The net surplus revenue recoverable from an oil marketing company under this Act
 
 (1) The Board shall, from time to time, by notice served by registered post on the oil marketing company concerned, specify the date on which any net surplus revenue due from that oil marketing company shall be paid to the Board.
 
-(2) If any sum is not paid within 21 days of the specified date, a sum equal to ten per centum of the amount unpaid shall be added for each month or part of a month after the date on which payment should have been made.
+(2) If any sum is not paid within 21 days of the specified date, a sum equal to ten per centum of the amount unpaid shall be added for each month or part of a month after the date on which payment should have been made.
 
 (3) The Board may, if it thinks fit, remit in whole or in part any penalty imposed under this section.
 
@@ -104,7 +104,7 @@ The net surplus revenue recoverable from an oil marketing company under this Act
 
 (3) The auditors shall on the completion of the audit of the accounts of each financial year prepare and submit to the Board a report setting out their observations and recommendations on all aspects of the accounts of the Board; and the Board shall forward a copy of the report to the Minister.
 
-8. Proceedings to recover unpaid net surplus revenue
+8. Proceedings to recover unpaid net surplus revenue
 
 (1) Notwithstanding any other provision of this Act, any net surplus revenue payable by an oil marketing company pursuant to this Act shall be recoverable by action as a debt owing to the Board at any time within six years from the date when payment of the sum became due.
 
@@ -114,7 +114,7 @@ The net surplus revenue recoverable from an oil marketing company under this Act
 
 9. Certificate as evidence
 
-A copy of an entry in the accounts of the Board or other extract from the records of the Board shall, when certified by the secretary, be received in all courts as prima facie evidence of the truth of the contents thereof and, as the case may be, of the debt to the Board of any oil marketing company.
+A copy of an entry in the accounts of the Board or other extract from the records of the Board shall, when certified by the secretary, be received in all courts as prima facie evidence of the truth of the contents thereof and, as the case may be, of the debt to the Board of any oil marketing company.
 
 10. Returns
 
@@ -130,7 +130,7 @@ The secretary may, with the approval of the Board, require any oil marketing com
 
 (b) wilfully makes a false entry in any record required to be produced under that section with intent to deceive, or makes use of any such entry which he knows to be false,
 
-shall be guilty of an offence and liable on conviction to a tine of N50,000 or to imprisonment for a term of five years.
+shall be guilty of an offence and liable on conviction to a tine of N50,000 or to imprisonment for a term of five years.
 
 (3) Where an offence under this Act committed by a body corporate is proved to have been committed with the consent or connivance of, or to be attributable to any neglect on the part of, any director, manager, secretary or other similar officer of the body corporate (or any person purporting to act in any such capacity) he, as well as the body corporate, shall be deemed to be guilty of the offence and may be proceeded against and punished accordingly.
 
@@ -142,17 +142,17 @@ The Minister may, with the approval of the President, make regulations generally
 
 In this Act, unless the context otherwise requires-
 
-"Board" means the Petroleum Equalisation Fund Management Board established by ection 3 of this Act;
+"Board" means the Petroleum Equalisation Fund Management Board established by ection 3 of this Act;
 
-"chairman" means the chairman of the Board;
+"chairman" means the chairman of the Board;
 
-"Fund" means the Petroleum Equalisation Fund established by section 1 of this Act;
+"Fund" means the Petroleum Equalisation Fund established by section 1 of this Act;
 
-"Minister" means the Minister of Petroleum Resources;
+"Minister" means the Minister of Petroleum Resources;
 
-"petroleum products" includes motor spirits, gas oil, diesel oil, automotive gas oil, fuel oil, aviation fuel, kerosene, liquefied petroleum gases and any lubricating oil or grease or other lubricant;
+"petroleum products" includes motor spirits, gas oil, diesel oil, automotive gas oil, fuel oil, aviation fuel, kerosene, liquefied petroleum gases and any lubricating oil or grease or other lubricant;
 
-"secretary" means the secretary of the Board appointed pursuant to section 4 of this Act.
+"secretary" means the secretary of the Board appointed pursuant to section 4 of this Act.
 
 14. Short title
 
@@ -160,7 +160,7 @@ This Act may be cited as the Petroleum Equalisation Fund (Management Board, etc.
 
 SCHEDULE [Section 3 (4).]
 
-Composition, etc., of the Petroleum Equalisation Fund Management Board  1. The Board shall consist of the following members, that is to say-
+Composition, etc., of the Petroleum Equalisation Fund Management Board 1. The Board shall consist of the following members, that is to say-
 
 (a) a representative of the Ministry of Petroleum Resources, who shall be the chairman;
 
@@ -174,7 +174,7 @@ Composition, etc., of the Petroleum Equalisation Fund Management Board  1.
 
 3. The Minister shall convene the first meeting of the Board and, subject thereto, the Board shall meet on such other occasions as it may deem necessary.
 
-4. A member of the Board appointed pursuant to sub-paragraph (d) of paragraph I of this Schedule-
+4. A member of the Board appointed pursuant to sub-paragraph (d) of paragraph I of this Schedule-
 
 (a) shall hold office for two years and shall be eligible for re-appointment;
 
@@ -206,7 +206,7 @@ Composition, etc., of the Petroleum Equalisation Fund Management Board  1.
 
 SUBSIDIARY LEGISLATION
 
-No Subsidiary Legislation
+No Subsidiary Legislation
 
 ## Reference
 

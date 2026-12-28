@@ -1,4 +1,4 @@
-# 
+#
 
 EXPLANATORY MEMORANDUM
 
@@ -24,7 +24,7 @@ MORTGAGE INSTITUTIONS (AMENDMENT) ACT, 2016
 
 An Act amend the Mortgage Institutions Act Cap. M19, Laws of the Federation of Nigeria, 2004 by reviewing the prescribed penalties; and for related matters.
 
-[  ]              Commencement.
+[ ] Commencement.
 
 ENACTED by the National Assembly of the Federal Republic of Nigeria—
 

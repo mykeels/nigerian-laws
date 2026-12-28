@@ -1,4 +1,4 @@
-# 
+#
 
 EXPLANATORY MEMORANDUM
 
@@ -30,7 +30,7 @@ MONITORING OF REVENUE ALLOCATION TO LOCAL GOVERMNMENTS ACT
 
 An Act to provide for the monitoring of Revenue Allocation to Local Government Councils from the Federation Account; and for related matters.
 
-[Commencement.]              [12/04/2004]
+[Commencement.] [12/04/2004]
 
 1. Establishment and membership of the Joint Local Government Account Allocation Committee for each State
 

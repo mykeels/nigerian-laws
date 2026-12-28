@@ -44,7 +44,7 @@ NATIONAL AGRICULTURAL LAND DEVELOPMENT AUTHORITY ACT
 
 An Act to establish a National Agricultural Land Development Authority to provide, among other things, strategic public support for land development.
 
-[7th May, 1992]                          [Commencement.]
+[7th May, 1992] [Commencement.]
 
 1. Establishment of the National Agricultural Land Development Authority
 
@@ -98,7 +98,7 @@ Subject to this Act, the objectives of the Authority shall be to-
 
 (1) The chairman of the Board shall hold office for a period of three years and shall be eligible for re-appointment for a further period of three years and no more.
 
-(2) Subject to the provisions of subsection (1) of this section, a member of the Board other than an ex-officio member shall, subject to the pleasure of the President, hold office for a period of three years from the date of his appointment and shall be eligible for re-appointment for a further term of three years and no more.
+(2) Subject to the provisions of subsection (1) of this section, a member of the Board other than an ex-officio member shall, subject to the pleasure of the President, hold office for a period of three years from the date of his appointment and shall be eligible for re-appointment for a further term of three years and no more.
 
 5. Removal from office of members of the Board
 
@@ -114,9 +114,9 @@ Without prejudice to the provisions of section 3 of this Act, the Board, shall s
 
 (b) develop and parcel out any land into economic-size farm plots and assign such plots to selected farmers to own and manage for their own benefit;
 
-(c) acquire and consolidate scattered, fragmented farm holdings and re-parcel the consolidated units into economic-size holdings for re-distribution to their owners and such other persons within the locality who can conveniently benefit  from the scheme;
+(c) acquire and consolidate scattered, fragmented farm holdings and re-parcel the consolidated units into economic-size holdings for re-distribution to their owners and such other persons within the locality who can conveniently benefit from the scheme;
 
-(d) supervise, monitor and assist in the overall operation and management of the  scheme and assist in the organisation of the farmer-participants in projects  specified under the scheme;
+(d) supervise, monitor and assist in the overall operation and management of the scheme and assist in the organisation of the farmer-participants in projects specified under the scheme;
 
 (e) provide general extension support services and technical information on soil types, land, capability or suitability for various agricultural purposes including livestock and arable farming;
 
@@ -180,7 +180,7 @@ Staff of the Authority
 
 11. Conditions of service in the Authority
 
-(1) The appointment of the staff of the Authority shall be governed, mutatis mutandis, by the general terms and conditions of service as the Board may, after consultation with the Federal Civil Service Commission, determine.
+(1) The appointment of the staff of the Authority shall be governed, mutatis mutandis, by the general terms and conditions of service as the Board may, after consultation with the Federal Civil Service Commission, determine.
 
 (2) The Board may, subject to the provisions of this Act, make staff regulations relating generally to the conditions of service of the staff of the Authority and without prejudice to the generality of the foregoing, such regulations may provide for-
 
@@ -218,7 +218,7 @@ Staff of the Authority
 
 (b) the State Director of-
 
-(i) Directorate of Food, Roads and Rural Infrastructures;  (ii) Mass Mobilisation for Social Economic Recovery;
+(i) Directorate of Food, Roads and Rural Infrastructures; (ii) Mass Mobilisation for Social Economic Recovery;
 
 (c) the Programme Manager Agricultural Development Project;
 
@@ -266,7 +266,7 @@ Staff of the Authority
 
 (iii) the Local Government Community Development Department; and
 
-(iv) the project co-ordinator who shall act as the secretary to the Advisory  Panel.
+(iv) the project co-ordinator who shall act as the secretary to the Advisory Panel.
 
 Financial provisions
 
@@ -322,13 +322,13 @@ The President may give the Board directives of a general nature with respect to 
 
 In this Act, unless the context otherwise requires-
 
-"Authority" means the National Agricultural Land Development Authority established by section 1 of this Act;
+"Authority" means the National Agricultural Land Development Authority established by section 1 of this Act;
 
-"Board" means the Governing Board of the Authority established by section 2 of this Act;
+"Board" means the Governing Board of the Authority established by section 2 of this Act;
 
-"development" means the physical preparation of land for crop and livestock production and includes actual crop and livestock production, storage, processing and marketing as well as the provision of social infrastructural facilities;
+"development" means the physical preparation of land for crop and livestock production and includes actual crop and livestock production, storage, processing and marketing as well as the provision of social infrastructural facilities;
 
-"member" means a member of the Authority and includes the chairman.
+"member" means a member of the Authority and includes the chairman.
 
 22. Short title
 
@@ -350,13 +350,13 @@ Proceedings of the Board
 
 6. Any member of the Board or any committee thereof having a personal interest in any contract or arrangement entered into or proposed to be entered into by the Board or any committee thereof shall forthwith declare his interest to the Board or committee and shall not vote on any question relating to the contract or arrangement.
 
-7. The Board may also establish other standing, or ad-hoc committees to carry out on behalf of the Board such of its functions as the Board may determine.
+7. The Board may also establish other standing, or ad-hoc committees to carry out on behalf of the Board such of its functions as the Board may determine.
 
 Miscellaneous
 
 8. The fixing of the seal of the Authority shall be authenticated by the signature of the executive secretary and of any other member of the Authority authorised in that behalf by the Authority.
 
-9. Any contract or instrument which if made or executed by a person not being a body corporate would not be required to be under seal may be made or executed on behalf of the Authority by the executive secretary or any person generally or specially authorised by the  Authority to act for that purpose.
+9. Any contract or instrument which if made or executed by a person not being a body corporate would not be required to be under seal may be made or executed on behalf of the Authority by the executive secretary or any person generally or specially authorised by the Authority to act for that purpose.
 
 10. Any document purporting to be a document executed under the seal of the Authority and authenticated as aforesaid shall be received in evidence and shall, unless the contrary is proved, be deemed to be so executed.
 

@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -12,7 +12,7 @@ MINOR OFFENCES (MISCELLANEOUS PROVISIONS) ACT
 
 An Act to abolish wandering as an offence and to provide that a simple offence shall not attract detention.
 
-[7th December, 1989]                 [Commencement.]
+[7th December, 1989] [Commencement.]
 
 1. Abolition of the offence of wandering, etc.
 

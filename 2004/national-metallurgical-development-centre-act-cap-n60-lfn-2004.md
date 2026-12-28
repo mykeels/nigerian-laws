@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -14,7 +14,7 @@ Establishment of the National Metallurgical Development Centre
 
 ### PART II
 
-Functions of the Centre
+Functions of the Centre
 
 4. Functions of the Centre.
 
@@ -62,7 +62,7 @@ Miscellaneous
 
 SCHEDULE
 
-Supplementary provisions relating to the Board
+Supplementary provisions relating to the Board
 
 NA TIONAL METALLURGICAL DEVELOPMENT CENTRE ACT
 
@@ -70,11 +70,11 @@ An Act to establish the National Metallurgical Development Centre with responsib
 
 [1992 No. 50.]
 
-[27th September, 1992]               [Commencement.]
+[27th September, 1992] [Commencement.]
 
 ### PART I
 
-Establishment of the National Metallurgical Development Centre
+Establishment of the National Metallurgical Development Centre
 
 1. Establishment of the National Metallurgical Development Centre
 
@@ -126,13 +126,13 @@ The functions of the Centre shall be to-
 
 (a) undertake, through laboratory research and tests, mineralogical appraisal, examination and evaluation of mineral ore samples for the purpose of ascertaining the mineral species contained therein;
 
-(b     carry out liberation studies, characterisation and identification of ores and other material microstructural components, designed to disengage mineral species, so as to release their valuable grain constituents for industrial use;
+(b carry out liberation studies, characterisation and identification of ores and other material microstructural components, designed to disengage mineral species, so as to release their valuable grain constituents for industrial use;
 
 (c) up-grade the qualities of Nigerian low-grade ores and minerals through beneficiation techniques and processes with a view to achieving an efficient and economic extraction of the materials contained therein with the purpose of ensuring self-sufficiency and rendering unnecessary the importation of such ores or metals as are produced therefrom
 
 (d) carry out applied research on and develop both conventional and new refractory products using indigenous mineral raw materials;
 
-(e) conduct applied research into the quality of coals available in Nigeria and develop metallurgical coke from indigenous coal samples;
+(e) conduct applied research into the quality of coals available in Nigeria and develop metallurgical coke from indigenous coal samples;
 
 (f) develop substitutes for strategic ferrous and non-ferrous alloys by increasing the adaptation and use of locally produced mineral raw materials as alloying elements to be used in the nation's metallurgical and allied industries;
 
@@ -242,7 +242,7 @@ Without prejudice to the provisions of section 6 of this Act, the terms and cond
 
 (6) Where there is a dispute as to the amount of compensation payable, the procedure for the computation of such compensation shall be as prescribed in section 29 of the Land Use Act or in accordance with any regulations or instrument made in that behalf by the Government of the State in which the land is situated.
 
-11. Power to acquire land
+11. Power to acquire land
 
 (1) The Centre may, subject to the Land Use Act, acquire any land for the purpose of discharging its functions under this Act.
 
@@ -264,7 +264,7 @@ Without prejudice to the provisions of section 6 of this Act, the terms and cond
 
 (a) containing measurements of the boundaries of the land;
 
-(b) showing the relationship of the land to any sufficient identifying mark;  and
+(b) showing the relationship of the land to any sufficient identifying mark; and
 
 (c) signed by the Director,shall be a sufficient description of the land for the purposes of an application under that subsection.
 
@@ -272,7 +272,7 @@ Without prejudice to the provisions of section 6 of this Act, the terms and cond
 
 ### PART IV
 
-Funds of the Centre and other financial provisions
+Funds of the Centre and other financial provisions
 
 12. Funds of the Centre
 
@@ -400,9 +400,9 @@ This Act may be cited as the National Metallurgical Development Centre Act.
 
 SCHEDULE [Section 2 (2).]
 
-Supplementary provisions relating to the Board
+Supplementary provisions relating to the Board
 
-Tenure of officer of members
+Tenure of officer of members
 
 1. Subject to paragraph 3 of this Schedule, a member who is not a public officer shall hold office on first appointment for a period of four years beginning with the date of his appointment and at the expiration of that period for a further period of four years.
 
@@ -412,11 +412,11 @@ Tenure of officer of members
 
 4. A member of the Board shall be paid reasonable allowance as may be determined by the Board with the approval of the Minister.
 
-Proceedings of the Board
+Proceedings of the Board
 
 5. Subject to the provisions of this Schedule and section 27 of the Interpretation Act, the Board may make standing orders for regulating its proceedings or the proceedings of any of its committees.
 
-6. The quorum at any meeting of the Board shall be the chairman or an ex officio member and three other members and the quorum of any committee set up by the Board shall be as determined by the Board.
+6. The quorum at any meeting of the Board shall be the chairman or an ex officio member and three other members and the quorum of any committee set up by the Board shall be as determined by the Board.
 
 7. The chairman shall preside at all meetings at which he is present and in his absence, the members may elect one of their number to preside at the meeting.
 
@@ -430,7 +430,7 @@ Proceedings of the Board
 
 Committees
 
-11. (1) The Board may appoint such number of committees, whether standing or ad hoc, to perform such of its functions as the Board may direct.
+11. (1) The Board may appoint such number of committees, whether standing or ad hoc, to perform such of its functions as the Board may direct.
 
 (2) No decision of any committee of the Board shall take effect until it is confirmed by the Board.
 

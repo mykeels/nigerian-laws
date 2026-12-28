@@ -1,4 +1,4 @@
-# 
+#
 
 Arrangement of Sections
 
@@ -538,7 +538,7 @@ The [Federal Government] Hereby Enacts As Follows
 
 Establishment, etc. of Zones and Zonal Health Insurance Offices
 
-21. TheCouncil shall divide the country into such number of Zones as it may, from time to time, determine, and establish in each  one, a  Zonal Health Insurance Office (in this Act referred to as "Zonal Office").
+21. TheCouncil shall divide the country into such number of Zones as it may, from time to time, determine, and establish in each one, a Zonal Health Insurance Office (in this Act referred to as "Zonal Office").
 
 22. A Zonal Office shall be responsible in the Zone for -
 

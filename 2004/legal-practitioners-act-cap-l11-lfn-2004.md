@@ -412,9 +412,9 @@ and any such direction may, where appropriate, include provision requiring the r
 
 (a) the maximum charges which may be made in respect of any transaction or activity of a description specified by the order;
 
-(b) the ascertainment of the charges appropriate for any transaction or activity by reference to such considerations as may be so specified;
+(b) the ascertainment of the charges appropriate for any transaction or activity by reference to such considerations as may be so specified;
 
-(c) the taking by practitioners of security for the payment of their charges and the allowance of interest with respect to the security; and
+(c) the taking by practitioners of security for the payment of their charges and the allowance of interest with respect to the security; and
 
 (d) agreements between practitioners and clients with respect to charges.
 
@@ -442,7 +442,7 @@ and any such direction may, where appropriate, include provision requiring the r
 
 (a) order a legal practitioner to deliver his bill of charges to the client;
 
-(b) makean order for the delivery up of, or otherwise in relation to, any documents in the control of the practitioner which belong to or were received by him from or on behalf of the client, and without prejudice to the generality of the powers of the court to punish for contempt or to the provisions of this Act relating to the discipline of legal practitioners, the court may punish for contempt any practitioner who refuses or fails to comply with an order under this subsection.
+(b) makean order for the delivery up of, or otherwise in relation to, any documents in the control of the practitioner which belong to or were received by him from or on behalf of the client, and without prejudice to the generality of the powers of the court to punish for contempt or to the provisions of this Act relating to the discipline of legal practitioners, the court may punish for contempt any practitioner who refuses or fails to comply with an order under this subsection.
 
 (5) The value of any consideration received by any person for anything done by a legal practitioner in his capacity as a legal practitioner shall, in so far as the value exceeds the minimum charges to which by virtue of this Act the practitioner is entitled in respect of that thing, be recovered from any person who received the consideration or from the practitioner by the person from whom the consideration moved either directly or indirectly.
 
@@ -628,7 +628,7 @@ Supplementary provisions as to the disciplinary committee
 
 (2) The rules shall in particular provide-
 
-(a) forsecuring that notice of the proceedings shall be given, at such time and in such manner as may be specified by the rules, to the person against whom the proceedings are brought;
+(a) forsecuring that notice of the proceedings shall be given, at such time and in such manner as may be specified by the rules, to the person against whom the proceedings are brought;
 
 (b) for determining who, in addition to the person aforesaid, shall be a party to the proceedings;
 

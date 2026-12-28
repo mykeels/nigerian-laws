@@ -72,7 +72,7 @@ XVII
 
 Dealings in Companies Securities
 
-### Part XVII (Sections 541 – 623) has  been repealed by the Investments and Securities Act 1999 (now Investment & Securities Act, 2007)
+### Part XVII (Sections 541 – 623) has been repealed by the Investments and Securities Act 1999 (now Investment & Securities Act, 2007)
 
 `
 
@@ -210,7 +210,7 @@ Corporate Affairs commission
 
 (e) For, and in connection with, all or any of the functions of the Commission under this Act.
 
-14. (1) The Commission shall keep proper accounts and proper records in relation thereto and shall    prepare in respect or each year a statement of accounts in such form as the National Council of Ministers may direct.
+14. (1) The Commission shall keep proper accounts and proper records in relation thereto and shall prepare in respect or each year a statement of accounts in such form as the National Council of Ministers may direct.
 
 (2) The accounts of the Commission shall be audited not later than six months after the end of the year by auditors appointed by the Commission from the list and in accordance with guidelines supplied by the Auditor-General of the Federation, and the fees of the auditors and the expenses of the audit generally shall be paid from the funds of the Commission.
 
@@ -1736,7 +1736,7 @@ Transaction by company in respect of its own shares
 
 (a) where a person is acquiring or is proposing to acquire shares in a company, it shall not be lawful for the company or any of its subsidiaries to give financial assistance directly or indirectly for the purpose of that acquisition before or at the same time as the acquisition takes place; and
 
-(b) where a person has acquired shares in a company and any liability has been incurred (by that or any other person), for the purpose of this acquisition, it shall not be  lawful for the company or any of its subsidiaries to give financial assistance directly or indirectly for the purpose of reducing or discharging the liability so incurred.
+(b) where a person has acquired shares in a company and any liability has been incurred (by that or any other person), for the purpose of this acquisition, it shall not be lawful for the company or any of its subsidiaries to give financial assistance directly or indirectly for the purpose of reducing or discharging the liability so incurred.
 
 (3) Nothing in subsection (1) of this section shall be taken to prohibit –
 
@@ -1852,7 +1852,7 @@ Types of Debentures
 
 (3) Where a company has, either before or after the commencement of this Act, deposited any of its debentures to secure advances, from time to time, on current account or otherwise, the debenture shall not be deemed to have been redeemed by reason only of the account of the company having ceased to be in debit, whilst the debentures remained so deposited.
 
-(4) The re-issue of a debenture or the issue of another debenture in its place under the power given by this section or deemed to have been possessed by a company, whether the re-issue or issue was made before or after the commencement of this Act, shall be treated as the issue of a new debenture for the purposes of a stamp duty, but it shall not be so treated for the purposes of any provision limiting the amount or number of debentures to be issued: Provided that any person lending money on the security of a debenture re-issued under this section which appears to be duly stamped, may give the debenture in evidence in any proceedings for enforcing his security without payment of the stamp duty or any penalty in respect thereof, unless he had notice or, but for his negligence, might have discovered, that the debenture was not duly stamped, but in any such case the company shall be liable to pay the proper stamp duty and penalty.
+(4) The re-issue of a debenture or the issue of another debenture in its place under the power given by this section or deemed to have been possessed by a company, whether the re-issue or issue was made before or after the commencement of this Act, shall be treated as the issue of a new debenture for the purposes of a stamp duty, but it shall not be so treated for the purposes of any provision limiting the amount or number of debentures to be issued: Provided that any person lending money on the security of a debenture re-issued under this section which appears to be duly stamped, may give the debenture in evidence in any proceedings for enforcing his security without payment of the stamp duty or any penalty in respect thereof, unless he had notice or, but for his negligence, might have discovered, that the debenture was not duly stamped, but in any such case the company shall be liable to pay the proper stamp duty and penalty.
 
 (5) Nothing in this section shall prejudice any power to issue debentures in place of any debentures paid off or otherwise satisfied or extinguished which, by its debentures or the securities for the same, is reserved to a company.
 
@@ -2192,7 +2192,7 @@ Registration of Charges with Commission
 
 (b) at any time thereafter prior to the commencement of the winding-up of the company, amended particulars of the said charge stating the increased maximum sum deemed to be secured thereby (together with the original instrument by which the charge was created or evidenced) are delivered to the Commission for registration, then, as from the date of such delivery the charge, if otherwise valid, shall be effective to the extent of such increased maximum sum except as regards any person who, prior to the date of such delivery, has acquired any proprietary rights in, or a fixed or floating charge on, the property subject to the charge.
 
-203. (1) The company shall cause a copy of every certificate of registration given under section 198 of this Act to be endorsed on every debenture or certificate of debenture stock which is issued by the company and the payment of which is secured by the charge so registered: Provided that nothing in this subsection shall be construed as requiring a company to cause a certificate of registration of any charge so given to be enforced on any debenture or certificate of debenture stock issued by the company before the charge was created.
+203. (1) The company shall cause a copy of every certificate of registration given under section 198 of this Act to be endorsed on every debenture or certificate of debenture stock which is issued by the company and the payment of which is secured by the charge so registered: Provided that nothing in this subsection shall be construed as requiring a company to cause a certificate of registration of any charge so given to be enforced on any debenture or certificate of debenture stock issued by the company before the charge was created.
 
 (2) If any person knowingly and wilfully authorises or permits the delivery of any debenture or certificate of debenture stock which under the provisions of this section is required to have endorsed on it a copy of a certificate of registration without the copy being so endorsed upon it, he shall, without prejudice to any other liability, be guilty of an offence an liable to a fine not exceeding N500.
 
@@ -2598,7 +2598,7 @@ Resolutions.
 
 (c) Where there are managers, all proceedings at meetings of its managers, to be entered in books kept for that purpose.
 
-(2) Any such minute of purporting to be signed by the chairman of the meeting at which the proceedings were held, or by the chairman of the next succeeding meeting, shall be prima facie evidence of the proceedings.
+(2) Any such minute of purporting to be signed by the chairman of the meeting at which the proceedings were held, or by the chairman of the next succeeding meeting, shall be prima facie evidence of the proceedings.
 
 (3) Where minutes have been made, in accordance with the provisions of this section, of the proceedings at any general meeting of the company or meeting of directors or managers, then until the contrary is proved, the meeting shall be deemed to have been duly held and convened, and all proceedings had at the meeting to have been duly had, and all appointment of directors, managers or liquidators shall be deemed to be valid.
 
@@ -2882,7 +2882,7 @@ Remuneration and other payments
 
 (3) It is hereby declared that references in sections 271 to 273 of this Act to payments made to any director of a company by way of compensation for loss of office, or as consideration for or in connection with his retirement from office shall not include any bona <do payment by way of damages for breach of contract or by way of pension in respect of past services, and for the purposes of this subsection, "pension" includes any superannuation allowance, superannuation gratuity or similar payment.
 
-(4) Nothing in section 272 or 273 of this Act shall be taken to prejudice the operation of any rule of law requiring disclosure to be made with respect to any such payments as are mentioned there, or with respect to any other like payments made, or  be made to the directors of a company.
+(4) Nothing in section 272 or 273 of this Act shall be taken to prejudice the operation of any rule of law requiring disclosure to be made with respect to any such payments as are mentioned there, or with respect to any other like payments made, or be made to the directors of a company.
 
 Disclosure of directors' interests
 
@@ -2998,7 +2998,7 @@ Duties of Directors
 
 (3) A director shall be accountable to the company for any secret profit made by him or any unnecessary benefit derived by him contrary to the provisions of subsection (2) of this section.
 
-(4) The inability or unwillingness of the company to perform any functions or duties under its articles and  memorandum shall not constitute a defence to any breach of duty of a director under this Act.
+(4) The inability or unwillingness of the company to perform any functions or duties under its articles and memorandum shall not constitute a defence to any breach of duty of a director under this Act.
 
 (5) The duty not to misuse corporate information shall not cease by a director or an officer having resigned from the company, and he shall still be accountable and can be restrained by an injunction from misusing the information received by virtue of his previous position.
 
@@ -3072,11 +3072,11 @@ Property transactions by directors
 
 (a) to account to the company for any gain which he has made directly or indirectly by the arrangement or transaction; and
 
-(b) (jointly and severally with any other person liable under this subsection) to indemnify the  company for any loss or damage resulting from the arrangement or transaction.
+(b) (jointly and severally with any other person liable under this subsection) to indemnify the company for any loss or damage resulting from the arrangement or transaction.
 
-(4) Subsection (3) of this section shall be without prejudice to any liability imposed otherwise than by that subsection, and is subject to the following two subsections; and the liability under subsection (3) of the section arises whether or not the arrangement or transaction entered into has been avoided in pursuance of subsection  (1) of this section.
+(4) Subsection (3) of this section shall be without prejudice to any liability imposed otherwise than by that subsection, and is subject to the following two subsections; and the liability under subsection (3) of the section arises whether or not the arrangement or transaction entered into has been avoided in pursuance of subsection (1) of this section.
 
-(5) If an arrangement is entered into by a company and a person connected with a director of the company or its  holding company in contravention of section 284 of this Act, that director shall not be liable under subsection (3) of this section if he shows that he took all reasonable steps to secure the company's compliance with that section.
+(5) If an arrangement is entered into by a company and a person connected with a director of the company or its holding company in contravention of section 284 of this Act, that director shall not be liable under subsection (3) of this section if he shows that he took all reasonable steps to secure the company's compliance with that section.
 
 (6) In any case, a person so connected and any such other director as is mentioned in subsection (3) of this section, shall not be so liable if he shows that at the time the arrangement was entered into, he did not know the relevant circumstances constituting the contravention.
 
@@ -3112,7 +3112,7 @@ Miscellaneous matters relating to directors
 
 (1) In a limited company the liability of the directors or managers or of the managing director, may, if so provided by the memorandum, be unlimited.
 
-(2) In a limited company in which the liability of a director or manager is unlimited, the directors and any managers  of the company and the member who proposes a person for election or appointment to the office of director or manager, shall add to that proposal a statement that the liability of the person holding that office shall be unlimited, and before the person accepts the office or acts therein, notice in writing that his liability shall be unlimited shall be given to him by the following or one of the following persons, namely, the promoters of the company, the directors of the company, any managers of the company and the secretary of the company.
+(2) In a limited company in which the liability of a director or manager is unlimited, the directors and any managers of the company and the member who proposes a person for election or appointment to the office of director or manager, shall add to that proposal a statement that the liability of the person holding that office shall be unlimited, and before the person accepts the office or acts therein, notice in writing that his liability shall be unlimited shall be given to him by the following or one of the following persons, namely, the promoters of the company, the directors of the company, any managers of the company and the secretary of the company.
 
 (3) If any director, manager, or promoter makes default in adding such a statement, or if any promoter, director, manager or secretary makes default in giving such a notice, he shall be guilty of an offence and liable to a fine of N100 and shall also be liable for any damage which the person so elected or appointed may sustain from the default.
 
@@ -3146,9 +3146,9 @@ Provided that nothing in this section shall affect the liability of the company 
 
 (a) a person is or is to be employed with a company under an agreement which cannot be terminated by the company by notice or can be so terminated only in specified circumstances; and
 
-(b) more than six months before the expiration of the period for which he is or to be so employed, the company enters into a further agreement otherwise than in pursuance of a right conferred by or under the original agreement on the other party to it under which he is to be employed with the company or, where he is a director of a holding company, within the group,  this section shall apply as if to the period for which he is to be employed under that further agreement there were  added a further period equal to the unexpired period of the original agreement.
+(b) more than six months before the expiration of the period for which he is or to be so employed, the company enters into a further agreement otherwise than in pursuance of a right conferred by or under the original agreement on the other party to it under which he is to be employed with the company or, where he is a director of a holding company, within the group, this section shall apply as if to the period for which he is to be employed under that further agreement there were added a further period equal to the unexpired period of the original agreement.
 
-(3) A company shall not incorporate in an agreement such a term as is mentioned in subsection (1) of this section unless the term is first approved by a resolution of the company in general meeting and in the case of a director of  a holding company, by a resolution of that company in general meeting.
+(3) A company shall not incorporate in an agreement such a term as is mentioned in subsection (1) of this section unless the term is first approved by a resolution of the company in general meeting and in the case of a director of a holding company, by a resolution of that company in general meeting.
 
 (4) No approval shall be required to be given under this section by any body corporate unless it is a company within the meaning of this Act, or if it is a wholly‐owned subsidiary of any body corporate.
 
@@ -3158,7 +3158,7 @@ Provided that nothing in this section shall affect the liability of the company 
 
 (b) at the meeting itself.
 
-(6) A term incorporated in an agreement in contravention of this section shall to the extent that it contravenes the  section, be void; and that agreement and in a case where subsection (2) of this section applies, the original agreements shall be deemed each to contain a term entitling the company to terminate it at any time by the giving of reasonable notice.
+(6) A term incorporated in an agreement in contravention of this section shall to the extent that it contravenes the section, be void; and that agreement and in a case where subsection (2) of this section applies, the original agreements shall be deemed each to contain a term entitling the company to terminate it at any time by the giving of reasonable notice.
 
 (7) In this section‐
 
@@ -3172,15 +3172,15 @@ Provided that nothing in this section shall affect the liability of the company 
 
 (2) The register shall contain the following particulars with respect to each director, that is to say his present forename and surname, any former forename and surname, his usual residential address, his nationality, his business occupation, if any, particulars of any other directorships held by him and the date of his birth:
 
-Provided that it shall not be necessary for the register to contain particulars of directorships held by a director in companies of which the whole company is the wholly‐owned subsidiary, or which are the wholly‐owned  subsidiaries either of the company or of another company of which the company is the wholly‐owned subsidiary, and for the purpose of this proviso‐
+Provided that it shall not be necessary for the register to contain particulars of directorships held by a director in companies of which the whole company is the wholly‐owned subsidiary, or which are the wholly‐owned subsidiaries either of the company or of another company of which the company is the wholly‐owned subsidiary, and for the purpose of this proviso‐
 
 (i) "company"includes any body corporate incorporated in Nigeria; and
 
 (ii) a body corporate shall be deemed to be the wholly‐owned subsidiary of another if it has no members except that other and that other's wholly‐owned subsidiaries and its or their nominees.
 
-(3) The register shall contain the following particulars with respect to the secretary, in the case of an individual, his present forename and surname, any former forenames and surname and his usual residential address; and in the  case of a corporation its registered name and registered or head office.
+(3) The register shall contain the following particulars with respect to the secretary, in the case of an individual, his present forename and surname, any former forenames and surname and his usual residential address; and in the case of a corporation its registered name and registered or head office.
 
-(4) The company shall within the periods respectively mentioned in subsection (5) of this section, send to the  Commission a return in the prescribed form containing the particulars specified in the register and notification in the prescribed form of any change among its directors or in its secretary or in any of the particulars contained in the register, specifying the date of the change.
+(4) The company shall within the periods respectively mentioned in subsection (5) of this section, send to the Commission a return in the prescribed form containing the particulars specified in the register and notification in the prescribed form of any change among its directors or in its secretary or in any of the particulars contained in the register, specifying the date of the change.
 
 (5) The periods referred to in subsection (4) of this section shall be the period within which‐
 
@@ -3190,15 +3190,15 @@ Provided that it shall not be necessary for the register to contain particulars 
 
 Provided that, in the case of a return containing particulars with respect to any person who is the company's secretary at the commencement of this Act, the period shall be 14 days from the commencement of this Act.
 
-(6) The register to be kept under this section shall during business hours (subject to such reasonable restrictions as  the company may by its articles or in general meeting impose, so that no less than two hours in each day be  allowed for inspection) be open to inspection by any member of the company without charge and by any other  person on payment of 50k or such less sum as the company may prescribe, for each inspection.
+(6) The register to be kept under this section shall during business hours (subject to such reasonable restrictions as the company may by its articles or in general meeting impose, so that no less than two hours in each day be allowed for inspection) be open to inspection by any member of the company without charge and by any other person on payment of 50k or such less sum as the company may prescribe, for each inspection.
 
-(7) If any inspection required under this section is refused, or if default is made in complying with the provisions of  subsections (1), (2), (3) and (4) of this section, the company and every officer of the company who is in default  shall be guilty of an offence and liable to a fine of N50.
+(7) If any inspection required under this section is refused, or if default is made in complying with the provisions of subsections (1), (2), (3) and (4) of this section, the company and every officer of the company who is in default shall be guilty of an offence and liable to a fine of N50.
 
-(8) In case of any such refusal or default as mentioned in subsection (7) of this section, the court may by order  compel an inspection of the register or that the copies required be sent as provided in this section.
+(8) In case of any such refusal or default as mentioned in subsection (7) of this section, the court may by order compel an inspection of the register or that the copies required be sent as provided in this section.
 
 (9) For the purpose of this section‐
 
-(a) a person in accordance with whose directions or instruction the directors of a company are  accustomed to act shall be deemed to be a director and officer of the company;
+(a) a person in accordance with whose directions or instruction the directors of a company are accustomed to act shall be deemed to be a director and officer of the company;
 
 (b) references to a former forename or surname in the case of a married woman shall not include the name or surname by which she was known previous to the marriage.
 
@@ -3262,7 +3262,7 @@ A secretary shall not owe fiduciary duties to the company, but where he is actin
 
 (1) The duties of a secretary shall include the following‐
 
-(a) attending the meeting of the company, the board of directors and its committees, rendering all necessary secretarial services in respect of the meeting and advising on compliance by the meetings with the  applicable rules and regulations;
+(a) attending the meeting of the company, the board of directors and its committees, rendering all necessary secretarial services in respect of the meeting and advising on compliance by the meetings with the applicable rules and regulations;
 
 (b) maintaining the registers and other records required to be maintained by the company under this Act;
 
@@ -3370,7 +3370,7 @@ Definition
 
 (c) The Commission; or
 
-(d) Any other person who in the discretion of the court is a proper person to make an application under section 303 of this Act. Relief on the grounds of unfairly prejudicial and oppressive conduct
+(d) Any other person who in the discretion of the court is a proper person to make an application under section 303 of this Act. Relief on the grounds of unfairly prejudicial and oppressive conduct
 
 Application
 
@@ -3550,7 +3550,7 @@ Obstruction of inspectors to be treated as contempt of court
 
 Inspector's report
 
-320. (1) The inspector may and if so directed by the Inspector's Commission shall, make interim reports to the Commission,  and on the conclusion of his investigation shall make a final report to it and any such report shall be written or printed9 as the Commission may direct.
+320. (1) The inspector may and if so directed by the Inspector's Commission shall, make interim reports to the Commission, and on the conclusion of his investigation shall make a final report to it and any such report shall be written or printed9 as the Commission may direct.
 
 (2) The Commission may direct that a copy of the inspector's report be forwarded to the company at its registered or head office.
 
@@ -3858,7 +3858,7 @@ Meaning of "holding company", "subsidiary" and "wholly‐owned subsidiary"
 
 (a) The company -
 
-(i) is a member of it and controls the composition of  its board of directors, or
+(i) is a member of it and controls the composition of its board of directors, or
 
 (ii) Holds more than half in nominal value of its equity share capital; or
 
@@ -4238,7 +4238,7 @@ Provided, however, that such member of the audit committee shall not be entitled
 
 (b) the company's balance sheet and (if not consolidated) its profit and loss account are in agreement with the accounting records and returns.
 
-(2) If the auditors are of opinion that proper accounting records have not been received from branches not visited by them, or if the balance sheet and (if not consolidated) the profit and loss account are not in agreement with the  accounting records and returns, the auditors shall state that fact in their report.
+(2) If the auditors are of opinion that proper accounting records have not been received from branches not visited by them, or if the balance sheet and (if not consolidated) the profit and loss account are not in agreement with the accounting records and returns, the auditors shall state that fact in their report.
 
 (3) Every auditor of a company shall have a right of access at all times to the company's books, accounts and vouchers, and be entitled to require from the company's office such information and explanations as he thinks necessary for the performance of the auditor's duties.
 
@@ -6104,7 +6104,7 @@ Information as to compromise with creditors and members
 
 Dealings in Companies Securities
 
-The entire part (Section 541 – 623) has been repealed by section 263 (1d) of the Investmentsand Securities Decree No 45 of 1999
+The entire part (Section 541 – 623) has been repealed by section 263 (1d) of the Investmentsand Securities Decree No 45 of 1999
 
 ### Part XVIII
 
@@ -6550,7 +6550,7 @@ Business Names
 
 (6) A statement furnished in accordance with subsections (1) to (4) of this section by an individual who is a minor or by a firm of which one of the partners is a minor shall, in addition to the requirements of subsection (1) of this section be signed by a magistrate, legal practitioner or police officer of or above the rank of Assistant Superintendent of Police.
 
-658. (1) On receipt by the Registrar of the statement of particulars required to be furnished under section 657 of this Act; he shall, subject to subsection (2) of   this section and to the provisions of any regulations made under this Act, cause to be entered in the register the business name of the individual, company or firm and file the statement.
+658. (1) On receipt by the Registrar of the statement of particulars required to be furnished under section 657 of this Act; he shall, subject to subsection (2) of this section and to the provisions of any regulations made under this Act, cause to be entered in the register the business name of the individual, company or firm and file the statement.
 
 (2) The Registrar shall add to the business name in the register the identification letters of the State which shall be in brackets at the end of the business name, and these shall form part of the business name.
 

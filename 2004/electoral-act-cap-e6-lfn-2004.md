@@ -1,4 +1,4 @@
-# 
+#
 
 EXPLANATORY MEMORANDUM
 
@@ -638,7 +638,7 @@ Daysof election
 
 Postponementof election
 
-26.(1) Where a date has been appointed for the holding of an election, and  there is reason to believe that a serious breach of the peace is likely to occur if the election is proceeded with on that date or it is impossible to conduct the elections as a result of natural disasters or other emergencies, the Commission may postpone the election and shall in respect of the area, or areas concerned, appoint another date for the holding of the postponed election, provided that such reason for the postponement is cogent and verifiable.
+26.(1) Where a date has been appointed for the holding of an election, and there is reason to believe that a serious breach of the peace is likely to occur if the election is proceeded with on that date or it is impossible to conduct the elections as a result of natural disasters or other emergencies, the Commission may postpone the election and shall in respect of the area, or areas concerned, appoint another date for the holding of the postponed election, provided that such reason for the postponement is cogent and verifiable.
 
 (2) Where an election is postponed under this Act, on or after the last date for the delivery of nomination papers, and a poll has to be taken between the candidates nominated, the Electoral Officer shall, on a new date being appointed for the election, proceed as if the date appointed were the date for the taking of the poll between the candidates.
 
@@ -676,7 +676,7 @@ Announcementof election results
 
 (g) National Collation Centre in the case of election of the President; and
 
-(h) the Chief Electoral Commissioner who shall be the Returning Officer at the Presidential `      election.
+(h) the Chief Electoral Commissioner who shall be the Returning Officer at the Presidential ` election.
 
 Oathof Neutrality by election officers
 
@@ -908,7 +908,7 @@ Tenderedballot paper
 
 Conductat polling units.
 
-61.(1) The Presiding Officer shall regulate the admission of voters to the  polling unit and shall exclude all persons other than the candidates, polling agents, poll clerks and persons lawfully entitled to be admitted including accredited observers, and the Presiding Officer shall keep order and comply with the requirements of this Act at the polling unit.
+61.(1) The Presiding Officer shall regulate the admission of voters to the polling unit and shall exclude all persons other than the candidates, polling agents, poll clerks and persons lawfully entitled to be admitted including accredited observers, and the Presiding Officer shall keep order and comply with the requirements of this Act at the polling unit.
 
 (2) The Presiding Officer may order a person to be removed from a polling unit, who behaves in a disorderly manner or fails to obey a lawful order.
 
@@ -920,7 +920,7 @@ Conductat polling units.
 
 Closingof poll
 
-62.(1) At the prescribed hour for the close of poll, the Presiding Officer  shall declare the poll closed and no person shall be admitted into the polling unit and only those already inside the Polling unit shall be allowed to vote.
+62.(1) At the prescribed hour for the close of poll, the Presiding Officer shall declare the poll closed and no person shall be admitted into the polling unit and only those already inside the Polling unit shall be allowed to vote.
 
 (2) After the declaration of the close of polls, no voter already inside the polling unit shall be permitted to remain in the polling unit unless otherwise authorized under this Act.
 
@@ -2394,7 +2394,7 @@ PRE-HEARING SESSION AND SCHEDULING
 
 (d) hearing and determination of 0bjections on point of law;
 
-(e) control and scheduling of discovery;  inspection and production of documents,
+(e) control and scheduling of discovery; inspection and production of documents,
 
 (f) narrowing the field of dispute between certain types of witnesses especially the Commission's staff and witnesses that officiated at the election, by their participation at prehearing session or in any other manner;
 
@@ -3068,7 +3068,7 @@ To Respondent(s)
 
 NOTICE OF PRESENTATION OF PETITION
 
-TAKE NOTICE that a petition, a duplicate whereof is attached hereto, has this day been presented in the Registry of the Tribunal/Court of Appeal named above and that you are to enter an appearance in respect of the petition to the said Registry within ............................... days of the date when this notice was left at your address as set out below, or as the Court may direct by order under paragraph 8(2) of First Schedule to this Act, otherwise proceedings on the petition may be continued and determined in  default of your appearance, and any document intended for you may be posted up on the notice board, which shall be sufficient notice thereof.
+TAKE NOTICE that a petition, a duplicate whereof is attached hereto, has this day been presented in the Registry of the Tribunal/Court of Appeal named above and that you are to enter an appearance in respect of the petition to the said Registry within ............................... days of the date when this notice was left at your address as set out below, or as the Court may direct by order under paragraph 8(2) of First Schedule to this Act, otherwise proceedings on the petition may be continued and determined in default of your appearance, and any document intended for you may be posted up on the notice board, which shall be sufficient notice thereof.
 
 Dated this day of 20………….
 

@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -94,7 +94,7 @@ FEDERAL POLYTECHNICS ACT
 
 An Act to establish polytechnics in various parts of the country to provide full-time courses in technology, applied science management and other fields of studies and to make provisions for the general administration of such polytechnics.
 
-[25th July, 1979]                                                               [Commencement.]
+[25th July, 1979] [Commencement.]
 
 Establishment of Federal Polytechnics
 
@@ -110,11 +110,11 @@ There are hereby established the Federal Polytechnics specified in the First Sch
 
 (i) in technology, applied science, commerce and management; and
 
-(ii) in such other fields of applied learning relevant to the needs of the development of Nigeria  in the area of industrial and agricultural production and distribution and for research in the development and adaptation of techniques as the Council may from time to time determine;
+(ii) in such other fields of applied learning relevant to the needs of the development of Nigeria in the area of industrial and agricultural production and distribution and for research in the development and adaptation of techniques as the Council may from time to time determine;
 
 (b) to arrange conferences, seminars and study groups relative to the fields of learning specified in paragraph (a) of this subsection (1);
 
-(c) to perform such other functions as in the opinion of the Council may serve to promote  the objectives of the polytechnic.
+(c) to perform such other functions as in the opinion of the Council may serve to promote the objectives of the polytechnic.
 
 (2) Nothing in this section shall preclude the government of a State or any of its agencies from setting up a polytechnic similar to any polytechnic established under this Act.
 
@@ -156,9 +156,9 @@ There are hereby established the Federal Polytechnics specified in the First Sch
 
 (2) The Visitor shall, not less than once in every five years, conduct a visitation of the college or appoint a Visitation Panel, consisting of not less than five experts. To conduct the visitation-
 
-(a) for the purpose of evaluating the academic and administrative performance of the  polytechnic;
+(a) for the purpose of evaluating the academic and administrative performance of the polytechnic;
 
-(b) for such other purpose or in respect of any other affairs of the polytechnic as the Visitor  may deem fit.
+(b) for such other purpose or in respect of any other affairs of the polytechnic as the Visitor may deem fit.
 
 5. Registrar of each polytechnic
 
@@ -182,9 +182,9 @@ There are hereby established the Federal Polytechnics specified in the First Sch
 
 (a) for five years or less, he shall be deemed to be serving his first term of office and may be re-appointed for a further term of five years;
 
-(b) for more than five years but less than ten years, he shall complete the maximum period  of ten years and thereafter relinquish his post and be assigned other duties in the polytechnic;
+(b) for more than five years but less than ten years, he shall complete the maximum period of ten years and thereafter relinquish his post and be assigned other duties in the polytechnic;
 
-(c) for ten years or more, the Council may allow him to serve as Registrar for a further  period of one year only and thereafter he shall relinquish his post and be assigned other duties in the polytechnic.
+(c) for ten years or more, the Council may allow him to serve as Registrar for a further period of one year only and thereafter he shall relinquish his post and be assigned other duties in the polytechnic.
 
 7. General functions of each Council
 
@@ -204,7 +204,7 @@ Staff
 
 (2) Where a vacancy occurs in the post of Rector, the Council shall-
 
-(a) advertise the vacancy in a reputable journal or widely read newspaper in Nigeria,  specifying-
+(a) advertise the vacancy in a reputable journal or widely read newspaper in Nigeria, specifying-
 
 (i) the qualities of the person who may apply for the post; and
 
@@ -218,7 +218,7 @@ and thereafter, draw up a short list of suitable candidates for consideration;
 
 (iii) two members of the Academic Community of the college not below the rank of Chief Lecturer, to be selected by Council,
 
-to identify and draw up a short list of persons who are not likely to apply on their own volition  because they feel that it is not proper to do so.
+to identify and draw up a short list of persons who are not likely to apply on their own volition because they feel that it is not proper to do so.
 
 (3) A Joint Council and Academic Board Selection Board consisting of-
 
@@ -234,7 +234,7 @@ to identify and draw up a short list of persons who are not likely to apply on t
 
 (6) The Rector-
 
-(a) shall hold office for a period of four years beginning with the effective date of his  appointment and on such terms and conditions as may be specified in his letter of appointment;
+(a) shall hold office for a period of four years beginning with the effective date of his appointment and on such terms and conditions as may be specified in his letter of appointment;
 
 (b) may be re-appointed for a further period of four years and no more.
 
@@ -246,7 +246,7 @@ to identify and draw up a short list of persons who are not likely to apply on t
 
 (a) from a list of three candidates, in order of preference, submitted by the Rector; or
 
-(b) on the recommendation of a Selection Board constituted under this section for that  purpose; or
+(b) on the recommendation of a Selection Board constituted under this section for that purpose; or
 
 (c) on the nomination of the Rector.
 
@@ -262,7 +262,7 @@ to identify and draw up a short list of persons who are not likely to apply on t
 
 (iv) two members of the Academic Board; and
 
-(b) make such inquiries as it deems fit before making the commendation required under  that subsection.
+(b) make such inquiries as it deems fit before making the commendation required under that subsection.
 
 (4) The Deputy Rector-
 
@@ -274,7 +274,7 @@ to identify and draw up a short list of persons who are not likely to apply on t
 
 (5) The Deputy Rector-
 
-(a) shall hold office for a period of two years beginning from the effective date of his appointment   and on such terms and conditions as may be specified in his letter of appointment; and
+(a) shall hold office for a period of two years beginning from the effective date of his appointment and on such terms and conditions as may be specified in his letter of appointment; and
 
 (b) maybe re-appointed for one further period of two years and no more.
 
@@ -300,9 +300,9 @@ who shall be appointed by the Council on the recommendation of the Selection Boa
 
 (5) Where on the commencement of this section, a Bursar or Librarian has held office-
 
-(a) for five years or less, he shall be deemed to be serving his first term of office and may be  reappointed for a further term of five years;
+(a) for five years or less, he shall be deemed to be serving his first term of office and may be reappointed for a further term of five years;
 
-(b) for more than five years but less than ten years, he shall complete the maximum period  of ten years and thereafter relinquish his post and be assigned other duties in the polytechnic;
+(b) for more than five years but less than ten years, he shall complete the maximum period of ten years and thereafter relinquish his post and be assigned other duties in the polytechnic;
 
 (c) for ten years or more, the Council may allow him to serve as Registrar for a further period of one year only and thereafter he shall relinquish his post and be assigned other duties in the polytechnic.
 
@@ -386,7 +386,7 @@ Tenure of Office
 
 (a) give notice of those reasons to the person in question;
 
-(b) afford him an opportunity of making representations in person on the matter to the   Council; and
+(b) afford him an opportunity of making representations in person on the matter to the Council; and
 
 (c) if he or any three members of the Council so request within the period of one month beginning with the date of the notice, make arrangements-
 
@@ -394,7 +394,7 @@ Tenure of Office
 
 (ii) for a committee of the Council to investigate the matter, where it relates to any other member of the staff of the polytechnic and to report on it to the Council; and
 
-(iii) for the person in question to be afforded an opportunity of appearing before and being heard by   the investigating committee with respect to the matter,
+(iii) for the person in question to be afforded an opportunity of appearing before and being heard by the investigating committee with respect to the matter,
 
 and if the Council, after considering the report of the investigating committee, is satisfied that the person in question should be removed as aforesaid, the Council may so remove him by an instrument in writing signed on the directions of the Council.
 
@@ -414,9 +414,9 @@ and if the Council, after considering the report of the investigating committee,
 
 (a) whether to continue such person's, suspension and if so on what terms (including the proportion of this emoluments to be paid to him);
 
-(b) whether to reinstate such person, in which case the Council shall restore his full  emoluments to him with effect from the date of suspension;
+(b) whether to reinstate such person, in which case the Council shall restore his full emoluments to him with effect from the date of suspension;
 
-(c) whether to terminate the appointment of the person in question, in which case such a  person, will not be entitled to the proportion of his emoluments withheld during the period of suspension; or
+(c) whether to terminate the appointment of the person in question, in which case such a person, will not be entitled to the proportion of his emoluments withheld during the period of suspension; or
 
 (d) whether to take such lesser disciplinary action against such person (including the restoration of such proportion of his emoluments that might have been withheld) as the Council may determine,
 
@@ -434,7 +434,7 @@ Discipline
 
 (a) that the student shall not during such period as may be specified in the direction, participate in such activities of the polytechnic, or make use of such facilities of the polytechnic, as he may specify; or
 
-(b) that the activities of the student shall, during such period as may be specified in the directions, be restricted in  such manner as may be so specified; or
+(b) that the activities of the student shall, during such period as may be specified in the directions, be restricted in such manner as may be so specified; or
 
 (c) that the student be suspended for such period as may be specified in the directions; or
 
@@ -488,9 +488,9 @@ The funds of the Council shall include-
 
 (b) any other amounts due to or recoverable by the Council;
 
-(c) revenue from time to time accruing to the Council from the Federal Government by way   of subvention, grant-in-aid, endowment or otherwise howsoever;
+(c) revenue from time to time accruing to the Council from the Federal Government by way of subvention, grant-in-aid, endowment or otherwise howsoever;
 
-(d) donationsand legacies accruing to the Council from any source for the special purpose of the Council.
+(d) donationsand legacies accruing to the Council from any source for the special purpose of the Council.
 
 22. Donations for particular purposes
 
@@ -538,9 +538,9 @@ Subject to the provisions of paragraph 6 (2) of the Second Schedule to this Act 
 
 (2) Upon the commencement of this Act-
 
-(a) the rights, interests, obligations and liabilities of the College existing immediately before  the commencement of this Act under any contract or instrument, or at law or in equity, apart from any contract or instrument, shall, by virtue of this Act, be assigned to and  vested in the polytechnic;
+(a) the rights, interests, obligations and liabilities of the College existing immediately before the commencement of this Act under any contract or instrument, or at law or in equity, apart from any contract or instrument, shall, by virtue of this Act, be assigned to and vested in the polytechnic;
 
-(b) any such contract or instrument as is mentioned in sub-paragraph (a) of this subsection,   shall be of the same force and effect against or in favour of the polytechnic and shall be enforced fully and effectively as if, instead of the College, the polytechnic had been  named therein or had been a party thereto; and
+(b) any such contract or instrument as is mentioned in sub-paragraph (a) of this subsection, shall be of the same force and effect against or in favour of the polytechnic and shall be enforced fully and effectively as if, instead of the College, the polytechnic had been named therein or had been a party thereto; and
 
 (c) the polytechnic shall be subject to all the obligations and liabilities to which the College was subject immediately before the commencement of this Act and all other persons shall, as from the commencement of this Act, have the same rights, power and remedies against the polytechnic as they had against the College immediately before the said commencement.
 
@@ -644,7 +644,7 @@ Committees
 
 (ii) be charged with the responsibility for making recommendations to the Council on the appointment and promotion of the academic and senior staff of the polytechnic and have a quorum of three members;
 
-(b) the Junior Staff Appointments and Promotions Committee which shall consist of a  chairman and four other members to be appointed by the Council and shall have the powers set out in sections 7 (5) and 14 of this Act;
+(b) the Junior Staff Appointments and Promotions Committee which shall consist of a chairman and four other members to be appointed by the Council and shall have the powers set out in sections 7 (5) and 14 of this Act;
 
 (c) the Committee on Students' Affairs which shall consist of the following members-
 
@@ -662,7 +662,7 @@ and the Committee on Students' Affairs shall be charged with the duty of-
 
 (ii) any other matter referred to it by either the Council or students of the polytechnic;
 
-(iii) any matter which the students wish to refer to the Council shall be referred to the Committee on Students'  Affairs in the first instance.
+(iii) any matter which the students wish to refer to the Council shall be referred to the Committee on Students' Affairs in the first instance.
 
 (3) No decision of a committee shall have effect unless it is confirmed by the Council.
 

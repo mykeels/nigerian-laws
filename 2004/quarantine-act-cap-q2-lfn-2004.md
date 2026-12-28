@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENTOF SECTIONS
 
@@ -40,7 +40,7 @@ QUARANTINE ACT
 
 AnAct to provide for and regulate the imposition of quarantine and to make other provisions for preventing the introduction into and spread in Nigeria, and the transmission from Nigeria, of dangerous infectious diseases.
 
-[27thMay, 1926]                                        [Commencement.]
+[27thMay, 1926] [Commencement.]
 
 1. Short title
 
@@ -244,25 +244,25 @@ SCHEDULES
 
 First Schedule Radio messages—items of information
 
-Second Schedule         Flags and signal lights
+Second Schedule Flags and signal lights
 
-Third Schedule    Maritime declaration of health
+Third Schedule Maritime declaration of health
 
 Fourth Schedule Deratting and Deratting Exemption Certificates
 
 Fifth Schedule Additional measures—quarantinable diseases
 
-Sixth Schedule    International certificate of vaccination or revaccination against smallpox
+Sixth Schedule International certificate of vaccination or revaccination against smallpox
 
-Seventh Schedule        Forms
+Seventh Schedule Forms
 
-Eighth Schedule   Fees
+Eighth Schedule Fees
 
 QUARANTINE(SHIPS) REGULATIONS
 
 undersection 4
 
-[4thDecember, 1968]                                                  [Commencement.]
+[4thDecember, 1968] [Commencement.]
 
 ### PARTI: Preliminary
 
@@ -958,7 +958,7 @@ Theapproved stamp mentioned above must be in a form prescribed by the health adm
 
 Anyamendment of this certificate, or erasure, or failure to complete any part of it, may render it invalid.
 
-Lavalidite de se certificat couvre une periode de six mois commencant six jours après la premiere injection du vaccin ou, dans le cas d’une revaccination au cours  de cette periode de six mois, le jour de cette revaccination.
+Lavalidite de se certificat couvre une periode de six mois commencant six jours après la premiere injection du vaccin ou, dans le cas d’une revaccination au cours de cette periode de six mois, le jour de cette revaccination.
 
 Lecachet d’authentification doit etre conforme au modele prescrit par
 

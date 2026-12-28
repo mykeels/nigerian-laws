@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -32,7 +32,7 @@ An Act to facilitate the enforcement in Nigeria of maintenance orders made in En
 
 [1921 No. 8.1929 No. 18.]
 
-[23rd June, 1921]                                                                                   [Commencement. ]
+[23rd June, 1921] [Commencement. ]
 
 1. Short title
 
@@ -60,7 +60,7 @@ In this Act, unless the context otherwise requires-
 
 Where a court in Nigeria has, whether before or after the commencement of this Act, made a maintenance order against any person, and it is proved to that court that the person against whom the order was made is resident in England or Ireland, the court shall send to the President, for transmission to the Secretary of State a certified copy of the order.
 
-5. Power to make provisional orders of maintenance against persons resident in            England or Ireland
+5. Power to make provisional orders of maintenance against persons resident in England or Ireland
 
 (1) Where an application is made to court in Nigeria for a maintenance order against any person, and it is proved that that person is resident in England or Ireland, the court may, in the absence of that person, if after hearing the evidence it is satisfied of the justice of the application, make any such order as it might have made if a summons had been duly served on that person and he had failed to appear at the hearing, but in such case the order shall be provisional only and shall have no effect unless and until confirmed by a competent court in England or Ireland.
 

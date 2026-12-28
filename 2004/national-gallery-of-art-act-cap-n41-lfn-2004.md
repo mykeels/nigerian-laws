@@ -1,4 +1,4 @@
-# 
+#
 
 __________________________________________
 
@@ -10,7 +10,7 @@ __________________________________________
 
 ARRANGEMENT OF SECTIONS
 
-1. Establishment of the National Gallery of Art.
+1. Establishment of the National Gallery of Art.
 
 2. Policy body of the gallery.
 
@@ -50,7 +50,7 @@ ARRANGEMENT OF SECTIONS
 
 SCHEDULE
 
-Supplementary provisions relating to the Board
+Supplementary provisions relating to the Board
 
 NATIONAL GALLERY OF ART ACT
 
@@ -58,9 +58,9 @@ An Act to establish the National Gallery of Arts to serve as a repository for ar
 
 [I 993 No. 86.]
 
-[25th August, 1993]                     [Commencement.]
+[25th August, 1993] [Commencement.]
 
-National Gallery of Art Act
+National Gallery of Art Act
 
 1. Establishment of the National Gallery of Art
 
@@ -134,7 +134,7 @@ The gallery is charged with the responsibility of-
 
 (e) sponsoring and encouraging research into all aspects of arts;
 
-(f) organising workshops, lectures, seminars, and conferences on the theory, practice and appreciation of arts;
+(f) organising workshops, lectures, seminars, and conferences on the theory, practice and appreciation of arts;
 
 (g) establishing and maintaining a documentation centre on arts and artists; and
 
@@ -214,9 +214,9 @@ The gallery shall have power to-
 
 (b) be responsible for the day-to-day administration of the gallery;
 
-(c) keep records  and conduct correspondence of the gallery  ; and
+(c) keep records and conduct correspondence of the gallery ; and
 
-(d) carry out such other duties as the Board may, from time to time, direct.
+(d) carry out such other duties as the Board may, from time to time, direct.
 
 (2) The Board may appoint such other staff to assist the gallery in the performance of its functions under this Act.
 
@@ -224,7 +224,7 @@ The gallery shall have power to-
 
 (1) Notwithstanding the provisions of the Pensions Act, service in the gallery shall be approved service for the purposes of that Act and accordingly, officers and other persons employed in the gallery shall be entitled to such pensions, gratuities and other retirement benefits as are prescribed under the Pensions Act, so however that nothing in this Act shall prevent the appointment of a person to any office on terms which preclude the grant of a pension and gratuity in respect of that office.
 
-(2) For the purposes of the application of the provisions of the Pensions Act, any power exercisable under the Act by a Minister or other authority of the Government of the Federation, other than the power to make regulations under section 23 of the Act, is hereby vested in and shall be exercisable by the gallery and not by any other person or authority.
+(2) For the purposes of the application of the provisions of the Pensions Act, any power exercisable under the Act by a Minister or other authority of the Government of the Federation, other than the power to make regulations under section 23 of the Act, is hereby vested in and shall be exercisable by the gallery and not by any other person or authority.
 
 14. Annual estimates and accounts
 
@@ -270,9 +270,9 @@ SCHEDULE
 
 [Section 3 (3).]
 
-Supplementary provisions relating to the Board and the Agency
+Supplementary provisions relating to the Board and the Agency
 
-Proceedings of the Board
+Proceedings of the Board
 
 1. Subject to this Act and section 27 of the Interpretation Act, the Board may make standing orders regulating the proceedings of the Board and any committee thereof.
 
@@ -284,13 +284,13 @@ Proceedings of the Board
 
 Committees
 
-5. (1) Subject to its standing orders, the Board may appoint such number of standing and ad hoc committees as it thinks fit to consider and report on any matter with which the gallery is concerned.
+5. (1) Subject to its standing orders, the Board may appoint such number of standing and ad hoc committees as it thinks fit to consider and report on any matter with which the gallery is concerned.
 
 (2) Every committee appointed under the provisions of sub-paragraph (I) of this paragraph shall be presided over by a member of the Board and shall be made up of such number of persons, not necessarily members of the Board, as the Board may determine in each case.
 
 6. The decision of a committee shall be of no effect until it is confirmed by the Board.
 
-National Gallery of Art Act
+National Gallery of Art Act
 
 Miscellaneous
 

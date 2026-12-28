@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -136,7 +136,7 @@ Pension and gratuity to be paid to personal representatives, etc., where a servi
 
 (a) without his own default; and
 
-(b) on account of circumstances specifically attributable to the nature of his duty,  there shall be paid to his legal personal representative or, in any case where there is no legal personal representative, to any person being a trustee or heir of such serviceman a gratuity equal to one year's salary of such serviceman a gratuity which the officer would have been entitled to on the date of his death, whichever is higher.
+(b) on account of circumstances specifically attributable to the nature of his duty, there shall be paid to his legal personal representative or, in any case where there is no legal personal representative, to any person being a trustee or heir of such serviceman a gratuity equal to one year's salary of such serviceman a gratuity which the officer would have been entitled to on the date of his death, whichever is higher.
 
 (2) In addition to the gratuity payable under subsection (1) of this section, there shall be granted-
 
@@ -158,7 +158,7 @@ Provided that-
 
 (iii) a pension granted to a female child under this section shall cease upon the marriage of such child under the age of eighteen years;
 
-(iv) where a deceased serviceman leaves more than one widow, the Minister may grant a pension or pensions to one or more of such widows not exceeding in the aggregate the  total value of the pension which might be granted to a sole widow under the preceding provisions of this subsection;
+(iv) where a deceased serviceman leaves more than one widow, the Minister may grant a pension or pensions to one or more of such widows not exceeding in the aggregate the total value of the pension which might be granted to a sole widow under the preceding provisions of this subsection;
 
 (v) where a deceased serviceman leaves a widow to whom one third of his annual pensionable emolument has been granted and an only child, the Minister may grant to that only child a pension representing the balance of the deceased serviceman's pensions, that is to say, two thirds thereof.
 
@@ -202,7 +202,7 @@ Payment of public claims out of pension and gratuity
 
 (a) a sum is due to the Federal Government from a person to whom a pension or gratuity mayor has been awarded under this Act; or
 
-(b) an overpayment on account of any such pension or gratuity has been  to any person by the Federal Government, the Minister may authorize the deduction from the pension or gratuity, in respect of that sum or overpayment, of such amounts at such times as he may think fit; and the amounts so deducted shall be applied in or towards paying that sum or overpayment.
+(b) an overpayment on account of any such pension or gratuity has been to any person by the Federal Government, the Minister may authorize the deduction from the pension or gratuity, in respect of that sum or overpayment, of such amounts at such times as he may think fit; and the amounts so deducted shall be applied in or towards paying that sum or overpayment.
 
 Delegation of powers
 
@@ -382,7 +382,7 @@ Officers holding Short Service Commission Retirement on account of injuries
 
 (a) without his own default; and
 
-(b) under circumstances specifically attributable to the nature of his duty,  he may if his retirement is thereby necessitated or materially accelerated, be granted on retirement a pension appropriate to his case as shown in the applicable column of Table A of the Second Schedule to this Act.
+(b) under circumstances specifically attributable to the nature of his duty, he may if his retirement is thereby necessitated or materially accelerated, be granted on retirement a pension appropriate to his case as shown in the applicable column of Table A of the Second Schedule to this Act.
 
 Pension on Compulsory Retirement
 
@@ -670,7 +670,7 @@ Award: General
 
 (2) Each such reference shall be accompanied by all documents material to the consideration of the particular case, and the medical board may call for such further information as it requires.
 
-2. The disablement of a serviceman shall be accepted as being due to war service for the purpose of this  Act if the relevant service authority is satisfied that the disablement is due to a wound, injury or disease which-
+2. The disablement of a serviceman shall be accepted as being due to war service for the purpose of this Act if the relevant service authority is satisfied that the disablement is due to a wound, injury or disease which-
 
 (a) isattributable to war service; or
 
@@ -816,7 +816,7 @@ Below knee with stump exceeding 4 inches…………………………………�
 
 Modified Syme amputation, one foot……………………………………………………
 
-Loss of toes of both feet proximal to the proximal  interphalangeal joint
+Loss of toes of both feet proximal to the proximal interphalangeal joint
 
 Loss of all toes of one foot proximal to the interphalangeal joint
 

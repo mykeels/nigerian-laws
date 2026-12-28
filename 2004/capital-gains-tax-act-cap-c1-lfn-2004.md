@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -246,7 +246,7 @@ Assets situated outside Nigeria
 
 (ii) if the period or sum of the periods for which he is present in Nigeria in that year of assessment exceeds 182 days; or
 
-(b) where the disposal is by any trustee of any trust or settlement and the seat of administration of the trust or settlement is situated outside Nigeria during the whole of that year of  assessment; or
+(b) where the disposal is by any trustee of any trust or settlement and the seat of administration of the trust or settlement is situated outside Nigeria during the whole of that year of assessment; or
 
 (c) where the disposal is by a company, which is not a Nigerian company within the meaning of section 105 of the Companies Income Tax Act, that is to say, a company whose activities are managed and controlled outside Nigeria during the whole of that year of assessment, capital gains tax shall be charged on the amounts (if any) received or brought into Nigeria in respect of any chargeable gains, such amounts being treated as gains accruing when they are received or brought into Nigeria.
 
@@ -630,11 +630,11 @@ A. Except where the trade is a trade of dealing in or developing land, or of pro
 
 B. Fixed plant or machinery which does not form part of a building or of a permanent or semi-permanent structure in the nature of a building.
 
-Ships                                                                                                                          Class 2
+Ships Class 2
 
-Aircraft                                                                                                                      Class 3
+Aircraft Class 3
 
-Goodwill                                                                                                                   Class 4
+Goodwill Class 4
 
 (7) If, over the period of ownership or any substantial part of the period of ownership, part of a building or structure is, and any part is not, used for the purposes of a trade, this section shall apply as if the part so used, with any land occupied for purposes ancillary to the occupation and use of that part of the building or structure, were a separate asset, and subject to any necessary apportionments of consideration for an acquisition or disposal of, or of an interest in, the building or structure and other land.
 
@@ -694,7 +694,7 @@ Principal private residences
 
 (2) The gain shall not be a chargeable gain if the dwelling-house or part of a dwelling-house has been the individual's only or main residence throughout the period of ownership, or throughout the period of ownership except for all or any part of the last twelve months of that period.
 
-(3        So far as it is necessary for the purposes of this section, to determine which of two or more residences is an individual's main residence for any period-
+(3 So far as it is necessary for the purposes of this section, to determine which of two or more residences is an individual's main residence for any period-
 
 (a) the individual may conclude that question by notice in writing to the Board given within two years from the beginning of that period, or given by the end of the year 1967-68, if that is later, but subject to a right to vary that notice by a further notice in writing to the Board as respects any period beginning not earlier than two years before the giving of the further notice;
 
@@ -854,7 +854,7 @@ Provisions of the Income Tax Acts applied to capital gains tax Companies Income 
 
 ### PART XI …………………. (appeals)
 
-### PART XII …………………       (collection, recovery and repayment) except section 77
+### PART XII ………………… (collection, recovery and repayment) except section 77
 
 ### PART XIII ……………….. (offences and penalties)
 

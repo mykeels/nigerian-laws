@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -84,9 +84,9 @@ The Minister shall have power-
 
 It shall be lawful for the Minister-
 
-(a) to grant to the Company an exclusive licence to acquire from a commodity board for  export and to export any kind of produce purchased by such commodity board, other than produce derived by local processing;
+(a) to grant to the Company an exclusive licence to acquire from a commodity board for export and to export any kind of produce purchased by such commodity board, other than produce derived by local processing;
 
-(b) to attach to a licence or export produce such conditions as he may think fit, and in  particular to specify the territory or territories to which the licence shall authorise produce to be exported.
+(b) to attach to a licence or export produce such conditions as he may think fit, and in particular to specify the territory or territories to which the licence shall authorise produce to be exported.
 
 6. Prohibition of export of produce without licence
 
@@ -100,7 +100,7 @@ It shall be lawful for the Minister-
 
 (1) The Minister may designate any of the following officers by name or office, subject to such conditions, exceptions and qualifications as the Minister may prescribe, to sign any licence or other document issued in exercise of the powers conferred upon the Minister by section 3 of this Act-
 
-(a) the Permanent Secretary having supervision over the departments of government  which are under the control of the Minister;
+(a) the Permanent Secretary having supervision over the departments of government which are under the control of the Minister;
 
 (b) any officer who comes directly under the authority of such Permanent Secretary; or
 
@@ -116,7 +116,7 @@ The Minister may make regulations prescribing-
 
 (b) the form of a licence to acquire or export produce;
 
-(c) the statistics, estimates, returns or other information to be furnished to him in  accordance with paragraph (c) of section 3 of this section; and
+(c) the statistics, estimates, returns or other information to be furnished to him in accordance with paragraph (c) of section 3 of this section; and
 
 (d) any other matter which is by this Act required to be prescribed.
 

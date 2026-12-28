@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -50,7 +50,7 @@ An Act to establish the Nigerian Council for Management Development with the gen
 
 [1976 No. 51.]
 
-[4th October, 1976]             [Commencement.]
+[4th October, 1976] [Commencement.]
 
 1. Establishment of the Nigerian Council for Management Development
 
@@ -68,7 +68,7 @@ The functions of the Council shall be to-
 
 (d) keep and maintain a register of management training institutions and their training programmes, including their subjects, location, standards, duration, type and cost;
 
-(e) assess, from time to time, the training programmes offered by the institutions mentioned in paragraph (d) of this section with a view to determining the competence of the institutions and whether they deserve financial support by the Council;
+(e) assess, from time to time, the training programmes offered by the institutions mentioned in paragraph (d) of this section with a view to determining the competence of the institutions and whether they deserve financial support by the Council;
 
 (f) provide a forum at which representatives of both the public and private sectors and of management training institutions could exchange information and ideas on trends in management education and training.
 
@@ -142,7 +142,7 @@ The Minister may give to the Council directions of a general character or relati
 
 9. Application of Pensions Act, etc.
 
-(1) The Federal Civil Service Commission may by order published in the Federal Gazette declarethe office of the director or of any person employed by the Council to be a pensionable office for the purposes of the Pensions Act.
+(1) The Federal Civil Service Commission may by order published in the Federal Gazette declarethe office of the director or of any person employed by the Council to be a pensionable office for the purposes of the Pensions Act.
 
 (2) Subject to subsections (3) and (4) of this section, the Pensions Act shall, in its application by virtue of subsection (I) of this section to any office, have effect as if the office were in the public service of the Federation within the meaning of the Constitution of the Federal Republic of Nigeria 1999.
 
@@ -160,7 +160,7 @@ The Minister may give to the Council directions of a general character or relati
 
 (2) There shall be paid and credited to the fund established in pursuance of subsection (I) of this section-
 
-(a) such monies as may, from time to time, be lent or granted to the      Council by the Government of the Federation or of a State;
+(a) such monies as may, from time to time, be lent or granted to the Council by the Government of the Federation or of a State;
 
 (b) such monies as may be granted to the Council by the Industrial Training Fund;
 
@@ -266,7 +266,7 @@ This Act may be cited as the Nigerian Council for Management Development Act.
 
 SUBSIDIARY LEGISLATION
 
-No Subsidiary Legislation
+No Subsidiary Legislation
 
 ## Reference
 

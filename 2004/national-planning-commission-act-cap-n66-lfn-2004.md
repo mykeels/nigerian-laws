@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -24,7 +24,7 @@ Financial provisions
 
 10. Annual estimates and account.
 
-Relationship with other bodies  11. Commission to provide Secretariat for certain bodies.
+Relationship with other bodies 11. Commission to provide Secretariat for certain bodies.
 
 12. Relationship with other bodies.
 
@@ -42,7 +42,7 @@ NATIONAL PLANNING COMMISSION ACT
 
 An Act to establish the National Planning Commission to, among other things, determine and advise on policies that will best promote national unity and integration and sustain the Nigerian nation.
 
-[23rd August, 1993]                     [Commencement.]
+[23rd August, 1993] [Commencement.]
 
 1. Establishment of the National Planning Commission
 
@@ -72,7 +72,7 @@ The objectives of the Commission shall be to-
 
 (i) continuously visualise the international economic system in target horizons and identify the activities likely to become dominant or strategic globally; and
 
-(j) determine how Nigeria can best adapt to realise the objectives set out in paragraph (i) of this section and compete efficiently in the global system.
+(j) determine how Nigeria can best adapt to realise the objectives set out in paragraph (i) of this section and compete efficiently in the global system.
 
 3. Membership of the Commission
 
@@ -122,7 +122,7 @@ The functions of the Commission shall be to-
 
 (b) set national priorities and goals and engender consensus among government agencies, corporate bodies and workers' unions in support and accomplishment of such priorities and goals as may be contained in guidelines issued by the Commission from time to time;
 
-(c) undertake periodic review and appraisal of the human and material resource capabilities of Nigeria with a view to advancing their development and efficiency and effective utilisation;
+(c) undertake periodic review and appraisal of the human and material resource capabilities of Nigeria with a view to advancing their development and efficiency and effective utilisation;
 
 (d) formulate and prepare long-term, medium-term and short-term national development plans and to co-ordinate such plans at the Federal, State and local Government levels;
 
@@ -140,7 +140,7 @@ The functions of the Commission shall be to-
 
 (k) carry out such other activities as are necessary or expedient for the full discharge of all or any of the functions conferred on the Commission under this Act.
 
-5. Powers of the Commission
+5. Powers of the Commission
 
 In the discharge of its duties under this Act, the Commission shall have power to-
 
@@ -188,7 +188,7 @@ The Commission shall develop and submit to the President appropriate conditions 
 
 (3) Any full-time Commissioner may resign his appointment at any time by notice in writing under his hand addressed to the President.
 
-(4) A member of the Commission appointed under paragraphs (g), (h) and (i) of subsection (2) of section 3 of this Act shall hold office for a term of four years only.
+(4) A member of the Commission appointed under paragraphs (g), (h) and (i) of subsection (2) of section 3 of this Act shall hold office for a term of four years only.
 
 (5) If a member of the Commission dies or resigns or otherwise vacates his office before the expiry of the term for which he is appointed, a fit and proper person shall be appointed in his place.
 
@@ -218,7 +218,7 @@ The Commission shall-
 
 The Commission shall not later than 31 October in each year submit to the President an estimate of its expenditure and income during the next succeeding financial year.
 
-Relationship with other bodies
+Relationship with other bodies
 
 11. Commission to provide Secretariat for certain bodies
 
@@ -324,7 +324,7 @@ This Act may be cited as the National Planning Commission Act.
 
 SCHEDULE [Section 3 (7).]
 
-Proceedings of the Commission
+Proceedings of the Commission
 
 1. (1) The Commission shall meet for the conduct of its business at such time, place and on such day as the President may appoint but shall meet not less than twice in a year.
 
@@ -360,7 +360,7 @@ Miscellaneous
 
 SUBSIDIARY LEGISLATION
 
-No Subsidiary Legislation
+No Subsidiary Legislation
 
 ## Reference
 

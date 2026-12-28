@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -242,9 +242,9 @@ Interpretation.
 
 Citation.
 
-An Act to Vest all Land compromised in the territory of each State (except land vested in the Federal government or its agencies) solely in the Governor of the State , who would hold such Land in trust for the people and would henceforth be responsible for allocation of land in all urban areas to individuals resident in the State and to organisations for residential, agriculture, commercial and other purposes while similar powers will with respect to non urban areas are  conferred on Local Governments.(27th March 1978) Commencement.
+An Act to Vest all Land compromised in the territory of each State (except land vested in the Federal government or its agencies) solely in the Governor of the State , who would hold such Land in trust for the people and would henceforth be responsible for allocation of land in all urban areas to individuals resident in the State and to organisations for residential, agriculture, commercial and other purposes while similar powers will with respect to non urban areas are conferred on Local Governments.(27th March 1978) Commencement.
 
-[29th March 1978]               [Commencement]
+[29th March 1978] [Commencement]
 
 ### Part I
 
@@ -306,7 +306,7 @@ Principles of Land Tenure, Powers of Governor and Local Governments, and Rights 
 
 (f) to impose a penal rent for a breach of any condition, express or implied, which precludes the holder of a statutory right of occupancy from alienating the right of or any part thereof by sale, mortgage, transfer or possession, sub-lease or request or otherwise howsoever without the prior consent of the Governor;
 
-(g) to waive, wholly or partially, except as otherwise prescribed; all or any of the covenant or conditions of which a statutory right of occupancy is subject where, owing to special circumstances, compliance therewith would be impossible or great hardship would be imposed upon the holder;
+(g) to waive, wholly or partially, except as otherwise prescribed; all or any of the covenant or conditions of which a statutory right of occupancy is subject where, owing to special circumstances, compliance therewith would be impossible or great hardship would be imposed upon the holder;
 
 (h) to extend except as otherwise prescribed, the time to the holder of a statutory right of occupancy for performing any of the conditions of the right of occupancy upon such terms and conditions as he may thing fit.
 
@@ -318,7 +318,7 @@ Principles of Land Tenure, Powers of Governor and Local Governments, and Rights 
 
 (b) to grant customary right of occupancy to any person or organisation for the use of land for grazing purposes and such other purposes ancillary to agricultural purposes as may be customary in the Local Government area concerned.
 
-(2) No single customary right of occupancy  shall be granted in respect of an area of land in excess of 500 hectares if granted for agricultural purposes, or 5,000 hectares if granted for grazing purposes, except with the consent of the Governor.
+(2) No single customary right of occupancy shall be granted in respect of an area of land in excess of 500 hectares if granted for agricultural purposes, or 5,000 hectares if granted for grazing purposes, except with the consent of the Governor.
 
 (3) It shall be lawful for a Local Government to enter upon, use and occupy for public purposes any land within the area of its jurisdiction which is not
 
@@ -344,7 +344,7 @@ Principles of Land Tenure, Powers of Governor and Local Governments, and Rights 
 
 (b) a person under the age of twenty-one years upon whom a statutory right of occupancy devolves on the death of the holder shall have the same liabilities and obligations under and in respect of his right of occupancy as if he were of full age notwithstanding the fact that no guardian or trustee has been appointed for him.
 
-8. Statutory right of occupancy granted under the provisions of section 5 (1) (a) of this Act shall be for a definite term and may be granted subject to the terms of any contract which may made by the Governor and the holder not being inconsistent with the provisions of this Act.
+8. Statutory right of occupancy granted under the provisions of section 5 (1) (a) of this Act shall be for a definite term and may be granted subject to the terms of any contract which may made by the Governor and the holder not being inconsistent with the provisions of this Act.
 
 9. (1) It shall be lawful for the Governor—
 
@@ -370,7 +370,7 @@ Principles of Land Tenure, Powers of Governor and Local Governments, and Rights 
 
 12. (1) Itshall be lawful for the Governor to grant a licence to any person to enter upon any land which is not the subject of a statutory right of occupancy or of a mining lease, mining right or exclusive prospecting licence granted under the Minerals Act or any other enactment, and remove or extract there-from any stone, gravel, clay, sand or other similar substance (not being a mineral within the meaning assigned to that term in the Mineral Act) that may be required for building or for the manufacture of building materials.
 
-(2) Any such licence may be granted for such period and subject to such conditions as the Military Governor may thing proper of as may be prescribed.
+(2) Any such licence may be granted for such period and subject to such conditions as the Military Governor may thing proper of as may be prescribed.
 
 (3) No such licence shall be granted in respect of an area exceeding 400 hectare.
 
@@ -404,9 +404,9 @@ Rents
 
 (2) Where a statutory right of occupancy has been granted free of rent the Governor may, subject to the express provisions of the certificate of occupancy, nevertheless impose a rent in respect of the land the subject of the right of occupancy if and when he may think fit.
 
-18. Subject to the provisions of sections 20 and 21, the acceptance by of or behalf  of the Governor of any rent shall not operate as a waiver by the Governor of any forfeiture accruing by reason of the breach of any covenant or condition, express or implied, in any certificate of occupancy granted under this Act.
+18. Subject to the provisions of sections 20 and 21, the acceptance by of or behalf of the Governor of any rent shall not operate as a waiver by the Governor of any forfeiture accruing by reason of the breach of any covenant or condition, express or implied, in any certificate of occupancy granted under this Act.
 
-19. (1) When in any certificate of occupancy the holder has covenanted to develop or effect improvements on the land the subject of the certificate of occupancy and has committed a breach of such covenant the Governor may -
+19. (1) When in any certificate of occupancy the holder has covenanted to develop or effect improvements on the land the subject of the certificate of occupancy and has committed a breach of such covenant the Governor may -
 
 (a) at the time of such breach or at any time thereafter so long as the breach remains un-remedied, fix a penal rent which shall be payable for twelve months from the date of such breach; and
 
@@ -414,17 +414,17 @@ Rents
 
 (2) Such penal rent or any revision thereof shall be in addition to the rent reserved by the certificate of occupancy and shall be recoverable as rent:
 
-Provided that the first penal rent fixed shall not exceed the rent so reserved and any revised penal rent shall not exceed double the penal rent payable in respect of the twelve months preceding the date of revision.
+Provided that the first penal rent fixed shall not exceed the rent so reserved and any revised penal rent shall not exceed double the penal rent payable in respect of the twelve months preceding the date of revision.
 
-(3) If the Governor fixes or revises a penal rent he shall cause a notice in writing to be sent to the holder informing him of the amount  thereof and the rent so fixed or revised shall commence to be payable one calendar moth from the date of the receipt of such notice.
+(3) If the Governor fixes or revises a penal rent he shall cause a notice in writing to be sent to the holder informing him of the amount thereof and the rent so fixed or revised shall commence to be payable one calendar moth from the date of the receipt of such notice.
 
 (4) If the breach for which a penal rent has been imposed is remedied before the expiration of the period for which such rent has been paid, the Governor may in his discretion refund such portion of the penal rent paid for such period as he may think fit.
 
 (5) The fact that a penal rent or a revised penal rent has been imposed shall not preclude the Military Governor, in lieu of fixing a subsequent penal rent, from revoking the statutory right of occupancy provided that the statutory right of occupancy shall not be revoked during the period for which a penal rent has been paid.
 
-20. (1) If there has been any breach of any of the provisions of section 22 or 23 the Governor may in lieu of revolving the statutory right of occupancy concerned demand that  the  holder shall pay an additional and penal rent for and in respect of each day during which the land subject of the statutory  right of occupancy  or any portion thereof or any building or other works erected thereon shall be or remain in the possession, control or occupation of any person whomsoever other than the holder.
+20. (1) If there has been any breach of any of the provisions of section 22 or 23 the Governor may in lieu of revolving the statutory right of occupancy concerned demand that the holder shall pay an additional and penal rent for and in respect of each day during which the land subject of the statutory right of occupancy or any portion thereof or any building or other works erected thereon shall be or remain in the possession, control or occupation of any person whomsoever other than the holder.
 
-(2) The acceptance by or on behalf of the Governor of any such additional and penal rent shall not operate as a waiver by the Governor of any breach of section 22 or 23 which may continue after the date up to and in respect of which such additional and penal rent has been paid or is due and owing and the Military Governor shall accordingly be entitled to exercise in respect of any such continuing breach all or any of the powers conferred upon him by this Act.
+(2) The acceptance by or on behalf of the Governor of any such additional and penal rent shall not operate as a waiver by the Governor of any breach of section 22 or 23 which may continue after the date up to and in respect of which such additional and penal rent has been paid or is due and owing and the Military Governor shall accordingly be entitled to exercise in respect of any such continuing breach all or any of the powers conferred upon him by this Act.
 
 ### Part IV
 
@@ -436,7 +436,7 @@ Alienation and surrender of Rights of Occupancy
 
 (b) in other cases without the approval of the appropriate Local Government.
 
-22. It shall not be lawful for the holder of a statutory right of occupancy granted by the Governor to alienate his right of occupancy or any part thereof  by assignment, mortgage, transfer of possession, sublease or otherwise howsoever without the consent of the Governor first had and obtained:
+22. It shall not be lawful for the holder of a statutory right of occupancy granted by the Governor to alienate his right of occupancy or any part thereof by assignment, mortgage, transfer of possession, sublease or otherwise howsoever without the consent of the Governor first had and obtained:
 
 (1) Provided that the consent of the Governor-
 
@@ -466,7 +466,7 @@ Provided that -
 
 25. In the case of the revolution or transfer of rights to which any non customary law applies, no deed or will shall operate to create any proprietary right over land except that of a plain transfer of the whole of the rights of occupation over the whole of the land.
 
-26. Any transaction or any instrument which purports to confer on or vest in any person any interest or right over land other than in accordance with the provisions of this Act shall be null and void.
+26. Any transaction or any instrument which purports to confer on or vest in any person any interest or right over land other than in accordance with the provisions of this Act shall be null and void.
 
 27. The Governor may accept on such terms and conditions as he may think proper the surrender of any statutory right of occupancy granted under this Act.
 
@@ -494,7 +494,7 @@ Revocation of Rights of Occupancy and compensation therefore
 
 (d) the alienation by the occupier by sale, assignment, mortgage, transfer of possession, sublease, bequest or otherwise of the right of occupancy without the requisite consent or approval.
 
-(4) The Governor shall revoke a right of occupancy in the event of the issue of a notice by or on behalf of the (Head of the Federal Military  Government) if such notice declares such land to be required by the Government for public purposes.
+(4) The Governor shall revoke a right of occupancy in the event of the issue of a notice by or on behalf of the (Head of the Federal Military Government) if such notice declares such land to be required by the Government for public purposes.
 
 (5) The Military Government may revoke a statutory right of occupancy on the ground of-
 
@@ -540,11 +540,11 @@ Revocation of Rights of Occupancy and compensation therefore
 
 30. Where there arises any dispute as to the amount of compensation calculated in accordance with the provisions of section 29, such dispute shall be referred to the appropriate Land Use and Allocation Committee.
 
-31. The provisions of the Public Lands Acquisition (Miscellaneous Provisions) Act 1976 shall not apply in respect of any land vested in, or taken over by, the Governor or any Local Government pursuant to this Act or the right of occupancy to which is revoked under the provisions of this Act but shall continue to apply in respect of land compulsorily acquired before the commencement of this Act.
+31. The provisions of the Public Lands Acquisition (Miscellaneous Provisions) Act 1976 shall not apply in respect of any land vested in, or taken over by, the Governor or any Local Government pursuant to this Act or the right of occupancy to which is revoked under the provisions of this Act but shall continue to apply in respect of land compulsorily acquired before the commencement of this Act.
 
 32. The revocation of a statutory right of occupancy shall not operate to extinguish any debt due to the Government under or in respect of such right of occupancy.
 
-33. (1) Wherea right of occupancy in respect of any developed land on which a residential building has been erected is revoked under this Act the Governor or the Local Government, as the case may be, may in his or its discretion offer in lieu of compensation payable in accordance with the provisions of this Act resettlement in any other place or area by way of a reasonable alternative accommodation (if appropriate in the circumstances).
+33. (1) Wherea right of occupancy in respect of any developed land on which a residential building has been erected is revoked under this Act the Governor or the Local Government, as the case may be, may in his or its discretion offer in lieu of compensation payable in accordance with the provisions of this Act resettlement in any other place or area by way of a reasonable alternative accommodation (if appropriate in the circumstances).
 
 (2) Where the value of any alternative accommodation as determined by the appropriate officer of the Land Use and Allocation Committee is higher than the compensation payable under this Act the parties concerned may by agreement require that the excess in value in relation to the property concerned shall be treated as a loan which the person affected shall refund or repay to the Government in the prescribed manner.
 
@@ -568,7 +568,7 @@ Transitional and other related provisions
 
 (b) all the rights formerly vested in the holder in respect of the excess of the land shall in the commencement of this Act be extinguished and the excess of the land shall be taken over by the Governor and administered as provided in this Act.
 
-(6) Paragraph (a) of subsection (5) above shall not apply in the case of any person who on the commencement of this Act also the holder of any undeveloped land elsewhere in any urban area in the State and  in respect of such a person all  his holdings of undeveloped land in any urban area in State shall be considered together -
+(6) Paragraph (a) of subsection (5) above shall not apply in the case of any person who on the commencement of this Act also the holder of any undeveloped land elsewhere in any urban area in the State and in respect of such a person all his holdings of undeveloped land in any urban area in State shall be considered together -
 
 (a) one plot or portion not exceeding 1/2 hectare in area shall continue to be held by such a person as if a right of occupancy had been granted to him by the Governor in respect of that plot or portion; and
 
@@ -580,7 +580,7 @@ Transitional and other related provisions
 
 (9) In relation to land to which subsection (5) (a) or (6) (a) applies there shall be issued by the Military Governor on application therefore in the prescribed form a certificate of occupancy if the Military Governor is satisfied that the land was immediately before the commencement of this Act vested in that person.
 
-35. (1) Section 34 of this Act shall have effect notwithstanding that the land in question was held under a leasehold, whether customary or  otherwise, and formed part of an estate laid out by any person, group or family in whom the leasehold interest or reversion in respect of the land was vested immediately before the commencement of this Act so however on, group of family in whom the leasehold interest or reversion was vested that if there has been any improvements on the land effected by the person; as aforesaid the Governor shall, in respect of the improvements, pay to that person, group or family compensation computed as specified in section 29 of this Act.
+35. (1) Section 34 of this Act shall have effect notwithstanding that the land in question was held under a leasehold, whether customary or otherwise, and formed part of an estate laid out by any person, group or family in whom the leasehold interest or reversion in respect of the land was vested immediately before the commencement of this Act so however on, group of family in whom the leasehold interest or reversion was vested that if there has been any improvements on the land effected by the person; as aforesaid the Governor shall, in respect of the improvements, pay to that person, group or family compensation computed as specified in section 29 of this Act.
 
 (2) There shall be deducted from the compensation payable under subsection (1) of this section any levy by way of development or similar charges paid in respect of the improvements on the land by the lessee to the person, group or family in whom the leasehold interest or reversion was vested and the amount to be deducted shall be determined by the Governor taking into consideration all the circumstances of the case.
 
@@ -640,7 +640,7 @@ Supplemental
 
 (a) by delivering it to the person on whom it is to be served: or
 
-(b) by leaving at  the usual or last known place of abode of that person: or
+(b) by leaving at the usual or last known place of abode of that person: or
 
 (c) by sending it in a prepaid registered letter addressed to that person at his usual or last known place of abode: or
 
@@ -654,7 +654,7 @@ Supplemental
 
 46. (1) The National Council of States may make regulations for the purpose of carrying this Act into effect and particularly with regard to the following matters-
 
-(a) the transfer by assignment or otherwise howsoever  of any rights of occupancy, whether statutory or customary, including the conditions applicable to the transfer of such rights to persons who are not Nigerians:
+(a) the transfer by assignment or otherwise howsoever of any rights of occupancy, whether statutory or customary, including the conditions applicable to the transfer of such rights to persons who are not Nigerians:
 
 (b) the terms and conditions upon which special contracts may be made under section 8:
 
@@ -692,15 +692,15 @@ Supplemental
 
 50. (1) notwithstanding anything to the contrary in this Act or any other enactment. All laws and subsidiary
 
-legislation made at any time between the commencement of this Act and 30th September 1979 by an Administrator (or former Governor) the Executive Council, a Commissioner or any other authority or any public officer of a State shall be deemed to have been validly made and shall have effect as if they have been under or pursuant to the Act and accordingly, shall hereafter continue have effect according to their tenor and intendment as if they were  regulations made under or pursuant to section 46 of this Act.
+legislation made at any time between the commencement of this Act and 30th September 1979 by an Administrator (or former Governor) the Executive Council, a Commissioner or any other authority or any public officer of a State shall be deemed to have been validly made and shall have effect as if they have been under or pursuant to the Act and accordingly, shall hereafter continue have effect according to their tenor and intendment as if they were regulations made under or pursuant to section 46 of this Act.
 
 (2) For the purposes of subsection (1) of this section
 
-(a) all contracts and all executive and judicial acts, including acts pertaining to the establishment, membership and functions of any Land Use Allocation Committee or of any other authority or to the appointment of any person, shall be deemed to have been validly entered into or done and shall hereafter continue to have effect as provided in the said subsection; and
+(a) all contracts and all executive and judicial acts, including acts pertaining to the establishment, membership and functions of any Land Use Allocation Committee or of any other authority or to the appointment of any person, shall be deemed to have been validly entered into or done and shall hereafter continue to have effect as provided in the said subsection; and
 
-(b) any instrument or other evidence relating to the allocation of  any land, whether or not expressed to have been made under this Act, shall be deemed to have been validly issued or given under or pursuant to this Act and shall continue to have effect according to its tenor and intendment accordingly.
+(b) any instrument or other evidence relating to the allocation of any land, whether or not expressed to have been made under this Act, shall be deemed to have been validly issued or given under or pursuant to this Act and shall continue to have effect according to its tenor and intendment accordingly.
 
-51. (1) In this Act, unless the context otherwise requires: - "agricultural purposes" includes the planting of any crops of economic value:
+51. (1) In this Act, unless the context otherwise requires: - "agricultural purposes" includes the planting of any crops of economic value:
 
 "Appropriate officer" means the Chief Lands Officer of a state and in the case of the Federal Capital Territory means the Chief Federal Lands Officer;
 
@@ -708,7 +708,7 @@ legislation made at any time between the commencement of this Act and 30th Septe
 
 "Developed land" means land where there exists any physical improvement in the nature of road development services, water, electricity, drainage, building, structure or such improvement that may enhance the value of the land for industrial, agricultural or residential purposes;
 
-“Easement" means a right annexed to land to utilize other land in different holding in a particular manner (not involving the taking of any part of the natural produce of that land or of any  part of its soil) or to prevent the holder of the other land from utilizing  his  land in a particular manner;
+“Easement" means a right annexed to land to utilize other land in different holding in a particular manner (not involving the taking of any part of the natural produce of that land or of any part of its soil) or to prevent the holder of the other land from utilizing his land in a particular manner;
 
 "Government" means the Government of the Federation or the Government of a State;
 
@@ -718,7 +718,7 @@ legislation made at any time between the commencement of this Act and 30th Septe
 
 "Holder" in relation to a right of occupancy, means a person entitled to a right of occupancy and includes any person to whom a right of occupancy has been validly assigned or has validly passed on the death of a holder but does not include any person to whom a right of occupancy has been sold or transferred without a valid assignment, nor a mortgagee, sub lessee or sub-under lessee;
 
-"Improvements" or "un-exhausted improvements"  means anything of any quality permanently attached to the land, directly  resulting from the expenditure of capital or labour by an occupier or any person acting on his behalf, and increasing the productive capacity, the utility or the amenity thereof and includes buildings. plantations of long lived crops or trees, fencing, wells, roads and irrigation or reclamations works, but does not include the result of ordinary cultivation other than growing produce: "interest at the bank  rate" means a simple interest payable at the rate per cent per annum at which the Central Bank of Nigeria will rediscount bills of exchange;
+"Improvements" or "un-exhausted improvements" means anything of any quality permanently attached to the land, directly resulting from the expenditure of capital or labour by an occupier or any person acting on his behalf, and increasing the productive capacity, the utility or the amenity thereof and includes buildings. plantations of long lived crops or trees, fencing, wells, roads and irrigation or reclamations works, but does not include the result of ordinary cultivation other than growing produce: "interest at the bank rate" means a simple interest payable at the rate per cent per annum at which the Central Bank of Nigeria will rediscount bills of exchange;
 
 "Local Government" means the appropriate Local Government or any other body having or exercising the powers of a Local Government as provided by law in respect of the area where the land in question is situated;
 

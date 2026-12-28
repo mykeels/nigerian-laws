@@ -18,7 +18,7 @@ STATUTORY CORPORATIONS, ETC. (SPECIAL PROVISIONS) ACT
 
 An Act to make special provisions for certain statutory corporations listed therein.
 
-[1st April, 1969]                          [Commencement.]
+[1st April, 1969] [Commencement.]
 
 1. Statutory corporations, etc., affected
 

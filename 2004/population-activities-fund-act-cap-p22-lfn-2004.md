@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -48,7 +48,7 @@ POPULATION ACTIVITIES FUND ACT
 
 An Act to establish the Population Activities Fund to provide grants to Federal and State Government agencies, local governments and non-governmental organisations for population related projects and for matters connected therewith.
 
-[9th November, 1994]     [Commencement.]
+[9th November, 1994] [Commencement.]
 
 ### PART I
 
@@ -206,7 +206,7 @@ Establishment of the Population Activities Fund Agency
 
 (c) the carrying out of such other functions as may be assigned to him from time to time by the Council.
 
-(5) The Agency may appoint such other employees as it may require to   assist the Executive Director in the exercise of his functions under this Act.
+(5) The Agency may appoint such other employees as it may require to assist the Executive Director in the exercise of his functions under this Act.
 
 (6) Employees of the Agency shall be public officers in the service of the government of the Federation within the meaning of the Constitution of the Federal Republic of Nigeria 1999.
 
@@ -288,17 +288,17 @@ The Minister may make such regulations as he deems to be necessary or expedient 
 
 In this Act, unless the context otherwise requires-
 
-"Agency" means the Population Activities Fund Agency established by section 7 of this Act;
+"Agency" means the Population Activities Fund Agency established by section 7 of this Act;
 
-"Council" means the Governing Council of the Fund established by section 2 of this Act;
+"Council" means the Governing Council of the Fund established by section 2 of this Act;
 
-"Executive Director" means the Executive Director to the Fund appointed by section 8 of this Act;
+"Executive Director" means the Executive Director to the Fund appointed by section 8 of this Act;
 
-"Fund" means the Population Activities Fund established by section 1 of this Act;
+"Fund" means the Population Activities Fund established by section 1 of this Act;
 
-"Minister" means the Minister charged with the responsibility for matters relating to health; and "Ministry" shall be construed accordingly;
+"Minister" means the Minister charged with the responsibility for matters relating to health; and "Ministry" shall be construed accordingly;
 
-"Research Fund" means the Population Research Fund established by section 5 of this Act.
+"Research Fund" means the Population Research Fund established by section 5 of this Act.
 
 20. Citation
 

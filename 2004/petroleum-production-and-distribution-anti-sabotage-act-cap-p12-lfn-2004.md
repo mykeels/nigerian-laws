@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -14,9 +14,9 @@ ARRANGEMENT OF SECTIONS
 
 PETROLEUM PRODUCTION AND DISTRIBUTION (ANTI-SABOTAGE) ACT
 
-An Act to create offence of sabotage in respect of production and distribution of petroleum products.
+An Act to create offence of sabotage in respect of production and distribution of petroleum products.
 
-[7th November, 1975]               [Commencement.]
+[7th November, 1975] [Commencement.]
 
 1. Offence of sabotage
 
@@ -36,7 +36,7 @@ shall, if by doing that thing he, to any significant extent, causes or contribut
 
 (b) incites, counsels or procures any other person, to do any of the things specified in subsection (1) of this section shall, whether or not that other person actually does the thing in question, be guilty of the offence of sabotage under this Act.
 
-2. Penalty for offence of sabotage
+2. Penalty for offence of sabotage
 
 Any person who commits an offence of sabotage under section 1 of this Act, shall be liable on conviction to be sentenced either to death or to imprisonment for a term not exceeding 21 years.
 
@@ -48,11 +48,11 @@ The Federal High Court shall have exclusive jurisdiction to try any offence comm
 
 In this Act, unless the context otherwise requires-
 
-"petroleum products" includes motor spirits, gas oil, diesel oil, automotive gas oil, fuel oil, aviation fuel, kerosene, liquefied petroleum gases and any lubricating oil or greases or other lubricant;
+"petroleum products" includes motor spirits, gas oil, diesel oil, automotive gas oil, fuel oil, aviation fuel, kerosene, liquefied petroleum gases and any lubricating oil or greases or other lubricant;
 
-"public highway" means any road to which members of the public have access;
+"public highway" means any road to which members of the public have access;
 
-"vehicle" means anything constructed or adapted for use in the transportation of petroleum products by land, sea or air.
+"vehicle" means anything constructed or adapted for use in the transportation of petroleum products by land, sea or air.
 
 5. Short title
 
@@ -60,7 +60,7 @@ This Act may be cited as the Petroleum Production and Distribution (Anti-Sabotag
 
 SUBSIDIARY LEGISLATION
 
-No Subsidiary Legislation
+No Subsidiary Legislation
 
 ## Reference
 

@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -10,7 +10,7 @@ EXPLOSIVES ACT
 
 An Act to make provisions for the control of explosives for the purpose of maintaining and securing public safety; and for purposes connected therewith.
 
-[1st January, 1967]                                               [Commencement. ]
+[1st January, 1967] [Commencement. ]
 
 1. Power to make regulations with respect to explosives
 
@@ -22,13 +22,13 @@ An Act to make provisions for the control of explosives for the purpose of maint
 
 (b) the manufacture, storage, transport or use of explosives;
 
-(c) the ownership or possession of explosives (including changes of ownership or              possession);
+(c) the ownership or possession of explosives (including changes of ownership or possession);
 
 (d) fees in respect of licences or other instruments issued in pursuance of the regulation;
 
 (e) penalties for offences against the regulations, not exceeding in the case of any particular offence, imprisonment for a term of two years or a fine of N1,000 or to both such imprisonment and fine;
 
-(f) the seizure of explosives in respect of which an offence is alleged to have been or has been committed and the forfeiture of explosives in respect of which such offence has  been committed.
+(f) the seizure of explosives in respect of which an offence is alleged to have been or has been committed and the forfeiture of explosives in respect of which such offence has been committed.
 
 2. Short title
 

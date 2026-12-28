@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -48,7 +48,7 @@ NATIONAL CIVIC REGISTRATION ACT
 
 An Act to introduce a system of national civic registration for all Nigerians and to specify the procedure and requirements for such registration.
 
-Commencement   [1st September, 1979]
+Commencement [1st September, 1979]
 
 1. Establishment of the Department of National Civic Registration
 
@@ -76,7 +76,7 @@ The Department shall be charged with the duty of—
 
 (c) collating all information returned by the registrars in pursuance of their duties under this Act and reproducing such information as may be required, from time to time, under the provisions of this Act; and
 
-(d) advising the Minister on all matters relating  to the Minister’s functions under this Act.
+(d) advising the Minister on all matters relating to the Minister’s functions under this Act.
 
 4. Registers
 
@@ -144,7 +144,7 @@ The Department shall be charged with the duty of—
 
 (2) Within 90 days of the death of a registered person, his national identity card shall be delivered by the person in possession thereof, to the nearest registrar.
 
-(3) The Chief Registrar shall, where the person concerned fails or refuses to comply with the provisions of subsection (1) or (2) of this section, require him to surrender his identity card or, as the case may be, the identity  card of the deceased person, and he shall forthwith surrender it.
+(3) The Chief Registrar shall, where the person concerned fails or refuses to comply with the provisions of subsection (1) or (2) of this section, require him to surrender his identity card or, as the case may be, the identity card of the deceased person, and he shall forthwith surrender it.
 
 (4) The registrar shall forward any national identity card of a deceased person surrendered under this section to the Chief Registrar, who shall cause it to be cancelled and shall amend the appropriate register accordingly.
 
@@ -164,7 +164,7 @@ The Department shall be charged with the duty of—
 
 (c) one representative of each State in the Federation, chosen from the relevant State Ministry charged with responsibility for matters relating to civic registration;
 
-(d) such number of persons representing a variety  of interests relevant to civic registration as the Minister may, with the approval of the President, from time to time, determine.
+(d) such number of persons representing a variety of interests relevant to civic registration as the Minister may, with the approval of the President, from time to time, determine.
 
 (2) There is hereby established for each State a committee to be known as the State Advisory Committee on National Civic Registration, which shall consist of such persons as the Governor of the State concerned may determine.
 
@@ -178,11 +178,11 @@ The Department shall be charged with the duty of—
 
 (2) Where any person is required to produce sufficient identification of himself at a bank, post office or other office or before any other authority whatsoever or before any person authorised in that behalf for any lawful purpose, it shall be sufficient for that purpose if he produces his national identity card before such body, authority or person aforesaid.
 
-(3) When a person requested under subsection (1) of this section to produce his national identity card fails to do so and fails to  satisfy the body, authority or person concerned by other proof that he is a registered person, the body, authority or person concerned may, notwithstanding any other written law for the time being in force, in his discretion, defer consideration of any such application until such person produces either his national identity card or proof that he is a registered person.
+(3) When a person requested under subsection (1) of this section to produce his national identity card fails to do so and fails to satisfy the body, authority or person concerned by other proof that he is a registered person, the body, authority or person concerned may, notwithstanding any other written law for the time being in force, in his discretion, defer consideration of any such application until such person produces either his national identity card or proof that he is a registered person.
 
 14. Evidence
 
-Any document purporting to be a certificate signed by the Chief Registrar, registrar or any officer of the Department authorised in that behalf certifying a copy or extract of any record kept by the Chief Registrar under this Act shall, in all proceedings for an offence under this Act, be prima facie evidence of  the facts stated therein, and shall, unless the contrary is proved, be presumed to be signed by the officer concerned, without production of proof of such signature, or,  as the case may require, such authorisation.
+Any document purporting to be a certificate signed by the Chief Registrar, registrar or any officer of the Department authorised in that behalf certifying a copy or extract of any record kept by the Chief Registrar under this Act shall, in all proceedings for an offence under this Act, be prima facie evidence of the facts stated therein, and shall, unless the contrary is proved, be presumed to be signed by the officer concerned, without production of proof of such signature, or, as the case may require, such authorisation.
 
 15. Offences and penalties
 
@@ -192,9 +192,9 @@ Any document purporting to be a certificate signed by the Chief Registrar, regis
 
 (b) wilfully obstructs the Chief Registrar, a registrar or any employee of the Department in the due execution of his duties;
 
-(c) in giving any information for the purposes of  this Act, knowingly or recklessly makes any statement which is false in any material particular;
+(c) in giving any information for the purposes of this Act, knowingly or recklessly makes any statement which is false in any material particular;
 
-(d) falsely denies that he was previously registered or by a false representation or any act or omission, attempts to  deceive or deceives the Chief Registrar or a registrar or other employee of the Department, as the case may be, as to any circumstances concerning such previous registration or particulars given on such previous registration;
+(d) falsely denies that he was previously registered or by a false representation or any act or omission, attempts to deceive or deceives the Chief Registrar or a registrar or other employee of the Department, as the case may be, as to any circumstances concerning such previous registration or particulars given on such previous registration;
 
 (e) wilfully destroys or mutilates a national identity card issued under this Act;
 
@@ -250,7 +250,7 @@ In this Act, unless the context otherwise requires—
 
 “Register” means any of the registers maintained in pursuance of section 4 (1) or (2) of this Act and “registered” shall be construed accordingly;
 
-“Registration area” means an area declared as such  in accordance with the provisions of section 7 (5) of this Act.
+“Registration area” means an area declared as such in accordance with the provisions of section 7 (5) of this Act.
 
 19. Short title
 
@@ -260,7 +260,7 @@ SCHEDULES
 
 First Schedule
 
-SUPPLEMENTARY PROVISIONS RELATING TO REGISTRATION  [Section 7 and 9 (3).]
+SUPPLEMENTARY PROVISIONS RELATING TO REGISTRATION [Section 7 and 9 (3).]
 
 Procedure on registration and re-registration
 
@@ -288,17 +288,17 @@ Procedure on change of name or names
 
 Procedure in case of loss, etc., of national identity card
 
-3. (1) When any registered person reports under  section 9 of this Act the loss, or destruction of, or damage to, his national identity card, he shall complete Form ID 3 set out in the Third Schedule to this Act or give the registrar such information as the registrar may require to complete the form on his behalf.
+3. (1) When any registered person reports under section 9 of this Act the loss, or destruction of, or damage to, his national identity card, he shall complete Form ID 3 set out in the Third Schedule to this Act or give the registrar such information as the registrar may require to complete the form on his behalf.
 
 (2) The registrar shall forward the said Form ID 3duly completed to the Chief Registrar who shall cause the particulars contained therein to be verified in the register and inform the registrar of their accuracy or any inconsistency therein.
 
 (3) In case of any inaccuracy or inconsistency, the Chief Registrar shall cause the registrar to rectify or reconcile same, failing which the Chief Registrar may direct such other action to be taken as may be appropriate in the circumstances.
 
-Second Schedule  [S.I. 23 of 1983.]
+Second Schedule [S.I. 23 of 1983.]
 
 Form ID. 1
 
-FEDERAL REPUBLIC OF NIGERIA  National identity card
+FEDERAL REPUBLIC OF NIGERIA National identity card
 
 [Sections 3 (b) and 8.]
 
@@ -314,13 +314,13 @@ Other names……………………………………………………………
 
 Sex………………………………………………………………………………………
 
-Date  of birth……………………………………………………………………………….
+Date of birth……………………………………………………………………………….
 
 Maiden name……………………………………………………………………………….
 
 Place of origin (Town/Village)……………………………………………………
 
-State  of origin…………………………………………………………………………….
+State of origin…………………………………………………………………………….
 
 Language(s) spoken…………………………………………………………………….
 
@@ -520,19 +520,19 @@ Other names shown on original card………………………………………�
 
 2. BIRTH
 
-Date  of birth………………day………………..month………………year………………….
+Date of birth………………day………………..month………………year………………….
 
-Place  of birth…………………………………………………………………………………………..
+Place of birth…………………………………………………………………………………………..
 
-State  of origin……………………………………………………………………………………….
+State of origin……………………………………………………………………………………….
 
 3. ORIGINAL CARD ISSUE
 
 When issued…………….day…………..month………………year……………………………
 
-Place  of issue……………………………………………………………………………………
+Place of issue……………………………………………………………………………………
 
-State  of issue…………………………………………………………………………………………….
+State of issue…………………………………………………………………………………………….
 
 4. Residential address at present………………………………………………………….
 
@@ -572,7 +572,7 @@ Declaration: The above information has been read tome in a language which I unde
 
 Official Stamp
 
-Applicant’s signature  Applicant’s Right Thumbprint
+Applicant’s signature Applicant’s Right Thumbprint
 
 Registrar’s signature
 
@@ -584,13 +584,13 @@ General Receipt No…………………………Registrar’s signature………
 
 The issue of replacement card No.
 
-is  hereby authorized……………………………Date……………………………………….
+is hereby authorized……………………………Date……………………………………….
 
 Name Rank
 
 Form ID. 4
 
-FEDERAL REPUBLIC OF NIGERIA  [Section 10 (1).]
+FEDERAL REPUBLIC OF NIGERIA [Section 10 (1).]
 
 Notification of registration/receipt for surrendered national identity card
 

@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -1612,7 +1612,7 @@ ARTICLE 13
 
 3. ThisConvention shall enter into force thirty days following the date of the deposit of instruments of ratification by ten States signatory to this Convention which participated in The Hague Conference.
 
-4. For other States, this Convention shall enter into force on the date of entry into force of this Convention in accordance with paragraph 3 of this Article, or thirty days following the date of deposit of       their instruments of ratification or accession, whichever is later.
+4. For other States, this Convention shall enter into force on the date of entry into force of this Convention in accordance with paragraph 3 of this Article, or thirty days following the date of deposit of their instruments of ratification or accession, whichever is later.
 
 5. The Depository Governments shall promptly inform all signatory and acceding States of the date of each signature, the date of deposit of each instrument of ratification or accession, the date of entry into force of this Convention, and other notices.
 
@@ -9530,7 +9530,7 @@ Air routes and airways, aerodromes, lights and other facilities
 
 (1) The Minister may designate as an air route a defined airspace identified, to the extent necessary, for the application of flight rules and forming a route between two points.
 
-(2) The Minister may designate as an airway a defined airspace which consists of or is within a control area, forms a path identified by an area of specified width on the surface of the earth and is equipped  with radio navigational aids.
+(2) The Minister may designate as an airway a defined airspace which consists of or is within a control area, forms a path identified by an area of specified width on the surface of the earth and is equipped with radio navigational aids.
 
 (3) The Minister may determine the conditions of use of any air route or airway so designated by him.
 
@@ -10024,7 +10024,7 @@ II. Size of marks.
 
 Theletters constituting each group of marks shall be of equal height. The height of the letters shall be at least 30 inches.
 
-III     Width and spacing of marks.
+III Width and spacing of marks.
 
 (a) The width of each letter (except the letter I) and the length of the hyphen between the nationality mark and registration mark shall be two thirds of the height of a letter.
 
@@ -10408,7 +10408,7 @@ Flying machine is flying at an altitude exceeding 15,000 feet and is not so capa
 
 Flying machine is flying at an altitude exceeding 15,000 feet but not exceeding 35,000 feet
 
-Flying machine is capable of descending and continuing to destination as specified  at Y hereunder.
+Flying machine is capable of descending and continuing to destination as specified at Y hereunder.
 
 30 minutes or the period specified at A hereunder whichever is the greater
 
@@ -10940,7 +10940,7 @@ Provided that‐
 
 (ii) co‐pilot of any flying machine of a type specified in Part 1 or of such aircraft rating when the flying machine is engaged in a flight for the purpose of public transport or aerial work.
 
-In respect of the privileges of a Private Pilot's Licence the maximum period of validity shall be as given  for that licence.
+In respect of the privileges of a Private Pilot's Licence the maximum period of validity shall be as given for that licence.
 
 3. Balloon and airships pilots
 
@@ -11322,7 +11322,7 @@ Providedthat, in respect of aerodromes to be used only on a flight which is not 
 
 (b) the composition of its crew;
 
-(c) the physical characteristics of the relevant aerodrome and its  surroundings;
+(c) the physical characteristics of the relevant aerodrome and its surroundings;
 
 (d) the dimensions of the runways which may be selected for use;
 

@@ -1,4 +1,4 @@
-# 
+#
 
 EXPLANATORY MEMORANDUM
 
@@ -84,9 +84,9 @@ An Act to provide for the establishment of the National Examinations Council and
 
 [2002 No. 1.]
 
-[18th February, 2002]                                                    [Commencement.]
+[18th February, 2002] [Commencement.]
 
-### PART I  - Establishment of the National Examination Council
+### PART I - Establishment of the National Examination Council
 
 1. Establishment of the National Examinations Council
 
@@ -96,19 +96,19 @@ An Act to provide for the establishment of the National Examinations Council and
 
 2. Establishment and membership of the Governing Board
 
-(1) There is hereby established for the Council a  Governing Board which shall consist of—
+(1) There is hereby established for the Council a Governing Board which shall consist of—
 
 (a) a chairman;
 
 (b) one person to represent the Federal Ministry of Education;
 
-(c) six persons, one to represent each of the six  geo-political zones of the country;
+(c) six persons, one to represent each of the six geo-political zones of the country;
 
 (d) two persons to represent the All Nigeria Conference of Principals of Secondary Schools;
 
 (e) three persons to represent the Universities in Nigeria in rotation for one term at a time;
 
-(f) one person to represent the Nigeria Employers  Consultative Association;
+(f) one person to represent the Nigeria Employers Consultative Association;
 
 (g) the registrar of the Joint Admission and Matriculation Board or his representative;
 
@@ -152,13 +152,13 @@ A member of the Board shall be paid such emoluments, allowances and benefits as 
 
 (b) be excluded for the purpose of constituting a quorum of any meeting of the Board for any deliberation or decision, with regard to the subject matter in respect of which his interest is so disclosed.
 
-### PART II  -Functions and power
+### PART II -Functions and power
 
 7. Functions of the Council
 
 The Council shall be responsible for—
 
-(a) revising and considering, annually, in the public interest the examinations to be held for admission into Federal  Government colleges and other allied institutions;
+(a) revising and considering, annually, in the public interest the examinations to be held for admission into Federal Government colleges and other allied institutions;
 
 (b) collecting and disseminating information on all matters relating to admission into Federal Government colleges and other allied institutions;
 
@@ -168,9 +168,9 @@ The Council shall be responsible for—
 
 (e) developing, administering and conducting aptitude tests for all candidates into Federal Government colleges and other allied institutions;
 
-(f) monitoring, collecting and keeping records of  continuous assessment in all Federal Government colleges and other allied institutions and in the Suleja Academy toward the award of the Junior and Secondary School Certificates;
+(f) monitoring, collecting and keeping records of continuous assessment in all Federal Government colleges and other allied institutions and in the Suleja Academy toward the award of the Junior and Secondary School Certificates;
 
-(g) the general control of the conduct of the Junior Secondary School Certificate Examinations in all Federal Government  colleges, and other allied institutions and in the Sujela Academy;
+(g) the general control of the conduct of the Junior Secondary School Certificate Examinations in all Federal Government colleges, and other allied institutions and in the Sujela Academy;
 
 (h) the general control of the conduct of the internal and external Senior Secondary School Certificate Examinations in Nigeria without prejudice to the existing powers and functions of the West African Examination Council;
 
@@ -186,7 +186,7 @@ The Council shall be responsible for—
 
 The Council shall have power to carry out all the functions assigned to it in section 7 of this Act.
 
-### PART III  - Registrar and other staff
+### PART III - Registrar and other staff
 
 9. Registrar of the Council
 
@@ -198,7 +198,7 @@ The Council shall have power to carry out all the functions assigned to it in se
 
 (a) in the first instance, for a period of five years and may be reappointed for one further term of three years and no more; and
 
-(b) on such terms as to emoluments and conditions  of service as may be specified in his letter of appointment, and as may, from time to time, be approved by Minister.
+(b) on such terms as to emoluments and conditions of service as may be specified in his letter of appointment, and as may, from time to time, be approved by Minister.
 
 10. Other staff of the Council
 
@@ -228,7 +228,7 @@ The Council shall have power to carry out all the functions assigned to it in se
 
 (3) For the purpose of the application of the provisions the Pensions Act, any power exercisable by a Minister or other authority of the Federal Government under this Act, other than the power to make regulations under section 23, is hereby vested in and shall be exercisable by the Council and not by any other person or authority.
 
-### PART IV  - Financial provisions
+### PART IV - Financial provisions
 
 13. Establishment and maintenance of a fund
 
@@ -254,7 +254,7 @@ The Council shall have power to carry out all the functions assigned to it in se
 
 (b) for reimbursing members of the Council or of any committee set up by the Council for such expenses as may be expressly authorised by the Council in accordance with such rates as may be approved, from time to time, by the Minister;
 
-(c) to the payment of salaries, fees or other remuneration or allowances, pensions, superannuation and gratuities payable to  the officers and employees of the Council;
+(c) to the payment of salaries, fees or other remuneration or allowances, pensions, superannuation and gratuities payable to the officers and employees of the Council;
 
 (d) to the repayment of any money borrowed under section 13 of this Act or of any interest payable thereon;
 
@@ -266,7 +266,7 @@ The Council shall have power to carry out all the functions assigned to it in se
 
 15. Annual estimates, accounts and audit
 
-(1) The Council shall prepare and submit to the Minister, not later than 30 September of each year or such other time as may be directed  by the Minister, accounts and an estimate of its income and expenditure during the succeeding year.
+(1) The Council shall prepare and submit to the Minister, not later than 30 September of each year or such other time as may be directed by the Minister, accounts and an estimate of its income and expenditure during the succeeding year.
 
 (2) The Council shall keep proper accounts and other records relating thereto, and shall cause to be prepared, not later than 30 June in each year, a statement of accounts relating to the last preceding year.
 
@@ -316,7 +316,7 @@ A notice, summons or other document required or authorised to be served on the C
 
 A member of the Board or the registrar or any officer or employee of the Council shall be indemnified out of the assets of the Council against any liability incurred by him in defending any proceeding, whether civil or criminal, if the proceeding is brought against him in his capacity as a member, registrar or other officer or employees of the Council.
 
-### PART VI  - Miscellaneous
+### PART VI - Miscellaneous
 
 23. Offices and premises
 
@@ -344,7 +344,7 @@ A member of the Board or the registrar or any officer or employee of the Council
 
 (a) shall have a right of access to all relevant records of any institution to which this Act applies; and
 
-(b) may notice in writing served on any person in  charge of any such institution require that person to furnish or cause to be furnished information on such matter as may be specified in the notice.
+(b) may notice in writing served on any person in charge of any such institution require that person to furnish or cause to be furnished information on such matter as may be specified in the notice.
 
 (2) It shall be the duty of any person required to furnish information pursuant to subsection (1) of this section to comply with the notice within a reasonable period of time.
 

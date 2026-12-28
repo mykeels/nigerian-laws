@@ -1,4 +1,4 @@
-# 
+#
 
 EXPLANATORY MEMORANDUM
 
@@ -80,7 +80,7 @@ MEDICAL LABORATORY SCIENCE COUNCIL OF NIGERIA
 
 An Act to establish the Medical Laboratory Science Council of Nigeria, repeal the Institute of Medical Laboratory Technology Act, Cap. 114 Laws of the Federation of Nigeria 2004; and for related matters.
 
-[26th June, 2003]                               [Commencement. ]
+[26th June, 2003] [Commencement. ]
 
 1. Repeal of L.N.F. 2004 Cap. 114
 
@@ -120,7 +120,7 @@ The Institute of Medical Laboratory Science and Technology Act is repealed.
 
 The functions of the Board are to-
 
-(a) determine, from time to time, the standard of knowledge and skill to be attained by persons seeking to become Medical Laboratory Scientists, Medical Laboratory   Technicians and Medical Laboratory Assistants (in this Act referred to as "scientists", "technicians" and "assistants" respectively);
+(a) determine, from time to time, the standard of knowledge and skill to be attained by persons seeking to become Medical Laboratory Scientists, Medical Laboratory Technicians and Medical Laboratory Assistants (in this Act referred to as "scientists", "technicians" and "assistants" respectively);
 
 (b) regulate the practice of Medical Laboratory Science in Nigeria;
 
@@ -150,7 +150,7 @@ The functions of the Board are to-
 
 The Registrar shall perform the following duties-
 
-(a      keep the records and conduct the correspondence of the Council;
+(a keep the records and conduct the correspondence of the Council;
 
 (b) prepare and maintain in accordance with rules made by the Council, a Register of names, addresses, qualifications and other particulars of persons entitled in accordance with the provisions of this Act to be registered;
 
@@ -248,7 +248,7 @@ and shall be accorded all the privileges approved by the Council by its rules, p
 
 (a) any course of training, at an accredited institution which is intended for persons who are seeking to become or are already scientists or associates and which the Board considers is designed to confer on persons undergoing it, is sufficient knowledge and skill for admission to status in the Council; and
 
-(b) any qualification which, as a result of examination taken in conjunction with a course of training approved by the Board under this section, is granted to candidates attaining standard at the examination indicating in the opinion of the members of the Board that the candidates have sufficient knowledge and skill  in the work performed in the laboratory.
+(b) any qualification which, as a result of examination taken in conjunction with a course of training approved by the Board under this section, is granted to candidates attaining standard at the examination indicating in the opinion of the members of the Board that the candidates have sufficient knowledge and skill in the work performed in the laboratory.
 
 (2) The Board may, if it thinks fit, withdraw any approval or accreditation given under this section in respect of any course, qualification or institution, but before withdrawing such approval or accreditation the Board shall-
 
@@ -398,7 +398,7 @@ A person not being a member of the Council, who but for this Act would have been
 
 (a) for the purpose of procuring the registration of any name, qualification or other matter under this Act-
 
-(i) make a statement which he knows to be false in any material particular;  or
+(i) make a statement which he knows to be false in any material particular; or
 
 (ii) recklessly make a statement which is false in any material particular.
 
@@ -428,7 +428,7 @@ A person not being a member of the Council, who but for this Act would have been
 
 (a) in the case of a first offence, to a fine twice the prescribed fee; and
 
-(b) in the case of a second or subsequent offence, to a fine not less than three times the prescribed practising fee, and if the scientist is in the employment of any person, that person commits an offence and shall be punished in like manner as the scientist unless he proves that the failure to pay the practising fee was without his knowledge, consent or connivance.
+(b) in the case of a second or subsequent offence, to a fine not less than three times the prescribed practising fee, and if the scientist is in the employment of any person, that person commits an offence and shall be punished in like manner as the scientist unless he proves that the failure to pay the practising fee was without his knowledge, consent or connivance.
 
 23. Direction by the Minister
 

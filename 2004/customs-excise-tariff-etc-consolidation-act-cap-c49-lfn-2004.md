@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENTOF SECTIONS
 
@@ -60,7 +60,7 @@ An Act to provide for the imposition of ad valorem customs and excise duties pay
 
 [1995 No. 4]
 
-[1st March, 1995]                                       [Commencement]
+[1st March, 1995] [Commencement]
 
 ### PART I - Customs duties of goods imported into or exported from Nigeria.
 
@@ -532,7 +532,7 @@ SECTION XVIII
 
 OPTICAL,PHOTOGRAPHIC, CINEMATOGRAPHIC, MEASURING, CHECKING, PRECISION, MEDICAL OR SURGICAL INSTRUMENTS AND APPARATUS; CLOCKS AND WATCHES; MUSICAL INSTRUMENTS, PARTS AND ACCESSORIES THEREOF
 
-90      Optical, photographic, cinematographic, measuring, checking, precision, medical or surgical instruments and apparatus; parts and accessories thereof.
+90 Optical, photographic, cinematographic, measuring, checking, precision, medical or surgical instruments and apparatus; parts and accessories thereof.
 
 91. Clocks and watches and parts thereof.
 
@@ -542,7 +542,7 @@ SECTION XIX
 
 ARMS AND AMMUNITION; PARTS AND ACCESSORIES THEREOF
 
-93      Arms and ammunition; parts and accessories thereof.
+93 Arms and ammunition; parts and accessories thereof.
 
 SECTION XX
 
@@ -688,9 +688,9 @@ LIVEANIMALS; ANIMAL PRODUCTS
 
 Notes.
 
-1. -    Any reference in this Section to a particular genus or species of an animal, except where the context otherwise requires, includes a reference to the young of that genus or species.
+1. - Any reference in this Section to a particular genus or species of an animal, except where the context otherwise requires, includes a reference to the young of that genus or species.
 
-2. -    Except where the context otherwise requires, throughout the Nomenclature any reference to “dried” products also covers products which have been dehydrated, evaporated or freezedried.
+2. - Except where the context otherwise requires, throughout the Nomenclature any reference to “dried” products also covers products which have been dehydrated, evaporated or freezedried.
 
 Chapter 1
 
@@ -698,7 +698,7 @@ Live animals
 
 Note.
 
-1. -    This Chapter covers all live animals except:
+1. - This Chapter covers all live animals except:
 
 (a) Fish and crustaceans, molluscs and other aquatic invertebrates, of heading 03.01, 03.06 or 03.07;
 
@@ -788,7 +788,7 @@ Meat and edible meat offal
 
 Note.
 
-1. -    This Chapter does not cover:
+1. - This Chapter does not cover:
 
 (a) Products of the kinds described in headings 02.01 to 02.08 or 02.10, unfit or unsuitable for human consumption;
 
@@ -974,7 +974,7 @@ Fish and crustaceans, molluscs and other aquatic invertebrates
 
 Notes.
 
-1.-     This Chapter does not cover:
+1.- This Chapter does not cover:
 
 (a) Mammals of heading 01.06;
 
@@ -984,7 +984,7 @@ Notes.
 
 (d) Caviar or caviar substitutes prepared from fish eggs (heading 16.04).
 
-2.-     In this Chapter the term “pellets” means products which have been agglomerated either directly by compression or by the addition of a small quantity of binder.
+2.- In this Chapter the term “pellets” means products which have been agglomerated either directly by compression or by the addition of a small quantity of binder.
 
 HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
@@ -1260,9 +1260,9 @@ DairyProduce; birds’ eggs; natural honey; edible products of animal origin, no
 
 Notes.
 
-1. -    The expression “milk” means full cream milk or partially or completely skimmed milk.
+1. - The expression “milk” means full cream milk or partially or completely skimmed milk.
 
-2. -    For the purposes of heading 04.05:
+2. - For the purposes of heading 04.05:
 
 (a) The term “butter” means natural butter, whey butter or recombined butter (fresh, salted rancid, including canned butter) derived exclusively from milk, with a milk fat content of 80% or more but not more than 95% by weight, a maximum milk solids not fat content of 2% by weight and a maximum water content of 16% by weight.
 
@@ -1270,7 +1270,7 @@ Butter does not contain added emulsifiers, but may contain sodium chloride, food
 
 (b) The expression “dairy spreads” means a spreadable emulsion of the water-in-oil type, containing milkfat as the only fat in the product, with a milk fat content of 39% or more but less than 80% by weight.
 
-3. -    Products obtained by the concentration of whey and with the addition of milk or Milk fat are to be classified as cheese in heading 04.06 provided that they have the three following characteristics:
+3. - Products obtained by the concentration of whey and with the addition of milk or Milk fat are to be classified as cheese in heading 04.06 provided that they have the three following characteristics:
 
 (a) a milkfat content, by weight of the dry matter, of 5% or more;
 
@@ -1278,7 +1278,7 @@ Butter does not contain added emulsifiers, but may contain sodium chloride, food
 
 (c) they are moulded or capable of being moulded.
 
-4. -    This Chapter does not cover:
+4. - This Chapter does not cover:
 
 (a) Products obtained from whey, containing by weight more than 95% lactose, expressed as anhydrous lactose calculated on the dry matter (heading 17.02); or
 
@@ -1286,9 +1286,9 @@ Butter does not contain added emulsifiers, but may contain sodium chloride, food
 
 SubheadingNotes .
 
-1. -    For the purposes of subheading 0404.10, the expression “modified whey” means products consisting of whey constituents i.e. whey from which all or part of the lactose, proteins or minerals have been removed, whey to which natural whey constituents have been added, and products obtained by mixing natural whey constituents.
+1. - For the purposes of subheading 0404.10, the expression “modified whey” means products consisting of whey constituents i.e. whey from which all or part of the lactose, proteins or minerals have been removed, whey to which natural whey constituents have been added, and products obtained by mixing natural whey constituents.
 
-2. -    For the purposes of subheading 0405.10 the term “butter” does not include dehydrated butter or ghee (subheading 0405.90).
+2. - For the purposes of subheading 0405.10 the term “butter” does not include dehydrated butter or ghee (subheading 0405.90).
 
 HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
@@ -1396,7 +1396,7 @@ Products of animal origin, not elsewhere specified or included
 
 Notes.
 
-1. -    This Chapter does not cover:
+1. - This Chapter does not cover:
 
 (a) Edible products (other than guts, bladders and stomachs of animals, whole and pieces thereof, and animal blood, liquid or dried);
 
@@ -1406,13 +1406,13 @@ Notes.
 
 (d) Prepared knots or tufts for broom or brush making (heading 96.03).
 
-2. -    For the purposes of heading 05.01, the sorting of hair by length (provided the root ends and tip ends respectively are not arranged together) shall be deemed not to constitute working.
+2. - For the purposes of heading 05.01, the sorting of hair by length (provided the root ends and tip ends respectively are not arranged together) shall be deemed not to constitute working.
 
-3. -    Throughout the Nomenclature, elephant, hippopotamus, walrus, narwhal and wild boar tusks, rhinoceros horns and the teeth of all animals are regarded as “ivory.”
+3. - Throughout the Nomenclature, elephant, hippopotamus, walrus, narwhal and wild boar tusks, rhinoceros horns and the teeth of all animals are regarded as “ivory.”
 
-4. -    Throughout the Nomenclature, the expression “horsehair” means hair of the manes or tails of equine or bovine animals.
+4. - Throughout the Nomenclature, the expression “horsehair” means hair of the manes or tails of equine or bovine animals.
 
-HEADING/H.S. CODE   DESCRIPTION SU NG      DUTY RATE
+HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 0501.0000.00
 
@@ -1498,7 +1498,7 @@ VEGETABLE PRODUCTS
 
 Note.
 
-1. -    In this Section the term “pellets” means products which have been agglomerated either directly by compression or by the addition to a binder in a proportion not exceeding 3% by weight.
+1. - In this Section the term “pellets” means products which have been agglomerated either directly by compression or by the addition to a binder in a proportion not exceeding 3% by weight.
 
 Chapter 6
 
@@ -1508,9 +1508,9 @@ Cut flowers and ornamental foliage
 
 Notes.
 
-1. -    Subject to the second part of heading 06.01, this Chapter covers only live trees and goods (including seedling vegetables) of a kind commonly supplied by nursery gardeners or florists for planting or for ornamental use; nevertheless it does not include potatoes, onions, shallots, garlic or other products of Chapter 7.
+1. - Subject to the second part of heading 06.01, this Chapter covers only live trees and goods (including seedling vegetables) of a kind commonly supplied by nursery gardeners or florists for planting or for ornamental use; nevertheless it does not include potatoes, onions, shallots, garlic or other products of Chapter 7.
 
-2. -    Any reference in heading 06.03 or 06.04 to goods of any kind shall be construed as including a reference to bouquets, floral baskets, wreaths and similar articles made wholly or partly of goods of that kind, account not being taken of accessories of other materials.
+2. - Any reference in heading 06.03 or 06.04 to goods of any kind shall be construed as including a reference to bouquets, floral baskets, wreaths and similar articles made wholly or partly of goods of that kind, account not being taken of accessories of other materials.
 
 However,these headings do not include collages or similar decorative plaques of heading 97.01.
 
@@ -1556,11 +1556,11 @@ Ediblevegetables and certain roots and tubers
 
 Notes.
 
-1. -    This Chapter does not cover forage products of heading 12.14.
+1. - This Chapter does not cover forage products of heading 12.14.
 
-2. -    In headings 07.09, 07.10, 07.11 and 07.12 the word “vegetables” includes edible mushrooms, truffles, olives, capers, marrows, pumpkins, aubergines, sweet corn (Zea mays var, saccharata), fruits of the genus Capsicum or of the genus Pimenta, fennel, parsley, chervil, tarragon, cress and sweet marjoram (Majorana hortensis or Origanum majorana).
+2. - In headings 07.09, 07.10, 07.11 and 07.12 the word “vegetables” includes edible mushrooms, truffles, olives, capers, marrows, pumpkins, aubergines, sweet corn (Zea mays var, saccharata), fruits of the genus Capsicum or of the genus Pimenta, fennel, parsley, chervil, tarragon, cress and sweet marjoram (Majorana hortensis or Origanum majorana).
 
-3. -    Heading 07.12 covers all dried vegetable of the kinds falling in headings 07.01 to 07.11, other than:
+3. - Heading 07.12 covers all dried vegetable of the kinds falling in headings 07.01 to 07.11, other than:
 
 (a) dried leguminous vegetables, shelled (heading 07.13);
 
@@ -1572,7 +1572,7 @@ Notes.
 
 (Heading 11.06).
 
-4. -    However, dried or crushed or ground fruits of the genus Capsicum or of the genus Pimenta are excluded from this Chapter (heading 09.04).
+4. - However, dried or crushed or ground fruits of the genus Capsicum or of the genus Pimenta are excluded from this Chapter (heading 09.04).
 
 HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
@@ -1754,11 +1754,11 @@ Ediblefruit and nuts; peel of citrus fruit or melons
 
 Notes.
 
-1. -    This Chapter does not cover inedible nuts or fruits.
+1. - This Chapter does not cover inedible nuts or fruits.
 
-2. -    Chilled fruits and nuts are to be classified in the same headings as the corresponding fresh fruits and nuts.
+2. - Chilled fruits and nuts are to be classified in the same headings as the corresponding fresh fruits and nuts.
 
-3. -    Dried fruit or dried nuts of this Chapter may be partially rehydrated, or treated for the following purposes:
+3. - Dried fruit or dried nuts of this Chapter may be partially rehydrated, or treated for the following purposes:
 
 (a) For additional preservation or stabilisation (e.g., by moderate heat treatment, sulphuring, the addition of sorbic acid or potassium sorbate),
 
@@ -1928,7 +1928,7 @@ Coffee,tea, mate and spices
 
 Notes.
 
-1. -    Mixtures of the products of headings 09.04 to 09.10 are to be classified as follows:
+1. - Mixtures of the products of headings 09.04 to 09.10 are to be classified as follows:
 
 (a) Mixtures of two or more of the products of the same heading are to be classified in that heading;
 
@@ -1936,9 +1936,9 @@ Notes.
 
 Theaddition of other substances to the products of headings 09.04 to 09.10 (or to the mixtures referred to in paragraph (a) or (b) above) shall not affect their classification provided the resulting mixtures retain the essential character of the goods of those headings. Otherwise such mixtures are not classified in this Chapter; those constituting mixed condiments or mixed seasonings are classified in heading 21.03.
 
-2. -    This Chapter does not cover Cubeb pepper (Piper cubeba) or other products of heading 12.11
+2. - This Chapter does not cover Cubeb pepper (Piper cubeba) or other products of heading 12.11
 
-HEADING/H.S. CODE    DESCRIPTION SU NG    DUTY RATE
+HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 09.01
 
@@ -2066,11 +2066,11 @@ Notes.
 
 However,rice, husked, milled, polished, glazed, parboiled or broken remains classified in heading 10.06.
 
-2. -    Heading 10.05 does not cover sweet corn (Chapter 7).
+2. - Heading 10.05 does not cover sweet corn (Chapter 7).
 
 Subheading Note.
 
-1. -    The term “durum wheat” means wheat of the Triticum durum species and the hybrids derived from the inter-specific crossing of Triticum durum which have the same number (28) of chromosomes as that species.
+1. - The term “durum wheat” means wheat of the Triticum durum species and the hybrids derived from the inter-specific crossing of Triticum durum which have the same number (28) of chromosomes as that species.
 
 HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
@@ -2122,7 +2122,7 @@ Products of the milling industry; malt; starches; inulin; wheat gluten
 
 Notes.
 
-1. -    This Chapter does not cover:
+1. - This Chapter does not cover:
 
 (a) Roasted malt put up as coffee substitutes (heading 09.01 or 21.01);
 
@@ -2166,7 +2166,7 @@ Rice ……………………… 45% 1.6% 80% -
 
 Buckwheat………………. 45% 4% 80% -
 
-3. -    For the purposes of heading 11.03, the terms “groats” and “meal” mean products obtained by the fragmentation of cereal grains, of which:
+3. - For the purposes of heading 11.03, the terms “groats” and “meal” mean products obtained by the fragmentation of cereal grains, of which:
 
 (a) in the case of maize (corn) products, at least 95% by weight passes through a woven metal wire cloth sieve with an aperture of 2mm;
 
@@ -2292,15 +2292,15 @@ seeds and fruit; industrial or medicinal plants; straw and fodder
 
 Notes.
 
-1. -    Heading 12.07 applies, inter alia, to palm nuts and kernels, cotton seeds, castor oil seeds, sesamum seeds, mustard seeds, safflower seeds, poppy seeds and shea nuts (karite nuts).
+1. - Heading 12.07 applies, inter alia, to palm nuts and kernels, cotton seeds, castor oil seeds, sesamum seeds, mustard seeds, safflower seeds, poppy seeds and shea nuts (karite nuts).
 
 It does not apply to products of heading 08.01 or 08.02 or to olives (Chapter 7 or Chapter 20).
 
-2. -    Heading 12.08 applies not only to non-defatted flours and meals but also to flours and meals which have been partially defatted or defatted and wholly or partially refatted with their original oils. It does not, however, apply to residues of headings
+2. - Heading 12.08 applies not only to non-defatted flours and meals but also to flours and meals which have been partially defatted or defatted and wholly or partially refatted with their original oils. It does not, however, apply to residues of headings
 
 23.04 to 23.06.
 
-3. -    For the purposes of heading 12.09, beet seeds, grass and other herbage seeds, seeds of ornamental flowers, vegetable seeds, seeds of forest trees, seed of fruit trees, seeds of vetches (other than those of the species Victia faba) or of lupines are to be regarded as “seeds of a kind used for sowing.”
+3. - For the purposes of heading 12.09, beet seeds, grass and other herbage seeds, seeds of ornamental flowers, vegetable seeds, seeds of forest trees, seed of fruit trees, seeds of vetches (other than those of the species Victia faba) or of lupines are to be regarded as “seeds of a kind used for sowing.”
 
 Heading12.09 does not, however, apply to the following even if for sowing:
 
@@ -2312,7 +2312,7 @@ Heading12.09 does not, however, apply to the following even if for sowing:
 
 (d) Products of headings 12.01 to 12.07 or 12.11.
 
-4. -    Heading 12.11 applies, inter alia, to the following plants or parts thereof : basil, borage, ginseng, hyssop, liquorice, all species of mint, rosemary, rue, sage and wormwood.
+4. - Heading 12.11 applies, inter alia, to the following plants or parts thereof : basil, borage, ginseng, hyssop, liquorice, all species of mint, rosemary, rue, sage and wormwood.
 
 Heading12.11 does not, however, apply to :
 
@@ -2322,7 +2322,7 @@ Heading12.11 does not, however, apply to :
 
 (c) Insecticides, fungicides, herbicides, disinfectants or similar products of heading 38.08.
 
-5. -    For the purposes of heading 12.12, the term “seaweeds and other algae” does not include:
+5. - For the purposes of heading 12.12, the term “seaweeds and other algae” does not include:
 
 (a) Dead single-cell micro-organisms of heading 21.02;
 
@@ -2462,7 +2462,7 @@ Lac; gums; resins and other vegetable saps and extracts
 
 Note.
 
-1. -    Heading 13.02 applies, inter alia, to liquorice extract and extract of pyrethrum, extract of hops, extract of aloes and opium.
+1. - Heading 13.02 applies, inter alia, to liquorice extract and extract of pyrethrum, extract of hops, extract of aloes and opium.
 
 The heading does not apply to :
 
@@ -2532,13 +2532,13 @@ Vegetableplaiting materials; vegetable products not elsewhere specified or inclu
 
 Notes.
 
-1. -    This Chapter does not cover the following products which are to be classified in Section XI: vegetable materials or fibres of vegetable materials of a kind used primarily in the manufacture of textiles, however prepared, or other vegetable materials which have undergone treatment so as to render them suitable for use only as textile materials.
+1. - This Chapter does not cover the following products which are to be classified in Section XI: vegetable materials or fibres of vegetable materials of a kind used primarily in the manufacture of textiles, however prepared, or other vegetable materials which have undergone treatment so as to render them suitable for use only as textile materials.
 
-2. -    Heading 14.01 applies, inter alia, to bamboos (whether or not split, sawn lengthwise, cut to length, rounded at the ends, bleached, rendered noninflammable, polished or dyed), split osier, reeds and the like, to rattan cores and to drawn or split rattans. The heading does not apply to chipwood (heading 44.04).
+2. - Heading 14.01 applies, inter alia, to bamboos (whether or not split, sawn lengthwise, cut to length, rounded at the ends, bleached, rendered noninflammable, polished or dyed), split osier, reeds and the like, to rattan cores and to drawn or split rattans. The heading does not apply to chipwood (heading 44.04).
 
-3. -    Heading 14.02 does not apply to wood wool (heading 44.05).
+3. - Heading 14.02 does not apply to wood wool (heading 44.05).
 
-4. -    Heading 14.03 does not apply to prepared knots or tufts for broom or brush making (heading 96.03).
+4. - Heading 14.03 does not apply to prepared knots or tufts for broom or brush making (heading 96.03).
 
 HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
@@ -2588,17 +2588,17 @@ Notes.
 
 (f) Factice derived from oils (heading 40.02).
 
-2. -    Heading 15.09 does not apply to oils obtained from olives, by solvent extraction
+2. - Heading 15.09 does not apply to oils obtained from olives, by solvent extraction
 
 (heading 15.10)
 
-3. -    Heading 15.18 does not cover fats or oils or their fractions, merely denatured, which are to be classified in the heading appropriate to the corresponding undenatured fats and oils and their fractions
+3. - Heading 15.18 does not cover fats or oils or their fractions, merely denatured, which are to be classified in the heading appropriate to the corresponding undenatured fats and oils and their fractions
 
-4. -    Soap-stocks, oil foots and dregs, stearin pitch, glycerol pitch and wool grease residues fall in heading 15.22.
+4. - Soap-stocks, oil foots and dregs, stearin pitch, glycerol pitch and wool grease residues fall in heading 15.22.
 
 Subheading Note.
 
-1. -    For the purposes of subheadings 1514.11 and 1514.19, the expression “low erucic acid rape or colza oil” means the fixed oil which has an erucic acid content of less than 2% by weight.
+1. - For the purposes of subheadings 1514.11 and 1514.19, the expression “low erucic acid rape or colza oil” means the fixed oil which has an erucic acid content of less than 2% by weight.
 
 HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
@@ -2768,7 +2768,7 @@ PREPAREDFOODSTUFF; BEVERAGES, SPIRITS AND VINEGAR; TOBACCO AND MANUFACTURED TOBA
 
 Note.
 
-1. -    In this Section the term “pellets” means products which have been agglomerated either directly by compression or by the addition of a binder in a proportion not exceeding 3% by weight.
+1. - In this Section the term “pellets” means products which have been agglomerated either directly by compression or by the addition of a binder in a proportion not exceeding 3% by weight.
 
 Chapter 16
 
@@ -2776,17 +2776,17 @@ Preparationsof meat, of fish or of crustaceans, molluscs of other aquatic invert
 
 Notes.
 
-1. -    This Chapter does not cover meat, meat offal, fish, crustaceans, molluscs or other aquatic invertebrates, prepared or preserved by the processes specified in Chapter 2 or 3 or heading 05.04.
+1. - This Chapter does not cover meat, meat offal, fish, crustaceans, molluscs or other aquatic invertebrates, prepared or preserved by the processes specified in Chapter 2 or 3 or heading 05.04.
 
-2. -    Food preparations fall in this Chapter provided that they contain more than 20% by weight of sausage, meat, meat offal, blood, fish or crustaceans, molluscs or other aquatic invertebrates, or any combination thereof. In cases where the preparation contains two or more of the products mentioned above, it is classified in the heading of Chapter 16 corresponding to the component or components which predominates by weight.
+2. - Food preparations fall in this Chapter provided that they contain more than 20% by weight of sausage, meat, meat offal, blood, fish or crustaceans, molluscs or other aquatic invertebrates, or any combination thereof. In cases where the preparation contains two or more of the products mentioned above, it is classified in the heading of Chapter 16 corresponding to the component or components which predominates by weight.
 
 Theseprovisions do not apply to the stuffed products of heading 19.02 or to the Preparations of heading 21. 03 or21.04.
 
 Subheading Notes.
 
-1. -    For the purposes of subheading 1602.10, the expression “homogoenised preparations” means preparations of meat, meat offal or blood, finely homogenised, put up for retail sale as infant food or for dietetic purposes, in containers of a net weight content not exceeding 250 g. For the application of this definition no account is to be taken of small quantities of any ingredients which may have been added to the preparation for seasoning, preservation or other purposes. These preparations may contain a small quantity of visible pieces of meat or meat offal. This subheading takes precedence over all other subheadings of heading 16.02.
+1. - For the purposes of subheading 1602.10, the expression “homogoenised preparations” means preparations of meat, meat offal or blood, finely homogenised, put up for retail sale as infant food or for dietetic purposes, in containers of a net weight content not exceeding 250 g. For the application of this definition no account is to be taken of small quantities of any ingredients which may have been added to the preparation for seasoning, preservation or other purposes. These preparations may contain a small quantity of visible pieces of meat or meat offal. This subheading takes precedence over all other subheadings of heading 16.02.
 
-2. -    The fish and crustaceans specified in the subheadings of heading 16.04 or 16.05 under their common names only, are of the same species as those mentioned in Chapter 3 under the same name.
+2. - The fish and crustaceans specified in the subheadings of heading 16.04 or 16.05 under their common names only, are of the same species as those mentioned in Chapter 3 under the same name.
 
 HEADINGDESCRIPTION SU NG H.S CODE DUTY RATE
 
@@ -2864,7 +2864,7 @@ Sugars and sugar confectionery
 
 Note.
 
-1. -    This Chapter does not cover:
+1. - This Chapter does not cover:
 
 (a) Sugar confectionery containing cocoa (heading 18.06);
 
@@ -2874,7 +2874,7 @@ Note.
 
 Subheading Note.
 
-1. -    For the purposes of subheadings 1701.11 and 1701.12, “raw sugar” means sugar whose content of sucrose by weight, in the dry state, corresponds to a polarimeter reading of less than 99.5o.
+1. - For the purposes of subheadings 1701.11 and 1701.12, “raw sugar” means sugar whose content of sucrose by weight, in the dry state, corresponds to a polarimeter reading of less than 99.5o.
 
 HEADNG/ H. S CODE DESCRIPTION SU NG DUTY RATE
 
@@ -2982,7 +2982,7 @@ Notes.
 
 (c) Medicaments or other products of Chapter 30.
 
-2. -    For the purposes of heading 19.01:
+2. - For the purposes of heading 19.01:
 
 (a) The term “groats” means cereal groats of Chapter 11;
 
@@ -2992,9 +2992,9 @@ Notes.
 
 (2) Flour, meal and powder of vegetable origin of and Chapter, other than flour, meal or powder of dried vegetables (heading 07.12), of potatoes (heading 11.05) or of dried leguminous vegetables (heading 11.06).
 
-3. -    Heading 19.04 does not cover preparations containing more than 6% by weight of cocoa calculated on a totally defatted basis or coated with chocolate other food preparations containing cocoa of heading 18.06 (heading 18.06).
+3. - Heading 19.04 does not cover preparations containing more than 6% by weight of cocoa calculated on a totally defatted basis or coated with chocolate other food preparations containing cocoa of heading 18.06 (heading 18.06).
 
-4. -    For the purposes of heading 19.04, the expression “otherwise prepared” means prepared or processed to an extent beyond that provided for in the headings of or
+4. - For the purposes of heading 19.04, the expression “otherwise prepared” means prepared or processed to an extent beyond that provided for in the headings of or
 
 Notes to Chapter 10 or 11.
 
@@ -3064,7 +3064,7 @@ Preparationsof vegetables, fruit, nuts or other parts of plants
 
 Notes.
 
-1. –    This Chapter does not cover:
+1. – This Chapter does not cover:
 
 (a) Vegetables, fruit or nuts, prepared or preserved by the processes specified in Chapter 7,8 or 11;
 
@@ -3072,19 +3072,19 @@ Notes.
 
 (c) Homogenised composite food preparations of heading 21.04
 
-2. -    Headings 20.07 and 20.08 do not apply to fruit jellies, fruit pastes, sugar-coated almonds or the like in the form of sugar confectionery (heading 17.04) or chocolate confectionery (heading 18.06).
+2. - Headings 20.07 and 20.08 do not apply to fruit jellies, fruit pastes, sugar-coated almonds or the like in the form of sugar confectionery (heading 17.04) or chocolate confectionery (heading 18.06).
 
-3. -    Headings 20.01,20.04 and 20.05 cover, as the case may be, only those products of Chapter 7 or of heading 11.05 or 11.06 (other than flour, meal and powder of the products of Chapter 8) which have been prepared or preserved by processes other than those referred to in Note 1 (a).
+3. - Headings 20.01,20.04 and 20.05 cover, as the case may be, only those products of Chapter 7 or of heading 11.05 or 11.06 (other than flour, meal and powder of the products of Chapter 8) which have been prepared or preserved by processes other than those referred to in Note 1 (a).
 
-4. -    Tomato juice the dry weight content of which is 7% or more is to be classified in heading 20.02.
+4. - Tomato juice the dry weight content of which is 7% or more is to be classified in heading 20.02.
 
-5. -    For the purposes of heading 20.07, the expression “obtained by cooking” means obtained by heat treatment at atmospheric pressure or under reduced pressure to increase the viscosity of a product through reduction of water content or other means
+5. - For the purposes of heading 20.07, the expression “obtained by cooking” means obtained by heat treatment at atmospheric pressure or under reduced pressure to increase the viscosity of a product through reduction of water content or other means
 
-6. -    For the purposes of heading 20.09, the expression “juices, unfermented and not containing added spirit” means juices of an alcoholic strength by volume (see Note 2 to Chapter 22) not exceeding 0.5% vol.
+6. - For the purposes of heading 20.09, the expression “juices, unfermented and not containing added spirit” means juices of an alcoholic strength by volume (see Note 2 to Chapter 22) not exceeding 0.5% vol.
 
 Subheading Notes.
 
-1.-     For the purposes of subheading 2005.10, the expression “homogenised vegetables” means preparations of vegetables, finely homogenized, put up for retail sale as infant food or for dietetric purposes, in containers of a net weight content not exceeding 250g.
+1.- For the purposes of subheading 2005.10, the expression “homogenised vegetables” means preparations of vegetables, finely homogenized, put up for retail sale as infant food or for dietetric purposes, in containers of a net weight content not exceeding 250g.
 
 For the application of this definition no account is to be taken of small quantities of any ingredients which may have been added to the preparation for seasoning, preservation or other purposes.
 
@@ -3094,9 +3094,9 @@ Subheading
 
 2005.10 takes precedence over all other subheadings of heading 20.05.
 
-2. -    For the purposes of subheading 2007.10, the expression “homogenized preparation” means preparation of fruit, finely homogenized, put up for retail sale as infant food or for dietetic purposes, in containers of a net weight content not exceeding 250g. For the application of this definition no account is to be taken of small quantities of any ingredients which may have been added to the preparation for seasoning, preservation or other purposes. These preparations may contain a small quantity of visible pieces of fruit. Subheading 2007.10 takes precedence over all other subheadings of heading 20.07.
+2. - For the purposes of subheading 2007.10, the expression “homogenized preparation” means preparation of fruit, finely homogenized, put up for retail sale as infant food or for dietetic purposes, in containers of a net weight content not exceeding 250g. For the application of this definition no account is to be taken of small quantities of any ingredients which may have been added to the preparation for seasoning, preservation or other purposes. These preparations may contain a small quantity of visible pieces of fruit. Subheading 2007.10 takes precedence over all other subheadings of heading 20.07.
 
-3. -    For the purpose of subheading 2009.12, 2009.21, 2009.31, 2009.41, 2009.61 and 2009.71, the expression “Brix value” means the direct reading of degrees Brix obtained from a Brix hydrometer or of refractive index expressed in terms of percentage sucrose content obtained from a refractometer, at a temperature of 20 oC or corrected for 20 oC if the reading is made at a different temperature
+3. - For the purpose of subheading 2009.12, 2009.21, 2009.31, 2009.41, 2009.61 and 2009.71, the expression “Brix value” means the direct reading of degrees Brix obtained from a Brix hydrometer or of refractive index expressed in terms of percentage sucrose content obtained from a refractometer, at a temperature of 20 oC or corrected for 20 oC if the reading is made at a different temperature
 
 HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
@@ -3314,7 +3314,7 @@ Miscellaneousedible preparations
 
 Notes.
 
-1. -    This Chapter does not cover :
+1. - This Chapter does not cover :
 
 (a) Mixed vegetables of heading 07.12;
 
@@ -3332,9 +3332,9 @@ Notes.
 
 (g) Prepared enzymes of heading 35.07.
 
-2. -    Extracts of the substitutes referred to in Note 1 (b) above are to be classified in heading 21.01.
+2. - Extracts of the substitutes referred to in Note 1 (b) above are to be classified in heading 21.01.
 
-3. -    For the purposes of heading 21.04, the expression “homogenized composite food preparation” means preparations consisting of a finely homogenized mixture of two or more basic ingredients such as meat, fish, vegetables or fruit, put up for retail sale as infant food or for dietetic purposes, in containers of a net weight content not exceeding 250g. For the application of this definition, no account is to be taken of small quantities of any ingredients which may be added to the mixture for seasoning, preservation or other purposes.
+3. - For the purposes of heading 21.04, the expression “homogenized composite food preparation” means preparations consisting of a finely homogenized mixture of two or more basic ingredients such as meat, fish, vegetables or fruit, put up for retail sale as infant food or for dietetic purposes, in containers of a net weight content not exceeding 250g. For the application of this definition, no account is to be taken of small quantities of any ingredients which may be added to the mixture for seasoning, preservation or other purposes.
 
 Suchpreparations may contain a small quantity of visible pieces of ingredients.
 
@@ -3392,7 +3392,7 @@ Beverages,spirits and vinegar
 
 Notes.
 
-1.-     This Chapter does not cover:
+1.- This Chapter does not cover:
 
 (a) Products of this Chapter (other than those of heading 22.09) prepared for culinary purposes and thereby rendered unsuitable for consumption as beverages (generally heading 21.03);
 
@@ -3406,13 +3406,13 @@ Notes.
 
 (f) Perfumery or toilet preparations (Chapter 33).
 
-2. -    For the purposes of this Chapter and of Chapters 20 and 21, the “alcoholic strength by volume” shall be determined at a temperature of 20oC.
+2. - For the purposes of this Chapter and of Chapters 20 and 21, the “alcoholic strength by volume” shall be determined at a temperature of 20oC.
 
-3. -    For the purposes of heading 22.02, the term “non-alcoholic beverages” means beverages of an alcoholic strength by volume not exceeding 0.5% vol. Alcholic beverages are classified in headings 22.03 to 22.06 or heading 22.08 as appropriate.
+3. - For the purposes of heading 22.02, the term “non-alcoholic beverages” means beverages of an alcoholic strength by volume not exceeding 0.5% vol. Alcholic beverages are classified in headings 22.03 to 22.06 or heading 22.08 as appropriate.
 
 Subheading Note.
 
-1. -    For the purposes of subheading 2204.10, the expression “sparking wine” means wine which, when kept at a temperature of 20oC in closed containers, has an excess pressure of not less than 3 bars.
+1. - For the purposes of subheading 2204.10, the expression “sparking wine” means wine which, when kept at a temperature of 20oC in closed containers, has an excess pressure of not less than 3 bars.
 
 HEADING/H.S CODE DESCRIPTION SU NG DUTY RATE
 
@@ -3488,11 +3488,11 @@ Residuesand waste from the food industries; prepared animal fodder.
 
 Note.
 
-1.-     Heading 23.09 includes products of a kind used in animal feeding, not elsewhere specified or included, obtained by processing vegetable or animal materials to such an extent that they have lost the essential characteristics of the original material, other than vegetable waste, vegetable residues and by-products of such processing.
+1.- Heading 23.09 includes products of a kind used in animal feeding, not elsewhere specified or included, obtained by processing vegetable or animal materials to such an extent that they have lost the essential characteristics of the original material, other than vegetable waste, vegetable residues and by-products of such processing.
 
 Subheading Note.
 
-1. -    For the purposes of subheading 2306.41, the expression “low erucic acid rape or colza seeds” means seeds as defined in Subheading Note 1 to Chapter 12.
+1. - For the purposes of subheading 2306.41, the expression “low erucic acid rape or colza seeds” means seeds as defined in Subheading Note 1 to Chapter 12.
 
 HEADING/H.S CODE DESCRIPTION SU NG DUTY RATE
 
@@ -3518,7 +3518,7 @@ HEADING/H.S CODE DESCRIPTION SU NG DUTY RATE
 
 2303.1000.00- Residues of starch manufacture and similar residues………………………………………… kg 10
 
-2303.2000.00- Beet-pulp, bagasse and other waste of sugar  manufacture ………………………………... kg 10
+2303.2000.00- Beet-pulp, bagasse and other waste of sugar manufacture ………………………………... kg 10
 
 2303.3000.00- Brewing or distilling dregs and waste………… kg 10
 
@@ -3608,11 +3608,11 @@ Salt;sulphur; earths and stone; plastering materials, lime and cement.
 
 Notes.
 
-1.-     Except where their context or Note 4 to this Chapter otherwise requires, the headings of this Chapter cover only products which are in the crude state or which have been washed (even with chemical substances eliminating the impurities without changing the structure of the product), crushed, ground, powdered, levigated, sifted, screened, concentrated by flotation, magnetic separation or other mechanical or physical processes (except crystallization), but not products which have been roasted, calcined, obtained by mixing or subjected to processing beyond that mentioned in each heading.
+1.- Except where their context or Note 4 to this Chapter otherwise requires, the headings of this Chapter cover only products which are in the crude state or which have been washed (even with chemical substances eliminating the impurities without changing the structure of the product), crushed, ground, powdered, levigated, sifted, screened, concentrated by flotation, magnetic separation or other mechanical or physical processes (except crystallization), but not products which have been roasted, calcined, obtained by mixing or subjected to processing beyond that mentioned in each heading.
 
 Theproducts of this Chapter may contain an added anti-dusting agent, provided that such addition does not render the product particularly suitable for specific use rather than for general use.
 
-2. -    This Chapter does not cover:
+2. - This Chapter does not cover:
 
 (a) Sublimed sulphur, precipitated sulphur or colloidal sulphur (heading 28.02);
 
@@ -3632,9 +3632,9 @@ Theproducts of this Chapter may contain an added anti-dusting agent, provided th
 
 (ij) Writing or drawing chalks or tailors’ chalks (heading 96.09).
 
-3.-     Any products classifiable in heading 25.17 and any other heading of the Chapter are to be classified in heading 25.17.
+3.- Any products classifiable in heading 25.17 and any other heading of the Chapter are to be classified in heading 25.17.
 
-4. -    Heading 25.30 applies, inter alia, to: vermiculite, perlite and chlorites, unexpanded; earth colours, whether or not calcined or mixed together, natural micaceous iron oxides; meerschaum (whether or not in polished pieces); amber; agglomerated meerschaum and agglomerated amber, in plates, rods, sticks or similar forms, not worked after moulding; jet; strontiante (whether or not calcined), other than strontium oxide; broken pieces of pottery, brick or concrete.
+4. - Heading 25.30 applies, inter alia, to: vermiculite, perlite and chlorites, unexpanded; earth colours, whether or not calcined or mixed together, natural micaceous iron oxides; meerschaum (whether or not in polished pieces); amber; agglomerated meerschaum and agglomerated amber, in plates, rods, sticks or similar forms, not worked after moulding; jet; strontiante (whether or not calcined), other than strontium oxide; broken pieces of pottery, brick or concrete.
 
 HEADING/H.S CODE DESCRIPTION SU NG DUTY RATE
 
@@ -3872,7 +3872,7 @@ Ores, Slag and ash
 
 Notes.
 
-1.-     This Chapter does not cover:
+1.- This Chapter does not cover:
 
 (a) Slag or similar industrial waste prepared as macadam (heading 25.17);
 
@@ -3888,9 +3888,9 @@ Notes.
 
 (g) Copper, nickel or cobalt mattes produced by any process of smelting(Section XV).
 
-2. -    For the purposes of heading 26.01 to 26.17, the term “ores” means minerals of mineralogical species actually used in the metallurgical industry for the extraction of mercury, of the metals of heading 28.44 or of the metals of Section XIV or XV, even if they are intended for non-metallurgical purposes. Headings 26.01 to 26.17 do not, however include minerals which have been submitted to processes not normal to the metallurgical industry.
+2. - For the purposes of heading 26.01 to 26.17, the term “ores” means minerals of mineralogical species actually used in the metallurgical industry for the extraction of mercury, of the metals of heading 28.44 or of the metals of Section XIV or XV, even if they are intended for non-metallurgical purposes. Headings 26.01 to 26.17 do not, however include minerals which have been submitted to processes not normal to the metallurgical industry.
 
-3. -    Heading 26.20 applies only to:
+3. - Heading 26.20 applies only to:
 
 (a) Ash and residues of a kind used in industry either for the extraction of metals or as a basis for the manufacture of chemical compounds of metals, excluding ash and residues from the incineration of municipal waste (heading 26.21); and
 
@@ -3898,9 +3898,9 @@ Notes.
 
 Subheading Notes.
 
-1. -    For the purposes of subheading 2620.21, “leaded gasoline sludges and leaded anti-knock compound sludges” mean sludges obtained from storage tanks of leaded gasoline and leaded anti-knock compounds (for example, tetraethyl lead),andconsisting essentially of lead, lead compounds and iron oxide.
+1. - For the purposes of subheading 2620.21, “leaded gasoline sludges and leaded anti-knock compound sludges” mean sludges obtained from storage tanks of leaded gasoline and leaded anti-knock compounds (for example, tetraethyl lead),andconsisting essentially of lead, lead compounds and iron oxide.
 
-2. -    Ash and residues containing arsenic, mercury, thallium or their mixtures, of a kind used for the extraction of arsenic or those metals or for the manufacture of their chemical compounds, are to be classified in subheading 2620.60.
+2. - Ash and residues containing arsenic, mercury, thallium or their mixtures, of a kind used for the extraction of arsenic or those metals or for the manufacture of their chemical compounds, are to be classified in subheading 2620.60.
 
 HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
@@ -4012,7 +4012,7 @@ Mineralfuels, mineral oils and products of their distillation; bituminous substa
 
 Notes.
 
-1.-     This Chapter does not cover :
+1.- This Chapter does not cover :
 
 (a) Separate chemically defined organic compounds, other than pure methane and propane which are to be classified in heading 27.11;
 
@@ -4020,9 +4020,9 @@ Notes.
 
 (c) Mixed unsaturated hydrocarbons of heading 33.01, 33.02 or 38.05.
 
-2. -    References in heading 27.10 to “petroleum oils and oils obtained from bituminous minerals” include not petroleum oils and oils obtained from bituminous minerals but also similar oils, as well as those consisting mainly of mixed unsaturated hydrocarbons, obtained by any process, provided that the weight of the non-aromatic constituents exceeds that of the aromatic constituents. However, the references do not include liquid synthetic polyolefins of which less than 60% by volume distils at 300oC, after conversion to 1,013 milibars when a reduced-pressure distillation method is used (Chapter 39)
+2. - References in heading 27.10 to “petroleum oils and oils obtained from bituminous minerals” include not petroleum oils and oils obtained from bituminous minerals but also similar oils, as well as those consisting mainly of mixed unsaturated hydrocarbons, obtained by any process, provided that the weight of the non-aromatic constituents exceeds that of the aromatic constituents. However, the references do not include liquid synthetic polyolefins of which less than 60% by volume distils at 300oC, after conversion to 1,013 milibars when a reduced-pressure distillation method is used (Chapter 39)
 
-3. -    For the purposes of heading 27.10, “waste oils” means waste containing mainly petroleum oils and oils obtained from bituminous minerals (as described in Note 2 to this Chapter), whether or not mixed with water. These include:
+3. - For the purposes of heading 27.10, “waste oils” means waste containing mainly petroleum oils and oils obtained from bituminous minerals (as described in Note 2 to this Chapter), whether or not mixed with water. These include:
 
 (a) Such oils no longer fit for use as primary products (for example, used lubricating oils, used Hydraulic oils and used transformer oils);
 
@@ -4032,13 +4032,13 @@ Notes.
 
 Subheading Notes.
 
-1. -    For the purposes of subheading 2701.11, “anthracite” means coal having a volatile matter limit (on a dry, mineral-matter-free basis) not exceeding 14%.
+1. - For the purposes of subheading 2701.11, “anthracite” means coal having a volatile matter limit (on a dry, mineral-matter-free basis) not exceeding 14%.
 
-2. -    For the purposes of subheading 2701.12, “bituminous coal” means coal having a volatile matter limit (on a dry, mineral-matter-free basis) exceeding 14% and a calorific value limit (on a moist, mineral-matter-free basis) equal to or greater than 5,833 kcal/kg.
+2. - For the purposes of subheading 2701.12, “bituminous coal” means coal having a volatile matter limit (on a dry, mineral-matter-free basis) exceeding 14% and a calorific value limit (on a moist, mineral-matter-free basis) equal to or greater than 5,833 kcal/kg.
 
-3. -    For the purposes of subheadings 2707.10, 2707.20, 2707.30, 2707.40 and 2707.60, the terms “benzol (benzene)”, “toluol (toluene)”, “xylol (xylenes)”,”naphthalene” and “phenols” apply to products which contain more than 50% by weight of benzene, toluene, xylenes, naphthalene or phenols, respectively.
+3. - For the purposes of subheadings 2707.10, 2707.20, 2707.30, 2707.40 and 2707.60, the terms “benzol (benzene)”, “toluol (toluene)”, “xylol (xylenes)”,”naphthalene” and “phenols” apply to products which contain more than 50% by weight of benzene, toluene, xylenes, naphthalene or phenols, respectively.
 
-4. -    For the purposes of subheading 2710.11, “light oils and preparations” are those of which 90% or more by volume (including losses) distil at 210oC (ASTMD 86 method).
+4. - For the purposes of subheading 2710.11, “light oils and preparations” are those of which 90% or more by volume (including losses) distil at 210oC (ASTMD 86 method).
 
 HEADING/H.S. CODE. DESCRIPTION SU NG DUTY RATE
 
@@ -4064,7 +4064,7 @@ HEADING/H.S. CODE. DESCRIPTION SU NG DUTY RATE
 
 2704.0000.00-Coke and semi-coke of coal, of lignite or of peat, whether or not agglomerated; retort carbon ……………………….……….. kg 5
 
-2705.0000.00- Coal gas, water gas, producer gas and similar gases, other than petroleum gases and other gaseous  hydrocarbons……………………kg 5
+2705.0000.00- Coal gas, water gas, producer gas and similar gases, other than petroleum gases and other gaseous hydrocarbons……………………kg 5
 
 HEADING/H.S. CODE. DESCRIPTION SU NG DUTY RATE
 
@@ -4182,7 +4182,7 @@ Notes.
 
 2. - Subject to Note 1 above, goods classifiable in heading 30.04, 30.05, 30.06, 32.12, 33.03, 33.04, 33.05, 33.06, 33.07, 35.06, 37.07 or 38.08 by reason of being put in measured doses or for retail sale are to be classified in those headings and no other heading of the Nomenclature.
 
-3. -    Goods put up in sets consisting of two or more separate constituents, some or all of which fall in this Section and are intended to be mixed together to obtain a product of Section VI or VII, are to be classified in the heading appropriate to that product, provided that the constituents are :
+3. - Goods put up in sets consisting of two or more separate constituents, some or all of which fall in this Section and are intended to be mixed together to obtain a product of Section VI or VII, are to be classified in the heading appropriate to that product, provided that the constituents are :
 
 (a) having regard to the manner in which they are put up, clearly identifiable as being intended to be used together without first being repacked;
 
@@ -4196,7 +4196,7 @@ Inorganicchemicals; organic or inorganic compounds of precious metals, of rare-e
 
 Notes
 
-1. -    Except where the context otherwise requires, the headings of this Chapter apply only to:
+1. - Except where the context otherwise requires, the headings of this Chapter apply only to:
 
 (a) Separate chemical elements and separate chemically defined compounds, whether or not containing impurities;
 
@@ -4208,7 +4208,7 @@ Notes
 
 (e) The products mentioned in (a), (b), (c), or (d) above with an added anti-dusting agent or a colouring substance added to facilitate their identification or for safety reasons, provided that the addition do not render the product particularly suitable for specific use rather than for general use.
 
-2. -    In addition to dithionites and sulphoxlates, stabilized with organic substance (heading 28.31), carbonates and peroxocarbonates of inorganic bases (heading 28.36), cyanides, cyanide oxides and complex cyanides of inorganic bases (heading 28.37), fulminates, cyanates, and thiocyanates, of inorganic bases (heading 28.38), organic products included in heading 28.43 to 28.46 and carbides (heading 28.49), only the following compounds of carbon are to be classified in this Chapter:
+2. - In addition to dithionites and sulphoxlates, stabilized with organic substance (heading 28.31), carbonates and peroxocarbonates of inorganic bases (heading 28.36), cyanides, cyanide oxides and complex cyanides of inorganic bases (heading 28.37), fulminates, cyanates, and thiocyanates, of inorganic bases (heading 28.38), organic products included in heading 28.43 to 28.46 and carbides (heading 28.49), only the following compounds of carbon are to be classified in this Chapter:
 
 (a) Oxides of carbon, hydrogen cyanide and fulminic, isocyanic, thiocyanic and other simple or complex cyanogens acid (heading 28.11);
 
@@ -4220,7 +4220,7 @@ Notes
 
 (e) Hydrogen peroxide, solidified with urea (heading 28.47), Carbon oxysulphide, thiocarbonyl halides, cyanogens halides and canamide and its metal derivatives (heading 28.51) other than calcium canamide, whether or not pure (Chapter 31).
 
-3.-     Subject to the provisions of Note 1 to Section VI, this Chapter does not cover:
+3.- Subject to the provisions of Note 1 to Section VI, this Chapter does not cover:
 
 (a) Sodium chloride or magnesium oxide, whether or not pure, or other products of Section V;
 
@@ -4240,13 +4240,13 @@ Chapter 71;
 
 (h) Optical elements, for example, of the halides of the alkali or alkaline-earth metals (heading 90.01).
 
-4.-     Chemically defined complex acids consisting of a non-metal acid of sub-chapter II and a metal acid of sub-chapter IV are to be classified in heading 28.11.
+4.- Chemically defined complex acids consisting of a non-metal acid of sub-chapter II and a metal acid of sub-chapter IV are to be classified in heading 28.11.
 
-5.-     Headings 28.26 to 28.42 apply only to metal or ammonium salts or peroxysalt.
+5.- Headings 28.26 to 28.42 apply only to metal or ammonium salts or peroxysalt.
 
 Exceptwhere the context otherwise requires, double or complex salt are to be classified in heading 28.42.
 
-6. -    Heading 28.44 applies only to :
+6. - Heading 28.44 applies only to :
 
 (a) Technetium (atomic No. 43), promethium (atomic No. 61), polonium (atomic No. 84) and all elements with an atomic number greater than 84;
 
@@ -4266,9 +4266,9 @@ The term “isotopes”, for the purposes of this Note and of the wording of hea
 
 - mixtures of isotopes of one and the same element, enriched in one or several of the said isotopes, that is, elements of which the natural isotopes composition has been artificially modified.
 
-7. -    Heading 28.48 includes copper phosphide (phosphor copper) containing more than 15% by weight of phosphorus.
+7. - Heading 28.48 includes copper phosphide (phosphor copper) containing more than 15% by weight of phosphorus.
 
-8. -    Chemical elements(for example, silicon and selenium) doped for use in electronics are to be classified in this Chapter, provided that they are in forms unworked as drawn, or in the form of cylinders or rods. When cut in the form of discs, wafers or similar forms, they fall in heading 38.18.
+8. - Chemical elements(for example, silicon and selenium) doped for use in electronics are to be classified in this Chapter, provided that they are in forms unworked as drawn, or in the form of cylinders or rods. When cut in the form of discs, wafers or similar forms, they fall in heading 38.18.
 
 HEADING/H.S CODE DESCRIPTION SU NG DUTY RATE
 
@@ -4802,7 +4802,7 @@ Organic chemicals
 
 Notes.
 
-1.-     Except where the context otherwise requires, the headings of this Chapter apply only to :
+1.- Except where the context otherwise requires, the headings of this Chapter apply only to :
 
 (a) Separate chemically defined organic compounds, whether or not containing impurities;
 
@@ -4820,7 +4820,7 @@ Notes.
 
 (h) The following products, diluted to standard strengths, for the production of azo dyes, diazonium salts, couplers used for these salts and diazotisable amines and their salts.
 
-2. -    This Chapter does not cover :
+2. - This Chapter does not cover :
 
 (a) Goods of heading 15.04 or crude glycerol of heading 15.20;
 
@@ -4842,9 +4842,9 @@ Notes.
 
 (k) Optical elements, for example, of ethylenediamine tartrate (heading 90.01).
 
-3. -    Goods which could be included in two or more of the headings of this chapter are to be classified in that one of those headings which occurs last in numerical order.
+3. - Goods which could be included in two or more of the headings of this chapter are to be classified in that one of those headings which occurs last in numerical order.
 
-4. -    In headings 29.04 to 29.06, 29.08 to 29.11 and 29.13 to 29.20, any reference to halogenated, sulphonated, nitrated or nitrosated derivatives includes a reference to compound derivaties, such as sulphohalogenated, nitrohalogenated, nitrosulphonated or nitrosulphohalogenated derivatives.
+4. - In headings 29.04 to 29.06, 29.08 to 29.11 and 29.13 to 29.20, any reference to halogenated, sulphonated, nitrated or nitrosated derivatives includes a reference to compound derivaties, such as sulphohalogenated, nitrohalogenated, nitrosulphonated or nitrosulphohalogenated derivatives.
 
 Nitro or nitroso groups are not to be taken as “nitrogen-functions” for the purposes of heading 29.29.
 
@@ -4864,15 +4864,15 @@ For the purposes of headings 29.11, 29.12, 29.14, 29.18 and 29.22, “oxygen-fun
 
 (e) Halides of carboxylic acids are to be classified in the same heading as the corresponding acids.
 
-6.-     The compounds of headings 29.30 and 29.31 are organic compound the molecules of which contain, in addition to atoms of hydrogen, oxygen or nitrogen, atoms of other nonmetals or of metals (such as sulphur, arsenic, mercury or lead) directly linked to carbon atoms. Heading 29.30 (organo-sulphur compounds) and heading No.
+6.- The compounds of headings 29.30 and 29.31 are organic compound the molecules of which contain, in addition to atoms of hydrogen, oxygen or nitrogen, atoms of other nonmetals or of metals (such as sulphur, arsenic, mercury or lead) directly linked to carbon atoms. Heading 29.30 (organo-sulphur compounds) and heading No.
 
 29.31(other organoinorganic compounds) do not include sulphonated or halogenated derivatives (including compound derivatives) which, apart from hydrogen, oxygen and nitrogen, only have directly linked to carbon the atoms of sulphur or of a halogen which give them their nature of sulphonated or halogenated derivatives (or compound derivaties).
 
-7. -    Headings 29.32, 29.33 and 29.34 do not include expoxides with a three-membered ring, ketone perorxides, cyclic polymers of aldehydes or of thioaldehydes, anhydrides of polybasic carboxylic acids, cyclic esters of polyhydric alcohols or phenols with polybasic acids, or imides of polybasic acids.
+7. - Headings 29.32, 29.33 and 29.34 do not include expoxides with a three-membered ring, ketone perorxides, cyclic polymers of aldehydes or of thioaldehydes, anhydrides of polybasic carboxylic acids, cyclic esters of polyhydric alcohols or phenols with polybasic acids, or imides of polybasic acids.
 
 Theseprovisions apply only when the ring-position hetero-atoms are those resulting solely from the cyclising function or functions here listed.
 
-8.-     For the purposes of heading 29.37:
+8.- For the purposes of heading 29.37:
 
 (a) the term “hormones” includes hormone-releasing or hormone-stimulating factors, hormone inhibitiors and hormone antagonists (anti-hormones);
 
@@ -4880,7 +4880,7 @@ Theseprovisions apply only when the ring-position hetero-atoms are those resulti
 
 Subheading Note.
 
-1.-     Within any one heading of this Chapter, derivatives of a chemical compound (or group of chemical compounds) are to be classified in the same subheading as that compound (or group of compounds) provided that they are not more specifically covered by any other subheading and that there is no residual subheading named “Other” in the series of subheadings concerned.
+1.- Within any one heading of this Chapter, derivatives of a chemical compound (or group of chemical compounds) are to be classified in the same subheading as that compound (or group of compounds) provided that they are not more specifically covered by any other subheading and that there is no residual subheading named “Other” in the series of subheadings concerned.
 
 HEADING/H.S CODE DESCRIPTION SU NG DUTY RATE
 
@@ -5212,7 +5212,7 @@ HEADING/H.S CODE DESCRIPTION SU NG DUTY RATE
 
 2909.6000.00- Alcohol peroxides, ether peroxides, ketone peroxides and their halogenated, sulphonated, nitrated or nitroseated derivatives……………… kg 5
 
-29.10Epoxides, epoxyalcohols, epoxyphenols and epoxyether, with a threemembered  ring, and their halogenated, sulphonated, nitrated or nitrosated derivatives.
+29.10Epoxides, epoxyalcohols, epoxyphenols and epoxyether, with a threemembered ring, and their halogenated, sulphonated, nitrated or nitrosated derivatives.
 
 2910.1000.00- Oxirane (ethylene oxide)…………….. kg 5
 
@@ -5748,7 +5748,7 @@ HEADING/H.S CODE DESCRIPTION SU NG DUTY RATE
 
 2934.2000.00- Compounds containing in the structure a benzothiazole ring-system (whether or not hydrogenated), not further fused…………………. kg 5
 
-2934.3000.00- Compounds containing in the structure a phenothiazole ring-system (whether or not hydrogenated), not further fused …………………  kg 5
+2934.3000.00- Compounds containing in the structure a phenothiazole ring-system (whether or not hydrogenated), not further fused ………………… kg 5
 
 - Other :
 
@@ -5870,7 +5870,7 @@ Pharmaceutical products
 
 Notes.
 
-1. -    This chapter does not cover:
+1. - This chapter does not cover:
 
 (a) Foods or beverages (such as dietetic, diabetic or fortified foods, food supplements, tonic beverages and mineral waters), other than nutritional preparations for intravenous administration (Section IV);
 
@@ -5886,9 +5886,9 @@ Notes.
 
 (g) Blood albumin not prepared for therapeutic or prophylactic uses (heading 35.02).
 
-2. -    For the purposes of heading 30.02, the expression “modified immunological products” applies only to monoclonal antibodies (MABs), antibody fragments, antibody conjugates and antibody fragment conjugates.
+2. - For the purposes of heading 30.02, the expression “modified immunological products” applies only to monoclonal antibodies (MABs), antibody fragments, antibody conjugates and antibody fragment conjugates.
 
-3. -    For the purposes of headings 30.03 and 30.04 and of Note 4 (d) to this Chapter, the following are to be treated :
+3. - For the purposes of headings 30.03 and 30.04 and of Note 4 (d) to this Chapter, the following are to be treated :
 
 (a) As unmixed products:
 
@@ -5906,7 +5906,7 @@ Notes.
 
 (3) Salts and concentrates obtained by evaporating natural mineral waters .
 
-4. -    Heading 30.06 applies only to the following, which are to be classified in that heading and in no other heading of the Nomenclature:
+4. - Heading 30.06 applies only to the following, which are to be classified in that heading and in no other heading of the Nomenclature:
 
 (a) Sterile surgical catgut, similar sterile suture materials and sterile tissue adhesives for surgical wound closure;
 
@@ -6018,7 +6018,7 @@ Fertilisers
 
 Notes .
 
-1.-     This Chapter does not cover:
+1.- This Chapter does not cover:
 
 (a) Animal blood of heading 05.11;
 
@@ -6026,7 +6026,7 @@ Notes .
 
 (c) Cultured potassium chloride crystals (other than optical elements ) weighing not less than 2.5g each, of heading 38.24; optical elements of potassium chloride (heading 90.01).
 
-2. -    Heading 31.02 applies only to the following goods, provided that they are not put up in the forms or packages described in heading 31. 05:
+2. - Heading 31.02 applies only to the following goods, provided that they are not put up in the forms or packages described in heading 31. 05:
 
 (A) Goods which answer to one or other of the descriptions given below:
 
@@ -6052,7 +6052,7 @@ Notes .
 
 (D) Liquid fertilizers consisting of the goods of subparagraph (A) (ii) or (viii) above, or of mixtures of those goods, in an aqueous or ammoniacal solution.
 
-3. -    Heading 31.03 applies only to the following goods, provided that they are not put up in the forms or packages described in heading 31.05:
+3. - Heading 31.03 applies only to the following goods, provided that they are not put up in the forms or packages described in heading 31.05:
 
 (A) Goods which answer to one or other of the descriptions given below:
 
@@ -6068,7 +6068,7 @@ Notes .
 
 (C) Fertilisers consisting of any of the goods described in (A) or (B) above, but with no account being taken of the fluorine content limit, mixed with chalk, gypsum or other inorganic non- fertilising substances .
 
-4. -    Heading 31.04 applies only to the following goods, provided that they are not put up in the forms or packages described in heading 31.05:
+4. - Heading 31.04 applies only to the following goods, provided that they are not put up in the forms or packages described in heading 31.05:
 
 (A) Goods which answer to one or other of the descriptions given below:
 
@@ -6082,9 +6082,9 @@ Notes .
 
 (B) Fertilisers consisting of any of the goods described in (A) above mixed together .
 
-5. -    Ammonium dihydrogenorthophosphate (monoammonium phosphate) and diammonium hydrogeorthophosphate (diammonium phosphate),whether or not pure, and intermixtures thereof, are to be classified in heading 31.05.
+5. - Ammonium dihydrogenorthophosphate (monoammonium phosphate) and diammonium hydrogeorthophosphate (diammonium phosphate),whether or not pure, and intermixtures thereof, are to be classified in heading 31.05.
 
-6. -    For the purposes of heading 31.05, the term “other fertilizers” applies only to products of a kind used as fertilizers and containing, as an essential constituent, at least one of the fertilizing elements nitrogen, phosphorus or potassium.
+6. - For the purposes of heading 31.05, the term “other fertilizers” applies only to products of a kind used as fertilizers and containing, as an essential constituent, at least one of the fertilizing elements nitrogen, phosphorus or potassium.
 
 HEADING / H.S. CODE DESCRIPTION SU NG DUTY RATE
 
@@ -6160,7 +6160,7 @@ Tanning or dyeing extracts; tannins and their derivatives; dyes, pigments and ot
 
 Notes.
 
-1. -    This Chapter does not cover
+1. - This Chapter does not cover
 
 (a) Separate chemically defined elements or compounds (except those of heading 32.03 or 32.04, inorganic products of a kind used as luminophores (heading 32.06), glass obtained from fused quartz or other fused silica in the forms provided for in heading32.07, and also dyes and other colouring matter put up in forms or packings for retail sale, of heading 32.12);
 
@@ -6168,15 +6168,15 @@ Notes.
 
 (c) Mastics of asphalt or other bituminous mastics (heading 27.15).
 
-2. -    Heading 32.04 includes mixtures of stabilized diazonium salts and couplers for the production of azo dyes .
+2. - Heading 32.04 includes mixtures of stabilized diazonium salts and couplers for the production of azo dyes .
 
-3. -    Headings 32.03, 32.04, 32.05 and 32.06 apply also to preparations based on colouring matter (including, in the case of heading 32.06, colouring pigments of heading 25.30 or chapter 28, metal flakes and metal powders), of a kind used for colouring any material or used as ingredients in the manufacture of colouring preparations. The headings do not apply, however, to pigments dispersed in non-aqueous media, in liquid or paste form, of a kind used in the manufacture of paints, including enamels (heading 32.12), or to other preparations of heading 32.07,32.08,32.09,32.10,32.12. 32.13 or 32.15.
+3. - Headings 32.03, 32.04, 32.05 and 32.06 apply also to preparations based on colouring matter (including, in the case of heading 32.06, colouring pigments of heading 25.30 or chapter 28, metal flakes and metal powders), of a kind used for colouring any material or used as ingredients in the manufacture of colouring preparations. The headings do not apply, however, to pigments dispersed in non-aqueous media, in liquid or paste form, of a kind used in the manufacture of paints, including enamels (heading 32.12), or to other preparations of heading 32.07,32.08,32.09,32.10,32.12. 32.13 or 32.15.
 
-4.-     Heading 32.08 includes solutions (other than collodions) consisting of any of the products specified in headings 39.01 to 39.13 in volatile organic solvents when the weight of the solvent exceeds 50% of the weight of the solution.
+4.- Heading 32.08 includes solutions (other than collodions) consisting of any of the products specified in headings 39.01 to 39.13 in volatile organic solvents when the weight of the solvent exceeds 50% of the weight of the solution.
 
-5. -    The expression “colouring matter” in this Chapter does not include products of a kind used as extenders in oil paints, whether or not they are also suitable for colouring distempers .
+5. - The expression “colouring matter” in this Chapter does not include products of a kind used as extenders in oil paints, whether or not they are also suitable for colouring distempers .
 
-6. -    The expression “stamping foils” in heading 32.12 applies only to thin sheets of a kind used for printing, for example, book covers or hat bands, and consisting of:
+6. - The expression “stamping foils” in heading 32.12 applies only to thin sheets of a kind used for printing, for example, book covers or hat bands, and consisting of:
 
 (a) Metalic powder (including powder of precious metal) or pigment, agglomerated with glue, gelatin or other binder; or
 
@@ -6320,7 +6320,7 @@ Essentialoils and resinoids; perfumery, cosmetic or toilet preparations
 
 Notes.
 
-1. -    This Chapter does not cover:
+1. - This Chapter does not cover:
 
 (a) Natural oleoresins or vegetable extracts of heading 13.01 or 13.02;
 
@@ -6328,11 +6328,11 @@ Notes.
 
 (c) Gum, wood or sulphate turpentine or other products of heading 38.05.
 
-2. -    The expression “odoriferous substance” in heading 33.02 refers only to the substances of heading 33.01, to odoriferous constituents isolated from those substances or to synthetic aromatics.
+2. - The expression “odoriferous substance” in heading 33.02 refers only to the substances of heading 33.01, to odoriferous constituents isolated from those substances or to synthetic aromatics.
 
-3. -    Heading 33.03 to 33.07 apply, inter alia, to products, whether or not mixed (other than aqueous distillate and aqueous solutions of essential oils), suitable for use as goods of thee headings and put up in packings of a kind sold by retail for such use.
+3. - Heading 33.03 to 33.07 apply, inter alia, to products, whether or not mixed (other than aqueous distillate and aqueous solutions of essential oils), suitable for use as goods of thee headings and put up in packings of a kind sold by retail for such use.
 
-4. -    The expression “perfumery, cosmetic or toilet preparations” in heading 33.07 applies, inter alia, to the following products: scented sachets; odoriferous preparation which operate by burning; perfumed papers and papers impregnated or coated with cosmetics; contact lens or artificial eye solutions; wadding, felt and nonwovens, impregnated, coated or covered with perfume or cosmetics; animal toilet preparations.
+4. - The expression “perfumery, cosmetic or toilet preparations” in heading 33.07 applies, inter alia, to the following products: scented sachets; odoriferous preparation which operate by burning; perfumed papers and papers impregnated or coated with cosmetics; contact lens or artificial eye solutions; wadding, felt and nonwovens, impregnated, coated or covered with perfume or cosmetics; animal toilet preparations.
 
 HEADING / H.S. CODE DESCRIPTION SU NG DUTY RATE
 
@@ -6436,7 +6436,7 @@ Soap,organic surface – active agents, washing preparations, lubricating prepar
 
 Notes.
 
-1. –    This Chapter does not cover :
+1. – This Chapter does not cover :
 
 (a) Edible mixtures or preparations of animal or vegetable fats or oil of a kind used as mould release preparations (heading 15.17);
 
@@ -6444,17 +6444,17 @@ Notes.
 
 (c) Shampoos, dentifrices, shaving creams and foam, or bath preparations, containing soap or other organic surface-active agents (heading 33.05, 33.06 or 33.07).
 
-2. -    For the purposes of heading 34.01, the expression “soap” applies only to soap soluble in water. Soap and the other products of heading 34.01 may contain added substances (forexample, disinfectants, abrasive powders, fillers or medicaments ). Products containing abrasive powders remain classified in heading 34.01 only if in the form of bars, cakes or moulded pieces or shapes . In other forms they are to be classified in heading 34.05 as “scouring powder and similar preparations”.
+2. - For the purposes of heading 34.01, the expression “soap” applies only to soap soluble in water. Soap and the other products of heading 34.01 may contain added substances (forexample, disinfectants, abrasive powders, fillers or medicaments ). Products containing abrasive powders remain classified in heading 34.01 only if in the form of bars, cakes or moulded pieces or shapes . In other forms they are to be classified in heading 34.05 as “scouring powder and similar preparations”.
 
-3. -    For the purposes of heading 34.02 “ organic surface – active agents” are product which when mixed with water at a concentration of 0.5% at 20oC and left to stand for one hour at the same temperature:
+3. - For the purposes of heading 34.02 “ organic surface – active agents” are product which when mixed with water at a concentration of 0.5% at 20oC and left to stand for one hour at the same temperature:
 
 (a) give a transparent or translucent liquid or stable emulsion without separation of isoluble matter ; and
 
 (b) reduce the surface tension of water to 4.5x10-2 N/m (45 dyne / cm) or less.
 
-4. -    In heading 34.03 the expression “ petroleum oils and oils obtained from bituminous minerals” applies to the products defined in note 2 to Chapter 27.
+4. - In heading 34.03 the expression “ petroleum oils and oils obtained from bituminous minerals” applies to the products defined in note 2 to Chapter 27.
 
-5. -    In heading 34.04, subject to the exclusions provided below, the expression “ artificial waxes and prepared waxes” applies only to:
+5. - In heading 34.04, subject to the exclusions provided below, the expression “ artificial waxes and prepared waxes” applies only to:
 
 (A) Chemically produced organic products of a waxy character, whether or not water soluble;
 
@@ -6566,7 +6566,7 @@ Albuminoidalsubstances; modified starches; glues; enzymes
 
 Notes
 
-1. -    This chapter does not cover:
+1. - This chapter does not cover:
 
 (a) Yeasts (heading 21.02);
 
@@ -6580,7 +6580,7 @@ Notes
 
 (f) Gelatin products of the printing industry (chapter 49).
 
-2. -    For the purposes of heading 35.05, the term “dextrins” means starch degradation products with a reducing sugar content, expressed as dextrose on the dry substance, not exceeding10%.
+2. - For the purposes of heading 35.05, the term “dextrins” means starch degradation products with a reducing sugar content, expressed as dextrose on the dry substance, not exceeding10%.
 
 Suchproducts with a reducing sugar content exceeding 10% fall in heading 17.02.
 
@@ -6706,7 +6706,7 @@ Miscellaneouschemical products
 
 Notes.
 
-1. -    This chapter does not cover:
+1. - This chapter does not cover:
 
 (a) Separate chemically defined elements or compounds with the exception of the following:
 
@@ -6732,7 +6732,7 @@ Notes.
 
 (B) With the exception of the products of Chapter 28 or 29, for the classification of certified reference materials, heading 38.22 shall take precedence over any other heading in the Nomenclature.
 
-3. -    Heading 38.24 includes the following goods which are not to be classified in any other heading of the Nomenclature:
+3. - Heading 38.24 includes the following goods which are not to be classified in any other heading of the Nomenclature:
 
 (a) Cultured crystals (other than optical elements) weighing not less than 2.5g each, of magnesium oxide or of the halides of the alkali or alkaline-earth metals;
 
@@ -6744,7 +6744,7 @@ Notes.
 
 (e) Ceramic firing testers, fusible (for example, seger cones ).
 
-4. -    Throughout the Nomenclature, “municipal waste” means waste of a kind collected from households, hotels, restaurants, hospitals, shops, offices, etc., road and pavement sweepings, as well as construction and demolition waste. Municipal waste generally contains a large variety of material such as plastics, rubber, wood, paper, textiles, glass, metals, food materials, broken furniture and other damaged or discarded articles.
+4. - Throughout the Nomenclature, “municipal waste” means waste of a kind collected from households, hotels, restaurants, hospitals, shops, offices, etc., road and pavement sweepings, as well as construction and demolition waste. Municipal waste generally contains a large variety of material such as plastics, rubber, wood, paper, textiles, glass, metals, food materials, broken furniture and other damaged or discarded articles.
 
 The term “municipal waste”, however, does not cover:
 
@@ -6756,11 +6756,11 @@ The term “municipal waste”, however, does not cover:
 
 (d) Clinical waste, as defined in Note 6 (a) below.
 
-5. -    For the purposes of heading 38.25, “sewage sludge” means sludge arising from urban effluent treatment plant and includes pre-treatment waste, scouring and unstabilised sludge.
+5. - For the purposes of heading 38.25, “sewage sludge” means sludge arising from urban effluent treatment plant and includes pre-treatment waste, scouring and unstabilised sludge.
 
 Stabilisedsludge when suitable for use as fertilizer is excluded (Chapter 31).
 
-6. -    For the purposes of heading 38.25, the expression “other wastes” applies to:
+6. - For the purposes of heading 38.25, the expression “other wastes” applies to:
 
 (a) Clinical waste, that is, contaminated waste arising from medical research, diagnosis, treatment or other medical, surgical, dental or veterinary procedures, which often contain pathogens and pharmaceutical substances and require special disposal procedures (for example, soiled dressings, used gloves and used syringes);
 
@@ -6988,7 +6988,7 @@ RUBBER AND ARTICLES THEREOF
 
 Notes.
 
-1. -    Goods put up in sets consisting of two or more separate constituents, some or all of which fall in this Section and are intended to be mixed together to obtain a product of Section VI or VII, are to be classified in the heading appropriate to the product, provided that the constituents are :
+1. - Goods put up in sets consisting of two or more separate constituents, some or all of which fall in this Section and are intended to be mixed together to obtain a product of Section VI or VII, are to be classified in the heading appropriate to the product, provided that the constituents are :
 
 (a) having regard to the manner in which they are put up, clearly identifiable as being intended to be used together without first repacked ;
 
@@ -6996,7 +6996,7 @@ Notes.
 
 (c) identifiable, whether by their nature or by the relative proportions in which they are present, as being complementary one to another.
 
-2. -    Except for the goods of heading 39.18 or 38.19, plastics, rubber, and articles thereof, printed with motifs, characters or pictorial representations, which are not merely incidental to the primary use of the goods, fall in Chapters 49.
+2. - Except for the goods of heading 39.18 or 38.19, plastics, rubber, and articles thereof, printed with motifs, characters or pictorial representations, which are not merely incidental to the primary use of the goods, fall in Chapters 49.
 
 Chapter 39
 
@@ -7004,11 +7004,11 @@ Plasticsand articles thereof
 
 Notes.
 
-1. -    Throughout the Nomenclature the expression “plastics” means those materials of headings 39.01 to 39.14 which are or have been capable, either at the moment of polymerization or at some subsequent stage, of being formed under external influence (usually heat and pressure, if necessary with a solvent or plasticiser ) by moulding, casting, extruding, rolling or other process into shapes which are retained on the removal of the external influence .
+1. - Throughout the Nomenclature the expression “plastics” means those materials of headings 39.01 to 39.14 which are or have been capable, either at the moment of polymerization or at some subsequent stage, of being formed under external influence (usually heat and pressure, if necessary with a solvent or plasticiser ) by moulding, casting, extruding, rolling or other process into shapes which are retained on the removal of the external influence .
 
 Throughoutthe Nomenclature any reference to “ plastics” also includes vulcanized fibre. The expression, however, does not apply to materials regarded as textile materials of section XI.
 
-2. -    This Chapter does not cover:
+2. - This Chapter does not cover:
 
 (a) Waxes of heading 27.12 or 34.04;
 
@@ -7054,7 +7054,7 @@ Throughoutthe Nomenclature any reference to “ plastics” also includes vulcan
 
 (w) Articlesof Chapter 96 (for example, brushes, buttons, slide fasteners, combs, mouthpieces or stems for smoking pipes, cigarette holders or the like, parts of vacuum flasks or the like, pens propelling pencils).
 
-3. -    Headings 39.01 to 39.11 apply only to goods of a kind produced by chemical synthesis, falling in the following categories:
+3. - Headings 39.01 to 39.11 apply only to goods of a kind produced by chemical synthesis, falling in the following categories:
 
 (a) Liquid synthetic polyolefins of which less than 60% by volume distils at 300oC, after conversion to 1.013 millibars when a reduced-pressure distillation method is sed (headings 39.01 and 39.02);
 
@@ -7066,25 +7066,25 @@ Throughoutthe Nomenclature any reference to “ plastics” also includes vulcan
 
 (e) Resols (heading 39.09) and other prepolymers.
 
-4. -    The expression “copolymers” covers all polymers in which no single monomer unit contributes 95% or more by weight to the total polymer content.
+4. - The expression “copolymers” covers all polymers in which no single monomer unit contributes 95% or more by weight to the total polymer content.
 
 For the purposes of this Chapter, except where the context otherwise requires, copolymers (including co-polycondensates, co-polyaddition products block copolymers and graft copolymers) and polymer blends are to be classified in the heading covering polymers of that comonomer unit which predominates by weight over every other single comonomer unit. For the purposes of this Note, constituent comonomer units of polymers falling in the same heading shall be taken together .
 
 If no single comonomer units predominate, polymers or polymer blends, as the case may be, are to be classified in the heading which occurs last in numerical order among those which equally merit consideration.
 
-5. -    Chemically modified polymer, that is those in which only appendages to the main polymer chain have been changed by chemical reaction, are to be classified in the heading appropriate to the unmodified polymer. This provision does not apply to graft copolymers .
+5. - Chemically modified polymer, that is those in which only appendages to the main polymer chain have been changed by chemical reaction, are to be classified in the heading appropriate to the unmodified polymer. This provision does not apply to graft copolymers .
 
-6. -    In heading 39.01 to 39.14, the expression “ primary form” applies only to the following forms:
+6. - In heading 39.01 to 39.14, the expression “ primary form” applies only to the following forms:
 
 (a) Liquids and paste, including dispersions (emulsions and suspension ) and solutions;
 
 (b) Blocks of irregular shape, lumps, powders ( including moulding powders), granules, flakes and similar bulk forms.
 
-7. -    Heading 39.15 does not apply to waste, parings and scrap of a single thermoplastic material, transformed into primary form (headings 39.01 to 39.14).
+7. - Heading 39.15 does not apply to waste, parings and scrap of a single thermoplastic material, transformed into primary form (headings 39.01 to 39.14).
 
-8. -    For the purposes of heading 39.17, the expression “ tubes, pipes and hoses” means hollow products, whether semi-manufactures or finished products, of a kind generally used for conveying, conducting or distributing gases or liquids (for example, ribbed garden hose, perforated tubes). This expression also includes sausage casings and other lay-flat tubing. However, expect for the last – mention, those having an internal cross-section other than round, oval rectangular (in which the length does not exceed 1.5 times the width ) or in the shape of a regular polygon are not to be regarded as tubes, pipes and hoses but as profile shapes .
+8. - For the purposes of heading 39.17, the expression “ tubes, pipes and hoses” means hollow products, whether semi-manufactures or finished products, of a kind generally used for conveying, conducting or distributing gases or liquids (for example, ribbed garden hose, perforated tubes). This expression also includes sausage casings and other lay-flat tubing. However, expect for the last – mention, those having an internal cross-section other than round, oval rectangular (in which the length does not exceed 1.5 times the width ) or in the shape of a regular polygon are not to be regarded as tubes, pipes and hoses but as profile shapes .
 
-9. -    For the purposes of heading 39.18, the expression “wall or ceiling covering of plastics” applies to products in rolls, of a width not less than 45 cm, suitable for wall or ceiling decoration, consisting of plastic fixed permanently on a backing of any material other than paper, the layer of plastics (on face side ) being grained, embossed, coloured, design-printed or otherwise decorated.
+9. - For the purposes of heading 39.18, the expression “wall or ceiling covering of plastics” applies to products in rolls, of a width not less than 45 cm, suitable for wall or ceiling decoration, consisting of plastic fixed permanently on a backing of any material other than paper, the layer of plastics (on face side ) being grained, embossed, coloured, design-printed or otherwise decorated.
 
 10. - In headings 39.20 and 39.21, the expression “plates, sheet, film, foil and strip” applies only to plates sheets, film, foil and strip (other than those of chapter 54) and to blocks of regular geometric shape, whether or not printed or otherwise surface – worked, uncut or cut into rectangles (including squares) but not further worked (even if when so cut they become article ready for use ) .
 
@@ -7110,13 +7110,13 @@ If no single comonomer units predominate, polymers or polymer blends, as the cas
 
 Subheading Notes.
 
-1. –    Within any one heading of this Chapter, polymers (including copolymers) and chemically modified polymers are to be classified according to the following provisions:
+1. – Within any one heading of this Chapter, polymers (including copolymers) and chemically modified polymers are to be classified according to the following provisions:
 
 (a) Where there is a subheading named “Other” in the same series:
 
 (1) The designation in subheading of a polymer by the prefix “poly” (e.g, polyethylene and polyamide – 6,means that the constituent monomer unit or monomer units of the named polymer taken together must contribute 95% or more by weight of the total polymer content .
 
-(2) The copolymers named in subheadings 3901.30, 3903.20, 3903.30 and 3904.30 are to be classified in those subheadings, provided that  the comonomer units of the named copolymers contribute 95% or more by weight of the total polymer content .
+(2) The copolymers named in subheadings 3901.30, 3903.20, 3903.30 and 3904.30 are to be classified in those subheadings, provided that the comonomer units of the named copolymers contribute 95% or more by weight of the total polymer content .
 
 (3) Chemically modified polymers are to be classified in the subheading named “Other” provided that the chemically modified polymers are not more specifically covered by another subheading.
 
@@ -7130,11 +7130,11 @@ Subheading Notes.
 
 polymer blends are to be classified in the same subheading as polymers of the same monomer units in the same proportions .
 
-2. -    For the purposes of subheading 3920.43, the term “plasticisers” includes secondary plasticisers.
+2. - For the purposes of subheading 3920.43, the term “plasticisers” includes secondary plasticisers.
 
 HEADING / H.S. CODE DESCRIPTION SU NG DUTY RATE
 
-I. -     PRIMARY FORMS
+I. - PRIMARY FORMS
 
 39.01Polymers of ethylene, in primary forms.
 
@@ -7534,9 +7534,9 @@ Rubber and articles thereof
 
 Notes.
 
-1. –    Except where the context otherwise requires, throughout the Nomenclature the expression “rubber” means the following products, whether or not vulcanized or hard: natural rubber, balata, gutta-percha, guayule, chicle and similar natural gums, synthetic rubber, factice derived from oils, and such substances reclaimed.
+1. – Except where the context otherwise requires, throughout the Nomenclature the expression “rubber” means the following products, whether or not vulcanized or hard: natural rubber, balata, gutta-percha, guayule, chicle and similar natural gums, synthetic rubber, factice derived from oils, and such substances reclaimed.
 
-2. -    This Chapter does not cover:
+2. - This Chapter does not cover:
 
 (a) Goods of section XI (textiles and textile articles);
 
@@ -7550,13 +7550,13 @@ Notes.
 
 (f) Articles of Chapter 95 (other than sports gloves, mitten and mitts and articles of headings 40.11 to 40. 13 ).
 
-3. -    In headings 40.01 to 40.03 and 40.05, the expression “primary forms” applies only to the following forms:
+3. - In headings 40.01 to 40.03 and 40.05, the expression “primary forms” applies only to the following forms:
 
 (a) Liquids and pastes (including latex, whether or not pre-vulcanised, and other dispersions and solutions);
 
 (b) Blocks of irregular shape, lumps, bales, powders, granules, crumbs and similar bulk forms.
 
-4. -    In Note 1 to this Chapter and in heading 40.02, the expression “ synthetic rub applies to:
+4. - In Note 1 to this Chapter and in heading 40.02, the expression “ synthetic rub applies to:
 
 (a) Unsaturated synthetic substances which can be irreversibly transformed by vulcanisation with sulphur into non – thermoplastic substances which at a temperature between 18oC and 29oC, will not break on being extended to three times their original length and will return, after being extended to twice their original length, within a period of five minutes, to a length not greater than one and a half times their original length. For the purposes of this test, substances necessary for the cross-linking, such as vulcanizing activators or accelerators, may be added; the presence of substances as provided for by Note 5 (b) (ii) and (iii) is also permitted . However, the presence of any substances not necessary for the cross-linking, such as extender, plasticisers and filers, is not permitted;
 
@@ -7564,7 +7564,7 @@ Notes.
 
 (c) Natural rubber modified by grafting or mixing with plastics, depolymerised natural rubber, mixtures of unsaturated synthetic substance with saturated synthetic high polymers provided that all the above- mentioned products comply with the requirements concerning vulcanization, elongation and recovery in (a) above.
 
-5. -    (a) Headings 40.01 and 40.02 do not apply to any rubber or mixture of rubbers which has been compounded, before or after coagulation, with :
+5. - (a) Headings 40.01 and 40.02 do not apply to any rubber or mixture of rubbers which has been compounded, before or after coagulation, with :
 
 ( i ) vulcanising agents, accelerators, retarders or activators (other than those added for the preparation of pre-vulcanised rubber latex);
 
@@ -7580,13 +7580,13 @@ Notes.
 
 (iii) very small amounts of the following: heat – sensitive agents (generally for obtaining thermosensitive rubber latexes), cationic surface-active agents(generally for obtaining electro-positive rubber latexes), antioxidants, coagulants, crumbing agents, freeze-resisting agents, peptisers, preservatives, stabilizer, viscosity-control agents or simila special- purpose additives.
 
-6. -    For the purposes of heading 40.04, the expressions “waste, parings and scrap” means rubber waste, parings and scrap from the manufacture or working of rubber and rubber goods definitely not usable as such because of cutting–up, wear or other reasons.
+6. - For the purposes of heading 40.04, the expressions “waste, parings and scrap” means rubber waste, parings and scrap from the manufacture or working of rubber and rubber goods definitely not usable as such because of cutting–up, wear or other reasons.
 
-7. -    Thread wholly of vulcanised rubber, of which any cross-sectional dimension exceeds 5mm, is to be classified as strip, rods or profile shapes, of heading 40.08 .
+7. - Thread wholly of vulcanised rubber, of which any cross-sectional dimension exceeds 5mm, is to be classified as strip, rods or profile shapes, of heading 40.08 .
 
-8. -    Heading 40.10 includes conveyor or transmission belts or belting of textile fabric impregnated, coated, covered or laminated with rubber or made from textile yarn or cord impregnated, coated, covered or sheathed with rubber.
+8. - Heading 40.10 includes conveyor or transmission belts or belting of textile fabric impregnated, coated, covered or laminated with rubber or made from textile yarn or cord impregnated, coated, covered or sheathed with rubber.
 
-9. -    In headings 40.01, 40.02, 40.03, 40.05 and 40.08, the expressions “plates” “sheets” and “strip” apply only to plates, sheets and strip and to block of regular geometric shape, uncut or simply cut to rectangular (including square) shape, whether or not having the character of articles and whether or not printed or otherwise surface – worked, but not otherwise cut to shape or further worked . In heading 40.08 the expressions “rods” and “profile shapes” apply only to such products, whether or not cut to length or surface-worked but not otherwise worked.
+9. - In headings 40.01, 40.02, 40.03, 40.05 and 40.08, the expressions “plates” “sheets” and “strip” apply only to plates, sheets and strip and to block of regular geometric shape, uncut or simply cut to rectangular (including square) shape, whether or not having the character of articles and whether or not printed or otherwise surface – worked, but not otherwise cut to shape or further worked . In heading 40.08 the expressions “rods” and “profile shapes” apply only to such products, whether or not cut to length or surface-worked but not otherwise worked.
 
 HEADING / H.S. CODE DESCRIPTION SU NG DUTY RATE
 
@@ -7726,21 +7726,21 @@ HEADING / H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 - Transmission belts or belting:
 
-4010.3100.00-- Endless transmission belts of trapeziodal cross- section (V-belts), V- ribbed, of an outside circumference  exceeding60 cm but not exceeding 180 cm ……………. kg 10
+4010.3100.00-- Endless transmission belts of trapeziodal cross- section (V-belts), V- ribbed, of an outside circumference exceeding60 cm but not exceeding 180 cm ……………. kg 10
 
-4010.3200.00--Endless transmission belts of trapezoidal cross-section (V-belts), other than V-ribbed, of an outside circumference  exceeding60 cm but not exceeding 180cm ……………….. kg 10
+4010.3200.00--Endless transmission belts of trapezoidal cross-section (V-belts), other than V-ribbed, of an outside circumference exceeding60 cm but not exceeding 180cm ……………….. kg 10
 
 4010.3300.00-- Endless transmission belts of trapezoidal cross-section (V-belts)Vribbed, of an outside circumference exceeding 180 cm but not exceeding 240 cm ……………………… kg 10
 
 -- Endless transmission belts of trapezoidal cross –
 
-4010.3400.00section (V-belts), other than V- ribbed, of an outside circumference  exceeding 180 cm but not exceeding 240 cm …………………………………………..………….. kg 10
+4010.3400.00section (V-belts), other than V- ribbed, of an outside circumference exceeding 180 cm but not exceeding 240 cm …………………………………………..………….. kg 10
 
-4010.3500.00--Endless synchronous belts, of an outside circumference  exceeding 60 cm but not exceeding 150cm……………….. kg 10
+4010.3500.00--Endless synchronous belts, of an outside circumference exceeding 60 cm but not exceeding 150cm……………….. kg 10
 
 HEADING / H.S. CODE DESCRIPTION SU NG DUTY RATE
 
-4010.3600.00-- Endless synchronous belts, of an outside circumference  exceeding 150 cm but not exceeding 198………………. kg 10
+4010.3600.00-- Endless synchronous belts, of an outside circumference exceeding 150 cm but not exceeding 198………………. kg 10
 
 4010.3900.00-- Other………………………………………………….. kg 10
 
@@ -7758,9 +7758,9 @@ HEADING / H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 - Other, having a “herring-bone” or similar trend:
 
-4011.6100.00-- Of a kind used on agricultural or forestry vehicles   and machines …………….....................……………….. kg 10
+4011.6100.00-- Of a kind used on agricultural or forestry vehicles and machines …………….....................……………….. kg 10
 
-4011.6200.00-- Of a kind used on construction or industrial handling vehicles and   machines and having a rim size not  exceeding 61cm ……….......…………….……....……… kg 10
+4011.6200.00-- Of a kind used on construction or industrial handling vehicles and machines and having a rim size not exceeding 61cm ……….......…………….……....……… kg 10
 
 4011.6300.00-- Of a kind used on construction or industrial handling vehicles and machine and having a rim size exceeding 61cm ……………..……….......................….. kg 10
 
@@ -7770,13 +7770,13 @@ HEADING / H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 4011.9200.00-- Of a kind used on agricultural or forestry vehicles and machines……………...........………. kg 10
 
-4011.9300.00--Of a kind used on construction or industrial handling vehicles and machines and having a rim size not  exceeding61cm………….............……………………… kg 10
+4011.9300.00--Of a kind used on construction or industrial handling vehicles and machines and having a rim size not exceeding61cm………….............……………………… kg 10
 
 4011.9400.00--Of a kind used on construction or industrial handling vehicles and machines and having a rim size exceeding 61cm………………............................………. u 10
 
 4011.9900.00--Other…………………………………………………. u 10
 
-40.12Retreaded or used pneumatic tyres of rubber; solid or cushion tyres, tyre treads  and tyre flaps, of rubber.
+40.12Retreaded or used pneumatic tyres of rubber; solid or cushion tyres, tyre treads and tyre flaps, of rubber.
 
 - Retreaded tyres:
 
@@ -7802,7 +7802,7 @@ HEADING / H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 4013.9000.00-Other…………………………………………………… u 20
 
-40.14Hygienic or pharmaceutical articles (including teats), of vulcanized rubber other  than  hard rubber, with or without fittings of hard rubber.
+40.14Hygienic or pharmaceutical articles (including teats), of vulcanized rubber other than hard rubber, with or without fittings of hard rubber.
 
 4014.1000.00-Sheath contraceptives………………………………….. kg 0
 
@@ -7834,7 +7834,7 @@ HEADING / H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 4016.9900.00--Other………………………………………………….. kg 10
 
-4017.0000.00-Hard rubber (for example, ebonite in all forms, including waste and scrap; articles of hard rubber……  kg 20
+4017.0000.00-Hard rubber (for example, ebonite in all forms, including waste and scrap; articles of hard rubber…… kg 20
 
 Section VIII
 
@@ -7852,21 +7852,21 @@ Notes.
 
 (a) Parings or similar waste, of raw hides or skins (heading 05.11);
 
-(b) Birdskins or parts of birdskins, with their feathers or down, of heading 05.05 or  67.01;or
+(b) Birdskins or parts of birdskins, with their feathers or down, of heading 05.05 or 67.01;or
 
 (c) Hides or skins, with the hair or wool on, raw tanned or dressed (chapter 43); the following are however, to be classified in chapter 41, namely, raw hides and skins with the hair or wool on , of bovine animal (including buftalo), of equine animals, of sheep or lambs (except Astrakhan, broadtail, caracul, Persian or similar lambs, Indian, Chinese, Mongolian or Tibetan lambs), of goats or kids (except yemen, mongolian or Tibetan goats and kids), of swine (including peccary), of chamois, of gazelle, of reindeer, of elk, of deer, of roebucks or of dogs.
 
-2. -    (A) Headings 41.04 to 41.06 do not cover hides and skins which have undergone tanning (including pretanning) process which is reversible (headings 41.01 to 41. 03, as the case may be).
+2. - (A) Headings 41.04 to 41.06 do not cover hides and skins which have undergone tanning (including pretanning) process which is reversible (headings 41.01 to 41. 03, as the case may be).
 
 (B) For the purposes of headings 41.04 to 41.06, the term “crust” includes hides and skins that have retanned, coloured or fat-liquored (stuffed) prior to drying.
 
-3. -   Throughout the Nomenclature the expression “composition leather” means only substances of the kind referred to in heading 41.15.
+3. - Throughout the Nomenclature the expression “composition leather” means only substances of the kind referred to in heading 41.15.
 
 HEADING / H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 41.01 Raw hides and skins of bovine (including buffalo) or equine animals (fresh, or salted, dried, limed, pickled or otherwise preserved, but not tanned, parchmentdressed or further prepared), whether or not dehaired or split.
 
-4101.2000.00-Whole hides and skins, of a weight per skin not exceeding 8kg when simply dried, 10 kg when dry-salted, or 16 kg when fresh, wet-salted or otherwise  preserved……………………………………………….. kg 5
+4101.2000.00-Whole hides and skins, of a weight per skin not exceeding 8kg when simply dried, 10 kg when dry-salted, or 16 kg when fresh, wet-salted or otherwise preserved……………………………………………….. kg 5
 
 4101.5000.00- Whole hides and skins, of a weight exceeding 16 kg … kg 5
 
@@ -8034,7 +8034,7 @@ Notes.
 
 HEADING / H.S. CODE DESCRIPTION SU NG DUTY RATE
 
-4201.0000.00-Saddley and harness for any animal (including traces, leads, knee pads, muzzles, saddle cloths, saddle bags, dog coats and the like), of any material. kg 20  42.02 Trunks, suit-cases, vanity-cases, executive cases, brief-cases, school satchels, spectacle cases, binocular cases, camera cases, musical instrument cases, gun cases, holsters and similar containers; travelling-bags, insulated food or beverages bags, toilet bags, rucksacks, handbags, shopping-bags, wallets, purses, map-cases, cigarette-cases, tobaccopouches, tool bags, sports bags, bottle-case, jewellery boxes, powder-boxes, cutlery cases and similar container, of leather or of composition leather, of sheeting of plastics, of textile materials, of vulcanized fibre or paperboard, or wholly or mainly covered with such materials or with paper.
+4201.0000.00-Saddley and harness for any animal (including traces, leads, knee pads, muzzles, saddle cloths, saddle bags, dog coats and the like), of any material. kg 20 42.02 Trunks, suit-cases, vanity-cases, executive cases, brief-cases, school satchels, spectacle cases, binocular cases, camera cases, musical instrument cases, gun cases, holsters and similar containers; travelling-bags, insulated food or beverages bags, toilet bags, rucksacks, handbags, shopping-bags, wallets, purses, map-cases, cigarette-cases, tobaccopouches, tool bags, sports bags, bottle-case, jewellery boxes, powder-boxes, cutlery cases and similar container, of leather or of composition leather, of sheeting of plastics, of textile materials, of vulcanized fibre or paperboard, or wholly or mainly covered with such materials or with paper.
 
 - Trunks, suit-cases, vanity-cases, executive-cases, brief-cases, school satchels and similar containers :
 
@@ -8120,7 +8120,7 @@ HEADING / H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 4202.9900.99--- Other, including fully built ………………….. u 20
 
-42.03Articles of apparel and clothing accessories, of leather or of composition  leather:
+42.03Articles of apparel and clothing accessories, of leather or of composition leather:
 
 4203.1000.00-Articles of apparel……………………………. kg 20
 
@@ -8146,7 +8146,7 @@ HEADING / H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 Chapter 43
 
-Furskinsand artificial fur; manufactures  there of  Notes .
+Furskinsand artificial fur; manufactures there of Notes .
 
 1. Throughout the Nomenclature references to “furskins” other than to raw furskins of heading 43.01, apply to hides or skins of all animals which have been tanned or dressed with the hair or wool on.
 
@@ -8226,7 +8226,7 @@ Notes .
 
 (b) Bamboos or other materials of a woody nature of a kind used primarily for plaiting, in the rough, whether or not split, sawn lengthwise or cut to length (heading 14.01);
 
-(c) Wood, in chips, in shavings, ground or powdered, of a kind used primarily in dyeing or in tanning (head   14.04);
+(c) Wood, in chips, in shavings, ground or powdered, of a kind used primarily in dyeing or in tanning (head 14.04);
 
 (d) Activated charcoal (heading 38.02);
 
@@ -8256,11 +8256,11 @@ Notes .
 
 (r) Articles of Chapter 97 (for example, works of art).
 
-2. - In this Chapter, the expression “ densified wood” means wood which has been subjected to chemical or physical treatment (being, in the case of layers bonded together, treatment  in  excess of that needed to ensure a good bond ), and which has thereby acquired  increaseddensity or hardness together with improved mechanical strength or resistance to chemical  or electrical agencies.
+2. - In this Chapter, the expression “ densified wood” means wood which has been subjected to chemical or physical treatment (being, in the case of layers bonded together, treatment in excess of that needed to ensure a good bond ), and which has thereby acquired increaseddensity or hardness together with improved mechanical strength or resistance to chemical or electrical agencies.
 
-3. - Headings 44.14 to 44.21 apply to articles of the respective descriptions of particle board  similar board, fibreboard, laminated wood or densified wood as they apply to such articles of wood .
+3. - Headings 44.14 to 44.21 apply to articles of the respective descriptions of particle board similar board, fibreboard, laminated wood or densified wood as they apply to such articles of wood .
 
-4. - Product of heading 44.10, 44.11 or 44.12 may be worked to form the shapes  provided for in respect of the goods of heading 44.09, curved, corrugated, perforated, cut or formed to shapes other than square or rectangular or submitted to any other operation provided it does not give them the character of articles of other headings.
+4. - Product of heading 44.10, 44.11 or 44.12 may be worked to form the shapes provided for in respect of the goods of heading 44.09, curved, corrugated, perforated, cut or formed to shapes other than square or rectangular or submitted to any other operation provided it does not give them the character of articles of other headings.
 
 5. - Heading 44.17 does not apply to tools in which the blade, working edge, working surface or other working part is formed by any of the materials specified in Note 1 to Chapter 82
 
@@ -8268,7 +8268,7 @@ Notes .
 
 Subheading Note.
 
-Abura,Acajou d’frique, Afrormosia, Ako, Alan, Andiroba, Aningre, Avodire, Azobe, Balau, Balsa Bosse clair, Bosse Fonce, Cativo, Cedro, Dabema, Dark Red  Meranti, Dibetou, Doussie, Framire, Freijo, Fromager, Fuma, Geronggang, Ilomba, Imbaia, Ipe, Iroko, Jaboty Jelutong, Jequitiba, Jongkong, Kapur, Kempas,Keruing, Kosipo, Kotibe, Koto, Light Red Meranti, Limba, Louro, Macaranduba, Mahogany, Makore, Mandioqueira, Mansonia, Mengkulang, Merant bakau, Merawan, Merbu, Merpauh, Mersawa, Moabi, Niangon, Nyatoh, Obeche, Okoume, Onzabili, Orey , Ovengkol, Ozigo, Padauk, Paldao, Palissandre de Guatemala, Palissandre de Para, Palissandre de Rio, Palissandre de Rose, Pau Amarelo, Pau marfim, Pulai,Punah, Quaruba, Ramin, Sapelli, Saqui, Saqui Sepetir, Sipo, Sucupira, Suren, Tauari, Teak, Tiama, Tola, Virola, White Lauan, White Meranti, White Seraya, Yellow  Meranti.
+Abura,Acajou d’frique, Afrormosia, Ako, Alan, Andiroba, Aningre, Avodire, Azobe, Balau, Balsa Bosse clair, Bosse Fonce, Cativo, Cedro, Dabema, Dark Red Meranti, Dibetou, Doussie, Framire, Freijo, Fromager, Fuma, Geronggang, Ilomba, Imbaia, Ipe, Iroko, Jaboty Jelutong, Jequitiba, Jongkong, Kapur, Kempas,Keruing, Kosipo, Kotibe, Koto, Light Red Meranti, Limba, Louro, Macaranduba, Mahogany, Makore, Mandioqueira, Mansonia, Mengkulang, Merant bakau, Merawan, Merbu, Merpauh, Mersawa, Moabi, Niangon, Nyatoh, Obeche, Okoume, Onzabili, Orey , Ovengkol, Ozigo, Padauk, Paldao, Palissandre de Guatemala, Palissandre de Para, Palissandre de Rio, Palissandre de Rose, Pau Amarelo, Pau marfim, Pulai,Punah, Quaruba, Ramin, Sapelli, Saqui, Saqui Sepetir, Sipo, Sucupira, Suren, Tauari, Teak, Tiama, Tola, Virola, White Lauan, White Meranti, White Seraya, Yellow Meranti.
 
 HEADING / H.S. CODE DESCRIPTION SU NG DUTY RATE
 
@@ -8282,7 +8282,7 @@ HEADING / H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 4401.2200.00--Non – coniferous…………………………….. kg 5
 
-4401.3000.00- Sawdust and wood waste and scrap, whether or not agglomerated in  Logs, briquettes, pellets of
+4401.3000.00- Sawdust and wood waste and scrap, whether or not agglomerated in Logs, briquettes, pellets of
 
 similarforms…………………………………….. kg 5
 
@@ -8350,7 +8350,7 @@ HEADING / H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 - Of tropical wood specified in Subheading Note 1 to this Chapter :
 
-4408.3100.00-- Dark red meranti, Light red Meranti and Meranti  Bakau …………………………………………. kg 20
+4408.3100.00-- Dark red meranti, Light red Meranti and Meranti Bakau …………………………………………. kg 20
 
 4408.3900.00-- Other ……………………………………….. kg 20
 
@@ -8420,7 +8420,7 @@ HEADING / H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 4412.1900.00-- Other ………………………………………….. kg 20
 
--Other,with at least one outer ply of non-coniferous wood : 4412.2200.00 -- With at least one ply of tropical wood specified  in Subheading Note 1 to this Chapter…………….. kg 20
+-Other,with at least one outer ply of non-coniferous wood : 4412.2200.00 -- With at least one ply of tropical wood specified in Subheading Note 1 to this Chapter…………….. kg 20
 
 4412.2300.00-- Other, containing at least one layer of particle board ……………………………………………... kg 20
 
@@ -8522,11 +8522,11 @@ Manufacturesof straw, of esparto or of other plaiting materials; basketware and 
 
 Notes.
 
-1. -    In this Chapter the expression “plaiting materials” means materials in a state or form suitable for plaiting, interlacing or similar processes; it includes straw, osier or willow, bamboos, rushes, reeds, strips of wood, strips of other vegetable material (for example, strips of bark, narrow leaves and raffia or other strips obtained from broad leaves), unspun natural textile fibres, monofilament and strip and the like of plastics
+1. - In this Chapter the expression “plaiting materials” means materials in a state or form suitable for plaiting, interlacing or similar processes; it includes straw, osier or willow, bamboos, rushes, reeds, strips of wood, strips of other vegetable material (for example, strips of bark, narrow leaves and raffia or other strips obtained from broad leaves), unspun natural textile fibres, monofilament and strip and the like of plastics
 
 And strips of paper, but not strips of leather or composition leather or of felt or nonwovens, human hair, horsehair, textile roving or yarns, or monofilament and strip and the like of Chapter 54.
 
-2. -    This Chapter does not cover:
+2. - This Chapter does not cover:
 
 (a) Wall coverings of heading 48.14;
 
@@ -8538,7 +8538,7 @@ And strips of paper, but not strips of leather or composition leather or of felt
 
 (e) Articles of Chapter 94 (for example, furniture, lamps and lighting fittings).
 
-3. -    For the purposes of heading 46.01, the expression “Plaiting materials, plaits and similar products of plaiting materials, bound together in parallel strands” means plaiting materials, plaits and similar products of plaiting materials, placed side by side and bound together, in the form of sheets, whether or not the binding materials are of spun textile materials.
+3. - For the purposes of heading 46.01, the expression “Plaiting materials, plaits and similar products of plaiting materials, bound together in parallel strands” means plaiting materials, plaits and similar products of plaiting materials, placed side by side and bound together, in the form of sheets, whether or not the binding materials are of spun textile materials.
 
 HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
@@ -8640,9 +8640,9 @@ Paper and paperboard; articles of paper pulp, of paper or of paperboard
 
 Notes.
 
-1. -    For the purposes of this Chapter, except where the context otherwise requires, a reference to “paper” includes references to paperboard (irrespective of thickness or weight per m2).
+1. - For the purposes of this Chapter, except where the context otherwise requires, a reference to “paper” includes references to paperboard (irrespective of thickness or weight per m2).
 
-2. -    This Chapter does not cover:
+2. - This Chapter does not cover:
 
 (a) Articles of Chapter 30;
 
@@ -8674,13 +8674,13 @@ Notes.
 
 (p) Articles of Chapter 95 (for example, toys, games, sports requisites) or Chapter 96 (for example, buttons).
 
-3. -    Subject to the provisions of Note 7, headings 48.01 to 48.05 include paper and paperboard which have been subjected to calendering, super-calendering, glazing or similar finishing, false water-marking or surface sizing, and also paper, paperboard, cellulose wadding and webs of cellulose fibres, coloured or marbled throughout the mass by any method.
+3. - Subject to the provisions of Note 7, headings 48.01 to 48.05 include paper and paperboard which have been subjected to calendering, super-calendering, glazing or similar finishing, false water-marking or surface sizing, and also paper, paperboard, cellulose wadding and webs of cellulose fibres, coloured or marbled throughout the mass by any method.
 
 Except where heading 48.03 otherwise requires, these headings do not apply to paper, paperboard, cellulose wadding or webs of cellulose fibres which have been otherwise processed.
 
-4. -    In this Chapter the expression “newsprint” means uncoated paper of a kind used for the printing of newspapers, of which not less than 65% by weight of the total fibre content consists of wood fibres obtained by a mechanical or chemi-mechanical process, unsized or very lightly sized, having a surface roughness Parker Print Surf (1 MPa) on each side exceeding 2.5 micrometres (microns), weighing not less than 40 g/m2 and not more than 65 g/m2.
+4. - In this Chapter the expression “newsprint” means uncoated paper of a kind used for the printing of newspapers, of which not less than 65% by weight of the total fibre content consists of wood fibres obtained by a mechanical or chemi-mechanical process, unsized or very lightly sized, having a surface roughness Parker Print Surf (1 MPa) on each side exceeding 2.5 micrometres (microns), weighing not less than 40 g/m2 and not more than 65 g/m2.
 
-5. -    For the purposes of heading 48.02, the expressions “paper and paperboard, of a kind used for writing, printing or other graphic purposes” and “non perforated punch-cards and punch tape paper” mean paper and paperboard made mainly from bleached pulp or from pulp obtained by a mechanical or chemi-mechanical process and satisfying any of the following criteria:
+5. - For the purposes of heading 48.02, the expressions “paper and paperboard, of a kind used for writing, printing or other graphic purposes” and “non perforated punch-cards and punch tape paper” mean paper and paperboard made mainly from bleached pulp or from pulp obtained by a mechanical or chemi-mechanical process and satisfying any of the following criteria:
 
 For paper or paperboard weighing not more than 150 g/m2 :
 
@@ -8716,17 +8716,17 @@ For paper or paperboard weighing more than 150 g/m2 :
 
 Heading48.02 does not, however, cover filter paper or paperboard (including teabag paper) or felt paper or paperboard.
 
-6. -    In this Chapter “  fibres obtained by the chemical sulphate or soda processes.
+6. - In this Chapter “ fibres obtained by the chemical sulphate or soda processes.
 
-7. -    Except where the terms of the headings otherwise require, paper, paperboard, cellulose wadding and webs of cellulose fibres answering to a description in two or more of the headings 48.01 to 48.11 are to be classified under that one of such headings which occurs last in numerical order in the Nomenclature.
+7. - Except where the terms of the headings otherwise require, paper, paperboard, cellulose wadding and webs of cellulose fibres answering to a description in two or more of the headings 48.01 to 48.11 are to be classified under that one of such headings which occurs last in numerical order in the Nomenclature.
 
-8. -    Headings 48.01 and 48.03 to 48.09 apply only to paper, paperboard, cellulose wadding anwebs of cellulose fibres:
+8. - Headings 48.01 and 48.03 to 48.09 apply only to paper, paperboard, cellulose wadding anwebs of cellulose fibres:
 
 (a) in a strips or rolls of a width exceeding 36 cm; or
 
 (b) in rectangular (including square) sheets with one side exceeding 36 cm and the other side exceeding 15 cm in the unfolded state.
 
-9. -    For the purposes of heading 48.14, the expression “wallpaper and similar wall coverings” applies only to:
+9. - For the purposes of heading 48.14, the expression “wallpaper and similar wall coverings” applies only to:
 
 (a) Paper in rolls, of a width of not less than 45 cm and not more than 160 cm, suitable for wall or ceiling decoration:
 
@@ -8750,7 +8750,7 @@ Heading48.02 does not, however, cover filter paper or paperboard (including teab
 
 Subheading Notes.
 
-1. -    For the purposes of subheadings 4804.11 and 4804.19, “kraftliner” means machine-finished or machine-glazed paper and paperboard, of which not less than 80% by weight of the total fibre content consists of wood fibres obtained by the chemical sulphate or soda processes, in rolls, weighing more than 115 g/m2 and having a minimum Mullen bursting strength as indicated in the following table or the linearly interpolated or extrapolated equivalent for any other weight.
+1. - For the purposes of subheadings 4804.11 and 4804.19, “kraftliner” means machine-finished or machine-glazed paper and paperboard, of which not less than 80% by weight of the total fibre content consists of wood fibres obtained by the chemical sulphate or soda processes, in rolls, weighing more than 115 g/m2 and having a minimum Mullen bursting strength as indicated in the following table or the linearly interpolated or extrapolated equivalent for any other weight.
 
 Weight
 
@@ -8770,7 +8770,7 @@ KPa
 
 400 961
 
-2. -    For the purposes of subheadings 4804.21 and 4804.29, “sack kraft paper” means, machinefinished paper, of which not less than 80% by weight of the total fibre content consists of fibres obtained by the chemical sulphate or soda processes, in rolls, weighing not less than 60 g/m2 but not more than 115 g/m2 and meeting one of the following sets of specifications:
+2. - For the purposes of subheadings 4804.21 and 4804.29, “sack kraft paper” means, machinefinished paper, of which not less than 80% by weight of the total fibre content consists of fibres obtained by the chemical sulphate or soda processes, in rolls, weighing not less than 60 g/m2 but not more than 115 g/m2 and meeting one of the following sets of specifications:
 
 (a) Having a Mullen burst index of not less than 3,7 kPa.m2/g and a stretch factor of more than 4.5% in the cross direction and of more than 2% in the machine direction.
 
@@ -8796,15 +8796,15 @@ Crossdirection plus cross direction
 
 115 1,425 3,060 4.4 12.3
 
-3. -    For the purposes of subheading 4805.11, “semi-chemical fluting paper” means paper, in rolls, of which not less than 65% by weight of the total fibre content consists of unbleached hardwood fibres obtained by a semi-chemical pulping process, and having a CMT 30 (Corrugated Medium Test with 30 minutes of conditioning) crush resistance exceeding 1.8 newtons/g/m2 at 50% relative humidity, at 23 ºC.
+3. - For the purposes of subheading 4805.11, “semi-chemical fluting paper” means paper, in rolls, of which not less than 65% by weight of the total fibre content consists of unbleached hardwood fibres obtained by a semi-chemical pulping process, and having a CMT 30 (Corrugated Medium Test with 30 minutes of conditioning) crush resistance exceeding 1.8 newtons/g/m2 at 50% relative humidity, at 23 ºC.
 
-4. -    Subheading 4805.12 covers paper, in rolls, made mainly of straw pulp obtained by a semichemical process, weighing 130 g/m2 or more, and having a CMT 30 (Corrugated Medium Test with 30 minutes of conditioning) crush resistance exceeding 1.4 newtons/g/m2 at 50% relative humidity, at 23 ºC.
+4. - Subheading 4805.12 covers paper, in rolls, made mainly of straw pulp obtained by a semichemical process, weighing 130 g/m2 or more, and having a CMT 30 (Corrugated Medium Test with 30 minutes of conditioning) crush resistance exceeding 1.4 newtons/g/m2 at 50% relative humidity, at 23 ºC.
 
-5. -    Subheadings 4805.24 and 4805.25 cover paper and paperboard made wholly or mainly of pulp of recovered (waste and scrap) paper or paperboard. Testliner may also have a surface layer of dyed paper or of paper made of bleached or unbleached nonrecovered pulp. These products have a Mullen burst index of not less than 2 kPa.m2/g.
+5. - Subheadings 4805.24 and 4805.25 cover paper and paperboard made wholly or mainly of pulp of recovered (waste and scrap) paper or paperboard. Testliner may also have a surface layer of dyed paper or of paper made of bleached or unbleached nonrecovered pulp. These products have a Mullen burst index of not less than 2 kPa.m2/g.
 
-6. -    For the purposes of subheading 4805.30, “sulphite wrapping paper” means machine-glazed paper, of which more than 40% by weight of the total fibre content consists of wood fibres obtained by the chemical sulphite process, having an ash content not exceeding 8% and having a Mullen burst index of not less than 1.47 kPa.m2/g.
+6. - For the purposes of subheading 4805.30, “sulphite wrapping paper” means machine-glazed paper, of which more than 40% by weight of the total fibre content consists of wood fibres obtained by the chemical sulphite process, having an ash content not exceeding 8% and having a Mullen burst index of not less than 1.47 kPa.m2/g.
 
-7. -    For the purposes of subheading 4810.22, “light-weight coated paper” means paper, coated on both sides, of a total weight not exceeding 72 g/m2, with a coating weight not exceeding 15 g/m2 per side, on a base of which not less than 50% by weight of the total fibre content consists of wood fibres obtained by a mechanical process.
+7. - For the purposes of subheading 4810.22, “light-weight coated paper” means paper, coated on both sides, of a total weight not exceeding 72 g/m2, with a coating weight not exceeding 15 g/m2 per side, on a base of which not less than 50% by weight of the total fibre content consists of wood fibres obtained by a mechanical process.
 
 HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
@@ -9138,7 +9138,7 @@ Printedbooks, newspapers, pictures and other products of the printing industry; 
 
 Notes.
 
-1. -    This Chapter does not cover:
+1. - This Chapter does not cover:
 
 (a) Photographic negatives or positives on transparent bases (Chapter 37);
 
@@ -9150,9 +9150,9 @@ Notes.
 
 97.04,antiques of an age exceeding one hundred years or other articles of Chapter 97.
 
-2. -    For the purposes of Chapter 49, the term “printed” also means reproduced by means of a duplicating machine, produced under the control of an automatic data processing machine, embossed, photographed, photocopied, thermocopied or typewritten.
+2. - For the purposes of Chapter 49, the term “printed” also means reproduced by means of a duplicating machine, produced under the control of an automatic data processing machine, embossed, photographed, photocopied, thermocopied or typewritten.
 
-3. -    Newspapers, journals and periodical which are bound otherwise than in paper, and sets of newspapers, journals or periodicals comprising more than one number under a single cover are to be classified in heading 49.01, whether or not containing advertising material.
+3. - Newspapers, journals and periodical which are bound otherwise than in paper, and sets of newspapers, journals or periodicals comprising more than one number under a single cover are to be classified in heading 49.01, whether or not containing advertising material.
 
 4. - Heading 49.01 also covers:
 
@@ -9162,9 +9162,9 @@ Notes.
 
 (c) Printed parts of books or booklets, in the form of assembled or separate sheets or signatures, constituting the whole or a part of a complete work and designed for binding. However, printed pictures or illustrations not bearing a text, whether in the form of signatures or separate sheets, fall in heading 49.11.
 
-5.-     Subject to Note 3 to this Chapter, heading 49.01 does not cover publications which are essentially devoted to advertising (for example, brochures, pamphlets, leaflets, trade catalogues, year books published by trade associations, tourist propaganda). Such publications are to be classified in heading 49.11.
+5.- Subject to Note 3 to this Chapter, heading 49.01 does not cover publications which are essentially devoted to advertising (for example, brochures, pamphlets, leaflets, trade catalogues, year books published by trade associations, tourist propaganda). Such publications are to be classified in heading 49.11.
 
-6. -    For the purposes of heading 49.03, the expression “children’s picture books” means books for children in which the pictures form the principal interest and the test is subsidiary.
+6. - For the purposes of heading 49.03, the expression “children’s picture books” means books for children in which the pictures form the principal interest and the test is subsidiary.
 
 HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
@@ -9234,7 +9234,7 @@ TEXTILESAND TEXTILE ARTICLES
 
 Notes.
 
-1. -    This Section does not cover:
+1. - This Section does not cover:
 
 (a) Animal brush making bristles or hair (heading 05.02); horsehair or horsehair waste (heading 05.03);
 
@@ -9296,7 +9296,7 @@ Notes.
 
 (a) Of silk or waste silk, measuring more than 20,000 decitex
 
-(b) Of man-made fibres (including yarn of two or more monofilaments of Chapter 54), measuring more than 1   0,000 decitex;
+(b) Of man-made fibres (including yarn of two or more monofilaments of Chapter 54), measuring more than 1 0,000 decitex;
 
 (c) Of true hemp or flax :
 
@@ -9366,7 +9366,7 @@ Notes.
 
 (ii) Put up on supports or in some other manner indicating its use in the textile industry (for example, on cops, twisting mill tubes, pirns, conical bobbins or spindles, or reeled in the form of cocoons for embroidery looms)
 
-5. -    For the purposes of headings 52.04, 54.01 and 55.08 the expression “sewing thread” means multiple (folded) or cabled yarn:
+5. - For the purposes of headings 52.04, 54.01 and 55.08 the expression “sewing thread” means multiple (folded) or cabled yarn:
 
 (a) Put up on supports (for example, reels, tubes) of a weight (including support) not exceeding 1,000 g;
 
@@ -9374,9 +9374,9 @@ Notes.
 
 (c) With a final “Z” twist.
 
-6. -    For the purposes of this Section, the expression “high tenacity yarn” means having a tenacity, expressed in cN/tex (centinewtons per tex), greater than the following Single yarn of nylon or other polyamides, or of polyesters … 60 cN/tex Multiple (folded) or cabled yarn of nylon or other polyamides, or of polyesters .. 53 cN/tex Single, multiple (folded) or cabled yarn of Viscose rayon …27 cN/tex.
+6. - For the purposes of this Section, the expression “high tenacity yarn” means having a tenacity, expressed in cN/tex (centinewtons per tex), greater than the following Single yarn of nylon or other polyamides, or of polyesters … 60 cN/tex Multiple (folded) or cabled yarn of nylon or other polyamides, or of polyesters .. 53 cN/tex Single, multiple (folded) or cabled yarn of Viscose rayon …27 cN/tex.
 
-7. -    For the purposes of this Section, the expression “made up” means:
+7. - For the purposes of this Section, the expression “made up” means:
 
 (a) Cut otherwise than into squares or rectangles;
 
@@ -9390,13 +9390,13 @@ Notes.
 
 (f) Knitted or crocheted to shape, whether presented as separate items or in the form of a number of items in the length.
 
-8. -    For the purposes of Chapter 50 to 60:
+8. - For the purposes of Chapter 50 to 60:
 
 (a) Chapters 50 to 55 and 60 and, except where the context otherwise requires, Chapters 56 to 59 do not apply to goods made up within the meaning of Note 7 above; and
 
 (b) Chapters 50 to 55 and 60 do not apply to goods of Chapters 56 to 59.
 
-9. -    The woven fabrics of Chapters 50 to 55 include fabrics consisting of layers of parallel textile yarns superimposed on each other at acute or right angles. These layers are bonded at the intersections of the yarns by an adhesive or by thermal bonding.
+9. - The woven fabrics of Chapters 50 to 55 include fabrics consisting of layers of parallel textile yarns superimposed on each other at acute or right angles. These layers are bonded at the intersections of the yarns by an adhesive or by thermal bonding.
 
 10. - Elastic products consisting of textile materials combined with rubber threads are classified in this Section.
 
@@ -9408,7 +9408,7 @@ Notes.
 
 Subheading Notes.
 
-1. -    In this Section and, where applicable, throughout the Nomenclature, the following expressions have the meanings hereby assigned to them:
+1. - In this Section and, where applicable, throughout the Nomenclature, the following expressions have the meanings hereby assigned to them:
 
 (a) Elastomeric yarn
 
@@ -9504,7 +9504,7 @@ A fabric construction in which each yarn of the weft passes alternately over and
 
 (c) in the case of embroidery of heading 58.10 and goods thereof, only the ground fabric shall be taken into account. However, embroidery without visible ground, and goods thereof, shall be classified with reference to the embroidering threads alone.
 
-HEADING/H.S. CODE DESCRIPTION SU NG                    DUTY RATE
+HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 5001.0000.00-Silk-worm cocoons suitable for reeling………. kg 5
 
@@ -9536,7 +9536,7 @@ Wool, fine or coarse animal hair; horsehair yarn and woven fabric
 
 Note.
 
-1. -    Throughout the Nomenclature:
+1. - Throughout the Nomenclature:
 
 (a) “Wool” means the natural fibre grown by sheep or lambs;
 
@@ -9666,7 +9666,7 @@ Cotton
 
 Subheading Note.
 
-1. -    For the purposes of subheadings 5209.42 and 5211.42, the expression “denim” means fabrics of yarns of different colours, of 3-thread or 4-thread twill, including broken twill, warp faced, the warp yarns of which are of one and the same colour and the weft yarns of which are unbleached, bleached, dyed grey or coloured a lighter shade of the colour of the warp yarns.
+1. - For the purposes of subheadings 5209.42 and 5211.42, the expression “denim” means fabrics of yarns of different colours, of 3-thread or 4-thread twill, including broken twill, warp faced, the warp yarns of which are of one and the same colour and the weft yarns of which are unbleached, bleached, dyed grey or coloured a lighter shade of the colour of the warp yarns.
 
 HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
@@ -10140,7 +10140,7 @@ Man-made filaments
 
 Notes.
 
-1. -    Throughout the Nomenclature, the term “man-made fibres” means staple fibres and filaments of organic polymers produced by manufacturing processes, either:
+1. - Throughout the Nomenclature, the term “man-made fibres” means staple fibres and filaments of organic polymers produced by manufacturing processes, either:
 
 (a) By polymerisation of organic monomers, such as polyamides, polyester, polyurethanes or polyvinyl derivatives; or
 
@@ -10356,7 +10356,7 @@ Man-madestaple fibres
 
 Note.
 
-1. -    Headings 55.01 and 55.02 apply only to man-made filament tow, consisting of parallel filaments of a uniform length equal to the length of the tow, meeting the following specifications:
+1. - Headings 55.01 and 55.02 apply only to man-made filament tow, consisting of parallel filaments of a uniform length equal to the length of the tow, meeting the following specifications:
 
 (a) Length of tow exceeding 2m;
 
@@ -10706,7 +10706,7 @@ Wadding,felt and nonwovens; special yarns; twine, cordage, ropes and cables and 
 
 Notes.
 
-1. -    This Chapter does not cover:
+1. - This Chapter does not cover:
 
 (a) Wadding, felt or nonwovens, impregnated, coated or covered with substances or preparations (for example, perfumes or cosmetics of Chapter 33, soaps or detergents of heading 34.01, polishes, creams, or similar preparations of heading 34.05, fabric softeners of heading 38.09) where the textile material is present merely as a carrying medium;
 
@@ -10718,9 +10718,9 @@ Notes.
 
 (e) Metal foil on a backing of felt or nonwovens (Section XV).
 
-2. -    The term “felt” includes needleloom felt and fabrics consisting of a web of textile fibres the cohesion of which has been enhanced by a stitch-bonding process using fibres from the web itself.
+2. - The term “felt” includes needleloom felt and fabrics consisting of a web of textile fibres the cohesion of which has been enhanced by a stitch-bonding process using fibres from the web itself.
 
-3. -    Headings 56.02 and 56.03 cover respectively felt and nonwovens, impregnated, coated, covered or laminated with plastics or rubber whatever the nature of these materials (compact or cellular).
+3. - Headings 56.02 and 56.03 cover respectively felt and nonwovens, impregnated, coated, covered or laminated with plastics or rubber whatever the nature of these materials (compact or cellular).
 
 Heading56.03 also includes nonwovens in which plastics or rubber forms the bonding substance.
 
@@ -10732,7 +10732,7 @@ Headings56.02 and 56.03 do not, however, cover:
 
 (c) Plates, sheets or strip of cellular plastics or cellular rubber combined with felt or nonwovens, where the textile material is present merely for reinforcing purposes (Chapter 39 or 40).
 
-4. -    Heading 56.04 does not cover textile yarn, or strip or the like of heading 54.04 or 54.05, in which the impregnation, coating or covering cannot be seen with the naked eye (usually Chapters 50 to 55); for the purpose of this provision, no account should be taken of any resulting change of colour.
+4. - Heading 56.04 does not cover textile yarn, or strip or the like of heading 54.04 or 54.05, in which the impregnation, coating or covering cannot be seen with the naked eye (usually Chapters 50 to 55); for the purpose of this provision, no account should be taken of any resulting change of colour.
 
 HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
@@ -10848,9 +10848,9 @@ Carpets and other textile floor coverings
 
 Notes.
 
-1. -    For the purposes of this Chapter, the term “carpets and other textile floor coverings” means floor coverings in which textile materials serve as the exposed surface of the article when in use and includes articles having the characteristics of textile floor coverings but intended for use for other purposes.
+1. - For the purposes of this Chapter, the term “carpets and other textile floor coverings” means floor coverings in which textile materials serve as the exposed surface of the article when in use and includes articles having the characteristics of textile floor coverings but intended for use for other purposes.
 
-2. -     This Chapter does not cover floor covering underlays.
+2. - This Chapter does not cover floor covering underlays.
 
 HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
@@ -10924,15 +10924,15 @@ Specialwoven fabrics; tufted textile fabrics; lace; tapestries; trimmings; embro
 
 Notes.
 
-1. -    This Chapter does not apply to textile fabrics referred to in Note 1 to Chapter 59, impregnated, coated, covered or laminated, or to other goods of Chapter 59.
+1. - This Chapter does not apply to textile fabrics referred to in Note 1 to Chapter 59, impregnated, coated, covered or laminated, or to other goods of Chapter 59.
 
-2. -    Heading 58.01 also includes woven weft pile fabrics which have not yet had the floats cut, at which stage  they have no pile standing up.
+2. - Heading 58.01 also includes woven weft pile fabrics which have not yet had the floats cut, at which stage they have no pile standing up.
 
-3. -    For the purposes of heading 58.03, “gauze” means a fabric with a warp composed wholly or in part of standing or ground threads and crossing or doup threads which cross the standing or ground threads making a half turn, a complete turn or more to form loops through which weft threads pass.
+3. - For the purposes of heading 58.03, “gauze” means a fabric with a warp composed wholly or in part of standing or ground threads and crossing or doup threads which cross the standing or ground threads making a half turn, a complete turn or more to form loops through which weft threads pass.
 
-4. -    Heading 58.04 does not apply to knotted net fabrics of twine, cordage or rope, of heading 56.08.
+4. - Heading 58.04 does not apply to knotted net fabrics of twine, cordage or rope, of heading 56.08.
 
-5. -    For the purposes of heading 58.06, the expression “narrow woven fabrics” means:
+5. - For the purposes of heading 58.06, the expression “narrow woven fabrics” means:
 
 (a) Woven fabrics of a width not exceeding 30 cm, whether woven; as such or cut from wider pieces, provided with selvedges (woven, gummed or otherwise made) on both edges;
 
@@ -10942,9 +10942,9 @@ Notes.
 
 Narrowwoven fabrics with woven fringes are to be classified in heading 58.08.
 
-6. -    In heading 58.10, the expression “embroidery” means, inter alia, embroidery with metal or glass thread on a visible ground of textile fabric, and sewn appliqué work of sequins, beads or ornamental motifs of textile or other materials. The heading does not apply to needlework tapestry (heading 58.05).
+6. - In heading 58.10, the expression “embroidery” means, inter alia, embroidery with metal or glass thread on a visible ground of textile fabric, and sewn appliqué work of sequins, beads or ornamental motifs of textile or other materials. The heading does not apply to needlework tapestry (heading 58.05).
 
-7. -    In addition to the products of heading 58.09, this Chapter also includes articles made of metal thread and of a kind used in apparel, as furnishing fabrics or for similar purposes.
+7. - In addition to the products of heading 58.09, this Chapter also includes articles made of metal thread and of a kind used in apparel, as furnishing fabrics or for similar purposes.
 
 HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
@@ -11072,9 +11072,9 @@ Impregnated,coated, covered or laminated textile fabrics; textile articles of a 
 
 Notes.
 
-1. -    Except where the context otherwise requires, for the purposes of this Chapter the expression “textile fabrics” applies only to the woven fabrics of Chapters 50 to 55 and headings 58.03 and 58.06, the braids and ornamental trimmings in the piece of heading 58.08 and the knitted or crocheted fabrics of heading 60.02 to 60.06.
+1. - Except where the context otherwise requires, for the purposes of this Chapter the expression “textile fabrics” applies only to the woven fabrics of Chapters 50 to 55 and headings 58.03 and 58.06, the braids and ornamental trimmings in the piece of heading 58.08 and the knitted or crocheted fabrics of heading 60.02 to 60.06.
 
-2. -    Heading 59.03 applies to:
+2. - Heading 59.03 applies to:
 
 (a) Textile fabrics, impregnated, coated, covered, or laminated with plastics, whatever the weight per square metre and whatever the nature of the plastic material (compact or cellular), other than:
 
@@ -11092,11 +11092,11 @@ Notes.
 
 (b) Fabrics made from yarn, strip or the like, impregnated, coated, covered or sheathed with plastics, of heading 56.04.
 
-3. -    For the purposes of heading 59.05, the expression “textile wall coverings” applies to products in rolls, of a width of not less than 45 cm, suitable for wall or ceiling decoration, consisting of a textile surface which has been fixed on a backing or has been treated on the back (impregnated or coated to permit pasting).
+3. - For the purposes of heading 59.05, the expression “textile wall coverings” applies to products in rolls, of a width of not less than 45 cm, suitable for wall or ceiling decoration, consisting of a textile surface which has been fixed on a backing or has been treated on the back (impregnated or coated to permit pasting).
 
 Thisheading does not, however, apply to wall coverings consisting of textile flock or dust fixed directly on a backing of paper (heading 48.14) or on a textile backing (generally heading 59.07).
 
-4. -    For the purposes of heading 59.06, the expression “rubberized textile fabrics” means:
+4. - For the purposes of heading 59.06, the expression “rubberized textile fabrics” means:
 
 (a) Textile fabrics impregnated, coated, covered or laminated with rubber,
 
@@ -11128,13 +11128,13 @@ Thisheading does not, however, apply to plates, sheets or strip of cellular rubb
 
 (h) Metal foil on a backing of textile fabrics (Section XV).
 
-6. -    Heading 59.10 does not apply to:
+6. - Heading 59.10 does not apply to:
 
 (a) Transmission or conveyor belting, of textile material, of a thickness of less than 3mm; or
 
 (b) Transmission or conveyor belts of belting of textile fabric impregnated, coated, covered or laminated with rubber or made from textile yarn or cord impregnated, coated, covered or sheathed with rubber (heading 40.10).
 
-7. -    Heading 59.11 applies to the following goods, which do not fall in any other heading of Section XI):
+7. - Heading 59.11 applies to the following goods, which do not fall in any other heading of Section XI):
 
 (a) Textile products in the piece, cut to length or simply cut to rectangular (including square) shape (other than those having the character of the products of headings 59.08 to 59.10), the following only:
 
@@ -11226,7 +11226,7 @@ Knitted or crocheted fabrics
 
 Notes.
 
-1. -    This Chapter does not cover :
+1. - This Chapter does not cover :
 
 (a) Crochet lace of heading 58.04;
 
@@ -11234,9 +11234,9 @@ Notes.
 
 (c) Knitted or crocheted fabrics, impregnated, coated, covered or laminated, of Chapter 59. However, knitted or crocheted pile fabrics, impregnated, coated, covered or laminated, remain classified in heading 60.01.
 
-2. -    This Chapter also includes fabrics made of metal thread and of a kind used in apparel, as furnishing fabrics or for similar purposes.
+2. - This Chapter also includes fabrics made of metal thread and of a kind used in apparel, as furnishing fabrics or for similar purposes.
 
-3. -    Throughout the Nomenclature any reference to “knitted” goods includes a reference to stitch-bonded goods in which the chain stitches are formed of textile yarn.
+3. - Throughout the Nomenclature any reference to “knitted” goods includes a reference to stitch-bonded goods in which the chain stitches are formed of textile yarn.
 
 HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
@@ -11366,9 +11366,9 @@ Articles of apparel and clothing accessories, knitted or crocheted
 
 Notes.
 
-1. -    This Chapter applies only to made up knitted or crocheted articles.
+1. - This Chapter applies only to made up knitted or crocheted articles.
 
-2. -    This Chapter does not cover :
+2. - This Chapter does not cover :
 
 (a) Goods of heading 62.12;
 
@@ -11376,7 +11376,7 @@ Notes.
 
 (c) Orthopaedic appliances, surgical belts, trusses or the like (heading 90.21).
 
-3. -    For the purposes of headings 61.03 and 61.04 :
+3. - For the purposes of headings 61.03 and 61.04 :
 
 (a) The term “suit” means a set of garments composed of two or three pieces made up, in respect of their outer surface, in identical fabric and comprising :
 
@@ -11406,17 +11406,17 @@ imitationsilk lapels.
 
 All of the components of an ensemble must be of the same fabric construction, style, colour and composition; they also must be of corresponding or compatible size. The term “ensemble” does not apply to track suits or ski suits, of heading 61.12.
 
-4. -    Headings 61.05 and 61.06 do not cover garments with pockets below the waist, with a ribbed waistband or other means of tightening at the bottom of the garment, or garments having an average of less than 10 stitches per linear centimentre in each direction counted on an area measuring at least 10 cm x 10 cm. Heading 61.05 does not cover sleeveless garments.
+4. - Headings 61.05 and 61.06 do not cover garments with pockets below the waist, with a ribbed waistband or other means of tightening at the bottom of the garment, or garments having an average of less than 10 stitches per linear centimentre in each direction counted on an area measuring at least 10 cm x 10 cm. Heading 61.05 does not cover sleeveless garments.
 
-5. -    Heading 61.09 does not cover garments with a drawstring, ribbed waistband or other means of tightening at the bottom of the garment.
+5. - Heading 61.09 does not cover garments with a drawstring, ribbed waistband or other means of tightening at the bottom of the garment.
 
-6. -    For the purposes of heading 61.11 :
+6. - For the purposes of heading 61.11 :
 
 (a) The expression “babies’ garments and clothing accessories” means articles for young children of a body height not exceeding 86cm; it also covers babies’ napkins;
 
 (b) Articles which are, prima facie, classifiable both in heading 61.11 and in other headings of this Chapter are to be classified in heading 61.11.
 
-7. -    For the purposes of heading 61.12, “ski suits” means garments or sets of garments which, by their general appearance and texture, are identifiable as intended to be worn principally for skiing (cross-country or alpine). They consist either of :
+7. - For the purposes of heading 61.12, “ski suits” means garments or sets of garments which, by their general appearance and texture, are identifiable as intended to be worn principally for skiing (cross-country or alpine). They consist either of :
 
 (a) a “ski overall”, that is, a one-piece garment designed to cover the upper and the lower parts of the body; in addition to sleeves and a collar the ski overall may have pockets or footstraps; or
 
@@ -11430,9 +11430,9 @@ The “ski ensemble” may also consist of an overall similar to the one mention
 
 All the components of a “ski ensemble” must be made up in a fabric of the same texture, style and composition whether or not of the same colour; they also must be of corresponding or compatible size.
 
-8. -    Garments which are, prima facie, classifiable both in heading 61.13 and in other headings of this Chapter, excluding heading 61.11, are to be classified in heading 61.13.
+8. - Garments which are, prima facie, classifiable both in heading 61.13 and in other headings of this Chapter, excluding heading 61.11, are to be classified in heading 61.13.
 
-9. -    Garments of this Chapter designed for left over right closure at the front shall be regarded as men’s or boys’ garments, and those designed for right over left closure at the front as women’s or girls’ garments. These provisions do not apply where the cut of the garment clearly indicates that it is designed for one or other of the sexes.
+9. - Garments of this Chapter designed for left over right closure at the front shall be regarded as men’s or boys’ garments, and those designed for right over left closure at the front as women’s or girls’ garments. These provisions do not apply where the cut of the garment clearly indicates that it is designed for one or other of the sexes.
 
 Garmentswhich cannot be identified as either men’s or boys’ garments or as women’s or girls’ garments are to be classified in the headings covering women’s or girls’ garments.
 
@@ -11802,13 +11802,13 @@ Notes.
 
 1. - This Chapter applies only to made up articles of any textile fabric other than wadding, excluding knitted or crocheted articles (other than those of heading 62.12).
 
-2. -    This Chapter does not cover:
+2. - This Chapter does not cover:
 
 (a) Worn clothing or other worn articles of heading 63.09; or
 
 (b) Orthopaedic appliances, surgical belts, trusses or the like (heading 90.21).
 
-3. -    For the purposes of headings 62.03 and 62.04:
+3. - For the purposes of headings 62.03 and 62.04:
 
 (a) The term “suit” means a set of garments composed of two or three pieces made up, in respect of their outer surface, in identical fabrics and comprising:
 
@@ -11836,15 +11836,15 @@ The term “suit” includes the following sets of garments, whether or not they
 
 All of the components of an ensemble must be of the same fabric construction, style, colour and composition; they also must be of corresponding or compatible size. The term “ensemble” does not apply to track suits or ski suits, of heading 62.11.
 
-4. -    For the purposes of heading 62.09:
+4. - For the purposes of heading 62.09:
 
 (a) The expression “babies’ garments and clothing accessories” means articles for young children of a body height not exceeding 86 cm; it also covers babies’ napkins;
 
 (b) Articles which are, prima facie, classifiable both in heading 62.09 and in other headings of this Chapter are to be classified in heading 62.09.
 
-5. -    Garments which are, prima facie, classifiable both in heading 62.10 and in other headings of this Chapter, excluding heading 62.09, are to be classified in heading 62.10.
+5. - Garments which are, prima facie, classifiable both in heading 62.10 and in other headings of this Chapter, excluding heading 62.09, are to be classified in heading 62.10.
 
-6. -    For the purposes of heading 62.11, “ski suits” means garments or sets of garments which, by their general appearance and texture, are identifiable as intended to be worn principally for skiing (cross-country or alpine). They consist either of:
+6. - For the purposes of heading 62.11, “ski suits” means garments or sets of garments which, by their general appearance and texture, are identifiable as intended to be worn principally for skiing (cross-country or alpine). They consist either of:
 
 (a) A “ski overall”, that is, a one-piece garment designed to cover the upper and the lower parts of the body; in addition to sleeves and a collar the ski overall may have pockets or footstraps; or
 
@@ -11858,13 +11858,13 @@ The “ski ensemble” may also consist of an overall similar to the one mention
 
 All the components of a “ski ensemble” must be made up in a fabric of the same texture, style and composition whether or not of the same colour; they also must be of corresponding or compatible size.
 
-7. -    Scarves and articles of the scarf type, square or approximately square, of which no side exceeds 60cm, are to be classified as handkerchiefs (heading 62.13). Handkerchiefs of which any side exceeds 60 cm are to be classified in heading 62.14.
+7. - Scarves and articles of the scarf type, square or approximately square, of which no side exceeds 60cm, are to be classified as handkerchiefs (heading 62.13). Handkerchiefs of which any side exceeds 60 cm are to be classified in heading 62.14.
 
-8. -    Garments of this Chapter designed for left over right closure at the front shall be regarded as men’s or boys’ garments, and those designed for right over left closure at the front as women’s or girls’ garments. These provisions do not apply where the cut of the garment clearly indicates that it is designed for one or other of the sexes.
+8. - Garments of this Chapter designed for left over right closure at the front shall be regarded as men’s or boys’ garments, and those designed for right over left closure at the front as women’s or girls’ garments. These provisions do not apply where the cut of the garment clearly indicates that it is designed for one or other of the sexes.
 
 Garmentswhich cannot be identified as either men’s or boys’ garments or as women’s or girls’ garments are to be classified in the headings covering women’s or girls’ garments.
 
-9. -    Articles of this Chapter may be made of metal thread.
+9. - Articles of this Chapter may be made of metal thread.
 
 HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
@@ -12444,7 +12444,7 @@ Footwear,gaiters and the like; parts of such articles
 
 Notes.
 
-1. -    This Chapter does not cover :
+1. - This Chapter does not cover :
 
 (a) Disposable foot or shoe coverings of flimsy material (for example, paper, sheeting of plastics) without applied soles. These products are classified according to their constituent material;
 
@@ -12458,15 +12458,15 @@ Notes.
 
 (f) Toy footwear or skating boots with ice or roller skates attached; shin-guards or similar protective sportswear (Chapter 95).
 
-2. -    For the purposes of heading 64.06, the term “parts” does not include pegs, protectors, eyelets, hooks, buckles, ornaments, braid, laces, pompons or other trimmings (which are to be classified in their appropriate headings) or buttons or other goods of heading 96.06.
+2. - For the purposes of heading 64.06, the term “parts” does not include pegs, protectors, eyelets, hooks, buckles, ornaments, braid, laces, pompons or other trimmings (which are to be classified in their appropriate headings) or buttons or other goods of heading 96.06.
 
-3. -    For the purposes of this Chapter :
+3. - For the purposes of this Chapter :
 
 (a) the terms “rubber” and “plastics” include woven fabrics or other textile products with an external layer of rubber or plastics being visible to the naked eye; for the purpose of this provision, no account should be taken of any resulting change of colour; and
 
 (b) the term “leather” refers to the goods of headings 41.07 and 41.12 to 41.14.
 
-4. -    Subject to Note 3 to this Chapter:
+4. - Subject to Note 3 to this Chapter:
 
 (a) the material of the upper shall be taken to be the constituent material having the greatest external surface area, no account being taken of accessories or reinforcements such as ankle patches, edging, ornamentation, buckles, tabs, eyelet stays or similar attachments;
 
@@ -12474,7 +12474,7 @@ Notes.
 
 Subheading Note.
 
-1. -    For the purposes of subheading 6402.12, 6402.19, 6403.12, 6403.19 and 6404.11, the expression “sports footwear” applies only to :
+1. - For the purposes of subheading 6402.12, 6402.19, 6403.12, 6403.19 and 6404.11, the expression “sports footwear” applies only to :
 
 (a) footwear which is designed for a sporting activity and has, or has provision for the attachment of, spikes, sprigs, stops, clips, bars or the like;
 
@@ -12720,7 +12720,7 @@ Headgearand parts thereof
 
 Notes.
 
-1. -    This Chapter does not cover:
+1. - This Chapter does not cover:
 
 (a) Worn headgear of heading 63.09;
 
@@ -12728,7 +12728,7 @@ Notes.
 
 (c) Dolls’ hats, other toy hats or carnival articles of Chapter 95.
 
-2. -    Heading 65.02 does not cover hat-shapes made by sewing, other than those obtained simply by sewing strips in spirals.
+2. - Heading 65.02 does not cover hat-shapes made by sewing, other than those obtained simply by sewing strips in spirals.
 
 HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
@@ -12770,7 +12770,7 @@ Umbrellas,sun umbrellas, walking-sticks, seat-stick, whips, riding-crops and par
 
 Notes.
 
-1. -    This Chapter does not cover:
+1. - This Chapter does not cover:
 
 (a) Measure walking-sticks or the like (heading 90.17);
 
@@ -12778,7 +12778,7 @@ Notes.
 
 (c) Goods of Chapter 95 (for example, toy umbrellas, toy sun umbrellas).
 
-2. -    Heading 66.03 does not cover parts, trimmings or accessories of textile material, or covers, tassels, thongs, umbrella cases or the like, of any material. Such goods presented with, but not fitted to, articles of heading 66.01 or 66.02 are to ben classified separately and are not to be treated as forming part of those articles.
+2. - Heading 66.03 does not cover parts, trimmings or accessories of textile material, or covers, tassels, thongs, umbrella cases or the like, of any material. Such goods presented with, but not fitted to, articles of heading 66.01 or 66.02 are to ben classified separately and are not to be treated as forming part of those articles.
 
 HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
@@ -12810,7 +12810,7 @@ Preparedfeathers and down and articles made of feathers or of down; artificial f
 
 Notes.
 
-1. -    This Chapter does not cover:
+1. - This Chapter does not cover:
 
 (a) Straining cloth of human hair (heading 59.11);
 
@@ -12824,7 +12824,7 @@ Notes.
 
 (f) Feather dusters, powder-puffs or hair sieves (Chapter 96).
 
-2. -    Heading 67.01 does not cover:
+2. - Heading 67.01 does not cover:
 
 (a) Articles in which feathers or down constitute only filling or padding (for example, bedding of heading 94.04);
 
@@ -12832,7 +12832,7 @@ Notes.
 
 (c) Artificial flowers or foliage or parts thereof or made up articles of heading 67.02.
 
-3. -    Heading 67.02 does not cover:
+3. - Heading 67.02 does not cover:
 
 (a) Articles of glass (Chapter 70); or
 
@@ -12874,7 +12874,7 @@ Articles of stone, plaster, cement, asbestos, mica or similar materials
 
 Notes.
 
-1. -    This Chapter does not cover:
+1. - This Chapter does not cover:
 
 (a) Goods of Chapter 25;
 
@@ -12902,7 +12902,7 @@ Notes.
 
 (n) Articles of Chapter 97 (for example, works of art).
 
-2. -    In heading 68.02 the expression “worked monumental or building stone” applies not only to the varieties of stone referred to in heading 25.15 or 25.16 but also to all other natural stone (for example, quartzite, flint, dolomite and steatite) similarly worked; it does not, however, apply to slate
+2. - In heading 68.02 the expression “worked monumental or building stone” applies not only to the varieties of stone referred to in heading 25.15 or 25.16 but also to all other natural stone (for example, quartzite, flint, dolomite and steatite) similarly worked; it does not, however, apply to slate
 
 HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
@@ -13054,11 +13054,11 @@ Ceramic Products
 
 Notes.
 
-1. -    This Chapter applies only to ceramic products which have been fired after shaping.
+1. - This Chapter applies only to ceramic products which have been fired after shaping.
 
 Headings69.04 to 69.14 apply only to such products other than those classifiable in headings 69.01 to 69.03.
 
-2. -    This Chapter does not cover:
+2. - This Chapter does not cover:
 
 (a) Products of heading 28.44;
 
@@ -13086,7 +13086,7 @@ Headings69.04 to 69.14 apply only to such products other than those classifiable
 
 HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
-I. -     GOODS OF SILICEOUS FOSSIL MEALS OR OF SIMILAR SILICEOUS EARTHS, AND REFRACTORY GOODS
+I. - GOODS OF SILICEOUS FOSSIL MEALS OR OF SIMILAR SILICEOUS EARTHS, AND REFRACTORY GOODS
 
 6901.0000.00-Bricks, blocks, tiles and other ceramic goods of siliceous fossil meals (for example, kieselguhr, tripolite or diatomite) or of similar siliceous earths. ……………………………… kg 20
 
@@ -13184,7 +13184,7 @@ Glass and glassware
 
 Notes.
 
-1. -    This Chapter does not cover:
+1. - This Chapter does not cover:
 
 (a) Goods of heading 32.07 (for example, vitrifiable enamels and glazes, glass frit, other glass in the form of powder, granules or flakes);
 
@@ -13200,7 +13200,7 @@ Notes.
 
 (g) Buttons, fitted vacuum flasks, scent or similar sprays or other articles of Chapter 96.
 
-2. -    For the purposes of headings 70.03, 70.04 and 70.05:
+2. - For the purposes of headings 70.03, 70.04 and 70.05:
 
 (a) glass is not regarded as “worked” by reason of any process it has undergone beforeannealing;
 
@@ -13208,9 +13208,9 @@ Notes.
 
 (c) the expression “absorbent, reflecting or non-reflecting layer” means a microscopically thin coating or metal or of a chemical compound (for example, metal oxide) which absorbs, for example, infra-red light or improves the reflecting qualities of the glass while still allowing it to retain a degree of transparency or translucency; or which prevents light from being reflected on the surface of the glass.
 
-3. -    The products referred to in heading 70.06 remain classified in that heading whether or not they have the character of articles.
+3. - The products referred to in heading 70.06 remain classified in that heading whether or not they have the character of articles.
 
-4. -    For the purposes of heading 70.19, the expression “glass wool” means:
+4. - For the purposes of heading 70.19, the expression “glass wool” means:
 
 (a) Mineral wools with a silica (SiO2) content not less than 60% by weight;
 
@@ -13218,11 +13218,11 @@ Notes.
 
 Mineralwools which do not comply with the above specifications fall in heading 68.06.
 
-5. -    Throughout the Nomenclature, the expression “glass” includes fused quartz and other fused silica.
+5. - Throughout the Nomenclature, the expression “glass” includes fused quartz and other fused silica.
 
 Subheading Note.
 
-1. -    For the purposes of subheading 7013.21, 7013.31 and 7013.91, the expression “lead crystal” means only glass having a minimum lead monoxide (PbO) content by weight of 24%.
+1. - For the purposes of subheading 7013.21, 7013.31 and 7013.91, the expression “lead crystal” means only glass having a minimum lead monoxide (PbO) content by weight of 24%.
 
 HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
@@ -13480,15 +13480,15 @@ Natural or cultured pearls, precious or semi-precious stones, metals, metals cla
 
 (c) The expression “precious or semi-precious stones” does not include any of the substances specified in Note 2(b) to Chapter 96.
 
-5. - For the purposes of this Chapter, any alloy (including a sintered mixture and an inter-metallic compound) containing precious metal is to be treated as an alloy of precious metal if any one precious metal constitutes as much as 2%, by weight, of  the alloy. Alloys of precious metal are to be classified according to the following rules:
+5. - For the purposes of this Chapter, any alloy (including a sintered mixture and an inter-metallic compound) containing precious metal is to be treated as an alloy of precious metal if any one precious metal constitutes as much as 2%, by weight, of the alloy. Alloys of precious metal are to be classified according to the following rules:
 
 (a) alloycontaining 2% or more, by weight, of platinum is to be treated as an alloy of platinum;
 
-(b) An alloy containing 2% or more, by weight, of gold but no platinum, or less than 2%, by weight, of platinum,  to be treated as an alloy of gold;
+(b) An alloy containing 2% or more, by weight, of gold but no platinum, or less than 2%, by weight, of platinum, to be treated as an alloy of gold;
 
 (c) Other alloys containing 2% or more, by weight, of silver are to be treated as alloys of silver.
 
-6        - Except where the context otherwise requires, any reference in the Nomenclature to precious metal or to any particular precious metal includes a reference to alloys treated as alloys of precious metal or of the particular metal in accordance with the rules in Note 5 above, but not to metal clad with precious metal or to base metal or non-metals plated with precious metal.
+6 - Except where the context otherwise requires, any reference in the Nomenclature to precious metal or to any particular precious metal includes a reference to alloys treated as alloys of precious metal or of the particular metal in accordance with the rules in Note 5 above, but not to metal clad with precious metal or to base metal or non-metals plated with precious metal.
 
 7. - Throughout the Nomenclature the expression “metal clad with precious metal” means material made with a base of metal upon one or more surfaces of which there is affixed by soldering, brazing, welding, hot-rolling or similar mechanical means a covering of precious metal. Except where the context otherwise requires, the expression also covers base metal inlaid with precious metal.
 
@@ -13572,7 +13572,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 II. - PRECIOUS METALS AND METALS CLAD WITH PRECIOUS METAL.
 
-71.06Silver (including silver plated with gold or platinum), unwrought or in semimanufactured  forms, or in powder form.
+71.06Silver (including silver plated with gold or platinum), unwrought or in semimanufactured forms, or in powder form.
 
 7106.1000.00-Powder……………………………….……..…. kg 5
 
@@ -13746,7 +13746,7 @@ In Chapters 73 to 76 and 78 to 82 (but not in heading 73.15) references to parts
 
 7. - Classification of composite articles:
 
-Except where the headings otherwise require, articles of base metal (including  articles of mixed materials treated as articles of base metal under the Interpretative Rules) containing two or more base metals are to be treated as articles of the base metal predominating by weight over each of the other metals.
+Except where the headings otherwise require, articles of base metal (including articles of mixed materials treated as articles of base metal under the Interpretative Rules) containing two or more base metals are to be treated as articles of the base metal predominating by weight over each of the other metals.
 
 For this purpose:
 
@@ -13760,7 +13760,7 @@ For this purpose:
 
 (a) Waste and scrap Metal waste and scrap from the manufacture or mechanical working of metals, and metal goods definitely not usable as such because of breakage, cutting-up, wear or other reasons.
 
-(b) Powders Products of which 90% or more by weight passes through a sieve having a mesh aperture of 1 mm. Chapter 72  Iron and steel  Notes.
+(b) Powders Products of which 90% or more by weight passes through a sieve having a mesh aperture of 1 mm. Chapter 72 Iron and steel Notes.
 
 1. - In this Chapter and, in the case of Notes (d), (e) and (f) throughout the Nomenclature, the following expressions have the meanings hereby assigned to them:
 
@@ -13838,11 +13838,11 @@ For this purpose:
 
 - coils of successively superimposed layers, or
 
-- straight lengths, which if of a thickness less than 4.75 mm are of a  width measuring at least ten times the thickness or if of a thickness of 4.75 mm or more are of a width which exceeds 150 mm and measures at least twice
+- straight lengths, which if of a thickness less than 4.75 mm are of a width measuring at least ten times the thickness or if of a thickness of 4.75 mm or more are of a width which exceeds 150 mm and measures at least twice
 
-thethickness. Flat-rolled products include those with patterns in relief derived  directly from rolling (for example,      grooves, ribs, chequers, tears, buttons, lozenges) and those which have been perforated, corrugated or polished, provided that they do not thereby assume the character of articles or products of other headings. Flat-rolled products of a shape other than rectangular or square of any size, are to be classified as products of a width of 600 mm or more, provided that they do not assume the character of articles or products of other headings.
+thethickness. Flat-rolled products include those with patterns in relief derived directly from rolling (for example, grooves, ribs, chequers, tears, buttons, lozenges) and those which have been perforated, corrugated or polished, provided that they do not thereby assume the character of articles or products of other headings. Flat-rolled products of a shape other than rectangular or square of any size, are to be classified as products of a width of 600 mm or more, provided that they do not assume the character of articles or products of other headings.
 
-(l) Bars and rods, hot-rolled, in irregularly wound coils Hot-rolled products in irregularly wound coils, which have a solid crosssection  (including squares), triangles or other convex polygons (including “flattened circles” and modified rectangles”, of which two opposite sides are convex arcs, the other two sides being straight, of equal length and parallel). These products may have indentations, ribs, grooves or other deformations produced during the rolling process (reinforcing bars and rods).
+(l) Bars and rods, hot-rolled, in irregularly wound coils Hot-rolled products in irregularly wound coils, which have a solid crosssection (including squares), triangles or other convex polygons (including “flattened circles” and modified rectangles”, of which two opposite sides are convex arcs, the other two sides being straight, of equal length and parallel). These products may have indentations, ribs, grooves or other deformations produced during the rolling process (reinforcing bars and rods).
 
 (m) Otherbars and rods Products which do not conform to any of the definitions at (ij), (k) or (l) above or to the definition of wire, which have a uniform solid cross-section along their whole length in the shape of circles, segments of circles, ovals, rectangles (including squares), triangles or other convex polygons (including “flattened circles” and “modified rectangles”, of which two opposite sides are convex arcs, the other two sides being straight, of equal length and parallel). These products may:
 
@@ -13856,7 +13856,7 @@ b. be twisted after rolling.
 
 (p) Hollow drill bars and rods Hollow bars and rods of any cross-section, suitable for drills, of which the greatest external dimension of the cross-section exceeds 15 mm but does not exceed 52 mm, and of which the greatest internal dimension does not exceed one half of the greatest external dimension. Hollow bars and rods of iron or steel not conforming to this definition are to be classified in heading 73.04.
 
-2. -    Ferrous metals clad with another ferrous metal are to be classified as products of the ferrous metal predominating by weight.
+2. - Ferrous metals clad with another ferrous metal are to be classified as products of the ferrous metal predominating by weight.
 
 3. - Iron or steel products obtained by electrolytic deposition, by pressure casting or by sintering are to be classified, according to their form, their composition and their appearance, in the headings of this Chapter appropriate to similar hot-rolled products.
 
@@ -14216,7 +14216,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 7216.4000.00- L or T sections, not further worked than hot-rolled, hot-drawn or extruded, of a height of 80mm or more ………………………………………. kg 20
 
-7216..5000.00- Other angles, shapes and sections, not further worked than hot-rolled, hot-drawn or extruded … kg  20
+7216..5000.00- Other angles, shapes and sections, not further worked than hot-rolled, hot-drawn or extruded … kg 20
 
 -Angles,shapes and sections, not further worked than cold-formed or coldfinished:
 
@@ -14430,13 +14430,13 @@ Chapter 73
 
 Articles of iron or steel Notes.
 
-1        - In this Chapter the expression “cast iron” applies to products obtained by casting in which iron predominates by weight over each of the other elements and which do not comply with the chemical composition of steel as defined in Note 1 (d) to Chapter 72.
+1 - In this Chapter the expression “cast iron” applies to products obtained by casting in which iron predominates by weight over each of the other elements and which do not comply with the chemical composition of steel as defined in Note 1 (d) to Chapter 72.
 
 2. - In this Chapter the word “wire” means hot or cold-formed products of any crosssectional shape, of which no cross-sectional dimension exceeds 16mm.
 
 HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
-73.01 Sheet piling of iron or steel, whether or not drilled, punched or made from  assembled elements; welded angles, shapes and sections, of iron or steel.
+73.01 Sheet piling of iron or steel, whether or not drilled, punched or made from assembled elements; welded angles, shapes and sections, of iron or steel.
 
 7301.1000.00-Sheet piling …………………….………….… kg 10
 
@@ -14822,29 +14822,29 @@ Metalcontaining at least 97.5% by weight of copper, provided that the content by
 
 TABLE - Other elements
 
-Element                          Limiting content % by weight
+Element Limiting content % by weight
 
-Ag Silver                                   0.25
+Ag Silver 0.25
 
-As Arsenic                                0.5
+As Arsenic 0.5
 
-Cd Cadmium                            1.3
+Cd Cadmium 1.3
 
-Cr Chromium                            1.4
+Cr Chromium 1.4
 
-MgMagnesium                         0.8
+MgMagnesium 0.8
 
-Pb Lead                                    1.5
+Pb Lead 1.5
 
-S Sulphur                                 0.7
+S Sulphur 0.7
 
-Sn Tin                                      0.8
+Sn Tin 0.8
 
-TeTellurium                             0.8
+TeTellurium 0.8
 
-Zn Zinc                                     1
+Zn Zinc 1
 
-ZrZirconium                             0.3
+ZrZirconium 0.3
 
 Other e lements*, each. 0.3
 
@@ -14900,7 +14900,7 @@ Productswith a rectangular (including square), equilateral triangular or regular
 
 Subheading Note.
 
-1. -    In this Chapter the following expressions have the meanings hereby assigned to them:
+1. - In this Chapter the following expressions have the meanings hereby assigned to them:
 
 (a). Copper-zinc base alloys (brasses)
 
@@ -15116,7 +15116,7 @@ Nickel and articles thereof
 
 Note.
 
-1. –    In this Chapter the following expressions have the meanings hereby assigned to them:
+1. – In this Chapter the following expressions have the meanings hereby assigned to them:
 
 (a.) Bars and rods
 
@@ -15142,11 +15142,11 @@ Heading 75.06 applies, inter alia, to plates, sheets, strip and foil with patter
 
 (e) Tubes and pipes
 
-Hollowproducts, coiled or not, which have a uniform cross-section with only one enclosed void along their whole length in the shape of circles, ovals, rectangles (including squares), equilateral wall thickness. Products with a rectangular (including square), equilateral triangular, or regular convex polygonal cross-section, which may have corners rounded along their whole length, are also to be considered as tubes and pipes provided the inner and outer cross-sections are concentric and have the same form and orientation. Tubes and  pipes of the foregoing cross-sections may be polished, coated, bent, threaded, drilled, waisted, expanded, cone-shaped or fitted with flanges, collars or rings.
+Hollowproducts, coiled or not, which have a uniform cross-section with only one enclosed void along their whole length in the shape of circles, ovals, rectangles (including squares), equilateral wall thickness. Products with a rectangular (including square), equilateral triangular, or regular convex polygonal cross-section, which may have corners rounded along their whole length, are also to be considered as tubes and pipes provided the inner and outer cross-sections are concentric and have the same form and orientation. Tubes and pipes of the foregoing cross-sections may be polished, coated, bent, threaded, drilled, waisted, expanded, cone-shaped or fitted with flanges, collars or rings.
 
 Subheading Notes.
 
-1. -    In this chapter the following expressions have the meanings hereby assigned to them:
+1. - In this chapter the following expressions have the meanings hereby assigned to them:
 
 (a) Nickel, not alloyed
 
@@ -15158,11 +15158,11 @@ Metalcontaining by weight at least 99 % of nickel plus cobalt, provided that :
 
 TABLE – Other elements
 
-Element                          Limiting content % by weight
+Element Limiting content % by weight
 
-Fe Iron                                     0.5
+Fe Iron 0.5
 
-O Oxygen                                 0.4
+O Oxygen 0.4
 
 Otherelements, each 0.3
 
@@ -15176,7 +15176,7 @@ Metallicsubstances in which nickel predominates by weight over each of the other
 
 (iii) the total content by weight of elements other than nickel plus cobalt exceeds 1 %.
 
-2 -     Notwithstanding the provisions of Chapter Note 1 (c), for the purposes of subheading 7508.10 the term “wire” applies only to products, whether or not in coils, of any cross-sectional shape, of which no cross-sectional dimension exceeds 6mm.
+2 - Notwithstanding the provisions of Chapter Note 1 (c), for the purposes of subheading 7508.10 the term “wire” applies only to products, whether or not in coils, of any cross-sectional shape, of which no cross-sectional dimension exceeds 6mm.
 
 HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
@@ -15270,7 +15270,7 @@ Hollowproducts, coiled or not, which have a uniform cross-section with only one 
 
 Subheading Notes.
 
-1. -    In this chapter the following expressions have the meanings hereby assigned to them:
+1. - In this chapter the following expressions have the meanings hereby assigned to them:
 
 (a) Aluminium, not alloyed
 
@@ -15294,7 +15294,7 @@ Metallicsubstances in which aluminium predominates by weight over each of the el
 
 (ii) the total content by weight of such other elements exceeds 1 %
 
-2. -    Notwithstanding the provisions of Chapter Note 1 (c), for the purposes of subheading
+2. - Notwithstanding the provisions of Chapter Note 1 (c), for the purposes of subheading
 
 716.91 the term “wire” applies only to products, whether or not in coils, of any cross - sectional shape, of which no cross-sectional dimension exceeds 6mm.
 
@@ -15448,7 +15448,7 @@ Lead and articles thereof
 
 Note.
 
-1. -    In this Chapter the following expressions have the meanings hereby assigned to them:
+1. - In this Chapter the following expressions have the meanings hereby assigned to them:
 
 (a) Bars and rods
 
@@ -15506,7 +15506,7 @@ Zinc and articles thereof
 
 Note.
 
-1. -    In this Chapter the following expressions have the meanings hereby assigned to them:
+1. - In this Chapter the following expressions have the meanings hereby assigned to them:
 
 (a) Bars and rods
 
@@ -15538,7 +15538,7 @@ Page 374
 
 Subheading Notes.
 
-1. -    In this chapter the following expressions have the meanings hereby assigned to them:
+1. - In this chapter the following expressions have the meanings hereby assigned to them:
 
 (a) Zinc, not alloyed
 
@@ -15586,7 +15586,7 @@ Tin and articles thereof
 
 Note.
 
-1. -    In this Chapter the following expressions have the meanings hereby assigned to them:
+1. - In this Chapter the following expressions have the meanings hereby assigned to them:
 
 (a) Bars and rods
 
@@ -15618,7 +15618,7 @@ Page 376 (including squares), equilateral triangles or regular convex polygons, 
 
 Subheading Note.
 
-1. -    In this chapter the following expressions have the meanings hereby assigned to them:
+1. - In this chapter the following expressions have the meanings hereby assigned to them:
 
 (a) Tin not alloyed
 
@@ -15626,11 +15626,11 @@ Metalcontaining by weight at least 99% of tin, provided that the content by weig
 
 TABLE – other elements
 
-Element                          Limiting content % by weight
+Element Limiting content % by weight
 
-Bi Bismuth                                         0.1
+Bi Bismuth 0.1
 
-Cu Coppers                                        0.4
+Cu Coppers 0.4
 
 (b) Tin alloys
 
@@ -15666,7 +15666,7 @@ Other base metals; cermets; article thereof
 
 Subheading Note.
 
-1. -    Note 1 to Chapter 74, defining “bars and rods”, “profiles”, “wire” and “plates, sheets, strip and foils” applies, mutatis mutandis, to this Chapter.
+1. - Note 1 to Chapter 74, defining “bars and rods”, “profiles”, “wire” and “plates, sheets, strip and foils” applies, mutatis mutandis, to this Chapter.
 
 HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
@@ -15820,7 +15820,7 @@ Tools,implements, cutlery, spoons and forks, of base metal; parts thereof of bas
 
 Notes.
 
-1. -    Apart from blow lamps, portable forges, grinding wheels with frameworks, manicure and pedicure sets, and goods of heading 82.09, this Chapter covers only articles with a blade, working edge, working surface or other working part of :
+1. - Apart from blow lamps, portable forges, grinding wheels with frameworks, manicure and pedicure sets, and goods of heading 82.09, this Chapter covers only articles with a blade, working edge, working surface or other working part of :
 
 (a) Base metal;
 
@@ -15830,11 +15830,11 @@ Notes.
 
 (c) Abrasive materials on a support of base metal, provided that the articles have cutting teeth, flutes, grooves, or the like, of base metal, which retain their identity and function after the application of the abrasive.
 
-2. -    Parts of base metal of the articles of this Chapter are to be classified with the articles of which they are parts, except parts separately specified as such and tool-holders for hand tools (heading 84.66). However, parts of general used as defined in Note 2 to Section XV are in all cases excluded from this Chapter.
+2. - Parts of base metal of the articles of this Chapter are to be classified with the articles of which they are parts, except parts separately specified as such and tool-holders for hand tools (heading 84.66). However, parts of general used as defined in Note 2 to Section XV are in all cases excluded from this Chapter.
 
 Heads,blades and cutting plates for electric shavers or electric hair clippers are to be classified in heading 85.10.
 
-3. -    Sets consisting of one or more knives of heading 82.11 and at least an equal number of articles of heading 82.15 are to be classified in heading 82.15.
+3. - Sets consisting of one or more knives of heading 82.11 and at least an equal number of articles of heading 82.15 are to be classified in heading 82.15.
 
 HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
@@ -16028,9 +16028,9 @@ Miscellaneousarticles of base metal
 
 Notes.
 
-1. -    For the purposes of this chapter, parts of base metal are to be classified with their parent articles. However, articles of iron or steel of heading 73. 12, 73.15, 73.17, 73.18 or 73.20, or similar articles of other base metal (Chapter 74 to 76 and 78 to 81) are not be taken as parts or articles of this Chapter.
+1. - For the purposes of this chapter, parts of base metal are to be classified with their parent articles. However, articles of iron or steel of heading 73. 12, 73.15, 73.17, 73.18 or 73.20, or similar articles of other base metal (Chapter 74 to 76 and 78 to 81) are not be taken as parts or articles of this Chapter.
 
-2. -    For the purposes of heading 83.02, the word “castors” means those having a diameter (including, where appropriate, tyres) not exceeding 75 mm, or those having a diameter (including, where appropriate, tyres) exceeding 75 mm provided that the width of the wheel or tyre fitted thereto is less than 30 mm.
+2. - For the purposes of heading 83.02, the word “castors” means those having a diameter (including, where appropriate, tyres) not exceeding 75 mm, or those having a diameter (including, where appropriate, tyres) exceeding 75 mm provided that the width of the wheel or tyre fitted thereto is less than 30 mm.
 
 HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
@@ -16146,11 +16146,11 @@ heading94.05 ………………………..……….. kg 20
 
 Section XVI
 
-MACHINERYAND MECHANICAL APPLIANCES; ELECTRICAL EQUIPMENT; PARTS THEREOF;  SOUND RECORDERS AND REPRODUCERS, TELEVISION IMAGE AND SOUND RECORDERS AND REPRODUCERS, AND PARTS AND ACCESSORIES OF SUCH ARTICLES
+MACHINERYAND MECHANICAL APPLIANCES; ELECTRICAL EQUIPMENT; PARTS THEREOF; SOUND RECORDERS AND REPRODUCERS, TELEVISION IMAGE AND SOUND RECORDERS AND REPRODUCERS, AND PARTS AND ACCESSORIES OF SUCH ARTICLES
 
 Notes.
 
-1. -    This Section does not cover :
+1. - This Section does not cover :
 
 (a) Transmission or conveyor belts or belting, of plastics of Chapter 39, or of vulcanised rubber (heading 40.10): or other articles of a kind used in machinery or mechanical or electrical appliances or for other technical uses, of vulcanised rubber other than hard rubber (heading 40.16);
 
@@ -16184,7 +16184,7 @@ Notes.
 
 (q) Typewriter or similar ribbons, whether or not on spools or in cartridges (classified according to their constituent material, or in heading 96.12 if inked or otherwise prepared for giving impressions).
 
-2. -    Subject to Note 1 of this section, Note 1 to Chapter 84 and to Note 1 to Chapter 85, parts of machines (not being parts of the articles of heading 84.84, 85.44, 85.45, 85.46 or 85.47) are to be classified according to the following rules:
+2. - Subject to Note 1 of this section, Note 1 to Chapter 84 and to Note 1 to Chapter 85, parts of machines (not being parts of the articles of heading 84.84, 85.44, 85.45, 85.46 or 85.47) are to be classified according to the following rules:
 
 (a) Parts which are goods included in any of the headings of Chapter 84 or 85 (other than headings 84.09, 84.31, 84.48, 84.66, 84.73, 84.85, 85.03, 85.22, 85.29, 85.38 and 85.48) are in all cases to be classified in their respective headings;
 
@@ -16192,11 +16192,11 @@ Notes.
 
 (c) All other parts are to be classified in heading 84.09, 84.31, 84.48, 84.66, 84.73, 85.03, 85.22, 85.29 or 85.38 as appropriate or, failing that, in heading 84.85 or 85.48.
 
-3. -    Unless the context otherwise requires, composite machines consisting of two or more machines fitted together to form a whole and other machines designed for the purpose of performing two or more complementary or alternative functions are to be classified as if consisting only of that component or as being that machine which performs the principal function.
+3. - Unless the context otherwise requires, composite machines consisting of two or more machines fitted together to form a whole and other machines designed for the purpose of performing two or more complementary or alternative functions are to be classified as if consisting only of that component or as being that machine which performs the principal function.
 
-4. -    Where a machine (including a combination of machines) consists of individual components (whether separate or interconnected by piping, by transmission devices, by electric cables or by other devices) intended to contribute together to a clearly defined function covered by one of the headings in Chapter 84 or Chapter 85, then the whole fails to be classified in the heading appropriate to that function.
+4. - Where a machine (including a combination of machines) consists of individual components (whether separate or interconnected by piping, by transmission devices, by electric cables or by other devices) intended to contribute together to a clearly defined function covered by one of the headings in Chapter 84 or Chapter 85, then the whole fails to be classified in the heading appropriate to that function.
 
-5. -    For the purposes of these Notes, the expression “machines” means any machine, machinery, plant, equipment, apparatus or appliance cited in the headings of Chapter 84 or 85.
+5. - For the purposes of these Notes, the expression “machines” means any machine, machinery, plant, equipment, apparatus or appliance cited in the headings of Chapter 84 or 85.
 
 Chapter 84
 
@@ -16204,7 +16204,7 @@ Nuclearreactors, boilers, machinery and mechanical appliances; parts thereof
 
 Notes.
 
-1. -    This chapter does not cover :
+1. - This chapter does not cover :
 
 (a) Millstones, grindstones or other articles of Chapter 68;
 
@@ -16218,7 +16218,7 @@ Notes.
 
 (f) Hand-operated mechanical floor sweepers, not motorised (heading 96.03).
 
-2. -    Subject to the operation of Note 3 to Section XVI, a machine or appliance which answers to a description in one or more of the headings 84.01 to 84.24 and at the same time to a description in one or other of the headings 84.25 to 84.80 is to be classified under the appropriate heading of the former group and not the latter.
+2. - Subject to the operation of Note 3 to Section XVI, a machine or appliance which answers to a description in one or more of the headings 84.01 to 84.24 and at the same time to a description in one or other of the headings 84.25 to 84.80 is to be classified under the appropriate heading of the former group and not the latter.
 
 Heading84.19 does not, however, cover:
 
@@ -16242,9 +16242,9 @@ Heading84.24 does not cover:
 
 Ink-jetprinting machines (heading 84.43 or 84.71)
 
-3. -    A machine-tool for working any material which answers to a description in heading 84.56 and at the same time to a description in heading 84.57, 84.58, 84.59, 84.60, 84.61, 84.64 or 84.65 is to be classified in heading 84.56.
+3. - A machine-tool for working any material which answers to a description in heading 84.56 and at the same time to a description in heading 84.57, 84.58, 84.59, 84.60, 84.61, 84.64 or 84.65 is to be classified in heading 84.56.
 
-4. -    Heading 84.57 applies only to machine-tools for working metal, other than lathes (including turning centres), which can carry out different types of machining operations either:
+4. - Heading 84.57 applies only to machine-tools for working metal, other than lathes (including turning centres), which can carry out different types of machining operations either:
 
 (a) by automatic tool change from a magazine or the like in conformity with a machining programme (machining centres).
 
@@ -16278,23 +16278,23 @@ or more other units; and
 
 (E) Machines performing a specific function other than data processing and incorporating or working in conjunction with an automatic data processing machine are to be classified in the headings appropriate to their respective functions or, failing that, in residual headings.
 
-6. -    Heading 84.82 applies, inter alia, to polished steel balls, the maximum and minimum diameters of which do not differ from the nominal diameter by more than 1 % or by more than 0.05mm, which ever is less.
+6. - Heading 84.82 applies, inter alia, to polished steel balls, the maximum and minimum diameters of which do not differ from the nominal diameter by more than 1 % or by more than 0.05mm, which ever is less.
 
 Other steel balls are to be classified in heading 73.26
 
-7. -    A machine which is used for more than one purpose is, for the purposes of classification, to be treated as if its principal purpose were its sole purpose.
+7. - A machine which is used for more than one purpose is, for the purposes of classification, to be treated as if its principal purpose were its sole purpose.
 
 Subject to Note 2 to this Chapter and Note 3 to Section XVI, a machine the principal purpose of which is not described in any heading or for which no one purpose is the principal purpose is, unless the context otherwise requires, to be classified in heading
 
 84.79.Heading 84.79 also covers machines for making rope or cable (for example, stranding, twisting or cabling machines) metal wire, textile yarn or any other material or from a combination of such materials.
 
-8. -    For the purposes of heading 84.70, the term “pocket-size” applies only to machines the dimensions of which do not exceed 170mm x 100mm x 45mm.
+8. - For the purposes of heading 84.70, the term “pocket-size” applies only to machines the dimensions of which do not exceed 170mm x 100mm x 45mm.
 
 Subheading Notes.
 
-1. -    For the purposes of subheading 8471.49, the term “systems” means automatic data processing machines whose units satisfy the conditions laid down in Note 5 (B) to Chapter 84 and which comprise at least a central processing unit, one input unit (for example, a keyboard or a scanner), and one output unit (for example, a visual display unit or a printer).
+1. - For the purposes of subheading 8471.49, the term “systems” means automatic data processing machines whose units satisfy the conditions laid down in Note 5 (B) to Chapter 84 and which comprise at least a central processing unit, one input unit (for example, a keyboard or a scanner), and one output unit (for example, a visual display unit or a printer).
 
-2. -    Subheading 8482.40 applies only to bearings with cylindrical rollers of a uniform diameter not exceeding 5 mm and having a length which is t least three times the diameter. The ends of the rollers may be rounded.
+2. - Subheading 8482.40 applies only to bearings with cylindrical rollers of a uniform diameter not exceeding 5 mm and having a length which is t least three times the diameter. The ends of the rollers may be rounded.
 
 HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
@@ -17048,7 +17048,7 @@ leguminousvegetables …………… u 0
 
 84.39Machinery for making pulp of fibrous cellulosic material or for making or finishing paper or paperboard.
 
-8439.1000.00-Machinery for making pulp of fibrous cellulosic  material …………………………………………... u 0
+8439.1000.00-Machinery for making pulp of fibrous cellulosic material …………………………………………... u 0
 
 8439.2000.00-Machinery for making paper or paperboard …… u 0
 
@@ -17658,7 +17658,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 84.75Machines for assembling electric or electronic lamps, tubes or valves or flashbulbs, in glass envelopes; machines for manufacturing or hot working glass or glassware.
 
-8475.1000.00-Machines for assembling electric or electronic lamps, tubes or valves or flashbulbs, in glass envelopes  ………………………………………. kg 0
+8475.1000.00-Machines for assembling electric or electronic lamps, tubes or valves or flashbulbs, in glass envelopes ………………………………………. kg 0
 
 -Machinesfor manufacturing or hot working glass or glassware :
 
@@ -17838,7 +17838,7 @@ Electricalmachinery and equipment and parts thereof; sound recorders and reprodu
 
 Notes.
 
-1. -    This Chapter does not cover:
+1. - This Chapter does not cover:
 
 (a) Electrically warmed blankets, bed pads, foot-muffs or the like; electrically warmed clothing, footwear or ear pads or other electrically warmed articles worn on or about the person;
 
@@ -17846,9 +17846,9 @@ Notes.
 
 (c) Electrically heated furniture of Chapter 94
 
-2. -    Headings 85.01 to 85.04 do not apply to goods described in heading 85.11, 85.12, 85.40, 85.41 or 85.42. However, metal tank mercury arc rectifiers remain classified in heading No. 85.04.
+2. - Headings 85.01 to 85.04 do not apply to goods described in heading 85.11, 85.12, 85.40, 85.41 or 85.42. However, metal tank mercury arc rectifiers remain classified in heading No. 85.04.
 
-3. -    Heading 85.09 covers only the following electro-mechanical machines of the kind commonly used for domestic purposes:
+3. - Heading 85.09 covers only the following electro-mechanical machines of the kind commonly used for domestic purposes:
 
 (a) Vacuum cleaners, including dry and wet vacuum cleaners’ floor polishers, food grinders and mixers , and fruit or vegetable juice extractors, of any weight;
 
@@ -17856,13 +17856,13 @@ Notes.
 
 The heading does not, however, apply to fans or ventilating or recycling hoods incorporating a fan, whether or not fitted with filters (heading 84.14), centrifugal clothesdryers (heading 84.21), dish washing machines (heading 84.22), household washing machines (heading 84.50), roller or other ironing machines (heading 84.20 or 84.51), sewing machines (heading 84.52), electric scissors (heading 84.67) or to electrothermic appliances (heading 85.16).
 
-4. -    For the purposes of heading 85.34 “printed circuits” are circuits obtained by forming on an insulating base, by any printing process (for example, embossing, plating-up, etching) or by “film circuit” technique, conductor elements, contacts or other printed components (for example, inductances, resistors, capacitors) alone or interconnected according to a preestablished pattern, other than elements which can produce, rectify, modulate or amplify an electrical signal (for example, semiconductor elements).
+4. - For the purposes of heading 85.34 “printed circuits” are circuits obtained by forming on an insulating base, by any printing process (for example, embossing, plating-up, etching) or by “film circuit” technique, conductor elements, contacts or other printed components (for example, inductances, resistors, capacitors) alone or interconnected according to a preestablished pattern, other than elements which can produce, rectify, modulate or amplify an electrical signal (for example, semiconductor elements).
 
 The expression “printed circuits” not cover circuits combined with elements other than those obtain during the printing process, nor does it cover individual, discrete resistors, capacitors or inductances. Printed circuits may, however, be fitted with non-printed connecting elements.
 
 Thin-orthick-film circuits comprising passive and active elements obtained duringnthe same technological process are to be classified in heading 85.42.
 
-5. -    For the purposes of headings 85.41 and 85.42:
+5. - For the purposes of headings 85.41 and 85.42:
 
 (A) “Diodes, transistors and similar semiconductor devices” are semiconductor devices the operation of which depends on variations in resistively on the application of an electric field;
 
@@ -17878,17 +17878,17 @@ Thesecircuits may also include discrete components;
 
 For the classification of the articles defined in this Note, headings 85.41 and 85.42 shall take precedence over any other heading in the Nomenclature which might cover them by reference to, in particular, their function.
 
-6.-     Records, tapes and other media of heading 85.23 or 85.24 remain classified in those heading when presented with the apparatus for which they are intended.
+6.- Records, tapes and other media of heading 85.23 or 85.24 remain classified in those heading when presented with the apparatus for which they are intended.
 
 This Note does not apply to such media when they are presented with articles other than the apparatus for which they are intended.
 
-7. -    For the purposes of heading 85.48, “spent primary cells, spent primary batteries and spent electric accumulators” are those which are neither usable as such because of breakage,cutting-up, wear or other reasons, nor capable of being recharged.
+7. - For the purposes of heading 85.48, “spent primary cells, spent primary batteries and spent electric accumulators” are those which are neither usable as such because of breakage,cutting-up, wear or other reasons, nor capable of being recharged.
 
 Subheading Notes.
 
-1. -    Subheadings 8519.92 and 8527.12 cover only cassette-players with built-inamplifier, without built-in loudspeaker, capable of operating without an external source of electric power and the dimensions of which do not exceed 170mm x 100mm x 45 mm.
+1. - Subheadings 8519.92 and 8527.12 cover only cassette-players with built-inamplifier, without built-in loudspeaker, capable of operating without an external source of electric power and the dimensions of which do not exceed 170mm x 100mm x 45 mm.
 
-2. -    For the purposes of subheading 8542.10, the term “smart cards” means cards which have embedded in them an electronic integrated circuit (microprocessor) of any type in the form of a chip and which may or may not have a magnetic stripe.
+2. - For the purposes of subheading 8542.10, the term “smart cards” means cards which have embedded in them an electronic integrated circuit (microprocessor) of any type in the form of a chip and which may or may not have a magnetic stripe.
 
 HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
@@ -18004,7 +18004,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 --Having a power handling capacity exceeding 500 kVA:
 
-8504.3400.35--- Having a power handling capacity exceeding 500 kVA but  not exceeding 650kVA………………………………………. u 5
+8504.3400.35--- Having a power handling capacity exceeding 500 kVA but not exceeding 650kVA………………………………………. u 5
 
 8504.3400.39--- Having a power handling capacity exceeding 650kVA … u0
 
@@ -18398,7 +18398,7 @@ HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
 8527.1900.00-- Other ……………………………..…..……………. u 20
 
--Radio-broadcastreceivers capable of operating without an external source ofpower, including apparatus capable of  receiving also radio-telephony or radiotelegraphy:
+-Radio-broadcastreceivers capable of operating without an external source ofpower, including apparatus capable of receiving also radio-telephony or radiotelegraphy:
 
 8527.2100.00--Combined with sound recording or reproducing apparatus …………………......………………………… u 20
 
@@ -18764,9 +18764,9 @@ EQUIPMENT
 
 Notes.
 
-1. -    This Section does not cover articles of heading 95.01, 95.03 or 95.08, or bobsleighs, toboggans or the like of heading 95.06.
+1. - This Section does not cover articles of heading 95.01, 95.03 or 95.08, or bobsleighs, toboggans or the like of heading 95.06.
 
-2. -    The expressions “parts” and “parts and accessories” do not apply to the following articles, whether or not they are identifiable as for the goods of this Section:
+2. - The expressions “parts” and “parts and accessories” do not apply to the following articles, whether or not they are identifiable as for the goods of this Section:
 
 (a) Joints, washers or the like of any material (classified according to their constituent material or in heading 84.84) or other articles of vulcanized rubber other than hard rubber (heading 40.16);
 
@@ -18790,9 +18790,9 @@ Notes.
 
 (l) Brushes of a kind used as parts of vehicles (heading 96.03).
 
-3. -    References in Chapters 86 to 88 to “parts” or “accessories” do not apply to parts or accessories which are not suitable for use solely or principally with the articles of those Chapters. A part or accessory which answers to a description in two or more of the headings of those Chapters is to be classified under that heading which corresponds to the principal use of that part or accessory.
+3. - References in Chapters 86 to 88 to “parts” or “accessories” do not apply to parts or accessories which are not suitable for use solely or principally with the articles of those Chapters. A part or accessory which answers to a description in two or more of the headings of those Chapters is to be classified under that heading which corresponds to the principal use of that part or accessory.
 
-4. -    For the purposes of this Section:
+4. - For the purposes of this Section:
 
 (a) Vehicles specially constructed to travel on both road and rail are classified under the appropriate heading of Chapter 87;
 
@@ -18800,7 +18800,7 @@ Notes.
 
 (c) Aircraft specially constructed so that they can also be used as road vehicles are classified under the appropriate heading of Chapter 88.
 
-5. -    Air-cushion vehicles are to be classified within this Section with the vehicles to which they are most akin as follows :
+5. - Air-cushion vehicles are to be classified within this Section with the vehicles to which they are most akin as follows :
 
 (a) In Chapter 86 if designed to travel on a guide-tract (hovertrains);
 
@@ -18814,7 +18814,7 @@ Railway or tramway locomotives, rolling-stock and parts thereof; railway or tram
 
 Notes.
 
-1. -    This Chapter does not cover:
+1. - This Chapter does not cover:
 
 (a) Railway or tramway sleepers of wood or of concrete, or concrete guide-track sections for hovertrains (heading 44.06 or 68.10);
 
@@ -18822,7 +18822,7 @@ Notes.
 
 (c) Electrical signalling, safety or traffic control equipment of heading 85.30.
 
-2. -    Heading 86.07 applies, inter alia, to:
+2. - Heading 86.07 applies, inter alia, to:
 
 (a) Axles, wheels, wheel sets (running gear), metal tyres, hoops and hubs and other parts of wheels;
 
@@ -18834,7 +18834,7 @@ Notes.
 
 (e) Coachwork.
 
-3. -    Subject to the provisions of Note 1 above, heading 86.08 applies, inter alia, to:
+3. - Subject to the provisions of Note 1 above, heading 86.08 applies, inter alia, to:
 
 (a) Assembled track, turntables, platform buffers, loading gauges;
 
@@ -19334,7 +19334,7 @@ Optical,photographic, cinematographic, measuring, checking, precision, medical o
 
 Notes.
 
-1. -    This Chapter does not cover:
+1. - This Chapter does not cover:
 
 (a) Articles of a kind used in machines, appliances or for other technical uses, of vulcanized rubber other than hard rubber (heading 40.16), of leather or of composition leather (heading 42.04) or of textile material (heading 59.11);
 
@@ -19360,7 +19360,7 @@ Notes.
 
 (m) Spools,reels or similar supports (which are to be classified according to their constituent material, for example, in heading 39.23 or Section XV).
 
-2. -    Subject to Note 1 above, parts and accessories for machines, apparatus, instruments or articles of this Chapter are to be classified according to the following rules:
+2. - Subject to Note 1 above, parts and accessories for machines, apparatus, instruments or articles of this Chapter are to be classified according to the following rules:
 
 (a) Parts and accessories which are goods included in any of the headings of this Chapter or of Chapter 84, 85 or 91 (other than heading 84.85, 85.48 or 90.33) are in all cases to be classified in their respective headings;
 
@@ -19368,19 +19368,19 @@ Notes.
 
 (c) All other parts and accessories are to be classified in heading 90.33.
 
-3. -    The provisions of Note 4 to Section XVI apply also to this Chapter.
+3. - The provisions of Note 4 to Section XVI apply also to this Chapter.
 
-4. -    Heading 90.05 does not apply to telescopic sights for fitting to arms, periscopic telescopes for fitting to submarines or tanks, or to telescopes for machines, appliances, instruments or apparatus of this Chapter or Section XVI; such telescopic sights and telescopes are to be classified in heading 90.13.
+4. - Heading 90.05 does not apply to telescopic sights for fitting to arms, periscopic telescopes for fitting to submarines or tanks, or to telescopes for machines, appliances, instruments or apparatus of this Chapter or Section XVI; such telescopic sights and telescopes are to be classified in heading 90.13.
 
-5. -    Measuring or checking optical instruments, appliances or machines which, but for this Note, could be classified both in heading 90.13 and in heading 90.31 are to be classified in heading 90.31.
+5. - Measuring or checking optical instruments, appliances or machines which, but for this Note, could be classified both in heading 90.13 and in heading 90.31 are to be classified in heading 90.31.
 
-6. -    For the purposes of heading 90.21, the expression “orthopedic appliances” means appliances for:
+6. - For the purposes of heading 90.21, the expression “orthopedic appliances” means appliances for:
 
 - Preventing or correcting bodily deformities; or
 
 - Supporting or holding parts of the body following an illness, operation or injury. Orthopedic appliances include footwear and special insoles, designed to correct orthopedic conditions, provided that they are either (1) made to measure or (2) mass-produced, presented singly and not in pairs and designed to fit either foot equally.
 
-7. -    Heading 90.32 applies only to:
+7. - Heading 90.32 applies only to:
 
 (a) Instruments and apparatus for automatically controlling the flow, level, pressure or other variables of liquids or gases, or for automatically controlling temperature, whether or not their operation depends on an electrical phenomenon which varies according to the factor to be automatically controlled, which are designed to bring this factor to, and maintain it at, a desired value, stabilished against disturbances, by constantly or periodically measuring its actual value; and
 
@@ -19932,11 +19932,11 @@ Notes.
 
 (g) Articles of Chapter 85, not yet assembled together or with other components into watch or clock movements or into articles suitable for use solely or principally as parts of such movements (Chapter 85).
 
-2. -    Heading 91.01 covers only watches with case wholly of precious metal or of metal clad with precious metal, or of the same materials combined with natural or cultured pearls, or precious or semi-precious stones (natural, synthetic or reconstructed) of headings 71.01 to 71.04. Watches with case of base metal inlaid with precious metal fall in heading 91.02.
+2. - Heading 91.01 covers only watches with case wholly of precious metal or of metal clad with precious metal, or of the same materials combined with natural or cultured pearls, or precious or semi-precious stones (natural, synthetic or reconstructed) of headings 71.01 to 71.04. Watches with case of base metal inlaid with precious metal fall in heading 91.02.
 
-3. -    For the purposes of this Chapter, the expression “watch movements” means devices regulated by a balance-wheel and hairspring, quartz crystal or any other system capable of determining intervals of time, with a display or a system to which a mechanical display can be incorporated. Such watch movements shall not exceed 12mm in thickness and 50mm in width, length or diameter.
+3. - For the purposes of this Chapter, the expression “watch movements” means devices regulated by a balance-wheel and hairspring, quartz crystal or any other system capable of determining intervals of time, with a display or a system to which a mechanical display can be incorporated. Such watch movements shall not exceed 12mm in thickness and 50mm in width, length or diameter.
 
-4. -    Except as provided in Note 1, movements and other parts suitable for use both in clocks or watches and in other articles (for example, precision instruments) are to be classified in this Chapter.
+4. - Except as provided in Note 1, movements and other parts suitable for use both in clocks or watches and in other articles (for example, precision instruments) are to be classified in this Chapter.
 
 HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
@@ -20110,7 +20110,7 @@ Musicalinstruments; parts and accessories of such articles
 
 Notes.
 
-1. -    This Chapter does not cover :
+1. - This Chapter does not cover :
 
 (a) Parts of general use, as defined in Note 2 to Section XV, of base metal (Section XV), or similar goods of plastics (Chapter 39);
 
@@ -20122,7 +20122,7 @@ Notes.
 
 (e) Collectors’ pieces or antiques (heading 97.05 or 97.06).
 
-2. -    Bows and sticks and similar devices used in playing the musical instruments of heading 92.02 or 92.06 presented with such instruments in numbers normal thereto and clearly intended for use therewith, are to be classified in the same heading as the relative instruments.
+2. - Bows and sticks and similar devices used in playing the musical instruments of heading 92.02 or 92.06 presented with such instruments in numbers normal thereto and clearly intended for use therewith, are to be classified in the same heading as the relative instruments.
 
 Cards,discs and rolls of heading 92.09 presented with an instrument are to be treated as separate articles and not as forming a part of such instrument.
 
@@ -20202,7 +20202,7 @@ Arms and ammunition; parts and accessories thereof
 
 Notes.
 
-1. -    This Chapter does not cover :
+1. - This Chapter does not cover :
 
 (a) Goods of Chapter 36 (for example, percussion caps, detonators, signaling flares);
 
@@ -20216,7 +20216,7 @@ Notes.
 
 (f) Collectors’ pieces or antiques (heading 97.05 or 97.06).
 
-2. -    In heading 93.06, the reference to “parts thereof” does not include radio or radar apparatus of heading 85.26
+2. - In heading 93.06, the reference to “parts thereof” does not include radio or radar apparatus of heading 85.26
 
 HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
@@ -20290,7 +20290,7 @@ Furniture;bedding, mattresses, mattress supports, cushions and similar stuffed f
 
 Notes.
 
-1. -    This Chapter does not cover :
+1. - This Chapter does not cover :
 
 (a) Pneumatic or water mattresses, pillows or cushions, of Chapter 39, 40 or 63;
 
@@ -20314,7 +20314,7 @@ Notes.
 
 (l) Toy furniture or toy lamps or lighting fittings (heading 95.03), billiard tables or other furniture specially constructed for games (heading 95.04), furniture for conjuring tricks or decorations (other than electric garlands) such as Chinese lanterns (heading 95.05).
 
-2. -    The articles (other than parts) referred to in heading 94.01 to 94.03 are to be classified in those headings only if they are designed for placing on the floor or ground.
+2. - The articles (other than parts) referred to in heading 94.01 to 94.03 are to be classified in those headings only if they are designed for placing on the floor or ground.
 
 Thefollowing are, however, to be classified in the above-mentioned headings even if they are designed to be hung, to be fixed to the wall or to stand one on the other :
 
@@ -20326,7 +20326,7 @@ Thefollowing are, however, to be classified in the above-mentioned headings even
 
 (b) Goods described in heading 94.04, presented separately, are not to be classified in heading 94.01, 94.02 94.03 as parts of goods.
 
-4. -    For the purposes of heading 94.06, the expression “prefabricated buildings” means buildings which are finished in the factory or put up as elements, presented together, to be assembled on site, such as housing or worksite accommodation, offices, schools, shops, sheds, garages or similar buildings.
+4. - For the purposes of heading 94.06, the expression “prefabricated buildings” means buildings which are finished in the factory or put up as elements, presented together, to be assembled on site, such as housing or worksite accommodation, offices, schools, shops, sheds, garages or similar buildings.
 
 HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
@@ -20442,7 +20442,7 @@ Toys, games and sports requisites; parts and accessories thereof
 
 Notes.
 
-1. -    This Chapter does not cover:
+1. - This Chapter does not cover:
 
 (a) Christmas tree candles (heading 34.06);
 
@@ -20484,11 +20484,11 @@ Notes.
 
 (u) Racket strings, tents or other camping goods, or gloves, mittens and mitts (classified according to their constituent material).
 
-2. -    This Chapter includes articles in which natural or cultured pearls, precious or semiprecious stones (natural, synthetic or reconstructed), precious metal or metal clad with precious metal constitute only minor constituents.
+2. - This Chapter includes articles in which natural or cultured pearls, precious or semiprecious stones (natural, synthetic or reconstructed), precious metal or metal clad with precious metal constitute only minor constituents.
 
-3. -    Subject to Note 1 above, parts and accessories which are suitable for use solely or principally with articles of this Chapter are to be classified with those articles.
+3. - Subject to Note 1 above, parts and accessories which are suitable for use solely or principally with articles of this Chapter are to be classified with those articles.
 
-4. -    Heading 95.03 does not cover articles which, on account of their design, shape or constituent material, are identifiable as intended exclusively for animals, e.g. “pet toys” (classification in their own appropriate heading).
+4. - Heading 95.03 does not cover articles which, on account of their design, shape or constituent material, are identifiable as intended exclusively for animals, e.g. “pet toys” (classification in their own appropriate heading).
 
 HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
@@ -20622,7 +20622,7 @@ Miscellaneousmanufactured articles
 
 Notes.
 
-1. -    This Chapter does not cover :
+1. - This Chapter does not cover :
 
 (a) Pencils for cosmetic or toilet uses (Chapter 33);
 
@@ -20648,15 +20648,15 @@ Notes.
 
 (m) Works of art, collectors’ pieces or antiques (Chapter 97).
 
-2. -    In heading 96.02 the expression “vegetable or mineral carving material” means :
+2. - In heading 96.02 the expression “vegetable or mineral carving material” means :
 
 (a) Hard seeds, pips, hulls and nuts and similar vegetable materials of a kind used for carving (for example, corozo and dom);
 
 (b) Amber, meerschaum, agglomerated amber and agglomerated meerschaum, jet and mineral substitutes for jet.
 
-3. -    In heading 96.03 the expression “prepared knots and tufts for broom or brush making” applies only to unmounted knots and tufts of animal hair, vegetable fibre or other material, which are ready for incorporation without divisions in brooms or brushes, or which require only such further minor processes as trimming to shape at the top, to render them ready for such incorporation.
+3. - In heading 96.03 the expression “prepared knots and tufts for broom or brush making” applies only to unmounted knots and tufts of animal hair, vegetable fibre or other material, which are ready for incorporation without divisions in brooms or brushes, or which require only such further minor processes as trimming to shape at the top, to render them ready for such incorporation.
 
-4. -    Articles of this Chapter, other than those of headings 96.01 to 96.06 or 96.15, remain classified in the Chapter whether or not composed wholly or partly of precious metal or metal clad with precious metal, of natural or cultured pearls, or precious or semiprecious stones (natural, synthetic or reconstructed). However, headings 96.01 to 96.06 and 96.15 include articles in which natural or cultured pearls, precious or semi-precious stones (natural, synthetic or reconstructed), precious metal or metal clad with precious metal constitute only minor constituents.
+4. - Articles of this Chapter, other than those of headings 96.01 to 96.06 or 96.15, remain classified in the Chapter whether or not composed wholly or partly of precious metal or metal clad with precious metal, of natural or cultured pearls, or precious or semiprecious stones (natural, synthetic or reconstructed). However, headings 96.01 to 96.06 and 96.15 include articles in which natural or cultured pearls, precious or semi-precious stones (natural, synthetic or reconstructed), precious metal or metal clad with precious metal constitute only minor constituents.
 
 HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
@@ -20808,7 +20808,7 @@ Works of art, collectors’ pieces and antiques
 
 Notes.
 
-1. -    This Chapter does not cover
+1. - This Chapter does not cover
 
 (a) Unused postage or revenue stamps, postal stationery (stamped paper) or the like, of heading 49.07;
 
@@ -20816,15 +20816,15 @@ Notes.
 
 (c) Pearls, natural or cultured, or precious or semi-precious stones (heading 71.01 to 71.03).
 
-2. -    For the purposes of heading 97.02, the expression “original engravings, prints and lithographs” means impressions produced directly, in black and white or in colour, of one or of several plates wholly executed by hand by the artist, irrespective of the process or of the material employed by him, but not including any mechanical or photomechanical process.
+2. - For the purposes of heading 97.02, the expression “original engravings, prints and lithographs” means impressions produced directly, in black and white or in colour, of one or of several plates wholly executed by hand by the artist, irrespective of the process or of the material employed by him, but not including any mechanical or photomechanical process.
 
-3. -    Heading 97.03 does not apply to mass-produced reproductions or works of conventional craftsmanship of a commercial character, even if these articles are designed or created by artists.
+3. - Heading 97.03 does not apply to mass-produced reproductions or works of conventional craftsmanship of a commercial character, even if these articles are designed or created by artists.
 
 4. (a) Subject to Note 1 to 3 above, articles of this Chapter are to be classified in this Chapter and not in any other Chapter of the Nomenclature.
 
 (b) Heading 97.06 does not apply to articles of the preceding headings of this Chapter.
 
-5. -    Frames around paintings, drawings, pastels, collages or similar decorative plaques, engravings, prints of lithographs are to be classified with those articles, provided they are of a kind and of a value normal to those articles. Frames which are not of a kind or of a value normal to the articles referred to in this Note are to be classified separately.
+5. - Frames around paintings, drawings, pastels, collages or similar decorative plaques, engravings, prints of lithographs are to be classified with those articles, provided they are of a kind and of a value normal to those articles. Frames which are not of a kind or of a value normal to the articles referred to in this Note are to be classified separately.
 
 HEADING/H.S. CODE DESCRIPTION SU NG DUTY RATE
 
@@ -21012,59 +21012,59 @@ The revised import prohibition list (Trade) and other Fiscal Policy Measures are
 
 20. Medicaments falling under Headings 3003 & 3004 as indicated below:
 
-[a]     Paracetamol tablets and Syrups
+[a] Paracetamol tablets and Syrups
 
-[b]     Cotrimoxazole tablets and Syrups
+[b] Cotrimoxazole tablets and Syrups
 
-[c]     Metronidazole tablets and Syrups
+[c] Metronidazole tablets and Syrups
 
-[d]     Chroloroquine tablets and Syrups
+[d] Chroloroquine tablets and Syrups
 
-[e]     Haematinic formulations:
+[e] Haematinic formulations:
 
-[i]      Ferrous sulphate and ferrous gluconate tablets
+[i] Ferrous sulphate and ferrous gluconate tablets
 
-[ii]     Folic acid tablets
+[ii] Folic acid tablets
 
-[iii]    Vitamin B Complex tablets [except modified release formulations]
+[iii] Vitamin B Complex tablets [except modified release formulations]
 
-[f]      Multivatamin tablets, capsules and syrups [except special formulations]
+[f] Multivatamin tablets, capsules and syrups [except special formulations]
 
-[g]     Aspirin tablets [except modified release formulations and soluble aspirin]
+[g] Aspirin tablets [except modified release formulations and soluble aspirin]
 
-[h]     Magnesium trisilicate tablets and suspensions
+[h] Magnesium trisilicate tablets and suspensions
 
-[i]      Piperazine tablets and syrups
+[i] Piperazine tablets and syrups
 
-[j]      Levamisole tablets and syrups
+[j] Levamisole tablets and syrups
 
-[k]     Clotrimazole cream
+[k] Clotrimazole cream
 
-[l]      Ampicillin/Cloxacillin combination capsules
+[l] Ampicillin/Cloxacillin combination capsules
 
-[m]    Ointments – penicillin/gentamycin
+[m] Ointments – penicillin/gentamycin
 
-[n]     Pyrantel pamoate tablets and syrups
+[n] Pyrantel pamoate tablets and syrups
 
-[o]     Intravenous Fluids (Dextrose, Normal Saline etc]
+[o] Intravenous Fluids (Dextrose, Normal Saline etc]
 
 21. Pharmaceutical, drugs/Regulated products – H.S. Codes 3001.1000- 3006.6000 imported through all land borders and some Air and sea ports except:
 
-[I]      Apapa Area 1 Port, Lagos
+[I] Apapa Area 1 Port, Lagos
 
-[ii]     Calabar Port
+[ii] Calabar Port
 
-[iii]    Port Harcourt 1 Port
+[iii] Port Harcourt 1 Port
 
-[iv]    Murtala Mohammed Int. Airport, Lagos
+[iv] Murtala Mohammed Int. Airport, Lagos
 
-[v]     Mallam Aminu Kano Int. Airport, Kano
+[v] Mallam Aminu Kano Int. Airport, Kano
 
-[vi]    Port Harcourt Airport, Port Harcourt
+[vi] Port Harcourt Airport, Port Harcourt
 
-[vii]   Nnamdi Azikiwe Airport, Abuja
+[vii] Nnamdi Azikiwe Airport, Abuja
 
-22      Waste Pharmaceuticals H. S. Code 3006.8000
+22 Waste Pharmaceuticals H. S. Code 3006.8000
 
 23. Toothpastes of all kinds – H.S. Code 3306.1000
 
@@ -21080,7 +21080,7 @@ The revised import prohibition list (Trade) and other Fiscal Policy Measures are
 
 29. Corrugated Paper and Paper Boards – H.S. Code 4808.1000, all forms of paper cartons, boxes and cases – H.S. Code 4819.1000 – 4819.2000.
 
-30      Envelopes – H. S. Code 4817.1000, Diaries – H.S. Code 4820.1000, Greeting Cards – H.S. Code 4909.0000 and Calendars – H.S. Code 4910.0000.
+30 Envelopes – H. S. Code 4817.1000, Diaries – H.S. Code 4820.1000, Greeting Cards – H.S. Code 4909.0000 and Calendars – H.S. Code 4910.0000.
 
 31. Toilet paper, cleansing or facial tissues, towel and similar sanitary articles – H.S. Code 4818.1000 – 4818.9000 & 5601.1000 –5601.3000.
 
@@ -21088,63 +21088,63 @@ The revised import prohibition list (Trade) and other Fiscal Policy Measures are
 
 33. Textile Fabrics of all types and articles thereof and yarn chapters 50-63 but excluding:
 
-[a]     Nylon tyre cord – H.S. Code 5902.1000 –5902.9000
+[a] Nylon tyre cord – H.S. Code 5902.1000 –5902.9000
 
-[b]     Multifilament Nylon Chafer fabrics and tracing cloth – H.S. Code 5111.2000; 5112.2000 and 5901.9000.
+[b] Multifilament Nylon Chafer fabrics and tracing cloth – H.S. Code 5111.2000; 5112.2000 and 5901.9000.
 
-[c]     Textile fabrics, coated, impregnated, laminated or covered with plastics for Industrial use – H.S. Code 5903.1000 – 5903.9000
+[c] Textile fabrics, coated, impregnated, laminated or covered with plastics for Industrial use – H.S. Code 5903.1000 – 5903.9000
 
-[d]     Narrow fabrics – H. S. Code 5806.1000 – 5806.4000
+[d] Narrow fabrics – H. S. Code 5806.1000 – 5806.4000
 
-[e]     Trimmings – H.S. Code 5808.1000 – 5808.9000, 6002.1000- 6002.9900 and made-up Lining articles i.e. garments accessories and parts – H.S. Code 6117.8000-9000 & 6217.1000-9000.
+[e] Trimmings – H.S. Code 5808.1000 – 5808.9000, 6002.1000- 6002.9900 and made-up Lining articles i.e. garments accessories and parts – H.S. Code 6117.8000-9000 & 6217.1000-9000.
 
-[f]      Made-up Fishing Nets – H.S. Code 5608.1100 (For one year from April 6, 2005 only)
+[f] Made-up Fishing Nets – H.S. Code 5608.1100 (For one year from April 6, 2005 only)
 
-[g]     Mosquito Nets - H.S. Code 5608.1900 and 6304.9100 – 6304.9900; Textile Netting fabrics H.S. Code 5804.1000(For one year from April 6, 2005 only).
+[g] Mosquito Nets - H.S. Code 5608.1900 and 6304.9100 – 6304.9900; Textile Netting fabrics H.S. Code 5804.1000(For one year from April 6, 2005 only).
 
-[h]     Gloves for industrial use H.S. Code 6116.1000 – 6116.9900.
+[h] Gloves for industrial use H.S. Code 6116.1000 – 6116.9900.
 
-[I]      Canvas Fabrics for Manufacture of fan Belts – H. S. Code 5907.0000.
+[I] Canvas Fabrics for Manufacture of fan Belts – H. S. Code 5907.0000.
 
-[j]      Moulding cups Lycra – H. S. Code 6212.9000.
+[j] Moulding cups Lycra – H. S. Code 6212.9000.
 
-[k]     Elastic Bands - H.S. Code 5604.1000 – 5604.9000.
+[k] Elastic Bands - H.S. Code 5604.1000 – 5604.9000.
 
-[l]      Motifs – H.S. Code 5810.1000 – 5810.9900.
+[l] Motifs – H.S. Code 5810.1000 – 5810.9900.
 
-[m]    Textile products and articles for technical use including linoleum – H.S. Code 5904.1000, 5911.1000 – 5911.9000
+[m] Textile products and articles for technical use including linoleum – H.S. Code 5904.1000, 5911.1000 – 5911.9000
 
-[n]     Transmission or Conveyor Belt or belting of textile materials H.S. Code 5910.0000
+[n] Transmission or Conveyor Belt or belting of textile materials H.S. Code 5910.0000
 
-[o]     Polypropylene primary and secondary carpet backing materials – H.S. Code 5407.2000 and 5803.9000.
+[o] Polypropylene primary and secondary carpet backing materials – H.S. Code 5407.2000 and 5803.9000.
 
-[p]     Fibre rope, Slings, cables, etc – H.S. Code 5607.1000 – 5607.9000
+[p] Fibre rope, Slings, cables, etc – H.S. Code 5607.1000 – 5607.9000
 
-[q]     Mutilated rags – H. S. Code 6310.1100
+[q] Mutilated rags – H. S. Code 6310.1100
 
-[r]      Jute Bags – H. S. Code 6305.1000
+[r] Jute Bags – H. S. Code 6305.1000
 
-[s]     Fibre/Non Woven – H.S. Codes 5001.0000 – 5003.9000, 5101.1100 – 5105.4000, 5201.0000 – 5203.0000, 5301.1000 – 5305.9000, 5501.1000 – 5507.0000 & 5602.1000 – 5603.9400.
+[s] Fibre/Non Woven – H.S. Codes 5001.0000 – 5003.9000, 5101.1100 – 5105.4000, 5201.0000 – 5203.0000, 5301.1000 – 5305.9000, 5501.1000 – 5507.0000 & 5602.1000 – 5603.9400.
 
-[t]      Acetate tow – H.S. Code 5403.3300 and 5403.4200
+[t] Acetate tow – H.S. Code 5403.3300 and 5403.4200
 
-[u]     Lace and Embroidery manufacturers are granted special concession to import their raw materials of specialized yarn and Base Fabric (Base cloth) of cotton, synthetic and staple fibres falling under the following H.S. Codes for a period not exceeding 2 years at 10% duty rate from April 6, 2005.
+[u] Lace and Embroidery manufacturers are granted special concession to import their raw materials of specialized yarn and Base Fabric (Base cloth) of cotton, synthetic and staple fibres falling under the following H.S. Codes for a period not exceeding 2 years at 10% duty rate from April 6, 2005.
 
-[a]     Yarn – H.S. Codes 5401.2000, 5402.3300, 5402.6200.
+[a] Yarn – H.S. Codes 5401.2000, 5402.3300, 5402.6200.
 
-[b]     Metallic Yarn- H.S. H.S Code -5605.0000
+[b] Metallic Yarn- H.S. H.S Code -5605.0000
 
-[c]     Viscose Yarn (Rayon and filament) H.S Code 5403.3100, 5403.3200 and 5403.4100.
+[c] Viscose Yarn (Rayon and filament) H.S Code 5403.3100, 5403.3200 and 5403.4100.
 
-[d]     Base Fabrics – H.S. codes: 5208.1100, 5208.2100, 5208.3100, 5512.1100 – 5512.1900
+[d] Base Fabrics – H.S. codes: 5208.1100, 5208.2100, 5208.3100, 5512.1100 – 5512.1900
 
-[v]     Specialised Carpet Yarn for the Manufacture of Carpets to be imported for a period of one year from April 6, 2005, after which Carpet Manufacturers are expected to source their yarn requirement locally.
+[v] Specialised Carpet Yarn for the Manufacture of Carpets to be imported for a period of one year from April 6, 2005, after which Carpet Manufacturers are expected to source their yarn requirement locally.
 
-[a]     Jute Yarn – H.S. Code 5307.1000-2000
+[a] Jute Yarn – H.S. Code 5307.1000-2000
 
-[b]     Acrylic Yarn – H.S. Code 5509.3100 – 3200
+[b] Acrylic Yarn – H.S. Code 5509.3100 – 3200
 
-[c]     Polypropylene yarn and High Tenacity yarn of Nylon - H.S. Code 5402.1000, 5402.3100, 5402.3200, 5402.3900, 5402.4100, 5402.4900, 5402.5100, 5402.5900, 5402.6100 and 5402.6900
+[c] Polypropylene yarn and High Tenacity yarn of Nylon - H.S. Code 5402.1000, 5402.3100, 5402.3200, 5402.3900, 5402.4100, 5402.4900, 5402.5100, 5402.5900, 5402.6100 and 5402.6900
 
 34. All types of Foot wears and Bags including suitcases of leather and plastics – H.S. Codes 6401.1000 – 6405.9000 and 4202.1100 – 4202.9900 (but excluding safety shoes used in oil Industries, Sports shoes, all Completely knocked down (CKD ) and parts of footwears, bags and suitcases, for a period of two years only).
 

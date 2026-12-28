@@ -1,8 +1,8 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
-Establishment of the National Theatre and the National Troupe of Nigeria Board
+Establishment of the National Theatre and the National Troupe of Nigeria Board
 
 1. Establishment of the National Theatre and the National Troupe of Nigeria Board, etc.
 
@@ -16,7 +16,7 @@ Establishment of the National Theatre and the National Troupe of Nigeria B
 
 6. Tenure of office
 
-Appointment of the general manager of the theatre, the Artistic Director and other staff of the Board
+Appointment of the general manager of the theatre, the Artistic Director and other staff of the Board
 
 7. Appointment of general manager for the National Theatre
 
@@ -32,7 +32,7 @@ Appointment of the general manager of the theatre, the Artistic Director 
 
 13. Borrowing powers
 
-14. Accounts and audit
+14. Accounts and audit
 
 15. Annual report
 
@@ -44,15 +44,15 @@ Appointment of the general manager of the theatre, the Artistic Director 
 
 19. Short title
 
-SCHEDULE Supplementary provisions relating to the Board, etc.
+SCHEDULE Supplementary provisions relating to the Board, etc.
 
 NATIONAL THEATRE AND THE NATIONAL TROUPE OF NIGERIA BOARD ACT
 
 An Act to establish the National Theatre and National Troupe of Nigeria Board with the objective, among others, to encourage the discovery and development of talents in the performing arts.
 
-[29th October, 1991]           [Commencement.]
+[29th October, 1991] [Commencement.]
 
-Establishment of the National Theatre and the National Troupe of Nigeria Board
+Establishment of the National Theatre and the National Troupe of Nigeria Board
 
 1. Establishment of the National Theatre and the National Troupe of Nigeria Board, etc.
 
@@ -138,7 +138,7 @@ Without prejudice to the generality of section 2 of this Act, it shall be the fu
 
 (2) Any member of the Board, not being a public officer, may resign his appointment by a notice in writing under his hand addressed to the Minister, and the resignation shall take effect from the date of the receipt of the letter by the Minister.
 
-Appointment of the general manager of the theatre, the Artistic Director  and other staff of the Board
+Appointment of the general manager of the theatre, the Artistic Director and other staff of the Board
 
 7. Appointment of general manager for the National Theatre
 
@@ -172,7 +172,7 @@ Appointment of the general manager of the theatre, the Artistic Director �
 
 (2) The terms and conditions of service of officers and employees of the Board shall be determined by the Board after consultations with the Minister.
 
-Financial provisions
+Financial provisions
 
 10. Pensions
 
@@ -222,7 +222,7 @@ Capital maintenance of the National Theatre shall be the responsibility of the G
 
 (2) The Board may, subject to the provisions of this Act and the conditions of any trust created in respect of any property, invest all or any of its funds in securities as may be approved by the Minister.
 
-14. Accounts and audit
+14. Accounts and audit
 
 The Board shall keep proper accounts in respect of each year and proper records relating thereto and shall cause the accounts to be audited within six months after the end of each year by auditors appointed from the list and in accordance with the guidelines supplied by the Auditor-General for the Federation; and the fees and expenses of the auditors shall be paid from the funds of the Board.
 
@@ -264,7 +264,7 @@ In this Act, unless the context otherwise requires-
 
 This Act may be cited as the National Theatre and the National Troupe of Nigeria Board Act.
 
-Supplementary provisions relating to the Board, etc.
+Supplementary provisions relating to the Board, etc.
 
 1. Subject to this Act and section 27 of the Interpretation Act the Board may make standing orders regulating the proceedings of the Board or any committee thereof.
 
@@ -318,17 +318,17 @@ The Minister may make regulations generally for carrying into effect the provisi
 
 18. Interpretation
 
-In this Act, unless the context otherwise requires-
+In this Act, unless the context otherwise requires-
 
-"Board" means the National Theatre and the National Troupe of Nigeria Board established by section 1 of this Act;
+"Board" means the National Theatre and the National Troupe of Nigeria Board established by section 1 of this Act;
 
-"chairman" means the chairman of the Board;
+"chairman" means the chairman of the Board;
 
-"members" includes the chairman;
+"members" includes the chairman;
 
-"Minister" means the Minister charged with responsibility for matters relating to culture;
+"Minister" means the Minister charged with responsibility for matters relating to culture;
 
-"Troupe" means the National Troupe of Nigeria.
+"Troupe" means the National Troupe of Nigeria.
 
 19. Short title
 
@@ -336,7 +336,7 @@ This Act may be cited as the National Theatre and the National Troupe of Nigeria
 
 SCHEDULE [Section 3 (3).]
 
-Supplementary provisions relating to the Board, etc.
+Supplementary provisions relating to the Board, etc.
 
 1. Subject to this Act and section 27 of the Interpretation Act the Board may make standing orders regulating the proceedings of the Board or any committee thereof.
 
@@ -374,7 +374,7 @@ Supplementary provisions relating to the Board, etc.
 
 SUBSIDIARY LEGISLATION
 
-No Subsidiary Legislation
+No Subsidiary Legislation
 
 ## Reference
 

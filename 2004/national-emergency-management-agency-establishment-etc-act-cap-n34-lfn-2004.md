@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -88,7 +88,7 @@ An Act to establish a National Emergency Management Agency and a State Emergency
 
 [1999 No. 12.]
 
-[23rd March, 1999]                                                                               [Commencement.]
+[23rd March, 1999] [Commencement.]
 
 ### PART I
 
@@ -168,7 +168,7 @@ Subject to the provisions of section 4 of this Act, a member of the Council, oth
 
 (e) he is guilty of a serious misconduct in relation to his duties; or
 
-(f) in the case of a person possessed of professional qualifications, he is disqualified or suspended, other than at his own request, from practising his profession in any part of the world by an order of  a competent authority made in respect of that member; or
+(f) in the case of a person possessed of professional qualifications, he is disqualified or suspended, other than at his own request, from practising his profession in any part of the world by an order of a competent authority made in respect of that member; or
 
 (g) he resigns his appointment by a letter addressed to the President.
 
@@ -240,7 +240,7 @@ Establishment of State Emergency Management Committees, etc.
 
 8. Establishment of State Committees
 
-(1) There is hereby established for each State of  the Federation, a State Emergency Management Committee (in this Act referred to as “the State Committee”).
+(1) There is hereby established for each State of the Federation, a State Emergency Management Committee (in this Act referred to as “the State Committee”).
 
 (2) The State Committee shall consist of—
 
@@ -280,7 +280,7 @@ Establishment of State Emergency Management Committees, etc.
 
 (a) be persons of proven integrity;
 
-(b) other than ex-officio members, hold office on  such term as may be specified by the Governor of the State;
+(b) other than ex-officio members, hold office on such term as may be specified by the Governor of the State;
 
 (c) be appointed by the Governor of the State; and
 
@@ -402,7 +402,7 @@ The Agency shall apply the proceeds of the fund established pursuant to section 
 
 (2) The Agency shall not, without the approval of the President, borrow money which exceeds, at any time, the limit set by the President.
 
-(3) Notwithstanding subsection (2) of this section, where the sum to be borrowed is in foreign currency, whether or not it exceeds the  limit set by the President, the Council shall not borrow the sum without the prior approval of the President.
+(3) Notwithstanding subsection (2) of this section, where the sum to be borrowed is in foreign currency, whether or not it exceeds the limit set by the President, the Council shall not borrow the sum without the prior approval of the President.
 
 18. Annual estimates and expenditure
 
@@ -460,13 +460,13 @@ Subject to the provisions of this Act, the President may give to the Agency dire
 
 (3) As from the date of commencement of this Act—
 
-(a) all rights, interests, obligations and liabilities of the dissolved Agency existing before the commencement of this Act under  any contract or instrument, or in law or in equity, shall by virtue of this Act be assigned to and vested in the Agency established by this Act;
+(a) all rights, interests, obligations and liabilities of the dissolved Agency existing before the commencement of this Act under any contract or instrument, or in law or in equity, shall by virtue of this Act be assigned to and vested in the Agency established by this Act;
 
 (b) any contract or instrument as is mentioned in paragraph (a) of this subsection shall be of the same force and effect against or in favour of the Agency established by this Act and shall be enforceable as fully and effectively as if instead of the dissolved Agency, the Agency established by this Act had been named therein or had been a party thereto;
 
-(c) the Agency established by this Act shall be subject to all the obligations and liabilities to which the dissolved Agency was subject immediately before the commencement of this Act and all other persons shall have the same rights, powers and remedies against the Agency as they had  against the dissolved Agency immediately before the commencement of this Act.
+(c) the Agency established by this Act shall be subject to all the obligations and liabilities to which the dissolved Agency was subject immediately before the commencement of this Act and all other persons shall have the same rights, powers and remedies against the Agency as they had against the dissolved Agency immediately before the commencement of this Act.
 
-(4) Any proceedings or cause of action pending or existing immediately before the commencement of this Act by or against the dissolved Agency in respect of any right, interest, obligation or liability of the dissolved  Agency may be commenced or continued, as the case may be, and any determination of any court of law, tribunal or other authority or person may be enforced by or against the Agency to the same extent that the proceedings, cause of action or determination might have been continued, commenced or enforced by or against the dissolved Agency as if this Act had not been made.
+(4) Any proceedings or cause of action pending or existing immediately before the commencement of this Act by or against the dissolved Agency in respect of any right, interest, obligation or liability of the dissolved Agency may be commenced or continued, as the case may be, and any determination of any court of law, tribunal or other authority or person may be enforced by or against the Agency to the same extent that the proceedings, cause of action or determination might have been continued, commenced or enforced by or against the dissolved Agency as if this Act had not been made.
 
 (5) Notwithstanding the provisions of this Act but subject to such directions as may be issued by the Agency established by this Act, a person who immediately before the commencement of this Act held office in the dissolved Agency shall be deemed to have been transferred to the Agency established by this Act on terms and conditions not less favourable than those obtaining immediately before the commencement of this Act, and service in the dissolved Agency shall be deemed to be service in the Agency established by this Act for purposes of pension.
 

@@ -48,11 +48,11 @@ Financial provisions
 
 An Act to establish a Special Petroleum Trust Fund into which shall be paid all monies accruing from the sale price of petroleum products; to provide for the identification, funding and execution of projects in various sectors, and for matters connected therein.
 
-<center>[1994 No. 25.]</center>
+[1994 No. 25.]
 
 [4th October, 1993]
 
-<center>[Commencement.]</center>
+[Commencement.]
 
 ## PART I
 
@@ -60,7 +60,7 @@ Establishment and composition, etc., of the Petroleum (Special) Trust Fund and M
 
 1. Establishment of the Petroleum (Special) Trust Fund
 
-    (1) There is hereby established a fund to be known as the Petroleum (Special) Trust Fund (in this Act referred to as "the Fund") into which shall be paid all the monies received from the sale of petroleum products less the approved production cost per litre which, for the time being, is as follows 
+    (1) There is hereby established a fund to be known as the Petroleum (Special) Trust Fund (in this Act referred to as "the Fund") into which shall be paid all the monies received from the sale of petroleum products less the approved production cost per litre which, for the time being, is as follows
 
         (a) cost of crude oil
 
@@ -70,7 +70,7 @@ Establishment and composition, etc., of the Petroleum (Special) Trust Fund and M
 
         (d) NNPC cost and margin and which Fund shall be operated and managed as provided in this Act.
 
-<center>[1995 No. I.]</center>
+[1995 No. I.]
 
 (2) The Fund shall
 
@@ -82,12 +82,12 @@ Establishment and composition, etc., of the Petroleum (Special) Trust Fund and M
 
 (4) Notwithstanding the provisions of subsection (1) of this section, the President may, by order, vary, add, amend or substitute new and approved production cost per litre of petroleum products as and when he may deem fit in the circumstance.
 
-<center>[1995 No. I.]</center>
+[1995 No. I.]
 
 <!-- N2.35k;
 33k;
 N I.30k;
-N 1.70k,  -->
+N 1.70k, -->
 
 2. Establishment of the Petroleum (Special) Trust Fund Management Board
 
@@ -107,7 +107,7 @@ N 1.70k,  -->
 
         (i) road and road transportation including waterways;
 
-<center>[1995 No. I.]</center>
+[1995 No. I.]
 
         (ii) education;
 
@@ -144,7 +144,7 @@ The Board shall, subject to the approval of the President, have power to allocat
 
         (a) the chairman who shall be the chief executive of the Board;
 
-<center>[1995 No. 1.1]</center>
+[1995 No. 1.1]
 
     (2) The chairman and members of the Board shall be-
 
@@ -158,7 +158,7 @@ The Board shall, subject to the approval of the President, have power to allocat
 
     (3) The supplementary provisions set out in the Schedule to this Act shall have effect with respect to the proceedings of the Board and the other matters contained therein.
 
-<center>[Schedule.]</center>
+[Schedule.]
 
 6. Tenure of office for Board members
 
@@ -188,7 +188,7 @@ The Board shall, subject to the approval of the President, have power to allocat
 
     (2) The Task Force established by subsection (1) of this section shall(a) consist of such number of persons of proven integrity to be appointed by the Board; and
 
-        (b) be responsible to the Board. 
+        (b) be responsible to the Board.
 
 ## PART II
 
@@ -200,13 +200,13 @@ Staff of the Fund
 
     (2) The secretary shall, subject to the control of the Board
 
-<center>[1995 No. I.]</center>
+[1995 No. I.]
 
         (a) be responsible for keeping proper records of the proceedings of the Board; and
 
         (b) be the head of the Board's secretariat and be responsible for the administration thereof with the approval of the Board.
 
-<center>[1995 No. I.]</center>
+[1995 No. I.]
 
     (3) The secretary shall hold office for such period of time as may be determined by the President.
 
@@ -218,7 +218,7 @@ Notwithstanding the provisions of section 6 (3) of this Act, the secretary of th
 
     (1) The Board may employ such other staff as may, in the opinion of the Board, be necessary to assist the Board in carrying out its functions under this Act.
 
-<center>[1995 No. I.]</center>
+[1995 No. I.]
 
     (2) The terms and conditions of service (including terms and conditions as to remuneration, allowances, pensions, gratuities and other benefits) of the persons employed by the Board shall be as determined by the Board from time to time.
 
@@ -228,7 +228,7 @@ Notwithstanding the provisions of section 6 (3) of this Act, the secretary of th
 
     (1) It is hereby declared that service in the Fund is a scheduled service and shall be deemed to be pensionable under the Pensions Act, and accordingly employees of the Fund shall, in respect of their services in the Fund, be entitled to pensions, gratuities and other retirement benefits as are prescribed thereunder.
 
-<center>[Cap. P4.]</center>
+[Cap. P4.]
 
     (2) Notwithstanding the provisions of subsection (1) of this section nothing in this Act shall prevent the appointment of a person to any office on terms which preclude the grant of a pension and gratuity in respect of that office.
 
@@ -242,9 +242,9 @@ Financial provisions
 
     (b) such money as may, from time to time, be lent, deposited with or granted to the Fund by the Government of the Federation;
 
-<center>[1995 No. 1.]</center>
+[1995 No. 1.]
 
-    (c) all subventions, fees and charges for services rendered or publications made by  the Fund; and
+    (c) all subventions, fees and charges for services rendered or publications made by the Fund; and
 
     (d) all other assets which may, from time to time, accrue to the Fund.
 
@@ -287,7 +287,7 @@ The Board shall have power to award contracts up to an amount of NSO,OOO,OOO, bu
 
 The Board shall cause to be kept proper accounts of the Fund and proper records in relation thereto and when certified by the Board, such accounts shall be audited by auditors appointed by the Board from the list and in accordance with the guidelines supplied by the Auditor-General for the Federation.
 
-<center>[1995 No. I.]</center>
+[1995 No. I.]
 
 20. Quarterly report
 
@@ -297,11 +297,11 @@ The Board shall, not withstanding the provisions of section 19 of this Act and a
 
 The Board shall not later than three months after the end of each year, submit to the President a report on the activities and the administration of the Board in relation to the Fund during the immediately preceding year and shall include in such reports the auditor's report thereon.
 
-<center[1995 No. I.]</center>
+[1995 No. I.]
 
 22. Power of President to give directives
 
-Subject to the provisions of this Act, the President may give to the Board such  directives of a general nature with regard to the exercise by the Board of its functions under this Act and it shall be the duty of the Board to comply with the directives.
+Subject to the provisions of this Act, the President may give to the Board such directives of a general nature with regard to the exercise by the Board of its functions under this Act and it shall be the duty of the Board to comply with the directives.
 
 23. Regulations
 
@@ -315,7 +315,7 @@ In this Act, unless the context otherwise requires"Board" means the Petroleum (S
 
 "petroleum products" includes PMS-Petroleum, AGO-Diesel, FO-Fuel Oil, HHKKerosine;
 
-"President" means the President of the Federal Republic of Nigeria; 
+"President" means the President of the Federal Republic of Nigeria;
 
 "secretary" means the secretary to the Board appointed by section 9 of this Act.
 
@@ -325,7 +325,7 @@ This Act may be cited as the Petroleum (Special) Trust Fund Act.
 
 SCHEDULE
 
-<center>[Section 5 (3).]</center>
+[Section 5 (3).]
 
 Supplementary provisions relating to the Board
 
@@ -335,7 +335,7 @@ Supplementary provisions relating to the Board
 
 (1) Subject to this Act and section 27 of the Interpretation Act, the Board may make standing orders regulating its proceedings or those of any of its committees.
 
-<center>[Cap. 123.)</center>
+[Cap. 123.)
 
 (2) The quorum of the Board shall be the chairman and four other members and the quorum
 of any committee of the Board shall be determined by the Board.
@@ -373,11 +373,11 @@ Miscellaneous
 
 The validity of any proceeding of the Board or of a committee thereof shall not be adversely affected by any vacancy in the membership of the Board or committee, or by any defect in the appointment of a member of the Board or of a committee, or by reason that a person not entitled to do so took part in the proceedings of the Board or committee.
 
-<center>SUBSIDIARY LEGISLATION</center>
+SUBSIDIARY LEGISLATION
 
 ---
 
-<center>No Subsidiary Legislation</center>
+No Subsidiary Legislation
 
 ---
 

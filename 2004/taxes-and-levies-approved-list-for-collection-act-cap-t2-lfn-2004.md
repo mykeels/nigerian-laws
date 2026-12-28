@@ -1,4 +1,4 @@
-# 
+#
 
 Arrangement of Sections
 
@@ -22,7 +22,7 @@ Interpretation.
 
 Citation.
 
-[COMMENCEMENT]                              [30th day of September 1998]
+[COMMENCEMENT] [30th day of September 1998]
 
 The [Federal Government] hereby enacts as follows:-
 

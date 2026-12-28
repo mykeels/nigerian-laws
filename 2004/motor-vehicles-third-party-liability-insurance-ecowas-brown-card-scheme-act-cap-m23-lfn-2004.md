@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -16,7 +16,7 @@ An Act to make provisions for the participation by Nigeria in the ECOW AS Brown 
 
 [1986 No. 15.]
 
-[11th July, 1986]                                                                         [Commencement.]
+[11th July, 1986] [Commencement.]
 
 WHEREAS by a Protocol signed on 29th May 1982 between Member States of the Economic Community of West African States, and ratified by the Federal Republic of Nigeria on 21st June 1983, Nigeria agreed to participate in the Economic Community of West African States (ECOWAS) Brown Card Scheme designed to provide third party liability insurance protection for victims of road accidents within the territories of the Contracting Parties;
 
@@ -58,7 +58,7 @@ AND WHEREAS under the provisions of the Protocol aforesaid it is necessary for M
 
 (c) Part IX of the Insurance Act; and
 
-(d) all regulations, orders and instruments made under the aforementioned            enactments.
+(d) all regulations, orders and instruments made under the aforementioned enactments.
 
 3. Penalty
 
@@ -74,7 +74,7 @@ In this Act, unless the context otherwise requires-
 
 "Member of the National Bureau" means an insurer duly registered under the relevant law in Nigeria as an insurance company and who has entered into an agreement with the Nigerian National Bureau for the purpose of participating in the ECOWAS Brown Card Scheme;
 
-"Protocol" means the Protocol on the Establishment of ECOWAS Brown Card Scheme relating to Third Party Liability Insurance (No. A/PI/5/82) signed and ratified by Member States.
+"Protocol" means the Protocol on the Establishment of ECOWAS Brown Card Scheme relating to Third Party Liability Insurance (No. A/PI/5/82) signed and ratified by Member States.
 
 5. Short title
 

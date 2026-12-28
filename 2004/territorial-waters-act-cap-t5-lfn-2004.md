@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -14,7 +14,7 @@ TERRITORIAL WATERS ACT
 
 An Act to determine the limits of the territorial waters of Nigeria and for other matters connected therewith.
 
-[8th April, 1967]                 [Commencement.]
+[8th April, 1967] [Commencement.]
 
 1. Extension of limits of territorial waters
 
@@ -58,11 +58,11 @@ An Act to determine the limits of the territorial waters of Nigeria and for othe
 
 (6) In this section-
 
-"foreigner" means a person who is not a citizen of Nigeria;
+"foreigner" means a person who is not a citizen of Nigeria;
 
-''foreign ship" means a ship of any country other than Nigeria;
+''foreign ship" means a ship of any country other than Nigeria;
 
-"ship" includes floating craft and floating structures of every description.
+"ship" includes floating craft and floating structures of every description.
 
 3. Restriction on trial of persons other than Nigerian citizens for offences committed in territorial waters
 

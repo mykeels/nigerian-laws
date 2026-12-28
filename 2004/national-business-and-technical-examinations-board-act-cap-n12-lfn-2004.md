@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -82,7 +82,7 @@ NATIONAL BUSINESS AND TECHNICAL EXAMINATIONS BOARD
 
 An Act to establish the National Business and Technical Examinations Board to have responsibility for the general control of the conduct of technical and business examinations hitherto conducted by the Royal Society of Arts of London City and Guilds of London and the West African Examinations Council and matters connected therewith.
 
-[23rd August, 1993]     [Commencement.]
+[23rd August, 1993] [Commencement.]
 
 ### PART I
 
@@ -158,7 +158,7 @@ Notwithstanding the provisions of any other enactment the Board shall have respo
 
 (1) The chairman of the Board shall hold office for a period of three years from the date of his appointment and shall be eligible for re-appointment for a further period of three years and no more.
 
-(2) A member of the Board, other than an ex-officio member-
+(2) A member of the Board, other than an ex-officio member-
 
 (a) shall hold office for a period of three years; and
 
@@ -240,7 +240,7 @@ shall be a sufficient description of the land for the purposes of an application
 
 (b) appeals by such staff against dismissal or other disciplinary measures, and until such regulations are made, any instrument relating to the conditions of service of officers in the civil service of the Federation shall be applicable, with such modifications as may be necessary, to the staff of the Board.
 
-(2) Staff regulations made under subsection (1) of this section, shall not have effect until approved by the Minister and when so approved the same shall not be published in the Gazette but the Board shall cause them to be brought to the notice of all affected persons in such manner as it may, from time to time, determine.
+(2) Staff regulations made under subsection (1) of this section, shall not have effect until approved by the Minister and when so approved the same shall not be published in the Gazette but the Board shall cause them to be brought to the notice of all affected persons in such manner as it may, from time to time, determine.
 
 ### PART III
 
@@ -294,7 +294,7 @@ Establishment and functions of the Post-Examinations Investigation Committee, et
 
 (1) There is hereby established a committee to be known as the Post-Examination Investigation Committee (in this Act referred to as "the Committee") which shall be charged with the duty of-
 
-(a) conducting a preliminary investigation into any case where it is alleged that a candidate at an examination had access to or used live question papers; and
+(a) conducting a preliminary investigation into any case where it is alleged that a candidate at an examination had access to or used live question papers; and
 
 (b) recommending to the Board that the case should be referred to the Federal High Court, the High Court of the State or the High Court of the Federal Capital Territory, Abuja, whichever is applicable in each circumstance.
 
@@ -326,7 +326,7 @@ Establishment and functions of the Post-Examinations Investigation Committee, et
 
 who, before or during the period of the conduct of an examination, knowingly or recklessly and without lawful authority, discloses the contents of any live question paper or instructions, or of any draft thereof to any person (whether a candidate for that examination or not), is guilty of an offence and liable on conviction to a fine of #5,000 or to imprisonment for a term of five years or to both such tine and imprisonment.
 
-(5) Any person (whether a candidate at an examination or not) who knowingly makes use of the contents of any live question paper or instructions or of any draft or copy thereof in any manner howsoever, and without lawful authority, is guilty of an offence and liable on conviction to a fine of N5, 000 or to imprisonment for a term of five years or to both such fine and imprisonment.
+(5) Any person (whether a candidate at an examination or not) who knowingly makes use of the contents of any live question paper or instructions or of any draft or copy thereof in any manner howsoever, and without lawful authority, is guilty of an offence and liable on conviction to a fine of N5, 000 or to imprisonment for a term of five years or to both such fine and imprisonment.
 
 (6) Where an offence under subsection (4) or (S) of this section is committed by a child or young person within the meaning of the Children and Young Persons Law, then the provisions of any law relating to children and young persons in force in the State in which the offence is committed or tried shall apply in relation to the offence as they apply in relation to offences under that law.
 
@@ -334,7 +334,7 @@ who, before or during the period of the conduct of an examination, knowingly or 
 
 (8) For the purposes of this section-
 
-"child" means a person who has attained the age of fourteen years but is under the age of seventeen years.
+"child" means a person who has attained the age of fourteen years but is under the age of seventeen years.
 
 (9) A person who, for the purpose of an examination conducted by the Board pursuant to this Act-
 
@@ -342,7 +342,7 @@ who, before or during the period of the conduct of an examination, knowingly or 
 
 (b) utters any document which has been issued by the Board or by any other lawful authority to another person whereby that other person is certified by the Board to be a person having a qualification recognised by the Board for the purpose of an examination or to be entitled to a right or privilege and falsely represents himself to be the person named in the document or certificate,
 
-is guilty of an offence and liable on conviction to a fine of N5, 000 or to imprisonment for a term offive years or to both such tine and imprisonment.
+is guilty of an offence and liable on conviction to a fine of N5, 000 or to imprisonment for a term offive years or to both such tine and imprisonment.
 
 ### PART V
 
@@ -370,7 +370,7 @@ Transitional provisions, etc.
 
 20. Transitional provisions
 
-(1) At the commencement of this Act, the power of the West African Examinations Council over the conduct of the examinations, tests or issuance of certificates referred to in section 3 (a) of this Act, shall by virtue of this Act and without further assurance, be vested in the Board.
+(1) At the commencement of this Act, the power of the West African Examinations Council over the conduct of the examinations, tests or issuance of certificates referred to in section 3 (a) of this Act, shall by virtue of this Act and without further assurance, be vested in the Board.
 
 (2) Any proceeding or cause of action pending or existing immediately before the commencement of this Act by or against the West African Examinations Council in respect of any right, interest, obligation or liability of the West African Examinations Council in relation to the examinations, tests or issuance of certificates referred to in section 3 of this AC4 may be continued or commenced, as the case may be, by or against the Board.
 
@@ -394,15 +394,15 @@ The Board may, with the approval of the Minister, make regulations generally for
 
 In this Act, unless the context otherwise requires-
 
-"Board" means the National Business and Technical Examinations Board established by section 1 of this Act;
+"Board" means the National Business and Technical Examinations Board established by section 1 of this Act;
 
-"chairman" means the chairman of the Board;
+"chairman" means the chairman of the Board;
 
-"member" means any member of the Board and includes the chairman;
+"member" means any member of the Board and includes the chairman;
 
-"Minister" means the Minister charged with responsibility for matters relating to education;
+"Minister" means the Minister charged with responsibility for matters relating to education;
 
-"Registrar" means the Registrar of the Board appointed pursuant to section 6 of this Act.
+"Registrar" means the Registrar of the Board appointed pursuant to section 6 of this Act.
 
 24. Short title
 

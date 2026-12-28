@@ -22,7 +22,7 @@ ENDANGERED SPECIES (CONTROL OF INTERNATIONAL TRADE AND TRAFFIC) (AMENDMENT) ACT,
 
 An Act to amend the Endangered Species (Control of International Trade and Traffic) Act, Cap E9, Laws of the Federation of Nigeria, 2004 to review the fines upwards in order to have a more deterrent effect and reflect the economic realities; and for related matters.
 
-[30TH DECEMEBER, 2016]                           Commencement.
+[30TH DECEMEBER, 2016] Commencement.
 
 ENACTED by the National Assembly of the Federal Republic of Nigeria—
 

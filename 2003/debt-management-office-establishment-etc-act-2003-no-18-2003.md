@@ -1,4 +1,4 @@
-# 
+#
 
 EXPLANATORY MEMORANDUM
 
@@ -92,7 +92,7 @@ DEBT MANAGEMENT BUREAU (ESTABLISHMENTETC.) ACT, 2011
 
 AN ACT to repeal the Debt Management Office (Establishment) Act No.18 of 2003 and enact the Debt management Bureau; and for related matters.
 
-[Commencement            ]
+[Commencement ]
 
 ENACTED by the National Assembly of the Federal Republic of Nigeria -
 
@@ -162,7 +162,7 @@ Functions of the Bureau
 
 (m) performsuch other functions which in the opinion of the Bureau are required for the effective implementation of its function under this Act.
 
-(2) Notwithstanding the provisions of subsection (1) of this section, the Bureau           shall-
+(2) Notwithstanding the provisions of subsection (1) of this section, the Bureau shall-
 
 a) administer the debt conversion programme of the Federal Government; and
 

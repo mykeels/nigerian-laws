@@ -50,13 +50,11 @@ Miscellaneous
 
 18. Short title.
 
- 
-
 ADMINISTRATIVE STAFF COLLEGE OF NIGERIA ACT
 
 An Act to provide for the establishment and objects of the Administrative Staff College of Nigeria and the management of the College.
 
-[Commencement.]                    [1st June, 1972]
+[Commencement.] [1st June, 1972]
 
 Establishment and Objects of the Administrative Staff College
 
@@ -126,7 +124,7 @@ Without prejudice to the generality of the provisions of section 3, the Board sh
 
 (g) to enter into such contracts as may be necessary or expedient for carrying in to effect the provisions of this Act; and
 
-(h) to acquire and hold such movable or immovable property as may be   necessary or expedient for carrying into effect the provisions of this Act and for the same purpose may sell, lease, mortgage, or otherwise alienate or dispose of any property acquired.
+(h) to acquire and hold such movable or immovable property as may be necessary or expedient for carrying into effect the provisions of this Act and for the same purpose may sell, lease, mortgage, or otherwise alienate or dispose of any property acquired.
 
 5. Delegation of powers by the Board
 

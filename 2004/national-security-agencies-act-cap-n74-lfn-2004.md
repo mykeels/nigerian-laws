@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OFSECTIONS
 
@@ -24,7 +24,7 @@ An Act to disband the Nigerian Security Organisation and to create three securit
 
 [1986 No. 19.)
 
-[5th June, 1986]                                          [Commencement.)
+[5th June, 1986] [Commencement.)
 
 1. Establishment of National Security Agencies
 
@@ -100,7 +100,7 @@ There shall, for the effective conduct of national security, be established the 
 
 (b) the National Security Council.
 
-(2) The National Security Council shall be charged with responsibility for   matters relating-
+(2) The National Security Council shall be charged with responsibility for matters relating-
 
 (a) to public security; and
 

@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -54,7 +54,7 @@ An Act to establish the National Productivity Centre charged with the responsibi
 
 [1987 No. 7.]
 
-[3rd April, 1987]                                                                                     [Commencement.]
+[3rd April, 1987] [Commencement.]
 
 Establishment, functions, etc., of the National Productivity Centre
 
@@ -70,7 +70,7 @@ There is hereby established a body to be known as the National Productivity Cent
 
 (3) The Council shall, from time to time, assess the research, consultancy and training programmes relative to productivity, conducted by the State branches of the Centre and other associate institutions, with a view to ascertaining their suitability and to offering them such assistance, either alone or in co-operation with other professional bodies, as may improve the quality and content of productivity promotion measures in Nigeria.
 
-(4) The Council may, subject to such conditions as it may impose, delegate any of the powers conferred on it by this Act (including its powers to appoint and exercise disciplinary control), to any of its committees or  the Director-General, as the case may be.
+(4) The Council may, subject to such conditions as it may impose, delegate any of the powers conferred on it by this Act (including its powers to appoint and exercise disciplinary control), to any of its committees or the Director-General, as the case may be.
 
 (5) Nothing in this section shall prevent the Council from exercising any of the powers so delegated.
 
@@ -108,7 +108,7 @@ There is hereby established a body to be known as the National Productivity Cent
 
 (2) Subject to the provisions of subsection (3) of this section, a person appointed as a member of the Council (not being an ex-officio member) shall hold office for four years and shall be eligible for reappointment for a further period of four years.
 
-(3) Members of the Council who are not ex-officio  members shall be appointed by the President, who may also remove any such member, if he is satisfied that it is not in the interest of the Centre that the person concerned should continue in office.
+(3) Members of the Council who are not ex-officio members shall be appointed by the President, who may also remove any such member, if he is satisfied that it is not in the interest of the Centre that the person concerned should continue in office.
 
 4. Objectives of the Centre
 
@@ -116,7 +116,7 @@ There is hereby established a body to be known as the National Productivity Cent
 
 (2) For the purposes of subsection (1) of this section, the Centre shall—
 
-(a) promote, develop and provide services aimed at utilising to the fullest all available and potential resources, in order to  secure for the people of Nigeria a better and higher standard of living;
+(a) promote, develop and provide services aimed at utilising to the fullest all available and potential resources, in order to secure for the people of Nigeria a better and higher standard of living;
 
 (b) if the Council so approves, accept technical aid and channel same into any scheme aimed at the advancement or increase in the level of productivity;
 
@@ -128,11 +128,11 @@ There is hereby established a body to be known as the National Productivity Cent
 
 (f) provide training facilities by organising courses and seminars which are specially designed to improve competence, supervisory skill and inspiring a consciousness towards increased productivity among workers and the management of business organisations;
 
-(g) conduct studies on the levels of productivity  in every sector of the economy and encourage business enterprises to set up productivity teams, charged with the setting up of targets and schemes of productivity;
+(g) conduct studies on the levels of productivity in every sector of the economy and encourage business enterprises to set up productivity teams, charged with the setting up of targets and schemes of productivity;
 
 (h) encourage the formation of productivity committees and establish branches of the National Productivity Centre in each State of Nigeria;
 
-(i) liaise on a continuous basis with the Centre for Management Development, the Administrative Staff College of Nigeria and any similar institution, or association which the Council may consider will  further the objectives of the Centre;
+(i) liaise on a continuous basis with the Centre for Management Development, the Administrative Staff College of Nigeria and any similar institution, or association which the Council may consider will further the objectives of the Centre;
 
 (j) liaise with the International Labour Organisation, the United Nations Development Programme, the United Nations Conference for Trade and Development and any similar international organisation, engaged in the promotion of productivity.
 
@@ -192,7 +192,7 @@ The Centre may, with the consent of the Minister or in accordance with the gener
 
 11. Annual estimates, accounts and audit
 
-(1) The Council shall cause to be prepared and submitted to the Minister, not later than 30 June in each year or such other time as he  may direct, an estimate of the expenditure and income of the Centre during the next succeeding financial year.
+(1) The Council shall cause to be prepared and submitted to the Minister, not later than 30 June in each year or such other time as he may direct, an estimate of the expenditure and income of the Centre during the next succeeding financial year.
 
 (2) The Centre shall cause to be kept proper accounts and proper records in relation thereto and when certified by the Council, such accounts shall be audited as soon as may be after the end of each year, by auditors appointed from the list of auditors and in accordance with the guidelines supplied by the Auditor-General for the Federation.
 
@@ -216,7 +216,7 @@ The Minister may give to the Council directions of a general nature with respect
 
 15. Transitional provisions relating to the National Productivity Committee
 
-There shall, by virtue of this Act and without further assurances, be vested in the Centre at the commencement of this Act all rights,  interests, obligations, assets and liabilities which immediately before the commencement of this Act, were vested in an unincorporated body known as the National Productivity Committee (in this Act referred to as “the Committee”.)
+There shall, by virtue of this Act and without further assurances, be vested in the Centre at the commencement of this Act all rights, interests, obligations, assets and liabilities which immediately before the commencement of this Act, were vested in an unincorporated body known as the National Productivity Committee (in this Act referred to as “the Committee”.)
 
 16. Application of the Pensions Act
 
@@ -260,7 +260,7 @@ PROCEEDINGS OF THE COUNCIL, ETC.
 
 (2) A decision of the Council shall not be invalidated by virtue of any vacancy in its membership or any defect in the appointment of a member or the absence of a member.
 
-(3) If it appears to the Council that any of its members should be removed from office on the ground of misconduct or inability to  perform the functions of his office, the Council shall after consultation with the interests represented by that member, if any, make a recommendation to that effect to the President, through the Minister, and if the President approves the recommendation, he shall in writing, declare the office of that member vacant.
+(3) If it appears to the Council that any of its members should be removed from office on the ground of misconduct or inability to perform the functions of his office, the Council shall after consultation with the interests represented by that member, if any, make a recommendation to that effect to the President, through the Minister, and if the President approves the recommendation, he shall in writing, declare the office of that member vacant.
 
 (4) The Council shall have power to make, with the approval of the Minister, bye-laws for the furtherance of its objects and in particular such bye-laws shall provide for the following—
 
@@ -274,7 +274,7 @@ PROCEEDINGS OF THE COUNCIL, ETC.
 
 (2) The chairman shall convene an extraordinary meeting of the Council, whenever the need arises or on the written request of not less than five members and such requisition shall specify the subject-matter of the meeting and the chairman shall convene a meeting of the Council within 21 days of the receipt of the request to discuss only the subject-matter specified therein.
 
-4. A notice for a meeting of the Council shall specify the time, place, date and agenda of the meeting and shall be served not less  than ten clear days before the date of the meeting.
+4. A notice for a meeting of the Council shall specify the time, place, date and agenda of the meeting and shall be served not less than ten clear days before the date of the meeting.
 
 5. At every meeting of the Council, the chairman shall preside and in his absence, one of the two vice-chairmen shall preside.
 
@@ -292,7 +292,7 @@ PROCEEDINGS OF THE COUNCIL, ETC.
 
 (b) the method of entering into and execution of contracts by the Centre;
 
-(c) the signification of cheques, instruments and  other documents by the Centre;
+(c) the signification of cheques, instruments and other documents by the Centre;
 
 (d) the recording and custody of minutes of proceedings of the Council;
 

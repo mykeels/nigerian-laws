@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -70,7 +70,7 @@ UTILITIES CHARGES COMMISSION ACT
 
 An Act to establish the Utilities Charges Commission and for matters connected therewith.
 
-[30th December, 1992]                                                                    [Commencement.]
+[30th December, 1992] [Commencement.]
 
 ### PART I
 
@@ -118,7 +118,7 @@ Establishment, membership, etc., of the Commission
 
 (3) The members of the Commission shall be appointed on part-time basis and shall be entitled to sitting allowance and such other allowances as may be determined by the Commission after consultation with the Federal Ministry of Finance.
 
-(4) The supplementary provisions contained in the  First Schedule to this Act shall have effect with respect to the proceedings of the  Commission and the other matters mentioned therein.
+(4) The supplementary provisions contained in the First Schedule to this Act shall have effect with respect to the proceedings of the Commission and the other matters mentioned therein.
 
 [First Schedule.]
 
@@ -162,13 +162,13 @@ Functions
 
 It shall be the duty of the Commission—
 
-(a) to evaluate, on a continuing basis, trends in  tariffs charged by any of the public utilities listed in the Second Schedule to this Act (in this Act referred to as “Scheduled Utilities”) with a view to providing the Federal Government with such information as would enable the Federal Government to determine permissible increases;
+(a) to evaluate, on a continuing basis, trends in tariffs charged by any of the public utilities listed in the Second Schedule to this Act (in this Act referred to as “Scheduled Utilities”) with a view to providing the Federal Government with such information as would enable the Federal Government to determine permissible increases;
 
 [Second Schedule.]
 
 (b) to advise the Federal Government on guidelines within which increases in tariffs should be confined by Scheduled Utilities;
 
-(c) to design and develop an adequate information  system relating to the Scheduled Utilities and their tariff charges;
+(c) to design and develop an adequate information system relating to the Scheduled Utilities and their tariff charges;
 
 (d) to keep charges and tariffs under constant surveillance and propose measures—
 
@@ -232,13 +232,13 @@ The Commission in fixing any rate or coming to a decision shall consider—
 
 (a) shall have a right of access at all reasonable times to records of any Scheduled Utilities listed;
 
-(b) may by notice in writing served on any person  in charge of any such Scheduled Utilities require that person to furnish information on such matters as may b    e specified in the notice.
+(b) may by notice in writing served on any person in charge of any such Scheduled Utilities require that person to furnish information on such matters as may b e specified in the notice.
 
 (2) It shall be the duty of any person required to furnish any information pursuant to subsection (1) of this section to comply with the notice within a reasonable period of time.
 
 13. Offence
 
-(1) If a person required to furnish any information pursuant to section 12 of this Act fails to furnish the information as required under  that section, he commits an offence and is liable on conviction to a fine of N10,000 or imprisonment for two years or to both such fine and imprisonment.
+(1) If a person required to furnish any information pursuant to section 12 of this Act fails to furnish the information as required under that section, he commits an offence and is liable on conviction to a fine of N10,000 or imprisonment for two years or to both such fine and imprisonment.
 
 (2) If a person in purported compliance with a requirement to furnish information as aforesaid, knowingly or recklessly makes any statement therein which is false in a material particular, he commits an offence and is liable on conviction to a fine of N10,000 or imprisonment for two years or to both such fine and imprisonment.
 
@@ -256,7 +256,7 @@ Where an offence under this Act is committed by a body corporate, firm or other 
 
 (d) every person concerned in the management of the affairs of the association; and
 
-(e) every person who was purporting to act in any  such capacity as aforesaid, shall severally be guilty of that offence and liable to be proceeded against and punished for the offence in like manner as if he had himself committed the offence, unless he proves that the act or omission constituting the offence took place without his knowledge, consent or connivance.
+(e) every person who was purporting to act in any such capacity as aforesaid, shall severally be guilty of that offence and liable to be proceeded against and punished for the offence in like manner as if he had himself committed the offence, unless he proves that the act or omission constituting the offence took place without his knowledge, consent or connivance.
 
 ### PART IV
 
@@ -264,7 +264,7 @@ Financial provisions
 
 15. Funds
 
-The Commission shall establish and maintain a fund  consisting of such moneys as may in each year be appropriated by the Federal Government for the purpose of the functions of the Commission under this Act.
+The Commission shall establish and maintain a fund consisting of such moneys as may in each year be appropriated by the Federal Government for the purpose of the functions of the Commission under this Act.
 
 16. Accounts and audit
 
@@ -314,7 +314,7 @@ PROCEEDINGS OF THE COMMISSION
 
 (2) At any meeting of the Commission, the chairman, or, in his absence, any member duly appointed by the Commission, shall preside at that meeting.
 
-(3) Where the Commission wishes to obtain the advice of any person on a particular matter, the Commission may co-opt such person as a  member for such period as it thinks fit, but a person who is a member by virtue  of this subparagraph shall not be entitled to vote at any meeting of the Commission and shall not count towards a quorum.
+(3) Where the Commission wishes to obtain the advice of any person on a particular matter, the Commission may co-opt such person as a member for such period as it thinks fit, but a person who is a member by virtue of this subparagraph shall not be entitled to vote at any meeting of the Commission and shall not count towards a quorum.
 
 5. (1) The Commission may appoint one or more committees to carry out on its behalf any of its functions as the Commission may determine.
 

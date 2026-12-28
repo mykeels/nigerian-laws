@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -20,7 +20,7 @@ TREATIES (MAKING PROCEDURE, ETC) ACT
 
 An Act to provide, among other things, for treaty-making procedure and the designation of the Federal Ministry of Justice as the depository of all treaties entered into between the Federation and any other country.
 
-[21st January, 1993]                                [Commencement.]
+[21st January, 1993] [Commencement.]
 
 1. Treaty making procedure
 

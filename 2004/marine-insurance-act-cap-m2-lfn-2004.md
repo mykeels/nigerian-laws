@@ -1,4 +1,4 @@
-# 
+#
 
 Arrangement of sections
 
@@ -350,7 +350,7 @@ Right of contribution.
 
 Effect of under insurance.
 
-Return of  Premium
+Return of Premium
 
 83.
 
@@ -460,7 +460,7 @@ Provided that, where there is no possibility of salvage, a policy may be effecte
 
 7. (1) Subject to the provisions of this Act every person has an insurable interest who is interested in a marine adventure.
 
-(2)`  In particular a person is interested in a marine adventure where he stands in any legal or equitable relation to the adventure or to any insurable property at risk therein, in consequence of which he may benefit by the safety or due arrival of insurable property, or may be prejudiced by its loss, or damage thereto, or by the detention thereof, or may incur liability in respect thereof.
+(2)` In particular a person is interested in a marine adventure where he stands in any legal or equitable relation to the adventure or to any insurable property at risk therein, in consequence of which he may benefit by the safety or due arrival of insurable property, or may be prejudiced by its loss, or damage thereto, or by the detention thereof, or may incur liability in respect thereof.
 
 8. (1) The assured must be interested in the subject-matter insured at the time of the loss though he need not be interested when the insurance is effected:
 
@@ -518,15 +518,15 @@ Disclosure and representations
 
 (a) any circumstance which diminishes the risk;
 
-(b) any circumstance which is known or presumed to be known to the insurer, and for the purposes of this paragraph, the    presumption shall extend and apply to matters of common notoriety or knowledge, and to matters which an insurer in the ordinary course of his business, as such, ought to know;
+(b) any circumstance which is known or presumed to be known to the insurer, and for the purposes of this paragraph, the presumption shall extend and apply to matters of common notoriety or knowledge, and to matters which an insurer in the ordinary course of his business, as such, ought to know;
 
 (c) any circumstance as to which information is waived by the insurer;
 
 (d) any circumstance which is superfluous to disclose by reason of any express or implied warranty
 
-(4) For the purposes of this section, "circumstance" includes any communication made to, or information received by, the assured; and whether any particular  circumstance which is not disclosed, is material or not is, in each case a question of fact.
+(4) For the purposes of this section, "circumstance" includes any communication made to, or information received by, the assured; and whether any particular circumstance which is not disclosed, is material or not is, in each case a question of fact.
 
-21. Subject to the provisions of section 20 of this Act, (which refers to circumstances not requiring to be disclosed by an assured),   where an insurance is effected for the assured by an agent, the agent shall disclose to the insurer-
+21. Subject to the provisions of section 20 of this Act, (which refers to circumstances not requiring to be disclosed by an assured), where an insurance is effected for the assured by an agent, the agent shall disclose to the insurer-
 
 (a) every material circumstance which is known to the agent, who shall be deemed to know every circumstance which, in the ordinary course of business, ought to be known by or to have been communicated to the agent; and
 
@@ -664,7 +664,7 @@ The Voyage
 
 (2) Thereis a deviation from the voyage contemplated by the policy-
 
-(a) where the course of the voyage is specifically designated by the policy, and that course is departed from;   or
+(a) where the course of the voyage is specifically designated by the policy, and that course is departed from; or
 
 (b) where the course of the voyage is not specifically designated by the policy, but the usual and customary course is departed from.
 
@@ -730,9 +730,9 @@ The Premium
 
 (2) Unlessa different intention appears from the terms of the policy, an insurance against total loss includes a constructive, as well as an actual total loss.
 
-(3) Wherethe assured brings an action for a total loss and the evidence proves only a partial loss, he may, unless the policy otherwise provides, recover for a partial loss.
+(3) Wherethe assured brings an action for a total loss and the evidence proves only a partial loss, he may, unless the policy otherwise provides, recover for a partial loss.
 
-(4) Wheregoods reach their destination in specie, but by reason of obliteration of marks, or otherwise, they are incapable of  identification, the loss, if any, is partial, and not total.
+(4) Wheregoods reach their destination in specie, but by reason of obliteration of marks, or otherwise, they are incapable of identification, the loss, if any, is partial, and not total.
 
 58. (1) Where the subject-matter insured is destroyed, or so damaged as to cease to be a thing of the kind insured, or where the assured is irretrievably deprived thereof, there is an actual total loss.
 
@@ -812,7 +812,7 @@ Measure of indemnity
 
 69. Subject to the provisions of this Act and to any express provision in the policy, where there is a total loss of the subject-matter insured-
 
-(a) ifthe policy is a valued policy, the measure of indemnity shall be the sum fixed by the       policy;
+(a) ifthe policy is a valued policy, the measure of indemnity shall be the sum fixed by the policy;
 
 (b) if the policy is an unvalued policy, the measure of indemnity shall be the insurable value of the subject-matter insured.
 
@@ -990,7 +990,7 @@ Upon any kind of goods and merchandise, and also upon the body, tackle, apparel,
 
 Touching the adventures and perils which we the assurers are contented to bear and do take upon us in this voyage: they are of the seas, men of war, fire, enemies, pirates, rovers, thieves, jettisons, letters of mart and counter-mart, surprisals, takings at sea, arrests, restraints, and detainments of all kings, princes, and people, of what nation, condition, or quality soever, barratry of the master and mariners, and of all other perils, losses, and misfortunes, that have or shall come to the hurt, detriment, or damage of the said goods and merchandises, and ship, etc., or any part thereof. And in case of any loss or misfortune it shall be lawful to the assured, their factors, servants and assigns, to sue, labour, and travel for, in and about the defence, safeguards, and recovery of the said goods and merchandises, and ship, etc., or any part thereof, without prejudice to this insurance; to the charges whereof we, the assurers, will contribute each one according to the rate and quantity of his sum herein assured. And it is especially declared and agreed that no acts of the insurer or insured in recovering, saving, or preserving the property insured shall be considered as a waiver, or acceptance of abandonment. And it is agreed by us, the insurers, that this writing or policy of assurance shall be of as much force and effect as the surest writing or policy of assurance heretofore made in any place in Nigeria. And so we, the assurers, are contended, and do hereby promise and bind ourselves, each one for his own part, our heirs, executors, and goods to the assured, their executors, administrators, and assigns, for the true performance of the premises, confessing ourselves paid the consideration due unto us for this assurance by the assured, at and after the rate of.......................................................................................
 
-In Witness whereof we, the assurers, have subscribed our names and sums assuredin .................................................................................................
+In Witness whereof we, the assurers, have subscribed our names and sums assuredin .................................................................................................
 
 N.B. - Corn, fish, salt, fruit, flour and seed are warranted free from average, unless general, or the ship be stranded; and sugar, tobacco, hemp, flax, hides and skins are warranted free from average, under ten naira per cent, and all other goods, also the ship and freight, are warranted free from average, under six naira per cent unless general, or the ship be stranded.
 

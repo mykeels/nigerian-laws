@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -18,7 +18,7 @@ LIVE FISH (CONTROL OF IMPORTATION) ACT
 
 An Act to regulate the importation of live fish; and for purposes connected therewith.
 
-[1st February, 1965]                                                                 [Commencement.]
+[1st February, 1965] [Commencement.]
 
 1. Control of import of live fish
 

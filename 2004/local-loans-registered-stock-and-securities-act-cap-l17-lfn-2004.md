@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENT OF SECTIONS
 
@@ -92,7 +92,7 @@ Conversion of loans
 
 ### PARTVIII
 
-Issue of duplicates and renewals of stock certificates and securities and  exchange and consolidation
+Issue of duplicates and renewals of stock certificates and securities and exchange and consolidation
 
 30. Issue of duplicates and renewals.
 
@@ -132,7 +132,7 @@ An Act to make provision for the creation and issue of registered stock, Governm
 
 [9 of 1946. 5 of 1949. Cap. 111 of 1958. 1959 No. 8. 1976 No. 32. 1979 No. 63.]
 
-[4th July, 1946]                                        [Commencement.]
+[4th July, 1946] [Commencement.]
 
 ### PART I
 
@@ -284,7 +284,7 @@ Payment of interest and redemption of stock and securities
 
 18. Appropriation of revenue for payment of interest
 
-So long as any interest is payable under this Act in respect of any stock or securities, the Minister shall, in each half-year ending with the date on which the interest on such stock or securities falls due, appropriate out of the general revenue and assets of Nigeria  sum sufficient to meet all interest payable on that date and shall authorise the Central Bank to pay such interest out of the sum so appropriated.
+So long as any interest is payable under this Act in respect of any stock or securities, the Minister shall, in each half-year ending with the date on which the interest on such stock or securities falls due, appropriate out of the general revenue and assets of Nigeria sum sufficient to meet all interest payable on that date and shall authorise the Central Bank to pay such interest out of the sum so appropriated.
 
 19. Payment of interest
 
@@ -506,7 +506,7 @@ REGULATION
 
 LOCAL LOANS (REGISTERED STOCK) REGULATIONS [S.I. 2 of 2004.]
 
-[21st August, 2003]                   [Commencement.]
+[21st August, 2003] [Commencement.]
 
 1. Citation
 
@@ -514,7 +514,7 @@ These Regulations may be cited as the Local Loans (Registered Stock) Regulations
 
 2. Application for allotment
 
-Applications for allotment of the bond shall be made of forms to be issued by  the Central Hank for the purpose.
+Applications for allotment of the bond shall be made of forms to be issued by the Central Hank for the purpose.
 
 3. Allotment
 
@@ -536,7 +536,7 @@ Applications for allotment of the bond shall be made of forms to be issued by  
 
 (2) The loss or destruction of any bond certificate shall be notified in writing to the Central bank as soon as practicable by the person entitled to the possession thereof.
 
-(3) If the Central Bank is satisfied that any bond certificate has been lost or destroyed, or is on the opinion that any bond certificate has been issued in error or has been  tampered with or is in such a condition as to render its renewal desirable, the Central Bank may-
+(3) If the Central Bank is satisfied that any bond certificate has been lost or destroyed, or is on the opinion that any bond certificate has been issued in error or has been tampered with or is in such a condition as to render its renewal desirable, the Central Bank may-
 
 (a) in the case of loss or destruction, issue, after the expiration of two calendar months after the date of receipt of the notification in writing of the loss or destruction, a duplicate certificate; and
 
@@ -650,7 +650,7 @@ LOCAL LOANS (FIRST FEDERAL GOVERNMENT OF NIGERIABONDS 2003) (AMENDMENT) DIRECTIO
 
 [S.l. 3 of2004.]
 
-[21st August, 2003]       [Commencement.]
+[21st August, 2003] [Commencement.]
 
 Citation
 

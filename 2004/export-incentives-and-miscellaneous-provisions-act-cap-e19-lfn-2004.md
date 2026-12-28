@@ -1,4 +1,4 @@
-# 
+#
 
 ARRANGEMENTOF SECTIONS
 
@@ -52,7 +52,7 @@ An Act to provide incentives to manufacturing exporters of exportable products a
 
 [1986 No. 18.]
 
-[11th July,1986]      [Commencement. ]
+[11th July,1986] [Commencement. ]
 
 ### PART I
 
@@ -106,7 +106,7 @@ A. Export Development Fund
 
 (3) The Development Fund shall be used to provide financial assistance to private sector exporting companies to cover part of their initial expenses in respect of export promotion activities, that is-
 
-(a) participation in training courses, symposia, seminars and workshops in all aspects of  export promotion;
+(a) participation in training courses, symposia, seminars and workshops in all aspects of export promotion;
 
 (b) advertising and publicity campaigns in foreign markets;
 
@@ -140,7 +140,7 @@ A. Export Development Fund
 
 (5) It shall be the duty of the Trustees of the Development Fund to-
 
-(a) oversee the Development Fund by approving the annual budget, including proposals  for  investments;
+(a) oversee the Development Fund by approving the annual budget, including proposals for investments;
 
 (b) determine the use of incomes and profits accruing from investments; and
 
