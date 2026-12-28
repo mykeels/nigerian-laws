@@ -282,7 +282,7 @@ Progress, 2026-12-28. 24 of the 38 files were filled, and 3 were replaced by lin
 - **C:** P8, P13, N65, N129, P38, W5, N137, A13
 - **Still incomplete, and labelled:** H1 (the PDF drops the start of section 2 (3)), P19, P29 and P39 (tables or forms not transcribed)
 
-Second batch, 2026-12-28. Ten more files, so only M11 is left:
+Second batch, 2026-12-28. Ten more files, so only M11 is left. The repo's copy of the Merchant Shipping Act 2007 held about 6% of the Act and had no warning, so it was replaced with the full text from PLAC's M11 PDF:
 
 - **T10, D3, N109, U3:** from PLAC's web pages (`view2.php?sn=`), found through its index. The D3 file held the 1999 amendment decree, which now has its own file in `1999/`.
 - **Asset Management Corporation 2010:** from AMCON's copy of the Official Gazette. The 2015, 2019 and 2021 amendments are not in the repo.
@@ -294,7 +294,8 @@ The National Assembly's full list of Acts is at <https://nass.gov.ng/documents/m
 
 Still to do:
 
-- **M11** (Merchant Shipping): 731 pages, with some picture pages.
+- **M11** (the earlier Merchant Shipping Act, repealed in 2007): no text found. PLAC's M11 PDF and FAO's `nig92406.pdf` both hold the 2007 Act. The 1962 Act is in Gazette supplement No. 89 of 12 November 1962, but the gazettes.africa copy refuses access (401).
+- **Merchant Shipping Act 2007, regulations:** pages 212 to 731 of PLAC's M11 PDF hold the subsidiary legislation, with many tables and some picture pages. Not imported.
 - Read the 24 against their PDFs. The PDFs have scanning errors of their own, such as "feel" for "feet" and "subsection (I)" for "subsection (1)". These were left as they are.
 
 ### Phase 3: major laws in current use

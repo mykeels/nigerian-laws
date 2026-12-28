@@ -297,7 +297,7 @@ Labels used in the index:
 - [Medical Laboratory Science Council of Nigeria Act - CAP. I14 L.F.N. 2004](./2004/medical-laboratory-science-council-of-nigeria-act-repeals-institute-of-medical-laboratory-science-and-technology-act-cap-i14-lfn-2004.md)
 - [Medical Rehabilitation Therapists (Registration, etc.) Act - CAP. M9 L.F.N. 2004](./2004/medical-rehabilitation-therapists-registration-etc-act-cap-m9-lfn-2004.md)
 - [Merchandise Marks Act - CAP. M10 L.F.N. 2004](./2004/merchandise-marks-act-cap-m10-lfn-2004.md)
-- [Merchant Shipping Act - CAP. M11 L.F.N. 2004](./2004/merchant-shipping-act-cap-m11-lfn-2004.md) (wrong text)
+- [Merchant Shipping Act - CAP. M11 L.F.N. 2004](./2004/merchant-shipping-act-cap-m11-lfn-2004.md) (repealed) (wrong text)
 - [Mines and Quarries (Control of Buildings, etc.) Act - CAP. M13 L.F.N. 2004](./2004/mines-and-quarries-control-of-buildings-etc-act-cap-m13-lfn-2004.md)
 - [Ministers’ Statutory Powers and Duties (Miscellaneous Provisions) Act - CAP. M14 L.F.N. 2004](./2004/ministers-statutory-powers-and-duties-miscellaneous-provisions-act-cap-m14-lfn-2004.md)
 - [Ministry of Finance Incorporated Act - CAP. M15 L.F.N. 2004](./2004/ministry-of-finance-incorporated-act-cap-m15-lfn-2004.md)
