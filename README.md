@@ -53,6 +53,10 @@ Labels used in the index:
 
 - [Petroleum (Special) Trust Fund Act, 1994](./1994/petroleum-special-trust-fund-act.md)
 
+## 1999
+
+- [Deep Offshore and Inland Basin Production Sharing Contracts (Amendment) Decree, 1999](./1999/deep-offshore-and-inland-basin-production-sharing-contracts-amendment-decree-1999.md)
+
 ## 2001
 
 - [Police Service Commission (Establishment) Act, 2001](./2001/police-service-commission-establishment-act-2001.md)
@@ -166,7 +170,7 @@ Labels used in the index:
 - [Customs, Excise Tariff, etc. (Consolidation) Act - CAP. C49 L.F.N. 2004](./2004/customs-excise-tariff-etc-consolidation-act-cap-c49-lfn-2004.md)
 - [Dangerous Drugs Act - CAP. D1 L.F.N. 2004](./2004/dangerous-drugs-act-cap-d1-lfn-2004.md)
 - [Decimal Currency Act - CAP. D2 L.F.N. 2004](./2004/decimal-currency-act-cap-d2-lfn-2004.md)
-- [Deep Offshore and Inland Basin Production Sharing Contracts Act - CAP. D3 L.F.N. 2004](./2004/deep-offshore-and-inland-basin-production-sharing-contracts-act-cap-d3-lfn-2004.md) (incomplete)
+- [Deep Offshore and Inland Basin Production Sharing Contracts Act - CAP. D3 L.F.N. 2004](./2004/deep-offshore-and-inland-basin-production-sharing-contracts-act-cap-d3-lfn-2004.md)
 - [Defence Industries Corporation of Nigeria Act - CAP. D4 L.F.N. 2004](./2004/defence-industries-corporation-of-nigeria-act-cap-d4-lfn-2004.md)
 - [Defence Industries Corporation of Nigeria (Exclusion of Armed Forces Armament Depot) Act - CAP. D5 L.F.N. 2004](./2004/defence-industries-corporation-of-nigeria-exclusion-of-armed-forces-armament-depot-act-cap-d5-lfn-2004.md)
 - [Dental Technologists (Registration, etc.) Act - CAP. D6 L.F.N. 2004](./2004/dental-technologists-registration-etc-act-cap-d6-lfn-2004.md)
@@ -406,7 +410,7 @@ Labels used in the index:
 - Nigerian Export-Import Bank Act - CAP. N106 L.F.N. 2004 (not yet added)
 - [Nigerian Export Processing Zones Act - CAP. N107 L.F.N. 2004](./2004/nigerian-export-processing-zones-act-cap-n107-lfn-2004.md)
 - Nigerian Export Promotion Council Act - CAP. N108 L.F.N. 2004 (not yet added)
-- [Nigerian Film Corporation Act - CAP. N109 L.F.N. 2004](./2004/nigerian-film-corporation-act-cap-n109-lfn-2004.md) (wrong text)
+- [Nigerian Film Corporation Act - CAP. N109 L.F.N. 2004](./2004/nigerian-film-corporation-act-cap-n109-lfn-2004.md)
 - [Nigerian Football Association Act - CAP. N110 L.F.N. 2004](./2004/nigerian-football-association-act-cap-n110-lfn-2004.md)
 - [Nigerian Industrial Development Bank (Guarantee) Act - CAP. N111 L.F.N. 2004](./2004/nigerian-industrial-development-bank-guarantee-act-cap-n111-lfn-2004.md)
 - [Nigerian Institute of Advanced Legal Studies Act - CAP. N112 L.F.N. 2004](./2004/nigerian-institute-of-advanced-legal-studies-act-cap-n112-lfn-2004.md)
@@ -533,7 +537,7 @@ Labels used in the index:
 - [Town Planners (Registration, etc.) Act - CAP. T7 L.F.N. 2004](./2004/town-planners-registration-etc-act-cap-t7-lfn-2004.md)
 - Trade Disputes Act - CAP. T8 L.F.N. 2004 (not yet added)
 - [Trade Disputes (Essential Services) Act - CAP. T9 L.F.N. 2004](./2004/trade-disputes-essential-services-act-cap-t9-lfn-2004.md)
-- [Trade (EEC Preferences under the Lome Convention) Act - CAP. T10 L.F.N. 2004](./2004/trade-eec-preferences-under-the-lome-convention-act-cap-t10-lfn-2004.md) (text missing)
+- [Trade (EEC Preferences under the Lome Convention) Act - CAP. T10 L.F.N. 2004](./2004/trade-eec-preferences-under-the-lome-convention-act-cap-t10-lfn-2004.md)
 - [Trade (Generalised System of Preferences) Act - CAP. T11 L.F.N. 2004](./2004/trade-generalised-system-of-preferences-act-cap-t11-lfn-2004.md) (incomplete)
 - [Trade Malpractices (Miscellaneous Offences) Act - CAP. T12 L.F.N. 2004](./2004/trade-malpractices-miscellaneous-offences-act-cap-t12-lfn-2004.md)
 - [Trade Marks Act - CAP. T13 L.F.N. 2004](./2004/trade-marks-act-cap-t13-lfn-2004.md)
@@ -551,7 +555,7 @@ Labels used in the index:
 - [Trustee Investments Act - CAP. T22 L.F.N. 2004](./2004/trustee-investments-act-cap-t22-lfn-2004.md)
 - [University College Hospital Act - CAP. U1 L.F.N. 2004](./2004/university-college-hospital-act-cap-u1-lfn-2004.md)
 - [University of Abuja Act - CAP. U2 L.F.N. 2004](./2004/university-of-abuja-act-cap-u2-lfn-2004.md)
-- [University of Benin Teaching Hospital Management Board Act - CAP. U3 L.F.N. 2004](./2004/university-of-benin-teaching-hospital-management-board-act-cap-u3-lfn-2004.md) (wrong text)
+- [University of Benin Teaching Hospital Management Board Act - CAP. U3 L.F.N. 2004](./2004/university-of-benin-teaching-hospital-management-board-act-cap-u3-lfn-2004.md)
 - [University of Benin (Transitional Provisions) Act - CAP. U4 L.F.N. 2004](./2004/university-of-benin-transitional-provisions-act-cap-u4-lfn-2004.md)
 - [University of Calabar Act - CAP. U5 L.F.N. 2004](./2004/university-of-calabar-act-cap-u5-lfn-2004.md)
 - [University of Ibadan Act - CAP. U6 L.F.N. 2004](./2004/university-of-ibadan-act-cap-u6-lfn-2004.md)
@@ -607,7 +611,6 @@ Labels used in the index:
 ## 2007
 
 - [Chartered Institute of Bankers of Nigeria Act, 2007 - CAP. C8 L.F.N. 2004](./2007/chartered-institute-of-bankers-of-nigeria-act-2007-cap-c8-lfn-2004.md)
-- [Chartered Institute of Bankers of Nigeria Act, 2007](./2007/chartered-institute-of-bankers-of-nigeria-act-no-5-2007.md) (text missing)
 - [Chartered Institute of Professional Printers of Nigeria Act, 2007](./2007/chartered-institute-of-professional-printers-of-nigeria-act-2007-no-24-2007.md)
 - Chartered Institute of Purchasing and Supply Management of Nigeria (Establishment) Act, 2007 (not yet added)
 - Companies Income Tax (Amendment) Act, 2007 (not yet added)
@@ -642,7 +645,7 @@ Labels used in the index:
 
 ## 2010
 
-- [Asset Management Corporation of Nigeria Act, 2010](./2010/asset-management-corporation-of-nigeria-act-2010.md) (text missing)
+- [Asset Management Corporation of Nigeria Act, 2010](./2010/asset-management-corporation-of-nigeria-act-2010.md)
 - [Constitution of the Federal Republic of Nigeria (First Alteration) Act, 2010](https://github.com/mykeels/nigerian-constitution/blob/master/amendments/01-first-alteration-2010.md) (in the nigerian-constitution repository)
 - [Constitution of the Federal Republic of Nigeria (Second Alteration) Act, 2010](https://github.com/mykeels/nigerian-constitution/blob/master/amendments/02-second-alteration-2010.md) (in the nigerian-constitution repository)
 - [Constitution of the Federal Republic of Nigeria (Third Alteration) Act, 2010](https://github.com/mykeels/nigerian-constitution/blob/master/amendments/03-third-alteration-2010.md) (in the nigerian-constitution repository)
@@ -667,7 +670,7 @@ Labels used in the index:
 - [National Institute for Legislative Studies Act, 2011](./2011/national-institute-for-legislative-studies-act-2011.md)
 - [National Minimum Wage (Amendment) Act, 2011](./2011/national-minimum-wage-amendment-act-2011.md)
 - [Nigeria Sovereign Investment Authority (Establishment, etc.) Act, 2011](./2011/nigeria-sovereign-investment-authority-establishment-etc-act-2011.md)
-- [Terrorism (Prevention) Act, 2011](./2011/terrorism-prevention-act-2011.md) (text missing)
+- [Terrorism (Prevention) Act, 2011](./2011/terrorism-prevention-act-2011.md) (repealed)
 
 ## 2014
 
@@ -682,8 +685,8 @@ Labels used in the index:
 
 ## 2016
 
-- [Advertising Practitioners (Registration, etc.) (Amendment) Act, 2016](./2016/advertising-practitioners-registration-amendment-act-2016.md) (text missing)
-- [Bees (Import Control and Management) (Amendment) Act, 2016](./2016/bee-import-control-and-management-amendment-act-2016.md) (wrong text)
+- [Advertising Practitioners (Registration, etc.) (Amendment) Act, 2016](./2016/advertising-practitioners-registration-amendment-act-2016.md)
+- [Bees (Import Control and Management) (Amendment) Act, 2016](./2016/bee-import-control-and-management-amendment-act-2016.md)
 - [Chartered Institute of Stockbrokers (Amendment) Act, 2016](./2016/chartered-institute-of-stock-brokers-amendment-act-2016.md)
 - [Endangered Species (Control of International Trade and Traffic) (Amendment) Act, 2016](./2016/endangered-species-control-of-international-trade-and-traffic-amendment-act-2016.md)
 - [Mortgage Institutions (Amendment) Act, 2016](./2016/mortgage-institutions-amendment-act-2016.md)
@@ -696,7 +699,7 @@ Labels used in the index:
 - [Small and Medium Scale Industries Development Agency (Amendment) Act, 2016](./2016/small-and-medium-scale-industries-development-agency-amendment-act-2016.md)
 - [Telecommunications and Postal Offences (Amendment) Act, 2016](./2016/telecommunications-and-postal-offences-amendment-act-2016.md)
 - High Court of the Federal Capital Territory, Abuja (Number of Judges) (Amendment) Act, 2016 (not yet added)
-- [Treaty to Establish African Economic Community Relating to the Pan-African Parliament (Accession and Jurisdiction) (Amendment) Act, 2016](./2016/treaty-to-establish-african-economic-community-relating-to-pan-african-parliament-accession-and-jurisdiction-amendment-act-2016.md) (text missing)
+- [Treaty to Establish African Economic Community Relating to the Pan-African Parliament (Accession and Jurisdiction) (Amendment) Act, 2016](./2016/treaty-to-establish-african-economic-community-relating-to-pan-african-parliament-accession-and-jurisdiction-amendment-act-2016.md)
 - [University of Abuja (Amendment) Act, 2016](./2016/university-of-abuja-amendment-act-2016.md)
 - [Utilities Charges Commission (Amendment) Act, 2016](./2016/utilities-charges-commission-amendment-act-2016.md)
 - [Water Resources (Amendment) Act, 2016](./2016/water-resources-amendment-act-2016.md)

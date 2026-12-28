@@ -282,11 +282,19 @@ Progress, 2026-12-28. 24 of the 38 files were filled, and 3 were replaced by lin
 - **C:** P8, P13, N65, N129, P38, W5, N137, A13
 - **Still incomplete, and labelled:** H1 (the PDF drops the start of section 2 (3)), P19, P29 and P39 (tables or forms not transcribed)
 
+Second batch, 2026-12-28. Ten more files, so only M11 is left:
+
+- **T10, D3, N109, U3:** from PLAC's web pages (`view2.php?sn=`), found through its index. The D3 file held the 1999 amendment decree, which now has its own file in `1999/`.
+- **Asset Management Corporation 2010:** from AMCON's copy of the Official Gazette. The 2015, 2019 and 2021 amendments are not in the repo.
+- **Terrorism (Prevention) 2011:** from ICNL, compared with the signed copy on the National Assembly site. Labelled as repealed by the 2022 Act.
+- **Advertising Practitioners, Bees and Pan-African Parliament amendments 2016:** typed from the National Assembly's signed scans.
+- **Chartered Institute of Bankers 2007:** the empty "No. 5" file was a duplicate of the C8 file, which holds the full 2007 Act, so it was removed.
+
+The National Assembly's full list of Acts is at <https://nass.gov.ng/documents/magazine>. Its files download from `/documents/download/N`.
+
 Still to do:
 
-- **T10, D3, N109, U3:** no PDF at the usual PLAC address (404). Look for them in the index.
 - **M11** (Merchant Shipping): 731 pages, with some picture pages.
-- **B2** (5 later Acts, without the two constitution alterations) and the 2016 bee import amendment.
 - Read the 24 against their PDFs. The PDFs have scanning errors of their own, such as "feel" for "feet" and "subsection (I)" for "subsection (1)". These were left as they are.
 
 ### Phase 3: major laws in current use
